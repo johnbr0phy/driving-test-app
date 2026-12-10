@@ -1,0 +1,241 @@
+{
+ "id": "flcam",
+ "stateCode": "FLCAM",
+ "idBase": "auto",
+ "slug": "/florida-cam",
+ "landingPath": "/florida-cam-practice-test",
+ "bankFile": "data/flcam-questions.json",
+ "sourcesDir": "tools/next100/flcam",
+ "name": "Florida CAM Practice Test",
+ "shortName": "Florida CAM",
+ "examLabel": "Florida Community Association Manager exam",
+ "fullName": "Florida Community Association Manager (CAM) license exam",
+ "questionIdPrefix": "FLCAM-",
+ "icon": "building",
+ "passPct": 75,
+ "blueprintComment": "Rule 61E14-1.002 (formerly 61-20.502, amended 1-5-10), which points to the five areas and approximate shares in rule 61E14-1.001(2) (amended 3-14-21), checked 2026-12-10: laws, governing documents and corporation law 20%, noticing and conducting meetings 25%, budgets and finances 25%, insurance 12%, management and maintenance 18%. Scaled score of 75 to pass. Scaled to 50 by largest remainder: 10, 12.5, 12.5, 6, 9; the half tie goes to budgets and finances, which the statute lists first (s. 468.433(3)): laws 10, meetings 12, budgets 13, insurance 6, management 9.",
+ "categories": [
+  {
+   "key": "flcamLaws",
+   "label": "Laws & Governing Documents",
+   "perTest": 10,
+   "segment": "LAW"
+  },
+  {
+   "key": "flcamMeetings",
+   "label": "Meetings & Elections",
+   "perTest": 12,
+   "segment": "MTG"
+  },
+  {
+   "key": "flcamBudgets",
+   "label": "Budgets & Finances",
+   "perTest": 13,
+   "segment": "BUD"
+  },
+  {
+   "key": "flcamInsurance",
+   "label": "Insurance",
+   "perTest": 6,
+   "segment": "INS"
+  },
+  {
+   "key": "flcamManagement",
+   "label": "Management & Maintenance",
+   "perTest": 9,
+   "segment": "MGT"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Laws & Governing Documents",
+   "categories": [
+    "flcamLaws"
+   ]
+  },
+  {
+   "name": "Meetings & Elections",
+   "categories": [
+    "flcamMeetings"
+   ]
+  },
+  {
+   "name": "Budgets & Finances",
+   "categories": [
+    "flcamBudgets"
+   ]
+  },
+  {
+   "name": "Insurance, Management & Maintenance",
+   "categories": [
+    "flcamInsurance",
+    "flcamManagement"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your Florida CAM progress and track every question you miss",
+  "trainingSub": "Four sets that follow the five areas of the Florida CAM exam, from Florida community association law and meetings to budgets, reserves, insurance and maintenance. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions in the Florida CAM exam's proportions, 75 to pass",
+  "heroSubs": [
+   "Four training sets, four practice tests. Start with Laws & Governing Documents.",
+   "Master each topic, then test yourself.",
+   "Keep going. Every topic you master shows up on the tests.",
+   "Review your mistakes, then retake any test you haven't passed.",
+   "All done. Book your Florida CAM exam."
+  ],
+  "sourceLine": "Based on Florida rules 61E14-1.001 and 61E14-1.002 and the 2026 Florida Statutes (chapters 468, 617, 718 and 720). Original questions; not legal advice."
+ },
+ "region": "US",
+ "nonDriving": true,
+ "theme": {
+  "hue": 168,
+  "saturation": 55,
+  "lightness": 26,
+  "comment": "Florida CAM theme: palm-shaded teal"
+ },
+ "mascot": "realestate",
+ "catalog": {
+  "blurb": "Practice for the Florida Community Association Manager (CAM) license exam: Florida condominium and HOA law, meeting notices and elections, budgets, reserves and structural integrity reserve studies, financial reporting, insurance and maintenance, weighted like the five areas of the DBPR exam with its scaled score of 75 to pass.",
+  "org": "Florida DBPR · Regulatory Council of Community Association Managers",
+  "group": "Real estate, insurance, securities & notary licenses",
+  "aliases": "florida cam cam license cam exam community association manager community association management license florida cam license exam condo manager hoa manager license condominium association manager homeowners association manager property manager florida dbpr cam chapter 718 chapter 720 468 part viii",
+  "searchCases": [
+   [
+    "florida cam",
+    "US"
+   ],
+   [
+    "cam license",
+    "US"
+   ],
+   [
+    "community association manager",
+    "US"
+   ]
+  ],
+  "related": [
+   "realestate",
+   "pnc",
+   "flpersonal"
+  ]
+ },
+ "teacherLed": "a Florida CAM pre-licensing course",
+ "facts": {
+  "answer": "The Florida Community Association Manager (CAM) exam is the state license exam for people paid to manage condominium, cooperative and homeowners' associations with more than 10 units or a budget over $100,000. DBPR's Regulatory Council of Community Association Managers approves it. It covers five areas: laws and governing documents 20%, meetings 25%, budgets and finances 25%, insurance 12%, and management and maintenance 18%. You need a scaled score of 75 to pass.",
+  "rows": [
+   {
+    "label": "Pass mark",
+    "value": "Scaled score of 75"
+   },
+   {
+    "label": "Content areas",
+    "value": "5, from laws 20% to budgets 25%"
+   },
+   {
+    "label": "Before the exam",
+    "value": "16 hours of live prelicensure education within 12 months"
+   },
+   {
+    "label": "Minimum age",
+    "value": "18"
+   }
+  ],
+  "basedOn": "Florida Administrative Code rules 61E14-1.001 and 61E14-1.002 and section 468.433 of the 2026 Florida Statutes, checked December 2026",
+  "source": {
+   "name": "Florida Administrative Code rule 61E14-1.002: Examination for Manager's License",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-61E14-1-002"
+  }
+ },
+ "landing": {
+  "title": "Free Florida CAM Practice Test 2026 - Community Association Manager Exam Prep",
+  "metaDescription": "Florida CAM practice test: 200 original questions on condo and HOA law, meetings, elections, budgets, reserves, SIRS, insurance and maintenance. Start free.",
+  "description": "Practice for the Florida Community Association Manager (CAM) license exam: 200 original questions on the five exam areas set by rule 61E14-1.001, from chapters 468, 617, 718 and 720 of the Florida Statutes to meeting notices, elections, budgets, reserves, structural integrity reserve studies, financial reports, collections, insurance, contracts, milestone inspections and fines. Four 50-question tests in the real exam's proportions, with an explanation on every question.",
+  "keywords": "Florida CAM practice test, Florida CAM exam questions, community association manager practice exam, CAM license Florida, Florida CAM exam 2026, condo manager license test, HOA manager license Florida, chapter 718 practice questions",
+  "currency": "USD",
+  "subtitle": "200 Florida CAM questions across all five exam areas. Free to start, no account needed.",
+  "featureList": [
+   "200 Florida CAM practice questions",
+   "4 practice tests of 50 questions",
+   "Tests weighted like the five areas of the DBPR exam",
+   "4 training sets by topic",
+   "Instant feedback with explanations"
+  ],
+  "howTrain": "Four training sets by topic, from Laws & Governing Documents to Insurance, Management & Maintenance. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests weighted like the five areas of the Florida CAM exam, with an explanation of the right answer on every question.",
+  "blueprintHeading": "Built on the Florida CAM Exam Areas",
+  "blueprintIntro": "Florida rule 61E14-1.002 says the CAM exam tests five areas in set proportions, and the practice tests here keep that split in 50 questions. Meetings and budgets each carry a quarter of the exam, so half of your score comes from notices, quorums, elections, budgets, reserves and financial reports.",
+  "contentAreas": [
+   {
+    "name": "State and federal laws, governing documents and corporation law",
+    "weight": "20%"
+   },
+   {
+    "name": "Noticing and conducting community association meetings",
+    "weight": "25%"
+   },
+   {
+    "name": "Community association budgets and finances",
+    "weight": "25%"
+   },
+   {
+    "name": "Insurance matters relating to community associations",
+    "weight": "12%"
+   },
+   {
+    "name": "Management and maintenance",
+    "weight": "18%"
+   }
+  ],
+  "studyHeading": "How to Pass the Florida CAM Exam",
+  "studyTips": [
+   {
+    "title": "Keep condo and HOA rules apart",
+    "body": "Chapter 718 and chapter 720 often set different numbers for the same task: a quorum of a majority against 30%, a financial report due by 180 or 120 days, board notice posted 48 hours or mailed 7 days ahead. Make a two-column table and learn them side by side."
+   },
+   {
+    "title": "Learn the day counts in groups",
+    "body": "Meetings and elections are a quarter of the exam and full of deadlines. Study them together: 14 days for annual, budget and special assessment meetings, 60, 40 and 14 to 34 days for condominium elections, 90 days for proxies, 60 days to challenge an election."
+   },
+   {
+    "title": "Work the reserve numbers",
+    "body": "Practise the straight-line reserve formula, the 115% substitute budget test and the revenue levels for compiled, reviewed and audited statements. Know which reserves owners may still waive and which, after the structural integrity reserve study law, they may not."
+   },
+   {
+    "title": "Fix your misses, then retest",
+    "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest area."
+   }
+  ],
+  "faqHeading": "Florida CAM Exam Frequently Asked Questions",
+  "faqs": [
+   {
+    "q": "What score do I need to pass the Florida CAM exam?",
+    "a": "Florida rule 61E14-1.002 sets the pass mark at a scaled score of 75 or higher. A scaled score is not the same as 75% of questions right, so aim well above that on practice tests. DBPR's candidate information sets out the number of questions and the time allowed, so check it when you book."
+   },
+   {
+    "q": "What does the Florida CAM exam cover?",
+    "a": "Five areas with set shares of the questions: state and federal laws on community associations, governing documents and corporation law 20%, noticing and conducting meetings 25%, budgets and finances 25%, insurance 12%, and management and maintenance 18%. Most questions rest on chapter 718 for condominiums, chapter 720 for homeowners' associations, chapter 617 for not-for-profit corporations and part VIII of chapter 468 for managers."
+   },
+   {
+    "q": "What do I need before I can take the CAM exam?",
+    "a": "You must be at least 18, be found of good moral character, submit fingerprints, and complete at least 16 hours of prelicensure education in person or in a live interactive course within 12 months before the exam, as rule 61E14-1.001 requires. Apply to DBPR to take the exam and schedule it once you are approved."
+   },
+   {
+    "q": "Who needs a Florida CAM license?",
+    "a": "Anyone paid to manage a community association with more than 10 units or an annual budget over $100,000 needs a CAM license, under section 468.431 of the Florida Statutes. That covers tasks such as controlling association funds, preparing budgets, noticing meetings, counting votes and preparing estoppel certificates. People who do only clerical work under a licensed manager's direct supervision do not."
+   },
+   {
+    "q": "What if I fail the Florida CAM exam?",
+    "a": "Rule 61E14-1.003 lets you reapply in writing, with the fees, for reexamination. You can only do so within one year of the date DBPR certified your original application, so plan your retake early."
+   },
+   {
+    "q": "Are these the real Florida CAM exam questions?",
+    "a": "No. The state's exam questions are confidential. Every question here is written by Tigertest from the exam areas in rule 61E14-1.001 and the 2026 Florida Statutes and rules. Tigertest is not affiliated with DBPR or its exam vendor, and the questions are not legal advice."
+   }
+  ],
+  "ctaHeading": "Ready for Your Florida CAM License?",
+  "ctaText": "Start for free. No account required. 200 questions across all five areas of the CAM exam.",
+  "teachClass": "a Florida CAM pre-licensing class",
+  "teachWhat": "exam areas"
+ }
+}

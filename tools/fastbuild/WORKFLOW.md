@@ -350,6 +350,22 @@ Check this against the first run's numbers and record them in the run log.
   for facts that change or look doubtful. The fnp rebuild used one reviewer per 50 questions who
   opened every cited source; add that depth for clinical exams if the lighter check misses keys.
 
+- The fact top-up should see the facts already cut (Dec 10 2026: fltlsae and huvadasz were each
+  three facts short in one segment, and all five top-up facts of each failed the gate). Its prompt
+  says "never a repeat of a fact on the sheet", but the cut facts are no longer on the sheet, so
+  the builder wrote most of them again in new words: huvadasz F248 to F252 brought back F066,
+  F070, F060, F088 and F073; fltlsae F032 to F034 brought back F007, F025 and F022/F023. Pass the
+  top-up, and its gate read, the id, text and reason of every fact cut so far, and have the gate
+  cut any new fact that restates one. `BUILDER.md` section 2 now says so too.
+- One item still flagged after the last blind fix round should not defer a finished bank (Dec 10
+  2026, flcam: every other item was clean; FLCAM-BUD-009, a reserve-waiver timing rule, drew a
+  disagreement after three rewordings). After the last round, replace that item with a question
+  on another approved fact in the same category, give the new item one options-only and blind
+  re-read, and defer only if that fails too.
+- The picks step should skip exams already recorded as retired. nbrctmc was dropped as retired on
+  Dec 7 2026 and picked again on Dec 10 2026 (the NBRC replaces the TMC and CSE in January 2027);
+  each time a research start was spent to find it out.
+
 ## Run log
 
 | Date | Exams | Ready | Deferred | Main fault |
@@ -371,3 +387,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-08 | nodrosje (Norway, second attempt) | 1 | none | The fact gate cut 36 facts, about two thirds of them common sense (public safety advice, the considerate or compliant answer, facts that state their own reason), then rules for the licence holder, police, doctor or county, and one source's figure or classification. In questions, a main rule stated without its legal exception, no source named where practice varies, a stacked exception clause and an option mixing two claims. Options-only 50%, blind 0.98 on first read, 2 fix rounds; source check 1 finding. |
 | 2026-12-08 | nojeger (Norway, finished by hand) | 1 | none | Only the blind read was missing. A reader that saved its answers every 20 items finished all 200 (0.975). The fixes also checked the bank against the hunting law in force from 1 July 2026. Two reworded stems failed the re-read and were replaced from approved facts: shortening a stem had dropped the condition its key needed. |
 | 2026-12-08 | quality pass on live tests (`quality-pass-tests.js`): ihsile, nbefuneral, ncccorigger for closeness to the real exam; accama, carssteam for the source check they missed | 5 | none | Accurate questions from side documents, which no gate judged. An audit of all 200 in each listed 46, 39 and 31 to replace and 75, 18 and 47 to reword. The source check found 4 and 2 faults in the other two, one of them a wrong key (accama payback timing). Open: rigger voice questions 005 and 006 overlap; funeral restorative art and embalming chemistry stay thin without the paid texts. |
+| 2026-12-10 | fltlsae, flcam, cble, huhorgasz, huvadasz (nbrctmc dropped as retired again) | 2 (cble, huhorgasz) | fltlsae, huvadasz (fact gate: one segment 19 of 22 after a top-up whose five facts all failed, most of them cut facts written again), flcam (blind review: FLCAM-BUD-009 still disagreed after 3 fix rounds) | Common-sense facts again (the compliant answer, an obvious ban, the cautious or humane step, a name that gives the meaning away), then the exam's own admin (admission, certificates, appeals, practical pass rules), worked examples of facts on the sheet, one manual's rule of thumb, and duties of another role (hunt organiser, warden, regulator, adjuster). In questions, stems missing a condition, keys or explanations stronger than the source, and an older version of a rule giving a second answer (cble, flcam). Options-only 52% (cble) and 26% (huhorgasz); blind 0.96 and 0.925 on first read, 2 and 1 fix rounds; source check 3 findings each. |

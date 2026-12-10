@@ -1,0 +1,314 @@
+{
+ "id": "huhorgasz",
+ "stateCode": "HUHORGASZ",
+ "idBase": "auto",
+ "slug": "/horgaszvizsga",
+ "landingPath": "/hu/horgaszvizsga-teszt",
+ "bankFile": "data/hu-horgaszvizsga-questions.json",
+ "sourcesDir": "tools/next100/huhorgasz",
+ "name": "Állami horgászvizsga teszt",
+ "shortName": "Horgászvizsga",
+ "examLabel": "Állami horgászvizsga",
+ "fullName": "Állami horgászvizsga a horgászjegyhez",
+ "questionIdPrefix": "HUHORG-",
+ "icon": "sailboat",
+ "passPct": 67,
+ "language": "hu",
+ "locale": "hu-HU",
+ "review": "model",
+ "english": {
+  "name": "Hungary State Angling Exam (Állami horgászvizsga)",
+  "shortName": "Hungarian angling exam",
+  "fullName": "Hungarian state angling exam (állami horgászvizsga) for the state fishing licence, in Hungarian"
+ },
+ "blueprintComment": "Real exam: the electronic state angling exam taken in MOHOSZ's HORINFO system before a board of at least three (133/2013 VM rendelet 20. §), compulsory from age 15 for the youth or adult state angling licence (HORINFO help page, April 2026). The detailed exam rules (A horgászvizsgáztatás részletes szabályzata, 2020) were not reachable; search listings give 45 one-point questions, 35 text and 10 fish pictures, with 30 right needed (two thirds), so passPct 67 is used and should be rechecked. No official split by topic is published. Per test 7 licences and catch log, 10 closed seasons, sizes and limits, 8 angling rules and banned methods, 14 fish identification (the picture part plus species status), 7 handling and methods, 4 wardens and sanctions: Tigertest's own spread over the chapters of the MOHOSZ study text (2023) and the Országos Horgászrend 2026. Rules as in the VM rendelet text in force from 2025-01-01.",
+ "categories": [
+  {
+   "key": "hhJogszabaly",
+   "label": "Halfogásra jogosító okmányok és fogási napló",
+   "english": "Licences, Documents & Catch Log",
+   "perTest": 7,
+   "segment": "JOG"
+  },
+  {
+   "key": "hhTilalom",
+   "label": "Tilalmi idők, méretek és mennyiségek",
+   "english": "Closed Seasons, Size & Catch Limits",
+   "perTest": 10,
+   "segment": "TIL"
+  },
+  {
+   "key": "hhHorgaszrend",
+   "label": "A horgászat rendje és tiltott módok",
+   "english": "Angling Rules & Banned Methods",
+   "perTest": 8,
+   "segment": "REN"
+  },
+  {
+   "key": "hhHalfajok",
+   "label": "Halfajok felismerése",
+   "english": "Fish Identification",
+   "perTest": 14,
+   "segment": "HAL"
+  },
+  {
+   "key": "hhBanasmod",
+   "label": "Kíméletes bánásmód és horgászmódszerek",
+   "english": "Humane Handling & Angling Methods",
+   "perTest": 7,
+   "segment": "KIM"
+  },
+  {
+   "key": "hhHalorzes",
+   "label": "Halőrzés, ellenőrzés és szankciók",
+   "english": "Fish Wardens, Inspections & Sanctions",
+   "perTest": 4,
+   "segment": "ELL"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Okmányok, halőrök és szankciók",
+   "categories": [
+    "hhJogszabaly",
+    "hhHalorzes"
+   ]
+  },
+  {
+   "name": "Horgászrend, bánásmód és módszerek",
+   "categories": [
+    "hhHorgaszrend",
+    "hhBanasmod"
+   ]
+  },
+  {
+   "name": "Halfajok felismerése",
+   "categories": [
+    "hhHalfajok"
+   ]
+  },
+  {
+   "name": "Tilalmi idők, méretek és mennyiségek",
+   "categories": [
+    "hhTilalom"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "hogy elmentsd a horgászvizsga-felkészülésed, és lásd, melyik kérdést rontottad el",
+  "trainingHeading": "Gyakorló témakörök",
+  "trainingSub": "Négy témakör követi a MOHOSZ horgászvizsga-jegyzetét: okmányok és halőrzés, horgászrend és bánásmód, halfajok, tilalmi idők és méretek. Azonnal látod a helyes választ, a rontott kérdések pedig visszatérnek, amíg meg nem tanulod őket.",
+  "testsHeading": "Próbavizsgák · 50 kérdés",
+  "heroSubs": [
+   "Négy témakör, négy próbavizsga. Kezdd az Okmányok, halőrök és szankciók témakörrel.",
+   "Tanulj egyszerre egy témát, aztán teszteld magad.",
+   "Folytasd. Egy próbavizsga megmutatja, melyik témát kell még gyakorolnod.",
+   "Nézd át a hibáidat, és ismételd meg a próbavizsgát, amelyik még nem sikerült.",
+   "Minden témakört és próbavizsgát teljesítettél."
+  ],
+  "sourceLine": "Saját kérdések a MOHOSZ állami horgászvizsga-jegyzete, a 133/2013. VM rendelet és az Országos Horgászrend 2026 alapján. Nem a hivatalos vizsgakérdések.",
+  "weightLabel": "{n} kérdés a(z) {total} kérdéses próbavizsgákból"
+ },
+ "region": "HU",
+ "nonDriving": true,
+ "theme": {
+  "hue": 152,
+  "saturation": 10,
+  "lightness": 22,
+  "comment": "Hungarian state angling exam (állami horgászvizsga) theme: dark reed green"
+ },
+ "mascot": "boating",
+ "catalog": {
+  "blurb": "Four 50-question practice tests in Hungarian for the Hungarian state angling exam (állami horgászvizsga): licences and catch log, closed seasons, minimum sizes and catch limits, angling rules and banned methods, fish identification, humane handling and angling methods, and fish wardens. Written from the MOHOSZ study text, the 133/2013 VM decree and the Országos Horgászrend 2026.",
+  "org": "MOHOSZ · állami horgászvizsga, in Hungarian",
+  "group": "Hungary licences and professional exams",
+  "aliases": "horgászvizsga horgaszvizsga állami horgászvizsga allami horgaszvizsga horgászvizsga teszt horgaszvizsga teszt horgász teszt horgasz teszt horgászvizsga kérdések horgászvizsga gyakorló teszt horgászjegy horgászengedély horgászengedély vizsga halfelismerés tilalmi idők méretkorlátozás hungary fishing exam hungarian angling exam hungary fishing licence hungarian fishing test",
+  "searchCases": [
+   [
+    "horgászvizsga",
+    "HU"
+   ],
+   [
+    "állami horgászvizsga",
+    "HU"
+   ],
+   [
+    "horgász teszt",
+    "HU"
+   ],
+   [
+    "hungary fishing exam",
+    "US"
+   ]
+  ],
+  "related": [
+   "defisch",
+   "hukresz",
+   "huelsoseg"
+  ]
+ },
+ "shareCard": {
+  "title": "Hungarian Angling Exam",
+  "description": "Practise closed seasons, minimum sizes, catch limits, angling rules and fish identification in Hungarian for the állami horgászvizsga."
+ },
+ "teacherLed": "a horgászvizsga-felkészítő (angling exam preparation course)",
+ "facts": {
+  "answer": "Anyone in Hungary who wants a youth or adult state angling licence (állami horgászjegy) must pass the state angling exam (állami horgászvizsga). It is compulsory from age 15 and can be taken from age 10; children under 15 can get a free licence without it. The exam is free, taken electronically in MOHOSZ's HORINFO system on dates set by the county angling associations, after online registration. It covers fishing law and the national angling rules and includes identifying fish from pictures.",
+  "rows": [
+   {
+    "label": "Run by",
+    "value": "MOHOSZ and its county associations, in the HORINFO system"
+   },
+   {
+    "label": "Compulsory",
+    "value": "From age 15, for the youth or adult licence"
+   },
+   {
+    "label": "Earliest age",
+    "value": "10 (under 14 with a guardian's written consent)"
+   },
+   {
+    "label": "Format",
+    "value": "Electronic multiple choice, including fish identification from pictures"
+   },
+   {
+    "label": "Cost",
+    "value": "Free when taken electronically"
+   },
+   {
+    "label": "Tigertest practice tests",
+    "value": "4 x 50 questions in Hungarian"
+   }
+  ],
+  "basedOn": "MOHOSZ's HORINFO help pages on the state angling exam, the MOHOSZ study text (2023 edition) and the 133/2013 VM decree as in force from 2025, checked December 2026",
+  "source": {
+   "name": "HORINFO: Állami horgászvizsga (in Hungarian)",
+   "url": "https://support.horinfo.hu/698261-%C3%81llami-horg%C3%A1szvizsga"
+  }
+ },
+ "landing": {
+  "metaTitle": "Horgászvizsga teszt 2026 - Állami horgászvizsga gyakorlás",
+  "metaDescription": "Gyakorolj az állami horgászvizsgára 200 saját kérdéssel: tilalmi idők, méretkorlátozás, napi fogási korlát, halfelismerés, horgászrend és fogási napló.",
+  "keywords": "horgászvizsga teszt, állami horgászvizsga, horgászvizsga kérdések, horgászvizsga gyakorló teszt, horgász teszt, halfelismerés, tilalmi idők, méretkorlátozás, horgászjegy",
+  "breadcrumb": {
+   "home": "Főoldal",
+   "allTests": "Összes teszt",
+   "current": "Horgászvizsga"
+  },
+  "h1": "Állami horgászvizsga teszt 2026",
+  "subtitle": "200 gyakorlókérdés az állami horgászvizsgához, minden válaszhoz magyarázattal. Ingyen kezdhetsz, regisztráció nélkül.",
+  "facts": {
+   "h2": "Az állami horgászvizsga röviden",
+   "answer": "Ifjúsági vagy felnőtt állami horgászjegyet csak az válthat, aki letette az állami horgászvizsgát. A vizsga a 15. életévtől kötelező, de már 10 éves kortól letehető; 15 év alatt a gyermekhorgász vizsga nélkül is kaphat díjmentes állami horgászjegyet. A vizsga díjmentes, elektronikusan zajlik a MOHOSZ HORINFO rendszerében, a megyei horgászszövetségek által meghirdetett napokon. A kérdések a horgászatra vonatkozó jogszabályokat, az Országos Horgászrendet és a hazai halfajok felismerését kérik számon.",
+   "tigertest": "A Tigertesten 200 saját, magyar nyelvű gyakorlókérdés van a MOHOSZ horgászvizsga-jegyzete és a hatályos rendelet alapján. Az első két témakör és az első próbavizsga ingyenes, a többi a Premium része. A halakat a kérdések szóban írják le, képek nélkül.",
+   "rows": [
+    {
+     "label": "Szervező",
+     "value": "MOHOSZ és a megyei horgászszövetségek"
+    },
+    {
+     "label": "Kötelező",
+     "value": "15 éves kortól, ifjúsági és felnőtt jegyhez"
+    },
+    {
+     "label": "Legkorábban",
+     "value": "10 évesen (14 év alatt szülői hozzájárulással)"
+    },
+    {
+     "label": "Forma",
+     "value": "Elektronikus feleletválasztós teszt, halfelismeréssel"
+    },
+    {
+     "label": "Díj",
+     "value": "Díjmentes"
+    },
+    {
+     "label": "Jelentkezés",
+     "value": "A HORINFO rendszerben, regisztráció után"
+    }
+   ],
+   "footnote": "A MOHOSZ HORINFO tájékoztatója, a 2023-as horgászvizsga-jegyzet és a 133/2013. (XII. 29.) VM rendelet 2025-től hatályos szövege alapján, 2026 decemberében ellenőrizve. A Tigertest nem áll kapcsolatban a MOHOSZ-szal. A helyi horgászrend szigorúbb lehet, mindig olvasd el a területi jegyet.",
+   "source": {
+    "name": "HORINFO Tudástár",
+    "url": "https://support.horinfo.hu/698261-%C3%81llami-horg%C3%A1szvizsga"
+   }
+  },
+  "howItWorks": {
+   "h2": "Így gyakorolj",
+   "cards": [
+    {
+     "h3": "Egyszerre egy témakör",
+     "p": "Négy témakör fedi le a jegyzetet: okmányok, fogási napló és halőrzés; horgászrend, kíméletes bánásmód és módszerek; halfajok felismerése; tilalmi idők, méretek és mennyiségek. A rontott kérdések visszatérnek, amíg meg nem tanulod őket."
+    },
+    {
+     "h3": "Próbavizsga",
+     "p": "Négy 50 kérdéses próbavizsga keveri az összes témát. A végén látod, mely témákban hibáztál, és minden kérdéshez magyarázatot kapsz."
+    }
+   ]
+  },
+  "topics": {
+   "h2": "A próbavizsgák témái",
+   "p": "A vizsgaszabályzat nem közli, melyik témából hány kérdés jön. Az alábbi elosztás a Tigertest saját beosztása a jegyzet fejezetei alapján.",
+   "items": [
+    "Halfogásra jogosító okmányok és fogási napló (7 kérdés az 50-ből)",
+    "Tilalmi idők, méretek és mennyiségek (10 kérdés az 50-ből)",
+    "A horgászat rendje és tiltott módok (8 kérdés az 50-ből)",
+    "Halfajok felismerése (14 kérdés az 50-ből)",
+    "Kíméletes bánásmód és horgászmódszerek (7 kérdés az 50-ből)",
+    "Halőrzés, ellenőrzés és szankciók (4 kérdés az 50-ből)"
+   ]
+  },
+  "howToPass": {
+   "h2": "Hogyan készülj a horgászvizsgára",
+   "steps": [
+    {
+     "h3": "1. Tanuld meg a tilalmi időket és a méreteket",
+     "p": "A csuka, a süllő, a ponty, a harcsa és a többi védett faj tilalmi idejét és legkisebb méretét a vízparton is fejből kell tudnod. Tanuld párban: faj, tilalmi idő, legkisebb méret."
+    },
+    {
+     "h3": "2. Gyakorold a hasonló halak megkülönböztetését",
+     "p": "A vizsgán képről kell felismerni halakat. Figyelj a bajuszszálakra, a szájállásra, a hátúszó alakjára és a jellegzetes foltokra, mert ezek választják el a pontyot az ezüstkárásztól vagy a süllőt a kősüllőtől."
+    },
+    {
+     "h3": "3. Ismerd a napi és az éves korlátokat",
+     "p": "Tudd, hány darab és hány kilogramm hal vihető el naponta állami jeggyel, turista jeggyel és gyermekhorgászként, és mikor kell beírni a halat a fogási naplóba."
+    },
+    {
+     "h3": "4. Javítsd a hibáidat, aztán vizsgázz",
+     "p": "A Tigertest témánként mutatja az eredményed. Ismételd a rontott kérdéseket, és akkor jelentkezz vizsgára, amikor a próbavizsgák már biztosan mennek."
+    }
+   ]
+  },
+  "faqTitle": "Gyakori kérdések a horgászvizsgáról",
+  "faqs": [
+   {
+    "q": "Kinek kötelező az állami horgászvizsga?",
+    "a": "Annak, aki ifjúsági vagy felnőtt állami horgászjegyet szeretne váltani, és még nincs vizsgája vagy korábbi érvényes jegye. A vizsga a 15. életévtől kötelező, de 10 éves kortól már letehető. A 15 év alatti gyermekhorgász vizsga és egyesületi tagság nélkül, díjmentesen kaphat állami horgászjegyet, de csak nagykorú felügyelete mellett horgászhat."
+   },
+   {
+    "q": "Hogyan lehet jelentkezni a horgászvizsgára?",
+    "a": "Előbb regisztrálni kell a HORINFO rendszerben (horgaszjegy.hu), majd a saját profilban a meghirdetett vizsgahelyszínek és időpontok közül lehet választani. A vizsgákat a megyei és területi horgászszövetségek szervezik, a pontos helyszínt és időpontot a HORINFO rendszerben teszik közzé. 14 év alatt a szülő vagy gondviselő írásbeli hozzájárulása is kell."
+   },
+   {
+    "q": "Mennyibe kerül a horgászvizsga?",
+    "a": "Az elektronikus állami horgászvizsga díjmentes. A szervezők tarthatnak fizetős felkészítő tanfolyamot, de a részvétel nem kötelező. A vizsga után kiváltott okmányoknak (Magyar Horgászkártya, állami horgászjegy, területi jegy) van díja, ezeket a horgászszervezetnél érdemes megkérdezni."
+   },
+   {
+    "q": "Milyen témákból kérdeznek?",
+    "a": "A MOHOSZ jegyzete szerint a vizsga a halgazdálkodási törvényt és végrehajtási rendeletét, a halfogásra jogosító okmányokat, a tilalmi időket és méretkorlátozásokat, a horgászat rendjét, az Országos Horgászrendet, a hazai halfajokat, a halőrzést és a kíméletes bánásmódot öleli fel. A vizsga része a halak felismerése képről."
+   },
+   {
+    "q": "Ezek a hivatalos vizsgakérdések?",
+    "a": "Nem. Minden kérdést a Tigertest írt a MOHOSZ horgászvizsga-jegyzete, a 133/2013. (XII. 29.) VM rendelet hatályos szövege és az Országos Horgászrend 2026 alapján, hivatalos kérdés felhasználása nélkül. A Tigertest nem áll kapcsolatban a MOHOSZ-szal. A helyi horgászrend ennél szigorúbb is lehet, ezért horgászat előtt mindig olvasd el a területi jegyet."
+   },
+   {
+    "q": "Mi kell a vizsga után a horgászathoz?",
+    "a": "A sikeres vizsga után állami horgászjegyet és fogási naplót kell váltani, ami a kiadás napjától a következő év január 31-ig érvényes. Nyilvántartott vízen ezen felül a vízkezelő területi jegye is kell, és horgászat közben az okmányokat arcképes igazolvánnyal együtt magadnál kell tartanod. Az elveszett vizsgabizonyítványt a horgászszövetség új vizsga nélkül, díjmentesen pótolja."
+   }
+  ],
+  "finalCta": {
+   "h2": "Gyakorolj az állami horgászvizsgára",
+   "p": "Ingyen kezdhetsz, regisztráció nélkül. 200 magyar kérdés a jegyzet minden témájából."
+  }
+ }
+}

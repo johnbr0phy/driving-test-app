@@ -1,0 +1,231 @@
+{
+  "id": "fltlsae",
+  "stateCode": "FLTLSAE",
+  "idBase": "auto",
+  "slug": "/florida-tlsae",
+  "landingPath": "/florida-tlsae-practice-test",
+  "bankFile": "data/fltlsae-questions.json",
+  "sourcesDir": "tools/next100/fltlsae",
+  "name": "Florida TLSAE Drug and Alcohol Course Practice Test",
+  "shortName": "Florida TLSAE",
+  "examLabel": "Florida TLSAE course test",
+  "fullName": "Florida Traffic Law and Substance Abuse Education (TLSAE) course, the drug and alcohol course for first-time drivers",
+  "questionIdPrefix": "FLTLS-",
+  "icon": "car",
+  "passPct": 80,
+  "blueprintComment": "Florida Statutes 322.095 (2026, as amended by ch. 2025-104) and Rule 15A-8.0061 list the TLSAE topics (alcohol and drug effects on the body and on the driver, Florida traffic and DUI law, motorcyclist, bicyclist and pedestrian safety, risky driver behaviour and electronic devices) but set no weights, question count or pass mark; each approved provider sets its own end-of-course test. Tigertest spread per 50: alcohol and drugs 9, Florida DUI law 14, Florida traffic laws 13, sharing the road 7, phones and risky driving 7. The 80% mark is Tigertest's study target, not an official figure.",
+  "categories": [
+    {
+      "key": "tlsaeAlcohol",
+      "label": "Alcohol, Drugs & the Body",
+      "perTest": 9,
+      "segment": "ALC"
+    },
+    {
+      "key": "tlsaeDui",
+      "label": "Florida DUI & Implied Consent Laws",
+      "perTest": 14,
+      "segment": "DUI"
+    },
+    {
+      "key": "tlsaeTraffic",
+      "label": "Florida Traffic Laws",
+      "perTest": 13,
+      "segment": "TRF"
+    },
+    {
+      "key": "tlsaeShare",
+      "label": "Pedestrians, Bicyclists & Motorcyclists",
+      "perTest": 7,
+      "segment": "SHR"
+    },
+    {
+      "key": "tlsaeRisk",
+      "label": "Phones, Reckless & Aggressive Driving",
+      "perTest": 7,
+      "segment": "RSK"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Alcohol, Drugs & the Body",
+      "categories": [
+        "tlsaeAlcohol"
+      ]
+    },
+    {
+      "name": "Florida DUI Laws",
+      "categories": [
+        "tlsaeDui"
+      ]
+    },
+    {
+      "name": "Florida Traffic Laws",
+      "categories": [
+        "tlsaeTraffic"
+      ]
+    },
+    {
+      "name": "Sharing the Road & Risky Driving",
+      "categories": [
+        "tlsaeShare",
+        "tlsaeRisk"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Florida TLSAE progress and track every question you miss",
+    "trainingSub": "Four sets that follow the topics Florida law sets for the TLSAE course: alcohol and drugs, DUI and implied consent, traffic laws, and sharing the road. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests \u00b7 50 questions across every TLSAE topic, 80% to aim for",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Alcohol, Drugs & the Body.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You're ready for your TLSAE course test."
+    ],
+    "sourceLine": "Based on Florida Statutes 322.095 and Chapters 316 and 322, FLHSMV Rule 15A-8.0061, and NIAAA and NIDA guidance. Original questions; not an official FLHSMV test."
+  },
+  "region": "US",
+  "nonDriving": false,
+  "theme": {
+    "hue": 286,
+    "saturation": 55,
+    "lightness": 30,
+    "comment": "Florida TLSAE theme: dusk violet over the Florida roads"
+  },
+  "mascot": "dmv",
+  "catalog": {
+    "blurb": "Practice for the Florida TLSAE drug and alcohol course test that first-time drivers 18 and older take before their license: blood alcohol and standard drinks, drugs and driving, Florida DUI penalties and implied consent, speed limits, right of way, points, phones while driving and sharing the road with pedestrians, cyclists and motorcyclists.",
+    "org": "Florida DHSMV \u00b7 Traffic Law and Substance Abuse Education course",
+    "group": "Driving tests",
+    "aliases": "tlsae florida drug and alcohol course test dats data course first time driver course florida traffic law and substance abuse education 4 hour drug and alcohol course florida drug and alcohol test adult first time driver florida flhsmv",
+    "searchCases": [
+      [
+        "tlsae",
+        "US"
+      ],
+      [
+        "florida drug and alcohol test",
+        "US"
+      ],
+      [
+        "first time driver course",
+        "US"
+      ]
+    ],
+    "related": [
+      "dmv"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the Florida TLSAE drug and alcohol course test: BAC, DUI and implied consent laws, traffic rules and sharing the road."
+  },
+  "facts": {
+    "answer": "The Traffic Law and Substance Abuse Education (TLSAE) course is the drug and alcohol course Florida requires of first-time driver license applicants aged 18 or older who have never been licensed elsewhere and have not taken a school driver education course. Florida law sets at least 4 hours of content and the topics it covers. Each FLHSMV-approved provider sets its own end-of-course test; FLHSMV publishes no official question count or pass mark.",
+    "rows": [
+      {
+        "label": "Who takes it",
+        "value": "First-time applicants 18 or older"
+      },
+      {
+        "label": "Length",
+        "value": "At least 4 hours of content"
+      },
+      {
+        "label": "Topics",
+        "value": "Alcohol and drugs, Florida driving and DUI law, sharing the road, phones and risky driving"
+      }
+    ],
+    "basedOn": "Florida Statutes 322.095 and FLHSMV Rule 15A-8.0061, checked December 2026",
+    "source": {
+      "name": "Florida Statutes 322.095: Traffic law and substance abuse education program",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2024/322.095"
+    }
+  },
+  "landing": {
+    "title": "Free Florida TLSAE Practice Test 2026 - Drug and Alcohol Course Prep",
+    "metaDescription": "Florida TLSAE practice: 200 original questions on BAC, DUI and implied consent laws, traffic rules, phones and sharing the road. Start free.",
+    "description": "Practice for the Florida Traffic Law and Substance Abuse Education (TLSAE) course test, the drug and alcohol course first-time drivers 18 and older take before applying for a Florida license: 200 original questions on standard drinks and blood alcohol, drugs and driving, Florida DUI penalties, implied consent and license suspensions, speed limits, right of way, school buses, the Move Over law, points, phones while driving, and sharing the road with pedestrians, bicyclists and motorcyclists. Four 50-question tests and an explanation on every question.",
+    "keywords": "Florida TLSAE practice test, TLSAE test answers practice, Florida drug and alcohol course test, DATA course Florida, first time driver course Florida, Florida traffic law and substance abuse education, Florida DUI laws quiz",
+    "currency": "USD",
+    "subtitle": "200 Florida drug, alcohol and traffic law questions with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 Florida TLSAE practice questions",
+      "4 practice tests of 50 questions",
+      "Tests cover every topic Florida law sets for the course",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Alcohol, Drugs & the Body to Sharing the Road & Risky Driving. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across every TLSAE topic, with an explanation of the right answer on every question. Aim for 80% or better before your course test.",
+    "blueprintHeading": "Built on the Topics Florida Law Sets for the TLSAE",
+    "blueprintIntro": "Section 322.095 of the Florida Statutes and FLHSMV Rule 15A-8.0061 list what every TLSAE course must teach, but they give no weights. Tigertest spreads its 50-question tests over those topics, with the most questions on Florida DUI and traffic law.",
+    "contentAreas": [
+      {
+        "name": "Alcohol, drugs and the body",
+        "weight": "9 of 50 (Tigertest)"
+      },
+      {
+        "name": "Florida DUI and implied consent laws",
+        "weight": "14 of 50 (Tigertest)"
+      },
+      {
+        "name": "Florida traffic laws",
+        "weight": "13 of 50 (Tigertest)"
+      },
+      {
+        "name": "Pedestrians, bicyclists and motorcyclists",
+        "weight": "7 of 50 (Tigertest)"
+      },
+      {
+        "name": "Phones, reckless and aggressive driving",
+        "weight": "7 of 50 (Tigertest)"
+      }
+    ],
+    "studyHeading": "How to Pass the Florida TLSAE Course Test",
+    "studyTips": [
+      {
+        "title": "Learn the BAC numbers",
+        "body": "Know the 0.08 limit for drivers 21 and older, the 0.02 limit under 21, what 0.05 means as evidence, and what one standard drink is. Remember that only time lowers BAC; coffee and cold showers do not."
+      },
+      {
+        "title": "Know the DUI and refusal penalties",
+        "body": "The course expects you to know how long a license is suspended for refusing a breath test, how long it is revoked after a DUI conviction, and when an ignition interlock is required. Learn them as a ladder from first to fourth offense."
+      },
+      {
+        "title": "Get the right-of-way rules exact",
+        "body": "Four-way stops, left turns, school buses on divided highways, the Move Over law and passing a cyclist at 3 feet all turn on one detail. Learn the detail, not just the idea of being careful."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Retrain your weakest topic, drill the questions you missed, and aim for 80% or better on all four practice tests."
+      }
+    ],
+    "faqHeading": "Florida TLSAE Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Who has to take the TLSAE course in Florida?",
+        "a": "Florida law requires the Traffic Law and Substance Abuse Education course of every driver license applicant aged 18 or older, unless the applicant has been licensed in another state or country or has completed a Department of Education driver education course. Applicants under 18 follow a different course, so check the FLHSMV site for the rule that fits you."
+      },
+      {
+        "q": "What does the TLSAE course cover?",
+        "a": "Florida Statutes 322.095 lists the topics: the physical and psychological effects of alcohol and other drugs, their costs to society, how they affect a driver, Florida's driving laws, motorcyclist, bicyclist and pedestrian safety, risky behavior such as speeding, reckless driving and running red lights, and the results of using electronic devices while driving."
+      },
+      {
+        "q": "How long is the course and is there a test at the end?",
+        "a": "The law sets at least 4 hours of course content, with no more than 30 minutes of breaks. Courses are run by providers that FLHSMV approves, and each provider sets its own end-of-course test. FLHSMV does not publish an official question count or pass mark, so ask your provider."
+      },
+      {
+        "q": "Is this the same as the Florida permit knowledge test?",
+        "a": "No. The TLSAE is a course you complete before applying for a license, while the Class E knowledge test is a separate exam on road rules and signs. Tigertest has a Florida permit practice test for that one."
+      },
+      {
+        "q": "Are these the real TLSAE test questions?",
+        "a": "No. Every question here is written by Tigertest from Florida's statutes and FLHSMV's course rule, with alcohol and drug facts from NIAAA and NIDA. Tigertest is not affiliated with FLHSMV or any course provider."
+      }
+    ],
+    "ctaHeading": "Ready for Your TLSAE Course Test?",
+    "ctaText": "Start for free. No account required. 200 questions across every topic Florida law sets for the course."
+  }
+}

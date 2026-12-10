@@ -1,0 +1,315 @@
+{
+ "id": "huvadasz",
+ "stateCode": "HUVADASZ",
+ "idBase": "auto",
+ "slug": "/vadaszvizsga",
+ "landingPath": "/hu/vadaszvizsga-teszt",
+ "bankFile": "data/hu-vadaszvizsga-questions.json",
+ "sourcesDir": "tools/next100/huvadasz",
+ "name": "Vadászvizsga teszt",
+ "shortName": "Vadászvizsga",
+ "examLabel": "Állami vadászvizsga, írásbeli rész",
+ "fullName": "Állami vadászvizsga: az elméleti vizsgarész írásbeli tesztje",
+ "questionIdPrefix": "HUVAD-",
+ "icon": "target",
+ "passPct": 80,
+ "language": "hu",
+ "locale": "hu-HU",
+ "review": "model",
+ "english": {
+  "name": "Hungarian State Hunting Exam (Állami vadászvizsga)",
+  "shortName": "Hungarian hunting exam",
+  "fullName": "Hungarian state hunting exam (állami vadászvizsga), written test of the theory part, in Hungarian"
+ },
+ "blueprintComment": "Real exam (19/2022. (VII. 29.) AM rendelet, 3. melléklet, text in force from 2022-08-01, checked 2026-12-10): practical part first (rifle and skeet), then the theory part: a written test of 50 multiple-choice questions in 50 minutes, at least 40 right, plus a written task on the seasons of 10 species, then an oral part. Run by the Országos Magyar Vadászkamara territorial organisations. No official split of the 50 questions by subject is published; the 15 subject areas of 4. melléklet 1. pont are grouped into six categories with Tigertest's own weights (law 11, weapons 9, methods and safety 8, species 9, shot game and disease 8, management and trophies 5). Pools 4x (200, all original, written in Hungarian).",
+ "categories": [
+  {
+   "key": "hvadJog",
+   "label": "Vadászati jog, igazgatás és szankciók",
+   "english": "Hunting Law & Administration",
+   "perTest": 11,
+   "segment": "JOG"
+  },
+  {
+   "key": "hvadFegyver",
+   "label": "Fegyver-, lőszer- és ballisztikai ismeretek",
+   "english": "Weapons, Ammunition & Ballistics",
+   "perTest": 9,
+   "segment": "FEG"
+  },
+  {
+   "key": "hvadModok",
+   "label": "Vadászati módok és balesetvédelem",
+   "english": "Hunting Methods & Safety",
+   "perTest": 8,
+   "segment": "MOD"
+  },
+  {
+   "key": "hvadFajok",
+   "label": "Vadászható és védett fajok",
+   "english": "Game & Protected Species",
+   "perTest": 9,
+   "segment": "FAJ"
+  },
+  {
+   "key": "hvadVadhus",
+   "label": "Lőtt vad kezelése, vadhús-higiénia és vadbetegségek",
+   "english": "Shot Game, Meat Hygiene & Diseases",
+   "perTest": 8,
+   "segment": "VAD"
+  },
+  {
+   "key": "hvadGazd",
+   "label": "Vadgazdálkodás, trófeabírálat és hagyományok",
+   "english": "Game Management & Trophies",
+   "perTest": 5,
+   "segment": "GAZ"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Fegyver, lőszer és ballisztika",
+   "categories": [
+    "hvadFegyver"
+   ]
+  },
+  {
+   "name": "Vadászható és védett fajok",
+   "categories": [
+    "hvadFajok"
+   ]
+  },
+  {
+   "name": "Vadászati módok és vadgazdálkodás",
+   "categories": [
+    "hvadModok",
+    "hvadGazd"
+   ]
+  },
+  {
+   "name": "Vadászati jog",
+   "categories": [
+    "hvadJog"
+   ]
+  },
+  {
+   "name": "Lőtt vad és vadbetegségek",
+   "categories": [
+    "hvadVadhus"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "hogy elmentsd a vadászvizsgára való felkészülésed, és lásd, melyik kérdést rontottad el",
+  "trainingHeading": "Gyakorlósorok",
+  "trainingSub": "Minden gyakorlósor az írásbeli vadászvizsga egy-egy témakörét fedi le. Azonnal látod, jó-e a válaszod, és a rontott kérdések addig jönnek vissza, amíg biztosan nem tudod őket.",
+  "testsHeading": "Próbavizsgák · 50 kérdés, legalább 40 helyes",
+  "heroSubs": [
+   "Öt gyakorlósor és négy próbavizsga 50 kérdéssel. Kezdd a fegyver- és lőszerismerettel.",
+   "Előbb a gyakorlósorok, aztán a próbavizsga.",
+   "Jól haladsz. Írj egy próbavizsgát, és nézd meg, melyik témakörben hibázol.",
+   "Ismételd a hibáidat, aztán írj még egy próbavizsgát.",
+   "Mind az öt témakör zöld."
+  ],
+  "sourceLine": "Saját kérdések a vadászati törvény, a végrehajtási rendelet, a vadhús-higiéniai és a természetvédelmi rendeletek alapján, 2026. decemberi állapot szerint. Nem a hivatalos kérdésbankból.",
+  "weightLabel": "{n} kérdés a {total}-ből próbavizsgánként"
+ },
+ "region": "HU",
+ "nonDriving": true,
+ "theme": {
+  "hue": 32,
+  "saturation": 40,
+  "lightness": 24,
+  "comment": "Hungarian state hunting exam (vadászvizsga) theme: oak brown"
+ },
+ "mascot": "hunter",
+ "catalog": {
+  "blurb": "Four 50-question mock tests in Hungarian for the written test of the Hungarian state hunting exam (állami vadászvizsga): hunting law and seasons, weapons and ballistics, hunting methods and safety, game and protected look-alike species, shot game handling and game diseases, and game management and trophies, written from the Hungarian hunting act, its implementing decree and the game meat and nature conservation decrees as of December 2026.",
+  "org": "Országos Magyar Vadászkamara (OMVK) · állami vadászvizsga, in Hungarian",
+  "group": "Hungary licences and professional exams",
+  "aliases": "vadászvizsga vadaszvizsga állami vadászvizsga allami vadaszvizsga vadászvizsga teszt vadászvizsga kérdések vadászvizsga tesztkérdések vadász teszt vadászjegy vadászjegy vizsga vadásztanfolyam vadászati idények omvk vadászkamara hungarian hunting exam hungary hunting licence hungarian hunting test",
+  "searchCases": [
+   [
+    "vadászvizsga",
+    "HU"
+   ],
+   [
+    "vadász teszt",
+    "HU"
+   ],
+   [
+    "hungarian hunting exam",
+    "US"
+   ]
+  ],
+  "related": [
+   "dejagd",
+   "nojeger",
+   "hunter"
+  ]
+ },
+ "shareCard": {
+  "title": "Hungarian State Hunting Exam",
+  "description": "Practise hunting law and seasons, weapons, hunting safety, species and game handling in Hungarian for the written vadászvizsga."
+ },
+ "teacherLed": "a vadásztanfolyam (hunting exam course)",
+ "facts": {
+  "answer": "A first Hungarian hunting card (vadászjegy) needs a passed state hunting exam after a course of at least 100 hours, finished within two years before the exam. The exam is run by the territorial organisations of the Országos Magyar Vadászkamara. The practical part comes first: three rifle shots at 50 m with at least 21 ring points and a skeet round of 15 targets with at least 6 hits. The theory part follows: a written test of 50 multiple-choice questions in 50 minutes, passed with at least 40 right, a written task naming the seasons of 10 huntable species (at least 9 right), and an oral part with 15 species and trophy pictures and one drawn topic. A failed theory part can be retaken twice within a year. Candidates must be at least 16.",
+  "rows": [
+   {
+    "label": "Run by",
+    "value": "Országos Magyar Vadászkamara territorial organisations"
+   },
+   {
+    "label": "Course",
+    "value": "At least 100 hours, within 2 years before the exam"
+   },
+   {
+    "label": "Written test",
+    "value": "50 multiple-choice questions in 50 minutes"
+   },
+   {
+    "label": "Pass mark",
+    "value": "At least 40 correct answers"
+   },
+   {
+    "label": "Also in the theory part",
+    "value": "Seasons of 10 species in writing, oral part"
+   },
+   {
+    "label": "Language",
+    "value": "Hungarian"
+   },
+   {
+    "label": "Tigertest mock tests",
+    "value": "4 x 50 questions in Hungarian, 40 to pass"
+   }
+  ],
+  "basedOn": "19/2022. (VII. 29.) AM rendelet on the hunting exam, the hunting act (1996. évi LV. törvény) and its implementing decree 79/2004. (V. 4.) FVM rendelet, checked December 2026",
+  "source": {
+   "name": "Nemzeti Jogszabálytár: 19/2022. (VII. 29.) AM rendelet (in Hungarian)",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2022-19-20-7R"
+  }
+ },
+ "landing": {
+  "metaTitle": "Vadászvizsga teszt 2026 - Ingyen gyakorlás",
+  "metaDescription": "Gyakorolj ingyen az állami vadászvizsga írásbeli tesztjére: 200 saját kérdés magyarul vadászati jogról és idényekről, fegyverekről, vadászati módokról, vadfajokról, a lőtt vad kezeléséről és a vadgazdálkodásról, minden válasz magyarázattal. Négy 50 kérdéses próbavizsga.",
+  "keywords": "vadászvizsga, vadászvizsga teszt, vadászvizsga kérdések, állami vadászvizsga, vadászvizsga tesztkérdések, vadász teszt, vadászjegy vizsga, vadászati idények, vadásztanfolyam, vadászvizsga gyakorlás",
+  "breadcrumb": {
+   "home": "Kezdőlap",
+   "allTests": "Összes teszt",
+   "current": "Vadászvizsga teszt"
+  },
+  "h1": "Vadászvizsga teszt 2026",
+  "subtitle": "200 magyarázott gyakorlókérdés az állami vadászvizsga írásbeli tesztjéhez. Négy próbavizsga 50 kérdéssel. Ingyen kezdhetsz, regisztráció nélkül.",
+  "facts": {
+   "h2": "Az állami vadászvizsga írásbeli tesztje röviden",
+   "answer": "Az első vadászjegyhez sikeres állami vadászvizsga kell, amelyet legalább 100 órás tanfolyam után, a tanfolyam elvégzésétől számított két éven belül lehet letenni. A vizsgát az Országos Magyar Vadászkamara területi szervezetei szervezik. Először a gyakorlati részt kell teljesíteni: golyós fegyverrel három lövés 50 méterre, legalább 21 körponttal, és egy 15 korongos skeet sorozat legalább 6 találattal. Ezután jön az elméleti rész: 50 kérdéses feleletválasztós teszt 50 perc alatt, amelyhez legalább 40 helyes válasz kell, továbbá 10 vadászható faj vadászati idényének leírása, végül a szóbeli rész fajfelismeréssel és egy kihúzott tétellel.",
+   "tigertest": "A Tigertestnél 200 saját gyakorlókérdés van magyarul az írásbeli teszt minden témaköréből. A kérdéseket a vadászati törvény, a végrehajtási rendelet, a vadhús-higiéniai és a természetvédelmi rendelet alapján írtuk, nem a hivatalos kérdésbankból másoltuk. Az első gyakorlósorok és az első próbavizsga ingyenesek; a többi a Prémium része.",
+   "rows": [
+    {
+     "label": "Írásbeli teszt",
+     "value": "50 kérdés, 50 perc"
+    },
+    {
+     "label": "Megfelelt",
+     "value": "Legalább 40 helyes válasz"
+    },
+    {
+     "label": "Még az elméleti részben",
+     "value": "10 faj vadászati idénye írásban, szóbeli vizsga"
+    },
+    {
+     "label": "Előtte",
+     "value": "Gyakorlati rész: golyós lövészet és skeet"
+    },
+    {
+     "label": "Szervező",
+     "value": "Országos Magyar Vadászkamara területi szervezetei"
+    },
+    {
+     "label": "Tanfolyam",
+     "value": "Legalább 100 óra, a vizsga előtti 2 éven belül"
+    }
+   ],
+   "footnote": "A 19/2022. (VII. 29.) AM rendelet szerint, 2026. decemberi állapot. A Tigertest nem áll kapcsolatban a Vadászkamarával, a vadászati hatósággal vagy vadászszervezettel. Az aktuális szabályokat itt ellenőrizd:",
+   "source": {
+    "name": "Nemzeti Jogszabálytár: 19/2022. (VII. 29.) AM rendelet",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2022-19-20-7R"
+   }
+  },
+  "howItWorks": {
+   "h2": "Így működik",
+   "cards": [
+    {
+     "h3": "Előbb gyakorolj, aztán vizsgázz",
+     "p": "Öt gyakorlósor: fegyver, lőszer és ballisztika; vadászható és védett fajok; vadászati módok és vadgazdálkodás; vadászati jog; lőtt vad és vadbetegségek. Azonnal látod, jó-e a válaszod, és a rontott kérdések visszajönnek, amíg biztosan nem tudod őket."
+    },
+    {
+     "h3": "Négy próbavizsga",
+     "p": "Négy próbavizsga 50-50 kérdéssel minden témakörből, ahogy az írásbeli teszten. A próbavizsga akkor sikeres, ha legalább 40 kérdésre jól válaszolsz, mint az igazi vizsgán."
+    }
+   ]
+  },
+  "topics": {
+   "h2": "Az írásbeli teszt témakörei",
+   "p": "A vadászvizsga tananyagát a 19/2022. (VII. 29.) AM rendelet 4. melléklete sorolja fel 15 pontban. A Tigertest ezeket hat témakörbe vonja össze; a hivatalos tesztre nincs közzétett témakörönkénti kérdésszám, a súlyozás a Tigertest saját becslése.",
+   "items": [
+    "Vadászati jog, igazgatás és szankciók (11 kérdés az 50-ből)",
+    "Fegyver-, lőszer- és ballisztikai ismeretek (9 az 50-ből)",
+    "Vadászható és védett fajok (9 az 50-ből)",
+    "Vadászati módok és balesetvédelem (8 az 50-ből)",
+    "Lőtt vad kezelése, vadhús-higiénia és vadbetegségek (8 az 50-ből)",
+    "Vadgazdálkodás, trófeabírálat és hagyományok (5 az 50-ből)"
+   ]
+  },
+  "howToPass": {
+   "h2": "Így készülj az írásbeli tesztre",
+   "steps": [
+    {
+     "h3": "1. Tanuld meg a vadászati idényeket",
+     "p": "Az idények az írásbeli teszten és a külön idényfeladatban is előkerülnek. Figyelj az ivar és a korosztály szerinti különbségekre, például az érett bikára és az ünőre."
+    },
+    {
+     "h3": "2. Ismerd fel a védett hasonmásokat",
+     "p": "A tőkés réce mellett a többi réce, a nagy lilik mellett a kis lilik, a nyest mellett a nyuszt védett. A szóbeli részen is kizáró ok, ha védett fajt vadászhatónak nézel."
+    },
+    {
+     "h3": "3. Olvasd el figyelmesen a kérdést",
+     "p": "Sok kérdés egy számon, egy kivételen vagy egy fajon múlik. Itt minden kérdésre pontosan egy jó válasz van a négyből."
+    },
+    {
+     "h3": "4. Ismételd a hibáidat",
+     "p": "A Tigertest megjegyzi, melyik kérdést rontottad el, és újra eléd teszi. Akkor írd meg a próbavizsgát, ha a gyakorlósoraid zöldek, a lövészetet és a szóbelit pedig a tanfolyamon gyakorold."
+    }
+   ]
+  },
+  "faqTitle": "Gyakori kérdések a vadászvizsgáról",
+  "faqs": [
+   {
+    "q": "Hogyan zajlik az állami vadászvizsga?",
+    "a": "Először a gyakorlati részt kell teljesíteni golyós lövészettel és skeettel. Ezután jön az elméleti rész: az 50 kérdéses írásbeli teszt, a 10 faj vadászati idényének leírása, majd a szóbeli vizsga 15 fajfelismerő képpel és egy kihúzott tétellel."
+   },
+   {
+    "q": "Hány hibát lehet ejteni az írásbeli teszten?",
+    "a": "Az 50 kérdésből legalább 40-re kell helyesen válaszolni, tehát legfeljebb 10 hiba fér bele. A teszt kitöltésére 50 perc áll rendelkezésre."
+   },
+   {
+    "q": "Hány éves kortól lehet vadászvizsgát tenni?",
+    "a": "A vizsgára az jelentkezhet, aki betöltötte a 16. életévét, és elvégezte a legalább 100 órás felkészítő tanfolyamot. Vadászjegyet 18 éves kortól lehet kapni, 16 évesen pedig rendőrségi igazolással a lőfegyver jogszerű használatának feltételeiről."
+   },
+   {
+    "q": "Mit nem modellez a Tigertest?",
+    "a": "A gyakorlati lövészetet, a vadászati idények külön írásbeli feladatát és a szóbeli részt nem. A kérdések saját írásúak, nem a Vadászkamara hivatalos kérdésbankjából származnak, és mindegyikre pontosan egy jó válasz van."
+   },
+   {
+    "q": "Ingyenes a vadászvizsga teszt a Tigertestnél?",
+    "a": "Ingyenesen és regisztráció nélkül kezdheted: az első gyakorlósorok és az első próbavizsga ingyenesek. A többi gyakorlósor és próbavizsga a Tigertest Prémium része, amely egyszeri fizetés, nem előfizetés. Ingyenes fiókkal a haladásod minden eszközön megmarad."
+   }
+  ],
+  "finalCta": {
+   "h2": "Kezdd el a felkészülést a vadászvizsgára",
+   "p": "Ingyen kezdhetsz, regisztráció nélkül. 200 kérdés magyarul az írásbeli teszt minden témaköréből."
+  }
+ }
+}

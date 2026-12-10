@@ -44,6 +44,33 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  huhorgasz: {
+    answer:
+      "Anyone in Hungary who wants a youth or adult state angling licence (állami horgászjegy) must pass the state angling exam (állami horgászvizsga). It is compulsory from age 15 and can be taken from age 10; children under 15 can get a free licence without it. The exam is free, taken electronically in MOHOSZ's HORINFO system on dates set by the county angling associations, after online registration. It covers fishing law and the national angling rules and includes identifying fish from pictures.",
+    rows: [
+      { label: "Run by", value: "MOHOSZ and its county associations, in the HORINFO system" },
+      { label: "Compulsory", value: "From age 15, for the youth or adult licence" },
+      { label: "Earliest age", value: "10 (under 14 with a guardian's written consent)" },
+      { label: "Format", value: "Electronic multiple choice, including fish identification from pictures" },
+      { label: "Cost", value: "Free when taken electronically" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Hungarian" },
+    ],
+    basedOn: "MOHOSZ's HORINFO help pages on the state angling exam, the MOHOSZ study text (2023 edition) and the 133/2013 VM decree as in force from 2025, checked December 2026",
+    source: { name: "HORINFO: Állami horgászvizsga (in Hungarian)", url: "https://support.horinfo.hu/698261-%C3%81llami-horg%C3%A1szvizsga" },
+  },
+  cble: {
+    answer:
+      "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in April and October, and candidates may bring approved paper references such as the HTSUS and Title 19 of the Code of Federal Regulations.",
+    rows: [
+      { label: "Questions", value: "80 multiple choice" },
+      { label: "Time", value: "4.5 hours" },
+      { label: "Pass mark", value: "75%" },
+      { label: "When", value: "Twice a year, fourth Wednesday of April and October" },
+      { label: "References", value: "Approved paper references only (HTSUS, 19 CFR and CBP documents)" },
+    ],
+    basedOn: "CBP's License Examination Notice of Examination page and 19 CFR 111.11 and 111.13, checked December 2026",
+    source: { name: "CBP: Customs Broker License Exam notice of examination", url: "https://www.cbp.gov/trade/programs-administration/customs-brokers/license-examination-notice-examination" },
+  },
   nodrosje: {
     answer:
       "The teoriprøve for drosje is the theory test that taxi drivers in Norway pass before they apply to the police for a kjøreseddel, the taxi driver permit. Statens vegvesen, the Norwegian Public Roads Administration, sets it. The test has 35 questions and lasts 60 minutes, and 85% of the answers must be right. It is taken on a computer in Norwegian, and interpreters are not allowed. The exam for taxi operators (løyveeksamen) is a separate test.",

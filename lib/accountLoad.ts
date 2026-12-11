@@ -58,6 +58,9 @@ export async function getAccountDoc(userId: string): Promise<AccountSnapshot> {
 // ..." on Firefox). Seen in 0 seconds on phones that were online, Dec 3, 2026.
 export function isNetworkError(error: unknown): boolean {
   if (codeOf(error) === 'auth/network-request-failed') return true;
+  // The Lite SDK wraps a fetch that threw as code "unknown", "Request failed
+  // with error: undefined" (the TypeError has no statusText), Dec 10, 2026.
+  if (codeOf(error) === 'unknown' && /^Request failed with error: undefined$/.test(String((error as { message?: unknown })?.message))) return true;
   const e = error as { name?: unknown; message?: unknown } | null;
   return e?.name === 'TypeError' && typeof e.message === 'string' && /load failed|failed to fetch|networkerror|network request failed/i.test(e.message);
 }

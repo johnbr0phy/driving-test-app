@@ -356,6 +356,9 @@ test('network errors are told apart from real failures', () => {
   assert.equal(isNetworkError(new TypeError('Failed to fetch')), true);
   assert.equal(isNetworkError(new TypeError('NetworkError when attempting to fetch resource.')), true);
   assert.equal(isNetworkError(Object.assign(new Error('Firebase: Error (auth/network-request-failed).'), { code: 'auth/network-request-failed' })), true);
+  // Firestore Lite's wrap of a fetch that threw (Dec 10, 2026).
+  assert.equal(isNetworkError(Object.assign(new Error('Request failed with error: undefined'), { code: 'unknown' })), true);
+  assert.equal(isNetworkError(Object.assign(new Error('Request failed with error: Bad Gateway'), { code: 'unknown' })), false);
   assert.equal(isNetworkError(new TypeError('Cannot read properties of undefined')), false);
   assert.equal(isNetworkError(Object.assign(new Error('no'), { code: 'invalid-argument' })), false);
 });

@@ -79,17 +79,17 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
     try {
       const savedTest = getCurrentTest(testId);
       if (savedTest?.startedAt) setStartedAt(new Date(savedTest.startedAt).getTime());
-      if (mock && !(savedTest && savedTest.questions.length > 0) && !started) {
+      if (mock && !(savedTest?.questions?.length) && !started) {
         // A mock waits on its start screen until the person starts the clock.
         setLoading(false);
         return;
       }
-      if (savedTest && savedTest.questions.length > 0) {
+      if (savedTest?.questions?.length) {
         // Resume from saved state at the first unanswered question
         setQuestions(savedTest.questions);
-        setAnswers(savedTest.answers);
+        setAnswers(savedTest.answers ?? {});
         const firstUnansweredIndex = savedTest.questions.findIndex(
-          (_, index) => !savedTest.answers[index]
+          (_, index) => !savedTest.answers?.[index]
         );
         setCurrentQuestionIndex(
           firstUnansweredIndex !== -1 ? firstUnansweredIndex : savedTest.questions.length - 1
@@ -142,7 +142,11 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
 
     const updatedAnswers = { ...answers, [currentQuestionIndex]: answer };
     setAnswers(updatedAnswers);
-    setAnswer(testId, currentQuestionIndex, answer);
+    setAnswer(testId, currentQuestionIndex, answer, {
+      questions,
+      answers: updatedAnswers,
+      startedAt: startedAt !== null ? new Date(startedAt) : null,
+    });
     recordClassAnswer(exam.id, currentQuestion, answer === currentQuestion.correctAnswer, answer);
 
     // Auto-advance; the last answer auto-submits

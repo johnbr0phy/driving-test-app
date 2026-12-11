@@ -90,14 +90,14 @@ export default function TestPage() {
 
       // Check if we have a saved test session for this test
       const savedTest = getCurrentTest(testId);
-      if (savedTest && savedTest.questions.length > 0) {
+      if (savedTest?.questions?.length) {
         // Resume from saved state
         setQuestions(savedTest.questions);
-        setAnswers(savedTest.answers);
+        setAnswers(savedTest.answers ?? {});
 
         // Find the first unanswered question and resume from there
         const firstUnansweredIndex = savedTest.questions.findIndex(
-          (_, index) => !savedTest.answers[index]
+          (_, index) => !savedTest.answers?.[index]
         );
 
         // If we found an unanswered question, start there; otherwise start at the beginning
@@ -134,7 +134,7 @@ export default function TestPage() {
     const updatedAnswers = { ...answers, [currentQuestionIndex]: answer };
     setAnswers(updatedAnswers);
     // Save to store
-    setAnswer(testId, currentQuestionIndex, answer);
+    setAnswer(testId, currentQuestionIndex, answer, { questions, answers: updatedAnswers });
     recordClassAnswer(DMV_EXAM_ID, currentQuestion, answer === currentQuestion.correctAnswer, answer);
 
     // Auto-advance to next question after brief delay

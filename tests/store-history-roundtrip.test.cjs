@@ -223,3 +223,44 @@ test('a dropped connection during a save is retried inside the save, so it never
   assert.equal(useStore.getState().syncFailures, 0);
   assert.deepEqual(docs.get(PATH).currentTests['1'].answers, { 0: 'B' });
 });
+
+test('an answer for a test the account no longer holds never saves undefined (Dec 10, 2026)', async () => {
+  docs.clear();
+  docs.set(PATH, { selectedState: 'CA', completedTests: [] });
+  const { useStore, flushPendingSaves } = await signIn();
+  const questions = universal.slice(0, 50).map(shuffleQuestionOptions);
+  // A device that already stored answers alone, and an answer with no test.
+  useStore.setState({ currentTests: { 2: { answers: { 0: 'A' } } } });
+  useStore.getState().setAnswer(3, 0, 'A');
+  assert.equal(useStore.getState().currentTests[3], undefined);
+  // The page passes its questions, so the test is rebuilt.
+  useStore.getState().setAnswer(1, 0, 'B', { questions, answers: { 0: 'B' } });
+  await flushPendingSaves(10000);
+  const saved = docs.get(PATH).currentTests;
+  assert.deepEqual(Object.keys(saved), ['1']);
+  assert.equal(saved['1'].questions.length, 50);
+  assert.deepEqual(saved['1'].answers, { 0: 'B' });
+  assert.equal(typeof saved['1'].startedAt, 'string');
+});
+
+test('a test replaced under its page keeps the page answers and questions (Dec 11, 2026)', async () => {
+  docs.clear();
+  docs.set(PATH, { selectedState: 'CA', completedTests: [] });
+  const { useStore, flushPendingSaves } = await signIn();
+  const mine = universal.slice(0, 50).map(shuffleQuestionOptions);
+  const other = universal.slice(50, 100).map(shuffleQuestionOptions);
+  // Another device's test 1 arrived while this page had answered two questions.
+  useStore.setState({ currentTests: { 1: { questions: other, answers: { 0: 'A' }, startedAt: new Date() } } });
+  useStore.getState().setAnswer(1, 2, 'C', { questions: mine, answers: { 0: 'A', 1: 'B', 2: 'C' } });
+  await flushPendingSaves(10000);
+  const saved = docs.get(PATH).currentTests['1'];
+  assert.equal(saved.questions[0].questionId, mine[0].questionId);
+  assert.deepEqual(saved.answers, { 0: 'A', 1: 'B', 2: 'C' });
+});
+
+test('answers-only entries are dropped when the account or device copy is read in', () => {
+  const { usableCurrentTests } = require('../store/useStore.ts');
+  const q = universal.slice(0, 1);
+  assert.deepEqual(Object.keys(usableCurrentTests({ 1: { answers: { 0: 'A' } }, 2: { questions: [] }, 3: { questions: q, answers: {} } })), ['3']);
+  assert.deepEqual(usableCurrentTests(undefined), {});
+});

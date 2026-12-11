@@ -5,13 +5,14 @@ import { applyFlagReviews, sourceNeedsPerson, type QuestionFlag, type WatchedSou
 import type { HandledWeek } from "@/lib/ownerWatch";
 import { loadFlagReviews } from "@/lib/server/questionFlagReviews";
 import { readHandledWeek } from "@/lib/server/ownerWatch";
+import { replyOutcomeOf, type ReplyOutcome } from "@/lib/reportOutcome";
 
 // The /admin Questions tab (components/admin/QuestionsTab.tsx): a read-only
 // log of what the question automation did. Nothing here waits for a person
 // (John, Nov 19 2026): the daily audit settles flags and student reports and
 // fixes findings in PRs that merge themselves, the source triage settles
 // changed official pages, the weekly exam upkeep applies dated exam changes
-// and yearly reviews, and students are emailed how their report ended.
+// and yearly reviews, and every student who left an email is told how their report ended.
 
 export interface ClosedFinding {
   examId: string;
@@ -25,10 +26,16 @@ export interface ClosedFinding {
 export interface ClosedReport {
   examId: string;
   questionId: string;
+  /** What the student said: the reason they picked and their own words. */
   reason: string;
-  outcome: "fixed" | "right" | "closed";
-  /** True once the student was emailed; false when they left no email or it is still to go. */
-  emailed: boolean;
+  note: string;
+  /** What the audit found when it checked (its reason, or the fix note). */
+  checked: string;
+  outcome: ReplyOutcome;
+  /** sent: emailed at replyAt. queued: goes out at the next daily reply run (14:20 UTC). no_email: a guest who left no address. */
+  reply: "sent" | "queued" | "no_email";
+  replyAt: string | null;
+  lang: string;
   at: string;
 }
 
@@ -91,8 +98,12 @@ export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
         examId: r.examId,
         questionId: r.questionId,
         reason: r.reason,
-        outcome: (r.replyOutcome ?? "closed") as ClosedReport["outcome"],
-        emailed: !!r.emailedAt,
+        note: r.note ?? "",
+        checked: r.closedReason ?? "",
+        outcome: replyOutcomeOf(r) ?? "kept",
+        reply: (r.emailedAt ? "sent" : r.email ? "queued" : "no_email") as ClosedReport["reply"],
+        replyAt: r.emailedAt ?? null,
+        lang: r.lang ?? "en",
         at: r.closedAt,
       };
     })

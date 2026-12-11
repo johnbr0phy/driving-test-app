@@ -574,11 +574,13 @@ export function topPrepperEmail(v: EmailVoice, c: TopPrepperContent): string {
 }
 
 // ── Reply to a "Report this question" report ─────────────────────────────────
-// Sent from the /admin Questions tab once a report is settled, either way:
-// fixed (thanks, you were right) or the key is right (here is why).
+// Sent by /api/cron/report-replies once a report is settled, whatever the
+// outcome (lib/reportOutcome.ts): fixed (thanks, you were right), right (here
+// is why the key stands), kept (no source confirmed a problem, it stays for
+// now) or removed (the question is gone, nothing to quote).
 
 export interface ReportReplyContent {
-  outcome: "fixed" | "right";
+  outcome: "fixed" | "right" | "kept" | "removed";
   question: string;
   answer: string;
   explanation: string;
@@ -586,32 +588,42 @@ export interface ReportReplyContent {
   lang?: string;
 }
 
+function reportReplyParts(c: ReportReplyContent) {
+  const { lang, copy } = reportReplyCopy(c.lang);
+  const by = {
+    fixed: { subject: copy.subjectFixed, pre: copy.preFixed, head: copy.headFixed, intro: copy.introFixed, outro: copy.outroFixed, expression: 1 },
+    right: { subject: copy.subjectRight, pre: copy.preRight, head: copy.headRight, intro: copy.introRight, outro: copy.outroRight, expression: 3 },
+    kept: { subject: copy.subjectKept, pre: copy.preKept, head: copy.headKept, intro: copy.introKept, outro: copy.outroRight, expression: 3 },
+    removed: { subject: copy.subjectRemoved, pre: copy.preRemoved, head: copy.headRemoved, intro: copy.introRemoved, outro: copy.outroFixed, expression: 1 },
+  } as const;
+  return { lang, copy, ...by[c.outcome] };
+}
+
 export function reportReplySubject(c: ReportReplyContent): string {
-  const { copy } = reportReplyCopy(c.lang);
-  return c.outcome === "fixed" ? copy.subjectFixed : copy.subjectRight;
+  return reportReplyParts(c).subject;
 }
 
 /** Transactional: they asked us something, so no unsubscribe link. */
 export function reportReplyEmail(v: EmailVoice, c: ReportReplyContent): string {
-  const fixed = c.outcome === "fixed";
-  const { lang, copy } = reportReplyCopy(c.lang);
+  const { lang, copy, subject, pre, head, intro, outro, expression } = reportReplyParts(c);
+  const quoted = c.outcome !== "removed" && !!c.question;
   const quote = `              <p style="margin: 0 0 17px; padding: 14px 16px; background-color: #f5f7f7; border-radius: 10px; color: #1a1a1a; font-size: 15px; line-height: 1.6;">${esc(c.question)}${c.answer ? `<br><strong style="font-weight: 700;">${esc(copy.answer)}: ${esc(c.answer)}</strong>` : ""}</p>`;
   return emailShell({
     voice: v,
-    expression: fixed ? 1 : 3,
+    expression,
     eyebrow: copy.eyebrow,
-    title: reportReplySubject(c),
-    preheader: fixed ? copy.preFixed : copy.preRight,
-    heading: fixed ? copy.headFixed : copy.headRight,
+    title: subject,
+    preheader: pre,
+    heading: head,
     unsubscribe: false,
     lang,
     footerNote: copy.footer,
     privacyLabel: copy.privacy,
     body: [
-      p(esc(fixed ? copy.introFixed : copy.introRight)),
-      quote,
-      c.explanation ? p(`${fixed ? "" : `<strong style="font-weight: 700;">${esc(copy.why)}:</strong> `}${esc(c.explanation)}`) : "",
-      p(esc(fixed ? copy.outroFixed : copy.outroRight)),
+      p(esc(intro)),
+      quoted ? quote : "",
+      quoted && c.explanation ? p(`${c.outcome === "fixed" ? "" : `<strong style="font-weight: 700;">${esc(copy.why)}:</strong> `}${esc(c.explanation)}`) : "",
+      p(esc(outro)),
       cta(DASH(v, "report_reply"), esc(v.id === "unknown" ? copy.cta : copy.ctaNamed.replace("{name}", v.shortName))),
       signoff(esc(copy.signoff)),
     ].filter(Boolean).join("\n"),

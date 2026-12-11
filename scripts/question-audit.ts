@@ -50,6 +50,7 @@ import { ALL_EXAMS } from "@/lib/exams";
 import FRESHNESS from "@/lib/examFreshness.json";
 import { SIGN_BY_QUESTION_ID, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 import { reviewFresh, type FlagReview } from "@/lib/questionQuality";
+import { NOT_IN_BANK_REASON } from "@/lib/reportOutcome";
 import { HAIKU_PRICES, PRICES } from "@/lib/apiBudget";
 
 const MODEL = "claude-opus-5-5";
@@ -275,8 +276,8 @@ if (db) {
       await d.ref.update({ status: "dismissed", closedAt: new Date().toISOString(), closedNote: note, gaveUp: true });
       const { clearQuestionReview } = await import("@/lib/server/questionFlagReviews");
       await clearQuestionReview(db, f.signalExamId || f.examId, f.questionId, note);
-      // Unsure either way, so no reply that claims the key is right.
-      await closeQuestionReports(db, f.questionId, "dismissed", null, note);
+      // Unsure either way, so the reply says it stays for now, not that the key is right.
+      await closeQuestionReports(db, f.questionId, "dismissed", "kept", note);
       openFindings.set(d.id, { status: "dismissed", verdict: f.verdict });
       continue;
     }
@@ -288,7 +289,7 @@ if (db) {
     const q = find(r.examId, r.questionId);
     if (!q) {
       // The question left the bank (rewritten or retired): nothing to judge or reply about.
-      if (!DRY) await d.ref.update({ status: "dismissed", closedAt: new Date().toISOString(), closedReason: "The question is no longer in the bank." });
+      if (!DRY) await d.ref.update({ status: "dismissed", closedAt: new Date().toISOString(), closedReason: NOT_IN_BANK_REASON, replyOutcome: "removed" });
       continue;
     }
     if (awaitingFix(q)) continue;

@@ -591,6 +591,32 @@ export function isFishPicture(signId: string): boolean {
   return signId.startsWith("hu/fish/");
 }
 
+// Credit lines for pictures whose licence asks for attribution (CC BY, CC BY-SA).
+// Public-domain pictures need none and are left out. Each entry is shown under
+// the picture with links to the source page and the licence. Sources and the
+// changes made are recorded in tools/practice/fishpics/sources.json.
+export interface SignCredit {
+  author: string;
+  licence: string;
+  licenceUrl: string;
+  sourceUrl: string;
+}
+
+export const SIGN_CREDITS: Record<string, SignCredit> = {
+  "hu/fish/razbora.webp": {
+    author: "Seotaro, szerk. Lycaon",
+    licence: "CC BY-SA 3.0",
+    licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/deed.hu",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Pseudorasbora_parva.jpg",
+  },
+};
+
+// One-line credit for clients that only get the picture URL (the MCP tools).
+export function signCreditText(signId: string): string | null {
+  const c = SIGN_CREDITS[signId];
+  return c ? `Photo: ${c.author}, ${c.licence} (${c.licenceUrl}), cropped. Source: ${c.sourceUrl}` : null;
+}
+
 // Describe only visible shapes, symbols and printed words. Do not supply the
 // meaning or required driving action: those are what the question assesses.
 export const SIGN_DESCRIPTIONS: Record<string, string> = {

@@ -7,7 +7,7 @@ import { getExamQuestions } from '@/lib/examData';
 import { migrateTestSets } from '@/lib/testSetMigration';
 import { splitLegacySets } from '@/lib/legacySetSplits';
 import { applyLegacyIdMoves, applyLegacySetMoves } from '@/lib/legacyIdMoves';
-import { SIGN_BY_QUESTION_ID, signImagePath } from '@/lib/signImages';
+import { SIGN_BY_QUESTION_ID, signCreditText, signImagePath } from '@/lib/signImages';
 import type { Language } from '@/i18n';
 import type { Question } from '@/types';
 import '@/lib/banks/all';
@@ -94,7 +94,7 @@ export function catalogProgress(exam: ExamConfig, data: CatalogUserData) {
 
 function present(q: Question) {
   const signId = SIGN_BY_QUESTION_ID[q.questionId];
-  return { questionId: q.questionId, question: q.question, topic: q.category, format: 'single', options: { A:q.optionA, B:q.optionB, C:q.optionC, D:q.optionD }, answerFormat: 'A, B, C or D', ...(signId ? { imageUrl: publicUrl(signImagePath(signId)) } : {}) };
+  return { questionId: q.questionId, question: q.question, topic: q.category, format: 'single', options: { A:q.optionA, B:q.optionB, C:q.optionC, D:q.optionD }, answerFormat: 'A, B, C or D', ...(signId ? { imageUrl: publicUrl(signImagePath(signId)) } : {}), ...(signId && signCreditText(signId) ? { imageCredit: signCreditText(signId) } : {}) };
 }
 
 function select(exam: ExamConfig, data: CatalogUserData, requested?: number, avoid?: string) {

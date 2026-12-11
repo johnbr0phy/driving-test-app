@@ -4,7 +4,7 @@ import { ok, fail, formatStateRequiredError } from '@/lib/server/mcp-tool-helper
 import { states } from '@/data/states';
 import { getUser, getProgress, getTestAttemptStats, getTrainingSetProgress, getTrainingSetData, getQuestionPerformance, setSelectedState, setLanguage, answerTrainingSetQuestion, resetTrainingSet, startTest, setTestAnswer, clearCurrentTest, completeTest, getCurrentTest, getRecentTestSession } from '@/lib/server/progress';
 import { generateTest, getNextTrainingSetQuestion, getTrainingSetQuestions, shuffleQuestionOptions } from '@/lib/testGenerator';
-import { SIGN_BY_QUESTION_ID, signImagePath } from '@/lib/signImages';
+import { SIGN_BY_QUESTION_ID, signCreditText, signImagePath } from '@/lib/signImages';
 import questionsRaw from '@/data/questions.json';
 import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
 import {
@@ -110,6 +110,7 @@ function formatQuestionForTest(q: ReturnType<typeof shuffleQuestionOptions>, iss
     category: q.category,
     options: { A: q.optionA, B: q.optionB, C: q.optionC, D: q.optionD },
     ...(signId ? { imageUrl: `${issuerUrl}${signImagePath(signId)}` } : {}),
+    ...(signId && signCreditText(signId) ? { imageCredit: signCreditText(signId) } : {}),
   };
 }
 
@@ -121,6 +122,7 @@ function formatQuestion(q: ReturnType<typeof shuffleQuestionOptions>, issuerUrl:
     category: q.category,
     options: { A: q.optionA, B: q.optionB, C: q.optionC, D: q.optionD },
     ...(signId ? { imageUrl: `${issuerUrl}${signImagePath(signId)}` } : {}),
+    ...(signId && signCreditText(signId) ? { imageCredit: signCreditText(signId) } : {}),
   };
 }
 

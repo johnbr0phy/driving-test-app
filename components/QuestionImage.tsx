@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { getSignIdForQuestion, SIGN_DESCRIPTIONS } from "@/lib/signImages";
+import { getSignIdForQuestion, isFishPicture, signImagePath, SIGN_CREDITS, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 
 interface QuestionImageProps {
   questionId: string;
@@ -11,6 +11,38 @@ export function QuestionImage({ questionId }: QuestionImageProps) {
   const signId = getSignIdForQuestion(questionId);
   if (!signId) return null;
 
+  if (isFishPicture(signId)) {
+    const credit = SIGN_CREDITS[signId];
+    return (
+      <figure className="w-full md:w-64 shrink-0">
+        <div className="relative w-full h-36 md:h-32 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 bg-white">
+          <Image
+            src={signImagePath(signId)}
+            lang="hu"
+            alt={SIGN_DESCRIPTIONS[signId] ?? "Hal oldalnézetből."}
+            fill
+            sizes="(min-width: 768px) 256px, 100vw"
+            className="object-contain p-1.5"
+            priority={false}
+          />
+        </div>
+        {credit && (
+          <figcaption lang="hu" className="mt-1 text-[10px] leading-tight text-gray-500 dark:text-gray-400">
+            Fotó:{" "}
+            <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+              {credit.author}
+            </a>
+            ,{" "}
+            <a href={credit.licenceUrl} target="_blank" rel="noopener noreferrer license" className="underline">
+              {credit.licence}
+            </a>
+            , kivágva
+          </figcaption>
+        )}
+      </figure>
+    );
+  }
+
   return (
     <div
       className="relative w-24 h-24 md:w-32 md:h-32 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 shrink-0"
@@ -19,7 +51,7 @@ export function QuestionImage({ questionId }: QuestionImageProps) {
       }}
     >
       <Image
-        src={`/signs/${signId}.svg`}
+        src={signImagePath(signId)}
         lang="en"
         alt={SIGN_DESCRIPTIONS[signId] ?? "Road sign shown with the question."}
         fill

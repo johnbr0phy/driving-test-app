@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { CARD, ShowAllButton, TabError, TabHeader, TabLoading, fmtUpdated, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
+import { CARD, ShowAllButton, TabError, TabHeader, TabLoading, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
 import type { ClosedReport, QuestionHealthPayload } from "@/lib/server/questionHealth";
 import { REPORT_REASONS } from "@/lib/questionQuality";
 
@@ -12,6 +12,10 @@ import { REPORT_REASONS } from "@/lib/questionQuality";
 // student who reported a question with an email is told how it ended. This tab
 // only shows what those runs did. Data from /api/admin/questions
 // (lib/server/questionHealth.ts).
+
+// Date and time ("Dec 10, 2:20 PM"): these lists span 14 days, so a time alone is ambiguous.
+const fmtWhen = (iso: string) =>
+  new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 
 const REASON_LABEL: Record<string, string> = Object.fromEntries(REPORT_REASONS.map((r) => [r.value, r.label]));
 
@@ -29,7 +33,7 @@ const REPORT_OUTCOME: Record<ClosedReport["outcome"], { verdict: string; did: st
 };
 
 function replyText(r: ClosedReport): { text: string; style: string } {
-  if (r.reply === "sent") return { text: `Emailed ${r.replyAt ? fmtUpdated(r.replyAt) : ""}${r.lang !== "en" ? ` (${r.lang})` : ""}`, style: "text-green-700 dark:text-green-400" };
+  if (r.reply === "sent") return { text: `Emailed ${r.replyAt ? fmtWhen(r.replyAt) : ""}${r.lang !== "en" ? ` (${r.lang})` : ""}`, style: "text-green-700 dark:text-green-400" };
   if (r.reply === "queued") return { text: "Email goes out at the next daily reply run (14:20 UTC)", style: "text-gray-700 dark:text-gray-200" };
   return { text: "Can't email: guest left no address", style: "text-gray-500 dark:text-gray-400" };
 }
@@ -69,7 +73,7 @@ function QuestionsView({ data, reload, refreshing, updating }: { data: QuestionH
   return (
     <div className="space-y-4 sm:space-y-6">
       <TabHeader
-        subtitle={data.lastAudit ? `Last audit ${fmtUpdated(data.lastAudit.at)}: ${data.lastAudit.checked} questions checked` : "No audit has run yet"}
+        subtitle={data.lastAudit ? `Last audit ${fmtWhen(data.lastAudit.at)}: ${data.lastAudit.checked} questions checked` : "No audit has run yet"}
         onRefresh={reload}
         refreshing={refreshing}
         updating={updating}
@@ -102,7 +106,7 @@ function QuestionsView({ data, reload, refreshing, updating }: { data: QuestionH
                 <li key={`${f.examId}|${f.questionId}|${f.at}`} className="py-2 text-sm">
                   <span className={`inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold mr-2 ${o.style}`}>{o.label}</span>
                   <span className="text-gray-500 dark:text-gray-400">
-                    {f.examId} · {f.questionId} · {fmtUpdated(f.at)}
+                    {f.examId} · {f.questionId} · {fmtWhen(f.at)}
                   </span>
                   {f.note && <p className="mt-1 text-gray-700 dark:text-gray-200">{f.note}</p>}
                 </li>
@@ -127,7 +131,7 @@ function QuestionsView({ data, reload, refreshing, updating }: { data: QuestionH
                   <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                     <span className={`inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold ${o.style}`}>{o.verdict}</span>
                     <span className="text-gray-500 dark:text-gray-400">
-                      {r.examId} · {r.questionId} · {fmtUpdated(r.at)}
+                      {r.examId} · {r.questionId} · closed {fmtWhen(r.at)}
                     </span>
                   </div>
                   <dl className="mt-2 space-y-1">

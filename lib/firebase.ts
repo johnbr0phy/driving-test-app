@@ -42,9 +42,11 @@ export const auth = getAuth(app);
 // our 10 second deadline while navigator.onLine is true (seen Dec 1, 2026).
 // Auto-detecting long polling makes the SDK fall back to plain HTTP requests.
 // initializeFirestore throws if Firestore already started (dev hot reload).
+// ignoreUndefinedProperties: an undefined field is left out of a write instead
+// of refusing the whole save (invalid-argument, Dec 10, 2026).
 function createDb() {
   try {
-    return initializeFirestore(app, { experimentalAutoDetectLongPolling: true });
+    return initializeFirestore(app, { experimentalAutoDetectLongPolling: true, ignoreUndefinedProperties: true });
   } catch {
     return getFirestore(app);
   }

@@ -76,6 +76,27 @@ export function userDataHasProgress(data: Record<string, unknown> | undefined): 
   );
 }
 
+
+// The test as its page holds it: setAnswer rebuilds the store's entry from it
+// when the store's copy is gone or is a different test (see setAnswer).
+export interface PageTest {
+  questions: Question[];
+  answers: { [key: number]: string };
+  startedAt?: Date | null;
+}
+
+// Keeps only in-progress tests that can be resumed: an entry without its
+// questions (answers alone, stored before Dec 11, 2026) crashed the dashboards
+// and broke saves, so it is dropped wherever currentTests is read in.
+export function usableCurrentTests<T>(tests: Record<string, T> | null | undefined): Record<string, T> {
+  const out: Record<string, T> = {};
+  for (const [id, test] of Object.entries(tests ?? {})) {
+    const questions = (test as { questions?: unknown } | null)?.questions;
+    if (Array.isArray(questions) && questions.length > 0) out[id] = test;
+  }
+  return out;
+}
+
 interface AppState {
 
   // Language
@@ -114,7 +135,7 @@ interface AppState {
   };
   getCurrentTest: (testId: number) => { questions: Question[]; answers: { [key: number]: string }; startedAt: Date | null } | undefined;
   startTest: (testId: number, questions: Question[]) => void;
-  setAnswer: (testId: number, questionIndex: number, answer: string) => void;
+  setAnswer: (testId: number, questionIndex: number, answer: string, page?: PageTest) => void;
   clearCurrentTest: (testId: number) => void;
 
   // Completed tests (full history)
@@ -605,23 +626,40 @@ export const useStore = create<AppState>()(
         get().saveToFirestore();
       },
 
-      setAnswer: (testId: number, questionIndex: number, answer: string) => {
+      setAnswer: (testId: number, questionIndex: number, answer: string, page?: PageTest) => {
         // Count a question when it is first answered, not when the test is
         // handed in: most people who start a test leave before the end, and
         // counting on submit showed their answers as none on /admin.
         const firstAnswer = !get().currentTests[testId]?.answers?.[questionIndex];
-        set((state) => ({
-          currentTests: {
-            ...state.currentTests,
-            [testId]: {
-              ...state.currentTests[testId],
-              answers: {
-                ...state.currentTests[testId]?.answers,
-                [questionIndex]: answer,
+        // The account's copy can replace this test while its page is open (a
+        // load after the test was finished, cleared or started elsewhere).
+        // Then the page's own test is stored again, with all its answers; never
+        // answers alone: an entry with no questions or startedAt broke every
+        // later save ("Unsupported field value: undefined ... currentTests",
+        // Dec 10, 2026), and an answer must not land on another question list.
+        const existing = get().currentTests[testId];
+        const sameTest = !!existing?.questions?.length && (!page ||
+          (existing.questions.length === page.questions.length &&
+            existing.questions.every((q, i) => q.questionId === page.questions[i]?.questionId)));
+        const base = sameTest
+          ? existing
+          : page?.questions?.length
+            ? { questions: page.questions, answers: page.answers, startedAt: page.startedAt ?? new Date() }
+            : null;
+        if (base) {
+          set((state) => ({
+            currentTests: {
+              ...state.currentTests,
+              [testId]: {
+                ...base,
+                answers: {
+                  ...base.answers,
+                  [questionIndex]: answer,
+                },
               },
             },
-          },
-        }));
+          }));
+        }
         if (firstAnswer && answer) trackQuestionsAnswered(1, examAnalyticsKey(getExamForTestId(testId)));
         get().saveToFirestore();
       },
@@ -1105,7 +1143,7 @@ export const useStore = create<AppState>()(
                 ? { language: data.language, languageChosen: true }
                 : {}),
               testLanguages: { ...get().testLanguages, ...(data.testLanguages && typeof data.testLanguages === 'object' ? data.testLanguages : {}) },
-              currentTests: data.currentTests || {},
+              currentTests: usableCurrentTests(data.currentTests),
               completedTests: data.completedTests || [],
               testAttempts: data.testAttempts || [],
               training: {
@@ -1249,12 +1287,15 @@ export const useStore = create<AppState>()(
         try {
           throwIfMcpProgressConflict(userId, 'catalog');
           // Convert currentTests dates to timestamps for Firestore
+          // An entry without its questions cannot be resumed and once held
+          // startedAt: undefined, which Firestore refuses: skip it, so a
+          // device that already has one saves again.
           const currentTestsForFirestore = Object.keys(currentTests).reduce((acc, testId) => {
             const test = currentTests[parseInt(testId)];
-            acc[testId] = {
-              ...test,
-              startedAt: test.startedAt instanceof Date ? test.startedAt.toISOString() : test.startedAt,
-            };
+            if (!Array.isArray(test?.questions) || test.questions.length === 0) return acc;
+            const { startedAt: started, ...rest } = test;
+            const startedAt = started instanceof Date ? started.toISOString() : started;
+            acc[testId] = { ...rest, answers: test.answers ?? {}, ...(startedAt ? { startedAt } : {}) };
             return acc;
           }, {} as any);
 
@@ -1603,7 +1644,7 @@ export const useStore = create<AppState>()(
       skipHydration: false,
       merge: (persisted, current) => {
         const p = (persisted ?? {}) as Partial<AppState>;
-        return applyLegacyIdMoves({ ...current, ...p, completedTests: expandCompletedTests(p.completedTests ?? current.completedTests), trainingSets: splitLegacySets(p.trainingSets ?? current.trainingSets) });
+        return applyLegacyIdMoves({ ...current, ...p, currentTests: usableCurrentTests(p.currentTests ?? current.currentTests), completedTests: expandCompletedTests(p.completedTests ?? current.completedTests), trainingSets: splitLegacySets(p.trainingSets ?? current.trainingSets) });
       },
       migrate: (persistedState: unknown, version: number) => {
         // If upgrading from an older version, reset all data

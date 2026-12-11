@@ -18,7 +18,7 @@ const between = (src, start, end) => {
 
 test("v1 and DMV tests count each answer as it is first given", () => {
   const store = read("store/useStore.ts");
-  const setAnswer = between(store, "setAnswer: (testId: number, questionIndex: number, answer: string) => {", "clearCurrentTest:");
+  const setAnswer = between(store, "setAnswer: (testId: number, questionIndex: number, answer: string, page?: PageTest) => {", "clearCurrentTest:");
   assert.match(setAnswer, /firstAnswer/);
   assert.match(setAnswer, /trackQuestionsAnswered\(1, examAnalyticsKey\(getExamForTestId\(testId\)\)\)/);
   const complete = between(store, "completeTest: (testId: number, score: number, questions: Question[], answers: { [key: number]: string }) => {", "getTestSession:");

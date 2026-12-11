@@ -134,6 +134,10 @@ test("the season campaign is a gated, counted campaign cron", () => {
   const route = read("app/api/cron/gift-occasions/route.ts");
   assert.match(route, /GIFT_CAMPAIGN === "send"/);
   assert.match(route, /isChildPath/);
+  // Never to teachers (John, Dec 11 2026): class owners, co-teachers, teacher signups.
+  assert.match(route, /listTeacherUids\(\)/);
+  assert.match(route, /!teachers\.has\(u\.uid\)/);
+  assert.match(route, /signupOrigin\?\.teacher !== true/);
   assert.match(read("lib/email-quota.ts"), /CAMPAIGN_CRON_COUNT = 11/);
   // Its own cap per run, and it stops before the function limit.
   assert.match(route, /GIFT_CRON_MAX_BATCH \?\? 500/);

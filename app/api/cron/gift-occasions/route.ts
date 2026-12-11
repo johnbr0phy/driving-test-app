@@ -13,6 +13,8 @@
  *   country of the exam they study (regionOfTest)
  * - were active within the last 365 days, signed up 7+ days ago
  * - are not studying a children's test (isChildPath)
+ * - are not teachers: no class owned or co-taught, and not signed up from the
+ *   teacher pages (John, Dec 11 2026: no Premium pushes to teachers)
  * - had no other Tigertest email in the last 24 hours
  *
  * John's decision (Dec 5 2026): an exception to "email Premium only after an
@@ -45,6 +47,7 @@ import { giftDateLabel } from "@/lib/gift";
 import { isRegion, regionOfTest, type Region } from "@/lib/region";
 import { isChildPath } from "@/lib/privacyRegion";
 import { voiceFor } from "@/lib/email-voice";
+import { listTeacherUids } from "@/lib/server/teacherClasses";
 
 export const maxDuration = 300;
 
@@ -77,7 +80,7 @@ export async function GET(req: NextRequest) {
     const now = Date.now();
     const deadlineAt = now + SEND_WINDOW_MS;
     const keys = open.map(({ occasion, date }) => giftCampaignKey(occasion.id, date));
-    const authMap = await buildAuthMap();
+    const [authMap, teachers] = await Promise.all([buildAuthMap(), listTeacherUids()]);
     // Once per exam, not once per person.
     const exams = new Map<string, { child: boolean; region: Region | null }>();
     const examInfo = (id: string) => {
@@ -96,6 +99,7 @@ export async function GET(req: NextRequest) {
     const users = await getEligibleUsers(
       authMap, INCLUDE_LEGACY, true,
       (u) =>
+        !teachers.has(u.uid) &&
         open.some((_, i) => wants(u, i) && notSentAndNotRecent(keys[i])(u)) &&
         u.creationTime.getTime() <= now - MIN_ACCOUNT_AGE_MS &&
         (!u.lastUpdated || u.lastActiveAt.getTime() >= now - MAX_STALE_MS) &&
@@ -108,6 +112,8 @@ export async function GET(req: NextRequest) {
     );
     console.log(`[gift-occasions] ${today}: eligible=${eligible.join(",")} loaded=${users.length} after ${Math.round((Date.now() - now) / 1000)}s`);
     const base = users.filter((u) =>
+      !teachers.has(u.uid) &&
+      u.raw?.signupOrigin?.teacher !== true &&
       !emailedRecently(u) &&
       u.creationTime.getTime() <= now - MIN_ACCOUNT_AGE_MS &&
       u.lastActiveAt.getTime() >= now - MAX_STALE_MS &&

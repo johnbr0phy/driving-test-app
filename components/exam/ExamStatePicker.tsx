@@ -4,11 +4,12 @@
 // health and P&C insurance, and notary, whose versions are all state law with
 // no national items; see EXAM_VARIANTS; a state without a version uses the
 // family's national bank). It works the way the DMV picker does: the same "I'm
-// taking the exam in [State]" sentence and the same list of every state, and
-// a visitor's IP state is set as if they had chosen it. A state that has its
-// own version is marked in the list and the hero line says plainly when a
-// state gets national topics only, so the list never implies coverage we
-// don't have. The real state code is stored even without a version: the
+// taking the exam in [State]" sentence, and a visitor's IP state is set as if
+// they had chosen it. The list names only the states that have their own
+// version, then one "Other states" choice, so it never names a state we don't
+// cover; a new state version shows up in it by itself. A state without a
+// version reads as Other states, and the hero line says it gets national
+// topics only. The real state code is stored even without a version: the
 // family dashboard forwards to the state version once it is built, and
 // `state_selected` (covered: false) shows which states people ask for.
 // Per exam family and never destructive: each state variant keeps its own
@@ -31,19 +32,19 @@ import { states } from "@/data/states";
 
 /** Stored for anyone outside the listed states (and by pickers before Dec 2026); it stays on the national bank. */
 const OTHER_STATE = "OTHER";
-const OTHER_LABEL = "Other state";
+const OTHER_LABEL = "Other states";
 
-type StateOption = { code: string; name: string; covered: boolean };
+/** What the hero line says for Other states, where the family has a truer line than "not covered yet". */
+const OTHER_NOTE: Record<string, string> = {
+  notary: "Your state has no notary exam. These general questions cover notary basics.",
+};
 
-/** The dropdown: every state A to Z, as on the DMV picker, then "Other state". */
+type StateOption = { code: string; name: string };
+
+/** The dropdown: the states with their own version, A to Z, then "Other states". */
 export function stateOptions(familyId: string): StateOption[] {
-  const all = states.map((s) => ({ code: s.code, name: s.name, covered: !!getExamVariant(familyId, s.code) }));
-  return [...all, { code: OTHER_STATE, name: OTHER_LABEL, covered: false }];
-}
-
-/** "Texas · state version" while only some states have one; the bare name once all do. */
-function optionLabel(option: StateOption, allCovered: boolean): string {
-  return option.covered && !allCovered ? `${option.name} \u00b7 state version` : option.name;
+  const covered = states.filter((s) => getExamVariant(familyId, s.code)).map((s) => ({ code: s.code, name: s.name }));
+  return [...covered, { code: OTHER_STATE, name: OTHER_LABEL }];
 }
 
 function useExamStateChoice(exam: ExamConfig) {
@@ -53,9 +54,9 @@ function useExamStateChoice(exam: ExamConfig) {
   const chosen = useStore((state) => state.examStates[familyId]);
   const setExamState = useStore((state) => state.setExamState);
   // On a variant page the page itself is the state; elsewhere the saved choice.
-  // A code that is not in the list reads as Other.
+  // A state without its own version (or a code that is not a state) reads as Other.
   const saved = exam.jurisdiction?.code ?? chosen;
-  const code = saved && !states.some((s) => s.code === saved) ? OTHER_STATE : saved;
+  const code = saved && !getExamVariant(familyId, saved) ? OTHER_STATE : saved;
   const choose = (next: string, via: "picker" | "geo" = "picker") => {
     if (next !== chosen) {
       window.gtag?.("event", "state_selected", { state: next, via, exam: familyId, covered: !!getExamVariant(familyId, next) });
@@ -77,7 +78,6 @@ function StateSelect({ familyId, value, onChange, className, placeholder, label 
   label?: string;
 }) {
   const options = stateOptions(familyId);
-  const allCovered = options.every((s) => s.covered || s.code === OTHER_STATE);
   return (
     <Select onValueChange={onChange} value={value}>
       <SelectTrigger aria-label={label ? `${label} exam state` : "Exam state"} className={className}>
@@ -86,7 +86,7 @@ function StateSelect({ familyId, value, onChange, className, placeholder, label 
       <SelectContent>
         {options.map((s) => (
           <SelectItem key={s.code} value={s.code}>
-            {optionLabel(s, allCovered)}
+            {s.name}
           </SelectItem>
         ))}
       </SelectContent>
@@ -177,7 +177,9 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
             : ` · every question written from ${name} law`
           : ownVersion
             ? <>{" · national version · "}<Link href={`${ownVersion.slug}/dashboard`} className="text-brand-dark font-medium underline underline-offset-2">open the {name} version</Link></>
-            : " · national topics only, state law not covered yet"}
+            : code === OTHER_STATE && OTHER_NOTE[familyId]
+              ? ` · ${OTHER_NOTE[familyId]}`
+              : " · national topics only, state law not covered yet"}
       </span>
       <StateSelect
         familyId={familyId}

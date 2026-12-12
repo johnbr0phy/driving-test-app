@@ -8,26 +8,26 @@
  */
 import { EXAM_VARIANTS, ExamConfig, getExamById } from "./exams";
 import facts from "./stateExamFacts.json";
+import { STATE_FAMILIES, STATE_FAMILY_REGISTRY, type StateFamily } from "./stateFamilies";
 
 export type StateExamFacts = { accessed: string | null; rows: { label: string; value: string; url?: string }[] };
 
-export const STATE_FAMILIES = ["realestate", "insurance", "pnc", "notary"] as const;
-export type StateFamily = (typeof STATE_FAMILIES)[number];
+export { STATE_FAMILIES, type StateFamily } from "./stateFamilies";
 
 /** What people call each family's exam in a search: "California real estate exam". */
-export const FAMILY_TERMS: Record<StateFamily, { exam: string; title: string; licence: string }> = {
-  realestate: { exam: "real estate exam", title: "Real Estate Practice Exam", licence: "real estate license" },
-  insurance: { exam: "life and health insurance exam", title: "Life & Health Insurance Practice Exam", licence: "life and health insurance license" },
-  pnc: { exam: "property and casualty insurance exam", title: "Property & Casualty Practice Exam", licence: "property and casualty insurance license" },
-  notary: { exam: "notary exam", title: "Notary Practice Test", licence: "notary commission" },
-};
+export const FAMILY_TERMS = Object.fromEntries(STATE_FAMILY_REGISTRY.map((f) => [f.id, f.terms])) as Record<
+  StateFamily,
+  { exam: string; title: string; licence: string }
+>;
 
 /**
  * Families whose state versions test only that state's law (notary): no
  * national questions and no full-length form, so the page describes the
  * state's own tests instead.
  */
-export const STATE_ONLY_FAMILIES: ReadonlySet<StateFamily> = new Set(["notary"]);
+export const STATE_ONLY_FAMILIES: ReadonlySet<StateFamily> = new Set(
+  STATE_FAMILY_REGISTRY.filter((f) => f.stateOnly).map((f) => f.id)
+);
 
 const stateSlug = (name: string) => name.toLowerCase().replace(/[^a-z]+/g, "-");
 

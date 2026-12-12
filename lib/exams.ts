@@ -35965,6 +35965,14 @@ const STATE_ONLY_TEMPLATES: Record<string, StateOnlyFamilyTemplate> = {
   notary: { family: notary, idPrefix: "notary", stateCodePrefix: "NOTARY", slugBase: "/notary", title: "Notary" },
 };
 
+/** Which row template a family uses, if any (tests/state-families.test.cjs checks it against lib/stateFamilies.ts). */
+export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBase: string } | undefined {
+  const only = STATE_ONLY_TEMPLATES[familyId];
+  if (only) return { stateOnly: true, slugBase: only.slugBase };
+  const t = STATE_FAMILY_TEMPLATES[familyId];
+  return t ? { stateOnly: false, slugBase: t.slugBase } : undefined;
+}
+
 /** The ExamConfig of one state version, from its spec row. */
 export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | StateOnlyVariantSpec): ExamConfig {
   if (STATE_ONLY_TEMPLATES[familyId]) return stateOnlyVariantFromSpec(familyId, spec as StateOnlyVariantSpec);

@@ -15,14 +15,12 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { EXAM_VARIANTS } from "@/lib/exams";
+import { STATE_FAMILY_REGISTRY } from "@/lib/stateFamilies";
 
-/** Family id -> bank file stem (data/<stem>-<st>-questions.json) and aggregate module. */
-export const STATE_BANK_FAMILIES: Record<string, { stem: string; module: string; label: string }> = {
-  realestate: { stem: "real-estate", module: "realEstateStates", label: "real estate" },
-  insurance: { stem: "life-health", module: "lifeHealthStates", label: "insurance" },
-  pnc: { stem: "property-casualty", module: "propertyCasualtyStates", label: "property and casualty" },
-  notary: { stem: "notary", module: "notaryStates", label: "notary" },
-};
+/** Family id -> bank file stem (data/<stem>-<st>-questions.json) and aggregate module, from lib/stateFamilies.ts. */
+export const STATE_BANK_FAMILIES: Record<string, { stem: string; module: string; label: string }> = Object.fromEntries(
+  STATE_FAMILY_REGISTRY.map((f) => [f.id, { stem: f.bankStem, module: f.bankModule, label: f.bankLabel }])
+);
 
 const root = join(__dirname, "..");
 const check = process.argv.includes("--check");

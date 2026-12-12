@@ -1,21 +1,28 @@
 import { JOB_BUDGETS_USD, STOP_AT_USD, UNTRACKED_USD, monthKey } from '@/lib/apiBudget';
 
 export type Provider = 'claude' | 'openai';
-export interface CreditGrant { id: string; startsAt: string; expiresAt: string; usd: number }
 export interface BudgetWindow { path: string; limit: number; untracked: number; expiresAt: number }
 
-/** Only an explicitly verified grant enables OpenAI. Never assumes the next renewal was paid. */
-export function budgetWindow(provider: Provider, grant: CreditGrant | null, now = new Date()): BudgetWindow | null {
-  if (provider === 'claude') {
-    const month = monthKey(now);
-    return { path: `apiSpend/${month}`, limit: STOP_AT_USD, untracked: UNTRACKED_USD[month] ?? 0,
-      expiresAt: Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1) };
-  }
-  if (!grant || !/^[a-zA-Z0-9_-]{1,100}$/.test(grant.id) || !Number.isFinite(grant.usd) || grant.usd <= 0 || grant.usd > 200) return null;
-  const start = Date.parse(grant.startsAt), end = Date.parse(grant.expiresAt);
-  if (!(start <= now.getTime() && now.getTime() < end)) return null;
-  // Separate namespace: a new month must never reset a subscription-cycle grant.
-  return { path: `openaiSpend/${grant.id}`, limit: grant.usd, untracked: 0, expiresAt: end };
+/**
+ * The owner's rule (Dec 12 2026): each month the subscriptions include $200 of Claude API credit and
+ * $200 of OpenAI API credit, and AI spend must never go over $400 a month in total. Each provider has
+ * its own calendar-month ledger and stops at its own line, under its $200, so the two together stay
+ * under the combined limit (tests/ai-provider-fallback.test.cjs checks the sum).
+ */
+export const OPENAI_MONTHLY_LIMIT_USD = 200;
+/** Nothing new starts on OpenAI once the month's total reaches this, the same margin as Claude's STOP_AT_USD. */
+export const OPENAI_STOP_AT_USD = 165;
+/** Claude and OpenAI together, a month. */
+export const COMBINED_MONTHLY_LIMIT_USD = 400;
+/** OpenAI spend outside the monthly ledger: the Nov 28 to Dec 5 2026 grant ($50 at most) counts in December. */
+export const OPENAI_UNTRACKED_USD: Readonly<Record<string, number>> = { '2026-12': 50 };
+
+/** Both providers reset on the 1st (UTC) with a fresh calendar-month window. */
+export function budgetWindow(provider: Provider, now = new Date()): BudgetWindow {
+  const month = monthKey(now);
+  const expiresAt = Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1);
+  if (provider === 'claude') return { path: `apiSpend/${month}`, limit: STOP_AT_USD, untracked: UNTRACKED_USD[month] ?? 0, expiresAt };
+  return { path: `openaiSpend/${month}`, limit: OPENAI_STOP_AT_USD, untracked: OPENAI_UNTRACKED_USD[month] ?? 0, expiresAt };
 }
 
 export function remainingUsd(window: BudgetWindow, data: { totalUsd?: number; jobs?: Record<string, number> }, job: string): number {

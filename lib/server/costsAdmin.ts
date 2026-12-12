@@ -15,7 +15,7 @@ import {
 //                read with the site's service account ("off" until the
 //                export is turned on in the Google Cloud console).
 //   Claude API   apiSpend/{YYYY-MM}.days (lib/server/apiBudget.ts, aiBudget.ts).
-//   OpenAI API   openaiSpend/{grant}.days (lib/server/aiBudget.ts).
+//   OpenAI API   openaiSpend/{YYYY-MM}.days, older grant docs too (lib/server/aiBudget.ts).
 //   Stripe fees  balance transaction fees (USD balance only).
 // One failing source never blocks the others: it shows as an error line.
 

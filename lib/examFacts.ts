@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  amccat: {
+    answer:
+      "The AMC CAT MCQ Examination is the Australian Medical Council's computer adaptive multiple-choice exam for international medical graduates on the standard pathway. It has 150 one-best-answer questions with five options each in one 3.5-hour session, scored on a scale of 0 to 500 with a pass of 250.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice, 5 options each" },
+      { label: "Time", value: "3.5 hours, one session" },
+      { label: "Pass mark", value: "250 on a 0 to 500 scale" },
+      { label: "Delivery", value: "Computer adaptive, Pearson VUE" },
+    ],
+    basedOn: "the AMC MCQ examination page and the AMC MCQ Examination Specifications V8 (September 2025), checked December 2026",
+    source: { name: "Australian Medical Council: CAT MCQ Examination", url: "https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/" },
+  },
   usmle1: {
     answer:
       "USMLE Step 1 is the first exam of the United States Medical Licensing Examination, owned by FSMB and NBME. It tests whether you understand and can apply the basic sciences, with emphasis on mechanisms of health, disease and treatment. It is a one-day, 8-hour exam of up to 20 questions per 30-minute block, reported as pass or fail.",

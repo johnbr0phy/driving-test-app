@@ -240,6 +240,12 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    amccatMedicine: "Adult Health: Medicine",
+    amccatSurgery: "Adult Health: Surgery",
+    amccatWomens: "Women's Health",
+    amccatChild: "Child Health",
+    amccatMental: "Mental Health",
+    amccatPopulation: "Population Health & Ethics",
     usmle1Development: "Human Development",
     usmle1BloodImmune: "Blood, Lymphoreticular & Immune Systems",
     usmle1NervousBehavior: "Behavioral Health & Nervous Systems",

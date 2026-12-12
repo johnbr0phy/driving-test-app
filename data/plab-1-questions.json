@@ -11,7 +11,7 @@
     "optionD": "After the fifth shock",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "In shockable rhythms, RCUK gives adrenaline 1 mg after the third shock. Giving it before or after the first shock is the non-shockable timing, not the VF one."
+    "explanation": "In shockable rhythms, RCUK gives adrenaline 1 mg after the third shock. In non-shockable rhythms (PEA or asystole) adrenaline 1 mg is given as soon as possible instead; in VF it waits until after the third shock."
   },
   {
     "type": "UKPLAB1",
@@ -67,7 +67,7 @@
     "optionD": "Once a shockable rhythm appears",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "In a non-shockable rhythm RCUK gives adrenaline 1 mg IV as soon as vascular access is obtained. Waiting for the third shock or cycle is the shockable-rhythm timing."
+    "explanation": "In a non-shockable rhythm RCUK gives adrenaline 1 mg IV as soon as vascular access is obtained. Waiting until after the third shock is the shockable-rhythm timing."
   },
   {
     "type": "UKPLAB1",
@@ -445,7 +445,7 @@
     "optionD": "Same-day specialist referral",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A reading of 180/120 or higher with papilloedema or retinal haemorrhage needs same-day specialist referral. Repeating within 7 days is for readings this high without these signs."
+    "explanation": "A reading of 180/120 or higher with papilloedema or retinal haemorrhage needs same-day specialist referral. Without these signs, NICE looks for target organ damage; if there is none, the clinic reading is repeated (or ABPM/HBPM done) within 7 days."
   },
   {
     "type": "UKPLAB1",
@@ -480,7 +480,7 @@
     "state": "ALL",
     "questionId": "UKPLAB-CVS-007",
     "category": "ukplab1Cardio",
-    "question": "A 62-year-old man is on treatment for hypertension. Under NICE NG136, what is his clinic blood pressure target?",
+    "question": "A 62-year-old man is on treatment for hypertension. He has no other conditions. Under NICE NG136, what is his clinic blood pressure target?",
     "optionA": "Below 150/90 mmHg",
     "optionB": "Below 130/80 mmHg",
     "optionC": "Below 140/90 mmHg",
@@ -494,7 +494,7 @@
     "state": "ALL",
     "questionId": "UKPLAB-CVS-008",
     "category": "ukplab1Cardio",
-    "question": "An 84-year-old woman who is not frail is treated for hypertension. Under NICE NG136, what is her clinic blood pressure target?",
+    "question": "An 84-year-old woman who is not frail is treated for hypertension. She has no chronic kidney disease. Under NICE NG136, what is her clinic blood pressure target?",
     "optionA": "Below 140/90 mmHg",
     "optionB": "Below 160/100 mmHg",
     "optionC": "Below 145/85 mmHg",
@@ -550,28 +550,28 @@
     "state": "ALL",
     "questionId": "UKPLAB-CVS-012",
     "category": "ukplab1Cardio",
-    "question": "A 58-year-old man takes an ACE inhibitor, a calcium-channel blocker and a thiazide-like diuretic, and takes them as prescribed. His potassium is 4.2 mmol/L. Under NICE NG136, what is added?",
+    "question": "A 58-year-old man takes an ACE inhibitor, a calcium-channel blocker and a thiazide-like diuretic at optimal tolerated doses, and takes them as prescribed. His ambulatory blood pressure is still above target. His potassium is 4.2 mmol/L. Under NICE NG136, what is considered next?",
     "optionA": "Alpha-blocker such as doxazosin",
     "optionB": "Beta-blocker",
     "optionC": "Loop diuretic",
     "optionD": "Spironolactone",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "At step 4, NICE adds spironolactone if potassium is 4.5 mmol/L or less. An alpha-blocker or beta-blocker is for a higher potassium."
+    "explanation": "At step 4, NICE considers adding low-dose spironolactone if potassium is 4.5 mmol/L or less; an alpha-blocker or beta-blocker is considered if it is higher."
   },
   {
     "type": "UKPLAB1",
     "state": "ALL",
     "questionId": "UKPLAB-CVS-013",
     "category": "ukplab1Cardio",
-    "question": "A 32-year-old woman has hypertension confirmed on ambulatory monitoring. Under NICE NG136, what does her age call for?",
+    "question": "A 32-year-old woman has hypertension confirmed on ambulatory monitoring. Under NICE NG136, what should be considered because of her age?",
     "optionA": "Specialist review for secondary causes",
     "optionB": "Step 1 drug now and review in 1 year",
     "optionC": "Lifestyle advice alone for 12 months",
     "optionD": "Secondary-cause screen at age 40",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "NICE refers people with hypertension diagnosed under 40 for specialist evaluation of secondary causes."
+    "explanation": "For adults under 40 with hypertension, NICE advises considering specialist evaluation for secondary causes and a fuller assessment of the benefits and risks of treatment."
   },
   {
     "type": "UKPLAB1",
@@ -648,7 +648,7 @@
     "state": "ALL",
     "questionId": "UKPLAB-CVS-019",
     "category": "ukplab1Cardio",
-    "question": "A 66-year-old man with atrial fibrillation cannot tolerate a beta-blocker. Under NICE NG196, which drug is offered for rate control?",
+    "question": "A 66-year-old man with atrial fibrillation cannot tolerate a beta-blocker. He has no heart failure. Under NICE NG196, which drug is offered for rate control?",
     "optionA": "Amlodipine",
     "optionB": "Sotalol",
     "optionC": "Diltiazem",
@@ -1565,7 +1565,7 @@
     "optionD": "Stopped within 2 days of birth",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "NICE stops methyldopa within 2 days after birth and treats postnatal hypertension with enalapril."
+    "explanation": "NICE stops methyldopa within 2 days after birth. Postnatal hypertension is usually treated with enalapril, or nifedipine or amlodipine for women of Black African or Caribbean family origin."
   },
   {
     "type": "UKPLAB1",
@@ -1642,11 +1642,11 @@
     "state": "ALL",
     "questionId": "UKPLAB-WCH-018",
     "category": "ukplab1WomenChild",
-    "question": "A 2-year-old boy with fever has his capillary refill checked. Under NICE NG143, what capillary refill time is an amber feature?",
-    "optionA": "2 seconds or longer",
-    "optionB": "3 seconds or longer",
-    "optionC": "5 seconds or longer",
-    "optionD": "6 seconds or longer",
+    "question": "A 2-year-old boy with fever has his capillary refill checked. Under NICE NG143, from what capillary refill time is it an amber feature?",
+    "optionA": "1 second",
+    "optionB": "3 seconds",
+    "optionC": "2 seconds",
+    "optionD": "5 seconds",
     "correctAnswer": "B",
     "correctIndex": 1,
     "explanation": "A capillary refill time of 3 seconds or longer is an intermediate-risk (amber) feature in a feverish child."
@@ -1740,14 +1740,14 @@
     "state": "ALL",
     "questionId": "UKPLAB-WCH-025",
     "category": "ukplab1WomenChild",
-    "question": "A 1-year-old girl has an absent red reflex in one eye. Under NICE NG12, what referral is made?",
+    "question": "A 1-year-old girl has an absent red reflex in one eye. Under NICE NG12, what referral does NICE say to consider?",
     "optionA": "Suspected cancer referral",
     "optionB": "Routine ophthalmology referral",
     "optionC": "Urgent optometrist review",
     "optionD": "Paediatric neurology referral",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "NICE refers an absent red reflex on a suspected cancer pathway for ophthalmological assessment."
+    "explanation": "NICE says to consider a suspected cancer pathway referral for ophthalmological assessment for an absent red reflex."
   },
   {
     "type": "UKPLAB1",
@@ -1761,7 +1761,7 @@
     "optionD": "Wilms tumour",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "An absent red reflex is referred for assessment for retinoblastoma."
+    "explanation": "For an absent red reflex, NICE says to consider a suspected cancer pathway referral for retinoblastoma."
   },
   {
     "type": "UKPLAB1",
@@ -2132,84 +2132,84 @@
     "state": "ALL",
     "questionId": "UKPLAB-MED-001",
     "category": "ukplab1Medicine",
-    "question": "A 54-year-old man has newly diagnosed type 2 diabetes, no cardiovascular disease and no symptoms of hyperglycaemia. Under NICE NG28, what is first-line?",
-    "optionA": "Standard-release metformin",
-    "optionB": "Gliclazide modified-release",
-    "optionC": "Dapagliflozin alone",
-    "optionD": "Sitagliptin",
+    "question": "A 54-year-old man has type 2 diabetes with no heart failure, cardiovascular disease, kidney disease or hyperglycaemia symptoms. Under NICE NG28, what is offered?",
+    "optionA": "Modified-release metformin and an SGLT-2 inhibitor",
+    "optionB": "Standard-release metformin and a sulfonylurea",
+    "optionC": "Modified-release metformin and a DPP-4 inhibitor",
+    "optionD": "Standard-release metformin and pioglitazone",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "NICE starts standard-release metformin first line in type 2 diabetes."
+    "explanation": "Since the February 2026 update, NICE offers modified-release metformin and an SGLT-2 inhibitor to adults with type 2 diabetes and no relevant comorbidity."
   },
   {
     "type": "UKPLAB1",
     "state": "ALL",
     "questionId": "UKPLAB-MED-002",
     "category": "ukplab1Medicine",
-    "question": "A 50-year-old woman on standard-release metformin has gastrointestinal side effects that limit her dose. Under NICE NG28, what is tried next?",
-    "optionA": "Stop metformin, start gliclazide",
-    "optionB": "Modified-release metformin",
-    "optionC": "Halve the dose and add pioglitazone",
-    "optionD": "Switch to basal insulin",
+    "question": "A 50-year-old woman has type 2 diabetes and no other conditions. She cannot tolerate metformin. Under NICE NG28, what is offered?",
+    "optionA": "A sulfonylurea alone",
+    "optionB": "An SGLT-2 inhibitor alone",
+    "optionC": "A DPP-4 inhibitor alone",
+    "optionD": "Pioglitazone alone",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "If standard-release metformin causes gastrointestinal side effects, NICE tries a modified-release form."
+    "explanation": "If metformin is contraindicated or not tolerated, NICE offers monotherapy with an SGLT-2 inhibitor."
   },
   {
     "type": "UKPLAB1",
     "state": "ALL",
     "questionId": "UKPLAB-MED-003",
     "category": "ukplab1Medicine",
-    "question": "A 63-year-old man with type 2 diabetes has established atherosclerotic cardiovascular disease and takes metformin. Under NICE NG28, what is added?",
-    "optionA": "Sulfonylurea such as gliclazide",
-    "optionB": "DPP-4 inhibitor such as sitagliptin",
-    "optionC": "SGLT2 inhibitor",
-    "optionD": "Pioglitazone",
+    "question": "A 63-year-old man has type 2 diabetes and established atherosclerotic cardiovascular disease, with no heart failure. Under NICE NG28, what is offered?",
+    "optionA": "MR metformin, an SGLT-2 inhibitor and gliclazide",
+    "optionB": "MR metformin, a DPP-4 inhibitor and semaglutide",
+    "optionC": "MR metformin, an SGLT-2 inhibitor and semaglutide",
+    "optionD": "MR metformin, an SGLT-2 inhibitor and pioglitazone",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "With chronic heart failure or established atherosclerotic cardiovascular disease, NICE adds an SGLT2 inhibitor with proven cardiovascular benefit to metformin."
+    "explanation": "With atherosclerotic cardiovascular disease, NICE offers modified-release (MR) metformin, an SGLT-2 inhibitor and subcutaneous semaglutide up to 1 mg once a week. Gliclazide and pioglitazone are not part of this combination."
   },
   {
     "type": "UKPLAB1",
     "state": "ALL",
     "questionId": "UKPLAB-MED-004",
     "category": "ukplab1Medicine",
-    "question": "A 58-year-old woman with type 2 diabetes is about to start dapagliflozin. Under NICE NG28, what is checked first?",
-    "optionA": "Risk factors for lactic acidosis",
-    "optionB": "Risk factors for pancreatitis",
-    "optionC": "Risk factors for bladder cancer",
-    "optionD": "Risk factors for ketoacidosis",
+    "question": "A 49-year-old man has newly diagnosed type 2 diabetes, with thirst, polyuria and weight loss from hyperglycaemia. Under NICE NG28, what is considered?",
+    "optionA": "Metformin alone at full dose",
+    "optionB": "Diet alone for 3 months",
+    "optionC": "DPP-4 inhibitor alone",
+    "optionD": "Insulin or a sulfonylurea",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Before starting an SGLT2 inhibitor, NICE checks for risk factors for diabetic ketoacidosis."
+    "explanation": "For symptoms of hyperglycaemia, NICE says to consider insulin or a sulfonylurea, and to review treatment when blood glucose is within the person's targets."
   },
   {
     "type": "UKPLAB1",
     "state": "ALL",
     "questionId": "UKPLAB-MED-005",
     "category": "ukplab1Medicine",
-    "question": "A 49-year-old man has newly diagnosed type 2 diabetes, with thirst, polyuria and weight loss from hyperglycaemia. Under NICE NG28, what is given while treatment is reviewed?",
-    "optionA": "Insulin or a sulfonylurea",
-    "optionB": "Metformin alone at full dose",
-    "optionC": "Diet alone for 3 months",
-    "optionD": "DPP-4 inhibitor alone",
+    "question": "A 61-year-old woman has type 2 diabetes and established atherosclerotic cardiovascular disease. Metformin is contraindicated. Under NICE NG28, what is offered?",
+    "optionA": "SGLT-2 inhibitor and semaglutide",
+    "optionB": "SGLT-2 inhibitor and gliclazide",
+    "optionC": "DPP-4 inhibitor and semaglutide",
+    "optionD": "DPP-4 inhibitor and gliclazide",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "For symptomatic hyperglycaemia, NICE gives insulin or a sulfonylurea while treatment is reviewed."
+    "explanation": "With atherosclerotic cardiovascular disease and metformin contraindicated or not tolerated, NICE offers an SGLT-2 inhibitor and subcutaneous semaglutide."
   },
   {
     "type": "UKPLAB1",
     "state": "ALL",
     "questionId": "UKPLAB-MED-006",
     "category": "ukplab1Medicine",
-    "question": "A 56-year-old woman with type 2 diabetes started a GLP-1 mimetic 6 months ago. Her HbA1c has fallen by 13 mmol/mol and her weight by 2%. Under NICE NG28, what is done?",
-    "optionA": "Continue it: HbA1c target met",
-    "optionB": "Stop it: weight loss is too small",
-    "optionC": "Continue it: both targets met",
-    "optionD": "Stop it: HbA1c fall is too small",
+    "question": "A man has unexplained non-visible haematuria and a raised white cell count. Under NICE NG12, from what age is he referred for suspected bladder cancer?",
+    "optionA": "45 or over",
+    "optionB": "60 or over",
+    "optionC": "50 or over",
+    "optionD": "55 or over",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "NICE continues a GLP-1 mimetic only if HbA1c falls by at least 11 mmol/mol and weight by at least 3% in 6 months. A 2% weight loss misses the weight target."
+    "explanation": "NICE refers unexplained non-visible haematuria at 60 or over with dysuria or a raised white cell count. The age of 45 is the threshold for visible haematuria."
   },
   {
     "type": "UKPLAB1",
@@ -2342,28 +2342,28 @@
     "state": "ALL",
     "questionId": "UKPLAB-MED-016",
     "category": "ukplab1Medicine",
-    "question": "A 64-year-old man has weight loss and new-onset diabetes. Under NICE NG12, what is arranged?",
+    "question": "A 64-year-old man has weight loss and new-onset diabetes. Under NICE NG12, what is considered?",
     "optionA": "Suspected colorectal cancer referral",
     "optionB": "HbA1c recheck in 3 months",
     "optionC": "Urgent upper GI endoscopy",
     "optionD": "Urgent direct access CT",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "At 60 or over, weight loss with new-onset diabetes calls for an urgent direct access CT for pancreatic cancer."
+    "explanation": "At 60 or over with weight loss and new-onset diabetes, NICE says to consider an urgent direct access CT (or ultrasound if CT is unavailable) for pancreatic cancer."
   },
   {
     "type": "UKPLAB1",
     "state": "ALL",
     "questionId": "UKPLAB-MED-017",
     "category": "ukplab1Medicine",
-    "question": "A 66-year-old woman has weight loss. Under NICE NG12, which second symptom leads to urgent direct access CT for pancreatic cancer?",
+    "question": "A 66-year-old woman has weight loss. Under NICE NG12, which second symptom means NICE says to consider urgent direct access CT for pancreatic cancer?",
     "optionA": "Back pain",
     "optionB": "Hoarse voice",
     "optionC": "Night sweats",
     "optionD": "Haematuria",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "At 60 or over, weight loss with diarrhoea, back pain, abdominal pain or new-onset diabetes calls for urgent direct access CT."
+    "explanation": "At 60 or over with weight loss and diarrhoea, back pain, abdominal pain or new-onset diabetes, NICE says to consider an urgent direct access CT (or ultrasound if CT is unavailable)."
   },
   {
     "type": "UKPLAB1",
@@ -2566,14 +2566,14 @@
     "state": "ALL",
     "questionId": "UKPLAB-ONC-008",
     "category": "ukplab1Cancer",
-    "question": "A 39-year-old woman's mole has changed in colour and size, with no minor features. What does it score on the weighted 7-point checklist?",
+    "question": "A 39-year-old woman's mole has grown in size and has irregular colour, with no minor features. What does it score on the weighted 7-point checklist?",
     "optionA": "2 points",
     "optionB": "3 points",
     "optionC": "6 points",
     "optionD": "4 points",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Each major feature (change in size, shape or colour) scores 2 points, so two major features score 4."
+    "explanation": "Each major feature (change in size, irregular shape or irregular colour) scores 2 points, so two major features score 4."
   },
   {
     "type": "UKPLAB1",

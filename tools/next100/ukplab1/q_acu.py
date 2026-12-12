@@ -3,7 +3,7 @@ Q = [
     # adult cardiac arrest and peri-arrest
     ("A 58-year-old woman in the emergency department has a VF cardiac arrest. Under RCUK 2025 guidance, when is the first IV adrenaline given?",
      "After the third shock", ["Before the first shock", "After the first shock", "After the fifth shock"],
-     "In shockable rhythms, RCUK gives adrenaline 1 mg after the third shock. Giving it before or after the first shock is the non-shockable timing, not the VF one.",
+     "In shockable rhythms, RCUK gives adrenaline 1 mg after the third shock. In non-shockable rhythms (PEA or asystole) adrenaline 1 mg is given as soon as possible instead; in VF it waits until after the third shock.",
      "F001 RCUK 2025 adult ALS"),
     ("A 70-year-old man is still in VF after his first dose of adrenaline. Under RCUK 2025 guidance, how often is adrenaline 1 mg repeated?",
      "Every 3 to 5 minutes", ["Every 1 to 2 minutes", "Every 6 to 8 minutes", "Every 10 to 15 minutes"],
@@ -19,7 +19,7 @@ Q = [
      "F002 RCUK 2025 adult ALS"),
     ("A 76-year-old man in cardiac arrest has asystole on the monitor. Under RCUK 2025 guidance, when is the first adrenaline 1 mg given?",
      "As soon as vascular access is in place", ["After the third cycle of CPR", "As soon as an airway is secured", "Once a shockable rhythm appears"],
-     "In a non-shockable rhythm RCUK gives adrenaline 1 mg IV as soon as vascular access is obtained. Waiting for the third shock or cycle is the shockable-rhythm timing.",
+     "In a non-shockable rhythm RCUK gives adrenaline 1 mg IV as soon as vascular access is obtained. Waiting until after the third shock is the shockable-rhythm timing.",
      "F003 RCUK 2025 adult ALS"),
     ("A 66-year-old man on a monitor in coronary care has a witnessed VF arrest, with a defibrillator at the bedside. Under RCUK 2025 guidance, how many quick successive shocks may be given first?",
      "Up to three", ["One only", "Up to two", "Up to five"],

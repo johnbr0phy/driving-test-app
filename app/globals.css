@@ -9651,6 +9651,20 @@
     --brand-gradient-to: 270 40% 96%;
   }
 
+  /* CLEP College Algebra theme (US): deep graph-paper indigo */
+  [data-theme="clepalg"] {
+    --brand: 261 70% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 261 40% 96%;
+    --brand-hover: 261 70% 44%;
+    --brand-dark: 261 70% 42%;
+    --brand-darker: 261 65% 39%;
+    --brand-muted: 261 30% 68%;
+    --brand-border: 261 30% 80%;
+    --brand-border-light: 261 25% 90%;
+    --brand-gradient-to: 251 40% 96%;
+  }
+
   /* Canadian Investment Funds Course theme (Canada): deep olive gold */
   [data-theme="caific"] {
     --brand: 321 70% 13%;
@@ -9747,6 +9761,18 @@
     --brand-muted: 321 30% 45%;
     --brand-dark: 321 70% 65%;
     --brand-darker: 321 65% 78%;
+  }
+
+  .dark [data-theme="clepalg"] {
+    --brand: 261 70% 50%;
+    --brand-hover: 261 70% 44%;
+    --brand-light: 261 40% 13%;
+    --brand-gradient-to: 251 40% 11%;
+    --brand-border-light: 261 25% 24%;
+    --brand-border: 261 30% 34%;
+    --brand-muted: 261 30% 45%;
+    --brand-dark: 261 70% 66%;
+    --brand-darker: 261 65% 78%;
   }
 
   .dark [data-theme="aucapstone"] {

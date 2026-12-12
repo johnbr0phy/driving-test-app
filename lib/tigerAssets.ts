@@ -74,6 +74,7 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
 const BORROWED_SETS: Record<string, string> = {
   auhr: "nzheavy",
   caific: "sie",
+  clepalg: "accuplacer",
   aucapstone: "caelec",
   cswip: "caweld",
   calrbs: "alcohol",

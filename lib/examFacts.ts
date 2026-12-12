@@ -67,6 +67,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the IFSE Institute CIFC course page, checked December 2026",
     source: { name: "IFSE Institute: Canadian Investment Funds Course (CIFC)", url: "https://ifse.ca/courselist/canadian-investment-funds-course-cifc" },
   },
+  clepalg: {
+    answer:
+      "CLEP College Algebra is a College Board credit-by-exam test that covers a one-semester college algebra course. It has about 60 questions, some of them unscored pretest items, with a 90-minute time limit and an onscreen scientific calculator. Scores run from 20 to 80, and the American Council on Education recommends credit for a score of 50 or higher, 3 semester hours, though each college sets its own policy.",
+    rows: [
+      { label: "Questions", value: "About 60, some unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Score scale", value: "20 to 80" },
+      { label: "Credit score", value: "50 recommended (ACE), 3 credits" },
+      { label: "Calculator", value: "Onscreen scientific (TI-30XS)" },
+    ],
+    basedOn: "the College Board CLEP College Algebra exam page, Understand Scores page and ACE credit recommendations, checked December 2026",
+    source: { name: "College Board: CLEP College Algebra", url: "https://clep.collegeboard.org/exam/college-algebra" },
+  },
   aucapstone: {
     answer:
       "The Capstone is the final licensing assessment an Australian electrical apprentice passes before an unrestricted electrician's licence is issued. It has written and practical parts covering the safety-critical capabilities set by the electrical regulators (ERAC), and each RTO sets its own paper. In Victoria the equivalent is the Licensed Electrician's Assessment: a 2 hour 15 minute theory exam (LET), a Safe Working Practice assessment and a practical, each needing 75%.",

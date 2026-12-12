@@ -536,5 +536,8 @@ import "./calrbs";
 import "./cswip";
 import "./aucapstone";
 import "./clepalg";
+import "./az305";
+import "./ukplab1";
+import "./imacma1";
 import "./caific";
 import "./auhr";

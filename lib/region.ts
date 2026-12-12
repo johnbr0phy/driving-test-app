@@ -131,6 +131,9 @@ export type TestRegion = Region | "GLOBAL";
 const TEST_REGIONS: Record<string, TestRegion> = {
   auhr: "AU",
   caific: "CA",
+  imacma1: "GLOBAL",
+  ukplab1: "UK",
+  az305: "GLOBAL",
   clepalg: "US",
   aucapstone: "AU",
   cswip: "UK",
@@ -298,6 +301,9 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
   "caific",
+  "imacma1",
+  "ukplab1",
+  "az305",
   "clepalg",
   "aucapstone",
   "cswip",

@@ -10,6 +10,7 @@ import { teachPathFor } from "@/lib/teachPages";
 
 export const TEACHES: Record<string, string> = {
   caific: "a mutual fund licensing course",
+  az305: "an Azure architecture training program",
   aucapstone: "an electrical apprenticeship program",
   cswip: "a CSWIP welding inspection course",
   ftcegk: "a Florida educator preparation program",

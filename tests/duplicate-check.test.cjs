@@ -40,3 +40,29 @@ test("a review needs a notDuplicate note to be buildable", () => {
   assert.equal(r.buildable, false);
   assert.equal(checkDuplicate({ ...base, notDuplicate: "UK RYA syllabus, not the NZ Coastguard course" }).buildable, true);
 });
+
+// John, 2026-12-12: CNA, security guard and cosmetology state exams were built as
+// standalone exams next to the national one. A US state version of a national exam
+// with no state family must come back as a review that says to make the family first.
+const STATE_OF_NATIONAL = [
+  { name: "Florida CNA exam", search: [], family: "cna" },
+  { name: "California guard card exam", search: ["california security guard test"], family: "security" },
+  { name: "Texas cosmetology written exam", search: [], family: "cosmetology" },
+];
+
+for (const c of STATE_OF_NATIONAL) {
+  test(`flags "${c.name}" as a state version of ${c.family} with no family`, () => {
+    const r = checkDuplicate({ id: "candidate", region: "US", name: c.name, search: c.search });
+    assert.notEqual(r.verdict, "clear");
+    assert.equal(r.buildable, false);
+    assert.ok(
+      r.reasons.some((x) => x.includes(`(${c.family}), which has no state family yet`)),
+      r.reasons.join("; "),
+    );
+  });
+}
+
+test("a national exam with no state name is not flagged as a state version", () => {
+  const r = checkDuplicate({ id: "candidate", name: "Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });
+  assert.ok(!r.reasons.some((x) => x.includes("no state family yet")), r.reasons.join("; "));
+});

@@ -19,4 +19,6 @@ bank sizes, row order, categories, question IDs, source IDs and answer positions
 national wording propagates to state variants unless an explicit state override is needed.
 
 See [sources](sources.md) for official references and dated wording-review notes. Existing
-state topic/outline maps remain in `docs/re-state-sources/`.
+state topic/outline maps remain in `docs/re-state-sources/`. The `*-state-items.json` copies that
+used to sit there were removed in Dec 2026: the items live only in `states/<code>.json`. A new
+state takes its ID block from `lib/stateIdBands.ts`.

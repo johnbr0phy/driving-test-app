@@ -1,5 +1,10 @@
 """Build a state variant bank from a family's national bank plus that state's
-own items. Families: realestate, insurance (life & health) and pnc (property
+own items.
+
+Status (Dec 2026): use this only for insurance and pnc. For realestate it is
+superseded by tools/realestate/build.py, which rebuilds all real estate state
+banks from tools/realestate/states/<st>.json; a realestate run here prints a
+warning. New state versions take their ID block from lib/stateIdBands.ts. Families: realestate, insurance (life & health) and pnc (property
 & casualty), for the states listed in FAMILIES plus any whose national.json
 carries a "total".
 
@@ -44,6 +49,9 @@ FAMILIES = {
     },
 }
 
+if sys.argv[1:2] == ["realestate"]:
+    print("warning: realestate state banks now come from tools/realestate/build.py; "
+          "this output is not the current source", file=sys.stderr)
 fam = FAMILIES[sys.argv[1]]
 code, src = sys.argv[2].upper(), pathlib.Path(sys.argv[3])
 CATEGORIES, EXPECTED = fam["categories"], fam["expected"]

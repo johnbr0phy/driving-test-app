@@ -198,3 +198,108 @@ All fetched 2026-12-12 (stored copies dated 2026-12-07 to 2026-12-10), v1.12.x u
 - cloud block settings: https://developer.hashicorp.com/terraform/cli/cloud/settings
   organization, workspaces name or tags (not both), project, hostname default app.terraform.io;
   terraform login recommended for credentials.
+
+## Added in run 2 (fetched 2026-12-12; content list re-read to confirm sub-objectives 1a to 8d)
+
+- What is Terraform: https://developer.hashicorp.com/terraform/intro/v1.12.x
+  IaC for cloud and on-prem resources; providers reach any platform with an API; declarative
+  configuration describes the end state; write, plan, apply; state file is the source of truth;
+  resource graph creates independent resources in parallel; immutable approach; modules; HCP
+  Terraform adds shared state, RBAC, private registry.
+- Use cases: https://developer.hashicorp.com/terraform/intro/v1.12.x/use-cases
+  multi-cloud: same workflow across providers, handles cross-cloud dependencies, fault tolerance.
+- How Terraform works with plugins: https://developer.hashicorp.com/terraform/plugin/how-terraform-works
+  Core is a Go binary that reads config, manages state, builds the graph and talks to plugins over
+  RPC; providers and provisioners are separate executables; init uses the newest installed version
+  that meets the constraint; registry providers download to .terraform/providers; -upgrade
+  rechecks the registry.
+- State storage and locking: https://developer.hashicorp.com/terraform/language/v1.12.x/state/backends
+  local backend default; remote backend keeps state off disk except on a failed write (then
+  written locally and must be pushed by hand); state pull to stdout; state push dangerous, blocks
+  other lineage or higher serial unless -force; not all backends lock.
+- HCP Terraform workspaces: https://developer.hashicorp.com/terraform/cloud-docs/workspaces
+  workspace holds config (VCS or uploaded), variables, state with backups of previous states, run
+  history; at least one workspace needed; CLI workspaces are tied to one working directory and
+  optional; remote runs on disposable VMs; recommend splitting monoliths, one workspace per
+  component per environment.
+- Remote operations: https://developer.hashicorp.com/terraform/cloud-docs/run/remote-operations
+  each workspace has its own run queue processed in order; a new run waits until the current one
+  finishes; speculative (plan-only) runs do not wait; local execution mode makes the workspace a
+  state backend only; agents (paid) poll HCP Terraform for private infrastructure; a run locks to
+  one configuration version and variable values.
+- Policy enforcement: https://developer.hashicorp.com/terraform/cloud-docs/policy-enforcement
+  Sentinel and OPA (Rego); HCP checks the plan against the policy set during each run; a policy
+  set holds one framework only; apply globally or to projects or workspaces; failed policies can
+  be overridden with the right permissions. (The page also names a native "Terraform policy"
+  needing Terraform 1.17+: outside the 1.12 exam, not used.)
+- Projects: https://developer.hashicorp.com/terraform/cloud-docs/projects
+  every workspace belongs to exactly one project; Default Project can be renamed, not deleted;
+  project permissions give teams access to all its workspaces; workspaces can move between
+  projects; project execution mode overrides the organization's for new workspaces.
+- Run triggers: https://developer.hashicorp.com/terraform/cloud-docs/workspaces/settings/run-triggers
+  queue a run on successful apply in a source workspace; up to 20 source workspaces; triggered
+  runs do not auto-apply unless "Auto-apply run triggers" is on (independent of workspace
+  auto-apply); configuring needs workspace admin.
+- Variable sets: https://developer.hashicorp.com/terraform/cloud-docs/workspaces/variables/managing-variables
+  global sets apply to all existing and future workspaces; project-owned sets; Terraform vs
+  environment variables (HCL only for Terraform variables); sensitive variables are write-only;
+  run-specific variables overwrite workspace and set variables; priority variable sets overwrite
+  more specific scopes, CLI flags and tfvars files; workspace variable overwrites a tfvars file.
+- Health assessments: https://developer.hashicorp.com/terraform/cloud-docs/workspaces/health
+  drift detection and continuous validation (pre/postconditions and check blocks); never modify
+  infrastructure; need remote or agent mode, a successful latest run and at least one apply;
+  Terraform 0.15.4+ for drift, 1.3.0+ for continuous validation; Standard and Premium editions.
+- cloud block settings (re-read): https://developer.hashicorp.com/terraform/cli/cloud/settings
+  member of the terraform block; name excludes tags; init after adding or changing; replace
+  backend "remote" with cloud; after migration select workspaces by full name.
+- HCP private registry: https://developer.hashicorp.com/terraform/cloud-docs/registry
+  shares providers and modules across the organization; private ones only for members;
+  public registry items can be synchronized in; Sentinel can govern module use.
+- Teams: https://developer.hashicorp.com/terraform/cloud-docs/users-teams-organizations/teams
+  owners team cannot be deleted or left empty; a user in at least one team is an organization
+  member; team API tokens not tied to a user; team management needs Essentials or higher.
+- Migrate state to HCP Terraform: https://developer.hashicorp.com/terraform/cloud-docs/migrate
+  cloud block needs Terraform 1.1+ (older: remote backend); add cloud block then terraform init;
+  migrate only into workspaces that have never run; named workspaces are created if missing.
+- terraform login: https://developer.hashicorp.com/terraform/cli/commands/login
+  gets an API token, default host app.terraform.io; stores it in plain text in
+  credentials.tfrc.json unless a credentials helper is set; needs a browser, so not for
+  unattended automation (set credentials in CLI config instead).
+- Use CLI with HCP Terraform: https://developer.hashicorp.com/terraform/cli/cloud
+  plan and apply run remotely by default with logs streamed locally; workspace variables, cost
+  estimates and policy checks apply; local execution mode stores state only; needs 1.1.0+.
+- Create dynamic expressions (tutorial): https://developer.hashicorp.com/terraform/tutorials/configuration-language/expressions
+  conditional condition ? a : b; count from a conditional; locals as local.NAME; splat [*].
+- Inject secrets with the Vault provider (tutorial): https://developer.hashicorp.com/terraform/tutorials/secrets/secrets-vault
+  vault_aws_access_credentials data source gives short-lived AWS credentials (120 s lease in the
+  tutorial) to configure the aws provider; each run gets its own credentials; an apply confirmed
+  after the lease ends fails; longer TTL widens the attack window.
+- Protect sensitive input variables (tutorial): https://developer.hashicorp.com/terraform/tutorials/configuration-language/sensitive-variables
+  sensitive variables shown as (sensitive value); an output that uses a sensitive value must set
+  sensitive = true or plan errors; state stores values in plain text; TF_VAR_ values can linger
+  in shell history; .gitignore *.tfvars.
+- Search 2 (2026-12-12) returned the expression pages below; they show the latest docs (v1.17.x).
+  The rules used have not changed since Terraform 0.12, so they hold for the 1.12 exam:
+  Dynamic blocks https://developer.hashicorp.com/terraform/language/expressions/dynamic-blocks
+  (resource, data, provider, provisioner blocks; cannot generate lifecycle or provisioner blocks;
+  iterator defaults to the block label; key and value; content block; overuse warning).
+  For expressions https://developer.hashicorp.com/terraform/language/expressions/for
+  ([ ] gives a tuple, { } with => gives an object; if filters; ... groups; duplicate keys error;
+  maps sorted lexically by key).
+  Splat expressions https://developer.hashicorp.com/terraform/language/expressions/splat
+  ([*] equals a for expression; null gives an empty tuple; a single value becomes a one-element
+  tuple; not for maps or for_each resources; legacy .* attribute-only splat).
+
+## Not confirmed or left out (run 2, 2026-12-12)
+
+- Objective weights and the question count: HashiCorp publishes neither. The spec weights each
+  objective by its number of sub-objectives (37 scaled to 50) and says so on the landing.
+- Pass mark: not published; 70% is Tigertest's practice line (see Format above).
+- Not fetched (web fetch limit reached for the hour): Explorer, Change Requests, dynamic provider
+  credentials. No facts rest on them; 8b is covered by policy enforcement, health assessments,
+  private registry, teams and sensitive workspace variables.
+- Left out: prices and fees; edition and pricing tiers beyond the editions a page names for a
+  feature; the native "Terraform policy" framework (needs Terraform 1.17, newer than the 1.12
+  exam); version-history facts (which release added a feature) except where a stem must name the
+  version for the behaviour; HCP Europe hostnames; provider-specific resource arguments (not
+  required by the 004 content list).

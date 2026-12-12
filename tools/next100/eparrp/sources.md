@@ -145,3 +145,54 @@ differs, stems say "under the federal RRP rule".
   renovator; HUD occupant notices within 15 calendar days; HUD worker classroom training; test
   kits cannot show paint is not LBP under HUD; relocation not needed for work done in one 8-hour
   daytime period or within 5 days with daily cleaning within 10 ft.
+
+## Second run, 2026-12-12 (added to the record above)
+- EPA, Model Renovator Initial Training Course page, https://www.epa.gov/lead/renovator-training
+  fetched again 2026-12-12 for its links: Appendix 1 is the eCFR Subpart E; Appendices 2, 4, 5, 6
+  as above; Appendix 8 is EPA's July 2000 household waste memo; Appendix 9 is the paint chip
+  sample collection guide (not read: fetch limit reached).
+- Student manual (EPA-740-B-26-002), https://www.epa.gov/system/files/documents/2026-05/renovator_initial_student_2026.pdf
+  fetched again 2026-12-12 for the agenda: Module 1 Why Should I Be Concerned About Lead Paint?;
+  2 Regulations; 3 Before Beginning Work; 4 Contain Dust During Work; 5 During the Work; 6 Cleaning
+  Activities and Checking Your Work; 7 Recordkeeping; 8 Training Non-Certified Renovation Workers;
+  then review and the course test. Skill sets 1 to 11 (test kit and paint chip; barriers, signs
+  and flapped doors; furniture; interior containment; exterior containment; PPE; interior and
+  exterior final cleaning; bagging waste; visual inspection; cleaning verification). Also gave:
+  firm keeps all records; pre-renovation education records 3 years; test kit and paint chip forms
+  3 years; results to the client within 30 days; non-certified workers trained on the job by a
+  certified renovator; HUD does not accept on-the-job training alone; interior cleaning order
+  (chips and debris bagged, sheeting removed, walls ceiling down with HEPA vacuum or damp cloth,
+  HEPA vacuum all remaining surfaces, damp wipe except carpet and upholstery, mop with wash and
+  rinse water kept apart or a wet mopping system); a darker cloth means re-clean and a new cloth;
+  second failure: wait until dry or 1 hour, whichever is longer, then a dry cloth.
+- EPA, 2026 Instructor Manual, https://www.epa.gov/system/files/documents/2026-05/508-rrp_initial_instructor_2026.pdf
+  fetched 2026-12-12 (characters 0 to 100000, table of contents and Modules 1 to 2). Gave: module
+  pages and lengths; Module 5 PPE supply list (disposable coveralls, non-latex gloves, foot covers,
+  eye protection, N-100 respirators); Module 7 topics (on-the-job records, pre-renovation education
+  records, non-certified worker training records, test kit and paint chip reporting,
+  post-renovation reporting); Module 8: certified renovators teach non-certified workers, with
+  hands-on practice, using the seven Steps to LEAD SAFE.
+- eCFR 40 CFR 745 Subpart E, https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-E
+  fetched again 2026-12-12 (stored copy 2026-10-25) for 745.84, 745.85, 745.86(b) and 745.90(b).
+  Gave: signs posted before work and kept readable until verification; isolate the work area so no
+  dust leaves it; remove objects including furniture, rugs and window coverings; exterior doors and
+  windows within 20 ft closed; ground cover 10 ft beyond the perimeter; open flame prohibited; heat
+  gun only below 1,100 F; waste contained, and stored at the end of each work day; clean walls
+  ceiling down; mop with wash water kept apart from rinse water; renovator does the visual
+  inspection; cloth that matches or is lighter than the card passes; exterior visual inspection of
+  surfaces in and below the work area; records list (determinations, acknowledgments, attempted
+  delivery, certificates of mailing, common-area notices, documentation that a certified renovator
+  was assigned); renovator duties (perform or direct cleaning verification tasks, train workers,
+  present when signs are posted, regularly direct work, available on site or by phone, use a test
+  kit when the contracting party asks, initial certificate copy on site); pre-renovation education
+  timing (60 days, 7 days), adult occupant when the owner does not live there, common-area written
+  notice or signs with a signed statement, child-occupied facility adult representative and parents
+  by mail, hand delivery or signs.
+
+## Decisions for the fact sheet
+- Ages in the target housing and child-occupied facility definitions were reworded in the January
+  2025 update; facts say "a young child" and do not test the exact age wording.
+- Penalties, fees and state program differences are left out. HUD Lead Safe Housing Rule facts
+  name HUD in the fact and the stem.
+- Left out: health statistics and prevalence figures from Module 1 (study data), PPE donning and
+  doffing order (not stated as a rule), relocation rules (owner's decision, not the renovator's).

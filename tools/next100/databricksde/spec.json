@@ -1,0 +1,132 @@
+{
+  "id": "databricksde",
+  "stateCode": "DBDE",
+  "idBase": "auto",
+  "slug": "/databricks-data-engineer-associate",
+  "landingPath": "/databricks-data-engineer-associate-practice-test",
+  "bankFile": "data/databricks-data-engineer-associate-questions.json",
+  "sourcesDir": "tools/next100/databricksde",
+  "name": "Databricks Data Engineer Associate Practice Test",
+  "shortName": "Databricks Data Engineer",
+  "examLabel": "Databricks Certified Data Engineer Associate exam",
+  "fullName": "Databricks Certified Data Engineer Associate (exam guide of August 2026)",
+  "questionIdPrefix": "DBDE-",
+  "icon": "cloud",
+  "passPct": 70,
+  "blueprintComment": "Databricks Certified Data Engineer Associate exam guide, August 2026 (exam version published May 4, 2026, guide updated August 6, 2026; checked 2026-12-12): 45 scored multiple-choice questions plus up to 10 unscored, 90 minutes. Databricks does not publish a passing score, so 70% is Tigertest's study line. Sections: 1 Databricks Intelligence Platform 6%; 2 Data Ingestion and Loading 21%; 3 Data Transformation and Modeling 22%; 4 Working with Lakeflow Jobs 16%; 5 Implementing CI/CD 10%; 6 Troubleshooting, Monitoring, and Optimization 10%; 7 Governance and Security 15%. Scaled to 50 by largest remainder: 3, 10.5, 11, 8, 5, 5, 7.5; the tie between sections 2 and 7 goes to the larger section 2, giving 3, 11, 11, 8, 5, 5, 7.",
+  "categories": [
+    {"key": "dbdePlatform", "label": "Databricks Intelligence Platform", "perTest": 3, "segment": "PLT"},
+    {"key": "dbdeIngest", "label": "Data Ingestion & Loading", "perTest": 11, "segment": "ING"},
+    {"key": "dbdeTransform", "label": "Data Transformation & Modeling", "perTest": 11, "segment": "TRN"},
+    {"key": "dbdeJobs", "label": "Working with Lakeflow Jobs", "perTest": 8, "segment": "JOB"},
+    {"key": "dbdeCicd", "label": "CI/CD with Git Folders & Bundles", "perTest": 5, "segment": "CIC"},
+    {"key": "dbdeOptimize", "label": "Troubleshooting, Monitoring & Optimization", "perTest": 5, "segment": "OPT"},
+    {"key": "dbdeGovern", "label": "Governance & Security", "perTest": 7, "segment": "GOV"}
+  ],
+  "trainingSets": [
+    {"name": "Platform & Ingestion", "categories": ["dbdePlatform", "dbdeIngest"]},
+    {"name": "Transformation & Modeling", "categories": ["dbdeTransform"]},
+    {"name": "Lakeflow Jobs & CI/CD", "categories": ["dbdeJobs", "dbdeCicd"]},
+    {"name": "Optimization & Governance", "categories": ["dbdeOptimize", "dbdeGovern"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Databricks Data Engineer progress and track every question you miss",
+    "trainingSub": "Four sets that follow the seven sections of the August 2026 exam guide, from Auto Loader, COPY INTO and Lakeflow Connect to pipeline expectations, Lakeflow Jobs triggers, bundles, liquid clustering and Unity Catalog privileges. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the exam guide's section weights, 70% study line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Platform & Ingestion.",
+      "Master each section, then test yourself.",
+      "Keep going. Every section you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Databricks Data Engineer Associate exam."
+    ],
+    "sourceLine": "Based on the Databricks Certified Data Engineer Associate exam guide (August 2026) and the Databricks documentation. Original questions; Databricks features and defaults change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 16,
+    "saturation": 85,
+    "lightness": 8,
+    "comment": "Databricks Data Engineer Associate theme (global): deep ember"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for the Databricks Certified Data Engineer Associate exam (August 2026 guide): Auto Loader and COPY INTO, Lakeflow Connect, Lakeflow Declarative Pipelines (formerly DLT) and expectations, Lakeflow Jobs triggers and control flow, Git folders and Declarative Automation Bundles, Spark UI tuning, liquid clustering and Unity Catalog governance, weighted like the seven exam sections.",
+    "org": "Databricks · Data Engineer Associate exam guide",
+    "group": "IT certifications",
+    "aliases": "databricks data engineer associate databricks certified data engineer associate databricks data engineer databricks de associate databricks associate exam databricks certification exam databricks data engineering certification databricks lakehouse certification lakeflow lakeflow jobs lakeflow declarative pipelines delta live tables dlt auto loader unity catalog exam databricks asset bundles",
+    "searchCases": [
+      ["databricks data engineer", "GLOBAL"],
+      ["databricks certified data engineer associate", "US"],
+      ["databricks", "GLOBAL"]
+    ],
+    "related": ["gcppde", "snowpro", "dp900"]
+  },
+  "shareCard": {
+    "description": "Original Databricks Data Engineer Associate questions on Auto Loader, pipelines and expectations, Lakeflow Jobs, bundles, Spark tuning and Unity Catalog, weighted like the seven exam sections."
+  },
+  "facts": {
+    "answer": "The Databricks Certified Data Engineer Associate exam tests whether you can ingest, transform, orchestrate, deploy, tune and govern data workloads on the Databricks Data Intelligence Platform. It has 45 scored multiple-choice questions plus up to 10 unscored ones in 90 minutes. Databricks does not publish a passing score. The certification is valid for 2 years.",
+    "rows": [
+      {"label": "Questions", "value": "45 scored multiple choice, plus up to 10 unscored"},
+      {"label": "Time", "value": "90 minutes"},
+      {"label": "Passing score", "value": "Not published by Databricks"},
+      {"label": "Delivery", "value": "Online proctored or at a test center"},
+      {"label": "Languages", "value": "English, Japanese, Brazilian Portuguese, Korean"},
+      {"label": "Valid for", "value": "2 years"}
+    ],
+    "basedOn": "the Databricks Certified Data Engineer Associate exam guide (August 2026) and the Databricks certification page, checked December 2026",
+    "source": {
+      "name": "Databricks: Data Engineer Associate certification",
+      "url": "https://www.databricks.com/learn/certification/data-engineer-associate"
+    }
+  },
+  "landing": {
+    "title": "Free Databricks Data Engineer Associate Practice Test 2026 - Exam Prep",
+    "metaDescription": "Databricks Certified Data Engineer Associate practice: 200 original questions on Auto Loader, Lakeflow pipelines and Jobs, bundles, Spark tuning and Unity Catalog. Start free.",
+    "description": "Practice for the Databricks Certified Data Engineer Associate exam: 200 original questions across the seven sections of the August 2026 exam guide, from Auto Loader schema evolution, COPY INTO and Lakeflow Connect to pipeline expectations, materialized views and streaming tables, Lakeflow Jobs triggers and control flow, Git folders and Declarative Automation Bundles, the Spark UI, liquid clustering, predictive optimization and Unity Catalog privileges, row filters and column masks. Four 50-question tests in the exam's section weights with a 70% study line and an explanation on every question.",
+    "keywords": "Databricks Data Engineer Associate practice test, Databricks certification practice exam, Databricks Data Engineer Associate exam questions, Databricks Certified Data Engineer Associate 2026, Lakeflow Jobs exam questions, Auto Loader and Unity Catalog practice questions",
+    "currency": "USD",
+    "subtitle": "200 Databricks Data Engineer Associate questions in the exam's seven section weights. Free to start, no account needed.",
+    "featureList": [
+      "200 Databricks Data Engineer Associate practice questions",
+      "4 practice tests of 50 questions with a 70% study line",
+      "Tests weighted like the seven exam guide sections",
+      "4 training sets by section",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by section, from Platform & Ingestion to Optimization & Governance. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the August 2026 exam guide, with an explanation of the right answer on every question. Databricks does not publish a passing score, so the tests use 70% as a study line.",
+    "blueprintHeading": "Built on the Data Engineer Associate Exam Guide",
+    "blueprintIntro": "Databricks publishes how much of the scored exam comes from each of the seven sections, and the practice tests here keep that split in 50 questions. Transformation and ingestion carry the most weight, then Lakeflow Jobs and governance.",
+    "contentAreas": [
+      {"name": "1. Databricks Intelligence Platform", "weight": "6%"},
+      {"name": "2. Data Ingestion and Loading", "weight": "21%"},
+      {"name": "3. Data Transformation and Modeling", "weight": "22%"},
+      {"name": "4. Working with Lakeflow Jobs", "weight": "16%"},
+      {"name": "5. Implementing CI/CD", "weight": "10%"},
+      {"name": "6. Troubleshooting, Monitoring, and Optimization", "weight": "10%"},
+      {"name": "7. Governance and Security", "weight": "15%"}
+    ],
+    "studyHeading": "How to Pass the Databricks Data Engineer Associate Exam",
+    "studyTips": [
+      {"title": "Learn the 2025 and 2026 names", "body": "The current guide says Lakeflow Jobs (formerly Workflows), Lakeflow Declarative Pipelines (formerly Delta Live Tables), Declarative Automation Bundles (formerly Databricks Asset Bundles) and Git folders (formerly Repos). Older courses use the old names for the same features."},
+      {"title": "Know the defaults and what changes them", "body": "Many questions turn on a default: Auto Loader's schema evolution mode, a task's Run if condition, one active run per job, no task retries. Learn each default and the setting that changes it."},
+      {"title": "Practise Unity Catalog grants on paper", "body": "For any table, write down what a user needs to read it, write to it, filter it or drop it: USE CATALOG, USE SCHEMA, SELECT, MODIFY, MANAGE and ownership. Then do the same for external tables and external locations."},
+      {"title": "Fix your misses, then retest", "body": "Tigertest tracks your accuracy by section. Aim for 80% or better on all four practice tests before you book, so you have room above the study line. After each test, drill the questions you missed and retrain your weakest section."}
+    ],
+    "faqHeading": "Databricks Data Engineer Associate Exam Frequently Asked Questions",
+    "faqs": [
+      {"q": "What is the passing score for the Databricks Data Engineer Associate exam?", "a": "Databricks does not publish passing scores. The 70% line on these practice tests is a study target set by Tigertest, not the real cut score, so aim well above it before you book."},
+      {"q": "How many questions are on the exam and how long is it?", "a": "The exam has 45 scored multiple-choice questions and may include up to 10 unscored questions that are not marked. You get 90 minutes, which already includes time for the unscored items. You can take it online with a proctor or at a test center."},
+      {"q": "What does the exam cover?", "a": "The August 2026 exam guide has seven sections: Databricks Intelligence Platform (6%), Data Ingestion and Loading (21%), Data Transformation and Modeling (22%), Working with Lakeflow Jobs (16%), Implementing CI/CD (10%), Troubleshooting, Monitoring, and Optimization (10%), and Governance and Security (15%)."},
+      {"q": "How long is the certification valid?", "a": "The certification is valid for 2 years. To keep it, you take the Data Engineer Associate renewal exam or the current version of the full exam. Databricks recommends about six months of hands-on experience before the exam, but there are no prerequisites."},
+      {"q": "Are these the real Databricks exam questions?", "a": "No. Every question here is written by Tigertest from the public exam guide and the Databricks documentation, so it covers the same skills without copying the exam or any official practice questions. Tigertest is not affiliated with Databricks. Databricks features and defaults change, so check the current documentation."}
+    ],
+    "ctaHeading": "Ready to Earn Your Databricks Data Engineer Associate Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all seven exam sections.",
+    "teachClass": "a Databricks data engineering class",
+    "teachWhat": "sections"
+  }
+}

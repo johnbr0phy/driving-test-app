@@ -140,6 +140,16 @@ states differ, the stem names the MUTCD. No state version is built.
 
 ## Chapter 6K (channelizing devices): third-party reproduction, checked against the state copy
 
+- Caltrans, California MUTCD 2026 Edition, Chapter 6K "TTC Zone Channelizing Devices", dated
+  January 18, 2026
+  https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-6k-a11y.pdf
+  fetched 2026-12-12 (stored copy 2026-10-25). Confirmed the Roundabout facts below. Labels:
+  spacing 1 x speed (ft) in tapers, 2 x on tangents is Guidance (6K.01 para 04; California's own
+  Table 6K-101(CA) caps differ and are not used); cones 18 in / 28 in and night
+  retroreflectorization Standard (6K.03); drums at least 36 in (and 18 in wide), no ballast on
+  top, Standard (6K.06); Type 3 barricade "should" close a road, Guidance (6K.07 para 18);
+  stripes slope down toward the side traffic passes, Standard (6K.07 para 03).
+
 - Roundabout Technologies, "MUTCD 11th Edition, Revision 1", Part 6K page
   https://roundabout-tech.github.io/mutcd-docs/part-6k-ttc-zone-channelizing-devices/
   fetched 2026-12-12. A third-party reproduction of the FHWA text (figure links point to the
@@ -166,3 +176,103 @@ states differ, the stem names the MUTCD. No state version is built.
   Colorado-only rules (parking 200 ft away, no flagging at signalized intersections by state
   law, BNSF 25 ft, class by CDOT job) are left out. Its paddle size (18 in, 6 in letters) is
   2009 MUTCD wording and is not used.
+
+## Chapter 6L (AFADs, arrow boards, warning lights, flag trees): checked against the state copy
+
+- Roundabout Technologies, "MUTCD 11th Edition, Revision 1", Part 6L page
+  https://roundabout-tech.github.io/mutcd-docs/part-6l-other-ttc-zone-traffic-control-devices/
+  fetched 2026-12-12. Third-party reproduction; used only where Caltrans 6L below agrees.
+- Caltrans, California MUTCD 2026 Edition, Chapter 6L "Other TTC Zone Traffic Control Devices"
+  (FHWA MUTCD 2023 Edition as amended for California), dated January 18, 2026
+  https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-6l-a11y.pdf
+  fetched 2026-12-12 (stored copy 2026-10-04). Sections 6L.02, 6L.03, 6L.04, 6L.08 have no
+  California-only paragraphs. Confirmed:
+  - 6L.02 AFADs: only where one lane of approaching traffic in the controlled direction
+    (Standard); not for long-term stationary work (Guidance); at night location illuminated
+    (Standard); not a substitute for a continuously operating signal (Standard); placed ahead
+    of the one-lane taper, downstream of the stopping point (Guidance); first approaching driver
+    sees all controlling items (Standard); operated only by a trained flagger, never left
+    unattended while in use (Standard); Method 1 AFAD at each end, Method 2 AFAD at one end and
+    a flagger at the other (Standard); two flaggers (Standard) except one flagger may run both
+    if they have an unobstructed view of the AFAD(s) and of approaching traffic in both
+    directions (Option); advance signs ROAD WORK AHEAD, ONE LANE ROAD, BE PREPARED TO STOP
+    (Guidance); AFAD signs removed or covered when not in use (Standard). Suited to short- and
+    intermediate-term work (Support).
+  - 6L.03 STOP/SLOW AFAD: sign alternates STOP and SLOW faces; at least 24 x 24 in, letters at
+    least 8 in, bottom at least 6 ft above pavement (Standard); locks in either position;
+    flashing lights in the faces or a Stop Beacon / Warning Beacon within 24 in, lit only with
+    its face; louvers optional but full face visible from 50 ft or more (Standard); gate arm
+    (Guidance) lowers on STOP, rises on SLOW; arm fully retroreflective, red and white vertical
+    stripes at 16-in intervals, at least 2 in vertical aspect, reaches at least the center of
+    the lane (Standard); WAIT ON STOP (R1-7) required, GO ON SLOW (R1-8) optional, on the same
+    support or immediately adjacent; SLOW never shown at both ends at once and not until
+    oncoming vehicles have cleared the one-lane section (Standard).
+  - 6L.04 Red/Yellow Lens AFAD: steady CIRCULAR RED alternates with flashing CIRCULAR YELLOW;
+    at least one set of 12-in lenses, red on top; post-mounted housing bottom at least 7 ft,
+    over the roadway at least 15 ft (Standard); gate arm down on steady red, up on flashing
+    yellow (Standard); STOP HERE ON RED sign at the stopping point on the right (Standard);
+    change interval from flashing yellow to steady red with steady yellow and gate up
+    (Standard), at least 5 seconds (Guidance); no change interval from steady red to flashing
+    yellow (Standard).
+  - 6L.06 arrow boards: Type A 48 x 24 in, 1/2 mile; Type B 60 x 30, 3/4 mile; Type C 96 x 48,
+    1 mile (figure; California swaps a Type II on State highways, so Type B size is not used);
+    flash rate 25 to 40 per minute (Standard); arrow or chevron only for lane closures on
+    multi-lane roads; caution mode for shoulder work or a one-lane closure on a two-lane road;
+    never for a lane shift.
+  - 6L.07 warning lights: mounted at least 30 in to the bottom of the lens (Standard); Type A
+    low intensity for night; Type B high intensity day and night; flashing lights not used to
+    delineate a path except sequential lights on merging tapers; steady-burn on curves only on
+    the outside (Guidance).
+  - 6L.08 flag trees: at least two flags, at least 16 in square, lowest flag and light lens at
+    least 8 ft above the roadway (Standard).
+
+## Chapters 6N and 6O (work duration, grade crossings, incidents): state copy of the federal text
+
+- Caltrans, California MUTCD 2026 Edition, Chapter 6N "Types of Temporary Traffic Control Zone
+  Activities", dated January 18, 2026
+  https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-6n-a11y.pdf
+  fetched 2026-12-12 (stored copy 2026-12-05). Paragraphs marked (CA) or citing Caltrans, the CVC
+  or Title 8 are not used. Gave: 6N.01 five duration categories (Standard): long-term
+  stationary more than 3 days; intermediate-term more than one daylight period up to 3 days, or
+  night work over 1 hour; short-term stationary daytime work over 1 hour within one daylight
+  period; short duration up to 1 hour; mobile moves intermittently or continuously. Long-term and
+  intermediate-term need retroreflective and/or illuminated devices (Standard). Flaggers may be
+  used for mobile operations with frequent short stops (Option). Hazard warning lights may
+  supplement but not replace the devices on mobile equipment (Standard). 6N.06: arrow boards for
+  shoulder work only in caution mode (Standard). 6N.17: flagging near a grade crossing must not
+  create queues across the tracks; if unavoidable, a uniformed officer or flagger is stationed at
+  the crossing even where automatic warning devices exist (Standard). 6N.18: except in
+  emergencies, flagger stations used at night have temporary lighting (Standard).
+- Caltrans, California MUTCD 2026 Edition, Chapter 6O "Control of Traffic Through Traffic
+  Incident Management Areas", dated January 18, 2026
+  https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-6o-a11y.pdf
+  fetched 2026-12-12 (stored copy 2026-10-31). Sections 6O.101(CA) and 6O.102(CA) not used.
+  Gave: incident classes (Support): major over 2 hours, intermediate 30 minutes to 2 hours, minor
+  under 30 minutes; flares and light sticks replaced by channelizing devices as soon as
+  practical (Guidance); incidents expected over 24 hours use the rest of Part 6 (Guidance);
+  warning lights reduced once good control is in place, forward-facing lights on divided
+  highways turned off or reduced; unneeded floodlights and headlights off at night (Guidance);
+  qualified flaggers or uniformed law enforcement direct traffic (Guidance).
+- Caltrans CA MUTCD 2026 page listing the Part 6 chapters
+  https://dot.ca.gov/programs/safety-programs/camutcd/camutcd-2026
+  fetched 2026-12-12; used only to find the chapter files above.
+
+## Exam format used in the spec
+- Pass mark 80%: CDOT Flagger Training Manual (January 2026). ATSSA publishes no pass mark or
+  question count. Course length (about 4 hours), 3-year ATSSA card and minimum age 18: Utah
+  LTAP page. These go in the spec's facts, landing and FAQs only, never in questions.
+
+## Not confirmed or left out
+- The FHWA stored PDF and the Indiana IMUTCD Part 6 copy both stop at 120,000 characters (into
+  Chapter 6H), so Chapters 6K, 6L, 6N and 6O come from the Caltrans copies, which reproduce the
+  federal text; only paragraphs with no California marking are used.
+- Left out as planner, designer or maker figures: taper length formulas (L = WS squared / 60,
+  L = WS), sign sizes, AFAD sign size, letter and mounting heights, lens sizes and mounting
+  heights, arrow board sizes, legibility distances and flash rate, warning light mounting
+  height, portable changeable message sign rules, temporary signal design, lighting levels in
+  foot-candles, cone band dimensions, lane-width thresholds.
+- Left out as state rules: every California (CA) paragraph, and the Colorado rules in the CDOT
+  manual (parking distance, signalized intersections, BNSF distance, card term).
+- 6L.01 (no temporary signal within 200 ft of a grade crossing without preemption) came only
+  from the third-party page and was not checked against Caltrans 6L; not used.
+- No official sample or practice questions were read or used.

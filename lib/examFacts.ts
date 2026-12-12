@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  imacma1: {
+    answer:
+      "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a constructed-response section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
+    rows: [
+      { label: "Multiple choice", value: "100 questions, 3 hours" },
+      { label: "Whole part", value: "4 hours" },
+      { label: "Pass mark", value: "360 on a 0 to 500 scale" },
+    ],
+    basedOn: "IMA's CMA Content Specification Outlines (effective September 1, 2024) and IMA's guide to CMA exam results, checked December 2026",
+    source: { name: "IMA: CMA Content Specification Outlines", url: "https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf" },
+  },
   ukplab1: {
     answer:
       "PLAB 1 is the first part of the GMC's Professional and Linguistic Assessments Board test for international medical graduates who want to join the UK medical register. It is a written exam of 180 single best answer questions in three hours. Each question is a short clinical scenario with five options, set at the level of a doctor in the second year of the UK Foundation Programme, and PLAB 1 meets the requirements of the MLA Applied Knowledge Test.",

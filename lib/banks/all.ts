@@ -537,3 +537,4 @@ import "./cswip";
 import "./aucapstone";
 import "./az305";
 import "./ukplab1";
+import "./imacma1";

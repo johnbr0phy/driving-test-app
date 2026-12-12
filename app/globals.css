@@ -9679,6 +9679,20 @@
     --brand-gradient-to: 255 40% 96%;
   }
 
+  /* IMA CMA Part 1 theme: ledger violet */
+  [data-theme="imacma1"] {
+    --brand: 266 85% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 85% 48%;
+    --brand-dark: 266 85% 46%;
+    --brand-darker: 266 80% 43%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9725,6 +9739,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="imacma1"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 85% 67%;
+    --brand-darker: 266 80% 78%;
   }
 
   .dark [data-theme="ukplab1"] {

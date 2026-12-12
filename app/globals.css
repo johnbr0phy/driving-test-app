@@ -9553,6 +9553,20 @@
     --brand-gradient-to: 247 40% 96%;
   }
 
+  /* PL-300 Power BI Data Analyst theme (global): deep report gold */
+  [data-theme="pl300"] {
+    --brand: 323 70% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 323 40% 96%;
+    --brand-hover: 323 70% 44%;
+    --brand-dark: 323 70% 42%;
+    --brand-darker: 323 65% 39%;
+    --brand-muted: 323 30% 68%;
+    --brand-border: 323 30% 80%;
+    --brand-border-light: 323 25% 90%;
+    --brand-gradient-to: 313 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9599,6 +9613,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="pl300"] {
+    --brand: 323 70% 49.4%;
+    --brand-hover: 323 70% 44%;
+    --brand-light: 323 40% 13%;
+    --brand-gradient-to: 313 40% 11%;
+    --brand-border-light: 323 25% 24%;
+    --brand-border: 323 30% 34%;
+    --brand-muted: 323 30% 45%;
+    --brand-dark: 323 70% 65%;
+    --brand-darker: 323 65% 78%;
   }
 
   .dark [data-theme="ncccooverhead"] {

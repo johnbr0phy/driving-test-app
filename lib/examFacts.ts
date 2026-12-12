@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pl300: {
+    answer:
+      "Microsoft Exam PL-300, Microsoft Power BI Data Analyst, earns the Microsoft Certified: Power BI Data Analyst Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers preparing data with Power Query, modeling data and writing DAX, building and analyzing reports, and managing and securing Power BI. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First after 24 hours, then 14 days apart" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft PL-300 study guide (skills measured as of April 20, 2026), the certification page and the Microsoft exam retake policy, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam PL-300", url: "https://learn.microsoft.com/en-us/certifications/resources/study-guides/PL-300" },
+  },
   ncccooverhead: {
     answer:
       "The CCO Overhead Crane Operator written exam has 65 multiple-choice questions in 60 minutes, and a calculator is permitted. It covers Pre-Operation and Inspection, Work Requirements, Load Handling, and Shutdown and Secure. Certification also needs a practical exam, on a cab-operated or a pendant or remote-controlled crane, and candidates must be at least 18.",

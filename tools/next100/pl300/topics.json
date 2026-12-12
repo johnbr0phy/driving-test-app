@@ -1,0 +1,236 @@
+{
+ "_": "Topic plan for the PL-300 bank (2026-12-12). Microsoft's study guide lists skills without subdomain weights, so this plan spreads each category's pool over its skill topics in proportion to the approved facts. Groups follow the spec categories (1 GET, 2 TRN, 3 MOD, 4 DAX, 5 RPT, 6 USE, 7 MNG). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "storage modes and connections",
+   "group": 1,
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "data profiling",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "query errors",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "privacy levels",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "parameters",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "data types",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "query design, folding and step order",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "merge and append",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "pivot, unpivot and transpose",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "fact and dimension tables",
+   "group": 2,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "relationships",
+   "group": 3,
+   "target": 15,
+   "min": 13,
+   "max": 17
+  },
+  {
+   "name": "date tables",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "calculated columns and measures",
+   "group": 3,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "performance analyzer",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "CALCULATE and filter functions",
+   "group": 4,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "DAX values, blanks and statistics",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "time intelligence and semi-additive",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "quick measures and calculation groups",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "visual calculations",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "themes and conditional formatting",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "visual choice, interactions and slicing",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "analytics pane",
+   "group": 5,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "AI visuals and anomalies",
+   "group": 5,
+   "target": 13,
+   "min": 11,
+   "max": 15
+  },
+  {
+   "name": "bookmarks and buttons",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "drillthrough and tooltips",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "sync slicers",
+   "group": 6,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "accessibility",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "personalization, page refresh and mobile",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "workspace roles",
+   "group": 7,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "apps and sharing",
+   "group": 7,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "refresh and gateways",
+   "group": 7,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "row-level security",
+   "group": 7,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "subscriptions and tiles",
+   "group": 7,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  }
+ ]
+}

@@ -242,6 +242,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pl300Prepare: "Get, Profile & Clean Data",
+    pl300Transform: "Transform & Load Data",
+    pl300Model: "Data Model Design & Performance",
+    pl300Dax: "DAX Calculations",
+    pl300Reports: "Reports, Visuals & Analysis",
+    pl300Storytelling: "Report Usability & Storytelling",
+    pl300Manage: "Workspaces, Refresh & Security",
     ncovhPreOp: "Pre-Operation & Inspection",
     ncovhWork: "Work Requirements",
     ncovhLoad: "Load Handling",

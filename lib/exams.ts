@@ -38145,6 +38145,50 @@ export interface StateVariantSpec {
   setNames?: Record<string, string>;
   /** Part names by set number, for a set over 60 questions (it shows as parts). */
   partNames?: Record<string, string[]>;
+  /** Set categories by set number, where a state's outline groups an area differently (Colorado set 1 adds Disclosures). */
+  setCategories?: Record<string, string[]>;
+  /** "General" or "National", where a state calls the shared questions differently from its family. */
+  generalWord?: string;
+  /** First hero line when it is not "<General word> topics plus <State> rules." */
+  heroLead?: string;
+  /** Heading of the full-length exam when it is not "<total> questions, <general> <word> and <state items> <State>". */
+  testsHeading?: string;
+  /** Source notes for people (official counts, dates checked). The template ignores it. */
+  note?: string;
+}
+
+/**
+ * One state version of a family whose state exams test only state law (notary):
+ * a standalone state bank with `testCount` tests of `questionsPerTest` and topic
+ * sets, no national items and no full-length form (statePracticeCount unset).
+ */
+export interface StateOnlyVariantSpec {
+  /** Two-letter state code, e.g. "CA". */
+  code: string;
+  name: string;
+  /** Free 50-wide store ID block. */
+  idBase: number;
+  examLabel: string;
+  fullName: string;
+  /** Question ID prefix, e.g. "CANOT-". */
+  questionIdPrefix: string;
+  testCount: number;
+  questionsPerTest: number;
+  passPct: number;
+  /** Category counts per test; each category's bank holds blueprint x testCount questions. */
+  blueprint: Record<string, number>;
+  categoryLabels: Record<string, string>;
+  /** Topic sets in order; set n gets ID idBase + n. */
+  sets: { name: string; categories: string[] }[];
+  trainingSub: string;
+  testsHeading: string;
+  /** First hero line when it is not "<N> training sets, <M> practice tests. Start with <first set>." */
+  heroLead?: string;
+  /** Last hero line, once every step is done. */
+  heroDone: string;
+  sourceLine: string;
+  /** Source notes for people (official counts, dates checked). The template ignores it. */
+  note?: string;
 }
 
 interface StateFamilyTemplate {
@@ -38197,12 +38241,88 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
   },
 };
 
+interface StateOnlyFamilyTemplate {
+  family: ExamConfig;
+  idPrefix: string;
+  stateCodePrefix: string;
+  slugBase: string;
+  /** "<State> <title> Practice Test", "<State> <title>" */
+  title: string;
+}
+
+const STATE_ONLY_TEMPLATES: Record<string, StateOnlyFamilyTemplate> = {
+  notary: { family: notary, idPrefix: "notary", stateCodePrefix: "NOTARY", slugBase: "/notary", title: "Notary" },
+};
+
 /** The ExamConfig of one state version, from its spec row. */
-export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec): ExamConfig {
+export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | StateOnlyVariantSpec): ExamConfig {
+  if (STATE_ONLY_TEMPLATES[familyId]) return stateOnlyVariantFromSpec(familyId, spec as StateOnlyVariantSpec);
+  return nationalPlusStateVariantFromSpec(familyId, spec as StateVariantSpec);
+}
+
+function stateOnlyVariantFromSpec(familyId: string, spec: StateOnlyVariantSpec): ExamConfig {
+  const t = STATE_ONLY_TEMPLATES[familyId];
+  const lower = spec.code.toLowerCase();
+  const perTest = Object.values(spec.blueprint).reduce((a, b) => a + b, 0);
+  if (perTest !== spec.questionsPerTest) throw new Error(`${familyId}-${lower}: blueprint sums to ${perTest}, questionsPerTest is ${spec.questionsPerTest}`);
+  const inSets = spec.sets.flatMap((set) => set.categories).sort();
+  if (inSets.join() !== Object.keys(spec.blueprint).sort().join()) throw new Error(`${familyId}-${lower}: sets must cover each blueprint category once`);
+  const setWord = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight"][spec.sets.length] ?? String(spec.sets.length);
+  const testWord = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight"][spec.testCount] ?? String(spec.testCount);
+  return {
+    id: `${t.idPrefix}-${lower}` as ExamId,
+    variantOf: t.family.id,
+    jurisdiction: { code: spec.code, name: spec.name },
+    stateCode: `${t.stateCodePrefix}_${spec.code}`,
+    idBase: spec.idBase,
+    slug: `${t.slugBase}/${lower}`,
+    landingPath: t.family.landingPath,
+    name: `${spec.name} ${t.title} Practice Test`,
+    shortName: `${spec.name} ${t.title}`,
+    examLabel: spec.examLabel,
+    fullName: spec.fullName,
+    questionIdPrefix: spec.questionIdPrefix,
+    icon: t.family.icon,
+    testCount: spec.testCount,
+    questionsPerTest: spec.questionsPerTest,
+    passPct: spec.passPct,
+    blueprint: spec.blueprint,
+    trainingSets: spec.sets.map((set, i) => {
+      const perSet = set.categories.reduce((n, c) => n + spec.blueprint[c], 0);
+      return {
+        setNumber: i + 1,
+        id: spec.idBase + i + 1,
+        name: set.name,
+        categories: set.categories,
+        size: perSet * spec.testCount,
+        weightLabel: `${perSet} of ${spec.questionsPerTest} test questions`,
+      };
+    }),
+    categoryLabels: spec.categoryLabels,
+    copy: {
+      guestPrompt: `to save your ${spec.name} ${t.title} progress and track every question you miss`,
+      trainingHeading: "Train by topic",
+      trainingSub: spec.trainingSub,
+      testsHeading: spec.testsHeading,
+      heroSubs: [
+        spec.heroLead ?? `${setWord} training sets, ${testWord} practice tests. Start with ${spec.sets[0].name}.`,
+        "Master each topic, then test yourself.",
+        "Keep going. Every topic you master shows up on the tests.",
+        "Review your mistakes, then retake any test you haven't passed.",
+        spec.heroDone,
+      ],
+      sourceLine: spec.sourceLine,
+      analyticsKey: t.family.copy.analyticsKey,
+    },
+  };
+}
+
+function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSpec): ExamConfig {
   const t = STATE_FAMILY_TEMPLATES[familyId];
   if (!t) throw new Error(`No state template for family ${familyId}`);
   const lower = spec.code.toLowerCase();
-  const general = t.generalWord.toLowerCase();
+  const generalWord = spec.generalWord ?? t.generalWord;
+  const general = generalWord.toLowerCase();
   const stateItems = spec.total - spec.general;
   const blueprintTotal = Object.values(spec.blueprint).reduce((a, b) => a + b, 0);
   if (blueprintTotal !== spec.total) throw new Error(`${familyId}-${lower}: blueprint sums to ${blueprintTotal}, total is ${spec.total}`);
@@ -38226,13 +38346,14 @@ export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec): 
     passPct: spec.passPct,
     blueprint: spec.blueprint,
     trainingSets: t.sets.map((set, i) => {
-      const size = set.categories.reduce((n, c) => n + (spec.blueprint[c] ?? 0), 0);
+      const categories = spec.setCategories?.[String(i + 1)] ?? set.categories;
+      const size = categories.reduce((n, c) => n + (spec.blueprint[c] ?? 0), 0);
       const partNames = spec.partNames?.[String(i + 1)];
       return {
         setNumber: i + 1,
         id: spec.idBase + i + 1,
         name: spec.setNames?.[String(i + 1)] ?? set.name,
-        categories: set.categories,
+        categories,
         size,
         weightLabel: `${Math.round((size / spec.total) * 100)}% of the practice exam`,
         ...(partNames ? { partNames } : {}),
@@ -38243,9 +38364,9 @@ export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec): 
       guestPrompt: `to save your ${spec.name} ${t.progress} progress and track every question you miss`,
       trainingHeading: "Train by content area",
       trainingSub: `Four sets with ${spec.total} source-checked questions for ${spec.name}, ${spec.trainingCovers ?? `${general} topics and ${spec.name} law`}. Missed questions come back until you master them.`,
-      testsHeading: `Full-length practice exam · ${spec.total} questions, ${spec.general} ${general} and ${stateItems} ${spec.name}`,
+      testsHeading: spec.testsHeading ?? `Full-length practice exam · ${spec.total} questions, ${spec.general} ${general} and ${stateItems} ${spec.name}`,
       heroSubs: [
-        `${t.generalWord} topics plus ${spec.name} rules.`,
+        spec.heroLead ?? `${generalWord} topics plus ${spec.name} rules.`,
         "Master each set, then take the full exam.",
         "Keep going. Take the full test to see where you stand.",
         `Review your mistakes, then retake the test. ${spec.passLine ?? `${spec.passPct}% passes.`}`,
@@ -38257,7 +38378,7 @@ export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec): 
   };
 }
 
-const SPEC_VARIANTS: ExamConfig[] = Object.entries(STATE_VARIANT_SPECS as unknown as Record<string, StateVariantSpec[]>).flatMap(
+const SPEC_VARIANTS: ExamConfig[] = Object.entries(STATE_VARIANT_SPECS as unknown as Record<string, (StateVariantSpec | StateOnlyVariantSpec)[]>).flatMap(
   ([familyId, rows]) => (Array.isArray(rows) ? rows.map((row) => stateVariantFromSpec(familyId, row)) : [])
 );
 

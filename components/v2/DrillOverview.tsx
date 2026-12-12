@@ -14,6 +14,8 @@ import { useHydration } from "@/hooks/useHydration";
 import { useV2Premium } from "@/hooks/useV2Premium";
 import { hasDrillProgress, isDrillLocked } from "@/lib/v2/premium";
 import { DrillLockScreen } from "./DrillLockScreen";
+import { FocusMode } from "./FocusMode";
+import { FocusScroll } from "./FocusScroll";
 import { useV2Ui } from "@/lib/v2/ui";
 
 /**
@@ -65,7 +67,7 @@ export function DrillOverview({ exam, drillKeyParam }: { exam: ExamV2Config; dri
   );
 
   return (
-    <div className="v2-focus">
+    <FocusMode className="v2-focus">
       <div className="v2-safe-top shrink-0 border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pb-2">
         <div className="flex items-center gap-2">
           <Link href={routes.dashboard} className="v2-tap -ml-1 flex w-10 items-center justify-center rounded-full text-gray-500 dark:text-gray-400" aria-label={ui.backToDashboardAria}>
@@ -78,7 +80,7 @@ export function DrillOverview({ exam, drillKeyParam }: { exam: ExamV2Config; dri
         </div>
       </div>
 
-      <div className="v2-scroll">
+      <FocusScroll>
         <div className="mx-auto flex max-w-2xl flex-col gap-4 px-4 py-5">
           <Stage title={ui.basicsStageTitle} count={`${learned}/${skills.length}`} sub={ui.basicsStageSub} />
           <div className="flex flex-col gap-2">
@@ -101,7 +103,7 @@ export function DrillOverview({ exam, drillKeyParam }: { exam: ExamV2Config; dri
             })}
           </div>
         </div>
-      </div>
+      </FocusScroll>
 
       <div className="v2-safe-bottom shrink-0 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pt-3">
         <div className="mx-auto max-w-2xl">
@@ -114,7 +116,7 @@ export function DrillOverview({ exam, drillKeyParam }: { exam: ExamV2Config; dri
           )}
         </div>
       </div>
-    </div>
+    </FocusMode>
   );
 }
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { FocusMode } from "./FocusMode";
+import { FocusScroll } from "./FocusScroll";
 import { noteStatsSource } from "@/lib/statsViews";
 
 import { AccessibleOverlay } from "@/components/AccessibleOverlay";
@@ -229,7 +230,7 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
         }
       />
 
-      <div className="v2-scroll" ref={scroller}>
+      <FocusScroll ref={scroller}>
         <div className="relative container mx-auto px-4 py-4 max-w-lg md:max-w-2xl lg:max-w-4xl">
           {done ? (
             <AchievementCelebration
@@ -316,7 +317,7 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
             </div>
           )}
         </div>
-      </div>
+      </FocusScroll>
 
       {/* Only formats that need a Check button (select-all, numeric, ordering...) keep a bottom bar; single choice answers on tap like v1. */}
       {!done && question && !revealed && question.format !== "single" && !guestPrompt.showing && !sharePrompt.showing && (

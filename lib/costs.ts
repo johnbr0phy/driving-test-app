@@ -49,11 +49,13 @@ export function lastDays(n = COST_DAYS, now = new Date()): string[] {
 
 /**
  * Vercel services billed at a flat monthly price that John enters as a fixed
- * bill on the Money page (John, Dec 12 2026: the $20 Pro plan). The charges
- * feed spreads them over every day, so counting them here as well would count
- * them twice.
+ * bill on the Money page (John, Dec 12 2026: the $20 Pro plan and the $20
+ * Flat Rate CDN 10M tier). The charges feed spreads them over every day, so
+ * counting them here as well would count them twice. The CDN name is exact on
+ * purpose: if Vercel moves the team to another tier, its new fee shows in the
+ * Vercel column until the fixed bill is updated.
  */
-export const VERCEL_FIXED_SERVICES: ReadonlySet<string> = new Set(["Pro"]);
+export const VERCEL_FIXED_SERVICES: ReadonlySet<string> = new Set(["Pro", "Flat Rate CDN 10M"]);
 
 export type VercelCharge = {
   BilledCost?: string | number;

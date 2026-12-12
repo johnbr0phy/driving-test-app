@@ -1,0 +1,237 @@
+{
+  "id": "ieelect2",
+  "stateCode": "IEELECT2",
+  "idBase": "auto",
+  "slug": "/electrical-apprenticeship-phase-2",
+  "landingPath": "/electrical-apprenticeship-phase-2-practice-test",
+  "bankFile": "data/ie-electrical-phase2-questions.json",
+  "sourcesDir": "tools/next100/ieelect2",
+  "name": "Electrical Apprenticeship Phase 2 Practice Test",
+  "shortName": "Electrical Phase 2",
+  "examLabel": "Electrical Phase 2",
+  "fullName": "electrical apprenticeship Phase 2 theory exams",
+  "questionIdPrefix": "IEE2-",
+  "icon": "hardhat",
+  "passPct": 50,
+  "blueprintComment": "SOLAS National Electrical Apprenticeship, Phase 2 (20 weeks in an ETB training centre): Electrical Science; Installation Techniques 1 and 2; Panel Wiring and Motor Control; Fundamentals of Alternative Electrical Energy Sources; Communications and Team Leadership (SOLAS electrical brochure, Ver 4, checked 2026-12-06 and 2026-12-12). SOLAS publishes no unit weights or question counts for the theory papers, so the split is Tigertest's: science 15, installation techniques as safe isolation 7 and protection and testing 9, motor control 11, alternative energy 8 (Communications not modelled). 50% is the SOLAS pass grade (Craft Apprenticeship Assessment Rules 2023, 11.5).",
+  "categories": [
+    {
+      "key": "iee2Science",
+      "label": "Electrical Science",
+      "perTest": 15,
+      "segment": "SCI"
+    },
+    {
+      "key": "iee2Safety",
+      "label": "Safe Isolation & Site Supplies",
+      "perTest": 7,
+      "segment": "SAF"
+    },
+    {
+      "key": "iee2Install",
+      "label": "Protection, Testing & Certification",
+      "perTest": 9,
+      "segment": "INS"
+    },
+    {
+      "key": "iee2Motor",
+      "label": "Panel Wiring & Motor Control",
+      "perTest": 11,
+      "segment": "MOT"
+    },
+    {
+      "key": "iee2Renewable",
+      "label": "Alternative Energy & Microgeneration",
+      "perTest": 8,
+      "segment": "ALT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Electrical Science",
+      "categories": [
+        "iee2Science"
+      ]
+    },
+    {
+      "name": "Safe Isolation & Site Supplies",
+      "categories": [
+        "iee2Safety"
+      ]
+    },
+    {
+      "name": "Protection, Testing & Certification",
+      "categories": [
+        "iee2Install"
+      ]
+    },
+    {
+      "name": "Panel Wiring & Motor Control",
+      "categories": [
+        "iee2Motor"
+      ]
+    },
+    {
+      "name": "Alternative Energy & Microgeneration",
+      "categories": [
+        "iee2Renewable"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Electrical Phase 2 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the SOLAS Phase 2 electrical modules, from electrical science and safe isolation to motor control and solar PV. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the Phase 2 modules, 50% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Electrical Science.",
+      "Master each module, then test yourself.",
+      "Keep going. Every module you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Review your weakest module before your Phase 2 exams."
+    ],
+    "sourceLine": "Based on the SOLAS Phase 2 electrical modules, the HSA electricity guidance, ESB Networks connection rules and the SEAI solar PV code. Original questions."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 38,
+    "saturation": 80,
+    "lightness": 12,
+    "comment": "Ireland electrical apprenticeship Phase 2 theme: deep copper amber"
+  },
+  "mascot": "caelec",
+  "catalog": {
+    "blurb": "Practice for the SOLAS electrical apprenticeship Phase 2 theory exams in Ireland: electrical science, safe isolation and site supplies, RCDs, MCBs, inspection, testing and certification, contactors, motor starters and timers, and solar PV and micro-generation, with the 50% SOLAS pass grade.",
+    "org": "SOLAS National Electrical Apprenticeship · Phase 2 (ETB training centre)",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "electrical phase 2 electrician phase 2 electrical apprentice phase 2 solas electrical apprenticeship phase 2 electrical exam ireland electrician apprenticeship ireland etb electrical phase 2 theory exam electrical science installation techniques panel wiring motor control alternative energy advanced certificate craft electrical",
+    "searchCases": [
+      [
+        "electrical phase 2",
+        "IE"
+      ],
+      [
+        "electrician phase 2",
+        "IE"
+      ],
+      [
+        "electrical apprentice phase 2",
+        "IE"
+      ]
+    ],
+    "related": [
+      "ieplumbt2",
+      "iesafepass"
+    ]
+  },
+  "teacherLed": "an ETB electrical apprenticeship Phase 2 course",
+  "facts": {
+    "answer": "Phase 2 of the SOLAS electrical apprenticeship is the first off-the-job phase, about 20 weeks in an ETB training centre. Its modules are Electrical Science, Installation Techniques 1 and 2, Panel Wiring and Motor Control, Fundamentals of Alternative Electrical Energy Sources, and Communications and Team Leadership. Apprentices sit theory exams, practical assessments and skills demonstrations, and must reach the SOLAS pass grade of 50% on each.",
+    "rows": [
+      {
+        "label": "Where",
+        "value": "ETB training centre, about 20 weeks"
+      },
+      {
+        "label": "Assessment",
+        "value": "Theory exams, practical assessments and skills demonstrations"
+      },
+      {
+        "label": "Pass grade",
+        "value": "50%"
+      }
+    ],
+    "basedOn": "the SOLAS electrical apprenticeship brochure (Ver 4) and the SOLAS Craft Apprenticeship Assessment Rules 2023, checked December 2026",
+    "source": {
+      "name": "SOLAS: Craft Apprenticeship Assessment Rules 2023",
+      "url": "https://solas.ie/f/70398/x/04d6f462bc/solas-craft-apprenticeship-assessment-rules-2023.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Electrical Apprenticeship Phase 2 Practice Test 2026 - SOLAS Ireland",
+    "metaDescription": "Electrical apprenticeship Phase 2 practice for Ireland: 200 original questions on electrical science, safe isolation, testing, motor control and solar PV. Start free.",
+    "description": "Practice for the theory exams in Phase 2 of the SOLAS electrical apprenticeship in Ireland: 200 original questions on electrical science, safe isolation and site supplies under the HSA electricity regulations, RCDs, MCBs, inspection, testing and certification, contactors, motor starters and timers, and solar PV and micro-generation under the ESB Networks and SEAI rules. Four 50-question tests with the 50% SOLAS pass grade and an explanation on every question.",
+    "keywords": "electrical phase 2 practice test, electrician phase 2 exam questions, SOLAS electrical apprenticeship phase 2, electrical apprentice phase 2 theory, ETB electrical phase 2, electrical science questions, motor control questions, Ireland electrician apprenticeship 2026",
+    "currency": "EUR",
+    "subtitle": "200 Phase 2 electrical questions with the 50% SOLAS pass grade. Free to start, no account needed.",
+    "featureList": [
+      "200 electrical Phase 2 practice questions",
+      "4 practice tests of 50 questions with the 50% pass grade",
+      "Tests spread across the SOLAS Phase 2 modules",
+      "5 training sets by module",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by module, from Electrical Science to Alternative Energy & Microgeneration. Master a module, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across the Phase 2 modules, with the 50% SOLAS pass grade and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the SOLAS Phase 2 Modules",
+    "blueprintIntro": "SOLAS lists the Phase 2 modules for the electrical apprenticeship but does not publish how many marks each carries, so the split below is Tigertest's. Electrical science carries the most questions, and the two installation techniques modules are split into safe isolation and site supplies, and protection, testing and certification. Communications and Team Leadership is assessed by your centre and is not modelled here.",
+    "contentAreas": [
+      {
+        "name": "Electrical Science",
+        "weight": "15 of 50"
+      },
+      {
+        "name": "Installation Techniques: Safe Isolation & Site Supplies",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Installation Techniques: Protection, Testing & Certification",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Panel Wiring & Motor Control",
+        "weight": "11 of 50"
+      },
+      {
+        "name": "Fundamentals of Alternative Electrical Energy Sources",
+        "weight": "8 of 50"
+      }
+    ],
+    "studyHeading": "How to Pass Your Electrical Phase 2 Theory Exams",
+    "studyTips": [
+      {
+        "title": "Work the formulas until they are automatic",
+        "body": "Ohm's law, power, series and parallel resistance, resistivity, rms and peak values and the transformer ratio turn up again and again. Practise rearranging each one and check your answer makes sense: parallel resistance is always below the smallest branch."
+      },
+      {
+        "title": "Learn safe isolation as a sequence",
+        "body": "Isolate, lock off and keep the key, post a notice, prove the tester, prove dead at the point of work, prove the tester again. Know the site supply limits too: 110 V centre-tapped tools, 25 V hand lamps and 30 mA RCDs on sockets."
+      },
+      {
+        "title": "Read control circuits contact by contact",
+        "body": "Know the terminal numbers (A1-A2, 13-14, 21-22, 95-96), where the self-holding contact goes, why push-button control will not restart after a power cut, and how interlocks stop both reversing contactors closing at once."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by module. After each test, drill the questions you missed and retrain your weakest module, then aim well above the 50% line on all four practice tests."
+      }
+    ],
+    "faqHeading": "Electrical Phase 2 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the electrical Phase 2 exams?",
+        "a": "SOLAS sets a pass grade of 50% for craft apprenticeship assessments. An apprentice who falls short is referred and can repeat, with repeats at least five days after the first attempt. SOLAS does not publish the number of questions or the time for each Phase 2 theory paper, so ask your training centre for the format of each one."
+      },
+      {
+        "q": "What does Phase 2 of the electrical apprenticeship cover?",
+        "a": "The SOLAS brochure lists six Phase 2 modules: Electrical Science; Installation Techniques 1; Installation Techniques 2; Panel Wiring and Motor Control; Fundamentals of Alternative Electrical Energy Sources; and Communications and Team Leadership. Phase 2 runs for about 20 weeks in an ETB training centre and is the first off-the-job phase of the four-year apprenticeship."
+      },
+      {
+        "q": "How is Phase 2 assessed?",
+        "a": "SOLAS assesses craft apprentices with theory examinations, practical assessments and skills demonstrations, and you must pass all of your phase exams to move on. The practice tests here cover the theory side only; practical tasks and skills demonstrations are assessed in the centre's workshop."
+      },
+      {
+        "q": "Do the questions follow Irish rules?",
+        "a": "Yes. Safety questions follow the HSA guide to the electricity part of the 2007 General Application Regulations, certification questions follow ESB Networks and the CRU's Safe Electric scheme, and solar PV questions follow the ESB Networks micro-generation conditions and the SEAI installer code. UK rules such as BS 7671 are not used."
+      },
+      {
+        "q": "Are these the real SOLAS exam questions?",
+        "a": "No. SOLAS papers are confidential. Every question here is written by Tigertest from the official SOLAS module list, Irish regulations and guidance, and standard electrical science, so it covers the same ground without copying any exam. Tigertest is not affiliated with SOLAS or any ETB."
+      }
+    ],
+    "ctaHeading": "Ready for Your Phase 2 Exams?",
+    "ctaText": "Start for free. No account required. 200 questions across the Phase 2 electrical modules.",
+    "teachClass": "an electrical apprenticeship Phase 2 class",
+    "teachWhat": "modules"
+  }
+}

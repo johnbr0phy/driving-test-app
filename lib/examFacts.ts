@@ -44,6 +44,30 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  aucapstone: {
+    answer:
+      "The Capstone is the final licensing assessment an Australian electrical apprentice passes before an unrestricted electrician's licence is issued. It has written and practical parts covering the safety-critical capabilities set by the electrical regulators (ERAC), and each RTO sets its own paper. In Victoria the equivalent is the Licensed Electrician's Assessment: a 2 hour 15 minute theory exam (LET), a Safe Working Practice assessment and a practical, each needing 75%.",
+    rows: [
+      { label: "Victorian LET time", value: "2 hours 15 minutes, including reading time" },
+      { label: "Pass mark (Victoria)", value: "75% on each of the three LEA assessments" },
+      { label: "LET references", value: "AS/NZS 3000, 3008.1.1, 3012, 4836 and the Victorian regulations" },
+      { label: "Other states", value: "Capstone run by the RTO, format set by the RTO" },
+    ],
+    basedOn: "Energy Safe Victoria's Licensed Electrician's Assessment page and the UEEEL0039 assessment requirements, checked 12 December 2026",
+    source: { name: "Energy Safe Victoria: Undertaking the Licensed Electrician's Assessment", url: "https://www.energysafe.vic.gov.au/licensing/training-and-assessments/undertaking-licenced-electricians-assessment" },
+  },
+  cswip: {
+    answer:
+      "CSWIP 3.1 Welding Inspector is the TWI Certification qualification for welding inspectors, run under document CSWIP-WI-6-92. The exam has two multiple-choice theory papers, 80 questions on welding inspection theory in 2 hours and 40 questions on WPSs and welder certificates in 1 hour 30 minutes, plus a practical inspection of eight specimens in 1 hour 30 minutes. The pass mark is 70% on every part.",
+    rows: [
+      { label: "Theory Part 1", value: "80 multiple choice, 2 hours" },
+      { label: "Theory Part 2", value: "40 multiple choice on WPSs and welder certificates, 1 h 30 min" },
+      { label: "Practical", value: "8 specimens to a code, 1 h 30 min" },
+      { label: "Pass mark", value: "70% on every part" },
+    ],
+    basedOn: "TWI Certification's CSWIP-WI-6-92 Welding Inspectors document, 17th Edition June 2024, checked December 2026",
+    source: { name: "TWI Certification: CSWIP-WI-6-92 Welding Inspectors, 17th Edition", url: "https://cswip.com/pdfs/schemes/welding-inspection/CSWIP-WI-6-92-Welding-Inspectors-17th-Edition-June-2024.pdf" },
+  },
   calrbs: {
     answer:
       "The California RBS exam is the ABC's Alcohol Server Certification exam. Servers and managers at on-sale premises complete training with an ABC-approved provider, then take the exam online in ABC's RBS Portal within 30 days. It has 50 multiple-choice questions, takes up to two hours, and needs 70% to pass, with three attempts.",

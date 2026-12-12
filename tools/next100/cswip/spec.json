@@ -1,0 +1,167 @@
+{
+  "id": "cswip",
+  "stateCode": "CSWIP",
+  "idBase": "auto",
+  "slug": "/cswip-3-1",
+  "landingPath": "/cswip-3-1-welding-inspector-practice-test",
+  "bankFile": "data/cswip-3-1-questions.json",
+  "sourcesDir": "tools/next100/cswip",
+  "name": "CSWIP 3.1 Welding Inspector Practice Test",
+  "shortName": "CSWIP 3.1 Welding Inspector",
+  "examLabel": "CSWIP 3.1 Welding Inspector theory exam",
+  "fullName": "CSWIP 3.1 Welding Inspector theory exam (TWI Certification, CSWIP-WI-6-92)",
+  "questionIdPrefix": "CSWIP-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "blueprintComment": "CSWIP-WI-6-92 17th Edition June 2024, Appendix 1 section 2 (checked 2026-12-12): Theory Part 1 Welding Inspection Theory, 80 multiple choice questions in 2 hours; Theory Part 2 WPSs and welder certifications, 40 multiple choice questions in 1 hour 30 minutes; a practical part on eight specimens (not modelled); 70% to pass every part. CSWIP publishes syllabus subjects (Visual Welding Inspector items a to i plus Welding Inspector items i to q) but no weights. Tigertest split of 50: Part 2's share of the theory questions (40 of 120, so 17 of 50) goes to procedures, welder approval, symbols and the duties and quality levels a WPS and certificate review rests on (duties 4, symbols 3, procedures and welder approval 5, plus the destructive tests behind approvals 5); the other 33 cover Part 1 subjects: processes 6, consumables 4, materials and cracking 8, imperfections and distortion 9, NDT 6.",
+  "categories": [
+    { "key": "cswipDuties", "label": "Inspector Duties & Quality Levels", "perTest": 4, "segment": "DUT" },
+    { "key": "cswipProcesses", "label": "Welding Processes", "perTest": 6, "segment": "PRO" },
+    { "key": "cswipConsumables", "label": "Welding Consumables", "perTest": 4, "segment": "CON" },
+    { "key": "cswipMaterials", "label": "Materials, Cracking & Preheat", "perTest": 8, "segment": "MAT" },
+    { "key": "cswipDefects", "label": "Weld Imperfections & Distortion", "perTest": 9, "segment": "DEF" },
+    { "key": "cswipDestructive", "label": "Destructive Testing", "perTest": 5, "segment": "DES" },
+    { "key": "cswipNdt", "label": "Non-Destructive Testing", "perTest": 6, "segment": "NDT" },
+    { "key": "cswipSymbols", "label": "Weld Symbols & Drawings", "perTest": 3, "segment": "SYM" },
+    { "key": "cswipQualification", "label": "Procedures & Welder Approval", "perTest": 5, "segment": "WPQ" }
+  ],
+  "trainingSets": [
+    { "name": "Inspector Duties & Welding Processes", "categories": ["cswipDuties", "cswipProcesses"] },
+    { "name": "Consumables, Materials & Cracking", "categories": ["cswipConsumables", "cswipMaterials"] },
+    { "name": "Weld Imperfections & Distortion", "categories": ["cswipDefects"] },
+    { "name": "Destructive & Non-Destructive Testing", "categories": ["cswipDestructive", "cswipNdt"] },
+    { "name": "Weld Symbols, Procedures & Welder Approval", "categories": ["cswipSymbols", "cswipQualification"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CSWIP 3.1 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the CSWIP 3.1 Welding Inspector syllabus, from inspector duties and welding processes to cracking, imperfections, testing, weld symbols and welder approval. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 theory questions across the CSWIP 3.1 syllabus, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Inspector Duties & Welding Processes.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CSWIP 3.1 exam."
+    ],
+    "sourceLine": "Based on the CSWIP 3.1 Welding Inspector syllabus (CSWIP-WI-6-92) and TWI technical guidance. Original questions; always work to the code and procedure for the job."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 36,
+    "saturation": 85,
+    "lightness": 12,
+    "comment": "CSWIP 3.1 Welding Inspector theme (UK): dark bronze heat tint"
+  },
+  "mascot": "caweld",
+  "catalog": {
+    "blurb": "Practice for the CSWIP 3.1 Welding Inspector theory papers: inspector duties and EN ISO 5817 quality levels, MMA, MIG/MAG, TIG and submerged arc welding, consumables and hydrogen control, cracking and preheat, weld imperfections and distortion, destructive tests, NDT, ISO 2553 weld symbols and ISO 9606-1 welder approval, with the 70% pass mark.",
+    "org": "TWI Certification · CSWIP-WI-6-92 Welding Inspector syllabus",
+    "group": "UK workplace and trade certificates",
+    "aliases": "cswip cswip 3.1 cswip 3 1 cswip welding inspector twi welding inspector twi certification cswip wi 6 92 welding inspection theory welding inspector uk weld inspector exam cswip theory paper welding qa qc inspector iso 5817 iso 9606 iso 2553",
+    "searchCases": [
+      ["cswip", "UK"],
+      ["cswip 3.1", "UK"],
+      ["twi welding inspector", "UK"]
+    ],
+    "related": ["caweld", "nccco"]
+  },
+  "shareCard": {
+    "description": "Original CSWIP 3.1 Welding Inspector theory questions on processes, cracking, imperfections, testing, weld symbols and welder approval, with the 70% pass mark."
+  },
+  "teacherLed": "a CSWIP welding inspection course",
+  "facts": {
+    "answer": "CSWIP 3.1 Welding Inspector is the TWI Certification qualification for welding inspectors, run under document CSWIP-WI-6-92. The exam has two multiple-choice theory papers, 80 questions on welding inspection theory in 2 hours and 40 questions on WPSs and welder certificates in 1 hour 30 minutes, plus a practical inspection of eight specimens in 1 hour 30 minutes. The pass mark is 70% on every part.",
+    "rows": [
+      { "label": "Theory Part 1", "value": "80 multiple choice, 2 hours" },
+      { "label": "Theory Part 2", "value": "40 multiple choice on WPSs and welder certificates, 1 h 30 min" },
+      { "label": "Practical", "value": "8 specimens to a code, 1 h 30 min" },
+      { "label": "Pass mark", "value": "70% on every part" }
+    ],
+    "basedOn": "TWI Certification's CSWIP-WI-6-92 Welding Inspectors document, 17th Edition June 2024, checked December 2026",
+    "source": {
+      "name": "TWI Certification: CSWIP-WI-6-92 Welding Inspectors, 17th Edition",
+      "url": "https://cswip.com/pdfs/schemes/welding-inspection/CSWIP-WI-6-92-Welding-Inspectors-17th-Edition-June-2024.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free CSWIP 3.1 Welding Inspector Practice Test 2026 - Theory Exam Prep",
+    "metaDescription": "CSWIP 3.1 Welding Inspector practice: 200 original theory questions on welding processes, cracking, defects, NDT, weld symbols and welder approval. Start free.",
+    "description": "Practice for the CSWIP 3.1 Welding Inspector theory exam from TWI Certification: 200 original questions across the CSWIP-WI-6-92 syllabus, from inspector duties and EN ISO 5817 quality levels, MMA, MIG/MAG, TIG and submerged arc welding and consumables to hydrogen cracking, lamellar tearing, preheat, weld imperfections, distortion, destructive tests, NDT, weld symbols and ISO 9606-1 welder approval. Four 50-question tests with the 70% pass mark and an explanation on every question.",
+    "keywords": "CSWIP 3.1 practice test, CSWIP 3.1 exam questions, CSWIP welding inspector, TWI welding inspector exam, welding inspector theory questions, CSWIP 3.1 2026, welding inspection mock exam UK",
+    "currency": "GBP",
+    "subtitle": "200 CSWIP 3.1 theory questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 CSWIP 3.1 Welding Inspector practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Every subject on the CSWIP 3.1 theory syllabus",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Inspector Duties & Welding Processes to Weld Symbols, Procedures & Welder Approval. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every syllabus subject, with the same 70% pass mark as the CSWIP theory papers and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CSWIP 3.1 Syllabus",
+    "blueprintIntro": "CSWIP-WI-6-92 lists the subjects a Welding Inspector must know but publishes no weights, so the practice tests here spread 50 questions across them. Part 1 of the real exam is welding inspection theory; Part 2 covers WPSs and welder certificates, which is why procedures, welder approval, symbols and the tests behind approvals get their own share.",
+    "contentAreas": [
+      { "name": "Inspector duties and quality levels", "weight": "4 of 50 per Tigertest test" },
+      { "name": "Welding processes", "weight": "7 of 50 per Tigertest test" },
+      { "name": "Welding consumables", "weight": "4 of 50 per Tigertest test" },
+      { "name": "Materials, cracking and preheat", "weight": "8 of 50 per Tigertest test" },
+      { "name": "Weld imperfections and distortion", "weight": "8 of 50 per Tigertest test" },
+      { "name": "Destructive testing", "weight": "5 of 50 per Tigertest test" },
+      { "name": "Non-destructive testing", "weight": "6 of 50 per Tigertest test" },
+      { "name": "Weld symbols and drawings", "weight": "3 of 50 per Tigertest test" },
+      { "name": "Procedures and welder approval", "weight": "5 of 50 per Tigertest test" }
+    ],
+    "studyHeading": "How to Pass the CSWIP 3.1 Theory Exam",
+    "studyTips": [
+      {
+        "title": "Learn causes, not just names",
+        "body": "Most imperfection questions give a defect and ask what caused it or how to stop it. For undercut, lack of fusion, porosity, excess penetration and each type of crack, learn the parameters, joint set-up and technique that produce it, and the method that finds it."
+      },
+      {
+        "title": "Own hydrogen cracking",
+        "body": "Hydrogen, a hard microstructure and stress together cause cold cracking. Know how carbon equivalent, thickness, heat input, preheat, electrode baking and the delay before inspection each change the risk, and how lamellar tearing and solidification cracking differ from it."
+      },
+      {
+        "title": "Read WPSs and welder certificates",
+        "body": "Theory Part 2 is about procedure and welder approval documents. Practise the ISO 9606-1 ranges, such as butt to fillet, dip to spray, plate to pipe and backing, plus the 6-month confirmation and the three revalidation routes."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before your exam, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "CSWIP 3.1 Welding Inspector Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for CSWIP 3.1?",
+        "a": "You need 70 percent on every part. Under CSWIP-WI-6-92 the Welding Inspector exam has Theory Part 1, 80 multiple-choice questions on welding inspection theory in 2 hours; Theory Part 2, 40 multiple-choice questions on WPSs and welder certificates in 1 hour 30 minutes; and a practical inspection of eight specimens to a code in 1 hour 30 minutes."
+      },
+      {
+        "q": "What does the CSWIP 3.1 theory exam cover?",
+        "a": "The syllabus covers codes and standards, terminology, materials, welding processes and consumables, visual examination before and after welding, preheat, safety, hydrogen cracking and lamellar tearing, post weld heat treatment, weld symbols on drawings, procedure and welder approval, quality control, destructive tests, NDT by penetrant, magnetic particle, radiography and ultrasonics, weld defects, distortion and reporting. CSWIP does not publish weights for these subjects."
+      },
+      {
+        "q": "Who can take the CSWIP 3.1 Welding Inspector exam?",
+        "a": "CSWIP-WI-6-92 asks for 3 years of welding inspection experience under qualified supervision, or 2 years as a CSWIP Visual Welding Inspector, or 1 year as a CSWIP Welding Instructor or Welding Foreman or Supervisor. Candidates also attend a CSWIP approved course, unless they qualify for the mature candidate route, and send an eyesight test certificate from the last 12 months."
+      },
+      {
+        "q": "What happens if I fail part of the exam?",
+        "a": "You may take one retest on the parts you did not pass. It must be within one year of the first exam, and not within 30 days of it unless you do more approved training first. A candidate who fails the retest must retake the full course and the full exam."
+      },
+      {
+        "q": "How long does a CSWIP 3.1 certificate last?",
+        "a": "The certificate is valid for five years from the initial exam. To renew it for another five years you show continuous welding inspection work, that you have kept up to date, and a recent eyesight test. At ten years you also pass a recertification exam before the certificate expires."
+      },
+      {
+        "q": "Are these the real CSWIP exam questions?",
+        "a": "No. CSWIP exam questions are confidential. Every question here is written by Tigertest from the published CSWIP-WI-6-92 syllabus and TWI technical guidance, so it covers the same subjects without copying the exam. Tigertest is not affiliated with TWI or TWI Certification. Practical specimen inspection is not covered here."
+      }
+    ],
+    "ctaHeading": "Ready to Pass CSWIP 3.1?",
+    "ctaText": "Start for free. No account required. 200 questions across the whole Welding Inspector theory syllabus.",
+    "teachClass": "a welding inspection class",
+    "teachWhat": "syllabus subjects"
+  }
+}

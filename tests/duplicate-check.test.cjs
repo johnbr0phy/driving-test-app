@@ -30,7 +30,7 @@ test("blocks an id that is already built", () => {
 });
 
 test("clears a test the site does not have", () => {
-  const r = checkDuplicate({ id: "candidate", name: "Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });
+  const r = checkDuplicate({ id: "candidate", name: "AWS Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });
   assert.equal(r.verdict, "clear", r.reasons.join("; "));
   assert.equal(r.buildable, true);
 });
@@ -65,6 +65,6 @@ for (const c of STATE_OF_NATIONAL) {
 }
 
 test("a national exam with no state name is not flagged as a state version", () => {
-  const r = checkDuplicate({ id: "candidate", name: "Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });
+  const r = checkDuplicate({ id: "candidate", name: "AWS Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });
   assert.ok(!r.reasons.some((x) => x.includes("no state family yet")), r.reasons.join("; "));
 });

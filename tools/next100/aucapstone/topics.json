@@ -1,0 +1,131 @@
+{
+ "_": "Topic plan for aucapstone (2026-12-12). Neither the Capstone RTOs nor Energy Safe Victoria publish topic weights, so the topics follow the UEEEL0039 knowledge evidence and the LET reference list, spread by how many checked facts each has. tools/fastbuild/check_facts.py --used enforces min and max questions per topic. Rebalanced 2026-12-12 after the fact gate: the high voltage topic folded into energised work. 2026-12-12 SAF top-up: WA supervision, apprentice and CPR topic added (Building and Energy WA), isolation and energised work targets lowered so group 1 still totals 36. 2026-12-12 margin top-up: battery system facts (NSW notes 4/2026, 1/2026) join the cooktop and cable topic; PV earth and insulation test facts (ESV PV guidance) join verification tests. 2026-12-12 question run: the WA topic has one fact (F462), the cooktop topic two (F335, F336; the battery system facts were not kept) and three phase five, so at two questions a fact their minimums drop to 2, 4 and 10; energised work, wet areas, construction sites and d.c. targets rise to keep each group's total.",
+ "topics": [
+  {
+   "name": "test for dead and testers",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "isolation, locks and tags",
+   "group": 1,
+   "target": 14,
+   "min": 12,
+   "max": 17
+  },
+  {
+   "name": "energised work, observers and PPE",
+   "group": 1,
+   "target": 12,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "supervision, apprentices and CPR (WA)",
+   "group": 1,
+   "target": 2,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "RCD types and ratings",
+   "group": 2,
+   "target": 17,
+   "min": 15,
+   "max": 20
+  },
+  {
+   "name": "alterations, repairs and RCD triggers",
+   "group": 2,
+   "target": 13,
+   "min": 11,
+   "max": 16
+  },
+  {
+   "name": "MEN and alternative supplies",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "main switches and isolators",
+   "group": 2,
+   "target": 13,
+   "min": 11,
+   "max": 16
+  },
+  {
+   "name": "wet areas and bathroom bonding",
+   "group": 3,
+   "target": 18,
+   "min": 15,
+   "max": 20
+  },
+  {
+   "name": "construction site installations",
+   "group": 3,
+   "target": 26,
+   "min": 21,
+   "max": 27
+  },
+  {
+   "name": "cooktops, cables and battery systems",
+   "group": 3,
+   "target": 4,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "verification tests and the MEN",
+   "group": 4,
+   "target": 13,
+   "min": 11,
+   "max": 16
+  },
+  {
+   "name": "equipment and RCD test intervals",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "battery backup checks",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "flood checks and inspection",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "d.c. circuits",
+   "group": 5,
+   "target": 9,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "a.c. circuits",
+   "group": 5,
+   "target": 13,
+   "min": 11,
+   "max": 16
+  },
+  {
+   "name": "three phase, transformers and voltage bands",
+   "group": 5,
+   "target": 10,
+   "min": 10,
+   "max": 14
+  }
+ ]
+}

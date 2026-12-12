@@ -240,6 +240,20 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    aucapSafeWork: "Safe Work, Isolation & Live Work",
+    aucapEarthing: "RCDs, MEN, Main Switches & Alterations",
+    aucapSpecial: "Wet Areas, Construction Sites & Special Installations",
+    aucapTesting: "Testing, Verification & Inspection",
+    aucapTheory: "Electrical Theory & Circuits",
+    cswipDuties: "Inspector Duties & Quality Levels",
+    cswipProcesses: "Welding Processes",
+    cswipConsumables: "Welding Consumables",
+    cswipMaterials: "Materials, Cracking & Preheat",
+    cswipDefects: "Weld Imperfections & Distortion",
+    cswipDestructive: "Destructive Testing",
+    cswipNdt: "Non-Destructive Testing",
+    cswipSymbols: "Weld Symbols & Drawings",
+    cswipQualification: "Procedures & Welder Approval",
     rbsBody: "Alcohol & the Body",
     rbsIntox: "Intoxication & Refusing Service",
     rbsMinors: "Minors & Checking ID",

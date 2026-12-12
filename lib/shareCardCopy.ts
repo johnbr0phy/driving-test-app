@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  gcpace: { description: "Original Associate Cloud Engineer practice questions on projects and billing, Compute Engine, GKE, Cloud Storage, VPC firewall rules, IAM and service accounts, weighted like the four exam guide sections." },
   parapro: { description: "Practice for the ETS ParaPro Assessment: reading, math and writing questions with explanations." },
   csetms: { description: "Practice for the CSET: Multiple Subjects: questions from all three subtests with explanations." },
   auhr: { title: "NSW HR Licence Practice Test", description: "Practice for the NSW Heavy Vehicle Knowledge Test: fatigue hours, loads, air brakes, the 60 metre gap and heavy vehicle signs." },

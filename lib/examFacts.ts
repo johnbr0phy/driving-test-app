@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gcpace: {
+    answer:
+      "The Google Cloud Associate Cloud Engineer exam has 50 to 60 multiple choice and multiple select questions in 2 hours. Google reports pass or fail and does not publish a passing score. The certification is valid for 3 years, has no prerequisites, and Google recommends 6 months or more of hands-on Google Cloud experience. The exam guide weights setting up a cloud solution environment about 20%, planning and implementing about 30%, operating a cloud solution about 30%, and configuring access and security about 20%.",
+    rows: [
+      { label: "Questions", value: "50 to 60, multiple choice and multiple select" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "Pass or fail; no published cut score" },
+      { label: "Delivery", value: "Online proctored or at a test center" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the Associate Cloud Engineer certification page and standard exam guide, checked December 2026",
+    source: { name: "Google Cloud: Associate Cloud Engineer", url: "https://cloud.google.com/certification/cloud-engineer" },
+  },
   parapro: {
     answer:
       "The ParaPro Assessment (ETS test 1755) is the test many US states and school districts use to qualify paraprofessionals such as teacher aides. It has 90 selected-response questions in 150 minutes: 30 on reading, 30 on mathematics and 30 on writing. About two-thirds of each subject tests basic skills and about one-third tests using them in the classroom. ETS does not set a passing score; each state or district sets its own.",

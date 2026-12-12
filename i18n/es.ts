@@ -240,6 +240,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gcpaceSetup: "Setup: Projects, Policies & Billing",
+    gcpaceCompute: "Compute: VMs, GKE & Cloud Run",
+    gcpaceStorage: "Storage & Data",
+    gcpaceNetwork: "Networking",
+    gcpaceOps: "Monitoring, Logging & Tooling",
+    gcpaceAccess: "IAM & Service Accounts",
     paraproReading: "Reading Comprehension",
     paraproPhonics: "Phonics & Word Skills",
     paraproNumber: "Number Sense & Basic Algebra",

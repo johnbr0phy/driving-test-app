@@ -95,9 +95,9 @@ Q = [
      ["Session", "Consistent prefix", "Eventual"],
      "For a Cosmos DB account with one write region and at least one other region, session, consistent prefix and eventual consistency give a region-outage RPO under 15 minutes, while strong gives zero.",
      "F164 COSCON; COSREL"),
-    ("A region outage stops writes to a Cosmos DB account. Which of these usually moves writes to another region in seconds?",
-     "Forced failover by the customer",
-     ["Service-managed failover", "Point-in-time restore", "Periodic backup restore"],
+    ("A region outage stops writes to a Cosmos DB account. The team wants writes back in another region as fast as it can. Per Microsoft's Cosmos DB reliability guide, what should it do?",
+     "Start a forced failover",
+     ["Wait for service-managed failover", "Do a point-in-time restore", "Restore a periodic backup"],
      "Microsoft Learn says a forced failover that the customer starts usually takes seconds, while service-managed failover can take an hour or more. Restores bring back data, not writes in a new region.",
      "F166 COSREL"),
 ]

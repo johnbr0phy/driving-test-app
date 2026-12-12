@@ -50,7 +50,7 @@ Q = [
      ["No region groups, environments by management group", "Group per region, environments by subscription", "Group per region, environments by management group"],
      "The Cloud Adoption Framework creates region management groups only when data residency requires it, and it separates development and production by subscription, not by management group.",
      "F037 CAF-MG recommendations; F035"),
-    ("An app team uses three subscriptions under one management group. Following the Cloud Adoption Framework, where does the team's RBAC role go?",
+    ("A workload team uses three subscriptions under one management group. Per the Cloud Adoption Framework's management group guidance, where does the team's Azure RBAC role go?",
      "On each subscription",
      ["On that management group", "On the root management group", "On one shared resource group"],
      "The Cloud Adoption Framework advises against giving workload teams Azure RBAC roles at management group scope, so the role goes on the subscriptions.",

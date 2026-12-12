@@ -60,7 +60,7 @@ Q = [
      ["Basic v2", "Premium v2", "Developer"],
      "API Management v2 tiers provision in minutes, and Standard v2 and Premium v2 add network isolation for private back ends. Standard v2 costs less than Premium v2.",
      "F242 APPMOD API integration"),
-    ("Each API team needs its own workspace in one API Management instance. Per Microsoft's feature comparison, which tier has no workspaces?",
+    ("Each API team needs its own workspace in one API Management instance. Microsoft's table that compares API Management tiers lists which tiers have workspaces. Which of these tiers has none?",
      "Consumption",
      ["Basic v2", "Standard v2", "Premium v2"],
      "Microsoft's API Management feature comparison lists workspaces in the Basic v2, Standard v2, Premium and Premium v2 tiers. Consumption is not one of them.",

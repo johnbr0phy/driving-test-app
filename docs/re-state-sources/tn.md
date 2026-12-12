@@ -144,6 +144,8 @@ Tennessee's official code is published through LexisNexis (linked from TREC's la
 | reMath | 6 | 0 | 6 |
 | Total | 80 | 40 | 120 |
 
+Current build (Dec 2026): `python3 -I tools/realestate/build.py`, from `tools/realestate/states/tn.json`. The line below records the first build only.
+
 Build: `python3 tools/build_state_variant.py realestate TN <dir>` with `national.json` (copy here as tn-national.json) and `state_items.json`.
 
 Change check, 2026-12-09: https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2224&GA=114 (read 2026-12-09) confirms HB2530 became Public Chapter 1039, effective July 1, 2026: four years (was three) for an original broker to finish the 120 classroom hours, and reactivation with a penalty and 30 CE hours extended to licenses expired more than one but less than two years. Already handled under Law sources above; no item tests either rule.

@@ -128,4 +128,6 @@ MABRD 2 (I), MALIC 4 (II), MAREQ 13 (III), MACON 2 (IV), MACPL 5 (V), MAENV 4 (V
 | reMath | 6 |
 | Total | 120 |
 
+Current build (Dec 2026): `python3 -I tools/realestate/build.py`, from `tools/realestate/states/ma.json`. The line below records the first build only.
+
 Build: `python3 tools/build_state_variant.py realestate MA <dir>` with `national.json` (copy to docs as ma-national.json) and `state_items.json`. A dry run in this folder's sim/ copy built 120 items (80 national, 40 state) and passed check_option_reuse, check_answer_patterns, check_stem_length and check_option_refs.

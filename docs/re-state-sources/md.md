@@ -118,4 +118,6 @@ Other national items were left out only for weight, not conflict.
 - mgaleg.maryland.gov Statute Text pages for Bus. Occ. & Prof. 17-101 to 17-701 and Real Property 10-702.
 - regs.maryland.gov COMAR 09.11.01, .02, .05, .06, .07, .08.
 
+Current build (Dec 2026): `python3 -I tools/realestate/build.py`, from `tools/realestate/states/md.json`. The line below records the first build only.
+
 Build: `python3 tools/build_state_variant.py realestate MD <dir>` with `national.json` (copy here as md-national.json, total 110) and `state_items.json` (the Maryland items). Items use `type` "REALESTATE" like every existing state bank (the builder copies the field), not "State-Specific".

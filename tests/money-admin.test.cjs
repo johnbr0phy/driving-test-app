@@ -76,9 +76,11 @@ test('profit is revenue minus variable costs minus fixed bills spread over the m
   // Dec 7 to Dec 10 so far: 4 days.
   assert.equal(thisWeek.revenue, 2000);
   assert.deepEqual(thisWeek.costs, { vercel: 100, firebase: 50, claude: 70, openai: 0, stripe: 0 });
-  assert.equal(thisWeek.variable, 220);
+  // Claude and OpenAI are covered by plan credits: shown, never a cost.
+  assert.equal(thisWeek.variable, 150);
+  assert.equal(thisWeek.covered, 70);
   assert.equal(thisWeek.fixed, 400);
-  assert.equal(thisWeek.profit, 2000 - 220 - 400);
+  assert.equal(thisWeek.profit, 2000 - 150 - 400);
   // Nov 30 (a 30-day month: $31/30 a day) to Dec 6.
   assert.equal(lastWeek.revenue, 6000);
   assert.equal(lastWeek.fixed, Math.round(3100 / 30 + 6 * 100));
@@ -86,7 +88,7 @@ test('profit is revenue minus variable costs minus fixed bills spread over the m
   // Without fixed bills the row is profit before fixed bills.
   const bare = M.profitRow(M.weekPeriods('2026-12-10', 1)[0], data(), []);
   assert.equal(bare.fixed, 0);
-  assert.equal(bare.profit, 2000 - 220);
+  assert.equal(bare.profit, 2000 - 150);
   // A whole month adds up to exactly the monthly bill.
   const nov = M.profitRow(M.monthPeriods('2026-12-10', 2)[1], data(), fixed);
   assert.equal(nov.fixed, 3100);
@@ -101,13 +103,14 @@ test('a source with no figures marks the period incomplete instead of counting z
   });
   const [thisWeek, lastWeek] = M.weekPeriods('2026-12-10', 2).map((p) => M.profitRow(p, d, []));
   assert.deepEqual(thisWeek.missing, []);
-  assert.deepEqual(lastWeek.missing, ['firebase', 'claude']);
-  assert.equal(M.missingLabel(lastWeek.missing), 'Firebase and Claude API');
+  // Claude is covered by plan credits, so its missing day never makes the period incomplete.
+  assert.deepEqual(lastWeek.missing, ['firebase']);
+  assert.equal(M.missingLabel(['firebase', 'claude']), 'Firebase and Claude API');
   // The month row is complete for Claude (ledger month total) but not for Firebase.
   assert.deepEqual(M.profitRow(M.monthPeriods('2026-12-10', 1)[0], d, []).missing, ['firebase']);
   // Days before the data starts are unknown too (Claude's month total still covers its month).
-  assert.deepEqual(M.profitRow(M.monthPeriods('2026-12-10', 1)[0], data({ from: '2026-12-05' }), []).missing, ['vercel', 'firebase', 'openai', 'stripe']);
-  assert.deepEqual(M.profitRow(M.weekPeriods('2026-12-10', 2)[1], data({ from: '2026-12-05' }), []).missing, ['vercel', 'firebase', 'claude', 'openai', 'stripe']);
+  assert.deepEqual(M.profitRow(M.monthPeriods('2026-12-10', 1)[0], data({ from: '2026-12-05' }), []).missing, ['vercel', 'firebase', 'stripe']);
+  assert.deepEqual(M.profitRow(M.weekPeriods('2026-12-10', 2)[1], data({ from: '2026-12-05' }), []).missing, ['vercel', 'firebase', 'stripe']);
   // A source that is off or failed is missing everywhere.
   const days = M.dayRange('2026-12-01', '2026-12-10');
   const un = M.uncoveredDays({
@@ -130,9 +133,31 @@ test('a source with no figures marks the period incomplete instead of counting z
 test('the Home scoreboard cost windows match the Today windows', () => {
   const w = M.costWindows(data(), []);
   assert.equal(w.cur7.from, '2026-12-04');
-  assert.equal(w.cur7.variable, 220);
+  assert.equal(w.cur7.variable, 150);
   assert.equal(w.prev7.variable, 450);
-  assert.equal(w.cur30.variable, 670);
+  assert.equal(w.cur30.variable, 600);
+  assert.equal(w.cur30.covered, 70);
+});
+
+test('Claude and OpenAI API use is covered by plan credits: shown, not a cost, never incomplete', () => {
+  assert.deepEqual([...M.CREDIT_COVERED], ['claude', 'openai']);
+  assert.deepEqual([...M.PAID_SOURCES], ['vercel', 'firebase', 'stripe']);
+  const d = data({
+    costByDay: { vercel: {}, firebase: {}, claude: { '2026-12-09': 500 }, openai: { '2026-12-10': 300 }, stripe: {} },
+    uncovered: { vercel: [], firebase: [], claude: ['2026-12-07', '2026-12-08'], openai: ['2026-12-07'], stripe: [] },
+  });
+  const row = M.profitRow(M.weekPeriods('2026-12-10', 1)[0], d, []);
+  assert.equal(row.costs.claude, 500);
+  assert.equal(row.costs.openai, 300);
+  assert.equal(row.covered, 800);
+  assert.equal(row.variable, 0);
+  assert.equal(row.profit, row.revenue);
+  assert.deepEqual(row.missing, []);
+  // A whole month keeps the Claude ledger's month total for showing, still outside profit.
+  const dec = M.profitRow(M.monthPeriods('2026-12-10', 1)[0], data(), []);
+  assert.equal(dec.costs.claude, 400);
+  assert.equal(dec.covered, 400);
+  assert.equal(dec.variable, 300 + 100 + 50 + 150);
 });
 
 // ─── Wiring ─────────────────────────────────────────────────────────────────

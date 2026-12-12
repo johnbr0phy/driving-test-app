@@ -1,0 +1,330 @@
+{
+  "id": "attheorie",
+  "stateCode": "ATTHEORIE",
+  "idBase": "auto",
+  "slug": "/fuehrerschein-theorie-oesterreich",
+  "landingPath": "/at/fuehrerschein-theorie-test",
+  "bankFile": "data/attheorie-questions.json",
+  "sourcesDir": "tools/next100/attheorie",
+  "name": "Führerschein Theorie Österreich Klasse B",
+  "shortName": "Führerschein-Theorie AT",
+  "examLabel": "Theorieprüfung Klasse B",
+  "fullName": "Theoretische Fahrprüfung Klasse B in Österreich (Basismodul GW und Modul B)",
+  "questionIdPrefix": "ATTH-",
+  "icon": "car",
+  "passPct": 80,
+  "language": "de",
+  "locale": "de-AT",
+  "english": {
+    "name": "Austria Driving Theory Practice Test (Class B)",
+    "shortName": "Austria driving theory",
+    "fullName": "Austria driving licence theory test, class B car (Führerschein B, Basismodul and B module), in German"
+  },
+  "blueprintComment": "Real test (FSG-Fahrprüfungsverordnung §§ 1, 2, 4 and 5; oesterreich.gv.at, updated 2026-09-01; ÖAMTC, checked 2026-12-12): two modules, Basismodul GW and module B, each a separate computer exam of at least 20 main questions with follow-up questions, 30 minutes per module, passed at 80% of the maximum points. The FSG-PV lists the topics of each module but gives no weights, so the 8/7/7/4/7/6/6/5 split of 50 is Tigertest's own: signs and signals, right of way and level crossings, driving rules, speed and motorways, overtaking, stopping, parking and accidents, alcohol and other road users (GW list), then the class B licence with passengers, load and trailers, and vehicle technology (B list). Hazard perception (Gefahrenlehre) is covered through the rules of law it rests on, since no Austrian official source gives braking-distance formulas. 80% of 50 is 40 correct. Point weights and follow-up questions are not modelled.",
+  "categories": [
+    {
+      "key": "atthZeichen",
+      "label": "Verkehrszeichen, Lichtzeichen und Bodenmarkierungen",
+      "english": "Signs, Signals & Road Markings",
+      "perTest": 8,
+      "segment": "ZEI"
+    },
+    {
+      "key": "atthVorrang",
+      "label": "Vorrang, Kreuzungen und Eisenbahnkreuzungen",
+      "english": "Right of Way & Crossings",
+      "perTest": 7,
+      "segment": "VOR"
+    },
+    {
+      "key": "atthFahrordnung",
+      "label": "Fahrordnung, Geschwindigkeit und Autobahn",
+      "english": "Driving Rules, Speed & Motorways",
+      "perTest": 7,
+      "segment": "FAH"
+    },
+    {
+      "key": "atthUeberholen",
+      "label": "Überholen und Vorbeifahren",
+      "english": "Overtaking & Passing",
+      "perTest": 4,
+      "segment": "UEB"
+    },
+    {
+      "key": "atthPflichten",
+      "label": "Halten, Parken, Unfall und Lenkerpflichten",
+      "english": "Stopping, Parking, Accidents & Driver Duties",
+      "perTest": 7,
+      "segment": "PFL"
+    },
+    {
+      "key": "atthPartner",
+      "label": "Alkohol, Vertrauensgrundsatz und Partnerkunde",
+      "english": "Alcohol, Trust Principle & Other Road Users",
+      "perTest": 6,
+      "segment": "TAU"
+    },
+    {
+      "key": "atthKlasseB",
+      "label": "Klasse B: Probeführerschein, Insassen, Ladung und Anhänger",
+      "english": "Class B: Probationary Licence, Passengers, Load & Trailers",
+      "perTest": 6,
+      "segment": "KLB"
+    },
+    {
+      "key": "atthTechnik",
+      "label": "Fahrzeugtechnik und Ausrüstung",
+      "english": "Vehicle Technology & Equipment",
+      "perTest": 5,
+      "segment": "TEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Verkehrszeichen und Vorrang",
+      "categories": [
+        "atthZeichen",
+        "atthVorrang"
+      ]
+    },
+    {
+      "name": "Fahrordnung und Überholen",
+      "categories": [
+        "atthFahrordnung",
+        "atthUeberholen"
+      ]
+    },
+    {
+      "name": "Halten, Parken und Partnerkunde",
+      "categories": [
+        "atthPflichten",
+        "atthPartner"
+      ]
+    },
+    {
+      "name": "Klasse B und Fahrzeugtechnik",
+      "categories": [
+        "atthKlasseB",
+        "atthTechnik"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "um deinen Fortschritt in der Führerschein-Theorie zu speichern und zu sehen, welche Fragen du falsch beantwortet hast",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Vier Übungssets nach den Themen der Fahrprüfungsverordnung für das Basismodul und das Modul B. Nach jeder Antwort bekommst du eine Erklärung, und falsch beantwortete Fragen kommen wieder.",
+    "testsHeading": "Probeprüfungen · 50 Fragen, 40 richtig zum Bestehen",
+    "heroSubs": [
+      "Vier Übungssets und vier Probeprüfungen. Beginne mit Verkehrszeichen und Vorrang.",
+      "Übe zuerst die Themen und mach danach eine Probeprüfung.",
+      "Gut unterwegs. Eine Probeprüfung zeigt dir, welche Themen du noch üben solltest.",
+      "Geh deine Fehler durch und wiederhole die Probeprüfungen, die du noch nicht bestanden hast.",
+      "Alles erledigt. Die Theorieprüfung legst du am Computer in einer ermächtigten Fahrschule ab."
+    ],
+    "sourceLine": "Eigene Fragen auf Deutsch, geschrieben nach der StVO 1960, dem KFG 1967, dem FSG und der Fahrprüfungsverordnung, geprüft im Dezember 2026.",
+    "weightLabel": "{n} von {total} Fragen je Probeprüfung"
+  },
+  "region": "AT",
+  "nonDriving": false,
+  "theme": {
+    "hue": 321,
+    "saturation": 65,
+    "lightness": 48,
+    "comment": "Austria driving theory theme (raspberry; the Austrian reds were all taken on 2026-12-12)"
+  },
+  "mascot": "driving",
+  "catalog": {
+    "blurb": "Four 50-question practice tests in German for the Austrian class B theory test (Basismodul GW and module B): signs, right of way, speed limits and overtaking, parking and accident duties, alcohol limits and the probationary licence, braking distance, child seats, load and trailers, written from the StVO 1960, KFG 1967 and FSG as of December 2026.",
+    "org": "Bundesministerium für Innovation, Mobilität und Infrastruktur · theoretische Fahrprüfung at authorised driving schools, in German",
+    "group": "European driving theory tests",
+    "aliases": "führerschein österreich führerschein theorie österreich theorieprüfung österreich führerscheintest österreich führerschein test österreich b führerschein österreich führerschein b österreich theorieprüfung klasse b österreich basismodul gw gw modul führerschein modul b führerschein fahrprüfung österreich theoretische fahrprüfung österreich austria driving theory austria driving theory test austrian driving theory test austria driving licence test austrian driving licence theory",
+    "searchCases": [
+      [
+        "führerschein österreich",
+        "AT"
+      ],
+      [
+        "theorieprüfung österreich",
+        "AT"
+      ],
+      [
+        "basismodul gw",
+        "AT"
+      ],
+      [
+        "austria driving theory",
+        "US"
+      ]
+    ],
+    "related": [
+      "detheorie",
+      "chtheory"
+    ]
+  },
+  "shareCard": {
+    "title": "Austria Driving Theory Test (Class B)",
+    "description": "Practise Austrian signs, right of way, speed limits, alcohol limits and class B rules in German for the Basismodul and module B."
+  },
+  "teacherLed": "a class B course at an Austrian driving school (Fahrschule)",
+  "facts": {
+    "answer": "Austria's class B theory test is a computer test taken at an authorised driving school. It has two modules, the Basismodul (GW) and the class B module, each with at least 20 main questions and follow-up questions, 30 minutes, and a pass mark of 80% of the points. A question counts only when every right answer is marked. The test is offered in German, English, Croatian and Slovenian.",
+    "rows": [
+      {
+        "label": "Modules",
+        "value": "Basismodul GW and module B, each its own exam"
+      },
+      {
+        "label": "Questions",
+        "value": "At least 20 main questions per module, plus follow-ups"
+      },
+      {
+        "label": "Time",
+        "value": "30 minutes per module"
+      },
+      {
+        "label": "Pass mark",
+        "value": "80% of the points in each module"
+      },
+      {
+        "label": "Languages",
+        "value": "German, English, Croatian, Slovenian"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Four 50-question practice tests in German, 40 to pass. Start for free."
+      }
+    ],
+    "basedOn": "The FSG-Fahrprüfungsverordnung, oesterreich.gv.at (updated 1 September 2026) and ÖAMTC, checked December 2026",
+    "source": {
+      "name": "oesterreich.gv.at: Theoretische Fahrprüfung",
+      "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/1/1/Seite.040140.html"
+    }
+  },
+  "landing": {
+    "metaTitle": "Führerschein Theorie Österreich 2026 - Probeprüfung Klasse B gratis üben",
+    "metaDescription": "Übe für die Theorieprüfung Klasse B in Österreich mit 200 eigenen Fragen zu Verkehrszeichen, Vorrang, Geschwindigkeit, Alkohol und Probeführerschein. Gratis starten.",
+    "keywords": "führerschein theorie österreich, theorieprüfung österreich, führerschein b österreich, basismodul gw, modul b, probeprüfung führerschein, führerscheintest österreich",
+    "breadcrumb": {
+      "home": "Startseite",
+      "allTests": "Alle Tests",
+      "current": "Führerschein Theorie Österreich"
+    },
+    "h1": "Führerschein Theorie Österreich 2026: Probeprüfung Klasse B",
+    "subtitle": "200 Übungsfragen auf Deutsch zum Basismodul und zum Modul B. Gratis starten, ohne Konto.",
+    "facts": {
+      "h2": "Die Theorieprüfung Klasse B kurz erklärt",
+      "answer": "Die theoretische Fahrprüfung machst du am Computer in einer dazu ermächtigten Fahrschule. Sie besteht aus zwei Modulen, dem Basismodul (GW) und dem Modul B. Jedes Modul ist eine eigene Prüfung mit mindestens 20 Hauptfragen und Zusatzfragen, dauert 30 Minuten und ist mit 80 Prozent der Punkte bestanden. Eine Frage zählt nur, wenn alle richtigen Antworten markiert sind.",
+      "tigertest": "Tigertest hat 200 eigene Fragen auf Deutsch, verteilt auf vier Übungssets und vier Probeprüfungen mit je 50 Fragen. Zu jeder Frage gibt es eine Erklärung. Du kannst gratis starten, die übrigen Sets und Prüfungen sind in Tigertest Premium enthalten.",
+      "rows": [
+        {
+          "label": "Module",
+          "value": "Basismodul GW und Modul B"
+        },
+        {
+          "label": "Fragen",
+          "value": "Mindestens 20 Hauptfragen je Modul"
+        },
+        {
+          "label": "Zeit",
+          "value": "30 Minuten je Modul"
+        },
+        {
+          "label": "Bestanden",
+          "value": "80 Prozent der Punkte je Modul"
+        },
+        {
+          "label": "Sprachen",
+          "value": "Deutsch, Englisch, Kroatisch, Slowenisch"
+        },
+        {
+          "label": "Probeprüfungen bei Tigertest",
+          "value": "Vier Prüfungen mit 50 Fragen, bestanden mit 40 richtigen"
+        }
+      ],
+      "footnote": "Das Prüfungsformat wurde im Dezember 2026 geprüft. Tigertest ist nicht mit dem Ministerium oder den Fahrschulen verbunden. Die geltenden Regeln findest du bei",
+      "source": {
+        "name": "oesterreich.gv.at",
+        "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/1/1/Seite.040140.html"
+      }
+    },
+    "howItWorks": {
+      "h2": "So übst du",
+      "cards": [
+        {
+          "h3": "Nach Themen üben",
+          "p": "Vier Übungssets folgen den Themen der Fahrprüfungsverordnung, von Verkehrszeichen bis Fahrzeugtechnik. Du siehst die Erklärung sofort, und falsch beantwortete Fragen kommen wieder, bis du sie kannst."
+        },
+        {
+          "h3": "Probeprüfung machen",
+          "p": "Jede der vier Probeprüfungen hat 50 Fragen aus allen acht Themen. Bestanden ist sie mit 40 richtigen, also 80 Prozent, wie in jedem Modul der echten Prüfung."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Themen der Probeprüfungen",
+      "p": "Die Fahrprüfungsverordnung zählt die Themen des Basismoduls und des Moduls B auf, gewichtet sie aber nicht. Die Verteilung unten ist die von Tigertest.",
+      "items": [
+        "Verkehrszeichen, Lichtzeichen und Bodenmarkierungen (8 von 50 Fragen)",
+        "Vorrang, Kreuzungen und Eisenbahnkreuzungen (7 von 50)",
+        "Fahrordnung, Geschwindigkeit und Autobahn (7 von 50)",
+        "Überholen und Vorbeifahren (4 von 50)",
+        "Halten, Parken, Unfall und Lenkerpflichten (7 von 50)",
+        "Alkohol, Vertrauensgrundsatz und Partnerkunde (6 von 50)",
+        "Klasse B: Probeführerschein, Insassen, Ladung und Anhänger (6 von 50)",
+        "Fahrzeugtechnik und Ausrüstung (5 von 50)"
+      ]
+    },
+    "howToPass": {
+      "h2": "So bereitest du dich auf die Theorieprüfung vor",
+      "steps": [
+        {
+          "h3": "1. Lerne die Zahlen genau",
+          "p": "Abstände beim Halten, Seitenabstand zu Radfahrern, Promillegrenzen und Höchstgeschwindigkeiten kommen oft vor. Eine knapp falsche Zahl kostet die ganze Frage."
+        },
+        {
+          "h3": "2. Übe Vorrangsituationen",
+          "p": "Rechtsregel, Vorrangstraße, Straßenbahn und Ausfahren aus Parkplätzen: Geh jede Situation Schritt für Schritt durch, bis du sie sicher erkennst."
+        },
+        {
+          "h3": "3. Lies jede Antwort einzeln",
+          "p": "In der echten Prüfung können mehrere Antworten richtig sein, und eine Frage zählt nur, wenn alle richtigen markiert sind. Prüfe deshalb jede Antwort für sich."
+        },
+        {
+          "h3": "4. Übe an deinen Fehlern",
+          "p": "Mach eine Probeprüfung, schau, welche Themen dich Punkte kosten, und übe diese Sets noch einmal, bevor du die nächste Prüfung machst."
+        }
+      ]
+    },
+    "faqTitle": "Fragen zur Theorieprüfung Klasse B",
+    "faqs": [
+      {
+        "q": "Wie viele Fragen hat die Theorieprüfung in Österreich?",
+        "a": "Das Basismodul und das Modul B haben laut Fahrprüfungsverordnung je mindestens 20 Hauptfragen, dazu kommen Zusatzfragen. Für jedes Modul hast du 30 Minuten. Die Probeprüfungen von Tigertest haben 50 Fragen."
+      },
+      {
+        "q": "Wann habe ich bestanden?",
+        "a": "Ein Modul ist bestanden, wenn du mindestens 80 Prozent der möglichen Punkte erreichst. Jedes Modul wird für sich bewertet, und bei einer Wiederholung machst du nur das Modul, das du nicht bestanden hast."
+      },
+      {
+        "q": "Was muss ich für die Prüfung mitbringen?",
+        "a": "Voraussetzung ist ein gültiges ärztliches Gutachten und die abgeschlossene theoretische Ausbildung in der Fahrschule. Die Prüfung findet am Computer in einer dazu ermächtigten Fahrschule statt."
+      },
+      {
+        "q": "Wie lange gilt die bestandene Theorieprüfung?",
+        "a": "Nach der bestandenen Theorieprüfung musst du die praktische Fahrprüfung innerhalb von 18 Monaten ablegen. Sonst ist die Theorieprüfung zu wiederholen."
+      },
+      {
+        "q": "Sind das die offiziellen Prüfungsfragen?",
+        "a": "Nein. Alle Fragen sind für Tigertest neu geschrieben, nach der StVO 1960, dem KFG 1967, dem Führerscheingesetz und der Fahrprüfungsverordnung. Der offizielle Fragenkatalog des Ministeriums wird nicht verwendet."
+      },
+      {
+        "q": "Kostet das Üben etwas?",
+        "a": "Du kannst gratis und ohne Konto starten. Die übrigen Übungssets und Probeprüfungen sind in Tigertest Premium enthalten, einer einmaligen Zahlung ohne Abo."
+      }
+    ],
+    "finalCta": {
+      "h2": "Übe für die Theorieprüfung Klasse B",
+      "p": "Gratis starten, ohne Konto. Beginne mit Verkehrszeichen und Vorrang oder mach gleich die erste Probeprüfung."
+    }
+  }
+}

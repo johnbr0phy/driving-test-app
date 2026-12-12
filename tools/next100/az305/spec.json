@@ -1,0 +1,294 @@
+{
+  "id": "az305",
+  "stateCode": "AZ305",
+  "idBase": "auto",
+  "slug": "/az-305",
+  "landingPath": "/az-305-practice-test",
+  "bankFile": "data/az-305-questions.json",
+  "sourcesDir": "tools/next100/az305",
+  "name": "AZ-305 Azure Solutions Architect Expert Practice Test",
+  "shortName": "AZ-305",
+  "examLabel": "Microsoft AZ-305 exam",
+  "fullName": "Microsoft Exam AZ-305: Designing Microsoft Azure Infrastructure Solutions (Microsoft Certified: Azure Solutions Architect Expert)",
+  "questionIdPrefix": "AZ305-",
+  "icon": "cloud",
+  "passPct": 70,
+  "blueprintComment": "Microsoft study guide for Exam AZ-305 (learn.microsoft.com, skills measured as of April 17, 2026, page last updated 2026-10-30, no retirement notice; checked 2026-12-12): 700 or greater to pass (shown as 70%); Microsoft gives no exam length or question count. Domains: Design identity, governance, and monitoring solutions 25-30%; Design data storage solutions 20-25%; Design business continuity solutions 15-20%; Design infrastructure solutions 30-35%. Midpoints 27.5, 22.5, 17.5, 32.5 scaled to 50 by largest remainder: 14, 11, 9, 16. Microsoft gives no sub-skill weights, so Tigertest splits each domain over its listed sub-skills: identity 14 = authentication and authorization 5 + governance 5 + logging and monitoring 4; data 11 = relational 5 + semi-structured and unstructured 4 + data integration 2; continuity 9 = backup and disaster recovery 5 + high availability 4; infrastructure 16 = compute 5 + application architecture 4 + migrations 2 + network solutions 5.",
+  "categories": [
+    {
+      "key": "az305Identity",
+      "label": "Authentication & Authorization",
+      "perTest": 5,
+      "segment": "IDN"
+    },
+    {
+      "key": "az305Governance",
+      "label": "Governance",
+      "perTest": 5,
+      "segment": "GOV"
+    },
+    {
+      "key": "az305Monitor",
+      "label": "Logging & Monitoring",
+      "perTest": 4,
+      "segment": "MON"
+    },
+    {
+      "key": "az305Relational",
+      "label": "Relational Data",
+      "perTest": 5,
+      "segment": "REL"
+    },
+    {
+      "key": "az305NonRelational",
+      "label": "Semi-structured & Unstructured Data",
+      "perTest": 4,
+      "segment": "NRL"
+    },
+    {
+      "key": "az305Integration",
+      "label": "Data Integration & Analysis",
+      "perTest": 2,
+      "segment": "INT"
+    },
+    {
+      "key": "az305Backup",
+      "label": "Backup & Disaster Recovery",
+      "perTest": 5,
+      "segment": "BDR"
+    },
+    {
+      "key": "az305HighAvail",
+      "label": "High Availability",
+      "perTest": 4,
+      "segment": "HAV"
+    },
+    {
+      "key": "az305Compute",
+      "label": "Compute Solutions",
+      "perTest": 5,
+      "segment": "CMP"
+    },
+    {
+      "key": "az305AppArch",
+      "label": "Application Architecture",
+      "perTest": 4,
+      "segment": "APP"
+    },
+    {
+      "key": "az305Migration",
+      "label": "Migrations",
+      "perTest": 2,
+      "segment": "MIG"
+    },
+    {
+      "key": "az305Network",
+      "label": "Network Solutions",
+      "perTest": 5,
+      "segment": "NET"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Identity, Governance & Monitoring",
+      "categories": [
+        "az305Identity",
+        "az305Governance",
+        "az305Monitor"
+      ]
+    },
+    {
+      "name": "Data Storage & Integration",
+      "categories": [
+        "az305Relational",
+        "az305NonRelational",
+        "az305Integration"
+      ]
+    },
+    {
+      "name": "Business Continuity",
+      "categories": [
+        "az305Backup",
+        "az305HighAvail"
+      ]
+    },
+    {
+      "name": "Compute & Application Architecture",
+      "categories": [
+        "az305Compute",
+        "az305AppArch"
+      ]
+    },
+    {
+      "name": "Networks & Migrations",
+      "categories": [
+        "az305Network",
+        "az305Migration"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AZ-305 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the four skill areas of the AZ-305 study guide, from hybrid sign-in, management groups and Log Analytics to Azure SQL tiers, Cosmos DB consistency, backup, failover groups, Functions plans, messaging, Front Door and ExpressRoute. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 design questions in the AZ-305 skill weights, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Identity, Governance & Monitoring.",
+      "Master each skill area, then test yourself.",
+      "Keep going. Every skill area you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AZ-305 exam."
+    ],
+    "sourceLine": "Based on the Microsoft AZ-305 study guide, Microsoft Learn training and Azure Architecture Center guidance. Original questions; Azure tiers, limits and SLAs change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 258,
+    "saturation": 100,
+    "lightness": 56,
+    "comment": "AZ-305 Azure Solutions Architect Expert theme (global): electric blueprint indigo"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for Microsoft Exam AZ-305 (Azure Solutions Architect Expert), the design exam after AZ-104: hybrid sign-in, managed identities and Conditional Access, management groups and Azure Policy, Log Analytics design, Azure SQL tiers, Cosmos DB consistency and storage tiers, backup, Site Recovery and failover groups, compute and messaging choices, migrations, Front Door, ExpressRoute and hub-spoke networks, weighted like the four skill areas.",
+    "org": "Microsoft · Exam AZ-305, skills measured as of April 17, 2026",
+    "group": "IT certifications",
+    "aliases": "az-305 az 305 az305 azure solutions architect expert azure solutions architect microsoft azure solutions architect designing microsoft azure infrastructure solutions azure infrastructure design azure architect exam azure architecture exam",
+    "searchCases": [
+      [
+        "az-305",
+        "GLOBAL"
+      ],
+      [
+        "azure solutions architect expert",
+        "US"
+      ],
+      [
+        "designing microsoft azure infrastructure solutions",
+        "GLOBAL"
+      ]
+    ],
+    "related": [
+      "az104",
+      "az900",
+      "ai200"
+    ]
+  },
+  "shareCard": {
+    "description": "Original AZ-305 design questions on identity, governance, monitoring, data storage, backup and high availability, compute, messaging, migrations and networks, weighted like the four skill areas."
+  },
+  "teacherLed": "an Azure architecture training program",
+  "facts": {
+    "answer": "Microsoft Exam AZ-305, Designing Microsoft Azure Infrastructure Solutions, is the exam for the Microsoft Certified: Azure Solutions Architect Expert certification. You need a score of 700 or greater to pass, and you also need the Azure Administrator Associate certification to earn the expert certification. It covers identity, governance and monitoring, data storage, business continuity, and infrastructure design. The certification is renewed with a free online assessment on Microsoft Learn.",
+    "rows": [
+      {
+        "label": "Passing score",
+        "value": "700 or greater"
+      },
+      {
+        "label": "Certification",
+        "value": "Azure Solutions Architect Expert"
+      },
+      {
+        "label": "Prerequisite",
+        "value": "Azure Administrator Associate"
+      },
+      {
+        "label": "Renewal",
+        "value": "Free online assessment on Microsoft Learn"
+      }
+    ],
+    "basedOn": "the Microsoft AZ-305 study guide (skills measured as of April 17, 2026) and the Azure Solutions Architect Expert certification page, checked December 2026",
+    "source": {
+      "name": "Microsoft Learn: Study guide for Exam AZ-305",
+      "url": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-305"
+    }
+  },
+  "landing": {
+    "title": "Free AZ-305 Practice Test 2026 - Azure Solutions Architect Expert Prep",
+    "metaDescription": "AZ-305 Azure Solutions Architect practice: 200 original design questions on identity, governance, storage, backup, high availability, compute and networks. Start free.",
+    "description": "Practice for Microsoft Exam AZ-305, Designing Microsoft Azure Infrastructure Solutions, for the Azure Solutions Architect Expert certification: 200 original design questions across the four skill areas of the study guide, from hybrid sign-in methods, managed identities, Key Vault and Conditional Access to management groups, Azure Policy and Log Analytics workspace design, Azure SQL Database tiers, elastic pools and SQL Managed Instance, blob tiers, disks and Cosmos DB consistency, Azure Backup, Site Recovery, failover groups and zone redundancy, Functions and container hosting, Service Bus, Event Hubs and Event Grid, migration tools, Front Door, Application Gateway, ExpressRoute and hub-spoke networks. Four 50-question tests in the exam's skill weights with a 70% pass line and an explanation on every question.",
+    "keywords": "AZ-305 practice test, AZ-305 practice exam, Azure Solutions Architect Expert practice questions, Designing Microsoft Azure Infrastructure Solutions exam, AZ-305 exam questions 2026, Azure architect certification, Azure solutions architect exam prep",
+    "currency": "USD",
+    "subtitle": "200 AZ-305 design questions in the exam's four skill weights. Free to start, no account needed.",
+    "featureList": [
+      "200 AZ-305 Azure Solutions Architect practice questions",
+      "4 practice tests of 50 questions with a 70% pass line",
+      "Tests weighted like the four AZ-305 skill areas",
+      "5 training sets by skill area",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by skill area, from Identity, Governance & Monitoring to Networks & Migrations. Master a skill area, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the AZ-305 study guide, with a 70% pass line to match the real 700 out of 1,000, and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the AZ-305 Study Guide",
+    "blueprintIntro": "Microsoft publishes a weight range for each of the four skill areas in the AZ-305 study guide, and the practice tests here keep that split in 50 questions. Infrastructure design carries the most, with identity, governance and monitoring next, then data storage and business continuity.",
+    "contentAreas": [
+      {
+        "name": "Design identity, governance, and monitoring solutions",
+        "weight": "25-30%"
+      },
+      {
+        "name": "Design data storage solutions",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Design business continuity solutions",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Design infrastructure solutions",
+        "weight": "30-35%"
+      }
+    ],
+    "studyHeading": "How to Pass the AZ-305 Exam",
+    "studyTips": [
+      {
+        "title": "Answer the requirement, not the feature list",
+        "body": "Most AZ-305 questions give two or three requirements, such as lowest cost, no code changes or survive a region outage, and several services that could work. Find the requirement that rules options out first, then pick the cheapest or simplest design that still meets every one."
+      },
+      {
+        "title": "Know the numbers that decide a design",
+        "body": "Learn the RPO and RTO each recovery option gives, which tiers allow zone redundancy, the Azure SQL size and latency limits, the blob tier minimum durations and the Functions plan timeouts. Check the current Microsoft Learn page, because Azure changes tiers and limits."
+      },
+      {
+        "title": "Compare the look-alike services",
+        "body": "Front Door or Traffic Manager, Application Gateway or Load Balancer, Service Bus or Event Hubs or Event Grid, SQL Database or SQL Managed Instance, Backup or Site Recovery. For each pair, learn the one condition that makes the other one wrong."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by skill area. Aim for 80% or better on all four practice tests before you book, so you have room above the 700 line. After each test, drill the questions you missed and retrain your weakest area."
+      }
+    ],
+    "faqHeading": "AZ-305 Azure Solutions Architect Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the AZ-305 exam?",
+        "a": "Microsoft's study guide says a score of 700 or greater is required to pass. The practice tests here use 70% as the pass line to match. Microsoft does not publish the number of questions for AZ-305 in its study guide, so check the exam page before you book."
+      },
+      {
+        "q": "What does the AZ-305 exam cover?",
+        "a": "The study guide, with skills measured as of April 17, 2026, has four skill areas: design identity, governance, and monitoring solutions (25-30%), design data storage solutions (20-25%), design business continuity solutions (15-20%), and design infrastructure solutions (30-35%). The practice tests here keep those weights in 50 questions."
+      },
+      {
+        "q": "Do I need AZ-104 before AZ-305?",
+        "a": "To earn the Azure Solutions Architect Expert certification you need to pass AZ-305 and to hold the Azure Administrator Associate certification, which is earned with Exam AZ-104. AZ-104 tests how you run Azure as an administrator; AZ-305 asks you to choose between designs."
+      },
+      {
+        "q": "How is AZ-305 different from AZ-104?",
+        "a": "AZ-104 asks how to configure and manage Azure resources. AZ-305 asks which design fits a set of requirements: which identity, storage, database, recovery, compute or network option meets the cost, availability, RPO and RTO targets you are given. The questions here are written at that design level."
+      },
+      {
+        "q": "How do I renew the Azure Solutions Architect Expert certification?",
+        "a": "Microsoft renews the certification through a free online renewal assessment on Microsoft Learn. Check the certification page for when your renewal window opens."
+      },
+      {
+        "q": "Are these the real AZ-305 exam questions?",
+        "a": "No. Every question here is written by Tigertest from the AZ-305 study guide, Microsoft Learn training modules, Azure Architecture Center guidance and Azure service documentation. Tigertest is not affiliated with Microsoft. Azure tiers, limits and SLAs change, so check the current Microsoft Learn pages for your design."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your Azure Solutions Architect Expert Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all four AZ-305 skill areas.",
+    "teachClass": "an Azure architecture class",
+    "teachWhat": "skill areas"
+  }
+}

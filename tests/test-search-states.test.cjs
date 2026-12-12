@@ -35,7 +35,9 @@ test("a notary search naming California or New York opens that state's version",
   }
   // No state, or a state without its own version, stays on the national test.
   assert.equal(hrefs("notary exam")[0], "/notary/dashboard");
-  assert.deepEqual(hrefs("texas notary exam"), ["/notary/dashboard"]);
+  // Texas has a notary version since Dec 2026; Florida gives no notary exam, so it has none.
+  assert.deepEqual(hrefs("texas notary exam"), ["/notary/tx/dashboard"]);
+  assert.deepEqual(hrefs("florida notary exam"), ["/notary/dashboard"]);
   assert.ok(hrefs("california").includes("/notary/ca/dashboard"));
   assert.ok(!hrefs("notary").some((h) => h.startsWith("/notary/ca") || h.startsWith("/notary/ny")));
 });

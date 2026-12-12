@@ -1305,6 +1305,1581 @@
       "heroDone": "All done. Pick an exam date from the Department of State schedule.",
       "sourceLine": "Based on the New York Department of State's Notary Public License Law booklet (September 2026). Original questions; the law can change, so check the current booklet.",
       "note": "New York Department of State exam information sheet (July to December 2026, updated 11/24/26; checked 2026-12-02): multiple choice, 1 hour, reported pass or fail, topics are the license law, general terms and the duties of a notary as set out in the Notary Public License Law booklet (September 2026). The Department publishes no category weights, question count or pass mark, so the split follows how much of the booklet each part takes: Appointment 9, Powers and Certificates 10, Oaths and Acknowledgments 9, Restrictions and Fees 9, Identification, Records and Electronic 7, Legal Terms 6 per 50. The 70% pass line is a practice target, not a published figure."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 52750,
+      "examLabel": "Arkansas Notary Public exam",
+      "fullName": "Arkansas notary public exam (Secretary of State)",
+      "questionIdPrefix": "ARNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Arkansas notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Arkansas law, 80% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Arkansas's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Arkansas Secretary of State online notary exam: 30 multiple-choice questions, 80% to pass (Notary Handbook 2025, FAQs 2024). Checked 2026-12-12."
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "idBase": 52800,
+      "examLabel": "Arizona Notary Public exam",
+      "fullName": "Arizona notary public exam (Secretary of State)",
+      "questionIdPrefix": "AZNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Arizona notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Arizona law, 80% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Arizona's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Arizona Secretary of State exam through Pearson since July 1, 2025: 45 questions, 60 minutes, open book with the built-in reference manual, 80% to pass. Checked 2026-12-12."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "idBase": 52850,
+      "examLabel": "Colorado Notary Public exam",
+      "fullName": "Colorado notary public exam (Secretary of State)",
+      "questionIdPrefix": "CONOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Colorado notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Colorado law, 70% target",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Colorado's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Colorado Secretary of State: approved training, then an online open-book exam (Notary FAQ, Rules 2.1.3 to 2.1.7). Length and pass mark not published; 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "idBase": 52900,
+      "examLabel": "Connecticut Notary Public exam",
+      "fullName": "Connecticut notary public exam (Secretary of the State)",
+      "questionIdPrefix": "CTNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Connecticut notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Connecticut law, 70% target",
+      "heroDone": "All done. Read the current Secretary of the State notary materials before your exam.",
+      "sourceLine": "63 questions were written from Connecticut's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of the State materials.",
+      "stateQuestions": 63,
+      "note": "Connecticut Secretary of the State: written exam inside the eLicense application, every question must be answered correctly (C.G.S. 3-94b, Notary Public Manual). Length not published; 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "idBase": 52950,
+      "examLabel": "Hawaii Notary Public exam",
+      "fullName": "Hawaii notary public exam (Department of the Attorney General)",
+      "questionIdPrefix": "HINOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Hawaii notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Hawaii law, 80% to pass",
+      "heroDone": "All done. Read the current Department of the Attorney General notary materials before your exam.",
+      "sourceLine": "60 questions were written from Hawaii's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Department of the Attorney General materials.",
+      "stateQuestions": 60,
+      "note": "Hawaii Department of the Attorney General: closed-book written exam, 80% to pass (HAR 5-11-32, Notary Public Manual 2026). Checked 2026-12-12."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "idBase": 53000,
+      "examLabel": "Illinois Notary Public exam",
+      "fullName": "Illinois notary public exam (Secretary of State)",
+      "questionIdPrefix": "ILNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Illinois notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Illinois law, 70% target",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Illinois's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Illinois: 3-hour course of study with an exam at its end for first and renewed commissions (5 ILCS 312/2-101.5, 14 Ill. Adm. Code 176.205). Length and pass mark not published; 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 53050,
+      "examLabel": "Indiana Notary Public exam",
+      "fullName": "Indiana notary public exam (Secretary of State)",
+      "questionIdPrefix": "INNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Indiana notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Indiana law, 80% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Indiana's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Indiana Secretary of State: education course, then an online exam of 30 questions, 80% to pass (New Notary System FAQs, IC 33-42-12-2). Checked 2026-12-12."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "idBase": 53100,
+      "examLabel": "Louisiana Notary Public exam",
+      "fullName": "Louisiana notary public exam (Secretary of State)",
+      "questionIdPrefix": "LANOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Louisiana notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Louisiana law, 70% target",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Louisiana's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Louisiana Secretary of State: written notary exam given at least twice a year (R.S. 35:191, 35:191.1). Pass mark not confirmed; 70% is a practice target. The paid study guide was not read. Checked 2026-12-12."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 53150,
+      "examLabel": "Maryland Notary Public exam",
+      "fullName": "Maryland notary public exam (Secretary of State)",
+      "questionIdPrefix": "MDNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Maryland notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Maryland law, 80% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Maryland's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Maryland: course of study and an exam of at least 20 multiple-choice questions, 80% to pass, for initial applicants (SG 18-102, COMAR 01.02.08.16). Checked 2026-12-12."
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "idBase": 53200,
+      "examLabel": "Maine Notary Public exam",
+      "fullName": "Maine notary public exam (Secretary of State)",
+      "questionIdPrefix": "MENOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Maine notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Maine law, 70% target",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Maine's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Maine Secretary of State: exam based on its course of study (4 M.R.S. 1923). Length and pass mark not published; 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "idBase": 53250,
+      "examLabel": "Missouri Notary Public exam",
+      "fullName": "Missouri notary public exam (Secretary of State)",
+      "questionIdPrefix": "MONOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Missouri notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Missouri law, 80% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Missouri's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Missouri Secretary of State exam, 80% to pass, after the handbook or training (RSMo 486.630). Checked 2026-12-12."
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "idBase": 53300,
+      "examLabel": "Montana Notary Public exam",
+      "fullName": "Montana notary public exam (Secretary of State)",
+      "questionIdPrefix": "MTNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Montana notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Montana law, 80% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Montana's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Montana Secretary of State: 4 hours of approved education, then an exam, 80% to pass (MCA 1-5-620). Checked 2026-12-12."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 53350,
+      "examLabel": "North Carolina Notary Public exam",
+      "fullName": "North Carolina notary public exam (Department of the Secretary of State)",
+      "questionIdPrefix": "NCNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and North Carolina notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus North Carolina law, 80% to pass",
+      "heroDone": "All done. Read the current Department of the Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from North Carolina's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Department of the Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "North Carolina: 6 hours of approved instruction, then a written exam, at least 80% to pass (G.S. 10B-8). Remote notary rules are not covered. Checked 2026-12-12."
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "idBase": 53400,
+      "examLabel": "Nebraska Notary Public exam",
+      "fullName": "Nebraska notary public exam (Secretary of State)",
+      "questionIdPrefix": "NENOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 85,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Nebraska notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Nebraska law, 85% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Nebraska's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Nebraska Secretary of State: online test of 20 questions, 85% to pass (433 NAC 6-006, Steps to Obtain an Initial Notary Commission). Checked 2026-12-12."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 53450,
+      "examLabel": "New Jersey Notary Public exam",
+      "fullName": "New Jersey notary public exam (State Treasurer)",
+      "questionIdPrefix": "NJNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and New Jersey notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus New Jersey law, 80% to pass",
+      "heroDone": "All done. Read the current State Treasurer notary materials before your exam.",
+      "sourceLine": "60 questions were written from New Jersey's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current State Treasurer materials.",
+      "stateQuestions": 60,
+      "note": "New Jersey State Treasurer: 6-hour course and an online open-book exam for non-attorney initial applicants; the 2022 program report gives 50 questions, 75 minutes, 80% to pass, and the exam was updated September 24, 2026. Checked 2026-12-12."
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "idBase": 53500,
+      "examLabel": "New Mexico Notary Public exam",
+      "fullName": "New Mexico notary public exam (Secretary of State)",
+      "questionIdPrefix": "NMNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 80,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and New Mexico notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus New Mexico law, 80% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from New Mexico's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "New Mexico Secretary of State: required education course with an exam, 80% to pass, through its approved provider (Training Resources page). Checked 2026-12-12."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 53550,
+      "examLabel": "Nevada Notary Public exam",
+      "fullName": "Nevada notary public exam (Secretary of State)",
+      "questionIdPrefix": "NVNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Nevada notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Nevada law, 70% target",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Nevada's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Nevada: course of at least 3 hours with an exam, for first and renewed commissions (NRS 240.018, NAC 240.270). Pass mark not confirmed; 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 53600,
+      "examLabel": "Ohio Notary Public exam",
+      "fullName": "Ohio notary public exam (Secretary of State)",
+      "questionIdPrefix": "OHNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Ohio notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Ohio law, 70% target",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Ohio's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Ohio Secretary of State: 3-hour education program with a test for initial applicants (Ohio Adm. Code 111:6-1-03, R.C. 147.021). Length and pass mark not published; 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "idBase": 53650,
+      "examLabel": "Oregon Notary Public exam",
+      "fullName": "Oregon notary public exam (Secretary of State)",
+      "questionIdPrefix": "ORNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Oregon notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Oregon law, 70% target",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Oregon's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Oregon Secretary of State: Notary Basics training and an online open-book exam (ORS 194.325); the exam form allows no more than 4 missed of 20 and may be an older version, so 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 53700,
+      "examLabel": "Pennsylvania Notary Public exam",
+      "fullName": "Pennsylvania notary public exam (Department of State)",
+      "questionIdPrefix": "PANOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 75,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Pennsylvania notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Pennsylvania law, 75% to pass",
+      "heroDone": "All done. Read the current Department of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Pennsylvania's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Department of State materials.",
+      "stateQuestions": 60,
+      "note": "Pennsylvania Department of State exam through Pearson VUE: 30 items (25 scored), 60 minutes, scaled score of 75 to pass, after 3 hours of approved education (Candidate Information Bulletin). Checked 2026-12-12."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 53750,
+      "examLabel": "Texas Notary Public exam",
+      "fullName": "Texas notary public exam (Secretary of State)",
+      "questionIdPrefix": "TXNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Texas notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Texas law, 70% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Texas's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Texas Secretary of State: required online education course since January 1, 2026, at least 70% of the questions presented (1 TAC 87.8, 87.9). Checked 2026-12-12."
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "idBase": 53800,
+      "examLabel": "Utah Notary Public exam",
+      "fullName": "Utah notary public exam (Lieutenant Governor)",
+      "questionIdPrefix": "UTNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Utah notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Utah law, 70% target",
+      "heroDone": "All done. Read the current Lieutenant Governor notary materials before your exam.",
+      "sourceLine": "60 questions were written from Utah's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Lieutenant Governor materials.",
+      "stateQuestions": 60,
+      "note": "Utah Lieutenant Governor: online test in the application; the 2022 Study Guide gives 35 questions worth 65 points, 61 points to pass. The 70% practice target is lower than that line. Checked 2026-12-12."
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "idBase": 53850,
+      "examLabel": "Vermont Notary Public exam",
+      "fullName": "Vermont notary public exam (Office of Professional Regulation)",
+      "questionIdPrefix": "VTNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Vermont notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Vermont law, 70% target",
+      "heroDone": "All done. Read the current Office of Professional Regulation notary materials before your exam.",
+      "sourceLine": "60 questions were written from Vermont's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Office of Professional Regulation materials.",
+      "stateQuestions": 60,
+      "note": "Vermont Office of Professional Regulation: jurisprudence exam in the online application (26 V.S.A. 5341). Length and pass mark not published; 70% is a practice target. Checked 2026-12-12."
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "idBase": 53900,
+      "examLabel": "Wisconsin Notary Public exam",
+      "fullName": "Wisconsin notary public exam (Department of Financial Institutions)",
+      "questionIdPrefix": "WINOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 90,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Wisconsin notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Wisconsin law, 90% to pass",
+      "heroDone": "All done. Read the current Department of Financial Institutions notary materials before your exam.",
+      "sourceLine": "60 questions were written from Wisconsin's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Department of Financial Institutions materials.",
+      "stateQuestions": 60,
+      "note": "Wisconsin Department of Financial Institutions: online course and a final exam of 30 questions, 90% to pass, for new and renewing four-year applicants. Checked 2026-12-12."
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "idBase": 53950,
+      "examLabel": "Wyoming Notary Public exam",
+      "fullName": "Wyoming notary public exam (Secretary of State)",
+      "questionIdPrefix": "WYNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "notarialActs": 14,
+        "signerIdentification": 10,
+        "journalSealRecords": 10,
+        "ethicsProhibitedActs": 10,
+        "commissionLiability": 6
+      },
+      "categoryLabels": {
+        "notarialActs": "Notarial Acts & Certificates",
+        "signerIdentification": "Identification & Signers",
+        "journalSealRecords": "Journal, Seal & Records",
+        "ethicsProhibitedActs": "Ethics & Prohibited Acts",
+        "commissionLiability": "Commission & Liability"
+      },
+      "sets": [
+        {
+          "name": "Notarial Acts & Certificates",
+          "categories": [
+            "notarialActs"
+          ]
+        },
+        {
+          "name": "Identification & Signers",
+          "categories": [
+            "signerIdentification"
+          ]
+        },
+        {
+          "name": "Journal, Seal & Records",
+          "categories": [
+            "journalSealRecords"
+          ]
+        },
+        {
+          "name": "Ethics & Prohibited Acts",
+          "categories": [
+            "ethicsProhibitedActs"
+          ]
+        },
+        {
+          "name": "Commission & Liability",
+          "categories": [
+            "commissionLiability"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets on general notary practice and Wyoming notary law, from notarial acts and identifying signers to the journal, seal, ethics and the commission. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions, general practice plus Wyoming law, 70% to pass",
+      "heroDone": "All done. Read the current Secretary of State notary materials before your exam.",
+      "sourceLine": "60 questions were written from Wyoming's own notary law and official materials; the rest are general notary questions checked against it. Original questions; the law can change, so check the current Secretary of State materials.",
+      "stateQuestions": 60,
+      "note": "Wyoming Secretary of State: 20 true/false questions on the application, at least 14 correct (70%). Checked 2026-12-12."
     }
   ],
   "cna": [
@@ -1336,7 +2911,7 @@
     {
       "code": "CA",
       "name": "California",
-      "idBase": 53400,
+      "idBase": 37500,
       "examLabel": "California CNA Written Exam",
       "fullName": "California nurse aide written (knowledge) exam",
       "total": 70,
@@ -1361,7 +2936,7 @@
     {
       "code": "GA",
       "name": "Georgia",
-      "idBase": 53450,
+      "idBase": 37550,
       "examLabel": "Georgia CNA Written Exam",
       "fullName": "Georgia nurse aide written (knowledge) exam",
       "total": 70,
@@ -1386,7 +2961,7 @@
     {
       "code": "IL",
       "name": "Illinois",
-      "idBase": 53500,
+      "idBase": 37600,
       "examLabel": "Illinois CNA Written Exam",
       "fullName": "Illinois nurse aide written (knowledge) exam",
       "total": 85,
@@ -1411,7 +2986,7 @@
     {
       "code": "MI",
       "name": "Michigan",
-      "idBase": 53550,
+      "idBase": 37650,
       "examLabel": "Michigan CNA Written Exam",
       "fullName": "Michigan nurse aide written (knowledge) exam",
       "total": 65,
@@ -1435,7 +3010,7 @@
     {
       "code": "NJ",
       "name": "New Jersey",
-      "idBase": 53600,
+      "idBase": 37700,
       "examLabel": "New Jersey CNA Written Exam",
       "fullName": "New Jersey nurse aide written (knowledge) exam",
       "total": 60,
@@ -1459,7 +3034,7 @@
     {
       "code": "NY",
       "name": "New York",
-      "idBase": 53650,
+      "idBase": 37750,
       "examLabel": "New York CNA Written Exam",
       "fullName": "New York nurse aide written (knowledge) exam",
       "total": 60,
@@ -1484,7 +3059,7 @@
     {
       "code": "NC",
       "name": "North Carolina",
-      "idBase": 53700,
+      "idBase": 37800,
       "examLabel": "North Carolina CNA Written Exam",
       "fullName": "North Carolina nurse aide written (knowledge) exam",
       "total": 70,
@@ -1509,7 +3084,7 @@
     {
       "code": "OH",
       "name": "Ohio",
-      "idBase": 53750,
+      "idBase": 37850,
       "examLabel": "Ohio CNA Written Exam",
       "fullName": "Ohio nurse aide written (knowledge) exam",
       "total": 100,
@@ -1533,7 +3108,7 @@
     {
       "code": "PA",
       "name": "Pennsylvania",
-      "idBase": 53800,
+      "idBase": 37900,
       "examLabel": "Pennsylvania CNA Written Exam",
       "fullName": "Pennsylvania nurse aide written (knowledge) exam",
       "total": 70,
@@ -1558,7 +3133,7 @@
     {
       "code": "TX",
       "name": "Texas",
-      "idBase": 53850,
+      "idBase": 37950,
       "examLabel": "Texas CNA Written Exam",
       "fullName": "Texas nurse aide written (knowledge) exam",
       "total": 60,
@@ -1583,7 +3158,7 @@
     {
       "code": "VA",
       "name": "Virginia",
-      "idBase": 53900,
+      "idBase": 38000,
       "examLabel": "Virginia CNA Written Exam",
       "fullName": "Virginia nurse aide written (knowledge) exam",
       "total": 70,
@@ -1608,7 +3183,7 @@
     {
       "code": "WA",
       "name": "Washington",
-      "idBase": 53950,
+      "idBase": 38050,
       "examLabel": "Washington CNA Written Exam",
       "fullName": "Washington nurse aide written (knowledge) exam",
       "total": 70,

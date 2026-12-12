@@ -1,0 +1,202 @@
+{
+ "_": "Topic plan for the AWS DEA-C01 bank (2026-12-12). The exam guide lists task statements and skills, not subject matter, so this plan spreads each category's pool over the services and skills the guide names. Groups follow the spec categories (1 ING, 2 TRN, 3 STO, 4 ORC, 5 OPS, 6 SEC). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "Kinesis Data Streams",
+   "group": 1,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Amazon Data Firehose",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Lambda stream processing",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Glue job bookmarks",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Glue job sizing and cost",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "file formats, compression and partitioning",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "data preparation transforms",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Redshift table design",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Redshift loading",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Redshift Spectrum",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Glue Data Catalog and crawlers",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Athena table layout",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "S3 lifecycle and versioning",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "DynamoDB TTL",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "Step Functions workflows",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Glue triggers and workflows",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "Lambda concurrency",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Athena query tuning",
+   "group": 5,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Athena result reuse",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "Athena partition maintenance",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Glue job troubleshooting",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Redshift maintenance",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "data quality rules",
+   "group": 5,
+   "target": 13,
+   "min": 11,
+   "max": 15
+  },
+  {
+   "name": "Lake Formation permissions",
+   "group": 6,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "cross-account data sharing",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "KMS keys and rotation",
+   "group": 6,
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "CloudTrail audit logging",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Macie PII discovery",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  }
+ ]
+}

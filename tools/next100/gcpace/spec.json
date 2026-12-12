@@ -1,0 +1,252 @@
+{
+  "id": "gcpace",
+  "stateCode": "GCPACE",
+  "idBase": "auto",
+  "slug": "/google-cloud-associate-cloud-engineer",
+  "landingPath": "/google-cloud-associate-cloud-engineer-practice-test",
+  "bankFile": "data/google-cloud-associate-cloud-engineer-questions.json",
+  "sourcesDir": "tools/next100/gcpace",
+  "name": "Google Cloud Associate Cloud Engineer Practice Test",
+  "shortName": "Associate Cloud Engineer",
+  "examLabel": "Google Cloud Associate Cloud Engineer exam",
+  "fullName": "Google Cloud Associate Cloud Engineer certification exam",
+  "questionIdPrefix": "GCPACE-",
+  "icon": "cloud",
+  "passPct": 70,
+  "blueprintComment": "Google Cloud Associate Cloud Engineer exam guide (the standard exam guide PDF linked from the certification page; no version or date printed; checked 2026-12-12) and certification page: 50 to 60 multiple choice and multiple select questions in 2 hours, pass or fail with no published passing score, so the practice tests use a 70% line. Sections: 1 Setting up a cloud solution environment ~20%; 2 Planning and implementing a cloud solution ~30%; 3 Ensuring the successful operation of a cloud solution ~30%; 4 Configuring access and security ~20%. Scaled to 50: 10, 15, 15, 10. Google gives no subsection weights, and sections 2 and 3 cover the same four areas (implement, then operate), so their 30 questions are split by area in proportion to the guide's task bullets: compute 2.1 and 3.1 11, storage and data 2.2 and 3.2 6, networking 2.3 and 3.3 6, tooling, monitoring and logging 2.4 and 3.4 7. Section 1 (1.1 projects and accounts, 1.2 billing) is one category of 10, section 4 (4.1 IAM, 4.2 service accounts) one of 10.",
+  "categories": [
+    {
+      "key": "aceSetup",
+      "label": "Setup: Projects, Policies & Billing",
+      "perTest": 10,
+      "segment": "SET"
+    },
+    {
+      "key": "aceCompute",
+      "label": "Compute: VMs, GKE & Cloud Run",
+      "perTest": 11,
+      "segment": "CMP"
+    },
+    {
+      "key": "aceStorage",
+      "label": "Storage & Data",
+      "perTest": 6,
+      "segment": "DAT"
+    },
+    {
+      "key": "aceNetwork",
+      "label": "Networking",
+      "perTest": 6,
+      "segment": "NET"
+    },
+    {
+      "key": "aceOps",
+      "label": "Monitoring, Logging & Tooling",
+      "perTest": 7,
+      "segment": "OPS"
+    },
+    {
+      "key": "aceAccess",
+      "label": "IAM & Service Accounts",
+      "perTest": 10,
+      "segment": "IAM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Projects, Policies & Billing",
+      "categories": [
+        "aceSetup"
+      ]
+    },
+    {
+      "name": "Compute Engine, GKE & Cloud Run",
+      "categories": [
+        "aceCompute"
+      ]
+    },
+    {
+      "name": "Storage, Data & Networking",
+      "categories": [
+        "aceStorage",
+        "aceNetwork"
+      ]
+    },
+    {
+      "name": "IAM & Service Accounts",
+      "categories": [
+        "aceAccess"
+      ]
+    },
+    {
+      "name": "Monitoring, Logging & Tooling",
+      "categories": [
+        "aceOps"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Associate Cloud Engineer progress and track every question you miss",
+    "trainingSub": "Five sets that follow the four sections of the Associate Cloud Engineer exam guide, from projects, organization policies and budgets to Compute Engine, GKE, Cloud Storage, VPC firewall rules, IAM and Cloud Logging. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the exam guide's section weights, 70% practice line",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Projects, Policies & Billing.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Associate Cloud Engineer exam."
+    ],
+    "sourceLine": "Based on the Google Cloud Associate Cloud Engineer exam guide and Google Cloud documentation. Original questions; Google Cloud features, defaults and names change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 96,
+    "saturation": 30,
+    "lightness": 12,
+    "comment": "Google Cloud Associate Cloud Engineer theme (global): deep moss green"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for the Google Cloud Associate Cloud Engineer exam: projects, organization policies and billing budgets, Compute Engine, managed instance groups, GKE and Cloud Run, Cloud Storage classes and lifecycle, VPC networks and firewall rules, Cloud Logging and Monitoring, IAM roles and service accounts, weighted like the four sections of the exam guide.",
+    "org": "Google Cloud · Associate Cloud Engineer exam guide",
+    "group": "IT certifications",
+    "aliases": "google cloud associate cloud engineer associate cloud engineer ace gcp ace gcp associate cloud engineer google ace exam gcp associate google cloud engineer gcp cloud engineer certification google cloud certification associate",
+    "searchCases": [
+      [
+        "associate cloud engineer",
+        "GLOBAL"
+      ],
+      [
+        "gcp ace",
+        "GLOBAL"
+      ],
+      [
+        "google cloud engineer",
+        "US"
+      ]
+    ],
+    "related": [
+      "gcdl",
+      "gcppca",
+      "gcppde"
+    ]
+  },
+  "shareCard": {
+    "description": "Original Associate Cloud Engineer practice questions on projects and billing, Compute Engine, GKE, Cloud Storage, VPC firewall rules, IAM and service accounts, weighted like the four exam guide sections."
+  },
+  "teacherLed": "a Google Cloud or cloud engineering course",
+  "facts": {
+    "answer": "The Google Cloud Associate Cloud Engineer exam has 50 to 60 multiple choice and multiple select questions in 2 hours. Google reports pass or fail and does not publish a passing score. The certification is valid for 3 years, has no prerequisites, and Google recommends 6 months or more of hands-on Google Cloud experience. The exam guide weights setting up a cloud solution environment about 20%, planning and implementing about 30%, operating a cloud solution about 30%, and configuring access and security about 20%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 to 60, multiple choice and multiple select"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "Pass or fail; no published cut score"
+      },
+      {
+        "label": "Delivery",
+        "value": "Online proctored or at a test center"
+      },
+      {
+        "label": "Valid for",
+        "value": "3 years"
+      }
+    ],
+    "basedOn": "the Associate Cloud Engineer certification page and standard exam guide, checked December 2026",
+    "source": {
+      "name": "Google Cloud: Associate Cloud Engineer",
+      "url": "https://cloud.google.com/certification/cloud-engineer"
+    }
+  },
+  "landing": {
+    "title": "Free Google Cloud Associate Cloud Engineer Practice Test 2026 - ACE Prep",
+    "metaDescription": "Google Cloud Associate Cloud Engineer practice: 200 original questions on projects, billing, Compute Engine, GKE, Cloud Storage, VPC, IAM and logging. Start free.",
+    "description": "Practice for the Google Cloud Associate Cloud Engineer exam: 200 original questions across the four sections of the exam guide, from projects, the resource hierarchy, organization policies, billing accounts, budgets and billing export to Compute Engine, Spot VMs, managed instance groups, snapshots, GKE and Cloud Run, Cloud Storage classes, lifecycle rules and retention, VPC networks and firewall rules, Cloud Logging, audit logs and Cloud Monitoring, IAM roles, allow and deny policies and service accounts. Four 50-question tests in the exam guide's section weights with a 70% practice line and an explanation on every question.",
+    "keywords": "Associate Cloud Engineer practice test, Google Cloud ACE practice exam, GCP Associate Cloud Engineer questions, Associate Cloud Engineer exam 2026, Google Cloud certification practice, GCP ACE exam prep, Google Cloud IAM and VPC exam questions",
+    "currency": "USD",
+    "subtitle": "200 Associate Cloud Engineer questions in the exam guide's section weights. Free to start, no account needed.",
+    "featureList": [
+      "200 Google Cloud Associate Cloud Engineer practice questions",
+      "4 practice tests of 50 questions with a 70% practice line",
+      "Tests weighted like the four exam guide sections",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Projects, Policies & Billing to Monitoring, Logging & Tooling. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Associate Cloud Engineer exam guide, with a 70% practice line (Google publishes no passing score) and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Associate Cloud Engineer Exam Guide",
+    "blueprintIntro": "Google's exam guide gives an approximate weight to each of its four sections, and the practice tests here keep that split in 50 questions. Planning and implementing a solution and keeping it running carry the most, so compute, storage, networking and monitoring make up 30 of every 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Setting up a cloud solution environment",
+        "weight": "~20%"
+      },
+      {
+        "name": "Planning and implementing a cloud solution",
+        "weight": "~30%"
+      },
+      {
+        "name": "Ensuring the successful operation of a cloud solution",
+        "weight": "~30%"
+      },
+      {
+        "name": "Configuring access and security",
+        "weight": "~20%"
+      }
+    ],
+    "studyHeading": "How to Pass the Associate Cloud Engineer Exam",
+    "studyTips": [
+      {
+        "title": "Get hands-on in a real project",
+        "body": "Google recommends six months or more of hands-on experience. Create a project, link it to billing, set a budget, launch a VM and a managed instance group, make a bucket with a lifecycle rule and a custom mode VPC with firewall rules. Doing each task once makes the scenario questions much easier."
+      },
+      {
+        "title": "Know the defaults that change an answer",
+        "body": "Many questions turn on a default or a limit: firewall rule priorities and the implied rules, storage class minimum durations, budget threshold defaults, the Spot VM termination action, service account token lifetime. Learn what each one forces you to do, and check the current docs, because Google changes them."
+      },
+      {
+        "title": "Learn who can do what",
+        "body": "IAM appears in every section. Know the basic, predefined and custom roles, how allow policies inherit down the hierarchy, how deny policies override them, which billing role links a project, and when to attach a service account rather than create a key."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, since Google does not publish its passing score. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Associate Cloud Engineer Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the Associate Cloud Engineer exam?",
+        "a": "Google does not publish a passing score. You get a pass or fail result. The practice tests here use a 70% line as a guide, and aiming for 80% or better gives you room."
+      },
+      {
+        "q": "How many questions are on the Associate Cloud Engineer exam?",
+        "a": "The standard exam has 50 to 60 multiple choice and multiple select questions, and you have 2 hours. You can take it online with a remote proctor or at a test center, in English, Japanese, Spanish or Portuguese. Check the certification page for the current fee before you book."
+      },
+      {
+        "q": "What does the Associate Cloud Engineer exam cover?",
+        "a": "The exam guide has four sections: setting up a cloud solution environment (about 20%), planning and implementing a cloud solution (about 30%), ensuring the successful operation of a cloud solution (about 30%), and configuring access and security (about 20%). It covers projects and billing, Compute Engine, GKE, Cloud Run, storage and databases, VPC networking, monitoring and logging, IAM and service accounts."
+      },
+      {
+        "q": "How long is the certification valid, and how do I renew it?",
+        "a": "The certification is valid for 3 years. Google offers a shorter renewal exam of 20 questions in 1 hour, or a renewal learning path in Google Skills, within the renewal window before it expires. The practice tests here model the full standard exam."
+      },
+      {
+        "q": "Are these the real Associate Cloud Engineer exam questions?",
+        "a": "No. Every question here is written by Tigertest from the public exam guide and Google Cloud documentation, so it covers the same tasks without copying the exam or Google's sample questions. Tigertest is not affiliated with Google Cloud. Google Cloud features and defaults change, so check the current documentation."
+      }
+    ],
+    "ctaHeading": "Ready to Become an Associate Cloud Engineer?",
+    "ctaText": "Start for free. No account required. 200 questions across all four sections of the exam guide.",
+    "teachClass": "a Google Cloud class",
+    "teachWhat": "cloud engineering tasks"
+  }
+}

@@ -1,0 +1,167 @@
+{
+ "_": "Topic plan for the gcpace bank (2026-12-12). The Associate Cloud Engineer exam guide lists tasks by section, so the topics are the products and tasks those sections name, each with the facts read for it; targets follow each category's pool in proportion to its facts. tools/fastbuild/check_facts.py --used enforces min and max questions per topic. Associate level: no caseShareMin (scenario stems are used, but the exam is not built on case studies).",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "projects and resource hierarchy",
+   "group": 1,
+   "target": 12,
+   "min": 10,
+   "max": 15
+  },
+  {
+   "name": "organization policies",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "budgets and billing export",
+   "group": 1,
+   "target": 13,
+   "min": 11,
+   "max": 16
+  },
+  {
+   "name": "billing accounts and roles",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "Compute Engine VMs and disks",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "managed instance groups and autoscaling",
+   "group": 2,
+   "target": 11,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "snapshots and images",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "GKE",
+   "group": 2,
+   "target": 10,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "Cloud Run",
+   "group": 2,
+   "target": 10,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "storage classes and lifecycle",
+   "group": 3,
+   "target": 12,
+   "min": 10,
+   "max": 15
+  },
+  {
+   "name": "bucket access and retention",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "databases and BigQuery",
+   "group": 3,
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "firewall rules",
+   "group": 3,
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "VPC networks and subnets",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "connectivity and Shared VPC",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "Cloud NAT and Private Google Access",
+   "group": 3,
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "roles and custom roles",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "allow and deny policies",
+   "group": 4,
+   "target": 14,
+   "min": 12,
+   "max": 17
+  },
+  {
+   "name": "service accounts",
+   "group": 4,
+   "target": 11,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "short-lived credentials and workload identity",
+   "group": 4,
+   "target": 10,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "log routing and storage",
+   "group": 5,
+   "target": 15,
+   "min": 13,
+   "max": 18
+  },
+  {
+   "name": "audit logs",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "Ops Agent and VM monitoring",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  }
+ ]
+}

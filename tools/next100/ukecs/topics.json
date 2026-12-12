@@ -1,5 +1,5 @@
 {
- "_": "Topic plan for ukecs (2026-12-12). The SJIB topic split gives eleven topics; this plan splits the larger ones by subject so every subject the ECS revision guide covers gets questions. check_facts.py --used enforces min and max questions per topic.",
+ "_": "Topic plan for ukecs (2026-12-12). The SJIB topic split gives eleven topics; this plan splits the larger ones by subject so every subject the ECS revision guide covers gets questions. check_facts.py --used enforces min and max questions per topic. Revised 2026-12-12 after the fact gate: 'waste paperwork' merged into 'hazardous waste' (its paperwork facts were cut; the Environmental count still holds).",
  "caseShareMin": 0,
  "topics": [
   {
@@ -143,18 +143,11 @@
    "max": 11
   },
   {
-   "name": "waste paperwork",
-   "group": 6,
-   "target": 5,
-   "min": 4,
-   "max": 6
-  },
-  {
    "name": "hazardous waste",
    "group": 6,
-   "target": 7,
-   "min": 6,
-   "max": 8
+   "target": 12,
+   "min": 12,
+   "max": 12
   }
  ]
 }

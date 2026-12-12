@@ -367,3 +367,66 @@ Research started: 2026-12-12.
   rules; marker tape depth (the revision guide wording read in the first run was ambiguous);
   the ECS revision guide section 11 (Environmental) text, so environmental facts rest on
   Environment Agency, GOV.UK and NetRegs pages.
+
+## Fact gate fix (2026-12-12)
+
+The fact gate cut 62 facts (common-sense sign and colour facts, and duties or figures that belong
+to the employer, planner, installer or regulator). They are removed from facts.py and TOPICS.
+'waste paperwork' is merged into 'hazardous waste' in topics.json (Environmental still meets its
+count). New facts were added only where a segment fell below its count, or a topic could not reach
+its minimum. Searches this fix: 10. Pages read, all fetched 2026-12-12:
+
+- HSE, "Hazard pictograms (symbols)" (GB CLP),
+  https://www.hse.gov.uk/chemical-classification/labelling-packaging/hazard-symbols-hazard-pictograms.htm
+  (page updated 2026-10-14). Gave: diamond with a red border and white background; oxidising =
+  flame over circle; gas under pressure = gas cylinder; health hazard or hazardous to the ozone
+  layer = exclamation mark; serious health hazard = health hazard symbol. Facts F020 to F023.
+- HSE, "Health and safety law: what you need to know" leaflet, https://www.hse.gov.uk/PUBNS/lawleaflet.pdf
+  (web version, 12/14). Gave the worker's duties in general terms only (follow training, take
+  reasonable care, co-operate, tell someone about serious risk). Common sense; no fact taken.
+- HSE, "What breaks am I entitled to under the working time regulations?",
+  https://www.hse.gov.uk/contact/faqs/workingtime.htm (updated 2022-08-10). Gave: uninterrupted
+  20-minute break when daily working time is more than six hours, not at the start or end of the
+  day; 11 consecutive hours rest in each 24 hours; adult one day off a week, averaged over 2 weeks;
+  young worker 30-minute break when working more than four and a half hours at a time, 12
+  uninterrupted hours rest in each 24 hours, 2 days off a week not averaged. Facts F026 to F031.
+- HSE, "Pregnant workers and new mothers: your health and safety", https://www.hse.gov.uk/mothers/worker/
+  (no date shown). Gave: tell the employer in writing when pregnant, given birth in the last 6
+  months or breastfeeding; the employer adjusts conditions only once told; where the risk cannot
+  be controlled and conditions or hours cannot be adjusted, suitable alternative work on the same
+  terms including pay, otherwise suspension on full pay. Facts F024, F025.
+- HSE, "Good handling technique", https://hse.gov.uk/msd/manual-handling/good-handling-technique.htm
+  (updated 2025-04-02). Gave: slight bending of back, hips and knees at the start of the lift is
+  preferable to fully flexing the back (stooping) or fully flexing hips and knees (deep squatting);
+  load close to the waist, heaviest side next to the body; put down, then adjust. Fact F113.
+- HSE, "Hearing protection", https://hse.gov.uk/noise/hearingprotection.htm (updated 2026-01-13).
+  Gave: worn at all times in a noisy environment; removing it for only a few minutes considerably
+  lowers the protection; protectors that reduce the level at the ear below 70 dB avoided. Fact F317.
+- HSE, "Process fire risks" (construction), https://hse.gov.uk/construction/safetytopics/processfire.htm.
+  Gave general hot work and LPG precautions only; no figures; no fact taken.
+- HSE, "Safety in gas welding, cutting and similar processes" (INDG297 rev1, published 05/12, the
+  current HSE edition served), https://www.hse.gov.uk/PUBNS/indg297.pdf. Gave: fire watch normally
+  kept for 30 minutes after hot work finishes; acetylene cylinder hot or vibrating: evacuate at once
+  and call the fire service; leak-test with a proprietary solution, never soapy water or grease or
+  oil on oxygen systems, never a naked flame; leaking hoses not repaired but may be shortened;
+  flashback arresters on both oxygen and fuel gas hoses near the regulators; never use oxygen to
+  blow dust off clothing. Facts F529 to F533 (the 30-minute figure is named to INDG297 because
+  other texts give other fire watch times).
+- Avon Fire and Rescue Service (gov.uk), "Fire extinguishers",
+  https://avonfire.gov.uk/safety/businesses/fire-safety-guidance/fire-extinguishers (updated
+  2024-02-29). Gave: water red, Class A solids; CO2 black, electrical and Class B; dry powder blue,
+  Classes A, B and C; foam cream, Classes A and B, not recommended on electrical fires; wet chemical
+  yellow, Class F cooking oil or fat fires only. Facts F534, F535.
+- Resuscitation Council UK, "2025 Adult Basic Life Support Guidelines",
+  https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines
+  (published 2025-10-27). Gave: depth at least 5 cm, not more than 6 cm; rate 100 to 120 a minute;
+  trained rescuers alternate 30 compressions with 2 rescue breaths, others give continuous
+  compressions; heel of one hand on the lower half of the sternum, other hand on top; AED as soon
+  as available. Facts F536 to F539.
+- HSE, "GS6 Avoiding danger from overhead power lines" landing page, https://www.hse.gov.uk/PUBNS/gs6.htm
+  (4th edition 2013, page updated 2021-11-09): summary only, no figures. The GS6 PDF copy returned
+  by search (a council planning file) did not open; GS6 distances are NOT used.
+- HSE, "Electricity: overhead power lines" (construction), https://hse.gov.uk/Construction/safetytopics/overhead.htm
+  (2024-10-30). Gave, beyond the first run: overhead power lines on wooden poles can be mistaken for
+  telephone wires; equipment or tools that could reach beyond the safe clearance are not taken under
+  the line. Facts F819, F820.

@@ -192,11 +192,26 @@ confirm no fact.
   fetched 2026-12-12. Signals: average CPU utilization, HTTP load balancing serving capacity,
   Cloud Monitoring metrics, and schedules; initialization period default 60 seconds (formerly
   cool-down); scale-in stabilization period default 10 minutes; autoscaling cannot be used with
-  unmanaged instance groups.
+  unmanaged instance groups. Re-read 2026-12-12: Understand autoscaler decisions,
+  https://docs.cloud.google.com/compute/docs/autoscaler/understanding-autoscaler-decisions (stored
+  copy dated 2026-11-26): when scaling in, the autoscaler sets the recommended size from peak load
+  over the stabilization period, which can look like a delay; scale-in controls add a second limit
+  and do not switch the stabilization off.
 - [CE-DISK] **Storage options / disks**, https://docs.cloud.google.com/compute/docs/disks, fetched
   2026-12-12. Regional disks replicate across two zones against zonal failure; Hyperdisk
   performance is independent of capacity while Persistent Disk performance rises with size; Local
-  SSD is physically attached and its data is lost if the VM stops for any reason.
+  SSD is physically attached. Local SSD on stop corrected 2026-12-12 (see CE-STOP): stopping from
+  the guest OS discards Local SSD data unless it is backed up first; a stop from Google Cloud
+  offers a choice to discard or preserve it, and preserving is a Preview option. The earlier line
+  "lost if the VM stops for any reason" is outdated.
+- [CE-STOP] **Stop or restart a Compute Engine instance**,
+  https://docs.cloud.google.com/compute/docs/instances/stop-start-instance, fetched 2026-12-12
+  (stored copy dated 2026-11-29). Stopping an instance from Google Cloud with Local SSD disks
+  attached gives the choice to discard or preserve their data (preserve marked Preview); stopping
+  from the guest OS discards Local SSD data unless it is first backed up to durable storage. Also
+  re-read 2026-12-12: About Local SSD disks,
+  https://docs.cloud.google.com/compute/docs/disks/local-ssd (its warning says data may be lost if
+  the instance stops; the persistence section did not load).
 - [CE-SNAP] **About disk snapshots**, https://docs.cloud.google.com/compute/docs/disks/snapshots,
   fetched 2026-12-12. First snapshot full, later ones only new or changed data; deleting a snapshot
   moves still-needed data to the next one; standard snapshots stored in multi-region or regional
@@ -234,8 +249,8 @@ confirm no fact.
 - [BILL-EXPORT] **Export Cloud Billing data to BigQuery**,
   https://docs.cloud.google.com/billing/docs/how-to/export-data-bigquery, fetched 2026-12-12.
   Export types standard usage cost, detailed usage cost (adds resource-level cost such as one VM)
-  and pricing; with a US or EU multi-region dataset the first enablement backfills from the start
-  of the previous month, a regional dataset gets no backfill, pricing data has no backfill;
+  and pricing; with a US or EU multi-region dataset the first enablement of usage cost export
+  backfills from the start of the previous month, a regional dataset gets no backfill, pricing data has no backfill;
   re-enabling or changing the destination does not backfill; dataset location cannot be changed;
   data exports throughout the day.
 
@@ -369,8 +384,15 @@ Fetch limit: the hourly web fetch limit ran out after the VPC page; work resumed
   such as Splunk receive through Pub/Sub); one inclusion filter and any number of exclusion filters
   per sink; exclusion filters do not reduce entries.write quota; sinks cannot route entries
   retroactively (copy-logs for existing entries); Cloud Storage sinks are processed hourly and may
-  take hours to start; aggregated sinks at an organization or folder, intercepting sinks override
-  lower routing but entries still reach the originating _Required sink.
+  take hours to start; aggregated sinks at an organization or folder. Intercepting sinks corrected
+  2026-12-12 (the earlier "override lower routing" was too wide): an intercepting aggregated sink
+  affects only entries that match its inclusion filter and no exclusion filter; it keeps those
+  entries from sinks in child resources except the _Required sink, and each entry still reaches the
+  _Required sink of the resource where it originated; entries that do not match are routed by the
+  originating project's own sinks; a non-intercepting sink does not change routing to other sinks.
+  Source for the correction: **Aggregated sinks overview**,
+  https://docs.cloud.google.com/logging/docs/export/aggregated_sinks_overview, fetched 2026-12-12
+  (stored copy dated 2026-12-10).
 - [LOG-STORE] **Store log entries**, https://docs.cloud.google.com/logging/docs/store-log-entries,
   fetched 2026-12-12. _Required retains 400 days, not changeable; _Default retains 30 days unless
   custom retention is set; system-created buckets cannot be deleted; a bucket's location and key
@@ -398,12 +420,20 @@ Fetch limit: the hourly web fetch limit ran out after the VPC page; work resumed
   CPU utilization and network traffic are available from VM creation without an agent; memory and
   disk space utilization need the Ops Agent (the page is inconsistent on process data, so process
   metrics are left out); VM Observability tab, default one-hour timeframe; alerting policies on CPU.
+- [PROC] **Monitor processes on VMs**, Cloud Monitoring docs,
+  https://docs.cloud.google.com/monitoring/agent/process-metrics, fetched 2026-12-12 (page last
+  updated 2026-09-18). The Ops Agent and the legacy Monitoring agent collect process metrics by
+  default on Compute Engine VMs; the page does not say whether any process data shows without an
+  agent. Process metrics stay out of the bank; the "Process count" distractor in the no-agent
+  metric item was replaced with an Apache metric (OPSAGENT: third-party integrations).
 
 ## Not used, not confirmed, left out
 
 - Not used: the other exam guide PDFs that the first search returned (a "v4.0" and a "063026"
   file name). The certification page links only the standard guide named above, so that guide is
   the outline. No Google sample questions, renewal guide content or prep-site material was used.
+- Fix round 2026-12-12: 4 searches (Local SSD stop, aggregated sinks, autoscaler
+  stabilization, process metrics); pages read are recorded above beside the facts they changed.
 - Searches: 10 of 10 used (certification page, budgets, organization policy, firewall rules,
   log routing, Ops Agent, GKE modes, Cloud Run traffic, Cloud SQL HA, BigQuery costs). The hourly
   web fetch limit stopped reading once, at 17:35 UTC; reading resumed after 18:00 UTC.

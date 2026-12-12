@@ -44,9 +44,9 @@ Q = [
      "Lifecycle rule", ["Rewriting the object", "Copying, then deleting", "Download and reupload"],
      "Changing an object's class by rewriting it counts as early deletion, but a lifecycle class change does not.",
      "F213 GCS-PRICE pricing early deletion"),
-    ("A bucket uses Autoclass. An object is not accessed for 30 days. Which class does it move to?",
+    ("A bucket uses Autoclass. A 5 MB object is not accessed for 30 days. Which class does it move to?",
      "Nearline", ["Coldline", "Archive", "Stays in Standard"],
-     "Autoclass moves an object not accessed for 30 days to Nearline. Coldline and Archive follow at 90 and 365 days if Archive is the terminal class.",
+     "Autoclass moves an object of 128 KiB or more that is not accessed for 30 days to Nearline. Coldline and Archive follow at 90 and 365 days if Archive is the terminal class; smaller objects stay in Standard.",
      "F221 GCS-AUTO autoclass"),
 
     # bucket access and retention

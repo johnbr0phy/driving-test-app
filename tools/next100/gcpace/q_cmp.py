@@ -20,9 +20,9 @@ Q = [
      "Rises with disk size", ["Set apart from size", "Same for every size", "Falls as disks grow"],
      "Persistent Disk performance rises with disk size, while Hyperdisk performance is set independently of its size.",
      "F315 CE-DISK disks"),
-    ("A VM with a Local SSD is stopped by its owner for maintenance. What happens to the Local SSD data?",
+    ("A VM with a Local SSD is shut down from inside its guest OS. What happens to the Local SSD data?",
      "Lost", ["Kept until the VM restarts", "Kept for 24 hours", "Saved to a snapshot"],
-     "Data on a Local SSD is lost if the VM stops for any reason.",
+     "Stopping a VM from its guest OS discards its Local SSD data unless the data is backed up first. A stop from Google Cloud offers a Preview option to preserve it instead.",
      "F316 CE-DISK disks"),
 
     # managed instance groups and autoscaling
@@ -66,9 +66,9 @@ Q = [
      "Name, disks and metadata", ["Name only, with fresh disks", "Disks only, with a new name", "Metadata only"],
      "A stateful MIG keeps each VM's name, attached disks and metadata when it recreates the VM.",
      "F310 CE-MIG instance groups"),
-    ("Load drops at noon. How long does the autoscaler wait before it scales in?",
+    ("With default settings and no scale-in controls, load drops at noon. How long does the autoscaler wait before it scales in?",
      "10 minutes", ["60 seconds", "2 minutes", "30 minutes"],
-     "The autoscaler waits a 10-minute stabilization period before scaling in, so it can scale back out quickly if load returns.",
+     "By default the autoscaler sizes the group for the peak load of the last 10 minutes (the stabilization period), so scaling in lags a drop in load by about 10 minutes. 60 seconds is the default initialization period.",
      "F313 CE-AS autoscaler"),
 
     # snapshots and images

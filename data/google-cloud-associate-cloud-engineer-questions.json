@@ -11,7 +11,7 @@
     "optionD": "6 to 63 characters",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A project ID must be 6 to 30 characters long. 3 to 63 characters is the range for Cloud Storage bucket names, not project IDs."
+    "explanation": "A project ID must be 6 to 30 characters long. 4 to 30 characters is the range for the project name, which can be changed later."
   },
   {
     "type": "GCPACE",
@@ -410,14 +410,14 @@
     "state": "ALL",
     "questionId": "GCPACE-SET-030",
     "category": "gcpaceSetup",
-    "question": "Billing export to BigQuery is first turned on with a US multi-region dataset. Which earlier data appears?",
+    "question": "Standard usage cost export to BigQuery is first turned on with a US multi-region dataset. Which earlier data appears?",
     "optionA": "Only new data",
     "optionB": "Last month onward",
     "optionC": "Last 7 days",
     "optionD": "Last 12 months",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "With a US or EU multi-region dataset, data from the start of the previous month is backfilled when the export is first turned on."
+    "explanation": "With a US or EU multi-region dataset, standard usage cost data from the start of the previous month is backfilled when the export is first turned on. Pricing export is never backfilled."
   },
   {
     "type": "GCPACE",
@@ -634,14 +634,14 @@
     "state": "ALL",
     "questionId": "GCPACE-CMP-006",
     "category": "gcpaceCompute",
-    "question": "A VM with a Local SSD is stopped by its owner for maintenance. What happens to the Local SSD data?",
+    "question": "A VM with a Local SSD is shut down from inside its guest OS. What happens to the Local SSD data?",
     "optionA": "Kept until the VM restarts",
     "optionB": "Lost",
     "optionC": "Kept for 24 hours",
     "optionD": "Saved to a snapshot",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Data on a Local SSD is lost if the VM stops for any reason."
+    "explanation": "Stopping a VM from its guest OS discards its Local SSD data unless the data is backed up first. A stop from Google Cloud offers a Preview option to preserve it instead."
   },
   {
     "type": "GCPACE",
@@ -788,14 +788,14 @@
     "state": "ALL",
     "questionId": "GCPACE-CMP-017",
     "category": "gcpaceCompute",
-    "question": "Load drops at noon. How long does the autoscaler wait before it scales in?",
+    "question": "With default settings and no scale-in controls, load drops at noon. How long does the autoscaler wait before it scales in?",
     "optionA": "10 minutes",
     "optionB": "60 seconds",
     "optionC": "2 minutes",
     "optionD": "30 minutes",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The autoscaler waits a 10-minute stabilization period before scaling in, so it can scale back out quickly if load returns."
+    "explanation": "By default the autoscaler sizes the group for the peak load of the last 10 minutes (the stabilization period), so scaling in lags a drop in load by about 10 minutes. 60 seconds is the default initialization period."
   },
   {
     "type": "GCPACE",
@@ -1334,14 +1334,14 @@
     "state": "ALL",
     "questionId": "GCPACE-DAT-012",
     "category": "gcpaceStorage",
-    "question": "A bucket uses Autoclass. An object is not accessed for 30 days. Which class does it move to?",
+    "question": "A bucket uses Autoclass. A 5 MB object is not accessed for 30 days. Which class does it move to?",
     "optionA": "Coldline",
     "optionB": "Archive",
     "optionC": "Stays in Standard",
     "optionD": "Nearline",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Autoclass moves an object not accessed for 30 days to Nearline. Coldline and Archive follow at 90 and 365 days if Archive is the terminal class."
+    "explanation": "Autoclass moves an object of 128 KiB or more that is not accessed for 30 days to Nearline. Coldline and Archive follow at 90 and 365 days if Archive is the terminal class; smaller objects stay in Standard."
   },
   {
     "type": "GCPACE",
@@ -2020,14 +2020,14 @@
     "state": "ALL",
     "questionId": "GCPACE-OPS-013",
     "category": "gcpaceOps",
-    "question": "An organization adds an intercepting aggregated sink. How does it affect log routing in its child projects?",
-    "optionA": "Takes it over",
-    "optionB": "Runs after their sinks",
-    "optionC": "Has no effect on it",
-    "optionD": "Deletes their sinks",
+    "question": "An organization adds an intercepting aggregated sink. What happens to child-project entries that do not match its filters?",
+    "optionA": "Routed by the project's own sinks",
+    "optionB": "Routed by the intercepting sink",
+    "optionC": "Routed by the organization's _Default sink",
+    "optionD": "Routed nowhere until it is removed",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "An intercepting aggregated sink overrides routing in the child resources. Their entries still reach each resource's own _Required sink."
+    "explanation": "An intercepting aggregated sink affects only the entries that match its filters. Entries that do not match are routed by the sinks in the project where they started."
   },
   {
     "type": "GCPACE",
@@ -2041,7 +2041,7 @@
     "optionD": "Nowhere, until it is removed",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "An intercepting aggregated sink overrides routing in child resources, but their entries still reach each resource's own _Required sink."
+    "explanation": "An intercepting aggregated sink keeps the entries that match its filters from the sinks in child resources, except the _Required sink. Each entry still reaches the _Required sink of the project it came from, which routes Admin Activity logs."
   },
   {
     "type": "GCPACE",
@@ -2192,10 +2192,10 @@
     "optionA": "CPU utilization",
     "optionB": "Memory utilization",
     "optionC": "Disk space used",
-    "optionD": "Process count",
+    "optionD": "Apache request rate",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Without an agent, Compute Engine shows a VM's CPU utilization and network traffic. Memory and disk space utilization need the Ops Agent."
+    "explanation": "Without an agent, Compute Engine shows a VM's CPU utilization and network traffic. Memory and disk space utilization need the Ops Agent, and Apache metrics need its third-party integration."
   },
   {
     "type": "GCPACE",
@@ -2692,14 +2692,14 @@
     "state": "ALL",
     "questionId": "GCPACE-IAM-033",
     "category": "gcpaceAccess",
-    "question": "A batch job needs 8-hour access tokens for one service account. What must be done?",
-    "optionA": "List it in an org policy",
-    "optionB": "Request 8 hours in the API call",
-    "optionC": "Grant Token Creator at the org",
-    "optionD": "Use a service account key",
+    "question": "A batch job needs 8-hour access tokens for one service account. What lets its tokens last that long?",
+    "optionA": "Listing it in an org policy constraint",
+    "optionB": "Granting Token Creator at the org",
+    "optionC": "Creating a user-managed key for it",
+    "optionD": "Granting Service Account User on it",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Tokens can last up to 12 hours only for service accounts listed in the iam.allowServiceAccountCredentialLifetimeExtension organization policy constraint."
+    "explanation": "Access tokens can last up to 12 hours only for service accounts listed in the iam.allowServiceAccountCredentialLifetimeExtension organization policy constraint. Token Creator and Service Account User grant access, not a longer lifetime."
   },
   {
     "type": "GCPACE",

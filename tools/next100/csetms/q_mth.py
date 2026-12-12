@@ -9,7 +9,7 @@ Q = [
      "A number is divisible by 6 when it is divisible by both 2 and 3. 534 is even and its digits sum to 12. 543 sums to 12 but is odd.",
      "F331 OpenStax Prealgebra 2 key concepts"),
     ("When testing whether a number is prime by dividing by primes in order, when can you stop?",
-     "When the quotient is less than the divisor", ["When the divisor reaches half the number", "After dividing by 2, 3 and 5 only", "When the quotient is an odd number"],
+     "When the quotient is less than the divisor", ["When the divisor passes 10", "After dividing by 2, 3 and 5 only", "When the quotient is an odd number"],
      "Divide by primes in order and stop once the quotient becomes smaller than the divisor. If no prime divided evenly, the number is prime.",
      "F332 OpenStax Prealgebra 2 key concepts"),
     ("What is 0.25 x 0.3?",

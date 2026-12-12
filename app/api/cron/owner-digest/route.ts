@@ -3,9 +3,11 @@
  * weekly question audit and that morning's source triage and watchdog.
  *
  * One email to John listing only what needs a person (buildOwnerDigest in
- * lib/ownerWatch.ts): jobs that stopped and open pull requests (new tests).
- * Question quality is never in it: the audit, source triage and exam upkeep
- * settle all of it, and the footer only counts what they did. A week with
+ * lib/ownerWatch.ts): jobs that stopped, open pull requests (new tests), and
+ * student reports the audit could not settle, which wait for John before the
+ * student is emailed (John, Dec 12 2026). Other question quality is never in
+ * it: the audit, source triage and exam upkeep settle it, and the footer only
+ * counts what they did. A week with
  * nothing still sends one line, so silence always means the digest itself
  * broke. Above that, a short "Last week" section for information only: sales,
  * variable costs and profit for the last 7 days against the 7 before, and
@@ -17,7 +19,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { CAMPAIGN_REPLY_TO, verifyCronSecret } from "@/lib/cron-email";
 import { buildOwnerDigest } from "@/lib/ownerWatch";
-import { readGscTotals, readHandledWeek, readOpenPrs, readWatchdogState } from "@/lib/server/ownerWatch";
+import { readGscTotals, readHandledWeek, readHeldReportCount, readOpenPrs, readWatchdogState } from "@/lib/server/ownerWatch";
 import { lastWeekSection } from "@/lib/server/weeklyMoney";
 import { readWeeklyMoney } from "@/lib/server/weeklyMoneyRead";
 import { sendEmail } from "@/lib/resend";
@@ -30,12 +32,13 @@ export async function GET(req: NextRequest) {
   const dry = req.nextUrl.searchParams.get("dry") === "1";
   const db = getAdminDb();
   const now = Date.now();
-  const [handled, prs, watchdog, money, gsc] = await Promise.all([
+  const [handled, prs, watchdog, money, gsc, heldReports] = await Promise.all([
     readHandledWeek(db),
     readOpenPrs(),
     readWatchdogState(db),
     readWeeklyMoney(db, now),
     readGscTotals(db),
+    readHeldReportCount(db, now),
   ]);
 
   let lastWeek: ReturnType<typeof lastWeekSection> | null = null;
@@ -45,7 +48,7 @@ export async function GET(req: NextRequest) {
     // The money section is extra: it never stops the digest.
     console.error("[owner-digest] last week section failed:", e);
   }
-  const digest = buildOwnerDigest({ now, siteUrl: SITE_URL, prs, jobs: watchdog.problems ?? [], handled, lastWeek });
+  const digest = buildOwnerDigest({ now, siteUrl: SITE_URL, prs, jobs: watchdog.problems ?? [], handled, lastWeek, heldReports });
   if (dry) {
     return NextResponse.json({ dry: true, subject: digest.subject, count: digest.count, lastWeek: digest.lastWeek, sections: digest.sections, footer: digest.footer });
   }

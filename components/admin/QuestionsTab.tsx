@@ -1,17 +1,20 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
+import { useAuth } from "@/contexts/AuthContext";
 import { CARD, ShowAllButton, TabError, TabHeader, TabLoading, fmtUpdated, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
 import type { ClosedReport, QuestionHealthPayload } from "@/lib/server/questionHealth";
 import { REPORT_REASONS } from "@/lib/questionQuality";
+import type { OwnerReplyDecision } from "@/lib/reportOutcome";
 
-// Question quality, read only. Nothing here waits for a person (John, Nov 19
-// 2026): the daily audit settles flags and student reports and fixes findings
-// in PRs that merge themselves, the source triage settles changed pages, the
-// weekly exam upkeep applies dated exam changes and yearly reviews, and every
-// student who reported a question with an email is told how it ended. This tab
-// only shows what those runs did. Data from /api/admin/questions
-// (lib/server/questionHealth.ts).
+// Question quality. The daily audit settles flags and student reports and
+// fixes findings in PRs that merge themselves, the source triage settles
+// changed pages, the weekly exam upkeep applies dated exam changes and yearly
+// reviews, and every student who reported a question with an email is told how
+// it ended. One thing waits for John (Dec 12 2026): a report the audit could
+// not settle ("Not confirmed") is held with no student email until he picks a
+// reply here ("Reports waiting for you", POST /api/admin/questions). Data from
+// /api/admin/questions (lib/server/questionHealth.ts).
 
 const REASON_LABEL: Record<string, string> = Object.fromEntries(REPORT_REASONS.map((r) => [r.value, r.label]));
 
@@ -29,8 +32,10 @@ const REPORT_OUTCOME: Record<ClosedReport["outcome"], { verdict: string; did: st
 };
 
 function replyText(r: ClosedReport): { text: string; style: string } {
-  if (r.reply === "sent") return { text: `Emailed ${r.replyAt ? fmtUpdated(r.replyAt) : ""}${r.lang !== "en" ? ` (${r.lang})` : ""}`, style: "text-green-700 dark:text-green-400" };
-  if (r.reply === "queued") return { text: "Email goes out at the next daily reply run (14:20 UTC)", style: "text-gray-700 dark:text-gray-200" };
+  if (r.reply === "sent") return { text: `Emailed ${r.replyAt ? fmtUpdated(r.replyAt) : ""}${r.lang !== "en" ? ` (${r.lang})` : ""}${r.ownerDecided ? ", your reply" : ""}`, style: "text-green-700 dark:text-green-400" };
+  if (r.reply === "held") return { text: "Held for you: no email until you pick a reply", style: "text-amber-700 dark:text-amber-300" };
+  if (r.reply === "closed") return { text: "Closed by you, no email", style: "text-gray-500 dark:text-gray-400" };
+  if (r.reply === "queued") return { text: `Email goes out at the next daily reply run (14:20 UTC)${r.ownerDecided ? ", your reply" : ""}`, style: "text-gray-700 dark:text-gray-200" };
   return { text: "Can't email: guest left no address", style: "text-gray-500 dark:text-gray-400" };
 }
 
@@ -40,6 +45,92 @@ function Row({ label, children }: { label: string; children: ReactNode }) {
       <dt className="text-gray-500 dark:text-gray-400">{label}</dt>
       <dd className="text-gray-800 dark:text-gray-100 min-w-0 break-words">{children}</dd>
     </div>
+  );
+}
+
+// John's choices for a held report. Each reply is the email the student gets
+// (lib/reportReplyCopy.ts), in the language they reported in.
+const DECISIONS: { decision: OwnerReplyDecision; label: string; confirm: string }[] = [
+  { decision: "kept", label: "Reply: kept as is", confirm: "Email the student that the question was checked and kept as it is?" },
+  { decision: "right", label: "Reply: the answer stands", confirm: "Email the student that the answer matches the official source?" },
+  { decision: "fixed", label: "Reply: fixed", confirm: "Email the student that the question was fixed? Do this only after the fix is merged." },
+  { decision: "none", label: "Close, no email", confirm: "Close this report without emailing the student?" },
+];
+
+function HeldReports({ held, onDone }: { held: ClosedReport[]; onDone: () => void }) {
+  const { user } = useAuth();
+  const [busy, setBusy] = useState<string | null>(null);
+  const [done, setDone] = useState<Record<string, string>>({});
+  const list = useTopN(held);
+
+  const decide = async (r: ClosedReport, d: (typeof DECISIONS)[number]) => {
+    if (!window.confirm(r.hasEmail || d.decision === "none" ? d.confirm : "Mark this report done? The student left no address, so no email goes out.")) return;
+    setBusy(r.id);
+    try {
+      const token = await user?.getIdToken();
+      const res = await fetch("/api/admin/questions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ id: r.id, decision: d.decision }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(body.error || `Error ${res.status}`);
+      const text = d.decision === "none" || !r.hasEmail ? "Closed, no email sent." : body.reply === "sent" || body.reply === "already" ? "Reply emailed." : "Saved. The email failed and goes out at the next daily reply run.";
+      setDone((m) => ({ ...m, [r.id]: text }));
+      onDone();
+    } catch (e) {
+      window.alert(`Could not save: ${e instanceof Error ? e.message : "try again"}`);
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  return (
+    <section className={`${CARD} border-amber-300 dark:border-amber-700`}>
+      <h2 className="font-semibold">Reports waiting for you ({held.length})</h2>
+      <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+        The audit could not settle these after 3 fix runs, so the question was kept as it is. No student has been emailed. Pick the reply they get, or close it with no email.
+        Pick &ldquo;fixed&rdquo; only once the fix is merged.
+      </p>
+      <ul className="mt-3 divide-y divide-gray-100 dark:divide-gray-800">
+        {list.shown.map((r) => (
+          <li key={r.id} className="py-3 text-sm">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span className={`inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold ${REPORT_OUTCOME.kept.style}`}>{REPORT_OUTCOME.kept.verdict}</span>
+              <span className="text-gray-500 dark:text-gray-400">
+                {r.examId} · {r.questionId} · {fmtUpdated(r.at)}
+              </span>
+            </div>
+            <dl className="mt-2 space-y-1">
+              <Row label="Student said">
+                {REASON_LABEL[r.reason] ?? r.reason}
+                {r.note && <span className="block italic text-gray-600 dark:text-gray-300">&ldquo;{r.note}&rdquo;</span>}
+              </Row>
+              <Row label="We checked">{r.checked || "No note recorded."}</Row>
+              <Row label="Reply">{r.hasEmail ? `Held${r.lang !== "en" ? ` (${r.lang})` : ""}` : "Guest left no address: nothing to send"}</Row>
+            </dl>
+            {done[r.id] ? (
+              <p className="mt-2 text-green-700 dark:text-green-400">{done[r.id]}</p>
+            ) : (
+              <div className="mt-2 flex flex-wrap gap-2">
+                {(r.hasEmail ? DECISIONS : DECISIONS.filter((d) => d.decision === "none")).map((d) => (
+                  <button
+                    key={d.decision}
+                    type="button"
+                    disabled={busy !== null}
+                    onClick={() => decide(r, d)}
+                    className="rounded-md border border-gray-300 dark:border-gray-700 px-2.5 py-1 text-xs font-medium text-gray-800 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800 disabled:opacity-50"
+                  >
+                    {r.hasEmail ? d.label : "Mark done"}
+                  </button>
+                ))}
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+      <ShowAllButton hidden={list.hidden} all={list.all} onToggle={list.toggle} />
+    </section>
   );
 }
 
@@ -59,28 +150,34 @@ export function QuestionsTab() {
   return <QuestionsView data={data} reload={reload} refreshing={refreshing} updating={updating} />;
 }
 
-function QuestionsView({ data, reload, refreshing, updating }: { data: QuestionHealthPayload; reload: () => void; refreshing: boolean; updating: boolean }) {
+function QuestionsView({ data, reload, refreshing, updating }: { data: QuestionHealthPayload; reload: (refresh?: boolean) => void; refreshing: boolean; updating: boolean }) {
   const findings = useTopN(data.findings);
   const reports = useTopN(data.reports);
   const upcoming = useTopN(data.upcoming);
   const busy = data.inProgress;
+  const held = data.held ?? [];
   const inProgress = busy.findings + busy.reports + busy.flags + busy.sources;
 
   return (
     <div className="space-y-4 sm:space-y-6">
       <TabHeader
         subtitle={data.lastAudit ? `Last audit ${fmtUpdated(data.lastAudit.at)}: ${data.lastAudit.checked} questions checked` : "No audit has run yet"}
-        onRefresh={reload}
+        onRefresh={() => reload(true)}
         refreshing={refreshing}
         updating={updating}
       />
 
       <p className="text-sm text-gray-600 dark:text-gray-300">
-        Nothing here needs you. Answer keys, student reports, changed official pages, dated exam changes and yearly reviews are all
+        {held.length > 0
+          ? `${held.length === 1 ? "1 student report needs" : `${held.length} student reports need`} you: the audit could not settle ${held.length === 1 ? "it" : "them"}, so no email goes out until you pick a reply. `
+          : "Nothing here needs you. "}
+        Answer keys, student reports, changed official pages, dated exam changes and yearly reviews are
         settled by automated runs that fix, double-check and merge their own changes. Students who left an email are told how their
         report ended.
         {inProgress > 0 && ` ${inProgress} items are being worked on now (${busy.findings} findings, ${busy.reports} reports, ${busy.flags} flags, ${busy.sources} pages).`}
       </p>
+
+      {held.length > 0 && <HeldReports held={held} onDone={() => reload(true)} />}
 
       <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
         <Tile label="Questions fixed (7 days)" value={data.week.fixed} />

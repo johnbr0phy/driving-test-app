@@ -12,10 +12,10 @@ import type { OpportunitiesPayload } from "@/lib/server/opportunities";
 export function ABTestsTab() {
   const opp = useAdminFetch<OpportunitiesPayload>("/api/admin/opportunities");
   const conv = useAdminFetch<ConversionPayload>("/api/admin/conversion");
-  const active = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview?run=apple-pay");
+  const applePay = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview?run=apple-pay");
   const preview = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview");
-  const refreshing = opp.refreshing || conv.refreshing || active.refreshing || preview.refreshing;
-  const updating = opp.updating || conv.updating || active.updating || preview.updating;
+  const refreshing = opp.refreshing || conv.refreshing || applePay.refreshing || preview.refreshing;
+  const updating = opp.updating || conv.updating || applePay.updating || preview.updating;
   const t = conv.data?.topPrepper;
 
   return (
@@ -25,19 +25,22 @@ export function ABTestsTab() {
         onRefresh={() => {
           void opp.reload(true);
           void conv.reload(true);
-          void active.reload(true);
+          void applePay.reload(true);
           void preview.reload(true);
         }}
         refreshing={refreshing}
         updating={updating}
       />
-      {active.data ? (
-        <PaywallExperimentCard report={active.data} />
-      ) : (
-        <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>
-          {active.error || "Loading the Classic vs John test..."}
+      <details className="mb-3 sm:mb-4">
+        <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
+          Classic vs John with Apple Pay (ended)
+        </summary>
+        <div className="mt-2">
+          {applePay.data ? <PaywallExperimentCard report={applePay.data} /> : (
+            <div className={`${CARD} text-sm text-gray-500`}>{applePay.error || "Loading archived results..."}</div>
+          )}
         </div>
-      )}
+      </details>
       <details className="mb-3 sm:mb-4">
         <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
           Classic vs contextual Preview (ended)

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { isInternalEmail } from "@/lib/internal";
-import { APPLE_PAY_PAYWALL_TEST_ID, PAYWALL_PREVIEW_TEST_ID } from "@/lib/paywallPreviewTestIds";
+import { APPLE_PAY_PAYWALL_TEST_ID, PAYWALL_PREVIEW_TEST_ID, paywallReportTime } from "@/lib/paywallPreviewTestIds";
 import { requireAdmin } from "@/lib/server/adminAuth";
 import { cachedAdminPayload, cachedJson, wantsRefresh } from "@/lib/server/adminCache";
 import { getInternalUids } from "@/lib/server/internalUsers";
@@ -40,7 +40,7 @@ export async function GET(request: NextRequest) {
           test,
           eligible.map(doc => ({ ...doc.data(), id: doc.id })),
           outcomes,
-          Date.now(),
+          paywallReportTime(test, Date.now()),
         );
       },
     });

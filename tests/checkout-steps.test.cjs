@@ -116,9 +116,8 @@ test('only predefined feature patterns cross the payment boundary', () => {
   assert.equal(checkoutDeviceFor('Mozilla/5.0 (Windows NT 10.0)', 0), 'desktop');
 });
 
-test('the first eligible English modal assigns once, retries failed exposure and joins the fresh checkout experiment', async () => {
+test('after the John test ended, an eligible English modal shows Classic, reports nothing and checks out without experiment fields', async () => {
   const tick = () => new Promise(resolve => setImmediate(resolve));
-  assert.equal(paywall.paywallExperimentIdForCheckout(), undefined);
   assert.equal(await paywall.openPaywallExperiment('fr'), null);
   document.cookie = 'tt-cc=GB';
   assert.equal(await paywall.openPaywallExperiment('en'), null);
@@ -132,38 +131,22 @@ test('the first eligible English modal assigns once, retries failed exposure and
   assert.equal(requests.length, 0);
 
   document.cookie = 'tt-cc=GB; tt-consent=granted';
-  response = () => new Response(null, {status: 503});
   const visit = await paywall.openPaywallExperiment('en');
-  assert.ok(['classic', 'john'].includes(visit.arm));
-  assert.equal(visit.hit, 1);
-  const id = paywall.paywallExperimentIdForCheckout();
-  assert.ok(id);
-  await tick();
-  response = () => Response.json({checkoutUrl: 'https://checkout.stripe.test/'});
+  assert.deepEqual(visit, {arm: 'classic', hit: 1});
   window.location.pathname = '/ccat/dashboard';
   assert.deepEqual(await paywall.openPaywallExperiment('en'), visit);
-  assert.deepEqual(await paywall.openPaywallExperiment('en'), visit);
   await tick();
-  const paywallTest = 'paywallJohnClassicApplePay1';
-  assert.deepEqual(requests, [{paywallTest, id, kind: 'exposed'}, {paywallTest, id, kind: 'exposed'}]);
-
-  paywall.recordPaywallFreeExit();
-  paywall.recordPaywallFreeExit();
-  await tick();
-  assert.deepEqual(requests.at(-1), {paywallTest, id, kind: 'continued'});
-  assert.equal(requests.length, 3);
+  assert.deepEqual(requests, [], 'no exposure or free-exit beacons');
+  assert.equal(paywall.recordPaywallFreeExit, undefined);
+  assert.equal(paywall.paywallExperimentIdForCheckout, undefined);
   await startCheckout(opts);
-  assert.equal(requests.at(-1).paywallPreviewId, id);
-  assert.equal(requests.at(-1).paywallTest, paywallTest);
-  assert.ok(!('paywallVariant' in requests.at(-1)));
-  assert.equal(paywall.paywallExperimentIdForCheckout('elevenplus'), undefined);
-  assert.equal(paywall.paywallExperimentIdForCheckout(undefined, '/cogat/dashboard'), undefined);
+  assert.equal(requests.at(-1).paywallTest, undefined);
+  assert.equal(requests.at(-1).paywallPreviewId, undefined);
   document.cookie = 'tt-cc=GB; tt-consent=denied';
   assert.equal(await paywall.openPaywallExperiment('en'), null);
-  assert.equal(paywall.paywallExperimentIdForCheckout(), undefined);
 });
 
-test('both halves keep their assignment across English web devices and share the return-copy schedule', async () => {
+test('both former halves now see Classic and keep the return-copy schedule across English web devices', async () => {
   const { applePayPaywallArm } = require('../lib/paywallPreviewTestIds.ts');
   const testId = 'paywallJohnClassicApplePay1';
   const gap = 10 * 60_000;
@@ -173,31 +156,28 @@ test('both halves keep their assignment across English web devices and share the
   const oldId = 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa';
   storage.set('tigertest-paywallPreview1', oldId);
   storage.set('tigertest-paywall-test', JSON.stringify({test: 'paywallJohn1', variant: 'john', seen: true, hits: 3}));
-  assert.equal(paywall.paywallExperimentIdForCheckout(), undefined);
-  await startCheckout(opts);
-  assert.equal(requests.at(-1).paywallTest, undefined);
-  assert.equal(requests.at(-1).paywallPreviewId, undefined);
-
-  const first = await paywall.openPaywallExperiment('en', 'rbt', now);
-  const freshId = paywall.paywallExperimentIdForCheckout();
-  assert.notEqual(freshId, oldId);
-  assert.deepEqual(first, {arm: applePayPaywallArm(freshId), hit: 1});
+  assert.deepEqual(await paywall.openPaywallExperiment('en', 'rbt', now), {arm: 'classic', hit: 1});
+  // The archived arm split is unchanged for reading old results.
   const arms = [...'0123456789abcdef'].map(hex => applePayPaywallArm(hex + oldId.slice(1)));
   assert.deepEqual(arms, [...Array(8).fill('classic'), ...Array(8).fill('john')]);
-  for (const [id, arm] of [['0' + oldId.slice(1), 'classic'], [oldId, 'john']]) {
+  for (const id of ['0' + oldId.slice(1), oldId]) {
     storage.set('tigertest-' + testId, JSON.stringify({id, hit: 1, hitAt: now}));
     navigator.maxTouchPoints = 5; // iPad desktop user agent.
-    assert.deepEqual(await paywall.openPaywallExperiment('en', 'ccat', now + gap), {arm, hit: 1});
-    assert.deepEqual(await paywall.openPaywallExperiment('en', 'ccat', now + gap + 1), {arm, hit: 2});
+    navigator.userAgent = 'Mozilla/5.0 (Macintosh; Intel Mac OS X)';
+    assert.deepEqual(await paywall.openPaywallExperiment('en', 'ccat', now + gap), {arm: 'classic', hit: 1});
+    assert.deepEqual(await paywall.openPaywallExperiment('en', 'ccat', now + gap + 1), {arm: 'classic', hit: 2});
     navigator.userAgent = mobileUA;
-    assert.deepEqual(await paywall.openPaywallExperiment('en', 'rbt', now + 3 * gap), {arm, hit: 3});
-    assert.deepEqual(await paywall.openPaywallExperiment('en', 'rbt', now + 4 * gap), {arm, hit: 3});
+    assert.deepEqual(await paywall.openPaywallExperiment('en', 'rbt', now + 3 * gap), {arm: 'classic', hit: 3});
+    assert.deepEqual(await paywall.openPaywallExperiment('en', 'rbt', now + 4 * gap), {arm: 'classic', hit: 3});
+    await startCheckout(opts);
+    assert.equal(requests.at(-1).paywallTest, undefined, 'a browser enrolled before the end checks out outside the test');
+    assert.equal(requests.at(-1).paywallPreviewId, undefined);
   }
-  // Flush beacons before the mocks are reset for the next test.
   await new Promise(resolve => setImmediate(resolve));
+  assert.ok(requests.every(body => !('kind' in body)), 'no experiment beacons');
 });
 
-test('two concurrent first opens share a browser ID and a closed waiting dialog never enrolls', async () => {
+test('two concurrent first opens share one visit count and a closed waiting dialog stores nothing', async () => {
   let queue = Promise.resolve();
   navigator.locks = { request(_key, _options, callback) { return queue = queue.then(callback); } };
   const controller = new AbortController();
@@ -206,10 +186,10 @@ test('two concurrent first opens share a browser ID and a closed waiting dialog 
   assert.equal(await canceled, null);
   assert.equal(storage.size, 0);
   const visits = await Promise.all([paywall.openPaywallExperiment('en'), paywall.openPaywallExperiment('en')]);
-  assert.deepEqual(visits[0], visits[1]);
-  const id = paywall.paywallExperimentIdForCheckout();
+  assert.deepEqual(visits, [{arm: 'classic', hit: 1}, {arm: 'classic', hit: 1}]);
+  assert.equal(storage.size, 1);
   await new Promise(resolve => setImmediate(resolve));
-  assert.deepEqual(requests, [{paywallTest: 'paywallJohnClassicApplePay1', id, kind: 'exposed'}]);
+  assert.deepEqual(requests, []);
   document.documentElement = { lang: 'es' };
   await startCheckout(opts);
   assert.equal(requests.at(-1).paywallTest, undefined);
@@ -241,7 +221,7 @@ test('a failed signed-in account read falls back to standard checkout after auth
   assert.equal(storage.size, 0);
 });
 
-test('an ineligible audience never gets enrolled or spoils a stored eligible assignment', async () => {
+test('an ineligible audience never stores a visit count or sends a beacon', async () => {
   const oldUA = navigator.userAgent;
   for (const [block, reset] of [
     [() => { window.location.pathname = '/admin/preview/paywall'; }, () => { window.location.pathname = '/rbt/dashboard'; }],
@@ -252,7 +232,6 @@ test('an ineligible audience never gets enrolled or spoils a stored eligible ass
   ]) {
     block();
     assert.equal(await paywall.openPaywallExperiment('en'), null);
-    assert.equal(paywall.paywallExperimentIdForCheckout(), undefined);
     reset();
   }
   assert.equal(storage.size, 0);
@@ -276,13 +255,14 @@ test('wallet preparation stays out of the funnel until the buyer opens the sheet
     returnUrl: 'https://www.tigertest.io/rbt/dashboard?session_id=cs_wallet&success=true' });
   const checkout = await prepareApplePayCheckout({ ...opts, returnPath: '/rbt/dashboard' });
   assert.equal(requests[0].checkoutMode, 'apple_pay');
-  assert.equal(requests[0].paywallTest, paywallTest);
-  assert.equal(requests[0].paywallPreviewId, id);
+  // The John test has ended: a browser enrolled before the end prepares its wallet outside it.
+  assert.equal(requests[0].paywallTest, undefined);
+  assert.equal(requests[0].paywallPreviewId, undefined);
   assert.equal(requests[0].checkoutItem, opts.itemId);
   assert.equal(checkout.isGuest, true);
   assert.equal(window.location.href, undefined);
   assert.deepEqual(events, []);
-  // A cancelled Apple Pay sheet is a click only: no begin_checkout, no experiment checkout start.
+  // A cancelled Apple Pay sheet is a click only: no begin_checkout.
   checkout.onClick();
   assert.deepEqual(events.map(e => e.name), ['checkout_click']);
   assert.equal(events[0].params.checkout_item, opts.itemId);
@@ -291,7 +271,7 @@ test('wallet preparation stays out of the funnel until the buyer opens the sheet
   checkout.onConfirm();
   assert.deepEqual(events.map(e => e.name), ['checkout_click', 'begin_checkout']);
   await new Promise(resolve => setImmediate(resolve));
-  assert.deepEqual(requests.at(-1), {paywallTest, id, kind: 'wallet_started', sessionId: 'cs_wallet'});
+  assert.equal(requests.length, 1, 'confirm records no wallet_started either');
   assert.equal(await checkout.alreadyPremium(), false, 'a guest has no account to check');
   auth.currentUser = { uid: 'another-buyer' };
   assert.equal(checkout.isCurrentBuyer(), false);

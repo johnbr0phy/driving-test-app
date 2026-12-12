@@ -1,0 +1,79 @@
+/**
+ * The one list of state families: national exams sold in state versions, one
+ * state version per row in lib/stateVariantSpecs.json. Everything that has to
+ * know the families reads this list:
+ *
+ *   lib/stateLandings.ts                 state landings, llms.txt (ids, terms, state-only)
+ *   lib/testSearch.ts                    search ("louisiana real estate")
+ *   scripts/build-state-bank-modules.ts  lib/banks/states/* and lib/banks/<bankModule>.ts
+ *
+ * tests/state-families.test.cjs checks that every family here has a row template
+ * in lib/exams.ts, its seven app/<slug>/[state]/ route files, its landing route
+ * app/<landingPath>/[state]/page.tsx, and (if it is built by
+ * tools/statefamily/build.py) the same bank stem there.
+ *
+ * Order matters: search tries the patterns in this order.
+ */
+export interface StateFamilyEntry {
+  /** The family's ExamId: the national exam the state versions belong to. */
+  id: string;
+  /** True when a state's exam tests only state law (notary): no national items, no full-length form. */
+  stateOnly: boolean;
+  /** Built state banks are data/<bankStem>-<st>-questions.json. */
+  bankStem: string;
+  /** lib/banks/<bankModule>.ts imports every state of the family. */
+  bankModule: string;
+  /** The family's name in that module's header comment. */
+  bankLabel: string;
+  /** What people call the exam, for landings: "California real estate exam". */
+  terms: { exam: string; title: string; licence: string };
+  /** Search words that mean this family. */
+  searchPattern: RegExp;
+}
+
+export const STATE_FAMILY_REGISTRY = [
+  {
+    id: "realestate",
+    stateOnly: false,
+    bankStem: "real-estate",
+    bankModule: "realEstateStates",
+    bankLabel: "real estate",
+    terms: { exam: "real estate exam", title: "Real Estate Practice Exam", licence: "real estate license" },
+    searchPattern: /\breal ?est\w*|\brealtor\b|\bdre\b/,
+  },
+  {
+    id: "insurance",
+    stateOnly: false,
+    bankStem: "life-health",
+    bankModule: "lifeHealthStates",
+    bankLabel: "insurance",
+    terms: { exam: "life and health insurance exam", title: "Life & Health Insurance Practice Exam", licence: "life and health insurance license" },
+    searchPattern: /\binsurance\b|\blife (and |& )?health\b/,
+  },
+  {
+    id: "pnc",
+    stateOnly: false,
+    bankStem: "property-casualty",
+    bankModule: "propertyCasualtyStates",
+    bankLabel: "property and casualty",
+    terms: { exam: "property and casualty insurance exam", title: "Property & Casualty Practice Exam", licence: "property and casualty insurance license" },
+    searchPattern: /\bproperty\b.*\bcasualty\b|\bp ?& ?c\b|\bcasualty\b|\binsurance\b/,
+  },
+  {
+    id: "notary",
+    stateOnly: true,
+    bankStem: "notary",
+    bankModule: "notaryStates",
+    bankLabel: "notary",
+    terms: { exam: "notary exam", title: "Notary Practice Test", licence: "notary commission" },
+    searchPattern: /\bnotar\w*/,
+  },
+] as const satisfies readonly StateFamilyEntry[];
+
+export type StateFamily = (typeof STATE_FAMILY_REGISTRY)[number]["id"];
+
+export const STATE_FAMILIES: readonly StateFamily[] = STATE_FAMILY_REGISTRY.map((f) => f.id);
+
+export function stateFamilyEntry(id: string): StateFamilyEntry | undefined {
+  return STATE_FAMILY_REGISTRY.find((f) => f.id === id);
+}

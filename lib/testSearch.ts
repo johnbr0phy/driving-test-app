@@ -1,5 +1,6 @@
 import { SEARCH_LEADS, TEST_CATALOG, TestCatalogEntry, haystack, searchAliases } from "./testCatalog";
 import { EXAM_VARIANTS } from "./exams";
+import { STATE_FAMILY_REGISTRY } from "./stateFamilies";
 import { regionOfTest, Region, TestRegion } from "./region";
 import { states } from "@/data/states";
 import { HSPT_SCHOOLS } from "./hsptSchools";
@@ -292,14 +293,9 @@ function correctDrivingTypos(terms: string[]): string | null {
   return fixed.join(" ");
 }
 
-// Families sold by state. Each test's state versions live outside the catalog
-// (EXAM_VARIANTS), so a search has to name them to reach them.
-const STATE_FAMILIES: { id: string; pattern: RegExp }[] = [
-  { id: "realestate", pattern: /\breal ?est\w*|\brealtor\b|\bdre\b/ },
-  { id: "insurance", pattern: /\binsurance\b|\blife (and |& )?health\b/ },
-  { id: "pnc", pattern: /\bproperty\b.*\bcasualty\b|\bp ?& ?c\b|\bcasualty\b|\binsurance\b/ },
-  { id: "notary", pattern: /\bnotar\w*/ },
-];
+// Families sold by state (lib/stateFamilies.ts). Each test's state versions live
+// outside the catalog (EXAM_VARIANTS), so a search has to name them to reach them.
+const STATE_FAMILIES: { id: string; pattern: RegExp }[] = STATE_FAMILY_REGISTRY.map((f) => ({ id: f.id, pattern: f.searchPattern }));
 const INSURANCE_FAMILIES = new Set(["insurance", "pnc"]);
 
 /** Which state-sold families the query is about, however long the sentence around it. */

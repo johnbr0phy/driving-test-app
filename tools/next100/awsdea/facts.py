@@ -9,7 +9,6 @@ FACTS = [
     ("F006", "ING", "number", "A Kinesis stream in provisioned or standard mode can have up to 20 registered enhanced fan-out consumers.", "KDS-LIMITS"),
     ("F007", "ING", "number", "One PutRecords call can write up to 500 records to a Kinesis stream.", "KDS-LIMITS"),
     ("F008", "ING", "rule", "On-demand Kinesis streams absorb up to double the previous 30-day write peak, and can throttle if traffic more than doubles within 15 minutes.", "KDS-MODE"),
-    ("F010", "ING", "number", "A Kinesis stream can switch between on-demand and provisioned capacity mode twice in any 24 hours.", "KDS-MODE"),
     ("F011", "ING", "rule", "Kinesis keeps records in order within a shard, so records that must stay in order need the same partition key.", "KDS-INTRO; LAM-KIN"),
     ("F012", "ING", "rule", "Firehose record format conversion turns JSON records into Apache Parquet or ORC using a schema from an AWS Glue Data Catalog table.", "FH-FORMAT"),
     ("F013", "ING", "condition", "Firehose record format conversion works only when the destination is Amazon S3.", "FH-FORMAT"),
@@ -37,7 +36,6 @@ FACTS = [
     ("F046", "TRN", "number", "One AWS Glue DPU provides 4 vCPU and 16 GB of memory.", "GLUE-JOB"),
     ("F047", "TRN", "condition", "The Glue G.025X worker type is meant only for low-volume streaming jobs.", "GLUE-JOB"),
     ("F048", "TRN", "condition", "The Glue Flex execution class lowers cost for non-urgent jobs such as tests and one-time loads, and is not for time-sensitive jobs.", "GLUE-JOB"),
-    ("F049", "TRN", "rule", "Glue 2.0 and later jobs are sized by worker type and number of workers, not by maximum capacity.", "GLUE-JOB"),
     ("F050", "TRN", "rule", "Gzip-compressed files cannot be split for parallel reading, but bzip2-compressed files can.", "GLUE-WP; ATH-DATA"),
     ("F051", "TRN", "number", "AWS Glue guidance targets output files of about 128 MB to 1 GB each.", "GLUE-WP"),
     ("F052", "TRN", "rule", "In AWS Glue, Snappy is the default compression for Parquet output and ZLIB for ORC output.", "GLUE-WP"),
@@ -64,7 +62,6 @@ FACTS = [
     ("F082", "ORC", "rule", "Provisioned concurrency keeps Lambda environments initialized to avoid cold starts, costs extra and cannot exceed reserved concurrency.", "LAM-CONC"),
     ("F083", "ORC", "number", "Lambda always leaves 100 units of account concurrency unreserved for functions without reserved concurrency.", "LAM-CONC"),
     ("F084", "ORC", "rule", "A Lambda function's concurrency equals its average requests per second times its average duration in seconds.", "LAM-CONC"),
-    ("F085", "ORC", "rule", "A Lambda function at its reserved concurrency is throttled even when unreserved account concurrency is free.", "LAM-CONC"),
 
     # STO: data store management (domain 2)
     ("F100", "STO", "rule", "For a Redshift COPY from many files, the number of files should be a multiple of the number of slices in the cluster.", "RS-FILES"),
@@ -110,7 +107,6 @@ FACTS = [
     ("F165", "OPS", "rule", "Athena bills by bytes scanned as stored, so compressed and columnar files lower the cost of a query.", "ATH-DATA"),
     ("F166", "OPS", "number", "Athena guidance keeps the Parquet row group default of 128 MB and the ORC stripe default of 64 MB rather than lowering them.", "ATH-DATA"),
     ("F167", "OPS", "number", "Amazon S3 returns at most 1,000 objects per list call, so many small files slow Athena planning.", "ATH-DATA"),
-    ("F168", "OPS", "number", "Amazon S3 can return SlowDown errors above about 5,500 requests per second on one prefix.", "ATH-DATA"),
     ("F169", "OPS", "number", "Athena query result reuse has a default maximum age of 60 minutes and can be set up to 7 days.", "ATH-REUSE"),
     ("F170", "OPS", "condition", "Athena reuses query results only within the same workgroup, and not for tables in Lake Formation registered locations.", "ATH-REUSE"),
     ("F171", "OPS", "rule", "Within the maximum age, Athena result reuse does not check whether the source data has changed.", "ATH-REUSE"),
@@ -181,7 +177,6 @@ FACTS = [
     ("F221", "SEC", "rule", "KMS grants give a principal or AWS service temporary use of a key, such as for one job, without editing the key policy.", "KMS-ACCESS"),
     ("F222", "SEC", "rule", "CloudTrail trails log management events by default, but data events such as S3 GetObject and Lambda Invoke only when configured.", "CT-CONCEPTS"),
     ("F223", "SEC", "number", "CloudTrail event history shows the last 90 days of management events in a Region with no trail and no charge.", "CT-HISTORY"),
-    ("F224", "SEC", "rule", "CloudTrail event history does not show data events, so a record of S3 object reads needs a trail or event data store logging data events.", "CT-HISTORY; CT-CONCEPTS"),
     ("F225", "SEC", "rule", "CloudTrail Lake event data stores can be queried across attributes, Regions and an organization's accounts, unlike event history.", "CT-HISTORY"),
     ("F227", "SEC", "rule", "Amazon Macie analyzes objects in S3 general purpose buckets only, so RDS or DynamoDB data must be exported to S3 first.", "MACIE-DISC"),
     ("F228", "SEC", "rule", "Macie automated sensitive data discovery samples representative objects daily, while a discovery job analyzes chosen buckets once or on a schedule.", "MACIE-DISC"),
@@ -191,16 +186,16 @@ FACTS = [
 
 TOPICS = {}
 _T = {
-    "Kinesis Data Streams": ["F001", "F003", "F004", "F005", "F006", "F007", "F008", "F010", "F011"],
+    "Kinesis Data Streams": ["F001", "F003", "F004", "F005", "F006", "F007", "F008", "F011"],
     "Amazon Data Firehose": ["F012", "F013", "F014", "F015", "F016", "F017", "F018", "F019"],
     "Lambda stream processing": ["F020", "F021", "F022", "F023", "F024", "F025", "F026"],
     "Glue job bookmarks": ["F040", "F041", "F042", "F043", "F044", "F045"],
-    "Glue job sizing and cost": ["F046", "F047", "F048", "F049"],
+    "Glue job sizing and cost": ["F046", "F047", "F048"],
     "file formats, compression and partitioning": ["F050", "F051", "F052", "F053", "F054", "F059"],
     "data preparation transforms": ["F056", "F057", "F058"],
     "Step Functions workflows": ["F070", "F071", "F072", "F073", "F074", "F075", "F076"],
     "Glue triggers and workflows": ["F077", "F078", "F079"],
-    "Lambda concurrency": ["F080", "F081", "F082", "F083", "F084", "F085"],
+    "Lambda concurrency": ["F080", "F081", "F082", "F083", "F084"],
     "Redshift table design": ["F103", "F104", "F105", "F106", "F107", "F108"],
     "Redshift loading": ["F100", "F101", "F102", "F109", "F110", "F111", "F112", "F113"],
     "Redshift Spectrum": ["F114", "F115", "F116", "F117", "F118", "F119", "F120"],
@@ -208,7 +203,7 @@ _T = {
     "Athena table layout": ["F130", "F131", "F132", "F133"],
     "S3 lifecycle and versioning": ["F135", "F136", "F137", "F138", "F139", "F140", "F141", "F142", "F143"],
     "DynamoDB TTL": ["F145", "F146", "F147", "F148", "F149", "F150"],
-    "Athena query tuning": ["F160", "F161", "F162", "F164", "F165", "F166", "F167", "F168"],
+    "Athena query tuning": ["F160", "F161", "F162", "F164", "F165", "F166", "F167"],
     "Athena result reuse": ["F169", "F170", "F171"],
     "Athena partition maintenance": ["F172", "F173", "F174", "F175", "F176", "F177", "F178"],
     "Glue job troubleshooting": ["F179", "F180", "F181", "F182", "F186"],
@@ -217,7 +212,7 @@ _T = {
     "Lake Formation permissions": ["F200", "F201", "F203", "F204", "F205", "F206", "F207"],
     "cross-account data sharing": ["F208", "F209", "F210", "F211"],
     "KMS keys and rotation": ["F212", "F213", "F214", "F215", "F216", "F217", "F218", "F219", "F220", "F221"],
-    "CloudTrail audit logging": ["F222", "F223", "F224", "F225"],
+    "CloudTrail audit logging": ["F222", "F223", "F225"],
     "Macie PII discovery": ["F227", "F228", "F229", "F230"],
 }
 for _name, _ids in _T.items():

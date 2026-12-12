@@ -119,6 +119,11 @@ confirm no fact.
   fetched 2026-12-12. IAM checks deny policies before allow policies; a denied permission is blocked
   whatever roles are granted; deny policies are inherited down the hierarchy; attached to an
   organization, folder or project; exception principals are exempt.
+- [RM-MOVE] **Move a project**, Google Cloud Resource Manager,
+  https://docs.cloud.google.com/resource-manager/docs/moving-projects-folders, fetched 2026-12-12.
+  IAM and organization policies attached directly to a project move with it; the project is also
+  affected by the policies it inherits from its parents, so after a move it inherits from the new
+  parent (F134).
 
 ## Service accounts (section 4.2)
 

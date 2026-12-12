@@ -141,6 +141,29 @@ modifier placement (Maricopa Language Lab); whose vs who's, family titles, colle
 conjunctive adverbs (UMich Sweetland); glossary vs index (ETS 1755 III.B.2); present tense for
 what happens in a story (Maricopa Language Lab). A topic plan (topics.json) now maps every fact.
 
+## Second fact gate revision (2026-12-12)
+
+The gate cut F012, F020, F021, F023, F047, F050, F063, F078, F107, F110, F116, F163, F172, F180,
+F182, F195, F200 and F202 (common sense, restatements, a mirror case, names that give the meaning).
+They were dropped, not replaced, except where RCS fell below its count (25 of 27). Two reading
+case rules were added:
+
+- Palm Beach State College, Student Learning Center, "Fact or Opinion? - Tutor Hints":
+  https://www.palmbeachstate.edu/slc/Documents/fact%20or%20opinion%20hints.pdf (fetched
+  2026-12-12; no date on the page). A fact can be proven true or false through objective
+  evidence; a false fact is still a fact. Gave F215 (an incorrect checkable claim is a false
+  statement of fact, not an opinion). Its line that predictions are opinions was not used (the
+  earlier run found predictions disputed). Tag "PBSC fact-opinion hints".
+- Australian Bureau of Statistics, "Correlation and causation" (released 2023-02-02):
+  https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/correlation-and-causation
+  (fetched 2026-12-12). A relationship between two variables does not automatically mean the
+  change in one causes the change in the other; both can be due to another factor (season drives
+  ice cream and sunscreen sales). Gave F216 for reading graphs and tables. Tag "ABS correlation
+  and causation".
+- ETS Study Companion 1755 re-read 2026-12-12 (https://www.ets.org/content/dam/ets-org/pdfs/parapro/1755.pdf):
+  I.A.6 "Determine whether information in a reading selection is presented as fact or opinion"
+  and I.A.7 "Interpret information from tables, diagrams, charts, and graphs" (copyright 2024).
+
 ## Settled content (no document needed beyond the outline)
 
 Arithmetic (order of operations, place value, fractions, percents, exponents, mean, median, mode,

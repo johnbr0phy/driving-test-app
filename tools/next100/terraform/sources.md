@@ -210,9 +210,9 @@ All fetched 2026-12-12 (stored copies dated 2026-12-07 to 2026-12-10), v1.12.x u
   multi-cloud: same workflow across providers, handles cross-cloud dependencies, fault tolerance.
 - How Terraform works with plugins: https://developer.hashicorp.com/terraform/plugin/how-terraform-works
   Core is a Go binary that reads config, manages state, builds the graph and talks to plugins over
-  RPC; providers and provisioners are separate executables; init uses the newest installed version
-  that meets the constraint; registry providers download to .terraform/providers; -upgrade
-  rechecks the registry.
+  RPC; providers and provisioners are separate executables; registry providers download to
+  .terraform/providers. (Its "newest installed version" rule for init is not used: the v1.12
+  dependency lock file page governs version selection, see source fix round below.)
 - State storage and locking: https://developer.hashicorp.com/terraform/language/v1.12.x/state/backends
   local backend default; remote backend keeps state off disk except on a failed write (then
   written locally and must be pushed by hand); state pull to stdout; state push dangerous, blocks
@@ -328,3 +328,26 @@ All fetched 2026-12-12 (stored copies dated 2026-12-07 to 2026-12-10), v1.12.x u
   fetched 2026-12-12. Gave: Consul-Terraform-Sync generates Terraform configuration when a service
   registers with Consul, for any SDN with a Terraform provider (Network Infrastructure Automation)
   (F017); Sentinel policy as code is available in Terraform Enterprise and HCP Terraform (F018).
+
+## Source fix round (re-read 2026-12-12)
+
+- Dependency lock file v1.12: https://developer.hashicorp.com/terraform/language/v1.12.x/files/dependency-lock
+  re-read 2026-12-12 (stored copy dated 2026-12-10). With a recorded selection, init always
+  re-selects that version even if a newer one is available; with none, it selects the newest
+  version matching the constraint; -upgrade disregards selections. The page never prefers an
+  installed copy. F031 now rests on this page (TFA-FUN-012).
+- Data sources v1.12: https://developer.hashicorp.com/terraform/language/v1.12.x/data-sources
+  re-read 2026-12-12. Read deferred to apply when arguments must be computed at apply, when the
+  data block depends on a managed resource configured to change, or with depends_on (TFA-CFG-001).
+- Custom conditions v1.12: https://developer.hashicorp.com/terraform/language/v1.12.x/validate
+  re-read 2026-12-12 (stored copy dated 2026-12-11). Preconditions run after generating a plan but
+  before creating the resource, data source or output; postconditions run after planning and
+  applying changes to a resource, or after reading a data source. F145 updated (TFA-CFG-035).
+- Policy enforcement: https://developer.hashicorp.com/terraform/cloud-docs/policy-enforcement
+  re-read 2026-12-12. Three frameworks: Terraform policy (needs Terraform 1.17 or later),
+  Sentinel and OPA; one framework per policy set. F266 and TFA-HCP-006 now name Terraform 1.12.
+- cloud block settings: https://developer.hashicorp.com/terraform/cli/cloud/settings
+  re-read 2026-12-12 (stored copy dated 2026-12-12). workspaces takes name or tags (not both) and
+  project; Terraform matches workspaces in the project by name or tags. No selection by workspace
+  ID is described. TFA-HCP-018 options C and D replaced (project plus name and tags alone were
+  both valid selections).

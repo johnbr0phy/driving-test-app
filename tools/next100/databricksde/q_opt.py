@@ -29,7 +29,7 @@ Q = [
  ["All tasks passed after one or more retries", "Leaf tasks failed, but other tasks passed", "Some tasks were marked Excluded"],
  "A run shows Succeeded with failures when some tasks failed but all leaf tasks succeeded.", T("F406")),
 # ---- Spark UI, memory and cluster issues ----
-("Per the Databricks Spark UI guide, a stage is skewed when its longest task time is at least what?",
+("The Databricks Spark UI guide calls a stage skewed when its longest task runs at least how long?",
  "50% above the 75th percentile",
  ["50% above the 50th percentile", "Double the 75th percentile or more", "Double the 50th percentile or more"],
  "The Spark UI guide treats a stage as skewed when its maximum task duration is 50% or more above its 75th percentile task duration.", T("F407")),

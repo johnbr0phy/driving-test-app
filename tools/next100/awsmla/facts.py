@@ -53,7 +53,7 @@ FACTS = [
     ("F111", "MOD", "rule", "Hyperband uses intermediate results to stop underperforming training jobs early and is recommended for large tuning jobs.", "SM AMT strategies; SM AMT best practices"),
     ("F112", "MOD", "condition", "Hyperband works only with iterative algorithms that publish metrics at resource levels such as epochs.", "SM AMT strategies"),
     ("F113", "MOD", "rule", "When a tuning job uses Hyperband, TrainingJobEarlyStoppingType must be set to OFF, because Hyperband has its own early stopping.", "SM AMT strategies"),
-    ("F116", "MOD", "rule", "Setting a random seed makes random search and Hyperband tuning results reproducible, while for Bayesian optimization it only improves reproducibility.", "SM AMT best practices"),
+    ("F116", "MOD", "rule", "For random search and Hyperband, setting the same random seed can give up to 100% reproducibility of the earlier hyperparameter configurations, while for Bayesian optimization it only improves reproducibility.", "SM AMT best practices"),
     ("F117", "MOD", "rule", "XGBoost CPU training is memory-bound, so general-purpose instances such as M5 are a better choice than compute-optimized instances such as C4.", "SM XGBoost"),
     ("F118", "MOD", "rule", "SageMaker AI XGBoost trains on a GPU when tree_method is set to gpu_hist, from version 1.2-2.", "SM XGBoost"),
     ("F119", "MOD", "rule", "Distributed CPU training with XGBoost uses an instance count above 1 and the ShardedByS3Key distribution, so each instance gets about 1/n of the files.", "SM XGBoost"),

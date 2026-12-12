@@ -1,7 +1,7 @@
 # Domain 3: Deployment and Orchestration of ML and AI Workflows. Every key is one fact in facts.py.
 Q = [
     # inference options
-    ("What is the largest request payload a SageMaker AI real-time endpoint accepts?",
+    ("What is the maximum size of one request sent to a SageMaker AI real-time endpoint?",
      "25 MB", ["4 MB", "1 GB", "100 MB"],
      "A real-time endpoint takes payloads up to 25 MB. Serverless takes up to 4 MB and asynchronous up to 1 GB.",
      "F200 SM inference options"),
@@ -133,10 +133,10 @@ Q = [
      "Logged, never returned to callers", ["Returned only when production fails", "Merged into the production responses", "Returned to a random share of callers"],
      "A shadow variant gets a copy of production requests, and its responses are logged but never returned to the caller.",
      "F224 SM validation; SM shadow"),
-    ("A team wants to try a new model on live SageMaker AI traffic with no effect on users. Which option fits?",
-     "Shadow variant", ["Second production variant", "Canary blue/green", "Linear blue/green"],
-     "A shadow variant receives a copy of production requests, and its responses are never returned to callers.",
-     "F224 SM validation; SM shadow"),
+    ("A request reaches an endpoint with two weighted production variants and no TargetVariant set. Which variant serves it?",
+     "A variant drawn at random by weight", ["The variant with the highest weight", "The variant listed first in the config", "The variant with the most instances"],
+     "Without TargetVariant, SageMaker AI picks a production variant at random by weight. Setting TargetVariant sends the request to a named variant instead.",
+     "F222 SM A/B testing"),
 
     # endpoint auto scaling
     ("Which auto scaling policy type does AWS recommend for most SageMaker AI endpoints?",
@@ -148,17 +148,17 @@ Q = [
      "A step scaling policy is needed to scale an endpoint out from zero active instances.",
      "F227 SM autoscaling"),
     ("How do you create a scheduled scaling action for a SageMaker AI endpoint?",
-     "AWS CLI or Auto Scaling API", ["SageMaker AI console wizard", "Endpoint configuration field", "SageMaker Studio settings"],
+     "AWS CLI or Application Auto Scaling API", ["SageMaker AI console or SageMaker Studio", "Endpoint configuration or CreateEndpoint", "CloudWatch alarm or step scaling policy"],
      "Scheduled scaling actions for an endpoint are set only with the AWS CLI or the Application Auto Scaling API.",
      "F228 SM autoscaling"),
     ("What is the default scale-in cooldown for SageMaker AI endpoint auto scaling?",
      "300 seconds", ["60 seconds", "600 seconds", "900 seconds"],
      "Endpoint auto scaling has default scale-in and scale-out cooldown periods of 300 seconds each.",
      "F229 SM autoscaling"),
-    ("An endpoint should hold about 70 invocations per instance per minute. Which AWS-recommended policy type fits?",
-     "Target tracking", ["Step scaling", "Scheduled action", "Simple scaling"],
-     "AWS recommends target tracking for most endpoints; it holds a metric such as invocations per instance near a target.",
-     "F226 SM autoscaling"),
+    ("A rolling deployment updates a SageMaker AI endpoint of 20 instances. Which batch size is allowed?",
+     "4 instances", ["12 instances", "16 instances", "20 instances"],
+     "A rolling deployment uses a batch size of 5% to 50% of the fleet's capacity, so 1 to 10 of 20 instances. Only 4 instances fits.",
+     "F216 SM rolling"),
 
     # multi-model endpoints and pipelines
     ("On a SageMaker AI multi-model endpoint, why can a rarely used model respond slowly?",

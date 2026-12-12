@@ -57,6 +57,9 @@ sample, past or commercial questions were used, in whole or reworded.
   stream stops with UnknownFieldException on a new column, the five schemaEvolutionMode values and
   defaults (addNewColumns with no schema given, none when a schema is given), _rescued_data contents,
   schema hints used only when no schema is given, partition columns not part of schema evolution.
+  Re-read 2026-12-12 (source check): Auto Loader adds _rescued_data automatically when it infers the
+  schema; with a provided schema it is included only by setting rescuedDataColumn; fields named in
+  another case than the schema go to _rescued_data.
 - Auto Loader in production.
   https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/production.md
   fetched 2026-12-12. Gave: availableNow processes files that arrived before query start; default
@@ -101,6 +104,9 @@ sample, past or commercial questions were used, in whole or reworded.
   https://docs.databricks.com/aws/en/jobs/configure-task.md
   fetched 2026-12-12. Gave: task types; default no retries; timeout applies to each retry; Timed Out
   status; duration warning threshold; disable task.
+  Re-read 2026-12-12 (source check): the retry default depends on the job configuration; for most
+  configurations no retries; continuous jobs use exponential backoff; serverless jobs auto-optimize
+  retries by default.
 - If/else condition task. https://docs.databricks.com/aws/en/jobs/tasks/if-else.md fetched 2026-12-12.
   Gave: == and != compare strings (12.0 == 12 is false), > >= < <= compare numbers; Depends on
   defaults to (true) branch; operands from task values and job parameters.
@@ -178,6 +184,8 @@ sample, past or commercial questions were used, in whole or reworded.
   fetched 2026-12-12. Gave: one distinct row filter per table and one mask per column per user, else
   error; manual filter or mask conflicts with an ABAC one on the same target; unsupported runtime fails
   closed; views check base tables as the owner.
+  Re-read 2026-12-12 (source check): users on older runtimes can read the table only when exempt
+  from the policies; on dedicated access mode, Databricks delegates enforcement to serverless compute.
 - Manually apply row filters and column masks.
   https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/manually-apply.md
   fetched 2026-12-12. Gave: ALTER TABLE SET ROW FILTER f ON (cols) and DROP ROW FILTER; ALTER COLUMN

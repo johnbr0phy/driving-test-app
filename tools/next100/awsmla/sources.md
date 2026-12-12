@@ -164,7 +164,9 @@ fetch date; recheck the page before editing a fact or a question that rests on i
   step scaling needed to scale out from zero active instances; scheduled actions from CLI or
   Application Auto Scaling API only; target tracking example InvocationsPerInstance 70 per
   instance per minute; minimum capacity at least 1; zero traffic scales in to the minimum;
-  default scale-in and scale-out cooldowns 300 seconds each.
+  default scale-in and scale-out cooldowns 300 seconds each. Re-read 2026-12-12 (stored copy
+  2026-11-30): "Scheduled scaling can be managed only from the AWS CLI or the Application Auto
+  Scaling API."
 - Multi-model endpoints
   https://docs.aws.amazon.com/sagemaker/latest/dg/multi-model-endpoints.html
   fetched 2026-12-12. Tag "SM multi-model". Gave: many models on a shared serving container
@@ -269,13 +271,16 @@ fetch date; recheck the page before editing a fact or a question that rests on i
   attribution drift; steps: data capture, baseline from the training dataset (metrics and
   suggested constraints), monitoring schedule, reports with violations and CloudWatch; data
   capture stops at high disk use (keep below 75%); single-model endpoints only, no multi-model
-  endpoints; inference pipelines monitored as a whole; tabular data only.
+  endpoints; inference pipelines monitored as a whole; tabular data only. Re-read 2026-12-12:
+  the page points to a separate Generative AI model monitoring capability for the response
+  quality of generative AI models on SageMaker AI real-time endpoints.
 - Model Monitor FAQs
   https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor-faqs.html
   fetched 2026-12-12. Tag "SM Model Monitor FAQ". Gave: baseline job writes statistics.json and
   constraints.json, constraints can be edited; data capture is asynchronous; captured data in
   S3 as JSON Lines by endpoint and variant; ground truth needs a unique id per record
-  (inferenceId, else eventId) and its S3 path date is the label date.
+  (inferenceId, else eventId) and its S3 path date is the label date. Re-read 2026-12-12 (stored
+  copy 2026-12-05): S3 data capture must be in the same Region as the monitoring schedule.
 - Online store (Feature Store)
   https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store-storage-configurations-online-store.html
   fetched 2026-12-12. Tag "FS online store". Gave: Standard is the default low-latency tier;

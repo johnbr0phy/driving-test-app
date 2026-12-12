@@ -16,37 +16,37 @@
  "blueprintComment": "ISSA names six content domains for its personal training exam (ISSA blog, How to study for a personal trainer test, 2024-12-04, checked 2026-12-12): Basic and Applied Sciences; Assessments; Program Design; Special Populations; Nutrition; Professional Practice. ISSA publishes no weights or item count. The split to 50 is Tigertest's own, weighted to the sciences, which the ISSA study post describes in most detail, and to assessments and program design: Sciences 15, Assessments 9, Program Design 10, Special Populations 5, Nutrition 7, Professional Practice 4. Pass mark 70% from the ISSA FAQ (personal training final exam).",
  "categories": [
   {
-   "key": "issaSciences",
+   "key": "issacptSciences",
    "label": "Basic & Applied Sciences",
    "perTest": 15,
    "segment": "SCI"
   },
   {
-   "key": "issaAssess",
+   "key": "issacptAssess",
    "label": "Assessments",
    "perTest": 9,
    "segment": "ASM"
   },
   {
-   "key": "issaProgram",
+   "key": "issacptProgram",
    "label": "Program Design",
    "perTest": 10,
    "segment": "PRG"
   },
   {
-   "key": "issaSpecial",
+   "key": "issacptSpecial",
    "label": "Special Populations",
    "perTest": 5,
    "segment": "SPC"
   },
   {
-   "key": "issaNutrition",
+   "key": "issacptNutrition",
    "label": "Nutrition",
    "perTest": 7,
    "segment": "NUT"
   },
   {
-   "key": "issaPractice",
+   "key": "issacptPractice",
    "label": "Professional Practice",
    "perTest": 4,
    "segment": "PRO"
@@ -56,27 +56,27 @@
   {
    "name": "Anatomy & Exercise Science",
    "categories": [
-    "issaSciences"
+    "issacptSciences"
    ]
   },
   {
    "name": "Client Assessments",
    "categories": [
-    "issaAssess"
+    "issacptAssess"
    ]
   },
   {
    "name": "Program Design & Special Populations",
    "categories": [
-    "issaProgram",
-    "issaSpecial"
+    "issacptProgram",
+    "issacptSpecial"
    ]
   },
   {
    "name": "Nutrition & Professional Practice",
    "categories": [
-    "issaNutrition",
-    "issaPractice"
+    "issacptNutrition",
+    "issacptPractice"
    ]
   }
  ],

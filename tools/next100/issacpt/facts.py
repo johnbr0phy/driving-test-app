@@ -21,7 +21,7 @@ GROUPS = [
         ("number", "Fast fibers break down ATP about twice as fast as slow fibers.", "OpenStax A&P 10.5 fiber speed"),
         ("rule", "Muscles that hold posture for long periods contain mostly SO fibers.", "OpenStax A&P 10.5 uses of SO fibers"),
         ("rule", "Most skeletal muscles contain all three fiber types, in different proportions.", "OpenStax A&P 10.5 mixed fiber types"),
-        ("condition", "SO fibers have many mitochondria and a rich capillary supply, which FG fibers lack.", "OpenStax A&P 10.5 SO fibers"),
+        ("condition", "SO fibers have many mitochondria and much myoglobin; FG fibers have few of either.", "OpenStax A&P 10.5 SO fibers"),
     ]),
     ("SCI", "muscle roles and levers", [
         None,  # F011 cut by the fact gate (r1)
@@ -101,12 +101,12 @@ GROUPS = [
         ("number", "ACSM 2026: power training keeps volume low, with repetitions times sets under 24 per exercise.", "ACSM 2026 resistance training position stand deck"),
         ("rule", "ACSM 2026: training to momentary failure did not consistently add gains for healthy adults.", "ACSM 2026 resistance training position stand deck"),
         None,  # F069 cut by the fact gate (r1)
-        ("number", "ACSM 2009: rest 1 to 2 minutes between sets for muscle hypertrophy.", "ACSM 2009 progression models position stand"),
+        ("number", "ACSM 2009: in novice and intermediate programs, rest 1 to 2 minutes between sets for muscle hypertrophy.", "ACSM 2009 progression models position stand"),
         ("number", "ACSM 2009: intermediate and advanced lifters rest 3 to 5 minutes between heavy strength or power sets.", "ACSM 2009 progression models position stand"),
         ("number", "ACSM 2009: local muscular endurance training uses 40 to 60% of 1RM with rests of 90 seconds or less.", "ACSM 2009 progression models position stand"),
         ("number", "ACSM 2009: novices start with 1 to 3 sets per exercise.", "ACSM 2009 progression models position stand"),
         ("number", "ACSM 2009: novice and intermediate lifters train for hypertrophy at 70 to 85% of 1RM for 8 to 12 repetitions.", "ACSM 2009 progression models position stand"),
-        ("number", "ACSM 2009: strength training uses a moderate speed of 1 to 2 seconds for both the lifting and lowering phases.", "ACSM 2009 progression models position stand"),
+        ("number", "ACSM 2009: intermediate strength training uses a moderate speed of 1 to 2 seconds for both the lifting and lowering phases.", "ACSM 2009 progression models position stand"),
     ]),
     ("PRG", "progression and exercise order", [
         ("rule", "ACSM 2009: raise the load 2 to 10% once the client can do 1 to 2 repetitions over the target on two sessions in a row.", "ACSM 2009 progression models position stand"),

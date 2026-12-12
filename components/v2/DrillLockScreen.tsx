@@ -8,6 +8,8 @@ import { v2Routes } from "@/lib/v2/registry";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { useV2Paywall, V2Paywall } from "./V2Paywall";
+import { FocusMode } from "./FocusMode";
+import { FocusScroll } from "./FocusScroll";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { useV2Ui } from "@/lib/v2/ui";
 
@@ -29,13 +31,13 @@ export function DrillLockScreen({ exam, drill, detail, backHref }: { exam: ExamV
   const itemKey = `drill_${drill.key}`;
   const label = ui.drillItemLabel(drill.name);
   return (
-    <div className="v2-focus">
+    <FocusMode className="v2-focus">
       <div className="v2-safe-top shrink-0 bg-white dark:bg-gray-900 px-3 pb-2">
         <Link href={backHref ?? routes.dashboard} className="v2-tap -ml-1 flex w-10 items-center justify-center rounded-full text-gray-500 dark:text-gray-400" aria-label={allUi.common.back}>
           <X className="h-5 w-5" />
         </Link>
       </div>
-      <div className="v2-scroll">
+      <FocusScroll>
         <div className="mx-auto max-w-md px-6 py-8 text-center">
           <Image src={getTigerAsset(exam.id, 1)} alt="" width={112} height={112} className="mx-auto h-28 w-28 object-contain" />
           <h1 className="mt-3 flex items-center justify-center gap-2 text-xl font-bold text-gray-900 dark:text-gray-50">
@@ -53,8 +55,8 @@ export function DrillLockScreen({ exam, drill, detail, backHref }: { exam: ExamV
           </button>
           <Link href={routes.dashboard} className="mt-3 block text-sm font-semibold text-gray-500 dark:text-gray-400">{ui.backToDashboardLink}</Link>
         </div>
-      </div>
+      </FocusScroll>
       <V2Paywall exam={exam} {...paywall.modalProps} />
-    </div>
+    </FocusMode>
   );
 }

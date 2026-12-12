@@ -1,6 +1,7 @@
 "use client";
 
 import { FocusMode } from "./FocusMode";
+import { FocusScroll } from "./FocusScroll";
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -212,7 +213,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
     return (
       <FocusMode className="v2-focus">
         <Header title={skill.name} sub={t.basicsSub(drill.name)} closeHref={overviewHref} closeLabel={t.backToDrillAria} />
-        <div className="v2-scroll">
+        <FocusScroll>
           <div className="mx-auto flex max-w-2xl flex-col gap-4 px-4 py-5">
             <div className="text-xs font-semibold uppercase tracking-wider text-brand-dark">{review ? t.oneMoreLook : t.learnIt}</div>
             <h1 className="text-2xl font-bold leading-tight text-gray-900 dark:text-gray-50">{skill.name}</h1>
@@ -221,7 +222,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
             <RuleCard skill={skill} />
             <Eli5Toggle skill={skill} open={another} onOpen={() => setAnother(true)} />
           </div>
-        </div>
+        </FocusScroll>
         <div className="v2-safe-bottom shrink-0 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pt-3">
           <div className="mx-auto max-w-2xl">
             <button type="button" onClick={start} className="v2-tap w-full rounded-xl bg-brand text-base font-bold text-white">
@@ -255,7 +256,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
       <FocusMode className="v2-focus">
         {fireworks && <Fireworks duration={3000} onComplete={() => setFireworks(false)} />}
         {revisit && <Header title={skill.name} sub={t.basicsSub(drill.name)} closeHref={overviewHref} closeLabel={t.backToDrillAria} />}
-        <div className="v2-scroll">
+        <FocusScroll>
           <div className="px-4 py-6 sm:py-10">
             <AchievementCelebration
               examId={exam.id}
@@ -281,7 +282,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
               <button type="button" onClick={learnAgain} className="v2-tap rounded-xl text-sm font-semibold text-gray-600 dark:text-gray-300">{t.learnAgain}</button>
             </AchievementCelebration>
           </div>
-        </div>
+        </FocusScroll>
         <div className="v2-safe-bottom shrink-0" />
       </FocusMode>
     );
@@ -317,7 +318,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
         </div>
       </div>
 
-      <div className="v2-scroll">
+      <FocusScroll>
         <div className="mx-auto flex max-w-2xl flex-col gap-4 px-4 py-5">
           {run.retried.includes(current) && !revealed && <div className="text-xs font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-300">{t.backForAnother}</div>}
           {q.passage && <Passage text={q.passage} />}
@@ -372,7 +373,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
             </div>
           )}
         </div>
-      </div>
+      </FocusScroll>
 
       <div className="v2-safe-bottom shrink-0 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pt-3">
         <div className="mx-auto max-w-2xl">

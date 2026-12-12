@@ -52,13 +52,14 @@ function DeltaDollars({ now, prev }: { now: number; prev: number | null }) {
   );
 }
 
-function Tile({ label, value, sub, note }: { label: string; value: string; sub: React.ReactNode; note?: string | null }) {
+function Tile({ label, value, sub, note, info }: { label: string; value: string; sub: React.ReactNode; note?: string | null; info?: string | null }) {
   return (
     <div className="bg-white dark:bg-gray-900 rounded-xl border border-gray-200/80 dark:border-gray-800/80 shadow-sm p-3 sm:p-4">
       <p className="text-xs text-gray-500 dark:text-gray-400">{label}</p>
       <p className="text-xl sm:text-2xl font-semibold text-gray-900 dark:text-gray-50 tabular-nums mt-1">{value}</p>
       <p className="text-[11px] mt-1">{sub}</p>
       {note && <p className="text-[11px] mt-1 text-amber-700 dark:text-amber-400">{note}</p>}
+      {info && <p className="text-[11px] mt-1 text-gray-500 dark:text-gray-400">{info}</p>}
     </div>
   );
 }
@@ -91,6 +92,8 @@ function Scoreboard({ opp, money, moneyError }: { opp: OppResponse | null; money
         missingNow.length ? `Missing ${missingLabel(missingNow)} for some days.` : "",
         missingPrev.length ? `Earlier period missing ${missingLabel(missingPrev)}.` : "",
       ].filter(Boolean).join(" ") || null;
+  // Claude and OpenAI API use is paid by the plans' credits: shown for information, never a cost.
+  const coveredNote = c && c.cur.covered > 0 ? `Plus ${fmtDollars(c.cur.covered)} of AI API use, covered by plan credits.` : null;
 
   return (
     <section className="mb-4 sm:mb-6">
@@ -118,6 +121,7 @@ function Scoreboard({ opp, money, moneyError }: { opp: OppResponse | null; money
           value={costCur === null ? "..." : fmtDollars(costCur)}
           sub={costCur === null ? <span className="text-gray-400">{moneyError ? "not available" : "loading"}</span> : <Delta now={costCur} prev={costPrev} format={fmtDollars} lowerIsBetter />}
           note={costNote}
+          info={coveredNote}
         />
         <Tile
           label={hasFixed ? "Profit" : "Profit before fixed bills"}
@@ -135,8 +139,9 @@ function Scoreboard({ opp, money, moneyError }: { opp: OppResponse | null; money
         />
       </div>
       <p className="mt-2 text-[11px] text-gray-500 dark:text-gray-400">
-        US dollars, after refunds. Costs are Vercel, Firebase, Claude, OpenAI and Stripe fees
-        {hasFixed ? " plus the fixed bills" : "; add fixed bills on the Money page"}.{" "}
+        US dollars, after refunds. Costs are Vercel, Firebase and Stripe fees
+        {hasFixed ? " plus the fixed bills" : "; add fixed bills on the Money page"}. Claude and OpenAI API use is covered by the
+        credits that come with the plans, so it is not a cost.{" "}
         <Link href={adminHref("money")} scroll={false} className="underline underline-offset-2">Profit by week and month</Link>
       </p>
     </section>

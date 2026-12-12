@@ -6,6 +6,20 @@
 
 import { COST_SOURCES, COST_SOURCE_LABELS, type CostSource, type SourceStatus } from "@/lib/costs";
 
+// ─── Covered by credits ─────────────────────────────────────────────────────
+
+/**
+ * Sources paid for by the API credits that come with John's plans each month
+ * (John, Dec 12 2026: "we are never going to go over the free API credits that
+ * come with our plans"). Their use is still shown, marked covered, but it is
+ * not a cost: it is left out of variable costs and profit, and a day without
+ * figures never makes a period incomplete.
+ */
+export const CREDIT_COVERED: readonly CostSource[] = ["claude", "openai"];
+export const isCovered = (s: CostSource) => CREDIT_COVERED.includes(s);
+/** The sources that count as costs. */
+export const PAID_SOURCES: readonly CostSource[] = COST_SOURCES.filter((s) => !isCovered(s));
+
 // ─── Fixed bills ────────────────────────────────────────────────────────────
 
 /** A bill that costs the same every month (Resend, the domain...), stored in adminSettings/fixedCosts. */
@@ -181,12 +195,16 @@ export function moneyFrom(today: string, weeks = 12, months = 6): string {
 export interface ProfitRow extends Period {
   revenue: number;
   purchases: number;
+  /** Every source's figures, covered ones included, for showing. */
   costs: Record<CostSource, number>;
+  /** Paid sources only: covered AI use is not a cost. */
   variable: number;
+  /** API use the plan credits paid for (CREDIT_COVERED), as recorded; not in profit. */
+  covered: number;
   fixed: number;
   /** revenue - variable - fixed. With no fixed bills entered it is profit before fixed bills. */
   profit: number;
-  /** Sources with no figures for some of the period's days (or the period reaches before the data). */
+  /** Paid sources with no figures for some of the period's days (or the period reaches before the data). */
   missing: CostSource[];
 }
 
@@ -215,7 +233,8 @@ export function profitRow(p: Period, data: MoneyData, fixedCosts: FixedCost[]): 
     costs.claude = data.claudeMonths[p.key];
     missing.delete("claude");
   }
-  const variable = COST_SOURCES.reduce((n, s) => n + costs[s], 0);
+  const variable = PAID_SOURCES.reduce((n, s) => n + costs[s], 0);
+  const covered = CREDIT_COVERED.reduce((n, s) => n + costs[s], 0);
   const fixedCents = Math.round(fixed);
   return {
     ...p,
@@ -223,9 +242,10 @@ export function profitRow(p: Period, data: MoneyData, fixedCosts: FixedCost[]): 
     purchases,
     costs,
     variable,
+    covered,
     fixed: fixedCents,
     profit: revenue - variable - fixedCents,
-    missing: COST_SOURCES.filter((s) => missing.has(s)),
+    missing: PAID_SOURCES.filter((s) => missing.has(s)),
   };
 }
 

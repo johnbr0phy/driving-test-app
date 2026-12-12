@@ -7,7 +7,7 @@ import {
   CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN,
 } from "@/components/admin/AdminTabParts";
 import { API_DAILY_SINCE, COST_SOURCES, COST_SOURCE_LABELS } from "@/lib/costs";
-import { missingLabel, monthPeriods, profitRow, weekPeriods, type FixedCost, type MoneyResponse, type ProfitRow } from "@/lib/money";
+import { isCovered, missingLabel, monthPeriods, profitRow, weekPeriods, type FixedCost, type MoneyResponse, type ProfitRow } from "@/lib/money";
 
 // The top of the /admin Money page: profit by week (12) and by month (6), and
 // the fixed monthly bills John enters by hand. The Conversion and Costs
@@ -36,7 +36,12 @@ function ProfitTable({ rows, hasFixed }: { rows: ProfitRow[]; hasFixed: boolean 
             <tr className={ROW}>
               <Th sticky>Period</Th>
               <Th right>Revenue</Th>
-              {COST_SOURCES.map((s) => <Th key={s} right>{COST_SOURCE_LABELS[s]}</Th>)}
+              {COST_SOURCES.map((s) => (
+                <Th key={s} right title={isCovered(s) ? "Covered by the API credits that come with the plans: shown for information, not counted in profit" : undefined}>
+                  {COST_SOURCE_LABELS[s]}
+                  {isCovered(s) && <span className="block text-[10px] font-normal">covered</span>}
+                </Th>
+              ))}
               <Th right title="Fixed monthly bills, spread evenly over each month's days">Fixed bills</Th>
               <Th right title={hasFixed ? "Revenue minus every cost" : "Revenue minus variable costs; no fixed bills entered"}>
                 {hasFixed ? "Profit" : "Profit before fixed"}
@@ -61,11 +66,17 @@ function ProfitTable({ rows, hasFixed }: { rows: ProfitRow[]; hasFixed: boolean 
                   )}
                 </td>
                 <td className="py-2 px-2 text-right tabular-nums">{fmtDollars(r.revenue)}</td>
-                {COST_SOURCES.map((s) => (
-                  <td key={s} className={`py-2 px-2 text-right tabular-nums ${r.missing.includes(s) ? "text-amber-700 dark:text-amber-400" : "text-gray-600 dark:text-gray-300"}`}>
-                    {r.missing.includes(s) && r.costs[s] === 0 ? "?" : fmtDollars(r.costs[s])}
-                  </td>
-                ))}
+                {COST_SOURCES.map((s) =>
+                  isCovered(s) ? (
+                    <td key={s} className="py-2 px-2 text-right tabular-nums text-gray-400 dark:text-gray-500" title="Covered by plan credits, not counted in profit">
+                      {fmtDollars(r.costs[s])}
+                    </td>
+                  ) : (
+                    <td key={s} className={`py-2 px-2 text-right tabular-nums ${r.missing.includes(s) ? "text-amber-700 dark:text-amber-400" : "text-gray-600 dark:text-gray-300"}`}>
+                      {r.missing.includes(s) && r.costs[s] === 0 ? "?" : fmtDollars(r.costs[s])}
+                    </td>
+                  ),
+                )}
                 <td className="py-2 px-2 text-right tabular-nums text-gray-600 dark:text-gray-300">{hasFixed ? fmtDollars(r.fixed) : <span className="text-gray-400">·</span>}</td>
                 <td className={`py-2 px-2 text-right tabular-nums font-semibold ${r.profit < 0 ? "text-red-600 dark:text-red-400" : "text-gray-900 dark:text-gray-50"}`}>
                   {fmtDollars(r.profit)}
@@ -259,8 +270,9 @@ export function MoneyPage() {
         <p className="mt-3 text-[11px] text-gray-500 dark:text-gray-400">
           Weeks run Monday to Sunday, UTC. Revenue is net of refunds; internal accounts never count. Incomplete means a source has no
           figures for some days (before its data starts, or a failed read), so its total is too low and profit too high; a question
-          mark is a source with no figures at all for the period. Claude and OpenAI are recorded by day since {API_DAILY_SINCE}; whole months
-          use the Claude ledger&apos;s month total.
+          mark is a source with no figures at all for the period. Claude API and OpenAI API use is covered by the credits that come with
+          the plans, so it is shown in gray for information and is not counted in profit. It is recorded by day since {API_DAILY_SINCE}, so
+          weeks before then show only part of it; whole months use the Claude ledger&apos;s month total.
         </p>
       </section>
       <FixedCostsCard

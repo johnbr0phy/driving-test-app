@@ -548,6 +548,11 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
   Basic v2 and Standard v2 tiers, in addition to Premium and Premium v2. The page's "applies to"
   line still lists only Premium and Premium v2; the note is the newer statement. Consumption and
   Developer are not listed. Replaces the APPMOD claim (F243), which the AZ-305 unit still carries.
+- APIMFEAT: Feature-based comparison of the Azure API Management tiers
+  https://learn.microsoft.com/en-us/azure/api-management/api-management-features
+  fetched 2026-12-12 (stored copy, footer last updated 2026-06-18). Workspaces row: supported in
+  Basic v2, Standard v2, Premium and Premium v2; not in Consumption, Developer, Basic or Standard.
+  The workspaces item now names this comparison in its stem.
 - Managed disk performance tiers (source check, disks-change-performance page, stored copy
   2026-12-09, not re-read here): Premium SSD performance tiers change IOPS and throughput without
   changing disk size. So the Premium SSD v2 item (F111) now asks for IOPS and throughput each set

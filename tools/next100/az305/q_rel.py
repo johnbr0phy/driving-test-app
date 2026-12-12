@@ -25,7 +25,7 @@ Q = [
      ["1 to 2 ms", "Under 0.5 ms", "20 to 30 ms"],
      "General Purpose storage latency is 5 to 10 ms, against 1 to 2 ms for Business Critical.",
      "F081 SQLVC service tiers"),
-    ("A Hyperscale database needs read-only copies for reports. How many read scale-out replicas does Hyperscale support, not counting named replicas?",
+    ("A Hyperscale database sends report queries to read-only replicas. Leaving out named replicas, how many can it have?",
      "Four",
      ["One", "Two", "Eight"],
      "Hyperscale supports up to four read scale-out replicas.",

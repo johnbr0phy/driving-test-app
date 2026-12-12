@@ -35,7 +35,7 @@ Q = [
      ["Leaked credential detection", "On-premises smart card checks", "Active Directory group sync"],
      "Pass-through authentication checks the password on premises at sign-in, so account states, password policies and sign-in hours apply. Leaked credential detection is the reverse case: it needs password hash synchronization.",
      "F002 AUTHN pass-through authentication"),
-    ("A company deploys pass-through authentication agents. Where must the agents NOT be placed?",
+    ("Where must a company NOT install its pass-through authentication agents?",
      "In a perimeter network",
      ["On domain-joined servers", "Close to the domain controllers", "On the Entra Connect server"],
      "Microsoft says pass-through authentication agents must not be placed in a perimeter network. They run on servers that can reach the domain controllers.",

@@ -240,6 +240,14 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cam1Licensing: "Graduated Licensing & M1 Conditions",
+    cam1Gear: "Gear, Controls & Inspection",
+    cam1Technique: "Braking, Turning & Shifting",
+    cam1Position: "Lane Position & Traffic",
+    cam1Hazards: "Road Hazards & Emergencies",
+    cam1Passengers: "Passengers, Cargo & Group Riding",
+    cam1Rules: "Rules of the Road",
+    cam1Signs: "Road Signs",
     ukcpc2Hours: "Drivers' Hours & Rest",
     ukcpc2Tacho: "Tachographs & Working Time",
     ukcpc2Road: "Road Rules, Passengers & Incidents",

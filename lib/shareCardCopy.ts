@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  cam1: { title: "Ontario M1 Motorcycle Practice Test", description: "Practise M1 conditions, braking, countersteering, lane position, group riding and signs for Ontario's M1 knowledge test." },
   ukcpc2: { description: "Practise the Driver CPC Part 2 case studies test: drivers' hours, tachographs, loads and road rules for lorry and bus drivers." },
   imacma1: { description: "Original CMA Part 1 multiple-choice practice on reporting, budgeting, variances, costing, controls and analytics." },
   ukplab1: { description: "PLAB 1 practice: single best answer clinical cases at Foundation Year 2 level, answered from NICE, the Resuscitation Council UK and GMC guidance." },

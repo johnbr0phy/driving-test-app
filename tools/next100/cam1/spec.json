@@ -13,52 +13,52 @@
   "questionIdPrefix": "CAM1-",
   "icon": "bike",
   "passPct": 80,
-  "blueprintComment": "DriveTest (Knowledge Tests and Motorcycles pages, checked 2026-12-12): multiple choice, two or three sections covering traffic signs, knowledge of motorcycles and rules of the road, 80% total to pass, untimed (about 30 minutes). No question count or section weights are published, so the 5/7/8/8/8/5/4/5 split of 50 is Tigertest's own, weighted to the Official MTO Motorcycle Handbook with signs and rules from the Official MTO Driver's Handbook.",
+  "blueprintComment": "DriveTest (Knowledge Tests and Motorcycles pages, checked 2026-12-12): multiple choice, two or three sections covering traffic signs, knowledge of motorcycles and rules of the road, 80% total to pass, untimed (about 30 minutes). No question count or section weights are published, so the 5/7/7/8/8/6/4/5 split of 50 is Tigertest's own, weighted to the Official MTO Motorcycle Handbook with signs and rules from the Official MTO Driver's Handbook.",
   "categories": [
     {
-      "key": "m1Licensing",
+      "key": "cam1Licensing",
       "label": "Graduated Licensing & M1 Conditions",
       "perTest": 5,
       "segment": "LIC"
     },
     {
-      "key": "m1Gear",
+      "key": "cam1Gear",
       "label": "Gear, Controls & Inspection",
       "perTest": 7,
       "segment": "GER"
     },
     {
-      "key": "m1Technique",
+      "key": "cam1Technique",
       "label": "Braking, Turning & Shifting",
-      "perTest": 8,
+      "perTest": 7,
       "segment": "TEC"
     },
     {
-      "key": "m1Position",
+      "key": "cam1Position",
       "label": "Lane Position & Traffic",
       "perTest": 8,
       "segment": "POS"
     },
     {
-      "key": "m1Hazards",
+      "key": "cam1Hazards",
       "label": "Road Hazards & Emergencies",
       "perTest": 8,
       "segment": "HAZ"
     },
     {
-      "key": "m1Passengers",
+      "key": "cam1Passengers",
       "label": "Passengers, Cargo & Group Riding",
-      "perTest": 5,
+      "perTest": 6,
       "segment": "PAS"
     },
     {
-      "key": "m1Rules",
+      "key": "cam1Rules",
       "label": "Rules of the Road",
       "perTest": 4,
       "segment": "RUL"
     },
     {
-      "key": "m1Signs",
+      "key": "cam1Signs",
       "label": "Road Signs",
       "perTest": 5,
       "segment": "SGN"
@@ -68,29 +68,29 @@
     {
       "name": "Licensing, Gear & Controls",
       "categories": [
-        "m1Licensing",
-        "m1Gear"
+        "cam1Licensing",
+        "cam1Gear"
       ]
     },
     {
       "name": "Riding Technique & Road Rules",
       "categories": [
-        "m1Technique",
-        "m1Rules"
+        "cam1Technique",
+        "cam1Rules"
       ]
     },
     {
       "name": "Lane Position, Passengers & Groups",
       "categories": [
-        "m1Position",
-        "m1Passengers"
+        "cam1Position",
+        "cam1Passengers"
       ]
     },
     {
       "name": "Road Hazards & Signs",
       "categories": [
-        "m1Hazards",
-        "m1Signs"
+        "cam1Hazards",
+        "cam1Signs"
       ]
     }
   ],
@@ -120,7 +120,7 @@
     "blurb": "Practice for Ontario's M1 motorcycle knowledge test: M1 and M2 conditions, riding gear and controls, braking and countersteering, lane position, group riding and passengers, road hazards, rules of the road and signs, with the 80% pass mark.",
     "org": "Ontario MTO, DriveTest · Official MTO Motorcycle Handbook",
     "group": "Canada driving tests",
-    "aliases": "ontario m1 m1 test m1 knowledge test m1 practice test m1 written test m1 licence ontario motorcycle licence ontario motorcycle test ontario mto motorcycle handbook drivetest motorcycle m2 licence class m ontario",
+    "aliases": "ontario m1 m1 test m1 knowledge test m1 practice test m1 written test m1 licence ontario motorcycle licence ontario motorcycle test ontario mto motorcycle handbook drivetest motorcycle ontario m2",
     "searchCases": [
       [
         "m1 test",
@@ -218,7 +218,7 @@
       },
       {
         "name": "Braking, Turning & Shifting",
-        "weight": "8 of 50 (Tigertest)"
+        "weight": "7 of 50 (Tigertest)"
       },
       {
         "name": "Lane Position & Traffic",
@@ -230,7 +230,7 @@
       },
       {
         "name": "Passengers, Cargo & Group Riding",
-        "weight": "5 of 50 (Tigertest)"
+        "weight": "6 of 50 (Tigertest)"
       },
       {
         "name": "Rules of the Road",

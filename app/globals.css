@@ -9721,6 +9721,20 @@
     --brand-gradient-to: 76 40% 96%;
   }
 
+  /* Ontario M1 motorcycle theme (Canada): deep plum */
+  [data-theme="cam1"] {
+    --brand: 320 70% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 320 40% 96%;
+    --brand-hover: 320 70% 10%;
+    --brand-dark: 320 70% 8%;
+    --brand-darker: 320 65% 5%;
+    --brand-muted: 320 30% 68%;
+    --brand-border: 320 30% 80%;
+    --brand-border-light: 320 25% 90%;
+    --brand-gradient-to: 310 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9767,6 +9781,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cam1"] {
+    --brand: 320 70% 49%;
+    --brand-hover: 320 70% 41%;
+    --brand-light: 320 40% 13%;
+    --brand-gradient-to: 310 40% 11%;
+    --brand-border-light: 320 25% 24%;
+    --brand-border: 320 30% 34%;
+    --brand-muted: 320 30% 45%;
+    --brand-dark: 320 70% 65%;
+    --brand-darker: 320 65% 78%;
   }
 
   .dark [data-theme="ukcpc2"] {

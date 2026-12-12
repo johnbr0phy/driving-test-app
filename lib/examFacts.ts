@@ -44,6 +44,22 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cam1: {
+    answer:
+      "The M1 knowledge test is the written test you pass at a DriveTest Centre to get Level One of an Ontario motorcycle licence. It is multiple choice, covers traffic signs, knowledge of motorcycles and the rules of the road, and you need an 80% total score; it is not timed. You must be at least 16 and pass a vision test, then hold the M1 for at least 60 days before the Level One road test. The M1 licence is valid for 90 days.",
+    rows: [
+      { label: "Format", value: "Multiple choice: signs, motorcycles and rules of the road" },
+      { label: "Passing score", value: "80% total" },
+      { label: "Time", value: "Not timed (about 30 minutes)" },
+      { label: "Minimum age", value: "16" },
+      { label: "Also required", value: "Vision test and ID" },
+      { label: "Languages", value: "20 for the computer M1 test" },
+      { label: "Next step", value: "Level One road test after 60 days; M1 valid 90 days" },
+      { label: "Given by", value: "DriveTest, for the Ontario Ministry of Transportation" },
+    ],
+    basedOn: "DriveTest's knowledge test and motorcycle licence pages and ontario.ca's Get a motorcycle licence page, checked December 2026",
+    source: { name: "DriveTest: Knowledge Tests", url: "https://drivetest.ca/tests/knowledge-tests/" },
+  },
   ukcpc2: {
     answer:
       "The Driver CPC Part 2 case studies test is the DVSA computer test that lorry and bus drivers take to get their initial Driver CPC. It has 7 case studies, short stories about situations drivers meet at work, each with 5 to 10 multiple-choice questions. You have 1 hour 15 minutes and need 40 out of 50 to pass.",

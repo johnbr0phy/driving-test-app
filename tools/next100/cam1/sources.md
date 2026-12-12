@@ -107,3 +107,75 @@ question (the handbook's "Could you pass?" self-test was not used). Ontario figu
   elsewhere; low beams within 150 m of oncoming and when less than 60 m behind; drivers 21 and
   under zero blood alcohol; yield to a bus leaving a bus bay; emergency vehicle in a roundabout:
   exit first, then pull over.
+
+## Second pass (2026-12-12, after the run restarted)
+- Re-read the Motorcycle Handbook export (https://www.ontario.ca/book/export/html/89653) in three
+  parts (licensing, controls and technique, traffic and hazards, group riding and passengers). It
+  confirmed every figure above and added: the M2(L) and M2(M) classes; M2 holders may drive Class G
+  vehicles under G1 conditions; visitors aged 16 or over may ride on their own licence for 60 days;
+  kill switch, choke, petcock and high/low beam switch; convex mirrors make vehicles look farther
+  away; cables checked for kinks; mounting from the left and centre-stand removal; starting and
+  moving-off sequences; threshold braking; swerving; freeway entry into the left tire track and
+  exit without slowing before the exit lane; large vehicles (driver's face in the mirror, swing
+  turns, roll-back); gravel at the pavement edge; perpendicular tracks; fog (right edge as guide,
+  dense fog: off the road with flashers); snow and black ice; blowout signs; wobble causes; broken
+  chain; engine seizure; group single file for slow groups, no side-by-side riding, the last rider
+  sets the pace, large groups split up.
+- Re-read the Driver's Handbook print version (https://www.ontario.ca/document/print/book/80362),
+  fetched 2026-12-12: confirmed four-way stop (the vehicle on the left yields to the vehicle on the
+  right when two stop together), left on red one-way to one-way after a full stop, school bus 20 m
+  and median rule, amber lights mean the bus is about to stop, 30 m crossover no-passing zone, low
+  beams within 150 m and under 60 m, unposted limits 50 and 80 km/h, roundabout emergency vehicle
+  (leave at your intended exit and go past the traffic island before pulling over), streetcars
+  passed on the right unless one-way and 2 m behind the rear doors.
+
+## Topic plan
+- topics.json lists 26 topics over the eight categories, following the handbook chapters; the
+  fact sheet (facts.py) maps each fact to one topic.
+
+## Could not confirm on the second pass
+- The crossing-guard rule (stay stopped until everyone, guard included, is off the road) and the
+  second hill-start step (switch to the rear brake while throttling, release as the clutch
+  engages) rest on the first read only; the second reads did not quote them. Check before writing
+  questions on F185 and F070.
+  Both facts were dropped from the sheet before any question was written (F185 by the fact gate,
+  F070 because it could not be confirmed).
+- The handbook does not give the gear shift pattern, an eye-protection standard, or a general
+  crosswind section; none is used.
+
+## Left out
+- Fees, fines, insurance amounts, plate and registration admin, course certificate validity, the
+  Highway Traffic Act regulation numbers, the handbook's self-test questions, and anything only a
+  car (G1) driver needs. Signs and rules a car driver also needs are limited to 9 of 50 per test.
+
+## Fix pass (2026-12-12, source check and blind review)
+- Motorcycle Handbook, "Visitors and new Ontario residents" chapter, ontario.ca, fetched 2026-12-12:
+  https://www.ontario.ca/document/official-ministry-transportation-mto-motorcycle-handbook/visitors-and-new-ontario-residents
+  Gave: a visitor must be at least 16 with a valid motorcycle licence from their own province,
+  state or country; a visitor from another country staying more than three months needs an
+  international driver's permit; a NEW RESIDENT with a valid licence from another province or
+  country may use it for 60 days, then needs an Ontario motorcycle licence. F017 corrected to the
+  new-resident rule (the 60 days is not a visitor rule).
+- Motorcycle Handbook, "Graduated licensing" chapter, ontario.ca, fetched 2026-12-12:
+  https://www.ontario.ca/document/official-ministry-transportation-mto-motorcycle-handbook/graduated-licensing
+  Confirmed: M2 "may carry passengers (except on a moped)"; Level Two "do not" list: carrying
+  passengers on a moped is an offence under the Highway Traffic Act; M1 no passengers.
+- Motorcycle Handbook full export (https://www.ontario.ca/book/export/html/89653), re-read
+  2026-12-12: choke "used to help start the motorcycle by adjusting the mixture of gasoline and
+  air supplied to the engine" (F031 reworded; "enriches" is not in the handbook); beam switch
+  "usually on the left handlebar and operated by the thumb" (F035); moving off: shift into first
+  gear and, "with your feet still on the ground, slowly ease the clutch lever out", then raise
+  your feet while easing the clutch and adding throttle (F067 reworded); waiting to turn right,
+  some riders angle the motorcycle across the lane (45 degrees); buses and other public vehicles
+  stop at railway crossings not protected by gates, school buses stop whether or not the crossing
+  is protected; group riding: "Let the driver at the back set the pace."
+- Driver's Handbook, "Signs" chapter, ontario.ca, fetched 2026-12-12:
+  https://ontario.ca/document/official-mto-drivers-handbook/signs
+  Confirmed: information and direction signs are "usually rectangular with a green background and
+  white letters", other colours guide to facilities, services and attractions (F205 now "usually");
+  milled or grooved pavement sign: stopping ability may be affected, and "Motorcyclists may
+  experience reduced traction on these surfaces" (F211 reworded); the placard is the "Long
+  commercial vehicle (LCV)" placard, a double trailer up to 40 metres (F215 corrected).
+- Driver's Handbook full export (https://www.ontario.ca/book/export/html/80362), re-read
+  2026-12-12: stop sign order (stop line; else crosswalk, marked or not; else edge of the
+  sidewalk; else edge of the intersection).

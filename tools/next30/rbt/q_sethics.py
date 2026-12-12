@@ -2,8 +2,8 @@ CAT = "rbtEthics"; SEG = "SETH"
 Q = [
 # 2.01 mandated reporting
 ("During a home session, a 6-year-old client tells the RBT that an uncle hits him with a belt, and she sees welts on his legs. What should the RBT do?",
- "Follow mandated-reporting rules", ["Ask the parents about the uncle", "Wait for the supervisor's advice", "Record it in the session note only"],
- "RBT Ethics Code 2.01 requires RBTs to know and comply with mandated-reporting requirements. She also tells her supervisor, but cannot wait for advice or investigate herself."),
+ "Follow mandated-reporting rules", ["Ask the parents about the uncle", "Wait for the supervisor's advice", "Report it once she has proof"],
+ "RBT Ethics Code 2.01 requires RBTs to know and comply with mandated-reporting requirements. She also tells her supervisor, but she does not wait for advice, gather proof or investigate herself first."),
 ("An RBT suspects a client is being neglected, but her supervisor says to watch for another month before doing anything. The RBT's duty is to:",
  "Meet her own reporting duty", ["Follow the supervisor's advice", "Gather a month of data first", "Ask the family to explain"],
  "RBT Ethics Code 2.01 says RBTs comply with mandated-reporting requirements, and the code says to prioritize the law and the client's interest. A supervisor's delay does not remove her legal duty."),
@@ -21,9 +21,9 @@ Q = [
 ("An RBT is suspended by her employer for cause after a billing investigation. Which describes her self-report duty?",
  "Report to the BACB within 30 days", ["Let her employer report it for her", "Report it only if she is terminated", "Report it at her next recertification"],
  "RBT Ethics Code 3.04 lists disciplinary actions by employers, including suspensions for cause, as events to self-report to the BACB within 30 days."),
-("An RBT is diagnosed with a condition whose medication makes her drowsy enough that she cannot safely run sessions. Which Ethics Code step applies?",
- "Self-report to the BACB in 30 days", ["Tell only her doctor about the condition", "Keep working and take more breaks", "Tell her clients' parents instead"],
- "RBT Ethics Code 3.04 requires self-reporting physical or mental conditions that may impair safe service delivery within 30 days, and 1.09 calls for steps such as telling the supervisor."),
+("An RBT starts a medication that makes her too drowsy to run sessions safely. Her next session is in an hour. What should she do first?",
+ "Tell her supervisor and pause sessions", ["Run the session and take extra breaks", "Ask the parent to watch the session too", "Work today and raise it at supervision"],
+ "RBT Ethics Code 1.09 says that when a personal challenge may affect her services, the RBT takes steps to resolve it, such as telling her supervisor and pausing client work, and documents them. Extra breaks or a parent watching do not make an unsafe session safe, and waiting for supervision leaves clients at risk today."),
 # 3.07 certification status within 24 hours
 ("An RBT checks her BACB account and sees that her certification became inactive. Within what time must she tell her supervisor?",
  "Within 24 hours of learning it", ["Within 30 days of learning it", "Within 7 days of learning it", "By her next supervision meeting"],

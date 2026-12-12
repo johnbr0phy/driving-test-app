@@ -68,8 +68,10 @@ test('each section still lazy-loads its old tab component, moved not rewritten',
   assert.match(page, /showBrief=\{false\}/);
   const home = read('components/admin/HomePage.tsx');
   assert.match(home, /<BriefCard /);
-  // The needs-you list is a new admin list: top 10, then Show more.
-  assert.match(home, /useTopN\(items\)/);
+  // Home is a snapshot with nothing to act on: no needs-you list. The moving
+  // lists are admin lists, so they use useTopN and Show more.
+  assert.doesNotMatch(home, /needs-you|NeedsYou/);
+  assert.match(home, /useTopN\(rows, 5\)/);
   assert.match(home, /<ShowAllButton/);
 });
 

@@ -153,6 +153,22 @@ const nextConfig: NextConfig = {
       { source: "/aws-cloud-practitioner/test/:id(23\\d\\d)/:rest*", destination: "/aws-cloud-practitioner/dashboard", permanent: true },
       { source: "/comptia-a-plus/test/:id(24\\d\\d)/:rest*", destination: "/comptia-a-plus/dashboard", permanent: true },
       { source: "/comptia-security-plus/test/:id(28\\d\\d)/:rest*", destination: "/comptia-security-plus/dashboard", permanent: true },
+      // Old or misspelled addresses that crawlers and old links still request (Dec 2026 404 audit).
+      // Each sends its visitors and any search credit to the page that replaced it.
+      { source: "/questions/emt/treatment-and-transport", destination: "/questions/emt/patient-treatment-and-transport", permanent: true },
+      { source: "/epa-608/practice-test", destination: "/epa-608-practice-test", permanent: true },
+      { source: "/cisco-ccst-networking-practice-test", destination: "/ccst-networking-practice-test", permanent: true },
+      { source: "/free-ibps-rrb-office-assistant-prelims-mock-test", destination: "/ibps-rrb-office-assistant-practice-test", permanent: true },
+      { source: "/toefl-reading-practice", destination: "/toefl-reading-practice-test", permanent: true },
+      { source: "/citb-managers-and-professionals-hs-e-practice-test", destination: "/citb-managers-and-professionals-practice-test", permanent: true },
+      { source: "/es/florida-health-agent-practice-test", destination: "/florida-health-agent-practice-test", permanent: true },
+      { source: "/london-taxi-driver-seru-practice-test", destination: "/london-taxi-seru-practice-test", permanent: true },
+      { source: "/accupplacer-practice-test", destination: "/accuplacer-practice-test", permanent: true },
+      { source: "/commercial-pilot-practice-test", destination: "/commercial-pilot-written-test", permanent: true },
+      { source: "/instrument-rating-practice-test", destination: "/instrument-rating-written-test", permanent: true },
+      { source: "/jnvst-class-6-mock-test", destination: "/jnvst-class-6-practice-test", permanent: true },
+      { source: "/fr/examen-civique", destination: "/fr/examen-civique-test", permanent: true },
+      { source: "/atv-safety-practice-test", destination: "/atv-snowmobile-safety-course-practice-test", permanent: true },
     ];
   },
   async headers() {

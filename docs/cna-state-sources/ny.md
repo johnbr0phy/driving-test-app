@@ -1,0 +1,38 @@
+# New York CNA exam (cna-ny): sources
+
+State version `cna-ny` of the CNA family (`/cna/ny/*`, landing `/cna-practice-test/new-york`). The national CNA exam (`/cna`) stays as it is and is the family's "Other state" version.
+
+The New York bank is 60 questions: 50 national items reused from `tools/cna/national.json` (same wording, new ids `CNANY-...`, `sourceQuestionId` set to the national id) and 10 original New York items `CNANY-NYLAW-001` to `-010`, written for Tigertest from the law below. No official, sample, past or commercial prep question was read or used.
+
+## Official exam facts
+
+From the official pages below, read 2026-12-12.
+
+| Fact | Value | Source |
+|---|---|---|
+| Exam provider | Prometric develops and gives the NYS Nursing Home Nurse Aide Competency Examination under contract with NYSDOH | Prometric "New York Nurse Aide", https://www.prometric.com/exams/nurseaide-ny |
+| Format | Written test of 60 multiple-choice questions in 90 minutes (or an oral version with a 16-question reading comprehension part), plus a skills test of 5 skills in 31 to 40 minutes | Prometric New York Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/NY-NA-Bulletin.pdf |
+| Pass score | Each part is pass or fail; all 5 skills must be passed; no numeric written passing score is published | Prometric New York Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/NY-NA-Bulletin.pdf |
+| Content areas | Role of the nurse aide 20%, safety 22%, promotion of function and health 20%, basic nursing care 24%, specialized care 14% | Prometric New York Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/NY-NA-Bulletin.pdf |
+| Languages | English only; an oral version is offered, and ESL candidates may ask for up to 150% of the normal time | Prometric New York Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/NY-NA-Bulletin.pdf |
+| Retakes | Three attempts at the skills exam and three at the written or oral exam, within two years of training | Prometric New York Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/NY-NA-Bulletin.pdf |
+| Renewal | Renew every two years with at least 7 hours of paid nurse aide work in the prior 24 months | 10 NYCRR 415.26(d), https://www.law.cornell.edu/regulations/new-york/10-NYCRR-415.26 |
+| In-service | At least 6 hours of paid in-service education every six months | 10 NYCRR 415.26(d), https://www.law.cornell.edu/regulations/new-york/10-NYCRR-415.26 |
+| Background check | Nursing homes must run a fingerprint-based criminal history check on new nurse aide trainees and unlicensed direct-care staff; NYSDOH rules on suitability | Prometric New York Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/NY-NA-Bulletin.pdf |
+
+## Exam and certification (facts, landing and FAQ only)
+
+- Prometric, "New York Nurse Aide", https://www.prometric.com/exams/nurseaide-ny and https://www.prometric.com/NurseAide/NY , read 2026-12-12. NYSDOH contracted with Prometric to develop and give the exam; two parts, clinical skills and written (oral). Paper certificates end August 1, 2026; employers verify status on the NYS Nurse Aide Registry. Links the current bulletin, renewal form and registry lookup.
+- Prometric, New York Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/NY-NA-Bulletin.pdf (no revision date read; the older copy at https://www.prometric.com/NY_NA_Bulletin.pdf is revised 05/23/2018 and gives the same format), read 2026-12-12. Written: 60 multiple-choice, 90 minutes. Oral: same content on audio plus a 16-question reading comprehension section (30 extra minutes) that must be passed every oral attempt. Skills: 5 scored skills, 31 to 40 minutes, all must pass. English only; ESL time extension to 150%. Three attempts per part; two years to pass. Certificate valid 24 months; renewal needs 7 paid hours in the prior 24 months. Fingerprint check through DCJS and the FBI at no cost to the candidate; certain felonies disqualify. Retest fees: skills $68, written $57, oral $67.
+- NYSDOH, "New York State Nurse Aide Registry", https://healthweb-back.health.ny.gov/health_care/consumer_information/nurse_aide_registry/using_the_nurse_aide_registry.htm (revised October 2026), read 2026-12-12. The registry lists aides found competent and sustained findings of resident abuse, neglect, mistreatment or misappropriation since October 1, 1990; online checks at Prometric's registry. The NYSDOH page names Prometric only for online verification; it does not contradict Prometric's statement that it gives the exam.
+
+## Law used in the New York questions
+
+- Public Health Law section 2803-c, rights of patients in certain medical facilities, https://www.nysenate.gov/legislation/laws/PBH/2803-C , read 2026-12-12. (3)(h) free from physical and chemical restraints except those authorized in writing by a physician for a specified and limited time, or needed in an emergency, when only a qualified licensed nurse may apply the restraint and must document the reasons (NYLAW-001), and a physician must be consulted within 24 hours for a chemical restraint (NYLAW-002); (3)(c) grievances to staff, the administrator, government officials or any other person without fear of reprisal (NYLAW-003); (3)(o) the resident may name family members and other adults who are given priority to visit (NYLAW-004); (3)(d) manage own finances or get at least a quarterly accounting; (3)(e) refuse treatment after being told the consequences.
+- Public Health Law section 2803-d, reporting abuses of persons receiving care in certain facilities, https://www.nysenate.gov/legislation/laws/PBH/2803-D , read 2026-12-12. (3) reports are made immediately by telephone and in writing within 48 hours to the Department of Health (NYLAW-005); (1) required reporters include the facility operator and employees, contractors and listed licensed professionals (NYLAW-006); (6)(d) within 30 days of receiving a copy of the determination, the person may ask in writing to amend or seal the record, with a fair hearing if the commissioner does not act within 30 days (NYLAW-007); (6)(g) findings against a nurse aide go to the nurse aide registry with the aide's statement; (7) penalty for failing to report; (8) no discharge, discrimination or retaliation against a reporter (NYLAW-010).
+- 10 NYCRR 415.26, Organization and administration (nurse aide certification and training), https://www.law.cornell.edu/regulations/new-york/10-NYCRR-415.26 , read 2026-12-12. (d)(6) renewal every two years with at least seven hours of paid nurse aide work in the prior 24 months, and requalification after 24 consecutive months without paid work (NYLAW-008); (d) each trainee and certified aide attends, and is paid for, at least six hours of in-service education every six months (NYLAW-009); (d)(3) training of at least 100 hours including 30 supervised practical hours; (d)(5) no charge to the individual for training, materials or exams; yearly performance review.
+
+## National items checked against New York law
+
+- The national bank's client rights and legal and ethical items are left out of the New York bank: the 10 New York items cover those areas from New York law instead.
+- The reused national care items agree with New York law. CNA-BNS-022 (a restraint needs an order first) fits PHL 2803-c(3)(h) outside an emergency. CNA-TEAM-015 (OBRA 12 in-service hours a year) matches New York's six hours every six months. No national care rule is changed by New York law.

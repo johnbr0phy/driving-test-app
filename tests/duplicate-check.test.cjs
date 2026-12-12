@@ -14,6 +14,9 @@ const ALREADY_ON_SITE = [
   { name: "Real Estate Salesperson exam", search: [] },
   // Florida became the first CNA state version on Dec 12, 2026.
   { name: "Florida CNA exam", search: ["florida cna practice test"] },
+  // Twelve more CNA states on Dec 12, 2026.
+  { name: "Texas CNA exam", search: ["texas cna practice test"] },
+  { name: "Ohio CNA exam", search: ["ohio cna practice test"] },
 ];
 
 for (const c of ALREADY_ON_SITE) {

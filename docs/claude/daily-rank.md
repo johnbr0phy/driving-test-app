@@ -61,7 +61,7 @@ Everyone (Nov 25 2026: the A/B test was ended and its card taken off the A/B tes
 
 ## Cheat check
 
-Before picking the winner, `pickCheckedWinner` passes over any day that looks scripted (`suspiciousDay`, days of 50+ correct only): faster than 6 correct a minute on average from the day's first answer (`firstAt` on the person doc, kept since Nov 25 2026) to reaching the count, or 200+ correct with not one wrong. The next account wins. If a passed-over day would have won, John gets an email (`tiger-time-flags-<day>`) and the winner doc keeps `passedOver`. The person is never told.
+Before picking the winner, `pickCheckedWinner` passes over any day that looks scripted (`suspiciousDay`, days of 50+ correct only): faster than 10 correct a minute on average (6 until Dec 12 2026, when it passed over a real-looking account at 6.3) from the day's first answer (`firstAt` on the person doc, kept since Nov 25 2026) to reaching the count, or 200+ correct with not one wrong. The next account wins. If a passed-over day would have won, John gets an email (`tiger-time-flags-<day>`) and the winner doc keeps `passedOver`. The person is never told.
 
 ## Cleanup
 

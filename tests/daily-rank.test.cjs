@@ -447,7 +447,9 @@ test('Tiger Time cheat check: scripted days are passed over and John is told', (
   const day = (uid, correct, minutes, wrong = 5) => ({ uid, correct, firstAt: t0, reachedAt: at(minutes), wrong });
   assert.equal(R.suspiciousDay(day('a', 49, 1)), null, 'small days are never checked');
   assert.equal(R.suspiciousDay(day('a', 300, 60)), null, '5 a minute is fast but human');
-  assert.equal(R.suspiciousDay(day('a', 700, 60)).reason, 'fast', 'over 6 a minute');
+  assert.equal(R.suspiciousDay(day('a', 145, 23)), null, '6.3 a minute (Dec 11 2026) is human');
+  assert.equal(R.suspiciousDay(day('a', 600, 60)), null, '10 a minute is the limit, not over it');
+  assert.equal(R.suspiciousDay(day('a', 700, 60)).reason, 'fast', 'over 10 a minute');
   assert.equal(R.suspiciousDay(day('a', 250, 120, 0)).reason, 'perfect', '200+ and none wrong');
   assert.equal(R.suspiciousDay({ uid: 'a', correct: 900, reachedAt: at(1), firstAt: null, wrong: 3 }), null, 'older days without firstAt are not timed');
   const { winner, flagged } = R.pickCheckedWinner([day('bot', 2000, 30), day('b', 400, 300), day('c', 100, 60)]);

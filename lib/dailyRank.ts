@@ -121,13 +121,17 @@ export type TigerCandidate = {
 
 /** A day is only checked for cheating from this many correct answers. */
 export const TIGER_TIME_CHECK_FROM = 50;
-/** Faster than this, averaged over the day, is not a person reading questions (about 10 s each). */
-export const TIGER_TIME_MAX_PER_MINUTE = 6;
+/**
+ * Faster than this, averaged over the day, is not a person reading questions
+ * (about 6 s each). Raised from 6 on Dec 12 2026: a real account at 6.3 a
+ * minute (9.5 s each on short, familiar questions) was passed over.
+ */
+export const TIGER_TIME_MAX_PER_MINUTE = 10;
 /** This many correct with not one wrong is not believable either. */
 export const TIGER_TIME_PERFECT_FROM = 200;
 
 /**
- * Why a day looks scripted, or null. "fast": more than 6 correct a minute
+ * Why a day looks scripted, or null. "fast": more than 10 correct a minute
  * from the first answer to reaching the count; "perfect": 200+ correct and
  * not one wrong. Only days of 50+ correct are checked, and a day with no
  * firstAt (recorded before Nov 25 2026) is only checked for "perfect".

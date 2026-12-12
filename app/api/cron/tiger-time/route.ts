@@ -10,7 +10,7 @@
  * congratulations (tigerTimeEmail, transactional, once: `emailed` on the doc
  * and the Resend idempotency key; skipped for anyone unsubscribed). Every run,
  * winner or not, writes globalStats/tigerTime.updatedAt for the watchdog.
- * The cheat check (suspiciousDay) passes over days faster than 6 correct a
+ * The cheat check (suspiciousDay) passes over days faster than 10 correct a
  * minute or 200+ correct with none wrong, and emails John about them. Each run
  * also deletes rank days older than three days (deleteOldDays).
  * `?day=YYYY-MM-DD` reruns a day: it never replaces a winner, and retries the

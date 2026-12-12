@@ -1,4 +1,8 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  issacpt: { description: "Original ISSA CPT practice questions on anatomy, assessments, program design, special populations, nutrition and scope of practice, across ISSA's six content domains." },
+  terraform: { description: "Original Terraform Associate (004) practice questions on providers, the core workflow, configuration, modules, state and HCP Terraform, across all eight exam objectives." },
+  databricksde: { description: "Original Databricks Data Engineer Associate questions on Auto Loader, pipelines and expectations, Lakeflow Jobs, bundles, Spark tuning and Unity Catalog, weighted like the seven exam sections." },
+  awsmla: { description: "Original MLA-C02 practice questions on Feature Store, SageMaker AI training and endpoints, Bedrock evaluation and Guardrails, and ML security, weighted like the four exam domains." },
   cswip: { description: "Original CSWIP 3.1 Welding Inspector theory questions on processes, cracking, imperfections, testing, weld symbols and welder approval, with the 70% pass mark." },
   calrbs: { description: "Practice for the California ABC RBS alcohol server exam: 150 original questions on California liquor law, checking ID, intoxication and refusing service." },
   texescore: { description: "Practice for the TExES Core Subjects EC-6 (391) exam: ELAR, math, social studies, science, and fine arts, health and PE, in the framework's proportions." },

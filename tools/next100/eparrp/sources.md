@@ -196,3 +196,57 @@ differs, stems say "under the federal RRP rule".
   name HUD in the fact and the stem.
 - Left out: health statistics and prevalence figures from Module 1 (study data), PPE donning and
   doffing order (not stated as a rule), relocation rules (owner's decision, not the renovator's).
+
+## Fact fix round 1, 2026-12-12 (gate cuts removed; added facts and where each came from)
+- eCFR 40 CFR 745 Subpart E, https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-E
+  fetched again 2026-12-12 (stored copy 2026-10-25). Gave: 745.84(b) common areas: pamphlet to the
+  owner; written notice to each affected unit with the pamphlet made available upon request before
+  the renovation, and the 745.86(c) and (d) records obtainable at no cost to the occupants (F062,
+  F194); 745.86(b)(6) emergency: firm documents the nature of the emergency and the provisions not
+  followed (F032); 745.90(b)(8) the certified renovator prepares the records of 745.86(b)(1)(ii)
+  (test kit) and (b)(6) (compliance) (F193); 745.85(b)(1)(ii) after the dry cloth wipe "the
+  windowsill has been adequately cleaned" (F166).
+- EPA, Hands-on Exercises, Renovator Initial (2026),
+  https://www.epa.gov/system/files/documents/2026-05/handsonexercises_renovator_initial_2026.pdf
+  fetched again 2026-12-12. Gave: Skill Set 2 first sheet about 3 inches longer than the door frame
+  (F104); Skill Set 3 table plastic overlaps the floor by 3 to 6 inches (F105); Skill Set 5
+  perimeter 20 feet from the work area on all exposed sides (F106); Skill Set 8 exterior final
+  cleaning includes visible dust, debris or paint chips in the soil under the sheeting (F167).
+- EPA, Steps to Lead Safe Renovation, Repair and Painting (March 2026),
+  https://www.epa.gov/system/files/documents/2026-05/508-stepsbooklet_2026.pdf fetched again
+  2026-12-12. Gave: residential waste is generally non-hazardous, "This is not the case for work
+  done in commercial, public or other nonresidential child-occupied facilities" (F129).
+- Not used: zero-bedroom dwelling exception (student manual and CFR wording of the child condition
+  differ); HUD clearance sampling plan and HUD 15-day occupant notice (duties of the clearance
+  examiner and the owner, not the renovator).
+
+## Fact top-up, 2026-12-12 (after gate round 2; F195 to F204 appended)
+- EPA, Frequent Questions About Renovator Certification & Training Under the RRP Rule.
+  https://www.epa.gov/lead/frequent-questions-about-renovator-certification-training-under-rrp-rule
+  fetched 2026-12-12 (page last updated 2026-10-20). Gave: refresher with hands-on lasts 5 years
+  from the date of training, without hands-on 3 years; RRP certification needed even with
+  abatement certification (F196); amount of on-the-job training depends on each worker's knowledge
+  and experience, no set hours (F204); worker training records need not be at the work site (F203).
+- EPA, Frequent Questions About Recordkeeping & Reporting Requirements Under the RRP Rule.
+  https://www.epa.gov/lead/frequent-questions-about-recordkeeping-reporting-requirements-under-rrp-rule
+  fetched 2026-12-12 (page last updated 2026-10-20). Gave: the renovation firm is responsible for
+  retaining records and making them available to EPA; the renovator prepares the compliance
+  records (F202); worker training records kept by the firm need not be on site (F203).
+- eCFR 40 CFR 745 Subpart E (stored copy 2026-10-25), fetched again 2026-12-12. Gave: 745.90(a)
+  refresher within 5 years of the initial course (F195); 745.85(a)(4)(i) covered chute (F198);
+  745.85(a)(3)(ii) no visible dust or air release outside the shroud (F199).
+- HUD LSHR additional requirements (Appendix 2), fetched again 2026-12-12. Gave: HUD does not
+  certify renovators or firms (F197); the certified renovator does not conduct cleaning
+  verification where HUD clearance applies (F200). Note: the same page says a qualified in-house
+  employee who did not do the renovation may perform clearance, so F027's "independent of the
+  renovation firm" is narrower than the source. The page also says on-the-job training can suffice
+  for non-supervisory workers under a supervisor with a renovator refresher, while the 2026
+  instructor manual says HUD does not recognize on-the-job training alone (F186); left as is,
+  flagged for the gate.
+- Hands-on exercises 2026, Skill Set 7 step 6, fetched again 2026-12-12: HUD-regulated property
+  repeats the cleaning step for walls, countertops and floors (F201).
+- Not used: firm recertification 90-day window (firm admin); suspension and revocation (745.91);
+  HEPA vacuuming the outside of waste bags (same reason as cut F084); exterior 2-foot cleaning band
+  (mirror of F147); compliance documentation to a child-occupied facility's representative (mirror
+  of F189). The EPA FAQ search page for cleaning questions refused automated reading
+  (robots), so no further sources were sought.

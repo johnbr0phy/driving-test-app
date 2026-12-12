@@ -15,19 +15,19 @@
   "passPct": 70,
   "blueprintComment": "Databricks Certified Data Engineer Associate exam guide, August 2026 (exam version published May 4, 2026, guide updated August 6, 2026; checked 2026-12-12): 45 scored multiple-choice questions plus up to 10 unscored, 90 minutes. Databricks does not publish a passing score, so 70% is Tigertest's study line. Sections: 1 Databricks Intelligence Platform 6%; 2 Data Ingestion and Loading 21%; 3 Data Transformation and Modeling 22%; 4 Working with Lakeflow Jobs 16%; 5 Implementing CI/CD 10%; 6 Troubleshooting, Monitoring, and Optimization 10%; 7 Governance and Security 15%. Scaled to 50 by largest remainder: 3, 10.5, 11, 8, 5, 5, 7.5; the tie between sections 2 and 7 goes to the larger section 2, giving 3, 11, 11, 8, 5, 5, 7.",
   "categories": [
-    {"key": "dbdePlatform", "label": "Databricks Intelligence Platform", "perTest": 3, "segment": "PLT"},
-    {"key": "dbdeIngest", "label": "Data Ingestion & Loading", "perTest": 11, "segment": "ING"},
-    {"key": "dbdeTransform", "label": "Data Transformation & Modeling", "perTest": 11, "segment": "TRN"},
-    {"key": "dbdeJobs", "label": "Working with Lakeflow Jobs", "perTest": 8, "segment": "JOB"},
-    {"key": "dbdeCicd", "label": "CI/CD with Git Folders & Bundles", "perTest": 5, "segment": "CIC"},
-    {"key": "dbdeOptimize", "label": "Troubleshooting, Monitoring & Optimization", "perTest": 5, "segment": "OPT"},
-    {"key": "dbdeGovern", "label": "Governance & Security", "perTest": 7, "segment": "GOV"}
+    {"key": "databricksdePlatform", "label": "Databricks Intelligence Platform", "perTest": 3, "segment": "PLT"},
+    {"key": "databricksdeIngest", "label": "Data Ingestion & Loading", "perTest": 11, "segment": "ING"},
+    {"key": "databricksdeTransform", "label": "Data Transformation & Modeling", "perTest": 11, "segment": "TRN"},
+    {"key": "databricksdeJobs", "label": "Working with Lakeflow Jobs", "perTest": 8, "segment": "JOB"},
+    {"key": "databricksdeCicd", "label": "CI/CD with Git Folders & Bundles", "perTest": 5, "segment": "CIC"},
+    {"key": "databricksdeOptimize", "label": "Troubleshooting, Monitoring & Optimization", "perTest": 5, "segment": "OPT"},
+    {"key": "databricksdeGovern", "label": "Governance & Security", "perTest": 7, "segment": "GOV"}
   ],
   "trainingSets": [
-    {"name": "Platform & Ingestion", "categories": ["dbdePlatform", "dbdeIngest"]},
-    {"name": "Transformation & Modeling", "categories": ["dbdeTransform"]},
-    {"name": "Lakeflow Jobs & CI/CD", "categories": ["dbdeJobs", "dbdeCicd"]},
-    {"name": "Optimization & Governance", "categories": ["dbdeOptimize", "dbdeGovern"]}
+    {"name": "Platform & Ingestion", "categories": ["databricksdePlatform", "databricksdeIngest"]},
+    {"name": "Transformation & Modeling", "categories": ["databricksdeTransform"]},
+    {"name": "Lakeflow Jobs & CI/CD", "categories": ["databricksdeJobs", "databricksdeCicd"]},
+    {"name": "Optimization & Governance", "categories": ["databricksdeOptimize", "databricksdeGovern"]}
   ],
   "copy": {
     "guestPrompt": "to save your Databricks Data Engineer progress and track every question you miss",

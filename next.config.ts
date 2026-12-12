@@ -225,13 +225,27 @@ const nextConfig: NextConfig = {
         // The Firebase Auth helper (proxied via rewrites above) loads
         // /__/auth/iframe inside an iframe on our own pages, which the
         // global DENY would block. Later rules override earlier ones.
+        // The helper pages are the same HTML under many query strings, and
+        // Google flagged them as "Duplicate without user-selected canonical"
+        // (Dec 2026). noindex keeps them out of search; browsers ignore it,
+        // so sign-in still works. Do not block /__/ in robots.txt: Google
+        // must fetch the page to see the noindex (docs/claude/seo.md).
         source: "/__/auth/:path*",
         headers: [
           {
             key: "X-Frame-Options",
             value: "SAMEORIGIN",
           },
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
         ],
+      },
+      {
+        // Same for the other Firebase helper files we proxy (init.json).
+        source: "/__/firebase/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
       {
         // The /admin A/B tests tab shows the paywall previews in an iframe

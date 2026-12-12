@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  az305: {
+    answer:
+      "Microsoft Exam AZ-305, Designing Microsoft Azure Infrastructure Solutions, is the exam for the Microsoft Certified: Azure Solutions Architect Expert certification. You need a score of 700 or greater to pass, and you also need the Azure Administrator Associate certification to earn the expert certification. It covers identity, governance and monitoring, data storage, business continuity, and infrastructure design. The certification is renewed with a free online assessment on Microsoft Learn.",
+    rows: [
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Certification", value: "Azure Solutions Architect Expert" },
+      { label: "Prerequisite", value: "Azure Administrator Associate" },
+      { label: "Renewal", value: "Free online assessment on Microsoft Learn" },
+    ],
+    basedOn: "the Microsoft AZ-305 study guide (skills measured as of April 17, 2026) and the Azure Solutions Architect Expert certification page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam AZ-305", url: "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-305" },
+  },
   aucapstone: {
     answer:
       "The Capstone is the final licensing assessment an Australian electrical apprentice passes before an unrestricted electrician's licence is issued. It has written and practical parts covering the safety-critical capabilities set by the electrical regulators (ERAC), and each RTO sets its own paper. In Victoria the equivalent is the Licensed Electrician's Assessment: a 2 hour 15 minute theory exam (LET), a Safe Working Practice assessment and a practical, each needing 75%.",

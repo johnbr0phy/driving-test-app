@@ -44,6 +44,69 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  amccat: {
+    answer:
+      "The AMC CAT MCQ Examination is the Australian Medical Council's computer adaptive multiple-choice exam for international medical graduates on the standard pathway. It has 150 one-best-answer questions with five options each in one 3.5-hour session, scored on a scale of 0 to 500 with a pass of 250.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice, 5 options each" },
+      { label: "Time", value: "3.5 hours, one session" },
+      { label: "Pass mark", value: "250 on a 0 to 500 scale" },
+      { label: "Delivery", value: "Computer adaptive, Pearson VUE" },
+    ],
+    basedOn: "the AMC MCQ examination page and the AMC MCQ Examination Specifications V8 (September 2025), checked December 2026",
+    source: { name: "Australian Medical Council: CAT MCQ Examination", url: "https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/" },
+  },
+  usmle1: {
+    answer:
+      "USMLE Step 1 is the first exam of the United States Medical Licensing Examination, owned by FSMB and NBME. It tests whether you understand and can apply the basic sciences, with emphasis on mechanisms of health, disease and treatment. It is a one-day, 8-hour exam of up to 20 questions per 30-minute block, reported as pass or fail.",
+    rows: [
+      { label: "Format", value: "14 blocks of 30 minutes" },
+      { label: "Questions", value: "Up to 20 per block" },
+      { label: "Testing day", value: "One 8-hour session" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the USMLE Step 1 overview, exam content and scoring pages on usmle.org, checked December 2026",
+    source: { name: "USMLE: Step 1", url: "https://www.usmle.org/step-1/" },
+  },
+  hkiiqe2: {
+    answer:
+      "IIQE Paper II, General Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Result", value: "PASS or FAIL, score not disclosed" },
+    ],
+    basedOn: "the PEAK Exam Centre IIQE handbook effective 1 September 2026 and the Insurance Authority Study Notes (2022 Edition), checked December 2026",
+    source: { name: "PEAK Exam Centre: Handbook for the Insurance Intermediaries Qualifying Examination", url: "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf" },
+  },
+  cam1: {
+    answer:
+      "The M1 knowledge test is the written test you pass at a DriveTest Centre to get Level One of an Ontario motorcycle licence. It is multiple choice, covers traffic signs, knowledge of motorcycles and the rules of the road, and you need an 80% total score; it is not timed. You must be at least 16 and pass a vision test, then hold the M1 for at least 60 days before the Level One road test. The M1 licence is valid for 90 days.",
+    rows: [
+      { label: "Format", value: "Multiple choice: signs, motorcycles and rules of the road" },
+      { label: "Passing score", value: "80% total" },
+      { label: "Time", value: "Not timed (about 30 minutes)" },
+      { label: "Minimum age", value: "16" },
+      { label: "Also required", value: "Vision test and ID" },
+      { label: "Languages", value: "20 for the computer M1 test" },
+      { label: "Next step", value: "Level One road test after 60 days; M1 valid 90 days" },
+      { label: "Given by", value: "DriveTest, for the Ontario Ministry of Transportation" },
+    ],
+    basedOn: "DriveTest's knowledge test and motorcycle licence pages and ontario.ca's Get a motorcycle licence page, checked December 2026",
+    source: { name: "DriveTest: Knowledge Tests", url: "https://drivetest.ca/tests/knowledge-tests/" },
+  },
+  ukcpc2: {
+    answer:
+      "The Driver CPC Part 2 case studies test is the DVSA computer test that lorry and bus drivers take to get their initial Driver CPC. It has 7 case studies, short stories about situations drivers meet at work, each with 5 to 10 multiple-choice questions. You have 1 hour 15 minutes and need 40 out of 50 to pass.",
+    rows: [
+      { label: "Format", value: "7 case studies, 5 to 10 questions each" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "40 out of 50" },
+    ],
+    basedOn: "the GOV.UK guide to the Driver CPC part 2 case studies test, checked December 2026",
+    source: { name: "GOV.UK: Driver CPC part 2 - case studies test", url: "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-2-case-studies-test" },
+  },
   issacpt: {
     answer:
       "The ISSA Certified Personal Trainer certification is earned by passing ISSA's own course final exam, an online, open-book exam with no time limit that is not proctored. You need at least 70% to pass, written sections are graded in 3 to 5 business days, and failed portions can be resubmitted. It is a different test from the NCCA-accredited NCCPT exam, which is proctored and closed book.",

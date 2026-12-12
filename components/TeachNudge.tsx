@@ -17,6 +17,10 @@ import { trackTeachNudge } from "@/lib/teachTracking";
 
 // Families by id; state versions count as their family (variantOf).
 const TEACHER_LED = new Set([
+  "amccat",
+  "usmle1",
+  "cam1",
+  "ukcpc2",
   "caific",
   "az305",
   "aucapstone",

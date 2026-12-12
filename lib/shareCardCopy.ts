@@ -1,4 +1,8 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  amccat: { description: "Original AMC CAT MCQ practice questions for international medical graduates, weighted like the AMC blueprint." },
+  usmle1: { description: "Free USMLE Step 1 practice: original clinical vignettes on mechanisms in every organ system, weighted like the Step 1 content outline." },
+  cam1: { title: "Ontario M1 Motorcycle Practice Test", description: "Practise M1 conditions, braking, countersteering, lane position, group riding and signs for Ontario's M1 knowledge test." },
+  ukcpc2: { description: "Practise the Driver CPC Part 2 case studies test: drivers' hours, tachographs, loads and road rules for lorry and bus drivers." },
   issacpt: { description: "Original ISSA CPT practice questions on anatomy, assessments, program design, special populations, nutrition and scope of practice, across ISSA's six content domains." },
   terraform: { description: "Original Terraform Associate (004) practice questions on providers, the core workflow, configuration, modules, state and HCP Terraform, across all eight exam objectives." },
   databricksde: { description: "Original Databricks Data Engineer Associate questions on Auto Loader, pipelines and expectations, Lakeflow Jobs, bundles, Spark tuning and Unity Catalog, weighted like the seven exam sections." },

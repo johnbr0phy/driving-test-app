@@ -189,6 +189,7 @@ export default function PracticeTestsByStatePage() {
                     </td>
                     <td className="px-4 py-3">
                       <Link
+                        prefetch={false}
                         href={`/${state.slug}-dmv-practice-test`}
                         className="text-brand-dark hover:text-brand-darker font-medium inline-flex items-center gap-1"
                       >
@@ -213,6 +214,7 @@ export default function PracticeTestsByStatePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
                 {grouped[letter].map((state) => (
                   <Link
+                    prefetch={false}
                     key={state.slug}
                     href={`/${state.slug}-dmv-practice-test`}
                     className="flex items-center justify-between bg-gray-50 dark:bg-gray-950 border border-gray-200 dark:border-gray-800 rounded-lg p-3 hover:border-brand-border hover:bg-brand-light transition-colors group"

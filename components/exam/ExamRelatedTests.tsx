@@ -121,7 +121,7 @@ function ExamTopicLinks({ examId, lang }: { examId: string; lang: Language }) {
         <ul className="flex flex-wrap justify-center gap-x-5 gap-y-2">
           {examTopicsV2(v2).map((t) => (
             <li key={t.slug}>
-              <Link href={topicPathV2(v2, t)} className="text-brand-dark underline underline-offset-2">
+              <Link prefetch={false} href={topicPathV2(v2, t)} className="text-brand-dark underline underline-offset-2">
                 {t.title}
               </Link>
             </li>
@@ -140,7 +140,7 @@ function ExamTopicLinks({ examId, lang }: { examId: string; lang: Language }) {
       <ul className="flex flex-wrap justify-center gap-x-5 gap-y-2">
         {examTopics(exam).map((t) => (
           <li key={t.slug}>
-            <Link href={topicPath(exam, t)} className="text-brand-dark underline underline-offset-2">
+            <Link prefetch={false} href={topicPath(exam, t)} className="text-brand-dark underline underline-offset-2">
               {t.title ?? t.label}
             </Link>
           </li>
@@ -153,7 +153,7 @@ function ExamTopicLinks({ examId, lang }: { examId: string; lang: Language }) {
           <ul key={id} aria-label={`${other.name} practice questions`} className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2">
             {examTopics(other).map((t) => (
               <li key={t.slug}>
-                <Link href={topicPath(other, t)} className="text-brand-dark underline underline-offset-2">
+                <Link prefetch={false} href={topicPath(other, t)} className="text-brand-dark underline underline-offset-2">
                   {t.title ?? `${other.shortName}: ${t.label}`}
                 </Link>
               </li>
@@ -186,7 +186,7 @@ function ExamLanguageLinks({ examId, lang }: { examId: string; lang: Language })
         return (
           <span key={p.code}>
             {i > 0 && " · "}
-            <Link href={p.path} hrefLang={p.code} className="text-brand-dark underline underline-offset-2">
+            <Link prefetch={false} href={p.path} hrefLang={p.code} className="text-brand-dark underline underline-offset-2">
               {l ? `${l.flag} ${l.label}` : p.code}
             </Link>
           </span>
@@ -226,6 +226,7 @@ export function ExamRelatedTests({ examId, lang = "en" }: { examId: string; lang
         {tests.map((test) => (
           <li key={test.id}>
             <Link
+              prefetch={false}
               href={test.href}
               className="block h-full rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 hover:border-brand hover:shadow-sm transition-colors"
             >
@@ -237,16 +238,16 @@ export function ExamRelatedTests({ examId, lang = "en" }: { examId: string; lang
       </ul>
       <p className="text-center mt-8 flex flex-col sm:flex-row items-center justify-center gap-x-6 gap-y-2">
         {hub && (
-          <Link href={hub.path} className="text-brand-dark font-medium hover:underline">
+          <Link prefetch={false} href={hub.path} className="text-brand-dark font-medium hover:underline">
             {hub.linkText}
           </Link>
         )}
         {country && (
-          <Link href={regionHomePath(country.code)} className="text-brand-dark font-medium hover:underline">
+          <Link prefetch={false} href={regionHomePath(country.code)} className="text-brand-dark font-medium hover:underline">
             {copy.country(lang === "en" ? country.inName : COUNTRY_NAMES[lang]?.[country.code] ?? country.name)}
           </Link>
         )}
-        <Link href="/tests" className="text-brand-dark font-medium hover:underline">
+        <Link prefetch={false} href="/tests" className="text-brand-dark font-medium hover:underline">
           {copy.all(TEST_CATALOG.length)}
         </Link>
       </p>

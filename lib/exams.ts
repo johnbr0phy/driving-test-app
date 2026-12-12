@@ -104,6 +104,9 @@ export interface ExamConfig {
   testCount: number;
   /** Short mixed forms sharing the reviewed state bank with its original full-length test. */
   statePracticeCount?: number;
+  /** A state-only version that mixes in general questions (notary outside CA and NY): how
+   *  many of its bank's questions are on the state's own law. Unset: every question is. */
+  stateQuestionCount?: number;
   /** Premium as a block of content instead of the last half of the
    *  dashboard (lib/examLocks.ts): practice tests from `test` on, training
    *  sets from `set` on and, in every split set, parts from `part` on. Used where an exam's bank was
@@ -36093,6 +36096,8 @@ export interface StateOnlyVariantSpec {
   /** Last hero line, once every step is done. */
   heroDone: string;
   sourceLine: string;
+  /** Set when the bank mixes in general questions: how many are on this state's own law. */
+  stateQuestions?: number;
   /** Source notes for people (official counts, dates checked). The template ignores it. */
   note?: string;
 }
@@ -36200,6 +36205,7 @@ function stateOnlyVariantFromSpec(familyId: string, spec: StateOnlyVariantSpec):
     id: `${t.idPrefix}-${lower}` as ExamId,
     variantOf: t.family.id,
     jurisdiction: { code: spec.code, name: spec.name },
+    ...(spec.stateQuestions ? { stateQuestionCount: spec.stateQuestions } : {}),
     stateCode: `${t.stateCodePrefix}_${spec.code}`,
     idBase: spec.idBase,
     slug: `${t.slugBase}/${lower}`,
@@ -36320,6 +36326,10 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
 //   four 50-question tests and topic sets (no national items, no full-length form, so
 //   statePracticeCount stays unset). Sources: tools/next100/canotary, tools/next100/nynotary and
 //   docs/notary-state-sources/.
+// - Notary, 25 more states (Dec 12 2026): the states that give a notary exam or a course test.
+//   Same 200-question, four-test layout and the national notary categories; tools/statefamily/build.py
+//   builds each from tools/notary/: 60 state law items (CT 63) plus national items that agree with
+//   that state's law (stateQuestions on the row). Sources in docs/notary-state-sources/.
 // - CNA FL (Dec 12 2026): the first CNA state. tools/statefamily/build.py builds it from
 //   tools/cna/: 53 national items reused and 7 Florida law items, weighted to the Prometric
 //   Florida outline. Sources in docs/cna-state-sources/.

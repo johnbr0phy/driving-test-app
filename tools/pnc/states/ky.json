@@ -1,0 +1,883 @@
+[
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYLIC-001",
+      "category": "pcGeneral",
+      "question": "How many continuing education hours must a Kentucky agent complete each biennium?",
+      "optionA": "12 hours",
+      "optionB": "24 hours",
+      "optionC": "20 hours",
+      "optionD": "30 hours",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "KRS 304.9-295 requires at least 24 hours of continuing education each biennium, 3 of them in ethics. Twelve is the most excess hours 806 KAR 9:025 lets an agent carry into the next biennium, not the requirement.",
+      "sourceQuestionId": "PCKY-KYLIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYLIC-002",
+      "category": "pcGeneral",
+      "question": "A Kentucky agent moves to a new address. The commissioner must be told within:",
+      "optionA": "10 days",
+      "optionB": "30 days",
+      "optionC": "15 days",
+      "optionD": "60 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "KRS 304.9-200 requires written notice of a change of address or legal name within 30 days. Sixty days is the deadline for reporting continuing education after the biennial compliance date, not an address change.",
+      "sourceQuestionId": "PCKY-KYLIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYREG-001",
+      "category": "pcGeneral",
+      "question": "A Kentucky agent is indicted for a felony. The 30-day duty to notify the commissioner starts at:",
+      "optionA": "Service on the agent",
+      "optionB": "Agent's arrest",
+      "optionC": "Conviction at trial",
+      "optionD": "Sentencing by the court",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "KRS 304.9-467 requires notice, with a copy of the charging document, within 30 days of service of a criminal complaint, information or indictment on the licensee. Waiting for a conviction is too late; the resolution is reported separately within 30 days after it.",
+      "sourceQuestionId": "PCKY-KYREG-001"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-001",
+      "sourceQuestionId": "PC-GEN-001"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-002",
+      "sourceQuestionId": "PC-GEN-002"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-003",
+      "sourceQuestionId": "PC-GEN-003"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-004",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-004",
+      "sourceQuestionId": "PC-GEN-004"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-006",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-006",
+      "sourceQuestionId": "PC-GEN-006"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-010",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-010",
+      "sourceQuestionId": "PC-GEN-010"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-011",
+      "sourceQuestionId": "PC-GEN-011"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-012",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-012",
+      "sourceQuestionId": "PC-GEN-012"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-013",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-013",
+      "sourceQuestionId": "PC-GEN-013"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-016",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-016",
+      "sourceQuestionId": "PC-GEN-016"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-018",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-018",
+      "sourceQuestionId": "PC-GEN-018"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-020",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-020",
+      "sourceQuestionId": "PC-GEN-020"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-021",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-021",
+      "sourceQuestionId": "PC-GEN-021"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-022",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-022",
+      "sourceQuestionId": "PC-GEN-022"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-023",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-023",
+      "sourceQuestionId": "PC-GEN-023"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-024",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-024",
+      "sourceQuestionId": "PC-GEN-024"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-025",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-025",
+      "sourceQuestionId": "PC-GEN-025"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-026",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-026",
+      "sourceQuestionId": "PC-GEN-026"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-027",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-027",
+      "sourceQuestionId": "PC-GEN-027"
+    }
+  },
+  {
+    "nationalId": "PC-GEN-028",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-GEN-028",
+      "sourceQuestionId": "PC-GEN-028"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYCAN-001",
+      "category": "pcPolicy",
+      "question": "An insurer cancels a Kentucky homeowners policy in force eight months, not for nonpayment. Minimum notice?",
+      "optionA": "75 days",
+      "optionB": "14 days",
+      "optionC": "20 days",
+      "optionD": "30 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "KRS 304.20-320(2)(b) requires at least 75 days' notice to cancel a property or casualty policy in effect more than 60 days for a reason other than nonpayment. Fourteen days applies only to nonpayment or to a policy in its first 60 days.",
+      "sourceQuestionId": "PCKY-KYCAN-001"
+    }
+  },
+  {
+    "nationalId": "PC-POL-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-POL-001",
+      "sourceQuestionId": "PC-POL-001"
+    }
+  },
+  {
+    "nationalId": "PC-POL-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-POL-002",
+      "sourceQuestionId": "PC-POL-002"
+    }
+  },
+  {
+    "nationalId": "PC-POL-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-POL-003",
+      "sourceQuestionId": "PC-POL-003"
+    }
+  },
+  {
+    "nationalId": "PC-POL-007",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-POL-007",
+      "sourceQuestionId": "PC-POL-007"
+    }
+  },
+  {
+    "nationalId": "PC-POL-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-POL-009",
+      "sourceQuestionId": "PC-POL-009"
+    }
+  },
+  {
+    "nationalId": "PC-POL-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-POL-011",
+      "sourceQuestionId": "PC-POL-011"
+    }
+  },
+  {
+    "nationalId": "PC-POL-013",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-POL-013",
+      "sourceQuestionId": "PC-POL-013"
+    }
+  },
+  {
+    "nationalId": "PC-HO-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-001",
+      "sourceQuestionId": "PC-HO-001"
+    }
+  },
+  {
+    "nationalId": "PC-HO-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-002",
+      "sourceQuestionId": "PC-HO-002"
+    }
+  },
+  {
+    "nationalId": "PC-HO-007",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-007",
+      "sourceQuestionId": "PC-HO-007"
+    }
+  },
+  {
+    "nationalId": "PC-HO-008",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-008",
+      "sourceQuestionId": "PC-HO-008"
+    }
+  },
+  {
+    "nationalId": "PC-HO-010",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-010",
+      "sourceQuestionId": "PC-HO-010"
+    }
+  },
+  {
+    "nationalId": "PC-HO-017",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-017",
+      "sourceQuestionId": "PC-HO-017"
+    }
+  },
+  {
+    "nationalId": "PC-HO-018",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-018",
+      "sourceQuestionId": "PC-HO-018"
+    }
+  },
+  {
+    "nationalId": "PC-HO-020",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-020",
+      "sourceQuestionId": "PC-HO-020"
+    }
+  },
+  {
+    "nationalId": "PC-HO-023",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-023",
+      "sourceQuestionId": "PC-HO-023"
+    }
+  },
+  {
+    "nationalId": "PC-HO-036",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-HO-036",
+      "sourceQuestionId": "PC-HO-036"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYCAN-002",
+      "category": "pcAuto",
+      "question": "A Kentucky auto policy in force 90 days is canceled for license suspension. Minimum notice?",
+      "optionA": "10 days",
+      "optionB": "20 days",
+      "optionC": "14 days",
+      "optionD": "75 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "KRS 304.20-040 requires at least 20 days' notice of cancellation, or 14 days when the reason is nonpayment of premium. Seventy-five days is the notice an auto insurer must give before refusing to renew, not before canceling.",
+      "sourceQuestionId": "PCKY-KYCAN-002"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYAUTO-001",
+      "category": "pcAuto",
+      "question": "What are Kentucky's minimum split limits for auto liability insurance?",
+      "optionA": "25/50/10",
+      "optionB": "30/60/25",
+      "optionC": "25/50/25",
+      "optionD": "50/100/25",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "KRS 304.39-110 requires at least $25,000 per person and $50,000 per accident for bodily injury and $25,000 for property damage, or a $60,000 single limit. 25/50/10 understates the property damage minimum.",
+      "sourceQuestionId": "PCKY-KYAUTO-001"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYAUTO-002",
+      "category": "pcAuto",
+      "question": "What is the most Kentucky basic reparation benefits pay one person for one accident?",
+      "optionA": "$5,000",
+      "optionB": "$25,000",
+      "optionC": "$10,000",
+      "optionD": "$50,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "KRS 304.39-020 caps basic reparation benefits at $10,000 for all economic loss to one person from one accident. Five thousand dollars is the cap on funeral, cremation and burial expense counted within that loss.",
+      "sourceQuestionId": "PCKY-KYAUTO-002"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-001",
+      "sourceQuestionId": "PC-AUTO-001"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-005",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-005",
+      "sourceQuestionId": "PC-AUTO-005"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-008",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-008",
+      "sourceQuestionId": "PC-AUTO-008"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-010",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-010",
+      "sourceQuestionId": "PC-AUTO-010"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-015",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-015",
+      "sourceQuestionId": "PC-AUTO-015"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-017",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-017",
+      "sourceQuestionId": "PC-AUTO-017"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-020",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-020",
+      "sourceQuestionId": "PC-AUTO-020"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-024",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-024",
+      "sourceQuestionId": "PC-AUTO-024"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-025",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-025",
+      "sourceQuestionId": "PC-AUTO-025"
+    }
+  },
+  {
+    "nationalId": "PC-AUTO-029",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-AUTO-029",
+      "sourceQuestionId": "PC-AUTO-029"
+    }
+  },
+  {
+    "nationalId": "PC-COM-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-001",
+      "sourceQuestionId": "PC-COM-001"
+    }
+  },
+  {
+    "nationalId": "PC-COM-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-002",
+      "sourceQuestionId": "PC-COM-002"
+    }
+  },
+  {
+    "nationalId": "PC-COM-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-003",
+      "sourceQuestionId": "PC-COM-003"
+    }
+  },
+  {
+    "nationalId": "PC-COM-004",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-004",
+      "sourceQuestionId": "PC-COM-004"
+    }
+  },
+  {
+    "nationalId": "PC-COM-005",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-005",
+      "sourceQuestionId": "PC-COM-005"
+    }
+  },
+  {
+    "nationalId": "PC-COM-008",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-008",
+      "sourceQuestionId": "PC-COM-008"
+    }
+  },
+  {
+    "nationalId": "PC-COM-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-009",
+      "sourceQuestionId": "PC-COM-009"
+    }
+  },
+  {
+    "nationalId": "PC-COM-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-011",
+      "sourceQuestionId": "PC-COM-011"
+    }
+  },
+  {
+    "nationalId": "PC-COM-016",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-016",
+      "sourceQuestionId": "PC-COM-016"
+    }
+  },
+  {
+    "nationalId": "PC-COM-021",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-021",
+      "sourceQuestionId": "PC-COM-021"
+    }
+  },
+  {
+    "nationalId": "PC-COM-022",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-022",
+      "sourceQuestionId": "PC-COM-022"
+    }
+  },
+  {
+    "nationalId": "PC-COM-023",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-023",
+      "sourceQuestionId": "PC-COM-023"
+    }
+  },
+  {
+    "nationalId": "PC-COM-024",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-024",
+      "sourceQuestionId": "PC-COM-024"
+    }
+  },
+  {
+    "nationalId": "PC-COM-026",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-026",
+      "sourceQuestionId": "PC-COM-026"
+    }
+  },
+  {
+    "nationalId": "PC-COM-027",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-027",
+      "sourceQuestionId": "PC-COM-027"
+    }
+  },
+  {
+    "nationalId": "PC-COM-029",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-029",
+      "sourceQuestionId": "PC-COM-029"
+    }
+  },
+  {
+    "nationalId": "PC-COM-030",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-030",
+      "sourceQuestionId": "PC-COM-030"
+    }
+  },
+  {
+    "nationalId": "PC-COM-031",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-031",
+      "sourceQuestionId": "PC-COM-031"
+    }
+  },
+  {
+    "nationalId": "PC-COM-032",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-COM-032",
+      "sourceQuestionId": "PC-COM-032"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYWC-001",
+      "category": "pcLiability",
+      "question": "How long is the waiting period before Kentucky workers' compensation income benefits are paid?",
+      "optionA": "7 days",
+      "optionB": "3 days",
+      "optionC": "5 days",
+      "optionD": "14 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "KRS 342.040(1) pays no income benefits for the first 7 days of disability unless it lasts more than two weeks, and then benefits run from the first day. Fourteen days is that two-week point, not the waiting period.",
+      "sourceQuestionId": "PCKY-KYWC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "PNC",
+      "state": "KY",
+      "questionId": "PCKY-KYWC-002",
+      "category": "pcLiability",
+      "question": "No benefits were paid. A Kentucky workers' compensation claim must be filed within what time of the accident?",
+      "optionA": "1 year",
+      "optionB": "2 years",
+      "optionC": "3 years",
+      "optionD": "5 years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "KRS 342.185 requires the application for adjustment of claim within 2 years after the accident, or after income benefits stop if they were paid. One year is shorter than the statute allows.",
+      "sourceQuestionId": "PCKY-KYWC-002"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-001",
+      "sourceQuestionId": "PC-LIA-001"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-002",
+      "sourceQuestionId": "PC-LIA-002"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-003",
+      "sourceQuestionId": "PC-LIA-003"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-005",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-005",
+      "sourceQuestionId": "PC-LIA-005"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-007",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-007",
+      "sourceQuestionId": "PC-LIA-007"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-009",
+      "sourceQuestionId": "PC-LIA-009"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-010",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-010",
+      "sourceQuestionId": "PC-LIA-010"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-015",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-015",
+      "sourceQuestionId": "PC-LIA-015"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-016",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-016",
+      "sourceQuestionId": "PC-LIA-016"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-017",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-017",
+      "sourceQuestionId": "PC-LIA-017"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-019",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-019",
+      "sourceQuestionId": "PC-LIA-019"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-020",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-020",
+      "sourceQuestionId": "PC-LIA-020"
+    }
+  },
+  {
+    "nationalId": "PC-LIA-021",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-LIA-021",
+      "sourceQuestionId": "PC-LIA-021"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-001",
+      "sourceQuestionId": "PC-OTH-001"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-002",
+      "sourceQuestionId": "PC-OTH-002"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-003",
+      "sourceQuestionId": "PC-OTH-003"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-004",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-004",
+      "sourceQuestionId": "PC-OTH-004"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-007",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-007",
+      "sourceQuestionId": "PC-OTH-007"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-008",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-008",
+      "sourceQuestionId": "PC-OTH-008"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-009",
+      "sourceQuestionId": "PC-OTH-009"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-010",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-010",
+      "sourceQuestionId": "PC-OTH-010"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-011",
+      "sourceQuestionId": "PC-OTH-011"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-013",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-013",
+      "sourceQuestionId": "PC-OTH-013"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-014",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-014",
+      "sourceQuestionId": "PC-OTH-014"
+    }
+  },
+  {
+    "nationalId": "PC-OTH-015",
+    "overrides": {
+      "state": "KY",
+      "questionId": "PCKY-OTH-015",
+      "sourceQuestionId": "PC-OTH-015"
+    }
+  }
+]

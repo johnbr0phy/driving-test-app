@@ -330,6 +330,7 @@ export async function HomePage({ region, lang: pickedLang }: { region: Region; l
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
             {popularStates.map((state) => (
               <Link
+                prefetch={false}
                 key={state.slug}
                 href={`/${state.slug}-dmv-practice-test`}
                 className="flex items-center justify-between bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-4 hover:border-brand-border hover:bg-brand-light transition-colors"

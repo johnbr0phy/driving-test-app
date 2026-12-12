@@ -261,6 +261,7 @@ export default function DmvLandingPage() {
               (state) =>
                 state && (
                   <Link
+                    prefetch={false}
                     key={state.slug}
                     href={`/${state.slug}-dmv-practice-test`}
                     className="flex items-center justify-between bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-4 hover:border-brand-border hover:bg-brand-light transition-colors"
@@ -443,6 +444,7 @@ export default function DmvLandingPage() {
             <div className="flex flex-wrap gap-2">
               {TEST_CATALOG.filter((test) => test.id !== "dmv").map((test) => (
                 <Link
+                  prefetch={false}
                   key={test.id}
                   href={test.href}
                   className="inline-flex items-center rounded-full border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-200 hover:border-brand hover:text-brand transition-colors"

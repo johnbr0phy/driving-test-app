@@ -27,6 +27,7 @@ export function TestCard({ test, answered, headingLevel = 3, lang = "en" }: { te
   return (
     <div data-theme={test.theme} className="h-full min-w-0">
       <Link
+        prefetch={false}
         href={landingIn(test, lang)}
         className="group flex h-full items-center gap-3 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 transition-all hover:border-brand hover:shadow-lg"
       >

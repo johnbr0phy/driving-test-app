@@ -30,3 +30,24 @@ test('footer and header account links are not prefetched', () => {
   }
   assert.match(read('components/SiteHeader.tsx'), /<Link href=\{href\} prefetch=\{false\} className=\{`\$\{pill\} ml-1/);
 });
+
+// Long lists of links (the homepage catalog, /tests, the state lists and the
+// related-test block on every exam page) do not prefetch each page as it
+// scrolls into view: each prefetch is one billed request, and crawlers that
+// render the page trigger them too. The links stay plain <a href> links in
+// the HTML, so search and AI crawlers see exactly the same page.
+test('long link lists are not prefetched', () => {
+  const count = (p) => (read(p).match(/prefetch=\{false\}/g) || []).length;
+  assert.ok(count('components/TestCard.tsx') >= 1, 'TestCard');
+  assert.ok(count('components/TestCatalogStatic.tsx') >= 2, 'TestCatalogStatic');
+  assert.ok(count('components/exam/ExamRelatedTests.tsx') >= 8, 'ExamRelatedTests');
+  assert.ok(count('components/home/HomePage.tsx') >= 1, 'homepage state grid');
+  assert.ok(count('app/practice-tests-by-state/page.tsx') >= 2, 'state list');
+  assert.ok(count('app/dmv-practice-test/page.tsx') >= 2, 'DMV hub lists');
+  assert.ok(count('app/questions/[exam]/[topic]/page.tsx') >= 2, 'topic lists');
+  // Every Link in these shared lists opts out, so a new one can't slip in.
+  for (const p of ['components/TestCatalogStatic.tsx', 'components/exam/ExamRelatedTests.tsx']) {
+    const links = (read(p).match(/<Link\b/g) || []).length;
+    assert.strictEqual(count(p), links, `${p}: every Link should set prefetch={false}`);
+  }
+});

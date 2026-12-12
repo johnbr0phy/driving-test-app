@@ -1,145 +1,250 @@
 {
- "_": "Topic plan for the CSET: Multiple Subjects bank (2026-12-12). Groups follow the spec categories in order (1 RLL, 2 HSS, 3 SCI, 4 MTH, 5 PED, 6 HDV, 7 VPA). Topics are the parts of the CTC Subject Matter Requirements that a source read in sources.md covers; parts with no source read (listed there) are left out rather than filled from memory. Targets sum to each category's pool. Content-knowledge exam, so no case-share minimum.",
+ "_": "Topic plan for the CSET: Multiple Subjects bank (2026-12-12, gap run). Groups follow the spec categories in order (1 RLL, 2 HSS, 3 SCI, 4 MTH, 5 PED, 6 HDV, 7 VPA). Topics are the parts of the CTC Subject Matter Requirements that a source read in sources.md covers; parts with no source read (listed there) are left out rather than filled from memory. Targets sum to each category's pool, roughly in proportion to the facts per topic. Content-knowledge exam, so no case-share minimum.",
  "topics": [
   {
    "name": "phonological awareness",
    "group": 1,
-   "target": 12,
-   "min": 10,
-   "max": 14
+   "target": 6,
+   "min": 4,
+   "max": 8
   },
   {
    "name": "phonics and decoding",
    "group": 1,
-   "target": 11,
-   "min": 9,
-   "max": 13
+   "target": 6,
+   "min": 4,
+   "max": 8
   },
   {
    "name": "spelling and orthography",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "fluency and word study by grade",
    "group": 1,
    "target": 4,
    "min": 2,
    "max": 6
   },
   {
-   "name": "fluency and word study by grade",
+   "name": "word structure and language learning",
    "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "writing types and process",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "literary elements",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "informational text structure",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "California Indians and the missions",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "Mexican California and statehood",
+   "group": 2,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "California since statehood",
+   "group": 2,
    "target": 9,
    "min": 7,
    "max": 11
   },
   {
-   "name": "California Indians and the missions",
+   "name": "the Constitution",
+   "group": 2,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "Civil War and Reconstruction",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "industrial America and immigration",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "ancient Greece and Rome",
    "group": 2,
    "target": 4,
    "min": 2,
    "max": 6
   },
   {
-   "name": "Mexican California and statehood",
-   "group": 2,
-   "target": 6,
-   "min": 4,
-   "max": 8
-  },
-  {
-   "name": "California since statehood",
-   "group": 2,
-   "target": 6,
-   "min": 4,
-   "max": 8
-  },
-  {
-   "name": "the Constitution",
-   "group": 2,
-   "target": 12,
-   "min": 10,
-   "max": 14
-  },
-  {
    "name": "ancient and medieval world",
    "group": 2,
-   "target": 8,
-   "min": 6,
-   "max": 10
+   "target": 7,
+   "min": 5,
+   "max": 9
   },
   {
    "name": "heat and matter",
    "group": 3,
-   "target": 6,
-   "min": 4,
-   "max": 8
+   "target": 3,
+   "min": 1,
+   "max": 5
   },
   {
    "name": "atoms and the periodic table",
-   "group": 3,
-   "target": 11,
-   "min": 9,
-   "max": 13
-  },
-  {
-   "name": "ecosystems",
    "group": 3,
    "target": 5,
    "min": 3,
    "max": 7
   },
   {
+   "name": "ecosystems",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
    "name": "cell division and reproduction",
    "group": 3,
-   "target": 7,
-   "min": 5,
-   "max": 9
+   "target": 3,
+   "min": 1,
+   "max": 5
   },
   {
    "name": "Earth's structure and rocks",
    "group": 3,
-   "target": 7,
-   "min": 5,
-   "max": 9
+   "target": 3,
+   "min": 1,
+   "max": 5
   },
   {
-   "name": "parallel and perpendicular lines",
-   "group": 4,
-   "target": 5,
-   "min": 3,
-   "max": 6
-  },
-  {
-   "name": "angles and polygons",
-   "group": 4,
+   "name": "cells and energy",
+   "group": 3,
    "target": 4,
    "min": 2,
    "max": 6
   },
   {
-   "name": "congruence, similarity and transformations",
+   "name": "evolution and heredity",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "forces and waves",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Earth and space",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "the water cycle",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "number sense",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "algebra and graphs",
    "group": 4,
    "target": 6,
    "min": 4,
    "max": 8
   },
   {
+   "name": "statistics and probability",
+   "group": 4,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "parallel and perpendicular lines",
+   "group": 4,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "angles and polygons",
+   "group": 4,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "congruence, similarity and transformations",
+   "group": 4,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
    "name": "right triangles",
+   "group": 4,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "area and perimeter",
    "group": 4,
    "target": 4,
    "min": 2,
    "max": 6
   },
   {
-   "name": "area and perimeter",
-   "group": 4,
-   "target": 7,
-   "min": 5,
-   "max": 9
-  },
-  {
    "name": "volume and surface area",
    "group": 4,
-   "target": 10,
-   "min": 8,
-   "max": 12
+   "target": 6,
+   "min": 4,
+   "max": 8
   },
   {
    "name": "movement skills and fitness",

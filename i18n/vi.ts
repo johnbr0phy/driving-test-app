@@ -240,6 +240,18 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    az305Identity: "Authentication & Authorization",
+    az305Governance: "Governance",
+    az305Monitor: "Logging & Monitoring",
+    az305Relational: "Relational Data",
+    az305NonRelational: "Semi-structured & Unstructured Data",
+    az305Integration: "Data Integration & Analysis",
+    az305Backup: "Backup & Disaster Recovery",
+    az305HighAvail: "High Availability",
+    az305Compute: "Compute Solutions",
+    az305AppArch: "Application Architecture",
+    az305Migration: "Migrations",
+    az305Network: "Network Solutions",
     ncovhPreOp: "Pre-Operation & Inspection",
     ncovhWork: "Work Requirements",
     ncovhLoad: "Load Handling",

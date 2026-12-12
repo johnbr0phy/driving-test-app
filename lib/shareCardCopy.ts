@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  az305: { description: "Original AZ-305 design questions on identity, governance, monitoring, data storage, backup and high availability, compute, messaging, migrations and networks, weighted like the four skill areas." },
   ncccooverhead: { description: "160 original practice questions for the CCO Overhead Crane Operator written exam, weighted like its outline." },
   ncccotower: { description: "200 original practice questions for the CCO Tower Crane Operator written exam, weighted like its outline." },
   ncccotelescopic: { description: "112 original practice questions for the CCO Telescopic Boom Crane specialty written exams (TLL and TSS), weighted like their outline." },

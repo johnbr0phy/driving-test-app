@@ -9553,6 +9553,20 @@
     --brand-gradient-to: 247 40% 96%;
   }
 
+  /* AZ-305 Azure Solutions Architect Expert theme (global): electric blueprint indigo */
+  [data-theme="az305"] {
+    --brand: 258 100% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 258 40% 96%;
+    --brand-hover: 258 100% 52%;
+    --brand-dark: 258 100% 50%;
+    --brand-darker: 258 95% 47%;
+    --brand-muted: 258 30% 68%;
+    --brand-border: 258 30% 80%;
+    --brand-border-light: 258 25% 90%;
+    --brand-gradient-to: 248 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9599,6 +9613,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="az305"] {
+    --brand-light: 258 40% 13%;
+    --brand-gradient-to: 248 40% 11%;
+    --brand-border-light: 258 25% 24%;
+    --brand-border: 258 30% 34%;
+    --brand-muted: 258 30% 45%;
+    --brand-dark: 258 100% 71%;
+    --brand-darker: 258 95% 81%;
   }
 
   .dark [data-theme="ncccooverhead"] {

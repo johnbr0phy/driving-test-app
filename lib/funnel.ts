@@ -1,5 +1,6 @@
 import { auth } from "@/lib/firebase";
 import { isInternalBrowser } from "@/lib/internal";
+import { isBotBrowser } from "@/lib/botUserAgent";
 
 // ─── Visitor funnel ──────────────────────────────────────────────────────────
 // The account funnel on the /admin Growth tab starts at "Created an account", so it can't
@@ -160,7 +161,7 @@ function setFlag(step: FunnelStep) {
 
 /** Steps before signup: counted only while nobody is signed in. */
 export function trackFunnelStep(step: Exclude<FunnelStep, "signup">) {
-  if (typeof window === "undefined" || auth.currentUser || hasFlag(step) || isInternalBrowser()) return;
+  if (typeof window === "undefined" || auth.currentUser || hasFlag(step) || isInternalBrowser() || isBotBrowser()) return;
   setFlag(step);
   // A first answer carries the first visit's landing page, for the funnel by
   // landing page on /admin (lib/funnelLanding.ts).

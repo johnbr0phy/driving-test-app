@@ -14,6 +14,7 @@ import {
   writeCookie,
 } from "@/lib/privacyRegion";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { isBotBrowser } from "@/lib/botUserAgent";
 import type { Language } from "@/i18n";
 
 // The banner's words in every site language, picked by the page's language
@@ -72,7 +73,9 @@ export function AnalyticsConsent() {
       // The <head> script already decided for the first page.
       enabled.current = (window as unknown as GtagWindow)[`ga-disable-${GA_ID}`] !== true;
     }
-    if (visitorCountryCookie()) {
+    // Crawlers keep no cookies, so they looked the country up on every page.
+    // With no country, analytics stays off and no banner shows, as for a bot.
+    if (visitorCountryCookie() || isBotBrowser()) {
       apply();
       return;
     }

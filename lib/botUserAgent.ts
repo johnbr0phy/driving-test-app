@@ -49,6 +49,18 @@ export function isBotUserAgent(ua: string | null | undefined, now = Date.now()):
   return false;
 }
 
+/**
+ * In the browser: true when a crawler or automation is rendering the page.
+ * Background calls that only serve people (the first-visit funnel beacon, the
+ * country lookup, the local Premium price) are skipped for these: each one is
+ * a billed CDN request, and crawlers render thousands of pages a day without
+ * keeping cookies or storage, so they fired on every page. The page itself
+ * is the same for them.
+ */
+export function isBotBrowser(): boolean {
+  return typeof navigator !== 'undefined' && isBotUserAgent(navigator.userAgent);
+}
+
 /** For API routes: true when the request came from a bot and must not be counted. */
 export function isBotRequest(request: { headers: { get(name: string): string | null } }): boolean {
   return isBotUserAgent(request.headers.get('user-agent'));

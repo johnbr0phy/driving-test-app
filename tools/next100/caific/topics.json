@@ -1,0 +1,173 @@
+{
+ "_": "Topic plan for the CIFC bank (2026-12-12). IFSE's exam structure lists 11 course parts with weights but no subtopics; the CIFC textbook is paid and was not used, so these topics come from the public rules and guides in sources.md. Groups follow the training sets. tools/fastbuild/check_facts.py --used enforces min and max questions per topic. Revised 2026-12-12 after the fact gate: registration merged with complaints, vulnerable clients merged with representative conduct, account opening dropped (its last fact moved to borrowing to invest), fund company sales practices (NI 81-105) added, and targets reset to the facts left and the changed perTest counts. Revised again 2026-12-12 after the second fact gate: F252, F253, F256, F262 and F267 cut; fund company sales practices and sales charges targets lowered to the facts left; representative conduct gains three Approved Person reporting facts and the RRS questions moved from sales practices. Revised again 2026-12-12 after the third fact gate: F269 and F270 cut, and group targets reset to each training set's pool (48, 44, 48, 60).",
+ "topics": [
+  {
+   "name": "regulators, registration and complaints",
+   "group": 1,
+   "target": 9,
+   "min": 6,
+   "max": 14
+  },
+  {
+   "name": "representative conduct and vulnerable clients",
+   "group": 1,
+   "target": 12,
+   "min": 8,
+   "max": 16
+  },
+  {
+   "name": "fund company sales practices",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "KYC updates and suitability triggers",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "risk profile and suitability",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "borrowing to invest",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "Fund Facts content",
+   "group": 2,
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "matching fund types to clients",
+   "group": 2,
+   "target": 12,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "monetary policy and inflation",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "bonds and interest rates",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "bond features and ratings",
+   "group": 3,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "mutual fund investment limits",
+   "group": 3,
+   "target": 9,
+   "min": 7,
+   "max": 10
+  },
+  {
+   "name": "money market and alternative funds",
+   "group": 3,
+   "target": 9,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "segregated funds and fund costs",
+   "group": 3,
+   "target": 10,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "purchase rights and documents",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "securityholder votes and notices",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "sales charges, fees and distributions",
+   "group": 1,
+   "target": 6,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "risk, return and diversification",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "RRSP contributions",
+   "group": 4,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "spousal RRSP, death and Home Buyers' Plan",
+   "group": 4,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "RRSP maturity and RRIF",
+   "group": 4,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "TFSA",
+   "group": 4,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "RESP and FHSA",
+   "group": 4,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "taxing fund investments",
+   "group": 4,
+   "target": 7,
+   "min": 4,
+   "max": 10
+  }
+ ]
+}

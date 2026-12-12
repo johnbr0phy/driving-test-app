@@ -1,0 +1,310 @@
+{
+ "id": "hutruck",
+ "stateCode": "HUTRUCK",
+ "idBase": "auto",
+ "slug": "/c-kategorias-teszt",
+ "landingPath": "/hu/c-kategorias-teszt",
+ "bankFile": "data/hu-c-kategoria-questions.json",
+ "sourcesDir": "tools/next100/hutruck",
+ "name": "C kategóriás elméleti teszt",
+ "shortName": "C kategória",
+ "examLabel": "C kategóriás elméleti vizsga",
+ "fullName": "C kategóriás (tehergépkocsi) elméleti vizsga",
+ "questionIdPrefix": "HUTRUCK-",
+ "icon": "truck",
+ "passPct": 84,
+ "language": "hu",
+ "locale": "hu-HU",
+ "review": "model",
+ "english": {
+  "name": "Hungary Category C Lorry Theory (C kategória)",
+  "shortName": "Hungarian lorry theory",
+  "fullName": "Hungarian Category C lorry licence theory exams (C kategória), in Hungarian"
+ },
+ "blueprintComment": "Real exam: KAV's three separate computer theory exams for Category C, each 25 questions in 25 minutes (Tantervi és vizsgakövetelmények a C kategóriás járművezető-képző tanfolyamok számára, in force 2025-02-26): Közlekedési alapismeretek (with Járművezetés elmélete) 35 points, 30 to pass; Szerkezeti és üzemeltetési ismeretek 25 points, 21 to pass; Munkavédelem, tűzvédelem, szállítás 25 points, 21 to pass. passPct 84 is 21 of 25 (the first paper's line is 30 of 35, 86%). No weights inside a paper are published. Tigertest mixes the papers in one 50-question test, its own split by the sources read: traffic rules 12; engine, cooling, lubrication and fuel 4; brakes, driver assistance and tyres 7; loads, dimensions and weights 7; driving and rest times, tachograph and weekend ban 13 (KAV's syllabus puts driving times and the weekend ban in the traffic paper and the tachograph in the structure paper); work safety, fire safety and dangerous goods 7. Electrics, drivetrain and steering from the structure paper are not covered (no readable source). Pools 4x.",
+ "categories": [
+  {
+   "key": "hcForgalom",
+   "label": "Közlekedési szabályok tehergépkocsival",
+   "english": "Traffic Rules for Lorries",
+   "perTest": 12,
+   "segment": "TRA"
+  },
+  {
+   "key": "hcMotor",
+   "label": "Motor, hűtés, kenés és üzemanyag-ellátás",
+   "english": "Engine, Cooling, Lubrication & Fuel",
+   "perTest": 4,
+   "segment": "MOT"
+  },
+  {
+   "key": "hcFek",
+   "label": "Fékrendszer, vezetéstámogató rendszerek és gumiabroncsok",
+   "english": "Brakes, Driver Assistance Systems & Tyres",
+   "perTest": 7,
+   "segment": "FEK"
+  },
+  {
+   "key": "hcRakomany",
+   "label": "Rakomány, méretek és tömegek",
+   "english": "Loads, Dimensions & Weights",
+   "perTest": 7,
+   "segment": "RAK"
+  },
+  {
+   "key": "hcVezetesiIdo",
+   "label": "Vezetési és pihenőidő, menetíró, hétvégi korlátozás",
+   "english": "Driving Times, Tachograph & Weekend Ban",
+   "perTest": 13,
+   "segment": "IDO"
+  },
+  {
+   "key": "hcMunkavedelem",
+   "label": "Munkavédelem, tűzvédelem és veszélyes áru",
+   "english": "Work Safety, Fire Safety & Dangerous Goods",
+   "perTest": 7,
+   "segment": "MUN"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Közlekedési szabályok tehergépkocsival",
+   "categories": [
+    "hcForgalom"
+   ]
+  },
+  {
+   "name": "Motor, fék és gumiabroncs",
+   "categories": [
+    "hcMotor",
+    "hcFek"
+   ]
+  },
+  {
+   "name": "Vezetési és pihenőidő, menetíró, hétvégi korlátozás",
+   "categories": [
+    "hcVezetesiIdo"
+   ]
+  },
+  {
+   "name": "Rakomány, munkavédelem és tűzvédelem",
+   "categories": [
+    "hcRakomany",
+    "hcMunkavedelem"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "hogy elmentsd a C kategóriás felkészülésed, és lásd, melyik kérdést rontottad el",
+  "trainingHeading": "Gyakorló témakörök",
+  "trainingSub": "Négy témakör fedi le a három elméleti vizsga anyagát: közlekedési szabályok; motor, fék és gumiabroncs; vezetési és pihenőidő; rakomány, munkavédelem és tűzvédelem. Azonnal látod a helyes választ, a rontott kérdések pedig visszatérnek, amíg meg nem tanulod őket.",
+  "testsHeading": "Próbavizsgák · 50 kérdés",
+  "heroSubs": [
+   "Négy témakör, négy próbavizsga. Kezdd a Közlekedési szabályok tehergépkocsival témakörrel.",
+   "Tanulj egyszerre egy témát, aztán teszteld magad.",
+   "Folytasd. Egy próbavizsga megmutatja, melyik témát kell még gyakorolnod.",
+   "Nézd át a hibáidat, és ismételd meg a próbavizsgát, amelyik még nem sikerült.",
+   "Minden témakört és próbavizsgát teljesítettél."
+  ],
+  "sourceLine": "Saját kérdések a KRESZ, a 6/1990. KöHÉM rendelet, az 561/2006/EK és a 165/2014/EU rendelet, az OTSZ és a munkavédelmi törvény alapján, 2026. decemberi állapot szerint. Nem a hivatalos vizsgakérdések.",
+  "weightLabel": "{n} kérdés a(z) {total} kérdéses próbavizsgákból"
+ },
+ "region": "HU",
+ "nonDriving": false,
+ "theme": {
+  "hue": 205,
+  "saturation": 35,
+  "lightness": 24,
+  "comment": "Hungarian Category C lorry theory (C kategória) theme: dark steel blue"
+ },
+ "mascot": "cdl",
+ "catalog": {
+  "blurb": "Four 50-question practice tests in Hungarian for the Hungarian Category C lorry licence theory exams (C kategória): traffic rules for lorries, diesel engine, cooling, lubrication and fuel, air and electronic brakes, driver assistance and tyres, loads, dimensions and weights, driving and rest times, the tachograph, the weekend lorry ban, work safety and fire safety. Written from KRESZ, the 6/1990 KöHÉM decree, EU regulations 561/2006 and 165/2014, OTSZ, the work safety act and open Hungarian technical textbooks.",
+  "org": "KAV · C kategória, in Hungarian",
+  "group": "European driving theory tests",
+  "aliases": "c kategória c kategoria c kategóriás teszt c kategorias teszt c kategóriás kresz teszt teherautó kresz teherauto kresz teherautó jogosítvány tehergépkocsi vizsga tehergepkocsi vizsga c jogosítvány c jogositvany szerkezeti és üzemeltetési ismeretek munkavédelem tűzvédelem szállítás kav c kategória hungary lorry licence hungarian truck theory test hungary hgv theory category c hungary",
+  "searchCases": [
+   [
+    "c kategória",
+    "HU"
+   ],
+   [
+    "teherautó kresz",
+    "HU"
+   ],
+   [
+    "c kategóriás teszt",
+    "HU"
+   ],
+   [
+    "hungary truck theory",
+    "US"
+   ]
+  ],
+  "related": [
+   "hukresz",
+   "hugki",
+   "hukreszmoto"
+  ]
+ },
+ "shareCard": {
+  "title": "Hungarian Category C Lorry Theory",
+  "description": "Practise lorry traffic rules, brakes, loads, driving times and work safety in Hungarian for the C kategória theory exams."
+ },
+ "teacherLed": "a C kategóriás tanfolyam (Category C lorry licence course)",
+ "facts": {
+  "answer": "The Hungarian Category C lorry licence needs three theory exams set by KAV (Közlekedési Alkalmassági és Vizsgaközpont) after a licensed driving school course, then the practical exams. Each theory exam is taken on computer with 25 multiple-choice questions in 25 minutes: traffic basics (Közlekedési alapismeretek, 35 points, 30 to pass), vehicle structure and operation (Szerkezeti és üzemeltetési ismeretek, 25 points, 21 to pass) and work safety, fire safety and transport (Munkavédelem, tűzvédelem, szállítás, 25 points, 21 to pass). The practical part is a manoeuvring exam (rutin) and a road exam (forgalmi vezetés).",
+  "rows": [
+   {
+    "label": "Run by",
+    "value": "KAV (Közlekedési Alkalmassági és Vizsgaközpont)"
+   },
+   {
+    "label": "Theory exams",
+    "value": "3 separate computer exams, each 25 questions in 25 minutes"
+   },
+   {
+    "label": "Traffic basics",
+    "value": "35 points, 30 to pass"
+   },
+   {
+    "label": "Vehicle structure and operation",
+    "value": "25 points, 21 to pass"
+   },
+   {
+    "label": "Work safety, fire safety, transport",
+    "value": "25 points, 21 to pass"
+   },
+   {
+    "label": "Tigertest practice tests",
+    "value": "4 x 50 questions in Hungarian"
+   }
+  ],
+  "basedOn": "KAV's Category C curriculum and exam requirements in force from 26 February 2025, checked December 2026",
+  "source": {
+   "name": "KAV Tudástár: Kategóriás tantervi és vizsgakövetelmények (in Hungarian)",
+   "url": "https://vizsgakozpont.hu/tudastar/kategorias-tantervi-es-vizsgakovetelmenyek"
+  }
+ },
+ "landing": {
+  "metaTitle": "C kategóriás teszt 2026 - Teherautó KRESZ és szerkezettan gyakorlás",
+  "metaDescription": "Gyakorolj a C kategóriás elméleti vizsgákra 200 saját kérdéssel: tehergépkocsis KRESZ, motor és fék, rakomány, vezetési idő, menetíró, munkavédelem és tűzvédelem.",
+  "keywords": "c kategóriás teszt, c kategória, teherautó kresz, tehergépkocsi vizsga, c jogosítvány, szerkezeti és üzemeltetési ismeretek, munkavédelem tűzvédelem szállítás, c kategóriás kresz teszt",
+  "breadcrumb": {
+   "home": "Főoldal",
+   "allTests": "Összes teszt",
+   "current": "C kategória"
+  },
+  "h1": "C kategóriás elméleti teszt 2026",
+  "subtitle": "200 gyakorlókérdés a C kategóriás elméleti vizsgákhoz, minden válaszhoz magyarázattal. Ingyen kezdhetsz, regisztráció nélkül.",
+  "facts": {
+   "h2": "A C kategóriás elméleti vizsga röviden",
+   "answer": "A C kategóriás jogosítványhoz a tanfolyam után három külön elméleti vizsgát kell letenni a KAV-nál, és csak ezután jöhet a rutin és a forgalmi vizsga. Mindhárom elméleti vizsga számítógépes, 25 kérdés 25 perc alatt. A Közlekedési alapismeretek vizsgán 35 pontból 30, a Szerkezeti és üzemeltetési ismeretek és a Munkavédelem, tűzvédelem, szállítás vizsgán 25 pontból 21 pont kell.",
+   "tigertest": "A Tigertesten 200 saját, magyar nyelvű gyakorlókérdés van a három vizsga témáiból, a hatályos jogszabályok és műszaki szakirodalom alapján. Az első két témakör és az első próbavizsga ingyenes, a többi a Premium része.",
+   "rows": [
+    {
+     "label": "Szervező",
+     "value": "Közlekedési Alkalmassági és Vizsgaközpont (KAV)"
+    },
+    {
+     "label": "Elméleti vizsgák",
+     "value": "3 külön számítógépes vizsga, egyenként 25 kérdés 25 perc alatt"
+    },
+    {
+     "label": "Közlekedési alapismeretek",
+     "value": "35 pontból 30 kell"
+    },
+    {
+     "label": "Szerkezeti és üzemeltetési ismeretek",
+     "value": "25 pontból 21 kell"
+    },
+    {
+     "label": "Munkavédelem, tűzvédelem, szállítás",
+     "value": "25 pontból 21 kell"
+    },
+    {
+     "label": "Gyakorlati vizsgák",
+     "value": "Rutin és forgalmi vezetés"
+    }
+   ],
+   "footnote": "A KAV C kategóriás tantervi és vizsgakövetelményei (hatályos 2025. február 26-tól) alapján, 2026 decemberében ellenőrizve. A Tigertest nem áll kapcsolatban a KAV-val.",
+   "source": {
+    "name": "KAV Tudástár: Kategóriás tantervi és vizsgakövetelmények",
+    "url": "https://vizsgakozpont.hu/tudastar/kategorias-tantervi-es-vizsgakovetelmenyek"
+   }
+  },
+  "howItWorks": {
+   "h2": "Így gyakorolj",
+   "cards": [
+    {
+     "h3": "Egyszerre egy témakör",
+     "p": "Négy témakör fedi le a három vizsga anyagát: közlekedési szabályok; motor, fék és gumiabroncs; vezetési és pihenőidő, menetíró és hétvégi korlátozás; rakomány, munkavédelem és tűzvédelem. A rontott kérdések visszatérnek, amíg meg nem tanulod őket."
+    },
+    {
+     "h3": "Próbavizsga",
+     "p": "Négy 50 kérdéses próbavizsga keveri a három vizsga anyagát. A végén látod, mely témákban hibáztál, és minden kérdéshez magyarázatot kapsz."
+    }
+   ]
+  },
+  "topics": {
+   "h2": "A próbavizsgák témái",
+   "p": "A KAV nem közli, melyik témából hány kérdés jön. Az alábbi elosztás a Tigertest saját beosztása a három vizsga anyagából.",
+   "items": [
+    "Közlekedési szabályok tehergépkocsival (12 kérdés az 50-ből)",
+    "Motor, hűtés, kenés és üzemanyag-ellátás (4 kérdés az 50-ből)",
+    "Fékrendszer, vezetéstámogató rendszerek és gumiabroncsok (7 kérdés az 50-ből)",
+    "Rakomány, méretek és tömegek (7 kérdés az 50-ből)",
+    "Vezetési és pihenőidő, menetíró, hétvégi korlátozás (13 kérdés az 50-ből)",
+    "Munkavédelem, tűzvédelem és veszélyes áru (7 kérdés az 50-ből)"
+   ]
+  },
+  "howToPass": {
+   "h2": "Hogyan készülj a C kategóriás elméleti vizsgákra",
+   "steps": [
+    {
+     "h3": "1. Tanuld meg a tehergépkocsira vonatkozó számokat",
+     "p": "A sebességhatárok, az előzési tilalom ideje, a követési távolság, a megállási tilalmak és a vontatás szabályai tehergépkocsira mások, mint személyautóra. Ezeket pontosan kell tudnod."
+    },
+    {
+     "h3": "2. Értsd meg a jármű működését",
+     "p": "A szerkezeti vizsgán a dízelmotor, a hűtés, a kenés, az üzemanyag-ellátás és a fékrendszer működését is kérdezik. Ne csak az alkatrészek nevét tanuld meg, hanem azt is, mit csinálnak és mit jelez egy hiba. A villamos berendezéseket és az erőátvitelt a tanfolyami jegyzetből tanuld, ezekből a Tigertesten még nincs kérdés."
+    },
+    {
+     "h3": "3. Gyakorold a vezetési és pihenőidőket",
+     "p": "A napi és heti vezetési idő, a szünetek, a pihenőidők, a menetíró és a hétvégi korlátozás számai gyakran összekeverednek. Tanuld párban: szabály és pontos érték."
+    },
+    {
+     "h3": "4. Javítsd a hibáidat, aztán vizsgázz",
+     "p": "A Tigertest témánként mutatja az eredményed. Ismételd a rontott kérdéseket, és akkor jelentkezz vizsgára, amikor a próbavizsgák már biztosan mennek."
+    }
+   ]
+  },
+  "faqTitle": "Gyakori kérdések a C kategóriás elméleti vizsgáról",
+  "faqs": [
+   {
+    "q": "Hány elméleti vizsga van a C kategóriához?",
+    "a": "Három külön elméleti vizsga: Közlekedési alapismeretek, Szerkezeti és üzemeltetési ismeretek, valamint Munkavédelem, tűzvédelem, szállítás. Mindhárom számítógépes, 25 kérdés 25 perc alatt."
+   },
+   {
+    "q": "Hány pont kell a sikeres vizsgához?",
+    "a": "A Közlekedési alapismeretek vizsgán 35 pontból legalább 30, a másik két vizsgán 25 pontból legalább 21 pont kell. A pontos szabályokat a KAV hatályos tantervi és vizsgakövetelményei tartalmazzák."
+   },
+   {
+    "q": "Milyen témákból kérdeznek?",
+    "a": "A tehergépkocsira vonatkozó KRESZ-szabályokból és a járművezetés elméletéből, a jármű szerkezetéből és üzemeltetéséből (motor, villamos berendezések, erőátvitel, futómű, fék, menetíró), valamint a munkavédelemből, a tűzvédelemből és a szállításból (rakomány, vezetési és pihenőidő). A Tigertest kérdései a villamos berendezéseket, az erőátvitelt és a kormányzást még nem fedik le."
+   },
+   {
+    "q": "Ezek a hivatalos vizsgakérdések?",
+    "a": "Nem. Minden kérdést a Tigertest írt a hatályos jogszabályok (KRESZ, 6/1990. KöHÉM rendelet, 561/2006/EK és 165/2014/EU rendelet, OTSZ, munkavédelmi törvény) és műszaki szakirodalom alapján, hivatalos kérdés felhasználása nélkül. A Tigertest nem áll kapcsolatban a KAV-val."
+   },
+   {
+    "q": "Mi jön az elméleti vizsgák után?",
+    "a": "A sikeres elméleti vizsgák után következik a gyakorlati képzés és a két gyakorlati vizsga: a rutin (járműkezelési) vizsga és a forgalmi vizsga. Hivatásos tehergépkocsi-vezetéshez ezen felül a GKI (gépjárművezetői képesítési igazolvány) is kell."
+   }
+  ],
+  "finalCta": {
+   "h2": "Gyakorolj a C kategóriás vizsgákra",
+   "p": "Ingyen kezdhetsz, regisztráció nélkül. 200 magyar kérdés a három elméleti vizsga minden témájából."
+  }
+ }
+}

@@ -242,6 +242,23 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    auhrLicence: "Licences, Alcohol & Speed Limits",
+    auhrRoad: "Spacing, Stopping & Road Rules",
+    auhrFatigue: "Fatigue & Work Diaries",
+    auhrLoad: "Mass, Dimensions & Loads",
+    auhrVehicle: "Brakes, Checks & Breakdowns",
+    auhrSigns: "Heavy Vehicle Signs & Lanes",
+    caificRegulation: "Regulatory Environment",
+    caificRegistrant: "Registrant Responsibilities",
+    caificSuitability: "Know Your Client & Suitability",
+    caificEconomy: "Economic Factors & Markets",
+    caificInvestments: "Types of Investments",
+    caificFunds: "Types of Investment Funds",
+    caificPortfolio: "Portfolio Management",
+    caificAdmin: "Mutual Funds Administration",
+    caificRetirement: "Retirement",
+    caificTax: "Taxation",
+    caificRecommend: "Making Recommendations",
     imacma1ExtReporting: "External Financial Reporting Decisions",
     imacma1Planning: "Planning, Budgeting & Forecasting",
     imacma1Performance: "Performance Management",

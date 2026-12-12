@@ -303,3 +303,28 @@ All fetched 2026-12-12 (stored copies dated 2026-12-07 to 2026-12-10), v1.12.x u
   exam); version-history facts (which release added a feature) except where a stem must name the
   version for the behaviour; HCP Europe hostnames; provider-specific resource arguments (not
   required by the 004 content list).
+
+## Added in fix round 1 (fetched 2026-12-12; after the fact gate cut 26 facts)
+
+- What is Infrastructure as Code with Terraform? (tutorial, linked from the 004 content list for 1a, 1b and 1c)
+  https://developer.hashicorp.com/terraform/tutorials/aws-get-started/infrastructure-as-code
+  fetched 2026-12-12 (stored copy dated 2026-12-08). Gave: deployment workflow in order Scope,
+  Author, Initialize, Plan, Apply (F014). The page's provider count ("over 1,000") and HCP
+  Terraform's free-user limit were not used (they change).
+- Use cases v1.12, Kubernetes section (re-read):
+  https://developer.hashicorp.com/terraform/intro/v1.12.x/use-cases
+  fetched 2026-12-12. Gave: the HCP Terraform Operator manages cloud and on-prem infrastructure
+  through a Kubernetes Custom Resource Definition (CRD) and HCP Terraform (F015).
+
+## Added in top-up (fetched 2026-12-12; IAC segment short after the fact gate)
+
+- Infrastructure as Code in a Private or Public Cloud (HashiCorp blog, 2020-01-23, Larry Eichenbaum
+  and Ahmed Belgana; linked from the 004 Exam Content List for 1a and 1b, re-read 2026-12-12)
+  https://www.hashicorp.com/en/blog/infrastructure-as-code-in-a-private-or-public-cloud
+  fetched 2026-12-12. Gave: Terraform is commonly used to provision the initial infrastructure,
+  with later OS and application configuration left to tools such as Chef or Ansible (F016). The
+  page's Day 0, Day 1 and Day N labels are not used (one article's labels).
+- Use cases v1.12 (re-read): https://developer.hashicorp.com/terraform/intro/v1.12.x/use-cases
+  fetched 2026-12-12. Gave: Consul-Terraform-Sync generates Terraform configuration when a service
+  registers with Consul, for any SDN with a Terraform provider (Network Infrastructure Automation)
+  (F017); Sentinel policy as code is available in Terraform Enterprise and HCP Terraform (F018).

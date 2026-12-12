@@ -145,7 +145,8 @@ function officialFaqs(variant: ExamConfig, state: string, exam: string): { q: st
 export function stateLandingMetadata(variant: ExamConfig): Metadata {
   const { title, description } = pageCopy(variant);
   const path = stateLandingPath(variant);
-  const image = shareImageUrl(`/og/${variant.variantOf}`);
+  // shareImageUrl() takes the bare exam id; passing "/og/<id>" built /og/%2Fog%2F<id>, which 404s.
+  const image = shareImageUrl(variant.variantOf!);
   return {
     title: `${title} - Free`,
     description,

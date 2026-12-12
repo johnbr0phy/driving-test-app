@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukplab1: {
+    answer:
+      "PLAB 1 is the first part of the GMC's Professional and Linguistic Assessments Board test for international medical graduates who want to join the UK medical register. It is a written exam of 180 single best answer questions in three hours. Each question is a short clinical scenario with five options, set at the level of a doctor in the second year of the UK Foundation Programme, and PLAB 1 meets the requirements of the MLA Applied Knowledge Test.",
+    rows: [
+      { label: "Questions", value: "180 single best answer, 5 options each" },
+      { label: "Time", value: "3 hours" },
+      { label: "Level", value: "Foundation Year 2 (F2) doctor" },
+      { label: "Pass mark", value: "Set by the GMC for each sitting" },
+    ],
+    basedOn: "the GMC's PLAB 1 guide, the GMC page on PLAB and the MLA, and the MLA content map (October 2025 revision), checked December 2026",
+    source: { name: "GMC: What is the PLAB 1 exam and how does it work?", url: "https://www.gmc-uk.org/registration-and-licensing/join-our-registers/plab/plab-1-guide/what-is-the-plab-1-exam" },
+  },
   az305: {
     answer:
       "Microsoft Exam AZ-305, Designing Microsoft Azure Infrastructure Solutions, is the exam for the Microsoft Certified: Azure Solutions Architect Expert certification. You need a score of 700 or greater to pass, and you also need the Azure Administrator Associate certification to earn the expert certification. It covers identity, governance and monitoring, data storage, business continuity, and infrastructure design. The certification is renewed with a free online assessment on Microsoft Learn.",

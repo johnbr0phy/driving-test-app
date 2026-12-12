@@ -72,3 +72,14 @@ test('each section still lazy-loads its old tab component, moved not rewritten',
   assert.match(home, /useTopN\(items\)/);
   assert.match(home, /<ShowAllButton/);
 });
+
+test('Ops A/B tests: the running test first, ended ones folded under their own heading', () => {
+  const ab = read('components/admin/ABTestsTab.tsx');
+  assert.ok(ab.indexOf('Running') < ab.indexOf('Ended A/B tests'));
+  assert.ok(ab.indexOf('<TopPrepperTestCard') < ab.indexOf('Ended A/B tests'));
+  // Every ended test stays, collapsed.
+  const ended = ab.slice(ab.indexOf('Ended A/B tests'));
+  for (const name of ['Classic vs John with Apple Pay', 'Classic vs contextual Preview', 'Original John vs Classic', 'Sign-up message test']) {
+    assert.match(ended, new RegExp(`<summary[^>]*>\\s*${name}`), name);
+  }
+});

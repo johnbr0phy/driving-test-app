@@ -9651,8 +9651,8 @@
     --brand-gradient-to: 270 40% 96%;
   }
 
-  /* AZ-305 Azure Solutions Architect Expert theme (global): electric blueprint indigo */
-  [data-theme="az305"] {
+  /* CLEP College Algebra theme (US): deep graph-paper indigo */
+  [data-theme="clepalg"] {
     --brand: 261 70% 48%;
     --brand-foreground: 0 0% 100%;
     --brand-light: 261 40% 96%;
@@ -9665,8 +9665,8 @@
     --brand-gradient-to: 251 40% 96%;
   }
 
-  /* PLAB 1 theme (UK): clinical violet */
-  [data-theme="ukplab1"] {
+  /* AZ-305 Azure Solutions Architect Expert theme (global): electric blueprint indigo */
+  [data-theme="az305"] {
     --brand: 265 55% 56%;
     --brand-foreground: 0 0% 100%;
     --brand-light: 265 40% 96%;
@@ -9679,14 +9679,28 @@
     --brand-gradient-to: 255 40% 96%;
   }
 
-  /* IMA CMA Part 1 theme: ledger violet */
-  [data-theme="imacma1"] {
+  /* PLAB 1 theme (UK): clinical violet */
+  [data-theme="ukplab1"] {
     --brand: 266 85% 52%;
     --brand-foreground: 0 0% 100%;
     --brand-light: 266 40% 96%;
     --brand-hover: 266 85% 48%;
     --brand-dark: 266 85% 46%;
     --brand-darker: 266 80% 43%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
+  /* IMA CMA Part 1 theme: ledger violet */
+  [data-theme="imacma1"] {
+    --brand: 266 85% 60%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 85% 56%;
+    --brand-dark: 266 85% 54%;
+    --brand-darker: 266 80% 51%;
     --brand-muted: 266 30% 68%;
     --brand-border: 266 30% 80%;
     --brand-border-light: 266 25% 90%;
@@ -9747,11 +9761,21 @@
     --brand-border-light: 266 25% 24%;
     --brand-border: 266 30% 34%;
     --brand-muted: 266 30% 45%;
+    --brand-dark: 266 85% 75%;
+    --brand-darker: 266 80% 85%;
+  }
+
+  .dark [data-theme="ukplab1"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
     --brand-dark: 266 85% 67%;
     --brand-darker: 266 80% 78%;
   }
 
-  .dark [data-theme="ukplab1"] {
+  .dark [data-theme="az305"] {
     --brand-light: 265 40% 13%;
     --brand-gradient-to: 255 40% 11%;
     --brand-border-light: 265 25% 24%;
@@ -9761,7 +9785,7 @@
     --brand-darker: 265 50% 81%;
   }
 
-  .dark [data-theme="az305"] {
+  .dark [data-theme="clepalg"] {
     --brand: 261 70% 50%;
     --brand-hover: 261 70% 44%;
     --brand-light: 261 40% 13%;

@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "imacma1" | "ukplab1" | "az305" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -18721,10 +18721,69 @@ const aucapstone: ExamConfig = {
 // IDs: tests 67901-67904, sets 67901-67905 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
+const clepalg: ExamConfig = {
+  id: "clepalg",
+  stateCode: "CLEPALG",
+  idBase: 68000,
+  slug: "/clep-college-algebra",
+  landingPath: "/clep-college-algebra-practice-test",
+  name: "CLEP College Algebra Practice Test",
+  shortName: "CLEP College Algebra",
+  examLabel: "CLEP College Algebra exam",
+  fullName: "CLEP College Algebra examination (College Board)",
+  questionIdPrefix: "CLEPALG-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // College Board CLEP College Algebra exam page (clep.collegeboard.org/exam/college-algebra,
+  // checked 2026-12-12): about 60 questions in 90 minutes, some unscored pretest items, scaled score
+  // 20 to 80 (Understand Scores page), ACE credit-granting score 50 for 3 semester hours. Outline
+  // weights: Algebraic Operations 25%, Equations and Inequalities 25%, Functions and Their
+  // Properties 30%, Number Systems and Operations 20%. Scaled to 50 by largest remainder: 12.5,
+  // 12.5, 15, 10; the tied half goes to Algebraic Operations, listed first: 13, 12, 15, 10. CLEP
+  // publishes no percent-correct pass mark, so passPct 70 is Tigertest's readiness line.
+  blueprint: {
+    clepalgOperations: 13,
+    clepalgEquations: 12,
+    clepalgFunctions: 15,
+    clepalgNumbers: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68001, name: "Algebraic Operations", categories: ["clepalgOperations"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 68002, name: "Equations & Inequalities", categories: ["clepalgEquations"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 68003, name: "Functions & Their Properties", categories: ["clepalgFunctions"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 68004, name: "Number Systems & Operations", categories: ["clepalgNumbers"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    clepalgOperations: "Algebraic Operations",
+    clepalgEquations: "Equations & Inequalities",
+    clepalgFunctions: "Functions & Their Properties",
+    clepalgNumbers: "Number Systems & Operations",
+  },
+  copy: {
+    guestPrompt: "to save your CLEP College Algebra progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the College Board outline for CLEP College Algebra: algebraic operations, equations and inequalities, functions, and number systems. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CLEP outline's proportions, 70% readiness line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Algebraic Operations.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CLEP College Algebra exam.",
+    ],
+    sourceLine: "Based on the College Board's CLEP College Algebra content outline, with rules checked against the OpenStax College Algebra 2e open textbook. Original questions, not official CLEP items.",
+    analyticsKey: "clepalg",
+  },
+};
+// IDs: tests 68001-68004, sets 68001-68004 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
 const az305: ExamConfig = {
   id: "az305",
   stateCode: "AZ305",
-  idBase: 68000,
+  idBase: 68100,
   slug: "/az-305",
   landingPath: "/az-305-practice-test",
   name: "AZ-305 Azure Solutions Architect Expert Practice Test",
@@ -18762,11 +18821,11 @@ const az305: ExamConfig = {
     az305Network: 5,
   },
   trainingSets: [
-    { setNumber: 1, id: 68001, name: "Identity, Governance & Monitoring", categories: ["az305Identity", "az305Governance", "az305Monitor"], size: 56, weightLabel: "14 of 50 test questions" },
-    { setNumber: 2, id: 68002, name: "Data Storage & Integration", categories: ["az305Relational", "az305NonRelational", "az305Integration"], size: 44, weightLabel: "11 of 50 test questions" },
-    { setNumber: 3, id: 68003, name: "Business Continuity", categories: ["az305Backup", "az305HighAvail"], size: 36, weightLabel: "9 of 50 test questions" },
-    { setNumber: 4, id: 68004, name: "Compute & Application Architecture", categories: ["az305Compute", "az305AppArch"], size: 36, weightLabel: "9 of 50 test questions" },
-    { setNumber: 5, id: 68005, name: "Networks & Migrations", categories: ["az305Network", "az305Migration"], size: 28, weightLabel: "7 of 50 test questions" },
+    { setNumber: 1, id: 68101, name: "Identity, Governance & Monitoring", categories: ["az305Identity", "az305Governance", "az305Monitor"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 68102, name: "Data Storage & Integration", categories: ["az305Relational", "az305NonRelational", "az305Integration"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 68103, name: "Business Continuity", categories: ["az305Backup", "az305HighAvail"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 68104, name: "Compute & Application Architecture", categories: ["az305Compute", "az305AppArch"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 68105, name: "Networks & Migrations", categories: ["az305Network", "az305Migration"], size: 28, weightLabel: "7 of 50 test questions" },
   ],
   categoryLabels: {
     az305Identity: "Authentication & Authorization",
@@ -18798,13 +18857,13 @@ const az305: ExamConfig = {
     analyticsKey: "az305",
   },
 };
-// IDs: tests 68001-68004, sets 68001-68005 (fast build 2026-12-12).
+// IDs: tests 68101-68104, sets 68101-68105 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const ukplab1: ExamConfig = {
   id: "ukplab1",
   stateCode: "UKPLAB1",
-  idBase: 68100,
+  idBase: 68200,
   slug: "/plab-1",
   landingPath: "/plab-1-practice-test",
   name: "PLAB 1 Practice Test",
@@ -18836,10 +18895,10 @@ const ukplab1: ExamConfig = {
     ukplab1Cancer: 6,
   },
   trainingSets: [
-    { setNumber: 1, id: 68101, name: "Acute Care & Cardiovascular", categories: ["ukplab1Acute", "ukplab1Cardio"], size: 52, weightLabel: "13 of 50 test questions" },
-    { setNumber: 2, id: 68102, name: "Respiratory, Neurology & Mental Health", categories: ["ukplab1Resp", "ukplab1NeuroMental"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 3, id: 68103, name: "Obstetrics, Children & Ethics", categories: ["ukplab1WomenChild", "ukplab1Professional"], size: 52, weightLabel: "13 of 50 test questions" },
-    { setNumber: 4, id: 68104, name: "Medicine & Cancer Referral", categories: ["ukplab1Medicine", "ukplab1Cancer"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 1, id: 68201, name: "Acute Care & Cardiovascular", categories: ["ukplab1Acute", "ukplab1Cardio"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 68202, name: "Respiratory, Neurology & Mental Health", categories: ["ukplab1Resp", "ukplab1NeuroMental"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 68203, name: "Obstetrics, Children & Ethics", categories: ["ukplab1WomenChild", "ukplab1Professional"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 68204, name: "Medicine & Cancer Referral", categories: ["ukplab1Medicine", "ukplab1Cancer"], size: 48, weightLabel: "12 of 50 test questions" },
   ],
   categoryLabels: {
     ukplab1Acute: "Acute Care & Resuscitation",
@@ -18867,13 +18926,13 @@ const ukplab1: ExamConfig = {
     analyticsKey: "ukplab1",
   },
 };
-// IDs: tests 68101-68104, sets 68101-68104 (fast build 2026-12-12).
+// IDs: tests 68201-68204, sets 68201-68204 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const imacma1: ExamConfig = {
   id: "imacma1",
   stateCode: "IMACMA1",
-  idBase: 68200,
+  idBase: 68300,
   slug: "/ima-cma-part-1",
   landingPath: "/ima-cma-part-1-practice-test",
   name: "IMA Certified Management Accountant Part 1 Practice Test",
@@ -18901,11 +18960,11 @@ const imacma1: ExamConfig = {
     imacma1Tech: 7,
   },
   trainingSets: [
-    { setNumber: 1, id: 68201, name: "External Financial Reporting", categories: ["imacma1ExtReporting"], size: 32, weightLabel: "8 of 50 test questions" },
-    { setNumber: 2, id: 68202, name: "Planning, Budgeting & Forecasting", categories: ["imacma1Planning"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 3, id: 68203, name: "Performance Management", categories: ["imacma1Performance"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 4, id: 68204, name: "Cost Management & Internal Controls", categories: ["imacma1Cost", "imacma1Controls"], size: 60, weightLabel: "15 of 50 test questions" },
-    { setNumber: 5, id: 68205, name: "Technology & Analytics", categories: ["imacma1Tech"], size: 28, weightLabel: "7 of 50 test questions" },
+    { setNumber: 1, id: 68301, name: "External Financial Reporting", categories: ["imacma1ExtReporting"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 2, id: 68302, name: "Planning, Budgeting & Forecasting", categories: ["imacma1Planning"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 68303, name: "Performance Management", categories: ["imacma1Performance"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 68304, name: "Cost Management & Internal Controls", categories: ["imacma1Cost", "imacma1Controls"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 5, id: 68305, name: "Technology & Analytics", categories: ["imacma1Tech"], size: 28, weightLabel: "7 of 50 test questions" },
   ],
   categoryLabels: {
     imacma1ExtReporting: "External Financial Reporting Decisions",
@@ -18931,7 +18990,7 @@ const imacma1: ExamConfig = {
     analyticsKey: "imacma1",
   },
 };
-// IDs: tests 68201-68204, sets 68201-68205 (fast build 2026-12-12).
+// IDs: tests 68301-68304, sets 68301-68305 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
@@ -36161,7 +36220,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [imacma1, ukplab1, az305, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

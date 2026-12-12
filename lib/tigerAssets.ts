@@ -75,6 +75,7 @@ const BORROWED_SETS: Record<string, string> = {
   imacma1: "cpafar",
   ukplab1: "pance",
   az305: "aws",
+  clepalg: "accuplacer",
   aucapstone: "caelec",
   cswip: "caweld",
   calrbs: "alcohol",

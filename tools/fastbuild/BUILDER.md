@@ -238,6 +238,10 @@ then three wrong options of the same shape and length.
     another limit, or the key is the only lenient (or only strict) option among the four (Dec 12
     2026, calrbs MGT-001, MGT-024, LAW-028 and 8 more found by a bank-wide scan). Split such
     conditions two and two: two options with a limit and two without, two lenient and two strict.
+  - in a math exam, the key is the only irregular-looking or longest number (Dec 12 2026,
+    clepalg NUM-002: the one non-repeating decimal among short rational ones). Give the key a
+    wrong twin of the same length and look, such as a repeating decimal of the same digits, and
+    show enough digits that the pattern of each option cannot be read two ways.
   Make at least two wrong options sound as reasonable: a wrong rule, the right move with the wrong condition or scope.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time.

@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -18843,6 +18843,89 @@ const texescore: ExamConfig = {
   },
 };
 // IDs: tests 67501-67504, sets 67501-67505 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ftcegk: ExamConfig = {
+  id: "ftcegk",
+  stateCode: "FTCEGK",
+  idBase: 67600,
+  slug: "/ftce-general-knowledge",
+  landingPath: "/ftce-general-knowledge-practice-test",
+  name: "FTCE General Knowledge Practice Test",
+  shortName: "FTCE General Knowledge",
+  examLabel: "FTCE General Knowledge Test",
+  fullName: "Florida Teacher Certification Examinations General Knowledge Test (082)",
+  questionIdPrefix: "FTCEGK-",
+  icon: "graduation",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // FTCE General Knowledge Competencies and Skills, redeveloped edition (fl.nesinc.com
+  // FL_SG_obj_GK_redev.htm, checked 2026-12-06; competencies revised by the State Board 2022-10-19,
+  // passing scores effective 2025-01-01). Multiple-choice subtests only: English Language Skills
+  // about 30 (language structure 33%, vocabulary application 33%, conventions 34%), Reading about 30
+  // (key ideas and details 40%, text structure and meaning 25%, integrating information 35%),
+  // Mathematics about 35 (number sense 25%, geometry and measurement 25%, algebra and the coordinate
+  // plane 30%, probability and statistics 20%). Raw shares of 95: 9.9, 9.9, 10.2, 12, 7.5, 10.5,
+  // 8.75, 8.75, 10.5, 7. Scaled to 50 by largest remainder: 5, 5, 5, 6, 4, 6, 5, 5, 5, 4 (the last
+  // tie at .53 went to Reading integrating over Math algebra). Rebalanced 2026-12-12 after the fact
+  // gate: Reading key ideas 6 to 5 (too few candidate-level sourced facts for a pool of 24) and Math
+  // algebra 5 to 6 (the runner-up for a seat in the scaling), giving 5, 5, 5, 5, 4, 6, 5, 5, 6, 4.
+  // Rebalanced again 2026-12-12 after gate round 2: Reading text structure 4 to 3 (9 checked facts
+  // cover a pool of 12, not 16) and ELS conventions 5 to 6, the only category whose 24 checked facts
+  // cover a bigger pool (every other Reading and Math category is at its fact limit), giving 5, 5,
+  // 6, 5, 3, 6, 5, 5, 6, 4, so subtests run ELS 16, Reading 14, Math 20. Conventions moves to its
+  // own small last training set so no set passes 60: 40/56/40/40/24. The essay subtest is not
+  // modelled. Pass is a scaled 200 per subtest with no published raw percent, so 70% is a readiness
+  // line.
+  blueprint: {
+    ftceLanguageStructure: 5,
+    ftceVocabulary: 5,
+    ftceConventions: 6,
+    ftceKeyIdeas: 5,
+    ftceTextStructure: 3,
+    ftceIntegrating: 6,
+    ftceNumberSense: 5,
+    ftceGeometry: 5,
+    ftceAlgebra: 6,
+    ftceStatistics: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67601, name: "Language Structure & Vocabulary", categories: ["ftceLanguageStructure", "ftceVocabulary"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 67602, name: "Reading: Ideas, Structure & Arguments", categories: ["ftceKeyIdeas", "ftceTextStructure", "ftceIntegrating"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 67603, name: "Number Sense & Geometry", categories: ["ftceNumberSense", "ftceGeometry"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 67604, name: "Algebra, Probability & Statistics", categories: ["ftceAlgebra", "ftceStatistics"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 67605, name: "Standard English Conventions", categories: ["ftceConventions"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ftceLanguageStructure: "ELS: Language Structure",
+    ftceVocabulary: "ELS: Vocabulary Application",
+    ftceConventions: "ELS: Standard English Conventions",
+    ftceKeyIdeas: "Reading: Key Ideas & Details",
+    ftceTextStructure: "Reading: Text Structure & Meaning",
+    ftceIntegrating: "Reading: Integrating Information & Ideas",
+    ftceNumberSense: "Math: Number Sense & Operations",
+    ftceGeometry: "Math: Geometry & Measurement",
+    ftceAlgebra: "Math: Algebra & the Coordinate Plane",
+    ftceStatistics: "Math: Probability, Statistics & Data",
+  },
+  copy: {
+    guestPrompt: "to save your FTCE General Knowledge progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the competencies of the three multiple-choice subtests: English Language Skills, Reading and Mathematics. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like the GK subtests, 70% readiness line",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Language Structure & Vocabulary.",
+      "Master each subtest's topics, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your General Knowledge subtests.",
+    ],
+    sourceLine: "Based on the FTCE General Knowledge Competencies and Skills for the English Language Skills, Reading and Mathematics subtests. Original questions; the essay subtest is not covered.",
+    analyticsKey: "ftcegk",
+  },
+};
+// IDs: tests 67601-67604, sets 67601-67605 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
@@ -38302,7 +38385,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

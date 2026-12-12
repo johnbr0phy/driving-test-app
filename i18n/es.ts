@@ -240,6 +240,16 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ftceLanguageStructure: "ELS: Language Structure",
+    ftceVocabulary: "ELS: Vocabulary Application",
+    ftceConventions: "ELS: Standard English Conventions",
+    ftceKeyIdeas: "Reading: Key Ideas & Details",
+    ftceTextStructure: "Reading: Text Structure & Meaning",
+    ftceIntegrating: "Reading: Integrating Information & Ideas",
+    ftceNumberSense: "Math: Number Sense & Operations",
+    ftceGeometry: "Math: Geometry & Measurement",
+    ftceAlgebra: "Math: Algebra & the Coordinate Plane",
+    ftceStatistics: "Math: Probability, Statistics & Data",
     texescoreElar: "English Language Arts & Reading",
     texescoreMath: "Mathematics",
     texescoreSocial: "Social Studies",

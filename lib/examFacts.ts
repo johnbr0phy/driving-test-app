@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ftcegk: {
+    answer:
+      "The FTCE General Knowledge Test (082) is one of the Florida Teacher Certification Examinations. It has four subtests: an essay and three multiple-choice subtests, English Language Skills (about 30 questions in 40 minutes), Reading (about 30 questions in 55 minutes) and Mathematics (about 35 questions in 1 hour 40 minutes, with an on-screen four-function calculator and a reference sheet). Each multiple-choice subtest is passed with a scaled score of at least 200, and all four subtests must be passed.",
+    rows: [
+      { label: "Subtests", value: "Essay, English Language Skills, Reading, Mathematics" },
+      { label: "Questions", value: "About 30 ELS, 30 Reading, 35 Mathematics, plus 1 essay" },
+      { label: "Time", value: "40 min ELS, 55 min Reading, 1 h 40 min Mathematics, 50 min essay" },
+      { label: "Passing score", value: "Scaled 200 on each multiple-choice subtest" },
+    ],
+    basedOn: "the FTCE General Knowledge test page and the redeveloped Competencies and Skills on the Florida FTCE/FELE site, checked December 2026",
+    source: { name: "FTCE/FELE: General Knowledge Test (GK) (082)", url: "https://www.fl.nesinc.com/testPage.asp?test=GK" },
+  },
   texescore: {
     answer:
       "TExES Core Subjects EC-6 (391) is the Texas Education Agency's content exam for teachers of early childhood to grade 6. It has 210 selected-response questions in five subject exams (English language arts and reading, mathematics, social studies, science, and fine arts, health and physical education), taken by computer in a 5-hour appointment. TEA lists it as last offered on August 31, 2027.",

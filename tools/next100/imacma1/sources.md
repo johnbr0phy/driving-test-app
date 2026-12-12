@@ -67,6 +67,12 @@ OpenStax, Principles of Accounting, Volume 2: Managerial Accounting (Rice Univer
   purchases formulas, selling and administrative costs as period costs.
 - Ch. 7 Summary. https://openstax.org/books/principles-managerial-accounting/pages/7-summary fetched 2026-12-12.
   Financial budgets (capital, cash), budgeted balance sheet last.
+- 7.3 Prepare Financial Budgets. https://openstax.org/books/principles-managerial-accounting/pages/7-3-prepare-financial-budgets
+  fetched 2026-12-12 (fact-fix run). Cash budget takes expenses less depreciation (no cash);
+  cash collections follow the collection pattern across periods and leave out the uncollectible
+  part; capital expenditure budget prepared before the cash budget and carried into it.
+- 7.2 re-read 2026-12-12 (fact-fix run): manufacturing overhead budget, variable overhead as
+  budgeted direct labor hours times the variable overhead rate, fixed overhead constant each quarter.
 - 8.1 Explain How and Why a Standard Cost Is Developed. https://openstax.org/books/principles-managerial-accounting/pages/8-1-explain-how-and-why-a-standard-cost-is-developed
   fetched 2026-12-12. Ideal versus attainable standards and their effect on motivation.
 - Ch. 8 Key Terms and Summary. https://openstax.org/books/principles-managerial-accounting/pages/8-key-terms
@@ -214,3 +220,17 @@ FCPA, control and detection risk).
   and are not exam content.
 - The constructed-response (essay, now case-based) section: the bank is multiple choice only.
 - Specific SOX penalty amounts, audit partner rotation periods and record retention periods.
+
+## Fact top-up run (2026-12-12): PLN
+
+- BCG (Boston Consulting Group, the matrix's owner), "What Is the Growth Share Matrix?".
+  https://bcg.com/about/our-history/growth-share-matrix fetched 2026-12-12 (page shows no date)
+  [BCG growth-share matrix page]. Gave: stars (high growth, high relative share) get significant
+  investment; cash cows (low growth, high share) are milked for cash to reinvest; question marks
+  (high growth, low share) are invested in or discarded by their chance of becoming stars; dogs
+  or pets (low share, low growth) are liquidated, divested or repositioned.
+- IMA LOS 2024 re-read through IMA China's copy of the same file (Learning Outcome Statements,
+  effective September 1, 2024, (c) 2023 IMA).
+  https://www.imachina.org.cn/Uploads/File/2024/08/26/u66cc32de772b5.pdf fetched 2026-12-12.
+  Gave: B.1.i names SWOT, five forces, PEST, scenario planning and the BCG matrix as planning
+  tools; B.1.h Porter's generic strategies; B.3.a and c simple regression equation.

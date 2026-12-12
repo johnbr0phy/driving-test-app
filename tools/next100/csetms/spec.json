@@ -1,0 +1,263 @@
+{
+  "id": "csetms",
+  "stateCode": "CSETMS",
+  "idBase": "auto",
+  "slug": "/cset-multiple-subjects",
+  "landingPath": "/cset-multiple-subjects-practice-test",
+  "bankFile": "data/cset-multiple-subjects-questions.json",
+  "sourcesDir": "tools/next100/csetms",
+  "name": "CSET Multiple Subjects Practice Test",
+  "shortName": "CSET Multiple Subjects",
+  "examLabel": "CSET: Multiple Subjects",
+  "fullName": "CSET: Multiple Subjects (California Subject Examinations for Teachers, Subtests I, II and III)",
+  "questionIdPrefix": "CSETMS-",
+  "icon": "graduation",
+  "passPct": 70,
+  "blueprintComment": "CTC and Pearson CSET: Multiple Subjects test structure (CS_101teststructure.pdf) and Subject Matter Requirements (CS_multisubject_SMR_225.pdf), fetched 2026-12-12: 143 multiple-choice items in three subtests. Subtest I (101): Reading, Language and Literature 26, History and Social Science 26. Subtest II (214): Science 26, Mathematics 26. Subtest III (225): Physical Education 13, Human Development 13, Visual and Performing Arts 13. The 11 constructed-response items (4, 4, 3) are not modelled. Scaled to 50 by largest remainder: 9, 9, 9, 9, 5, 5, 4 (the three tied 4.55 remainders go to the first two in outline order). The CTC passing standard is a scaled score of 220 per subtest, so 70% is a Tigertest readiness line.",
+  "categories": [
+    {
+      "key": "csmsReading",
+      "label": "Reading, Language & Literature",
+      "perTest": 9,
+      "segment": "RLL"
+    },
+    {
+      "key": "csmsHistory",
+      "label": "History & Social Science",
+      "perTest": 9,
+      "segment": "HSS"
+    },
+    {
+      "key": "csmsScience",
+      "label": "Science",
+      "perTest": 9,
+      "segment": "SCI"
+    },
+    {
+      "key": "csmsMath",
+      "label": "Mathematics",
+      "perTest": 9,
+      "segment": "MTH"
+    },
+    {
+      "key": "csmsPhysEd",
+      "label": "Physical Education",
+      "perTest": 5,
+      "segment": "PED"
+    },
+    {
+      "key": "csmsHumanDev",
+      "label": "Human Development",
+      "perTest": 5,
+      "segment": "HDV"
+    },
+    {
+      "key": "csmsArts",
+      "label": "Visual & Performing Arts",
+      "perTest": 4,
+      "segment": "VPA"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Reading, Language & Literature",
+      "categories": [
+        "csmsReading"
+      ]
+    },
+    {
+      "name": "History & Social Science",
+      "categories": [
+        "csmsHistory"
+      ]
+    },
+    {
+      "name": "Science",
+      "categories": [
+        "csmsScience"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "categories": [
+        "csmsMath"
+      ]
+    },
+    {
+      "name": "PE, Human Development & the Arts",
+      "categories": [
+        "csmsPhysEd",
+        "csmsHumanDev",
+        "csmsArts"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CSET Multiple Subjects progress and track every question you miss",
+    "trainingSub": "Five sets that follow the three CSET Multiple Subjects subtests, from reading and California history to science, math, physical education, child development and the arts. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests \u00b7 50 questions in the CSET's subtest balance",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Reading, Language & Literature.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CSET Multiple Subjects."
+    ],
+    "sourceLine": "Based on the CTC Subject Matter Requirements for the Multiple Subject Teaching Credential. Original multiple-choice questions; written responses are not modelled."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 245,
+    "saturation": 40,
+    "lightness": 18,
+    "comment": "CSET Multiple Subjects theme (California): deep Pacific indigo"
+  },
+  "mascot": "praxis",
+  "catalog": {
+    "blurb": "Practice for the CSET: Multiple Subjects, California's subject exam for the elementary Multiple Subject Teaching Credential: foundational reading skills, California and US history, physical, life and earth science, geometry and measurement, physical education, human development and the arts, balanced like the 143 multiple-choice items of Subtests I, II and III.",
+    "org": "California Commission on Teacher Credentialing \u00b7 CSET Multiple Subjects (101, 214, 225)",
+    "group": "US teacher certification exams",
+    "aliases": "cset cset multiple subjects cset multiple subject cset ms cset 101 cset 214 cset 225 cset subtest 1 cset subtest 2 cset subtest 3 california subject examinations for teachers multiple subject teaching credential california elementary teacher exam ctc exam",
+    "searchCases": [
+      [
+        "cset multiple subjects",
+        "US"
+      ],
+      [
+        "cset subtest 2",
+        "US"
+      ],
+      [
+        "california teacher exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "praxisplt",
+      "praxis5001"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the CSET: Multiple Subjects: questions from all three subtests with explanations."
+  },
+  "facts": {
+    "answer": "The CSET: Multiple Subjects is the California Subject Examinations for Teachers test that shows subject knowledge for the Multiple Subject Teaching Credential, the credential for elementary classrooms. It has three subtests taken together or separately: Subtest I (101) on reading, language and literature and history and social science, Subtest II (214) on science and mathematics, and Subtest III (225) on physical education, human development and the visual and performing arts. In all there are 143 multiple-choice questions and 11 written responses, and each subtest is passed with a scaled score of 220.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "143 multiple choice, 11 written responses"
+      },
+      {
+        "label": "Subtests",
+        "value": "I: 52 MC, II: 52 MC, III: 39 MC"
+      },
+      {
+        "label": "Time",
+        "value": "3 h, 3 h, 2 h 15 min; 5 h for all three"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Scaled score of 220 per subtest"
+      }
+    ],
+    "basedOn": "the CTC and Pearson CSET: Multiple Subjects test page, test structure and Subject Matter Requirements, checked December 2026",
+    "source": {
+      "name": "CTC Exams: CSET Multiple Subjects test structure",
+      "url": "https://www.ctcexams.nesinc.com/Content/StudyGuide/CA_SG_obj_101.htm"
+    }
+  },
+  "landing": {
+    "title": "Free CSET Multiple Subjects Practice Test 2026 - Subtests I, II and III",
+    "metaDescription": "CSET Multiple Subjects practice: 200 original questions on reading, history, science, math, PE, human development and the arts. Start free.",
+    "description": "Practice for the CSET: Multiple Subjects, the California exam for the elementary Multiple Subject Teaching Credential: 200 original multiple-choice questions across all three subtests, from phonological awareness and phonics, California history and the US Constitution, to physical, life and earth science, geometry and measurement, physical education, human development and the visual and performing arts. Four 50-question tests in the real subtests' balance, with an explanation on every question.",
+    "keywords": "CSET Multiple Subjects practice test, CSET subtest 1 practice, CSET subtest 2 practice, CSET subtest 3 practice, CSET 101 214 225, California teacher credential exam, Multiple Subject Teaching Credential test, CSET 2026",
+    "currency": "USD",
+    "subtitle": "200 CSET Multiple Subjects questions from all three subtests, with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 CSET Multiple Subjects practice questions",
+      "4 practice tests of 50 questions",
+      "Tests balanced like the three real subtests",
+      "5 training sets by subject",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by subject, from Reading, Language & Literature to PE, Human Development & the Arts. Master a subject, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that keep the real exam's split across all seven subjects, scored against a 70% readiness line, with an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CTC Subject Matter Requirements",
+    "blueprintIntro": "The CTC publishes how many multiple-choice items each subject carries. Subtests I and II each give 26 items to each of their two subjects, and Subtest III gives 13 each to physical education, human development and the visual and performing arts. The practice tests here keep that split in 50 questions. The written responses on each subtest are not modelled.",
+    "contentAreas": [
+      {
+        "name": "Subtest I: Reading, Language and Literature",
+        "weight": "26 of 143"
+      },
+      {
+        "name": "Subtest I: History and Social Science",
+        "weight": "26 of 143"
+      },
+      {
+        "name": "Subtest II: Science",
+        "weight": "26 of 143"
+      },
+      {
+        "name": "Subtest II: Mathematics",
+        "weight": "26 of 143"
+      },
+      {
+        "name": "Subtest III: Physical Education",
+        "weight": "13 of 143"
+      },
+      {
+        "name": "Subtest III: Human Development",
+        "weight": "13 of 143"
+      },
+      {
+        "name": "Subtest III: Visual and Performing Arts",
+        "weight": "13 of 143"
+      }
+    ],
+    "studyHeading": "How to Pass the CSET Multiple Subjects",
+    "studyTips": [
+      {
+        "title": "Know California's own history",
+        "body": "Subtest I has a full domain on California, from its many Indian peoples and the Spanish missions to Mexican rule, the Gold Rush, statehood in 1850 and the changes that followed. Put the key events in order on one timeline."
+      },
+      {
+        "title": "Learn the reading foundations",
+        "body": "Reading questions lean on how children learn to read: phonological awareness from syllables down to single sounds, phonics, fluency and spelling. Learn which skills come first and why."
+      },
+      {
+        "title": "Practise the math formulas",
+        "body": "Subtest II gives you a basic on-screen calculator but no list of formulas. Know the angle rules, the area and volume formulas and the Pythagorean theorem well enough to use them without looking."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by subject. Each subtest is scored on its own, so drill the questions you missed and retrain your weakest subject before you book."
+      }
+    ],
+    "faqHeading": "CSET Multiple Subjects Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is on the CSET Multiple Subjects?",
+        "a": "It has three subtests. Subtest I (101) covers reading, language and literature and history and social science, with 52 multiple-choice questions and 4 written responses. Subtest II (214) covers science and mathematics, also 52 multiple-choice questions and 4 written responses. Subtest III (225) covers physical education, human development and the visual and performing arts, with 39 multiple-choice questions and 3 written responses."
+      },
+      {
+        "q": "What score do I need to pass the CSET Multiple Subjects?",
+        "a": "Each subtest is scored on its own, and you pass a subtest with a scaled score of 220. Scaled scores are not percentages, so the practice tests here use a 70% readiness line instead."
+      },
+      {
+        "q": "How long is the CSET Multiple Subjects?",
+        "a": "Subtests I and II are 3 hours each and Subtest III is 2 hours 15 minutes. If you take all three in one sitting you have 5 hours, plus 15 minutes for the nondisclosure agreement and tutorial. A basic on-screen calculator is available on Subtest II only."
+      },
+      {
+        "q": "Who needs to pass the CSET Multiple Subjects?",
+        "a": "It is one way to show subject matter competence for the California Multiple Subject Teaching Credential, the credential for teaching in self-contained elementary classrooms. Check with the Commission on Teacher Credentialing or your program for the options that apply to you."
+      },
+      {
+        "q": "Are these real CSET questions?",
+        "a": "No. Every question here is written by Tigertest from the CTC Subject Matter Requirements and free official and open sources, without copying any CSET question. Tigertest is not affiliated with the Commission on Teacher Credentialing or Pearson. The written responses on each subtest are not modelled here."
+      }
+    ],
+    "ctaHeading": "Ready for Your CSET?",
+    "ctaText": "Start for free. No account required. 200 questions across all three subtests."
+  }
+}

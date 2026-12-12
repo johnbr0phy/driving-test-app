@@ -44,6 +44,60 @@ question, past paper or commercial prep question was used or reworded.
   (5757)", launched for South Carolina candidates on 2025-09-01. Recorded for the landing FAQ
   only: some states are moving to ParaPathways.
 
+## Status check (2026-12-12 run)
+
+- ETS, ParaPro Test (1755) product page: https://parapro.ets.org/1755.html (fetched 2026-12-12).
+  The test is listed for sale with no retirement or end date; ParaPathways appears only as
+  separate navigation items. 1755 is still offered.
+- ETS Praxis, ParaPro redesign: https://praxis.ets.org/tomorrows-teacher/parapro-redesign.html
+  (fetched 2026-12-12). Describes ParaPathways as a redesigned suite with a new assessment first
+  released in fall 2025; it gives no last test date for 1755. Not retired, not replaced within
+  three months on the owner's own pages.
+
+- ETS, About the ParaPro test: https://parapro.ets.org/test-takers/about-the-test.html (fetched
+  2026-12-12). "General aptitude test for prospective and practicing paraprofessionals"; measures
+  reading, writing and math and the ability to apply them when assisting in classroom instruction;
+  qualifying scores are on the state requirements pages. No format figures on this page.
+
+## Phonics and word-study sources (2026-12-12 run)
+
+- Louisa Moats and Carol Tolman, "Six Syllable Types", Reading Rockets (WETA), adapted from LETRS
+  Module 3 (2009): https://www.readingrockets.org/topics/spelling-and-word-study/articles/six-syllable-types
+  (fetched 2026-12-12). Closed syllable: short vowel, single vowel letter, ends in one or more
+  consonants. VCe: long vowel, one vowel + one consonant + silent e. Open: ends with a long vowel
+  sound spelled with a single vowel letter. Vowel team: two to four letters spell the vowel.
+  Vowel-r: er, ir, or, ar, ur; vowel pronunciation often changes before r. Consonant-le:
+  unaccented final syllable, consonant + l + silent e. A closed syllable followed by a
+  consonant-initial syllable puts two consonant letters between them (com-mon, but-ter); an open
+  syllable has no doubled consonant after it (ca-ble vs dab-ble). Tag "Moats-Tolman six types".
+- IES What Works Clearinghouse practice guide, Foundational Skills to Support Reading for
+  Understanding in Kindergarten Through 3rd Grade (July 2016, revised December 2019):
+  https://ies.ed.gov/ncee/WWC/PracticeGuide/21 (fetched 2026-12-12). Overview page only: the four
+  recommendations (academic language; awareness of sound segments linked to letters; decode words,
+  analyze word parts, write and recognize words; read connected text daily for accuracy, fluency
+  and comprehension). The full PDF was not opened (not returned by a search). Tag "WWC K-3 guide".
+- Indiana "Word-Reading" toolkit page, https://WWW.IN.GOV/doe/files/14-word-reading.pdf
+  (fetched 2026-12-12, "Updated 2/21"): publisher not stated on the page and its open and closed
+  syllable definitions are swapped, so it confirms nothing on the sheet. Read and set aside.
+
+## Grammar and writing sources (2026-12-12 run)
+
+- University of Michigan, Sweetland Center for Writing, "Sentence Fragments, Comma Splices, and
+  Run-ons" (credits Queen's University Student Academic Success Services):
+  https://prod.lsa.umich.edu/sweetland/undergraduates/writing-guides/sentence-fragments-comma-splices-run-ons.html
+  (fetched 2026-12-12). A fragment lacks a subject, a verb or a complete thought; a comma splice
+  joins two independent clauses with only a comma; a run-on (fused) sentence joins them with no
+  punctuation. Fixes: period, coordinating conjunction (for, and, nor, but, or, yet, so) with a
+  comma, a dependent conjunction before one clause, a semicolon, or rewording. A conjunctive
+  adverb such as however, therefore or thus cannot join two clauses with only a comma: it takes a
+  period or semicolon before it and a comma after it. Tag "UMich Sweetland".
+- Jones, Babin et al., English Composition Language Lab (open text, CC BY-NC 4.0, 2021):
+  https://open.maricopa.edu/101languagelab/back-matter/grammar-and-style/ (fetched 2026-12-12).
+  Comma after an introductory word, phrase or clause; the compound-sentence comma only when both
+  sides are independent clauses; removing a nonessential element does not change the sentence's
+  meaning; misplaced modifier placed too far from the word it modifies; editing checklist keeps
+  one verb tense unless there is a reason to switch. Tag "Maricopa Language Lab".
+
 ## Standards for the reading foundations facts
 
 - Common Core State Standards, Reading: Foundational Skills, Grade 1:
@@ -65,6 +119,28 @@ sections) and F160-F162 (lie and lay, colons before lists, which and that clause
 the ETS 1755 Study Companion content topics above (fetched 2026-12-06) and are settled
 conventions of reading instruction, arithmetic and standard English usage.
 
+## Fact gate revision (2026-12-12)
+
+The Dec 6 run was deferred with 1 to 4 replacement facts still failing (plain arithmetic, names
+that give the meaning away). This run cut every Dec 6 replacement of that kind: F103 (kilo- and
+milli- give the meaning), F106 (larger to smaller unit multiplies), F120 (range), F121 (target
+mean arithmetic), F123 (9 of 36 as a circle-graph section), F192 (spatial order), F196 (Venn
+overlap), F197 (gridline scale arithmetic), F198 (a quarter of a circle is 25%) and F199 (signs of
+bias, a list of sensible items). Also dropped while drafting: a fact on predictions (a scheduled
+event could be argued either way), thesaurus vs dictionary and Venn vs timeline planning (both
+guessable). New facts are rules a trained candidate applies and an untrained adult often gets
+wrong: signal words for contrast, conclusions and effect-before-cause sentences; point of view;
+assumptions; both-sides passages as informative; simile vs metaphor; anecdotes; generalizations
+disproved by one exception (tags ETS 1755 I.A); r-controlled vowels and consonant-le division
+(Moats-Tolman six types); irregular high-frequency words (CCSS RF.1); decimal places in a
+product, rounding from one digit only, part-to-part ratios, successive percent changes, the zero
+exponent, 1/3 vs 0.33 (ETS 1755 II.A); time regrouped by 60, scaling area and volume, squares as
+rectangles, points sharing a coordinate; weighted means, the mode for categories, adding a
+constant to every value, bar graphs whose axis starts above zero; compound-verb commas and
+modifier placement (Maricopa Language Lab); whose vs who's, family titles, collective nouns;
+conjunctive adverbs (UMich Sweetland); glossary vs index (ETS 1755 III.B.2); present tense for
+what happens in a story (Maricopa Language Lab). A topic plan (topics.json) now maps every fact.
+
 ## Settled content (no document needed beyond the outline)
 
 Arithmetic (order of operations, place value, fractions, percents, exponents, mean, median, mode,
@@ -80,7 +156,12 @@ the q files with CHECKS.
   state or district sets its own passing score.
 - Whether ParaPro 1755 will retire, and when: no ETS page read states a retirement date. Not stated
   anywhere in the bank or landing.
-- Whether an on-screen calculator is given on 1755: the Study Companion does not say. Not stated.
+- Whether an on-screen calculator is given on 1755: the Study Companion and the ETS about-the-test
+  page do not say. Not stated.
+- The full IES WWC foundational skills guide PDF was not opened (only its overview page), so no
+  fact rests on it alone.
+- Whether ParaPathways will replace 1755 in more states, and when: the ETS redesign page gives no
+  end date for 1755 (checked 2026-12-12).
 
 ## Left out
 

@@ -9,6 +9,7 @@ import { FAMILY_TERMS, STATE_FAMILIES, stateLandingPath, stateVariants } from ".
 import { examTopics, topicExams, topicPath } from "./topicPages";
 import { CONCEALED_CARRY_HUB } from "./examHubs";
 import { examTopicsV2, topicExamsV2, topicPathV2 } from "./v2/topicPages";
+import { isHeld, withoutHeldLines } from "./indexHold";
 
 // /llms.txt and /llms-full.txt (https://llmstxt.org), built from the test
 // catalog, the exam facts and the state data, so a new exam or a changed
@@ -16,6 +17,10 @@ import { examTopicsV2, topicExamsV2, topicPathV2 } from "./v2/topicPages";
 // The DMV leads both files: it is the product that earns the money.
 
 const siteUrl = SITE_URL;
+
+// Tests whose landing is held from the index (lib/indexHold.ts) are left out of
+// both files until they are ready. With nothing held this is the whole catalog.
+const listedCatalog = () => TEST_CATALOG.filter((t) => !isHeld(t.href));
 
 function countryList(): string {
   const names = REGIONS.filter((r) => r.code !== "US").map((r) => r.inName);
@@ -31,8 +36,9 @@ const HEADER = `# Tigertest
 // "an LTO reviewer" finds the answer and the page in the short file.
 function countrySection(): string {
   // A country page with no tests of its own yet (Germany before its first exam) is left out.
-  const blocks = REGIONS.filter((r) => r.code !== "US" && TEST_CATALOG.some((t) => regionOfTest(t.id) === r.code)).map((r) => {
-    const tests = TEST_CATALOG.filter((t) => regionOfTest(t.id) === r.code);
+  const catalog = listedCatalog();
+  const blocks = REGIONS.filter((r) => r.code !== "US" && catalog.some((t) => regionOfTest(t.id) === r.code)).map((r) => {
+    const tests = catalog.filter((t) => regionOfTest(t.id) === r.code);
     const driving = tests.filter((t) => !NON_DRIVING_TESTS.has(t.id));
     const other = tests.filter((t) => NON_DRIVING_TESTS.has(t.id));
     const lines = driving.map((t) => {
@@ -105,7 +111,7 @@ function indexSection(): string {
 }
 
 const nonDmvGroups = () =>
-  TEST_GROUPS.map((g) => ({ ...g, tests: g.tests.filter((t) => t.id !== "dmv") })).filter((g) => g.tests.length > 0);
+  TEST_GROUPS.map((g) => ({ ...g, tests: g.tests.filter((t) => t.id !== "dmv" && !isHeld(t.href)) })).filter((g) => g.tests.length > 0);
 
 
 // Translated exam landings (/es/examen-cna), from each ExamConfig's translations.
@@ -174,7 +180,7 @@ export function renderLlmsTxt(): string {
   const groups = nonDmvGroups()
     .map((g) => `### ${g.title}\n\n${g.tests.map(examLine).join("\n")}`)
     .join("\n\n");
-  return [
+  const text = [
     HEADER,
     DMV_SECTION,
     indexSection(),
@@ -188,7 +194,8 @@ export function renderLlmsTxt(): string {
     QUIZ_SECTION,
     `## More detail\n\n- [Full exam facts and the 50-state DMV test table](${siteUrl}/llms-full.txt)`,
     FOOTER,
-  ].filter(Boolean).join("\n\n") + "\n";
+  ].filter(Boolean).join("\n\n");
+  return withoutHeldLines(text, siteUrl) + "\n";
 }
 
 function stateTable(): string {
@@ -227,7 +234,7 @@ export function renderLlmsFullTxt(): string {
   const exams = nonDmvGroups()
     .map((g) => `## ${g.title}\n\n${g.tests.map(examFactsBlock).join("\n\n")}`)
     .join("\n\n");
-  return [
+  const text = [
     HEADER,
     DMV_SECTION,
     `### DMV written test by state\n\nFormat of each state's written knowledge (permit) test. "Online test" is whether the state lets you take it online. Confirm with your state's agency before test day.\n\n${stateTable()}`,
@@ -239,5 +246,6 @@ export function renderLlmsFullTxt(): string {
     TEACH_SECTION,
     QUIZ_SECTION,
     FOOTER,
-  ].filter(Boolean).join("\n\n") + "\n";
+  ].filter(Boolean).join("\n\n");
+  return withoutHeldLines(text, siteUrl) + "\n";
 }

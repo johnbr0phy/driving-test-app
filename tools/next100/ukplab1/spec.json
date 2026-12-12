@@ -16,49 +16,49 @@
   "blueprintComment": "GMC PLAB 1 guide (what is the PLAB 1 exam, checked 2026-12-12): 180 single best answer questions with five options in three hours, set at the level of a doctor in Foundation Year 2 and meeting the MLA Applied Knowledge Test requirements; content from the MLA content map (October 2025 revision, for exams from September 2026). The GMC publishes no weighting by area and sets the pass mark for each sitting by standard setting, so passPct 65 is Tigertest's own readiness line, not the GMC's. The eight categories group the MLA content map's areas of clinical practice and professional knowledge into blocks of similar size; the per-test counts (7, 6, 6, 6, 6, 7, 6, 6) are Tigertest's own even spread, with one extra question each for acute care and for women's and children's health.",
   "categories": [
     {
-      "key": "plabAcute",
+      "key": "ukplab1Acute",
       "label": "Acute Care & Resuscitation",
       "perTest": 7,
       "segment": "ACU"
     },
     {
-      "key": "plabCardio",
+      "key": "ukplab1Cardio",
       "label": "Cardiovascular Medicine",
       "perTest": 6,
       "segment": "CVS"
     },
     {
-      "key": "plabResp",
+      "key": "ukplab1Resp",
       "label": "Respiratory Medicine",
       "perTest": 6,
       "segment": "RES"
     },
     {
-      "key": "plabNeuroMental",
+      "key": "ukplab1NeuroMental",
       "label": "Neurology & Mental Health",
       "perTest": 6,
       "segment": "NMH"
     },
     {
-      "key": "plabWomenChild",
+      "key": "ukplab1WomenChild",
       "label": "Obstetrics & Child Health",
       "perTest": 7,
       "segment": "WCH"
     },
     {
-      "key": "plabProfessional",
+      "key": "ukplab1Professional",
       "label": "Ethics, Consent & Confidentiality",
       "perTest": 6,
       "segment": "PRO"
     },
     {
-      "key": "plabMedicine",
+      "key": "ukplab1Medicine",
       "label": "Diabetes, Gastro & Urology",
       "perTest": 6,
       "segment": "MED"
     },
     {
-      "key": "plabCancer",
+      "key": "ukplab1Cancer",
       "label": "Cancer & Haematology Red Flags",
       "perTest": 6,
       "segment": "ONC"
@@ -68,29 +68,29 @@
     {
       "name": "Acute Care & Cardiovascular",
       "categories": [
-        "plabAcute",
-        "plabCardio"
+        "ukplab1Acute",
+        "ukplab1Cardio"
       ]
     },
     {
       "name": "Respiratory, Neurology & Mental Health",
       "categories": [
-        "plabResp",
-        "plabNeuroMental"
+        "ukplab1Resp",
+        "ukplab1NeuroMental"
       ]
     },
     {
       "name": "Obstetrics, Children & Ethics",
       "categories": [
-        "plabWomenChild",
-        "plabProfessional"
+        "ukplab1WomenChild",
+        "ukplab1Professional"
       ]
     },
     {
       "name": "Medicine & Cancer Referral",
       "categories": [
-        "plabMedicine",
-        "plabCancer"
+        "ukplab1Medicine",
+        "ukplab1Cancer"
       ]
     }
   ],

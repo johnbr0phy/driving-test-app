@@ -1,6 +1,8 @@
-// The ended Preview cohort and the fresh John vs Classic cohort use separate browser keys.
+// The ended Preview cohort and the ended John vs Classic Apple Pay cohort use separate browser keys.
 export const PAYWALL_PREVIEW_TEST_ID = "paywallPreview1";
 export const APPLE_PAY_PAYWALL_TEST_ID = "paywallJohnClassicApplePay1";
+/** John ended the Classic vs John Apple Pay test here and kept Classic. Its report is frozen at this moment. */
+export const APPLE_PAY_PAYWALL_ENDED_AT = Date.parse("2026-12-12T09:39:45Z");
 export type CohortPaywallTest = typeof PAYWALL_PREVIEW_TEST_ID | typeof APPLE_PAY_PAYWALL_TEST_ID;
 export type ApplePayPaywallArm = "classic" | "john";
 export const PAYWALL_PREVIEW_WINDOW_MS = 7 * 86_400_000;
@@ -21,4 +23,9 @@ export function applePayPaywallArm(id: string): ApplePayPaywallArm {
 
 export function isCohortPaywallTest(value: unknown): value is CohortPaywallTest {
   return value === PAYWALL_PREVIEW_TEST_ID || value === APPLE_PAY_PAYWALL_TEST_ID;
+}
+
+/** Both cohorts have ended. Report each as of its end, so late beacons from tabs open at release cannot move it. */
+export function paywallReportTime(test: CohortPaywallTest, now: number): number {
+  return test === APPLE_PAY_PAYWALL_TEST_ID ? Math.min(now, APPLE_PAY_PAYWALL_ENDED_AT) : now;
 }

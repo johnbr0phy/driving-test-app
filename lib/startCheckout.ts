@@ -5,8 +5,6 @@ import { getAccountDoc } from "@/lib/accountLoad";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
 import { checkoutHttpFailure, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
 import { checkoutAttribution } from "@/lib/funnel";
-import { paywallExperimentIdForCheckout, recordWalletCheckoutStart } from "@/lib/paywallExperiment";
-import { APPLE_PAY_PAYWALL_TEST_ID } from "@/lib/paywallPreviewTestIds";
 
 export interface CheckoutOptions {
   location: string;
@@ -20,7 +18,6 @@ export interface CheckoutOptions {
 /** Both payment interfaces use the same identity, return path, price and attribution. */
 function requestSession(opts: CheckoutOptions, token: string | null, email: string | null | undefined, wallet: boolean) {
   const measurement = checkoutContext(opts.location, opts.itemId, token ? "signed_in" : "guest");
-  const id = paywallExperimentIdForCheckout(opts.originExamId, opts.returnPath);
   return fetch("/api/stripe/checkout", {
     method: "POST",
     headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
@@ -32,7 +29,6 @@ function requestSession(opts: CheckoutOptions, token: string | null, email: stri
       location: opts.location,
       ...(wallet && { checkoutMode: "apple_pay" }),
       ...(measurement && { checkoutDevice: measurement.checkout_device, checkoutItem: measurement.checkout_item }),
-      ...(id && { paywallTest: APPLE_PAY_PAYWALL_TEST_ID, paywallPreviewId: id }),
     }),
   });
 }
@@ -45,7 +41,7 @@ export interface ApplePayCheckout {
   isCurrentBuyer: () => boolean;
   /** The buyer used the wallet (cancel or confirm): one `checkout_click`. */
   onClick: () => void;
-  /** The buyer approved the payment: `begin_checkout` and the experiment's checkout start. */
+  /** The buyer approved the payment: `begin_checkout`. */
   onConfirm: () => void;
   onError: () => void;
   /** Whether the signed-in account already holds Premium (bought in another tab or device). */
@@ -92,7 +88,6 @@ export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<Ap
     onConfirm() {
       if (!isCurrentBuyer()) return;
       trackCheckoutStep("begin_checkout", context(), feature);
-      recordWalletCheckoutStart(sessionId, opts.originExamId, opts.returnPath);
     },
     onError() {
       trackCheckoutStep("checkout_error", context(), feature, "rejected");

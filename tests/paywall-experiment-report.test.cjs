@@ -77,3 +77,23 @@ test('the new run and the archive have independent denominators and receipts, ev
     ['classic', 1, 0, 1], ['preview', 1, 0, 0],
   ]);
 });
+
+test('the ended John vs Classic report is frozen at its end, so later beacons and payments cannot move it', () => {
+  const { APPLE_PAY_PAYWALL_ENDED_AT: end, paywallReportTime } = require('../lib/paywallPreviewTestIds.ts');
+  assert.equal(end, Date.parse('2026-12-12T09:39:45Z'));
+  assert.equal(paywallReportTime(active, end + 30 * 86_400_000), end);
+  assert.equal(paywallReportTime(active, end - 1), end - 1);
+  assert.equal(paywallReportTime(archived, end + 1), end + 1);
+  const at = ms => new Date(ms).toISOString();
+  const exposures = [
+    { id: 'done', arm: 'john', test: active, exposedAt: at(end - week - 1), checkoutAt: at(end - week) },
+    { id: 'open', arm: 'classic', test: active, exposedAt: at(end - 1000) },
+    { id: 'after', arm: 'classic', test: active, exposedAt: at(end + 1000) },
+  ];
+  const receipts = [
+    { paywallPreviewTest: active, paywallPreviewId: 'done', paywallPreviewArm: 'john', paywallPreviewPaidAt: at(end - week), status: 'succeeded' },
+    { paywallPreviewTest: active, paywallPreviewId: 'open', paywallPreviewArm: 'classic', paywallPreviewPaidAt: at(end + 1000), status: 'succeeded' },
+  ];
+  const frozen = paywallExperimentReport(active, exposures, receipts, paywallReportTime(active, end + 30 * 86_400_000));
+  assert.deepEqual(frozen.variants.map(v => [v.arm, v.exposed, v.mature, v.buyers]), [['classic', 1, 0, 0], ['john', 1, 1, 1]]);
+});

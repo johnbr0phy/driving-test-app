@@ -17,7 +17,6 @@ import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { SupportPaywallModal } from "@/components/SupportPaywallModal";
 import type { PaywallHit } from "@/lib/paywallTestIds";
 import { usePaywallExperiment } from "@/hooks/usePaywallExperiment";
-import { recordPaywallFreeExit } from "@/lib/paywallExperiment";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { PaywallApplePay } from "@/components/PaywallApplePay";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
@@ -105,10 +104,7 @@ export function PaywallModal({
   const arm = designPreview ?? shown?.arm;
   const hit = previewHit ?? shown?.hit ?? 1;
   const shownHeadline = RETURN_HEADLINES[hit] ?? headline;
-  const dismiss = () => {
-    if (assignment && !designPreview) recordPaywallFreeExit(examId);
-    onOpenChange(false);
-  };
+  const dismiss = () => onOpenChange(false);
   useEffect(() => {
     if (open && !passive && !designPreview && !isNative && !paidEmail) warmPaywallApplePay();
   }, [open, passive, designPreview, isNative, paidEmail]);

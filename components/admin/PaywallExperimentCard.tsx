@@ -18,14 +18,14 @@ function comparison(report: PaywallExperimentReport, challenger: string) {
 }
 
 export function PaywallExperimentCard({ report }: { report: PaywallExperimentReport }) {
-  const active = report.test === APPLE_PAY_PAYWALL_TEST_ID;
-  const challenger = active ? "John" : "Preview";
+  const john = report.test === APPLE_PAY_PAYWALL_TEST_ID;
+  const challenger = john ? "John" : "Preview";
   return (
     <section className={`${CARD} mb-3 sm:mb-4 text-gray-900 dark:text-gray-50`}>
-      <h2 className="text-base font-semibold">{active ? "Classic vs John with Apple Pay" : "Classic vs contextual Preview (ended)"}</h2>
+      <h2 className="text-base font-semibold">{john ? "Classic vs John with Apple Pay (ended)" : "Classic vs contextual Preview (ended)"}</h2>
       <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
-        {active
-          ? "Eligible English-language web browsers split 50/50 when a paid lock first opens a paywall. Each browser sees the same design across exams. Both designs offer Apple Pay on supported devices and regular checkout on all devices."
+        {john
+          ? "Enrollment ended on Dec 12 2026, and every browser now gets Classic with Apple Pay. This run split eligible English-language web browsers 50/50 when a paid lock first opened a paywall. Both designs offered Apple Pay on supported devices and regular checkout on all devices. Results are as of the end."
           : "Enrollment has ended. This run compared Classic with contextual Preview for eligible English-language mobile browsers."}
       </p>
       <TableScroll className="mt-3 -mx-2">
@@ -35,7 +35,7 @@ export function PaywallExperimentCard({ report }: { report: PaywallExperimentRep
               <th scope="col" className={`px-2 py-2 text-left font-medium ${STICKY_COL}`}>Paywall</th>
               <th scope="col" className={header}>Exposed browsers</th>
               <th scope="col" className={header}>Started checkout</th>
-              <th scope="col" className={header}>{active ? "Declined offer" : "Chose free practice"}</th>
+              <th scope="col" className={header}>{john ? "Declined offer" : "Chose free practice"}</th>
               <th scope="col" className={header}>7-day windows complete</th>
               <th scope="col" className={header}>7-day buyers</th>
               <th scope="col" className={header}>7-day buyer rate</th>
@@ -66,7 +66,7 @@ export function PaywallExperimentCard({ report }: { report: PaywallExperimentRep
         The buyer rate uses only browsers observed for a full seven days and counts each at most once.
         *Fully refunded purchases are excluded from the rate. A buyer with a separate retained purchase still counts.
       </p>
-      {active && (
+      {john && (
         <Variations>
           {report.variants.map(({ arm }) => {
             const demo = `/admin/preview/paywall?paywall=${arm}&exam=rbt`;

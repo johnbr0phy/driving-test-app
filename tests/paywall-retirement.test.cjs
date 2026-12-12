@@ -39,10 +39,10 @@ function findAction(element, label) {
   return React.Children.toArray(element.props.children).map(child => findAction(child, label)).find(Boolean);
 }
 
-test('the assigned paywalls share wallet, site palette and card checkout at every visit', () => {
+test('the live paywall is Classic with wallet, site palette, card checkout and return copy at every visit', () => {
+  // The John vs Classic test ended on Dec 12 2026: the visit count only ever returns Classic.
   for (const [arm, titles, fallback] of [
     ['classic', ['Study smart.', 'Back for more?', 'Still deciding?'], 'Get Premium'],
-    ['john', ['Hi, I&#x27;m John!', 'Me again!', 'Third time lucky?'], 'Chip in $9.99'],
   ]) {
     titles.forEach((title, i) => {
       visit = { arm, hit: i + 1 };
@@ -85,17 +85,18 @@ test('Classic localizes both the card method and standalone action in every supp
   } finally { language = 'en'; }
 });
 
-test('the explicit free choice counts once and backdrop dismissal only closes', () => {
-  for (const [arm, label] of [['john', 'Maybe later'], ['classic', createT('en')('paywall.illTakeMyChances')]]) {
-    visit = { arm, hit: 1 };
-    const closes = [], before = freeExits.length;
-    render({ ...live, onOpenChange: value => closes.push(value) });
-    lastDialog.onOpenChange(false);
-    assert.equal(freeExits.length, before);
-    findAction(lastDialog.children, label)();
-    assert.deepEqual(closes, [false, false]);
-    assert.deepEqual(freeExits.slice(before), ['rbt']);
-  }
+test('the free choice and backdrop dismissal only close, and the ended test records nothing', () => {
+  visit = { arm: 'classic', hit: 1 };
+  const closes = [];
+  render({ ...live, onOpenChange: value => closes.push(value) });
+  lastDialog.onOpenChange(false);
+  findAction(lastDialog.children, createT('en')('paywall.illTakeMyChances'))();
+  assert.deepEqual(closes, [false, false]);
+  const closesJohn = [];
+  render({ ...common, designPreview: 'john', onOpenChange: value => closesJohn.push(value) });
+  findAction(lastDialog.children, 'Maybe later')();
+  assert.deepEqual(closesJohn, [false]);
+  assert.deepEqual(freeExits, []);
 });
 
 test('unassigned, native, returning paid and gallery views never start the wrong wallet', () => {

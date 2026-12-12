@@ -1,0 +1,315 @@
+{
+ "id": "ukecs",
+ "stateCode": "UKECS",
+ "idBase": "auto",
+ "slug": "/ecs-health-safety-environmental",
+ "landingPath": "/ecs-health-safety-environmental-assessment-practice-test",
+ "bankFile": "data/uk-ecs-hse-questions.json",
+ "sourcesDir": "tools/next100/ukecs",
+ "name": "ECS Health, Safety and Environmental Assessment Practice Test",
+ "shortName": "ECS HS&E Assessment",
+ "examLabel": "ECS Health, Safety and Environmental assessment",
+ "fullName": "ECS Health, Safety and Environmental (HS&E) assessment for the Electrotechnical Certification Scheme card (JIB and SJIB)",
+ "questionIdPrefix": "UKECS-",
+ "icon": "hardhat",
+ "passPct": 86,
+ "blueprintComment": "SJIB ECS HSE Assessments FAQs (sjib.org.uk, fetched 2026-12-12): 50 multiple-choice questions, 30 minutes, 43 of 50 to pass. Topic counts: General Health and Safety 6, Manual Handling Operations 4, Reporting Accidents 3, Personal Protective Equipment at Work 4, Health and Hygiene 3, Fire and Emergency 9, Work at Height 5, Work Equipment 4, Special Site Hazards 3, Electrotechnical 6, Environmental 3. The counts already sum to 50, so perTest equals the official count; pool 4x. The ECS revision guide (assessments from 6 May 2024) gives the same counts for the sections it lists.",
+ "categories": [
+  {
+   "key": "ecsGeneral",
+   "label": "General Health & Safety",
+   "perTest": 6,
+   "segment": "GEN"
+  },
+  {
+   "key": "ecsManual",
+   "label": "Manual Handling",
+   "perTest": 4,
+   "segment": "MAN"
+  },
+  {
+   "key": "ecsReporting",
+   "label": "Reporting Accidents",
+   "perTest": 3,
+   "segment": "REP"
+  },
+  {
+   "key": "ecsPpe",
+   "label": "Personal Protective Equipment",
+   "perTest": 4,
+   "segment": "PPE"
+  },
+  {
+   "key": "ecsHealth",
+   "label": "Health & Hygiene",
+   "perTest": 3,
+   "segment": "HYG"
+  },
+  {
+   "key": "ecsFire",
+   "label": "Fire & Emergency",
+   "perTest": 9,
+   "segment": "FIR"
+  },
+  {
+   "key": "ecsHeight",
+   "label": "Work at Height",
+   "perTest": 5,
+   "segment": "WAH"
+  },
+  {
+   "key": "ecsEquipment",
+   "label": "Work Equipment",
+   "perTest": 4,
+   "segment": "WEQ"
+  },
+  {
+   "key": "ecsSiteHazards",
+   "label": "Special Site Hazards",
+   "perTest": 3,
+   "segment": "SSH"
+  },
+  {
+   "key": "ecsElectro",
+   "label": "Electrotechnical",
+   "perTest": 6,
+   "segment": "ELE"
+  },
+  {
+   "key": "ecsEnvironment",
+   "label": "Environmental",
+   "perTest": 3,
+   "segment": "ENV"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "General Safety, Reporting & Manual Handling",
+   "categories": [
+    "ecsGeneral",
+    "ecsManual",
+    "ecsReporting"
+   ]
+  },
+  {
+   "name": "PPE, Health & Hygiene",
+   "categories": [
+    "ecsPpe",
+    "ecsHealth"
+   ]
+  },
+  {
+   "name": "Fire, Emergency & First Aid",
+   "categories": [
+    "ecsFire"
+   ]
+  },
+  {
+   "name": "Work at Height & Work Equipment",
+   "categories": [
+    "ecsHeight",
+    "ecsEquipment"
+   ]
+  },
+  {
+   "name": "Electrotechnical & Site Hazards",
+   "categories": [
+    "ecsElectro",
+    "ecsSiteHazards"
+   ]
+  },
+  {
+   "name": "Environmental",
+   "categories": [
+    "ecsEnvironment"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your ECS HS&E assessment progress and track every question you miss",
+  "trainingSub": "Six sets that follow the topics of the ECS Health, Safety and Environmental assessment, from general duties and manual handling to fire, work at height, electrical safety and waste. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions in the ECS assessment's proportions, 43 of 50 to pass",
+  "heroSubs": [
+   "Six training sets, four practice tests. Start with General Safety, Reporting & Manual Handling.",
+   "Master each topic, then test yourself.",
+   "Keep going. Every topic you master shows up on the tests.",
+   "Review your mistakes, then retake any test you haven't passed.",
+   "All done. Book your ECS HS&E assessment."
+  ],
+  "sourceLine": "Based on the ECS HS&E assessment topic split published by JIB and SJIB, HSE guidance and UK health, safety and environmental law. Original questions; not the JIB question bank."
+ },
+ "region": "UK",
+ "nonDriving": true,
+ "theme": {
+  "hue": 324,
+  "saturation": 70,
+  "lightness": 16,
+  "comment": "ECS Health, Safety and Environmental assessment theme (UK): deep site-safety magenta, hue 324"
+ },
+ "mascot": "uk18ed",
+ "catalog": {
+  "blurb": "Practice for the ECS Health, Safety and Environmental assessment needed for an ECS card: general duties, manual handling, RIDDOR reporting, PPE, noise and vibration, fire and first aid, work at height, work equipment, asbestos and confined spaces, electrical safety and waste, weighted like the real 50-question assessment with its 43 of 50 pass mark.",
+  "org": "JIB and SJIB · Electrotechnical Certification Scheme (ECS)",
+  "group": "UK workplace and trade certificates",
+  "aliases": "ecs test ecs health and safety test ecs hse assessment ecs hs&e ecs card test jib health and safety test sjib health safety assessment electrotechnical certification scheme ecs gold card test electrician health and safety test uk ecs assessment",
+  "searchCases": [
+   [
+    "ecs test",
+    "UK"
+   ],
+   [
+    "ecs health and safety",
+    "UK"
+   ],
+   [
+    "jib hs&e assessment",
+    "UK"
+   ]
+  ],
+  "related": [
+   "uk2391",
+   "uk18ed"
+  ]
+ },
+ "shareCard": {
+  "description": "Practice for the ECS Health, Safety and Environmental assessment: 200 original questions in the real assessment's topic split, with the 43 of 50 pass mark."
+ },
+ "teacherLed": "an electrical apprenticeship or ECS card training program",
+ "facts": {
+  "answer": "The ECS Health, Safety and Environmental assessment is the health and safety test electricians and other electrotechnical workers take to get an ECS card from the JIB (England, Wales and Northern Ireland) or SJIB (Scotland). It has 50 multiple-choice questions in 30 minutes, and you need 43 correct to pass.",
+  "rows": [
+   {
+    "label": "Questions",
+    "value": "50 multiple choice"
+   },
+   {
+    "label": "Time",
+    "value": "30 minutes"
+   },
+   {
+    "label": "Pass mark",
+    "value": "43 of 50"
+   },
+   {
+    "label": "Valid for",
+    "value": "3 years"
+   }
+  ],
+  "basedOn": "the SJIB ECS HSE assessment FAQs and the ECS Health, Safety and Environmental Assessment revision guide, checked December 2026",
+  "source": {
+   "name": "SJIB: ECS HSE assessment FAQs",
+   "url": "https://sjib.org.uk/ecs-hse-assessment/assessments-faqs/"
+  }
+ },
+ "landing": {
+  "title": "Free ECS Health and Safety Test Practice 2026 - ECS HS&E Assessment",
+  "metaDescription": "ECS Health, Safety and Environmental assessment practice: 200 original questions on RIDDOR, PPE, fire, work at height, electrical safety and waste. Start free.",
+  "description": "Practice for the ECS Health, Safety and Environmental assessment, the health and safety test for an ECS card: 200 original questions across all 11 topics of the assessment, from general duties, manual handling and RIDDOR reporting to PPE, noise and vibration, fire and first aid, work at height, work equipment, asbestos and confined spaces, electrical safety and waste. Four 50-question tests in the real assessment's proportions with the 43 of 50 pass mark and an explanation on every question.",
+  "keywords": "ECS test practice, ECS health and safety test, ECS HS&E assessment questions, JIB health and safety assessment, SJIB ECS assessment, ECS card test 2026, electrician health and safety test UK",
+  "currency": "GBP",
+  "subtitle": "200 ECS HS&E questions with the real 43 of 50 pass mark. Free to start, no account needed.",
+  "featureList": [
+   "200 ECS Health, Safety and Environmental practice questions",
+   "4 practice tests of 50 questions with the 43 of 50 pass mark",
+   "Tests weighted like the real assessment's 11 topics",
+   "6 training sets by topic",
+   "Instant feedback with explanations"
+  ],
+  "howTrain": "Six training sets by topic, from General Safety, Reporting & Manual Handling to Environmental. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests weighted like the ECS assessment's topic split, with the same 43 of 50 pass mark and an explanation of the right answer on every question.",
+  "blueprintHeading": "Built on the ECS Assessment Topic Split",
+  "blueprintIntro": "JIB and SJIB publish how many of the 50 questions come from each of the 11 topics, and the practice tests here keep the same split. Fire and emergency carries the most questions, followed by general health and safety, electrotechnical safety and work at height.",
+  "contentAreas": [
+   {
+    "name": "General Health and Safety",
+    "weight": "6 of 50"
+   },
+   {
+    "name": "Manual Handling Operations",
+    "weight": "4 of 50"
+   },
+   {
+    "name": "Reporting Accidents",
+    "weight": "3 of 50"
+   },
+   {
+    "name": "Personal Protective Equipment at Work",
+    "weight": "4 of 50"
+   },
+   {
+    "name": "Health and Hygiene",
+    "weight": "3 of 50"
+   },
+   {
+    "name": "Fire and Emergency",
+    "weight": "9 of 50"
+   },
+   {
+    "name": "Work at Height",
+    "weight": "5 of 50"
+   },
+   {
+    "name": "Work Equipment",
+    "weight": "4 of 50"
+   },
+   {
+    "name": "Special Site Hazards",
+    "weight": "3 of 50"
+   },
+   {
+    "name": "Electrotechnical",
+    "weight": "6 of 50"
+   },
+   {
+    "name": "Environmental",
+    "weight": "3 of 50"
+   }
+  ],
+  "studyHeading": "How to Pass the ECS Health and Safety Assessment",
+  "studyTips": [
+   {
+    "title": "Learn the numbers",
+    "body": "Many questions turn on a figure: the noise action values, the RIDDOR reporting periods, the ladder angle, the guard-rail height, the 110 V site supply and the 30 mA RCD. Learn what each number means and when it applies."
+   },
+   {
+    "title": "Know who does what",
+    "body": "Several questions ask whose duty something is: the employer, the worker, the principal contractor, the responsible person for fire, or a licensed asbestos contractor. Learn where your own duty ends."
+   },
+   {
+    "title": "Do not skip Environmental",
+    "body": "Waste paperwork, hazardous waste such as fluorescent tubes and some batteries, and the rule on mixing waste all appear on the assessment. They are easy marks once you know them."
+   },
+   {
+    "title": "Aim above the line",
+    "body": "You need 43 of 50, which leaves room for only seven mistakes. Tigertest tracks your accuracy by topic: aim for 90% or better on all four practice tests before you book, and drill the questions you miss."
+   }
+  ],
+  "faqHeading": "ECS Health and Safety Assessment Frequently Asked Questions",
+  "faqs": [
+   {
+    "q": "What is the pass mark for the ECS Health, Safety and Environmental assessment?",
+    "a": "You need 43 correct answers out of 50. SJIB gives 30 minutes for the assessment. An older JIB venue guide described a 45-question version with a pass mark of 38, so check the current format with JIB or SJIB when you book."
+   },
+   {
+    "q": "What topics does the ECS HS&E assessment cover?",
+    "a": "SJIB lists 11 topics: General Health and Safety 6 questions, Manual Handling Operations 4, Reporting Accidents 3, Personal Protective Equipment at Work 4, Health and Hygiene 3, Fire and Emergency 9, Work at Height 5, Work Equipment 4, Special Site Hazards 3, Electrotechnical 6 and Environmental 3. The practice tests here keep that split."
+   },
+   {
+    "q": "How long is an ECS HS&E assessment pass valid?",
+    "a": "SJIB says the certificate is valid for three years, and it must have at least six months left when you apply for a card. A pass can be used for one card lifecycle only."
+   },
+   {
+    "q": "Can I resit the ECS assessment if I fail?",
+    "a": "SJIB says you can resit at any time. JIB advises candidates who miss the pass mark by more than one or two questions to revise for several days before trying again."
+   },
+   {
+    "q": "Are these the real ECS assessment questions?",
+    "a": "No. JIB publishes its own question and answer material, and none of it is used here. Every question on Tigertest is written from the published topic split, HSE guidance and UK health, safety and environmental law, so it covers the same subjects without copying the assessment. Tigertest is not affiliated with JIB, SJIB or ECS."
+   }
+  ],
+  "ctaHeading": "Ready for Your ECS Card?",
+  "ctaText": "Start for free. No account required. 200 questions across all 11 topics of the assessment.",
+  "teachClass": "an electrical apprenticeship class",
+  "teachWhat": "site safety topics"
+ }
+}

@@ -1,0 +1,232 @@
+{
+  "id": "auhr",
+  "stateCode": "AUHR",
+  "idBase": "auto",
+  "slug": "/nsw-heavy-vehicle-licence",
+  "landingPath": "/nsw-heavy-rigid-licence-practice-test",
+  "bankFile": "data/nsw-heavy-vehicle-questions.json",
+  "sourcesDir": "tools/next100/auhr",
+  "name": "NSW Heavy Rigid (HR) Licence Practice Test",
+  "shortName": "NSW HR licence",
+  "examLabel": "NSW Heavy Vehicle Knowledge Test",
+  "fullName": "NSW Heavy Vehicle Knowledge Test for rigid licences (LR, MR and HR)",
+  "questionIdPrefix": "AUHR-",
+  "icon": "truck",
+  "passPct": 90,
+  "blueprintComment": "Transport for NSW Heavy Vehicle Knowledge Test, rigid version for classes LR, MR and HR (nsw.gov.au test page, modified 2026-09-22, checked 2026-12-12): 45 computer based questions in three sections, General Knowledge, Road Safety and Traffic Signs, set from the Heavy Vehicle Driver Handbook (July 2022), the Road User Handbook and the NTC Load Restraint Guide. Transport for NSW publishes no pass mark, time limit or section weights online, so passPct 90 is Tigertest's target and the weights are Tigertest's own, spread over the handbook's heavy vehicle content: licences, alcohol and speed limits 6, spacing, stopping and road rules 10, fatigue and work diaries 10, mass, dimensions and loads 11, brakes, checks and breakdowns 8, signs and lanes 5 (sum 50). Pools are 4 x perTest. Loads was cut from 12 to 11 and road rules raised from 9 to 10 on 2026-12-12, after the fact gate left 27 load facts, too few for a pool of 48.",
+  "categories": [
+    {
+      "key": "auhrLicence",
+      "label": "Licences, Alcohol & Speed Limits",
+      "perTest": 6,
+      "segment": "LIC"
+    },
+    {
+      "key": "auhrRoad",
+      "label": "Spacing, Stopping & Road Rules",
+      "perTest": 10,
+      "segment": "RUL"
+    },
+    {
+      "key": "auhrFatigue",
+      "label": "Fatigue & Work Diaries",
+      "perTest": 10,
+      "segment": "FAT"
+    },
+    {
+      "key": "auhrLoad",
+      "label": "Mass, Dimensions & Loads",
+      "perTest": 11,
+      "segment": "LOD"
+    },
+    {
+      "key": "auhrVehicle",
+      "label": "Brakes, Checks & Breakdowns",
+      "perTest": 8,
+      "segment": "VEH"
+    },
+    {
+      "key": "auhrSigns",
+      "label": "Heavy Vehicle Signs & Lanes",
+      "perTest": 5,
+      "segment": "SGN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licences, Speed & Road Rules",
+      "categories": [
+        "auhrLicence",
+        "auhrRoad"
+      ]
+    },
+    {
+      "name": "Fatigue & Work Diaries",
+      "categories": [
+        "auhrFatigue"
+      ]
+    },
+    {
+      "name": "Mass, Dimensions & Loads",
+      "categories": [
+        "auhrLoad"
+      ]
+    },
+    {
+      "name": "Brakes, Checks & Signs",
+      "categories": [
+        "auhrVehicle",
+        "auhrSigns"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NSW heavy rigid licence progress and track every question you miss",
+    "trainingSub": "Four sets on the NSW Heavy Vehicle Driver Handbook for rigid trucks and buses: licences and road rules, fatigue, loads, then brakes and signs. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions on the NSW heavy vehicle rules, 90% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Licences, Speed & Road Rules.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Heavy Vehicle Knowledge Test with Service NSW."
+    ],
+    "sourceLine": "Original questions written from the NSW Heavy Vehicle Driver Handbook, the NTC Load Restraint Guide and NHVR national rules (checked December 2026). Not affiliated with Transport for NSW or Service NSW."
+  },
+  "region": "AU",
+  "nonDriving": false,
+  "theme": {
+    "hue": 28,
+    "saturation": 70,
+    "lightness": 26,
+    "comment": "NSW heavy rigid licence theme (Australia): dark tipper-truck amber"
+  },
+  "mascot": "nzheavy",
+  "catalog": {
+    "blurb": "Practice for the NSW Heavy Vehicle Knowledge Test for a light, medium or heavy rigid licence (LR, MR, HR): licence classes and the 0.02 limit, fatigue standard hours and work diaries, speed limits and the 60 metre gap, mass, dimensions and load restraint, air brakes and breakdowns, and heavy vehicle signs.",
+    "org": "Transport for NSW · Heavy Vehicle Driver Handbook",
+    "group": "Australia learner driver tests",
+    "aliases": "nsw hr licence hr licence test heavy rigid licence heavy rigid truck licence mr licence medium rigid lr licence light rigid heavy vehicle knowledge test hvkt nsw truck licence test truck licence australia heavy vehicle driver handbook service nsw truck test rigid truck knowledge test",
+    "searchCases": [
+      [
+        "hr licence",
+        "AU"
+      ],
+      [
+        "heavy vehicle knowledge test",
+        "AU"
+      ],
+      [
+        "nsw truck licence test",
+        "AU"
+      ]
+    ],
+    "related": [
+      "aunsw",
+      "nzheavy"
+    ]
+  },
+  "shareCard": {
+    "title": "NSW HR Licence Practice Test",
+    "description": "Practice for the NSW Heavy Vehicle Knowledge Test: fatigue hours, loads, air brakes, the 60 metre gap and heavy vehicle signs."
+  },
+  "facts": {
+    "answer": "The NSW Heavy Vehicle Knowledge Test is a computer based test of 45 questions on road rules and road safety for heavy vehicle drivers. One rigid test covers the light, medium and heavy rigid classes (LR, MR and HR), and a separate test covers the combination classes. It is set from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "45, computer based"
+      },
+      {
+        "label": "Sections",
+        "value": "General Knowledge, Road Safety, Traffic Signs"
+      },
+      {
+        "label": "Classes covered",
+        "value": "LR, MR and HR (rigid test)"
+      }
+    ],
+    "basedOn": "the Transport for NSW Heavy Vehicle Knowledge Test page and the Heavy Vehicle Driver Handbook, checked December 2026",
+    "source": {
+      "name": "Transport for NSW: Heavy Vehicle Knowledge Test",
+      "url": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/heavy-vehicle-licences/tests-for-heavy-vehicle-licences/heavy-vehicle-knowledge-test"
+    }
+  },
+  "landing": {
+    "title": "Free NSW HR Licence Practice Test 2026 - Heavy Vehicle Knowledge Test",
+    "metaDescription": "NSW heavy rigid licence practice: 200 original questions on fatigue hours, loads, air brakes, speed and spacing and heavy vehicle signs. Start free.",
+    "description": "Practice for the NSW Heavy Vehicle Knowledge Test for a light, medium or heavy rigid licence (LR, MR or HR): 200 original questions written from the NSW Heavy Vehicle Driver Handbook, the NTC Load Restraint Guide and the national heavy vehicle rules NSW follows. Licence classes and the 0.02 alcohol limit, fatigue standard hours and work diaries, the 100 km/h limit and the 60 metre gap, mass, dimensions and load restraint, air brake checks and warning triangles, and the signs and lanes that apply to trucks and buses. Four 50-question tests and an explanation on every question.",
+    "keywords": "NSW HR licence practice test, heavy rigid licence test NSW, Heavy Vehicle Knowledge Test practice, MR licence test NSW, LR licence test, NSW truck licence test 2026, heavy vehicle driver handbook questions",
+    "currency": "AUD",
+    "subtitle": "200 NSW heavy vehicle questions for the LR, MR and HR knowledge test. Free to start, no account needed.",
+    "featureList": [
+      "200 NSW heavy rigid licence practice questions",
+      "4 practice tests of 50 questions",
+      "Tests spread across the Heavy Vehicle Driver Handbook",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Licences, Speed & Road Rules to Brakes, Checks & Signs. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across the whole Heavy Vehicle Driver Handbook, scored against a 90% target, with an explanation of the right answer on every question.",
+    "blueprintHeading": "What the NSW Heavy Vehicle Knowledge Test Covers",
+    "blueprintIntro": "Transport for NSW sets one knowledge test for all rigid classes, in three sections: General Knowledge, Road Safety and Traffic Signs. It does not publish how many questions come from each section, so the practice tests here spread their 50 questions over the heavy vehicle topics in the Heavy Vehicle Driver Handbook.",
+    "contentAreas": [
+      {
+        "name": "General Knowledge",
+        "weight": "Not published"
+      },
+      {
+        "name": "Road Safety",
+        "weight": "Not published"
+      },
+      {
+        "name": "Traffic Signs",
+        "weight": "Not published"
+      }
+    ],
+    "studyHeading": "How to Pass the NSW Heavy Vehicle Knowledge Test",
+    "studyTips": [
+      {
+        "title": "Learn the standard hours table",
+        "body": "Fatigue questions turn on the numbers: the most work allowed in 5.5, 8, 11 and 24 hours, 7 days and 14 days, and the rest each period needs. Learn how work and rest time are rounded to 15 minute blocks and what counts as work."
+      },
+      {
+        "title": "Know your dimensions and projections",
+        "body": "Learn the general width and length limits for a rigid vehicle, how far a load may stick out in front, behind and to the side, and when a rear projection needs a flag by day and a light at night."
+      },
+      {
+        "title": "Practise the air brake checks",
+        "body": "Know what a sound air system does: how fast pressure builds, when the low pressure warning comes on, how much pressure a full brake application may use, and how long the parking brake must hold."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 90% or better on all four practice tests before you book, then drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "NSW HR Licence Knowledge Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the NSW Heavy Vehicle Knowledge Test?",
+        "a": "Transport for NSW says the test has 45 questions on road rules and road safety for the licence class you apply for, taken on a computer at a service centre. Transport for NSW does not publish the pass mark or a time limit online, so check them when you book. The practice tests here use 50 questions and a 90% target."
+      },
+      {
+        "q": "Is the test the same for LR, MR and HR licences?",
+        "a": "Yes. Transport for NSW sets one rigid knowledge test for the light rigid, medium rigid and heavy rigid classes, and a separate combination test for the heavy combination and multi combination classes. The rigid test has three sections: General Knowledge, Road Safety and Traffic Signs."
+      },
+      {
+        "q": "What should I study for the heavy vehicle knowledge test?",
+        "a": "Transport for NSW sets the test from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide. The heavy vehicle handbook covers licences, fatigue and work diaries, speed and spacing, dimensions and loading, brakes and vehicle checks, and the signs that apply to heavy vehicles."
+      },
+      {
+        "q": "What do I need before I can get an HR licence in NSW?",
+        "a": "For an HR licence you need to have held a car licence (class C) that is not a learner licence for at least two years. You then pass the knowledge test and an eyesight test, and either a heavy vehicle driving test or a competency based assessment with an approved training provider. Check the current steps with Transport for NSW before you start."
+      },
+      {
+        "q": "Are these the real NSW test questions?",
+        "a": "No. Every question here is written by Tigertest from the Heavy Vehicle Driver Handbook, the NTC Load Restraint Guide and the national heavy vehicle rules NSW follows. Tigertest is not affiliated with Transport for NSW or Service NSW. Rules can change, so check the current handbook before your test."
+      }
+    ],
+    "ctaHeading": "Ready for Your Heavy Rigid Licence?",
+    "ctaText": "Start for free. No account required. 200 questions across the NSW heavy vehicle rules."
+  }
+}

@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "issacpt" | "terraform" | "databricksde" | "awsmla" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -104,6 +104,9 @@ export interface ExamConfig {
   testCount: number;
   /** Short mixed forms sharing the reviewed state bank with its original full-length test. */
   statePracticeCount?: number;
+  /** A state-only version that mixes in general questions (notary outside CA and NY): how
+   *  many of its bank's questions are on the state's own law. Unset: every question is. */
+  stateQuestionCount?: number;
   /** Premium as a block of content instead of the last half of the
    *  dashboard (lib/examLocks.ts): practice tests from `test` on, training
    *  sets from `set` on and, in every split set, parts from `part` on. Used where an exam's bank was
@@ -18979,6 +18982,421 @@ const issacpt: ExamConfig = {
 // IDs: tests 68301-68304, sets 68301-68304 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const clepalg: ExamConfig = {
+  id: "clepalg",
+  stateCode: "CLEPALG",
+  idBase: 68000,
+  slug: "/clep-college-algebra",
+  landingPath: "/clep-college-algebra-practice-test",
+  name: "CLEP College Algebra Practice Test",
+  shortName: "CLEP College Algebra",
+  examLabel: "CLEP College Algebra exam",
+  fullName: "CLEP College Algebra examination (College Board)",
+  questionIdPrefix: "CLEPALG-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // College Board CLEP College Algebra exam page (clep.collegeboard.org/exam/college-algebra,
+  // checked 2026-12-12): about 60 questions in 90 minutes, some unscored pretest items, scaled score
+  // 20 to 80 (Understand Scores page), ACE credit-granting score 50 for 3 semester hours. Outline
+  // weights: Algebraic Operations 25%, Equations and Inequalities 25%, Functions and Their
+  // Properties 30%, Number Systems and Operations 20%. Scaled to 50 by largest remainder: 12.5,
+  // 12.5, 15, 10; the tied half goes to Algebraic Operations, listed first: 13, 12, 15, 10. CLEP
+  // publishes no percent-correct pass mark, so passPct 70 is Tigertest's readiness line.
+  blueprint: {
+    clepalgOperations: 13,
+    clepalgEquations: 12,
+    clepalgFunctions: 15,
+    clepalgNumbers: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68001, name: "Algebraic Operations", categories: ["clepalgOperations"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 68002, name: "Equations & Inequalities", categories: ["clepalgEquations"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 68003, name: "Functions & Their Properties", categories: ["clepalgFunctions"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 68004, name: "Number Systems & Operations", categories: ["clepalgNumbers"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    clepalgOperations: "Algebraic Operations",
+    clepalgEquations: "Equations & Inequalities",
+    clepalgFunctions: "Functions & Their Properties",
+    clepalgNumbers: "Number Systems & Operations",
+  },
+  copy: {
+    guestPrompt: "to save your CLEP College Algebra progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the College Board outline for CLEP College Algebra: algebraic operations, equations and inequalities, functions, and number systems. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CLEP outline's proportions, 70% readiness line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Algebraic Operations.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CLEP College Algebra exam.",
+    ],
+    sourceLine: "Based on the College Board's CLEP College Algebra content outline, with rules checked against the OpenStax College Algebra 2e open textbook. Original questions, not official CLEP items.",
+    analyticsKey: "clepalg",
+  },
+};
+// IDs: tests 68001-68004, sets 68001-68004 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const az305: ExamConfig = {
+  id: "az305",
+  stateCode: "AZ305",
+  idBase: 68100,
+  slug: "/az-305",
+  landingPath: "/az-305-practice-test",
+  name: "AZ-305 Azure Solutions Architect Expert Practice Test",
+  shortName: "AZ-305",
+  examLabel: "Microsoft AZ-305 exam",
+  fullName: "Microsoft Exam AZ-305: Designing Microsoft Azure Infrastructure Solutions (Microsoft Certified: Azure Solutions Architect Expert)",
+  questionIdPrefix: "AZ305-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Microsoft study guide for Exam AZ-305 (learn.microsoft.com, skills measured as of April 17,
+  // 2026, page last updated 2026-10-30, no retirement notice; checked 2026-12-12): 700 or greater to
+  // pass (shown as 70%); Microsoft gives no exam length or question count. Domains: Design identity,
+  // governance, and monitoring solutions 25-30%; Design data storage solutions 20-25%; Design
+  // business continuity solutions 15-20%; Design infrastructure solutions 30-35%. Midpoints 27.5,
+  // 22.5, 17.5, 32.5 scaled to 50 by largest remainder: 14, 11, 9, 16. Microsoft gives no sub-skill
+  // weights, so Tigertest splits each domain over its listed sub-skills: identity 14 =
+  // authentication and authorization 5 + governance 5 + logging and monitoring 4; data 11 =
+  // relational 5 + semi-structured and unstructured 4 + data integration 2; continuity 9 = backup
+  // and disaster recovery 5 + high availability 4; infrastructure 16 = compute 5 + application
+  // architecture 4 + migrations 2 + network solutions 5.
+  blueprint: {
+    az305Identity: 5,
+    az305Governance: 5,
+    az305Monitor: 4,
+    az305Relational: 5,
+    az305NonRelational: 4,
+    az305Integration: 2,
+    az305Backup: 5,
+    az305HighAvail: 4,
+    az305Compute: 5,
+    az305AppArch: 4,
+    az305Migration: 2,
+    az305Network: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68101, name: "Identity, Governance & Monitoring", categories: ["az305Identity", "az305Governance", "az305Monitor"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 68102, name: "Data Storage & Integration", categories: ["az305Relational", "az305NonRelational", "az305Integration"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 68103, name: "Business Continuity", categories: ["az305Backup", "az305HighAvail"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 68104, name: "Compute & Application Architecture", categories: ["az305Compute", "az305AppArch"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 68105, name: "Networks & Migrations", categories: ["az305Network", "az305Migration"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    az305Identity: "Authentication & Authorization",
+    az305Governance: "Governance",
+    az305Monitor: "Logging & Monitoring",
+    az305Relational: "Relational Data",
+    az305NonRelational: "Semi-structured & Unstructured Data",
+    az305Integration: "Data Integration & Analysis",
+    az305Backup: "Backup & Disaster Recovery",
+    az305HighAvail: "High Availability",
+    az305Compute: "Compute Solutions",
+    az305AppArch: "Application Architecture",
+    az305Migration: "Migrations",
+    az305Network: "Network Solutions",
+  },
+  copy: {
+    guestPrompt: "to save your AZ-305 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the four skill areas of the AZ-305 study guide, from hybrid sign-in, management groups and Log Analytics to Azure SQL tiers, Cosmos DB consistency, backup, failover groups, Functions plans, messaging, Front Door and ExpressRoute. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 design questions in the AZ-305 skill weights, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Identity, Governance & Monitoring.",
+      "Master each skill area, then test yourself.",
+      "Keep going. Every skill area you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AZ-305 exam.",
+    ],
+    sourceLine: "Based on the Microsoft AZ-305 study guide, Microsoft Learn training and Azure Architecture Center guidance. Original questions; Azure tiers, limits and SLAs change, so check the current docs.",
+    analyticsKey: "az305",
+  },
+};
+// IDs: tests 68101-68104, sets 68101-68105 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ukplab1: ExamConfig = {
+  id: "ukplab1",
+  stateCode: "UKPLAB1",
+  idBase: 68200,
+  slug: "/plab-1",
+  landingPath: "/plab-1-practice-test",
+  name: "PLAB 1 Practice Test",
+  shortName: "PLAB 1",
+  examLabel: "PLAB 1 exam",
+  fullName: "GMC Professional and Linguistic Assessments Board test, Part 1 (PLAB 1)",
+  questionIdPrefix: "UKPLAB-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 65,
+  // GMC PLAB 1 guide (what is the PLAB 1 exam, checked 2026-12-12): 180 single best answer questions
+  // with five options in three hours, set at the level of a doctor in Foundation Year 2 and meeting
+  // the MLA Applied Knowledge Test requirements; content from the MLA content map (October 2025
+  // revision, for exams from September 2026). The GMC publishes no weighting by area and sets the
+  // pass mark for each sitting by standard setting, so passPct 65 is Tigertest's own readiness line,
+  // not the GMC's. The eight categories group the MLA content map's areas of clinical practice and
+  // professional knowledge into blocks of similar size; the per-test counts (7, 6, 6, 6, 6, 7, 6, 6)
+  // are Tigertest's own even spread, with one extra question each for acute care and for women's and
+  // children's health.
+  blueprint: {
+    ukplab1Acute: 7,
+    ukplab1Cardio: 6,
+    ukplab1Resp: 6,
+    ukplab1NeuroMental: 6,
+    ukplab1WomenChild: 7,
+    ukplab1Professional: 6,
+    ukplab1Medicine: 6,
+    ukplab1Cancer: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68201, name: "Acute Care & Cardiovascular", categories: ["ukplab1Acute", "ukplab1Cardio"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 68202, name: "Respiratory, Neurology & Mental Health", categories: ["ukplab1Resp", "ukplab1NeuroMental"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 68203, name: "Obstetrics, Children & Ethics", categories: ["ukplab1WomenChild", "ukplab1Professional"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 68204, name: "Medicine & Cancer Referral", categories: ["ukplab1Medicine", "ukplab1Cancer"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ukplab1Acute: "Acute Care & Resuscitation",
+    ukplab1Cardio: "Cardiovascular Medicine",
+    ukplab1Resp: "Respiratory Medicine",
+    ukplab1NeuroMental: "Neurology & Mental Health",
+    ukplab1WomenChild: "Obstetrics & Child Health",
+    ukplab1Professional: "Ethics, Consent & Confidentiality",
+    ukplab1Medicine: "Diabetes, Gastro & Urology",
+    ukplab1Cancer: "Cancer & Haematology Red Flags",
+  },
+  copy: {
+    guestPrompt: "to save your PLAB 1 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that cover the MLA content map at Foundation Year 2 level, from resuscitation and acute care to cancer referral and GMC ethics. Every question is a short clinical case. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 single best answer questions, 65% readiness line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Acute Care & Cardiovascular.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your PLAB 1 sitting.",
+    ],
+    sourceLine: "Based on the GMC's PLAB 1 guide and the MLA content map, with answers from NICE guidelines, the Resuscitation Council UK and GMC guidance. Original questions, not GMC questions.",
+    analyticsKey: "ukplab1",
+  },
+};
+// IDs: tests 68201-68204, sets 68201-68204 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const imacma1: ExamConfig = {
+  id: "imacma1",
+  stateCode: "IMACMA1",
+  idBase: 68300,
+  slug: "/ima-cma-part-1",
+  landingPath: "/ima-cma-part-1-practice-test",
+  name: "IMA Certified Management Accountant Part 1 Practice Test",
+  shortName: "IMA Management Accountant Part 1",
+  examLabel: "CMA Part 1 exam",
+  fullName: "IMA Certified Management Accountant (CMA) exam, Part 1: Financial Planning, Performance, and Analytics",
+  questionIdPrefix: "IMACMA1-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 72,
+  // IMA CMA Content Specification Outlines and Learning Outcome Statements effective September 1,
+  // 2024 (imaglobal.org, checked 2026-12-12; still current, no newer outline announced). Part 1
+  // sections: A External Financial Reporting Decisions 15%, B Planning, Budgeting, and Forecasting
+  // 20%, C Performance Management 20%, D Cost Management 15%, E Internal Controls 15%, F Technology
+  // and Analytics 15%. Scaled to 50 by largest remainder (ties to the earlier section): A 8, B 10, C
+  // 10, D 8, E 7, F 7. Multiple-choice section only. Pass mark: IMA's scaled 360 of 500 shown as
+  // 72%.
+  blueprint: {
+    imacma1ExtReporting: 8,
+    imacma1Planning: 10,
+    imacma1Performance: 10,
+    imacma1Cost: 8,
+    imacma1Controls: 7,
+    imacma1Tech: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68301, name: "External Financial Reporting", categories: ["imacma1ExtReporting"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 2, id: 68302, name: "Planning, Budgeting & Forecasting", categories: ["imacma1Planning"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 68303, name: "Performance Management", categories: ["imacma1Performance"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 68304, name: "Cost Management & Internal Controls", categories: ["imacma1Cost", "imacma1Controls"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 5, id: 68305, name: "Technology & Analytics", categories: ["imacma1Tech"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    imacma1ExtReporting: "External Financial Reporting Decisions",
+    imacma1Planning: "Planning, Budgeting & Forecasting",
+    imacma1Performance: "Performance Management",
+    imacma1Cost: "Cost Management",
+    imacma1Controls: "Internal Controls",
+    imacma1Tech: "Technology & Analytics",
+  },
+  copy: {
+    guestPrompt: "to save your CMA Part 1 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the six sections of IMA's CMA Part 1 outline, from external reporting and budgeting to variances, costing, internal controls and analytics. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 multiple-choice questions in the CMA Part 1 outline's proportions, 72% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with External Financial Reporting.",
+      "Master each section, then test yourself.",
+      "Keep going. Every section you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CMA Part 1 exam.",
+    ],
+    sourceLine: "Based on IMA's CMA Content Specification Outline and Learning Outcome Statements (effective September 2024). Original questions on the multiple-choice section only; not affiliated with IMA.",
+    analyticsKey: "imacma1",
+  },
+};
+// IDs: tests 68301-68304, sets 68301-68305 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const caific: ExamConfig = {
+  id: "caific",
+  stateCode: "CAIFIC",
+  idBase: 68400,
+  slug: "/canadian-investment-funds-course",
+  landingPath: "/canadian-investment-funds-course-practice-test",
+  name: "Canadian Investment Funds Course Practice Test",
+  shortName: "CIFC Exam",
+  examLabel: "Canadian Investment Funds Course exam",
+  fullName: "Canadian Investment Funds Course (CIFC) exam, IFSE Institute",
+  questionIdPrefix: "CAIFIC-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 60,
+  // IFSE Institute CIFC course page (ifse.ca, checked 2026-12-12): multiple-choice exam, 180
+  // minutes, 60% to pass, 3 attempts; the page gives no question count. Exam structure weightings:
+  // Regulatory environment 4%, Registrant responsibilities 12%, Know your client, know your product
+  // and suitability 16%, Economic factors and financial markets 3%, Types of investments 8%, Types
+  // of investment funds 14%, Portfolio management 6%, Mutual funds administration 12%, Retirement
+  // 12%, Taxation 6%, Making recommendations 7%. Scaled to 50 by largest remainder (ties in outline
+  // order): 2, 6, 8, 2, 4, 7, 3, 6, 6, 3, 3. Adjusted 2026-12-12 after the fact gate: the public
+  // sources left too few candidate-level facts for Regulatory environment, Types of investments,
+  // Portfolio management and Mutual funds administration, so one question per test moved from each
+  // of these to Taxation (3 more) and Retirement (1 more). Per test: 1, 6, 8, 2, 3, 7, 2, 5, 7, 6,
+  // 3.
+  blueprint: {
+    caificRegulation: 1,
+    caificRegistrant: 6,
+    caificSuitability: 8,
+    caificEconomy: 2,
+    caificInvestments: 3,
+    caificFunds: 7,
+    caificPortfolio: 2,
+    caificAdmin: 5,
+    caificRetirement: 7,
+    caificTax: 6,
+    caificRecommend: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68401, name: "Regulation, Registrants & Administration", categories: ["caificRegulation", "caificRegistrant", "caificAdmin"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 68402, name: "Know Your Client & Recommendations", categories: ["caificSuitability", "caificRecommend"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 68403, name: "Economy, Investments & Funds", categories: ["caificEconomy", "caificInvestments", "caificFunds"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 68404, name: "Portfolios, Retirement & Tax", categories: ["caificPortfolio", "caificRetirement", "caificTax"], size: 60, weightLabel: "15 of 50 test questions" },
+  ],
+  categoryLabels: {
+    caificRegulation: "Regulatory Environment",
+    caificRegistrant: "Registrant Responsibilities",
+    caificSuitability: "Know Your Client & Suitability",
+    caificEconomy: "Economic Factors & Markets",
+    caificInvestments: "Types of Investments",
+    caificFunds: "Types of Investment Funds",
+    caificPortfolio: "Portfolio Management",
+    caificAdmin: "Mutual Funds Administration",
+    caificRetirement: "Retirement",
+    caificTax: "Taxation",
+    caificRecommend: "Making Recommendations",
+  },
+  copy: {
+    guestPrompt: "to save your CIFC progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the CIFC exam structure, from dealer rules and know your client to fund types, RRSPs, RRIFs and TFSAs. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions close to the CIFC exam weightings, 60% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Regulation, Registrants & Administration.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CIFC exam.",
+    ],
+    sourceLine: "Based on the IFSE CIFC exam weightings, national investment fund rules, CIRO mutual fund dealer rules and CRA guides. Original questions; not affiliated with IFSE.",
+    analyticsKey: "caific",
+  },
+};
+// IDs: tests 68401-68404, sets 68401-68404 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const auhr: ExamConfig = {
+  id: "auhr",
+  stateCode: "AUHR",
+  idBase: 68500,
+  slug: "/nsw-heavy-vehicle-licence",
+  landingPath: "/nsw-heavy-rigid-licence-practice-test",
+  name: "NSW Heavy Rigid (HR) Licence Practice Test",
+  shortName: "NSW HR licence",
+  examLabel: "NSW Heavy Vehicle Knowledge Test",
+  fullName: "NSW Heavy Vehicle Knowledge Test for rigid licences (LR, MR and HR)",
+  questionIdPrefix: "AUHR-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 90,
+  // Transport for NSW Heavy Vehicle Knowledge Test, rigid version for classes LR, MR and HR
+  // (nsw.gov.au test page, modified 2026-09-22, checked 2026-12-12): 45 computer based questions in
+  // three sections, General Knowledge, Road Safety and Traffic Signs, set from the Heavy Vehicle
+  // Driver Handbook (July 2022), the Road User Handbook and the NTC Load Restraint Guide. Transport
+  // for NSW publishes no pass mark, time limit or section weights online, so passPct 90 is
+  // Tigertest's target and the weights are Tigertest's own, spread over the handbook's heavy vehicle
+  // content: licences, alcohol and speed limits 6, spacing, stopping and road rules 10, fatigue and
+  // work diaries 10, mass, dimensions and loads 11, brakes, checks and breakdowns 8, signs and lanes
+  // 5 (sum 50). Pools are 4 x perTest. Loads was cut from 12 to 11 and road rules raised from 9 to
+  // 10 on 2026-12-12, after the fact gate left 27 load facts, too few for a pool of 48.
+  blueprint: {
+    auhrLicence: 6,
+    auhrRoad: 10,
+    auhrFatigue: 10,
+    auhrLoad: 11,
+    auhrVehicle: 8,
+    auhrSigns: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68501, name: "Licences, Speed & Road Rules", categories: ["auhrLicence", "auhrRoad"], size: 64, weightLabel: "16 of 50 test questions" },
+    { setNumber: 2, id: 68502, name: "Fatigue & Work Diaries", categories: ["auhrFatigue"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 68503, name: "Mass, Dimensions & Loads", categories: ["auhrLoad"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 68504, name: "Brakes, Checks & Signs", categories: ["auhrVehicle", "auhrSigns"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    auhrLicence: "Licences, Alcohol & Speed Limits",
+    auhrRoad: "Spacing, Stopping & Road Rules",
+    auhrFatigue: "Fatigue & Work Diaries",
+    auhrLoad: "Mass, Dimensions & Loads",
+    auhrVehicle: "Brakes, Checks & Breakdowns",
+    auhrSigns: "Heavy Vehicle Signs & Lanes",
+  },
+  copy: {
+    guestPrompt: "to save your NSW heavy rigid licence progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets on the NSW Heavy Vehicle Driver Handbook for rigid trucks and buses: licences and road rules, fatigue, loads, then brakes and signs. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions on the NSW heavy vehicle rules, 90% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Licences, Speed & Road Rules.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Heavy Vehicle Knowledge Test with Service NSW.",
+    ],
+    sourceLine: "Original questions written from the NSW Heavy Vehicle Driver Handbook, the NTC Load Restraint Guide and NHVR national rules (checked December 2026). Not affiliated with Transport for NSW or Service NSW.",
+    analyticsKey: "auhr",
+  },
+};
+// IDs: tests 68501-68504, sets 68501-68504 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -36206,7 +36624,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [issacpt, terraform, databricksde, awsmla, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,
@@ -36292,6 +36710,8 @@ export interface StateOnlyVariantSpec {
   /** Last hero line, once every step is done. */
   heroDone: string;
   sourceLine: string;
+  /** Set when the bank mixes in general questions: how many are on this state's own law. */
+  stateQuestions?: number;
   /** Source notes for people (official counts, dates checked). The template ignores it. */
   note?: string;
 }
@@ -36399,6 +36819,7 @@ function stateOnlyVariantFromSpec(familyId: string, spec: StateOnlyVariantSpec):
     id: `${t.idPrefix}-${lower}` as ExamId,
     variantOf: t.family.id,
     jurisdiction: { code: spec.code, name: spec.name },
+    ...(spec.stateQuestions ? { stateQuestionCount: spec.stateQuestions } : {}),
     stateCode: `${t.stateCodePrefix}_${spec.code}`,
     idBase: spec.idBase,
     slug: `${t.slugBase}/${lower}`,
@@ -36519,9 +36940,16 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
 //   four 50-question tests and topic sets (no national items, no full-length form, so
 //   statePracticeCount stays unset). Sources: tools/next100/canotary, tools/next100/nynotary and
 //   docs/notary-state-sources/.
+// - Notary, 25 more states (Dec 12 2026): the states that give a notary exam or a course test.
+//   Same 200-question, four-test layout and the national notary categories; tools/statefamily/build.py
+//   builds each from tools/notary/: 60 state law items (CT 63) plus national items that agree with
+//   that state's law (stateQuestions on the row). Sources in docs/notary-state-sources/.
 // - CNA FL (Dec 12 2026): the first CNA state. tools/statefamily/build.py builds it from
 //   tools/cna/: 53 national items reused and 7 Florida law items, weighted to the Prometric
 //   Florida outline. Sources in docs/cna-state-sources/.
+// - Real estate IN, MN, WI, SC, AL, KY, OR and OK (Dec 12 2026): tools/statefamily/build.py
+//   from tools/realestate/, national items plus state law items at each bulletin's counts.
+//   Sources in docs/re-state-sources/. ID blocks 52000 to 52350.
 // ID blocks are in lib/stateIdBands.ts.
 type StateVariantSpecFile = Record<string, (StateVariantSpec | StateOnlyVariantSpec)[] | string[] | string>;
 const SPEC_FILE = STATE_VARIANT_SPECS as unknown as StateVariantSpecFile;

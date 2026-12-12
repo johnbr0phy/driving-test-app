@@ -255,6 +255,17 @@ Check this against the first run's numbers and record them in the run log.
 
 ## Open changes
 
+- Check stem length at the write step, not only in `automerge-checks.sh`. On Dec 12 2026 ukplab1
+  (PLAB 1) passed every gate with a median of 21 words per stem and failed the check after wiring;
+  148 stems were trimmed after the blind review, so the trimmed wording was never re-read. Run
+  `tools/check_stem_length.py` on the bank before the options gate and keep the median at 18 or under.
+- `scaffold.ts` should update the per-region count tests (`tests/uk-basics.test.cjs`,
+  `tests/uk-pages.test.cjs`). Adding ukplab1 failed both until the count went from 49 to 50 by hand.
+- Avoid facts whose official sources disagree with each other or with another body's edition. On
+  Dec 12 2026 three blind reads in a row picked another answer for UKPLAB-ACU-007 (RCUK 2025 atropine
+  500 micrograms; readers recalled the AHA 1 mg) and doubted AZ305-APP-013 (one Microsoft page lists
+  only Premium tiers for workspaces, the feature table lists four). Naming the edition in the stem
+  did not settle it. Prefer a fact every source agrees on.
 - A `--remove <id>` mode for `scaffold.ts`. It would replace the hand steps above.
 - Two independent options-only readers per round, counting only items both get right. This
   would cut noise further than the confirm step alone. Try it if confirmed cues still vary a lot
@@ -399,6 +410,11 @@ Check this against the first run's numbers and record them in the run log.
 - The scaffolder should run every alias phrase with no exam code through the current search
   before wiring, and fail when another exam comes first (Dec 12 2026, pl300 took "data analyst
   certification" from dataplus; found after wiring, and two aliases were dropped by hand).
+- The picks step should look for a readable, candidate-level source for every category before
+  research (Dec 12 2026, group 6): 4 of 6 picks stopped. nzclass4 is the NZ Class 2 paper;
+  autraffic, hutruck and cacsc2 passed check_facts but the fact gate left categories short
+  because worker-level content (traffic control tasks, truck engines and brakes, CSI sell-side
+  process) is only in paid or unreadable course texts.
 
 ## Run log
 
@@ -426,3 +442,6 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-12 | pl300, pmhnp, texescore, ftcegk, calrbs, careco | 5 (pl300, pmhnp, texescore, ftcegk, calrbs) | careco (fact gate: REP one fact short, 14 of 15, with every other category at its minimum, so no perTest move could fit) | Option shapes, not facts: in 4 of 6 exams the main surface cue was the key as the meeting point of the wrong options, then limit words ("only", "never") on every wrong option or a lone lenient key (calrbs). Fixed with a 2 by 2 grid of two elements and limits split two and two; calrbs needed 4 options-only rounds, ftcegk and texescore 3 and a last re-read. Blind disputes where the source is newer than common teaching (pmhnp clozapine dose, fixed by naming the label and year) or a recalled menu location (pl300). Integrate: 4 of 5 theme colours moved 50 to 60 degrees; pl300 aliases took "data analyst certification" from dataplus. Every role ran on one model, so options-only scores are not on the earlier scale. |
 | 2026-12-12 | aucapstone | 1 | none | Option shapes again: a lone conditional key echoing the stem (options-only gave it away), a centroid key sharing parts with two distractors (fixed with the 2 by 2 grid), hedged or soft-modal keys, a vague catch-all key and a terse key among long variants. The source check found a stem claiming an order (first step) the source does not give, a key and an explanation stronger than or misattributed to the source, and a stem naming one source (NSW) with distractors from another (ERAC). Options-only 57% (ceiling 82%), blind 0.93 on first read, 2 fix rounds, last re-read clean; source check 3 findings. Single exam, no deferral, every kind already covered by a rule, so no rule changed. |
 | 2026-12-12 | awsmla, databricksde, terraform, issacpt, eparrp, flagger (group 5) | 4 (awsmla, databricksde, terraform, issacpt) | eparrp (fact gate: REG, WRK and REC each one fact short after a top-up; two facts cut for disagreeing with HUD Appendix 2), flagger (fact gate: 101 of 161 facts cut as planner or designer figures, common sense, maker specs and other roles' duties; 63 short) | Source check found figures scoped to one group stated for all (issacpt: ACSM 2009 rest and speed by training level) and a fact the cited page does not state (issacpt fiber capillaries). Options-only 64%, 74%, 78% and 64% on first read; the issacpt cues were lone unqualified or lenient keys ("Any stage" against three "X only"). Blind 200, 198, 200 and 199 of 200 on first read; 1, 3, 1 and 2 fix rounds. issacpt facts.py uses positional ids, so a dropped fact is set to None, not deleted. AWS MLA-C02 is live in English as a beta only. |
+| 2026-12-12 | caific, cacsc2, hutruck, nzclass4, auhr, autraffic (group 6) | 2 (caific, auhr) | nzclass4 (duplicate of nzheavy), autraffic (fact gate: WHS 11 of 20, RSK 10 of 15, STN 14 of 17, COM 11 of 17 after the fix), hutruck (fact gate: MOT 3 of 10, FEK 9 of 17, MUN 5 of 17), cacsc2 (fact gate: ETF 11 of 12, INS 11 of 12, RET 9 of 10 after a top-up) | Common-sense and off-level facts again; caific and auhr kept only by moving perTest toward sourced categories. Source check found a wrong key (auhr warning triangles); blind round 2 found another (caific power of attorney: the exception covers one paragraph only). Options-only 68% and 72% with 3 and 4 confirmed cues; blind 0.965 and 0.98 on first read, 3 fix rounds each. Three auhr items still split a fresh reader after round 3 (bus night rests, vacuum timing, air pressure drop); all match the handbook text. |
+| 2026-12-12 | clepalg, postal474 (group 7) | 1 (clepalg) | postal474 (no keyed answers: a work-style assessment) | A math exam. The fact gate cut 27, then 6 more: worked cases and facts that follow in one step from another (a conjugate sum, i times i, the sum of binomial coefficients), a theorem stated without a condition it needs (Rational Zero Theorem without lowest terms), and an off-level fact (modulus from precalculus). The source check found a pattern decimal that could be read as repeating and an explanation that used a rule the sources left out. Options-only 51% with 1 confirmed cue; blind 1.0 on first read, 2 fix rounds on one item (NUM-002: reread, then the key looked longest and irregular). |
+| 2026-12-12 | az305, ukplab1, imacma1, attheorie, pccn, cfal2 (group 2 of the next 50) | 3 (az305, ukplab1, imacma1) | attheorie (fact gate: TAU 14 of 15 after a top-up), pccn (fact gate: PRO 18 of 24 and one topic 2 of 4; AACN material may need an account), cfal2 (research: sources short) | Fact gate cuts were common sense and one source's preferred method again. Questions: answers that depend on the edition or on which official page you read (RCUK vs AHA atropine, APIM workspaces tiers, Cosmos DB failover timing), and stems too long for the site (PLAB 1 median 21 words). Options-only 39% (az305), 78% (ukplab1), 57% (imacma1) with 6, 1 and 8 confirmed cues fixed; source check 7, 18 and 6 findings; blind 199/200, 199/200 and 200/200 on first read, 3, 3 and 1 fix rounds. Every role ran on one model. |

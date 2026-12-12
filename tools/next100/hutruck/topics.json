@@ -1,0 +1,131 @@
+{
+ "_": "Topic plan for the hutruck bank (2026-12-12). KAV publishes no weights inside its three Category C theory papers; this spread is Tigertest's own, over the topics of the KAV syllabus that have a readable source (electrics, drivetrain and steering have none yet). tools/fastbuild/check_facts.py --used enforces min and max questions per topic. 2026-12-12 fact-gate fix: the munkavédelem topic lost all its facts at the gate and was removed; its 10 questions went to tűzvédelem and veszélyes áru.",
+ "topics": [
+  {
+   "name": "sebességhatárok és autópálya",
+   "segment": "TRA",
+   "target": 12,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "előzés, sávhasználat és követési távolság",
+   "segment": "TRA",
+   "target": 8,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "megállás és várakozás",
+   "segment": "TRA",
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "behajtási korlátozások és táblák",
+   "segment": "TRA",
+   "target": 12,
+   "min": 8,
+   "max": 16
+  },
+  {
+   "name": "vontatás",
+   "segment": "TRA",
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "motor működése és feltöltés",
+   "segment": "MOT",
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "üzemanyag-ellátás, hűtés és kenés",
+   "segment": "MOT",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "fékrendszerek és elektronikus fékszabályozás",
+   "segment": "FEK",
+   "target": 16,
+   "min": 11,
+   "max": 21
+  },
+  {
+   "name": "gumiabroncsok, felszerelés és ellenőrzés",
+   "segment": "FEK",
+   "target": 12,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "rakomány méretei és jelölése",
+   "segment": "RAK",
+   "target": 12,
+   "min": 8,
+   "max": 16
+  },
+  {
+   "name": "rakományrögzítés",
+   "segment": "RAK",
+   "target": 5,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "tömegek, tengelyterhelés és személyszállítás",
+   "segment": "RAK",
+   "target": 11,
+   "min": 7,
+   "max": 14
+  },
+  {
+   "name": "vezetési idő és szünet",
+   "segment": "IDO",
+   "target": 12,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "pihenőidők",
+   "segment": "IDO",
+   "target": 16,
+   "min": 11,
+   "max": 21
+  },
+  {
+   "name": "munkaidő és menetíró",
+   "segment": "IDO",
+   "target": 12,
+   "min": 8,
+   "max": 16
+  },
+  {
+   "name": "hétvégi korlátozás",
+   "segment": "IDO",
+   "target": 12,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "tűzvédelem",
+   "segment": "MUN",
+   "target": 15,
+   "min": 10,
+   "max": 18
+  },
+  {
+   "name": "veszélyes áru",
+   "segment": "MUN",
+   "target": 13,
+   "min": 9,
+   "max": 16
+  }
+ ]
+}

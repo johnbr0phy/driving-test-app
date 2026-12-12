@@ -9707,6 +9707,90 @@
     --brand-gradient-to: 236 40% 96%;
   }
 
+  /* CLEP College Algebra theme (US): deep graph-paper indigo */
+  [data-theme="clepalg"] {
+    --brand: 261 70% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 261 40% 96%;
+    --brand-hover: 261 70% 44%;
+    --brand-dark: 261 70% 42%;
+    --brand-darker: 261 65% 39%;
+    --brand-muted: 261 30% 68%;
+    --brand-border: 261 30% 80%;
+    --brand-border-light: 261 25% 90%;
+    --brand-gradient-to: 251 40% 96%;
+  }
+
+  /* AZ-305 Azure Solutions Architect Expert theme (global): electric blueprint indigo */
+  [data-theme="az305"] {
+    --brand: 265 55% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 265 40% 96%;
+    --brand-hover: 265 55% 52%;
+    --brand-dark: 265 55% 50%;
+    --brand-darker: 265 50% 47%;
+    --brand-muted: 265 30% 68%;
+    --brand-border: 265 30% 80%;
+    --brand-border-light: 265 25% 90%;
+    --brand-gradient-to: 255 40% 96%;
+  }
+
+  /* PLAB 1 theme (UK): clinical violet */
+  [data-theme="ukplab1"] {
+    --brand: 266 85% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 85% 48%;
+    --brand-dark: 266 85% 46%;
+    --brand-darker: 266 80% 43%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
+  /* IMA CMA Part 1 theme: ledger violet */
+  [data-theme="imacma1"] {
+    --brand: 266 85% 60%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 85% 56%;
+    --brand-dark: 266 85% 54%;
+    --brand-darker: 266 80% 51%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
+  /* Canadian Investment Funds Course theme (Canada): deep olive gold */
+  [data-theme="caific"] {
+    --brand: 321 70% 13%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 321 40% 96%;
+    --brand-hover: 321 70% 9%;
+    --brand-dark: 321 70% 7%;
+    --brand-darker: 321 65% 4%;
+    --brand-muted: 321 30% 68%;
+    --brand-border: 321 30% 80%;
+    --brand-border-light: 321 25% 90%;
+    --brand-gradient-to: 311 40% 96%;
+  }
+
+  /* NSW heavy rigid licence theme (Australia): dark tipper-truck amber */
+  [data-theme="auhr"] {
+    --brand: 281 45% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 281 40% 96%;
+    --brand-hover: 281 45% 48%;
+    --brand-dark: 281 45% 46%;
+    --brand-darker: 281 40% 43%;
+    --brand-muted: 281 30% 68%;
+    --brand-border: 281 30% 80%;
+    --brand-border-light: 281 25% 90%;
+    --brand-gradient-to: 271 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9801,6 +9885,70 @@
     --brand-muted: 280 30% 45%;
     --brand-dark: 280 55% 65%;
     --brand-darker: 280 50% 78%;
+  }
+
+  .dark [data-theme="auhr"] {
+    --brand-light: 281 40% 13%;
+    --brand-gradient-to: 271 40% 11%;
+    --brand-border-light: 281 25% 24%;
+    --brand-border: 281 30% 34%;
+    --brand-muted: 281 30% 45%;
+    --brand-dark: 281 45% 67%;
+    --brand-darker: 281 40% 78%;
+  }
+
+  .dark [data-theme="caific"] {
+    --brand: 321 70% 49.2%;
+    --brand-hover: 321 70% 41.2%;
+    --brand-light: 321 40% 13%;
+    --brand-gradient-to: 311 40% 11%;
+    --brand-border-light: 321 25% 24%;
+    --brand-border: 321 30% 34%;
+    --brand-muted: 321 30% 45%;
+    --brand-dark: 321 70% 65%;
+    --brand-darker: 321 65% 78%;
+  }
+
+  .dark [data-theme="imacma1"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 85% 75%;
+    --brand-darker: 266 80% 85%;
+  }
+
+  .dark [data-theme="ukplab1"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 85% 67%;
+    --brand-darker: 266 80% 78%;
+  }
+
+  .dark [data-theme="az305"] {
+    --brand-light: 265 40% 13%;
+    --brand-gradient-to: 255 40% 11%;
+    --brand-border-light: 265 25% 24%;
+    --brand-border: 265 30% 34%;
+    --brand-muted: 265 30% 45%;
+    --brand-dark: 265 55% 71%;
+    --brand-darker: 265 50% 81%;
+  }
+
+  .dark [data-theme="clepalg"] {
+    --brand: 261 70% 50%;
+    --brand-hover: 261 70% 44%;
+    --brand-light: 261 40% 13%;
+    --brand-gradient-to: 251 40% 11%;
+    --brand-border-light: 261 25% 24%;
+    --brand-border: 261 30% 34%;
+    --brand-muted: 261 30% 45%;
+    --brand-dark: 261 70% 66%;
+    --brand-darker: 261 65% 78%;
   }
 
   .dark [data-theme="aucapstone"] {

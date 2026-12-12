@@ -1,0 +1,254 @@
+{
+ "_": "Topic plan for the PCCN (Adult) bank (2026-12-12). Topics follow the conditions listed under each system of the PCCN (Adult) Test Plan in the November 2026 PCCN Exam Handbook (system weights from that plan, combined into seven categories); the spread inside each category is Tigertest's. tools/fastbuild/check_facts.py --used enforces min and max questions per topic, and caseShareMin. 2026-12-12 top-up: no free official source could be read within the search cap for more blood gas and oxygen facts, or for more facilitation-of-learning and clinical-inquiry facts, so 'blood gases, oxygen and ventilation' drops by 1 (min 4) and 'COPD and asthma' rises by 1 (RES unchanged), and 'facilitation of learning' and 'clinical inquiry' each drop by 1 (min 4) and 'collaboration and systems thinking' rises by 2 (PRO unchanged). 2026-12-12 second top-up: no free official source for more bedside heart failure facts could be read within the search cap, so 'heart failure' drops by 1 (min 4) and 'dysrhythmias and conduction' rises by 1 (min 9; CAR unchanged).",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "dysrhythmias and conduction",
+   "segment": "CAR",
+   "group": 1,
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "acute coronary syndrome",
+   "segment": "CAR",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "heart failure",
+   "segment": "CAR",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "resuscitation and ACLS",
+   "segment": "CAR",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "cardiac procedures and vascular disease",
+   "segment": "CAR",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "COPD and asthma",
+   "segment": "RES",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "pneumonia and aspiration",
+   "segment": "RES",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "pneumothorax and chest tubes",
+   "segment": "RES",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "pulmonary embolism",
+   "segment": "RES",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "blood gases, oxygen and ventilation",
+   "segment": "RES",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "DKA and HHS",
+   "segment": "END",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "glucose control and insulin",
+   "segment": "END",
+   "group": 3,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "thyroid, adrenal and pituitary",
+   "segment": "END",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "blood products, clotting and neutropenia",
+   "segment": "END",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "GI bleeding",
+   "segment": "GIR",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "liver disease and pancreatitis",
+   "segment": "GIR",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "acute kidney injury",
+   "segment": "GIR",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "electrolytes",
+   "segment": "GIR",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "stroke",
+   "segment": "NEU",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "seizures and intracranial pressure",
+   "segment": "NEU",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "alcohol and opioid withdrawal",
+   "segment": "NEU",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "musculoskeletal and mobility",
+   "segment": "NEU",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "sepsis and septic shock",
+   "segment": "MUL",
+   "group": 6,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "shock and fluid resuscitation",
+   "segment": "MUL",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "healthcare-associated conditions",
+   "segment": "MUL",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "pain, sedation and end of life",
+   "segment": "MUL",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "advocacy and ethics",
+   "segment": "PRO",
+   "group": 7,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "caring practices and diversity",
+   "segment": "PRO",
+   "group": 7,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "facilitation of learning",
+   "segment": "PRO",
+   "group": 7,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "collaboration and systems thinking",
+   "segment": "PRO",
+   "group": 7,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "clinical inquiry",
+   "segment": "PRO",
+   "group": 7,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  }
+ ]
+}

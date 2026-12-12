@@ -19,7 +19,7 @@ const rowFor = (id) => rows.find((r) => r.id === id).row;
 
 // Every field the template reads. A misspelt field would be ignored silently, so it is refused here.
 const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'blueprint', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
-const STATE_ONLY_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'questionIdPrefix', 'testCount', 'questionsPerTest', 'passPct', 'blueprint', 'categoryLabels', 'sets', 'trainingSub', 'testsHeading', 'heroLead', 'heroDone', 'sourceLine', 'note'];
+const STATE_ONLY_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'questionIdPrefix', 'testCount', 'questionsPerTest', 'passPct', 'blueprint', 'categoryLabels', 'sets', 'trainingSub', 'testsHeading', 'heroLead', 'heroDone', 'sourceLine', 'stateQuestions', 'note'];
 const STATE_ONLY = new Set(['notary']);
 
 test('every state version is built from one row, and every row is a state version', () => {

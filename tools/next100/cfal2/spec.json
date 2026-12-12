@@ -1,0 +1,304 @@
+{
+  "id": "cfal2",
+  "stateCode": "CFAL2",
+  "idBase": "auto",
+  "slug": "/cfa-level-2",
+  "landingPath": "/cfa-level-2-practice-test",
+  "bankFile": "data/cfa-level-2-questions.json",
+  "sourcesDir": "tools/next100/cfal2",
+  "name": "CFA Level II Practice Test",
+  "shortName": "CFA Level 2",
+  "examLabel": "CFA Level II exam",
+  "fullName": "CFA Program Level II exam",
+  "questionIdPrefix": "CFAL2-",
+  "icon": "calculator",
+  "passPct": 70,
+  "blueprintComment": "CFA Institute Level II exam page and Level II study sessions page (current outlines, 2027 topic names; checked 2026-12-12): 22 item sets of 4 questions (88 questions, 20 sets scored), two sessions of 132 minutes. Weights: Quantitative Methods 5-10%, Economics 5-10%, Financial Statement Analysis 10-15%, Corporate Finance 5-10%, Equities 10-15%, Fixed Income 10-15%, Derivatives and Risk Management 5-10%, Alternative Investments 5-10%, Portfolio Construction 10-15%, Ethical and Professional Standards 10-15%. Range midpoints (7.5 or 12.5%) scaled to 50 by largest remainder: 4, 4, 6, 4, 6, 6, 4, 4, 6, 6 (8% or 12%, every one inside its range). Engine note: the real exam is built only of vignette item sets; this v1 bank, like cfal1, uses stand-alone four-option questions, each a short case or calculation that applies one Level II LOS, so no question depends on a shared vignette. The landing says so. 70% is Tigertest's readiness line, not an official pass mark.",
+  "categories": [
+    {
+      "key": "cfal2Quant",
+      "label": "Quantitative Methods",
+      "perTest": 4,
+      "segment": "QNT"
+    },
+    {
+      "key": "cfal2Econ",
+      "label": "Economics",
+      "perTest": 4,
+      "segment": "ECO"
+    },
+    {
+      "key": "cfal2Fsa",
+      "label": "Financial Statement Analysis",
+      "perTest": 6,
+      "segment": "FSA"
+    },
+    {
+      "key": "cfal2Corp",
+      "label": "Corporate Finance",
+      "perTest": 4,
+      "segment": "CRP"
+    },
+    {
+      "key": "cfal2Equity",
+      "label": "Equities",
+      "perTest": 6,
+      "segment": "EQT"
+    },
+    {
+      "key": "cfal2Fixed",
+      "label": "Fixed Income",
+      "perTest": 6,
+      "segment": "FIX"
+    },
+    {
+      "key": "cfal2Deriv",
+      "label": "Derivatives & Risk Management",
+      "perTest": 4,
+      "segment": "DER"
+    },
+    {
+      "key": "cfal2Alts",
+      "label": "Alternative Investments",
+      "perTest": 4,
+      "segment": "ALT"
+    },
+    {
+      "key": "cfal2Portfolio",
+      "label": "Portfolio Construction",
+      "perTest": 6,
+      "segment": "PRT"
+    },
+    {
+      "key": "cfal2Ethics",
+      "label": "Ethical & Professional Standards",
+      "perTest": 6,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Quant, Economics & Financial Statements",
+      "categories": [
+        "cfal2Quant",
+        "cfal2Econ",
+        "cfal2Fsa"
+      ]
+    },
+    {
+      "name": "Corporate Finance & Equity Valuation",
+      "categories": [
+        "cfal2Corp",
+        "cfal2Equity"
+      ]
+    },
+    {
+      "name": "Fixed Income & Derivatives",
+      "categories": [
+        "cfal2Fixed",
+        "cfal2Deriv"
+      ]
+    },
+    {
+      "name": "Alternatives & Portfolio Construction",
+      "categories": [
+        "cfal2Alts",
+        "cfal2Portfolio"
+      ]
+    },
+    {
+      "name": "Ethical & Professional Standards",
+      "categories": [
+        "cfal2Ethics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CFA Level II progress and track every question you miss",
+    "trainingSub": "Five sets that follow CFA Institute's Level II topics, from regression and exchange rates to equity valuation, arbitrage-free bond pricing and the Standards. Every question is a short case or calculation, and missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions weighted like the Level II topic outline",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Quant, Economics & Financial Statements.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Keep your accuracy up until exam day."
+    ],
+    "sourceLine": "Based on CFA Institute's Level II topic outline and the Code and Standards. Original stand-alone questions; the real exam uses vignette item sets. Not affiliated with CFA Institute."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 240,
+    "saturation": 35,
+    "lightness": 54,
+    "comment": "CFA Level II theme (global): muted periwinkle, lighter than the Level I slate blue"
+  },
+  "mascot": "series7",
+  "catalog": {
+    "blurb": "CFA Level II practice on all ten topics, weighted like CFA Institute's outline: regression and machine learning, exchange rates and growth, intercorporate investments and pensions, cost of capital, dividend, free cash flow and residual income valuation, arbitrage-free bond pricing and credit default swaps, forwards and swaps, real estate and commodities, multifactor models and VaR, and applying the Standards.",
+    "org": "CFA Institute · CFA Program Level II exam topic outline",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "cfa level 2 cfa level ii cfa l2 cfa lii cfa level two cfa 2 cfa ii cfa part 2 cfa item sets cfa vignettes residual income free cash flow valuation arbitrage-free valuation credit default swaps multiple regression intercorporate investments private company valuation",
+    "searchCases": [
+      [
+        "cfa level 2",
+        "US"
+      ],
+      [
+        "cfa level ii",
+        "GB"
+      ],
+      [
+        "cfa l2",
+        "IN"
+      ]
+    ],
+    "related": [
+      "cfal1",
+      "frm1",
+      "cfp"
+    ]
+  },
+  "shareCard": {
+    "title": "CFA Level II",
+    "description": "Practice equity valuation, fixed income, FSA, derivatives and the Standards with worked cases."
+  },
+  "facts": {
+    "answer": "CFA Level II is the second of three exams in the CFA Program run by CFA Institute. It is built of 22 item sets, each a vignette followed by four multiple-choice questions, 88 questions in all, of which 20 sets are scored and 2 are unscored trial sets. The exam runs in two sessions of 132 minutes with an optional break. The topic weights are Quantitative Methods 5 to 10%, Economics 5 to 10%, Financial Statement Analysis 10 to 15%, Corporate Finance 5 to 10%, Equities 10 to 15%, Fixed Income 10 to 15%, Derivatives and Risk Management 5 to 10%, Alternative Investments 5 to 10%, Portfolio Construction 10 to 15% and Ethical and Professional Standards 10 to 15%.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "22 item sets of 4 questions (88 questions)"
+      },
+      {
+        "label": "Scored",
+        "value": "20 item sets; 2 are unscored trial sets"
+      },
+      {
+        "label": "Time",
+        "value": "Two sessions of 132 minutes"
+      },
+      {
+        "label": "Topics",
+        "value": "10, Quantitative Methods to Ethics"
+      },
+      {
+        "label": "Run by",
+        "value": "CFA Institute"
+      }
+    ],
+    "basedOn": "the CFA Institute Level II exam page and Level II topic weights, checked December 2026",
+    "source": {
+      "name": "CFA Institute: Level II exam",
+      "url": "https://cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CFA Level II Practice Test 2027 - Level 2 Exam Prep",
+    "metaDescription": "CFA Level II practice: 200 original case and calculation questions on equity valuation, fixed income, FSA, derivatives, portfolios and ethics. Start free.",
+    "description": "Practice for the CFA Program Level II exam: 200 original questions across all ten topics in CFA Institute's Level II outline, from multiple regression, exchange rate parity and economic growth to intercorporate investments, pensions, cost of capital, dividend, free cash flow and residual income valuation, arbitrage-free bond valuation, credit default swaps, forward and swap valuation, real estate and commodities, multifactor models, value at risk and applying the Code and Standards. Four 50-question tests weighted like the outline, with an explanation on every question.",
+    "keywords": "CFA Level II practice test, CFA Level 2 practice questions, CFA Level 2 exam prep, CFA Level II mock exam, CFA Level 2 2027, CFA Level II equity valuation questions, CFA Level II ethics practice",
+    "currency": "USD",
+    "subtitle": "200 CFA Level II questions, every one a short case or calculation. Free to start, no account needed.",
+    "featureList": [
+      "200 original CFA Level II practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like CFA Institute's Level II topic outline",
+      "5 training sets by topic",
+      "Worked explanations for every calculation"
+    ],
+    "howTrain": "Five training sets that follow the Level II topics, from Quant, Economics & Financial Statements to Ethical & Professional Standards. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Level II topic outline, each question a short case or calculation with an explanation of the right answer. 70% is our readiness line, not CFA Institute's passing score.",
+    "blueprintHeading": "Built on CFA Institute's Level II Topic Weights",
+    "blueprintIntro": "CFA Institute gives each Level II topic a weight range. The practice tests here take the middle of each range and keep that split in 50 questions: six each for Financial Statement Analysis, Equities, Fixed Income, Portfolio Construction and Ethics, and four each for the other five topics. The real exam asks its questions in vignette item sets; ours are stand-alone cases that test the same learning outcomes.",
+    "contentAreas": [
+      {
+        "name": "Quantitative Methods",
+        "weight": "5-10%"
+      },
+      {
+        "name": "Economics",
+        "weight": "5-10%"
+      },
+      {
+        "name": "Financial Statement Analysis",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Corporate Finance",
+        "weight": "5-10%"
+      },
+      {
+        "name": "Equities",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Fixed Income",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Derivatives and Risk Management",
+        "weight": "5-10%"
+      },
+      {
+        "name": "Alternative Investments",
+        "weight": "5-10%"
+      },
+      {
+        "name": "Portfolio Construction",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Ethical and Professional Standards",
+        "weight": "10-15%"
+      }
+    ],
+    "studyHeading": "How to Pass CFA Level II",
+    "studyTips": [
+      {
+        "title": "Practise applying, not recalling",
+        "body": "Level II asks you to use a model on the facts in front of you: pick the right valuation model for a company, adjust a regression for a broken assumption, or value a forward partway through its life. Work every calculation by hand until the steps are automatic."
+      },
+      {
+        "title": "Master the valuation chain",
+        "body": "Equities, fixed income and derivatives all come back to valuing cash flows. Know when to use dividends, free cash flow to the firm or to equity, or residual income, how backward induction values a bond with an option, and how a forward or swap is valued after it starts."
+      },
+      {
+        "title": "Read the financial statements like an analyst",
+        "body": "Financial Statement Analysis is one of the heaviest topics. Know how each method of accounting for an investment changes the reported numbers, how pension cost splits between profit or loss and other comprehensive income, and which adjustments make two companies comparable."
+      },
+      {
+        "title": "Treat ethics as cases",
+        "body": "Ethics carries 10 to 15% and is tested through situations. For each Standard, learn the actions that break it and the procedures that comply. Then retake the practice tests until you score 80% or more, so you have room above the line."
+      }
+    ],
+    "faqHeading": "CFA Level II Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How is the CFA Level II exam structured?",
+        "a": "Level II has 22 item sets. Each set is a vignette, a case of a page or two, followed by four multiple-choice questions, so there are 88 questions in all. 20 of the sets are scored and 2 are unscored trial sets. The exam runs in two sessions of 132 minutes, 11 item sets each, with an optional break between them."
+      },
+      {
+        "q": "What topics does CFA Level II cover?",
+        "a": "Ten topics, each with a weight range set by CFA Institute: Quantitative Methods 5 to 10%, Economics 5 to 10%, Financial Statement Analysis 10 to 15%, Corporate Finance 5 to 10%, Equities 10 to 15%, Fixed Income 10 to 15%, Derivatives and Risk Management 5 to 10%, Alternative Investments 5 to 10%, Portfolio Construction 10 to 15% and Ethical and Professional Standards 10 to 15%."
+      },
+      {
+        "q": "Why are these questions stand-alone and not item sets?",
+        "a": "Tigertest's tests shuffle questions one at a time, so each question here carries its own short case or calculation instead of sharing a long vignette. Each one still tests a Level II learning outcome the way the exam does: applying a model to given facts rather than recalling a definition. Practise reading full vignettes under time with CFA Institute's own materials as well."
+      },
+      {
+        "q": "What is the passing score for CFA Level II?",
+        "a": "CFA Institute decides the Level II passing standard and reports your result itself. Tigertest shows 70% as a readiness line, not as the official passing score. Aim for 80% or more on the practice tests to leave yourself room, and check CFA Institute's exam results page for how results are reported."
+      },
+      {
+        "q": "Are these real CFA exam questions?",
+        "a": "No. Every question here is written by Tigertest from CFA Institute's public Level II topic outline, the Code of Ethics and Standards of Professional Conduct and standard finance texts. No CFA Institute curriculum, sample or mock question is copied. Tigertest is not affiliated with or endorsed by CFA Institute."
+      }
+    ],
+    "ctaHeading": "Ready for Level II?",
+    "ctaText": "Start for free. No account required. 200 questions across all ten Level II topics.",
+    "teachClass": "a CFA Level II prep class",
+    "teachWhat": "topics"
+  }
+}

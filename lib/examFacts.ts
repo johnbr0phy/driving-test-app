@@ -98,6 +98,77 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the AWS MLA-C02 exam guide and the AWS certification page, checked December 2026",
     source: { name: "AWS: AWS Certified Machine Learning Engineer - Associate", url: "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/" },
   },
+  auhr: {
+    answer:
+      "The NSW Heavy Vehicle Knowledge Test is a computer based test of 45 questions on road rules and road safety for heavy vehicle drivers. One rigid test covers the light, medium and heavy rigid classes (LR, MR and HR), and a separate test covers the combination classes. It is set from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide.",
+    rows: [
+      { label: "Questions", value: "45, computer based" },
+      { label: "Sections", value: "General Knowledge, Road Safety, Traffic Signs" },
+      { label: "Classes covered", value: "LR, MR and HR (rigid test)" },
+    ],
+    basedOn: "the Transport for NSW Heavy Vehicle Knowledge Test page and the Heavy Vehicle Driver Handbook, checked December 2026",
+    source: { name: "Transport for NSW: Heavy Vehicle Knowledge Test", url: "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/heavy-vehicle-licences/tests-for-heavy-vehicle-licences/heavy-vehicle-knowledge-test" },
+  },
+  caific: {
+    answer:
+      "The Canadian Investment Funds Course (CIFC) exam from the IFSE Institute is a proctored multiple-choice exam that meets the proficiency requirement to register as a mutual fund dealing representative in Canada. You have 180 minutes, you need 60% to pass, and you get 3 attempts.",
+    rows: [
+      { label: "Format", value: "Multiple choice, proctored by Pearson VUE" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Attempts", value: "3" },
+    ],
+    basedOn: "the IFSE Institute CIFC course page, checked December 2026",
+    source: { name: "IFSE Institute: Canadian Investment Funds Course (CIFC)", url: "https://ifse.ca/courselist/canadian-investment-funds-course-cifc" },
+  },
+  imacma1: {
+    answer:
+      "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a constructed-response section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
+    rows: [
+      { label: "Multiple choice", value: "100 questions, 3 hours" },
+      { label: "Whole part", value: "4 hours" },
+      { label: "Pass mark", value: "360 on a 0 to 500 scale" },
+    ],
+    basedOn: "IMA's CMA Content Specification Outlines (effective September 1, 2024) and IMA's guide to CMA exam results, checked December 2026",
+    source: { name: "IMA: CMA Content Specification Outlines", url: "https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf" },
+  },
+  ukplab1: {
+    answer:
+      "PLAB 1 is the first part of the GMC's Professional and Linguistic Assessments Board test for international medical graduates who want to join the UK medical register. It is a written exam of 180 single best answer questions in three hours. Each question is a short clinical scenario with five options, set at the level of a doctor in the second year of the UK Foundation Programme, and PLAB 1 meets the requirements of the MLA Applied Knowledge Test.",
+    rows: [
+      { label: "Questions", value: "180 single best answer, 5 options each" },
+      { label: "Time", value: "3 hours" },
+      { label: "Level", value: "Foundation Year 2 (F2) doctor" },
+      { label: "Pass mark", value: "Set by the GMC for each sitting" },
+    ],
+    basedOn: "the GMC's PLAB 1 guide, the GMC page on PLAB and the MLA, and the MLA content map (October 2025 revision), checked December 2026",
+    source: { name: "GMC: What is the PLAB 1 exam and how does it work?", url: "https://www.gmc-uk.org/registration-and-licensing/join-our-registers/plab/plab-1-guide/what-is-the-plab-1-exam" },
+  },
+  az305: {
+    answer:
+      "Microsoft Exam AZ-305, Designing Microsoft Azure Infrastructure Solutions, is the exam for the Microsoft Certified: Azure Solutions Architect Expert certification. You need a score of 700 or greater to pass, and you also need the Azure Administrator Associate certification to earn the expert certification. It covers identity, governance and monitoring, data storage, business continuity, and infrastructure design. The certification is renewed with a free online assessment on Microsoft Learn.",
+    rows: [
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Certification", value: "Azure Solutions Architect Expert" },
+      { label: "Prerequisite", value: "Azure Administrator Associate" },
+      { label: "Renewal", value: "Free online assessment on Microsoft Learn" },
+    ],
+    basedOn: "the Microsoft AZ-305 study guide (skills measured as of April 17, 2026) and the Azure Solutions Architect Expert certification page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam AZ-305", url: "https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-305" },
+  },
+  clepalg: {
+    answer:
+      "CLEP College Algebra is a College Board credit-by-exam test that covers a one-semester college algebra course. It has about 60 questions, some of them unscored pretest items, with a 90-minute time limit and an onscreen scientific calculator. Scores run from 20 to 80, and the American Council on Education recommends credit for a score of 50 or higher, 3 semester hours, though each college sets its own policy.",
+    rows: [
+      { label: "Questions", value: "About 60, some unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Score scale", value: "20 to 80" },
+      { label: "Credit score", value: "50 recommended (ACE), 3 credits" },
+      { label: "Calculator", value: "Onscreen scientific (TI-30XS)" },
+    ],
+    basedOn: "the College Board CLEP College Algebra exam page, Understand Scores page and ACE credit recommendations, checked December 2026",
+    source: { name: "College Board: CLEP College Algebra", url: "https://clep.collegeboard.org/exam/college-algebra" },
+  },
   aucapstone: {
     answer:
       "The Capstone is the final licensing assessment an Australian electrical apprentice passes before an unrestricted electrician's licence is issued. It has written and practical parts covering the safety-critical capabilities set by the electrical regulators (ERAC), and each RTO sets its own paper. In Victoria the equivalent is the Licensed Electrician's Assessment: a 2 hour 15 minute theory exam (LET), a Safe Working Practice assessment and a practical, each needing 75%.",
@@ -3664,7 +3735,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   notary: {
     answer:
-      "About a dozen states require a notary exam, including California, New York, Louisiana, Ohio, Oregon, Utah, Colorado and Hawaii; others require a course. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
+      "As of December 2026, 27 states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois and Arizona; others require only training or no test. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
     rows: [
       { label: "States with an exam", value: "About a dozen" },
       { label: "Core topics", value: "Acts, ID, journal and seal, ethics, commission" },

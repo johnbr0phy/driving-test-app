@@ -3,3 +3,15 @@
 // lib/banks/all.ts. App pages never import this: they load one state's chunk
 // on demand through lib/stateBankLoader.ts.
 import "./states/cna-fl";
+import "./states/cna-ca";
+import "./states/cna-ga";
+import "./states/cna-il";
+import "./states/cna-mi";
+import "./states/cna-nj";
+import "./states/cna-ny";
+import "./states/cna-nc";
+import "./states/cna-oh";
+import "./states/cna-pa";
+import "./states/cna-tx";
+import "./states/cna-va";
+import "./states/cna-wa";

@@ -57,12 +57,14 @@ test('no forwarding to another family or to nothing', () => {
   assert.equal(mayForwardToVariant(cna, getExamVariant('realestate', 'FL'), 'en', none), false);
 });
 
-test('search finds the Florida CNA version and leaves CCNA and KCNA alone', () => {
+test('search finds the CNA state versions and leaves CCNA and KCNA alone', () => {
   const top = (q) => searchAllTests(q, 'US').hits[0]?.href;
   assert.equal(top('florida cna'), '/cna/fl/dashboard');
   assert.equal(top('florida nursing assistant exam'), '/cna/fl/dashboard');
   assert.equal(top('cna'), '/cna/dashboard');
-  assert.equal(top('texas cna'), '/cna/dashboard');
+  assert.equal(top('texas cna'), '/cna/tx/dashboard');
+  assert.equal(top('ohio nurse aide exam'), '/cna/oh/dashboard');
+  assert.equal(top('oregon cna'), '/cna/dashboard');
   assert.equal(top('ccna'), '/ccna/dashboard');
   assert.equal(top('kcna'), '/kubernetes-cloud-native-associate/dashboard');
 });

@@ -240,6 +240,13 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    csmsReading: "Reading, Language & Literature",
+    csmsHistory: "History & Social Science",
+    csmsScience: "Science",
+    csmsMath: "Mathematics",
+    csmsPhysEd: "Physical Education",
+    csmsHumanDev: "Human Development",
+    csmsArts: "Visual & Performing Arts",
     awsdeaIngest: "Data Ingestion",
     awsdeaTransform: "Transformation & Processing",
     awsdeaStore: "Data Store Management",

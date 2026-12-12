@@ -9749,6 +9749,20 @@
     --brand-gradient-to: 246 40% 96%;
   }
 
+  /* CSET Multiple Subjects theme (California): deep Pacific indigo */
+  [data-theme="csetms"] {
+    --brand: 245 40% 54%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 245 40% 96%;
+    --brand-hover: 245 40% 50%;
+    --brand-dark: 245 40% 48%;
+    --brand-darker: 245 35% 45%;
+    --brand-muted: 245 30% 68%;
+    --brand-border: 245 30% 80%;
+    --brand-border-light: 245 25% 90%;
+    --brand-gradient-to: 235 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9795,6 +9809,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="csetms"] {
+    --brand-light: 245 40% 13%;
+    --brand-gradient-to: 235 40% 11%;
+    --brand-border-light: 245 25% 24%;
+    --brand-border: 245 30% 34%;
+    --brand-muted: 245 30% 45%;
+    --brand-dark: 245 40% 69%;
+    --brand-darker: 245 35% 79%;
   }
 
   .dark [data-theme="awsdea"] {

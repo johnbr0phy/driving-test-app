@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  csetms: { description: "Practice for the CSET: Multiple Subjects: questions from all three subtests with explanations." },
   auhr: { title: "NSW HR Licence Practice Test", description: "Practice for the NSW Heavy Vehicle Knowledge Test: fatigue hours, loads, air brakes, the 60 metre gap and heavy vehicle signs." },
   caific: { description: "Original practice questions on every part of the Canadian Investment Funds Course exam, with explanations." },
   imacma1: { description: "Original CMA Part 1 multiple-choice practice on reporting, budgeting, variances, costing, controls and analytics." },

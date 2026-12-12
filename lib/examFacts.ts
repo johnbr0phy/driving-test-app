@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  csetms: {
+    answer:
+      "The CSET: Multiple Subjects is the California Subject Examinations for Teachers test that shows subject knowledge for the Multiple Subject Teaching Credential, the credential for elementary classrooms. It has three subtests taken together or separately: Subtest I (101) on reading, language and literature and history and social science, Subtest II (214) on science and mathematics, and Subtest III (225) on physical education, human development and the visual and performing arts. In all there are 143 multiple-choice questions and 11 written responses, and each subtest is passed with a scaled score of 220.",
+    rows: [
+      { label: "Questions", value: "143 multiple choice, 11 written responses" },
+      { label: "Subtests", value: "I: 52 MC, II: 52 MC, III: 39 MC" },
+      { label: "Time", value: "3 h, 3 h, 2 h 15 min; 5 h for all three" },
+      { label: "Pass mark", value: "Scaled score of 220 per subtest" },
+    ],
+    basedOn: "the CTC and Pearson CSET: Multiple Subjects test page, test structure and Subject Matter Requirements, checked December 2026",
+    source: { name: "CTC Exams: CSET Multiple Subjects test structure", url: "https://www.ctcexams.nesinc.com/Content/StudyGuide/CA_SG_obj_101.htm" },
+  },
   awsdea: {
     answer:
       "The AWS Certified Data Engineer - Associate exam (DEA-C01) tests building and running data pipelines on AWS. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",

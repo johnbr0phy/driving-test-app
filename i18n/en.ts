@@ -240,6 +240,14 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukplab1Acute: "Acute Care & Resuscitation",
+    ukplab1Cardio: "Cardiovascular Medicine",
+    ukplab1Resp: "Respiratory Medicine",
+    ukplab1NeuroMental: "Neurology & Mental Health",
+    ukplab1WomenChild: "Obstetrics & Child Health",
+    ukplab1Professional: "Ethics, Consent & Confidentiality",
+    ukplab1Medicine: "Diabetes, Gastro & Urology",
+    ukplab1Cancer: "Cancer & Haematology Red Flags",
     az305Identity: "Authentication & Authorization",
     az305Governance: "Governance",
     az305Monitor: "Logging & Monitoring",

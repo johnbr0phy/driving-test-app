@@ -1307,6 +1307,33 @@
       "note": "New York Department of State exam information sheet (July to December 2026, updated 11/24/26; checked 2026-12-02): multiple choice, 1 hour, reported pass or fail, topics are the license law, general terms and the duties of a notary as set out in the Notary Public License Law booklet (September 2026). The Department publishes no category weights, question count or pass mark, so the split follows how much of the booklet each part takes: Appointment 9, Powers and Certificates 10, Oaths and Acknowledgments 9, Restrictions and Fees 9, Identification, Records and Electronic 7, Legal Terms 6 per 50. The 70% pass line is a practice target, not a published figure."
     }
   ],
+  "cna": [
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 35200,
+      "examLabel": "Florida CNA Written Exam",
+      "fullName": "Florida nurse aide written (knowledge) exam",
+      "total": 60,
+      "general": 53,
+      "passPct": 70,
+      "blueprint": {
+        "activitiesDailyLiving": 6,
+        "basicNursingSkills": 32,
+        "restorativeSkills": 3,
+        "emotionalMentalHealth": 6,
+        "spiritualCultural": 1,
+        "communication": 3,
+        "clientRights": 3,
+        "legalEthical": 4,
+        "healthCareTeam": 2
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Source-checked practice on the Prometric Florida nurse aide written outline. Not affiliated with the Florida Board of Nursing or Prometric; confirm rules in official Board materials.",
+      "passLine": "Aim for 70%.",
+      "note": "60 items like the Prometric written test (60 questions, 90 minutes): 53 national CNA items and 7 Florida law items (ss. 464.203, 400.211, 400.022, 415.1034 F.S.). Prometric scores the written test pass or fail and publishes no pass mark, so 70% matches the national CNA exam."
+    }
+  ],
   "_order": [
     "realestate-ca",
     "realestate-nj",

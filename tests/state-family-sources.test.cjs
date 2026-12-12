@@ -10,6 +10,7 @@ const FAMILIES = {
   realestate: ['realestate', 'real-estate'],
   insurance: ['insurance', 'life-health'],
   pnc: ['pnc', 'property-casualty'],
+  cna: ['cna', 'cna'],
 };
 
 test('every state family bank reproduces from its editable sources', () => {

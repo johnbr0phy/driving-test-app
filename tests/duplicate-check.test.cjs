@@ -12,6 +12,8 @@ const ALREADY_ON_SITE = [
   { name: "New York Real Estate Salesperson exam", search: ["new york real estate exam"] },
   { name: "California Life-Only and Accident and Health agent exam", search: ["california life insurance exam"] },
   { name: "Real Estate Salesperson exam", search: [] },
+  // Florida became the first CNA state version on Dec 12, 2026.
+  { name: "Florida CNA exam", search: ["florida cna practice test"] },
 ];
 
 for (const c of ALREADY_ON_SITE) {
@@ -44,8 +46,8 @@ test("a review needs a notDuplicate note to be buildable", () => {
 // John, 2026-12-12: CNA, security guard and cosmetology state exams were built as
 // standalone exams next to the national one. A US state version of a national exam
 // with no state family must come back as a review that says to make the family first.
+// (CNA has had its family since Dec 12, 2026: Florida is above, under ALREADY_ON_SITE.)
 const STATE_OF_NATIONAL = [
-  { name: "Florida CNA exam", search: [], family: "cna" },
   { name: "California guard card exam", search: ["california security guard test"], family: "security" },
   { name: "Texas cosmetology written exam", search: [], family: "cosmetology" },
 ];

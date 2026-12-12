@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build lib/stateExamFacts.json from the "Official exam facts" tables in
-docs/re-state-sources/*.md, docs/insurance-state-sources/*.md and
-docs/notary-state-sources/*.md.
+docs/re-state-sources/*.md, docs/insurance-state-sources/*.md,
+docs/notary-state-sources/*.md and docs/cna-state-sources/*.md.
 
 The state landing pages (components/exam/StateExamLanding.tsx) show these
 rows, so a fact is edited in its sources file and this script is re-run.
@@ -76,6 +76,11 @@ def build():
         facts = parse(path)
         if facts:
             out[f"notary-{st}"] = facts
+    for path in sorted(glob.glob(os.path.join(ROOT, "docs", "cna-state-sources", "*.md"))):
+        st = os.path.basename(path)[:-3]
+        facts = parse(path)
+        if facts:
+            out[f"cna-{st}"] = facts
     return json.dumps(out, indent=1, ensure_ascii=False) + "\n"
 
 

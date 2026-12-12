@@ -64,15 +64,15 @@ export const REPEAT_ALERT_DAYS = 3;
 
 /**
  * Whether to email: a problem John has not been told about, or the same
- * problems still there REPEAT_ALERT_DAYS after the last email. No problems,
- * no email.
+ * problems still there `repeatDays` (REPEAT_ALERT_DAYS unless given) after the
+ * last email. No problems, no email.
  */
-export function shouldAlert(problems: JobProblem[], state: WatchdogState, now = Date.now()): boolean {
+export function shouldAlert(problems: JobProblem[], state: WatchdogState, now = Date.now(), repeatDays = REPEAT_ALERT_DAYS): boolean {
   if (problems.length === 0) return false;
   const told = new Set(state.alertedIds ?? []);
   if (problems.some((p) => !told.has(p.id))) return true;
   const at = state.alertedAt ? Date.parse(state.alertedAt) : NaN;
-  return Number.isNaN(at) || now - at > REPEAT_ALERT_DAYS * DAY;
+  return Number.isNaN(at) || now - at > repeatDays * DAY;
 }
 
 // ── The weekly digest ────────────────────────────────────────────────────────

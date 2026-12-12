@@ -16,7 +16,7 @@ const iso = (v: unknown): string | null => (typeof v === "string" && v ? v : nul
  * for a broken job.
  */
 export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> {
-  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, gifts, teacherHello] = await Promise.all([
+  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, gifts, teacherHello, paymentWatch] = await Promise.all([
     db.doc("globalStats/studyTimes").get(),
     db.doc("globalStats/questionFlags").get(),
     db.collection("sourceWatch").orderBy("checkedAt", "desc").limit(1).get(),
@@ -27,8 +27,16 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
     db.doc("globalStats/tigerTime").get(),
     db.doc("globalStats/giftDelivery").get(),
     db.doc("globalStats/teacherHello").get(),
+    db.doc("globalStats/paymentWatch").get(),
   ]);
   const jobs: JobHeartbeat[] = [
+    {
+      id: "payment-watch",
+      title: "Hourly payment watch (emails you if Premium payments stop or fail to unlock)",
+      lastAt: iso(paymentWatch.data()?.updatedAt),
+      maxAgeHours: 6,
+      hint: "Check /api/cron/payment-watch in the Vercel logs.",
+    },
     {
       id: "gift-delivery",
       title: "Hourly Gift Premium emails (scheduled gifts reach their recipients)",

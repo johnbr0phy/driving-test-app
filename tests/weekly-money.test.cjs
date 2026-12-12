@@ -201,6 +201,7 @@ test("?dry=1 includes the section, and a money failure never stops the digest", 
       readOpenPrs: async () => [],
       readWatchdogState: async () => ({}),
       readGscTotals: async () => ({ clicks: 120, prevClicks: 100 }),
+      readHeldReportCount: async () => null,
     },
     "@/lib/server/weeklyMoneyRead": { readWeeklyMoney: async () => money },
   });

@@ -3,6 +3,7 @@ import type { DigestPr, HandledWeek, JobHeartbeat, JobProblem, WatchdogState } f
 import FRESHNESS from "@/lib/examFreshness.json";
 import REVIEWS from "@/lib/examReviews.json";
 import type { GscTotals } from "@/lib/server/weeklyMoney";
+import { isHeldForOwner } from "@/lib/reportOutcome";
 
 // Firestore and GitHub reads for the watchdog and the weekly owner digest
 // (lib/ownerWatch.ts has the rules).
@@ -187,6 +188,25 @@ export async function readGscTotals(db: Firestore): Promise<GscTotals | null> {
     return { clicks: t.clicks, prevClicks: t.prevClicks };
   } catch (e) {
     console.error("[owner-digest] Search Console report not read:", e);
+    return null;
+  }
+}
+
+/** How far back a held report is still listed for John (the /admin Questions tab and the digest). */
+export const HELD_REPORT_DAYS = 60;
+
+/**
+ * Student reports the audit could not settle that wait for John's reply
+ * (lib/reportOutcome.ts isHeldForOwner). Null when they cannot be read, and
+ * the digest then leaves the section out.
+ */
+export async function readHeldReportCount(db: Firestore, now = Date.now()): Promise<number | null> {
+  try {
+    const since = new Date(now - HELD_REPORT_DAYS * 86_400_000).toISOString();
+    const snap = await db.collection("questionReports").where("closedAt", ">=", since).get();
+    return snap.docs.filter((d) => isHeldForOwner(d.data())).length;
+  } catch (e) {
+    console.error("[owner-digest] held reports not read:", e);
     return null;
   }
 }

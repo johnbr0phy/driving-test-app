@@ -3,7 +3,7 @@
 require("tsx/cjs");
 const test = require("node:test");
 const assert = require("node:assert");
-const { staleJobs, shouldAlert, buildOwnerDigest } = require("../lib/ownerWatch.ts");
+const { staleJobs, shouldAlert, buildOwnerDigest, heldReportsEmail } = require("../lib/ownerWatch.ts");
 
 const NOW = Date.parse("2026-11-16T12:10:00Z");
 const hoursAgo = (h) => new Date(NOW - h * 3_600_000).toISOString();
@@ -67,4 +67,32 @@ test("a caller can repeat sooner than three days", () => {
   const told = { alertedIds: ["no-payments"], alertedAt: hoursAgo(25) };
   assert.strictEqual(shouldAlert(p, told, NOW), false);
   assert.strictEqual(shouldAlert(p, told, NOW, 1), true);
+});
+
+test("held student reports are listed for John, and a zero count adds nothing", () => {
+  assert.strictEqual(buildOwnerDigest({ ...empty, heldReports: 0 }).count, 0);
+  assert.strictEqual(buildOwnerDigest({ ...empty, heldReports: null }).count, 0);
+  const d = buildOwnerDigest({ ...empty, heldReports: 2 });
+  assert.strictEqual(d.count, 1);
+  assert.strictEqual(d.sections[0].title, "Student reports waiting for you");
+  assert.match(d.sections[0].lines[0].text, /^2 reports the audit could not settle\. No student is emailed until you pick a reply\.$/);
+  assert.strictEqual(d.sections[0].href, "https://www.tigertest.io/admin?tab=ops&view=questions");
+});
+
+test("the held reports notice names each report, escapes the student's words, and is skipped when none", () => {
+  assert.strictEqual(heldReportsEmail([], "https://www.tigertest.io"), null);
+  const n = heldReportsEmail(
+    [
+      { examId: "dmv", questionId: "U-056", reason: "More than one answer is right", note: "", hasEmail: true },
+      { examId: "dmv", questionId: "CA-011", reason: "The question is unclear", note: "<b>Vague</b>", hasEmail: false },
+    ],
+    "https://www.tigertest.io",
+  );
+  assert.strictEqual(n.subject, "Tigertest: 2 question reports need you");
+  assert.match(n.html, /dmv · U-056/);
+  assert.match(n.html, /&lt;b&gt;Vague&lt;\/b&gt;/);
+  assert.match(n.html, /guest, no email/);
+  assert.match(n.html, /No student has been emailed/);
+  assert.match(n.html, /href="https:\/\/www\.tigertest\.io\/admin\?tab=ops&amp;view=questions"/);
+  assert.ok(!/—/.test(n.html));
 });

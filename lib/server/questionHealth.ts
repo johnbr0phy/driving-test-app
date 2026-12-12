@@ -5,14 +5,17 @@ import { applyFlagReviews, sourceNeedsPerson, type QuestionFlag, type WatchedSou
 import type { HandledWeek } from "@/lib/ownerWatch";
 import { loadFlagReviews } from "@/lib/server/questionFlagReviews";
 import { readHandledWeek } from "@/lib/server/ownerWatch";
-import { replyOutcomeOf, type ReplyOutcome } from "@/lib/reportOutcome";
+import { isHeldForOwner, replyOutcomeOf, type ReplyOutcome } from "@/lib/reportOutcome";
+import { HELD_REPORT_DAYS } from "@/lib/server/ownerWatch";
 
-// The /admin Questions tab (components/admin/QuestionsTab.tsx): a read-only
-// log of what the question automation did. Nothing here waits for a person
-// (John, Nov 19 2026): the daily audit settles flags and student reports and
-// fixes findings in PRs that merge themselves, the source triage settles
-// changed official pages, the weekly exam upkeep applies dated exam changes
-// and yearly reviews, and every student who left an email is told how their report ended.
+// The /admin Questions tab (components/admin/QuestionsTab.tsx): a log of what
+// the question automation did. The daily audit settles flags and student
+// reports and fixes findings in PRs that merge themselves, the source triage
+// settles changed official pages, the weekly exam upkeep applies dated exam
+// changes and yearly reviews, and every student who left an email is told how
+// their report ended. One thing waits for John (Dec 12 2026): a report the
+// audit could not settle ("Not confirmed") is held, with no student email,
+// until he picks a reply (`held`, acted on by POST /api/admin/questions).
 
 export interface ClosedFinding {
   examId: string;
@@ -24,6 +27,8 @@ export interface ClosedFinding {
 }
 
 export interface ClosedReport {
+  /** The questionReports doc id, for John's reply on a held report. */
+  id: string;
   examId: string;
   questionId: string;
   /** What the student said: the reason they picked and their own words. */
@@ -32,8 +37,16 @@ export interface ClosedReport {
   /** What the audit found when it checked (its reason, or the fix note). */
   checked: string;
   outcome: ReplyOutcome;
-  /** sent: emailed at replyAt. queued: goes out at the next daily reply run (14:20 UTC). no_email: a guest who left no address. */
-  reply: "sent" | "queued" | "no_email";
+  /**
+   * sent: emailed at replyAt. queued: goes out at the next daily reply run (14:20 UTC).
+   * held: not confirmed, waits for John's reply. closed: John closed it with no email.
+   * no_email: a guest who left no address.
+   */
+  reply: "sent" | "queued" | "held" | "closed" | "no_email";
+  /** The student left an address, so a reply can be sent. */
+  hasEmail: boolean;
+  /** John picked the reply (or closed it). */
+  ownerDecided: boolean;
   replyAt: string | null;
   lang: string;
   at: string;
@@ -46,6 +59,8 @@ export interface QuestionHealthPayload {
   inProgress: { findings: number; reports: number; flags: number; sources: number };
   findings: ClosedFinding[];
   reports: ClosedReport[];
+  /** Reports the audit could not settle, waiting for John to pick a reply. Oldest first. */
+  held: ClosedReport[];
   /** Dated exam changes not done yet: the weekly upkeep takes each when it is due. */
   upcoming: { exam: string; date: string; what: string; recheck?: string }[];
   generatedAt: string;
@@ -56,13 +71,15 @@ const DAY = 86_400_000;
 export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
   const db = getAdminDb();
   const since = new Date(Date.now() - 14 * DAY).toISOString();
+  // Held reports stay listed longer than the 14-day log, so none drops out unanswered.
+  const heldSince = new Date(Date.now() - HELD_REPORT_DAYS * DAY).toISOString();
   const [week, flagsDoc, openFindings, openReports, closedFindings, closedReports, auditSnap, sourcesSnap, reviews] = await Promise.all([
     readHandledWeek(db),
     db.doc("globalStats/questionFlags").get(),
     db.collection("questionAuditFindings").where("status", "==", "open").select().get(),
     db.collection("questionReports").where("status", "==", "open").select().get(),
     db.collection("questionAuditFindings").where("closedAt", ">=", since).get(),
-    db.collection("questionReports").where("closedAt", ">=", since).get(),
+    db.collection("questionReports").where("closedAt", ">=", heldSince).get(),
     db.collection("questionAudits").orderBy("at", "desc").limit(1).get(),
     db.collection("sourceWatch").select("url", "changed", "changedAt", "failures", "triage").get(),
     loadFlagReviews(db),
@@ -91,24 +108,35 @@ export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
     .sort((a, b) => b.at.localeCompare(a.at))
     .slice(0, 100);
 
+  const toReport = (d: (typeof closedReports.docs)[number]): ClosedReport => {
+    const r = d.data();
+    const held = isHeldForOwner(r);
+    const closed = Boolean(r.ownerDecidedAt) && r.ownerDecision === "none";
+    return {
+      id: d.id,
+      examId: r.examId,
+      questionId: r.questionId,
+      reason: r.reason,
+      note: r.note ?? "",
+      checked: r.closedReason ?? "",
+      outcome: replyOutcomeOf(r) ?? "kept",
+      reply: r.emailedAt ? "sent" : held ? "held" : closed ? "closed" : r.email ? "queued" : "no_email",
+      replyAt: r.emailedAt ?? null,
+      hasEmail: Boolean(r.email),
+      ownerDecided: Boolean(r.ownerDecidedAt),
+      lang: r.lang ?? "en",
+      at: r.closedAt,
+    };
+  };
   const reports: ClosedReport[] = closedReports.docs
-    .map((d) => {
-      const r = d.data();
-      return {
-        examId: r.examId,
-        questionId: r.questionId,
-        reason: r.reason,
-        note: r.note ?? "",
-        checked: r.closedReason ?? "",
-        outcome: replyOutcomeOf(r) ?? "kept",
-        reply: (r.emailedAt ? "sent" : r.email ? "queued" : "no_email") as ClosedReport["reply"],
-        replyAt: r.emailedAt ?? null,
-        lang: r.lang ?? "en",
-        at: r.closedAt,
-      };
-    })
+    .filter((d) => (d.data().closedAt ?? "") >= since)
+    .map(toReport)
     .sort((a, b) => b.at.localeCompare(a.at))
     .slice(0, 100);
+  const held: ClosedReport[] = closedReports.docs
+    .filter((d) => isHeldForOwner(d.data()))
+    .map(toReport)
+    .sort((a, b) => a.at.localeCompare(b.at));
 
   const audit = auditSnap.docs[0]?.data();
   const upcoming = (FRESHNESS.events as { exam: string; date: string; what: string; done?: string; recheck?: string }[])
@@ -122,6 +150,7 @@ export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
     inProgress: { findings: openFindings.size, reports: openReports.size, flags: flags.open, sources },
     findings,
     reports,
+    held,
     upcoming,
     generatedAt: new Date().toISOString(),
   };

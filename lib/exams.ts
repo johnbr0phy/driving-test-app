@@ -18833,8 +18833,9 @@ const crcst: ExamConfig = {
   },
 };
 
-// Life & Health and P&C state variants, built by tools/build_state_variant.py
-// like the TX, FL and NY real estate ones. ID blocks: L&H TX 4150, FL 4200,
+// Life & Health and P&C state variants, first built by tools/build_state_variant.py
+// like the TX, FL and NY real estate ones; since Dec 2026 their banks are rebuilt by
+// tools/statefamily/build.py from tools/insurance/ and tools/pnc/. ID blocks: L&H TX 4150, FL 4200,
 // CA 4250; P&C TX 4300, FL 4350, CA 4400.
 const insuranceTX: ExamConfig = {
   id: "insurance-tx",
@@ -38131,7 +38132,7 @@ export interface StateVariantSpec {
   total: number;
   general: number;
   passPct: number;
-  /** Category counts of the built bank (tools/build_state_variant.py prints them). */
+  /** Category counts of the built bank (the category counts of data/<stem>-<st>-questions.json). */
   blueprint: Record<string, number>;
   /** Test vendor for "Go schedule your <vendor> exam", e.g. "PSI". */
   vendor: string;

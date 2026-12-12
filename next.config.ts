@@ -1,10 +1,16 @@
 import type { NextConfig } from "next";
 import { urlLanguageHeaders } from "./lib/urlLanguage";
+import { SITE_URL } from "./lib/siteUrl";
 
 // Captured once at build/server-start — used as the Last-Modified header
 // on SEO-facing routes so Bingbot, ChatGPT-Bot, etc. see a fresh value
 // after each deploy without per-request work.
 const BUILD_LAST_MODIFIED = new Date().toUTCString();
+
+// Indexable pages that render per request. Each one gets its canonical as an
+// HTTP Link header in headers() below. tests/dynamic-page-canonical.test.cjs
+// fails if a new one is missing from this list.
+const DYNAMIC_INDEXABLE_PAGES = ["/gift"];
 
 const nextConfig: NextConfig = {
   // Every merge to main deploys, about 40 a day, and build minutes were most
@@ -239,6 +245,18 @@ const nextConfig: NextConfig = {
         source: "/admin/preview/:path*",
         headers: [{ key: "X-Frame-Options", value: "SAMEORIGIN" }],
       },
+      // Indexable pages that render per request (cookies, headers or query
+      // strings) stream their metadata after </head> to Googlebot, which
+      // Next.js does not treat as a limited bot, and Google ignores a
+      // canonical outside the head. On Dec 10 2026 Search Console listed
+      // /gift?from=footer and /gift?occasion=reyes&from=home as "Duplicate
+      // without user-selected canonical". The HTTP Link header gives the
+      // canonical in a place Google reads. It matches every query string.
+      // See docs/claude/seo.md and tests/dynamic-page-canonical.test.cjs.
+      ...DYNAMIC_INDEXABLE_PAGES.map((path) => ({
+        source: path,
+        headers: [{ key: "Link", value: `<${SITE_URL}${path}>; rel="canonical"` }],
+      })),
       // Pages written in another language say so (lib/urlLanguage.ts).
       ...urlLanguageHeaders(),
       ...seoPaths.map((source) => ({

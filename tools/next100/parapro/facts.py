@@ -39,7 +39,6 @@ FACTS = [
     ('F209', 'RCS', 'rule', 'A generalization with all, always or never is disproved by a single exception, while one with most or often is not.', 'ETS 1755 I.A.5'),
     ('F215', 'RCS', 'rule', 'A statement that can be checked against evidence is presented as fact even when it is false, so an incorrect claim is a false statement of fact, not an opinion.', 'PBSC fact-opinion hints / ETS 1755 I.A.6'),
     ('F217', 'RCS', 'condition', 'A passage that describes a problem and explains its causes but proposes no fix is organized as cause and effect, not problem and solution.', 'ETS 1755 I.A.3'),
-    ('F218', 'RCS', 'rule', 'When an author states an opposing view and then argues against it, the opposing view is not the author\'s position; the author\'s point of view is the claim made in reply.', 'ETS 1755 I.A.5'),
     ('F219', 'RCS', 'rule', 'A word part can mislead: the in- in inflammable is not the negative prefix, so inflammable means the same as flammable, and the sentence, not the prefix alone, decides the meaning.', 'ETS 1755 I.A.4'),
 
     # ---- RIN: reading foundations and classroom tools ----
@@ -183,7 +182,6 @@ TOPICS = {
     'F019': 'graphs, tables and diagrams',
     'F215': 'fact and opinion',
     'F217': 'passage organization and signal words',
-    'F218': 'inference, assumption, purpose and point of view',
     'F219': 'words in context and figurative language',
     'F025': 'main idea and summary',
     'F026': 'words in context and figurative language',

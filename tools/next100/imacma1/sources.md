@@ -96,3 +96,121 @@ OpenStax, Principles of Accounting, Volume 2: Managerial Accounting (Rice Univer
   fetched 2026-12-12. Fixed manufacturing overhead treatment; income difference rule and
   reconciliation; absorption required for GAAP external reporting.
 - Index. https://openstax.org/books/principles-managerial-accounting/pages/index fetched 2026-12-12 (to find section pages).
+
+## Second research run (2026-12-12): standards and texts added
+
+Searches in this run were capped at 8; every page below came from a search result or was read
+on from one. Facts on the sheet carry the short tag in brackets.
+
+External reporting (section A):
+- EY, "US GAAP versus IFRS Accounting Standards: The basics" (January 2026, guidance as of
+  30 June 2025). https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-ifrs29540-261us-01-21-2026.pdf
+  fetched 2026-12-12 [EY US GAAP vs IFRS 2026]. Gave: LIFO allowed under US GAAP, prohibited
+  under IFRS; inventory write-down reversal under IFRS only, US GAAP new cost basis; PP&E
+  revaluation (IFRS, by class) and component depreciation; impairment two-step (US GAAP) versus
+  one-step (IFRS) and reversal rules; development costs capitalized under IFRS when technical and
+  economic feasibility are shown; investment property (IAS 40); lessee models; IFRS 16 low-value
+  exemption; short-term leases with purchase options.
+- KPMG, "Inventory accounting: IFRS Accounting Standards vs US GAAP" (2026).
+  https://kpmg.com/us/en/articles/2026/inventory-accounting-ifrs-accounting-standards-vs-us-gaap.html
+  fetched 2026-12-12 [KPMG inventory 2026]. Gave: LCNRV for FIFO and average, LCM for LIFO and
+  retail (replacement cost with NRV ceiling and NRV less normal profit floor); same cost formula
+  for similar items under IAS 2; decommissioning costs; storage costs; reversal of write-downs.
+- Journal of Accountancy (AICPA), "New lease accounting standards" (April 2016, archived).
+  https://www.journalofaccountancy.com/issues/2016/apr/new-lease-accounting-standards.html
+  fetched 2026-12-12 [JofA 2016 new lease standards]. Gave: ROU asset and lease liability;
+  12-month short-term exemption; finance lease amortization separate from interest; operating
+  lease single straight-line cost; IFRS 16 single lessee model; 75% and 90% guides; incremental
+  borrowing rate; private company risk-free rate election. Checked against the KPMG and EY pages
+  below because the article predates the effective dates.
+- KPMG, "ASC 842 for lessees" (2021). https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2021/asc-842-for-lessees.pdf
+  fetched 2026-12-12 [KPMG ASC 842 for lessees]. Gave: short-term election by class of asset,
+  reasonably certain renewals count toward the term; discount rate order; risk-free election for
+  entities that are not public business entities; straight-line operating lease cost.
+- Deloitte DART, Roadmap: Revenue Recognition, chapter 1 overview (table of contents).
+  https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-1-overview?combine
+  fetched 2026-12-12 [Deloitte revenue roadmap ch.1]. Gave: the five steps of ASC 606 in order.
+  The section text did not load (only headings).
+
+Internal controls (section E):
+- OpenStax, Principles of Accounting Volume 1: Financial Accounting, chapter 8 [OpenStax PFA]:
+  8.2 https://openstax.org/books/principles-financial-accounting/pages/8-2-define-and-explain-internal-controls-and-their-purpose-within-an-organization ,
+  8.3 https://openstax.org/books/principles-financial-accounting/pages/8-3-describe-internal-controls-within-an-organization ,
+  8.5 https://openstax.org/books/principles-financial-accounting/pages/8-5-discuss-management-responsibilities-for-maintaining-internal-controls-within-an-organization ,
+  8.7 https://openstax.org/books/principles-financial-accounting/pages/8-7-describe-fraud-in-financial-statements-and-sarbanes-oxley-act-requirements ,
+  ch.8 summary https://openstax.org/books/principles-financial-accounting/pages/8-summary ,
+  all fetched 2026-12-12. Gave: fraud triangle; segregation of duties examples (ordering and
+  paying, custody and recording); SOX 302 CEO and CFO certification; SOX 404 annual assessment;
+  management holds ultimate responsibility; SOX applies to public companies; tone at the top.
+  Not used: 8.2's audit partner rotation figure (seven years) and 8.7's five-year record rule,
+  which do not match the current SEC rules, and 8.2's penalty amounts.
+- Journal of Accountancy, "COSO updates its internal control framework" (May 2013).
+  https://www.journalofaccountancy.com/news/2013/may/20137970.html fetched 2026-12-12
+  [JofA 2013 COSO framework]. Gave: five components; 17 principles; operations, compliance and
+  reporting objectives; components must be present and functioning together; 1992 framework
+  superseded after December 15, 2014.
+- KPMG Canada, "The COSO 2013 framework summary" (appendix, 2017).
+  https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2017/04/ca-part-1-appendix-a-the-coso-2013-framework-summary.pdf
+  fetched 2026-12-12 [KPMG COSO 2013 summary]. Gave: the 17 principles by component, quoted from
+  COSO; the three objective categories.
+- PCAOB, AS 2201 An Audit of Internal Control Over Financial Reporting That Is Integrated with
+  An Audit of Financial Statements. https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201
+  fetched 2026-12-12 [PCAOB AS 2201]. Gave: top-down approach (.21); material weakness,
+  significant deficiency, design and operation deficiencies (Appendix A); adverse opinion (.90);
+  walkthroughs (.37-.38); roll-forward of interim tests (.55-.56); using the work of others
+  (.16-.19).
+
+Technology and analytics (section F):
+- OpenStax, Foundations of Information Systems [OpenStax FIS]: index
+  https://openstax.org/books/foundations-information-systems/pages/index and 3.1
+  https://openstax.org/books/foundations-information-systems/pages/3-1-data-types-database-management-systems-and-tools-for-managing-data
+  fetched 2026-12-12. Gave: structured, semistructured and unstructured data; relational
+  database; primary and foreign keys and referential integrity; data warehouse for analysis
+  rather than transaction processing; data lake of raw data; data mining.
+
+Sections B, C and D rest on the OpenStax Managerial Accounting pages above and on the IMA LOS
+[IMA LOS 2024 x.y], which names each method a candidate must apply (budget methods, learning
+curve, expected value, sensitivity analysis, percent-of-sales pro forma, variance families,
+segment margin, joint cost methods, spoilage, service department methods, dual rates, practical
+capacity, cost of quality, theory of constraints, life-cycle costing, SWOT and five forces,
+FCPA, control and detection risk).
+- OpenStax FIS, read on after the fetch limit reset (all fetched 2026-12-12):
+  1.1 https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems
+  (TPS, MIS, DSS, EIS, ERP integrating processes, five components of an information system);
+  ch.4 key terms https://openstax.org/books/foundations-information-systems/pages/4-key-terms and
+  ch.4 summary https://openstax.org/books/foundations-information-systems/pages/4-summary
+  (SDLC stages analysis, design, development, testing, deployment, maintenance; agile sprints of
+  one to six weeks; prototypes);
+  8.1 https://openstax.org/books/foundations-information-systems/pages/8-1-the-business-analytics-process
+  (five-step analytics process, data cleaning, outliers, data governance);
+  8.2 https://openstax.org/books/foundations-information-systems/pages/8-2-foundations-of-business-intelligence-and-analytics
+  (descriptive, diagnostic, predictive, prescriptive analytics; dependent and independent
+  variables; decision trees; time-series data; visualization);
+  8.3 https://openstax.org/books/foundations-information-systems/pages/8-3-analytics-to-improve-decision-making
+  (clustering as unsupervised grouping; classification models; regression; bias in training data);
+  ch.8 key terms https://openstax.org/books/foundations-information-systems/pages/8-key-terms
+  (data mining, ETL, outlier, training, KPI).
+- PwC, "IFRS and US GAAP: similarities and differences" (2023 edition).
+  https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/ifrs_and_us_gaap_sim/assets/pwcifrsusgaap0323.pdf
+  fetched 2026-12-12 [PwC IFRS and US GAAP similarities and differences]. Gave: collectibility
+  "probable" (US GAAP likely to occur, IFRS more likely than not); ASC 606 shipping and handling
+  election; ASC 606 sales tax net presentation election. Its 75% reading of "probable" is left
+  out (a rule of thumb, not the standard's wording). The income tax, provisions and cash flow
+  chapters were past the part of the file that loaded.
+
+## Could not be confirmed (second run)
+
+- Disaster recovery sites (hot, warm, cold), cloud service models and blockchain: the OpenStax FIS
+  pages that cover them (7.1, 10.1) did not come up in a search, so no fact is drawn from them.
+- Deferred taxes, contingencies and cash flow classification differences: no page that loaded
+  covered them, so section A has no facts on them.
+- Joint cost, spoilage, service department, cost of quality, theory of constraints, learning
+  curve, expected value, pro forma and variance-family facts rest on the IMA LOS wording only;
+  no free textbook page for them was read in this run.
+
+## Left out
+
+- Fees, registration windows, testing windows, experience and education requirements: they change
+  and are not exam content.
+- The constructed-response (essay, now case-based) section: the bank is multiple choice only.
+- Specific SOX penalty amounts, audit partner rotation periods and record retention periods.

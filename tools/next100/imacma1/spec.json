@@ -1,0 +1,250 @@
+{
+  "id": "imacma1",
+  "stateCode": "IMACMA1",
+  "idBase": "auto",
+  "slug": "/ima-cma-part-1",
+  "landingPath": "/ima-cma-part-1-practice-test",
+  "bankFile": "data/ima-cma-part-1-questions.json",
+  "sourcesDir": "tools/next100/imacma1",
+  "name": "IMA Certified Management Accountant Part 1 Practice Test",
+  "shortName": "IMA Management Accountant Part 1",
+  "examLabel": "CMA Part 1 exam",
+  "fullName": "IMA Certified Management Accountant (CMA) exam, Part 1: Financial Planning, Performance, and Analytics",
+  "questionIdPrefix": "IMACMA1-",
+  "icon": "calculator",
+  "passPct": 72,
+  "blueprintComment": "IMA CMA Content Specification Outlines and Learning Outcome Statements effective September 1, 2024 (imaglobal.org, checked 2026-12-12; still current, no newer outline announced). Part 1 sections: A External Financial Reporting Decisions 15%, B Planning, Budgeting, and Forecasting 20%, C Performance Management 20%, D Cost Management 15%, E Internal Controls 15%, F Technology and Analytics 15%. Scaled to 50 by largest remainder (ties to the earlier section): A 8, B 10, C 10, D 8, E 7, F 7. Multiple-choice section only. Pass mark: IMA's scaled 360 of 500 shown as 72%.",
+  "categories": [
+    {
+      "key": "imaExtReporting",
+      "label": "External Financial Reporting Decisions",
+      "perTest": 8,
+      "segment": "EXT"
+    },
+    {
+      "key": "imaPlanning",
+      "label": "Planning, Budgeting & Forecasting",
+      "perTest": 10,
+      "segment": "PLN"
+    },
+    {
+      "key": "imaPerformance",
+      "label": "Performance Management",
+      "perTest": 10,
+      "segment": "PRF"
+    },
+    {
+      "key": "imaCost",
+      "label": "Cost Management",
+      "perTest": 8,
+      "segment": "CST"
+    },
+    {
+      "key": "imaControls",
+      "label": "Internal Controls",
+      "perTest": 7,
+      "segment": "CTL"
+    },
+    {
+      "key": "imaTech",
+      "label": "Technology & Analytics",
+      "perTest": 7,
+      "segment": "TEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "External Financial Reporting",
+      "categories": [
+        "imaExtReporting"
+      ]
+    },
+    {
+      "name": "Planning, Budgeting & Forecasting",
+      "categories": [
+        "imaPlanning"
+      ]
+    },
+    {
+      "name": "Performance Management",
+      "categories": [
+        "imaPerformance"
+      ]
+    },
+    {
+      "name": "Cost Management & Internal Controls",
+      "categories": [
+        "imaCost",
+        "imaControls"
+      ]
+    },
+    {
+      "name": "Technology & Analytics",
+      "categories": [
+        "imaTech"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CMA Part 1 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the six sections of IMA's CMA Part 1 outline, from external reporting and budgeting to variances, costing, internal controls and analytics. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 multiple-choice questions in the CMA Part 1 outline's proportions, 72% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with External Financial Reporting.",
+      "Master each section, then test yourself.",
+      "Keep going. Every section you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CMA Part 1 exam."
+    ],
+    "sourceLine": "Based on IMA's CMA Content Specification Outline and Learning Outcome Statements (effective September 2024). Original questions on the multiple-choice section only; not affiliated with IMA."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 261,
+    "saturation": 70,
+    "lightness": 50,
+    "comment": "IMA CMA Part 1 theme: ledger violet"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "Practice for the multiple-choice section of IMA's CMA Part 1, Financial Planning, Performance, and Analytics: US GAAP and IFRS reporting choices, budgets and forecasts, variances and responsibility accounting, costing systems, internal controls and COSO, and technology and data analytics, weighted like the 2024 outline.",
+    "org": "IMA (Institute of Management Accountants) · CMA Content Specification Outline, effective September 2024",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "cma part 1 ima cma certified management accountant cma part one financial planning performance and analytics ima certified management accountant management accountant certification cma exam part 1 ima part 1",
+    "searchCases": [
+      [
+        "cma part 1",
+        "US"
+      ],
+      [
+        "ima cma",
+        "IN"
+      ],
+      [
+        "certified management accountant",
+        "US"
+      ]
+    ],
+    "related": [
+      "accama",
+      "cfal1",
+      "cia1",
+      "cpabar"
+    ]
+  },
+  "shareCard": {
+    "description": "Original CMA Part 1 multiple-choice practice on reporting, budgeting, variances, costing, controls and analytics."
+  },
+  "facts": {
+    "answer": "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a constructed-response section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
+    "rows": [
+      {
+        "label": "Multiple choice",
+        "value": "100 questions, 3 hours"
+      },
+      {
+        "label": "Whole part",
+        "value": "4 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "360 on a 0 to 500 scale"
+      }
+    ],
+    "basedOn": "IMA's CMA Content Specification Outlines (effective September 1, 2024) and IMA's guide to CMA exam results, checked December 2026",
+    "source": {
+      "name": "IMA: CMA Content Specification Outlines",
+      "url": "https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free CMA Part 1 Practice Test 2026 - IMA Financial Planning, Performance and Analytics",
+    "metaDescription": "CMA Part 1 practice: 200 original multiple-choice questions on reporting, budgeting, variances, costing, internal controls and analytics. Start free.",
+    "description": "Practice for the multiple-choice section of IMA's CMA Part 1 exam, Financial Planning, Performance, and Analytics: 200 original questions across all six sections of the 2024 Content Specification Outline, from US GAAP and IFRS reporting choices, budgets, forecasts and variances to responsibility accounting, costing systems, COSO and SOX internal controls, and technology and data analytics. Four 50-question tests in the outline's proportions with a 72% pass line and an explanation on every question.",
+    "keywords": "CMA Part 1 practice test, CMA Part 1 practice questions, IMA CMA exam, certified management accountant practice exam, financial planning performance and analytics, CMA exam 2026, CMA multiple choice questions",
+    "currency": "USD",
+    "subtitle": "200 CMA Part 1 multiple-choice questions in the outline's proportions. Free to start, no account needed.",
+    "featureList": [
+      "200 CMA Part 1 multiple-choice practice questions",
+      "4 practice tests of 50 questions with a 72% pass line",
+      "Tests weighted like IMA's 2024 Content Specification Outline",
+      "5 training sets by section",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets that follow the outline, from External Financial Reporting to Technology & Analytics. Master a section, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like IMA's CMA Part 1 outline, with a 72% pass line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on IMA's CMA Part 1 Outline",
+    "blueprintIntro": "IMA's Content Specification Outline sets how much of CMA Part 1 comes from each of its six sections, and the practice tests here keep that split in 50 questions. Planning, budgeting and forecasting and performance management carry the most weight, with the other four sections close behind.",
+    "contentAreas": [
+      {
+        "name": "A. External Financial Reporting Decisions",
+        "weight": "15%"
+      },
+      {
+        "name": "B. Planning, Budgeting, and Forecasting",
+        "weight": "20%"
+      },
+      {
+        "name": "C. Performance Management",
+        "weight": "20%"
+      },
+      {
+        "name": "D. Cost Management",
+        "weight": "15%"
+      },
+      {
+        "name": "E. Internal Controls",
+        "weight": "15%"
+      },
+      {
+        "name": "F. Technology and Analytics",
+        "weight": "15%"
+      }
+    ],
+    "studyHeading": "How to Pass CMA Part 1",
+    "studyTips": [
+      {
+        "title": "Know the GAAP and IFRS differences",
+        "body": "External reporting questions often turn on where US GAAP and IFRS part ways: LIFO, inventory write-down reversals, revaluation of property, impairment, development costs and lease models. Learn each pair side by side."
+      },
+      {
+        "title": "Build the budget in order",
+        "body": "Start from the sales budget, then production, materials, labor and overhead, then the cash budget and the budgeted balance sheet. Practise the production and purchases formulas until the inventory adjustments are automatic."
+      },
+      {
+        "title": "Drill variances and costing",
+        "body": "Price, quantity, rate, efficiency, spending, volume, mix and yield variances each use a set formula. Pair them with absorption and variable costing, activity-based costing and joint cost allocation, where the same numbers can give different answers."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by section. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest section."
+      }
+    ],
+    "faqHeading": "CMA Part 1 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for CMA Part 1?",
+        "a": "IMA reports each CMA part on a scale from 0 to 500, and you need 360 to pass. Each part is passed on its own. The score is scaled, not a simple percentage, so the 72% line on these practice tests is a guide, not IMA's formula."
+      },
+      {
+        "q": "How is the CMA Part 1 exam set out?",
+        "a": "Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, followed by a constructed-response section. The multiple-choice section makes up 75% of the score and the constructed-response section 25%, and you need at least 50% of the multiple-choice questions right to go on to the second section. This practice covers the multiple-choice section."
+      },
+      {
+        "q": "What does CMA Part 1 cover?",
+        "a": "IMA's 2024 Content Specification Outline has six sections: External Financial Reporting Decisions 15%, Planning, Budgeting, and Forecasting 20%, Performance Management 20%, Cost Management 15%, Internal Controls 15%, and Technology and Analytics 15%. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Is the CMA here the medical assistant exam?",
+        "a": "No. This is IMA's Certified Management Accountant exam for accounting and finance professionals. Tigertest also has a practice test for the CMA (AAMA) Certified Medical Assistant exam, which is a different credential."
+      },
+      {
+        "q": "Are these the real CMA exam questions?",
+        "a": "No. CMA exam questions are confidential. Every question here is written by Tigertest from IMA's published outline and Learning Outcome Statements and from free accounting texts, so it covers the same topics without copying the exam. Tigertest is not affiliated with IMA."
+      }
+    ],
+    "ctaHeading": "Ready to Pass CMA Part 1?",
+    "ctaText": "Start for free. No account required. 200 questions across all six sections of the outline."
+  }
+}

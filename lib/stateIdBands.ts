@@ -21,7 +21,7 @@ export const STATE_ID_BANDS: readonly { from: number; to: number }[] = [
 ];
 
 /**
- * Ranges that hand-written state versions already use. Kept so their ids never move.
+ * Ranges that the first 48 state versions (hand-written until Dec 12 2026, rows since) use. Kept so their ids never move.
  * Do not add new state versions here: use STATE_ID_BANDS. Other exams own the gaps
  * between and around these ranges (for example 40250 and up).
  */

@@ -1,0 +1,230 @@
+{
+ "id": "clepalg",
+ "stateCode": "CLEPALG",
+ "idBase": "auto",
+ "slug": "/clep-college-algebra",
+ "landingPath": "/clep-college-algebra-practice-test",
+ "bankFile": "data/clep-college-algebra-questions.json",
+ "sourcesDir": "tools/next100/clepalg",
+ "name": "CLEP College Algebra Practice Test",
+ "shortName": "CLEP College Algebra",
+ "examLabel": "CLEP College Algebra exam",
+ "fullName": "CLEP College Algebra examination (College Board)",
+ "questionIdPrefix": "CLEPALG-",
+ "icon": "calculator",
+ "passPct": 70,
+ "blueprintComment": "College Board CLEP College Algebra exam page (clep.collegeboard.org/exam/college-algebra, checked 2026-12-12): about 60 questions in 90 minutes, some unscored pretest items, scaled score 20 to 80 (Understand Scores page), ACE credit-granting score 50 for 3 semester hours. Outline weights: Algebraic Operations 25%, Equations and Inequalities 25%, Functions and Their Properties 30%, Number Systems and Operations 20%. Scaled to 50 by largest remainder: 12.5, 12.5, 15, 10; the tied half goes to Algebraic Operations, listed first: 13, 12, 15, 10. CLEP publishes no percent-correct pass mark, so passPct 70 is Tigertest's readiness line.",
+ "categories": [
+  {
+   "key": "clepalgOperations",
+   "label": "Algebraic Operations",
+   "perTest": 13,
+   "segment": "ALG"
+  },
+  {
+   "key": "clepalgEquations",
+   "label": "Equations & Inequalities",
+   "perTest": 12,
+   "segment": "EQN"
+  },
+  {
+   "key": "clepalgFunctions",
+   "label": "Functions & Their Properties",
+   "perTest": 15,
+   "segment": "FUN"
+  },
+  {
+   "key": "clepalgNumbers",
+   "label": "Number Systems & Operations",
+   "perTest": 10,
+   "segment": "NUM"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Algebraic Operations",
+   "categories": [
+    "clepalgOperations"
+   ]
+  },
+  {
+   "name": "Equations & Inequalities",
+   "categories": [
+    "clepalgEquations"
+   ]
+  },
+  {
+   "name": "Functions & Their Properties",
+   "categories": [
+    "clepalgFunctions"
+   ]
+  },
+  {
+   "name": "Number Systems & Operations",
+   "categories": [
+    "clepalgNumbers"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your CLEP College Algebra progress and track every question you miss",
+  "trainingSub": "Four sets that follow the College Board outline for CLEP College Algebra: algebraic operations, equations and inequalities, functions, and number systems. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions in the CLEP outline's proportions, 70% readiness line",
+  "heroSubs": [
+   "Four training sets, four practice tests. Start with Algebraic Operations.",
+   "Master each topic, then test yourself.",
+   "Keep going. Every topic you master shows up on the tests.",
+   "Review your mistakes, then retake any test you haven't passed.",
+   "All done. Schedule your CLEP College Algebra exam."
+  ],
+  "sourceLine": "Based on the College Board's CLEP College Algebra content outline, with rules checked against the OpenStax College Algebra 2e open textbook. Original questions, not official CLEP items."
+ },
+ "region": "US",
+ "nonDriving": true,
+ "theme": {
+  "hue": 248,
+  "saturation": 45,
+  "lightness": 30,
+  "comment": "CLEP College Algebra theme (US): deep graph-paper indigo"
+ },
+ "mascot": "accuplacer",
+ "catalog": {
+  "blurb": "Practice for the CLEP College Algebra exam: exponents, radicals, factoring and logarithms, linear, quadratic, absolute value, exponential and logarithmic equations and systems, functions and their graphs, transformations and inverses, complex numbers and the binomial theorem, weighted like the College Board outline.",
+  "org": "College Board · CLEP College Algebra exam outline",
+  "group": "GED, college, military & nursing school entrance",
+  "aliases": "clep college algebra clep algebra college algebra clep exam college algebra credit by exam clep math college board clep college level examination program algebra test out of college algebra math 1314 credit",
+  "searchCases": [
+   [
+    "clep college algebra",
+    "US"
+   ],
+   [
+    "clep algebra",
+    "US"
+   ],
+   [
+    "college algebra clep",
+    "US"
+   ]
+  ],
+  "related": [
+   "accuplacer",
+   "apcalcab"
+  ]
+ },
+ "shareCard": {
+  "title": "CLEP College Algebra Practice",
+  "description": "Practice algebraic operations, equations, functions and number systems for the CLEP College Algebra exam."
+ },
+ "facts": {
+  "answer": "CLEP College Algebra is a College Board credit-by-exam test that covers a one-semester college algebra course. It has about 60 questions, some of them unscored pretest items, with a 90-minute time limit and an onscreen scientific calculator. Scores run from 20 to 80, and the American Council on Education recommends credit for a score of 50 or higher, 3 semester hours, though each college sets its own policy.",
+  "rows": [
+   {
+    "label": "Questions",
+    "value": "About 60, some unscored"
+   },
+   {
+    "label": "Time",
+    "value": "90 minutes"
+   },
+   {
+    "label": "Score scale",
+    "value": "20 to 80"
+   },
+   {
+    "label": "Credit score",
+    "value": "50 recommended (ACE), 3 credits"
+   },
+   {
+    "label": "Calculator",
+    "value": "Onscreen scientific (TI-30XS)"
+   }
+  ],
+  "basedOn": "the College Board CLEP College Algebra exam page, Understand Scores page and ACE credit recommendations, checked December 2026",
+  "source": {
+   "name": "College Board: CLEP College Algebra",
+   "url": "https://clep.collegeboard.org/exam/college-algebra"
+  }
+ },
+ "landing": {
+  "title": "Free CLEP College Algebra Practice Test 2026 - Exam Prep",
+  "metaDescription": "CLEP College Algebra practice: 200 original questions on exponents, factoring, logs, equations, functions, complex numbers and the binomial theorem. Start free.",
+  "description": "Practice for the CLEP College Algebra exam from the College Board: 200 original questions across the four areas of the official outline, from exponents, radicals, factoring and logarithm rules to linear, quadratic, absolute value and exponential equations, systems, functions and their graphs, transformations, inverses, complex numbers, factorials and the binomial theorem. Four 50-question tests in the outline's proportions with an explanation on every question.",
+  "keywords": "CLEP College Algebra practice test, CLEP algebra practice exam, CLEP College Algebra questions, college algebra credit by exam, CLEP math practice 2026, CLEP College Algebra study guide, test out of college algebra",
+  "currency": "USD",
+  "subtitle": "200 CLEP College Algebra questions weighted like the official outline. Free to start, no account needed.",
+  "featureList": [
+   "200 CLEP College Algebra practice questions",
+   "4 practice tests of 50 questions with a 70% readiness line",
+   "Tests weighted like the College Board content outline",
+   "4 training sets by outline area",
+   "Instant feedback with explanations"
+  ],
+  "howTrain": "Four training sets, one for each area of the CLEP outline, from Algebraic Operations to Number Systems & Operations. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests weighted like the CLEP College Algebra outline, with an explanation of the right answer on every question. Aim for 70% or better before you book.",
+  "blueprintHeading": "Built on the CLEP College Algebra Outline",
+  "blueprintIntro": "The College Board splits CLEP College Algebra into four areas, and the practice tests here keep that split in 50 questions. Functions and their properties carry the most weight, and about half of the real exam's questions are routine problems while the other half ask you to apply the ideas in less familiar ways.",
+  "contentAreas": [
+   {
+    "name": "Algebraic Operations",
+    "weight": "25%"
+   },
+   {
+    "name": "Equations and Inequalities",
+    "weight": "25%"
+   },
+   {
+    "name": "Functions and Their Properties",
+    "weight": "30%"
+   },
+   {
+    "name": "Number Systems and Operations",
+    "weight": "20%"
+   }
+  ],
+  "studyHeading": "How to Pass CLEP College Algebra",
+  "studyTips": [
+   {
+    "title": "Know the rules cold",
+    "body": "Exponent rules, log rules, factoring patterns and the quadratic formula come up everywhere on the exam. Know each one well enough to use it on new numbers, and know where it stops working, such as canceling terms instead of factors."
+   },
+   {
+    "title": "Think in graphs",
+    "body": "Functions are the largest area. For each function type on the outline, know its domain, intercepts, asymptotes and end behavior, and how shifts, reflections and stretches move it."
+   },
+   {
+    "title": "Check your answers",
+    "body": "Radical, rational and logarithmic equations can produce answers that do not work in the original equation. Plug each answer back in, and use the onscreen calculator for the arithmetic, not the thinking."
+   },
+   {
+    "title": "Fix your misses, then retest",
+    "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, then drill the questions you missed and retrain your weakest area."
+   }
+  ],
+  "faqHeading": "CLEP College Algebra Frequently Asked Questions",
+  "faqs": [
+   {
+    "q": "What score do I need on CLEP College Algebra?",
+    "a": "CLEP scores run from 20 to 80. The American Council on Education recommends that colleges grant credit for a score of 50 or higher, worth 3 semester hours for College Algebra, and the College Board says a 50 is equivalent to a C in the course. Each college sets its own score and credit policy, so check with yours. You get one point for each correct answer and lose nothing for a wrong or skipped one."
+   },
+   {
+    "q": "How many questions are on CLEP College Algebra, and how long is it?",
+    "a": "The exam has about 60 questions with a 90-minute time limit. Some of the questions are pretest items that are not scored. An onscreen scientific calculator, the TI-30XS MultiView, is available throughout, and you are expected to know when to use it."
+   },
+   {
+    "q": "What does CLEP College Algebra cover?",
+    "a": "The College Board outline has four areas: algebraic operations 25%, equations and inequalities 25%, functions and their properties 30%, and number systems and operations 20%. Functions can be linear, polynomial up to degree 5, rational, absolute value, power, exponential, logarithmic or piecewise. The practice tests here keep those proportions in 50 questions."
+   },
+   {
+    "q": "Why does Tigertest use a 70% line?",
+    "a": "CLEP reports a scaled score from 20 to 80 and does not publish a percent-correct pass mark. Tigertest marks a practice test as passed at 70% as a readiness line, so you have a target to aim for before you book."
+   },
+   {
+    "q": "Are these the real CLEP questions?",
+    "a": "No. Every question here is written by Tigertest from the College Board outline, with the algebra rules checked against the OpenStax College Algebra 2e open textbook. Tigertest is not affiliated with the College Board."
+   }
+  ],
+  "ctaHeading": "Ready to Earn Your College Algebra Credit?",
+  "ctaText": "Start for free. No account required. 200 questions across all four areas of the outline."
+ }
+}

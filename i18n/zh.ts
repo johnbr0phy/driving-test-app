@@ -242,6 +242,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    clepalgOperations: "Algebraic Operations",
+    clepalgEquations: "Equations & Inequalities",
+    clepalgFunctions: "Functions & Their Properties",
+    clepalgNumbers: "Number Systems & Operations",
     aucapSafeWork: "Safe Work, Isolation & Live Work",
     aucapEarthing: "RCDs, MEN, Main Switches & Alterations",
     aucapSpecial: "Wet Areas, Construction Sites & Special Installations",

@@ -9,6 +9,7 @@
 # untrained adults get wrong.
 # 2026-12-12 second gate: cut F012, F020, F021, F023, F047, F050, F063, F078, F107, F110, F116,
 # F163, F172, F180, F182, F195, F200, F202; added F215 and F216 only to keep RCS at its count.
+# 2026-12-12 last gate: cut F216 (common sense); added F217 to F219 to keep RCS at its count.
 FACTS = [
     # ---- RCS: reading skills and knowledge ----
     ("F001", "RCS", "rule", "The main idea covers the whole passage, while a supporting detail covers only one part of it.", "ETS 1755 I.A.1"),
@@ -37,7 +38,9 @@ FACTS = [
     ('F203', 'RCS', 'rule', 'A sentence may state an effect before its cause, as in The game was canceled because of rain, so signal words, not sentence order, show which is the cause.', 'ETS 1755 I.A.3'),
     ('F209', 'RCS', 'rule', 'A generalization with all, always or never is disproved by a single exception, while one with most or often is not.', 'ETS 1755 I.A.5'),
     ('F215', 'RCS', 'rule', 'A statement that can be checked against evidence is presented as fact even when it is false, so an incorrect claim is a false statement of fact, not an opinion.', 'PBSC fact-opinion hints / ETS 1755 I.A.6'),
-    ('F216', 'RCS', 'rule', 'When a graph or table shows two amounts rising or falling together, it shows only that they are related, not that one causes the other, since another factor may drive both.', 'ABS correlation and causation / ETS 1755 I.A.7'),
+    ('F217', 'RCS', 'condition', 'A passage that describes a problem and explains its causes but proposes no fix is organized as cause and effect, not problem and solution.', 'ETS 1755 I.A.3'),
+    ('F218', 'RCS', 'rule', 'When an author states an opposing view and then argues against it, the opposing view is not the author\'s position; the author\'s point of view is the claim made in reply.', 'ETS 1755 I.A.5'),
+    ('F219', 'RCS', 'rule', 'A word part can mislead: the in- in inflammable is not the negative prefix, so inflammable means the same as flammable, and the sentence, not the prefix alone, decides the meaning.', 'ETS 1755 I.A.4'),
 
     # ---- RIN: reading foundations and classroom tools ----
     ("F030", "RIN", "sign", "A short vowel is the sound in cat, bed, sit, hot and cup; a long vowel says the letter's own name, as in cake, kite and rope.", "CCSS RF.1 / ETS 1755 I.B.1"),
@@ -178,8 +181,10 @@ TOPICS = {
     'F017': 'fact and opinion',
     'F018': 'fact and opinion',
     'F019': 'graphs, tables and diagrams',
-    'F216': 'graphs, tables and diagrams',
     'F215': 'fact and opinion',
+    'F217': 'passage organization and signal words',
+    'F218': 'inference, assumption, purpose and point of view',
+    'F219': 'words in context and figurative language',
     'F025': 'main idea and summary',
     'F026': 'words in context and figurative language',
     'F027': 'words in context and figurative language',

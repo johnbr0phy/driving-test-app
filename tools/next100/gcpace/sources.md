@@ -123,7 +123,7 @@ confirm no fact.
   https://docs.cloud.google.com/resource-manager/docs/moving-projects-folders, fetched 2026-12-12.
   IAM and organization policies attached directly to a project move with it; the project is also
   affected by the policies it inherits from its parents, so after a move it inherits from the new
-  parent (F134).
+  parent.
 
 ## Service accounts (section 4.2)
 
@@ -155,6 +155,21 @@ confirm no fact.
   intercepts credential requests; recommended over keys and over the node's Compute Engine service
   account, which all workloads on the node share; IAM policies can name the Kubernetes
   ServiceAccount directly with principal:// identifiers.
+
+- [SA-ATTACH] **Attach service accounts to resources**,
+  https://docs.cloud.google.com/iam/docs/attach-service-accounts, fetched 2026-12-12 (top-up
+  round). Attaching needs iam.serviceAccounts.actAs (Service Account User) on the service account;
+  for a service account in another project, the iam.disableCrossProjectServiceAccountUsage boolean
+  constraint must not be enforced on the project containing the service account; it is enforced by
+  default and can be configured only at project level; most resources take their service account
+  at creation, Compute Engine instances are the exception (F135, F136).
+- [ORG-BASE] **Manage Google Cloud security baseline constraints**, Organization Policy docs,
+  https://docs.cloud.google.com/organization-policy/manage-baseline-constraints, fetched
+  2026-12-12 (top-up round). Organizations created on or after May 3, 2024 get baseline constraints
+  enforced by default, among them iam.managed.disableServiceAccountKeyCreation,
+  iam.managed.disableServiceAccountKeyUpload, iam.automaticIamGrantsForDefaultServiceAccounts,
+  iam.allowedPolicyMemberDomains and storage.uniformBucketLevelAccess (F137). The page does not
+  say whether existing keys are affected; not used.
 
 ## Compute Engine (sections 2.1 and 3.1)
 

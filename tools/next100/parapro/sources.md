@@ -192,3 +192,15 @@ the q files with CHECKS.
   different, redesigned two-subtest assessment, not the same paper, so it is not modelled here.
 - Questions built on graphs or images: data displays are described in words.
 - State or district paraprofessional rules (Title I requirements vary by state).
+
+## Last fact gate round (2026-12-12)
+
+The gate cut F216 (correlation is not causation: common sense). RCS fell to 26 of 27, so three
+reading case rules were added, tagged to the ETS Study Companion 1755 content topics, re-read
+2026-12-12 (https://www.ets.org/content/dam/ets-org/pdfs/parapro/1755.pdf): I.A.3 "Identify how a
+reading selection is organized", I.A.4 "Identify the meaning of words and phrases as they are used
+in the context of a reading selection", I.A.5 "Draw inferences and implications from the directly
+stated content of a reading selection". F217 (a problem with causes and no fix is cause and effect),
+F218 (an opposing view the author rebuts is not the author's position) and F219 (in- in inflammable
+is not the negative prefix; context decides) are settled conventions of reading instruction and
+standard dictionary usage.

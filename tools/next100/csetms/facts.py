@@ -231,7 +231,6 @@ FACTS = [
     ('F414', 'PED', 'condition', 'OpenStax Psychology 2e: late-maturing boys face higher risks of depression, conflict with parents and being bullied.', 'OpenStax Psychology 2e 9.3 early and late maturation'),
     ('F416', 'PED', 'number', 'OpenStax Psychology 2e: menarche usually comes at about 12 to 13 and spermarche at about 13 to 14.', 'OpenStax Psychology 2e 9.3 adolescence'),
     ('F417', 'PED', 'condition', 'OpenStax Psychology 2e: early-maturing boys are often stronger and more popular but face greater risk of substance abuse and early sexual activity.', 'OpenStax Psychology 2e 9.3 early and late maturation'),
-    ('F418', 'PED', 'rule', 'Muscles are warmed up before they are stretched, because a warm muscle is safer to stretch than a cold one.', 'CDE PE Framework 2009 ch 2 standard 4; CDE PE standards PE-2.4.14'),
     ('F419', 'PED', 'role', 'In the movement framework, levels, pathways and directions are aspects of space, while weight (strong or light) and flow (free or bound) are aspects of effort.', 'CDE PE Framework 2009 ch 2, grade one movement framework'),
     ('F420', 'PED', 'rule', 'Impact force is reduced by increasing the duration of the impact, as when a jumper lands with bent knees.', 'CDE PE standards PE-6.2.2 biomechanics'),
 
@@ -489,7 +488,6 @@ TOPICS = {
     'F414': 'motor development and growth',
     'F416': 'motor development and growth',
     'F417': 'motor development and growth',
-    'F418': 'movement skills and fitness',
     'F419': 'movement skills and fitness',
     'F420': 'movement skills and fitness',
     'F501': 'cognitive and psychosocial theories',

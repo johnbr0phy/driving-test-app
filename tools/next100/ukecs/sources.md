@@ -380,7 +380,8 @@ its minimum. Searches this fix: 10. Pages read, all fetched 2026-12-12:
   https://www.hse.gov.uk/chemical-classification/labelling-packaging/hazard-symbols-hazard-pictograms.htm
   (page updated 2026-10-14). Gave: diamond with a red border and white background; oxidising =
   flame over circle; gas under pressure = gas cylinder; health hazard or hazardous to the ozone
-  layer = exclamation mark; serious health hazard = health hazard symbol. Facts F020 to F023.
+  layer = exclamation mark; serious health hazard = health hazard symbol. Facts F021, F023 (F020,
+  F022 cut in the last gate round).
 - HSE, "Health and safety law: what you need to know" leaflet, https://www.hse.gov.uk/PUBNS/lawleaflet.pdf
   (web version, 12/14). Gave the worker's duties in general terms only (follow training, take
   reasonable care, co-operate, tell someone about serious risk). Common sense; no fact taken.
@@ -430,3 +431,71 @@ its minimum. Searches this fix: 10. Pages read, all fetched 2026-12-12:
   (2024-10-30). Gave, beyond the first run: overhead power lines on wooden poles can be mistaken for
   telephone wires; equipment or tools that could reach beyond the safe clearance are not taken under
   the line. Facts F819, F820.
+
+## Last gate round and top-up (2026-12-12)
+
+Cut by the last gate round and removed from facts.py and TOPICS, nothing added for them: F020, F022
+(CLP pictograms), F024, F025 (pregnant workers), F026 to F031 (working time: out of scope), F317
+(hearing protection), F529 to F533 (gas welding, INDG297), F539 (hand position for compressions),
+F819, F820 (overhead lines). The working time, pregnant worker and INDG297 sources above are no
+longer used by any fact.
+
+Top-up: GEN, PPE, FIR and ELE were short, and the topic 'site fire safety' had no fact. Added only
+what check_facts needed plus two spare facts per short category or topic. Searches this round: 8.
+Pages read, all fetched 2026-12-12:
+
+- Health and Safety at Work etc. Act 1974, section 7 (legislation.gov.uk, latest revised),
+  https://www.legislation.gov.uk/ukpga/1974/37/section/7. Gave: every employee's duty of
+  reasonable care for themselves and other persons who may be affected by their acts or omissions;
+  duty to co-operate. Fact F040.
+- Health and Safety at Work etc. Act 1974, section 8, https://www.legislation.gov.uk/ukpga/1974/37/section/8.
+  Gave: no person shall intentionally or recklessly interfere with or misuse anything provided in
+  the interests of health, safety or welfare. Facts F041, F042.
+- Health and Safety at Work etc. Act 1974, section 20 (powers of inspectors),
+  https://legislation.gov.uk/ukpga/1974/37/section/20/data.html. Gave: entry at any reasonable time,
+  or at any time where a situation is or may be dangerous; direction that premises be left
+  undisturbed for as long as reasonably necessary; power to require any person able to give
+  relevant information to answer. Facts F044 to F046.
+- HSE Enforcement Guide, "Types of notice" (already listed above): prohibition notice not
+  suspended by appeal unless the tribunal directs. Fact F043.
+- The Health and Safety (Safety Signs and Signals) Regulations 1996, Schedule 1 (already listed
+  above): prohibition, escape and first-aid, and fire-fighting equipment sign shapes and colours;
+  red for stop, shutdown and emergency cut-out devices; two acoustic signals not used at once.
+  Facts F050 to F054.
+- HSE, "Using personal protective equipment (PPE) to control risks at work" (product safety and
+  supply), https://www.hse.gov.uk/ppe/product-safety-and-supply.htm (page updated 2026-02-04).
+  Gave: most new PPE placed on the GB market must be UKCA or CE marked, with a declaration of
+  conformity and instructions in English. Fact F318.
+- HSE, HSG53 (already listed above), appendix 4 and table 3: repeat fit test after weight loss or
+  gain, substantial dental work or facial changes in the seal area; clean shaven when fit tested;
+  spectacles with side arms break the seal of a full face mask; CE marking does not make RPE
+  automatically suitable. Facts F319, F320.
+- HSE, "Fit testing basics" (page updated 2025-04-08): nothing new beyond the first run.
+- HSE, "Guidance on RPE fit testing" landing page, https://hse.gov.uk/pubns/indg479.htm (INDG479
+  rev2, September 2026): scope only; the PDF was not returned by a search and was not opened.
+- HSE, "Construction: fire FAQs" (already listed above; date 2026-03-11 shown). Gave: the main
+  purpose of an extinguisher on site is to aid escape; no one sleeps in a building under
+  construction or refurbishment, as the rescue services would not assume occupancy or search;
+  on small low-risk sites the alarm may be raised by shouting, fixed call points and sounders on
+  high-risk or larger sites; extinguishers at identifiable fire points at each storey exit (siting,
+  not used). Facts F540, F541, F543.
+- HSE, "General fire safety" (construction, already listed above; date 2026-06-29 shown). Gave: on
+  a small site the pavement outside may be adequate as the assembly point. Fact F542.
+- HSE, "About dangerous substances", https://hse.gov.uk/fireandexplosion/about.htm (page updated
+  2025-05-23). Gave: a cloud of combustible dust can explode violently with a source of ignition;
+  flammable liquids have a flashpoint of 60 C or below (not used); a cylinder's uncontrolled
+  release can ignite or make it a missile (not used). Fact F544.
+- HSE, "Process fire risks" (construction), https://www.hse.gov.uk/Construction/safetytopics/processfire.htm
+  (date 2026-06-29 shown). Gave: bonfires should not normally be allowed on site; hot work needs
+  the area cleared of combustibles and a careful watch (no figure). Fact F545.
+- Avon Fire and Rescue Service, "Fire extinguishers" (already listed above): water for Class A
+  solids only; dry powder for Classes A, B and C. Facts F546, F547 (read in the fix run, not
+  fetched again this round).
+- HSE, "Electricity: overhead power lines" (construction, updated 2024-10-30) and "Overhead power
+  lines" (electricity information, updated 2025-04-16), both already listed above. Gave, beyond
+  earlier runs: lines assumed live unless proved otherwise by their owners; passageway under lines
+  safest crossing at right angles; plant access and operation directly supervised by a suitable
+  appointed person; contact can be lethal at voltages as low as 230 V. Neither page gives a
+  clearance distance or goalpost height. Facts F821 to F824.
+- GS6 (HSE, 4th edition): the only PDF copy returned by search (a council planning file) failed to
+  load again. GS6 barrier distances and goalpost heights are NOT used.

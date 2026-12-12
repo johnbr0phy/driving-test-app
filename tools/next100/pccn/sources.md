@@ -241,3 +241,104 @@ commercial question material are used, not even reworded.
 - AACN sample questions and practice exam items.
 - Cultural generalizations from OpenStax 2.2 (stereotypes, not facts).
 - Statistics (stroke risk after TIA, seizure rates after hemorrhage, pass rates).
+
+## Fact fix sources (fact gate replacements, 2026-12-12)
+
+- 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary
+  Syndromes, full guideline text (copy hosted by Hendrick Health), fetched 2026-12-12:
+  https://www.hendrickhealth.org/documents/content/2025-ACC-AHA-Guideline-for-Management-of-ACS.pdf
+  Gave: section 4.1 supplemental oxygen only with SpO2 under 90%, routine oxygen not recommended
+  at or above it; Table 6 nitroglycerin avoided in suspected RV infarction, SBP under 90 mm Hg or
+  a fall over 30 mm Hg below baseline, and within 12 h of avanafil, 24 h of sildenafil or
+  vardenafil, 48 h of tadalafil; also ECG within 10 minutes and hs-troponin repeat at 1 to 2 h
+  (not used).
+- TeamSTEPPS Pocket Guide: Team Strategies and Tools to Enhance Performance and Patient Safety,
+  AHA Team Training, February 2024 file, adapted from the DoD and AHRQ TeamSTEPPS curriculum,
+  fetched 2026-12-12:
+  https://www.aha.org/system/files/media/file/2024/04/TeamTraining_PocketGuide_Feb2024_022824.pdf
+  Gave: two-challenge rule (voice the concern at least twice, then supervisor or chain of
+  command); CUS order and stop the line; advocacy and assertion steps; SBAR; DESC script; I-PASS;
+  closed-loop communication (request, repeat-back, confirm, complete); brief, huddle, debrief;
+  handoff transfers authority and responsibility.
+- AACN Practice Alert, Facilitating Family Presence During Resuscitation and Invasive Procedures
+  Throughout the Life Span, published 2023-12-15, last reviewed 2026-09-16 (full alert behind
+  sign-in; visible text only), and AACN newsroom item of 2024-05-07, fetched 2026-12-12:
+  https://aacn.org/clinical-resources/practice-alerts/facilitating-family-presence-during-resuscitation-and-invasive-procedures-throughout-the-life-span
+  https://aacn.org/newsroom/practice-alert-supports-family-presence-policies
+  Gave: family presence is an option and the expected practice; designated family presence
+  facilitators.
+
+## Topic top-up sources (2026-12-12)
+
+- AHA Professional, "Top Things to Know: 2022 Guideline for the Management of Heart Failure",
+  updated April 1, 2022, fetched 2026-12-12:
+  https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/top-things-to-know
+  Gave: Stage A renamed "At Risk for HF", Stage B "Pre-HF"; improved LVEF means prior HFrEF now
+  over 40%.
+- Tomasoni D, Adamo M, Bozkurt B, et al. "Aiming at harmony. Comparing and contrasting
+  International HFrEF Guidelines", European Heart Journal Supplements 2022;24(Suppl L):L20-L28
+  (review comparing the 2021 ESC and 2022 ACC/AHA/HFSA guidelines; both give the same LVEF
+  bands), fetched 2026-12-12:
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC9762876
+  Gave: HFrEF LVEF 40% or less, HFmrEF 41 to 49%, HFpEF 50% or more; HFimpEF LVEF 40% or less
+  at baseline and over 40% at follow-up. MRA, ivabradine and hydralazine-nitrate criteria are
+  prescriber choices and not used.
+- Kittleson MM. "Heart failure with reduced ejection fraction: What's new in the 2022
+  guideline?" Cleveland Clinic Journal of Medicine 2023;90(4):215-220, fetched 2026-12-12:
+  https://www.ccjm.org/content/90/4/215
+  Gave: Stage C is when symptoms of HF develop. Its drug contraindications (ARNI with
+  angioedema, SGLT2 inhibitors, ivabradine) are prescriber choices and not used.
+- CDC, Summary of Recommendations, Guidelines for the Prevention of Intravascular
+  Catheter-Related Infections (2011), page last updated 2024-02-28, last reviewed 2026-12-04,
+  fetched 2026-12-12:
+  https://cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html
+  Gave: short-term CVC dressings every 2 days (gauze) or at least every 7 days (transparent);
+  continuous administration sets no more often than 96 hours, at least every 7 days; blood,
+  blood product and fat emulsion tubing within 24 hours; propofol tubing every 6 or 12 hours.
+  Also (not used): chlorhexidine over 0.5% with alcohol for skin prep, 2% chlorhexidine daily
+  wash, peripheral catheters not replaced more often than every 72 to 96 hours, avoid the
+  femoral vein.
+- ACS facts F230 and F231 come from the 2025 ACC/AHA ACS guideline full text already listed
+  under "Fact fix sources" (ECG within 10 minutes; hs-troponin repeat at 1 to 2 hours).
+
+## Could not be filled (top-up, 2026-12-12)
+
+- More blood gas and oxygen-titration facts (no SpO2 target in GOLD 2025 pocket guide or OpenStax
+  chapter 11), and more facilitation-of-learning and clinical-inquiry facts from an official free
+  source within the search cap; the topic plan was shifted inside RES and PRO instead.
+
+## Second top-up sources (PRO, 2026-12-12)
+
+- 42 CFR 482.13, Condition of participation: Patient's rights, 10-1-25 edition (govinfo),
+  fetched 2026-12-12:
+  https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec482-13.pdf
+  Gave: violent or self-destructive restraint or seclusion orders 4 hours for adults (2 hours
+  ages 9 to 17, 1 hour under 9), renewable to 24 hours total, then the physician or licensed
+  practitioner sees and assesses the patient; face-to-face within 1 hour by a physician, licensed
+  practitioner or trained RN; the trained RN consults the attending as soon as possible after;
+  no standing or PRN orders; simultaneous restraint and seclusion only with continual in-person
+  or video and audio monitoring. Not used: death reporting and the soft wrist-restraint internal
+  log (hospital duties), staff training content (employer duty), monitoring interval (hospital
+  policy), discontinue at the earliest possible time (the cautious step).
+- 45 CFR 92.201 (Section 1557, language assistance), eCFR, up to date as of 2026-07-20,
+  fetched 2026-12-12:
+  https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/subpart-C/section-92.201
+  Gave: an accompanying adult interprets only on the patient's private request with a qualified
+  interpreter present, the adult's agreement, documented; a minor child only as a temporary
+  measure in an emergency with no qualified interpreter immediately available; machine
+  translation of critical or technical text reviewed by a qualified human translator.
+- The Joint Commission, National Performance Goals, Hospital Program, effective January 2026
+  (report generated 2025-09-26; these replace the National Patient Safety Goals), fetched
+  2026-12-12:
+  https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82
+  Gave: room number or location never a patient identifier; site marked by the accountable
+  licensed practitioner (delegation only to a supervised trainee, APRN or PA); time-out
+  immediately before the procedure or incision confirming patient, site and procedure; suicide
+  screening with a validated tool for patients 12 and older treated mainly for behavioral
+  health. Not used: critical results and alarm requirements (hospital-defined timeframes and
+  policies), handoff wording.
+
+## Could not be filled (second top-up, 2026-12-12)
+
+- More bedside heart failure facts from a free official source within the search cap; the topic
+  plan was shifted inside CAR instead (heart failure min 4, dysrhythmias and conduction min 9).

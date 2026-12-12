@@ -1,0 +1,241 @@
+{
+  "id": "texescore",
+  "stateCode": "TEXESCORE",
+  "idBase": "auto",
+  "slug": "/texes-core-subjects",
+  "landingPath": "/texes-core-subjects-ec-6-practice-test",
+  "bankFile": "data/texes-core-subjects-questions.json",
+  "sourcesDir": "tools/next100/texescore",
+  "name": "TExES Core Subjects EC-6 Practice Test",
+  "shortName": "TExES Core Subjects EC-6",
+  "examLabel": "TExES Core Subjects EC-6 (391) exam",
+  "fullName": "TExES Core Subjects EC-6 (391), the Texas certification exam for early childhood to grade 6 teachers",
+  "questionIdPrefix": "TXCORE-",
+  "icon": "graduation",
+  "passPct": 80,
+  "blueprintComment": "TEA / Pearson TExES Core Subjects EC-6 (391) exam framework, Section 3 Overview and Exam Framework (tx.nesinc.com, page copyright 2020, fetched 2026-12-12): 210 selected-response questions, 5 hours, five subject exams: I ELAR 901 45 questions (21.5%), II Mathematics 902 40 (19%), III Social Studies 903 40 (19%), IV Science 904 45 (21.5%), V Fine Arts, Health and PE 905 40 (19%). Scaled to 50 by largest remainder (10.71, 9.52, 9.52, 10.71, 9.52; the third tied .52 goes to Mathematics, first in framework order): 11, 10, 9, 11, 9. TEA reports a scaled score and publishes no percentage; 80% is Tigertest's readiness line, as for texesppr. TEA lists 391 as last offered August 31, 2027.",
+  "categories": [
+    {
+      "key": "texescoreElar",
+      "label": "English Language Arts & Reading",
+      "perTest": 11,
+      "segment": "ELA"
+    },
+    {
+      "key": "texescoreMath",
+      "label": "Mathematics",
+      "perTest": 10,
+      "segment": "MTH"
+    },
+    {
+      "key": "texescoreSocial",
+      "label": "Social Studies",
+      "perTest": 9,
+      "segment": "SOC"
+    },
+    {
+      "key": "texescoreScience",
+      "label": "Science",
+      "perTest": 11,
+      "segment": "SCI"
+    },
+    {
+      "key": "texescoreArtsHealth",
+      "label": "Fine Arts, Health & PE",
+      "perTest": 9,
+      "segment": "FAH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "English Language Arts & Reading",
+      "categories": [
+        "texescoreElar"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "categories": [
+        "texescoreMath"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "categories": [
+        "texescoreSocial"
+      ]
+    },
+    {
+      "name": "Science",
+      "categories": [
+        "texescoreScience"
+      ]
+    },
+    {
+      "name": "Fine Arts, Health & PE",
+      "categories": [
+        "texescoreArtsHealth"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your TExES Core Subjects progress and track every question you miss",
+    "trainingSub": "Five sets that follow the five subject exams of the TExES Core Subjects EC-6 framework, from English language arts and reading to fine arts, health and PE. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the 391 exam's proportions, 80% readiness line",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with English Language Arts & Reading.",
+      "Master each subject, then test yourself.",
+      "Keep going. Every subject you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your TExES Core Subjects exam."
+    ],
+    "sourceLine": "Based on the TExES Core Subjects EC-6 (391) exam framework and the Texas Essential Knowledge and Skills. Original questions; not affiliated with TEA or Pearson."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 208,
+    "saturation": 55,
+    "lightness": 28,
+    "comment": "TExES Core Subjects EC-6 theme (US, Texas): deep schoolhouse blue"
+  },
+  "mascot": "texesppr",
+  "catalog": {
+    "blurb": "Practice for the TExES Core Subjects EC-6 (391) exam: English language arts and reading for grades 4 to 6, mathematics, Texas and US history and government, science, and fine arts, health and PE, weighted like the five subject exams of the 210-question test.",
+    "org": "Texas Education Agency · TExES Core Subjects EC-6 (391) exam framework",
+    "group": "US teacher certification exams",
+    "aliases": "texes core subjects ec-6 391 texes 391 core subjects ec 6 texes ec-6 generalist texas teacher certification elementary teacher exam texas 901 902 903 904 905 subject exams early childhood teacher test texas",
+    "searchCases": [
+      [
+        "texes core subjects",
+        "US"
+      ],
+      [
+        "texes 391",
+        "US"
+      ],
+      [
+        "texes ec-6",
+        "US"
+      ]
+    ],
+    "related": [
+      "texesppr",
+      "praxis5001"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the TExES Core Subjects EC-6 (391) exam: ELAR, math, social studies, science, and fine arts, health and PE, in the framework's proportions."
+  },
+  "facts": {
+    "answer": "TExES Core Subjects EC-6 (391) is the Texas Education Agency's content exam for teachers of early childhood to grade 6. It has 210 selected-response questions in five subject exams (English language arts and reading, mathematics, social studies, science, and fine arts, health and physical education), taken by computer in a 5-hour appointment. TEA lists it as last offered on August 31, 2027.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "210 selected response"
+      },
+      {
+        "label": "Time",
+        "value": "5 hours"
+      },
+      {
+        "label": "Subject exams",
+        "value": "5 (codes 901 to 905)"
+      },
+      {
+        "label": "Last offered",
+        "value": "August 31, 2027"
+      }
+    ],
+    "basedOn": "the TEA and Pearson TExES Core Subjects EC-6 (391) exam framework and TEA's educator testing page, checked December 2026",
+    "source": {
+      "name": "TExES Core Subjects EC-6 (391): Overview and Exam Framework",
+      "url": "https://tx.nesinc.com/Content/StudyGuide/TX_SG_obj_391.htm"
+    }
+  },
+  "landing": {
+    "title": "Free TExES Core Subjects EC-6 Practice Test 2026 - 391 Exam Prep",
+    "metaDescription": "TExES Core Subjects EC-6 (391) practice: 200 original questions on ELAR, math, social studies, science, and fine arts, health and PE. Start free.",
+    "description": "Practice for the TExES Core Subjects EC-6 (391) exam, the Texas certification test for early childhood to grade 6 teachers: 200 original questions across the five subject exams of the TEA framework, from English language arts and reading for grades 4 to 6, mathematics and social studies to science and fine arts, health and physical education. Four 50-question tests in the real exam's proportions with an explanation on every question.",
+    "keywords": "TExES Core Subjects EC-6 practice test, TExES 391 practice exam, TExES core subjects questions, Texas EC-6 teacher certification test, TExES 901 902 903 904 905, Texas elementary teacher exam 2026",
+    "currency": "USD",
+    "subtitle": "200 TExES Core Subjects EC-6 questions across all five subject exams. Free to start, no account needed.",
+    "featureList": [
+      "200 TExES Core Subjects EC-6 practice questions",
+      "4 practice tests of 50 questions with an 80% readiness line",
+      "Tests weighted like the five 391 subject exams",
+      "5 training sets, one per subject exam",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets, one for each subject exam, from English Language Arts & Reading to Fine Arts, Health & PE. Master a subject, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the 391 framework, mixing all five subject exams, with an explanation of the right answer on every question and an 80% readiness line.",
+    "blueprintHeading": "Built on the TExES Core Subjects EC-6 Framework",
+    "blueprintIntro": "TEA's framework for the 391 exam splits its 210 questions across five subject exams, and the practice tests here keep that split in 50 questions. English language arts and reading and science carry the most questions, with mathematics, social studies, and fine arts, health and PE close behind.",
+    "contentAreas": [
+      {
+        "name": "I. English Language Arts and Reading (901)",
+        "weight": "45 questions, 21.5%"
+      },
+      {
+        "name": "II. Mathematics (902)",
+        "weight": "40 questions, 19%"
+      },
+      {
+        "name": "III. Social Studies (903)",
+        "weight": "40 questions, 19%"
+      },
+      {
+        "name": "IV. Science (904)",
+        "weight": "45 questions, 21.5%"
+      },
+      {
+        "name": "V. Fine Arts, Health and Physical Education (905)",
+        "weight": "40 questions, 19%"
+      }
+    ],
+    "studyHeading": "How to Pass the TExES Core Subjects EC-6 Exam",
+    "studyTips": [
+      {
+        "title": "Plan for five timed subject exams",
+        "body": "Each subject exam has its own time limit, from 1 hour 10 minutes for ELAR and mathematics to 35 minutes for fine arts, health and PE. Practise working at each subject's pace so no section runs out of time."
+      },
+      {
+        "title": "Know the TEKS behind each subject",
+        "body": "The framework is written around the Texas Essential Knowledge and Skills. Learn what students are expected to do at each grade, such as the syllable types in grade 4 reading or the elements of art and principles of design, because questions ask how to teach and check that content."
+      },
+      {
+        "title": "Learn Texas as well as US content",
+        "body": "Social studies covers Texas history and government beside US history and the Constitution. Know the order of events in 1836, the leaders of the Republic of Texas, and how the Texas Legislature and the US Congress are built."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by subject. Aim for 80% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest subject exam."
+      }
+    ],
+    "faqHeading": "TExES Core Subjects EC-6 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the TExES Core Subjects EC-6 (391) exam?",
+        "a": "The framework gives 210 selected-response questions in a 5-hour appointment, split across five subject exams: English Language Arts and Reading (901) 45 questions, Mathematics (902) 40, Social Studies (903) 40, Science (904) 45, and Fine Arts, Health and Physical Education (905) 40. Some questions are unscored, and each subject exam is timed on its own."
+      },
+      {
+        "q": "Is the TExES Core Subjects EC-6 (391) exam being replaced?",
+        "a": "Yes. TEA lists the 391 exam as last offered on August 31, 2027, and usable for certification until September 1, 2028. TEA plans new Core EC-6 exams, with subject tests numbered 811 to 815, no earlier than September 2027. Check TEA's educator testing page before you register."
+      },
+      {
+        "q": "What happens if I fail one subject exam?",
+        "a": "The framework says you can retake a single subject exam if you passed all the others. If you failed two or more, you retake the full exam. Each attempt, whole exam or single subject, counts as an attempt."
+      },
+      {
+        "q": "Does the ELAR subject exam cover early reading and phonics?",
+        "a": "The 391 ELAR subject exam (901) is written for grades 4 to 6. The ELAR questions here cover word analysis and vocabulary, fluency and comprehension, genres and author's craft, the writing process and grammar conventions, the research process, and literacy assessment. Early reading for younger grades is tested separately, so check which other exams your certificate requires."
+      },
+      {
+        "q": "Are these the real TExES questions?",
+        "a": "No. Every question here is written by Tigertest from the published 391 framework and public sources such as the TEKS, the US and Texas constitutions and federal science and health pages, so it covers the same content without copying the exam. Tigertest is not affiliated with TEA or Pearson."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your EC-6 Certificate?",
+    "ctaText": "Start for free. No account required. 200 questions across all five subject exams."
+  }
+}

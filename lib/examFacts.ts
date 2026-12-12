@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  texescore: {
+    answer:
+      "TExES Core Subjects EC-6 (391) is the Texas Education Agency's content exam for teachers of early childhood to grade 6. It has 210 selected-response questions in five subject exams (English language arts and reading, mathematics, social studies, science, and fine arts, health and physical education), taken by computer in a 5-hour appointment. TEA lists it as last offered on August 31, 2027.",
+    rows: [
+      { label: "Questions", value: "210 selected response" },
+      { label: "Time", value: "5 hours" },
+      { label: "Subject exams", value: "5 (codes 901 to 905)" },
+      { label: "Last offered", value: "August 31, 2027" },
+    ],
+    basedOn: "the TEA and Pearson TExES Core Subjects EC-6 (391) exam framework and TEA's educator testing page, checked December 2026",
+    source: { name: "TExES Core Subjects EC-6 (391): Overview and Exam Framework", url: "https://tx.nesinc.com/Content/StudyGuide/TX_SG_obj_391.htm" },
+  },
   pmhnp: {
     answer:
       "The PMHNP-BC exam is ANCC's board certification exam for psychiatric-mental health nurse practitioners across the lifespan. It has 175 multiple-choice questions, 150 scored and 25 unscored pretest questions, with 3.5 hours to answer them. ANCC reports a scaled score, and 350 out of 500 is needed to pass.",

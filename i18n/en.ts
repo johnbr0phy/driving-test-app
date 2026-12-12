@@ -240,6 +240,11 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    texescoreElar: "English Language Arts & Reading",
+    texescoreMath: "Mathematics",
+    texescoreSocial: "Social Studies",
+    texescoreScience: "Science",
+    texescoreArtsHealth: "Fine Arts, Health & PE",
     pmhnpNeuro: "Neurobiology & Physical Assessment",
     pmhnpPharm: "Pharmacology & Psychogenomics",
     pmhnpScreen: "Assessment, Screening & Risk",

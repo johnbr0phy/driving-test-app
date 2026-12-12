@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["texes core subjects", "US", "texescore"],
+  ["texes 391", "US", "texescore"],
+  ["texes ec-6", "US", "texescore"],
   ["pmhnp", "US", "pmhnp"],
   ["pmhnp-bc", "US", "pmhnp"],
   ["psychiatric nurse practitioner exam", "US", "pmhnp"],

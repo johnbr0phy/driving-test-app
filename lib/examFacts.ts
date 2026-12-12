@@ -94,6 +94,60 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the AWS DEA-C01 exam guide (version 1.2, November 2026) and the AWS certification page, checked December 2026",
     source: { name: "AWS: AWS Certified Data Engineer - Associate", url: "https://aws.amazon.com/certification/certified-data-engineer-associate" },
   },
+  issacpt: {
+    answer:
+      "The ISSA Certified Personal Trainer certification is earned by passing ISSA's own course final exam, an online, open-book exam with no time limit that is not proctored. You need at least 70% to pass, written sections are graded in 3 to 5 business days, and failed portions can be resubmitted. It is a different test from the NCCA-accredited NCCPT exam, which is proctored and closed book.",
+    rows: [
+      { label: "Format", value: "Online, open book, not proctored" },
+      { label: "Time limit", value: "None" },
+      { label: "Passing score", value: "70% minimum" },
+      { label: "Question types", value: "Multiple choice and written sections" },
+      { label: "Also required", value: "Course quizzes and current CPR/AED" },
+    ],
+    basedOn: "the ISSA FAQ, ISSA accreditation and course pages, checked December 2026",
+    source: { name: "ISSA: Top 10 Frequently Asked Questions", url: "https://www.issaonline.com/pages/faqs" },
+  },
+  terraform: {
+    answer:
+      "The HashiCorp Certified: Terraform Associate (004) exam is a one-hour, online proctored multiple-choice exam for cloud engineers who use Terraform. It tests Terraform 1.12 and includes HCP Terraform content. HashiCorp shows pass or fail at the end of the exam but does not publish a passing score or share your percentage. The certification is valid for 2 years.",
+    rows: [
+      { label: "Format", value: "Multiple choice, online proctored" },
+      { label: "Time", value: "1 hour" },
+      { label: "Version tested", value: "Terraform 1.12, plus HCP Terraform" },
+      { label: "Passing score", value: "Not published; pass or fail shown at once" },
+      { label: "Valid for", value: "2 years" },
+    ],
+    basedOn: "the HashiCorp Terraform Associate (004) exam page, exam content list and certification FAQ, checked December 2026",
+    source: { name: "HashiCorp: Terraform Associate certification", url: "https://developer.hashicorp.com/certifications/terraform-associate" },
+  },
+  databricksde: {
+    answer:
+      "The Databricks Certified Data Engineer Associate exam tests whether you can ingest, transform, orchestrate, deploy, tune and govern data workloads on the Databricks Data Intelligence Platform. It has 45 scored multiple-choice questions plus up to 10 unscored ones in 90 minutes. Databricks does not publish a passing score. The certification is valid for 2 years.",
+    rows: [
+      { label: "Questions", value: "45 scored multiple choice, plus up to 10 unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Passing score", value: "Not published by Databricks" },
+      { label: "Delivery", value: "Online proctored or at a test center" },
+      { label: "Languages", value: "English, Japanese, Brazilian Portuguese, Korean" },
+      { label: "Valid for", value: "2 years" },
+    ],
+    basedOn: "the Databricks Certified Data Engineer Associate exam guide (August 2026) and the Databricks certification page, checked December 2026",
+    source: { name: "Databricks: Data Engineer Associate certification", url: "https://www.databricks.com/learn/certification/data-engineer-associate" },
+  },
+  awsmla: {
+    answer:
+      "The AWS Certified Machine Learning Engineer - Associate exam now runs as MLA-C02, which replaced MLA-C01 in English after September 28, 2026. The exam guide gives 50 scored and 15 unscored multiple-choice and multiple-response questions, scored from 100 to 1,000 with 720 needed to pass. During the MLA-C02 beta the exam has 85 questions in 170 minutes.",
+    rows: [
+      { label: "Exam code", value: "MLA-C02 (MLA-C01 ended in English on Sept 28, 2026)" },
+      { label: "Questions", value: "50 scored and 15 unscored; the beta has 85 in 170 minutes" },
+      { label: "Question types", value: "Multiple choice and multiple response" },
+      { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctored" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS MLA-C02 exam guide and the AWS certification page, checked December 2026",
+    source: { name: "AWS: AWS Certified Machine Learning Engineer - Associate", url: "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/" },
+  },
   auhr: {
     answer:
       "The NSW Heavy Vehicle Knowledge Test is a computer based test of 45 questions on road rules and road safety for heavy vehicle drivers. One rigid test covers the light, medium and heavy rigid classes (LR, MR and HR), and a separate test covers the combination classes. It is set from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide.",

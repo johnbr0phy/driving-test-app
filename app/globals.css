@@ -9651,6 +9651,62 @@
     --brand-gradient-to: 270 40% 96%;
   }
 
+  /* AWS Machine Learning Engineer Associate theme (global): deep violet */
+  [data-theme="awsmla"] {
+    --brand: 280 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 280 40% 96%;
+    --brand-hover: 280 55% 6%;
+    --brand-dark: 280 55% 5%;
+    --brand-darker: 280 50% 4%;
+    --brand-muted: 280 30% 68%;
+    --brand-border: 280 30% 80%;
+    --brand-border-light: 280 25% 90%;
+    --brand-gradient-to: 270 40% 96%;
+  }
+
+  /* Databricks Data Engineer Associate theme (global): deep ember */
+  [data-theme="databricksde"] {
+    --brand: 16 85% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 16 40% 96%;
+    --brand-hover: 16 85% 5%;
+    --brand-dark: 16 85% 5%;
+    --brand-darker: 16 80% 4%;
+    --brand-muted: 16 30% 68%;
+    --brand-border: 16 30% 80%;
+    --brand-border-light: 16 25% 90%;
+    --brand-gradient-to: 6 40% 96%;
+  }
+
+  /* Terraform Associate theme (global): deep violet */
+  [data-theme="terraform"] {
+    --brand: 282 90% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 282 40% 96%;
+    --brand-hover: 282 90% 6%;
+    --brand-dark: 282 90% 5%;
+    --brand-darker: 282 85% 4%;
+    --brand-muted: 282 30% 68%;
+    --brand-border: 282 30% 80%;
+    --brand-border-light: 282 25% 90%;
+    --brand-gradient-to: 272 40% 96%;
+  }
+
+  /* ISSA CPT theme (US): deep slate indigo */
+  [data-theme="issacpt"] {
+    --brand: 246 30% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 246 40% 96%;
+    --brand-hover: 246 30% 10%;
+    --brand-dark: 246 30% 8%;
+    --brand-darker: 246 25% 5%;
+    --brand-muted: 246 30% 68%;
+    --brand-border: 246 30% 80%;
+    --brand-border-light: 246 25% 90%;
+    --brand-gradient-to: 236 40% 96%;
+  }
+
   /* CLEP College Algebra theme (US): deep graph-paper indigo */
   [data-theme="clepalg"] {
     --brand: 261 70% 48%;
@@ -9879,6 +9935,54 @@
     --brand-muted: 256 30% 45%;
     --brand-dark: 256 40% 69%;
     --brand-darker: 256 35% 79%;
+  }
+
+  .dark [data-theme="issacpt"] {
+    --brand: 246 30% 50%;
+    --brand-hover: 246 30% 42%;
+    --brand-light: 246 40% 13%;
+    --brand-gradient-to: 236 40% 11%;
+    --brand-border-light: 246 25% 24%;
+    --brand-border: 246 30% 34%;
+    --brand-muted: 246 30% 45%;
+    --brand-dark: 246 30% 65%;
+    --brand-darker: 246 25% 78%;
+  }
+
+  .dark [data-theme="terraform"] {
+    --brand: 282 90% 50%;
+    --brand-hover: 282 90% 42%;
+    --brand-light: 282 40% 13%;
+    --brand-gradient-to: 272 40% 11%;
+    --brand-border-light: 282 25% 24%;
+    --brand-border: 282 30% 34%;
+    --brand-muted: 282 30% 45%;
+    --brand-dark: 282 90% 65%;
+    --brand-darker: 282 85% 78%;
+  }
+
+  .dark [data-theme="databricksde"] {
+    --brand: 16 85% 44.3%;
+    --brand-hover: 16 85% 36.3%;
+    --brand-light: 16 40% 13%;
+    --brand-gradient-to: 6 40% 11%;
+    --brand-border-light: 16 25% 24%;
+    --brand-border: 16 30% 34%;
+    --brand-muted: 16 30% 45%;
+    --brand-dark: 16 85% 65%;
+    --brand-darker: 16 80% 78%;
+  }
+
+  .dark [data-theme="awsmla"] {
+    --brand: 280 55% 50%;
+    --brand-hover: 280 55% 42%;
+    --brand-light: 280 40% 13%;
+    --brand-gradient-to: 270 40% 11%;
+    --brand-border-light: 280 25% 24%;
+    --brand-border: 280 30% 34%;
+    --brand-muted: 280 30% 45%;
+    --brand-dark: 280 55% 65%;
+    --brand-darker: 280 50% 78%;
   }
 
   .dark [data-theme="auhr"] {

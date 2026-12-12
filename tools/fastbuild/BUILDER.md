@@ -53,7 +53,9 @@ need no replacements. A category with a pool of 12 or fewer gets as many facts a
 (Dec 7 2026, coa: deferred one short). The 75% holds in every category, not only on the whole
 sheet: the gate cuts unevenly, and a `perTest` change can move a question only into a category
 that has spare facts. A sheet at its minimum in every category cannot be rebalanced, so one
-category one fact short defers the exam (Dec 12 2026, careco). Definitions are at most 30%: test what people do, not
+category one fact short defers the exam (Dec 12 2026, careco). For a worker's card (flagger, operator), take facts from the
+worker's own manual first. A design manual for planners gives figures the worker never uses, and the
+gate cuts them (Dec 12 2026, flagger: 101 of 161 facts cut). Definitions are at most 30%: test what people do, not
 what words mean. Mix the types.
 
 **The level test.** Every fact must pass all five, or it is not on the sheet:
@@ -226,6 +228,9 @@ then three wrong options of the same shape and length.
   no additional options") (Dec 12 2026, awsdea OPS-044: two blind readers recalled the opposite
   default). A word that everyday speech uses loosely (homonym for homophone) appears in the fact
   and the stem in its strict sense only (Dec 12 2026, parapro RIN-019).
+  When the source gives a figure for one group only (novice, intermediate or advanced lifters;
+  adults; one exam version), name that group in the stem and the fact. Otherwise an option meant
+  as wrong is right for another group (Dec 12 2026, issacpt: ACSM 2009 rest and lifting speed).
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
   step at the wrong time. No strawmen, no "All/None of the above", no "Both A and B".
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,

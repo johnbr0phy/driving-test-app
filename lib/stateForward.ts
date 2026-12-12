@@ -1,12 +1,13 @@
 import type { Language } from "@/i18n";
 import { ExamConfig, examLanguages, examSetBase, examTestIds } from "@/lib/exams";
 
-// When a family's dashboard (/cna, /real-estate...) sends someone on to their
+// When a family's dashboard (/cna, /security-guard, /real-estate...) sends someone on to their
 // state's version. A state version keeps its own progress, so forwarding
 // someone who has been studying the national exam would hide that work behind
 // an empty dashboard. This matters most when a family gains its first states
-// (CNA, Dec 2026): people already studying the national exam stay where their
-// work is, and the dashboard links to their state's version instead.
+// (CNA, Dec 2026; security guard, Dec 2026): people
+// already studying the national exam stay where their work is, and the
+// dashboard links to their state's version instead.
 
 /** The parts of the store that hold someone's work on an exam. */
 export interface ExamWork {

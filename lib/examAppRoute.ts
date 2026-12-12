@@ -1,6 +1,7 @@
 import { EXAMS, EXAM_VARIANTS, ExamConfig } from "@/lib/exams";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 import type { ExamV2Config } from "@/lib/v2/types";
+import { STATE_FAMILIES } from "@/lib/stateFamilies";
 
 // The shared exam app routes serve every v1 and v2 exam: app/[slug]/test/[id],
 // app/[slug]/test/[id]/results and app/[slug]/practice/[n] since Nov 2026 (about
@@ -25,9 +26,13 @@ export function examForAppSlug(slug: string): ExamAppRoute | undefined {
 /**
  * Families with state versions (real estate, insurance, notary) keep their own
  * app/<slug>/ folder: its [state] route would catch /<slug>/dashboard before
- * the shared app/[slug]/dashboard could.
+ * the shared app/[slug]/dashboard could. A family in lib/stateFamilies.ts keeps
+ * its folder before its first state row lands (security guard, Dec 2026).
  */
-export const STATE_FAMILY_IDS: ReadonlySet<string> = new Set(EXAM_VARIANTS.flatMap((v) => (v.variantOf ? [v.variantOf as string] : [])));
+export const STATE_FAMILY_IDS: ReadonlySet<string> = new Set([
+  ...STATE_FAMILIES,
+  ...EXAM_VARIANTS.flatMap((v) => (v.variantOf ? [v.variantOf as string] : [])),
+]);
 
 /** Slugs (without the slash) whose bare /<slug> app/[slug]/page.tsx redirects to /<slug>/dashboard. */
 export function examRedirectSlugs(): string[] {

@@ -77,6 +77,16 @@ export const STATE_FAMILY_REGISTRY = [
     terms: { exam: "CNA exam", title: "CNA Practice Test", licence: "nurse aide certification" },
     searchPattern: /\bcna\b|\bnurs(e|ing) (aide|assistant)s?\b/,
   },
+  {
+    // The unarmed guard card exam. Armed guard searches keep their own exam (armedguard).
+    id: "security",
+    stateOnly: false,
+    bankStem: "security-guard",
+    bankModule: "securityStates",
+    bankLabel: "security guard",
+    terms: { exam: "security guard exam", title: "Security Guard Practice Test", licence: "security guard license" },
+    searchPattern: /(?<!\barmed )\bsecurity (guard|officer)s?\b|\bguard cards?\b/,
+  },
 ] as const satisfies readonly StateFamilyEntry[];
 
 export type StateFamily = (typeof STATE_FAMILY_REGISTRY)[number]["id"];

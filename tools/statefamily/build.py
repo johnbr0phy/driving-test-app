@@ -35,6 +35,7 @@ FAMILIES = {
     # Notary CA and NY are state-only banks built by tools/fastbuild/build_bank.py
     # (tools/next100/canotary, nynotary); every other notary state is built here.
     "notary": {"folder": "notary", "stem": "notary", "label": "notary"},
+    "security": {"folder": "security", "stem": "security-guard", "label": "security guard"},
 }
 
 

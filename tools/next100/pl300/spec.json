@@ -1,0 +1,250 @@
+{
+ "id": "pl300",
+ "stateCode": "PL300",
+ "idBase": "auto",
+ "slug": "/pl-300",
+ "landingPath": "/pl-300-practice-test",
+ "bankFile": "data/pl-300-questions.json",
+ "sourcesDir": "tools/next100/pl300",
+ "name": "PL-300 Power BI Data Analyst Practice Test",
+ "shortName": "PL-300",
+ "examLabel": "Microsoft PL-300 exam",
+ "fullName": "Microsoft Exam PL-300: Microsoft Power BI Data Analyst (Microsoft Certified: Power BI Data Analyst Associate)",
+ "questionIdPrefix": "PL300-",
+ "icon": "cpu",
+ "passPct": 70,
+ "blueprintComment": "Microsoft study guide for Exam PL-300 (learn.microsoft.com, skills measured as of April 20, 2026, page last updated 2026-10-30, no retirement or beta notice; checked 2026-12-12): 100 minutes, 700 or greater to pass (shown as 70%). Domains: Prepare the data 25-30%; Model the data 25-30%; Visualize and analyze the data 25-30%; Manage and secure Power BI 15-20%. Midpoints 27.5, 27.5, 27.5, 17.5 scaled to 50 give 13.75, 13.75, 13.75, 8.75; floors 13, 13, 13, 8 and the three spare seats (equal remainders) go to the first three domains in outline order: 14, 14, 14, 8. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets: prepare 14 = get, connect, profile and clean 6 (7 bullets) + transform and load 8 (10); model 14 = model design and performance 7 (8 bullets) + DAX 7 (8); visualize 14 = reports and patterns 8 (17 bullets) + usability and storytelling 6 (13); manage and secure 8 as one category.",
+ "categories": [
+  {
+   "key": "pl300Prepare",
+   "label": "Get, Profile & Clean Data",
+   "perTest": 6,
+   "segment": "GET"
+  },
+  {
+   "key": "pl300Transform",
+   "label": "Transform & Load Data",
+   "perTest": 8,
+   "segment": "TRN"
+  },
+  {
+   "key": "pl300Model",
+   "label": "Data Model Design & Performance",
+   "perTest": 7,
+   "segment": "MOD"
+  },
+  {
+   "key": "pl300Dax",
+   "label": "DAX Calculations",
+   "perTest": 7,
+   "segment": "DAX"
+  },
+  {
+   "key": "pl300Reports",
+   "label": "Reports, Visuals & Analysis",
+   "perTest": 8,
+   "segment": "RPT"
+  },
+  {
+   "key": "pl300Storytelling",
+   "label": "Report Usability & Storytelling",
+   "perTest": 6,
+   "segment": "USE"
+  },
+  {
+   "key": "pl300Manage",
+   "label": "Workspaces, Refresh & Security",
+   "perTest": 8,
+   "segment": "MNG"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Prepare the Data",
+   "categories": [
+    "pl300Prepare",
+    "pl300Transform"
+   ]
+  },
+  {
+   "name": "Model the Data & DAX",
+   "categories": [
+    "pl300Model",
+    "pl300Dax"
+   ]
+  },
+  {
+   "name": "Reports & Storytelling",
+   "categories": [
+    "pl300Reports",
+    "pl300Storytelling"
+   ]
+  },
+  {
+   "name": "Manage & Secure Power BI",
+   "categories": [
+    "pl300Manage"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your PL-300 progress and track every question you miss",
+  "trainingSub": "Four sets that follow the four skill areas of the PL-300 study guide, from Power Query, storage modes and query folding to relationships, DAX, report design, AI visuals, workspaces, refresh and row-level security. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions in the PL-300 skill weights, 70% to pass",
+  "heroSubs": [
+   "Four training sets, four practice tests. Start with Prepare the Data.",
+   "Master each skill area, then test yourself.",
+   "Keep going. Every skill area you master shows up on the tests.",
+   "Review your mistakes, then retake any test you haven't passed.",
+   "All done. Book your PL-300 exam."
+  ],
+  "sourceLine": "Based on the Microsoft PL-300 study guide and Microsoft Learn documentation. Original questions; Power BI features and limits change, so check the current docs."
+ },
+ "region": "GLOBAL",
+ "nonDriving": true,
+ "theme": {
+  "hue": 44,
+  "saturation": 80,
+  "lightness": 14,
+  "comment": "PL-300 Power BI Data Analyst theme (global): deep report gold"
+ },
+ "mascot": "aws",
+ "catalog": {
+  "blurb": "Practice for Microsoft Exam PL-300 (Power BI Data Analyst Associate): Power Query profiling, cleaning and shaping, storage modes and query folding, star schema relationships and date tables, DAX with CALCULATE, time intelligence, calculation groups and visual calculations, report design, bookmarks, drillthrough and AI visuals, and workspaces, apps, refresh, gateways and row-level security, weighted like the four skill areas.",
+  "org": "Microsoft · PL-300 study guide",
+  "group": "IT certifications",
+  "aliases": "pl-300 pl 300 pl300 power bi data analyst power bi data analyst associate microsoft power bi power bi exam power bi practice test da-100 da 100 power bi desktop exam power query exam dax exam",
+  "searchCases": [
+   [
+    "pl-300",
+    "GLOBAL"
+   ],
+   [
+    "power bi data analyst",
+    "US"
+   ],
+   [
+    "power bi exam",
+    "GLOBAL"
+   ]
+  ],
+  "related": [
+   "dp900",
+   "pl900",
+   "dataplus"
+  ]
+ },
+ "shareCard": {
+  "description": "Original PL-300 practice questions on Power Query, storage modes, relationships, DAX, report design, AI visuals, workspaces, refresh and row-level security, weighted like the four skill areas."
+ },
+ "teacherLed": "a Power BI training program",
+ "facts": {
+  "answer": "Microsoft Exam PL-300, Microsoft Power BI Data Analyst, earns the Microsoft Certified: Power BI Data Analyst Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers preparing data with Power Query, modeling data and writing DAX, building and analyzing reports, and managing and securing Power BI. Microsoft does not publish a fixed question count.",
+  "rows": [
+   {
+    "label": "Time",
+    "value": "100 minutes"
+   },
+   {
+    "label": "Passing score",
+    "value": "700 or greater"
+   },
+   {
+    "label": "Retakes",
+    "value": "First after 24 hours, then 14 days apart"
+   },
+   {
+    "label": "Renewal",
+    "value": "Every 12 months by a free online assessment"
+   }
+  ],
+  "basedOn": "the Microsoft PL-300 study guide (skills measured as of April 20, 2026), the certification page and the Microsoft exam retake policy, checked December 2026",
+  "source": {
+   "name": "Microsoft Learn: Study guide for Exam PL-300",
+   "url": "https://learn.microsoft.com/en-us/certifications/resources/study-guides/PL-300"
+  }
+ },
+ "landing": {
+  "title": "Free PL-300 Practice Test 2026 - Power BI Data Analyst Exam Prep",
+  "metaDescription": "PL-300 Power BI Data Analyst practice: 200 original questions on Power Query, data modeling, DAX, reports, AI visuals, workspaces and RLS. Start free.",
+  "description": "Practice for Microsoft Exam PL-300, Microsoft Power BI Data Analyst, for the Power BI Data Analyst Associate certification: 200 original questions across the four skill areas of the study guide, from storage modes, privacy levels, data profiling, merges, appends, unpivoting and query folding to relationships, role-playing dimensions, date tables, Performance Analyzer, CALCULATE, time intelligence, calculation groups and visual calculations, then themes, conditional formatting, bookmarks, drillthrough, sync slicers, accessibility, key influencers and anomaly detection, and workspace roles, apps, scheduled refresh, gateways and row-level security. Four 50-question tests in the exam's skill weights with a 70% pass line and an explanation on every question.",
+  "keywords": "PL-300 practice test, PL-300 practice exam, Power BI Data Analyst practice questions, Power BI certification exam questions, Microsoft Power BI Data Analyst Associate, Power BI exam 2026, DAX practice questions, Power Query exam questions",
+  "currency": "USD",
+  "subtitle": "200 PL-300 questions in the exam's four skill weights. Free to start, no account needed.",
+  "featureList": [
+   "200 PL-300 Power BI Data Analyst practice questions",
+   "4 practice tests of 50 questions with a 70% pass line",
+   "Tests weighted like the four PL-300 skill areas",
+   "4 training sets by skill area",
+   "Instant feedback with explanations"
+  ],
+  "howTrain": "Four training sets by skill area, from Prepare the Data to Manage & Secure Power BI. Master a skill area, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests weighted like the PL-300 study guide, with a 70% pass line to match the real 700 out of 1,000, and an explanation of the right answer on every question.",
+  "blueprintHeading": "Built on the PL-300 Study Guide",
+  "blueprintIntro": "Microsoft publishes a weight range for each of the four skill areas in the PL-300 study guide, and the practice tests here keep that split in 50 questions. Preparing, modeling and visualizing data carry the same weight, with managing and securing Power BI a little smaller.",
+  "contentAreas": [
+   {
+    "name": "Prepare the data",
+    "weight": "25-30%"
+   },
+   {
+    "name": "Model the data",
+    "weight": "25-30%"
+   },
+   {
+    "name": "Visualize and analyze the data",
+    "weight": "25-30%"
+   },
+   {
+    "name": "Manage and secure Power BI",
+    "weight": "15-20%"
+   }
+  ],
+  "studyHeading": "How to Pass the PL-300 Exam",
+  "studyTips": [
+   {
+    "title": "Practise in Power BI Desktop, not just on paper",
+    "body": "Most questions describe a task and ask which feature or step does it. Build a small model yourself: connect to two sources, profile and clean the columns, merge and append queries, unpivot a wide table, and watch which steps break query folding."
+   },
+   {
+    "title": "Get the model right before the DAX",
+    "body": "Know which side of a relationship is the one side, when a relationship is limited, how role-playing dimensions work and what a date table needs before it can be marked. Many DAX questions are really model questions."
+   },
+   {
+    "title": "Learn how CALCULATE changes filters",
+    "body": "Be sure how a CALCULATE filter replaces an existing one, what REMOVEFILTERS, ALLEXCEPT, ALLSELECTED and KEEPFILTERS do, and how time intelligence and calculation groups build on them. Then compare measures with calculated columns and visual calculations."
+   },
+   {
+    "title": "Fix your misses, then retest",
+    "body": "Tigertest tracks your accuracy by skill area. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest area."
+   }
+  ],
+  "faqHeading": "PL-300 Power BI Data Analyst Exam Frequently Asked Questions",
+  "faqs": [
+   {
+    "q": "What is the passing score for the PL-300 exam?",
+    "a": "Microsoft's study guide says a score of 700 or greater is required to pass. The certification page gives 100 minutes for the exam, and you can ask for 30 more minutes if the exam is not offered in your preferred language. The practice tests here use 70% as the pass line to match. Microsoft does not publish the number of questions."
+   },
+   {
+    "q": "What does the PL-300 exam cover?",
+    "a": "The study guide has four skill areas: prepare the data (25 to 30%), model the data (25 to 30%), visualize and analyze the data (25 to 30%), and manage and secure Power BI (15 to 20%). Microsoft expects candidates to be proficient with Power Query and DAX, and to build reports that let others do self-service analytics."
+   },
+   {
+    "q": "How often can I retake PL-300?",
+    "a": "Under Microsoft's retake policy you wait 24 hours after a first failed attempt and 14 days between later attempts, with no more than five attempts in 12 months. Check the policy page before you book, because Microsoft can change it."
+   },
+   {
+    "q": "Does the Power BI Data Analyst certification expire?",
+    "a": "Yes. Microsoft associate certifications expire after 12 months. You renew by passing a free online assessment on Microsoft Learn."
+   },
+   {
+    "q": "Are these the real Microsoft exam questions?",
+    "a": "No. Every question here is written by Tigertest from the public PL-300 study guide and Microsoft Learn documentation, so it covers the same skills without copying the exam or Microsoft's practice assessment. Tigertest is not affiliated with Microsoft. Power BI changes often, so check the current documentation."
+   }
+  ],
+  "ctaHeading": "Ready to Earn Your Power BI Data Analyst Certification?",
+  "ctaText": "Start for free. No account required. 200 questions across all four PL-300 skill areas.",
+  "teachClass": "a Power BI class",
+  "teachWhat": "skill areas"
+ }
+}

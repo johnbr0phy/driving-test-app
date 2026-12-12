@@ -1,0 +1,244 @@
+{
+  "id": "calrbs",
+  "stateCode": "CALRBS",
+  "idBase": "auto",
+  "slug": "/california-rbs",
+  "landingPath": "/california-rbs-practice-test",
+  "bankFile": "data/california-rbs-questions.json",
+  "sourcesDir": "tools/next100/calrbs",
+  "name": "California RBS Practice Test",
+  "shortName": "California RBS",
+  "examLabel": "California RBS exam",
+  "fullName": "California ABC Responsible Beverage Service (RBS) Alcohol Server Certification exam",
+  "questionIdPrefix": "CRBS-",
+  "icon": "wine",
+  "passPct": 70,
+  "testCount": 3,
+  "questionsPerTest": 50,
+  "blueprintComment": "California ABC RBS Alcohol Server Certification exam (abc.ca.gov RBS page and RBS FAQ, read 2026-12-12): 50 multiple-choice questions, up to two hours, 70% to pass, open book. ABC publishes no topic weights. Tigertest's split follows the RBS curriculum every approved course must teach (4 CCR 163 to 166): impact of alcohol on the body 7, recognizing intoxication and refusing service 9, minors and checking ID 12, laws and liability 13, management policies 9; sums to 50. Bank size changed 2026-12-12: after the fact gate cut common-sense, restated and off-level facts, the honest fact sheet could not fill four tests' pools at 60%, so the bank is three 50-question tests (the real exam's length), each pool perTest x 3 (BOD 21, INT 27, MIN 36, LAW 39, MGT 27; 150 questions), with five training sets plus three tests making 8 dashboard steps. Split changed 2026-12-12 (second gap fill): only 15 body facts passed the level test (most candidates were common sense, mirrors of kept facts, shares or percentages, or rested on sources over five years old), short of the 17 a 27-question pool needs, so BOD went from 9 to 7 per test and the two questions went to minors and checking ID (11 to 12) and laws and liability (12 to 13), which had spare facts.",
+  "categories": [
+    {
+      "key": "rbsBody",
+      "label": "Alcohol & the Body",
+      "perTest": 7,
+      "segment": "BOD"
+    },
+    {
+      "key": "rbsIntox",
+      "label": "Intoxication & Refusing Service",
+      "perTest": 9,
+      "segment": "INT"
+    },
+    {
+      "key": "rbsMinors",
+      "label": "Minors & Checking ID",
+      "perTest": 12,
+      "segment": "MIN"
+    },
+    {
+      "key": "rbsLaw",
+      "label": "California Liquor Law & Liability",
+      "perTest": 13,
+      "segment": "LAW"
+    },
+    {
+      "key": "rbsMgmt",
+      "label": "Management Policies & Service Practices",
+      "perTest": 9,
+      "segment": "MGT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Alcohol & the Body",
+      "categories": [
+        "rbsBody"
+      ]
+    },
+    {
+      "name": "Intoxication & Refusing Service",
+      "categories": [
+        "rbsIntox"
+      ]
+    },
+    {
+      "name": "Minors & Checking ID",
+      "categories": [
+        "rbsMinors"
+      ]
+    },
+    {
+      "name": "California Liquor Law & Liability",
+      "categories": [
+        "rbsLaw"
+      ]
+    },
+    {
+      "name": "Management & Service Practices",
+      "categories": [
+        "rbsMgmt"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your California RBS progress and track every question you miss",
+    "trainingSub": "Five sets that follow the RBS curriculum California ABC requires: alcohol and the body, intoxication and refusing service, minors and ID, California liquor law, and management policies. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions like the real ABC exam, 70% to pass",
+    "heroSubs": [
+      "Five training sets, three practice tests. Start with Alcohol & the Body.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Ready for your ABC RBS exam."
+    ],
+    "sourceLine": "Based on California's Business and Professions Code, the ABC's RBS curriculum regulations and ABC guidance for licensees. Original questions; 50 per test, 70% to pass like the ABC exam. Not affiliated with the California Department of Alcoholic Beverage Control."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 32,
+    "saturation": 60,
+    "lightness": 16,
+    "comment": "California RBS theme: deep California amber"
+  },
+  "mascot": "alcohol",
+  "catalog": {
+    "blurb": "Practice for the California ABC Responsible Beverage Service (RBS) exam that alcohol servers and managers at on-sale premises must pass: standard drinks and BAC, signs of intoxication and refusing service, minors and checking ID, California liquor law and liability, and management policies, with the real 70% pass mark.",
+    "org": "California Department of Alcoholic Beverage Control · RBS Training Program",
+    "group": "Workplace & job certifications",
+    "aliases": "california rbs abc rbs exam responsible beverage service california alcohol server certification california bartender certification abc alcohol server exam rbs certification rbs portal exam california bartending license california alcohol server training",
+    "searchCases": [
+      [
+        "california rbs",
+        "US"
+      ],
+      [
+        "abc rbs exam",
+        "US"
+      ],
+      [
+        "california alcohol server certification",
+        "US"
+      ]
+    ],
+    "related": [
+      "alcohol",
+      "smartserve",
+      "foodhandler"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the California ABC RBS alcohol server exam: 150 original questions on California liquor law, checking ID, intoxication and refusing service."
+  },
+  "facts": {
+    "answer": "The California RBS exam is the ABC's Alcohol Server Certification exam. Servers and managers at on-sale premises complete training with an ABC-approved provider, then take the exam online in ABC's RBS Portal within 30 days. It has 50 multiple-choice questions, takes up to two hours, and needs 70% to pass, with three attempts.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "Up to 2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Attempts",
+        "value": "3 within 30 days of training"
+      }
+    ],
+    "basedOn": "the California ABC RBS Training Program page and RBS frequently asked questions, checked December 2026",
+    "source": {
+      "name": "California ABC: RBS frequently asked questions",
+      "url": "https://www.abc.ca.gov/education/rbs/frequently-asked-questions"
+    }
+  },
+  "landing": {
+    "title": "Free California RBS Practice Test 2026 - ABC Alcohol Server Exam Prep",
+    "metaDescription": "California RBS practice test: 150 original questions on California liquor law, checking ID, intoxication, refusing service and BAC, with the ABC exam's 70% pass mark. Start free.",
+    "description": "Practice for the California ABC Responsible Beverage Service (RBS) Alcohol Server Certification exam: 150 original questions written from the Business and Professions Code, the ABC's RBS curriculum regulations and ABC guidance for licensees. Cover standard drinks and BAC, signs of intoxication and how to refuse service, minors and acceptable ID, California hours of sale, peace officer inspections and liability, and the management policies the curriculum requires. Three 50-question tests with the real 70% pass mark and an explanation on every question.",
+    "keywords": "California RBS practice test, ABC RBS exam questions, California alcohol server certification test, RBS exam answers practice, California bartender certification exam, responsible beverage service California, RBS portal exam prep 2026",
+    "currency": "USD",
+    "subtitle": "150 California RBS questions with the ABC exam's 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "150 original California RBS practice questions",
+      "3 practice tests of 50 questions with the 70% pass mark",
+      "California law only: ABC rules, hours, ID and liability",
+      "5 training sets that follow the RBS curriculum",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets that follow the RBS curriculum, from Alcohol & the Body to Management & Service Practices. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Three 50-question tests, the same length as the ABC exam, with its 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the ABC's RBS Curriculum",
+    "blueprintIntro": "ABC does not publish how many exam questions come from each topic. Every approved RBS course must teach the curriculum in the ABC's regulations, so the practice tests here spread 50 questions across those subjects, with the most weight on California liquor law and on minors and checking ID.",
+    "contentAreas": [
+      {
+        "name": "Alcohol & the Body",
+        "weight": "7 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Intoxication & Refusing Service",
+        "weight": "9 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Minors & Checking ID",
+        "weight": "12 of 50 (Tigertest split)"
+      },
+      {
+        "name": "California Liquor Law & Liability",
+        "weight": "13 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Management Policies & Service Practices",
+        "weight": "9 of 50 (Tigertest split)"
+      }
+    ],
+    "studyHeading": "How to Pass the California RBS Exam",
+    "studyTips": [
+      {
+        "title": "Learn California's rules, not just common sense",
+        "body": "Many questions turn on a California detail: which IDs count as proof of age, when 18 to 20 year olds may serve, the 2 a.m. to 6 a.m. rule and who may inspect your premises. Study those rules until you know the exact case they cover."
+      },
+      {
+        "title": "Know your standard drinks",
+        "body": "The curriculum defines a standard drink and gives the serving size for beer, malt liquor, table wine and 80-proof spirits. Learn the four sizes, how fast the liver clears alcohol and what changes how quickly someone becomes intoxicated."
+      },
+      {
+        "title": "Practise refusing service and checking ID",
+        "body": "Know the four groups of intoxication signs, how to refuse a patron, what makes an ID acceptable and the signs of a false one. Then picture yourself at the door or the bar and walk through each step."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all three practice tests before you sit the ABC exam, so you have room above the 70% line. After each test, drill the questions you missed."
+      }
+    ],
+    "faqHeading": "California RBS Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the California RBS exam and what is the pass mark?",
+        "a": "The ABC Alcohol Server Certification exam has 50 multiple-choice questions, is self-paced and takes up to two hours. You need 70% or better to pass. You get three attempts within 30 days of your confirmed training; if you do not pass, you must retake training before you can try again."
+      },
+      {
+        "q": "Who needs RBS certification in California?",
+        "a": "Alcohol servers and their managers at on-sale premises, where alcohol is served for drinking on site. ABC counts as a server anyone who checks ID for alcohol service or entry, takes alcohol orders, pours or delivers alcohol. New servers and managers have 60 days from their first day of employment to register, complete training with an ABC-approved provider and pass the exam."
+      },
+      {
+        "q": "Is the RBS exam open book?",
+        "a": "ABC says you may use your training provider's study guide during the exam, and you may use a translator. The exam is offered in English, Chinese, Hindi, Korean, Punjabi, Spanish, Tagalog and Vietnamese. Questions are randomized and may change when laws or policies change."
+      },
+      {
+        "q": "How long does RBS certification last?",
+        "a": "An RBS server certification is valid for three years. You can renew within 90 days of the expiration date, and ABC does not issue a physical certificate: your status shows in your RBS Portal account, and employers check it with your Server ID."
+      },
+      {
+        "q": "Are these the real ABC exam questions?",
+        "a": "No. ABC exam questions are not public. Every question here is written by Tigertest from the Business and Professions Code, the ABC's RBS curriculum regulations and ABC guidance for licensees, so it covers the same subjects without copying the exam or any training provider's course. Tigertest is not affiliated with the California Department of Alcoholic Beverage Control and is not an approved RBS training provider, so you still need training from an ABC-approved provider."
+      }
+    ],
+    "ctaHeading": "Ready to Pass Your RBS Exam?",
+    "ctaText": "Start for free. No account required. 150 questions across the whole RBS curriculum."
+  }
+}

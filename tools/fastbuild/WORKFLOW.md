@@ -166,6 +166,11 @@ It adds one line to the run log at the end of this file.
 The reviewer models set the scale. The 82% ceiling was calibrated on Sonnet options-only
 readers. A stronger reader recognises more true facts from the options alone. Keep
 `surfaceModel` at its default unless you mean to change the scale, and say so in the PR.
+On Dec 12 2026 every role ran on one model, because the cheaper reader model was not available in
+that environment. A stronger surface reader shifts the 82% calibration: it scores more items as
+known from the options alone, so that run's options-only scores are not on the same scale as
+earlier runs. Compare such scores only with runs that used the same reader, and say in the PR
+that the reader changed.
 
 ## Why it is built this way
 
@@ -375,6 +380,26 @@ Check this against the first run's numbers and record them in the run log.
   Dec 7 2026 and picked again on Dec 10 2026 (the NBRC replaces the TMC and CSE in January 2027);
   each time a research start was spent to find it out.
 
+- A `check_bank.py` scan for the two option shapes that drove the Dec 12 2026 options-only rounds,
+  as a WARN with the item ids: (1) the key shares the most words with the other three options
+  (each wrong option is the key with one element changed); (2) limit words ("only", "only if",
+  "never", "must", "unless") on all three wrong options but not the key, or on the key alone.
+  In calrbs the gate flagged two items of shape 2, and a bank-wide scan by hand found 8 more.
+- The options-only round limit and the run disagree (Dec 12 2026). The gate defers after three
+  rounds (`GATE.optsRounds`), but calrbs shipped after a fourth, and ftcegk and texescore needed a
+  last re-read after their third. John decides: the limit becomes four rounds, or it stays at three
+  and such an exam defers. Both texts then say the same.
+- `check_facts.py` should print the spare facts per category (facts over the 60% minimum) and say
+  whether a `perTest` move can clear a short category (Dec 12 2026, careco: REP one fact short,
+  every other category at its minimum, so no move could fit). careco is also a case for the one
+  extra top-up round for a category at most two facts short, described above.
+- A `scaffold.ts --theme-check <hue> <saturation> <lightness>` mode that builders may run, with
+  the scaffolder's own clash and white-text rules, in place of the one-line check in `BUILDER.md`
+  section 3 (Dec 12 2026: 4 of 5 themes moved 50 to 60 degrees).
+- The scaffolder should run every alias phrase with no exam code through the current search
+  before wiring, and fail when another exam comes first (Dec 12 2026, pl300 took "data analyst
+  certification" from dataplus; found after wiring, and two aliases were dropped by hand).
+
 ## Run log
 
 | Date | Exams | Ready | Deferred | Main fault |
@@ -398,3 +423,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-08 | quality pass on live tests (`quality-pass-tests.js`): ihsile, nbefuneral, ncccorigger for closeness to the real exam; accama, carssteam for the source check they missed | 5 | none | Accurate questions from side documents, which no gate judged. An audit of all 200 in each listed 46, 39 and 31 to replace and 75, 18 and 47 to reword. The source check found 4 and 2 faults in the other two, one of them a wrong key (accama payback timing). Open: rigger voice questions 005 and 006 overlap; funeral restorative art and embalming chemistry stay thin without the paid texts. |
 | 2026-12-10 | fltlsae, flcam, cble, huhorgasz, huvadasz (nbrctmc dropped as retired again) | 2 (cble, huhorgasz) | fltlsae, huvadasz (fact gate: one segment 19 of 22 after a top-up whose five facts all failed, most of them cut facts written again), flcam (blind review: FLCAM-BUD-009 still disagreed after 3 fix rounds) | Common-sense facts again (the compliant answer, an obvious ban, the cautious or humane step, a name that gives the meaning away), then the exam's own admin (admission, certificates, appeals, practical pass rules), worked examples of facts on the sheet, one manual's rule of thumb, and duties of another role (hunt organiser, warden, regulator, adjuster). In questions, stems missing a condition, keys or explanations stronger than the source, and an older version of a rule giving a second answer (cble, flcam). Options-only 52% (cble) and 26% (huhorgasz); blind 0.96 and 0.925 on first read, 2 and 1 fix rounds; source check 3 findings each. |
 | 2026-12-10 | ascpmla, cosmoinstructor, coa, cpo | 1 (cpo) | ascpmla (blocked: ascp.org returns 403, MLA guideline not on the blob host), cosmoinstructor (fact gate: five segments short after a top-up, 19 top-ups cut), coa (fact gate: history taking one fact short after a top-up) | Common-sense facts and one manual's rule of thumb or preferred technique, named or not (cosmoinstructor: BLM, NHI, Idaho POST), then duties of the employer, school, owner or prescriber, and facts that restate or mirror another. The top-ups repeated the first round's faults. In cpo questions, giveaway shapes: a lone unconditional or safe-sounding key, the most specific option as key, a key combining two options. Options-only 32%, blind 0.945 on first read, 3 fix rounds; source check 4 findings. |
+| 2026-12-12 | pl300, pmhnp, texescore, ftcegk, calrbs, careco | 5 (pl300, pmhnp, texescore, ftcegk, calrbs) | careco (fact gate: REP one fact short, 14 of 15, with every other category at its minimum, so no perTest move could fit) | Option shapes, not facts: in 4 of 6 exams the main surface cue was the key as the meeting point of the wrong options, then limit words ("only", "never") on every wrong option or a lone lenient key (calrbs). Fixed with a 2 by 2 grid of two elements and limits split two and two; calrbs needed 4 options-only rounds, ftcegk and texescore 3 and a last re-read. Blind disputes where the source is newer than common teaching (pmhnp clozapine dose, fixed by naming the label and year) or a recalled menu location (pl300). Integrate: 4 of 5 theme colours moved 50 to 60 degrees; pl300 aliases took "data analyst certification" from dataplus. Every role ran on one model, so options-only scores are not on the earlier scale. |

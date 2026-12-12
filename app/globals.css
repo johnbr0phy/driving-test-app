@@ -9553,6 +9553,76 @@
     --brand-gradient-to: 247 40% 96%;
   }
 
+  /* PL-300 Power BI Data Analyst theme (global): deep report gold */
+  [data-theme="pl300"] {
+    --brand: 323 70% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 323 40% 96%;
+    --brand-hover: 323 70% 44%;
+    --brand-dark: 323 70% 42%;
+    --brand-darker: 323 65% 39%;
+    --brand-muted: 323 30% 68%;
+    --brand-border: 323 30% 80%;
+    --brand-border-light: 323 25% 90%;
+    --brand-gradient-to: 313 40% 96%;
+  }
+
+  /* PMHNP-BC psychiatric nurse practitioner theme (US): deep calm blue */
+  [data-theme="pmhnp"] {
+    --brand: 257 100% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 257 40% 96%;
+    --brand-hover: 257 100% 52%;
+    --brand-dark: 257 100% 50%;
+    --brand-darker: 257 95% 47%;
+    --brand-muted: 257 30% 68%;
+    --brand-border: 257 30% 80%;
+    --brand-border-light: 257 25% 90%;
+    --brand-gradient-to: 247 40% 96%;
+  }
+
+  /* TExES Core Subjects EC-6 theme (US, Texas): deep schoolhouse blue */
+  [data-theme="texescore"] {
+    --brand: 259 70% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 259 40% 96%;
+    --brand-hover: 259 70% 52%;
+    --brand-dark: 259 70% 50%;
+    --brand-darker: 259 65% 47%;
+    --brand-muted: 259 30% 68%;
+    --brand-border: 259 30% 80%;
+    --brand-border-light: 259 25% 90%;
+    --brand-gradient-to: 249 40% 96%;
+  }
+
+  /* FTCE General Knowledge theme (Florida): deep orange-grove amber */
+  [data-theme="ftcegk"] {
+    --brand: 38 80% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 38 40% 96%;
+    --brand-hover: 38 80% 8%;
+    --brand-dark: 38 80% 6%;
+    --brand-darker: 38 75% 4%;
+    --brand-muted: 38 30% 68%;
+    --brand-border: 38 30% 80%;
+    --brand-border-light: 38 25% 90%;
+    --brand-gradient-to: 28 40% 96%;
+  }
+
+  /* California RBS theme: deep California amber */
+  [data-theme="calrbs"] {
+    --brand: 286 85% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 286 40% 96%;
+    --brand-hover: 286 85% 48%;
+    --brand-dark: 286 85% 46%;
+    --brand-darker: 286 80% 43%;
+    --brand-muted: 286 30% 68%;
+    --brand-border: 286 30% 80%;
+    --brand-border-light: 286 25% 90%;
+    --brand-gradient-to: 276 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9599,6 +9669,60 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="calrbs"] {
+    --brand-light: 286 40% 13%;
+    --brand-gradient-to: 276 40% 11%;
+    --brand-border-light: 286 25% 24%;
+    --brand-border: 286 30% 34%;
+    --brand-muted: 286 30% 45%;
+    --brand-dark: 286 85% 67%;
+    --brand-darker: 286 80% 78%;
+  }
+
+  .dark [data-theme="ftcegk"] {
+    --brand: 38 80% 34.5%;
+    --brand-hover: 38 80% 26.5%;
+    --brand-light: 38 40% 13%;
+    --brand-gradient-to: 28 40% 11%;
+    --brand-border-light: 38 25% 24%;
+    --brand-border: 38 30% 34%;
+    --brand-muted: 38 30% 45%;
+    --brand-dark: 38 80% 65%;
+    --brand-darker: 38 75% 78%;
+  }
+
+  .dark [data-theme="texescore"] {
+    --brand-light: 259 40% 13%;
+    --brand-gradient-to: 249 40% 11%;
+    --brand-border-light: 259 25% 24%;
+    --brand-border: 259 30% 34%;
+    --brand-muted: 259 30% 45%;
+    --brand-dark: 259 70% 71%;
+    --brand-darker: 259 65% 81%;
+  }
+
+  .dark [data-theme="pmhnp"] {
+    --brand-light: 257 40% 13%;
+    --brand-gradient-to: 247 40% 11%;
+    --brand-border-light: 257 25% 24%;
+    --brand-border: 257 30% 34%;
+    --brand-muted: 257 30% 45%;
+    --brand-dark: 257 100% 71%;
+    --brand-darker: 257 95% 81%;
+  }
+
+  .dark [data-theme="pl300"] {
+    --brand: 323 70% 49.4%;
+    --brand-hover: 323 70% 44%;
+    --brand-light: 323 40% 13%;
+    --brand-gradient-to: 313 40% 11%;
+    --brand-border-light: 323 25% 24%;
+    --brand-border: 323 30% 34%;
+    --brand-muted: 323 30% 45%;
+    --brand-dark: 323 70% 65%;
+    --brand-darker: 323 65% 78%;
   }
 
   .dark [data-theme="ncccooverhead"] {

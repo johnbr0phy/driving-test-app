@@ -1,0 +1,153 @@
+{
+ "_": "Topic plan for the calrbs bank (2026-12-12; resized the same day for three 50-question tests, 150 questions, after the fact gate: warning signs of minors dropped, hospitality merged into house policies and service practices, BAC limits became alcohol and driving). ABC publishes no exam weights, so this spread is Tigertest's own: topics follow the RBS curriculum ABC requires in 4 CCR sections 163 to 166 (impact of alcohol on the body, laws and liability, intervention techniques, management policies), with the statutes section 164 lists. Groups 1 to 5 are the spec's categories in order (BOD, INT, MIN, LAW, MGT). tools/fastbuild/check_facts.py --used enforces min and max questions per topic. Last gate round (2026-12-12): 14 facts cut; alcohol and driving merged into factors in intoxication, refusing service merged into obviously intoxicated. Second gap fill (2026-12-12): BOD holds 15 facts after three NIAAA facts were added, still short of 17, so spec.json moved BOD to 7 per test (pool 21) and gave the two questions to MIN (pool 36) and LAW (pool 39); targets now sum to each pool.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "absorption and elimination",
+   "group": 1,
+   "target": 6,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "standard drinks and pours",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "factors in intoxication and driving",
+   "group": 1,
+   "target": 6,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "obviously intoxicated, habitual drunkards and refusing service",
+   "group": 2,
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "signs of intoxication",
+   "group": 2,
+   "target": 10,
+   "min": 8,
+   "max": 10
+  },
+  {
+   "name": "public intoxication and civil liability",
+   "group": 2,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "minors and the law",
+   "group": 3,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "acceptable and unacceptable ID",
+   "group": 3,
+   "target": 13,
+   "min": 11,
+   "max": 15
+  },
+  {
+   "name": "seizing ID and the good-faith defense",
+   "group": 3,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "spotting a false ID",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "California card formats",
+   "group": 3,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "hours of sale",
+   "group": 4,
+   "target": 6,
+   "min": 5,
+   "max": 6
+  },
+  {
+   "name": "inspections and enforcement",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "types of liability",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "RBS certification law",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "drugs, solicitation and disorderly premises",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "cannabis on licensed premises",
+   "group": 4,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "employing people under 21",
+   "group": 5,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "house policies and service practices",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "incident log",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "police calls and outside areas",
+   "group": 5,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  }
+ ]
+}

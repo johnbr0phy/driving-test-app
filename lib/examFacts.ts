@@ -44,6 +44,66 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  calrbs: {
+    answer:
+      "The California RBS exam is the ABC's Alcohol Server Certification exam. Servers and managers at on-sale premises complete training with an ABC-approved provider, then take the exam online in ABC's RBS Portal within 30 days. It has 50 multiple-choice questions, takes up to two hours, and needs 70% to pass, with three attempts.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "Up to 2 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Attempts", value: "3 within 30 days of training" },
+    ],
+    basedOn: "the California ABC RBS Training Program page and RBS frequently asked questions, checked December 2026",
+    source: { name: "California ABC: RBS frequently asked questions", url: "https://www.abc.ca.gov/education/rbs/frequently-asked-questions" },
+  },
+  ftcegk: {
+    answer:
+      "The FTCE General Knowledge Test (082) is one of the Florida Teacher Certification Examinations. It has four subtests: an essay and three multiple-choice subtests, English Language Skills (about 30 questions in 40 minutes), Reading (about 30 questions in 55 minutes) and Mathematics (about 35 questions in 1 hour 40 minutes, with an on-screen four-function calculator and a reference sheet). Each multiple-choice subtest is passed with a scaled score of at least 200, and all four subtests must be passed.",
+    rows: [
+      { label: "Subtests", value: "Essay, English Language Skills, Reading, Mathematics" },
+      { label: "Questions", value: "About 30 ELS, 30 Reading, 35 Mathematics, plus 1 essay" },
+      { label: "Time", value: "40 min ELS, 55 min Reading, 1 h 40 min Mathematics, 50 min essay" },
+      { label: "Passing score", value: "Scaled 200 on each multiple-choice subtest" },
+    ],
+    basedOn: "the FTCE General Knowledge test page and the redeveloped Competencies and Skills on the Florida FTCE/FELE site, checked December 2026",
+    source: { name: "FTCE/FELE: General Knowledge Test (GK) (082)", url: "https://www.fl.nesinc.com/testPage.asp?test=GK" },
+  },
+  texescore: {
+    answer:
+      "TExES Core Subjects EC-6 (391) is the Texas Education Agency's content exam for teachers of early childhood to grade 6. It has 210 selected-response questions in five subject exams (English language arts and reading, mathematics, social studies, science, and fine arts, health and physical education), taken by computer in a 5-hour appointment. TEA lists it as last offered on August 31, 2027.",
+    rows: [
+      { label: "Questions", value: "210 selected response" },
+      { label: "Time", value: "5 hours" },
+      { label: "Subject exams", value: "5 (codes 901 to 905)" },
+      { label: "Last offered", value: "August 31, 2027" },
+    ],
+    basedOn: "the TEA and Pearson TExES Core Subjects EC-6 (391) exam framework and TEA's educator testing page, checked December 2026",
+    source: { name: "TExES Core Subjects EC-6 (391): Overview and Exam Framework", url: "https://tx.nesinc.com/Content/StudyGuide/TX_SG_obj_391.htm" },
+  },
+  pmhnp: {
+    answer:
+      "The PMHNP-BC exam is ANCC's board certification exam for psychiatric-mental health nurse practitioners across the lifespan. It has 175 multiple-choice questions, 150 scored and 25 unscored pretest questions, with 3.5 hours to answer them. ANCC reports a scaled score, and 350 out of 500 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "175 (150 scored, 25 pretest)" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Passing score", value: "350 on a 500-point scale" },
+      { label: "Retakes", value: "After 60 days, up to 3 tests in 12 months" },
+    ],
+    basedOn: "ANCC's PMHNP certification page, test content outline (updated July 2026) and ANCC Certification Handbook, checked December 2026",
+    source: { name: "ANCC: Psychiatric-Mental Health Nurse Practitioner certification", url: "https://www.nursingworld.org/our-certifications/psychiatric-mental-health-nurse-practitioner/" },
+  },
+  pl300: {
+    answer:
+      "Microsoft Exam PL-300, Microsoft Power BI Data Analyst, earns the Microsoft Certified: Power BI Data Analyst Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers preparing data with Power Query, modeling data and writing DAX, building and analyzing reports, and managing and securing Power BI. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First after 24 hours, then 14 days apart" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft PL-300 study guide (skills measured as of April 20, 2026), the certification page and the Microsoft exam retake policy, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam PL-300", url: "https://learn.microsoft.com/en-us/certifications/resources/study-guides/PL-300" },
+  },
   ncccooverhead: {
     answer:
       "The CCO Overhead Crane Operator written exam has 65 multiple-choice questions in 60 minutes, and a calculator is permitted. It covers Pre-Operation and Inspection, Work Requirements, Load Handling, and Shutdown and Secure. Certification also needs a practical exam, on a cab-operated or a pendant or remote-controlled crane, and candidates must be at least 18.",

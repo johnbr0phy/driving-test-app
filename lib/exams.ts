@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -18232,6 +18232,359 @@ const ncccooverhead: ExamConfig = {
 // IDs: tests 67201-67204, sets 67201-67204 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const pl300: ExamConfig = {
+  id: "pl300",
+  stateCode: "PL300",
+  idBase: 67300,
+  slug: "/pl-300",
+  landingPath: "/pl-300-practice-test",
+  name: "PL-300 Power BI Data Analyst Practice Test",
+  shortName: "PL-300",
+  examLabel: "Microsoft PL-300 exam",
+  fullName: "Microsoft Exam PL-300: Microsoft Power BI Data Analyst (Microsoft Certified: Power BI Data Analyst Associate)",
+  questionIdPrefix: "PL300-",
+  icon: "cpu",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Microsoft study guide for Exam PL-300 (learn.microsoft.com, skills measured as of April 20,
+  // 2026, page last updated 2026-10-30, no retirement or beta notice; checked 2026-12-12): 100
+  // minutes, 700 or greater to pass (shown as 70%). Domains: Prepare the data 25-30%; Model the data
+  // 25-30%; Visualize and analyze the data 25-30%; Manage and secure Power BI 15-20%. Midpoints
+  // 27.5, 27.5, 27.5, 17.5 scaled to 50 give 13.75, 13.75, 13.75, 8.75; floors 13, 13, 13, 8 and the
+  // three spare seats (equal remainders) go to the first three domains in outline order: 14, 14, 14,
+  // 8. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets:
+  // prepare 14 = get, connect, profile and clean 6 (7 bullets) + transform and load 8 (10); model 14
+  // = model design and performance 7 (8 bullets) + DAX 7 (8); visualize 14 = reports and patterns 8
+  // (17 bullets) + usability and storytelling 6 (13); manage and secure 8 as one category.
+  blueprint: {
+    pl300Prepare: 6,
+    pl300Transform: 8,
+    pl300Model: 7,
+    pl300Dax: 7,
+    pl300Reports: 8,
+    pl300Storytelling: 6,
+    pl300Manage: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67301, name: "Prepare the Data", categories: ["pl300Prepare", "pl300Transform"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 67302, name: "Model the Data & DAX", categories: ["pl300Model", "pl300Dax"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 67303, name: "Reports & Storytelling", categories: ["pl300Reports", "pl300Storytelling"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 4, id: 67304, name: "Manage & Secure Power BI", categories: ["pl300Manage"], size: 32, weightLabel: "8 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pl300Prepare: "Get, Profile & Clean Data",
+    pl300Transform: "Transform & Load Data",
+    pl300Model: "Data Model Design & Performance",
+    pl300Dax: "DAX Calculations",
+    pl300Reports: "Reports, Visuals & Analysis",
+    pl300Storytelling: "Report Usability & Storytelling",
+    pl300Manage: "Workspaces, Refresh & Security",
+  },
+  copy: {
+    guestPrompt: "to save your PL-300 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the four skill areas of the PL-300 study guide, from Power Query, storage modes and query folding to relationships, DAX, report design, AI visuals, workspaces, refresh and row-level security. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the PL-300 skill weights, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Prepare the Data.",
+      "Master each skill area, then test yourself.",
+      "Keep going. Every skill area you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your PL-300 exam.",
+    ],
+    sourceLine: "Based on the Microsoft PL-300 study guide and Microsoft Learn documentation. Original questions; Power BI features and limits change, so check the current docs.",
+    analyticsKey: "pl300",
+  },
+};
+// IDs: tests 67301-67304, sets 67301-67304 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pmhnp: ExamConfig = {
+  id: "pmhnp",
+  stateCode: "PMHNP",
+  idBase: 67400,
+  slug: "/pmhnp",
+  landingPath: "/pmhnp-practice-test",
+  name: "PMHNP-BC Psychiatric-Mental Health Nurse Practitioner Practice Test",
+  shortName: "PMHNP-BC",
+  examLabel: "ANCC PMHNP-BC exam",
+  fullName: "ANCC Psychiatric-Mental Health Nurse Practitioner (Across the Lifespan) board certification exam",
+  questionIdPrefix: "PMHNP-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ANCC Psychiatric-Mental Health Nurse Practitioner Test Content Outline, effective April 28,
+  // 2023, updated July 28, 2026 (fetched 2026-12-12): 175 questions, 150 scored and 25 pretest, 3.5
+  // hours. I Scientific Foundation 33, II Advanced Practice Skills 41, III Diagnosis and Treatment
+  // 33, IV Psychotherapy and Related Theories 17, V Ethics, Legal Principles, and Cultural Care 26
+  // of 150. Scaled to 50 (11.0, 13.67, 11.0, 5.67, 8.67) by largest remainder, with the three equal
+  // remainders broken toward the two domains with more scored items: I 11, II 14, III 11, IV 5, V 9.
+  // Domain I is split into neurobiology and physical assessment 4 and pharmacology and
+  // psychogenomics 7; II into assessment, screening and risk 7 and emergencies and substance use 7;
+  // III into diagnosis and lab monitoring 5 and psychopharmacologic management 6. ANCC passes at a
+  // scaled score of 350 of 500, with no percentage; 70 is Tigertest's practice marker.
+  blueprint: {
+    pmhnpNeuro: 4,
+    pmhnpPharm: 7,
+    pmhnpScreen: 7,
+    pmhnpEmergency: 7,
+    pmhnpDiagnosis: 5,
+    pmhnpTreatment: 6,
+    pmhnpTherapy: 5,
+    pmhnpEthics: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67401, name: "Neuroscience & Pharmacology", categories: ["pmhnpNeuro", "pmhnpPharm"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 67402, name: "Assessment, Emergencies & Substance Use", categories: ["pmhnpScreen", "pmhnpEmergency"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 67403, name: "Diagnosis & Treatment", categories: ["pmhnpDiagnosis", "pmhnpTreatment"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 67404, name: "Psychotherapy & Ethics", categories: ["pmhnpTherapy", "pmhnpEthics"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pmhnpNeuro: "Neurobiology & Physical Assessment",
+    pmhnpPharm: "Pharmacology & Psychogenomics",
+    pmhnpScreen: "Assessment, Screening & Risk",
+    pmhnpEmergency: "Emergencies & Substance Use",
+    pmhnpDiagnosis: "Diagnosis & Lab Monitoring",
+    pmhnpTreatment: "Psychopharmacologic Management",
+    pmhnpTherapy: "Psychotherapy & Change Theories",
+    pmhnpEthics: "Ethics, Confidentiality & Legal",
+  },
+  copy: {
+    guestPrompt: "to save your PMHNP-BC progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the five domains of ANCC's PMHNP test content outline, from neuroscience and psychopharmacology to psychotherapy, ethics and confidentiality. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the PMHNP-BC exam's domain proportions",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Neuroscience & Pharmacology.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your PMHNP-BC exam.",
+    ],
+    sourceLine: "Based on ANCC's PMHNP test content outline, FDA drug labels, USPSTF, SAMHSA, VA/DoD and HHS guidance. Original questions; state laws on duty to warn and minors' consent vary.",
+    analyticsKey: "pmhnp",
+  },
+};
+// IDs: tests 67401-67404, sets 67401-67404 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const texescore: ExamConfig = {
+  id: "texescore",
+  stateCode: "TEXESCORE",
+  idBase: 67500,
+  slug: "/texes-core-subjects",
+  landingPath: "/texes-core-subjects-ec-6-practice-test",
+  name: "TExES Core Subjects EC-6 Practice Test",
+  shortName: "TExES Core Subjects EC-6",
+  examLabel: "TExES Core Subjects EC-6 (391) exam",
+  fullName: "TExES Core Subjects EC-6 (391), the Texas certification exam for early childhood to grade 6 teachers",
+  questionIdPrefix: "TXCORE-",
+  icon: "graduation",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // TEA / Pearson TExES Core Subjects EC-6 (391) exam framework, Section 3 Overview and Exam
+  // Framework (tx.nesinc.com, page copyright 2020, fetched 2026-12-12): 210 selected-response
+  // questions, 5 hours, five subject exams: I ELAR 901 45 questions (21.5%), II Mathematics 902 40
+  // (19%), III Social Studies 903 40 (19%), IV Science 904 45 (21.5%), V Fine Arts, Health and PE
+  // 905 40 (19%). Scaled to 50 by largest remainder (10.71, 9.52, 9.52, 10.71, 9.52; the third tied
+  // .52 goes to Mathematics, first in framework order): 11, 10, 9, 11, 9. TEA reports a scaled score
+  // and publishes no percentage; 80% is Tigertest's readiness line, as for texesppr. TEA lists 391
+  // as last offered August 31, 2027.
+  blueprint: {
+    texescoreElar: 11,
+    texescoreMath: 10,
+    texescoreSocial: 9,
+    texescoreScience: 11,
+    texescoreArtsHealth: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67501, name: "English Language Arts & Reading", categories: ["texescoreElar"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 67502, name: "Mathematics", categories: ["texescoreMath"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 67503, name: "Social Studies", categories: ["texescoreSocial"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 67504, name: "Science", categories: ["texescoreScience"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 67505, name: "Fine Arts, Health & PE", categories: ["texescoreArtsHealth"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    texescoreElar: "English Language Arts & Reading",
+    texescoreMath: "Mathematics",
+    texescoreSocial: "Social Studies",
+    texescoreScience: "Science",
+    texescoreArtsHealth: "Fine Arts, Health & PE",
+  },
+  copy: {
+    guestPrompt: "to save your TExES Core Subjects progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the five subject exams of the TExES Core Subjects EC-6 framework, from English language arts and reading to fine arts, health and PE. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the 391 exam's proportions, 80% readiness line",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with English Language Arts & Reading.",
+      "Master each subject, then test yourself.",
+      "Keep going. Every subject you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your TExES Core Subjects exam.",
+    ],
+    sourceLine: "Based on the TExES Core Subjects EC-6 (391) exam framework and the Texas Essential Knowledge and Skills. Original questions; not affiliated with TEA or Pearson.",
+    analyticsKey: "texescore",
+  },
+};
+// IDs: tests 67501-67504, sets 67501-67505 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ftcegk: ExamConfig = {
+  id: "ftcegk",
+  stateCode: "FTCEGK",
+  idBase: 67600,
+  slug: "/ftce-general-knowledge",
+  landingPath: "/ftce-general-knowledge-practice-test",
+  name: "FTCE General Knowledge Practice Test",
+  shortName: "FTCE General Knowledge",
+  examLabel: "FTCE General Knowledge Test",
+  fullName: "Florida Teacher Certification Examinations General Knowledge Test (082)",
+  questionIdPrefix: "FTCEGK-",
+  icon: "graduation",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // FTCE General Knowledge Competencies and Skills, redeveloped edition (fl.nesinc.com
+  // FL_SG_obj_GK_redev.htm, checked 2026-12-06; competencies revised by the State Board 2022-10-19,
+  // passing scores effective 2025-01-01). Multiple-choice subtests only: English Language Skills
+  // about 30 (language structure 33%, vocabulary application 33%, conventions 34%), Reading about 30
+  // (key ideas and details 40%, text structure and meaning 25%, integrating information 35%),
+  // Mathematics about 35 (number sense 25%, geometry and measurement 25%, algebra and the coordinate
+  // plane 30%, probability and statistics 20%). Raw shares of 95: 9.9, 9.9, 10.2, 12, 7.5, 10.5,
+  // 8.75, 8.75, 10.5, 7. Scaled to 50 by largest remainder: 5, 5, 5, 6, 4, 6, 5, 5, 5, 4 (the last
+  // tie at .53 went to Reading integrating over Math algebra). Rebalanced 2026-12-12 after the fact
+  // gate: Reading key ideas 6 to 5 (too few candidate-level sourced facts for a pool of 24) and Math
+  // algebra 5 to 6 (the runner-up for a seat in the scaling), giving 5, 5, 5, 5, 4, 6, 5, 5, 6, 4.
+  // Rebalanced again 2026-12-12 after gate round 2: Reading text structure 4 to 3 (9 checked facts
+  // cover a pool of 12, not 16) and ELS conventions 5 to 6, the only category whose 24 checked facts
+  // cover a bigger pool (every other Reading and Math category is at its fact limit), giving 5, 5,
+  // 6, 5, 3, 6, 5, 5, 6, 4, so subtests run ELS 16, Reading 14, Math 20. Conventions moves to its
+  // own small last training set so no set passes 60: 40/56/40/40/24. The essay subtest is not
+  // modelled. Pass is a scaled 200 per subtest with no published raw percent, so 70% is a readiness
+  // line.
+  blueprint: {
+    ftceLanguageStructure: 5,
+    ftceVocabulary: 5,
+    ftceConventions: 6,
+    ftceKeyIdeas: 5,
+    ftceTextStructure: 3,
+    ftceIntegrating: 6,
+    ftceNumberSense: 5,
+    ftceGeometry: 5,
+    ftceAlgebra: 6,
+    ftceStatistics: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67601, name: "Language Structure & Vocabulary", categories: ["ftceLanguageStructure", "ftceVocabulary"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 67602, name: "Reading: Ideas, Structure & Arguments", categories: ["ftceKeyIdeas", "ftceTextStructure", "ftceIntegrating"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 67603, name: "Number Sense & Geometry", categories: ["ftceNumberSense", "ftceGeometry"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 67604, name: "Algebra, Probability & Statistics", categories: ["ftceAlgebra", "ftceStatistics"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 67605, name: "Standard English Conventions", categories: ["ftceConventions"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ftceLanguageStructure: "ELS: Language Structure",
+    ftceVocabulary: "ELS: Vocabulary Application",
+    ftceConventions: "ELS: Standard English Conventions",
+    ftceKeyIdeas: "Reading: Key Ideas & Details",
+    ftceTextStructure: "Reading: Text Structure & Meaning",
+    ftceIntegrating: "Reading: Integrating Information & Ideas",
+    ftceNumberSense: "Math: Number Sense & Operations",
+    ftceGeometry: "Math: Geometry & Measurement",
+    ftceAlgebra: "Math: Algebra & the Coordinate Plane",
+    ftceStatistics: "Math: Probability, Statistics & Data",
+  },
+  copy: {
+    guestPrompt: "to save your FTCE General Knowledge progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the competencies of the three multiple-choice subtests: English Language Skills, Reading and Mathematics. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like the GK subtests, 70% readiness line",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Language Structure & Vocabulary.",
+      "Master each subtest's topics, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your General Knowledge subtests.",
+    ],
+    sourceLine: "Based on the FTCE General Knowledge Competencies and Skills for the English Language Skills, Reading and Mathematics subtests. Original questions; the essay subtest is not covered.",
+    analyticsKey: "ftcegk",
+  },
+};
+// IDs: tests 67601-67604, sets 67601-67605 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const calrbs: ExamConfig = {
+  id: "calrbs",
+  stateCode: "CALRBS",
+  idBase: 67700,
+  slug: "/california-rbs",
+  landingPath: "/california-rbs-practice-test",
+  name: "California RBS Practice Test",
+  shortName: "California RBS",
+  examLabel: "California RBS exam",
+  fullName: "California ABC Responsible Beverage Service (RBS) Alcohol Server Certification exam",
+  questionIdPrefix: "CRBS-",
+  icon: "wine",
+  testCount: 3,
+  questionsPerTest: 50,
+  passPct: 70,
+  // California ABC RBS Alcohol Server Certification exam (abc.ca.gov RBS page and RBS FAQ, read
+  // 2026-12-12): 50 multiple-choice questions, up to two hours, 70% to pass, open book. ABC
+  // publishes no topic weights. Tigertest's split follows the RBS curriculum every approved course
+  // must teach (4 CCR 163 to 166): impact of alcohol on the body 7, recognizing intoxication and
+  // refusing service 9, minors and checking ID 12, laws and liability 13, management policies 9;
+  // sums to 50. Bank size changed 2026-12-12: after the fact gate cut common-sense, restated and
+  // off-level facts, the honest fact sheet could not fill four tests' pools at 60%, so the bank is
+  // three 50-question tests (the real exam's length), each pool perTest x 3 (BOD 21, INT 27, MIN 36,
+  // LAW 39, MGT 27; 150 questions), with five training sets plus three tests making 8 dashboard
+  // steps. Split changed 2026-12-12 (second gap fill): only 15 body facts passed the level test
+  // (most candidates were common sense, mirrors of kept facts, shares or percentages, or rested on
+  // sources over five years old), short of the 17 a 27-question pool needs, so BOD went from 9 to 7
+  // per test and the two questions went to minors and checking ID (11 to 12) and laws and liability
+  // (12 to 13), which had spare facts.
+  blueprint: {
+    rbsBody: 7,
+    rbsIntox: 9,
+    rbsMinors: 12,
+    rbsLaw: 13,
+    rbsMgmt: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67701, name: "Alcohol & the Body", categories: ["rbsBody"], size: 21, weightLabel: "7 of 50 test questions" },
+    { setNumber: 2, id: 67702, name: "Intoxication & Refusing Service", categories: ["rbsIntox"], size: 27, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 67703, name: "Minors & Checking ID", categories: ["rbsMinors"], size: 36, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 67704, name: "California Liquor Law & Liability", categories: ["rbsLaw"], size: 39, weightLabel: "13 of 50 test questions" },
+    { setNumber: 5, id: 67705, name: "Management & Service Practices", categories: ["rbsMgmt"], size: 27, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    rbsBody: "Alcohol & the Body",
+    rbsIntox: "Intoxication & Refusing Service",
+    rbsMinors: "Minors & Checking ID",
+    rbsLaw: "California Liquor Law & Liability",
+    rbsMgmt: "Management Policies & Service Practices",
+  },
+  copy: {
+    guestPrompt: "to save your California RBS progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the RBS curriculum California ABC requires: alcohol and the body, intoxication and refusing service, minors and ID, California liquor law, and management policies. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions like the real ABC exam, 70% to pass",
+    heroSubs: [
+      "Five training sets, three practice tests. Start with Alcohol & the Body.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Ready for your ABC RBS exam.",
+    ],
+    sourceLine: "Based on California's Business and Professions Code, the ABC's RBS curriculum regulations and ABC guidance for licensees. Original questions; 50 per test, 70% to pass like the ABC exam. Not affiliated with the California Department of Alcoholic Beverage Control.",
+    analyticsKey: "calrbs",
+  },
+};
+// IDs: tests 67701-67703, sets 67701-67705 (fast build 2026-12-12).
+// Dashboard: 5 sets + 3 tests = 8 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -35459,7 +35812,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

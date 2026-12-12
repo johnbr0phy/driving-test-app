@@ -1,0 +1,108 @@
+{
+ "_": "Topic plan for the PMHNP bank (2026-12-12, round 2 adds lithium, antidepressants, anxiety/PTSD/OCD, ADHD and capacity). ANCC's test content outline lists knowledge and skill areas, not conditions, so this plan spreads the 200 questions over the conditions and duties the sources in sources.md cover, in proportion to each category's pool. tools/fastbuild/check_facts.py --used enforces min and max questions per topic, and caseShareMin. After the fact gate (2026-12-12), targets were lowered to what each topic's facts carry and the questions moved to topics in the same group with spare facts: ethics (36) and the clinical and psychotherapy topics (164).",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "bipolar disorder and mood stabilizers",
+   "target": 21,
+   "min": 19,
+   "max": 23
+  },
+  {
+   "name": "psychosis and antipsychotics",
+   "target": 22,
+   "min": 20,
+   "max": 24
+  },
+  {
+   "name": "clozapine",
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "serotonin syndrome, NMS and other toxic states",
+   "target": 14,
+   "min": 12,
+   "max": 16
+  },
+  {
+   "name": "drug interactions and psychogenomics",
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "opioid use disorder",
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "alcohol use screening and treatment",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "depression and anxiety screening",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "motivational interviewing and stages of change",
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "psychotherapy notes and health records",
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "family involvement, capacity and threats",
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "minors and personal representatives",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "lithium toxicity, interactions and monitoring",
+   "target": 17,
+   "min": 15,
+   "max": 19
+  },
+  {
+   "name": "antidepressant safety and switching",
+   "target": 14,
+   "min": 12,
+   "max": 16
+  },
+  {
+   "name": "anxiety, PTSD and OCD treatment",
+   "target": 17,
+   "min": 15,
+   "max": 19
+  },
+  {
+   "name": "ADHD and stimulants",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "decision-making capacity and consent",
+   "target": 10,
+   "min": 8,
+   "max": 12
+  }
+ ]
+}

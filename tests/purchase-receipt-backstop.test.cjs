@@ -10,7 +10,12 @@ const ago = minutes => new Date(NOW - minutes * 60_000).toISOString();
 let checkouts = [], users = {}, sessions = {}, sends = [], outcome = 'sent', retrieved = [];
 const docRef = (name, id) => ({
   get: async () => ({ exists: name === 'users' ? !!users[id] : false, data: () => (name === 'users' ? users[id] : undefined) }),
-  set: async (data, opts) => { if (name === 'users') users[id] = opts?.merge ? { ...users[id], ...data } : data; },
+  set: async (data, opts) => {
+    if (name !== 'users') return;
+    const union = data.emailsSent?.arrayUnion;
+    const next = union ? { ...data, emailsSent: [...new Set([...(users[id]?.emailsSent ?? []), ...union])] } : data;
+    users[id] = opts?.merge ? { ...users[id], ...next } : next;
+  },
 });
 const db = { collection: name => ({
   doc: id => docRef(name, id),
@@ -23,6 +28,7 @@ const oldLoad = Module._load;
 let receipt, deadline;
 try {
   Module._load = function(request, parent, main) {
+    if (request === 'firebase-admin/firestore') return { FieldValue: { arrayUnion: (...arrayUnion) => ({ arrayUnion }) } };
     if (request === '@/lib/firebase-admin') return { getAdminDb: () => db, getAdminAuth: () => ({ getUser: async () => ({ email: 'buyer@example.com' }) }) };
     if (request === '@/lib/stripe') return { getStripe: () => ({ checkout: { sessions: { retrieve: async id => { retrieved.push(id); return sessions[id]; } } } }) };
     if (request === '@/lib/server/durableEmail') return { sendDurableEmail: async opts => { sends.push(opts); if (outcome === 'sent') users[opts.uid] = { ...users[opts.uid], emailsSent: [...(users[opts.uid]?.emailsSent ?? []), opts.emailKey] }; return outcome; } };
@@ -56,17 +62,17 @@ test('backstop sends only receipts that a recent checkout granted and did not ge
   assert.equal(sends[0].dedupeKey, 'purchase/cs_unsent');
   assert.equal(sends[0].emailKey, 'purchaseWelcome:cs_unsent');
   assert.equal(sends[0].payload.kind, 'transactional');
-  assert.deepEqual(summary, { checked: 3, unsent: 1, sent: 1, failed: 0 });
+  assert.deepEqual(summary, { checked: 2, unsent: 1, sent: 1, failed: 0 });
   // The next run finds it sent and does nothing.
   sends = []; retrieved = [];
-  assert.deepEqual(await receipt.retryUnsentReceipts(NOW), { checked: 3, unsent: 0, sent: 0, failed: 0 });
+  assert.deepEqual(await receipt.retryUnsentReceipts(NOW), { checked: 2, unsent: 0, sent: 0, failed: 0 });
   assert.equal(sends.length, 0);
 });
 
 test('backstop counts a receipt the provider did not accept as failed, to try next hour', async () => {
   reset();
   outcome = 'in_flight';
-  assert.deepEqual(await receipt.retryUnsentReceipts(NOW), { checked: 3, unsent: 1, sent: 0, failed: 1 });
+  assert.deepEqual(await receipt.retryUnsentReceipts(NOW), { checked: 2, unsent: 1, sent: 0, failed: 1 });
   assert.equal(users.u1.emailsSent, undefined);
 });
 

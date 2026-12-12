@@ -240,6 +240,17 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    usmle1Development: "Human Development",
+    usmle1BloodImmune: "Blood, Lymphoreticular & Immune Systems",
+    usmle1NervousBehavior: "Behavioral Health & Nervous Systems",
+    usmle1Musculoskeletal: "Musculoskeletal, Skin & Subcutaneous Tissue",
+    usmle1Cardio: "Cardiovascular System",
+    usmle1RespRenal: "Respiratory & Renal/Urinary Systems",
+    usmle1Gastro: "Gastrointestinal System",
+    usmle1ReproEndo: "Reproductive & Endocrine Systems",
+    usmle1Multisystem: "Multisystem Processes & Disorders",
+    usmle1Biostat: "Biostatistics & Epidemiology",
+    usmle1Social: "Social Sciences: Communication & Ethics",
     hkiiqe2Motor: "Motor Insurance",
     hkiiqe2Health: "Health, Household and Travel Insurance",
     hkiiqe2Property: "Property, Pecuniary and Engineering Insurance",

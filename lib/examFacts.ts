@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  usmle1: {
+    answer:
+      "USMLE Step 1 is the first exam of the United States Medical Licensing Examination, owned by FSMB and NBME. It tests whether you understand and can apply the basic sciences, with emphasis on mechanisms of health, disease and treatment. It is a one-day, 8-hour exam of up to 20 questions per 30-minute block, reported as pass or fail.",
+    rows: [
+      { label: "Format", value: "14 blocks of 30 minutes" },
+      { label: "Questions", value: "Up to 20 per block" },
+      { label: "Testing day", value: "One 8-hour session" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the USMLE Step 1 overview, exam content and scoring pages on usmle.org, checked December 2026",
+    source: { name: "USMLE: Step 1", url: "https://www.usmle.org/step-1/" },
+  },
   hkiiqe2: {
     answer:
       "IIQE Paper II, General Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",

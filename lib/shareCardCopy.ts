@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  usmle1: { description: "Free USMLE Step 1 practice: original clinical vignettes on mechanisms in every organ system, weighted like the Step 1 content outline." },
   cam1: { title: "Ontario M1 Motorcycle Practice Test", description: "Practise M1 conditions, braking, countersteering, lane position, group riding and signs for Ontario's M1 knowledge test." },
   ukcpc2: { description: "Practise the Driver CPC Part 2 case studies test: drivers' hours, tachographs, loads and road rules for lorry and bus drivers." },
   imacma1: { description: "Original CMA Part 1 multiple-choice practice on reporting, budgeting, variances, costing, controls and analytics." },

@@ -38,8 +38,11 @@ function pageCopy(variant: ExamConfig) {
   const sizes = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(lengths);
   const stateOnly = STATE_ONLY_FAMILIES.has(family);
   const bankSize = variant.testCount * variant.questionsPerTest;
+  // Notary outside CA and NY mixes general questions with questions on the state's own law.
+  const mixed = stateOnly && variant.stateQuestionCount !== undefined;
+  const lawPhrase = mixed ? `on general notary practice and ${state} notary law` : `written from ${state} notary law`;
   const description = stateOnly
-    ? `${bankSize} ${state} ${terms.exam} practice questions with explanations, written from ${state}'s own notary law and weighted like the state exam. Free to start, no account needed.`
+    ? `${bankSize} ${state} ${terms.exam} practice questions with explanations, ${mixed ? `on general notary practice and ${state}'s own notary law` : `written from ${state}'s own notary law`} and weighted like the state exam. Free to start, no account needed.`
     : `${variant.questionsPerTest} ${state} ${terms.exam} practice questions with explanations, checked against ${state} law and weighted like the state exam. Free to start, no account needed.`;
   const familyName = getExamById(family)!.name;
   const faqs = stateOnly
@@ -54,7 +57,9 @@ function pageCopy(variant: ExamConfig) {
         },
         {
           q: `Does this cover ${state} notary law?`,
-          a: `Yes. Every question was written from ${state}'s own notary law and official study material. ${variant.copy.sourceLine}`,
+          a: mixed
+            ? `Yes. ${variant.copy.sourceLine}`
+            : `Yes. Every question was written from ${state}'s own notary law and official study material. ${variant.copy.sourceLine}`,
         },
         {
           q: `Is the ${state} ${terms.exam} practice free?`,
@@ -91,7 +96,7 @@ function pageCopy(variant: ExamConfig) {
   // official facts (lib/stateExamFacts.json), so each state's FAQ says something
   // only that state's page can. The product questions above follow them.
   const official = officialFaqs(variant, state, terms.exam);
-  return { family, terms, state, title, description, faqs: [...official, ...faqs], stateOnly, bankSize };
+  return { family, terms, state, title, description, faqs: [...official, ...faqs], stateOnly, bankSize, mixed, lawPhrase };
 }
 
 /** First fact row whose label is one of `labels` (labels differ a little between states' sources files). */
@@ -158,7 +163,7 @@ export function stateLandingMetadata(variant: ExamConfig): Metadata {
 }
 
 export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shots: { mobile: string; desktop: string } }) {
-  const { family, terms, state, title, description, faqs, stateOnly, bankSize } = pageCopy(variant);
+  const { family, terms, state, title, description, faqs, stateOnly, bankSize, mixed, lawPhrase } = pageCopy(variant);
   const familyExam = getExamById(family)!;
   const path = stateLandingPath(variant);
   const url = `${SITE_URL}${path}`;
@@ -221,7 +226,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             shortName={variant.shortName}
             subtitle={
               stateOnly
-                ? `${bankSize} questions written from ${state} notary law and weighted like the state exam. Free to start, no account needed.`
+                ? `${bankSize} questions ${lawPhrase} and weighted like the state exam. Free to start, no account needed.`
                 : `${variant.questionsPerTest} questions checked against ${state} law and weighted like the state exam. Free to start, no account needed.`
             }
             shots={shots}
@@ -239,7 +244,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
           </h2>
           <p className="text-lg text-gray-700 dark:text-gray-200 mb-6">
             {stateOnly
-              ? `Study ${state} notary law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`
+              ? `Study ${mixed ? `general notary practice and ${state} notary law` : `${state} notary law`} in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`
               : `Study national topics and ${state} law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`}
           </p>
           {facts && (
@@ -364,7 +369,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">
             Start for free. No account required. {stateOnly ? bankSize : variant.questionsPerTest} questions{" "}
-            {stateOnly ? `written from ${state} notary law` : `checked against ${state} law`}.
+            {stateOnly ? lawPhrase : `checked against ${state} law`}.
           </p>
           <ExamLandingCTA dashboardHref={dashboardHref} />
         </div>

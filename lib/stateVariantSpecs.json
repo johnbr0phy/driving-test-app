@@ -1174,6 +1174,230 @@
         "3": "License Law, Practice & Disclosures"
       },
       "note": "PSI New Hampshire bulletin (updated 7/1/2025): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/nh.json, sources in docs/re-state-sources/nh.md. ID block 36750 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "idBase": 36800,
+      "examLabel": "New Mexico Associate Broker",
+      "fullName": "New Mexico real estate associate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 9,
+        "reOwnershipTitle": 11,
+        "reValuation": 6,
+        "reContractsAgency": 38,
+        "rePractice": 37,
+        "reDisclosures": 9,
+        "reFinancing": 10,
+        "reMath": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI New Mexico candidate information bulletin (October 2024). Not affiliated with the New Mexico Real Estate Commission or PSI; confirm rules in official New Mexico Real Estate Commission materials.",
+      "passLine": "75% passes each part.",
+      "trainingCovers": "national topics plus license law, brokerage relationships, trust accounts and property management",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI New Mexico bulletin (updated 10/30/2024): 75 national and 50 state items; the 75 scored national items are worth 80 points. Built by tools/statefamily/build.py from tools/realestate/states/nm.json, sources in docs/re-state-sources/nm.md. ID block 36800 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "idBase": 36850,
+      "examLabel": "North Dakota Salesperson",
+      "fullName": "North Dakota real estate salesperson exam",
+      "total": 140,
+      "general": 100,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 12,
+        "reValuation": 8,
+        "reContractsAgency": 43,
+        "rePractice": 38,
+        "reDisclosures": 10,
+        "reFinancing": 10,
+        "reMath": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI North Dakota candidate information bulletin (October 2025). Not affiliated with the North Dakota Real Estate Commission or PSI; confirm rules in official North Dakota Real Estate Commission materials.",
+      "passLine": "70% passes the national part; the state part needs 75%.",
+      "trainingCovers": "national topics plus license law, agency disclosure, listings and offers, subdivided land sales and the recovery fund",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI North Dakota bulletin (10/1/2025): 100 national and 40 state items. The bulletin gives state topics without counts; the state split is our choice. Built by tools/statefamily/build.py from tools/realestate/states/nd.json, sources in docs/re-state-sources/nd.md. ID block 36850 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "idBase": 36900,
+      "examLabel": "Rhode Island Salesperson",
+      "fullName": "Rhode Island real estate salesperson exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 10,
+        "reValuation": 11,
+        "reContractsAgency": 27,
+        "rePractice": 41,
+        "reDisclosures": 15,
+        "reFinancing": 7,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Rhode Island candidate handbook (January 2026). Not affiliated with the Rhode Island Department of Business Regulation or Pearson VUE; confirm rules in official Rhode Island Department of Business Regulation materials.",
+      "passLine": "A scaled 70 passes each part.",
+      "trainingCovers": "national topics plus license law, escrow, relationship disclosure and seller disclosure",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Rhode Island handbook #094000 (January 2026): 80 national and 50 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/ri.json, sources in docs/re-state-sources/ri.md. ID block 36900 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "idBase": 36950,
+      "examLabel": "South Dakota Broker Associate",
+      "fullName": "South Dakota real estate broker associate exam",
+      "total": 142,
+      "general": 90,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 12,
+        "reValuation": 7,
+        "reContractsAgency": 45,
+        "rePractice": 39,
+        "reDisclosures": 14,
+        "reFinancing": 8,
+        "reMath": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI South Dakota candidate information bulletin (September 2025). Not affiliated with the South Dakota Real Estate Commission or PSI; confirm rules in official South Dakota Real Estate Commission materials.",
+      "passLine": "75% passes each part.",
+      "trainingCovers": "national topics plus license law, agency, trust money, leases and seller disclosure",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI South Dakota broker associate bulletin (9/1/2025): 90 national and 52 state items. Built by tools/statefamily/build.py from tools/realestate/states/sd.json, sources in docs/re-state-sources/sd.md. ID block 36950 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "idBase": 37000,
+      "examLabel": "Vermont Salesperson",
+      "fullName": "Vermont real estate salesperson exam",
+      "total": 150,
+      "general": 100,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 13,
+        "reOwnershipTitle": 12,
+        "reValuation": 8,
+        "reContractsAgency": 41,
+        "rePractice": 47,
+        "reDisclosures": 11,
+        "reFinancing": 11,
+        "reMath": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Vermont candidate information bulletin (October 2023). Not affiliated with the Vermont Real Estate Commission or PSI; confirm rules in official Vermont Real Estate Commission materials.",
+      "passLine": "70 passes the national part; the state exam needs 75 of 100 points.",
+      "trainingCovers": "national topics plus Vermont license law, agency, escrow and advertising",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI Vermont bulletin (10/1/2023) and the OPR state jurisprudence exam document (May 2026): 100 national and 50 state items. OPR publishes no state outline, so the state split is our tally of its exam topics. Built by tools/statefamily/build.py from tools/realestate/states/vt.json, sources in docs/re-state-sources/vt.md. ID block 37000 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "idBase": 37050,
+      "examLabel": "West Virginia Salesperson",
+      "fullName": "West Virginia real estate salesperson exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 10,
+        "reValuation": 11,
+        "reContractsAgency": 26,
+        "rePractice": 48,
+        "reDisclosures": 9,
+        "reFinancing": 7,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE West Virginia candidate information bulletin (February 2026). Not affiliated with the West Virginia Real Estate Commission or Pearson VUE; confirm rules in official West Virginia Real Estate Commission materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national topics plus license law, agency, trust money and West Virginia fair housing",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE West Virginia handbook #094900 (February 2026): 80 national and 50 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/wv.json, sources in docs/re-state-sources/wv.md. ID block 37050 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "idBase": 37100,
+      "examLabel": "Wyoming Salesperson",
+      "fullName": "Wyoming real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 12,
+        "reValuation": 13,
+        "reContractsAgency": 25,
+        "rePractice": 33,
+        "reDisclosures": 10,
+        "reFinancing": 9,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Wyoming candidate handbook (December 2026). Not affiliated with the Wyoming Real Estate Commission or Pearson VUE; confirm rules in official Wyoming Real Estate Commission materials.",
+      "passLine": "A scaled 75 passes each part.",
+      "trainingCovers": "national topics plus license law, agency and intermediary duties, trust money and the recovery account",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Wyoming handbook #095100 (December 2026): 80 national and 40 state scored items. State items rest on the statutes; the commission rules were not readable online. Built by tools/statefamily/build.py from tools/realestate/states/wy.json, sources in docs/re-state-sources/wy.md. ID block 37100 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "idBase": 37150,
+      "examLabel": "District of Columbia Salesperson",
+      "fullName": "District of Columbia real estate salesperson exam",
+      "total": 110,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 9,
+        "reOwnershipTitle": 11,
+        "reValuation": 6,
+        "reContractsAgency": 32,
+        "rePractice": 28,
+        "reDisclosures": 9,
+        "reFinancing": 9,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI District of Columbia candidate information bulletin (June 2026). Not affiliated with the DC Real Estate Commission or PSI; confirm rules in official DC Real Estate Commission materials.",
+      "passLine": "75% passes each part.",
+      "trainingCovers": "national topics plus DC license law, agency, escrow, seller disclosure and tenant purchase rights",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI District of Columbia bulletin (updated 6/3/2026): 80 national and 30 state items. Built by tools/statefamily/build.py from tools/realestate/states/dc.json, sources in docs/re-state-sources/dc.md. ID block 37150 (lib/stateIdBands.ts)."
     }
   ],
   "insurance": [

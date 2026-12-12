@@ -1,0 +1,152 @@
+{
+ "_": "Topic plan for the AWSMLA bank (2026-12-12). The MLA-C02 exam guide lists task statements and services, not subject matter, so these topics are taken from its skills lists. Group is the domain (1 data, 2 model development, 3 deployment, 4 operations). Targets sum to each category's pool (56, 48, 48, 48).",
+ "topics": [
+  {
+   "name": "feature store",
+   "group": 1,
+   "target": 15,
+   "min": 12,
+   "max": 18
+  },
+  {
+   "name": "training data formats and input modes",
+   "group": 1,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "feature engineering transforms",
+   "group": 1,
+   "target": 12,
+   "min": 9,
+   "max": 15
+  },
+  {
+   "name": "class imbalance and data splits",
+   "group": 1,
+   "target": 6,
+   "min": 3,
+   "max": 9
+  },
+  {
+   "name": "bias metrics",
+   "group": 1,
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "RAG chunking",
+   "group": 1,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "built-in algorithm choice",
+   "group": 2,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "hyperparameter tuning",
+   "group": 2,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "training job configuration",
+   "group": 2,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "foundation model customization",
+   "group": 2,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "model and FM evaluation",
+   "group": 2,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "inference options",
+   "group": 3,
+   "target": 14,
+   "min": 11,
+   "max": 17
+  },
+  {
+   "name": "deployment strategies",
+   "group": 3,
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "production variants and shadow testing",
+   "group": 3,
+   "target": 6,
+   "min": 3,
+   "max": 9
+  },
+  {
+   "name": "endpoint auto scaling",
+   "group": 3,
+   "target": 6,
+   "min": 3,
+   "max": 9
+  },
+  {
+   "name": "multi-model endpoints and pipelines",
+   "group": 3,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "model monitoring",
+   "group": 4,
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "Bedrock Guardrails",
+   "group": 4,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "access and API keys",
+   "group": 4,
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "network security",
+   "group": 4,
+   "target": 12,
+   "min": 9,
+   "max": 15
+  },
+  {
+   "name": "cost and capacity",
+   "group": 4,
+   "target": 6,
+   "min": 3,
+   "max": 9
+  }
+ ]
+}

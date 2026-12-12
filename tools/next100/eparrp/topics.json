@@ -1,0 +1,132 @@
+{
+ "_": "Topic plan for the eparrp bank (2026-12-12). EPA publishes no weights for the renovator initial course test, so this spread is Tigertest's own: the topics are the 11 renovator course topics in 40 CFR 745.225(d)(6), arranged by the eight modules of EPA's 2026 model course 'Lead Safety for Renovation, Repair, and Painting'. Groups 1 to 6 are the spec's categories in order (REG, PRE, CON, WRK, CLN, REC). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "who and what the rule covers",
+   "group": 1,
+   "target": 20,
+   "min": 15,
+   "max": 24
+  },
+  {
+   "name": "minor repair and emergencies",
+   "group": 1,
+   "target": 14,
+   "min": 10,
+   "max": 17
+  },
+  {
+   "name": "firm and renovator certification",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "HUD Lead Safe Housing Rule",
+   "group": 1,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "pre-renovation education",
+   "group": 2,
+   "target": 15,
+   "min": 11,
+   "max": 19
+  },
+  {
+   "name": "testing for lead-based paint",
+   "group": 2,
+   "target": 17,
+   "min": 13,
+   "max": 21
+  },
+  {
+   "name": "signs and the work area",
+   "group": 3,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "interior containment",
+   "group": 3,
+   "target": 14,
+   "min": 10,
+   "max": 17
+  },
+  {
+   "name": "exterior containment",
+   "group": 3,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "prohibited practices",
+   "group": 4,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "dust-minimizing methods",
+   "group": 4,
+   "target": 12,
+   "min": 8,
+   "max": 15
+  },
+  {
+   "name": "waste handling",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "final cleaning",
+   "group": 5,
+   "target": 14,
+   "min": 10,
+   "max": 17
+  },
+  {
+   "name": "visual inspection and cleaning verification",
+   "group": 5,
+   "target": 17,
+   "min": 13,
+   "max": 21
+  },
+  {
+   "name": "dust testing",
+   "group": 5,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "renovator duties",
+   "group": 6,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "training non-certified workers",
+   "group": 6,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "records and reporting",
+   "group": 6,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  }
+ ]
+}

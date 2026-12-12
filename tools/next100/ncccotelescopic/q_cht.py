@@ -58,7 +58,7 @@ Q = [
  "F096 OSHA 1926.1417(o)(1) and (2)"),
 
 # on rubber and outrigger charts
-("At 30 ft a chart lists 14,800 lb on outriggers and 6,200 lb on rubber over the front. One outrigger cannot be fully extended and no partial chart exists. What is the limit?",
+("At 30 ft a chart lists 14,800 lb on outriggers and 6,200 lb on rubber, 360 degrees. One outrigger cannot be fully extended and no partial chart exists. What is the limit?",
  "6,200 lb",
  ["14,800 lb", "10,500 lb", "12,400 lb"],
  "A chart lists separate ratings with and without outriggers; if outriggers are not fully set, the on-rubber figure applies.",
@@ -131,8 +131,8 @@ Q = [
  "The boom deflects under load and the radius increases, so a lift with no margin can end up beyond its chart row.",
  "F104 NEO 12-32 load rating chart"),
 ("A lift will use 85 percent of rated capacity. How should the radius be found?",
- "Measured",
- ["Read off the angle gauge only", "Judged by eye from the cab", "Taken from yesterday's lift"],
+ "Measured with a tape",
+ ["Read off the boom angle indicator", "Taken from the lift drawing", "Estimated from the cab"],
  "The boom angle indicator should not be trusted for radius on lifts over 75 percent of rated capacity; the radius is measured.",
  "F105 NEO 12-32 load rating chart"),
 
@@ -192,8 +192,8 @@ Q = [
 
 # load weight verification
 ("No reliable weight is known for a load. Capacity at the longest radius of the lift is 8,000 lb. At lift-off the LMI shows 6,400 lb. What must the operator do?",
- "Stop and get the weight checked",
- ["Continue; it is under 8,000 lb", "Telescope out and continue", "Swing faster to finish sooner"],
+ "Stop; get the weight checked",
+ ["Go on; it is under 8,000 lb", "Go on; it is under 85 percent", "Stop; add a part of line"],
  "Over 75 percent of capacity at the longest radius (6,000 lb here), the operator does not go on until the load weight is verified.",
  "F112 OSHA 1926.1417(o)(3)"),
 ("In OSHA's check for a load of unverified weight, at what share of capacity must the operator stop the lift?",

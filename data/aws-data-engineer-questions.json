@@ -1209,13 +1209,13 @@
     "questionId": "DEA-STO-035",
     "category": "awsdeaStore",
     "question": "A Glue partition index is on (year, month). Which filter can use it?",
-    "optionA": "month = '12'",
-    "optionB": "month BETWEEN '06' AND '12'",
+    "optionA": "year = '2026' OR month = '12'",
+    "optionB": "month = '12' AND region = 'eu'",
     "optionC": "year = '2026' AND month = '12'",
-    "optionD": "year = '2026' OR month = '12'",
+    "optionD": "month = '12' OR region = 'eu'",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A partition index is used only when the filter gives the index's first key, here year, with AND between the parts. A filter without year cannot use it, even with a supported operator such as BETWEEN, and a filter joined by OR skips it."
+    "explanation": "A partition index is used only when the filter gives the index's first key, here year, with AND between the parts. A filter without year cannot use it, and a filter joined by OR skips it."
   },
   {
     "type": "AWSDEA",
@@ -1488,14 +1488,14 @@
     "state": "ALL",
     "questionId": "DEA-ORC-003",
     "category": "awsdeaOrchestrate",
-    "question": "A state machine starts a Glue job with the .sync pattern and waits for it to finish. Which workflow type must it be?",
-    "optionA": "Asynchronous Express",
-    "optionB": "Synchronous Express",
-    "optionC": "Standard",
-    "optionD": "Either Express type",
+    "question": "A state machine waits for a Glue job with the .sync pattern and for an approval with the .waitForTaskToken callback pattern. Which workflow types support each pattern?",
+    "optionA": ".sync Standard only; callback both types",
+    "optionB": ".sync both types; callback Standard only",
+    "optionC": ".sync Standard only; callback Standard only",
+    "optionD": ".sync both types; callback both types",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The .sync job-run pattern and the .waitForTaskToken callback pattern work only in Standard workflows."
+    "explanation": "The .sync job-run pattern and the .waitForTaskToken callback pattern work only in Standard workflows. Express workflows support neither."
   },
   {
     "type": "AWSDEA",
@@ -1782,14 +1782,14 @@
     "state": "ALL",
     "questionId": "DEA-OPS-008",
     "category": "awsdeaOps",
-    "question": "What Parquet row group size does AWS advise for files that Athena queries?",
-    "optionA": "Lower it to 16 MB",
-    "optionB": "Raise it to 1 GB",
-    "optionC": "Match it to file size",
-    "optionD": "Keep the 128 MB default",
+    "question": "A Parquet table that Athena queries has many columns. Which change to the 128 MB default row group size does Athena guidance allow?",
+    "optionA": "Lower it below 128 MB",
+    "optionB": "Set it to 64 MB, like ORC",
+    "optionC": "Match it to the file size",
+    "optionD": "Raise it above 128 MB",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Athena guidance keeps the Parquet row group default of 128 MB and the ORC stripe default of 64 MB rather than lowering them."
+    "explanation": "Athena guidance gives 128 MB as the Parquet row group default and 64 MB as the ORC stripe default. With many columns, raising them can give better performance. Lowering them below the defaults is not recommended."
   },
   {
     "type": "AWSDEA",
@@ -2286,14 +2286,14 @@
     "state": "ALL",
     "questionId": "DEA-OPS-044",
     "category": "awsdeaOps",
-    "question": "A DQDL rule has a where clause. By default, how do rows that do not match the clause show in row-level results?",
-    "optionA": "Labelled Failed",
-    "optionB": "Labelled SKIPPED",
-    "optionC": "Left out of the output",
-    "optionD": "Labelled Passed",
+    "question": "A DQDL rule has a where clause, and the Glue job sets no additional options. How are rows that the clause filters out labelled in row-level results?",
+    "optionA": "Failed",
+    "optionB": "SKIPPED",
+    "optionC": "No label",
+    "optionD": "Passed",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Rows left out by a where clause are labelled Passed unless the filtered-row label is set to SKIPPED."
+    "explanation": "Rows that a where clause filters out are labelled Passed by default. They are labelled SKIPPED only when the job sets rowLevelConfiguration.filteredRowLabel to SKIPPED in its additional options."
   },
   {
     "type": "AWSDEA",

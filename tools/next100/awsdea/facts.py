@@ -105,7 +105,7 @@ FACTS = [
     ("F162", "OPS", "rule", "approx_distinct in Athena counts distinct values much faster than COUNT(DISTINCT), with a small error.", "ATH-QUERY"),
     ("F164", "OPS", "rule", "Athena UNLOAD writes large query results to Amazon S3 in parallel in formats such as Parquet or JSON.", "ATH-QUERY"),
     ("F165", "OPS", "rule", "Athena bills by bytes scanned as stored, so compressed and columnar files lower the cost of a query.", "ATH-DATA"),
-    ("F166", "OPS", "number", "Athena guidance keeps the Parquet row group default of 128 MB and the ORC stripe default of 64 MB rather than lowering them.", "ATH-DATA"),
+    ("F166", "OPS", "number", "Athena guidance allows raising the Parquet row group size (128 MB default) and ORC stripe size (64 MB default) for tables with many columns, and advises against lowering them.", "ATH-DATA"),
     ("F167", "OPS", "number", "Amazon S3 returns at most 1,000 objects per list call, so many small files slow Athena planning.", "ATH-DATA"),
     ("F169", "OPS", "number", "Athena query result reuse has a default maximum age of 60 minutes and can be set up to 7 days.", "ATH-REUSE"),
     ("F170", "OPS", "condition", "Athena reuses query results only within the same workgroup, and not for tables in Lake Formation registered locations.", "ATH-REUSE"),
@@ -151,7 +151,7 @@ FACTS = [
     ("F194", "OPS", "condition", "Dataset-level DQDL rules such as RowCount, CustomSql and Mean cannot flag individual records in row-level results.", "GLUE-DQETL"),
     ("F195", "OPS", "rule", "Glue data quality metrics can be published to CloudWatch and to EventBridge, where they can trigger alerts.", "GLUE-DQETL"),
     ("F196", "OPS", "condition", "A ReferentialIntegrity rule needs a second input to the Evaluate Data Quality transform, named with an alias.", "GLUE-DQETL"),
-    ("F197", "OPS", "rule", "Rows left out by a DQDL where clause are labelled Passed in row-level results unless the filtered-row label is set to SKIPPED.", "GLUE-DQDL"),
+    ("F197", "OPS", "rule", "Rows filtered out by a DQDL where clause are labelled Passed in row-level results unless the job sets rowLevelConfiguration.filteredRowLabel to SKIPPED.", "GLUE-DQDL"),
 
     # SEC: data security and governance (domain 4)
     ("F200", "SEC", "rule", "Lake Formation data filters apply only to reads, so the only permission that can be granted with a filter is SELECT.", "LF-FILTER"),

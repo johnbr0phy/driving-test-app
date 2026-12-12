@@ -41,9 +41,9 @@ Q = [
      "A soft mat makes the landing take longer, and a longer impact means a smaller impact force.",
      "F420 CDE PE standards PE-6.2.2 biomechanics"),
     # motor development and growth
-    ("Which of these is a fine motor skill?",
-     "Using a spoon", ["Throwing a ball", "Swinging a bat", "Pushing a wagon"],
-     "Fine motor skills use small muscles, as in writing or using a spoon. Throwing, swinging a bat and pushing a wagon use the large arm and leg muscles of gross motor skills.",
+    ("A preschooler eats soup with a spoon. Which kind of skill is the child using?",
+     "Fine motor skill", ["Gross motor skill", "Locomotor skill", "Balance skill"],
+     "Using a spoon works small muscles, so it is a fine motor skill. Gross motor skills such as running and jumping use the large arm and leg muscles, locomotor skills move the body from place to place, and static balancing is a nonlocomotor skill.",
      "F410 OpenStax Psychology 2e 9.3 motor development"),
     ("Which muscles do gross motor skills such as running and jumping mainly use?",
      "Large muscles of the arms and legs", ["Small muscles of the hands and fingers", "Muscles of the eyes and mouth", "Muscles of the heart and lungs"],

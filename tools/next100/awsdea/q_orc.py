@@ -24,9 +24,9 @@ Q = [
      "Create a new state machine", ["Edit its type setting", "Publish a new version", "Point an alias at Standard"],
      "A state machine's type, Standard or Express, cannot be changed after it is created.",
      "F075 SFN-TYPE"),
-    ("A step starts an Amazon EMR cluster, which must not happen twice. Which workflow type fits?",
+    ("A step starts an Amazon EMR cluster and must run exactly once, never skipped or repeated. Which workflow type fits?",
      "Standard", ["Asynchronous Express", "Synchronous Express", "Any Express type"],
-     "Non-idempotent steps, such as starting an EMR cluster, belong in a Standard workflow, which runs each state exactly once.",
+     "Non-idempotent steps, such as starting an EMR cluster, belong in a Standard workflow, which runs each state exactly once. Asynchronous Express runs at least once and synchronous Express at most once.",
      "F076 SFN-TYPE"),
 
     # Glue triggers and workflows

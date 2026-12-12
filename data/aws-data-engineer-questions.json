@@ -1013,13 +1013,13 @@
     "questionId": "DEA-STO-021",
     "category": "awsdeaStore",
     "question": "An analyst runs UPDATE on a Redshift Spectrum external table. What happens?",
-    "optionA": "It fails: read-only table",
+    "optionA": "It fails with an error",
     "optionB": "It rewrites the S3 files",
     "optionC": "It changes the catalog only",
     "optionD": "It writes a delta file",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Redshift Spectrum external tables are read-only."
+    "explanation": "Redshift cannot run UPDATE or DELETE on a Spectrum external table. Only INSERT (external table) writes to one, adding SELECT results to its S3 location."
   },
   {
     "type": "AWSDEA",
@@ -1082,14 +1082,14 @@
     "state": "ALL",
     "questionId": "DEA-STO-026",
     "category": "awsdeaStore",
-    "question": "What does a Redshift external schema point to?",
+    "question": "What does a Redshift Spectrum external schema point to?",
     "optionA": "S3 bucket prefix",
     "optionB": "Glue Data Catalog database",
     "optionC": "Datashare from another cluster",
     "optionD": "Lake Formation tag",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A Redshift external schema points at a database in the AWS Glue Data Catalog or a Hive metastore, and names an IAM role."
+    "explanation": "A Redshift Spectrum external schema points at a database in the AWS Glue Data Catalog or a Hive metastore, and names an IAM role."
   },
   {
     "type": "AWSDEA",
@@ -1103,7 +1103,7 @@
     "optionD": "S3 bucket",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A Redshift external schema points at a catalog database and names an IAM role."
+    "explanation": "A Redshift Spectrum external schema points at a catalog database and names an IAM role."
   },
   {
     "type": "AWSDEA",
@@ -1544,14 +1544,14 @@
     "state": "ALL",
     "questionId": "DEA-ORC-007",
     "category": "awsdeaOrchestrate",
-    "question": "A step starts an Amazon EMR cluster, which must not happen twice. Which workflow type fits?",
+    "question": "A step starts an Amazon EMR cluster and must run exactly once, never skipped or repeated. Which workflow type fits?",
     "optionA": "Asynchronous Express",
     "optionB": "Synchronous Express",
     "optionC": "Standard",
     "optionD": "Any Express type",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Non-idempotent steps, such as starting an EMR cluster, belong in a Standard workflow, which runs each state exactly once."
+    "explanation": "Non-idempotent steps, such as starting an EMR cluster, belong in a Standard workflow, which runs each state exactly once. Asynchronous Express runs at least once and synchronous Express at most once."
   },
   {
     "type": "AWSDEA",
@@ -2090,14 +2090,14 @@
     "state": "ALL",
     "questionId": "DEA-OPS-030",
     "category": "awsdeaOps",
-    "question": "VACUUM skips the sort phase on a Redshift table when what share of rows is already sorted?",
+    "question": "By default, VACUUM skips the sort phase on a Redshift table when what share of rows is already sorted?",
     "optionA": "Over 50 percent",
     "optionB": "Over 95 percent",
     "optionC": "Over 80 percent",
     "optionD": "Over 99 percent",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "VACUUM skips the sort phase when more than 95 percent of the table's rows are already sorted."
+    "explanation": "By default, VACUUM skips the sort phase when more than 95 percent of the table's rows are already sorted. TO threshold PERCENT changes the threshold."
   },
   {
     "type": "AWSDEA",
@@ -2174,7 +2174,7 @@
     "state": "ALL",
     "questionId": "DEA-OPS-036",
     "category": "awsdeaOps",
-    "question": "Which DQDL rule fails when row count drops below the average of the last 5 runs?",
+    "question": "Which DQDL rule passes only when row count is above the average of the last 5 runs?",
     "optionA": "RowCount > 5",
     "optionB": "RowCount between 5 and 10",
     "optionC": "Completeness > avg(5)",
@@ -2664,7 +2664,7 @@
     "state": "ALL",
     "questionId": "DEA-SEC-027",
     "category": "awsdeaSecurity",
-    "question": "An auditor needs last month's IAM changes in a Region that has no trail. Where can they look at no charge?",
+    "question": "An auditor needs last month's security group changes in a Region that has no trail. Where can they look at no charge?",
     "optionA": "CloudTrail Lake data store",
     "optionB": "S3 server access logs",
     "optionC": "CloudTrail event history",

@@ -110,7 +110,7 @@ Q = [
      "90 days", ["30 days", "1 year", "7 years"],
      "CloudTrail event history shows the last 90 days of management events in a Region, with no trail and no charge.",
      "F223 CT-HISTORY"),
-    ("An auditor needs last month's IAM changes in a Region that has no trail. Where can they look at no charge?",
+    ("An auditor needs last month's security group changes in a Region that has no trail. Where can they look at no charge?",
      "CloudTrail event history", ["CloudTrail Lake data store", "S3 server access logs", "VPC Flow Logs"],
      "Event history shows the last 90 days of management events in a Region with no trail and no charge.",
      "F223 CT-HISTORY"),

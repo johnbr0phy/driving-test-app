@@ -16,37 +16,37 @@
   "blueprintComment": "Google Cloud Associate Cloud Engineer exam guide (the standard exam guide PDF linked from the certification page; no version or date printed; checked 2026-12-12) and certification page: 50 to 60 multiple choice and multiple select questions in 2 hours, pass or fail with no published passing score, so the practice tests use a 70% line. Sections: 1 Setting up a cloud solution environment ~20%; 2 Planning and implementing a cloud solution ~30%; 3 Ensuring the successful operation of a cloud solution ~30%; 4 Configuring access and security ~20%. Scaled to 50: 10, 15, 15, 10. Google gives no subsection weights, and sections 2 and 3 cover the same four areas (implement, then operate), so their 30 questions are split by area in proportion to the guide's task bullets: compute 2.1 and 3.1 11, storage and data 2.2 and 3.2 6, networking 2.3 and 3.3 6, tooling, monitoring and logging 2.4 and 3.4 7. Section 1 (1.1 projects and accounts, 1.2 billing) is one category of 10, section 4 (4.1 IAM, 4.2 service accounts) one of 10.",
   "categories": [
     {
-      "key": "aceSetup",
+      "key": "gcpaceSetup",
       "label": "Setup: Projects, Policies & Billing",
       "perTest": 10,
       "segment": "SET"
     },
     {
-      "key": "aceCompute",
+      "key": "gcpaceCompute",
       "label": "Compute: VMs, GKE & Cloud Run",
       "perTest": 11,
       "segment": "CMP"
     },
     {
-      "key": "aceStorage",
+      "key": "gcpaceStorage",
       "label": "Storage & Data",
       "perTest": 6,
       "segment": "DAT"
     },
     {
-      "key": "aceNetwork",
+      "key": "gcpaceNetwork",
       "label": "Networking",
       "perTest": 6,
       "segment": "NET"
     },
     {
-      "key": "aceOps",
+      "key": "gcpaceOps",
       "label": "Monitoring, Logging & Tooling",
       "perTest": 7,
       "segment": "OPS"
     },
     {
-      "key": "aceAccess",
+      "key": "gcpaceAccess",
       "label": "IAM & Service Accounts",
       "perTest": 10,
       "segment": "IAM"
@@ -56,32 +56,32 @@
     {
       "name": "Projects, Policies & Billing",
       "categories": [
-        "aceSetup"
+        "gcpaceSetup"
       ]
     },
     {
       "name": "Compute Engine, GKE & Cloud Run",
       "categories": [
-        "aceCompute"
+        "gcpaceCompute"
       ]
     },
     {
       "name": "Storage, Data & Networking",
       "categories": [
-        "aceStorage",
-        "aceNetwork"
+        "gcpaceStorage",
+        "gcpaceNetwork"
       ]
     },
     {
       "name": "IAM & Service Accounts",
       "categories": [
-        "aceAccess"
+        "gcpaceAccess"
       ]
     },
     {
       "name": "Monitoring, Logging & Tooling",
       "categories": [
-        "aceOps"
+        "gcpaceOps"
       ]
     }
   ],
@@ -111,14 +111,14 @@
     "blurb": "Practice for the Google Cloud Associate Cloud Engineer exam: projects, organization policies and billing budgets, Compute Engine, managed instance groups, GKE and Cloud Run, Cloud Storage classes and lifecycle, VPC networks and firewall rules, Cloud Logging and Monitoring, IAM roles and service accounts, weighted like the four sections of the exam guide.",
     "org": "Google Cloud · Associate Cloud Engineer exam guide",
     "group": "IT certifications",
-    "aliases": "google cloud associate cloud engineer associate cloud engineer ace gcp ace gcp associate cloud engineer google ace exam gcp associate google cloud engineer gcp cloud engineer certification google cloud certification associate",
+    "aliases": "google cloud associate cloud engineer associate cloud engineer gcp associate cloud engineer gcp associate google cloud engineer gcp cloud engineer certification google cloud certification associate",
     "searchCases": [
       [
         "associate cloud engineer",
         "GLOBAL"
       ],
       [
-        "gcp ace",
+        "gcp associate cloud engineer",
         "GLOBAL"
       ],
       [

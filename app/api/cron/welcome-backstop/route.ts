@@ -12,6 +12,10 @@
  * shared sender claims the key in a transaction, so both can never send.
  * Copy uses only the immutable authenticated signup exam. Teacher setup
  * follows its explicit signup branch; learner consent is always rechecked.
+ *
+ * It also resends purchase receipts the Stripe webhook granted but did not
+ * get out (lib/server/purchaseReceipt.ts). Receipts go first, because a
+ * guest-made account's receipt is its welcome.
  */
 
 import { NextRequest, NextResponse } from "next/server";
@@ -19,6 +23,7 @@ import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { verifyCronSecret } from "@/lib/cron-email";
 import { isKnownExamId } from "@/lib/email-voice";
 import { sendWelcomeEmail, WELCOME_KEY, WELCOME_MAX_AGE_MS } from "@/lib/server/welcomeEmail";
+import { retryUnsentReceipts, type ReceiptBackstopSummary } from "@/lib/server/purchaseReceipt";
 
 export const maxDuration = 120;
 
@@ -36,6 +41,14 @@ export async function GET(req: NextRequest) {
     const now = Date.now();
     const auth = getAdminAuth();
     const db = getAdminDb();
+
+    let receipts: ReceiptBackstopSummary | { error: string };
+    try {
+      receipts = await retryUnsentReceipts(now);
+    } catch (err: any) {
+      console.error("[welcome-backstop] receipt backstop failed:", err);
+      receipts = { error: String(err?.message ?? err) };
+    }
 
     // Accounts with an email made in the window.
     const recent: string[] = [];
@@ -78,7 +91,7 @@ export async function GET(req: NextRequest) {
       }
     }
 
-    const summary = { recent: recent.length, missing: missing.length, sent, failed, stoppedForQuota };
+    const summary = { recent: recent.length, missing: missing.length, sent, failed, stoppedForQuota, receipts };
     console.log("[welcome-backstop]", JSON.stringify(summary));
     return NextResponse.json({ success: true, ...summary });
   } catch (error: any) {

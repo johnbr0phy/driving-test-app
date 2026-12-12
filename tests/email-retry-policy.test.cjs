@@ -109,6 +109,6 @@ test('every current durable journey captures an explicit retry policy and upper 
   }
   const welcome = fs.readFileSync(path.join(__dirname, '../lib/server/welcomeEmail.ts'), 'utf8');
   assert.match(welcome, /makeWelcomeRetryPolicy\(data, teacher, new Date\(record\.metadata\.creationTime\)\.getTime\(\) \+ WELCOME_MAX_AGE_MS\)/);
-  const receipt = fs.readFileSync(path.join(__dirname, '../app/api/stripe/webhook/route.ts'), 'utf8');
+  const receipt = fs.readFileSync(path.join(__dirname, '../lib/server/purchaseReceipt.ts'), 'utf8');
   assert.match(receipt, /retryPolicy: makePurchaseRetryPolicy/);
 });

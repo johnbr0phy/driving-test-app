@@ -1,25 +1,31 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getStripe } from '@/lib/stripe';
 import { getAdminDb, getAdminAuth } from '@/lib/firebase-admin';
-import { sendDurableEmail } from '@/lib/server/durableEmail';
-import { makePurchaseRetryPolicy } from '@/lib/server/emailRetryPolicy';
 import { EMAIL_INBOX } from '@/lib/email-inbox';
-import { purchaseWelcomeHtml } from '@/lib/email-templates';
 import { voiceFor, isKnownExamId } from '@/lib/email-voice';
 import Stripe from 'stripe';
-import { FieldValue } from 'firebase-admin/firestore';
 import { checkoutDimensions } from '@/lib/server/checkoutDimensions';
 import { isInternalEmail } from '@/lib/internal';
 import { isCohortPaywallTest } from '@/lib/paywallPreviewTestIds';
 import { paywallPurchaseFields } from '@/lib/server/paywallExperiment';
 import { purchaseExam } from '@/lib/purchaseAttribution';
 import { fulfillGift, isGiftSession } from '@/lib/server/gifts';
-import { guestSignInLink, isGuestSession, resolveGuestBuyer, type GuestBuyer } from '@/lib/server/guestCheckout';
-import { SITE_URL } from '@/lib/siteUrl';
+import { isGuestSession, resolveGuestBuyer, type GuestBuyer } from '@/lib/server/guestCheckout';
 import { checkoutRecoveryEmail } from '@/lib/email-templates';
 import { buildHtml, sendCronEmail } from '@/lib/cron-email';
 import { QuotaExhaustedError } from '@/lib/email-quota';
 import { CHECKOUT_RECOVERY_GAP_MS, CHECKOUT_RECOVERY_KEY, recoveryEligible, recoveryUrl } from '@/lib/checkoutRecovery';
+import { sendPurchaseReceipt } from '@/lib/server/purchaseReceipt';
+import { afterResponse, DeadlineError, withDeadline } from '@/lib/server/afterResponse';
+
+// Stripe waits only a short time for an answer and retries for days, so a hung
+// step fails fast with a 503 (every write below is idempotent, so the retry is
+// safe) instead of running to Vercel's limit, as one did on Dec 8 2026. Only
+// the receipt, sent after the response, may use the rest of maxDuration.
+export const maxDuration = 60;
+const GRANT_DEADLINE_MS = 20_000;
+const SETTLED_AMOUNT_DEADLINE_MS = 5_000;
+const LEDGER_DEADLINE_MS = 15_000;
 
 export async function POST(request: NextRequest) {
   const body = await request.text();
@@ -84,7 +90,7 @@ export async function POST(request: NextRequest) {
       let guestBuyer: GuestBuyer | null = null;
       if (!userId && isGuestSession(session)) {
         try {
-          guestBuyer = await resolveGuestBuyer(session);
+          guestBuyer = await withDeadline(resolveGuestBuyer(session), GRANT_DEADLINE_MS, 'guest account');
           userId = guestBuyer.uid;
         } catch (err) {
           console.error(`[webhook] guest checkout ${session.id} has no account yet:`, err);
@@ -111,7 +117,7 @@ export async function POST(request: NextRequest) {
       const attributed = purchaseExam(location);
       const knownDmv = !!location && ['training_set_4', 'practice_test_4', 'stats_page', 'full_stats', 'results_page', 'test_hub', 'drill'].includes(location);
       const checkoutExam = attributed !== 'dmv' || knownDmv ? attributed : null;
-      const fulfillmentStatus = await adminDb.runTransaction(async tx => {
+      const grant = adminDb.runTransaction(async tx => {
         const [fulfilled, user, payment] = await Promise.all([tx.get(checkoutRef), tx.get(userRef), tx.get(paymentRef)]);
         if (fulfilled.exists) {
           if (fulfilled.data()?.userId !== userId) throw new Error('Checkout ownership mismatch');
@@ -159,6 +165,14 @@ export async function POST(request: NextRequest) {
           fulfilledAt: new Date().toISOString() });
         return 'current';
       });
+      let fulfillmentStatus: Awaited<typeof grant>;
+      try {
+        fulfillmentStatus = await withDeadline(grant, GRANT_DEADLINE_MS, 'Premium grant');
+      } catch (err) {
+        if (!(err instanceof DeadlineError)) throw err;
+        console.error(`[webhook] ${session.id}:`, err);
+        return NextResponse.json({ error: 'Grant pending; retry required' }, { status: 503 });
+      }
       if (fulfillmentStatus === 'legacy') return NextResponse.json({ received: true, skipped: 'legacy_processed' });
       if (fulfillmentStatus === 'duplicate') {
         // Idempotent: a retried event refunds nothing twice.
@@ -197,9 +211,9 @@ export async function POST(request: NextRequest) {
       let amountUsdCents: number | null = session.currency === 'usd' ? session.amount_total : null;
       if (amountUsdCents === null && typeof session.payment_intent === 'string') {
         try {
-          const pi = await stripe.paymentIntents.retrieve(session.payment_intent, {
+          const pi = await withDeadline(stripe.paymentIntents.retrieve(session.payment_intent, {
             expand: ['latest_charge.balance_transaction'],
-          });
+          }), SETTLED_AMOUNT_DEADLINE_MS, 'settled amount');
           const charge = pi.latest_charge as Stripe.Charge | null;
           const tx = charge?.balance_transaction as Stripe.BalanceTransaction | null;
           if (tx && tx.currency === 'usd') amountUsdCents = tx.amount;
@@ -209,7 +223,7 @@ export async function POST(request: NextRequest) {
       }
 
       // Create payment record for audit trail
-      await adminDb.runTransaction(async tx => {
+      const ledger = adminDb.runTransaction(async tx => {
         if ((await tx.get(paymentRef)).exists) return;
         const pendingRefundRef = paymentIntentId ? adminDb.collection('pendingStripeRefunds').doc(paymentIntentId) : null;
         const pendingRefund = pendingRefundRef ? (await tx.get(pendingRefundRef)).data() : undefined;
@@ -252,41 +266,32 @@ export async function POST(request: NextRequest) {
         });
         if (pendingRefundRef && pendingRefund) tx.delete(pendingRefundRef);
       });
+      try {
+        await withDeadline(ledger, LEDGER_DEADLINE_MS, 'payment record');
+      } catch (err) {
+        if (!(err instanceof DeadlineError)) throw err;
+        // Premium is already on; the retry writes the row exactly once.
+        console.error(`[webhook] ${session.id}:`, err);
+        return NextResponse.json({ error: 'Payment record pending; retry required' }, { status: 503 });
+      }
 
       console.log(
         `Premium activated for user ${userId} (location ${session.metadata?.location || 'none'}, paywall ${session.metadata?.paywallVariant || 'none'})`
       );
 
-      // This receipt is service mail: consent, campaign spacing and campaign
-      // budget do not apply. Retries keep the session's immutable payload.
-      try {
-        const buyer = await getAdminAuth().getUser(userId);
-        if (!buyer.email) throw new Error('Buyer account has no email');
-        const fulfillment = (await checkoutRef.get()).data();
-        const outcome = await sendDurableEmail({
-          uid: userId, dedupeKey: `purchase/${session.id}`, emailKey: `purchaseWelcome:${session.id}`,
-          payload: { to: buyer.email, subject: EMAIL_INBOX.purchaseWelcome(voiceFor(fulfillment?.examId)).subject,
-            replyTo: process.env.EMAIL_REPLY_TO ?? 'john@tigertest.io',
-            html: purchaseWelcomeHtml(voiceFor(fulfillment?.examId), guestBuyer ? { guest: {
-              ...guestBuyer,
-              // One-tap sign-in on another device, for accounts made here.
-              signInLink: guestBuyer.createdForGuest ? await guestSignInLink(session.id, guestBuyer, SITE_URL) : undefined,
-            } } : undefined), kind: 'transactional' },
-          retryPolicy: makePurchaseRetryPolicy((await userRef.get()).data()?.subscription),
-          eligible: data => data.subscription?.isPremium === true,
-        });
-        if (!['sent', 'already_sent'].includes(outcome)) {
-          throw new Error(`Receipt pending reconciliation: ${outcome}`);
+      // Premium and the payment row are written: acknowledge now. The receipt
+      // goes after the response (lib/server/purchaseReceipt.ts), so a slow
+      // mail provider never holds the webhook past Stripe's or Vercel's
+      // limit; one that did not go out is resent by the hourly backstop.
+      const buyerId = userId;
+      const receiptGuest = guestBuyer;
+      await afterResponse(async () => {
+        try {
+          await sendPurchaseReceipt(session, buyerId, receiptGuest);
+        } catch (mailErr) {
+          console.error(`[webhook] receipt pending for ${session.id}, backstop will retry:`, mailErr);
         }
-        // A guest-made account's receipt is its welcome: the hourly backstop
-        // must not follow it with a "pick your test" signup email.
-        if (guestBuyer?.createdForGuest) {
-          await userRef.set({ emailsSent: FieldValue.arrayUnion('welcome'), emailConsent: (await userRef.get()).data()?.emailConsent ?? false }, { merge: true });
-        }
-      } catch (mailErr) {
-        console.error(`[webhook] receipt pending for ${session.id}:`, mailErr);
-        return NextResponse.json({ error: 'Receipt pending; retry required' }, { status: 503 });
-      }
+      });
       break;
     }
 

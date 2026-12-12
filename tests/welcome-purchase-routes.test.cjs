@@ -132,13 +132,15 @@ test('legacy entitlement payment ID alone protects partial historical fulfillmen
 });
 
 
-test('delayed successful checkout grants once and requests receipt retry until confirmed', async () => {
+test('delayed successful checkout grants once and acknowledges while the receipt is pending', async () => {
   rows.clear(); sends = [];
   event = legacyPaidEvent();
   event.type = 'checkout.session.async_payment_succeeded';
+  // Premium is on, so Stripe gets its 200 at once; an unsent receipt is left
+  // for the hourly backstop instead of holding the webhook (Dec 8 2026).
   for (const outcome of ['in_flight', 'quarantined', 'ineligible', new Error('provider unavailable')]) {
     receiptOutcome = outcome;
-    assert.equal((await webhook(stripeReq())).status, 503);
+    assert.equal((await webhook(stripeReq())).status, 200);
     assert.equal(rows.get('users/u').subscription.isPremium, true);
   }
   const purchasedAt = rows.get('users/u').subscription.purchasedAt;

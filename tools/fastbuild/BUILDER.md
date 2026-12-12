@@ -217,6 +217,17 @@ then three wrong options of the same shape and length.
   A menu, ribbon or button location in software is a fact that changes and that readers recall
   differently: ask what the feature does, or check the location on the maker's current page and
   name the version in the stem (Dec 12 2026, pl300: theme import, Design or View ribbon).
+  A figure that another common text gives differently (a burns fluid rate of 3 or 4 mL, a load
+  restraint of the whole weight or 0.8 of it, a scan time, an age cut-off) gets its source named
+  in the stem when the item is written, not at fix time: in 4 of 5 exams on Dec 12 2026 a blind
+  reader picked the other text's figure (amccat SUR-012, CHD-014; ukcpc2 LDS-001; cam1 POS-019;
+  hkiiqe2 PRO-007).
+- **Name the rule set and the group** (Dec 12 2026, ukcpc2, cam1): where one country has two rule
+  sets for the same job (GB domestic and assimilated drivers' hours; the Working Time Regulations
+  1998 and the Road Transport (Working Time) Regulations 2005), every stem and its fact name the
+  set. Where a rule covers one group only (new residents, not visitors; a crew driver, not a solo
+  driver), the stem names that group. ukcpc2 needed 11 stems fixed and had one key that was wrong
+  for domestic drivers; cam1 LIC-015 gave a new residents' rule to a visitor.
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
   step at the wrong time. No strawmen, no "All/None of the above", no "Both A and B".
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,

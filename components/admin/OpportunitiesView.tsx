@@ -223,7 +223,7 @@ function Mentions({ brief }: { brief: DailyBrief }) {
   );
 }
 
-/** Claude's daily update (lib/server/dailyBrief), or how to get the first one. Shown on the Home page. */
+/** The daily update (lib/server/dailyBrief), by Claude or by rules, or how to get the first one. Shown on the Home page. */
 export function BriefCard({ brief, paused, onWrite, writing, error }: {
   brief: DailyBrief | null;
   paused: boolean;
@@ -254,9 +254,9 @@ export function BriefCard({ brief, paused, onWrite, writing, error }: {
           </button>
         )}
       </div>
-      {paused && (
+      {paused && brief?.model !== "rules" && (
         <p className="mb-3 text-xs text-amber-700 dark:text-amber-400">
-          Paused: neither AI provider has an available budget. Updates resume when credits are available.
+          No AI budget right now: the next update is written from the numbers, without AI, until credits are available.
         </p>
       )}
       {brief ? (
@@ -270,11 +270,16 @@ export function BriefCard({ brief, paused, onWrite, writing, error }: {
               </li>
             ))}
           </ul>
+          {brief.model === "rules" && (
+            <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
+              Written from the numbers, without AI (AI budget or credit unavailable).
+            </p>
+          )}
           <Mentions brief={brief} />
         </>
       ) : (
         <p className="text-sm text-gray-600 dark:text-gray-300">
-          No update yet. An AI update runs every weekday morning when an API key and budget are available.
+          No update yet. One is written every weekday morning, by AI when budget allows and from the numbers otherwise.
         </p>
       )}
       {error && <p className="mt-3 text-xs text-red-600 dark:text-red-400">{error}</p>}

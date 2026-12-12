@@ -154,3 +154,12 @@ Every page on nice.org.uk, cks.nice.org.uk and bnf.nice.org.uk returned a client
   https://www.resus.org.uk/print/pdf/node/36438
   Bradycardia with adverse signs: atropine 500 micrograms IV, repeated every 3 to 5 minutes if necessary, to a total of 3 mg; no 1 mg atropine dose. F005 now names RCUK 2025, and its item names the RCUK 2025 adult ALS guidelines.
 - F145 (fever in labour): the item now cites NICE intrapartum care guidance, since NG121 and the general intrapartum care guideline give the same definition.
+
+## Blind-review fix, round 2 (2026-12-12)
+- RCUK 2025, "Adult bradyarrhythmia 2025" algorithm (PDF), fetched 2026-12-12 (URL from a search in this session):
+  https://www.resus.org.uk/sites/default/files/2025-10/Adult%20bradyarrhythmia%202025.pdf
+  Life-threatening features (shock, syncope, myocardial ischaemia, severe heart failure, immediately post-ROSC): give atropine 500 mcg IV; repeat 500 mcg to a maximum of 3 mg. No 1 mg first dose.
+- ERC Guidelines 2025 Executive Summary (Resuscitation 2025;215:110770), fetched 2026-12-12 (URL from a search in this session):
+  https://certifico.com/component/attachments/download/45836
+  Bradycardia with adverse signs: atropine 500 micrograms IV (IO), repeated every 3 to 5 minutes if necessary, to a total of 3 mg. Copy of the ERC's published text on a third-party site; it matches the RCUK algorithm.
+  The two 2025 sources agree, so F005 (500 micrograms) and UKPLAB-ACU-007 stay unchanged. The reviewer's 1 mg is the AHA dose, not the RCUK or ERC dose.

@@ -16,37 +16,37 @@
   "blueprintComment": "IMA CMA Content Specification Outlines and Learning Outcome Statements effective September 1, 2024 (imaglobal.org, checked 2026-12-12; still current, no newer outline announced). Part 1 sections: A External Financial Reporting Decisions 15%, B Planning, Budgeting, and Forecasting 20%, C Performance Management 20%, D Cost Management 15%, E Internal Controls 15%, F Technology and Analytics 15%. Scaled to 50 by largest remainder (ties to the earlier section): A 8, B 10, C 10, D 8, E 7, F 7. Multiple-choice section only. Pass mark: IMA's scaled 360 of 500 shown as 72%.",
   "categories": [
     {
-      "key": "imaExtReporting",
+      "key": "imacma1ExtReporting",
       "label": "External Financial Reporting Decisions",
       "perTest": 8,
       "segment": "EXT"
     },
     {
-      "key": "imaPlanning",
+      "key": "imacma1Planning",
       "label": "Planning, Budgeting & Forecasting",
       "perTest": 10,
       "segment": "PLN"
     },
     {
-      "key": "imaPerformance",
+      "key": "imacma1Performance",
       "label": "Performance Management",
       "perTest": 10,
       "segment": "PRF"
     },
     {
-      "key": "imaCost",
+      "key": "imacma1Cost",
       "label": "Cost Management",
       "perTest": 8,
       "segment": "CST"
     },
     {
-      "key": "imaControls",
+      "key": "imacma1Controls",
       "label": "Internal Controls",
       "perTest": 7,
       "segment": "CTL"
     },
     {
-      "key": "imaTech",
+      "key": "imacma1Tech",
       "label": "Technology & Analytics",
       "perTest": 7,
       "segment": "TEC"
@@ -56,32 +56,32 @@
     {
       "name": "External Financial Reporting",
       "categories": [
-        "imaExtReporting"
+        "imacma1ExtReporting"
       ]
     },
     {
       "name": "Planning, Budgeting & Forecasting",
       "categories": [
-        "imaPlanning"
+        "imacma1Planning"
       ]
     },
     {
       "name": "Performance Management",
       "categories": [
-        "imaPerformance"
+        "imacma1Performance"
       ]
     },
     {
       "name": "Cost Management & Internal Controls",
       "categories": [
-        "imaCost",
-        "imaControls"
+        "imacma1Cost",
+        "imacma1Controls"
       ]
     },
     {
       "name": "Technology & Analytics",
       "categories": [
-        "imaTech"
+        "imacma1Tech"
       ]
     }
   ],

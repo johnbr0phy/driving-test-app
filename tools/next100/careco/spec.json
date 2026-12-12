@@ -1,0 +1,288 @@
+{
+  "id": "careco",
+  "stateCode": "ONRE",
+  "idBase": "auto",
+  "slug": "/ontario-real-estate",
+  "landingPath": "/ontario-real-estate-salesperson-exam-practice-test",
+  "bankFile": "data/ontario-real-estate-questions.json",
+  "sourcesDir": "tools/next100/careco",
+  "name": "Ontario Real Estate Salesperson Practice Test",
+  "shortName": "Ontario Real Estate Salesperson",
+  "examLabel": "Ontario real estate salesperson course exams",
+  "fullName": "Ontario Real Estate Salesperson Program pre-registration exams (RECO, under TRESA)",
+  "questionIdPrefix": "ONRE-",
+  "icon": "house",
+  "passPct": 75,
+  "blueprintComment": "RECO's Real Estate Salesperson Program (Humber learning path, read 2026-12-12): pre-registration Courses 1 to 4 each end in an invigilated exam (2 hours for Course 1, 3 hours for Courses 2 to 4); Course 5 has no exam. RECO and Humber publish course and module titles but no question counts, weights or theory-exam pass mark, so this split of the shared legal and practice content (TRESA and its regulations, the Code of Ethics, representation, disclosure, agreements, trust, land titles, condominiums, mortgage arithmetic) is Tigertest's own: 7/6/6/7/5/2/6/6/5 (REG/ETH/REP/DIS/AGR/TRU/LND/CON/FIN). Rebalanced 2026-12-12 after the fact gate: trust money was 5 per test, but most trust rules (account set-up, reconciliation, records, unclaimed money) are brokerage or broker of record duties, leaving 8 salesperson-level trust facts, so trust drops to 3 and Ethics and Land Titles rise to 6; training sets regrouped to keep each 35 to 60 questions. Rebalanced again 2026-12-12 after gate round 2: only 5 salesperson-level trust facts survived (the other trust facts were cut at the gate), so trust drops to 2 per test and Condominiums rises to 6, where 15 checked facts support a pool of 24; training sets stay at 52/52/48/48. passPct 75 is a practice line: the only passing standard the owner publishes is 75 for the simulation assessments.",
+  "categories": [
+    {
+      "key": "orecoRegistration",
+      "label": "Registration, Employment & Advertising",
+      "perTest": 7,
+      "segment": "REG"
+    },
+    {
+      "key": "orecoEthics",
+      "label": "Code of Ethics & Registrant Interests",
+      "perTest": 6,
+      "segment": "ETH"
+    },
+    {
+      "key": "orecoRepresentation",
+      "label": "Clients & Representation",
+      "perTest": 6,
+      "segment": "REP"
+    },
+    {
+      "key": "orecoDisclosure",
+      "label": "Disclosure & Offers",
+      "perTest": 7,
+      "segment": "DIS"
+    },
+    {
+      "key": "orecoAgreements",
+      "label": "Agreements & Remuneration",
+      "perTest": 5,
+      "segment": "AGR"
+    },
+    {
+      "key": "orecoTrust",
+      "label": "Trust Money & Records",
+      "perTest": 2,
+      "segment": "TRU"
+    },
+    {
+      "key": "orecoLand",
+      "label": "Land Titles & Ownership",
+      "perTest": 6,
+      "segment": "LND"
+    },
+    {
+      "key": "orecoCondo",
+      "label": "Condominiums",
+      "perTest": 6,
+      "segment": "CON"
+    },
+    {
+      "key": "orecoFinance",
+      "label": "Mortgage Math & Interest Act",
+      "perTest": 5,
+      "segment": "FIN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Registration & Ethics",
+      "categories": [
+        "orecoRegistration",
+        "orecoEthics"
+      ]
+    },
+    {
+      "name": "Representation, Disclosure & Offers",
+      "categories": [
+        "orecoRepresentation",
+        "orecoDisclosure"
+      ]
+    },
+    {
+      "name": "Agreements, Trust Money & Mortgage Math",
+      "categories": [
+        "orecoAgreements",
+        "orecoTrust",
+        "orecoFinance"
+      ]
+    },
+    {
+      "name": "Land Titles & Condominiums",
+      "categories": [
+        "orecoLand",
+        "orecoCondo"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Ontario real estate progress and track every question you miss",
+    "trainingSub": "Four sets on the legal and practice rules that run through the salesperson program, from registration and the TRESA Code of Ethics to representation, offers, agreements, trust money, mortgage math, land titles and condominiums. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the TRESA rules and transaction basics",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Registration & Ethics.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your next course exam."
+    ],
+    "sourceLine": "Based on RECO's salesperson program outline, the Trust in Real Estate Services Act, 2002 and its regulations, the Land Titles Act, the Condominium Authority of Ontario's buyers' guide and the federal Interest Act and Bank Act. Original questions; not affiliated with RECO or any program provider."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 295,
+    "saturation": 55,
+    "lightness": 24,
+    "comment": "Ontario real estate salesperson theme: deep plum, apart from BC's sea green"
+  },
+  "mascot": "bcrealestate",
+  "catalog": {
+    "blurb": "Practice for the Ontario real estate salesperson course exams in RECO's program: TRESA registration and advertising, the Code of Ethics, representation and self-represented parties, disclosure and competing offers, agreements and remuneration, trust money, land titles, condominiums and mortgage math, with an explanation on every question.",
+    "org": "RECO Real Estate Salesperson Program · Trust in Real Estate Services Act, 2002",
+    "group": "Canada insurance and finance licences",
+    "aliases": "reco exam ontario real estate exam ontario real estate salesperson humber real estate course real estate essentials exam residential real estate transactions exam tresa reco course ontario realtor exam real estate agent ontario licence",
+    "searchCases": [
+      [
+        "reco exam",
+        "CA"
+      ],
+      [
+        "ontario real estate exam",
+        "CA"
+      ],
+      [
+        "humber real estate",
+        "CA"
+      ]
+    ],
+    "related": [
+      "bcrealestate",
+      "realestate"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice the Ontario real estate salesperson course exams: TRESA, the Code of Ethics, offers, trust money, land titles and condos."
+  },
+  "facts": {
+    "answer": "Ontario real estate salespersons must complete RECO's Real Estate Salesperson Program before registering under the Trust in Real Estate Services Act, 2002. Its pre-registration phase has five courses and two simulation sessions; Courses 1 to 4 each end in an invigilated exam of 2 hours (Course 1) or 3 hours (Courses 2 to 4). The phase must be finished within 24 months, and registration applied for within 12 months of finishing.",
+    "rows": [
+      {
+        "label": "Course exams",
+        "value": "4 (Courses 1 to 4)"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours for Exam 1, 3 hours for Exams 2 to 4"
+      },
+      {
+        "label": "Rewrites",
+        "value": "One rewrite per course exam"
+      },
+      {
+        "label": "Deadline",
+        "value": "24 months to finish pre-registration"
+      },
+      {
+        "label": "Then",
+        "value": "Apply to RECO within 12 months"
+      },
+      {
+        "label": "Run by",
+        "value": "RECO with Humber and other providers"
+      }
+    ],
+    "basedOn": "RECO's salesperson program and becoming a real estate agent pages and Humber's learning path and examination policy, checked December 2026",
+    "source": {
+      "name": "RECO: Becoming a real estate agent",
+      "url": "https://reco.on.ca/learners/becoming-a-real-estate-agent"
+    }
+  },
+  "landing": {
+    "title": "Free Ontario Real Estate Salesperson Practice Test 2026 - RECO Course Exam Prep",
+    "metaDescription": "Ontario real estate salesperson practice: 200 original questions on TRESA, the Code of Ethics, offers, trust money, land titles, condos and mortgage math. Start free.",
+    "description": "Practice for the course exams in RECO's Real Estate Salesperson Program, which you must pass before registering as a salesperson under the Trust in Real Estate Services Act, 2002 (TRESA): 200 original questions on registration and advertising rules, the TRESA Code of Ethics, clients, self-represented parties and multiple representation, material facts, offers and competing offers, representation agreements and remuneration, trust money and records, land titles, condominium status certificates and liens, and mortgage arithmetic under the Interest Act. Four 50-question tests with an explanation on every question.",
+    "keywords": "RECO exam practice test, Ontario real estate exam questions, Ontario real estate salesperson exam, Humber real estate course exam, Real Estate Essentials exam, Residential Real Estate Transactions exam, TRESA practice questions, Ontario real estate licence test 2026",
+    "currency": "CAD",
+    "subtitle": "200 Ontario real estate salesperson questions on TRESA and transaction basics. Free to start, no account needed.",
+    "featureList": [
+      "200 Ontario real estate salesperson practice questions",
+      "4 practice tests of 50 questions",
+      "Written from TRESA, its regulations and the Code of Ethics",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Registration & Ethics to Land Titles & Condominiums. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every topic, scored against a 75% practice line, with an explanation of the right answer on every question.",
+    "blueprintHeading": "What the Practice Tests Cover",
+    "blueprintIntro": "RECO's program publishes its courses and modules but not how many exam questions come from each topic. The practice tests here focus on the legal and practice rules that run through Courses 1 to 4, with registration and offers carrying the most weight.",
+    "contentAreas": [
+      {
+        "name": "Registration, Employment & Advertising",
+        "weight": "7 of 50 test questions"
+      },
+      {
+        "name": "Code of Ethics & Registrant Interests",
+        "weight": "6 of 50 test questions"
+      },
+      {
+        "name": "Clients & Representation",
+        "weight": "6 of 50 test questions"
+      },
+      {
+        "name": "Disclosure & Offers",
+        "weight": "7 of 50 test questions"
+      },
+      {
+        "name": "Agreements & Remuneration",
+        "weight": "5 of 50 test questions"
+      },
+      {
+        "name": "Trust Money & Records",
+        "weight": "2 of 50 test questions"
+      },
+      {
+        "name": "Land Titles & Ownership",
+        "weight": "6 of 50 test questions"
+      },
+      {
+        "name": "Condominiums",
+        "weight": "6 of 50 test questions"
+      },
+      {
+        "name": "Mortgage Math & Interest Act",
+        "weight": "5 of 50 test questions"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Ontario Salesperson Course Exams",
+    "studyTips": [
+      {
+        "title": "Learn who gets what, and when",
+        "body": "Most TRESA rules turn on a person and a moment: the information guide before any services, interest disclosed before any offer, offers conveyed as soon as possible, trust money deposited within five business days. Learn the trigger and the deadline together."
+      },
+      {
+        "title": "Know clients from self-represented parties",
+        "body": "Under TRESA a party is either a client or a self-represented party. Practise what you may and may not do for each, and when multiple or designated representation needs written consent."
+      },
+      {
+        "title": "Practise the mortgage arithmetic",
+        "body": "Canadian mortgage rates are stated with half-yearly compounding. Practise turning them into effective annual and monthly rates, and working out payments, balances and loan-to-value with a financial calculator."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Retrain your weakest topic after each test and aim well above the line on all four tests before you book your exam."
+      }
+    ],
+    "faqHeading": "Ontario Real Estate Salesperson Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How do you become a real estate salesperson in Ontario?",
+        "a": "Complete the pre-registration phase of RECO's Real Estate Salesperson Program, which is five courses, two simulation sessions and the course exams, within 24 months of starting the first course. Then apply to RECO for registration within 12 months of finishing. After registering you complete the post-registration phase within two years."
+      },
+      {
+        "q": "How long are the course exams?",
+        "a": "Humber's learning path gives 2 hours for the Course 1 exam and 3 hours for each of the Course 2, 3 and 4 exams. Course 5 has no exam. Under Humber's examination policy you get one rewrite of a course exam; failing the rewrite means retaking the course."
+      },
+      {
+        "q": "What is the pass mark?",
+        "a": "The provider's policies say only that scores below the established passing grade fail, and the one figure published is 75 for the simulation assessments. Tigertest's practice tests use a 75% line, so check the current passing grade with your provider before you book."
+      },
+      {
+        "q": "What changed with TRESA?",
+        "a": "The Real Estate and Business Brokers Act, 2002 was renamed the Trust in Real Estate Services Act, 2002, and its phase 2 rules took effect on December 1, 2023. They brought a new Code of Ethics regulation, the terms client and self-represented party, designated representation, the RECO information guide and rules on sharing competing offers. The questions here follow the rules in force now."
+      },
+      {
+        "q": "Are these the real RECO exam questions?",
+        "a": "No. Every question is written by Tigertest from TRESA, its regulations, the Land Titles Act, the Condominium Authority of Ontario's buyers' guide, the Interest Act and the Bank Act, so it tests the same rules without copying any course or exam. Tigertest is not affiliated with RECO, Humber or any program provider."
+      }
+    ],
+    "ctaHeading": "Ready for Your Ontario Course Exam?",
+    "ctaText": "Start for free. No account required. 200 questions on TRESA and transaction basics."
+  }
+}

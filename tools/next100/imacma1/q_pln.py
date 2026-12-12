@@ -50,7 +50,7 @@ Q = [
      "A rolling, or continuous, budget adds a new period as each one ends, so it always covers the same length of time ahead.",
      "F109 OpenStax PMA 7.1"),
     ("A continuous budget covers the next four quarters. What happens when the first quarter ends?",
-     "A new fourth quarter is added", ["The budget is rebuilt from zero", "It is restated for actual volume", "The other three quarters run on"],
+     "A new fourth quarter is added", ["The budget is rebuilt from zero", "It is restated for actual volume", "It then covers only three quarters"],
      "A continuous (rolling) budget adds a new period as each period ends, so it still covers four quarters ahead.",
      "F109 OpenStax PMA 7.1"),
     ("Which budget restates revenues and costs for the actual level of activity?",

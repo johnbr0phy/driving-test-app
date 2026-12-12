@@ -64,7 +64,7 @@ Q = [
      "The sales volume variance is valued at the budgeted (standard) contribution margin per unit, not at the selling price.",
      "F208 IMA LOS 2024 C.1"),
     ("Total units sold equal budget, but sales shift toward products with a lower contribution margin per unit. What is the sales mix variance?",
-     "Unfavorable", ["Favorable", "Zero, since units match", "Equal to the volume variance"],
+     "Unfavorable", ["Favorable", "Zero, since units match", "Equal to the price variance"],
      "A shift toward lower-margin products makes the sales mix variance unfavorable even when total units sold equal budget.",
      "F209 IMA LOS 2024 C.1"),
     ("When can a materials quantity variance be split into a mix variance and a yield variance?",

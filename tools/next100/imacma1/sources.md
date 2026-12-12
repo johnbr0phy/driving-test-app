@@ -234,3 +234,23 @@ FCPA, control and detection risk).
   https://www.imachina.org.cn/Uploads/File/2024/08/26/u66cc32de772b5.pdf fetched 2026-12-12.
   Gave: B.1.i names SWOT, five forces, PEST, scenario planning and the BCG matrix as planning
   tools; B.1.h Porter's generic strategies; B.3.a and c simple regression equation.
+
+## Source-check fix run (2026-12-12)
+
+- OpenStax PMA 6.3 re-read 2026-12-12 (fact-fix run). Gave the five ABC steps in OpenStax's
+  order: identify activities; determine activity cost pools; calculate activity rates for each
+  cost pool (the cost driver for each pool is chosen in this step); allocate activity rates to
+  products; calculate unit product costs. It says nothing on high- versus low-volume products.
+- OpenStax PMA 6.4 Compare and Contrast Traditional and Activity-Based Costing Systems.
+  https://openstax.org/books/principles-managerial-accounting/pages/6-4-compare-and-contrast-traditional-and-activity-based-costing-systems
+  fetched 2026-12-12 [OpenStax PMA 6.4]. Gave: a single cost driver may overallocate overhead to
+  one product and underallocate to another; ABC can shift overhead between products by volume,
+  raising per-unit costs of low-volume products and lowering those of high-volume products; the
+  effects are not symmetrical, with usually a larger per-unit change for low-volume products.
+  It does not tie the shift to product complexity, so F313 no longer says "complex".
+- Perkins Coie, "The Impact of Sarbanes-Oxley on Private Companies" (no date shown, about 2003).
+  https://www.perkinscoie.com/en/news-insights/the-impact-of-sarbanes-oxley-on-private-companies.html
+  fetched 2026-12-12 [Perkins Coie SOX and private companies]. Gave: SOX criminal penalties for
+  destroying, altering or falsifying records and for retaliating against informants apply to
+  anyone, private companies included. Used only to narrow F424 to Sections 302 and 404 (from
+  OpenStax PFA 8.7).

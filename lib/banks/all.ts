@@ -543,3 +543,4 @@ import "./caific";
 import "./auhr";
 import "./awsdea";
 import "./csetms";
+import "./parapro";

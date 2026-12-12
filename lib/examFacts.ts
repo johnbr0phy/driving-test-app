@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  parapro: {
+    answer:
+      "The ParaPro Assessment (ETS test 1755) is the test many US states and school districts use to qualify paraprofessionals such as teacher aides. It has 90 selected-response questions in 150 minutes: 30 on reading, 30 on mathematics and 30 on writing. About two-thirds of each subject tests basic skills and about one-third tests using them in the classroom. ETS does not set a passing score; each state or district sets its own.",
+    rows: [
+      { label: "Questions", value: "90 selected response" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Subjects", value: "Reading 30, Mathematics 30, Writing 30" },
+      { label: "Pass mark", value: "Set by each state or district" },
+    ],
+    basedOn: "the ETS Praxis Study Companion for the ParaPro Assessment (1755) and the ETS ParaPro score requirements page, checked December 2026",
+    source: { name: "ETS: ParaPro Assessment (1755) Study Companion", url: "https://www.ets.org/content/dam/ets-org/pdfs/parapro/1755.pdf" },
+  },
   csetms: {
     answer:
       "The CSET: Multiple Subjects is the California Subject Examinations for Teachers test that shows subject knowledge for the Multiple Subject Teaching Credential, the credential for elementary classrooms. It has three subtests taken together or separately: Subtest I (101) on reading, language and literature and history and social science, Subtest II (214) on science and mathematics, and Subtest III (225) on physical education, human development and the visual and performing arts. In all there are 143 multiple-choice questions and 11 written responses, and each subtest is passed with a scaled score of 220.",

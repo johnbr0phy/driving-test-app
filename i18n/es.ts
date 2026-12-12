@@ -240,6 +240,13 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    paraproReading: "Reading Comprehension",
+    paraproPhonics: "Phonics & Word Skills",
+    paraproNumber: "Number Sense & Basic Algebra",
+    paraproGeometry: "Geometry & Measurement",
+    paraproData: "Data Analysis",
+    paraproGrammar: "Grammar, Usage & Mechanics",
+    paraproWriting: "The Writing Process",
     csmsReading: "Reading, Language & Literature",
     csmsHistory: "History & Social Science",
     csmsScience: "Science",

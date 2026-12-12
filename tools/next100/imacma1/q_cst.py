@@ -13,7 +13,7 @@ Q = [
      "It stays the same", ["It falls", "It rises", "It falls, then levels off"],
      "Variable cost per unit stays the same within the relevant range. It is fixed cost per unit that falls as volume rises.",
      "F302 OpenStax PMA ch.2 summary"),
-    ("High-low method: 2,000 hours cost $13,000 and 800 hours cost $8,200. A 1,200-hour month cost $14,000, the highest. What is variable cost per hour?",
+    ("The busiest month had 2,000 hours and cost $13,000. The quietest had 800 hours and cost $8,200. A 1,200-hour month had the highest cost, $14,000. Using the high-low method, what is the variable cost per hour?",
      "$4.00", ["$14.50", "$6.50", "$2.40"],
      "The high-low method uses the highest and lowest activity levels, not the highest cost: (13,000 - 8,200) / (2,000 - 800) = $4.00 per hour.",
      "F303 OpenStax PMA ch.2 summary"),

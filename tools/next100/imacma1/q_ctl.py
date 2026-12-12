@@ -107,7 +107,7 @@ Q = [
      "Deficiency in design", ["Deficiency in operation", "Deficiency in monitoring", "Deficiency in reporting"],
      "A design deficiency means a needed control is missing or badly designed. An operation deficiency is a well-designed control that does not work as designed.",
      "F418 PCAOB AS 2201 App. A3"),
-    ("Under AS 2201, a well-designed review control is done by a person who lacks the authority to act on it. What kind of deficiency is this?",
+    ("Under AS 2201, a review control is designed well. But the person who does the review lacks the authority to do it properly. What kind of deficiency is this?",
      "Operating deficiency", ["Design deficiency", "Scope limitation", "Detection deficiency"],
      "A control that is well designed but whose operator lacks the needed authority or competence has a deficiency in operation.",
      "F418 PCAOB AS 2201 App. A3"),

@@ -1,0 +1,291 @@
+{
+  "id": "cam1",
+  "stateCode": "CAM1",
+  "idBase": "auto",
+  "slug": "/ontario-m1",
+  "landingPath": "/ontario-m1-practice-test",
+  "bankFile": "data/ontario-m1-questions.json",
+  "sourcesDir": "tools/next100/cam1",
+  "name": "Ontario M1 Motorcycle Practice Test",
+  "shortName": "Ontario M1",
+  "examLabel": "Ontario M1 knowledge test",
+  "fullName": "Ontario M1 motorcycle knowledge test (Class M, Level One)",
+  "questionIdPrefix": "CAM1-",
+  "icon": "bike",
+  "passPct": 80,
+  "blueprintComment": "DriveTest (Knowledge Tests and Motorcycles pages, checked 2026-12-12): multiple choice, two or three sections covering traffic signs, knowledge of motorcycles and rules of the road, 80% total to pass, untimed (about 30 minutes). No question count or section weights are published, so the 5/7/8/8/8/5/4/5 split of 50 is Tigertest's own, weighted to the Official MTO Motorcycle Handbook with signs and rules from the Official MTO Driver's Handbook.",
+  "categories": [
+    {
+      "key": "m1Licensing",
+      "label": "Graduated Licensing & M1 Conditions",
+      "perTest": 5,
+      "segment": "LIC"
+    },
+    {
+      "key": "m1Gear",
+      "label": "Gear, Controls & Inspection",
+      "perTest": 7,
+      "segment": "GER"
+    },
+    {
+      "key": "m1Technique",
+      "label": "Braking, Turning & Shifting",
+      "perTest": 8,
+      "segment": "TEC"
+    },
+    {
+      "key": "m1Position",
+      "label": "Lane Position & Traffic",
+      "perTest": 8,
+      "segment": "POS"
+    },
+    {
+      "key": "m1Hazards",
+      "label": "Road Hazards & Emergencies",
+      "perTest": 8,
+      "segment": "HAZ"
+    },
+    {
+      "key": "m1Passengers",
+      "label": "Passengers, Cargo & Group Riding",
+      "perTest": 5,
+      "segment": "PAS"
+    },
+    {
+      "key": "m1Rules",
+      "label": "Rules of the Road",
+      "perTest": 4,
+      "segment": "RUL"
+    },
+    {
+      "key": "m1Signs",
+      "label": "Road Signs",
+      "perTest": 5,
+      "segment": "SGN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licensing, Gear & Controls",
+      "categories": [
+        "m1Licensing",
+        "m1Gear"
+      ]
+    },
+    {
+      "name": "Riding Technique & Road Rules",
+      "categories": [
+        "m1Technique",
+        "m1Rules"
+      ]
+    },
+    {
+      "name": "Lane Position, Passengers & Groups",
+      "categories": [
+        "m1Position",
+        "m1Passengers"
+      ]
+    },
+    {
+      "name": "Road Hazards & Signs",
+      "categories": [
+        "m1Hazards",
+        "m1Signs"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Ontario M1 progress and track every question you miss",
+    "trainingSub": "Four sets that follow the Official MTO Motorcycle Handbook, from M1 conditions and riding gear to braking, lane position, group riding, road hazards and signs. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions, 80% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Licensing, Gear & Controls.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your M1 knowledge test at a DriveTest Centre."
+    ],
+    "sourceLine": "Based on the Official MTO Motorcycle Handbook and the Official MTO Driver's Handbook, checked December 2026. Original questions, not the real test."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 320,
+    "saturation": 70,
+    "lightness": 14,
+    "comment": "Ontario M1 motorcycle theme (Canada): deep plum"
+  },
+  "mascot": "moto",
+  "catalog": {
+    "blurb": "Practice for Ontario's M1 motorcycle knowledge test: M1 and M2 conditions, riding gear and controls, braking and countersteering, lane position, group riding and passengers, road hazards, rules of the road and signs, with the 80% pass mark.",
+    "org": "Ontario MTO, DriveTest · Official MTO Motorcycle Handbook",
+    "group": "Canada driving tests",
+    "aliases": "ontario m1 m1 test m1 knowledge test m1 practice test m1 written test m1 licence ontario motorcycle licence ontario motorcycle test ontario mto motorcycle handbook drivetest motorcycle m2 licence class m ontario",
+    "searchCases": [
+      [
+        "m1 test",
+        "CA"
+      ],
+      [
+        "ontario m1",
+        "CA"
+      ],
+      [
+        "ontario motorcycle test",
+        "CA"
+      ]
+    ],
+    "related": [
+      "caon",
+      "moto",
+      "cabc",
+      "caqc"
+    ]
+  },
+  "shareCard": {
+    "title": "Ontario M1 Motorcycle Practice Test",
+    "description": "Practise M1 conditions, braking, countersteering, lane position, group riding and signs for Ontario's M1 knowledge test."
+  },
+  "teacherLed": "a motorcycle safety course",
+  "facts": {
+    "answer": "The M1 knowledge test is the written test you pass at a DriveTest Centre to get Level One of an Ontario motorcycle licence. It is multiple choice, covers traffic signs, knowledge of motorcycles and the rules of the road, and you need an 80% total score; it is not timed. You must be at least 16 and pass a vision test, then hold the M1 for at least 60 days before the Level One road test. The M1 licence is valid for 90 days.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "Multiple choice: signs, motorcycles and rules of the road"
+      },
+      {
+        "label": "Passing score",
+        "value": "80% total"
+      },
+      {
+        "label": "Time",
+        "value": "Not timed (about 30 minutes)"
+      },
+      {
+        "label": "Minimum age",
+        "value": "16"
+      },
+      {
+        "label": "Also required",
+        "value": "Vision test and ID"
+      },
+      {
+        "label": "Languages",
+        "value": "20 for the computer M1 test"
+      },
+      {
+        "label": "Next step",
+        "value": "Level One road test after 60 days; M1 valid 90 days"
+      },
+      {
+        "label": "Given by",
+        "value": "DriveTest, for the Ontario Ministry of Transportation"
+      }
+    ],
+    "basedOn": "DriveTest's knowledge test and motorcycle licence pages and ontario.ca's Get a motorcycle licence page, checked December 2026",
+    "source": {
+      "name": "DriveTest: Knowledge Tests",
+      "url": "https://drivetest.ca/tests/knowledge-tests/"
+    }
+  },
+  "landing": {
+    "title": "Free Ontario M1 Practice Test 2026 - Motorcycle Knowledge Test Prep",
+    "metaDescription": "Ontario M1 practice test: 200 original questions on M1 conditions, braking, countersteering, lane position, group riding, hazards and signs. Start free.",
+    "description": "Practice for Ontario's M1 motorcycle knowledge test with 200 original questions written from the Official MTO Motorcycle Handbook and the Official MTO Driver's Handbook: graduated licensing and M1 conditions, helmets, gear and controls, braking, countersteering and shifting, lane position and following distance, road hazards and emergencies, passengers, cargo and group riding, rules of the road and road signs. Four 50-question tests with the 80% pass mark and an explanation on every question.",
+    "keywords": "Ontario M1 practice test, M1 test, M1 knowledge test, Ontario motorcycle licence test, MTO motorcycle handbook questions, M1 written test 2026, Ontario motorcycle test questions",
+    "currency": "CAD",
+    "subtitle": "200 M1 motorcycle questions with the real 80% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Ontario M1 practice questions",
+      "4 practice tests of 50 questions with the 80% pass mark",
+      "Weighted to the Official MTO Motorcycle Handbook",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Licensing, Gear & Controls to Road Hazards & Signs. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across all eight topics, with the same 80% pass mark as the real M1 test and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Official MTO Motorcycle Handbook",
+    "blueprintIntro": "DriveTest says the M1 test covers traffic signs, knowledge of motorcycles and the rules of the road, but it does not publish how many questions come from each area. The practice tests here put most weight on the motorcycle handbook, the part a car driver has not studied, and keep signs and rules of the road in every test.",
+    "contentAreas": [
+      {
+        "name": "Graduated Licensing & M1 Conditions",
+        "weight": "5 of 50 (Tigertest)"
+      },
+      {
+        "name": "Gear, Controls & Inspection",
+        "weight": "7 of 50 (Tigertest)"
+      },
+      {
+        "name": "Braking, Turning & Shifting",
+        "weight": "8 of 50 (Tigertest)"
+      },
+      {
+        "name": "Lane Position & Traffic",
+        "weight": "8 of 50 (Tigertest)"
+      },
+      {
+        "name": "Road Hazards & Emergencies",
+        "weight": "8 of 50 (Tigertest)"
+      },
+      {
+        "name": "Passengers, Cargo & Group Riding",
+        "weight": "5 of 50 (Tigertest)"
+      },
+      {
+        "name": "Rules of the Road",
+        "weight": "4 of 50 (Tigertest)"
+      },
+      {
+        "name": "Road Signs",
+        "weight": "5 of 50 (Tigertest)"
+      }
+    ],
+    "studyHeading": "How to Pass the Ontario M1 Test",
+    "studyTips": [
+      {
+        "title": "Read both handbooks",
+        "body": "DriveTest tells M1 candidates to study the Official MTO Motorcycle Handbook and the Official MTO Driver's Handbook. The motorcycle handbook carries the riding questions, and the driver's handbook carries the signs and rules of the road."
+      },
+      {
+        "title": "Learn the M1 conditions exactly",
+        "body": "Know the numbers: zero blood alcohol, riding only from half an hour before sunrise to half an hour after sunset, no roads over 80 km/h except the listed highways, no passengers, 60 days before the road test and 90 days before the licence expires."
+      },
+      {
+        "title": "Picture each technique",
+        "body": "Countersteering, braking with both brakes, lane position in the tire tracks and the staggered group formation are easier to remember if you picture the motorcycle doing them. Say each step to yourself in order."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 90% or better on all four practice tests before you go, so you have room above the 80% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Ontario M1 Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the M1 test?",
+        "a": "DriveTest says you need a total score of at least 80 percent on a knowledge test. The test is multiple choice and is not timed; DriveTest says the motorcycle knowledge test takes about 30 minutes. If you retake within a year, you redo only the sections that did not meet the standard."
+      },
+      {
+        "q": "What does the M1 test cover?",
+        "a": "DriveTest says the M1 knowledge test covers traffic signs, knowledge of motorcycles and the rules of the road, and tells you to study the Official MTO Motorcycle Handbook and the Official MTO Driver's Handbook. You also take a vision test before you get your M1."
+      },
+      {
+        "q": "What are the M1 conditions?",
+        "a": "With an M1 you must have zero blood alcohol, ride only from half an hour before sunrise to half an hour after sunset, stay off roads with speed limits over 80 km/h except the highways ontario.ca lists, carry no passengers and wear an approved helmet. You must wait 60 days before the Level One road test, and the M1 licence is valid for 90 days."
+      },
+      {
+        "q": "How long does it take to get a full M licence?",
+        "a": "After the Level One road test you hold an M2. Ontario.ca says you can take the Level Two road test after 22 months, or 18 months with a recognized motorcycle safety course, and you have five years from getting the M2 to finish. M2 riders may ride at night and carry passengers but must still have zero blood alcohol."
+      },
+      {
+        "q": "Are these the real M1 test questions?",
+        "a": "No. Every question here is written by Tigertest from the official MTO handbooks, so it covers the same material without copying the test. Tigertest is not affiliated with the Ministry of Transportation or DriveTest. Check ontario.ca and drivetest.ca for current rules and fees."
+      }
+    ],
+    "ctaHeading": "Ready for Your M1?",
+    "ctaText": "Start for free. No account required. 200 questions across all eight topics.",
+    "teachClass": "a motorcycle safety course class",
+    "teachWhat": "riding topics"
+  }
+}

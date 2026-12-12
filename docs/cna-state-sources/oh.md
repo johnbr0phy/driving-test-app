@@ -1,0 +1,42 @@
+# Ohio CNA exam (cna-oh): sources
+
+State version `cna-oh` of the CNA family (`/cna/oh/*`, landing `/cna-practice-test/ohio`). The national CNA exam (`/cna`) stays as it is and is the family's "Other state" version. Ohio calls its nurse aides State Tested Nurse Aides (STNA).
+
+The Ohio bank is 100 questions: 90 national items reused from `tools/cna/national.json` (same wording, new ids `CNAOH-...`, `sourceQuestionId` set to the national id) and 10 original Ohio items `CNAOH-OHLAW-001` to `-010`, written for Tigertest from the law below. No official, sample, past or commercial prep question was read or used.
+
+## Official exam facts
+
+From the official pages below, read 2026-12-12. These rows feed the state landing (`/cna-practice-test/ohio`) through `tools/build_state_exam_facts.py`.
+
+| Fact | Value | Source |
+|---|---|---|
+| Exam provider | D&S Diversified Technologies (Headmaster) gives the Ohio nurse aide exam for the Ohio Department of Health | https://odh.ohio.gov/know-our-programs/nurse-aide-training-and-competency-evaluation-program-natcep/natcep |
+| Format | Knowledge test of 100 multiple-choice questions in 90 minutes (from December 1, 2026), plus a skill test of 3 or 4 tasks in up to 35 minutes | https://hdmaster.com/assets/oh-cna-candidate-handbook-12.2026.pdf |
+| Pass score | 70% or better on the knowledge test; on the skill test, all key steps and 80% of other steps in each task | https://hdmaster.com/assets/oh-cna-candidate-handbook-12.2026.pdf |
+| Content areas | Of 100 items: basic nursing 12, care impaired 8, communication 8, data 6, disease 6, infection control 9, mental health 9, aging 6, personal care 11, rights 6, role 9, safety 10 | https://hdmaster.com/assets/oh-cna-candidate-handbook-12.2026.pdf |
+| Languages | English; an audio (oral) English version is offered for an added fee | https://hdmaster.com/assets/oh-cna-candidate-handbook-12.2026.pdf |
+| Retakes | 3 attempts to pass both parts within 2 years of finishing training; after that a new approved training program is needed | https://hdmaster.com/assets/oh-cna-candidate-handbook-12.2026.pdf |
+| Renewal | At least 7.5 consecutive hours, or 8 hours in 48 hours, of paid nursing work in each 24-month period | https://codes.ohio.gov/assets/laws/administrative-code/authenticated/3701/0/17/3701-17-07-3_20250717.pdf |
+| Background check | Criminal records check through the Ohio BCII; an FBI check too if the applicant cannot show 5 years of Ohio residence | https://codes.ohio.gov/ohio-revised-code/section-3721.121 |
+
+## Exam and certification (facts, landing and FAQ only)
+
+- Ohio Department of Health, "Nurse Aide Training and Competency Evaluation Program (NATCEP)", https://odh.ohio.gov/know-our-programs/nurse-aide-training-and-competency-evaluation-program-natcep/natcep , read 2026-12-12. Names D&S Diversified Technologies as the testing vendor for the Ohio STNA exam; an ODH-licensed program of at least 75 hours makes a candidate eligible to test; passing places the name on the Ohio Nurse Aide Registry.
+- D&S Diversified Technologies, Ohio nurse aide home page, https://hdmaster.com/testing/cnatesting/ohio/OHhome.htm , read 2026-12-12. From November 17, 2026 the knowledge and skill tests are no longer co-required (registered separately); from December 1, 2026 the knowledge test grows from 80 to 100 items under rule 3701-18-27. Links the current handbook.
+- D&S Ohio Candidate Handbook, Version 28, effective December 1, 2026, https://hdmaster.com/assets/oh-cna-candidate-handbook-12.2026.pdf , read 2026-12-12. Knowledge test 100 multiple-choice questions (79 before December 1, 2026; the home page says 80), 90 minutes; 70% to pass; audio version in English for an added fee, with the first 80 questions read aloud; skill test of 3 or 4 tasks (one set first task plus 2 or 3 random) in no more than 35 minutes; 3 attempts within 2 years of training. Content counts as in the table (out of 100 items, so the counts equal percents).
+- Ohio Administrative Code 3701-18-27, effective November 5, 2026, https://codes.ohio.gov/assets/laws/administrative-code/authenticated/3701/0/18/3701-18-27_20261105.pdf , read 2026-12-12. Passing needs at least 70% on the examination component and satisfactory performance of each skills task; at least three opportunities to pass both components; a passed component need not be retaken.
+- Ohio Department of Health, "Ohio Nurse Aides Frequently Asked Questions" (updated 2-24-21), https://odh.ohio.gov/wps/wcm/connect/gov/4eaaaba9-9580-47bd-b7b5-f8fde1b1f239/FAQ_updated+2-24-21+1.pdf?MOD=AJPERES , read 2026-12-12. Explains the 24-month work rule, the four-month limit, and background check timing; checked against the current rules below.
+
+## Law used in the Ohio questions
+
+- Section 3721.13, Ohio Revised Code (residents' rights), effective October 3, 2023, https://codes.ohio.gov/ohio-revised-code/section-3721.13 , read 2026-12-12. (A)(21)(a) receive, send and mail sealed, unopened correspondence (OHLAW-001); (A)(13) restraints only as authorized in writing by the attending physician for a limited period, or in an emergency to protect from injury, and not continued more than twelve hours after onset without the physician's personal examination and authorization; never for punishment, incentive or convenience (OHLAW-002); (A)(27)(b) on written request, at least a quarterly accounting statement of financial transactions made for the resident (OHLAW-003); (A)(21)(c) private visits at any reasonable hour (OHLAW-004).
+- Ohio Administrative Code 3701-17-07.3 (Nurse aide registry), effective July 17, 2025, https://codes.ohio.gov/assets/laws/administrative-code/authenticated/3701/0/17/3701-17-07-3_20250717.pdf , read 2026-12-12. (B) at least seven and one-half consecutive hours, or eight hours in a forty-eight-hour period, of paid nursing and nursing-related services in the 24 months after listing or the last verified work; (C) more than 24 consecutive months since verified work (OHLAW-005).
+- Ohio Administrative Code 3701-17-07.1, effective July 17, 2025, https://codes.ohio.gov/assets/laws/administrative-code/authenticated/3701/0/17/3701-17-07-1_20250717.pdf , read 2026-12-12. (B) no long-term care facility may use an individual as a nurse aide for more than four months unless competent; (G) the four months include any time used as a nurse aide by that facility or any other long-term care facility (OHLAW-006).
+- Section 3721.121, Ohio Revised Code, effective October 24, 2024, https://codes.ohio.gov/ohio-revised-code/section-3721.121 , read 2026-12-12. Criminal records check through BCII for direct-care applicants; FBI check also required if the applicant cannot show five years of Ohio residence (OHLAW-007); conditional employment allowed if the check is requested within five business days of the start date, ending if results do not come within 60 days (OHLAW-008).
+- Sections 3721.21 and 3721.22, Ohio Revised Code, effective September 29, 2017, https://codes.ohio.gov/ohio-revised-code/section-3721.21 and https://codes.ohio.gov/ohio-revised-code/section-3721.22 , read 2026-12-12. 3721.22(A)(2): a nursing home administrator who knows or suspects abuse, neglect, exploitation or misappropriation of a resident's property by facility staff reports it to the director of health; (A)(1): listed licensed health professionals report to the facility; (B): anyone may report; (C): good-faith reporters are immune (OHLAW-009).
+- Section 3721.23, Ohio Revised Code, effective September 29, 2017, https://codes.ohio.gov/ohio-revised-code/section-3721.23 , read 2026-12-12. The director investigates, gives notice and a reasonable opportunity for a hearing, and places a statement of findings on the nurse aide registry; (D)(2)(a) a petition to remove a neglect finding may be made not earlier than one year after the finding, granted only for a single occurrence with no other abuse, exploitation or neglect in the history (OHLAW-010).
+
+## National items checked against Ohio law
+
+- The national bank's client rights and legal and ethical items are left out of the Ohio bank: the 10 Ohio items cover those areas from Ohio law instead.
+- Ohio law adds detail to the national restraint items but does not contradict them: CNA-BNS-022 (a physician's order before a restraint) matches 3721.13(A)(13) for normal use; Ohio also allows emergency use for up to 12 hours before the physician examines and authorizes it. The rest of the reused items are care skills that Ohio law does not change.

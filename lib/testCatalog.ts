@@ -920,7 +920,7 @@ export const TEST_GROUPS: { title: string; tests: TestCatalogEntry[] }[] = [
 
 /** Extra words people type that do not appear in the name, org or blurb. */
 const SEARCH_ALIASES: Record<string, string> = {
-  ncccooverhead: "nccco overhead crane cco overhead crane overhead crane operator bridge crane gantry crane test overhead crane certification overhead crane test pendant crane bridge crane operator hoist operator overhead crane practice test",
+  ncccooverhead: "nccco overhead crane cco overhead crane overhead crane operator bridge crane bridge crane operator gantry crane test overhead crane certification overhead crane test pendant crane hoist operator overhead crane practice test",
   ncccotower: "nccco tower crane cco tower crane tower crane operator tower crane test tower crane certification hammerhead crane luffing tower crane self erecting crane tower crane exam tower crane practice test crane operator test",
   ncccotelescopic: "nccco telescopic boom cco telescopic boom telescopic boom crane tll tss tll specialty tss specialty swing cab fixed cab boom truck hydraulic crane test rough terrain crane test truck crane test telescopic crane certification mobile crane specialty nccco specialty exam telescopic boom practice test crane load chart test",
   ncccolattice: "nccco lattice boom cco lattice boom lattice boom crane lat specialty lattice crane test crawler crane test crawler crane operator lattice boom crawler crane certification mobile crane specialty nccco specialty exam lattice boom practice test crane load chart test",
@@ -1627,6 +1627,12 @@ const SEARCH_ALIASES: Record<string, string> = {
  * exam; anything naming "pta" or "assistant" has its own key and keeps NPTE-PTA.
  */
 export const SEARCH_LEADS: Record<string, string> = {
+  // Generic crane searches keep the mobile crane core, the most taken CCO exam, first; the specialty, tower and overhead tests lead on their own names.
+  crane: "nccco",
+  "crane operator": "nccco",
+  "certification crane": "nccco",
+  "crane license": "nccco",
+  "certification crane operator": "nccco",
   // Preserve the established private hire result for searches that omit the vehicle type.
   seru: "ukseru",
   "seru tfl": "ukseru",

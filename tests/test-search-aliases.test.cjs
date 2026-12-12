@@ -1022,6 +1022,11 @@ const CASES = [
   ["cmfas m9", "SG", "sgm9"],
   ["module 9 life insurance", "SG", "sgm9"],
   ["investment linked policy exam", "SG", "sgm9"],
+  ["overhead crane", "US", "ncccooverhead"],
+  ["tower crane operator", "US", "ncccotower"],
+  ["lattice boom crane", "US", "ncccolattice"],
+  ["telescopic boom crane", "US", "ncccotelescopic"],
+  ["crane certification", "US", "nccco"],
 ];
 
 for (const [q, region, id] of CASES) {

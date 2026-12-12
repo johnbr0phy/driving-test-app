@@ -120,7 +120,7 @@ test('sender routes use shared subject definitions and recorded question exam', 
     assert.ok(source.includes(`subject: (u) => EMAIL_INBOX.${key}(u.voice).subject`), route);
   }
   assert.match(fs.readFileSync('app/api/cron/exit-question/route.ts', 'utf8'), /subject: .*voiceFor\(exits.get\(u.uid\)!\.exit.examId\)/);
-  assert.match(fs.readFileSync('app/api/stripe/webhook/route.ts', 'utf8'), /subject: EMAIL_INBOX.purchaseWelcome\(voiceFor\(fulfillment\?\.examId\)\).subject/);
+  assert.match(fs.readFileSync('lib/server/purchaseReceipt.ts', 'utf8'), /subject: EMAIL_INBOX.purchaseWelcome\(voiceFor\(fulfillment\?\.examId\)\).subject/);
 });
 
 // Render the actual local template functions without loading route dependencies

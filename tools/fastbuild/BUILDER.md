@@ -53,7 +53,9 @@ need no replacements. A category with a pool of 12 or fewer gets as many facts a
 (Dec 7 2026, coa: deferred one short). The 75% holds in every category, not only on the whole
 sheet: the gate cuts unevenly, and a `perTest` change can move a question only into a category
 that has spare facts. A sheet at its minimum in every category cannot be rebalanced, so one
-category one fact short defers the exam (Dec 12 2026, careco). Definitions are at most 30%: test what people do, not
+category one fact short defers the exam (Dec 12 2026, careco). For a worker's card (flagger, operator), take facts from the
+worker's own manual first. A design manual for planners gives figures the worker never uses, and the
+gate cuts them (Dec 12 2026, flagger: 101 of 161 facts cut). Definitions are at most 30%: test what people do, not
 what words mean. Mix the types.
 
 **The level test.** Every fact must pass all five, or it is not on the sheet:
@@ -222,6 +224,9 @@ then three wrong options of the same shape and length.
   in the stem when the item is written, not at fix time: in 4 of 5 exams on Dec 12 2026 a blind
   reader picked the other text's figure (amccat SUR-012, CHD-014; ukcpc2 LDS-001; cam1 POS-019;
   hkiiqe2 PRO-007).
+  When the source gives a figure for one group only (novice, intermediate or advanced lifters;
+  adults; one exam version), name that group in the stem and the fact. Otherwise an option meant
+  as wrong is right for another group (Dec 12 2026, issacpt: ACSM 2009 rest and lifting speed).
 - **Name the rule set and the group** (Dec 12 2026, ukcpc2, cam1): where one country has two rule
   sets for the same job (GB domestic and assimilated drivers' hours; the Working Time Regulations
   1998 and the Road Transport (Working Time) Regulations 2005), every stem and its fact name the

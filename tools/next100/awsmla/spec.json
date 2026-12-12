@@ -1,0 +1,236 @@
+{
+  "id": "awsmla",
+  "stateCode": "AWSMLA",
+  "idBase": "auto",
+  "slug": "/aws-machine-learning-engineer",
+  "landingPath": "/aws-machine-learning-engineer-associate-practice-test",
+  "bankFile": "data/aws-machine-learning-engineer-questions.json",
+  "sourcesDir": "tools/next100/awsmla",
+  "name": "AWS Machine Learning Engineer Associate Practice Test",
+  "shortName": "AWS ML Engineer",
+  "examLabel": "AWS Certified Machine Learning Engineer - Associate exam",
+  "fullName": "AWS Certified Machine Learning Engineer - Associate (MLA-C02)",
+  "questionIdPrefix": "MLA-",
+  "icon": "cloud",
+  "passPct": 72,
+  "blueprintComment": "AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam guide (no version or date on the page; fetched 2026-12-12). MLA-C01 was last offered in English on 2026-09-28 and MLA-C02 has been delivered in English (beta) since 2026-09-29, so this bank follows MLA-C02. 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass (shown as 72%). Domains: 1 Data Preparation for ML and AI 28%; 2 ML Model and Foundation Model (FM) Development 24%; 3 Deployment and Orchestration of ML and AI Workflows 24%; 4 Operating, Monitoring, and Securing ML and AI Solutions 24%. Scaled to 50: 14, 12, 12, 12. The real exam uses multiple-choice and multiple-response items (AWS associate exams may also use ordering and matching); this v1 bank is single-answer only and does not model those formats.",
+  "categories": [
+    {
+      "key": "awsmlaData",
+      "label": "Data Preparation for ML & AI",
+      "perTest": 14,
+      "segment": "DAT"
+    },
+    {
+      "key": "awsmlaModel",
+      "label": "Model & Foundation Model Development",
+      "perTest": 12,
+      "segment": "MOD"
+    },
+    {
+      "key": "awsmlaDeploy",
+      "label": "Deployment & Orchestration",
+      "perTest": 12,
+      "segment": "DEP"
+    },
+    {
+      "key": "awsmlaOps",
+      "label": "Monitoring, Cost & Security",
+      "perTest": 12,
+      "segment": "OPS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Data Preparation",
+      "categories": [
+        "awsmlaData"
+      ]
+    },
+    {
+      "name": "Model & FM Development",
+      "categories": [
+        "awsmlaModel"
+      ]
+    },
+    {
+      "name": "Deployment & Orchestration",
+      "categories": [
+        "awsmlaDeploy"
+      ]
+    },
+    {
+      "name": "Monitoring & Security",
+      "categories": [
+        "awsmlaOps"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AWS ML Engineer progress and track every question you miss",
+    "trainingSub": "Four sets that follow the four domains of the MLA-C02 exam guide, from Feature Store, data transforms and RAG chunking to SageMaker AI training, tuning, deployment, Bedrock evaluation, Guardrails and VPC security. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the MLA-C02 domain weights, 72% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Data Preparation.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AWS Machine Learning Engineer exam."
+    ],
+    "sourceLine": "Based on the AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam guide and AWS documentation. Original questions; AWS features and limits change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 280,
+    "saturation": 55,
+    "lightness": 10,
+    "comment": "AWS Machine Learning Engineer Associate theme (global): deep violet"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for the AWS Certified Machine Learning Engineer - Associate exam (MLA-C02): Feature Store, data transforms and bias metrics, Bedrock Knowledge Bases chunking, SageMaker AI built-in algorithms and tuning, Bedrock customization and evaluation, endpoints and deployment guardrails, Model Monitor, Bedrock Guardrails and VPC security, weighted like the four exam domains.",
+    "org": "Amazon Web Services (AWS) · MLA-C02 exam guide",
+    "group": "IT certifications",
+    "aliases": "aws machine learning engineer associate aws certified machine learning engineer aws ml engineer associate aws mle associate mla-c02 mla c02 mlac02 mla-c01 mla c01 mlac01",
+    "searchCases": [
+      [
+        "mla-c02",
+        "GLOBAL"
+      ],
+      [
+        "mla-c01",
+        "US"
+      ],
+      [
+        "aws machine learning engineer associate",
+        "GLOBAL"
+      ]
+    ],
+    "related": [
+      "awsaif",
+      "awssaa",
+      "awsdva"
+    ]
+  },
+  "shareCard": {
+    "description": "Original MLA-C02 practice questions on Feature Store, SageMaker AI training and endpoints, Bedrock evaluation and Guardrails, and ML security, weighted like the four exam domains."
+  },
+  "facts": {
+    "answer": "The AWS Certified Machine Learning Engineer - Associate exam now runs as MLA-C02, which replaced MLA-C01 in English after September 28, 2026. The exam guide gives 50 scored and 15 unscored multiple-choice and multiple-response questions, scored from 100 to 1,000 with 720 needed to pass. During the MLA-C02 beta the exam has 85 questions in 170 minutes.",
+    "rows": [
+      {
+        "label": "Exam code",
+        "value": "MLA-C02 (MLA-C01 ended in English on Sept 28, 2026)"
+      },
+      {
+        "label": "Questions",
+        "value": "50 scored and 15 unscored; the beta has 85 in 170 minutes"
+      },
+      {
+        "label": "Question types",
+        "value": "Multiple choice and multiple response"
+      },
+      {
+        "label": "Passing score",
+        "value": "720 on a scale of 100 to 1,000"
+      },
+      {
+        "label": "Delivery",
+        "value": "Pearson VUE test center or online proctored"
+      },
+      {
+        "label": "Valid for",
+        "value": "3 years"
+      }
+    ],
+    "basedOn": "the AWS MLA-C02 exam guide and the AWS certification page, checked December 2026",
+    "source": {
+      "name": "AWS: AWS Certified Machine Learning Engineer - Associate",
+      "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/"
+    }
+  },
+  "landing": {
+    "title": "Free AWS Machine Learning Engineer Associate Practice Test 2026 - MLA-C02 Prep",
+    "metaDescription": "AWS Machine Learning Engineer Associate (MLA-C02) practice: 200 original questions on SageMaker AI, Feature Store, Bedrock, endpoints, Model Monitor and ML security. Start free.",
+    "description": "Practice for the AWS Certified Machine Learning Engineer - Associate exam (MLA-C02): 200 original questions across the four domains of the exam guide, from Feature Store, data transforms, class imbalance and Bedrock Knowledge Bases chunking to SageMaker AI built-in algorithms, hyperparameter tuning, Bedrock fine-tuning and evaluation, serverless and asynchronous endpoints, blue/green and rolling deployments, Model Monitor, Bedrock Guardrails, API keys and VPC security. Four 50-question tests in the exam's domain weights with a 72% pass line and an explanation on every question.",
+    "keywords": "AWS Machine Learning Engineer practice test, MLA-C02 practice exam, MLA-C01 practice questions, AWS ML Engineer Associate exam questions, SageMaker AI exam questions, Amazon Bedrock exam practice, AWS machine learning engineer certification 2026",
+    "currency": "USD",
+    "subtitle": "200 MLA-C02 questions in the exam's four domain weights. Free to start, no account needed.",
+    "featureList": [
+      "200 AWS Machine Learning Engineer Associate practice questions",
+      "4 practice tests of 50 questions with a 72% pass line",
+      "Tests weighted like the four MLA-C02 domains",
+      "4 training sets by domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by domain, from Data Preparation to Monitoring & Security. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the MLA-C02 exam guide, with a 72% pass line to match the real 720 out of 1,000, and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the MLA-C02 Exam Guide",
+    "blueprintIntro": "AWS publishes how much of the scored exam comes from each of the four domains, and the practice tests here keep that split in 50 questions. Data preparation carries 28%, and model development, deployment and operations carry 24% each.",
+    "contentAreas": [
+      {
+        "name": "1. Data Preparation for ML and AI",
+        "weight": "28%"
+      },
+      {
+        "name": "2. ML Model and Foundation Model (FM) Development",
+        "weight": "24%"
+      },
+      {
+        "name": "3. Deployment and Orchestration of ML and AI Workflows",
+        "weight": "24%"
+      },
+      {
+        "name": "4. Operating, Monitoring, and Securing ML and AI Solutions",
+        "weight": "24%"
+      }
+    ],
+    "studyHeading": "How to Pass the AWS Machine Learning Engineer Exam",
+    "studyTips": [
+      {
+        "title": "Match the inference option to the workload",
+        "body": "Know when a real-time, serverless, asynchronous or batch transform endpoint fits: payload size, response time, cold starts and whether it can scale to zero. Many questions turn on one of those limits."
+      },
+      {
+        "title": "Learn the data tools by their outputs",
+        "body": "Feature Store online and offline stores, Data Wrangler transforms for scaling, encoding, imputation and class imbalance, and Bedrock Knowledge Bases chunking strategies each solve a specific data problem. Practise naming the right one from the symptom."
+      },
+      {
+        "title": "Know the foundation model choices",
+        "body": "Prompting, RAG, fine-tuning, continued pre-training and distillation need different data and cost different amounts. Bedrock evaluation, Guardrails and API keys are new in MLA-C02, so give them extra time."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "AWS Machine Learning Engineer Associate Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the AWS Machine Learning Engineer Associate exam?",
+        "a": "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. The practice tests here use 72% as the pass line to match. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question."
+      },
+      {
+        "q": "Is the exam MLA-C01 or MLA-C02?",
+        "a": "AWS replaced MLA-C01 with MLA-C02. The last day to take MLA-C01 in English was September 28, 2026, and MLA-C02 began in English on September 29, 2026 as a beta. MLA-C01 stays available in Japanese, Korean and Simplified Chinese until MLA-C02 is generally available. This practice test follows the MLA-C02 exam guide."
+      },
+      {
+        "q": "What does the MLA-C02 exam cover?",
+        "a": "The exam guide has four domains: data preparation for ML and AI (28%); ML model and foundation model development (24%); deployment and orchestration of ML and AI workflows (24%); and operating, monitoring and securing ML and AI solutions (24%). Compared with MLA-C01 it adds generative AI topics such as vector stores, RAG chunking, Bedrock evaluations, Guardrails and Bedrock API keys."
+      },
+      {
+        "q": "How many questions are on the exam?",
+        "a": "The MLA-C02 exam guide describes 50 scored and 15 unscored questions that are not marked. Questions are multiple choice, with one correct answer from four, or multiple response, with two or more correct answers from five or more options. During the beta the exam has 85 questions in 170 minutes. You can take it at a Pearson VUE test center or online with a proctor."
+      },
+      {
+        "q": "Are these the real AWS exam questions?",
+        "a": "No. Every question here is written by Tigertest from the public MLA-C02 exam guide and AWS documentation, so it covers the same skills without copying the exam or the AWS sample questions. Tigertest is not affiliated with Amazon Web Services. AWS services change often, so check the current documentation for limits and defaults."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your AWS Machine Learning Engineer Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all four MLA-C02 domains.",
+    "teachClass": "an AWS machine learning engineering class",
+    "teachWhat": "domains"
+  }
+}

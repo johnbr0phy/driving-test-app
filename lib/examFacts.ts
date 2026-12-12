@@ -44,6 +44,29 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  auhr: {
+    answer:
+      "The NSW Heavy Vehicle Knowledge Test is a computer based test of 45 questions on road rules and road safety for heavy vehicle drivers. One rigid test covers the light, medium and heavy rigid classes (LR, MR and HR), and a separate test covers the combination classes. It is set from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide.",
+    rows: [
+      { label: "Questions", value: "45, computer based" },
+      { label: "Sections", value: "General Knowledge, Road Safety, Traffic Signs" },
+      { label: "Classes covered", value: "LR, MR and HR (rigid test)" },
+    ],
+    basedOn: "the Transport for NSW Heavy Vehicle Knowledge Test page and the Heavy Vehicle Driver Handbook, checked December 2026",
+    source: { name: "Transport for NSW: Heavy Vehicle Knowledge Test", url: "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/heavy-vehicle-licences/tests-for-heavy-vehicle-licences/heavy-vehicle-knowledge-test" },
+  },
+  caific: {
+    answer:
+      "The Canadian Investment Funds Course (CIFC) exam from the IFSE Institute is a proctored multiple-choice exam that meets the proficiency requirement to register as a mutual fund dealing representative in Canada. You have 180 minutes, you need 60% to pass, and you get 3 attempts.",
+    rows: [
+      { label: "Format", value: "Multiple choice, proctored by Pearson VUE" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Attempts", value: "3" },
+    ],
+    basedOn: "the IFSE Institute CIFC course page, checked December 2026",
+    source: { name: "IFSE Institute: Canadian Investment Funds Course (CIFC)", url: "https://ifse.ca/courselist/canadian-investment-funds-course-cifc" },
+  },
   aucapstone: {
     answer:
       "The Capstone is the final licensing assessment an Australian electrical apprentice passes before an unrestricted electrician's licence is issued. It has written and practical parts covering the safety-critical capabilities set by the electrical regulators (ERAC), and each RTO sets its own paper. In Victoria the equivalent is the Licensed Electrician's Assessment: a 2 hour 15 minute theory exam (LET), a Safe Working Practice assessment and a practical, each needing 75%.",

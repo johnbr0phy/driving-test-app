@@ -535,3 +535,5 @@ import "./ftcegk";
 import "./calrbs";
 import "./cswip";
 import "./aucapstone";
+import "./caific";
+import "./auhr";

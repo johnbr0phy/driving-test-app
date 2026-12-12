@@ -1,0 +1,166 @@
+{
+ "_": "Topic plan for the CSC Exam 2 bank (2026-12-12). Groups follow CSI's Exam 2 weightings: 1 investment analysis, 2 portfolio analysis, 3 mutual funds, 4 alternative, managed and structured products, 5 ETFs, 6 institutional client, 7 fee-based accounts and retail client, 8 taxation. Targets per group sum to the category pool. Revised 2026-12-12 after the fact gate: perTest 9, 7, 7, 8, 5, 5, 4, 5 (pools 36, 28, 28, 32, 20, 20, 16, 20); topic targets sum to each pool and no max exceeds twice the topic's facts. Revised again 2026-12-12 after fact gate round 2: topic ranges trimmed to the facts left, and a permitted clients and buy-side roles topic added to the institutional group (NI 31-103). Revised again 2026-12-12 after fact gate round 3: F418, F420, F525 to F527, F621 and F622 cut; the permitted clients and buy-side roles topic lost all its facts and was merged into the other two institutional topics; ETF and retail client ranges trimmed to the facts left. Spec unchanged, so ETF, INS and RET stay short of their fact minimums.",
+ "topics": [
+  {
+   "name": "financial statement ratios",
+   "group": 1,
+   "target": 16,
+   "min": 13,
+   "max": 19
+  },
+  {
+   "name": "share valuation",
+   "group": 1,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "technical analysis",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "efficient market hypothesis",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "return measures",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "risk, diversification and rebalancing",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 10
+  },
+  {
+   "name": "CAPM, beta and performance measures",
+   "group": 2,
+   "target": 12,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "mutual fund investment restrictions",
+   "group": 3,
+   "target": 11,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "securityholder approval and notice",
+   "group": 3,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "mutual fund fees and charges",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "mutual fund pricing, buying and disclosure",
+   "group": 3,
+   "target": 5,
+   "min": 4,
+   "max": 7
+  },
+  {
+   "name": "alternative mutual funds",
+   "group": 4,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "hedge funds",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "segregated and labour-sponsored funds",
+   "group": 4,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "principal-protected notes",
+   "group": 4,
+   "target": 4,
+   "min": 3,
+   "max": 4
+  },
+  {
+   "name": "ETF pricing, trading and disclosure",
+   "group": 5,
+   "target": 11,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "leveraged, inverse and specialty ETFs",
+   "group": 5,
+   "target": 9,
+   "min": 7,
+   "max": 10
+  },
+  {
+   "name": "eligible uses of client commissions",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "institutional trade matching and settlement",
+   "group": 6,
+   "target": 13,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "fee-based accounts and the retail client",
+   "group": 7,
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "estate planning",
+   "group": 7,
+   "target": 9,
+   "min": 7,
+   "max": 10
+  },
+  {
+   "name": "capital gains and losses",
+   "group": 8,
+   "target": 12,
+   "min": 9,
+   "max": 15
+  },
+  {
+   "name": "RRSPs and spousal RRSPs",
+   "group": 8,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  }
+ ]
+}

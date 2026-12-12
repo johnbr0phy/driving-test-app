@@ -239,6 +239,15 @@ then three wrong options of the same shape and length.
     2026, calrbs MGT-001, MGT-024, LAW-028 and 8 more found by a bank-wide scan). Split such
     conditions two and two: two options with a limit and two without, two lenient and two strict.
   Make at least two wrong options sound as reasonable: a wrong rule, the right move with the wrong condition or scope.
+- **Exceptions and limits as the source scopes them** (Dec 12 2026): before an item rests on an
+  exception, read which paragraphs the exception names. caific RRS-007 keyed "discretionary
+  trading with dealer approval", but MFD Rules 2.3(c) excepts only 2.3(a), the power of attorney.
+  When two passages of one source state an edge differently (auhr: the load limit sign is "the
+  same as, or heavier than" in one paragraph and "more than" in the next), no item may hang on
+  that edge: use a figure clearly over or under it.
+- **No repeated cue word across a pair of items on one fact** (Dec 12 2026, auhr VEH-007 and
+  VEH-008): when the rule is "half", put it in no option, ask for the figure, and give every
+  option the same shape (verdict, the figure, a limit).
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time.
 - **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"

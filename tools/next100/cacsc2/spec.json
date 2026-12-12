@@ -1,0 +1,275 @@
+{
+  "id": "cacsc2",
+  "stateCode": "CACSC2",
+  "idBase": "auto",
+  "slug": "/canadian-securities-course-exam-2",
+  "landingPath": "/canadian-securities-course-exam-2-practice-test",
+  "bankFile": "data/canadian-securities-course-2-questions.json",
+  "sourcesDir": "tools/next100/cacsc2",
+  "name": "Canadian Securities Course Exam 2 Practice Test",
+  "shortName": "CSC Exam 2",
+  "examLabel": "Canadian Securities Course Exam 2",
+  "fullName": "Canadian Securities Course (CSC) Exam 2, Canadian Securities Institute",
+  "questionIdPrefix": "CACSC2-",
+  "icon": "book",
+  "passPct": 60,
+  "blueprintComment": "CSI Canadian Securities Course, Exam & Credits tab (csi.ca, checked 2026-12-12): Exam 2 is 100 multiple-choice questions in 2 hours, 60% to pass. Exam Two weightings: Investment Analysis 18%, Portfolio Analysis 18%, Mutual Funds 14%, Alternative Investments, Other Managed, and Structured Products 16%, Exchange-Traded Funds 10%, Working with the Institutional Client 10%, Fee-Based Accounts and Working with the Retail Client 8%, Canadian Taxation 6%. Scaled to 50 each weight would halve exactly (9, 9, 7, 8, 5, 5, 4, 3), but after the fact gate (2026-12-12) the free official sources reached in the search budget could not give Portfolio Analysis enough candidate-level facts for 9, so the tests use 9, 7, 7, 8, 5, 5, 4, 5: two questions moved from Portfolio Analysis to Canadian Taxation. Exam 1 topics are the separate cacsc1 exam.",
+  "categories": [
+    {
+      "key": "cacsc2Investment",
+      "label": "Investment Analysis",
+      "perTest": 9,
+      "segment": "INV"
+    },
+    {
+      "key": "cacsc2Portfolio",
+      "label": "Portfolio Analysis",
+      "perTest": 7,
+      "segment": "POR"
+    },
+    {
+      "key": "cacsc2MutualFunds",
+      "label": "Mutual Funds",
+      "perTest": 7,
+      "segment": "MUT"
+    },
+    {
+      "key": "cacsc2Alternatives",
+      "label": "Alternative, Managed & Structured Products",
+      "perTest": 8,
+      "segment": "ALT"
+    },
+    {
+      "key": "cacsc2Etfs",
+      "label": "Exchange-Traded Funds",
+      "perTest": 5,
+      "segment": "ETF"
+    },
+    {
+      "key": "cacsc2Institutional",
+      "label": "The Institutional Client",
+      "perTest": 5,
+      "segment": "INS"
+    },
+    {
+      "key": "cacsc2Retail",
+      "label": "Fee-Based Accounts & the Retail Client",
+      "perTest": 4,
+      "segment": "RET"
+    },
+    {
+      "key": "cacsc2Tax",
+      "label": "Canadian Taxation",
+      "perTest": 5,
+      "segment": "TAX"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Investment Analysis",
+      "categories": [
+        "cacsc2Investment"
+      ]
+    },
+    {
+      "name": "Portfolio Analysis",
+      "categories": [
+        "cacsc2Portfolio"
+      ]
+    },
+    {
+      "name": "Mutual Funds & Alternative Products",
+      "categories": [
+        "cacsc2MutualFunds",
+        "cacsc2Alternatives"
+      ]
+    },
+    {
+      "name": "ETFs & the Institutional Client",
+      "categories": [
+        "cacsc2Etfs",
+        "cacsc2Institutional"
+      ]
+    },
+    {
+      "name": "Retail Clients & Tax",
+      "categories": [
+        "cacsc2Retail",
+        "cacsc2Tax"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CSC Exam 2 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the Exam 2 topics of the Canadian Securities Course, from company and portfolio analysis to mutual funds, ETFs, alternative and structured products, clients and tax. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the eight CSC Exam 2 topics, 60% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Investment Analysis.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CSC Exam 2."
+    ],
+    "sourceLine": "Based on the CSI Exam 2 topics, Canadian securities and tax law, and regulator and open textbook material. Original questions; not affiliated with CSI."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 322,
+    "saturation": 75,
+    "lightness": 14,
+    "comment": "Canadian Securities Course Exam 2 theme (Canada): deep plum, a step from the Exam 1 burgundy"
+  },
+  "mascot": "sie",
+  "catalog": {
+    "blurb": "Practice for Exam 2 of the Canadian Securities Course (CSC): company and portfolio analysis, mutual funds and their rules, ETFs, hedge funds, segregated funds and structured products, institutional and retail clients, fee-based accounts and Canadian investment tax, close to the 100-question exam's topic weightings with its 60% pass mark.",
+    "org": "Canadian Securities Institute (CSI) · CSC Exam 2",
+    "group": "Canada insurance and finance licences",
+    "aliases": "canadian securities course csc exam 2 csc exam two csc2 csc 2 canadian securities certificate csi csc exam csi exam 2 csc practice exam canadian securities course exam 2 ccvm examen 2 securities exam canada",
+    "searchCases": [
+      [
+        "csc exam 2",
+        "CA"
+      ],
+      [
+        "canadian securities course 2",
+        "CA"
+      ],
+      [
+        "csc2",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cacsc1",
+      "llqp"
+    ]
+  },
+  "shareCard": {
+    "description": "Original practice questions on every Exam 2 topic of the Canadian Securities Course, with explanations."
+  },
+  "teacherLed": "a Canadian Securities Course study group",
+  "facts": {
+    "answer": "Exam 2 of the Canadian Securities Course (CSC) from the Canadian Securities Institute is a proctored, multiple-choice exam of 100 questions in 2 hours, written remotely or at a test centre. You need 60% to pass, and each of the two CSC exams allows 3 attempts.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "60%"
+      },
+      {
+        "label": "Attempts",
+        "value": "3 per exam"
+      }
+    ],
+    "basedOn": "the CSI Canadian Securities Course exam and credits page and the new CSC FAQs, checked December 2026",
+    "source": {
+      "name": "CSI: Canadian Securities Course exam and credits",
+      "url": "https://www.csi.ca/en/learning/courses/csc/exam-credits"
+    }
+  },
+  "landing": {
+    "title": "Free CSC Exam 2 Practice Test 2026 - Canadian Securities Course",
+    "metaDescription": "CSC Exam 2 practice: 200 original questions on company and portfolio analysis, mutual funds, ETFs, alternative and structured products, clients and tax. Start free.",
+    "description": "Practice for Exam 2 of the Canadian Securities Course (CSC) from the Canadian Securities Institute: 200 original questions across the eight Exam 2 topics, from financial ratios, valuation and technical analysis to portfolio risk and performance measures, mutual fund rules and fees, exchange-traded funds, hedge funds, segregated funds, principal-protected notes, institutional trading, fee-based accounts, estate planning and Canadian investment tax. Four 50-question tests close to CSI's published weightings with the 60% pass mark and an explanation on every question.",
+    "keywords": "CSC exam 2 practice test, Canadian Securities Course exam 2, CSC exam 2 questions, CSC2 practice test, Canadian Securities Institute exam 2, CSC exam prep 2026, CSC practice questions",
+    "currency": "CAD",
+    "subtitle": "200 CSC Exam 2 questions with the real 60% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Canadian Securities Course Exam 2 practice questions",
+      "4 practice tests of 50 questions with the 60% pass mark",
+      "Tests built close to CSI's Exam 2 topic weightings",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Investment Analysis to Retail Clients & Tax. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests built close to CSI's Exam 2 topic weightings, with the same 60% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on CSI's Exam 2 Weightings",
+    "blueprintIntro": "The Canadian Securities Institute publishes how Exam 2 is weighted across eight topics, and the practice tests here stay close to that split in 50 questions, with two more tax questions and two fewer portfolio analysis questions per test. Investment analysis and portfolio analysis carry the most weight, followed by alternative, managed and structured products and mutual funds.",
+    "contentAreas": [
+      {
+        "name": "Investment Analysis",
+        "weight": "18%"
+      },
+      {
+        "name": "Portfolio Analysis",
+        "weight": "18%"
+      },
+      {
+        "name": "Mutual Funds",
+        "weight": "14%"
+      },
+      {
+        "name": "Alternative Investments, Other Managed, and Structured Products",
+        "weight": "16%"
+      },
+      {
+        "name": "Exchange-Traded Funds",
+        "weight": "10%"
+      },
+      {
+        "name": "Working with the Institutional Client",
+        "weight": "10%"
+      },
+      {
+        "name": "Fee-Based Accounts and Working with the Retail Client",
+        "weight": "8%"
+      },
+      {
+        "name": "Canadian Taxation",
+        "weight": "6%"
+      }
+    ],
+    "studyHeading": "How to Pass CSC Exam 2",
+    "studyTips": [
+      {
+        "title": "Know the ratios cold",
+        "body": "Learn the liquidity, debt, efficiency and profitability ratios, what each one compares and what a high or low reading means, and how the DuPont formula splits return on equity. Then practise the dividend discount model by hand."
+      },
+      {
+        "title": "Separate the risk measures",
+        "body": "Know which measures use total risk and which use beta: standard deviation and the Sharpe ratio on one side, beta, the Treynor ratio and alpha on the other. Learn why diversification removes company risk but not market risk."
+      },
+      {
+        "title": "Compare the managed products side by side",
+        "body": "Line up conventional mutual funds, alternative mutual funds, hedge funds, ETFs, segregated funds and principal-protected notes: who can buy them, how they trade, what they cost, what is guaranteed and what the rules limit."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 75% or better on all four practice tests before you book, so you have room above the 60% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "CSC Exam 2 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for CSC Exam 2?",
+        "a": "You need 60 percent. CSI says each of the two CSC exams has 100 multiple-choice questions and 2 hours, is proctored remotely or at a test centre, and can be attempted up to 3 times. The practice tests here use the same 60% line in 50 questions."
+      },
+      {
+        "q": "What does CSC Exam 2 cover?",
+        "a": "CSI weights Exam 2 across eight topics: investment analysis 18%, portfolio analysis 18%, alternative investments, other managed and structured products 16%, mutual funds 14%, exchange-traded funds 10%, working with the institutional client 10%, fee-based accounts and working with the retail client 8%, and Canadian taxation 6%. Exam 1 covers the marketplace, the economy, bonds, shares, derivatives and financial statements."
+      },
+      {
+        "q": "How is Exam 2 different from Exam 1?",
+        "a": "Exam 1 builds the basics: how markets and regulators work, bonds, shares, margin and derivatives. Exam 2 applies them: analysing companies, building and measuring portfolios, managed products such as mutual funds, ETFs and hedge funds, working with clients and tax. Tigertest has a separate practice test for CSC Exam 1."
+      },
+      {
+        "q": "Is the CSC still offered?",
+        "a": "CSI no longer sells the legacy Canadian Securities Course and has launched a new Canadian Securities Certificate, which has no proctored second exam. Learners already enrolled in the legacy course have until October 31, 2027 to finish it, so these tests follow the legacy Exam 2 weightings."
+      },
+      {
+        "q": "Are these the real CSC exam questions?",
+        "a": "No. CSC exam questions are confidential and the course textbook is CSI's. Every question here is written by Tigertest from CSI's published outline and weightings and from Canadian securities and tax law, regulator pages and open textbooks, so it covers the same topics without copying the exam. Tigertest is not affiliated with the Canadian Securities Institute."
+      }
+    ],
+    "ctaHeading": "Ready to Pass CSC Exam 2?",
+    "ctaText": "Start for free. No account required. 200 questions across all eight Exam 2 topics."
+  }
+}

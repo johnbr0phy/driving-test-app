@@ -379,3 +379,186 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
     (on-demand lake queries), Spark pools, pipelines, Synapse Link for Cosmos DB near real-time
     analytics; Microsoft recommends Microsoft Fabric over new Synapse deployments; Data Factory
     supports cross-region data flows and sharing across factories, Synapse does not.
+
+## Infrastructure design (added 2026-12-12, second run)
+
+- Microsoft Learn learning path: AZ-305 Design infrastructure solutions
+  https://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/
+  fetched 2026-12-12 (page last updated 2026-10-28). Four modules: compute, application
+  architecture, network solutions, migrations. Units read below.
+- Module: Design an Azure compute solution (updated 2026-06-23)
+  https://learn.microsoft.com/en-us/training/modules/design-compute-solution/
+  - Design for Azure Virtual Machines solutions
+    https://learn.microsoft.com/en-us/training/modules/design-compute-solution/3-design-for-azure-virtual-machine-solutions
+    (unit dated 2025-05-28, updated 2026-10-28). Size families: general purpose, compute
+    optimized (medium web, network appliances, batch, app servers), memory optimized (relational
+    databases, medium to large caches, in-memory analytics), storage optimized, GPU (deep
+    learning), HPC. Billed per minute; stopped and deallocated stops compute charges, storage
+    still billed.
+  - Design for Azure Batch solutions
+    https://learn.microsoft.com/en-us/training/modules/design-compute-solution/4-design-for-azure-batch-solutions
+    (unit dated 2025-05-28). Pools of nodes; one job of many tasks preferred over many small jobs;
+    no new pool per short job; multi-node pools for guaranteed progress.
+  - Design for Azure App Service solutions
+    https://learn.microsoft.com/en-us/training/modules/design-compute-solution/5-design-for-azure-app-services-solutions
+    (unit dated 2025-05-28, updated 2026-10-28). Deployment slots and continuous deployment need
+    Standard or better; a swap warms instances to production scale.
+  - Design for Azure Kubernetes Service solutions
+    https://learn.microsoft.com/en-us/training/modules/design-compute-solution/7-design-for-azure-kubernetes-solutions
+    (unit dated 2025-05-28, updated 2026-10-28). Free tier no SLA; Standard tier uptime SLA for
+    production; Premium adds 24-month long-term support. Horizontal pod autoscaler scales pods;
+    cluster autoscaler adds nodes when pods cannot be scheduled.
+  - Design for Azure Functions solutions
+    https://learn.microsoft.com/en-us/training/modules/design-compute-solution/8-design-for-azure-functions-solutions
+    (unit dated 2025-05-28, updated 2026-10-28). Scaling is per function app, so functions with
+    different load profiles go in separate apps; separate storage account per function app;
+    Durable Functions for stateful chaining.
+  - Design for Azure Logic Apps solutions
+    https://learn.microsoft.com/en-us/training/modules/design-compute-solution/9-design-for-logic-app-solutions
+    (unit dated 2025-05-28, updated 2026-10-28). Functions code-first (Application Insights),
+    Logic Apps design-first with connectors (portal and Azure Monitor Logs); not for real-time
+    requirements or complex business rules. Consumption multitenant, pay per execution, one
+    workflow per resource; Standard single-tenant, VNet integration, many workflows per app.
+- Azure Functions hosting options
+  https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale
+  fetched 2026-12-12 (linked from the Functions unit; page last updated 2026-11-17). Flex
+  Consumption scales to zero with VNet integration and always-ready instances, 30-minute default
+  timeout, no maximum; Premium keeps at least one warm instance, no scale to zero; Dedicated runs
+  continuously, no scale to zero; legacy Consumption 5-minute default and 10-minute maximum, no
+  VNet integration. Flex Consumption recommended for new serverless apps; Linux Consumption
+  retiring 30 September 2028 (the page's table also labels it "Retired"; the dated note is used).
+- Module: Design an application architecture (updated 2026-10-28)
+  https://learn.microsoft.com/en-us/training/modules/design-application-architecture/
+  - Design a messaging solution
+    https://learn.microsoft.com/en-us/training/modules/design-application-architecture/3-design-messaging-solution
+    (unit dated 2025-05-08). Queue Storage when the queue exceeds 80 GB, for an audit trail or
+    progress tracking; Service Bus queues for messages over 64 KB, transactions, push receive,
+    at-least-once (PeekLock) or at-most-once (ReceiveAndDelete) processing; topics when several
+    receivers each need a copy.
+  - Design an Azure Event Hubs messaging solution
+    https://learn.microsoft.com/en-us/training/modules/design-application-architecture/4-design-event-hub-messaging-solution
+    (unit dated 2025-05-08). Standard throughput unit 1 MB/s or 1,000 events/s ingress, 2 MB/s or
+    4,096 events/s egress; Premium processing units, 90-day retention, resource isolation,
+    customer-managed keys, geo-replication; no built-in handling for failed messages.
+  - Design a caching solution
+    https://learn.microsoft.com/en-us/training/modules/design-application-architecture/6-design-caching-solution
+    (unit dated 2025-05-08, updated 2026-10-28). Azure Cache for Redis closed to new customers
+    since April 1, 2026, retiring October 1, 2028; Azure Managed Redis is the recommended service
+    (Memory Optimized, Balanced, Compute Optimized, Flash Optimized tiers); cache-aside, content
+    cache, session store patterns.
+  - Design API integration
+    https://learn.microsoft.com/en-us/training/modules/design-application-architecture/7-design-api-integration
+    (unit dated 2025-05-08, updated 2026-10-28). API Management classic, v2 and Consumption tiers;
+    v2 provisions in minutes; Standard v2 and Premium v2 add network isolation for private back
+    ends; workspaces only in Premium v2.
+  - Design an automated app deployment solution
+    https://learn.microsoft.com/en-us/training/modules/design-application-architecture/8-design-automated-app-deployment-solution
+    (unit dated 2025-05-08, updated 2026-10-28). ARM deployments idempotent, what-if preview; Bicep
+    compiles to ARM JSON; Update Management retired August 31, 2024, replaced by Azure Update
+    Manager; State Configuration retires September 30, 2027, replaced by Azure Machine
+    Configuration.
+  - Design an app configuration management solution
+    https://learn.microsoft.com/en-us/training/modules/design-application-architecture/9-configuration-management-solution
+    (unit dated 2025-05-08, updated 2026-10-28). App Configuration: feature flags change features
+    without redeploying, immutable snapshots for rollback and audit, geo-replication, labels.
+- Module: Design network solutions (updated 2026-06-23)
+  https://learn.microsoft.com/en-us/training/modules/design-network-solutions/
+  - Recommend a network architecture solution based on workload requirements
+    https://learn.microsoft.com/en-us/training/modules/design-network-solutions/2-recommend-network-architecture-solution-based-workload-requirements
+    (unit dated 2025-05-13). VNet scoped to one region; assign no larger than /16 per VNet; no
+    overlap with on-premises ranges.
+  - Design patterns for Azure network connectivity services
+    https://learn.microsoft.com/en-us/training/modules/design-network-solutions/3-design-patterns-for-azure-network-connectivity-services
+    (unit dated 2025-05-13). Single VNet, peered VNets, hub-spoke; peering not transitive; Azure
+    Firewall in the hub for spoke-to-spoke, FQDN filtering for HTTP/S and MSSQL; Firewall Manager.
+  - Design outbound connectivity and routing
+    https://learn.microsoft.com/en-us/training/modules/design-network-solutions/4-design-outbound-connectivity-routing
+    (unit dated 2025-05-13). Default outbound access retired for new VNets from March 31, 2026:
+    NAT Gateway, Azure Firewall, public IP or load balancer outbound rules; longest prefix match,
+    then UDR, BGP, system route for equal prefixes; service endpoints per subnet.
+  - Design for on-premises connectivity to Azure Virtual Network
+    https://learn.microsoft.com/en-us/training/modules/design-network-solutions/5-design-for-premises-connectivity-to-azure-virtual-networks
+    (unit dated 2025-05-13). VPN over the internet, encrypted; ExpressRoute private via a
+    provider; VPN as ExpressRoute failover; Virtual WAN replaces customer-managed hubs, fully
+    meshed hubs, branch-to-branch.
+  - Design for application delivery services
+    https://learn.microsoft.com/en-us/training/modules/design-network-solutions/7-design-for-application-delivery-services
+    (unit dated 2025-05-13). Front Door Private Link origins only in Premium; Traffic Manager
+    routing methods; Application Gateway path-based and multi-site routing; Load Balancer layer 4.
+  - Design for application protection services
+    https://learn.microsoft.com/en-us/training/modules/design-network-solutions/8-design-for-application-protection-services
+    (unit dated 2025-05-13). WAF with Application Gateway, Front Door and CDN, OWASP managed rules;
+    NSG rules, priorities, default rules.
+- Module: Design migrations (updated 2026-06-23)
+  https://learn.microsoft.com/en-us/training/modules/design-migrations/
+  - Describe the Azure migration framework
+    https://learn.microsoft.com/en-us/training/modules/design-migrations/3-describe-azure-migration-framework
+    (unit dated 2025-03-10, updated 2026-10-28). Rehost (no code changes), refactor (minimal
+    changes to use PaaS), rearchitect (change code, monolith to microservices), rebuild
+    (cloud-native).
+  - Assess your on-premises workloads
+    https://learn.microsoft.com/en-us/training/modules/design-migrations/4-assess-your-premises-workloads
+    (unit dated 2025-03-10). Azure Migrate appliance, agentless discovery, performance-based
+    sizing and cost estimates, dependency visualization.
+  - Select a migration tool
+    https://learn.microsoft.com/en-us/training/modules/design-migrations/5-select-migration-tool
+    (unit dated 2025-03-10, updated 2026-10-28). Azure Migrate hub tools; App Service Migration
+    Assistant for .NET web apps on Windows; Data Migration Assistant assesses SQL Server; Azure
+    Resource Mover moves Azure resources between regions, subscriptions and resource groups, not
+    on-premises workloads.
+  - Migrate your structured data in databases
+    https://learn.microsoft.com/en-us/training/modules/design-migrations/6-migrate-your-databases
+    (unit dated 2025-03-10, updated 2026-10-28). DMS: SQL Server to Azure SQL Database offline
+    only; to SQL Managed Instance or SQL Server on Azure VM online or offline; online keeps data in
+    sync for cutover at any time.
+  - Select an online storage migration tool for unstructured data
+    https://learn.microsoft.com/en-us/training/modules/design-migrations/7-select-online-storage-migration-tool
+    (unit dated 2025-03-10, updated 2026-10-28). Azure Storage Mover with an agent near the
+    source, SMB and NFS, Data Box for bulk then Storage Mover catch-up; Azure File Sync scenarios.
+  - Migrate offline data
+    https://learn.microsoft.com/en-us/training/modules/design-migrations/8-migrate-offline-data
+    (unit dated 2025-03-10, updated 2026-10-28). Import/Export ships your own disks, export only
+    from Blob Storage; Data Box 120 TB usable for 40 to 480 TB, 525 TB configuration.
+
+## Availability and Cosmos DB (added 2026-12-12, second run)
+
+- Availability options for Azure Virtual Machines
+  https://learn.microsoft.com/en-us/azure/virtual-machines/availability
+  fetched 2026-12-12 (page last updated 2026-11-05). Two or more VMs in an availability set meet
+  the 99.95% VM SLA; scale sets cost nothing themselves and deploy across zones, one zone or
+  regionally. No other SLA figure on the page, so zone and single-VM SLAs are not used.
+- Consistency level choices (Azure Cosmos DB)
+  https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels
+  fetched 2026-12-12 (page last updated 2026-04-27). Five levels in order; strong not allowed
+  with multiple write regions; bounded staleness minimum 10 writes or 5 seconds single region,
+  100,000 writes or 300 seconds multi-region; strong and bounded staleness reads cost twice the
+  RUs; RPO table: single region under 240 minutes, session, consistent prefix, eventual under 15
+  minutes, strong 0.
+- Reliability in Azure Cosmos DB
+  https://learn.microsoft.com/en-us/azure/reliability/reliability-cosmos-db
+  fetched 2026-12-12 (footer last updated 2026-05-08, metadata 2026-12-02). Zone redundancy
+  premium waived for multi-region write accounts and autoscale; multi-region writes replicate
+  asynchronously with a conflict resolution policy; forced failover takes seconds,
+  service-managed failover an hour or more. No SLA percentages on the page.
+- AZ-305 study guide re-checked 2026-12-12: still skills measured as of April 17, 2026, footer
+  last updated 2026-10-30, no retirement or replacement notice (only a note that legacy practice
+  assessments moved to a new experience). Not retiring within three months.
+
+## Could not be confirmed
+
+- Exam length in minutes and number of questions: neither the study guide nor the certification
+  page gives them, so they are left out of questions, facts and landing copy.
+- SLA percentages other than the 99.95% availability set figure (zones, single VM, Cosmos DB
+  tiers, App Service, AKS Standard): no page read gives the number, so none is used.
+- Traffic Manager routing method behaviour and Application Gateway v2 features: the units read
+  only name them.
+- Microsoft Entra Privileged Identity Management and ID Protection design units: the module page
+  was found but the fetch limit was reached before its units could be read, so PIM appears only
+  as an access review target.
+
+## Left out
+
+- Preview features (VM zone resilience failover).
+- Prices, fees and Azure Hybrid Benefit savings figures.
+- Product history beyond retirement dates that change a design today.
+- Official practice assessment and sample questions (not used, not reworded).

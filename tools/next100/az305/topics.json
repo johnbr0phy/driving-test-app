@@ -1,0 +1,230 @@
+{
+ "_": "Topic plan for the AZ-305 bank (2026-12-12). Microsoft's study guide gives weights only for the four skill areas and lists sub-skills without weights, so the topics follow the sub-skills and the AZ-305 Microsoft Learn modules, spread by Tigertest. AZ-305 is an expert design exam, so caseShareMin is 0.6 (BUILDER.md, level test 3).",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "hybrid sign-in methods",
+   "segment": "IDN",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "managed identities and Key Vault",
+   "segment": "IDN",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "conditional access and access reviews",
+   "segment": "IDN",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "management group and subscription design",
+   "segment": "GOV",
+   "target": 12,
+   "min": 10,
+   "max": 15
+  },
+  {
+   "name": "Azure Policy, tags and RBAC",
+   "segment": "GOV",
+   "target": 8,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "log routing and collection",
+   "segment": "MON",
+   "target": 10,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "workspace design",
+   "segment": "MON",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "Azure SQL Database tiers",
+   "segment": "REL",
+   "target": 11,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "platform choice, scaling and security",
+   "segment": "REL",
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "storage accounts and blob tiers",
+   "segment": "NRL",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "files and disks",
+   "segment": "NRL",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "Cosmos DB and Table storage",
+   "segment": "NRL",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "storage security",
+   "segment": "NRL",
+   "target": 2,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "data movement and pipelines",
+   "segment": "INT",
+   "target": 3,
+   "min": 1,
+   "max": 6
+  },
+  {
+   "name": "analytics platforms and data paths",
+   "segment": "INT",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "Azure Backup and Site Recovery",
+   "segment": "BDR",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "blob data protection",
+   "segment": "BDR",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "database recovery targets",
+   "segment": "BDR",
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "VM availability",
+   "segment": "HAV",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "SQL Server and Azure SQL availability",
+   "segment": "HAV",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "storage, Cosmos DB and global routing resilience",
+   "segment": "HAV",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "choosing a compute service",
+   "segment": "CMP",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "Functions and Logic Apps hosting",
+   "segment": "CMP",
+   "target": 9,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "App Service and AKS",
+   "segment": "CMP",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "messaging and events",
+   "segment": "APP",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "caching, APIs and configuration",
+   "segment": "APP",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "deployment automation",
+   "segment": "APP",
+   "target": 3,
+   "min": 1,
+   "max": 6
+  },
+  {
+   "name": "migration strategy and assessment",
+   "segment": "MIG",
+   "target": 3,
+   "min": 1,
+   "max": 6
+  },
+  {
+   "name": "database and data migration tools",
+   "segment": "MIG",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "application delivery",
+   "segment": "NET",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "hybrid connectivity",
+   "segment": "NET",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "virtual network topology and routing",
+   "segment": "NET",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  }
+ ]
+}

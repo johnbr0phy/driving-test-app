@@ -7,7 +7,7 @@ FACTS = [
     ("F002", "ACU", "number", "In adult VF or pulseless VT, give amiodarone 300 mg IV after three shocks and a further 150 mg after five shocks.", "RCUK 2025 adult ALS"),
     ("F003", "ACU", "rule", "In adult cardiac arrest with a non-shockable rhythm (PEA or asystole), give adrenaline 1 mg IV as soon as vascular access is obtained.", "RCUK 2025 adult ALS"),
     ("F004", "ACU", "condition", "Up to three quick successive (stacked) shocks are given only for witnessed, monitored VF or pulseless VT when a defibrillator is immediately available.", "RCUK 2025 adult ALS"),
-    ("F005", "ACU", "number", "For adult bradycardia with adverse features, give atropine 500 micrograms IV, repeated if needed to a maximum of 3 mg.", "RCUK 2025 adult ALS, bradycardia"),
+    ("F005", "ACU", "number", "RCUK 2025: for adult bradycardia with adverse features, give atropine 500 micrograms IV, repeated every 3 to 5 minutes if needed, to a maximum of 3 mg.", "RCUK 2025 adult ALS, bradycardia"),
     ("F006", "ACU", "rule", "A tachycardia with adverse features (shock, syncope, myocardial ischaemia or heart failure) is treated with synchronised electrical cardioversion.", "RCUK 2025 adult ALS, tachycardia"),
     ("F007", "ACU", "rule", "In anaphylaxis, IM adrenaline 1 mg/mL is injected into the anterolateral aspect of the middle third of the thigh.", "RCUK anaphylaxis guidance 2021"),
     ("F008", "ACU", "number", "The IM adrenaline dose for anaphylaxis is 500 micrograms for an adult or child over 12, 300 micrograms for a child of 6 to 12 and 150 micrograms for a child of 6 months to 6 years.", "RCUK anaphylaxis algorithm 2021"),

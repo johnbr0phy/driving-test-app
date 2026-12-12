@@ -10,7 +10,7 @@ Q = [
      "If metformin is contraindicated or not tolerated, NICE offers monotherapy with an SGLT-2 inhibitor.",
      "F200 NICE NG28 1.13.2"),
     ("A 63-year-old man has type 2 diabetes and established atherosclerotic cardiovascular disease, with no heart failure. Under NICE NG28, what is offered?",
-     "MR metformin, an SGLT-2 inhibitor and semaglutide", ["MR metformin, an SGLT-2 inhibitor and gliclazide", "MR metformin, a DPP-4 inhibitor and semaglutide", "MR metformin, an SGLT-2 inhibitor and pioglitazone"],
+     "MR metformin, an SGLT-2 inhibitor and semaglutide", ["MR metformin, an SGLT-2 inhibitor and gliclazide", "MR metformin, pioglitazone and semaglutide", "MR metformin, pioglitazone and gliclazide"],
      "With atherosclerotic cardiovascular disease, NICE offers modified-release (MR) metformin, an SGLT-2 inhibitor and subcutaneous semaglutide up to 1 mg once a week. Gliclazide and pioglitazone are not part of this combination.",
      "F201 NICE NG28 1.15.1"),
     ("A 49-year-old man has newly diagnosed type 2 diabetes, with thirst, polyuria and weight loss from hyperglycaemia. Under NICE NG28, what is considered?",

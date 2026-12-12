@@ -53,9 +53,9 @@ Q = [
      "Carboprost", ["Oxytocin", "Ergometrine", "Tranexamic acid"],
      "NICE advises against carboprost to treat postpartum haemorrhage in a woman with asthma.",
      "F144 NICE NG121 asthma"),
-    ("A 29-year-old woman in labour has a temperature of 37.6 C, then 37.7 C one hour later. Under NICE NG121, what does this show?",
+    ("A 29-year-old woman in labour has a temperature of 37.6 C, then 37.7 C one hour later. Under NICE intrapartum care guidance, what does this show?",
      "Fever in labour", ["Normal temperature", "Fever only above 38.5 C", "A third reading is needed"],
-     "Fever in labour is 38 C or above once, or 37.5 C or above on two readings 1 hour apart.",
+     "NICE intrapartum care guidance (NG121) defines fever in labour as 38 C or above once, or 37.5 C or above on two readings 1 hour apart.",
      "F145 NICE NG121 fever"),
     # feverish child
     ("A 2-week-old infant has a suspected fever. Under NICE NG143, how is the temperature measured?",

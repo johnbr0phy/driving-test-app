@@ -1,0 +1,310 @@
+{
+  "id": "usmle1",
+  "stateCode": "USMLE1",
+  "idBase": "auto",
+  "slug": "/usmle-step-1",
+  "landingPath": "/usmle-step-1-practice-test",
+  "bankFile": "data/usmle-step-1-questions.json",
+  "sourcesDir": "tools/next100/usmle1",
+  "name": "USMLE Step 1 Practice Test",
+  "shortName": "USMLE Step 1",
+  "examLabel": "USMLE Step 1 exam",
+  "fullName": "United States Medical Licensing Examination (USMLE) Step 1",
+  "questionIdPrefix": "USMLE1-",
+  "icon": "stethoscope",
+  "passPct": 60,
+  "blueprintComment": "USMLE Step 1 Content Outline and Specifications (usmle.org, no revision date on the page; checked 2026-12-12). System ranges: Human Development 1-3, Blood and Lymphoreticular/Immune 9-13, Behavioral Health and Nervous Systems/Special Senses 10-14, Musculoskeletal, Skin and Subcutaneous 8-12, Cardiovascular 7-11, Respiratory and Renal/Urinary 11-15, Gastrointestinal 6-10, Reproductive and Endocrine 12-16, Multisystem 8-12, Biostatistics and Epidemiology 4-6, Social Sciences 6-9. Midpoints (sum 101.5) scaled to 50 by largest remainder: 1, 5, 6, 5, 4, 6, 4, 7, 5, 3, 4. Step 1 is pass/fail (minimum passing standard 196 on the three-digit scale), so passPct 60 is Tigertest's own readiness line, as for gulfmd.",
+  "categories": [
+    {
+      "key": "usmle1Development",
+      "label": "Human Development",
+      "perTest": 1,
+      "segment": "DEV"
+    },
+    {
+      "key": "usmle1BloodImmune",
+      "label": "Blood, Lymphoreticular & Immune Systems",
+      "perTest": 5,
+      "segment": "BLD"
+    },
+    {
+      "key": "usmle1NervousBehavior",
+      "label": "Behavioral Health & Nervous Systems",
+      "perTest": 6,
+      "segment": "NRV"
+    },
+    {
+      "key": "usmle1Musculoskeletal",
+      "label": "Musculoskeletal, Skin & Subcutaneous Tissue",
+      "perTest": 5,
+      "segment": "MSK"
+    },
+    {
+      "key": "usmle1Cardio",
+      "label": "Cardiovascular System",
+      "perTest": 4,
+      "segment": "CVS"
+    },
+    {
+      "key": "usmle1RespRenal",
+      "label": "Respiratory & Renal/Urinary Systems",
+      "perTest": 6,
+      "segment": "RNR"
+    },
+    {
+      "key": "usmle1Gastro",
+      "label": "Gastrointestinal System",
+      "perTest": 4,
+      "segment": "GIT"
+    },
+    {
+      "key": "usmle1ReproEndo",
+      "label": "Reproductive & Endocrine Systems",
+      "perTest": 7,
+      "segment": "REN"
+    },
+    {
+      "key": "usmle1Multisystem",
+      "label": "Multisystem Processes & Disorders",
+      "perTest": 5,
+      "segment": "MUL"
+    },
+    {
+      "key": "usmle1Biostat",
+      "label": "Biostatistics & Epidemiology",
+      "perTest": 3,
+      "segment": "BIO"
+    },
+    {
+      "key": "usmle1Social",
+      "label": "Social Sciences: Communication & Ethics",
+      "perTest": 4,
+      "segment": "SOC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Development, Blood & Nervous System",
+      "categories": [
+        "usmle1Development",
+        "usmle1BloodImmune",
+        "usmle1NervousBehavior"
+      ]
+    },
+    {
+      "name": "Musculoskeletal, Skin & Heart",
+      "categories": [
+        "usmle1Musculoskeletal",
+        "usmle1Cardio"
+      ]
+    },
+    {
+      "name": "Lungs, Kidneys & Gut",
+      "categories": [
+        "usmle1RespRenal",
+        "usmle1Gastro"
+      ]
+    },
+    {
+      "name": "Endocrine, Reproduction & Multisystem",
+      "categories": [
+        "usmle1ReproEndo",
+        "usmle1Multisystem"
+      ]
+    },
+    {
+      "name": "Biostatistics & Ethics",
+      "categories": [
+        "usmle1Biostat",
+        "usmle1Social"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your USMLE Step 1 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the organ systems of the USMLE Step 1 content outline, from blood and the nervous system to biostatistics and ethics. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests \u00b7 50 vignette questions in the Step 1 system weights, 60% readiness line",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Development, Blood & Nervous System.",
+      "Master each system, then test yourself.",
+      "Keep going. Every system you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Keep your weakest systems fresh until test day."
+    ],
+    "sourceLine": "Based on the USMLE Step 1 Content Outline and Specifications. Original questions written from open medical references and FDA labels; not USMLE or NBME items."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 294,
+    "saturation": 75,
+    "lightness": 12,
+    "comment": "USMLE Step 1 theme (US): deep anatomy-atlas violet"
+  },
+  "mascot": "pance",
+  "catalog": {
+    "blurb": "Practice for USMLE Step 1 with clinical vignettes on mechanisms: pathology, physiology, pharmacology and microbiology across every organ system, plus biostatistics and medical ethics, weighted like the Step 1 content outline.",
+    "org": "FSMB and NBME \u00b7 USMLE Step 1 Content Outline and Specifications",
+    "group": "Healthcare certification exams",
+    "aliases": "usmle step 1 usmle step one usmle step1 nbme fsmb united states medical licensing examination step 1",
+    "searchCases": [
+      [
+        "usmle step 1",
+        "US"
+      ],
+      [
+        "usmle",
+        "US"
+      ],
+      [
+        "usmle step one",
+        "US"
+      ]
+    ],
+    "related": [
+      "mcat",
+      "gulfmd"
+    ]
+  },
+  "shareCard": {
+    "description": "Free USMLE Step 1 practice: original clinical vignettes on mechanisms in every organ system, weighted like the Step 1 content outline."
+  },
+  "teacherLed": "a medical school or Step 1 review course",
+  "facts": {
+    "answer": "USMLE Step 1 is the first exam of the United States Medical Licensing Examination, owned by FSMB and NBME. It tests whether you understand and can apply the basic sciences, with emphasis on mechanisms of health, disease and treatment. It is a one-day, 8-hour exam of up to 20 questions per 30-minute block, reported as pass or fail.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "14 blocks of 30 minutes"
+      },
+      {
+        "label": "Questions",
+        "value": "Up to 20 per block"
+      },
+      {
+        "label": "Testing day",
+        "value": "One 8-hour session"
+      },
+      {
+        "label": "Result",
+        "value": "Pass or fail"
+      }
+    ],
+    "basedOn": "the USMLE Step 1 overview, exam content and scoring pages on usmle.org, checked December 2026",
+    "source": {
+      "name": "USMLE: Step 1",
+      "url": "https://www.usmle.org/step-1/"
+    }
+  },
+  "landing": {
+    "title": "Free USMLE Step 1 Practice Test 2026 - Step 1 Questions",
+    "metaDescription": "USMLE Step 1 practice: 200 original clinical vignettes on mechanisms in every organ system, biostatistics and ethics, weighted like the content outline. Start free.",
+    "description": "Practice for USMLE Step 1: 200 original clinical vignette questions across the eleven systems of the Step 1 content outline, from blood, immune and nervous systems to cardiovascular, respiratory, renal, gastrointestinal, reproductive and endocrine disease, multisystem processes, biostatistics and medical ethics. Each question tests a mechanism in pathology, physiology, pharmacology or microbiology. Four 50-question tests in the outline's system weights with an explanation on every question.",
+    "keywords": "USMLE Step 1 practice test, USMLE Step 1 practice questions, Step 1 practice exam free, USMLE Step 1 2026, Step 1 clinical vignettes, NBME Step 1 practice, USMLE practice questions",
+    "currency": "USD",
+    "subtitle": "200 original Step 1 vignettes across every organ system, with a 60% readiness line. Free to start, no account needed.",
+    "featureList": [
+      "200 original USMLE Step 1 practice questions",
+      "4 practice tests of 50 questions with a 60% readiness line",
+      "Tests weighted like the Step 1 content outline by system",
+      "5 training sets by organ system",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by organ system, from Development, Blood & Nervous System to Biostatistics & Ethics. Master a system, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Step 1 content outline, with a 60% readiness line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the USMLE Step 1 Content Outline",
+    "blueprintIntro": "The USMLE Step 1 content outline gives a percentage range for each organ system. The practice tests here keep those ranges in 50 questions. Reproductive and endocrine, respiratory and renal, and behavioral health and nervous systems carry the most questions.",
+    "contentAreas": [
+      {
+        "name": "Human Development",
+        "weight": "1-3%"
+      },
+      {
+        "name": "Blood & Lymphoreticular/Immune Systems",
+        "weight": "9-13%"
+      },
+      {
+        "name": "Behavioral Health & Nervous Systems/Special Senses",
+        "weight": "10-14%"
+      },
+      {
+        "name": "Musculoskeletal, Skin & Subcutaneous Tissue",
+        "weight": "8-12%"
+      },
+      {
+        "name": "Cardiovascular System",
+        "weight": "7-11%"
+      },
+      {
+        "name": "Respiratory & Renal/Urinary Systems",
+        "weight": "11-15%"
+      },
+      {
+        "name": "Gastrointestinal System",
+        "weight": "6-10%"
+      },
+      {
+        "name": "Reproductive & Endocrine Systems",
+        "weight": "12-16%"
+      },
+      {
+        "name": "Multisystem Processes & Disorders",
+        "weight": "8-12%"
+      },
+      {
+        "name": "Biostatistics & Epidemiology/Population Health",
+        "weight": "4-6%"
+      },
+      {
+        "name": "Social Sciences: Communication & Interpersonal Skills",
+        "weight": "6-9%"
+      }
+    ],
+    "studyHeading": "How to Pass USMLE Step 1",
+    "studyTips": [
+      {
+        "title": "Learn the mechanism, not the label",
+        "body": "Step 1 vignettes rarely ask for a diagnosis alone. They ask what causes the finding, how a drug works, or what happens next in the body. For each disease, learn the chain from cause to sign to treatment."
+      },
+      {
+        "title": "Study by organ system",
+        "body": "The content outline spreads pathology, physiology, pharmacology and microbiology across the organ systems. Study each system with all its sciences together, so a vignette about the kidney brings back the physiology and the drugs at the same time."
+      },
+      {
+        "title": "Do not skip biostatistics and ethics",
+        "body": "Biostatistics and the social sciences together make up 10 to 15 percent of the exam. Practise sensitivity, specificity, predictive values and risk measures until the arithmetic is fast, and learn the rules on consent, capacity and confidentiality."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by system. Aim for well above the 60% line on all four practice tests, drill the questions you missed, and retrain your weakest system before you book."
+      }
+    ],
+    "faqHeading": "USMLE Step 1 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is USMLE Step 1 pass or fail?",
+        "a": "Yes. Step 1 exams taken on or after January 26, 2022 are reported as pass or fail only. USMLE sets a minimum passing standard of 196 on its three-digit scale, but that score is not reported to examinees. The 60% line on the practice tests here is Tigertest's own readiness guide, not a USMLE figure."
+      },
+      {
+        "q": "How long is USMLE Step 1?",
+        "a": "Step 1 is one 8-hour testing session. USMLE describes 14 blocks of 30 minutes with no more than 20 questions in each block, at least 55 minutes of break time, and an optional 5-minute tutorial. Check usmle.org for the current format before your test date."
+      },
+      {
+        "q": "What does USMLE Step 1 cover?",
+        "a": "Step 1 tests whether you understand and can apply the basic sciences, with emphasis on mechanisms of health, disease and treatment. The content outline spreads questions over eleven systems, from human development to social sciences, and across disciplines in which pathology and physiology carry the most weight."
+      },
+      {
+        "q": "What kinds of questions are on Step 1?",
+        "a": "Most Step 1 questions are clinical vignettes: a short patient case followed by a question about the mechanism behind it, such as how a drug acts, which cell or pathway is at fault, or what a test result means. The practice questions here use the same style."
+      },
+      {
+        "q": "Are these real USMLE questions?",
+        "a": "No. Every question here is written by Tigertest from open medical references, FDA drug labels and the published Step 1 content outline. No USMLE sample items or commercial prep materials were used. Tigertest is not affiliated with FSMB, NBME or the USMLE program."
+      }
+    ],
+    "ctaHeading": "Ready to Start Step 1 Practice?",
+    "ctaText": "Start for free. No account required. 200 questions across every system in the Step 1 outline.",
+    "teachClass": "a Step 1 review class",
+    "teachWhat": "organ systems"
+  }
+}

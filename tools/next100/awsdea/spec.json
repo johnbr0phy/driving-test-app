@@ -1,0 +1,244 @@
+{
+  "id": "awsdea",
+  "stateCode": "AWSDEA",
+  "idBase": "auto",
+  "slug": "/aws-data-engineer",
+  "landingPath": "/aws-data-engineer-associate-practice-test",
+  "bankFile": "data/aws-data-engineer-questions.json",
+  "sourcesDir": "tools/next100/awsdea",
+  "name": "AWS Data Engineer Associate Practice Test",
+  "shortName": "AWS Data Engineer",
+  "examLabel": "AWS Certified Data Engineer - Associate exam",
+  "fullName": "AWS Certified Data Engineer - Associate (DEA-C01)",
+  "questionIdPrefix": "DEA-",
+  "icon": "cloud",
+  "passPct": 72,
+  "blueprintComment": "AWS Certified Data Engineer - Associate (DEA-C01) exam guide, version 1.2 of 2026-11-26 (checked 2026-12-12): 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass (shown as 72%). Domains: 1 Data Ingestion and Transformation 34%; 2 Data Store Management 26%; 3 Data Operations and Support 22%; 4 Data Security and Governance 18%. Scaled to 50: 17, 13, 11, 9. Domain 1 split by task statement (1.1 ingestion 7, 1.2 transformation 6, 1.3 and 1.4 orchestration and programming 4) so training sets stay 35 to 60 questions; orchestration trains with domain 3.",
+  "categories": [
+    {
+      "key": "awsdeaIngest",
+      "label": "Data Ingestion",
+      "perTest": 7,
+      "segment": "ING"
+    },
+    {
+      "key": "awsdeaTransform",
+      "label": "Transformation & Processing",
+      "perTest": 6,
+      "segment": "TRN"
+    },
+    {
+      "key": "awsdeaStore",
+      "label": "Data Store Management",
+      "perTest": 13,
+      "segment": "STO"
+    },
+    {
+      "key": "awsdeaOrchestrate",
+      "label": "Orchestration & Programming",
+      "perTest": 4,
+      "segment": "ORC"
+    },
+    {
+      "key": "awsdeaOps",
+      "label": "Data Operations & Support",
+      "perTest": 11,
+      "segment": "OPS"
+    },
+    {
+      "key": "awsdeaSecurity",
+      "label": "Data Security & Governance",
+      "perTest": 9,
+      "segment": "SEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Ingestion & Transformation",
+      "categories": [
+        "awsdeaIngest",
+        "awsdeaTransform"
+      ]
+    },
+    {
+      "name": "Data Stores & Catalogs",
+      "categories": [
+        "awsdeaStore"
+      ]
+    },
+    {
+      "name": "Orchestration & Operations",
+      "categories": [
+        "awsdeaOrchestrate",
+        "awsdeaOps"
+      ]
+    },
+    {
+      "name": "Security & Governance",
+      "categories": [
+        "awsdeaSecurity"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AWS Data Engineer progress and track every question you miss",
+    "trainingSub": "Four sets that follow the four domains of the DEA-C01 exam guide, from Kinesis, Firehose and AWS Glue to Redshift, Athena, Step Functions, Lake Formation and KMS. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the DEA-C01 domain weights, 72% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Ingestion & Transformation.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AWS Data Engineer exam."
+    ],
+    "sourceLine": "Based on the AWS Certified Data Engineer - Associate (DEA-C01) exam guide and AWS documentation. Original questions; AWS features and limits change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 256,
+    "saturation": 40,
+    "lightness": 12,
+    "comment": "AWS Data Engineer Associate theme (global): deep data indigo"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for the AWS Certified Data Engineer - Associate exam (DEA-C01): Kinesis and Firehose ingestion, AWS Glue jobs and the Data Catalog, Redshift table design and loading, Athena partitions, Step Functions and Lambda pipelines, Lake Formation, KMS and CloudTrail, weighted like the four exam domains.",
+    "org": "Amazon Web Services (AWS) · DEA-C01 exam guide",
+    "group": "IT certifications",
+    "aliases": "aws data engineer associate data engineer associate aws data engineering certification dea-c01 dea c01 deac01 aws certified data engineer amazon web services data engineer exam aws big data aws data analytics specialty replacement glue redshift athena kinesis exam",
+    "searchCases": [
+      [
+        "aws data engineer",
+        "GLOBAL"
+      ],
+      [
+        "dea-c01",
+        "GLOBAL"
+      ],
+      [
+        "data engineer associate",
+        "US"
+      ]
+    ],
+    "related": [
+      "awssaa",
+      "aws",
+      "awsdva",
+      "awssoa"
+    ]
+  },
+  "facts": {
+    "answer": "The AWS Certified Data Engineer - Associate exam (DEA-C01) tests building and running data pipelines on AWS. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "65 (50 scored, 15 unscored), multiple choice or multiple response"
+      },
+      {
+        "label": "Time",
+        "value": "130 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "720 on a scale of 100 to 1,000"
+      },
+      {
+        "label": "Delivery",
+        "value": "Pearson VUE test center or online proctored"
+      },
+      {
+        "label": "Valid for",
+        "value": "3 years"
+      }
+    ],
+    "basedOn": "the AWS DEA-C01 exam guide (version 1.2, November 2026) and the AWS certification page, checked December 2026",
+    "source": {
+      "name": "AWS: AWS Certified Data Engineer - Associate",
+      "url": "https://aws.amazon.com/certification/certified-data-engineer-associate"
+    }
+  },
+  "landing": {
+    "title": "Free AWS Data Engineer Associate Practice Test 2026 - DEA-C01 Prep",
+    "metaDescription": "AWS Data Engineer Associate (DEA-C01) practice: 200 original questions on Kinesis, Glue, Redshift, Athena, Step Functions, Lake Formation and KMS. Start free.",
+    "description": "Practice for the AWS Certified Data Engineer - Associate exam (DEA-C01): 200 original questions across the four domains of the exam guide, from Kinesis Data Streams, Firehose and Lambda stream consumers to AWS Glue jobs, crawlers and the Data Catalog, Redshift distribution, sort keys and loading, Athena partitions, Step Functions, Lake Formation, KMS and CloudTrail. Four 50-question tests in the exam's domain weights with a 72% pass line and an explanation on every question.",
+    "keywords": "AWS Data Engineer practice test, DEA-C01 practice exam, AWS Certified Data Engineer Associate questions, AWS data engineering certification practice, DEA-C01 2026, AWS Glue and Redshift exam questions, Kinesis and Athena practice questions",
+    "currency": "USD",
+    "subtitle": "200 DEA-C01 questions in the exam's four domain weights. Free to start, no account needed.",
+    "featureList": [
+      "200 AWS Data Engineer Associate practice questions",
+      "4 practice tests of 50 questions with a 72% pass line",
+      "Tests weighted like the four DEA-C01 domains",
+      "4 training sets by domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by domain, from Ingestion & Transformation to Security & Governance. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the DEA-C01 exam guide, with a 72% pass line to match the real 720 out of 1,000, and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the DEA-C01 Exam Guide",
+    "blueprintIntro": "AWS publishes how much of the scored exam comes from each of the four domains, and the practice tests here keep that split in 50 questions. Ingestion and transformation carry the most at 34%, then data store management at 26%, operations at 22% and security and governance at 18%.",
+    "contentAreas": [
+      {
+        "name": "1. Data Ingestion and Transformation",
+        "weight": "34%"
+      },
+      {
+        "name": "2. Data Store Management",
+        "weight": "26%"
+      },
+      {
+        "name": "3. Data Operations and Support",
+        "weight": "22%"
+      },
+      {
+        "name": "4. Data Security and Governance",
+        "weight": "18%"
+      }
+    ],
+    "studyHeading": "How to Pass the AWS Data Engineer Exam",
+    "studyTips": [
+      {
+        "title": "Follow the data through the pipeline",
+        "body": "Most questions describe a pipeline and ask which service or setting fits. For each stage, ingest, transform, store, query and secure, learn the main choices and the one detail that decides between them: latency, cost, ordering, file format or who may read the data."
+      },
+      {
+        "title": "Know the limits that decide designs",
+        "body": "Shard throughput, Firehose buffering, Lambda batch and concurrency settings, Step Functions workflow types and Redshift file and distribution rules each settle many questions. Learn what each limit or default does, not just the number."
+      },
+      {
+        "title": "Practise partitions and file formats",
+        "body": "Partitioning, columnar formats such as Parquet, compression that can or cannot be split, and file sizes come up in Glue, Athena and Redshift Spectrum questions alike. Know how each one cuts the data a query has to read."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "AWS Data Engineer Associate Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the AWS Data Engineer Associate exam?",
+        "a": "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. The practice tests here use 72% as the pass line to match. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question."
+      },
+      {
+        "q": "What does the DEA-C01 exam cover?",
+        "a": "The exam guide has four domains: data ingestion and transformation (34%), data store management (26%), data operations and support (22%), and data security and governance (18%). It does not test machine learning training, the syntax of one programming language, or drawing business conclusions from data."
+      },
+      {
+        "q": "How many questions are on the exam and how long is it?",
+        "a": "The exam has 65 questions in 130 minutes: 50 scored and 15 unscored that are not marked. Questions are multiple choice, with one correct answer from four, or multiple response, with two or more correct answers from five or more options. You can take it at a Pearson VUE test center or online with a proctor, in English, Japanese, Korean or Simplified Chinese."
+      },
+      {
+        "q": "How long does the AWS Data Engineer certification last?",
+        "a": "The certification is valid for three years. To keep it, you recertify by passing the latest version of the exam before it expires."
+      },
+      {
+        "q": "Are these the real AWS exam questions?",
+        "a": "No. Every question here is written by Tigertest from the public DEA-C01 exam guide and AWS documentation, so it covers the same skills without copying the exam or the AWS sample questions. Tigertest is not affiliated with Amazon Web Services. AWS services change often, so check the current documentation for limits and defaults."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your AWS Data Engineer Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all four DEA-C01 domains.",
+    "teachClass": "an AWS data engineering class",
+    "teachWhat": "domains"
+  }
+}

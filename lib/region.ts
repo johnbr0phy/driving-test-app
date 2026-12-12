@@ -129,6 +129,15 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  gcpace: "GLOBAL",
+  parapro: "US",
+  csetms: "US",
+  awsdea: "GLOBAL",
+  amccat: "AU",
+  usmle1: "US",
+  hkiiqe2: "HK",
+  cam1: "CA",
+  ukcpc2: "UK",
   issacpt: "US",
   terraform: "GLOBAL",
   databricksde: "GLOBAL",
@@ -304,6 +313,13 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "gcpace",
+  "parapro",
+  "csetms",
+  "awsdea",
+  "amccat",
+  "usmle1",
+  "hkiiqe2",
   "issacpt",
   "terraform",
   "databricksde",

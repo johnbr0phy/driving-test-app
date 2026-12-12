@@ -16,8 +16,14 @@ import { stateLandingPath, stateVariants } from "@/lib/stateLandings";
 const statePractice = stateVariants("notary").map((exam) => ({
   name: exam.jurisdiction!.name,
   href: stateLandingPath(exam),
-  body: `${exam.testCount * exam.questionsPerTest} questions written only from ${exam.jurisdiction!.name}'s own notary law, in ${exam.testCount} practice tests weighted like the state exam.`,
+  body: exam.stateQuestionCount
+    ? `${exam.testCount * exam.questionsPerTest} questions on general notary practice and ${exam.jurisdiction!.name}'s own notary law, in ${exam.testCount} practice tests weighted like the state exam.`
+    : `${exam.testCount * exam.questionsPerTest} questions written only from ${exam.jurisdiction!.name}'s own notary law, in ${exam.testCount} practice tests weighted like the state exam.`,
 }));
+// Versions that mix general questions with the state's own law (every state but CA and NY).
+const mixedCount = stateVariants("notary").filter((exam) => exam.stateQuestionCount).length;
+const examStatesAnswer = `As of December 2026, ${statePractice.length} states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois, New Jersey and Arizona. Others require only training or no test. The exam content is the general notary law in this bank plus your state's own rules on fees, terms, the journal and remote notarization.`;
+const myStateAnswer = `California and New York have their own versions here, each written only from that state's own notary law and official study booklet. ${mixedCount} more states that test notaries have versions that mix general notary questions with questions on that state's own law. Choose your state on the dashboard. For every other state, this bank covers the principles every state tests and flags where states differ. Study it first, then read your state's notary handbook for its specific numbers. No question in the general bank states one state's rule as if it applied everywhere.`;
 
 const siteUrl = SITE_URL;
 
@@ -79,7 +85,7 @@ const jsonLd = {
           name: "Which states require a notary exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "About a dozen states test notary applicants, including California, New York, Louisiana, Nebraska, Ohio, Oregon, Utah, Montana, Maine, Hawaii and Colorado, and others require a course. The exam content is the general notary law in this bank plus your state's own rules on fees, terms, the journal and remote notarization.",
+            text: examStatesAnswer,
           },
         },
         {
@@ -87,7 +93,7 @@ const jsonLd = {
           name: "Does this cover my state's exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "California and New York have their own versions here, each written only from that state's own notary law and official study booklet: choose your state on the dashboard. For every other state, this bank covers the principles every state tests and flags where states differ. Study it first, then read your state's notary handbook for its specific numbers. No question in the general bank states one state's rule as if it applied everywhere.",
+            text: myStateAnswer,
           },
         },
         {
@@ -159,7 +165,7 @@ export default function NotaryLandingPage() {
           State Notary Exams: {statePractice.length} States
         </h2>
         <p className="text-lg text-gray-600 dark:text-gray-300 text-center max-w-2xl mx-auto mb-10">
-          Taking the notary exam in one of these states? Practice with questions written from that state&apos;s own notary law. Progress is saved separately for each state.
+          Taking the notary exam in one of these states? Practice with questions on that state&apos;s own notary law. Progress is saved separately for each state.
         </p>
         <div className="grid md:grid-cols-2 gap-6">
           {statePractice.map((s) => (
@@ -301,15 +307,11 @@ export default function NotaryLandingPage() {
         <div className="space-y-8">
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which states require a notary exam?</h3>
-            <p className="text-gray-600 dark:text-gray-300">
-              About a dozen states test notary applicants, including California, New York, Louisiana, Nebraska, Ohio, Oregon, Utah, Montana, Maine, Hawaii and Colorado, and others require a course. The exam content is the general notary law in this bank plus your state&apos;s own rules on fees, terms, the journal and remote notarization.
-            </p>
+            <p className="text-gray-600 dark:text-gray-300">{examStatesAnswer}</p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does this cover my state&apos;s exam?</h3>
-            <p className="text-gray-600 dark:text-gray-300">
-              California and New York have their own versions here, each written only from that state&apos;s own notary law and official study booklet: choose your state on the dashboard. For every other state, this bank covers the principles every state tests and flags where states differ. Study it first, then read your state&apos;s notary handbook for its specific numbers. No question in the general bank states one state&apos;s rule as if it applied everywhere.
-            </p>
+            <p className="text-gray-600 dark:text-gray-300">{myStateAnswer}</p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the hardest part of the notary exam?</h3>

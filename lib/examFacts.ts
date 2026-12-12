@@ -3658,7 +3658,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   notary: {
     answer:
-      "About a dozen states require a notary exam, including California, New York, Louisiana, Ohio, Oregon, Utah, Colorado and Hawaii; others require a course. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
+      "As of December 2026, 27 states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois and Arizona; others require only training or no test. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
     rows: [
       { label: "States with an exam", value: "About a dozen" },
       { label: "Core topics", value: "Acts, ID, journal and seal, ethics, commission" },

@@ -11,7 +11,10 @@ const FAMILIES = {
   insurance: ['insurance', 'life-health'],
   pnc: ['pnc', 'property-casualty'],
   cna: ['cna', 'cna'],
+  notary: ['notary', 'notary'],
 };
+// State banks built elsewhere (notary CA and NY come from tools/fastbuild/build_bank.py).
+const BUILT_ELSEWHERE = { notary: ['ca', 'ny'] };
 
 test('every state family bank reproduces from its editable sources', () => {
   const output = execFileSync('python3', ['-I', 'tools/statefamily/build.py', '--check'], {
@@ -26,7 +29,8 @@ for (const [family, [folder, stem]] of Object.entries(FAMILIES)) {
       .filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)).sort();
     const pattern = new RegExp(`^${stem}-([a-z]{2})-questions\\.json$`);
     const builtStates = fs.readdirSync(path.join(root, 'data'))
-      .map(f => f.match(pattern)).filter(Boolean).map(m => m[1]).sort();
+      .map(f => f.match(pattern)).filter(Boolean).map(m => m[1])
+      .filter(st => !(BUILT_ELSEWHERE[family] || []).includes(st)).sort();
     assert.deepEqual(sourceStates, builtStates);
   });
 }

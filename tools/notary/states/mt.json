@@ -1,0 +1,2289 @@
+[
+ {
+  "nationalId": "NP-ACT-001",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-001",
+   "sourceQuestionId": "NP-ACT-001"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-002",
+   "category": "notarialActs",
+   "question": "Outside Montana, where may a Montana notary perform in-person acts on paper records?",
+   "optionA": "Idaho and Wyoming",
+   "optionB": "North Dakota and Wyoming",
+   "optionC": "North and South Dakota",
+   "optionD": "Any state bordering Montana",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "The Secretary of State says Montana notaries may act on tangible documents in Wyoming and North Dakota through reciprocity. Idaho and South Dakota are not included."
+  },
+  "source": "https://sosmt.gov/?p=29859 (About Your Notary Commission); Montana Secretary of State Notary Public Handbook (HTML edition), Jurisdiction"
+ },
+ {
+  "nationalId": "NP-ACT-002",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-003",
+   "sourceQuestionId": "NP-ACT-002"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-005",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-004",
+   "sourceQuestionId": "NP-ACT-005"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-006",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-005",
+   "sourceQuestionId": "NP-ACT-006"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-006",
+   "category": "notarialActs",
+   "question": "During a Montana remote notarization, who must be physically located in Montana?",
+   "optionA": "The signer, not the notary",
+   "optionB": "Neither, if the session is recorded",
+   "optionC": "The notary, not the signer",
+   "optionD": "Both the notary and the signer",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-603 requires the notary to be physically in Montana when performing a remote act, while the principal may be in Montana, elsewhere in the U.S., or abroad under conditions."
+  },
+  "source": "MCA 1-5-603(10)"
+ },
+ {
+  "nationalId": "NP-ACT-007",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-007",
+   "sourceQuestionId": "NP-ACT-007"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-008",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-008",
+   "sourceQuestionId": "NP-ACT-008"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-009",
+   "category": "notarialActs",
+   "question": "A Montana notary performs a remote act for a signer located in Texas. The act is treated as performed:",
+   "optionA": "In Montana, under Montana law",
+   "optionB": "In Texas, under Texas law",
+   "optionC": "In both states, under both laws",
+   "optionD": "In the state named on the record",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-603 treats a remote notarial act as performed in Montana regardless of where the principal is located. Texas law does not govern the act."
+  },
+  "source": "MCA 1-5-603(10)(d)"
+ },
+ {
+  "nationalId": "NP-ACT-009",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-010",
+   "sourceQuestionId": "NP-ACT-009"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-010",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-011",
+   "sourceQuestionId": "NP-ACT-010"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-011",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-012",
+   "sourceQuestionId": "NP-ACT-011"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-013",
+   "category": "notarialActs",
+   "question": "A Montana remote notary serves a signer abroad, where the act is not known to be banned. The record must:",
+   "optionA": "Be written only in English",
+   "optionB": "Bear the foreign country's seal",
+   "optionC": "Be filed with a U.S. consulate",
+   "optionD": "Relate to a U.S. matter or property",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "For a principal outside the U.S., MCA 1-5-603 requires that the act not be known to be prohibited there and that the record relate to a U.S. matter, property or transaction. No consulate filing is required."
+  },
+  "source": "MCA 1-5-603(10)(a)"
+ },
+ {
+  "nationalId": "NP-ACT-013",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-014",
+   "sourceQuestionId": "NP-ACT-013"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-014",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-015",
+   "sourceQuestionId": "NP-ACT-014"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-016",
+   "category": "notarialActs",
+   "question": "A Montana notary performs an act using communication technology. The act must be done in:",
+   "optionA": "Two sessions, one of them recorded",
+   "optionB": "Any session, recorded afterward",
+   "optionC": "A recorded audio call only",
+   "optionD": "A single recorded session",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-603 requires a remote notarial act to be performed in a single recorded session that complies with the part. Audio alone is not communication technology with sight and sound."
+  },
+  "source": "MCA 1-5-603(10)(b)"
+ },
+ {
+  "nationalId": "NP-ACT-015",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-017",
+   "sourceQuestionId": "NP-ACT-015"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-016",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-018",
+   "sourceQuestionId": "NP-ACT-016"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-017",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-019",
+   "sourceQuestionId": "NP-ACT-017"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-020",
+   "category": "notarialActs",
+   "question": "A Montana bank notary is asked to certify a copy of a customer's school transcript. The notary:",
+   "optionA": "May, if the transcript is sealed",
+   "optionB": "May not, unless the school employs her",
+   "optionC": "May, after comparing it to the original",
+   "optionD": "May, if the customer signs a statement",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-625 bars certifying a copy of an official record, naming school transcripts, unless the notary works for the entity that issues or holds the original. Comparing it to the original does not help."
+  },
+  "source": "MCA 1-5-625(1)(c)"
+ },
+ {
+  "nationalId": "NP-ACT-020",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-021",
+   "sourceQuestionId": "NP-ACT-020"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-022",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-022",
+   "sourceQuestionId": "NP-ACT-022"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-023",
+   "category": "notarialActs",
+   "question": "Under Montana handbook guidance, who makes the photocopy for a certified copy?",
+   "optionA": "Notary makes it personally",
+   "optionB": "Issuing agency's records clerk",
+   "optionC": "Customer brings it from home",
+   "optionD": "Any available staff member",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "The Montana handbook says the notary personally makes the copy and reviews the original for alterations before completing the certificate. A copy brought in by the customer is not the practice."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Certified Copies"
+ },
+ {
+  "nationalId": "NP-ACT-024",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-024",
+   "sourceQuestionId": "NP-ACT-024"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-026",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-025",
+   "sourceQuestionId": "NP-ACT-026"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-028",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-026",
+   "sourceQuestionId": "NP-ACT-028"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-027",
+   "category": "notarialActs",
+   "question": "A Montana signer wants a signature witnessing on a form she already signed at home. The notary should:",
+   "optionA": "Accept her word that she signed",
+   "optionB": "Witness it from her ID signature",
+   "optionC": "Have her sign again in person",
+   "optionD": "Switch to a jurat on her own",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "For a signature witnessing the signer must sign in the notary's presence; the Montana handbook says a signer who already signed must sign again. The notary does not pick a different act."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Witnessing Signatures"
+ },
+ {
+  "nationalId": "NP-ACT-029",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-028",
+   "sourceQuestionId": "NP-ACT-029"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-031",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-029",
+   "sourceQuestionId": "NP-ACT-031"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-030",
+   "category": "notarialActs",
+   "question": "A Montana client asks a notary to certify that her father is alive. The notary should:",
+   "optionA": "Decline to certify that fact",
+   "optionB": "Certify it from his photo ID",
+   "optionC": "Certify it with two witnesses",
+   "optionD": "Certify it after seeing him",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "The Montana handbook states notaries cannot certify that a person is alive. Seeing him or his ID does not create authority to certify that fact."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Foreign-Language Documents"
+ },
+ {
+  "nationalId": "NP-ACT-032",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-031",
+   "sourceQuestionId": "NP-ACT-032"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-033",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-032",
+   "sourceQuestionId": "NP-ACT-033"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-035",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-033",
+   "sourceQuestionId": "NP-ACT-035"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-034",
+   "category": "notarialActs",
+   "question": "A record's preprinted notarial certificate is written in French. Under Montana guidance, the notary should:",
+   "optionA": "Complete the French wording as is",
+   "optionB": "Refuse every foreign-language record",
+   "optionC": "Translate the entire document first",
+   "optionD": "Use a translated English certificate",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "The Montana handbook says a certificate not in English must be translated before proceeding, and the notary completes the certificate in English. The body of the document need not be translated."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Foreign-Language Documents"
+ },
+ {
+  "nationalId": "NP-ACT-036",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-035",
+   "sourceQuestionId": "NP-ACT-036"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-038",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-036",
+   "sourceQuestionId": "NP-ACT-038"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-037",
+   "category": "notarialActs",
+   "question": "Before first performing electronic or remote notarial acts, a Montana notary must:",
+   "optionA": "Register with the county recorder",
+   "optionB": "Notify the county clerk",
+   "optionC": "Notify the Secretary of State",
+   "optionD": "Get approval from a district judge",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-615 requires a notary to notify the Secretary of State before first performing notarial acts on electronic records or by communication technology. County offices and judges have no role."
+  },
+  "source": "MCA 1-5-615; Montana Secretary of State Notary Public Handbook (HTML edition), Statutory Provisions"
+ },
+ {
+  "nationalId": "NP-ACT-040",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-038",
+   "sourceQuestionId": "NP-ACT-040"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-041",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-039",
+   "sourceQuestionId": "NP-ACT-041"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-042",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-040",
+   "sourceQuestionId": "NP-ACT-042"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-041",
+   "category": "notarialActs",
+   "question": "A Montana notary is not satisfied that the record shows a signer's authority to act for a company. The notary:",
+   "optionA": "Must notarize it regardless",
+   "optionB": "May refuse the notarial act",
+   "optionC": "Must call the company first",
+   "optionD": "Must certify the authority",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-603 lets the notary refuse a notarial act if not satisfied that the record shows the person's authority to act for the principal. The notary never certifies the authority."
+  },
+  "source": "MCA 1-5-603(4)(b)"
+ },
+ {
+  "nationalId": "NP-ACT-043",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-042",
+   "sourceQuestionId": "NP-ACT-043"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-044",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-043",
+   "sourceQuestionId": "NP-ACT-044"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-044",
+   "category": "notarialActs",
+   "question": "Under Montana handbook guidance, which originals may never be certified as copies?",
+   "optionA": "Those signed in blue ink",
+   "optionB": "Those longer than ten pages",
+   "optionC": "Those older than ten years",
+   "optionD": "Those marked do not copy or void",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "The Montana handbook says documents with do-not-copy or void language cannot be certified. Page count, ink color and age are not limits."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Certified Copies"
+ },
+ {
+  "nationalId": "NP-ACT-045",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-045",
+   "sourceQuestionId": "NP-ACT-045"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-046",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-046",
+   "sourceQuestionId": "NP-ACT-046"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-047",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-047",
+   "sourceQuestionId": "NP-ACT-047"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-048",
+   "category": "notarialActs",
+   "question": "Which two Montana notarial acts does the handbook say call for specialized legal knowledge?",
+   "optionA": "Oaths and certified copies",
+   "optionB": "Transcript certification and protests",
+   "optionC": "Witnessing and affirmations",
+   "optionD": "Acknowledgments and jurats",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "The Montana handbook lists seven acts; all notaries may perform the first five, while transcript certification and protests of negotiable instruments need specialized legal knowledge."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Seven Notarial Acts"
+ },
+ {
+  "nationalId": "NP-ACT-049",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-049",
+   "sourceQuestionId": "NP-ACT-049"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-051",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-050",
+   "sourceQuestionId": "NP-ACT-051"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-051",
+   "category": "notarialActs",
+   "question": "A signer in Montana brings a deed drafted in California with a California venue. The notary should:",
+   "optionA": "Refuse the out-of-state deed",
+   "optionB": "Add a second venue line",
+   "optionC": "Correct the venue to Montana",
+   "optionD": "Keep the California venue",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "The Montana handbook allows notarizing documents from other states when the signer is physically in Montana, but the preprinted venue must be corrected. Refusing the deed is not required."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Jurisdiction"
+ },
+ {
+  "nationalId": "NP-ACT-052",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-052",
+   "sourceQuestionId": "NP-ACT-052"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-053",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-053",
+   "sourceQuestionId": "NP-ACT-053"
+  }
+ },
+ {
+  "nationalId": "NP-ACT-055",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-054",
+   "sourceQuestionId": "NP-ACT-055"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ACT-055",
+   "category": "notarialActs",
+   "question": "The Montana handbook's suggested jurat oath asks whether the document's information is:",
+   "optionA": "True and complete to her best knowledge",
+   "optionB": "Signed willingly and for its stated purpose",
+   "optionC": "Legally valid and enforceable",
+   "optionD": "Drafted by a licensed attorney",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "The handbook's suggested oath asks whether the information is true and complete to the signer's best knowledge and ability. Voluntary signing is the substance of an acknowledgment."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Jurats"
+ },
+ {
+  "nationalId": "NP-ACT-056",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ACT-056",
+   "sourceQuestionId": "NP-ACT-056"
+  }
+ },
+ {
+  "nationalId": "NP-ID-001",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-001",
+   "sourceQuestionId": "NP-ID-001"
+  }
+ },
+ {
+  "nationalId": "NP-ID-002",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-002",
+   "sourceQuestionId": "NP-ID-002"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-003",
+   "category": "signerIdentification",
+   "question": "A Montana signer shows a driver's license that expired two years ago. Under Montana law, the notary:",
+   "optionA": "Must reject it as expired",
+   "optionB": "May accept it only for jurats",
+   "optionC": "Needs a second current ID",
+   "optionD": "May accept it as identification",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-603 accepts a passport, driver's license or nondriver ID that is current or expired not more than 3 years. A two-year-old expiration is within the limit."
+  },
+  "source": "MCA 1-5-603(12)(b)"
+ },
+ {
+  "nationalId": "NP-ID-003",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-004",
+   "sourceQuestionId": "NP-ID-003"
+  }
+ },
+ {
+  "nationalId": "NP-ID-004",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-005",
+   "sourceQuestionId": "NP-ID-004"
+  }
+ },
+ {
+  "nationalId": "NP-ID-005",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-006",
+   "sourceQuestionId": "NP-ID-005"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-007",
+   "category": "signerIdentification",
+   "question": "Under Montana law, an expired passport can identify a signer if it expired no more than:",
+   "optionA": "3 years before the act",
+   "optionB": "10 years before the act",
+   "optionC": "1 year before the act",
+   "optionD": "5 years before the act",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-603 allows an expired passport, license or nondriver ID only if it has not been expired for more than 3 years before the act. Five years is a rule used elsewhere."
+  },
+  "source": "MCA 1-5-603(12)(b)"
+ },
+ {
+  "nationalId": "NP-ID-006",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-008",
+   "sourceQuestionId": "NP-ID-006"
+  }
+ },
+ {
+  "nationalId": "NP-ID-007",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-009",
+   "sourceQuestionId": "NP-ID-007"
+  }
+ },
+ {
+  "nationalId": "NP-ID-008",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-010",
+   "sourceQuestionId": "NP-ID-008"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-011",
+   "category": "signerIdentification",
+   "question": "Besides a passport or license, Montana accepts other government ID that shows a signature or photo and is:",
+   "optionA": "Approved by the county clerk",
+   "optionB": "Paired with a utility bill",
+   "optionC": "Satisfactory to the notary",
+   "optionD": "Issued within the last year",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-603 accepts another government-issued ID with the person's signature or photograph that is satisfactory to the notary. No county approval or utility bill is needed."
+  },
+  "source": "MCA 1-5-603(12)(b)(i)(B)"
+ },
+ {
+  "nationalId": "NP-ID-009",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-012",
+   "sourceQuestionId": "NP-ID-009"
+  }
+ },
+ {
+  "nationalId": "NP-ID-010",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-013",
+   "sourceQuestionId": "NP-ID-010"
+  }
+ },
+ {
+  "nationalId": "NP-ID-011",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-014",
+   "sourceQuestionId": "NP-ID-011",
+   "explanation": "Montana accepts a passport that is current or expired not more than 3 years before the act (MCA 1-5-603). If the ID does not qualify, the notary uses another method such as a credible witness."
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-015",
+   "category": "signerIdentification",
+   "question": "A credible witness appears in person before a Montana notary who does not know the witness. The witness must present:",
+   "optionA": "Any card bearing a signature",
+   "optionB": "Passport, license, or nondriver ID",
+   "optionC": "Employee badge with a photo",
+   "optionD": "Social Security card and a bill",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-603 lets a credible witness who is not known to the notary be identified by a passport, driver's license or nondriver ID, current or expired no more than 3 years. Other cards do not qualify."
+  },
+  "source": "MCA 1-5-603(12)(b)(ii)"
+ },
+ {
+  "nationalId": "NP-ID-013",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-016",
+   "sourceQuestionId": "NP-ID-013"
+  }
+ },
+ {
+  "nationalId": "NP-ID-014",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-017",
+   "sourceQuestionId": "NP-ID-014"
+  }
+ },
+ {
+  "nationalId": "NP-ID-015",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-018",
+   "sourceQuestionId": "NP-ID-015"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-019",
+   "category": "signerIdentification",
+   "question": "Montana treats a signer as personally known when the notary's dealings with the signer provide:",
+   "optionA": "Knowledge of the full legal name",
+   "optionB": "Reasonable certainty of identity",
+   "optionC": "Proof beyond all possible doubt",
+   "optionD": "Recognition from a single meeting",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-603 defines personal knowledge as dealings sufficient to provide reasonable certainty of the claimed identity. The test is reasonable certainty, not proof beyond all doubt."
+  },
+  "source": "MCA 1-5-603(12)(a)"
+ },
+ {
+  "nationalId": "NP-ID-017",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-020",
+   "sourceQuestionId": "NP-ID-017"
+  }
+ },
+ {
+  "nationalId": "NP-ID-019",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-021",
+   "sourceQuestionId": "NP-ID-019"
+  }
+ },
+ {
+  "nationalId": "NP-ID-020",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-022",
+   "sourceQuestionId": "NP-ID-020"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-023",
+   "category": "signerIdentification",
+   "question": "To identify a remote signer the notary does not personally know, a Montana notary must use:",
+   "optionA": "One approved identity technology",
+   "optionB": "A credible witness by phone",
+   "optionC": "A photo of the ID sent by email",
+   "optionD": "Two or more approved technologies",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-603 requires two or more different technologies or processes approved by the Secretary of State for remote identification. One method is not enough."
+  },
+  "source": "MCA 1-5-603(12)(c)"
+ },
+ {
+  "nationalId": "NP-ID-021",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-024",
+   "sourceQuestionId": "NP-ID-021"
+  }
+ },
+ {
+  "nationalId": "NP-ID-022",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-025",
+   "sourceQuestionId": "NP-ID-022"
+  }
+ },
+ {
+  "nationalId": "NP-ID-023",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-026",
+   "sourceQuestionId": "NP-ID-023"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-027",
+   "category": "signerIdentification",
+   "question": "A Montana signer shows valid ID, but the notary still has doubts about identity. The notary may:",
+   "optionA": "Proceed, since the ID is valid",
+   "optionB": "Note the doubt and proceed anyway",
+   "optionC": "Require more information or ID",
+   "optionD": "Ask a coworker to vouch by phone",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-603 lets a notary require more information or credentials to confirm identity. A phone call from a coworker is not a credible-witness oath."
+  },
+  "source": "MCA 1-5-603(14)"
+ },
+ {
+  "nationalId": "NP-ID-025",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-028",
+   "sourceQuestionId": "NP-ID-025"
+  }
+ },
+ {
+  "nationalId": "NP-ID-027",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-029",
+   "sourceQuestionId": "NP-ID-027"
+  }
+ },
+ {
+  "nationalId": "NP-ID-030",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-030",
+   "sourceQuestionId": "NP-ID-030"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-031",
+   "category": "signerIdentification",
+   "question": "A Montana principal is physically unable to sign. Who may sign her name at her direction?",
+   "optionA": "Someone other than the notary",
+   "optionB": "Only the notary herself",
+   "optionC": "Only a licensed attorney",
+   "optionD": "Only a court-appointed guardian",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-623 lets an individual other than the notarial officer sign the principal's name at her direction. A guardian or attorney is not required."
+  },
+  "source": "MCA 1-5-623"
+ },
+ {
+  "nationalId": "NP-ID-031",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-032",
+   "sourceQuestionId": "NP-ID-031"
+  }
+ },
+ {
+  "nationalId": "NP-ID-032",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-033",
+   "sourceQuestionId": "NP-ID-032"
+  }
+ },
+ {
+  "nationalId": "NP-ID-034",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-034",
+   "sourceQuestionId": "NP-ID-034"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-035",
+   "category": "signerIdentification",
+   "question": "Another person signs for a Montana principal who cannot sign. The notarial certificate must state:",
+   "optionA": "Who affixed it at whose direction",
+   "optionB": "The signer's relationship to her",
+   "optionC": "The principal's medical diagnosis",
+   "optionD": "The doctor who confirmed the need",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-623 requires a statement such as 'Signature affixed by (name) at the direction of (principal)'. The notary also records both names and addresses in the journal."
+  },
+  "source": "MCA 1-5-623"
+ },
+ {
+  "nationalId": "NP-ID-035",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-036",
+   "sourceQuestionId": "NP-ID-035"
+  }
+ },
+ {
+  "nationalId": "NP-ID-036",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-037",
+   "sourceQuestionId": "NP-ID-036"
+  }
+ },
+ {
+  "nationalId": "NP-ID-038",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-038",
+   "sourceQuestionId": "NP-ID-038"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ID-039",
+   "category": "signerIdentification",
+   "question": "A Montana notary cannot read the foreign ID a signer presents. Under handbook guidance, she should:",
+   "optionA": "Accept it if it has a photo",
+   "optionB": "Ask for other ID or refuse",
+   "optionC": "Accept it if the signer explains it",
+   "optionD": "Accept it with a translation app",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "The Montana handbook says foreign IDs are acceptable if readable; otherwise the notary requests additional ID or refuses. The signer's own explanation is not evidence of identity."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Foreign-Language Documents"
+ },
+ {
+  "nationalId": "NP-ID-039",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ID-040",
+   "sourceQuestionId": "NP-ID-039"
+  }
+ },
+ {
+  "nationalId": "NP-REC-001",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-001",
+   "sourceQuestionId": "NP-REC-001"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-002",
+   "category": "journalSealRecords",
+   "question": "What ink color must a Montana notary's stamp be on a paper record?",
+   "optionA": "Black ink only",
+   "optionB": "Purple ink only",
+   "optionC": "Blue or black ink",
+   "optionD": "Any color that copies clearly",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-616 requires the physical stamp in blue or black ink, capable of being copied with the record. Purple is Utah's rule, not Montana's."
+  },
+  "source": "MCA 1-5-616(2)"
+ },
+ {
+  "nationalId": "NP-REC-004",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-003",
+   "sourceQuestionId": "NP-REC-004"
+  }
+ },
+ {
+  "nationalId": "NP-REC-006",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-004",
+   "sourceQuestionId": "NP-REC-006"
+  }
+ },
+ {
+  "nationalId": "NP-REC-007",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-005",
+   "sourceQuestionId": "NP-REC-007"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-006",
+   "category": "journalSealRecords",
+   "question": "Which item must appear on a Montana notary's official stamp?",
+   "optionA": "Notary's date of birth",
+   "optionB": "Notary's home street address",
+   "optionC": "Surety company's name",
+   "optionD": "Notary's city of residence",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-616 requires the stamp to show the notary's name, title, city of residence and commission expiration date, or other information the Secretary requires. Birth date and street address are not required."
+  },
+  "source": "MCA 1-5-616(2)"
+ },
+ {
+  "nationalId": "NP-REC-008",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-007",
+   "sourceQuestionId": "NP-REC-008"
+  }
+ },
+ {
+  "nationalId": "NP-REC-009",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-008",
+   "sourceQuestionId": "NP-REC-009"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-009",
+   "category": "journalSealRecords",
+   "question": "Under Montana law, a notary's electronic stamp must:",
+   "optionA": "Use a color showing it is digital",
+   "optionB": "Match the paper stamp's content",
+   "optionC": "Omit the commission expiration",
+   "optionD": "Differ in layout from the paper one",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-616 requires an electronic stamp to match the tangible stamp in format, color, content and approximate size. It may not differ in layout or omit content."
+  },
+  "source": "MCA 1-5-616(2)"
+ },
+ {
+  "nationalId": "NP-REC-010",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-010",
+   "sourceQuestionId": "NP-REC-010"
+  }
+ },
+ {
+  "nationalId": "NP-REC-011",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-011",
+   "sourceQuestionId": "NP-REC-011"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-012",
+   "category": "journalSealRecords",
+   "question": "A Montana notary keeps a paper journal. The journal must be:",
+   "optionA": "Index cards kept in a locked box",
+   "optionB": "Spiral notebook in any format",
+   "optionC": "Loose-leaf, filed by signer name",
+   "optionD": "Permanent, bound and fraud-deterrent",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-618 requires a paper journal to be a permanent, bound register designed to deter fraud. Loose-leaf pages and cards do not qualify."
+  },
+  "source": "MCA 1-5-618(2)"
+ },
+ {
+  "nationalId": "NP-REC-012",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-013",
+   "sourceQuestionId": "NP-REC-012"
+  }
+ },
+ {
+  "nationalId": "NP-REC-013",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-014",
+   "sourceQuestionId": "NP-REC-013"
+  }
+ },
+ {
+  "nationalId": "NP-REC-014",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-015",
+   "sourceQuestionId": "NP-REC-014"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-016",
+   "category": "journalSealRecords",
+   "question": "How long must a Montana notary keep a journal?",
+   "optionA": "10 years after its last act",
+   "optionB": "5 years after its last act",
+   "optionC": "7 years after its last act",
+   "optionD": "Until the commission ends",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-618 requires a journal to be kept for 10 years after the last notarial act recorded in it. The duty continues after the commission ends."
+  },
+  "source": "MCA 1-5-618(9)(a)"
+ },
+ {
+  "nationalId": "NP-REC-016",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-017",
+   "sourceQuestionId": "NP-REC-016"
+  }
+ },
+ {
+  "nationalId": "NP-REC-019",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-018",
+   "sourceQuestionId": "NP-REC-019"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-019",
+   "category": "journalSealRecords",
+   "question": "How long must a Montana notary keep the audiovisual recording of a remote act?",
+   "optionA": "3 years from the recording",
+   "optionB": "7 years from the recording",
+   "optionC": "10 years from the recording",
+   "optionD": "5 years from the recording",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-618 requires audiovisual recordings to be kept for 10 years from the recording date, unless sent to an approved repository. Shorter periods apply in other states."
+  },
+  "source": "MCA 1-5-618(1)(d)"
+ },
+ {
+  "nationalId": "NP-REC-020",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-020",
+   "sourceQuestionId": "NP-REC-020",
+   "explanation": "Montana bars giving the journal to an employer without Secretary of State approval, though the employer may keep a copy of entries made within the scope of employment (MCA 1-5-618). Tearing out pages destroys the record."
+  }
+ },
+ {
+  "nationalId": "NP-REC-022",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-021",
+   "sourceQuestionId": "NP-REC-022",
+   "explanation": "Montana requires a journal to be kept for 10 years after the last notarial act recorded in it (MCA 1-5-618). The commission's expiration does not end the duty."
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-022",
+   "category": "journalSealRecords",
+   "question": "A Montana notary identifies a signer by driver's license. Which detail must NOT go in the journal?",
+   "optionA": "License expiration date",
+   "optionB": "Signer's full address",
+   "optionC": "Type of credential shown",
+   "optionD": "License number",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-618 bars recording a driver's license, passport or Social Security number or a birth date. The credential type and its issue or expiration date are required entries."
+  },
+  "source": "MCA 1-5-618(3)-(4)"
+ },
+ {
+  "nationalId": "NP-REC-024",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-023",
+   "sourceQuestionId": "NP-REC-024"
+  }
+ },
+ {
+  "nationalId": "NP-REC-025",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-024",
+   "sourceQuestionId": "NP-REC-025"
+  }
+ },
+ {
+  "nationalId": "NP-REC-027",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-025",
+   "sourceQuestionId": "NP-REC-027"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-026",
+   "category": "journalSealRecords",
+   "question": "For which Montana notarial act does the journal entry not need the principal's signature?",
+   "optionA": "Acknowledging a deed",
+   "optionB": "Jurat on an affidavit",
+   "optionC": "Certifying a copy",
+   "optionD": "Witnessing a signature",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-618 requires the principal's signature in each entry except for deposition transcripts and certified copies. Acknowledgments, jurats and witnessings need it."
+  },
+  "source": "MCA 1-5-618(3)"
+ },
+ {
+  "nationalId": "NP-REC-029",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-027",
+   "sourceQuestionId": "NP-REC-029"
+  }
+ },
+ {
+  "nationalId": "NP-REC-031",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-028",
+   "sourceQuestionId": "NP-REC-031"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-029",
+   "category": "journalSealRecords",
+   "question": "A Montana notary resigns her commission. What must she tell the Secretary of State about her journal?",
+   "optionA": "Where the journal is kept",
+   "optionB": "That it has been shredded",
+   "optionC": "Nothing; no notice is needed",
+   "optionD": "That her employer now keeps it",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-618 requires a notary who resigns to notify the Secretary of State of the journal's location. The journal must be kept 10 years, so shredding it is wrong."
+  },
+  "source": "MCA 1-5-618(8)"
+ },
+ {
+  "nationalId": "NP-REC-032",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-030",
+   "sourceQuestionId": "NP-REC-032"
+  }
+ },
+ {
+  "nationalId": "NP-REC-033",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-031",
+   "sourceQuestionId": "NP-REC-033"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-032",
+   "category": "journalSealRecords",
+   "question": "A Montana notary dies. Who must send her journal to an approved repository?",
+   "optionA": "County clerk and recorder",
+   "optionB": "Personal representative or holder",
+   "optionC": "Last employer of the notary",
+   "optionD": "Surety that issued her bond",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-618 requires the personal representative, guardian, or anyone knowingly holding the journal or recordings to transmit them to a repository approved by the Secretary of State."
+  },
+  "source": "MCA 1-5-618(10)"
+ },
+ {
+  "nationalId": "NP-REC-035",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-033",
+   "sourceQuestionId": "NP-REC-035"
+  }
+ },
+ {
+  "nationalId": "NP-REC-036",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-034",
+   "sourceQuestionId": "NP-REC-036"
+  }
+ },
+ {
+  "nationalId": "NP-REC-037",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-035",
+   "sourceQuestionId": "NP-REC-037"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-036",
+   "category": "journalSealRecords",
+   "question": "A Montana notary leaves her job before her commission ends. What may her employer keep?",
+   "optionA": "Copy of job-related entries",
+   "optionB": "The original journal itself",
+   "optionC": "Her stamp for the next notary",
+   "optionD": "Original recordings of remote acts",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-618 bars giving the journal to an employer without Secretary of State approval, but the employer may keep a copy of entries for acts within the scope of employment."
+  },
+  "source": "MCA 1-5-618(5)(b)"
+ },
+ {
+  "nationalId": "NP-REC-038",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-037",
+   "sourceQuestionId": "NP-REC-038"
+  }
+ },
+ {
+  "nationalId": "NP-REC-039",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-038",
+   "sourceQuestionId": "NP-REC-039"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-REC-039",
+   "category": "journalSealRecords",
+   "question": "A Montana notary moves to a different city. Under handbook guidance, she needs:",
+   "optionA": "No change until her renewal",
+   "optionB": "New commission and new bond",
+   "optionC": "New stamp showing the new city",
+   "optionD": "Handwritten fix on the old stamp",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "The Montana handbook requires a new stamp whenever the notary's name or city changes and forbids handwritten corrections to the impression. The city of residence is part of the stamp."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Official Stamp"
+ },
+ {
+  "nationalId": "NP-REC-040",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-REC-040",
+   "sourceQuestionId": "NP-REC-040"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-001",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-001",
+   "sourceQuestionId": "NP-ETH-001"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-002",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-002",
+   "sourceQuestionId": "NP-ETH-002"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-003",
+   "category": "ethicsProhibitedActs",
+   "question": "What is the most a Montana notary may charge for one acknowledgment, not counting travel or remote fees?",
+   "optionA": "$25 per notarial act",
+   "optionB": "$15 per notarial act",
+   "optionC": "$5 per notarial act",
+   "optionD": "$10 per notarial act",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-626 lets a notary charge a fee not to exceed $10 for each notarial act. Travel and remote fees are separate."
+  },
+  "source": "MCA 1-5-626(1)"
+ },
+ {
+  "nationalId": "NP-ETH-003",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-004",
+   "sourceQuestionId": "NP-ETH-003"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-005",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-005",
+   "sourceQuestionId": "NP-ETH-005"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-008",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-006",
+   "sourceQuestionId": "NP-ETH-008"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-007",
+   "category": "ethicsProhibitedActs",
+   "question": "A Montana notary charges a travel fee agreed in advance. What is the most it may be?",
+   "optionA": "$25 for each trip",
+   "optionB": "IRS standard mileage rate",
+   "optionC": "$10 for each act",
+   "optionD": "Twice the notarial fee",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-626 caps a travel fee at the IRS standard mileage rate, and it must be agreed in advance and explained as separate. No flat cap applies."
+  },
+  "source": "MCA 1-5-626"
+ },
+ {
+  "nationalId": "NP-ETH-012",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-008",
+   "sourceQuestionId": "NP-ETH-012"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-013",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-009",
+   "sourceQuestionId": "NP-ETH-013"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-014",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-010",
+   "sourceQuestionId": "NP-ETH-014"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-011",
+   "category": "ethicsProhibitedActs",
+   "question": "Before charging an extra fee for a remote notarial act, a Montana notary must:",
+   "optionA": "Fold it into the $10 act fee",
+   "optionB": "Get the Secretary's written approval",
+   "optionC": "Collect it after the session ends",
+   "optionD": "Get the signer's advance agreement",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-626 allows an additional remote fee only if agreed in advance and explained as separate and not set by law. Folding it into the $10 fee would exceed the cap."
+  },
+  "source": "MCA 1-5-626"
+ },
+ {
+  "nationalId": "NP-ETH-015",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-012",
+   "sourceQuestionId": "NP-ETH-015"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-016",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-013",
+   "sourceQuestionId": "NP-ETH-016"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-017",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-014",
+   "sourceQuestionId": "NP-ETH-017"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-015",
+   "category": "ethicsProhibitedActs",
+   "question": "A Montana notary gives a requester a copy of one journal entry. What may she charge for it?",
+   "optionA": "Her actual cost of the copy",
+   "optionB": "$25 for each entry copied",
+   "optionC": "Nothing; copies must be free",
+   "optionD": "$10, the notarial act fee",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-626 allows a fee that recovers the actual cost of providing a copy of a journal entry or recording. A copy is not a notarial act."
+  },
+  "source": "MCA 1-5-626"
+ },
+ {
+  "nationalId": "NP-ETH-018",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-016",
+   "sourceQuestionId": "NP-ETH-018"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-019",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-017",
+   "sourceQuestionId": "NP-ETH-019"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-020",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-018",
+   "sourceQuestionId": "NP-ETH-020"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-019",
+   "category": "ethicsProhibitedActs",
+   "question": "A Montana notary works for a private company. Who may collect and keep her notary fees?",
+   "optionA": "The county treasurer",
+   "optionB": "The company, if she agrees",
+   "optionC": "The Secretary of State",
+   "optionD": "Only the notary herself",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-626 lets a notary employed by a private entity agree that the entity collects and keeps the fees. Without that agreement the fees are the notary's."
+  },
+  "source": "MCA 1-5-626"
+ },
+ {
+  "nationalId": "NP-ETH-021",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-020",
+   "sourceQuestionId": "NP-ETH-021"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-022",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-021",
+   "sourceQuestionId": "NP-ETH-022"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-023",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-022",
+   "sourceQuestionId": "NP-ETH-023"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-023",
+   "category": "ethicsProhibitedActs",
+   "question": "A Montana notary who is not an attorney advertises in English and Spanish. The required disclaimer must appear in:",
+   "optionA": "Neither, if fees are listed",
+   "optionB": "Spanish only, for that audience",
+   "optionC": "Both English and Spanish",
+   "optionD": "English only, in the main text",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-625 requires the 'not an attorney' statement to appear prominently in every language used in the advertisement. Listing fees does not replace it."
+  },
+  "source": "MCA 1-5-625(4)"
+ },
+ {
+  "nationalId": "NP-ETH-024",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-024",
+   "sourceQuestionId": "NP-ETH-024"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-026",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-025",
+   "sourceQuestionId": "NP-ETH-026"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-027",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-026",
+   "sourceQuestionId": "NP-ETH-027"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-027",
+   "category": "ethicsProhibitedActs",
+   "question": "Under Montana law, who may use the title 'notario publico'?",
+   "optionA": "Any notary with a disclaimer",
+   "optionB": "Any notary who speaks Spanish",
+   "optionC": "Only a Montana-licensed attorney",
+   "optionD": "No one, including attorneys",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-625 bars a notary from using 'notario' or 'notario publico' unless licensed to practice law in Montana. A disclaimer does not cure it."
+  },
+  "source": "MCA 1-5-625(1)(h)"
+ },
+ {
+  "nationalId": "NP-ETH-028",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-028",
+   "sourceQuestionId": "NP-ETH-028"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-030",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-029",
+   "sourceQuestionId": "NP-ETH-030"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-031",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-030",
+   "sourceQuestionId": "NP-ETH-031"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-031",
+   "category": "ethicsProhibitedActs",
+   "question": "A Montana notary, a company officer, signed a contract for her company. May she notarize the other party's signature?",
+   "optionA": "No, she signed for the company",
+   "optionB": "Yes, she is only an officer",
+   "optionC": "Yes, if she charges no fee",
+   "optionD": "Yes, if the other party agrees",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-625 bars a notary who is an officer or employee of an entity from notarizing any signature on a record she signs as the entity's representative. Consent or a waived fee does not change it."
+  },
+  "source": "MCA 1-5-625(2)"
+ },
+ {
+  "nationalId": "NP-ETH-032",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-032",
+   "sourceQuestionId": "NP-ETH-032"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-033",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-033",
+   "sourceQuestionId": "NP-ETH-033",
+   "explanation": "Montana lets any person inspect or copy a specific journal entry on a signed request naming the month, year, record type and principal, if the notary is satisfied there is no criminal purpose (MCA 1-5-618). Handing over the whole journal exposes other signers."
+  }
+ },
+ {
+  "nationalId": "NP-ETH-034",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-034",
+   "sourceQuestionId": "NP-ETH-034"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-035",
+   "category": "ethicsProhibitedActs",
+   "question": "A Montana notary keeps a customer's original deed until a fee dispute is settled. This is:",
+   "optionA": "Allowed until the fee is paid",
+   "optionB": "Prohibited withholding of a record",
+   "optionC": "Allowed with a written receipt",
+   "optionD": "Allowed for up to 30 days",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-625 bars withholding access to or keeping an original record given by a person seeking a notarial act, unless law allows it. A fee dispute is not an exception."
+  },
+  "source": "MCA 1-5-625(1)(g)"
+ },
+ {
+  "nationalId": "NP-ETH-035",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-036",
+   "sourceQuestionId": "NP-ETH-035"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-038",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-037",
+   "sourceQuestionId": "NP-ETH-038"
+  }
+ },
+ {
+  "nationalId": "NP-ETH-039",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-038",
+   "sourceQuestionId": "NP-ETH-039"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-ETH-039",
+   "category": "ethicsProhibitedActs",
+   "question": "Under Montana guidance, may a notary notarize her brother's signature on a record that neither names nor benefits her?",
+   "optionA": "Only with a credible witness",
+   "optionB": "No, relatives are always barred",
+   "optionC": "Only on vehicle title forms",
+   "optionD": "Yes, it is generally allowed",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "The Montana handbook says notarizing for a relative is generally allowed unless the notary benefits or is named. MCA 1-5-625 bars records naming or directly benefiting the notary, not relatives as such."
+  },
+  "source": "Montana Secretary of State Notary Public Handbook (HTML edition), Identification; MCA 1-5-625(1)(b)"
+ },
+ {
+  "nationalId": "NP-ETH-040",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-ETH-040",
+   "sourceQuestionId": "NP-ETH-040"
+  }
+ },
+ {
+  "nationalId": "NP-COM-001",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-001",
+   "sourceQuestionId": "NP-COM-001"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-002",
+   "category": "commissionLiability",
+   "question": "What surety bond or other assurance must a Montana notary applicant obtain?",
+   "optionA": "$5,000 for the commission term",
+   "optionB": "$15,000 for the commission term",
+   "optionC": "$25,000 for the commission term",
+   "optionD": "$10,000 for the commission term",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-619 requires a $25,000 assurance, such as a surety bond, covering acts during the term. The older $10,000 figure no longer applies."
+  },
+  "source": "MCA 1-5-619(4)"
+ },
+ {
+  "nationalId": "NP-COM-005",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-003",
+   "sourceQuestionId": "NP-COM-005",
+   "optionB": "Four years under Montana law",
+   "explanation": "A Montana commission lasts four years (MCA 1-5-619). A commission is personal to the notary and does not end when she changes jobs."
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-004",
+   "category": "commissionLiability",
+   "question": "How long is a Montana notary commission issued by the Secretary of State?",
+   "optionA": "Five years per commission",
+   "optionB": "Two years per commission",
+   "optionC": "Ten years per commission",
+   "optionD": "Four years per commission",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-619 has the Secretary of State issue a 4-year commission. Montana sets no term limit on renewals."
+  },
+  "source": "MCA 1-5-619(5)"
+ },
+ {
+  "nationalId": "NP-COM-006",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-005",
+   "sourceQuestionId": "NP-COM-006",
+   "explanation": "Montana requires a notary to report an address change to the Secretary of State within 30 calendar days through the online portal. A move within Montana does not require a new commission."
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-006",
+   "category": "commissionLiability",
+   "question": "A first-time Montana notary applicant must complete how much approved notary education?",
+   "optionA": "8 hours in the prior 12 months",
+   "optionB": "4 hours in the prior 12 months",
+   "optionC": "4 hours in the prior 36 months",
+   "optionD": "2 hours in the prior 12 months",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "Since July 1, 2020, a new applicant must complete at least 4 hours of approved education within the 12 months before applying, in addition to passing the exam. Two-hour courses alone do not meet it."
+  },
+  "source": "MCA 1-5-620"
+ },
+ {
+  "nationalId": "NP-COM-007",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-007",
+   "sourceQuestionId": "NP-COM-007"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-008",
+   "category": "commissionLiability",
+   "question": "A renewing Montana notary did not take 4 hours of education in the last year. Which other route meets the rule?",
+   "optionA": "2 hours in each of the last 3 years",
+   "optionB": "1 hour in each of the last 4 years",
+   "optionC": "2 hours within the last 6 months",
+   "optionD": "6 hours spread over the last 2 years",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "A renewing Montana notary needs 4 hours in the prior 12 months or at least 2 hours in each of the prior 3 years. The other patterns are not in MCA 1-5-620."
+  },
+  "source": "MCA 1-5-620"
+ },
+ {
+  "nationalId": "NP-COM-009",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-009",
+   "sourceQuestionId": "NP-COM-009"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-010",
+   "category": "commissionLiability",
+   "question": "When must a new Montana applicant submit the application, bond, certification, and filing fee?",
+   "optionA": "10 days before or after bond start",
+   "optionB": "90 days before or after bond start",
+   "optionC": "60 days before or after bond start",
+   "optionD": "30 days before or after bond start",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "MCA 1-5-619 requires the filing within 30 days before or after the surety bond's effective date, or the previous commission's expiration for a renewal. Wider windows are not allowed."
+  },
+  "source": "MCA 1-5-619(4)"
+ },
+ {
+  "nationalId": "NP-COM-012",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-011",
+   "sourceQuestionId": "NP-COM-012"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-012",
+   "category": "commissionLiability",
+   "question": "How many Montana notary commissions may one person hold at the same time?",
+   "optionA": "One commission at a time",
+   "optionB": "One per county of employment",
+   "optionC": "No limit if each is bonded",
+   "optionD": "Two, if one is for remote acts",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-619 states a person may not have more than one Montana notary commission in effect at the same time. Remote authority is not a second commission."
+  },
+  "source": "MCA 1-5-619(6)"
+ },
+ {
+  "nationalId": "NP-COM-014",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-013",
+   "sourceQuestionId": "NP-COM-014"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-014",
+   "category": "commissionLiability",
+   "question": "A Wyoming resident is regularly employed by a registered, licensed Montana employer and meets every other requirement. May she get a Montana commission?",
+   "optionA": "Only if Wyoming grants reciprocity",
+   "optionB": "Yes, through her Montana employment",
+   "optionC": "No, only Montana residents qualify",
+   "optionD": "Only after she moves to Montana",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-619 lets an applicant qualify by regular employment in Montana with a registered, licensed employer instead of residency. Reciprocity with Wyoming concerns acts, not eligibility."
+  },
+  "source": "MCA 1-5-619(1)(c)"
+ },
+ {
+  "nationalId": "NP-COM-015",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-015",
+   "sourceQuestionId": "NP-COM-015"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-016",
+   "category": "commissionLiability",
+   "question": "A Montana notary is convicted of a felony involving fraud. By when must she notify the Secretary of State?",
+   "optionA": "At the next commission renewal",
+   "optionB": "Within 10 days of conviction",
+   "optionC": "Within 30 days of conviction",
+   "optionD": "Within 90 days of conviction",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-621 requires a notary convicted of, or pleading guilty or no contest to, a felony involving fraud, dishonesty or deceit to notify the Secretary of State within 30 days. Waiting for renewal is too late."
+  },
+  "source": "MCA 1-5-621(3)"
+ },
+ {
+  "nationalId": "NP-COM-018",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-017",
+   "sourceQuestionId": "NP-COM-018"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-018",
+   "category": "commissionLiability",
+   "question": "Before canceling a Montana notary's surety bond, how much notice must the surety give the Secretary of State?",
+   "optionA": "10 days before canceling",
+   "optionB": "60 days before canceling",
+   "optionC": "30 days before canceling",
+   "optionD": "90 days before canceling",
+   "correctAnswer": "C",
+   "correctIndex": 2,
+   "explanation": "MCA 1-5-619 requires the surety to give the Secretary of State 30 days' notice before canceling the assurance. The surety must also report a paid claim within 30 days."
+  },
+  "source": "MCA 1-5-619(4)(d)"
+ },
+ {
+  "nationalId": "NP-COM-020",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-019",
+   "sourceQuestionId": "NP-COM-020"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-020",
+   "category": "commissionLiability",
+   "question": "Under Montana law, unlawfully altering a completed notarial certificate carries what maximum penalty per offense?",
+   "optionA": "$10,000 fine, five years, or both",
+   "optionB": "$2,500 fine, one year, or both",
+   "optionC": "$1,000 fine, one year, or both",
+   "optionD": "$500 fine, six months, or both",
+   "correctAnswer": "B",
+   "correctIndex": 1,
+   "explanation": "MCA 1-5-632 makes changing a notarial certificate, except as 1-5-609(5) allows, punishable by a fine up to $2,500, up to one year of incarceration, or both, for each offense."
+  },
+  "source": "MCA 1-5-632"
+ },
+ {
+  "nationalId": "NP-COM-023",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-021",
+   "sourceQuestionId": "NP-COM-023"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-022",
+   "category": "commissionLiability",
+   "question": "A Montana notary changes her mailing address. Within what time must she report it?",
+   "optionA": "Within 60 calendar days",
+   "optionB": "Within 10 calendar days",
+   "optionC": "Only at her next renewal",
+   "optionD": "Within 30 calendar days",
+   "correctAnswer": "D",
+   "correctIndex": 3,
+   "explanation": "The Secretary of State requires changes to name, address, email, phone or employment within 30 calendar days through the online portal. Waiting for renewal is too late."
+  },
+  "source": "https://sosmt.gov/?p=29859 (About Your Notary Commission)"
+ },
+ {
+  "nationalId": "NP-COM-024",
+  "overrides": {
+   "state": "ALL",
+   "type": "NOTARY_MT",
+   "questionId": "MTNOT-COM-023",
+   "sourceQuestionId": "NP-COM-024"
+  }
+ },
+ {
+  "item": {
+   "type": "NOTARY_MT",
+   "state": "ALL",
+   "questionId": "MTNOT-COM-024",
+   "category": "commissionLiability",
+   "question": "A Montana notary's bond lapsed, and no assurance is on file. May she still notarize?",
+   "optionA": "No, a valid bond must be on file",
+   "optionB": "Yes, if she carries E&O insurance",
+   "optionC": "Yes, until her commission expires",
+   "optionD": "Yes, for 30 days after the lapse",
+   "correctAnswer": "A",
+   "correctIndex": 0,
+   "explanation": "MCA 1-5-619 lets a notary perform notarial acts only while a valid assurance is on file. Errors and omissions insurance protects the notary and does not replace the bond."
+  },
+  "source": "MCA 1-5-619(4)(d)"
+ }
+]

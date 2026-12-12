@@ -142,4 +142,6 @@ All other national items not listed above were simply not needed to fill the out
 | reMath | 7 | 0 | 7 |
 | Total | 100 | 40 | 140 |
 
+Current build (Dec 2026): `python3 -I tools/realestate/build.py`, from `tools/realestate/states/mo.json`. The line below records the first build only.
+
 Build: `python3 tools/build_state_variant.py realestate MO <dir>` with `national.json` (copy as mo-national.json) and `state_items.json`.

@@ -120,4 +120,6 @@ Included (80): see la-national.json. Left out because they do not fit Louisiana'
 | reMath | 7 |
 | Total | 135 |
 
+Current build (Dec 2026): `python3 -I tools/realestate/build.py`, from `tools/realestate/states/la.json`. The line below records the first build only.
+
 Build: `python3 tools/build_state_variant.py realestate LA <dir>` with `national.json` (copy here as la-national.json) and `state_items.json` (the Louisiana items, also in data/real-estate-la-questions.json).

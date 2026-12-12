@@ -2,7 +2,8 @@ require('tsx/cjs');
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { AiSession } = require('../lib/server/ai.ts');
-const { AiUnavailable, budgetWindow, remainingUsd } = require('../lib/ai/budget.ts');
+const { AiUnavailable, budgetWindow, remainingUsd, OPENAI_STOP_AT_USD, OPENAI_MONTHLY_LIMIT_USD, OPENAI_UNTRACKED_USD, COMBINED_MONTHLY_LIMIT_USD } = require('../lib/ai/budget.ts');
+const { STOP_AT_USD, MONTHLY_LIMIT_USD, UNTRACKED_USD } = require('../lib/apiBudget.ts');
 const { toResponses, fromResponses } = require('../lib/ai/protocol.ts');
 const { AiLedger } = require('../lib/server/aiBudget.ts');
 
@@ -26,14 +27,26 @@ async function configured(fn) {
 }
 const openaiReply = { id: 'resp', model: 'test-openai-model', status: 'completed', output: [{ type: 'message', content: [{ type: 'output_text', text: 'Hello' }] }], usage: { input_tokens: 100, output_tokens: 10 } };
 
-test('OpenAI grant requires verified dates, caps at $200, and does not reset on the first', () => {
-  const grant = { id: 'grant-1', startsAt: '2026-11-27T00:00:00Z', expiresAt: '2026-12-05T00:00:00Z', usd: 50 };
-  const w = budgetWindow('openai', grant, new Date('2026-12-01'));
-  assert.equal(w.path, 'openaiSpend/grant-1');
-  assert.equal(remainingUsd(w, { totalUsd: 49 }, 'source-triage'), 1);
-  assert.equal(budgetWindow('openai', grant, new Date('2026-12-05')), null);
-  assert.equal(budgetWindow('openai', { ...grant, usd: 201 }, new Date('2026-12-01')), null);
-  assert.equal(budgetWindow('openai', null), null);
+test('OpenAI has its own calendar-month window that resets on the first', () => {
+  const w = budgetWindow('openai', new Date('2027-01-20T12:00:00Z'));
+  assert.equal(w.path, 'openaiSpend/2027-01');
+  assert.equal(w.limit, OPENAI_STOP_AT_USD);
+  assert.equal(w.expiresAt, Date.UTC(2027, 1, 1));
+  assert.equal(remainingUsd(w, { totalUsd: OPENAI_STOP_AT_USD - 1 }, 'source-triage'), 1);
+  assert.equal(remainingUsd(w, { totalUsd: OPENAI_STOP_AT_USD }, 'source-triage'), 0);
+  assert.equal(budgetWindow('openai', new Date('2027-02-01T00:00:00Z')).path, 'openaiSpend/2027-02');
+  // December 2026 counts the old grant's spend.
+  assert.equal(budgetWindow('openai', new Date('2026-12-20')).untracked, 50);
+  assert.equal(budgetWindow('claude', new Date('2027-01-20')).path, 'apiSpend/2027-01');
+});
+
+test('each provider stays under its $200 and both together under $400 a month', () => {
+  assert.ok(STOP_AT_USD <= MONTHLY_LIMIT_USD && MONTHLY_LIMIT_USD <= 200);
+  assert.ok(OPENAI_STOP_AT_USD <= OPENAI_MONTHLY_LIMIT_USD && OPENAI_MONTHLY_LIMIT_USD <= 200);
+  assert.ok(STOP_AT_USD + OPENAI_STOP_AT_USD <= COMBINED_MONTHLY_LIMIT_USD);
+  assert.equal(COMBINED_MONTHLY_LIMIT_USD, 400);
+  // Untracked spend only lowers what is left, never raises a line.
+  for (const v of [...Object.values(UNTRACKED_USD), ...Object.values(OPENAI_UNTRACKED_USD)]) assert.ok(v >= 0);
 });
 
 test('budget exhaustion and billing errors fall back to regular Responses', () => configured(async () => {
@@ -113,19 +126,20 @@ function firestore() {
   const ref = (path) => ({ path, collection: (c) => ({ doc: (id) => ref(`${path}/${c}/${id}`) }), get: async () => ({ data: () => docs.get(path) }) });
   return { docs, doc: ref, runTransaction(fn) { const next = queue.then(() => fn({ get: r => r.get(), set: (r, d, options) => docs.set(r.path, options?.merge ? { ...docs.get(r.path), ...d } : d) })); queue = next.catch(() => {}); return next; } };
 }
-test('atomic ledger prevents parallel overbooking, settles once, and retains expired grant spend', async () => {
+test('atomic ledger prevents parallel overbooking and settles once', async () => {
   const db = firestore();
-  db.docs.set('apiCreditGrants/openai', { id: 'test-grant', startsAt: new Date(Date.now() - 1000).toISOString(), expiresAt: new Date(Date.now() + 3600000).toISOString(), usd: 1 });
+  const month = budgetWindow('openai').path;
+  // Leave $1 of room in this month's OpenAI window.
+  const w = budgetWindow('openai');
+  db.docs.set(month, { totalUsd: w.limit - w.untracked - 1, jobs: {} });
   const a = new AiLedger(db, 'source-triage'), b = new AiLedger(db, 'source-triage');
   const results = await Promise.allSettled([a.reserve('openai', 0.75, 1000), b.reserve('openai', 0.75, 1000)]);
   assert.equal(results.filter(r => r.status === 'fulfilled').length, 1);
   const settle = results.find(r => r.status === 'fulfilled').value;
   await settle(0.25); await settle(0.25);
-  assert.equal(db.docs.get('openaiSpend/test-grant').totalUsd, 0.25);
-  assert.equal(await a.available('openai'), 0.75);
-  db.docs.get('apiCreditGrants/openai').expiresAt = new Date(Date.now() - 1).toISOString();
-  await assert.rejects(a.reserve('openai', 0.1, 1000), AiUnavailable);
-  assert.equal(db.docs.get('openaiSpend/test-grant').totalUsd, 0.25);
+  assert.ok(Math.abs(db.docs.get(month).totalUsd - (w.limit - w.untracked - 0.75)) < 1e-9);
+  assert.ok(Math.abs(await a.available('openai') - 0.75) < 1e-9);
+  await assert.rejects(a.reserve('openai', 0.8, 1000), AiUnavailable);
 });
 
 test('existing Anthropic SDK consumes gateway streams, including a tool round trip', async () => {

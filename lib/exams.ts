@@ -1660,8 +1660,9 @@ const realestate: ExamConfig = {
   },
 };
 
-// State variants of real estate. Built by tools/build_re_state_banks.py from
-// the reviewed CA and NJ weighted practice forms (2026-10-10 handoff): each
+// State variants of real estate. First built by tools/build_re_state_banks.py from
+// the reviewed CA and NJ weighted practice forms (2026-10-10 handoff), now rebuilt from
+// tools/realestate/build.py like every real estate state: each
 // item is the form's effective question for that state, national items with
 // state overlays applied plus state-law items. One full-length test is the
 // reviewed form itself; training sets regroup the same items by area.
@@ -1773,9 +1774,10 @@ const realestateNJ: ExamConfig = {
   },
 };
 
-// Texas, Florida and New York come from tools/build_state_variant.py:
-// national items checked against state law (some excluded, some reworded)
-// plus state-law items, one full-length test. TX 4001, FL 4051, NY 4101.
+// Texas, Florida and New York were first built by tools/build_state_variant.py and are
+// now rebuilt from tools/realestate/build.py: national items checked against state law
+// (some excluded, some reworded) plus state-law items, one full-length test. TX 4001,
+// FL 4051, NY 4101.
 const realestateTX: ExamConfig = {
   id: "realestate-tx",
   variantOf: "realestate",
@@ -18920,7 +18922,8 @@ const pncCA: ExamConfig = {
 
 // --- state variants batch 2 (generated) ---
 // Ten more real estate states and ten insurance states (L&H and P&C), built by
-// tools/build_state_variant.py like TX, FL and NY. ID blocks of 50: real estate
+// tools/build_state_variant.py like TX, FL and NY (real estate is now rebuilt from
+// tools/realestate/build.py). ID blocks of 50: real estate
 // 4450-4900, L&H 4950-5400, P&C 5450-5900. Sources in docs/*-state-sources/.
 const realestatePA: ExamConfig = {
   id: "realestate-pa",
@@ -19482,8 +19485,8 @@ const realestateLA: ExamConfig = {
   passPct: 70,
   // Pearson VUE Louisiana outlines (#091901, 04/2025): 80 national items (salesperson
   // outline effective Apr 2025) and 55 state items (state outline effective Sept 2021);
-  // scaled 70 on each part. Built by tools/build_state_variant.py, sources in
-  // docs/re-state-sources/la.md. ID block 5950 (after the P&C block ending at 5900).
+  // scaled 70 on each part. Built by tools/realestate/build.py from
+  // tools/realestate/states/la.json, sources in docs/re-state-sources/la.md. ID block 5950 (after the P&C block ending at 5900).
   blueprint: {
     rePropertyCharacteristics: 11,
     reOwnershipTitle: 20,
@@ -19537,8 +19540,8 @@ const realestateCO: ExamConfig = {
   questionsPerTest: 150,
   passPct: 75,
   // PSI Colorado candidate information bulletin (October 2023): 78 national and 72 state scored items. Built by
-  // tools/build_state_variant.py from docs/re-state-sources/co-national.json and
-  // co-state-items.json, sources in docs/re-state-sources/co.md. ID block 40200.
+  // tools/realestate/build.py from tools/realestate/states/co.json, sources in
+  // docs/re-state-sources/co.md. ID block 40200 (legacy range, see lib/stateIdBands.ts).
   blueprint: {
     rePropertyCharacteristics: 11,
     reOwnershipTitle: 9,
@@ -19592,8 +19595,8 @@ const realestateMD: ExamConfig = {
   questionsPerTest: 110,
   passPct: 70,
   // PSI Maryland candidate information bulletin (August 2024): 80 national and 30 state scored items. Built by
-  // tools/build_state_variant.py from docs/re-state-sources/md-national.json and
-  // md-state-items.json, sources in docs/re-state-sources/md.md. ID block 40150.
+  // tools/realestate/build.py from tools/realestate/states/md.json, sources in
+  // docs/re-state-sources/md.md. ID block 40150 (legacy range, see lib/stateIdBands.ts).
   blueprint: {
     rePropertyCharacteristics: 9,
     reOwnershipTitle: 8,
@@ -19647,8 +19650,8 @@ const realestateMA: ExamConfig = {
   questionsPerTest: 120,
   passPct: 70,
   // PSI Massachusetts candidate information bulletin (June 2025): 80 national and 40 state scored items. Built by
-  // tools/build_state_variant.py from docs/re-state-sources/ma-national.json and
-  // ma-state-items.json, sources in docs/re-state-sources/ma.md. ID block 40050.
+  // tools/realestate/build.py from tools/realestate/states/ma.json, sources in
+  // docs/re-state-sources/ma.md. ID block 40050 (legacy range, see lib/stateIdBands.ts).
   blueprint: {
     rePropertyCharacteristics: 11,
     reOwnershipTitle: 9,
@@ -19703,9 +19706,9 @@ const realestateMO: ExamConfig = {
   passPct: 75,
   // PSI Missouri candidate handbook (7/18/2024): 100 national items (70% to pass) and 40
   // state items (75% to pass), scored separately; the practice form uses the stricter 75.
-  // Built by tools/build_state_variant.py from docs/re-state-sources/mo-national.json and
-  // mo-state-items.json, sources in docs/re-state-sources/mo.md. ID block 40000, the first
-  // of the 40000 to 41750 range reserved for the remaining salesperson states.
+  // Built by tools/realestate/build.py from tools/realestate/states/mo.json, sources in
+  // docs/re-state-sources/mo.md. ID block 40000. The 40000-40249 range is legacy and closed:
+  // other exams use 40250 and up. New state versions take a block from lib/stateIdBands.ts.
   blueprint: {
     rePropertyCharacteristics: 11,
     reOwnershipTitle: 11,

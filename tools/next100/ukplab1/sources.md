@@ -78,6 +78,62 @@ The GMC publishes no weighting for PLAB 1 or the AKT. The eight categories group
   https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosures-for-the-protection-of-patients-and-others
   Public interest disclosure when failure may expose others to a risk of death or serious harm; do not seek consent once the decision to disclose is made, but tell the patient unless unsafe or impracticable; minimum necessary; an adult with capacity who refuses disclosure is usually respected; an adult lacking capacity at risk of abuse or neglect: tell an appropriate person promptly.
 
-## Could not be confirmed (blocked on 2026-12-12)
+## Second research run (2026-12-12, later session)
 
-Every page on nice.org.uk, cks.nice.org.uk and bnf.nice.org.uk returned a client error from the second half of the session onward (NG143 and NG133 recommendations, NG51 and NG128 PDFs, five CKS topics, six BNF pages), after NG136, NG196, NG28 and NG121 had opened. With the ten-search cap spent, no official source was read for respiratory medicine, gastroenterology and liver, renal and urology, neurology, mental health, haematology, infection and sexual health, obstetrics and gynaecology, child health, musculoskeletal, dermatology, ENT or ophthalmology. Those topics are not built from memory; see DEFERRED.md.
+nice.org.uk chapter pages still refused automated reading (NG245 recommendations chapter, client error), but the guideline PDF downloads under nice.org.uk/guidance/<id>/resources/ opened. Each URL below came from a search in this session.
+
+### Respiratory
+- NICE, BTS and SIGN NG245 / SIGN 245, "Asthma: diagnosis, monitoring and chronic asthma management", published 27 November 2024, joint guideline PDF as published by SIGN (word for word the joint guideline), fetched 2026-12-12:
+  https://sign.ac.uk/media/2278/ng245-asthma-guideline-final.pdf
+  Same document on NICE (publication date and recommendation 1.1.1 checked), fetched 2026-12-12:
+  https://www.nice.org.uk/guidance/ng245/resources/asthma-diagnosis-monitoring-and-chronic-asthma-management-bts-nice-sign-pdf-66143958279109
+  Diagnosis: adults FeNO 50 ppb or eosinophils above range; reversibility FEV1 12% and 200 mL; PEF variability 20% over 2 weeks twice daily; children 5 to 16 FeNO 35 ppb; under 5 no objective tests, 8 to 12 week ICS trial; preschool wheeze referral after an admission or two ED attendances in 12 months. Treatment: 12 and over as-needed low-dose ICS/formoterol (AIR), low-dose MART if highly symptomatic, then moderate-dose MART, then FeNO and eosinophils (raised: refer; not raised: LTRA or LAMA 8 to 12 weeks); 5 to 11 twice-daily paediatric low-dose ICS plus SABA; no SABA without ICS at any age; uncontrolled = oral steroids for an exacerbation, reliever 3 or more days a week, or waking 1 or more nights a week.
+- NICE NG115, "Chronic obstructive pulmonary disease in over 16s: diagnosis and management", PDF, last updated 26 July 2019, fetched 2026-12-12:
+  https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245
+  Over 35 with risk factor, post-bronchodilator FEV1/FVC below 0.7; pulmonary rehab MRC 3 and above; LABA+LAMA without asthmatic features, LABA+ICS with them; prednisolone 30 mg for 5 days; antibiotics when sputum changes colour and increases; LTOT PaO2 below 7.3 kPa or 7.3 to 8 with polycythaemia, oedema or pulmonary hypertension, two ABGs 3 weeks apart, 15 hours a day; NIV for persistent hypercapnic failure; referral under 40 or alpha-1 antitrypsin family history; theophylline dose cut with macrolides or fluoroquinolones. The 88 to 92% target saturation is not in this document and is not used.
+
+### Cancer recognition and referral (also used for GI, urology, gynaecology, skin, head and neck, haematology and child health red flags)
+- NICE NG12, "Suspected cancer: recognition and referral", PDF, last updated 15 April 2026, fetched 2026-12-12:
+  https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621
+  Lung (haemoptysis 40+, chest X-ray criteria), upper GI (dysphagia any age, weight loss 55+ with dyspepsia), colorectal (FIT criteria, FIT 10 micrograms Hb/g), pancreatic (jaundice 40+, CT 60+), breast (lump 30+, nipple 50+), prostate (PSA thresholds by age: 2.5, 3.5, 4.5, 6.5), bladder and kidney (visible haematuria 45+, non-visible 60+), testis, ovarian (age-specific CA125 thresholds in the April 2026 update; the age bands are left out of the fact sheet), endometrial (post-menopausal bleeding 55+), melanoma (weighted 7-point checklist 3 or more), BCC and SCC, head and neck (hoarseness 45+, oral ulcer over 3 weeks), brain (adult direct access MRI, child 48-hour referral), leukaemia, lymphoma, myeloma (60+ bone pain tests), sarcoma, retinoblastoma, neuroblastoma and Wilms tumour.
+
+### Neurology
+- NICE NG128, "Stroke and transient ischaemic attack in over 16s: diagnosis and initial management", PDF, last updated 13 April 2022 (minor change listed March 2025), fetched 2026-12-12:
+  https://www.nice.org.uk/guidance/ng128/resources/stroke-and-transient-ischaemic-attack-in-over-16s-diagnosis-andinitial-management-pdf-66141665603269
+  TIA: aspirin 300 mg immediately, seen within 24 hours, no ABCD2, no CT unless an alternative diagnosis. Stroke: immediate CT criteria, thrombolysis within 4.5 hours, thrombectomy within 6 hours and 6 to 24 hours with salvageable tissue, BP 185/110 before thrombolysis, aspirin 300 mg for 2 weeks, oxygen below 95%, glucose 4 to 11, swallow screen, carotid endarterectomy for 50 to 99% NASCET, ICH systolic 140 or lower with no more than a 60 mmHg fall in 1 hour (the old 130 to 140 target was removed in 2022), warfarin reversal with PCC and vitamin K.
+
+### Obstetrics
+- NICE NG133, "Hypertension in pregnancy: diagnosis and management", PDF, last updated 17 April 2023, fetched 2026-12-12:
+  https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancydiagnosis-and-management-pdf-66141717671365
+  Aspirin 75 to 150 mg from 12 weeks (one high or two moderate risk factors); definitions; proteinuria PCR 30 mg/mmol, ACR 8 mg/mmol; severe over 160/110; target 135/85; labetalol, nifedipine, methyldopa; stop ACE inhibitors and ARBs within 2 working days; magnesium sulfate 4 g then 1 g per hour for 24 hours; PlGF testing 20 weeks to 36 weeks plus 6 days; birth within 24 to 48 hours from 37 weeks; enalapril postnatally; methyldopa stopped within 2 days of birth.
+
+### Mental health
+- NICE NG225, "Self-harm: assessment, management and preventing recurrence", published 7 September 2022. The NICE PDF download returned only the public information version, so the guideline was read from a word-for-word copy of the NICE guideline PDF (owner NICE, NG225, published 7 September 2022, copy carrying the 2024 NICE notice) filed by the Lampard Inquiry, fetched 2026-12-12:
+  https://lampardinquiry.org.uk/wp-content/uploads/2025/04/20240816-NG225-NICE-guideline-LIVE.pdf
+  No risk tools or scales to predict suicide or repetition or to decide treatment or discharge (1.6.1 to 1.6.2); no low, medium or high stratification (1.6.3 to 1.6.4); psychosocial assessment by a mental health professional (1.5.1); no drug treatment specifically to reduce self-harm (1.11.10); aftercare within 48 hours if safety concerns remain (1.10.2); overdose toxicity and limited quantities (1.13.1 to 1.13.2).
+  NICE's own PDF (public version only, publication date checked), fetched 2026-12-12:
+  https://www.nice.org.uk/guidance/ng225/resources/selfharm-assessment-management-and-preventing-recurrence-pdf-14510503229893
+- NICE NG222, "Depression in adults: treatment and management", PDF, published 29 June 2022 (2025 NICE notice), fetched 2026-12-12:
+  https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909
+  First antidepressant review within 2 weeks, 1 week for ages 18 to 25 or suicide concern (1.4.11, 1.4.22); SSRIs first choice for most (table 2); at least 6 months after remission (1.4.11); taper in proportional steps, paroxetine and venlafaxine (1.4.16 to 1.4.18); less severe depression: no routine first-line antidepressant, guided self-help first (1.5.2 to 1.5.3); more severe: CBT plus antidepressant listed first (table 2); no St John's wort (1.4.38); suicide risk: no TCAs except lofepramine, limit quantities (1.2.12, 1.4.23); lithium levels 12 hours post-dose, 1 week after start and changes, not above 1.0 mmol/L (1.4.27 to 1.4.28). Gastroprotection and ECT indications were not in the part read and are not used.
+
+### Child health
+- NICE NG143, "Fever in under 5s: assessment and initial management", PDF, last updated 26 November 2021, fetched 2026-12-12:
+  https://nice.org.uk/guidance/ng143/resources/fever-in-under-5s-assessment-and-initial-management-pdf-66141778137541
+  Thermometers by age; red: under 3 months 38 C or more, respiratory rate over 60, grunting, bulging fontanelle; amber: 3 to 6 months 39 C or more, capillary refill 3 seconds or more, SpO2 95% or less, fever 5 days or more; Kawasaki features; under 1 month LP plus cefotaxime or ceftriaxone with amoxicillin or ampicillin; 1 to 3 months LP and antibiotics if unwell or WBC below 5 or above 15; antipyretics for distress only, not together, do not prevent febrile convulsions, no tepid sponging; non-blanching rash: benzylpenicillin or third-generation cephalosporin at the earliest opportunity. Heart and respiratory rate cut-offs by age (APLS) are left out: they are another body's table.
+
+## Coverage and what was left out (end of the second run)
+
+Searches in this session: 8 of 8 used. The fact sheet now has an official source for acute care and resuscitation, cardiovascular, respiratory, neurology (stroke and TIA), mental health (self-harm, depression), obstetrics (hypertension in pregnancy, labour), child health (fever under 5, childhood cancer), cancer recognition across body systems (NG12, which also covers gastrointestinal, urological, gynaecological, skin, head and neck and haematological red flags), type 2 diabetes and professional knowledge (GMC confidentiality and consent).
+
+Left out, with no official source read in either run: ophthalmology (other than retinoblastoma), ENT (other than head and neck cancer), musculoskeletal, sexual health and infection in adults, dermatology other than skin cancer, renal medicine (AKI, CKD), clinical haematology other than cancer, palliative care, perioperative medicine, medicine of the older adult, sepsis in adults and clinical imaging. None is built from memory. The spec's landing says these areas are still to come and that the topic split is Tigertest's own.
+
+Left out on purpose: fees, booking and results (change often); the GMC's per-sitting pass mark (not a fixed figure; passPct 65 is Tigertest's readiness line, labelled as such); ICS microgram doses (in a separate NICE table not read); NG12's age-banded CA125 thresholds (new in April 2026 and specialist detail); thrombectomy selection scores; ITP platelet thresholds (specialist); and every GMC sample question.
+
+### Theme and search (2026-12-12 rules)
+- Theme: hue 261, saturation 70%, lightness 48% checked against every --brand in app/globals.css with the scaffolder's clash rule (within 8 degrees needs 15 or more saturation or 8 or more lightness apart) and white-text contrast of at least 4.6: free.
+- Aliases: generic phrases run through lib/testSearch.ts searchAllTests with region UK before wiring. "plab" and "plab 1" now return unrelated exams (Salesforce Platform Developer, NCLEX), "gmc exam" returns nothing, "uk doctor exam" and "img doctor uk" return driving and Life in the UK tests. The alias string avoids "doctor", "doctors" and "applied knowledge test", which the Gulf doctor exam and the ACCA Applied Knowledge exams already use.
+
+## Could not be confirmed (blocked on 2026-12-12, first session; superseded in part by the second run above)
+
+Every page on nice.org.uk, cks.nice.org.uk and bnf.nice.org.uk returned a client error from the second half of the session onward (NG143 and NG133 recommendations, NG51 and NG128 PDFs, five CKS topics, six BNF pages), after NG136, NG196, NG28 and NG121 had opened. With the ten-search cap spent, no official source was read for respiratory medicine, gastroenterology and liver, renal and urology, neurology, mental health, haematology, infection and sexual health, obstetrics and gynaecology, child health, musculoskeletal, dermatology, ENT or ophthalmology. Those topics are not built from memory; see the coverage section above for what the second run added.

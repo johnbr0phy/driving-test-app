@@ -1,0 +1,160 @@
+{
+ "_": "Topic plan for the PLAB 1 bank (2026-12-12). The GMC publishes no weighting for PLAB 1 or the MLA AKT, so this plan is Tigertest's own spread over the MLA content map areas that the fact sheet has official UK sources for. Groups follow the four training sets. tools/fastbuild/check_facts.py --used enforces min and max questions per topic, and caseShareMin, because PLAB 1 questions are short clinical scenarios.",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "adult cardiac arrest and peri-arrest",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "anaphylaxis",
+   "group": 1,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "resuscitation in special circumstances",
+   "group": 1,
+   "target": 10,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "hypertension",
+   "group": 1,
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "atrial fibrillation",
+   "group": 1,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "asthma",
+   "group": 2,
+   "target": 12,
+   "min": 10,
+   "max": 15
+  },
+  {
+   "name": "COPD",
+   "group": 2,
+   "target": 12,
+   "min": 10,
+   "max": 15
+  },
+  {
+   "name": "stroke, TIA and brain red flags",
+   "group": 2,
+   "target": 11,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "self-harm and suicide risk",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "depression and antidepressants",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "pregnancy, pre-eclampsia and labour",
+   "group": 3,
+   "target": 14,
+   "min": 11,
+   "max": 17
+  },
+  {
+   "name": "feverish child",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "childhood cancer red flags",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "confidentiality and disclosure",
+   "group": 3,
+   "target": 14,
+   "min": 11,
+   "max": 17
+  },
+  {
+   "name": "consent and capacity",
+   "group": 3,
+   "target": 10,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "type 2 diabetes",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "gastrointestinal cancer red flags",
+   "group": 4,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "urological red flags",
+   "group": 4,
+   "target": 8,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "lung and breast cancer red flags",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "skin and head and neck cancer red flags",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "haematological cancer and sarcoma red flags",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "gynaecological cancer red flags",
+   "group": 4,
+   "target": 4,
+   "min": 3,
+   "max": 6
+  }
+ ]
+}

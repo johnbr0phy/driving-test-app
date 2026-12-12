@@ -1,0 +1,271 @@
+{
+  "id": "ukplab1",
+  "stateCode": "UKPLAB1",
+  "idBase": "auto",
+  "slug": "/plab-1",
+  "landingPath": "/plab-1-practice-test",
+  "bankFile": "data/plab-1-questions.json",
+  "sourcesDir": "tools/next100/ukplab1",
+  "name": "PLAB 1 Practice Test",
+  "shortName": "PLAB 1",
+  "examLabel": "PLAB 1 exam",
+  "fullName": "GMC Professional and Linguistic Assessments Board test, Part 1 (PLAB 1)",
+  "questionIdPrefix": "UKPLAB-",
+  "icon": "stethoscope",
+  "passPct": 65,
+  "blueprintComment": "GMC PLAB 1 guide (what is the PLAB 1 exam, checked 2026-12-12): 180 single best answer questions with five options in three hours, set at the level of a doctor in Foundation Year 2 and meeting the MLA Applied Knowledge Test requirements; content from the MLA content map (October 2025 revision, for exams from September 2026). The GMC publishes no weighting by area and sets the pass mark for each sitting by standard setting, so passPct 65 is Tigertest's own readiness line, not the GMC's. The eight categories group the MLA content map's areas of clinical practice and professional knowledge into blocks of similar size; the per-test counts (7, 6, 6, 6, 6, 7, 6, 6) are Tigertest's own even spread, with one extra question each for acute care and for women's and children's health.",
+  "categories": [
+    {
+      "key": "plabAcute",
+      "label": "Acute Care & Resuscitation",
+      "perTest": 7,
+      "segment": "ACU"
+    },
+    {
+      "key": "plabCardio",
+      "label": "Cardiovascular Medicine",
+      "perTest": 6,
+      "segment": "CVS"
+    },
+    {
+      "key": "plabResp",
+      "label": "Respiratory Medicine",
+      "perTest": 6,
+      "segment": "RES"
+    },
+    {
+      "key": "plabNeuroMental",
+      "label": "Neurology & Mental Health",
+      "perTest": 6,
+      "segment": "NMH"
+    },
+    {
+      "key": "plabWomenChild",
+      "label": "Obstetrics & Child Health",
+      "perTest": 7,
+      "segment": "WCH"
+    },
+    {
+      "key": "plabProfessional",
+      "label": "Ethics, Consent & Confidentiality",
+      "perTest": 6,
+      "segment": "PRO"
+    },
+    {
+      "key": "plabMedicine",
+      "label": "Diabetes, Gastro & Urology",
+      "perTest": 6,
+      "segment": "MED"
+    },
+    {
+      "key": "plabCancer",
+      "label": "Cancer & Haematology Red Flags",
+      "perTest": 6,
+      "segment": "ONC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Acute Care & Cardiovascular",
+      "categories": [
+        "plabAcute",
+        "plabCardio"
+      ]
+    },
+    {
+      "name": "Respiratory, Neurology & Mental Health",
+      "categories": [
+        "plabResp",
+        "plabNeuroMental"
+      ]
+    },
+    {
+      "name": "Obstetrics, Children & Ethics",
+      "categories": [
+        "plabWomenChild",
+        "plabProfessional"
+      ]
+    },
+    {
+      "name": "Medicine & Cancer Referral",
+      "categories": [
+        "plabMedicine",
+        "plabCancer"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PLAB 1 progress and track every question you miss",
+    "trainingSub": "Four sets that cover the MLA content map at Foundation Year 2 level, from resuscitation and acute care to cancer referral and GMC ethics. Every question is a short clinical case. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 single best answer questions, 65% readiness line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Acute Care & Cardiovascular.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your PLAB 1 sitting."
+    ],
+    "sourceLine": "Based on the GMC's PLAB 1 guide and the MLA content map, with answers from NICE guidelines, the Resuscitation Council UK and GMC guidance. Original questions, not GMC questions."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 261,
+    "saturation": 70,
+    "lightness": 48,
+    "comment": "PLAB 1 theme (UK): clinical violet"
+  },
+  "mascot": "pance",
+  "catalog": {
+    "blurb": "PLAB 1 practice for international medical graduates joining the UK register: single best answer cases at Foundation Year 2 level on resuscitation, anaphylaxis, hypertension, atrial fibrillation, asthma, COPD, stroke, pre-eclampsia, suspected cancer referral and GMC guidance on consent and confidentiality, with UK answers from NICE and the Resuscitation Council UK.",
+    "org": "General Medical Council (GMC) · PLAB 1 and the MLA content map",
+    "group": "International doctor, nurse and pharmacist licensing exams",
+    "aliases": "plab plab 1 plab1 plab part 1 plab test plab exam gmc plab professional and linguistic assessments board international medical graduates img uk gmc registration mla akt medical licensing assessment uk",
+    "searchCases": [
+      [
+        "plab",
+        "UK"
+      ],
+      [
+        "plab 1",
+        "UK"
+      ],
+      [
+        "gmc plab",
+        "UK"
+      ]
+    ],
+    "related": [
+      "uknmc",
+      "gulfmd"
+    ]
+  },
+  "shareCard": {
+    "description": "PLAB 1 practice: single best answer clinical cases at Foundation Year 2 level, answered from NICE, the Resuscitation Council UK and GMC guidance."
+  },
+  "facts": {
+    "answer": "PLAB 1 is the first part of the GMC's Professional and Linguistic Assessments Board test for international medical graduates who want to join the UK medical register. It is a written exam of 180 single best answer questions in three hours. Each question is a short clinical scenario with five options, set at the level of a doctor in the second year of the UK Foundation Programme, and PLAB 1 meets the requirements of the MLA Applied Knowledge Test.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "180 single best answer, 5 options each"
+      },
+      {
+        "label": "Time",
+        "value": "3 hours"
+      },
+      {
+        "label": "Level",
+        "value": "Foundation Year 2 (F2) doctor"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Set by the GMC for each sitting"
+      }
+    ],
+    "basedOn": "the GMC's PLAB 1 guide, the GMC page on PLAB and the MLA, and the MLA content map (October 2025 revision), checked December 2026",
+    "source": {
+      "name": "GMC: What is the PLAB 1 exam and how does it work?",
+      "url": "https://www.gmc-uk.org/registration-and-licensing/join-our-registers/plab/plab-1-guide/what-is-the-plab-1-exam"
+    }
+  },
+  "landing": {
+    "title": "Free PLAB 1 Practice Test 2026 - GMC Single Best Answer Questions",
+    "metaDescription": "PLAB 1 practice: 200 original single best answer cases at F2 level on acute care, cardiology, respiratory, stroke, obstetrics, cancer referral and GMC ethics. Start free.",
+    "description": "Practice for PLAB 1, the GMC's written test for international medical graduates: 200 original single best answer clinical cases at Foundation Year 2 level, covering resuscitation and anaphylaxis, hypertension and atrial fibrillation, asthma and COPD, stroke and TIA, pre-eclampsia and feverish children, suspected cancer referral, type 2 diabetes and the GMC's guidance on consent, capacity and confidentiality. Four 50-question tests and an explanation on every question, with answers from NICE guidelines, the Resuscitation Council UK and the GMC.",
+    "keywords": "PLAB 1 practice test, PLAB 1 questions, PLAB 1 mock exam, GMC PLAB test, PLAB 2026, MLA AKT practice, international medical graduate UK exam, single best answer questions, IMG GMC registration",
+    "currency": "GBP",
+    "subtitle": "200 single best answer cases at UK Foundation Year 2 level. Free to start, no account needed.",
+    "featureList": [
+      "200 original PLAB 1 single best answer questions",
+      "4 practice tests of 50 questions with a 65% readiness line",
+      "Cases across the main areas of the MLA content map, in 8 topics",
+      "4 training sets by topic",
+      "Instant feedback with explanations from NICE, Resuscitation Council UK and GMC guidance"
+    ],
+    "howTrain": "Four training sets by topic, from Acute Care & Cardiovascular to Medicine & Cancer Referral. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests of short clinical cases with five options each, like the real paper, and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the MLA Content Map",
+    "blueprintIntro": "The GMC sets PLAB 1 from the MLA content map, which lists 24 areas of clinical practice plus professional knowledge, but it publishes no weighting by area. The practice tests here spread 50 questions across eight groups of those areas, with a little more on acute care and on women's and children's health. The split is Tigertest's own, not the GMC's. This first version does not yet cover every area: ophthalmology, ENT, musculoskeletal, sexual health and skin conditions other than cancer are still to come.",
+    "contentAreas": [
+      {
+        "name": "Acute and emergency care, resuscitation",
+        "weight": "No GMC weighting (7 of 50 here)"
+      },
+      {
+        "name": "Cardiovascular",
+        "weight": "No GMC weighting (6 of 50 here)"
+      },
+      {
+        "name": "Respiratory",
+        "weight": "No GMC weighting (6 of 50 here)"
+      },
+      {
+        "name": "Neurosciences and mental health",
+        "weight": "No GMC weighting (6 of 50 here)"
+      },
+      {
+        "name": "Obstetrics and gynaecology, child health",
+        "weight": "No GMC weighting (7 of 50 here)"
+      },
+      {
+        "name": "Professional knowledge: ethics, consent and confidentiality",
+        "weight": "No GMC weighting (6 of 50 here)"
+      },
+      {
+        "name": "Diabetes, gastrointestinal and urology red flags",
+        "weight": "No GMC weighting (6 of 50 here)"
+      },
+      {
+        "name": "Cancer, including haematological cancers",
+        "weight": "No GMC weighting (6 of 50 here)"
+      }
+    ],
+    "studyHeading": "How to Pass PLAB 1",
+    "studyTips": [
+      {
+        "title": "Answer the UK way",
+        "body": "PLAB 1 follows current UK best practice and published evidence, not local arrangements or the guidelines of the country you trained in. Learn the NICE first-line choices, the Resuscitation Council UK algorithms and the GMC's guidance, because a treatment that is right elsewhere can be the wrong option here."
+      },
+      {
+        "title": "Think like an F2 doctor",
+        "body": "The questions are set at the level of a doctor in the second Foundation year. Most ask for the next best step: what to give first, what to check, and when and how urgently to refer. Learn the thresholds, such as ages and blood pressures for referral, and the order of steps in an emergency."
+      },
+      {
+        "title": "Know the GMC guidance",
+        "body": "Consent, capacity, confidentiality and fitness to drive come up as cases. Learn who you tell, when you tell the patient, and when you may disclose without consent, straight from the GMC's own guidance."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for comfortably above the 65% readiness line on all four practice tests before you book, then drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "PLAB 1 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the PLAB 1 exam?",
+        "a": "PLAB 1 is the written part of the GMC's Professional and Linguistic Assessments Board test, for international medical graduates who want to practise in the UK. It has 180 multiple-choice questions in three hours. Each question gives a short scenario and five options, and you choose the single best answer. PLAB 1 is the first of PLAB's two parts."
+      },
+      {
+        "q": "What is the pass mark for PLAB 1?",
+        "a": "The GMC sets the pass mark for each sitting by a recognised standard-setting method, so it can change from one exam to the next, and it does not publish one fixed figure. The 65% line on the practice tests here is Tigertest's own readiness line, not the GMC's pass mark."
+      },
+      {
+        "q": "What does PLAB 1 cover?",
+        "a": "The GMC sets PLAB 1 from the MLA content map, at the level of a doctor in the second year of the UK Foundation Programme. That means common, important and acute conditions seen in hospital, plus the management of long-term conditions in primary care. It tests how you apply knowledge to patient care, not recall, and expects current UK best practice with equipment routinely available in UK hospitals."
+      },
+      {
+        "q": "Is PLAB 1 the same as the MLA?",
+        "a": "PLAB 1 meets the GMC's requirements for the MLA Applied Knowledge Test, and both parts of PLAB meet the corresponding MLA requirements. The GMC's October 2025 revision of the content map applies to MLA exams and assessments taken from September 2026."
+      },
+      {
+        "q": "Are these the real PLAB 1 questions?",
+        "a": "No. Every question here is written by Tigertest from NICE guidelines, the Resuscitation Council UK guidelines and GMC guidance, and none is taken or reworded from GMC sample questions or any question bank. Tigertest is not affiliated with the General Medical Council. Check booking, fees and eligibility on the GMC website."
+      }
+    ],
+    "ctaHeading": "Ready for PLAB 1?",
+    "ctaText": "Start for free. No account required. 200 clinical cases across eight topics.",
+    "teachClass": "a PLAB 1 preparation course",
+    "teachWhat": "topics"
+  }
+}

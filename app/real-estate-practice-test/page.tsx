@@ -108,7 +108,7 @@ const statePractice = stateVariants("realestate").map((exam) => {
     body: `${exam.questionsPerTest} practice questions covering national topics and ${name} law.`,
   };
 });
-const stateCoverage = `Choose from ${statePractice.length} state versions. Each includes three shorter practice tests and a full-length exam covering national topics and state law. Your progress is saved separately for each state. Choose Other state for 200 questions on national topics only.`;
+const stateCoverage = `Choose from ${statePractice.length} state versions. Each includes three shorter practice tests and a full-length exam covering national topics and state law. Your progress is saved separately for each state. Choose Other states for 200 questions on national topics only.`;
 
 const title = "Free Real Estate Practice Test 2026 - National Exam";
 const metaDescription =

@@ -75,7 +75,9 @@ test('state exams preserve the full form URL and keep both it and the first prac
 test('a state version without a full-length form is a plain exam: tests in order, Test 1 free, half locked', () => {
   const { getExamRoutes } = require('../lib/examRoutes.ts');
   const plain = EXAM_VARIANTS.filter((e) => !e.statePracticeCount);
-  assert.deepEqual(plain.map((e) => e.id).sort(), ['notary-ca', 'notary-ny']);
+  // Every notary state version (CA and NY state only, the rest mixed) and no other family.
+  assert.deepEqual(plain.map((e) => e.id).sort(), EXAM_VARIANTS.filter((e) => e.variantOf === 'notary').map((e) => e.id).sort());
+  assert.ok(plain.length >= 2);
   for (const exam of plain) {
     const routes = getExamRoutes(exam.id);
     assert.deepEqual(routes.dashboardTestIds, routes.testIds, exam.id);

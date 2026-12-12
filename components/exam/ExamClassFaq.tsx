@@ -13,6 +13,7 @@ export const TEACHES: Record<string, string> = {
   usmle1: "a medical school or Step 1 review course",
   cam1: "a motorcycle safety course",
   ukcpc2: "a lorry or bus driver training program",
+  caific: "a mutual fund licensing course",
   az305: "an Azure architecture training program",
   aucapstone: "an electrical apprenticeship program",
   cswip: "a CSWIP welding inspection course",

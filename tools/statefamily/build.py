@@ -32,6 +32,9 @@ FAMILIES = {
     "insurance": {"folder": "insurance", "stem": "life-health", "label": "life and health"},
     "pnc": {"folder": "pnc", "stem": "property-casualty", "label": "property and casualty"},
     "cna": {"folder": "cna", "stem": "cna", "label": "nurse aide"},
+    # Notary CA and NY are state-only banks built by tools/fastbuild/build_bank.py
+    # (tools/next100/canotary, nynotary); every other notary state is built here.
+    "notary": {"folder": "notary", "stem": "notary", "label": "notary"},
 }
 
 

@@ -1,0 +1,13 @@
+# Oregon state version: review record (2026-12-12)
+
+All reviews are model reviews; no human expert review is claimed.
+
+- Built from the PSI Oregon Real Estate Agency candidate information bulletin (updated 1/1/2026), ORS chapters 696, 92, 87, 86, 93, 540, 311 and 90 (2025 Edition) and the Real Estate Agency's rule order REA 4-2025 (HB 3137 rules, effective 1/1/2026), read on 2026-12-12. 80 national items plus 50 Oregon items at the state outline counts (15/12/6/5/5/3/4).
+- National picks are the Maryland set, checked against Oregon law; agency, disputed earnest money, joint tenancy, community property and lien-theory items left out (see or.md). Four national explanations given Oregon citations; no national question, option or key changed.
+- Writer's key check: every Oregon item reread against its section, asking whether a well-prepared candidate could defend a different option. Fixes made: a held seller-payable earnest money check (key echo), closing authority (key echo), the 87.007 new-home stem (wording), the joint tenancy wording item (weak distractor), the disputed-funds stem (length), and longer distractors on the trust deed and earnest money receipt items (key length).
+- Checks on data/real-estate-or-questions.json: validate_bank PASS; option reuse 0% shared sets, echo gain -2.5 per 50 (OK); answer patterns none; stem median 16 words, 0% article-led options; length rank best 29% (OK); plain language grade 7.9, filler 0.37 per 100 words (warning only, not stilted).
+- Pending: blind key review and options-only review by a separate reviewer.
+- Not tested: ORS 696.800 to 696.870 agency statutes and the initial agency disclosure pamphlet, ORS 659A.421 protected classes, ORS 105.462 to 105.490 seller disclosure statement, ORS 86.764 to 86.797 sale notice, cure and deficiency, ORS 540.610, ORS 90.323 rent limits and OAR 863-025 (official pages not read past 120,000 characters, or not read); condominiums, timeshares, manufactured homes, land use goals, farm and forest land, environmental rules, short sales and survey; fees and penalty amounts.
+- Blind key review (2026-12-12, separate reviewer without the key, checked against the official text): 50 of 50 Oregon items matched the key; 1 medium-confidence pick (ORDOC-005). ORSTA-006 stem now states a price so the ORS 87.007 threshold applies; ORFND-003 wording fixed.
+- Options-only review (2026-12-12): 97 of 130 (75%, ceiling 82%). 1 surface-cue hit on ORSTA-014 (left as is: under ORS 93.275 the key is the one off-site fact, which the item tests) and 1 on national RE-CON-034. PASS.
+- State answer letters reshuffled after review so keys no longer run A, B, C, D in file order.

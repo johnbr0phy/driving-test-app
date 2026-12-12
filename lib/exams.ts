@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -104,6 +104,9 @@ export interface ExamConfig {
   testCount: number;
   /** Short mixed forms sharing the reviewed state bank with its original full-length test. */
   statePracticeCount?: number;
+  /** A state-only version that mixes in general questions (notary outside CA and NY): how
+   *  many of its bank's questions are on the state's own law. Unset: every question is. */
+  stateQuestionCount?: number;
   /** Premium as a block of content instead of the last half of the
    *  dashboard (lib/examLocks.ts): practice tests from `test` on, training
    *  sets from `set` on and, in every split set, parts from `part` on. Used where an exam's bank was
@@ -18996,7 +18999,7 @@ const imacma1: ExamConfig = {
 const ukcpc2: ExamConfig = {
   id: "ukcpc2",
   stateCode: "UKCPC2",
-  idBase: 68400,
+  idBase: 69300,
   slug: "/driver-cpc-case-studies",
   landingPath: "/driver-cpc-part-2-case-studies-practice-test",
   name: "Driver CPC Part 2 Case Studies Practice Test",
@@ -19023,10 +19026,10 @@ const ukcpc2: ExamConfig = {
     ukcpc2Fitness: 4,
   },
   trainingSets: [
-    { setNumber: 1, id: 68401, name: "Drivers' Hours & Rest", categories: ["ukcpc2Hours"], size: 60, weightLabel: "15 of 50 test questions" },
-    { setNumber: 2, id: 68402, name: "Tachographs & Working Time", categories: ["ukcpc2Tacho"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 3, id: 68403, name: "Road Rules, Passengers & Incidents", categories: ["ukcpc2Road"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 4, id: 68404, name: "Loads, Security & Fitness", categories: ["ukcpc2Loads", "ukcpc2Fitness"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 1, id: 69301, name: "Drivers' Hours & Rest", categories: ["ukcpc2Hours"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 69302, name: "Tachographs & Working Time", categories: ["ukcpc2Tacho"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 69303, name: "Road Rules, Passengers & Incidents", categories: ["ukcpc2Road"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 69304, name: "Loads, Security & Fitness", categories: ["ukcpc2Loads", "ukcpc2Fitness"], size: 44, weightLabel: "11 of 50 test questions" },
   ],
   categoryLabels: {
     ukcpc2Hours: "Drivers' Hours & Rest",
@@ -19051,13 +19054,13 @@ const ukcpc2: ExamConfig = {
     analyticsKey: "ukcpc2",
   },
 };
-// IDs: tests 68401-68404, sets 68401-68404 (fast build 2026-12-12).
+// IDs: tests 69301-69304, sets 69301-69304 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const cam1: ExamConfig = {
   id: "cam1",
   stateCode: "CAM1",
-  idBase: 68500,
+  idBase: 69400,
   slug: "/ontario-m1",
   landingPath: "/ontario-m1-practice-test",
   name: "Ontario M1 Motorcycle Practice Test",
@@ -19085,10 +19088,10 @@ const cam1: ExamConfig = {
     cam1Signs: 5,
   },
   trainingSets: [
-    { setNumber: 1, id: 68501, name: "Licensing, Gear & Controls", categories: ["cam1Licensing", "cam1Gear"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 2, id: 68502, name: "Riding Technique & Road Rules", categories: ["cam1Technique", "cam1Rules"], size: 44, weightLabel: "11 of 50 test questions" },
-    { setNumber: 3, id: 68503, name: "Lane Position, Passengers & Groups", categories: ["cam1Position", "cam1Passengers"], size: 56, weightLabel: "14 of 50 test questions" },
-    { setNumber: 4, id: 68504, name: "Road Hazards & Signs", categories: ["cam1Hazards", "cam1Signs"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 1, id: 69401, name: "Licensing, Gear & Controls", categories: ["cam1Licensing", "cam1Gear"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 69402, name: "Riding Technique & Road Rules", categories: ["cam1Technique", "cam1Rules"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 69403, name: "Lane Position, Passengers & Groups", categories: ["cam1Position", "cam1Passengers"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 4, id: 69404, name: "Road Hazards & Signs", categories: ["cam1Hazards", "cam1Signs"], size: 52, weightLabel: "13 of 50 test questions" },
   ],
   categoryLabels: {
     cam1Licensing: "Graduated Licensing & M1 Conditions",
@@ -19116,13 +19119,13 @@ const cam1: ExamConfig = {
     analyticsKey: "cam1",
   },
 };
-// IDs: tests 68501-68504, sets 68501-68504 (fast build 2026-12-12).
+// IDs: tests 69401-69404, sets 69401-69404 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const hkiiqe2: ExamConfig = {
   id: "hkiiqe2",
   stateCode: "HKIIQE2",
-  idBase: 68600,
+  idBase: 69500,
   slug: "/iiqe-paper-2",
   landingPath: "/iiqe-paper-2-practice-test",
   name: "IIQE Paper 2 Practice Test",
@@ -19152,11 +19155,11 @@ const hkiiqe2: ExamConfig = {
     hkiiqe2Service: 5,
   },
   trainingSets: [
-    { setNumber: 1, id: 68601, name: "Motor & Health Insurance", categories: ["hkiiqe2Motor", "hkiiqe2Health"], size: 44, weightLabel: "11 of 50 test questions" },
-    { setNumber: 2, id: 68602, name: "Property, Liability & Marine", categories: ["hkiiqe2Property", "hkiiqe2Liability"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 3, id: 68603, name: "Proposals & Underwriting", categories: ["hkiiqe2Underwriting"], size: 36, weightLabel: "9 of 50 test questions" },
-    { setNumber: 4, id: 68604, name: "Policy Wording & Claims", categories: ["hkiiqe2Policy", "hkiiqe2Claims"], size: 52, weightLabel: "13 of 50 test questions" },
-    { setNumber: 5, id: 68605, name: "Disputes & Customer Service", categories: ["hkiiqe2Service"], size: 20, weightLabel: "5 of 50 test questions" },
+    { setNumber: 1, id: 69501, name: "Motor & Health Insurance", categories: ["hkiiqe2Motor", "hkiiqe2Health"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 69502, name: "Property, Liability & Marine", categories: ["hkiiqe2Property", "hkiiqe2Liability"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 69503, name: "Proposals & Underwriting", categories: ["hkiiqe2Underwriting"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 69504, name: "Policy Wording & Claims", categories: ["hkiiqe2Policy", "hkiiqe2Claims"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 5, id: 69505, name: "Disputes & Customer Service", categories: ["hkiiqe2Service"], size: 20, weightLabel: "5 of 50 test questions" },
   ],
   categoryLabels: {
     hkiiqe2Motor: "Motor Insurance",
@@ -19184,13 +19187,13 @@ const hkiiqe2: ExamConfig = {
     analyticsKey: "hkiiqe2",
   },
 };
-// IDs: tests 68601-68604, sets 68601-68605 (fast build 2026-12-12).
+// IDs: tests 69501-69504, sets 69501-69505 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const usmle1: ExamConfig = {
   id: "usmle1",
   stateCode: "USMLE1",
-  idBase: 68700,
+  idBase: 69600,
   slug: "/usmle-step-1",
   landingPath: "/usmle-step-1-practice-test",
   name: "USMLE Step 1 Practice Test",
@@ -19224,11 +19227,11 @@ const usmle1: ExamConfig = {
     usmle1Social: 4,
   },
   trainingSets: [
-    { setNumber: 1, id: 68701, name: "Development, Blood & Nervous System", categories: ["usmle1Development", "usmle1BloodImmune", "usmle1NervousBehavior"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 2, id: 68702, name: "Musculoskeletal, Skin & Heart", categories: ["usmle1Musculoskeletal", "usmle1Cardio"], size: 36, weightLabel: "9 of 50 test questions" },
-    { setNumber: 3, id: 68703, name: "Lungs, Kidneys & Gut", categories: ["usmle1RespRenal", "usmle1Gastro"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 4, id: 68704, name: "Endocrine, Reproduction & Multisystem", categories: ["usmle1ReproEndo", "usmle1Multisystem"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 5, id: 68705, name: "Biostatistics & Ethics", categories: ["usmle1Biostat", "usmle1Social"], size: 28, weightLabel: "7 of 50 test questions" },
+    { setNumber: 1, id: 69601, name: "Development, Blood & Nervous System", categories: ["usmle1Development", "usmle1BloodImmune", "usmle1NervousBehavior"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 69602, name: "Musculoskeletal, Skin & Heart", categories: ["usmle1Musculoskeletal", "usmle1Cardio"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 69603, name: "Lungs, Kidneys & Gut", categories: ["usmle1RespRenal", "usmle1Gastro"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 69604, name: "Endocrine, Reproduction & Multisystem", categories: ["usmle1ReproEndo", "usmle1Multisystem"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 5, id: 69605, name: "Biostatistics & Ethics", categories: ["usmle1Biostat", "usmle1Social"], size: 28, weightLabel: "7 of 50 test questions" },
   ],
   categoryLabels: {
     usmle1Development: "Human Development",
@@ -19259,13 +19262,13 @@ const usmle1: ExamConfig = {
     analyticsKey: "usmle1",
   },
 };
-// IDs: tests 68701-68704, sets 68701-68705 (fast build 2026-12-12).
+// IDs: tests 69601-69604, sets 69601-69605 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const amccat: ExamConfig = {
   id: "amccat",
   stateCode: "AMCCAT",
-  idBase: 68800,
+  idBase: 69700,
   slug: "/amc-mcq",
   landingPath: "/amc-mcq-practice-test",
   name: "AMC MCQ Practice Test",
@@ -19295,10 +19298,10 @@ const amccat: ExamConfig = {
     amccatPopulation: 6,
   },
   trainingSets: [
-    { setNumber: 1, id: 68801, name: "Adult Medicine", categories: ["amccatMedicine"], size: 60, weightLabel: "15 of 50 test questions" },
-    { setNumber: 2, id: 68802, name: "Women's & Child Health", categories: ["amccatWomens", "amccatChild"], size: 52, weightLabel: "13 of 50 test questions" },
-    { setNumber: 3, id: 68803, name: "Mental Health, Population Health & Ethics", categories: ["amccatMental", "amccatPopulation"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 4, id: 68804, name: "Adult Surgery", categories: ["amccatSurgery"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 1, id: 69701, name: "Adult Medicine", categories: ["amccatMedicine"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 69702, name: "Women's & Child Health", categories: ["amccatWomens", "amccatChild"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 69703, name: "Mental Health, Population Health & Ethics", categories: ["amccatMental", "amccatPopulation"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 69704, name: "Adult Surgery", categories: ["amccatSurgery"], size: 40, weightLabel: "10 of 50 test questions" },
   ],
   categoryLabels: {
     amccatMedicine: "Adult Health: Medicine",
@@ -19324,7 +19327,150 @@ const amccat: ExamConfig = {
     analyticsKey: "amccat",
   },
 };
-// IDs: tests 68801-68804, sets 68801-68804 (fast build 2026-12-12).
+// IDs: tests 69701-69704, sets 69701-69704 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const caific: ExamConfig = {
+  id: "caific",
+  stateCode: "CAIFIC",
+  idBase: 68400,
+  slug: "/canadian-investment-funds-course",
+  landingPath: "/canadian-investment-funds-course-practice-test",
+  name: "Canadian Investment Funds Course Practice Test",
+  shortName: "CIFC Exam",
+  examLabel: "Canadian Investment Funds Course exam",
+  fullName: "Canadian Investment Funds Course (CIFC) exam, IFSE Institute",
+  questionIdPrefix: "CAIFIC-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 60,
+  // IFSE Institute CIFC course page (ifse.ca, checked 2026-12-12): multiple-choice exam, 180
+  // minutes, 60% to pass, 3 attempts; the page gives no question count. Exam structure weightings:
+  // Regulatory environment 4%, Registrant responsibilities 12%, Know your client, know your product
+  // and suitability 16%, Economic factors and financial markets 3%, Types of investments 8%, Types
+  // of investment funds 14%, Portfolio management 6%, Mutual funds administration 12%, Retirement
+  // 12%, Taxation 6%, Making recommendations 7%. Scaled to 50 by largest remainder (ties in outline
+  // order): 2, 6, 8, 2, 4, 7, 3, 6, 6, 3, 3. Adjusted 2026-12-12 after the fact gate: the public
+  // sources left too few candidate-level facts for Regulatory environment, Types of investments,
+  // Portfolio management and Mutual funds administration, so one question per test moved from each
+  // of these to Taxation (3 more) and Retirement (1 more). Per test: 1, 6, 8, 2, 3, 7, 2, 5, 7, 6,
+  // 3.
+  blueprint: {
+    caificRegulation: 1,
+    caificRegistrant: 6,
+    caificSuitability: 8,
+    caificEconomy: 2,
+    caificInvestments: 3,
+    caificFunds: 7,
+    caificPortfolio: 2,
+    caificAdmin: 5,
+    caificRetirement: 7,
+    caificTax: 6,
+    caificRecommend: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68401, name: "Regulation, Registrants & Administration", categories: ["caificRegulation", "caificRegistrant", "caificAdmin"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 68402, name: "Know Your Client & Recommendations", categories: ["caificSuitability", "caificRecommend"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 68403, name: "Economy, Investments & Funds", categories: ["caificEconomy", "caificInvestments", "caificFunds"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 68404, name: "Portfolios, Retirement & Tax", categories: ["caificPortfolio", "caificRetirement", "caificTax"], size: 60, weightLabel: "15 of 50 test questions" },
+  ],
+  categoryLabels: {
+    caificRegulation: "Regulatory Environment",
+    caificRegistrant: "Registrant Responsibilities",
+    caificSuitability: "Know Your Client & Suitability",
+    caificEconomy: "Economic Factors & Markets",
+    caificInvestments: "Types of Investments",
+    caificFunds: "Types of Investment Funds",
+    caificPortfolio: "Portfolio Management",
+    caificAdmin: "Mutual Funds Administration",
+    caificRetirement: "Retirement",
+    caificTax: "Taxation",
+    caificRecommend: "Making Recommendations",
+  },
+  copy: {
+    guestPrompt: "to save your CIFC progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the CIFC exam structure, from dealer rules and know your client to fund types, RRSPs, RRIFs and TFSAs. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions close to the CIFC exam weightings, 60% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Regulation, Registrants & Administration.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CIFC exam.",
+    ],
+    sourceLine: "Based on the IFSE CIFC exam weightings, national investment fund rules, CIRO mutual fund dealer rules and CRA guides. Original questions; not affiliated with IFSE.",
+    analyticsKey: "caific",
+  },
+};
+// IDs: tests 68401-68404, sets 68401-68404 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const auhr: ExamConfig = {
+  id: "auhr",
+  stateCode: "AUHR",
+  idBase: 68500,
+  slug: "/nsw-heavy-vehicle-licence",
+  landingPath: "/nsw-heavy-rigid-licence-practice-test",
+  name: "NSW Heavy Rigid (HR) Licence Practice Test",
+  shortName: "NSW HR licence",
+  examLabel: "NSW Heavy Vehicle Knowledge Test",
+  fullName: "NSW Heavy Vehicle Knowledge Test for rigid licences (LR, MR and HR)",
+  questionIdPrefix: "AUHR-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 90,
+  // Transport for NSW Heavy Vehicle Knowledge Test, rigid version for classes LR, MR and HR
+  // (nsw.gov.au test page, modified 2026-09-22, checked 2026-12-12): 45 computer based questions in
+  // three sections, General Knowledge, Road Safety and Traffic Signs, set from the Heavy Vehicle
+  // Driver Handbook (July 2022), the Road User Handbook and the NTC Load Restraint Guide. Transport
+  // for NSW publishes no pass mark, time limit or section weights online, so passPct 90 is
+  // Tigertest's target and the weights are Tigertest's own, spread over the handbook's heavy vehicle
+  // content: licences, alcohol and speed limits 6, spacing, stopping and road rules 10, fatigue and
+  // work diaries 10, mass, dimensions and loads 11, brakes, checks and breakdowns 8, signs and lanes
+  // 5 (sum 50). Pools are 4 x perTest. Loads was cut from 12 to 11 and road rules raised from 9 to
+  // 10 on 2026-12-12, after the fact gate left 27 load facts, too few for a pool of 48.
+  blueprint: {
+    auhrLicence: 6,
+    auhrRoad: 10,
+    auhrFatigue: 10,
+    auhrLoad: 11,
+    auhrVehicle: 8,
+    auhrSigns: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68501, name: "Licences, Speed & Road Rules", categories: ["auhrLicence", "auhrRoad"], size: 64, weightLabel: "16 of 50 test questions" },
+    { setNumber: 2, id: 68502, name: "Fatigue & Work Diaries", categories: ["auhrFatigue"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 68503, name: "Mass, Dimensions & Loads", categories: ["auhrLoad"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 68504, name: "Brakes, Checks & Signs", categories: ["auhrVehicle", "auhrSigns"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    auhrLicence: "Licences, Alcohol & Speed Limits",
+    auhrRoad: "Spacing, Stopping & Road Rules",
+    auhrFatigue: "Fatigue & Work Diaries",
+    auhrLoad: "Mass, Dimensions & Loads",
+    auhrVehicle: "Brakes, Checks & Breakdowns",
+    auhrSigns: "Heavy Vehicle Signs & Lanes",
+  },
+  copy: {
+    guestPrompt: "to save your NSW heavy rigid licence progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets on the NSW Heavy Vehicle Driver Handbook for rigid trucks and buses: licences and road rules, fatigue, loads, then brakes and signs. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions on the NSW heavy vehicle rules, 90% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Licences, Speed & Road Rules.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Heavy Vehicle Knowledge Test with Service NSW.",
+    ],
+    sourceLine: "Original questions written from the NSW Heavy Vehicle Driver Handbook, the NTC Load Restraint Guide and NHVR national rules (checked December 2026). Not affiliated with Transport for NSW or Service NSW.",
+    analyticsKey: "auhr",
+  },
+};
+// IDs: tests 68501-68504, sets 68501-68504 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const htl: ExamConfig = {
@@ -36554,7 +36700,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [amccat, usmle1, hkiiqe2, cam1, ukcpc2, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [amccat, usmle1, hkiiqe2, cam1, ukcpc2, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,
@@ -36640,6 +36786,8 @@ export interface StateOnlyVariantSpec {
   /** Last hero line, once every step is done. */
   heroDone: string;
   sourceLine: string;
+  /** Set when the bank mixes in general questions: how many are on this state's own law. */
+  stateQuestions?: number;
   /** Source notes for people (official counts, dates checked). The template ignores it. */
   note?: string;
 }
@@ -36747,6 +36895,7 @@ function stateOnlyVariantFromSpec(familyId: string, spec: StateOnlyVariantSpec):
     id: `${t.idPrefix}-${lower}` as ExamId,
     variantOf: t.family.id,
     jurisdiction: { code: spec.code, name: spec.name },
+    ...(spec.stateQuestions ? { stateQuestionCount: spec.stateQuestions } : {}),
     stateCode: `${t.stateCodePrefix}_${spec.code}`,
     idBase: spec.idBase,
     slug: `${t.slugBase}/${lower}`,
@@ -36867,9 +37016,19 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
 //   four 50-question tests and topic sets (no national items, no full-length form, so
 //   statePracticeCount stays unset). Sources: tools/next100/canotary, tools/next100/nynotary and
 //   docs/notary-state-sources/.
+// - Notary, 25 more states (Dec 12 2026): the states that give a notary exam or a course test.
+//   Same 200-question, four-test layout and the national notary categories; tools/statefamily/build.py
+//   builds each from tools/notary/: 60 state law items (CT 63) plus national items that agree with
+//   that state's law (stateQuestions on the row). Sources in docs/notary-state-sources/.
 // - CNA FL (Dec 12 2026): the first CNA state. tools/statefamily/build.py builds it from
 //   tools/cna/: 53 national items reused and 7 Florida law items, weighted to the Prometric
 //   Florida outline. Sources in docs/cna-state-sources/.
+// - CNA CA, GA, IL, MI, NJ, NY, NC, OH, PA, TX, VA and WA (Dec 12 2026): the same builder and
+//   mix, national items chosen by category to the Florida shape plus 10 state law items each,
+//   sized to each state's written test. ID blocks 37500 to 38050 (37500 to 39999 kept for CNA states, clear of the 52000 to 53999 band that notary and real estate use).
+// - Real estate IN, MN, WI, SC, AL, KY, OR and OK (Dec 12 2026): tools/statefamily/build.py
+//   from tools/realestate/, national items plus state law items at each bulletin's counts.
+//   Sources in docs/re-state-sources/. ID blocks 52000 to 52350.
 // ID blocks are in lib/stateIdBands.ts.
 type StateVariantSpecFile = Record<string, (StateVariantSpec | StateOnlyVariantSpec)[] | string[] | string>;
 const SPEC_FILE = STATE_VARIANT_SPECS as unknown as StateVariantSpecFile;

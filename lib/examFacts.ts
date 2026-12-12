@@ -107,6 +107,29 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the GOV.UK guide to the Driver CPC part 2 case studies test, checked December 2026",
     source: { name: "GOV.UK: Driver CPC part 2 - case studies test", url: "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-2-case-studies-test" },
   },
+  auhr: {
+    answer:
+      "The NSW Heavy Vehicle Knowledge Test is a computer based test of 45 questions on road rules and road safety for heavy vehicle drivers. One rigid test covers the light, medium and heavy rigid classes (LR, MR and HR), and a separate test covers the combination classes. It is set from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide.",
+    rows: [
+      { label: "Questions", value: "45, computer based" },
+      { label: "Sections", value: "General Knowledge, Road Safety, Traffic Signs" },
+      { label: "Classes covered", value: "LR, MR and HR (rigid test)" },
+    ],
+    basedOn: "the Transport for NSW Heavy Vehicle Knowledge Test page and the Heavy Vehicle Driver Handbook, checked December 2026",
+    source: { name: "Transport for NSW: Heavy Vehicle Knowledge Test", url: "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/heavy-vehicle-licences/tests-for-heavy-vehicle-licences/heavy-vehicle-knowledge-test" },
+  },
+  caific: {
+    answer:
+      "The Canadian Investment Funds Course (CIFC) exam from the IFSE Institute is a proctored multiple-choice exam that meets the proficiency requirement to register as a mutual fund dealing representative in Canada. You have 180 minutes, you need 60% to pass, and you get 3 attempts.",
+    rows: [
+      { label: "Format", value: "Multiple choice, proctored by Pearson VUE" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Attempts", value: "3" },
+    ],
+    basedOn: "the IFSE Institute CIFC course page, checked December 2026",
+    source: { name: "IFSE Institute: Canadian Investment Funds Course (CIFC)", url: "https://ifse.ca/courselist/canadian-investment-funds-course-cifc" },
+  },
   imacma1: {
     answer:
       "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a constructed-response section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
@@ -3721,7 +3744,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   notary: {
     answer:
-      "About a dozen states require a notary exam, including California, New York, Louisiana, Ohio, Oregon, Utah, Colorado and Hawaii; others require a course. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
+      "As of December 2026, 27 states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois and Arizona; others require only training or no test. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
     rows: [
       { label: "States with an exam", value: "About a dozen" },
       { label: "Core topics", value: "Acts, ID, journal and seal, ethics, commission" },

@@ -1,0 +1,12 @@
+# Wisconsin state version: review record (2026-12-12)
+
+All reviews are model reviews; no human expert review is claimed.
+
+- Built from the Pearson VUE Wisconsin Real Estate Candidate Handbook (095000, rev06/2026) and content outlines (095006, rev 11/2026), Wis. Stat. ch. 452, 709, 703.33, 106.50, 766.60, 77.22 and 77.25, Wis. Admin. Code REEB 15, 16, 18, 24, 25 and ATCP 134.06, and the REEB approved forms WB-1, WB-11 (2026), WB-44 and WB-46, read on 2026-12-12. One integrated Wisconsin exam, so the form uses the Outline A section counts (140 items): 69 national items plus 71 Wisconsin items.
+- National items used as written; explanation-only overrides on 9 items to cite Wisconsin law. Median stem 16 words.
+- Key reread: every Wisconsin item reread against its section, asking whether a well-prepared candidate could defend a different option. Four items reworded after the reread (REWI-WIAGY-018 key to match "not later than" the agency agreement; REWI-WIDSC-002 stem to name the 10-day delivery period; REWI-WIETH-012 stem to state the licensee acts as a principal; earlier echo fixes in WIAGY-002, WIAGY-012, WIAGY-022, WICON-003, WICON-010, WIETH-005, WIETH-008). No item left with a defensible second answer.
+- Checks: validate_bank PASS (letters A35 B35 C33 D37, key longest 14%, key over 1.2x 17%); check_option_reuse OK (0 shared sets, stem echo 0 of 34); check_answer_patterns no patterns; check_stem_length median 16 words, 0% options start with The/A/An; check_length_rank best rank 3 at 31% OK; check_plain_language grade 7.3, filler 0.42 per 100 words (warning only).
+- Not tested: new 452.19 buyer-compensation text and 452.136(1m) altered-image ad disclosure (effective 1-1-27), fees and dollar amounts, CE hours, record retention, 452.24, WB-36 and other forms not read in detail, land contracts, 766.31.
+- Blind key review (2026-12-12, separate reviewer without the key, checked against the official text): 71 of 71 Wisconsin items matched the key; 1 low and 15 medium-confidence picks where the reviewer could not reread REEB rules, WB forms or ch. 766 (web fetch limit reached), so those rest on the writer's reading only.
+- Options-only review (2026-12-12): 106 of 140 (76%, ceiling 82%). Surface-cue hits on WIAGY-009, WIAGY-012, WIAGY-017 and WIMSC-005: distractors rewritten. National RE-CON-034 and RE-FIN-013 also hit (live items, left as is).
+- State answer letters reshuffled after review so keys no longer run A, B, C, D in file order.

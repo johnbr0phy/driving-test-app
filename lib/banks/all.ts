@@ -544,3 +544,5 @@ import "./cam1";
 import "./hkiiqe2";
 import "./usmle1";
 import "./amccat";
+import "./caific";
+import "./auhr";

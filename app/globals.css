@@ -9777,6 +9777,34 @@
     --brand-gradient-to: 271 40% 96%;
   }
 
+  /* Canadian Investment Funds Course theme (Canada): deep olive gold */
+  [data-theme="caific"] {
+    --brand: 321 70% 13%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 321 40% 96%;
+    --brand-hover: 321 70% 9%;
+    --brand-dark: 321 70% 7%;
+    --brand-darker: 321 65% 4%;
+    --brand-muted: 321 30% 68%;
+    --brand-border: 321 30% 80%;
+    --brand-border-light: 321 25% 90%;
+    --brand-gradient-to: 311 40% 96%;
+  }
+
+  /* NSW heavy rigid licence theme (Australia): dark tipper-truck amber */
+  [data-theme="auhr"] {
+    --brand: 281 45% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 281 40% 96%;
+    --brand-hover: 281 45% 48%;
+    --brand-dark: 281 45% 46%;
+    --brand-darker: 281 40% 43%;
+    --brand-muted: 281 30% 68%;
+    --brand-border: 281 30% 80%;
+    --brand-border-light: 281 25% 90%;
+    --brand-gradient-to: 271 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9881,6 +9909,28 @@
     --brand-muted: 86 30% 45%;
     --brand-dark: 86 70% 65%;
     --brand-darker: 86 65% 78%;
+  }
+
+  .dark [data-theme="auhr"] {
+    --brand-light: 281 40% 13%;
+    --brand-gradient-to: 271 40% 11%;
+    --brand-border-light: 281 25% 24%;
+    --brand-border: 281 30% 34%;
+    --brand-muted: 281 30% 45%;
+    --brand-dark: 281 45% 67%;
+    --brand-darker: 281 40% 78%;
+  }
+
+  .dark [data-theme="caific"] {
+    --brand: 321 70% 49.2%;
+    --brand-hover: 321 70% 41.2%;
+    --brand-light: 321 40% 13%;
+    --brand-gradient-to: 311 40% 11%;
+    --brand-border-light: 321 25% 24%;
+    --brand-border: 321 30% 34%;
+    --brand-muted: 321 30% 45%;
+    --brand-dark: 321 70% 65%;
+    --brand-darker: 321 65% 78%;
   }
 
   .dark [data-theme="imacma1"] {

@@ -21,6 +21,7 @@ const TEACHER_LED = new Set([
   "usmle1",
   "cam1",
   "ukcpc2",
+  "caific",
   "az305",
   "aucapstone",
   "cswip",

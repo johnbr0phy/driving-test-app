@@ -242,6 +242,14 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    hkiiqe2Motor: "Motor Insurance",
+    hkiiqe2Health: "Health, Household and Travel Insurance",
+    hkiiqe2Property: "Property, Pecuniary and Engineering Insurance",
+    hkiiqe2Liability: "Liability and Marine Insurance",
+    hkiiqe2Underwriting: "Proposals, Material Facts and Underwriting",
+    hkiiqe2Policy: "Policy Wording, Renewals and Cancellation",
+    hkiiqe2Claims: "Valid Claims and Duties after a Loss",
+    hkiiqe2Service: "Settlement, Disputes and Customer Service",
     cam1Licensing: "Graduated Licensing & M1 Conditions",
     cam1Gear: "Gear, Controls & Inspection",
     cam1Technique: "Braking, Turning & Shifting",

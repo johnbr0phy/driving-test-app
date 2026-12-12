@@ -541,3 +541,4 @@ import "./ukplab1";
 import "./imacma1";
 import "./ukcpc2";
 import "./cam1";
+import "./hkiiqe2";

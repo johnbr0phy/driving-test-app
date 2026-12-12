@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hkiiqe2: {
+    answer:
+      "IIQE Paper II, General Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Result", value: "PASS or FAIL, score not disclosed" },
+    ],
+    basedOn: "the PEAK Exam Centre IIQE handbook effective 1 September 2026 and the Insurance Authority Study Notes (2022 Edition), checked December 2026",
+    source: { name: "PEAK Exam Centre: Handbook for the Insurance Intermediaries Qualifying Examination", url: "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf" },
+  },
   cam1: {
     answer:
       "The M1 knowledge test is the written test you pass at a DriveTest Centre to get Level One of an Ontario motorcycle licence. It is multiple choice, covers traffic signs, knowledge of motorcycles and the rules of the road, and you need an 80% total score; it is not timed. You must be at least 16 and pass a vision test, then hold the M1 for at least 60 days before the Level One road test. The M1 licence is valid for 90 days.",

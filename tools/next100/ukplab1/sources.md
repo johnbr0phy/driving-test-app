@@ -137,3 +137,8 @@ Left out on purpose: fees, booking and results (change often); the GMC's per-sit
 ## Could not be confirmed (blocked on 2026-12-12, first session; superseded in part by the second run above)
 
 Every page on nice.org.uk, cks.nice.org.uk and bnf.nice.org.uk returned a client error from the second half of the session onward (NG143 and NG133 recommendations, NG51 and NG128 PDFs, five CKS topics, six BNF pages), after NG136, NG196, NG28 and NG121 had opened. With the ten-search cap spent, no official source was read for respiratory medicine, gastroenterology and liver, renal and urology, neurology, mental health, haematology, infection and sexual health, obstetrics and gynaecology, child health, musculoskeletal, dermatology, ENT or ophthalmology. Those topics are not built from memory; see the coverage section above for what the second run added.
+
+## Fact-gate fix (2026-12-12)
+- GMC, "Confidentiality: disclosing information about serious communicable diseases", re-read 2026-12-12 (URL from a search in this session):
+  https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---disclosing-information-about-serious-communicable-diseases/disclosing-information-about-serious-communicable-diseases
+  Para 19: a serious communicable disease that contributed to the cause of death must be recorded on the death certificate by the doctor responsible for completing it (F179). Para 15: when tracing and notifying contacts, do not disclose the patient's identity if practicable (F180). Facts F043, F078, F111, F118, F121, F141, F167, F168, F171 and F178 were cut by the fact gate.

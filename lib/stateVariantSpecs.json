@@ -950,6 +950,230 @@
         "3": "License Law, Practice & Disclosures"
       },
       "note": "Pearson VUE Utah handbook #094500 (outlines #094502 11/2026, state outline effective Jan 1 2027): 80 national and 50 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/ut.json, sources in docs/re-state-sources/ut.md. ID block 52700 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "idBase": 36400,
+      "examLabel": "Alaska Salesperson",
+      "fullName": "Alaska real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 9,
+        "reValuation": 11,
+        "reContractsAgency": 27,
+        "rePractice": 34,
+        "reDisclosures": 14,
+        "reFinancing": 7,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Alaska candidate handbook (July 2026). Not affiliated with the Alaska Real Estate Commission or Pearson VUE; confirm rules in official Alaska Real Estate Commission materials.",
+      "passLine": "A scaled score of 75 passes each part.",
+      "trainingCovers": "national topics plus license law, licensee relationships, disclosures and property management",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Alaska handbook #092200 (July 2026): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/ak.json, sources in docs/re-state-sources/ak.md. ID block 36400 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "idBase": 36450,
+      "examLabel": "Delaware Salesperson",
+      "fullName": "Delaware real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 16,
+        "reValuation": 12,
+        "reContractsAgency": 21,
+        "rePractice": 28,
+        "reDisclosures": 16,
+        "reFinancing": 9,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Delaware candidate handbook (January 2026). Not affiliated with the Delaware Real Estate Commission or Pearson VUE; confirm rules in official Delaware Real Estate Commission materials.",
+      "passLine": "A scaled 70 passes each part.",
+      "trainingCovers": "national topics plus license law, statutory agency, disclosures, escrow and landlord-tenant rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Delaware handbook #090800 (January 2026): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/de.json, sources in docs/re-state-sources/de.md. ID block 36450 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "idBase": 36500,
+      "examLabel": "Hawaii Salesperson",
+      "fullName": "Hawaii real estate salesperson exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 18,
+        "reValuation": 6,
+        "reContractsAgency": 31,
+        "rePractice": 29,
+        "reDisclosures": 13,
+        "reFinancing": 15,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Hawaii candidate information bulletin (January 2026). Not affiliated with the Hawaii Real Estate Commission or PSI; confirm rules in official Hawaii Real Estate Commission materials.",
+      "passLine": "70% passes each section.",
+      "trainingCovers": "national topics plus license law, seller disclosure, landlord-tenant, Land Court and trust money",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI Hawaii bulletin (effective 1/16/2026): 80 national and 50 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/hi.json, sources in docs/re-state-sources/hi.md. ID block 36500 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "idBase": 36550,
+      "examLabel": "Idaho Salesperson",
+      "fullName": "Idaho real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 12,
+        "reValuation": 11,
+        "reContractsAgency": 26,
+        "rePractice": 33,
+        "reDisclosures": 9,
+        "reFinancing": 9,
+        "reMath": 8
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Idaho candidate handbook (July 2024). Not affiliated with the Idaho Real Estate Commission or Pearson VUE; confirm rules in official Idaho Real Estate Commission materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national topics plus license law, agency, trust money and Idaho practices",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Idaho handbook #091300 (July 2024, outlines #091306 04/2025): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/id.json, sources in docs/re-state-sources/id.md. ID block 36550 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "idBase": 36600,
+      "examLabel": "Maine Sales Agent",
+      "fullName": "Maine real estate sales agent exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 16,
+        "reOwnershipTitle": 15,
+        "reValuation": 12,
+        "reContractsAgency": 29,
+        "rePractice": 19,
+        "reDisclosures": 13,
+        "reFinancing": 9,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Maine candidate handbook (December 2025). Not affiliated with the Maine Real Estate Commission or Pearson VUE; confirm rules in official Maine Real Estate Commission materials.",
+      "passLine": "A scaled 75 passes each part.",
+      "trainingCovers": "national topics plus license law, agency, disclosures and Maine land use",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Maine handbook #092000 (December 2025): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/me.json, sources in docs/re-state-sources/me.md. ID block 36600 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "idBase": 36650,
+      "examLabel": "Montana Salesperson",
+      "fullName": "Montana real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 10,
+        "reValuation": 11,
+        "reContractsAgency": 27,
+        "rePractice": 29,
+        "reDisclosures": 16,
+        "reFinancing": 8,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Montana candidate handbook (January 2026). Not affiliated with the Montana Board of Realty Regulation or Pearson VUE; confirm rules in official Montana Board of Realty Regulation materials.",
+      "passLine": "A scaled 75 passes each part.",
+      "trainingCovers": "national topics plus license law, agency relationships, trust money and seller disclosure",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Montana handbook #092700 (January 2026): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/mt.json, sources in docs/re-state-sources/mt.md. ID block 36650 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "idBase": 36700,
+      "examLabel": "Nebraska Salesperson",
+      "fullName": "Nebraska real estate salesperson exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 9,
+        "reValuation": 11,
+        "reContractsAgency": 31,
+        "rePractice": 44,
+        "reDisclosures": 11,
+        "reFinancing": 7,
+        "reMath": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Nebraska candidate handbook (April 2025). Not affiliated with the Nebraska Real Estate Commission or Pearson VUE; confirm rules in official Nebraska Real Estate Commission materials.",
+      "passLine": "75% passes each part.",
+      "trainingCovers": "national topics plus license law, agency, trust money and seller disclosure",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Nebraska handbook #092800 (April 2025, outlines #092801): 80 national and 50 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/ne.json, sources in docs/re-state-sources/ne.md. ID block 36700 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "idBase": 36750,
+      "examLabel": "New Hampshire Salesperson",
+      "fullName": "New Hampshire real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 12,
+        "reValuation": 6,
+        "reContractsAgency": 34,
+        "rePractice": 31,
+        "reDisclosures": 10,
+        "reFinancing": 10,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI New Hampshire candidate information bulletin (July 2025). Not affiliated with the New Hampshire Real Estate Commission or PSI; confirm rules in official New Hampshire Real Estate Commission materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national topics plus license law, agency, escrow and New Hampshire practice",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI New Hampshire bulletin (updated 7/1/2025): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/nh.json, sources in docs/re-state-sources/nh.md. ID block 36750 (lib/stateIdBands.ts)."
     }
   ],
   "insurance": [

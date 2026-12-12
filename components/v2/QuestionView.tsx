@@ -11,6 +11,7 @@ import { RichText } from "./RichText";
 import { BowtieInput, MatrixInput, OrderInput, slotRenderer } from "./FormatInputs";
 import { Figure } from "./Figure";
 import { useV2Ui } from "@/lib/v2/ui";
+import type { QuestionTranslation } from "@/lib/v2/studyTranslations";
 
 interface Props {
   question: QuestionV2;
@@ -37,9 +38,15 @@ interface Props {
   footer?: React.ReactNode;
   /** List-sized text and choices (stats rows, results review), not the full training size. */
   compact?: boolean;
+  /** Study translation shown under the English, line by line (drills only; lib/v2/studyTranslations). */
+  translation?: QuestionTranslation | null;
+  /** BCP 47 code of `translation`, for the lang attribute. */
+  translationLang?: string;
+  /** Heading over translated matrix rows and ordering steps ("En español"). */
+  translationHeading?: string;
 }
 
-export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer, eliminated = [], onToggleEliminate, eliminatorOn = false, reveal = false, layout = "split", disabled = false, label, focusOnChange = false, actions, footer, compact = false }: Props) {
+export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer, eliminated = [], onToggleEliminate, eliminatorOn = false, reveal = false, layout = "split", disabled = false, label, focusOnChange = false, actions, footer, compact = false, translation = null, translationLang, translationHeading }: Props) {
   const id = useId();
   const t = useV2Ui().runner;
   const stem = useRef<HTMLDivElement>(null);
@@ -53,6 +60,10 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
   const atCap = question.format === "multi" && !!question.select && Array.isArray(answer) && answer.length >= question.select;
   const inputProps = { question, answer, onAnswer, reveal, disabled };
   const renderSlot = slotRenderer(inputProps, t);
+  const tr = translation;
+  const trClass = "v2-study-tr mt-1 text-gray-600 dark:text-gray-300";
+  // Translated steps or rows for formats whose inputs draw their own text.
+  const trList = tr && (question.format === "order" ? (tr.options && optionOrder.map((o) => tr.options![o])) : question.format === "matrix" ? tr.rows : null);
 
   const pick = (orig: number) => {
     if (disabled || reveal) return;
@@ -104,6 +115,20 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
     <div>
       {label && <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{label}</div>}
       <div id={`${id}-stem`} ref={stem} tabIndex={-1}><RichText text={question.stem} className={compact ? "text-base font-semibold" : "text-lg md:text-2xl font-semibold"} renderSlot={renderSlot} /></div>
+      {tr?.stem && (
+        <div lang={translationLang} className={trClass}>
+          <RichText text={tr.stem} className={compact ? "text-sm" : "text-base md:text-lg"} />
+        </div>
+      )}
+      {trList && trList.length > 0 && (
+        <div lang={translationLang} className="mt-3 rounded-lg border border-gray-200 dark:border-gray-800 px-3 py-2 text-sm text-gray-600 dark:text-gray-300">
+          {translationHeading && <div className="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{translationHeading}</div>}
+          <ul className="mt-1 list-disc space-y-1 pl-5">
+            {trList.map((line, i) => <li key={i}><RichText text={line} /></li>)}
+          </ul>
+          {question.format === "matrix" && tr?.columns && <div className="mt-1 text-xs">{tr.columns.join(" / ")}</div>}
+        </div>
+      )}
       {question.figure && (
         <div className="mt-3">
           <Figure figure={question.figure} />
@@ -174,6 +199,11 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
                   srLabel={struck && !reveal ? t.srEliminated : reveal ? (question.correct?.includes(orig) ? `${t.srCorrectAnswer}. ` : selected(orig) ? `${t.srIncorrectAnswer}. ` : undefined) : undefined}
                 >
                   <RichText text={question.options?.[orig] ?? ""} />
+                  {tr?.options?.[orig] && (
+                    <span lang={translationLang} className={`block ${trClass}`}>
+                      <RichText text={tr.options[orig]} className="text-[13px] md:text-sm" />
+                    </span>
+                  )}
                 </AnswerOption>
                 {eliminatorOn && !reveal && onToggleEliminate && (
                   <button
@@ -202,6 +232,11 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
           {actions}
           <AnswerFeedback correct={correct} title={correct ? t.correct : t.notQuite}>
             <RichText text={relabelChoices(question.explanation, optionOrder)} />
+            {tr?.explanation && (
+              <div lang={translationLang} className={`${trClass} mt-2`}>
+                <RichText text={relabelChoices(tr.explanation, optionOrder)} />
+              </div>
+            )}
           </AnswerFeedback>
           {footer}
         </div>

@@ -1,0 +1,2065 @@
+{
+ "NETPLUS-T1-001": {
+  "stem": "Una impresora de red obtiene su dirección por DHCP, pero los usuarios la pierden constantemente cuando su dirección cambia. El equipo quiere que conserve la misma dirección sin dejar de usar DHCP. ¿Qué deben configurar?",
+  "options": [
+   "Un tiempo de concesión (lease) más corto en todo el ámbito (scope) de DHCP",
+   "Un rango de exclusión en el ámbito que cubra la dirección actual de la impresora",
+   "Una reserva de DHCP vinculada a la dirección MAC de la impresora",
+   "Un segundo servidor DHCP para la subred de la impresora"
+  ],
+  "explanation": "Una reserva siempre entrega la misma dirección a una dirección MAC, así que la impresora conserva su dirección y sigue administrada de forma centralizada. Una exclusión solo impide que el servidor entregue una dirección."
+ },
+ "NETPLUS-T1-002": {
+  "stem": "Un equipo de red quiere autenticar a los administradores que inician sesión en enrutadores y switches, autorizar cada comando por separado y cifrar todo el intercambio con el servidor. ¿Qué protocolo es el más adecuado?",
+  "options": [
+   "LDAP",
+   "SNMPv2c",
+   "RADIUS",
+   "TACACS+"
+  ],
+  "explanation": "TACACS+ funciona sobre TCP 49, separa la autenticación, la autorización y la contabilidad (accounting), puede autorizar comandos individuales y cifra toda la carga útil (payload). RADIUS combina la autenticación y la autorización y solo cifra la contraseña."
+ },
+ "NETPLUS-T1-003": {
+  "stem": "Un switch lee la dirección de hardware de destino en cada trama entrante y envía la trama solo por el puerto donde se aprendió esa dirección. ¿En qué capa del modelo OSI toma el switch esta decisión?",
+  "options": [
+   "Capa 1, física",
+   "Capa 4, transporte",
+   "Capa 2, enlace de datos",
+   "Capa 3, red"
+  ],
+  "explanation": "Las tramas y las direcciones MAC pertenecen a la capa de enlace de datos, así que un switch que reenvía por dirección MAC trabaja en la Capa 2. Los enrutadores reenvían por dirección IP en la Capa 3, y los hubs y repetidores solo repiten señales en la Capa 1."
+ },
+ "NETPLUS-T1-004": {
+  "stem": "Una empresa obtiene servicio de internet de dos ISP diferentes y quiere intercambiar rutas con ambos proveedores usando su propio número de sistema autónomo. ¿Qué protocolo de enrutamiento se usa entre ellos?",
+  "options": [
+   "Ruta predeterminada estática",
+   "BGP",
+   "OSPF",
+   "EIGRP"
+  ],
+  "explanation": "BGP es el protocolo de vector de ruta (path vector) que intercambia rutas entre sistemas autónomos, incluso entre clientes e ISP. OSPF y EIGRP son protocolos interiores que se usan dentro de una sola organización."
+ },
+ "NETPLUS-T1-005": {
+  "stem": "Una PC con Windows que tiene una dirección estática muestra una advertencia de conflicto de direcciones y su conexión funciona solo de vez en cuando. ¿Cuál es la causa más probable?",
+  "options": [
+   "El puerto del switch está configurado en half duplex",
+   "Otro dispositivo está usando la misma dirección IP",
+   "La concesión de DHCP de la PC ha vencido",
+   "El servidor DNS de la PC está configurado con una dirección que ya no responde"
+  ],
+  "explanation": "Una dirección IP duplicada hace que ambos dispositivos se disputen la dirección en las cachés ARP de otros hosts, así que las conexiones van y vienen. Encuentre el otro dispositivo y luego corrija la dirección estática o el ámbito de DHCP."
+ },
+ "NETPLUS-T1-006": {
+  "stem": "Se reconstruye un centro de datos de modo que cada switch de acceso se conecta a cada uno de los cuatro switches del nivel núcleo, y cualquier servidor llega a cualquier otro servidor con el mismo número de saltos. ¿Qué arquitectura es esta?",
+  "options": [
+   "Núcleo colapsado (collapsed core)",
+   "Punto a punto",
+   "Jerarquía de tres niveles",
+   "Spine and leaf"
+  ],
+  "explanation": "En un diseño spine and leaf, cada switch leaf (de acceso) se enlaza con cada spine, así que el tráfico este-oeste entre servidores siempre cruza un solo spine y la latencia es predecible. Un diseño de tres niveles agrega una capa de distribución y rutas más variadas."
+ },
+ "NETPLUS-T1-007": {
+  "stem": "Un técnico prueba una teoría y confirma que una fuente de alimentación averiada de un switch causó una interrupción del servicio. ¿Cuál es el siguiente paso en la metodología?",
+  "options": [
+   "Documentar los hallazgos y cerrar el ticket",
+   "Volver a interrogar a los usuarios y reproducir el problema antes de hacer cualquier otra cosa",
+   "Establecer un plan de acción para resolverlo e identificar sus efectos",
+   "Verificar de inmediato la funcionalidad completa del sistema"
+  ],
+  "explanation": "Después de confirmar la causa, se planifica la solución, incluido su impacto y cualquier aprobación de cambios, antes de implementarla. La verificación y la documentación vienen después de la solución."
+ },
+ "NETPLUS-T1-008": {
+  "stem": "El punto de acceso de 2.4 GHz de un negocio vecino usa el canal 6. ¿Qué canal debe usar su punto de acceso cercano para que los dos no se superpongan en absoluto?",
+  "options": [
+   "11",
+   "4",
+   "8",
+   "9"
+  ],
+  "explanation": "Cada canal de 20 MHz en 2.4 GHz se superpone con los canales que están a cuatro números o menos de él, así que los canales 2 a 10 se superponen todos con el canal 6. Solo el 1 y el 11 quedan libres de él, por eso 1, 6 y 11 es el plan habitual."
+ },
+ "NETPLUS-T1-009": {
+  "stem": "Los hosts de una VLAN nueva no obtienen direcciones. El único servidor DHCP está en otra subred, y su ámbito para la VLAN nueva es correcto. ¿Qué falta?",
+  "options": [
+   "Una máscara de subred más grande en la propia tarjeta de interfaz de red del servidor DHCP",
+   "Un registro A de DNS para el nombre de host del servidor DHCP",
+   "Una ruta estática en cada host hacia el servidor DHCP",
+   "Un relay de DHCP (IP helper) en la interfaz del enrutador de la VLAN nueva"
+  ],
+  "explanation": "Los mensajes DHCP Discover son difusiones (broadcasts), que los enrutadores no reenvían. Un agente de relay en el gateway de la VLAN los convierte en unicasts hacia el servidor, y el servidor elige el ámbito a partir de la dirección del relay."
+ },
+ "NETPLUS-T1-010": {
+  "stem": "La laptop de un atacante envía miles de tramas con direcciones MAC de origen aleatorias hasta que el switch empieza a inundar todo el tráfico por cada puerto. ¿Qué ataque es este y qué lo limita?",
+  "options": [
+   "VLAN hopping, limitado al habilitar la negociación de trunk en cada puerto",
+   "MAC flooding, limitado por la seguridad de puertos (port security) en los puertos de acceso",
+   "ARP poisoning, limitado por DNSSEC en el resolvedor",
+   "Evil twin, limitado por WPA3 en los puntos de acceso"
+  ],
+  "explanation": "El MAC flooding llena la tabla de direcciones MAC del switch, de modo que este inunda las tramas desconocidas como un hub, lo que permite al atacante capturarlas. La seguridad de puertos limita cuántas direcciones MAC puede aprender un puerto."
+ },
+ "NETPLUS-T1-011": {
+  "stem": "Un analizador de protocolos muestra encabezados TCP con puertos de origen y destino, números de secuencia y números de acuse de recibo. ¿Cómo se llama la unidad de datos de protocolo en esta capa?",
+  "options": [
+   "Segmento",
+   "Trama",
+   "Paquete",
+   "Flujo de bits"
+  ],
+  "explanation": "La PDU de la capa de transporte es un segmento para TCP (a menudo se llama datagrama para UDP). Los paquetes son PDU de Capa 3 que llevan direcciones IP, las tramas son PDU de Capa 2 con direcciones MAC, y los bits son lo que la Capa 1 pone en el cable."
+ },
+ "NETPLUS-T1-012": {
+  "stem": "Un enrutador tiene una ruta a 10.1.0.0/16 a través de un vecino y una ruta a 10.1.4.0/24 a través de otro. Llega un paquete para 10.1.4.9. ¿Qué ruta usa el enrutador?",
+  "options": [
+   "Ambas rutas, dividiendo los paquetes por igual",
+   "La ruta 10.1.0.0/16, porque cubre más direcciones y se aprendió primero",
+   "La ruta 10.1.4.0/24, porque es la coincidencia de prefijo más largo",
+   "La ruta que se haya agregado primero a la tabla"
+  ],
+  "explanation": "Los enrutadores siempre eligen la ruta coincidente más específica, la que tiene el prefijo más largo. La distancia administrativa y la métrica solo desempatan entre rutas hacia el mismo prefijo."
+ },
+ "NETPLUS-T1-013": {
+  "stem": "Un host está configurado con 192.168.1.130, máscara 255.255.255.128 y gateway 192.168.1.1. Puede llegar a algunos hosts locales, pero a nada fuera de la subred. ¿Qué está mal?",
+  "options": [
+   "El gateway siempre debe ser la última dirección utilizable de la subred",
+   "La dirección del host es una dirección de broadcast y no se puede usar",
+   "El host necesita un servidor DNS antes de poder llegar a su gateway",
+   "El gateway está fuera de la subred del host, así que la máscara o el gateway están mal"
+  ],
+  "explanation": "Con una máscara /25, la subred del host va de 192.168.1.128 a .255, pero su gateway está en 192.168.1.0/25, así que el host no puede llegar a él. Probablemente la máscara debería ser /24, o el gateway debería cambiarse por uno dentro de la subred."
+ },
+ "NETPLUS-T1-014": {
+  "stem": "Un dominio traslada su correo electrónico a un proveedor nuevo. ¿Qué registro DNS indica a otros servidores de correo dónde entregar el correo del dominio?",
+  "options": [
+   "AAAA",
+   "CNAME",
+   "MX",
+   "PTR"
+  ],
+  "explanation": "Un registro MX (mail exchanger) nombra los servidores que aceptan correo para el dominio, con un valor de preferencia. CNAME es un alias, PTR asigna una dirección a un nombre y AAAA contiene una dirección IPv6."
+ },
+ "NETPLUS-T1-015": {
+  "stem": "Una laptop muestra la dirección 169.254.20.5 con una máscara 255.255.0.0. ¿Qué afirmación sobre esta laptop es verdadera?",
+  "options": [
+   "Solo puede comunicarse con otros hosts del mismo enlace que usan direcciones link-local",
+   "Recibió una dirección reservada del servidor DHCP en su propio ámbito",
+   "Tiene una dirección pública válida y puede navegar por internet con normalidad",
+   "Está usando el rango de loopback, por lo que solo puede llegar a su propia pila TCP/IP y a nada más"
+  ],
+  "explanation": "169.254.0.0/16 es el rango APIPA (link-local) que un host se asigna a sí mismo cuando no recibe respuesta de DHCP. Estas direcciones no se enrutan, así que la laptop solo puede llegar a otros hosts link-local en su propio segmento."
+ },
+ "NETPLUS-T1-016": {
+  "stem": "Un instalador está asentando los hilos individuales de los nuevos tendidos horizontales en las ranuras IDC de la parte trasera de un patch panel. ¿Qué herramienta hace esto?",
+  "options": [
+   "Solo un pelacables",
+   "Una crimpadora de cables",
+   "Un localizador visual de fallas",
+   "Una herramienta de impacto (punchdown tool)"
+  ],
+  "explanation": "Una herramienta de impacto (punchdown tool) empuja cada hilo dentro de un conector de desplazamiento de aislamiento y recorta el sobrante. Una crimpadora coloca conectores modulares, como RJ45, en el extremo de un cable."
+ },
+ "NETPLUS-T1-017": {
+  "stem": "Los usuarios de un piso de repente obtienen direcciones de la subred equivocada y un gateway que nadie reconoce. Se encontró un pequeño enrutador doméstico conectado a una toma de pared. ¿Qué función del switch habría evitado esto?",
+  "options": [
+   "DHCP snooping con puertos de confianza solo hacia los servidores reales",
+   "Agregación de enlaces entre los switches de acceso y los switches núcleo de ese piso",
+   "Spanning tree con el root bridge configurado en el núcleo",
+   "Jumbo frames en cada puerto de acceso del edificio"
+  ],
+  "explanation": "El enrutador doméstico actuó como un servidor DHCP no autorizado (rogue). DHCP snooping deja entrar las respuestas del servidor solo por los puertos de confianza, así que se descartan las ofertas que llegan desde un puerto de acceso."
+ },
+ "NETPLUS-T1-018": {
+  "stem": "Un analista de seguridad tiene una dirección IP tomada de un registro (log) y quiere el nombre de host que le corresponde. ¿Qué tipo de búsqueda y qué registro se usan?",
+  "options": [
+   "Una búsqueda directa que devuelve un registro A",
+   "Una transferencia de zona que devuelve un registro SOA",
+   "Una búsqueda directa que devuelve un registro TXT",
+   "Una búsqueda inversa que devuelve un registro PTR"
+  ],
+  "explanation": "Las búsquedas inversas consultan la zona in-addr.arpa (o ip6.arpa) en busca de un registro PTR que asigna una dirección de vuelta a un nombre. Las búsquedas directas convierten nombres en direcciones con registros A y AAAA."
+ },
+ "NETPLUS-T1-019": {
+  "stem": "Una empresa compra puntos de acceso compatibles con Wi-Fi 6E para que las laptops más nuevas puedan usar una banda menos congestionada. ¿Qué banda agrega Wi-Fi 6E?",
+  "options": [
+   "3.6 GHz",
+   "60 GHz",
+   "6 GHz",
+   "900 MHz"
+  ],
+  "explanation": "Wi-Fi 6E es 802.11ax extendido a la banda de 6 GHz, que ofrece muchos más canales libres que 2.4 y 5 GHz. Wi-Fi 6 simple usa 2.4 y 5 GHz."
+ },
+ "NETPLUS-T1-020": {
+  "stem": "Un servidor de directorio debe aceptar consultas LDAP cifradas de una aplicación web, usando TLS desde el inicio de la conexión. ¿Qué puerto debe permitir el firewall hacia el servidor de directorio?",
+  "options": [
+   "UDP 161",
+   "TCP 389",
+   "TCP 3389",
+   "TCP 636"
+  ],
+  "explanation": "LDAPS (LDAP sobre TLS) usa el puerto 636. LDAP simple usa el 389, el 3389 es Remote Desktop Protocol y UDP 161 es el sondeo (polling) de SNMP."
+ },
+ "NETPLUS-T1-021": {
+  "stem": "Un enrutador aprende 192.168.50.0/24 por OSPF, y un administrador también agrega una ruta estática a 192.168.50.0/24 con la configuración predeterminada. ¿Qué ruta entra en la tabla de enrutamiento y por qué?",
+  "options": [
+   "La ruta OSPF, porque su métrica se basa en el ancho de banda del enlace y es más precisa",
+   "La ruta OSPF, porque las rutas dinámicas siempre tienen prioridad",
+   "La ruta estática, porque su distancia administrativa es menor",
+   "Ninguna, porque dos fuentes para un mismo prefijo causan un conflicto"
+  ],
+  "explanation": "Cuando dos fuentes ofrecen el mismo prefijo, el enrutador confía en la que tiene la distancia administrativa menor. Una ruta estática tiene una distancia de 1 de forma predeterminada, menor que el 110 de OSPF, así que gana."
+ },
+ "NETPLUS-T1-022": {
+  "stem": "Un usuario puede llegar a los servidores de archivos de la misma subred, pero a nada en otras subredes ni en internet. Los demás usuarios de la subred están bien. ¿Qué se debe revisar primero?",
+  "options": [
+   "La configuración del gateway predeterminado del usuario",
+   "El circuito de internet del edificio",
+   "Las root hints del servidor DNS",
+   "La prioridad de spanning tree del switch núcleo"
+  ],
+  "explanation": "Llegar a los hosts locales pero a nada remoto, en una sola máquina, apunta al gateway predeterminado (o a la máscara) de esa máquina. Un problema del circuito o del núcleo afectaría a todos."
+ },
+ "NETPLUS-T1-023": {
+  "stem": "Un minorista quiere que sus tiendas usen banda ancha, LTE y un circuito MPLS existente al mismo tiempo, con un controlador central que dirija el tráfico de voz por el enlace que tenga la menor latencia. ¿Qué tecnología encaja?",
+  "options": [
+   "Circuito punto a punto de Capa 2",
+   "VXLAN",
+   "Spanning tree",
+   "SD-WAN"
+  ],
+  "explanation": "SD-WAN es independiente del transporte y reconoce las aplicaciones: trata todos los enlaces como un conjunto (pool) y usa una política central para elegir la mejor ruta para cada aplicación. VXLAN extiende redes de Capa 2, y un solo circuito no puede dirigir el tráfico entre enlaces."
+ },
+ "NETPLUS-T1-024": {
+  "stem": "Un tendido de fibra monomodo de 2 km entre edificios dejó de transmitir luz, y el equipo necesita saber a qué distancia del tendido está la ruptura. ¿Qué herramienta muestra eso?",
+  "options": [
+   "Crimpadora de cables",
+   "Multímetro",
+   "Reflectómetro óptico en el dominio del tiempo",
+   "Localizador visual de fallas"
+  ],
+  "explanation": "Un OTDR envía pulsos por la fibra y mide el tiempo de los reflejos, lo que muestra la distancia a rupturas, empalmes y conectores defectuosos. Un localizador visual de fallas solo ayuda donde se puede ver su luz roja que se filtra, como en un patch cord corto."
+ },
+ "NETPLUS-T1-025": {
+  "stem": "Los gerentes deciden que la base de datos de pedidos no puede perder más de 15 minutos de transacciones en un desastre, así que las copias de seguridad y la replicación se diseñan en torno a eso. ¿Qué métrica establecieron?",
+  "options": [
+   "Tiempo medio de reparación",
+   "Objetivo de punto de recuperación",
+   "Tiempo medio entre fallas",
+   "Objetivo de tiempo de recuperación"
+  ],
+  "explanation": "El RPO es la mayor cantidad de datos, medida en tiempo, que se puede perder, lo que determina con qué frecuencia se deben copiar los datos. El RTO es cuánto tiempo puede estar caído el servicio antes de que se restaure."
+ },
+ "NETPLUS-T1-026": {
+  "stem": "Un atacante conectado a un puerto de acceso en la VLAN nativa envía tramas con dos etiquetas 802.1Q para llegar a una VLAN en la que no está. ¿Cómo se previene esto?",
+  "options": [
+   "Acortar el tiempo de concesión de DHCP en las VLAN de usuarios",
+   "Darle al puerto del atacante una dirección IP estática",
+   "Activar port mirroring en cada trunk del edificio y revisar las capturas a diario",
+   "Usar una VLAN sin uso como VLAN nativa y mantener a los usuarios fuera de ella"
+  ],
+  "explanation": "El doble etiquetado (double tagging) funciona porque el primer switch quita la etiqueta externa de la VLAN nativa y reenvía la trama por el trunk con la etiqueta interna. Si ningún puerto de acceso usa la VLAN nativa, el ataque no tiene desde dónde empezar."
+ },
+ "NETPLUS-T1-027": {
+  "stem": "Una mesa de ayuda necesita llegar a escritorios Windows con Remote Desktop Protocol a través de un firewall interno. ¿Qué puerto TCP debe estar abierto de forma predeterminada? Escriba solo el número.",
+  "explanation": "RDP escucha en TCP 3389 de forma predeterminada (también puede usar UDP 3389 para un mejor rendimiento). Abrirlo solo desde la subred de la mesa de ayuda mantiene pequeña la exposición."
+ },
+ "NETPLUS-T1-028": {
+  "stem": "Dos switches están unidos por un trunk 802.1Q. Una trama cruza el trunk sin etiqueta de VLAN. ¿En qué VLAN la coloca el switch que la recibe?",
+  "options": [
+   "La VLAN nativa configurada en el trunk",
+   "En ninguna VLAN, porque las tramas sin etiqueta se descartan",
+   "En todas las VLAN, así que se inunda a todos los puertos",
+   "La VLAN 4095, que está reservada para errores"
+  ],
+  "explanation": "En un trunk 802.1Q, las tramas de la VLAN nativa se envían sin etiqueta, y las tramas sin etiqueta que llegan se colocan en la VLAN nativa. Ambos extremos deben coincidir en la VLAN nativa o el tráfico se filtra entre VLAN."
+ },
+ "NETPLUS-T1-029": {
+  "stem": "El lunes por la mañana, las laptops que ya estaban conectadas funcionan, pero las laptops que van llegando obtienen direcciones 169.254.x.x. El servidor DHCP está en funcionamiento. ¿Cuál es el problema probable?",
+  "options": [
+   "Los switches de acceso tienen un desajuste de dúplex",
+   "El ámbito de DHCP se quedó sin direcciones disponibles",
+   "Se formó un bucle de enrutamiento entre dos enrutadores del piso de arriba",
+   "El servidor DNS dejó de responder consultas"
+  ],
+  "explanation": "Cuando un pool se agota, el servidor no puede hacer ofertas nuevas, así que los clientes nuevos recurren a APIPA mientras las concesiones existentes siguen funcionando. Amplíe el ámbito, acorte las concesiones o elimine las reservas obsoletas."
+ },
+ "NETPLUS-T1-030": {
+  "stem": "El sitio de recuperación de una empresa ya tiene instalados racks, energía, enlaces de red y servidores, pero los datos deben restaurarse desde copias de seguridad antes de que pueda asumir la operación, lo que toma varias horas. ¿Qué tipo de sitio es este?",
+  "options": [
+   "Sitio tibio (warm site)",
+   "Sitio frío (cold site)",
+   "Sitio activo-activo",
+   "Sitio caliente (hot site)"
+  ],
+  "explanation": "Un sitio tibio tiene el hardware y la conectividad listos, pero necesita que se carguen los datos actuales. Un sitio caliente se mantiene sincronizado y puede asumir la operación en minutos, y un sitio frío es poco más que espacio y energía."
+ },
+ "NETPLUS-T1-031": {
+  "stem": "Los clientes de una cafetería se conectan a un punto de acceso que tiene el nombre de red de la cafetería, pero que opera un atacante que lee su tráfico. ¿Qué ataque es este?",
+  "options": [
+   "Wardriving",
+   "Bluejacking",
+   "MAC flooding",
+   "Evil twin"
+  ],
+  "explanation": "Un evil twin copia un SSID legítimo para que los clientes se conecten a él, lo que coloca al atacante en la ruta (on-path). La autenticación empresarial con verificación del certificado del servidor y la prevención de intrusiones inalámbricas ayudan a detectarlo."
+ },
+ "NETPLUS-T1-032": {
+  "stem": "Dos centros de datos deben compartir los mismos segmentos de Capa 2 para la movilidad de máquinas virtuales, pero están unidos por una red enrutada de Capa 3. ¿Qué tecnología envuelve las tramas Ethernet en UDP para que puedan cruzarla?",
+  "options": [
+   "Etiquetado 802.1Q",
+   "NAT64",
+   "VXLAN",
+   "Agregación de enlaces"
+  ],
+  "explanation": "VXLAN encapsula tramas de Capa 2 en UDP (puerto 4789) e identifica los segmentos con un VNI de 24 bits, unos 16 millones de ellos, para que los dominios de Capa 2 puedan extenderse a través de un núcleo enrutado. Las etiquetas 802.1Q solo funcionan a través de enlaces de Capa 2."
+ },
+ "NETPLUS-T1-033": {
+  "stem": "El contador de errores CRC de un puerto de switch sube de forma constante, y el usuario de ese puerto reporta un acceso lento y poco confiable. ¿Cuál es la causa más probable?",
+  "options": [
+   "Un servidor DNS incorrecto en la configuración del usuario",
+   "Un pool de DHCP que se quedó sin direcciones",
+   "Un cable dañado o una terminación mal hecha",
+   "Una lista de acceso en el enrutador que bloquea parte del tráfico del usuario"
+  ],
+  "explanation": "Los errores CRC significan que las tramas llegaron corruptas, lo que apunta a problemas físicos como cables defectuosos, terminaciones deficientes, interferencia o un desajuste de dúplex. Los problemas de direccionamiento y de filtrado no corrompen las tramas."
+ },
+ "NETPLUS-T1-034": {
+  "stem": "Dos edificios separados por 400 metros necesitan un puente inalámbrico entre ellos. ¿Qué tipo de antena es la mejor opción en cada extremo?",
+  "options": [
+   "Antenas omnidireccionales en cada techo",
+   "Antenas direccionales apuntadas una hacia la otra",
+   "Antenas dipolo acostadas sobre un escritorio",
+   "Las antenas internas de puntos de acceso para interiores"
+  ],
+  "explanation": "Las antenas direccionales, como las Yagi, de panel o parabólicas, concentran la energía en una dirección, lo que da la ganancia necesaria para un enlace punto a punto. Las antenas omnidireccionales reparten la energía en todas direcciones y la desperdician."
+ },
+ "NETPLUS-T1-035": {
+  "stem": "Un auditor objeta que los switches se monitorean con SNMPv2c usando una community string que se envía en texto claro. ¿Qué cambio resuelve el hallazgo?",
+  "options": [
+   "Pasar a SNMPv3 con autenticación y privacidad (cifrado)",
+   "Cambiar la community string de public a una palabra más larga y aleatoria que sea difícil de adivinar",
+   "Permitir solo traps de SNMP y detener todo el sondeo (polling)",
+   "Mover el sondeo de SNMP de UDP 161 a TCP 161"
+  ],
+  "explanation": "SNMPv3 agrega autenticación y cifrado por usuario. SNMPv1 y v2c protegen el acceso solo con una community string que cruza la red en texto claro, sin importar lo larga que sea."
+ },
+ "NETPLUS-T1-036": {
+  "stem": "¿Qué dos protocolos envían su tráfico sobre UDP de forma predeterminada? (Elija dos.)",
+  "options": [
+   "SMB",
+   "DHCP",
+   "SSH",
+   "TFTP",
+   "Telnet"
+  ],
+  "explanation": "DHCP usa UDP 67 y 68, y TFTP usa UDP 69, por eso TFTP tiene su propio esquema simple de acuses de recibo. SSH (22), SMB (445) y Telnet (23) funcionan todos sobre TCP."
+ },
+ "NETPLUS-T1-037": {
+  "stem": "Cada escritorio tiene un puerto de switch. Un teléfono IP se conecta al puerto y una PC se conecta al teléfono. El equipo de red quiere la voz y los datos en VLAN separadas. ¿Qué función del switch hace esto?",
+  "options": [
+   "Una VLAN de voz en el puerto de acceso",
+   "Agregación de enlaces en el puerto de acceso",
+   "Un trunk separado hacia cada escritorio",
+   "Port mirroring hacia el sistema telefónico"
+  ],
+  "explanation": "Una VLAN de voz permite que un solo puerto de acceso lleve el tráfico de voz etiquetado del teléfono y los datos sin etiqueta de la PC conectada detrás, para que la voz se pueda mantener separada y priorizada."
+ },
+ "NETPLUS-T1-038": {
+  "stem": "Minutos después de que alguien conecta dos tomas de pared con un patch cable, todo el piso se vuelve lentísimo, el uso de CPU de los switches se dispara y las direcciones MAC saltan de un puerto a otro (flapping). ¿Qué está pasando?",
+  "options": [
+   "Un bucle de switching está causando una tormenta de broadcast",
+   "El pool de DHCP se quedó sin direcciones",
+   "Un servidor DNS del piso está devolviendo respuestas falsificadas a las consultas",
+   "El circuito de internet tiene una latencia alta"
+  ],
+  "explanation": "Unir dos puertos de switch crea un bucle de Capa 2. Sin spanning tree que lo bloquee (o con protecciones como BPDU guard desactivadas), los broadcasts circulan sin fin y las tablas MAC fluctúan."
+ },
+ "NETPLUS-T1-039": {
+  "stem": "Un firewall tiene tres zonas: exterior, interior y una subred protegida (screened subnet) que contiene el servidor web público. ¿Qué política se ajusta a este diseño?",
+  "options": [
+   "Permitir que el exterior llegue al servidor web por el 443 y bloquear las conexiones nuevas de la subred protegida hacia el interior, salvo las específicas que se necesiten",
+   "Bloquear el exterior hacia la subred protegida y permitir que los usuarios internos lleguen al servidor web solo a través de una VPN",
+   "Permitir todo el tráfico de la subred protegida hacia el interior, porque el servidor web es un sistema de confianza de la empresa",
+   "Permitir que el exterior llegue a cualquier host interno por el 443 y enviar el tráfico del servidor web a través de la zona interior"
+  ],
+  "explanation": "Una subred protegida (antes llamada DMZ) permite que internet llegue solo a los servicios publicados, y el firewall trata a los servidores públicos como menos confiables, de modo que un servidor web comprometido no pueda abrir conexiones libremente hacia la red interna."
+ },
+ "NETPLUS-T1-040": {
+  "stem": "Un gerente pregunta qué hosts usaron más ancho de banda de la WAN la semana pasada y qué aplicaciones usaron, sin almacenar el contenido completo de los paquetes. ¿Qué fuente de datos encaja?",
+  "options": [
+   "Solo los contadores de interfaz de SNMP",
+   "La tabla de concesiones de DHCP",
+   "Capturas completas de paquetes en el enlace WAN, guardadas durante una semana",
+   "Registros de flujo como NetFlow o IPFIX"
+  ],
+  "explanation": "Los datos de flujo resumen cada conversación (direcciones, puertos, protocolo, bytes, hora), así que muestran quién habló con quién y cuánto, con un bajo costo de almacenamiento. Los contadores de interfaz muestran el volumen total, pero no quién lo envió."
+ },
+ "NETPLUS-T1-041": {
+  "stem": "Una instancia en la nube tiene un grupo de seguridad que permite HTTPS entrante. Ninguna regla saliente menciona las respuestas HTTPS. ¿Por qué las respuestas igual llegan a los clientes?",
+  "options": [
+   "Los grupos de seguridad tienen estado (stateful), así que se permite el tráfico de retorno de una sesión permitida",
+   "El gateway de internet del proveedor de nube reescribe cada respuesta para evitar las reglas",
+   "Las respuestas usan UDP, que todos los grupos de seguridad en la nube siempre permiten en ambas direcciones por diseño",
+   "Los grupos de seguridad solo se aplican al tráfico entrante y nunca inspeccionan el tráfico saliente"
+  ],
+  "explanation": "Los grupos de seguridad en la nube rastrean las conexiones, así que una vez que se permite el tráfico entrante, también se permite el tráfico de retorno correspondiente. Las ACL de red o listas de seguridad sin estado (stateless) necesitan reglas explícitas para ambas direcciones."
+ },
+ "NETPLUS-T1-042": {
+  "stem": "Después de agregar ocho cámaras PTZ nuevas a un switch PoE, las dos últimas nunca se encienden, aunque sus puertos funcionan con una laptop. ¿Cuál es la causa más probable?",
+  "options": [
+   "Se agotó el presupuesto total de energía PoE del switch",
+   "La configuración DNS de las cámaras apunta al servidor equivocado",
+   "Las cámaras necesitan cables cruzados para funcionar",
+   "Los puertos están en la VLAN equivocada para las cámaras"
+  ],
+  "explanation": "Cada switch PoE tiene un presupuesto total de energía. Una vez agotado, se les niega energía a los dispositivos nuevos aunque los puertos sigan pasando datos, así que la solución es un presupuesto mayor, un switch PoE+ o PoE++, o un inyector midspan."
+ },
+ "NETPLUS-T1-043": {
+  "stem": "Dos enrutadores de sucursal necesitan transportar actualizaciones de enrutamiento multicast entre ellos a través de la red de un proveedor que solo reenvía IPv4 unicast. No se requiere cifrado. ¿Qué tipo de protocolo IP encaja?",
+  "options": [
+   "IPsec Authentication Header (AH)",
+   "Generic Routing Encapsulation (GRE)",
+   "Broadcast de User Datagram Protocol (UDP)",
+   "Internet Control Message Protocol (ICMP)"
+  ],
+  "explanation": "GRE (protocolo IP 47) envuelve otros paquetes, incluido el tráfico multicast y de protocolos de enrutamiento, dentro de un paquete IP unicast, pero no agrega cifrado. AH autentica los paquetes y no puede transportar multicast por sí solo, e ICMP es para mensajes de error y de diagnóstico."
+ },
+ "NETPLUS-T1-044": {
+  "stem": "Dos enlaces de 10 Gb/s entre un par de switches se agrupan en un solo enlace lógico con LACP. ¿Qué dos resultados da esto? (Elija dos.)",
+  "options": [
+   "Una sola transferencia de archivos siempre corre a 20 Gb/s por sí sola",
+   "Cada enlace debe colocarse en una VLAN diferente para funcionar",
+   "El tráfico sigue fluyendo si falla uno de los dos enlaces físicos",
+   "Spanning tree bloquea uno de los dos enlaces para evitar un bucle",
+   "Más ancho de banda total entre los switches a través de muchos flujos"
+  ],
+  "explanation": "La agregación de enlaces suma la capacidad de los miembros y sobrevive a la falla de un miembro. Cada flujo se asigna mediante hash a un solo miembro, así que una transferencia sigue llegando como máximo a 10 Gb/s, y spanning tree ve el grupo como un solo enlace, así que no se bloquea nada."
+ },
+ "NETPLUS-T1-045": {
+  "stem": "Los puntos de acceso están configurados con WPA3-Enterprise para que cada empleado inicie sesión en el Wi-Fi con su propia cuenta de directorio. Cuando una laptop se conecta, ¿adónde envían los puntos de acceso sus credenciales para que se verifiquen?",
+  "options": [
+   "Al servidor NTP que ajusta los relojes de los puntos de acceso",
+   "Al servidor syslog que almacena los registros de los puntos de acceso",
+   "Al servidor DHCP de la VLAN inalámbrica",
+   "A un servidor RADIUS vinculado al directorio"
+  ],
+  "explanation": "En el modo empresarial, el punto de acceso es el autenticador 802.1X: retransmite el intercambio EAP del cliente a un servidor RADIUS, que verifica las credenciales contra el directorio e indica al punto de acceso si debe permitir al cliente. El modo personal verifica una sola frase de contraseña compartida en el propio punto de acceso."
+ },
+ "NETPLUS-T1-046": {
+  "stem": "Un equipo instala un analizador de red y necesita que vea una copia de todo el tráfico que entra y sale del puerto de switch del firewall. ¿Qué se debe configurar en el switch?",
+  "options": [
+   "Port mirroring hacia el puerto del analizador",
+   "Una VLAN de voz en el puerto del firewall",
+   "Seguridad de puertos que limite el puerto del analizador a una sola MAC",
+   "Agregación de enlaces con el firewall"
+  ],
+  "explanation": "El port mirroring (SPAN) copia las tramas de uno o más puertos o VLAN a un puerto de monitoreo. Un TAP de red hace el mismo trabajo en hardware."
+ },
+ "NETPLUS-T1-047": {
+  "stem": "En una red cableada 802.1X, elija el rol que cumple cada dispositivo.",
+  "rows": [
+   "La laptop del empleado",
+   "El switch de acceso",
+   "El servidor RADIUS"
+  ],
+  "columns": [
+   "Servidor de autenticación",
+   "Suplicante",
+   "Autenticador"
+  ],
+  "explanation": "El suplicante es el cliente que pide acceso, el autenticador es el switch o punto de acceso que controla el puerto, y el servidor de autenticación, normalmente RADIUS, verifica las credenciales e indica al autenticador qué debe permitir."
+ },
+ "NETPLUS-T1-048": {
+  "stem": "Un usuario se cambia a un escritorio nuevo, se conecta y obtiene una dirección de la subred de invitados en lugar de la subred de finanzas. Los demás usuarios de finanzas están bien. ¿Cuál es la causa probable?",
+  "options": [
+   "El puerto de switch del escritorio nuevo está en la VLAN equivocada",
+   "El circuito de internet del edificio está congestionado",
+   "La laptop del usuario tiene una tarjeta de red defectuosa",
+   "El ámbito de DHCP de finanzas tiene un tiempo de concesión demasiado largo"
+  ],
+  "explanation": "La dirección que recibe un host depende de la VLAN de su puerto. Probablemente el puerto nuevo está asignado a la VLAN de invitados y hay que moverlo a la VLAN de finanzas."
+ },
+ "NETPLUS-T1-049": {
+  "stem": "Un campus necesita un enlace de fibra de 8 km entre dos edificios. ¿Qué combinación de medio y transceptor encaja?",
+  "options": [
+   "Par trenzado Categoría 6a con puertos 10GBASE-T",
+   "Cable de cobre twinaxial de conexión directa (direct attach) entre switches",
+   "Fibra multimodo con ópticas de corto alcance LED o VCSEL",
+   "Fibra monomodo con ópticas láser de largo alcance"
+  ],
+  "explanation": "La fibra monomodo tiene un núcleo estrecho y ópticas láser que transportan señales a lo largo de muchos kilómetros. La multimodo sirve para tendidos de unos cientos de metros, Cat 6a llega hasta 100 metros, y los cables de conexión directa solo miden unos pocos metros."
+ },
+ "NETPLUS-T1-050": {
+  "stem": "Un enlace de fibra nuevo entre dos switches no muestra luz de enlace en ninguno de los dos extremos, los transceptores coinciden y un medidor de luz muestra luz en el extremo lejano de cada hilo. ¿Cuál es la falla probable?",
+  "options": [
+   "Los puertos necesitan un cable Ethernet cruzado",
+   "Los hilos de transmisión y recepción están invertidos",
+   "Los dos switches usan números de VLAN diferentes en los puertos de uplink",
+   "La fibra es demasiado corta para los transceptores"
+  ],
+  "explanation": "La transmisión de cada extremo debe llegar a la recepción del otro extremo. Si ambos hilos llevan luz pero ningún lado establece el enlace, probablemente TX y RX están transpuestos, lo que se corrige intercambiando los hilos en un extremo."
+ },
+ "NETPLUS-T1-051": {
+  "stem": "Un ingeniero nuevo necesita un diagrama que muestre las subredes, las VLAN, el enrutamiento y cómo fluye el tráfico entre sitios, no por dónde pasan físicamente los cables. ¿Qué diagrama se necesita?",
+  "options": [
+   "Un plano de planta con las bajadas de cable",
+   "Un diagrama de red físico",
+   "Un diagrama de red lógico",
+   "Un diagrama de elevación de rack"
+  ],
+  "explanation": "Los diagramas lógicos muestran el diseño de Capa 3 y Capa 2: subredes, VLAN, enrutamiento y zonas de seguridad. Los diagramas físicos y los diagramas de rack muestran dispositivos, puertos y recorridos de cables."
+ },
+ "NETPLUS-T1-052": {
+  "stem": "Una empresa quiere que su portal de administración en la nube rechace los inicios de sesión desde fuera de los países donde opera. ¿Qué control encaja?",
+  "options": [
+   "Filtrado de contenido",
+   "Honeypot",
+   "Geofencing",
+   "Seguridad de puertos"
+  ],
+  "explanation": "El geofencing permite o niega el acceso según la ubicación, como la posición GPS de un dispositivo o la ubicación de una dirección IP de origen."
+ },
+ "NETPLUS-T1-053": {
+  "stem": "Un proveedor de DNS anuncia la misma dirección IP desde centros de datos en varios continentes, y las consultas de cada cliente llegan al sitio que esté más cerca en términos de enrutamiento. ¿Qué tipo de tráfico es este?",
+  "options": [
+   "Anycast",
+   "Multicast",
+   "Unicast a un solo host",
+   "Broadcast"
+  ],
+  "explanation": "Anycast asigna una dirección a muchos nodos, y el enrutamiento entrega cada paquete al más cercano. Multicast entrega un paquete a cada receptor suscrito, y broadcast llega a todos los hosts del segmento local."
+ },
+ "NETPLUS-T1-054": {
+  "stem": "Dos switches están conectados por dos cables para tener redundancia. ¿Qué protocolo impide que las tramas circulen en bucle sin fin entre ellos?",
+  "options": [
+   "Link Layer Discovery Protocol",
+   "Virtual Router Redundancy Protocol",
+   "Spanning Tree Protocol",
+   "Dynamic Host Configuration Protocol"
+  ],
+  "explanation": "STP (802.1D, con Rapid STP como 802.1w) elige un root bridge y bloquea las rutas redundantes para que haya una sola ruta activa, lo que evita las tormentas de broadcast. Un puerto bloqueado empieza a reenviar si falla la ruta activa."
+ },
+ "NETPLUS-T1-055": {
+  "stem": "Las llamadas VoIP se oyen entrecortadas, con palabras que aparecen y desaparecen, aunque la latencia promedio es baja. Los tiempos de ping al servidor de llamadas varían de 5 ms a 120 ms. ¿Cuál es el problema principal?",
+  "options": [
+   "Jitter",
+   "Atenuación",
+   "Falla de DNS",
+   "Ancho de banda bajo"
+  ],
+  "explanation": "El jitter es la variación del retardo. La voz necesita que los paquetes lleguen a un ritmo constante, así que las grandes variaciones causan audio entrecortado incluso cuando el promedio es bajo. QoS y los búferes de jitter ayudan."
+ },
+ "NETPLUS-T1-056": {
+  "stem": "Un ingeniero quiere cambiar la configuración del switch núcleo el viernes por la tarde. Bajo un proceso formal de gestión de cambios, ¿qué debe ocurrir primero?",
+  "options": [
+   "Presentar una solicitud de cambio con un plan de reversión (rollback) para su aprobación",
+   "Hacer el cambio y después registrarlo en el registro de cambios",
+   "Avisar a los usuarios por correo electrónico y hacer el cambio de inmediato",
+   "Respaldar la configuración y hacer el cambio enseguida"
+  ],
+  "explanation": "La gestión de cambios requiere una solicitud documentada con el motivo, el riesgo, el calendario y el plan de reversión, aprobada (a menudo por un comité asesor de cambios) antes de que el trabajo se haga en una ventana acordada."
+ },
+ "NETPLUS-T1-057": {
+  "stem": "En un edificio de tres pisos, la conexión cruzada principal y la demarcación del ISP están en un cuarto de la planta baja, y cada piso tiene un pequeño armario de cableado que se enlaza de vuelta con ese cuarto. ¿Cómo se llama el armario de un piso?",
+  "options": [
+   "Punto de demarcación",
+   "Intermediate distribution frame",
+   "Subred protegida (screened subnet)",
+   "Main distribution frame"
+  ],
+  "explanation": "El MDF contiene la conexión cruzada principal y normalmente la entrada de servicio. Cada IDF da servicio a un piso o área y se conecta de vuelta al MDF, normalmente por fibra."
+ },
+ "NETPLUS-T1-058": {
+  "stem": "Un ISP le asigna al enrutador de un cliente la dirección WAN 100.64.12.9. ¿Qué le indica esta dirección al cliente?",
+  "options": [
+   "Es espacio de direcciones compartido para NAT de nivel de operador (carrier-grade NAT), no una dirección pública",
+   "Es una dirección link-local que el enrutador se asignó a sí mismo",
+   "Es una dirección pública a la que internet puede llegar directamente",
+   "Es una dirección privada RFC 1918 del bloque 172.16.0.0/12"
+  ],
+  "explanation": "100.64.0.0/10 está reservado para el NAT de nivel de operador entre un ISP y sus clientes, así que el enrutador está detrás de otra capa de NAT y no puede aceptar conexiones entrantes directamente. RFC 1918 cubre 10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16."
+ },
+ "NETPLUS-T1-059": {
+  "stem": "Los usuarios pueden llegar a algunos sitios de internet, pero no al servidor de un socio, y el equipo quiere ver en qué enrutador del camino se detiene el tráfico. ¿Qué comando muestra esto?",
+  "options": [
+   "arp -a",
+   "netstat -an",
+   "traceroute (tracert en Windows)",
+   "ipconfig /all"
+  ],
+  "explanation": "Traceroute enumera cada salto de enrutador hacia un destino usando la expiración del TTL, así que el último salto que responde muestra dónde se detiene el tráfico. Los demás muestran solo la configuración local, las sesiones o las cachés."
+ },
+ "NETPLUS-T1-060": {
+  "stem": "Un equipo de seguridad coloca en la red un servidor falso que parece valioso pero no tiene datos reales, y emite una alerta cada vez que alguien lo toca. ¿Cómo se llama?",
+  "options": [
+   "Jump box",
+   "Honeypot",
+   "Servidor proxy",
+   "Bastion host"
+  ],
+  "explanation": "Un honeypot es un señuelo creado para atraer a los atacantes, así que cualquier conexión a él es sospechosa y se puede estudiar. Un grupo de ellos es una honeynet."
+ },
+ "NETPLUS-T1-061": {
+  "stem": "Ordene los pasos de un proceso típico de gestión de cambios.",
+  "options": [
+   "Presentar la solicitud de cambio",
+   "Evaluar el riesgo y el impacto",
+   "Obtener la aprobación del cambio",
+   "Implementarlo en la ventana de mantenimiento",
+   "Verificar el resultado y documentarlo"
+  ],
+  "explanation": "Se solicita un cambio, se revisan su riesgo y su impacto, se aprueba y se programa, se lleva a cabo en la ventana planificada, y el resultado se verifica y se registra. El plan de reversión está listo antes de que empiece el trabajo."
+ },
+ "NETPLUS-T1-062": {
+  "stem": "Un navegador web envía una solicitud. Ordene las unidades de datos según se van creando a medida que la solicitud baja por el modelo OSI en el host emisor.",
+  "options": [
+   "Datos de aplicación",
+   "Segmento",
+   "Paquete",
+   "Trama",
+   "Bits en el medio"
+  ],
+  "explanation": "Cada capa agrega su propio encabezado en el camino hacia abajo: la capa de transporte convierte los datos en segmentos, la capa de red agrega un encabezado IP para formar paquetes, la capa de enlace de datos agrega un encabezado y un tráiler para formar tramas, y la capa física envía bits."
+ },
+ "NETPLUS-T1-063": {
+  "stem": "Un equipo de almacenamiento habilita jumbo frames de 9000 bytes en sus servidores y en su arreglo de almacenamiento, y las transferencias grandes empiezan a fallar mientras que las pequeñas funcionan. ¿Qué se debe revisar?",
+  "options": [
+   "Que la VLAN de almacenamiento sea la VLAN nativa en cada trunk",
+   "Que los servidores usen UDP en lugar de TCP para el tráfico de almacenamiento",
+   "Que cada puerto de switch en la ruta también permita la MTU más grande",
+   "Que spanning tree esté deshabilitado en la VLAN de almacenamiento"
+  ],
+  "explanation": "Los jumbo frames deben ser compatibles de extremo a extremo. Un puerto de switch que sigue configurado con una MTU de 1500 bytes descarta las tramas más grandes (que se cuentan como giants), mientras que las tramas pequeñas siguen pasando, lo que coincide con el síntoma."
+ },
+ "NETPLUS-T1-064": {
+  "stem": "Un sitio remoto usa un enlace satelital geoestacionario con mucho ancho de banda, pero las aplicaciones interactivas se sienten lentas. ¿Qué factor causa esto?",
+  "options": [
+   "Una dirección IP duplicada en el sitio",
+   "Una latencia alta por el largo recorrido de la señal",
+   "Muy poco ancho de banda en el enlace",
+   "Diafonía (crosstalk) entre pares trenzados"
+  ],
+  "explanation": "Los satélites geoestacionarios están a unos 36,000 km de altura, así que cada viaje de ida y vuelta toma alrededor de 600 ms. El ancho de banda puede ser alto y aun así la latencia hace que el tráfico interactivo sea lento."
+ },
+ "NETPLUS-T1-065": {
+  "stem": "Los controladores SCADA de una empresa de agua comparten una red plana con las PC de oficina. ¿Cuál es la mejora más importante?",
+  "options": [
+   "Mover las PC de oficina a la misma VLAN que los controladores",
+   "Desactivar todo el registro (logging) en los controladores para ahorrar ancho de banda",
+   "Colocar los sistemas de control industrial en su propio segmento con reglas de firewall estrictas",
+   "Dar a los controladores SCADA direcciones IP públicas para que se puedan monitorear"
+  ],
+  "explanation": "La tecnología operativa, como SCADA e ICS, debe estar segmentada de las redes de TI para que el malware o los atacantes en las PC de oficina no puedan llegar a los controles de procesos físicos. Solo el tráfico necesario debe cruzar el límite."
+ },
+ "NETPLUS-T1-066": {
+  "stem": "Cuando una falla de la WAN tumba la red de producción, los ingenieros aún necesitan llegar a las consolas de los enrutadores núcleo desde casa. ¿Qué diseño les da ese acceso?",
+  "options": [
+   "Una interfaz web en la dirección LAN de cada enrutador",
+   "SSH en banda (in-band) hacia las interfaces de producción de los enrutadores",
+   "Una VPN de sitio a sitio que funciona sobre la WAN caída",
+   "Administración fuera de banda (out-of-band) a través de un servidor de consola con su propio enlace"
+  ],
+  "explanation": "La administración fuera de banda usa una ruta separada, como un servidor de consola con un enlace celular o de banda ancha independiente, para que los dispositivos sigan siendo accesibles cuando la red de producción está caída."
+ },
+ "NETPLUS-T1-067": {
+  "stem": "Un equipo de desarrollo quiere subir código y que el proveedor lo ejecute, con el proveedor aplicando parches al sistema operativo y al entorno de ejecución (runtime). El equipo no quiere administrar servidores. ¿Qué modelo de servicio encaja?",
+  "options": [
+   "Software como servicio",
+   "Escritorio como servicio",
+   "Plataforma como servicio",
+   "Infraestructura como servicio"
+  ],
+  "explanation": "Con PaaS, el proveedor opera el sistema operativo, el entorno de ejecución y el escalado, y el cliente aporta la aplicación. IaaS deja el sistema operativo en manos del cliente, y SaaS entrega una aplicación terminada en lugar de un lugar donde ejecutar código."
+ },
+ "NETPLUS-T1-068": {
+  "stem": "Un puerto de switch pasó a un estado error-disabled después de una violación de seguridad de puertos cuando alguien conectó un dispositivo desconocido. ¿Qué dos pasos lo restablecen correctamente? (Elija dos.)",
+  "options": [
+   "Apagar el puerto y luego habilitarlo de nuevo",
+   "Retirar o aprobar el dispositivo que causó la violación",
+   "Mover el puerto a la VLAN nativa",
+   "Cambiar la velocidad del puerto a 10 Mb/s",
+   "Reemplazar la fuente de alimentación del switch"
+  ],
+  "explanation": "Primero hay que atender la causa, o el puerto se volverá a deshabilitar. Después se reinicia el puerto (shutdown, no shutdown), o se deja que un temporizador de recuperación de error-disable lo haga, para borrar el estado."
+ },
+ "NETPLUS-T1-069": {
+  "stem": "Un registro del firewall muestra muchas conexiones bloqueadas desde internet hacia TCP 445 en hosts internos. ¿A qué servicio intentaban llegar esas conexiones?",
+  "options": [
+   "Bases de datos de Microsoft SQL Server",
+   "Recolección de mensajes syslog",
+   "Uso compartido de archivos con Server Message Block",
+   "Tráfico web seguro por HTTPS"
+  ],
+  "explanation": "TCP 445 es SMB, que se usa para compartir archivos e impresoras en Windows, y nunca debe ser accesible desde internet. HTTPS es el 443, syslog es UDP 514 y SQL Server es el 1433."
+ },
+ "NETPLUS-T1-070": {
+  "stem": "Los hosts de una VLAN usan 10.5.5.1 como su gateway predeterminado. Dos enrutadores comparten esa dirección, y si el enrutador activo falla, el otro la asume en cuestión de segundos. ¿Qué proporciona esto?",
+  "options": [
+   "Agregación de enlaces entre los dos enrutadores",
+   "Una reserva de DHCP para la dirección del gateway",
+   "Dos gateways predeterminados escritos a mano en cada host, usados por turnos",
+   "Un protocolo de redundancia de primer salto como VRRP o HSRP"
+  ],
+  "explanation": "Los protocolos de redundancia de primer salto dan a un grupo de enrutadores una IP virtual y una dirección MAC virtual compartidas. Los hosts conservan una sola configuración de gateway, y un enrutador en espera asume la dirección virtual si el activo falla."
+ },
+ "NETPLUS-T1-071": {
+  "stem": "Los usuarios pierden su conexión Wi-Fi cada vez que caminan del ala este al ala oeste. ¿Qué dos causas son las más probables? (Elija dos.)",
+  "options": [
+   "Los uplinks de los switches usan jumbo frames",
+   "Un hueco de cobertura entre los puntos de acceso de las dos alas",
+   "El tiempo de concesión de DHCP está configurado en ocho horas",
+   "El servidor DNS está en otro edificio",
+   "Los puntos de acceso de las alas usan SSID o configuraciones de seguridad diferentes"
+  ],
+  "explanation": "El roaming necesita una cobertura superpuesta y SSID y configuraciones de seguridad coincidentes para que los clientes puedan pasar de un punto de acceso a otro sin empezar de nuevo. Los tiempos de concesión, la ubicación del DNS y la MTU de los uplinks no causan desconexiones al caminar."
+ },
+ "NETPLUS-T1-072": {
+  "stem": "Una oficina concurrida tiene muchos puntos de acceso, y los usuarios ven el Wi-Fi lento por interferencia cocanal. ¿Qué dos cambios ayudan más? (Elija dos.)",
+  "options": [
+   "Reducir la potencia de transmisión de los puntos de acceso para que las celdas se superpongan menos",
+   "Configurar todos los puntos de acceso en el mismo canal para el roaming",
+   "Asignar canales que no se superpongan a los puntos de acceso vecinos",
+   "Ocultar el SSID para que menos clientes lo encuentren",
+   "Unir canales de 2.4 GHz en canales de 40 MHz de ancho"
+  ],
+  "explanation": "Repartir a los vecinos en canales que no se superponen y achicar las celdas con menos potencia reducen la cantidad de radios que comparten un canal. Los canales de 40 MHz en 2.4 GHz casi no dejan canales limpios, y ocultar el SSID no cambia el tráfico de radio."
+ },
+ "NETPLUS-T1-073": {
+  "stem": "El cliente VPN de una empresa envía por el túnel solo el tráfico destinado a las subredes corporativas, y la navegación web de los usuarios va directamente a internet. ¿Cómo se llama esto?",
+  "options": [
+   "Túnel completo (full tunnel)",
+   "VPN sin cliente (clientless)",
+   "VPN de sitio a sitio",
+   "Túnel dividido (split tunnel)"
+  ],
+  "explanation": "El túnel dividido envía solo el tráfico seleccionado a través de la VPN, lo que ahorra ancho de banda en la sede central. Un túnel completo envía todo a través de la VPN para que los controles de seguridad corporativos lo inspeccionen."
+ },
+ "NETPLUS-T1-074": {
+  "stem": "¿Qué dos pasos endurecen (hardening) un switch nuevo antes de ponerlo en servicio? (Elija dos.)",
+  "options": [
+   "Habilitar Telnet como método de administración de respaldo",
+   "Apagar los puertos del switch que no están en uso",
+   "Dejar la community string de SNMP configurada como public",
+   "Poner todos los puertos sin uso en la VLAN nativa",
+   "Cambiar las credenciales predeterminadas del administrador"
+  ],
+  "explanation": "Deshabilitar los puertos sin uso y reemplazar las credenciales predeterminadas eliminan vías fáciles de entrada. Telnet envía las contraseñas en texto claro, la community string predeterminada es ampliamente conocida, y los puertos sin uso deben estar en una VLAN sin uso, no en la VLAN nativa."
+ },
+ "NETPLUS-T1-075": {
+  "stem": "Una tienda en línea reparte las solicitudes web entrantes entre seis servidores idénticos y deja de enviar solicitudes a cualquier servidor que falle una verificación de estado (health check). ¿Qué dispositivo hace esto?",
+  "options": [
+   "Controlador de LAN inalámbrica",
+   "Almacenamiento conectado a la red",
+   "Proxy de reenvío (forward proxy)",
+   "Balanceador de carga"
+  ],
+  "explanation": "Un balanceador de carga presenta una sola dirección a los clientes, distribuye las sesiones en un pool y retira a los miembros que no están sanos mediante verificaciones de estado. Un proxy de reenvío actúa en nombre de los clientes que salen, no de los servidores que reciben solicitudes."
+ },
+ "NETPLUS-T1-076": {
+  "stem": "Un cable Cat 6 recién terminado no pasa la certificación por diafonía de extremo cercano (near-end crosstalk). El instalador destrenzó unos 5 cm de cada par para que encajara en el conector. ¿Qué lo soluciona?",
+  "options": [
+   "Reemplazar el cable por un tendido Cat 6 más largo, exactamente del mismo tipo y marca",
+   "Configurar el puerto del switch en half duplex",
+   "Volver a terminarlo, manteniendo los pares trenzados hasta el conector",
+   "Agregar un acoplador en línea para alargar el tendido"
+  ],
+  "explanation": "Los trenzados cancelan la interferencia entre los pares. Destrenzar demasiado en la terminación causa diafonía, así que los pares deben permanecer trenzados lo más cerca posible del conector."
+ },
+ "NETPLUS-T1-077": {
+  "stem": "Los administradores solo pueden administrar los dispositivos de red después de conectarse primero a un único servidor endurecido y estrechamente monitoreado en la red de administración. ¿Cómo se llama ese servidor?",
+  "options": [
+   "Honeypot",
+   "Servidor proxy",
+   "Controlador de dominio",
+   "Jump box"
+  ],
+  "explanation": "Un jump box (bastion host) es el único punto de entrada controlado a una red de administración, de modo que el acceso se puede registrar y restringir. Un honeypot es un señuelo pensado para atraer a los atacantes."
+ },
+ "NETPLUS-T1-078": {
+  "stem": "En el modelo OSI, ¿qué capa se encarga de traducir los formatos de datos, como la codificación de caracteres, la compresión y el cifrado, para que la aplicación receptora pueda leerlos?",
+  "options": [
+   "Capa de aplicación",
+   "Capa de presentación",
+   "Capa de transporte",
+   "Capa de sesión"
+  ],
+  "explanation": "La capa de presentación (Capa 6) se encarga de cómo se representan los datos: codificación, compresión y cifrado. La capa de sesión administra los diálogos entre hosts, y la capa de aplicación es la interfaz que usa el programa."
+ },
+ "NETPLUS-T1-079": {
+  "stem": "Una oficina pequeña tiene un enrutador con un solo enlace físico hacia un switch que transporta las VLAN 10, 20 y 30. ¿Cómo puede el enrutador enrutar entre esas VLAN?",
+  "options": [
+   "Darle a la interfaz física del enrutador tres gateways predeterminados, uno por VLAN",
+   "Crear una subinterfaz para cada VLAN en el puerto del enrutador configurado como trunk",
+   "Habilitar spanning tree en la interfaz física del enrutador",
+   "Asignar las tres VLAN a un solo puerto de acceso en el enrutador"
+  ],
+  "explanation": "Router-on-a-stick usa un enlace trunk y una subinterfaz lógica por VLAN, cada una con una etiqueta 802.1Q y la dirección de gateway de esa VLAN. Un switch multicapa con SVI es el otro enfoque común."
+ },
+ "NETPLUS-T1-080": {
+  "stem": "Un clúster de servidores con conexiones de 10 Gb/s está detrás de un único uplink de 1 Gb/s, y las transferencias hacia otros pisos son lentas en las horas de mayor actividad. ¿Cuál es el problema?",
+  "options": [
+   "Los cables son demasiado cortos",
+   "Los servidores tienen direcciones duplicadas",
+   "El uplink es un cuello de botella",
+   "Las etiquetas de VLAN están mal"
+  ],
+  "explanation": "Un cuello de botella es el punto más lento de una ruta, y limita todo lo que está detrás de él. Actualizar el uplink o agregar enlaces lo elimina."
+ },
+ "NETPLUS-T1-081": {
+  "stem": "Una tienda procesa pagos con tarjeta de crédito, y un evaluador verifica que la red de datos de los titulares de tarjetas esté segmentada, cifrada y registrada. ¿Qué estándar se está aplicando?",
+  "options": [
+   "PCI DSS",
+   "HIPAA",
+   "ISO 9001",
+   "GDPR"
+  ],
+  "explanation": "El Payment Card Industry Data Security Standard se aplica a cualquiera que almacene, procese o transmita datos de titulares de tarjetas. GDPR cubre los datos personales de las personas en la UE, y HIPAA cubre la información de salud en EE. UU."
+ },
+ "NETPLUS-T1-082": {
+  "stem": "¿Qué dos afirmaciones sobre la autoconfiguración de direcciones sin estado (SLAAC) son verdaderas? (Elija dos.)",
+  "options": [
+   "Un host usa ARP para conocer el prefijo de red de su enrutador",
+   "Un host puede obtener una dirección IPv6 funcional sin un servidor DHCPv6",
+   "Un host recurre a una dirección 169.254.0.0/16 para IPv6",
+   "Un host primero debe obtener en concesión cada dirección IPv6 de un servidor DHCPv6",
+   "Un host construye su propia dirección IPv6 a partir del prefijo de un anuncio de enrutador (router advertisement)"
+  ],
+  "explanation": "Con SLAAC, el enrutador anuncia el prefijo y el host agrega su propio ID de interfaz, así que no se necesita un servidor DHCPv6 para el direccionamiento. IPv6 usa Neighbor Discovery en lugar de ARP, y 169.254.0.0/16 es solo de IPv4."
+ },
+ "NETPLUS-T1-083": {
+  "stem": "Para cada estándar 802.11, elija la banda de frecuencia que usa.",
+  "rows": [
+   "802.11a",
+   "802.11b",
+   "802.11g",
+   "802.11ac"
+  ],
+  "columns": [
+   "2.4 GHz",
+   "5 GHz"
+  ],
+  "explanation": "802.11a y 802.11ac (Wi-Fi 5) usan 5 GHz. 802.11b y 802.11g usan 2.4 GHz. 802.11n y 802.11ax pueden usar ambas bandas."
+ },
+ "NETPLUS-T1-084": {
+  "stem": "Un centro de datos está eligiendo los medios para distintos enlaces. Para cada medio, elija el trabajo para el que es más adecuado.",
+  "rows": [
+   "Cobre twinaxial de conexión directa (DAC)",
+   "Fibra monomodo",
+   "Fibra multimodo",
+   "Par trenzado Categoría 6a"
+  ],
+  "columns": [
+   "Dentro de un edificio, unos cientos de metros",
+   "Del servidor al switch top-of-rack, unos pocos metros",
+   "Entre campus, muchos kilómetros",
+   "Cobre hasta los escritorios, hasta 100 metros"
+  ],
+  "explanation": "Los cables DAC son baratos y de baja latencia, pero solo miden unos pocos metros. La fibra monomodo con ópticas láser cubre kilómetros, la fibra multimodo cubre unos cientos de metros, y el par trenzado Cat 6a está certificado hasta 100 metros."
+ },
+ "NETPLUS-T1-085": {
+  "stem": "Relacione cada tarea con la herramienta que se usa para ella.",
+  "rows": [
+   "Encontrar a qué puerto del patch panel se conecta una toma de pared",
+   "Encontrar la distancia a una ruptura en un tendido largo de fibra",
+   "Capturar y decodificar paquetes en un enlace",
+   "Colocar conectores RJ45 en un cable"
+  ],
+  "columns": [
+   "Analizador de protocolos",
+   "OTDR",
+   "Generador de tonos y sonda (toner and probe)",
+   "Crimpadora de cables"
+  ],
+  "explanation": "Un generador de tonos rastrea cables de cobre, un OTDR mide las fallas de la fibra por distancia, un analizador de protocolos como Wireshark o tcpdump captura y decodifica el tráfico, y una crimpadora fija los conectores a los cables."
+ },
+ "NETPLUS-T1-086": {
+  "stem": "Un túnel de sitio a sitio debe mantener confidencial el contenido de los paquetes, además de verificar de dónde provienen. ¿Qué protocolo de IPsec proporciona el cifrado?",
+  "options": [
+   "Encapsulating Security Payload (ESP)",
+   "Authentication Header (AH)",
+   "Internet Key Exchange (IKE)",
+   "Generic Routing Encapsulation (GRE)"
+  ],
+  "explanation": "ESP (protocolo IP 50) cifra la carga útil y también puede autenticarla. AH (protocolo 51) solo proporciona integridad y autenticación del origen, IKE negocia las claves y GRE transporta tráfico sin protegerlo."
+ },
+ "NETPLUS-T1-087": {
+  "stem": "Para cada protocolo de enrutamiento, elija cómo funciona.",
+  "rows": [
+   "OSPF",
+   "BGP",
+   "EIGRP"
+  ],
+  "columns": [
+   "Vector de ruta (path vector)",
+   "Vector de distancia avanzado",
+   "Estado de enlace (link state)"
+  ],
+  "explanation": "OSPF comparte información de estado de enlace para que cada enrutador construya un mapa completo. BGP es de vector de ruta y registra la lista de sistemas autónomos que ha cruzado una ruta. EIGRP es un protocolo de vector de distancia avanzado (a veces llamado híbrido)."
+ },
+ "NETPLUS-T1-088": {
+  "stem": "Un archivo de 750 MB se copia por un enlace que entrega un rendimiento (throughput) constante de 100 Mb/s. Sin tener en cuenta la sobrecarga, ¿cuántos segundos tarda la copia? Escriba solo el número.",
+  "explanation": "750 megabytes son 6,000 megabits (750 x 8). A 100 megabits por segundo, eso da 6,000 / 100 = 60 segundos. Recuerde la diferencia entre bytes y bits."
+ },
+ "NETPLUS-T1-089": {
+  "stem": "El personal suele sostener la puerta del cuarto de servidores para cualquiera que camine detrás de ellos. ¿Qué control detiene mejor este tailgating?",
+  "options": [
+   "Una cámara que graba el pasillo para revisarlo después",
+   "Una política de contraseñas más largas para el sistema de credenciales (badges) de la puerta y las cuentas del personal",
+   "Un letrero en la puerta que pide a las personas no compartir la entrada",
+   "Un vestíbulo de control de acceso que admite a una persona a la vez"
+  ],
+  "explanation": "Un vestíbulo de control de acceso (antes llamado mantrap) tiene dos puertas que no se abren al mismo tiempo, así que solo pasa una persona autenticada a la vez. Las cámaras graban el evento, pero no lo detienen."
+ },
+ "NETPLUS-T1-090": {
+  "stem": "Tres firewalls idénticos funcionaron un total combinado de 12,000 horas, y durante ese tiempo hubo 4 fallas. ¿Cuál es el tiempo medio entre fallas en horas? Escriba solo el número.",
+  "explanation": "El MTBF es el tiempo total de funcionamiento dividido entre el número de fallas: 12,000 dividido entre 4 es 3,000 horas. Un MTBF más alto significa un equipo más confiable."
+ },
+ "NETPLUS-T2-001": {
+  "stem": "Los servidores en 10.1.1.0/24 usan direcciones estáticas de la .1 a la .20, y DHCP atiende el resto de la subred. ¿Cómo se impide que DHCP entregue de la .1 a la .20?",
+  "options": [
+   "Agregar la opción 3 de DHCP para esas direcciones",
+   "Acortar el tiempo de concesión del ámbito",
+   "Agregar un rango de exclusión para esas direcciones",
+   "Agregar una reserva para cada una de esas direcciones"
+  ],
+  "explanation": "Un rango de exclusión quita direcciones del pool para que nunca se ofrezcan. Las reservas igual las entregarían, solo que a direcciones MAC específicas."
+ },
+ "NETPLUS-T2-002": {
+  "stem": "Los hosts de una VLAN empiezan a enviar su tráfico de internet a la laptop de un atacante porque sus cachés ARP asignan la IP del gateway a la MAC de la laptop. ¿Qué función del switch previene esto?",
+  "options": [
+   "Un protocolo de redundancia de primer salto",
+   "Root guard de spanning tree",
+   "Compatibilidad con jumbo frames",
+   "Inspección dinámica de ARP (Dynamic ARP inspection)"
+  ],
+  "explanation": "El ARP poisoning (spoofing) envía respuestas ARP falsificadas para colocar al atacante en la ruta (on-path). La inspección dinámica de ARP compara los mensajes ARP con asociaciones (bindings) de confianza, normalmente de DHCP snooping, y descarta los falsificados."
+ },
+ "NETPLUS-T2-003": {
+  "stem": "Un dispositivo mira la dirección IP de destino de cada paquete, consulta una tabla de redes y envía el paquete hacia el siguiente salto. ¿En qué capa del modelo OSI trabaja principalmente este dispositivo?",
+  "options": [
+   "Capa de transporte",
+   "Capa de red",
+   "Capa de enlace de datos",
+   "Capa física"
+  ],
+  "explanation": "Elegir una ruta según la dirección lógica (IP) es tarea de la capa de red, la Capa 3, que es donde trabajan los enrutadores. El reenvío basado en MAC es de Capa 2 y los números de puerto pertenecen a la Capa 4."
+ },
+ "NETPLUS-T2-004": {
+  "stem": "Un enrutador tiene varias rutas que podrían coincidir con un paquete. Ordene las pruebas que aplica, de la primera a la última.",
+  "options": [
+   "Prefijo coincidente más largo",
+   "Distancia administrativa más baja",
+   "Métrica más baja dentro del protocolo de enrutamiento"
+  ],
+  "explanation": "La longitud del prefijo decide primero, porque una ruta más específica siempre gana. Entre rutas hacia el mismo prefijo que vienen de fuentes diferentes, gana la distancia administrativa más baja, y entre rutas del mismo protocolo, gana la métrica más baja."
+ },
+ "NETPLUS-T2-005": {
+  "stem": "Los usuarios pueden hacer ping a un servidor web y resolver su nombre, pero la página HTTPS agota el tiempo de espera. Ayer se aplicó una nueva lista de acceso en el enrutador. ¿Cuál es la causa más probable?",
+  "options": [
+   "El gateway predeterminado de los usuarios está mal configurado",
+   "El registro A de DNS del servidor apunta a una dirección antigua que ya no existe",
+   "El puerto del switch hacia el servidor tiene un desajuste de dúplex",
+   "La lista de acceso permite ICMP, pero bloquea TCP 443 hacia el servidor"
+  ],
+  "explanation": "Que el ping y la resolución de nombres funcionen muestra que el enrutamiento y el DNS están bien, así que se está filtrando el tráfico hacia el puerto HTTPS. Un cambio reciente en la ACL es el sospechoso obvio."
+ },
+ "NETPLUS-T2-006": {
+  "stem": "Una sucursal tiene 50 hosts. El ingeniero le asigna la subred IPv4 más pequeña en la que caben todos. ¿Cuántas direcciones de host utilizables de esa subred sobran? Escriba solo el número.",
+  "explanation": "Una /27 tiene solo 30 direcciones utilizables, así que la más pequeña en la que caben es una /26: 64 direcciones, 62 utilizables después de restar las direcciones de red y de broadcast. 62 menos 50 deja 12 libres."
+ },
+ "NETPLUS-T2-007": {
+  "stem": "Durante una interrupción de la WAN, un técnico hace cada una de estas cosas. Elija el paso de la metodología de solución de problemas al que pertenece cada una.",
+  "rows": [
+   "Le pregunta al gerente de la sucursal qué cambió desde ayer",
+   "Empieza por la capa física y sube por el modelo OSI",
+   "Agrega monitoreo para que una falla repetida genere una alerta",
+   "Registra la causa y la solución en el ticket"
+  ],
+  "columns": [
+   "Establecer una teoría",
+   "Identificar el problema",
+   "Verificar y prevenir",
+   "Documentar"
+  ],
+  "explanation": "Interrogar a los usuarios y encontrar los cambios recientes es parte de identificar el problema. Elegir un enfoque OSI de arriba hacia abajo o de abajo hacia arriba pertenece a establecer una teoría. Las medidas preventivas van con la verificación de la funcionalidad completa, y registrar los hallazgos, las acciones y los resultados es el último paso."
+ },
+ "NETPLUS-T2-008": {
+  "stem": "Un rack de 42U ya tiene instalados 30U de equipos. ¿Cuántos servidores de 2U caben todavía en él? Escriba solo el número.",
+  "explanation": "42U menos 30U deja 12U, y 12U dividido entre 2U por servidor da 6 servidores. Una unidad de rack equivale a 1.75 pulgadas (44.45 mm) de espacio vertical."
+ },
+ "NETPLUS-T2-009": {
+  "stem": "El Wi-Fi de invitados de una cafetería ve cientos de teléfonos diferentes al día, y su pool de DHCP se agota constantemente aunque pocas personas están en el local al mismo tiempo. ¿Qué cambio ayuda más?",
+  "options": [
+   "Agregar una reserva para cada teléfono",
+   "Agregar servidores DNS al ámbito",
+   "Acortar el tiempo de concesión de DHCP",
+   "Alargar el tiempo de concesión de DHCP"
+  ],
+  "explanation": "Las concesiones cortas devuelven rápidamente al pool las direcciones de los teléfonos que ya se fueron. Las concesiones largas mantienen ocupadas las direcciones durante días después de que el dispositivo se fue."
+ },
+ "NETPLUS-T2-010": {
+  "stem": "Los usuarios que escriben la dirección correcta del banco son enviados a un sitio falso porque la caché de un resolvedor se llenó con respuestas falsificadas. ¿Qué tecnología permite a los resolvedores detectar registros falsificados?",
+  "options": [
+   "SNMPv3",
+   "DHCP snooping",
+   "Port mirroring",
+   "DNSSEC"
+  ],
+  "explanation": "DNSSEC firma los registros DNS para que un resolvedor que valida pueda confirmar que provienen del dueño de la zona y no fueron alterados, lo que frustra el envenenamiento de caché (cache poisoning)."
+ },
+ "NETPLUS-T2-011": {
+  "stem": "Un nuevo sistema de telefonía IP establece y termina las llamadas con señalización en TCP y UDP 5060. ¿Qué protocolo está en uso?",
+  "options": [
+   "Session Initiation Protocol (SIP)",
+   "Network Time Protocol (NTP)",
+   "Simple Network Management Protocol (SNMP)",
+   "Remote Desktop Protocol (RDP)"
+  ],
+  "explanation": "SIP señaliza las llamadas VoIP en el 5060, o en el 5061 cuando funciona sobre TLS. Luego la voz en sí fluye por separado, normalmente sobre RTP. SNMP usa el 161 y el 162, NTP el 123 y RDP el 3389."
+ },
+ "NETPLUS-T2-012": {
+  "stem": "¿Qué afirmación describe a OSPF?",
+  "options": [
+   "Un protocolo de redundancia de gateway que comparte una dirección virtual",
+   "Un protocolo de vector de distancia que cuenta saltos y permite como máximo quince",
+   "Un protocolo de vector de ruta que se usa para intercambiar rutas entre proveedores de internet y redes grandes",
+   "Un protocolo interior de estado de enlace que elige las rutas según un costo basado en el ancho de banda"
+  ],
+  "explanation": "OSPF es un protocolo de gateway interior de estado de enlace: los enrutadores comparten la topología, cada uno construye un mapa y ejecuta un cálculo de la ruta más corta, y el costo se deriva del ancho de banda de la interfaz."
+ },
+ "NETPLUS-T2-013": {
+  "stem": "Los hosts de una sucursal no pueden llegar a una subred recién agregada en la sede central, aunque todo lo demás funciona. El traceroute se detiene en el enrutador de la sucursal. ¿Qué se debe revisar?",
+  "options": [
+   "Si el enrutador de la sucursal tiene una ruta hacia la nueva subred",
+   "Si el switch de la sucursal tiene una VLAN de voz",
+   "Si los cables de los hosts miden menos de 100 metros",
+   "Si los hosts tienen el servidor DNS correcto"
+  ],
+  "explanation": "Que el traceroute muera en el primer enrutador significa que este no sabe adónde enviar el tráfico. La causa probable es que falte una ruta estática o un anuncio de ruta para la nueva subred."
+ },
+ "NETPLUS-T2-014": {
+  "stem": "El nombre shop.example.com siempre debe apuntar al nombre de host que la empresa de hosting le asigne a la tienda, store-abc.hostco.net. ¿Qué registro se usa?",
+  "options": [
+   "NS",
+   "MX",
+   "SOA",
+   "CNAME"
+  ],
+  "explanation": "Un CNAME convierte un nombre en alias de otro, de modo que cuando la empresa de hosting cambia la dirección detrás de su nombre, el alias la sigue. NS nombra los servidores de nombres de una zona y SOA contiene su configuración."
+ },
+ "NETPLUS-T2-015": {
+  "stem": "Una escuela quiere que cada solicitud web de los estudiantes pase por un dispositivo que almacene en caché las páginas comunes y bloquee categorías de sitios antes de que la solicitud salga de la red. ¿Qué dispositivo es adecuado?",
+  "options": [
+   "Switch de capa 2",
+   "Sensor de detección de intrusiones",
+   "Servidor proxy inverso",
+   "Servidor proxy de reenvío (forward proxy)"
+  ],
+  "explanation": "Un forward proxy se ubica entre los clientes internos e internet y hace solicitudes en nombre de ellos, por lo que puede almacenar contenido en caché y aplicar filtrado. Un proxy inverso hace lo contrario: se coloca delante de los servidores para los clientes externos."
+ },
+ "NETPLUS-T2-016": {
+  "stem": "Un ticket indica que el equipo de contabilidad no puede imprimir. ¿Qué debe hacer un técnico antes de formular una teoría sobre la causa?",
+  "options": [
+   "Reiniciar todos los switches del piso de contabilidad",
+   "Reemplazar de inmediato el cable de red y el cartucho de tóner de la impresora",
+   "Escalar el ticket al proveedor de la impresora",
+   "Recopilar información, interrogar a los usuarios y averiguar qué cambió"
+  ],
+  "explanation": "El primer paso es identificar el problema: recopilar información, interrogar a los usuarios, identificar los síntomas, averiguar los cambios recientes, reproducir el problema si es posible y abordar los problemas múltiples de uno en uno."
+ },
+ "NETPLUS-T2-017": {
+  "stem": "El sitio web de una empresa se cae bajo el tráfico de decenas de miles de dispositivos infectados de todo el mundo. ¿Cuál es el ataque y qué ayuda más?",
+  "options": [
+   "Ataque de VLAN hopping; lo que más ayuda es cambiar la VLAN nativa",
+   "Ataque de evil twin; lo que más ayuda es WPA3 en la red de invitados",
+   "Ataque de MAC flooding; lo que más ayuda es port security en el puerto del switch del servidor web",
+   "Ataque DDoS; lo que más ayuda es la depuración (scrubbing) aguas arriba o un servicio de mitigación"
+  ],
+  "explanation": "Un ataque de denegación de servicio distribuido usa una botnet para saturar un objetivo. Los equipos locales pueden quedar desbordados, por lo que los ISP o los servicios de mitigación en la nube filtran el tráfico antes de que llegue al sitio."
+ },
+ "NETPLUS-T2-018": {
+  "stem": "Para demostrar a un servicio en la nube la propiedad de un dominio y publicar su política de remitentes para el correo electrónico, un administrador agrega cadenas de texto a la zona. ¿Qué tipo de registro las contiene?",
+  "options": [
+   "PTR",
+   "AAAA",
+   "TXT",
+   "CNAME"
+  ],
+  "explanation": "Los registros TXT contienen texto libre, que se usa para SPF, DKIM, DMARC y códigos de verificación de dominio. PTR sirve para búsquedas inversas y AAAA contiene direcciones IPv6."
+ },
+ "NETPLUS-T2-019": {
+  "stem": "El Wi-Fi para huéspedes de un hotel muestra una página web en la que los huéspedes deben aceptar las condiciones de uso antes de poder navegar. ¿Cómo se llama esa página?",
+  "options": [
+   "Estudio del sitio (site survey)",
+   "Servidor RADIUS",
+   "Clave precompartida",
+   "Portal cautivo"
+  ],
+  "explanation": "Un portal cautivo intercepta el tráfico web de un cliente nuevo y muestra una página de inicio de sesión o de condiciones antes de conceder el acceso. Es común en las redes de invitados, que además deben estar aisladas de las redes internas."
+ },
+ "NETPLUS-T2-020": {
+  "stem": "Un aula de capacitación transmite una sola señal de video en vivo. El emisor transmite cada paquete una vez, y solo los PC que se han unido al grupo lo reciben. ¿Qué tipo de tráfico se describe?",
+  "options": [
+   "Anycast",
+   "Multicast",
+   "Unicast",
+   "Broadcast"
+  ],
+  "explanation": "Multicast envía una copia a una dirección de grupo (224.0.0.0/4 en IPv4), y solo los hosts que se unen al grupo la procesan. Broadcast interrumpiría a todos los hosts del segmento, y unicast necesitaría un flujo por cada espectador."
+ },
+ "NETPLUS-T2-021": {
+  "stem": "Doscientos PC de oficina con direcciones privadas llegan a internet a través de una sola dirección IPv4 pública en el firewall. ¿Qué función mantiene separadas sus sesiones?",
+  "options": [
+   "Traducción de direcciones de puerto",
+   "Proxy ARP en el firewall",
+   "Traducción de direcciones de red 64",
+   "NAT estática uno a uno"
+  ],
+  "explanation": "PAT (NAT overload) asigna muchas direcciones privadas a una sola dirección pública y rastrea cada sesión mediante un puerto de origen único. La NAT estática asigna una dirección privada a una dirección pública."
+ },
+ "NETPLUS-T2-022": {
+  "stem": "Un enlace de servidor es lento, y el switch muestra colisiones tardías en el puerto mientras que el servidor no muestra ninguna. Un lado está configurado en full duplex y el otro autonegoció half duplex. ¿Qué lo soluciona?",
+  "options": [
+   "Configurar ambos extremos con la misma velocidad y el mismo dúplex",
+   "Agregar una segunda puerta de enlace predeterminada en el servidor para los períodos de mayor carga",
+   "Reemplazar el servidor por uno más rápido",
+   "Mover el servidor a la VLAN nativa"
+  ],
+  "explanation": "Una discordancia de dúplex causa colisiones tardías en el lado half duplex, errores CRC y runts en el lado full duplex, y un rendimiento deficiente. Configurar ambos extremos igual, normalmente ambos en auto, lo soluciona."
+ },
+ "NETPLUS-T2-023": {
+  "stem": "Una empresa ya compra SD-WAN a su operador. Ahora solo quiere los componentes de seguridad entregados desde la nube, un secure web gateway, CASB y acceso a la red de confianza cero, sin cambiar su WAN. ¿Cómo se llama este conjunto de servicios solo de seguridad?",
+  "options": [
+   "Virtualización de funciones de red (NFV)",
+   "Redes definidas por software (SDN)",
+   "Security service edge (SSE)",
+   "LAN virtual extensible (VXLAN)"
+  ],
+  "explanation": "SSE es la mitad de seguridad de SASE: SWG, CASB y ZTNA entregados desde la nube cerca del usuario. SASE agrega la parte de redes SD-WAN, que esta empresa ya tiene."
+ },
+ "NETPLUS-T2-024": {
+  "stem": "La teoría de un técnico era que un cable de conexión defectuoso causó una interrupción, pero un cable nuevo no lo soluciona. ¿Qué debe ocurrir a continuación?",
+  "options": [
+   "Implementar medidas preventivas",
+   "Verificar la funcionalidad completa del sistema",
+   "Establecer una nueva teoría o escalar",
+   "Documentar el cable defectuoso como la causa"
+  ],
+  "explanation": "Si las pruebas no confirman la teoría, la metodología vuelve a establecer una nueva teoría, o se escala si el problema está fuera del alcance del técnico."
+ },
+ "NETPLUS-T2-025": {
+  "stem": "El negocio indica que el sistema de nómina debe volver a estar en servicio dentro de las cuatro horas siguientes a cualquier interrupción. ¿Qué métrica es esta?",
+  "options": [
+   "Nivel de servicio de la copia de seguridad",
+   "Tiempo medio entre fallas",
+   "Objetivo de tiempo de recuperación",
+   "Objetivo de punto de recuperación"
+  ],
+  "explanation": "El RTO es el tiempo máximo aceptable para restaurar un servicio después de una interrupción. El RPO se refiere a cuántos datos se pueden perder."
+ },
+ "NETPLUS-T2-026": {
+  "stem": "Antes de que una laptop obtenga acceso completo a la red, la red comprueba que su antivirus esté en ejecución y sus parches estén al día, y la coloca en una VLAN de remediación si no es así. ¿Qué es esto?",
+  "options": [
+   "Port mirroring hacia un sistema de detección de intrusiones",
+   "Filtrado de MAC en los puertos del switch de acceso",
+   "Control de acceso a la red con evaluación de postura",
+   "Geofencing basado en la ubicación de la laptop"
+  ],
+  "explanation": "NAC puede comprobar el estado de un dispositivo (postura) además de su identidad, y luego conceder acceso completo, acceso limitado o cuarentena según el resultado."
+ },
+ "NETPLUS-T2-027": {
+  "stem": "Para cada protocolo, elija el transporte que usa de forma predeterminada.",
+  "rows": [
+   "SSH",
+   "NTP",
+   "SMTP",
+   "Sondeo SNMP",
+   "Syslog"
+  ],
+  "columns": [
+   "TCP",
+   "UDP"
+  ],
+  "explanation": "SSH (22) y SMTP (25) necesitan una entrega confiable y ordenada, por lo que usan TCP. NTP (123), SNMP (161) y el syslog tradicional (514) envían mensajes pequeños por UDP, donde perder un mensaje cuesta poco. Syslog también puede funcionar sobre TCP o TLS cuando así se configura."
+ },
+ "NETPLUS-T2-028": {
+  "stem": "La NIC de un servidor está configurada manualmente a 1 Gb/s full duplex, y el puerto del switch se deja en autonegociación. ¿Cuál es la práctica recomendada?",
+  "options": [
+   "Configurar el puerto del switch en half duplex para evitar colisiones",
+   "Deshabilitar spanning tree en el puerto para acelerar el enlace",
+   "Configurar ambos extremos de la misma forma, ya sea ambos en auto o ambos fijos",
+   "Dejarlo así, porque la autonegociación siempre coincide con un par fijo"
+  ],
+  "explanation": "Cuando un lado es fijo, el lado que autonegocia a menudo recurre a half duplex, lo que causa una discordancia de dúplex. Configurar ambos extremos de la misma forma lo evita."
+ },
+ "NETPLUS-T2-029": {
+  "stem": "Todas las noches durante las copias de seguridad, una interfaz WAN muestra que los descartes de salida (output drops) aumentan, y los usuarios remotos reportan paquetes perdidos. ¿Qué está ocurriendo?",
+  "options": [
+   "El servidor DNS está sobrecargado por las búsquedas de nombres de los trabajos de copia de seguridad",
+   "El enlace está congestionado y las colas se desbordan",
+   "El cable WAN se crimpó incorrectamente",
+   "Los enrutadores usan las etiquetas de VLAN equivocadas"
+  ],
+  "explanation": "Los output drops significan que la cola de la interfaz se llenó porque llegó más tráfico del que el enlace podía enviar. Programe las copias de seguridad de otra manera, agregue ancho de banda o use QoS para proteger el tráfico importante."
+ },
+ "NETPLUS-T2-030": {
+  "stem": "Una firma de inversiones necesita un sitio de recuperación que pueda asumir el servicio en cuestión de minutos, con datos actualizados mediante replicación en tiempo real. ¿Qué tipo de sitio es adecuado?",
+  "options": [
+   "Sitio frío",
+   "Bóveda de cintas de respaldo",
+   "Sitio tibio",
+   "Sitio caliente"
+  ],
+  "explanation": "Un sitio caliente mantiene equipos en funcionamiento y recibe datos replicados de forma continua, por lo que puede asumir el servicio casi de inmediato. Es la opción más costosa."
+ },
+ "NETPLUS-T2-031": {
+  "stem": "Un técnico de la mesa de ayuda puede restablecer las contraseñas de los usuarios, pero no puede cambiar las reglas del firewall, porque los derechos se conceden según el puesto de trabajo. ¿Qué modelo es este?",
+  "options": [
+   "Control de acceso basado en roles",
+   "Control de acceso discrecional",
+   "Control basado en reglas por hora del día",
+   "Control de acceso obligatorio"
+  ],
+  "explanation": "El control de acceso basado en roles otorga permisos a los roles, y los usuarios los obtienen a través de su rol. Combinado con el mínimo privilegio, cada rol tiene solo el acceso que el trabajo necesita."
+ },
+ "NETPLUS-T2-032": {
+  "stem": "Una sala de servidores necesita tendidos de cobre 10GBASE-T de hasta 90 metros. ¿Cuál es la categoría de cable más baja que admite 10 Gb/s en toda esa distancia?",
+  "options": [
+   "Categoría 6a",
+   "Categoría 3",
+   "Categoría 6",
+   "Categoría 5e"
+  ],
+  "explanation": "Cat 6a está certificado para 10 Gb/s hasta 100 metros. Cat 6 puede transportar 10 Gb/s solo en tendidos mucho más cortos (unos 55 metros), y Cat 5e está certificado para 1 Gb/s."
+ },
+ "NETPLUS-T2-033": {
+  "stem": "Un contratista debe demostrar al propietario del edificio que los tendidos Cat 6a recién instalados cumplen los estándares de rendimiento de la categoría. ¿Qué herramienta se usa?",
+  "options": [
+   "Generador de tonos y sonda (toner probe)",
+   "Herramienta de punchdown",
+   "Probador básico de continuidad",
+   "Certificador de cables"
+  ],
+  "explanation": "Un certificador mide el rendimiento, como la atenuación, la diafonía y la pérdida de retorno, frente a los estándares de la categoría y genera un informe. Un probador de continuidad solo muestra el cableado y los circuitos abiertos."
+ },
+ "NETPLUS-T2-034": {
+  "stem": "Diez puntos de acceso en un campus transmiten el mismo nombre de red para que las laptops puedan hacer roaming entre ellos. ¿Cuál es el término para ese conjunto de puntos de acceso, y qué distingue a cada radio individual?",
+  "options": [
+   "Un basic service set, que se distingue por el SSID de cada radio",
+   "Una red ad hoc, que se distingue por la IP de cada cliente",
+   "Un extended service set, que se distingue por el BSSID de cada radio",
+   "Una red mesh, que se distingue por el canal de cada radio"
+  ],
+  "explanation": "Varios puntos de acceso que comparten un SSID forman un extended service set (ESS, el ESSID). Cada radio tiene su propio BSSID, normalmente derivado de su dirección MAC, que los clientes usan para distinguirlos."
+ },
+ "NETPLUS-T2-035": {
+  "stem": "Los controladores industriales y una red de radio 5G necesitan relojes sincronizados con una precisión muy inferior a un microsegundo, mucho más estricta que la que logran los servidores NTP de la red. ¿Qué protocolo está diseñado para esto?",
+  "options": [
+   "Simple Network Management Protocol",
+   "Network Time Security",
+   "Precision Time Protocol",
+   "Dynamic Host Configuration Protocol"
+  ],
+  "explanation": "PTP (IEEE 1588) usa marcas de tiempo por hardware en los dispositivos de red para alcanzar una precisión inferior al microsegundo. NTP normalmente ofrece una precisión del orden de milisegundos, y NTS agrega seguridad a NTP, no precisión."
+ },
+ "NETPLUS-T2-036": {
+  "stem": "Un servidor de aplicaciones no puede conectarse a su base de datos de Microsoft SQL Server a través de un firewall nuevo. ¿Qué puerto debe revisar primero el administrador?",
+  "options": [
+   "UDP 69",
+   "TCP 3306",
+   "TCP 389",
+   "TCP 1433"
+  ],
+  "explanation": "Microsoft SQL Server escucha en TCP 1433 de forma predeterminada. 3306 es MySQL, 389 es LDAP y UDP 69 es TFTP."
+ },
+ "NETPLUS-T2-037": {
+  "stem": "Una sucursal tiene un enrutador con un único enlace a la sede central, y todo el tráfico hacia otras redes va allí. ¿Qué ruta simple cubre todos los destinos que la sucursal no conoce?",
+  "options": [
+   "Ruta de host a 255.255.255.255/32",
+   "Ruta predeterminada a 0.0.0.0/0",
+   "Ruta a 127.0.0.0/8",
+   "Ruta a 169.254.0.0/16"
+  ],
+  "explanation": "Una ruta predeterminada, 0.0.0.0/0, coincide con cualquier destino que no tenga una ruta más específica, por lo que es el gateway of last resort de una sucursal stub con una sola salida."
+ },
+ "NETPLUS-T2-038": {
+  "stem": "Todos los días cerca del mediodía, el Wi-Fi de 2.4 GHz de la sala de descanso se vuelve inutilizable, mientras que los clientes de 5 GHz funcionan bien. ¿Cuál es la causa probable?",
+  "options": [
+   "Agotamiento del ámbito DHCP a la hora del almuerzo",
+   "Certificados vencidos en los puntos de acceso que se renuevan al mediodía",
+   "Interferencia de los hornos de microondas de la sala de descanso",
+   "Bucle de enrutamiento que aparece al mediodía"
+  ],
+  "explanation": "Los hornos de microondas emiten energía cerca de 2.4 GHz y pueden saturar el Wi-Fi cercano en esa banda. Mover los clientes a 5 GHz o 6 GHz lo evita."
+ },
+ "NETPLUS-T2-039": {
+  "stem": "Los empleados inician sesión una vez con el proveedor de identidad de la empresa y luego se les da acceso a varias aplicaciones web externas, que confían en las aserciones firmadas de ese proveedor. ¿Qué estándar se usa normalmente?",
+  "options": [
+   "SAML",
+   "Syslog",
+   "SNMP",
+   "TACACS+"
+  ],
+  "explanation": "SAML transmite aserciones XML firmadas desde un proveedor de identidad a los proveedores de servicios, lo que permite el inicio de sesión único web entre organizaciones. TACACS+ sirve para la administración de dispositivos."
+ },
+ "NETPLUS-T2-040": {
+  "stem": "A una organización le preocupa que los atacantes puedan falsificar respuestas NTP y desplazar los relojes de los dispositivos. ¿Qué opción autentica los servidores de hora mediante un intercambio de claves basado en TLS?",
+  "options": [
+   "Network Time Security",
+   "SNMPv2c con una cadena de comunidad",
+   "Precision Time Protocol",
+   "Simple Network Time Protocol"
+  ],
+  "explanation": "NTS agrega a NTP un intercambio de claves y una autenticación basados en TLS, de modo que los clientes pueden verificar que las respuestas de hora provienen del servidor real y no fueron modificadas."
+ },
+ "NETPLUS-T2-041": {
+  "stem": "Un inspector de edificios rechaza un cable de conexión tendido en el espacio de retorno de aire sobre un cielo raso porque su cubierta desprende humo espeso y tóxico al quemarse. ¿Qué clasificación de cubierta debe reemplazarlo?",
+  "options": [
+   "Enterramiento directo para exteriores",
+   "Plenum (CMP)",
+   "Uso general (CM)",
+   "Riser (CMR)"
+  ],
+  "explanation": "Las cubiertas con clasificación plenum resisten el fuego y desprenden menos humo y gases tóxicos, lo que importa en los espacios de manejo de aire. El cable riser es para tendidos verticales entre pisos, y el cable de enterramiento directo es para tendidos subterráneos."
+ },
+ "NETPLUS-T2-042": {
+  "stem": "Se sospecha que un cable de conexión de fibra de 3 metros tiene una fisura. ¿Qué herramienta muestra la ruptura haciendo que se escape luz roja por ella?",
+  "options": [
+   "Analizador de espectro",
+   "Generador de tonos",
+   "Reflectómetro óptico en el dominio del tiempo",
+   "Localizador visual de fallas"
+  ],
+  "explanation": "Un localizador visual de fallas proyecta un láser rojo brillante dentro de la fibra, y la luz escapa de forma visible en las rupturas o en las curvas cerradas, lo que es ideal para cables cortos. Un OTDR es adecuado para tendidos largos."
+ },
+ "NETPLUS-T2-043": {
+  "stem": "¿Qué dos funciones ofrece TCP que UDP no ofrece? (Elija dos.)",
+  "options": [
+   "Números de secuencia y acuses de recibo para que los datos perdidos se reenvíen",
+   "Un handshake que establece la conexión antes de enviar los datos",
+   "Un encabezado más pequeño que agrega menos sobrecarga a cada mensaje",
+   "Números de puerto que identifican la aplicación emisora y la receptora",
+   "Entrega de un datagrama a todos los hosts de la subred local"
+  ],
+  "explanation": "TCP está orientado a la conexión: el three-way handshake establece la sesión, y la secuenciación con acuses de recibo le permite detectar y reenviar los segmentos perdidos. Tanto TCP como UDP usan números de puerto, UDP tiene el encabezado más pequeño y TCP no puede hacer broadcast."
+ },
+ "NETPLUS-T2-044": {
+  "stem": "Una auditoría señala que la VLAN nativa de todos los troncales es la VLAN 1, que también transporta tráfico de usuarios. ¿Cuál es la solución habitual?",
+  "options": [
+   "Desactivar spanning tree en los enlaces troncales",
+   "Convertir cada troncal en un puerto de acceso en la VLAN 1",
+   "Configurar como VLAN nativa una VLAN sin usar que no transporte usuarios",
+   "Quitar todas las etiquetas de VLAN de los troncales entre switches para que las tramas nunca se etiqueten"
+  ],
+  "explanation": "Mover la VLAN nativa a una VLAN sin usar, y mantener el tráfico de usuarios fuera de la VLAN 1, bloquea el VLAN hopping por doble etiquetado y evita que las tramas sin etiquetar terminen en una VLAN de usuarios."
+ },
+ "NETPLUS-T2-045": {
+  "stem": "Una empresa tiene 60 puntos de acceso y quiere enviar configuraciones, firmware y planes de canales a todos ellos desde un solo lugar. ¿Qué diseño es adecuado?",
+  "options": [
+   "Red ad hoc entre las laptops de los usuarios",
+   "Repetidores inalámbricos colocados entre cada par de puntos de acceso del edificio",
+   "Puntos de acceso ligeros administrados por un controlador de LAN inalámbrica",
+   "Puntos de acceso autónomos, cada uno configurado por separado"
+  ],
+  "explanation": "Los puntos de acceso ligeros (basados en controlador) toman su configuración de un controlador de LAN inalámbrica, local o en la nube, que administra toda la flota. Los puntos de acceso autónomos guardan cada uno su propia configuración."
+ },
+ "NETPLUS-T2-046": {
+  "stem": "¿Por qué un equipo de redes registra la utilización, la latencia y las tasas de error normales durante una semana típica?",
+  "options": [
+   "Para fijar el tiempo de concesión de DHCP de la semana siguiente",
+   "Para crear una línea base con la que se puedan comparar las lecturas posteriores",
+   "Para decidir qué VLAN es la VLAN nativa en los troncales",
+   "Para cumplir una regla que exige borrar todos los contadores de interfaz al final de cada mes"
+  ],
+  "explanation": "Una línea base muestra cómo es lo normal, de modo que los picos, las ralentizaciones o las tasas de error inusuales se destacan y los umbrales de alerta se pueden fijar de forma razonable."
+ },
+ "NETPLUS-T2-047": {
+  "stem": "¿Qué inicio de sesión es un ejemplo de autenticación multifactor?",
+  "options": [
+   "Contraseña más la respuesta a una pregunta de seguridad",
+   "Nombre de usuario más una frase de contraseña larga",
+   "Dos contraseñas diferentes escritas una tras otra",
+   "Contraseña más un código de un token de hardware"
+  ],
+  "explanation": "Multifactor significa factores de tipos diferentes, como algo que se sabe y algo que se tiene. Una contraseña y una pregunta de seguridad son ambas cosas que se saben."
+ },
+ "NETPLUS-T2-048": {
+  "stem": "Una laptop en el extremo más alejado de un almacén muestra una señal de -82 dBm y se conecta a velocidades de datos muy bajas. ¿Cuál es la mejor solución?",
+  "options": [
+   "Activar las tramas jumbo en el punto de acceso y en el puerto del switch al que se conecta",
+   "Aumentar el tiempo de concesión de DHCP de la laptop",
+   "Cambiar la dirección del servidor DNS de la laptop",
+   "Agregar o mover un punto de acceso para que esa área tenga una señal más fuerte"
+  ],
+  "explanation": "-82 dBm es una señal débil (cuanto más cerca de cero, más fuerte), por lo que el cliente baja a velocidades de datos lentas o pierde la conexión. La solución es más cobertura, guiada por un estudio del sitio."
+ },
+ "NETPLUS-T2-049": {
+  "stem": "Una red móvil asigna a sus teléfonos solo direcciones IPv6, pero muchos sitios web todavía tienen solo direcciones IPv4. ¿Qué tecnología permite que esos teléfonos lleguen a los sitios que solo usan IPv4?",
+  "options": [
+   "NAT64 con DNS64",
+   "Túnel 6to4 entre los sitios",
+   "Dual stack en cada teléfono",
+   "Direccionamiento link-local"
+  ],
+  "explanation": "NAT64 traduce entre clientes IPv6 y servidores IPv4, y DNS64 sintetiza direcciones IPv6 para los nombres que solo tienen IPv4, de modo que los teléfonos envían el tráfico al traductor. Dual stack requeriría direcciones IPv4 en los teléfonos, algo que esta red evita."
+ },
+ "NETPLUS-T2-050": {
+  "stem": "Un tendido Ethernet de cobre desde un IDF hasta una oficina lejana mide 120 metros, y el enlace se cae intermitentemente. ¿Cuál es la causa más probable?",
+  "options": [
+   "Una dirección IP duplicada en el PC de la oficina y su impresora",
+   "Atenuación, porque el tendido supera los 100 metros",
+   "Un tiempo de concesión de DHCP demasiado largo",
+   "Falta un registro DNS para el PC de la oficina"
+  ],
+  "explanation": "Ethernet de par trenzado está certificado para 100 metros. Más allá de eso, la señal se debilita demasiado, lo que causa errores y caídas. Agregue un switch más cerca de la oficina o use fibra."
+ },
+ "NETPLUS-T2-051": {
+  "stem": "Un equipo de seguridad quiere que los registros de los firewalls, servidores y switches se recopilen en un solo lugar, se correlacionen y se conviertan en alertas cuando los patrones sugieran un ataque. ¿Qué sistema es adecuado?",
+  "options": [
+   "Gestión de información y eventos de seguridad (SIEM)",
+   "Simple Network Management Protocol (SNMP)",
+   "Gestión de direcciones IP (IPAM)",
+   "Network Time Protocol (NTP)"
+  ],
+  "explanation": "Un SIEM agrega registros de muchas fuentes, los normaliza y correlaciona, y genera alertas ante patrones sospechosos. Un simple recopilador syslog almacena los registros, pero no los correlaciona."
+ },
+ "NETPLUS-T2-052": {
+  "stem": "Una escuela debe impedir que los estudiantes accedan a sitios web de apuestas y para adultos, y a la vez permitir el resto de la web. ¿Qué control es adecuado?",
+  "options": [
+   "DHCP snooping en la capa de acceso",
+   "Troncal 802.1Q hacia el firewall",
+   "Filtrado de URL y de contenido",
+   "Port security en los switches"
+  ],
+  "explanation": "El filtrado de URL y de contenido en un firewall, un proxy o un servicio en la nube bloquea sitios por categoría o por dirección. Las demás opciones funcionan en la capa 2 y no ven las direcciones web."
+ },
+ "NETPLUS-T2-053": {
+  "stem": "Un convertidor de medios transforma las señales eléctricas de un puerto de cobre en pulsos de luz para un tendido de fibra, sin leer ninguna dirección. ¿En qué capa del modelo OSI funciona?",
+  "options": [
+   "Capa de enlace de datos",
+   "Capa física",
+   "Capa de presentación",
+   "Capa de red"
+  ],
+  "explanation": "Convertir señales entre medios sin examinar tramas ni direcciones es una función de la capa 1, la misma capa que los cables, los conectores, los transceptores y los repetidores."
+ },
+ "NETPLUS-T2-054": {
+  "stem": "¿Por qué un equipo de redes coloca los PC de contabilidad y los quioscos del vestíbulo en VLAN diferentes del mismo switch?",
+  "options": [
+   "Las VLAN eliminan la necesidad de cualquier puerta de enlace predeterminada",
+   "Las VLAN cifran el tráfico entre los puertos del switch",
+   "Las VLAN dan a cada puerto el doble de ancho de banda",
+   "Cada VLAN es su propio dominio de broadcast, separado en la capa 2"
+  ],
+  "explanation": "Una VLAN es un dominio de broadcast separado. El tráfico entre VLAN tiene que pasar por un enrutador o un switch de capa 3, donde se puede filtrar."
+ },
+ "NETPLUS-T2-055": {
+  "stem": "Un enlace se vende como de 1 Gb/s, pero una transferencia de archivos mide 650 Mb/s. ¿Qué término describe la cifra de 650 Mb/s?",
+  "options": [
+   "Ancho de banda",
+   "Latencia",
+   "Throughput (rendimiento real)",
+   "Jitter"
+  ],
+  "explanation": "El ancho de banda es la capacidad de un enlace, y el throughput es la cantidad de datos que realmente se entrega, que es menor debido a la sobrecarga, la congestión y los dispositivos involucrados."
+ },
+ "NETPLUS-T2-056": {
+  "stem": "Dos ingenieros siguen asignando las mismas direcciones estáticas, lo que causa conflictos. ¿Qué herramienta rastrearía qué direcciones están asignadas y a qué?",
+  "options": [
+   "Gestión de direcciones IP (IPAM)",
+   "Certificador de cables",
+   "Herramienta de estudio inalámbrico",
+   "Analizador de protocolos"
+  ],
+  "explanation": "El software IPAM rastrea las subredes, las asignaciones, los ámbitos DHCP y los registros DNS en un solo lugar, lo que evita las asignaciones duplicadas. A menudo obtiene los datos directamente de los servidores DHCP y DNS."
+ },
+ "NETPLUS-T2-057": {
+  "stem": "Una sala de servidores coloca sus racks en filas de modo que la parte frontal de los equipos dé a un pasillo y la parte trasera dé al siguiente. ¿Por qué?",
+  "options": [
+   "Para mantener todos los racks en la misma VLAN",
+   "Para que todos los racks compartan una sola fuente de alimentación",
+   "Para acortar los tendidos de cable desde cada rack",
+   "Para mantener el aire frío de entrada separado del aire caliente de salida"
+  ],
+  "explanation": "Las distribuciones de pasillo caliente y pasillo frío toman aire frío por el frente y expulsan el aire caliente por la parte trasera hacia un pasillo separado, de modo que los equipos no respiren el aire expulsado por sus vecinos. La entrada o salida de aire del lado de los puertos del switch debe coincidir con la dirección del rack."
+ },
+ "NETPLUS-T2-058": {
+  "stem": "Un fabricante ejecuta su sistema ERP en servidores propios y usa el almacenamiento de objetos de un proveedor público para las copias de seguridad externas, con ambos vinculados por una VPN y administrados como un solo entorno. ¿Qué modelo de implementación es este?",
+  "options": [
+   "Nube comunitaria",
+   "Nube privada",
+   "Nube híbrida",
+   "Nube pública multiinquilino"
+  ],
+  "explanation": "Una nube híbrida combina infraestructura privada con recursos de nube pública que funcionan en conjunto. Una nube comunitaria la comparten varias organizaciones con necesidades comunes."
+ },
+ "NETPLUS-T2-059": {
+  "stem": "Un nuevo enlace de 10 Gb/s nunca se activa. Un extremo tiene un SFP+ monomodo de largo alcance y el otro un SFP+ multimodo de corto alcance, en la misma fibra. ¿Cuál es el problema?",
+  "options": [
+   "Los transceptores no coinciden entre sí ni con la fibra",
+   "El tendido de fibra necesita un adaptador cruzado en el medio",
+   "Los puertos del switch están en estados de spanning tree diferentes",
+   "Los switches necesitan tramas jumbo para los enlaces de 10 Gb/s"
+  ],
+  "explanation": "Ambos extremos deben usar tipos de transceptor, longitudes de onda y tipos de fibra coincidentes. Una óptica monomodo y una multimodo en un mismo enlace no funcionan juntas."
+ },
+ "NETPLUS-T2-060": {
+  "stem": "Todos los navegadores advierten que la conexión no es privada cuando los administradores abren la página de administración HTTPS de un switch, porque el switch usa el certificado que generó para sí mismo. ¿Cuál es la solución correcta?",
+  "options": [
+   "Indicar a los administradores que siempre omitan la advertencia",
+   "Cambiar la página de administración a HTTP sin cifrar en el puerto 80 para que no se necesite ningún certificado",
+   "Instalar un certificado emitido por una autoridad de certificación en la que confíen los navegadores",
+   "Desactivar TLS 1.3 en el servidor web del switch"
+  ],
+  "explanation": "Un certificado autofirmado no está encadenado a una raíz de confianza, por lo que los navegadores no pueden verificarlo. Un certificado de la CA interna de la empresa o de una CA pública elimina la advertencia sin renunciar al cifrado."
+ },
+ "NETPLUS-T2-061": {
+  "stem": "Antes de instalar puntos de acceso en una oficina nueva, un ingeniero recorre el piso midiendo la intensidad de la señal y produce un mapa de colores de la cobertura. ¿Qué es esto?",
+  "options": [
+   "Diagrama de racks del IDF",
+   "Diagrama lógico de la WLAN",
+   "Inventario de activos de radios",
+   "Estudio inalámbrico del sitio con un mapa de calor"
+  ],
+  "explanation": "Un estudio del sitio mide la señal de RF y la interferencia, y el mapa de calor muestra la cobertura fuerte y la débil para que los puntos de acceso se puedan ubicar bien. Los estudios se repiten después de la instalación para confirmar la cobertura."
+ },
+ "NETPLUS-T2-062": {
+  "stem": "Un técnico dice que ping no funciona porque el destino no tiene ningún servicio escuchando en un puerto. ¿Por qué este razonamiento es incorrecto?",
+  "options": [
+   "Ping funciona en la capa 2 y nunca llega a una pila IP",
+   "Ping usa mensajes ICMP echo, que no tienen números de puerto",
+   "Ping siempre usa el puerto TCP 7, que todos los hosts dejan abierto",
+   "Ping usa el puerto UDP 53, que solo responden los servidores DNS"
+  ],
+  "explanation": "ICMP es su propio protocolo IP (protocolo 1) y transporta mensajes echo request y echo reply sin puertos. Un host puede responder a ping sin servicios en ejecución, y un firewall puede bloquear ping mientras los servicios siguen funcionando."
+ },
+ "NETPLUS-T2-063": {
+  "stem": "¿Qué dos afirmaciones sobre las rutas estáticas son verdaderas? (Elija dos.)",
+  "options": [
+   "Deben cambiarse a mano cuando cambia la topología",
+   "No agregan tráfico de protocolo de enrutamiento ni carga de CPU",
+   "Se anuncian a los vecinos automáticamente",
+   "Tienen una distancia administrativa predeterminada mayor que OSPF",
+   "Se adaptan por sí solas cuando se cae un enlace remoto"
+  ],
+  "explanation": "Las rutas estáticas no tienen costo de funcionamiento, pero no reaccionan a los cambios de topología a menos que alguien las edite. Su distancia administrativa predeterminada es 1, menor que la de cualquier protocolo dinámico, y no se comparten a menos que se redistribuyan."
+ },
+ "NETPLUS-T2-064": {
+  "stem": "Un usuario puede hacer ping a 8.8.8.8 correctamente, pero no puede abrir ningún sitio web por nombre. ¿Cuál es el problema más probable?",
+  "options": [
+   "El cable, que debe estar dañado en algún punto cerca de la toma de pared del usuario",
+   "La resolución de nombres, como un servidor DNS incorrecto o inaccesible",
+   "El puerto del switch, que debe estar en la VLAN equivocada",
+   "La puerta de enlace predeterminada, que debe estar configurada incorrectamente"
+  ],
+  "explanation": "Llegar a una IP pública demuestra que la puerta de enlace, el cableado y el enrutamiento funcionan. Fallar solo por nombre apunta a DNS: revise los servidores configurados con ipconfig y haga pruebas con nslookup o dig."
+ },
+ "NETPLUS-T2-065": {
+  "stem": "Un hospital agrega cientos de dispositivos IoT, como televisores inteligentes y sensores. ¿Qué dos pasos reducen el riesgo que estos implican? (Elija dos.)",
+  "options": [
+   "Permitirles solo el tráfico que necesitan para llegar a sus servidores",
+   "Unirlos a la misma VLAN que las estaciones de trabajo clínicas",
+   "Dar a cada dispositivo una dirección IP pública para facilitar las actualizaciones",
+   "Desactivar el firewall entre la red IoT y la red de usuarios",
+   "Colocar los dispositivos IoT en su propia VLAN o segmento"
+  ],
+  "explanation": "Los dispositivos IoT suelen ser difíciles de parchear, por lo que aislarlos y permitir solo los flujos que necesitan limita lo que un atacante puede alcanzar a través de uno de ellos."
+ },
+ "NETPLUS-T2-066": {
+  "stem": "Un equipo mantiene una configuración estándar aprobada para cada modelo de switch y compara las configuraciones en ejecución con ella para detectar cambios no autorizados. ¿Cómo se llama la configuración estándar?",
+  "options": [
+   "Configuración predeterminada de fábrica",
+   "Configuración de línea base (golden)",
+   "Copia de seguridad de la configuración de ayer",
+   "Configuración de inicio en la memoria flash"
+  ],
+  "explanation": "Una configuración de línea base o golden es la plantilla aprobada. Comparar los dispositivos con ella detecta la desviación de configuración (configuration drift), mientras que las copias de seguridad registran lo que tenía el dispositivo, estuviera aprobado o no."
+ },
+ "NETPLUS-T2-067": {
+  "stem": "Una ruta cubre 10.20.0.0/22. ¿Qué dirección de host se encuentra dentro de esa red?",
+  "options": [
+   "10.21.0.5",
+   "10.20.3.200",
+   "10.20.8.9",
+   "10.20.4.1"
+  ],
+  "explanation": "Un /22 abarca cuatro bloques /24, por lo que 10.20.0.0/22 cubre desde 10.20.0.0 hasta 10.20.3.255. 10.20.4.1 inicia el siguiente /22."
+ },
+ "NETPLUS-T2-068": {
+  "stem": "En un enlace entre un servidor de almacenamiento y un switch, la interfaz del switch muestra un conteo creciente de giants, tramas más grandes de lo que permite el puerto. ¿Cuál es la causa probable?",
+  "options": [
+   "El servidor envía tramas jumbo, pero la MTU del puerto del switch es 1500",
+   "El puerto del switch está en la VLAN equivocada para la red de almacenamiento",
+   "El cable mide más de 100 metros",
+   "La concesión de DHCP del servidor venció"
+  ],
+  "explanation": "Los giants son tramas más grandes que la MTU de la interfaz, lo que normalmente significa que las tramas jumbo están activadas en un extremo y no en el otro. Los runts, tramas demasiado pequeñas, suelen indicar colisiones o hardware defectuoso."
+ },
+ "NETPLUS-T2-069": {
+  "stem": "Los enrutadores y servidores sincronizan sus relojes con un servidor de hora para que las marcas de tiempo de los registros coincidan. ¿Qué puerto UDP usa Network Time Protocol? Escriba solo el número.",
+  "explanation": "NTP usa UDP 123 tanto para el cliente como para el servidor. Tener relojes precisos y coincidentes es importante para la correlación de registros, los certificados y la autenticación."
+ },
+ "NETPLUS-T2-070": {
+  "stem": "¿Cómo elige spanning tree su root bridge (puente raíz)?",
+  "options": [
+   "Gana el switch con más puertos",
+   "Gana el switch que arrancó primero",
+   "Gana el switch con la dirección IP más alta",
+   "Gana el switch con el bridge ID más bajo"
+  ],
+  "explanation": "El bridge ID es la prioridad más la dirección MAC, y gana el más bajo. Los administradores asignan una prioridad baja al switch que quieren como raíz en lugar de dejarlo a la MAC más baja."
+ },
+ "NETPLUS-T2-071": {
+  "stem": "Relacione cada síntoma con su causa más probable.",
+  "rows": [
+   "Un host llega a los hosts locales, pero a nada remoto",
+   "Un host muestra una dirección 169.254.x.x",
+   "Dos hosts pierden la conectividad por turnos"
+  ],
+  "columns": [
+   "Dirección IP duplicada",
+   "Puerta de enlace predeterminada incorrecta",
+   "No se puede llegar a ningún servidor DHCP"
+  ],
+  "explanation": "Una puerta de enlace incorrecta detiene solo el tráfico remoto, APIPA significa que no llegó ninguna respuesta DHCP, y dos hosts que comparten una dirección se desconectan mutuamente a medida que se actualizan las cachés ARP."
+ },
+ "NETPLUS-T2-072": {
+  "stem": "Un sitio tiene un generador diésel que tarda unos 30 segundos en arrancar después de un corte de energía. ¿Qué mantiene la red en funcionamiento durante esos segundos?",
+  "options": [
+   "Sistema de alimentación ininterrumpida",
+   "Unidad de distribución de energía",
+   "Un segundo circuito en el mismo tablero",
+   "Protector contra sobretensiones"
+  ],
+  "explanation": "Un UPS suministra energía de batería al instante hasta que arranca el generador. Una PDU solo distribuye energía a los equipos del rack, y un protector contra sobretensiones no hace nada cuando se pierde la energía."
+ },
+ "NETPLUS-T2-073": {
+  "stem": "Un proveedor anuncia que un modelo de firewall llegó al fin del soporte y no recibirá más parches de seguridad. ¿Qué debe hacer el equipo de redes?",
+  "options": [
+   "Planificar el reemplazo del firewall antes de que quede sin parches",
+   "Deshabilitar su interfaz de administración y seguir usándolo",
+   "Mantenerlo en servicio, ya que los firewalls no necesitan parches de seguridad una vez configurados",
+   "Desactivar el registro para que el firewall use menos memoria"
+  ],
+  "explanation": "Una vez que un dispositivo supera el fin del soporte, las nuevas vulnerabilidades no se corregirán, por lo que se debe presupuestar su reemplazo y darlo de baja correctamente, lo que incluye borrar su configuración."
+ },
+ "NETPLUS-T2-074": {
+  "stem": "¿Qué protege los datos en tránsito en lugar de los datos en reposo?",
+  "options": [
+   "TLS en las conexiones de una aplicación web",
+   "Archivo de base de datos cifrado en un servidor",
+   "Cifrado de disco completo en una laptop",
+   "Cinta de respaldo cifrada en almacenamiento"
+  ],
+  "explanation": "TLS cifra los datos mientras atraviesan la red. El cifrado de disco, de base de datos y de copias de seguridad protege los datos almacenados, que son datos en reposo."
+ },
+ "NETPLUS-T2-075": {
+  "stem": "Un proveedor reemplaza los equipos dedicados de firewall y enrutador por versiones de software que se ejecutan como máquinas virtuales en servidores estándar. ¿Cómo se llama este enfoque?",
+  "options": [
+   "Aprovisionamiento sin intervención (zero-touch provisioning)",
+   "Virtualización de spanning tree",
+   "Virtualización de funciones de red",
+   "Almacenamiento definido por software"
+  ],
+  "explanation": "NFV ejecuta funciones de red como el enrutamiento, el firewall y el balanceo de carga como software en hardware de uso general, de modo que se pueden implementar y escalar como otras máquinas virtuales."
+ },
+ "NETPLUS-T2-076": {
+  "stem": "Los usuarios de un rincón de una oficina tienen un Wi-Fi deficiente, y el ingeniero sospecha de los puntos de acceso de negocios vecinos. ¿Qué herramienta muestra las redes cercanas, sus canales y la intensidad de sus señales?",
+  "options": [
+   "Adaptador de loopback",
+   "Certificador de cables",
+   "Generador de tonos y sonda (toner probe)",
+   "Analizador de Wi-Fi"
+  ],
+  "explanation": "Un analizador de Wi-Fi enumera los SSID, los canales, la intensidad de la señal y el ruido, y muestra la superposición de canales y la interferencia. Un analizador de espectro va más allá y también muestra la interferencia que no es de Wi-Fi."
+ },
+ "NETPLUS-T2-077": {
+  "stem": "Relacione cada descripción con su métrica.",
+  "rows": [
+   "El tiempo promedio para reparar un dispositivo que falló",
+   "El tiempo promedio de funcionamiento entre fallas",
+   "El tiempo máximo que un servicio puede permanecer caído",
+   "La mayor cantidad de datos, medida en tiempo, que se puede perder"
+  ],
+  "columns": [
+   "RPO",
+   "RTO",
+   "MTTR",
+   "MTBF"
+  ],
+  "explanation": "MTTR y MTBF describen el comportamiento de los equipos: cuánto tardan las reparaciones y con qué frecuencia ocurren las fallas. RTO y RPO son objetivos del negocio para el tiempo de recuperación y la pérdida de datos."
+ },
+ "NETPLUS-T2-078": {
+  "stem": "Una captura muestra que un cliente envía un TCP SYN a un servidor en el puerto 8443, y el servidor responde de inmediato con un TCP RST. ¿Cuál es la explicación más probable?",
+  "options": [
+   "Un firewall entre ellos descartó el SYN de forma silenciosa",
+   "El cable de red del servidor está desconectado o dañado",
+   "El cliente usó la puerta de enlace predeterminada equivocada para la ruta",
+   "Ninguna aplicación está escuchando en el puerto 8443 de ese servidor"
+  ],
+  "explanation": "Un host accesible responde con un reset a un SYN dirigido a un puerto cerrado. Un descarte silencioso por parte de un firewall no produciría ninguna respuesta, y una falla de cableado o de puerta de enlace impediría que el servidor respondiera cualquier cosa."
+ },
+ "NETPLUS-T2-079": {
+  "stem": "Un switch de capa 3 debe enrutar entre la VLAN 10 y la VLAN 20 para los hosts conectados a él. ¿Qué se debe configurar en el switch como puerta de enlace de cada VLAN?",
+  "options": [
+   "Un puerto troncal hacia cada host",
+   "Una interfaz virtual conmutada (SVI) para cada VLAN",
+   "Un puerto físico enrutado para cada host",
+   "Una interfaz de loopback en cada VLAN"
+  ],
+  "explanation": "Una interfaz virtual conmutada (SVI) es una interfaz lógica de capa 3 para una VLAN. Asígnele una dirección IP y habilite el enrutamiento, y se convierte en la puerta de enlace de los hosts de esa VLAN."
+ },
+ "NETPLUS-T2-080": {
+  "stem": "En una reunión general, 300 personas en un salón se conectan a los dos puntos de acceso que hay allí y el Wi-Fi se vuelve muy lento aunque la señal es fuerte. ¿Cuál es la causa principal?",
+  "options": [
+   "Demasiados clientes que comparten muy pocos puntos de acceso",
+   "Enlace de fibra roto hacia el IDF",
+   "Interferencia de las luces fluorescentes del salón",
+   "Caída del servidor DNS durante la reunión"
+  ],
+  "explanation": "El Wi-Fi es tiempo de aire compartido, por lo que cientos de clientes en dos radios dejan poco para cada uno. Planifique para la densidad con más puntos de acceso, celdas más pequeñas y 5 o 6 GHz."
+ },
+ "NETPLUS-T2-081": {
+  "stem": "Un equipo limita cada puerto del switch a una lista de direcciones MAC permitidas y cree que esto detiene por completo a los dispositivos no autorizados. ¿Por qué es una suposición débil?",
+  "options": [
+   "Las direcciones MAC cambian cada vez que un dispositivo renueva su concesión de DHCP",
+   "El filtrado de MAC funciona solo en puertos de fibra, no en puertos de cobre",
+   "Las direcciones MAC se pueden copiar y falsificar fácilmente desde otro dispositivo",
+   "El filtrado de MAC también impide que el switch reenvíe cualquier trama de broadcast"
+  ],
+  "explanation": "Un atacante que ve una dirección MAC permitida puede configurar la misma dirección en su propio dispositivo. El filtrado de MAC es una capa básica; la autenticación 802.1X es mucho más sólida."
+ },
+ "NETPLUS-T2-082": {
+  "stem": "¿Qué dos afirmaciones sobre los traps SNMP son verdaderas? (Elija dos.)",
+  "options": [
+   "El administrador (manager) los solicita al dispositivo mediante sondeo en el puerto UDP 161",
+   "El agente del dispositivo los envía sin que se le solicite",
+   "Siempre se envían por TCP para que nunca se pierdan",
+   "Se envían al administrador (manager) en el puerto UDP 162",
+   "SNMPv2c los cifra con la cadena de comunidad"
+  ],
+  "explanation": "Un trap es un mensaje no solicitado que el agente envía al administrador (manager), dirigido a UDP 162. El sondeo (get y set) va al agente en UDP 161. Los traps no se confirman, y solo SNMPv3 cifra."
+ },
+ "NETPLUS-T2-083": {
+  "stem": "Un centro de datos quiere un sistema de extinción de incendios que no dañe con agua los servidores en funcionamiento. ¿Qué tipo se elige normalmente?",
+  "options": [
+   "Sistema de gas de agente limpio",
+   "Sistema de rociadores de tubería húmeda",
+   "Sistema de inundación con espuma",
+   "Extintores portátiles de agua"
+  ],
+  "explanation": "Los sistemas de agente limpio apagan los incendios con gas y no dejan residuos, por lo que los equipos electrónicos sobreviven. Los rociadores de tubería húmeda mantienen agua en las tuberías y empaparían los equipos."
+ },
+ "NETPLUS-T2-084": {
+  "stem": "Un equipo de redes quiere dejar de configurar los switches y las redes en la nube un dispositivo a la vez desde la línea de comandos. ¿Qué dos enfoques les permiten definir y enviar la configuración desde código o desde un programa central? (Elija dos.)",
+  "options": [
+   "Port mirroring desde cada switch hacia un analizador central",
+   "Spanning tree con una prioridad de root bridge más baja",
+   "Plantillas de infraestructura como código guardadas en control de versiones",
+   "Controlador de redes definidas por software con una API",
+   "Servidor de consola cableado a cada dispositivo"
+  ],
+  "explanation": "La infraestructura como código describe el entorno en archivos que las herramientas implementan, y un controlador SDN separa el plano de control para que un programa central configure los dispositivos a través de una API. Spanning tree evita los bucles, el port mirroring copia el tráfico y un servidor de consola ofrece acceso fuera de banda, pero ninguno de ellos automatiza la configuración."
+ },
+ "NETPLUS-T2-085": {
+  "stem": "Un administrador quiere descubrir qué hosts están activos en una subred y qué puertos TCP tiene abiertos cada uno. ¿Qué herramienta está diseñada para esto?",
+  "options": [
+   "Nmap",
+   "ipconfig",
+   "nslookup",
+   "tracert"
+  ],
+  "explanation": "Nmap busca hosts activos, puertos abiertos, servicios y sistemas operativos. Úselo solo en redes que se tiene autorización para escanear."
+ },
+ "NETPLUS-T2-086": {
+  "stem": "Una auditoría descubre enrutadores que todavía se administran por TCP 23, que envía las contraseñas en texto claro. ¿Qué protocolo y puerto deben reemplazarlo?",
+  "options": [
+   "TFTP en UDP 69",
+   "SNMPv1 en UDP 161",
+   "HTTP en TCP 80",
+   "SSH en TCP 22"
+  ],
+  "explanation": "TCP 23 es Telnet. SSH en el puerto 22 ofrece el mismo acceso por línea de comandos con cifrado y una autenticación más sólida. HTTP, TFTP y SNMPv1 no están cifrados."
+ },
+ "NETPLUS-T2-087": {
+  "stem": "Una empresa aloja un servidor de correo en 10.0.0.25 y necesita que sea accesible desde internet en la dirección pública fija 203.0.113.25. ¿Qué tipo de NAT es adecuado?",
+  "options": [
+   "NAT64",
+   "NAT estática",
+   "PAT dinámica",
+   "Solo una ruta de destino"
+  ],
+  "explanation": "La NAT estática crea una asignación permanente uno a uno, de modo que las conexiones a la dirección pública siempre llegan al mismo servidor interno. PAT sirve para que muchos hosts compartan una dirección para el tráfico saliente."
+ },
+ "NETPLUS-T2-088": {
+  "stem": "Las llamadas de voz entre oficinas se entrecortan cada vez que se ejecutan grandes transferencias de archivos a través de la WAN. ¿Qué dos cambios ayudarían más? (Elija dos.)",
+  "options": [
+   "Agregar ancho de banda WAN o programar las transferencias masivas fuera del horario laboral",
+   "Activar las tramas jumbo en los teléfonos IP",
+   "Usar QoS para marcar y priorizar el tráfico de voz",
+   "Desactivar los búferes de jitter de los teléfonos",
+   "Cambiar los teléfonos para que envíen la voz por TCP"
+  ],
+  "explanation": "QoS da prioridad a la voz en las colas, y más ancho de banda o mover las transferencias masivas reduce la congestión. La voz por TCP agregaría retraso por retransmisión, y los búferes de jitter suavizan el retraso, por lo que desactivarlos perjudica."
+ },
+ "NETPLUS-T2-089": {
+  "stem": "Se encontraron diagramas de red impresos con direcciones IP y nombres de dispositivos en un contenedor de reciclaje de una oficina, fuera del edificio. ¿Qué ataque propicia esto y qué lo previene?",
+  "options": [
+   "Phishing, que se previene con el filtrado de correo electrónico en el gateway",
+   "Tailgating, que se previene con un vestíbulo de control de acceso",
+   "Shoulder surfing, que se previene con filtros de privacidad en los monitores",
+   "Dumpster diving, que se previene triturando los papeles con información sensible"
+  ],
+  "explanation": "Los atacantes buscan en la basura diagramas, contraseñas y otros detalles que ayudan a planificar un ataque. Triturar o desechar de forma segura los documentos sensibles lo detiene."
+ },
+ "NETPLUS-T2-090": {
+  "stem": "Dos firewalls dejan pasar tráfico al mismo tiempo y comparten la carga. Si uno falla, el otro transporta todo con capacidad reducida. ¿Qué diseño es este?",
+  "options": [
+   "Activo-activo",
+   "Activo-pasivo",
+   "Reserva en frío (cold standby)",
+   "Punto único de falla"
+  ],
+  "explanation": "En activo-activo ambas unidades transportan tráfico, lo que aprovecha todo el hardware, pero implica que cada una debe tener capacidad de sobra. En activo-pasivo una unidad espera inactiva hasta que falla la activa."
+ },
+ "NETPLUS-D-001": {
+  "stem": "Un balanceador de carga elige un servidor back-end usando solo las direcciones IP y los números de puerto TCP de cada conexión, sin leer la solicitud HTTP. ¿En qué capa del modelo OSI está balanceando?",
+  "options": [
+   "Capa 7, aplicación",
+   "Capa 2, enlace de datos",
+   "Capa 4, transporte",
+   "Capa 1, física"
+  ],
+  "explanation": "Las decisiones basadas en direcciones y números de puerto son balanceo de carga de capa 4. Un balanceador de carga de capa 7 lee los datos de la aplicación, como las URL, los encabezados o las cookies, antes de elegir un servidor."
+ },
+ "NETPLUS-D-002": {
+  "stem": "Un campus pequeño tiene una capa de acceso y un par de switches que hace tanto el trabajo del núcleo como el de distribución. ¿Cómo se llama este diseño?",
+  "options": [
+   "Spine and leaf",
+   "Núcleo colapsado (collapsed core)",
+   "Malla completa",
+   "Hub and spoke"
+  ],
+  "explanation": "Un diseño de núcleo colapsado (de dos niveles) fusiona las capas de núcleo y de distribución en una sola, lo que ahorra costos donde no se necesita un núcleo separado. Los campus más grandes mantienen tres niveles."
+ },
+ "NETPLUS-D-003": {
+  "stem": "¿En qué se diferencia un puerto de acceso de un puerto troncal?",
+  "options": [
+   "Un puerto de acceso transporta todas las VLAN con etiquetas",
+   "Un puerto de acceso transporta una VLAN de datos sin etiquetar",
+   "Un puerto de acceso solo puede conectarse a enrutadores",
+   "Un puerto de acceso no tiene tabla de direcciones MAC"
+  ],
+  "explanation": "Un puerto de acceso pertenece a una VLAN de datos (más una VLAN de voz opcional) y conecta dispositivos finales. Un troncal transporta muchas VLAN con etiquetas 802.1Q entre switches, enrutadores e hipervisores."
+ },
+ "NETPLUS-D-004": {
+  "stem": "Un punto de acceso en la banda de 5 GHz está configurado con un ancho de canal de 80 MHz en lugar de 20 MHz. ¿Cuál es la contrapartida?",
+  "options": [
+   "Más throughput por cliente, pero menos canales para los vecinos",
+   "Mayor alcance, pero solo se pueden conectar clientes 802.11b",
+   "Se permiten menos clientes, pero sin cambios en el throughput",
+   "Mejor seguridad, pero una velocidad de datos menor para cada cliente"
+  ],
+  "explanation": "La unión de canales (channel bonding) combina canales adyacentes de 20 MHz para obtener velocidades de datos más altas, pero deja menos canales separados, por lo que las implementaciones densas suelen usar 20 o 40 MHz."
+ },
+ "NETPLUS-D-005": {
+  "stem": "Un equipo se reúne en una sala de reuniones y analiza lo que haría cada persona si el centro de datos principal se inundara, sin tocar ningún sistema. ¿Qué tipo de ejercicio es este?",
+  "options": [
+   "Prueba de penetración",
+   "Prueba de conmutación por error completa",
+   "Prueba de validación",
+   "Ejercicio de mesa (tabletop)"
+  ],
+  "explanation": "Un ejercicio de mesa recorre un escenario mediante la discusión para comprobar los planes y los roles. Las pruebas de validación realmente conmutan los sistemas por error para demostrar que el plan funciona."
+ },
+ "NETPLUS-D-006": {
+  "stem": "Un servidor web ejecuta software con una falla conocida, y el código de ataque que aprovecha la falla es público. En términos de seguridad, ¿qué es el código de ataque?",
+  "options": [
+   "Vulnerabilidad",
+   "Registro de riesgos",
+   "Actor de amenaza",
+   "Exploit"
+  ],
+  "explanation": "La falla es la vulnerabilidad, el código que la aprovecha es el exploit, y el riesgo es la probabilidad y el impacto de que se use. Un actor de amenaza es la persona o el grupo que está detrás de un ataque."
+ },
+ "NETPLUS-D-007": {
+  "stem": "Un técnico quiere ver en qué puertos está escuchando un servidor y qué conexiones están establecidas en este momento. ¿Qué comando muestra esto?",
+  "options": [
+   "tracert",
+   "ping",
+   "netstat",
+   "nslookup"
+  ],
+  "explanation": "netstat (o ss en los sistemas Linux más recientes) enumera los puertos en escucha y las conexiones activas con sus estados. ping prueba la accesibilidad y nslookup consulta DNS."
+ },
+ "NETPLUS-D-008": {
+  "stem": "Un enrutador puede llegar a sus redes conectadas directamente, pero a ninguna red remota para la que no tenga una ruta específica. ¿Qué entrada es más probable que falte en su tabla?",
+  "options": [
+   "Ruta predeterminada",
+   "Entrada ARP para sí mismo",
+   "Entrada de VLAN nativa",
+   "Ruta de loopback"
+  ],
+  "explanation": "Sin una ruta predeterminada (gateway of last resort), un enrutador descarta los paquetes hacia cualquier destino que no esté en su tabla. Compruébelo con un comando como show ip route o route print."
+ },
+ "NETPLUS-D-009": {
+  "stem": "Los switches descargan su firmware desde un servidor con un protocolo simple de transferencia de archivos que no tiene inicio de sesión y funciona en UDP 69. ¿Qué protocolo es?",
+  "options": [
+   "FTP",
+   "TFTP",
+   "SFTP",
+   "SMB"
+  ],
+  "explanation": "TFTP (Trivial File Transfer Protocol) usa UDP 69 y no tiene autenticación, por lo que debe limitarse a redes de administración de confianza. SFTP funciona sobre SSH en el 22, FTP usa el 20 y el 21, y SMB usa el 445."
+ },
+ "NETPLUS-D-010": {
+  "stem": "Un técnico hace ping a 127.0.0.1 en una estación de trabajo y recibe respuestas. ¿Qué demuestra eso?",
+  "options": [
+   "La pila TCP/IP local funciona",
+   "El servidor DNS responde a las consultas",
+   "La puerta de enlace predeterminada es accesible",
+   "El cable de red está conectado"
+  ],
+  "explanation": "127.0.0.0/8 es el rango de loopback, y el tráfico hacia él nunca sale del host. Una respuesta demuestra que la pila IP funciona, pero no dice nada sobre el cable, la puerta de enlace ni el DNS."
+ },
+ "NETPLUS-D-011": {
+  "stem": "¿Qué modo de Ethernet todavía usa CSMA/CD y puede sufrir colisiones?",
+  "options": [
+   "Tramas jumbo",
+   "Full duplex",
+   "Agregación de enlaces",
+   "Half duplex"
+  ],
+  "explanation": "En half duplex un dispositivo envía o recibe, por lo que escucha antes de enviar y espera después de las colisiones. Full duplex envía y recibe al mismo tiempo por pares separados, por lo que no ocurren colisiones."
+ },
+ "NETPLUS-D-012": {
+  "stem": "¿Por qué la humedad de una sala de servidores no debe mantenerse demasiado baja?",
+  "options": [
+   "El aire seco bloquea las señales inalámbricas en la sala",
+   "El aire seco causa condensación en los equipos",
+   "El aire seco hace que los cables de fibra óptica pierdan señal",
+   "El aire seco aumenta el riesgo de descarga electrostática"
+  ],
+  "explanation": "La humedad baja permite que se acumule electricidad estática y se descargue en los componentes. La humedad alta conlleva riesgo de condensación y corrosión, por lo que los centros de datos mantienen la humedad en un rango intermedio."
+ },
+ "NETPLUS-D-013": {
+  "stem": "El servidor DNS interno de una empresa recibe una consulta sobre un sitio web que no aloja y recorre los servidores raíz, TLD y otros para encontrar la respuesta para el cliente. ¿Qué rol está desempeñando?",
+  "options": [
+   "Servidor autoritativo",
+   "Resolutor recursivo",
+   "Zona de búsqueda inversa",
+   "Servidor de zona secundaria"
+  ],
+  "explanation": "Un resolutor recursivo realiza la búsqueda completa para el cliente y almacena la respuesta en caché. Un servidor autoritativo responde solo por las zonas que aloja."
+ },
+ "NETPLUS-D-014": {
+  "stem": "Una lista de reglas de firewall termina sin que ninguna regla coincida con un paquete. ¿Qué le ocurre al paquete en la mayoría de los firewalls?",
+  "options": [
+   "Lo descarta la denegación implícita",
+   "Se registra y luego se reenvía",
+   "Lo permite el permiso implícito",
+   "Se devuelve al origen"
+  ],
+  "explanation": "Los firewalls y las ACL terminan con una denegación implícita (implicit deny): todo lo que no se permite explícitamente se bloquea. Por eso el tráfico necesario tiene que permitirse de forma deliberada."
+ },
+ "NETPLUS-D-015": {
+  "stem": "Un host Windows no puede llegar a su puerta de enlace, y el técnico quiere ver qué dirección MAC tiene almacenada el host para la IP de la puerta de enlace. ¿Qué comando muestra esto?",
+  "options": [
+   "arp -a",
+   "netstat -r",
+   "ipconfig /release",
+   "nslookup"
+  ],
+  "explanation": "arp -a muestra la caché ARP, las asignaciones de IP a MAC que el host ha aprendido. Una MAC inesperada para la puerta de enlace puede indicar ARP poisoning o una dirección duplicada."
+ },
+ "NETPLUS-D-016": {
+  "stem": "¿Qué medición informa ping que ayuda a diagnosticar la latencia?",
+  "options": [
+   "Tiempo de ida y vuelta",
+   "Límite de tamaño de paquete",
+   "Ancho de banda",
+   "Número de saltos"
+  ],
+  "explanation": "Ping informa cuánto tarda en volver cada echo (tiempo de ida y vuelta), además de la pérdida de paquetes. Traceroute es la herramienta para los saltos."
+ },
+ "NETPLUS-D-017": {
+  "stem": "¿Qué tipo de tráfico existe en IPv4, pero no se usa en IPv6?",
+  "options": [
+   "Unicast",
+   "Anycast",
+   "Broadcast",
+   "Multicast"
+  ],
+  "explanation": "IPv6 no tiene broadcast. Las funciones que usaban broadcast en IPv4, como encontrar la dirección MAC de un vecino, usan en su lugar grupos multicast, por ejemplo, la dirección multicast de nodo solicitado (solicited-node)."
+ },
+ "NETPLUS-D-018": {
+  "stem": "Un sitio de video quiere que los usuarios de muchos países carguen archivos grandes rápidamente sin que cada solicitud tenga que cruzar un océano hasta sus servidores de origen. ¿Qué servicio es adecuado?",
+  "options": [
+   "Almacenamiento conectado a la red",
+   "Red de entrega de contenido",
+   "Red privada virtual",
+   "Calidad de servicio"
+  ],
+  "explanation": "Una CDN almacena el contenido en caché en servidores perimetrales cercanos a los usuarios, lo que reduce la latencia y descarga el origen. Una VPN protege las conexiones y QoS prioriza el tráfico, pero ninguna de las dos acerca el contenido a los usuarios."
+ },
+ "NETPLUS-D-019": {
+  "stem": "Dos rutas OSPF hacia el mismo prefijo tienen costos de 20 y 30. ¿Qué hace el enrutador?",
+  "options": [
+   "Compara las distancias administrativas",
+   "Instala la ruta con costo 20",
+   "Descarta el tráfico hacia ese prefijo",
+   "Instala la ruta con costo 30"
+  ],
+  "explanation": "Dentro de un mismo protocolo gana la métrica más baja, por lo que se usa la ruta de costo 20. La distancia administrativa solo compara rutas de fuentes diferentes, y las rutas de igual costo se instalarían ambas."
+ },
+ "NETPLUS-D-020": {
+  "stem": "Un parque necesita Wi-Fi en lugares sin tendidos de cable. Algunos puntos de acceso tienen un enlace ascendente cableado, y el resto les retransmite el tráfico de forma inalámbrica. ¿Qué diseño es este?",
+  "options": [
+   "Malla inalámbrica (wireless mesh)",
+   "Basic service set",
+   "Ad hoc",
+   "Puente punto a punto"
+  ],
+  "explanation": "En una red mesh, los puntos de acceso se conectan entre sí de forma inalámbrica y retransmiten el tráfico hacia los que tienen backhaul cableado. Las redes ad hoc conectan a los clientes directamente, sin punto de acceso."
+ },
+ "NETPLUS-D-021": {
+  "stem": "Un contrato establece que el proveedor debe mantener el servicio WAN disponible el 99.9 por ciento del mes y pagar créditos si no lo cumple. ¿Qué documento es este?",
+  "options": [
+   "Acuerdo de nivel de servicio",
+   "Memorando de entendimiento",
+   "Acuerdo de confidencialidad",
+   "Política de uso aceptable"
+  ],
+  "explanation": "Un SLA establece niveles de servicio medibles, como el tiempo de actividad y los tiempos de respuesta, y las compensaciones cuando no se cumplen. Un MOU expresa una intención y normalmente es menos vinculante."
+ },
+ "NETPLUS-D-022": {
+  "stem": "Los empleados llevan sus propios teléfonos al trabajo. ¿Cómo debe tratar la red estos dispositivos?",
+  "options": [
+   "Darles los mismos derechos que a las laptops de la empresa",
+   "Colocarlos en un segmento separado con acceso limitado",
+   "Unirlos a la VLAN de servidores para un acceso más rápido",
+   "Bloquearlos en todas las redes, incluida la de invitados"
+  ],
+  "explanation": "Los dispositivos BYOD no están totalmente administrados, por lo que un segmento separado con solo el acceso que necesitan limita el riesgo y a la vez permite que el personal los use."
+ },
+ "NETPLUS-D-023": {
+  "stem": "Un puerto de switch aparece como administratively down. ¿Qué significa eso?",
+  "options": [
+   "Alguien deshabilitó el puerto en su configuración",
+   "El cable del extremo remoto está desconectado",
+   "El puerto detectó una infracción de seguridad",
+   "El dispositivo conectado tiene una discordancia de dúplex"
+  ],
+  "explanation": "Administratively down significa que el puerto se apagó en la configuración y debe habilitarse. Un puerto que está caído por motivos físicos aparece en cambio como down o not connected."
+ },
+ "NETPLUS-D-024": {
+  "stem": "Los hosts de la VLAN 30 de un sitio no pueden llegar a los hosts de la VLAN 30 del switch al otro lado del troncal, pero la VLAN 10 funciona. ¿Qué se debe revisar?",
+  "options": [
+   "Si los hosts usan el mismo servidor DNS",
+   "Si los cables tienen clasificación plenum",
+   "Si los tiempos de concesión de DHCP coinciden",
+   "Si la VLAN 30 está permitida en el troncal"
+  ],
+  "explanation": "Los troncales se pueden limitar a una lista de VLAN permitidas. Si la VLAN 30 falta en la lista de permitidas, o no está creada en el switch remoto, su tráfico no pasa."
+ }
+}

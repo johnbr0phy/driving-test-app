@@ -1,0 +1,2138 @@
+{
+ "TECHPLUS-T1-001": {
+  "stem": "Un escáner convierte un formulario en papel en un archivo en una laptop. ¿Qué función de computación es el escaneo en sí?",
+  "options": [
+   "Almacenamiento",
+   "Salida",
+   "Entrada",
+   "Procesamiento"
+  ],
+  "explanation": "Escanear introduce datos en la computadora, por lo que es entrada. Guardar el archivo después es almacenamiento."
+ },
+ "TECHPLUS-T1-002": {
+  "stem": "¿Qué componente contiene los programas y los datos que una computadora está usando en este momento?",
+  "options": [
+   "NIC",
+   "Chip de BIOS",
+   "SSD",
+   "RAM"
+  ],
+  "explanation": "La RAM es la memoria de trabajo para los programas en ejecución. El SSD conserva los archivos cuando la energía está apagada."
+ },
+ "TECHPLUS-T1-003": {
+  "stem": "¿Qué tipo de lenguaje se traduce a código máquina una sola vez, antes de que el programa se ejecute?",
+  "options": [
+   "De consulta",
+   "Interpretado",
+   "Lenguaje de marcado",
+   "Compilado"
+  ],
+  "explanation": "Un compilador convierte todo el programa en código máquina por adelantado. Un intérprete traduce a medida que se ejecuta."
+ },
+ "TECHPLUS-T1-004": {
+  "stem": "Una tienda estudia los registros de ventas para decidir qué productos tener en inventario la próxima temporada. ¿Qué es esto?",
+  "options": [
+   "Monetización de datos",
+   "Persistencia de datos",
+   "Datos en reposo",
+   "Decisión basada en datos"
+  ],
+  "explanation": "Usar los datos recopilados para guiar las decisiones del negocio es la toma de decisiones basada en datos."
+ },
+ "TECHPLUS-T1-005": {
+  "stem": "¿Qué permite que una computadora física ejecute varios sistemas operativos uno al lado del otro?",
+  "options": [
+   "Hipervisor",
+   "Balanceador de carga",
+   "Firewall",
+   "Enrutador"
+  ],
+  "explanation": "Un hipervisor crea y ejecuta máquinas virtuales, cada una con su propio sistema operativo invitado."
+ },
+ "TECHPLUS-T1-006": {
+  "stem": "¿Qué software es el mejor para sumar los costos mensuales con fórmulas?",
+  "options": [
+   "Hoja de cálculo",
+   "Aplicación de presentaciones",
+   "Procesador de texto",
+   "Herramienta de diagramas"
+  ],
+  "explanation": "Las hojas de cálculo guardan números en celdas y recalculan automáticamente fórmulas como las sumas."
+ },
+ "TECHPLUS-T1-007": {
+  "stem": "El único servidor de pedidos de una tienda falla, y el personal no puede ver los pedidos hasta que se reconstruya. ¿Qué objetivo de CIA se vio afectado?",
+  "options": [
+   "Disponibilidad",
+   "Confidencialidad",
+   "No repudio",
+   "Integridad"
+  ],
+  "explanation": "La disponibilidad significa que se puede acceder a los sistemas y los datos cuando se necesitan. Nada se divulgó ni se alteró, por lo que la confidencialidad y la integridad se mantuvieron."
+ },
+ "TECHPLUS-T1-008": {
+  "stem": "¿Cuál es la función principal de un sistema operativo?",
+  "options": [
+   "Bloquear el correo de phishing",
+   "Alojar sitios web públicos",
+   "Administrar el hardware para las aplicaciones",
+   "Editar e imprimir documentos"
+  ],
+  "explanation": "El OS se sitúa entre las aplicaciones y el hardware, y reparte la CPU, la memoria, el almacenamiento y los dispositivos."
+ },
+ "TECHPLUS-T1-009": {
+  "stem": "¿Qué cambio hace que una contraseña sea más difícil de adivinar o descifrar?",
+  "options": [
+   "Agregar el año de nacimiento del usuario",
+   "Usar el nombre del sitio",
+   "Cambiar la o por 0",
+   "Hacerla mucho más larga"
+  ],
+  "explanation": "La longitud es lo que más fortaleza agrega. Los años de nacimiento, los nombres de sitios y las sustituciones predecibles son lo primero que prueban los atacantes."
+ },
+ "TECHPLUS-T1-010": {
+  "stem": "¿Cuánto es el número binario 1100011 en decimal?",
+  "options": [
+   "67",
+   "97",
+   "99",
+   "115"
+  ],
+  "explanation": "1100011 es 64 + 32 + 2 + 1 = 99. Omitir la posición del 32 da 67, y olvidar la posición del 2 da 97."
+ },
+ "TECHPLUS-T1-011": {
+  "stem": "¿Qué firmware se ejecuta primero al encender el equipo para verificar el hardware e iniciar el sistema operativo?",
+  "options": [
+   "BIOS o UEFI",
+   "Imagen USB de arranque",
+   "Hipervisor",
+   "Controlador de dispositivo"
+  ],
+  "explanation": "El firmware del sistema (BIOS, o su sucesor UEFI) prueba el hardware y cede el control al cargador del OS."
+ },
+ "TECHPLUS-T1-012": {
+  "stem": "HTML describe los encabezados y los enlaces de una página web. ¿A qué categoría pertenece?",
+  "options": [
+   "Lenguaje ensamblador",
+   "Lenguaje de marcado",
+   "Lenguaje de consulta",
+   "Lenguaje compilado"
+  ],
+  "explanation": "Los lenguajes de marcado etiquetan la estructura del contenido; no contienen lógica de programa."
+ },
+ "TECHPLUS-T1-013": {
+  "stem": "¿Qué datos consideraría críticos una empresa?",
+  "options": [
+   "Lista de pedidos de almuerzo",
+   "Registros de pagos de clientes",
+   "Fondos de pantalla del escritorio",
+   "Borradores de menús antiguos"
+  ],
+  "explanation": "Los datos críticos son aquellos sin los cuales la empresa no puede funcionar o que debe proteger por ley, como los registros de pagos y de clientes."
+ },
+ "TECHPLUS-T1-014": {
+  "stem": "Con SaaS, ¿quién aplica los parches a la aplicación en sí?",
+  "options": [
+   "El cliente",
+   "El equipo de TI del cliente",
+   "El proveedor",
+   "Cada usuario final"
+  ],
+  "explanation": "En el software como servicio, el proveedor ejecuta y actualiza toda la aplicación; los clientes solo la usan y administran sus propios datos y cuentas."
+ },
+ "TECHPLUS-T1-015": {
+  "stem": "Un agente de soporte técnico toma el control de la pantalla de un usuario desde otra ciudad. ¿Qué software permite esto?",
+  "options": [
+   "Uso compartido de documentos",
+   "Soporte remoto",
+   "Mensajería instantánea",
+   "Conferencias"
+  ],
+  "explanation": "Las herramientas de soporte remoto permiten que un técnico vea y controle una computadora distante, con el permiso del usuario."
+ },
+ "TECHPLUS-T1-016": {
+  "stem": "¿Qué par cuenta como dos factores de autenticación diferentes?",
+  "options": [
+   "PIN y pregunta de seguridad",
+   "Contraseña y huella digital",
+   "Dos contraseñas distintas",
+   "Contraseña y PIN"
+  ],
+  "explanation": "La autenticación multifactor combina distintos tipos de factor: algo que se sabe (una contraseña) con algo que el usuario es (una huella digital). Una contraseña y un PIN son ambos cosas que se saben."
+ },
+ "TECHPLUS-T1-017": {
+  "stem": "Un archivo se llama report.xlsx. ¿Qué le indica al OS la parte .xlsx?",
+  "options": [
+   "Su límite de tamaño",
+   "Su propietario",
+   "Su carpeta",
+   "Qué aplicación lo abre"
+  ],
+  "explanation": "La extensión indica el tipo de archivo, de modo que el OS sabe con qué programa abrirlo."
+ },
+ "TECHPLUS-T1-018": {
+  "stem": "¿Por qué es riesgoso reutilizar una misma contraseña en muchos sitios?",
+  "options": [
+   "Caduca antes",
+   "Una sola filtración las desbloquea todas",
+   "Hace más lento el inicio de sesión",
+   "Los sitios bloquean las contraseñas compartidas"
+  ],
+  "explanation": "Los atacantes prueban contraseñas filtradas en otros sitios, por lo que una contraseña reutilizada extiende una sola filtración a todas partes."
+ },
+ "TECHPLUS-T1-019": {
+  "stem": "¿Cuántos bits representa un dígito hexadecimal?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "16"
+  ],
+  "explanation": "El hexadecimal tiene 16 símbolos (0 a 9, A a F), y 16 valores caben exactamente en 4 bits. Dos dígitos hexadecimales forman un byte."
+ },
+ "TECHPLUS-T1-020": {
+  "stem": "Un editor de video necesita un renderizado más rápido de los efectos. ¿Qué componente es el más importante?",
+  "options": [
+   "Botón de encendido",
+   "Tarjeta de sonido",
+   "NIC",
+   "GPU"
+  ],
+  "explanation": "La unidad de procesamiento gráfico se encarga del trabajo en paralelo de renderizar imágenes y video."
+ },
+ "TECHPLUS-T1-021": {
+  "stem": "¿Qué tipo de datos contiene solo verdadero o falso?",
+  "options": [
+   "Char",
+   "Float",
+   "Booleano",
+   "Entero"
+  ],
+  "explanation": "Un booleano tiene solo dos valores, verdadero y falso, y se usa para condiciones de sí/no."
+ },
+ "TECHPLUS-T1-022": {
+  "stem": "¿Por qué trasladar una lista de contactos compartida de un archivo de hoja de cálculo a una base de datos?",
+  "options": [
+   "Funciona sin energía",
+   "Muchos usuarios pueden editar a la vez",
+   "No necesita almacenamiento",
+   "Nunca necesita copias de seguridad"
+  ],
+  "explanation": "Las bases de datos manejan muchos usuarios simultáneos, escalan más y consultan más rápido que un archivo plano."
+ },
+ "TECHPLUS-T1-023": {
+  "stem": "¿Qué servicio de internet funciona sobre la misma línea telefónica de cobre que un teléfono fijo?",
+  "options": [
+   "Celular",
+   "DSL",
+   "Fibra",
+   "Cable"
+  ],
+  "explanation": "La línea de suscriptor digital usa el cableado telefónico. El internet por cable usa el cable coaxial de TV."
+ },
+ "TECHPLUS-T1-024": {
+  "stem": "¿Qué modo del navegador no conserva el historial ni las cookies después de cerrar su ventana?",
+  "options": [
+   "Modo quiosco",
+   "Sincronización de perfil",
+   "Navegación privada",
+   "Vista de lectura"
+  ],
+  "explanation": "La navegación privada descarta el historial y las cookies locales al cerrarse. No oculta la actividad a la red ni a los sitios web."
+ },
+ "TECHPLUS-T1-025": {
+  "stem": "El personal obtiene solo el acceso que su trabajo necesita y nada más. ¿Qué principio es este?",
+  "options": [
+   "Privilegio mínimo",
+   "Acceso abierto",
+   "No repudio",
+   "Inicio de sesión único"
+  ],
+  "explanation": "El privilegio mínimo limita el daño causado por errores o por una cuenta robada."
+ },
+ "TECHPLUS-T1-026": {
+  "stem": "Un plan de internet se vende como de 500 Mbps. ¿Qué mide ese número?",
+  "options": [
+   "Rendimiento en bits",
+   "Almacenamiento en bytes",
+   "Frecuencia de actualización",
+   "Velocidad del procesador"
+  ],
+  "explanation": "Mbps significa megabits por segundo, una unidad de rendimiento. El almacenamiento usa bytes (MB, GB), y la velocidad del procesador usa hercios."
+ },
+ "TECHPLUS-T1-027": {
+  "stem": "¿Qué sucede con los datos en la RAM cuando la computadora pierde energía?",
+  "options": [
+   "Se guardan en el SSD",
+   "Pasan a la ROM",
+   "Se pierden",
+   "Permanecen hasta reiniciar"
+  ],
+  "explanation": "La RAM es volátil: necesita energía para conservar los datos. Por eso el trabajo no guardado desaparece en un corte de energía."
+ },
+ "TECHPLUS-T1-028": {
+  "stem": "¿Qué tipo de datos es adecuado para un precio como 19.95?",
+  "options": [
+   "Fecha",
+   "Float",
+   "Booleano",
+   "Entero"
+  ],
+  "explanation": "Un float (número de punto flotante) almacena decimales. Un entero almacena solo números enteros."
+ },
+ "TECHPLUS-T1-029": {
+  "stem": "En una tabla de base de datos, ¿cómo se llama una entrada completa, como un cliente?",
+  "options": [
+   "Esquema",
+   "Clave",
+   "Campo",
+   "Registro"
+  ],
+  "explanation": "Cada fila es un registro. Cada columna es un campo, como Email o City."
+ },
+ "TECHPLUS-T1-030": {
+  "stem": "¿Qué pequeño programa permite que el OS controle un modelo específico de impresora?",
+  "options": [
+   "Servicio",
+   "Controlador",
+   "Utilidad",
+   "Complemento"
+  ],
+  "explanation": "Un controlador traduce las solicitudes del OS en comandos que entiende un componente de hardware específico."
+ },
+ "TECHPLUS-T1-031": {
+  "stem": "¿Cómo se llaman los datos legibles antes de cifrarse?",
+  "options": [
+   "Par de claves",
+   "Texto cifrado",
+   "Valor hash",
+   "Texto plano"
+  ],
+  "explanation": "El texto plano es legible; el cifrado lo convierte en texto cifrado que requiere una clave para leerse."
+ },
+ "TECHPLUS-T1-032": {
+  "stem": "Una granja remota no tiene líneas cableadas ni cobertura celular. ¿Qué servicio es más probable que funcione?",
+  "options": [
+   "DSL",
+   "Cable",
+   "Satélite",
+   "Fibra"
+  ],
+  "explanation": "El satélite solo necesita una vista despejada del cielo, aunque su latencia es alta."
+ },
+ "TECHPLUS-T1-033": {
+  "stem": "¿Qué lista va de menor a mayor?",
+  "options": [
+   "KB, GB, MB, TB, PB",
+   "GB, KB, MB, TB, PB",
+   "KB, MB, GB, TB, PB",
+   "MB, KB, GB, PB, TB"
+  ],
+  "explanation": "Cada paso hacia arriba (kilo, mega, giga, tera, peta) es aproximadamente mil veces el anterior."
+ },
+ "TECHPLUS-T1-034": {
+  "stem": "¿Qué tipo de unidad interna se comunica a través de líneas PCIe para lograr el almacenamiento más rápido?",
+  "options": [
+   "Unidad flash USB",
+   "SSD NVMe",
+   "Unidad óptica",
+   "Disco duro SATA"
+  ],
+  "explanation": "Las unidades NVMe se comunican a través de PCIe, que es mucho más rápido que el enlace SATA que usan los discos duros y los SSD más antiguos."
+ },
+ "TECHPLUS-T1-035": {
+  "stem": "Un sitio web sigue mostrando una versión antigua después de una actualización. ¿Qué debe intentar el usuario?",
+  "options": [
+   "Activar la sincronización",
+   "Borrar la caché",
+   "Agregar una extensión",
+   "Cambiar el motor de búsqueda"
+  ],
+  "explanation": "La caché del navegador guarda copias de páginas y archivos. Borrarla obliga al navegador a descargar la versión actual."
+ },
+ "TECHPLUS-T1-036": {
+  "stem": "Un programa guarda la tasa de impuestos en un valor que nunca debe cambiar mientras se ejecuta. ¿Qué es ese identificador?",
+  "options": [
+   "Función",
+   "Arreglo",
+   "Constante",
+   "Variable"
+  ],
+  "explanation": "Una constante se define una vez y no se puede reasignar. Una variable puede cambiar a medida que se ejecuta el programa."
+ },
+ "TECHPLUS-T1-037": {
+  "stem": "¿Qué campo identifica de manera única cada fila de una tabla?",
+  "options": [
+   "Clave primaria",
+   "Restricción",
+   "Índice",
+   "Clave foránea"
+  ],
+  "explanation": "Una clave primaria contiene un valor único por fila, como un OrderID."
+ },
+ "TECHPLUS-T1-038": {
+  "stem": "¿Cuál es información de identificación personal?",
+  "options": [
+   "Versión del navegador",
+   "Color favorito",
+   "Domicilio",
+   "Informe del clima"
+  ],
+  "explanation": "La PII puede identificar a una persona específica, como un nombre, un domicilio o un número de identificación."
+ },
+ "TECHPLUS-T1-039": {
+  "stem": "¿Qué dirección está grabada en una tarjeta de red y la identifica en la red local?",
+  "options": [
+   "Dirección IP",
+   "Número de puerto",
+   "Dirección MAC",
+   "URL"
+  ],
+  "explanation": "El fabricante asigna una dirección de control de acceso al medio a la interfaz de red. La red asigna las direcciones IP."
+ },
+ "TECHPLUS-T1-040": {
+  "stem": "Un programa congelado se cierra desde una lista de tareas en ejecución. ¿Qué función del OS se usa?",
+  "options": [
+   "Administración de discos",
+   "Administración de procesos",
+   "Reglas de control de acceso",
+   "Administración de dispositivos"
+  ],
+  "explanation": "El OS rastrea los procesos en ejecución y puede finalizarlos mediante una herramienta como Task Manager o Activity Monitor."
+ },
+ "TECHPLUS-T1-041": {
+  "stem": "¿Qué protege los datos de un formulario web mientras viajan al servidor?",
+  "options": [
+   "FTP",
+   "Telnet",
+   "HTTPS",
+   "HTTP"
+  ],
+  "explanation": "HTTPS cifra el tráfico entre el navegador y el sitio. HTTP, FTP y Telnet envían los datos en texto claro."
+ },
+ "TECHPLUS-T1-042": {
+  "stem": "Ordene estos pasos de solución de problemas según el orden que enseña CompTIA:",
+  "options": [
+   "Identificar el problema",
+   "Establecer una teoría de la causa probable",
+   "Probar la teoría",
+   "Planificar e implementar la solución",
+   "Verificar la funcionalidad completa",
+   "Documentar los hallazgos"
+  ],
+  "explanation": "Identificar, teorizar, probar, planificar e implementar, verificar y luego documentar. Documentar al final registra lo que se encontró y se hizo para la próxima vez."
+ },
+ "TECHPLUS-T1-043": {
+  "stem": "Un nuevo mouse USB funciona en el momento en que se conecta. ¿Qué lo hizo posible?",
+  "options": [
+   "Plug and play",
+   "Configuración basada en web",
+   "Instalación manual del controlador",
+   "Dirección IP estática"
+  ],
+  "explanation": "Plug and play permite que el OS detecte el dispositivo y cargue un controlador integrado sin pasos adicionales."
+ },
+ "TECHPLUS-T1-044": {
+  "stem": "¿Qué estructura contiene una lista de valores bajo un mismo nombre, a los que se accede por número de índice?",
+  "options": [
+   "Arreglo",
+   "Constante",
+   "Comentario",
+   "Booleano"
+  ],
+  "explanation": "Un arreglo almacena muchos valores de un mismo tipo en orden; a cada uno se accede por su posición, que a menudo empieza en 0."
+ },
+ "TECHPLUS-T1-045": {
+  "stem": "¿Qué describe las tablas, los campos y los vínculos de una base de datos relacional?",
+  "options": [
+   "Consulta",
+   "Registro",
+   "Esquema",
+   "Informe"
+  ],
+  "explanation": "El esquema es el diseño de la base de datos: sus tablas, columnas, tipos y relaciones."
+ },
+ "TECHPLUS-T1-046": {
+  "stem": "Los marcadores y las contraseñas guardadas de un usuario deben aparecer en una laptop nueva. ¿Qué función hace esto?",
+  "options": [
+   "Borrado de caché",
+   "Sincronización de perfil",
+   "Navegación privada",
+   "Bloqueador de ventanas emergentes"
+  ],
+  "explanation": "Iniciar sesión en el perfil del navegador sincroniza los marcadores, la configuración y las contraseñas entre dispositivos."
+ },
+ "TECHPLUS-T1-047": {
+  "stem": "Un correo electrónico que parece venir de un servicio de streaming dice que un pago falló e incluye un enlace a una página de inicio de sesión. ¿Qué es lo más probable?",
+  "options": [
+   "Shoulder surfing",
+   "Phishing",
+   "Adware",
+   "Tailgating"
+  ],
+  "explanation": "El phishing usa un mensaje que finge venir de una empresa de confianza, con urgencia y un enlace a una página de inicio de sesión falsa. El tailgating y el shoulder surfing ocurren en persona."
+ },
+ "TECHPLUS-T1-048": {
+  "stem": "¿Qué dispositivo reenvía el tráfico entre una red doméstica e internet?",
+  "options": [
+   "Switch",
+   "Enrutador",
+   "Repetidor",
+   "Punto de acceso"
+  ],
+  "explanation": "Un enrutador mueve el tráfico entre redes. Un switch conecta dispositivos dentro de una misma red."
+ },
+ "TECHPLUS-T1-049": {
+  "stem": "El monitor de un usuario no muestra nada. ¿Qué sugiere revisar primero \"cuestionar lo obvio\"?",
+  "options": [
+   "Firmware de la pantalla",
+   "Controladores de gráficos",
+   "Ranuras de la placa base",
+   "Energía y cable"
+  ],
+  "explanation": "Cuestionar lo obvio significa descartar las causas simples, como un cable suelto o un monitor apagado, antes que las más profundas."
+ },
+ "TECHPLUS-T1-050": {
+  "stem": "Una impresora de oficina se conecta a la red. ¿Cómo se accede normalmente a ella para cambiar su configuración?",
+  "options": [
+   "Menú de configuración del firmware de la PC",
+   "Cable de consola serie",
+   "Su disco de controladores",
+   "Su IP en un navegador"
+  ],
+  "explanation": "Los periféricos basados en IP a menudo alojan una pequeña página web: escribir la dirección IP de la impresora en un navegador abre su configuración."
+ },
+ "TECHPLUS-T1-051": {
+  "stem": "En el código orientado a objetos, ¿qué es una acción que un objeto puede realizar, como car.start()?",
+  "options": [
+   "Atributo",
+   "Constante",
+   "Método",
+   "Propiedad"
+  ],
+  "explanation": "Los métodos son los comportamientos de un objeto. Las propiedades y los atributos describen sus datos, como el color."
+ },
+ "TECHPLUS-T1-052": {
+  "stem": "¿Qué tipo de datos son las fotos, las grabaciones de voz y los videos sin campos fijos?",
+  "options": [
+   "Hoja de cálculo tabular",
+   "No estructurados",
+   "Estructurados",
+   "Relacionales"
+  ],
+  "explanation": "Los datos no estructurados no tienen un formato establecido. Los datos estructurados se ajustan a filas y columnas definidas."
+ },
+ "TECHPLUS-T1-053": {
+  "stem": "¿Qué tipo de OS se ejecuta dentro de un televisor inteligente o del tablero de un automóvil con un propósito fijo?",
+  "options": [
+   "Integrado",
+   "Estación de trabajo",
+   "Móvil",
+   "Servidor"
+  ],
+  "explanation": "Los sistemas operativos integrados están incorporados en dispositivos que realizan una sola tarea y rara vez cambian."
+ },
+ "TECHPLUS-T1-054": {
+  "stem": "¿Qué configuración de seguridad Wi-Fi deja el enlace inalámbrico sin cifrado?",
+  "options": [
+   "Abierta",
+   "WEP",
+   "WPA2-Personal",
+   "WPA3-Personal"
+  ],
+  "explanation": "Una red abierta no tiene frase de contraseña ni cifrado. WEP cifra, aunque de forma débil, y WPA2 y WPA3 usan cifrado fuerte."
+ },
+ "TECHPLUS-T1-055": {
+  "stem": "Una herramienta escribe un primer borrador de la descripción de un producto a partir de un prompt breve. ¿Qué uso de la AI es este?",
+  "options": [
+   "Reconocimiento de imágenes",
+   "Texto predictivo del teclado",
+   "Filtrado de spam",
+   "Contenido generativo"
+  ],
+  "explanation": "La AI generativa crea contenido nuevo, como texto, imágenes o código, a partir de un prompt. Su resultado aún necesita revisarse."
+ },
+ "TECHPLUS-T1-056": {
+  "stem": "¿Cuál es el lugar más seguro para obtener un controlador para una tarjeta gráfica nueva?",
+  "options": [
+   "Anuncio emergente",
+   "Archivo adjunto de correo electrónico",
+   "Sitio web del fabricante",
+   "Sitio de intercambio de archivos"
+  ],
+  "explanation": "Los sitios web de los OEM ofrecen controladores genuinos y actualizados. Los sitios de descarga de terceros pueden incluir malware."
+ },
+ "TECHPLUS-T1-057": {
+  "stem": "Dos laptops comparten archivos directamente sin un servidor central. ¿Qué modelo de red es este?",
+  "options": [
+   "Peer-to-peer",
+   "Cliente/servidor",
+   "WAN",
+   "VPN de malla"
+  ],
+  "explanation": "En las redes peer-to-peer, cada computadora ofrece y usa recursos a la vez. El modelo cliente/servidor depende de un servidor central."
+ },
+ "TECHPLUS-T1-058": {
+  "stem": "¿De qué es ejemplo un termostato inteligente conectado a la red Wi-Fi doméstica?",
+  "options": [
+   "Mainframe",
+   "Servidor de archivos",
+   "Dispositivo IoT",
+   "Estación de trabajo"
+  ],
+  "explanation": "Los dispositivos del Internet de las cosas son objetos cotidianos, como termostatos y cerraduras de puertas, con conexión a la red."
+ },
+ "TECHPLUS-T1-059": {
+  "stem": "¿Qué conector se usa en un cable Ethernet cableado estándar?",
+  "options": [
+   "RJ45",
+   "VGA",
+   "HDMI",
+   "RJ11"
+  ],
+  "explanation": "Ethernet usa el conector RJ45 de 8 pines. RJ11 es el conector telefónico más pequeño."
+ },
+ "TECHPLUS-T1-060": {
+  "stem": "Un código repite un paso para cada fila de una lista. ¿Qué concepto lógico es este?",
+  "options": [
+   "Secuencia",
+   "Ramificación",
+   "Bucle",
+   "Comentarios"
+  ],
+  "explanation": "Un bucle repite instrucciones hasta que se cumple una condición o se terminan los elementos."
+ },
+ "TECHPLUS-T1-061": {
+  "stem": "¿Qué copia de seguridad copia el OS, la configuración y los programas para poder reconstruir toda la computadora?",
+  "options": [
+   "Carpeta de sincronización",
+   "Solo punto de restauración",
+   "Copia de seguridad del sistema",
+   "Copia de seguridad de archivos"
+  ],
+  "explanation": "Una copia de seguridad del sistema (imagen) captura todo lo necesario para reconstruir la computadora. Una copia de seguridad de archivos cubre los archivos elegidos."
+ },
+ "TECHPLUS-T1-062": {
+  "stem": "¿Qué función del sistema de archivos reduce el tamaño de los archivos para que ocupen menos espacio en disco?",
+  "options": [
+   "Cifrado",
+   "Indexación de búsqueda",
+   "Journaling",
+   "Compresión"
+  ],
+  "explanation": "La compresión almacena los datos en menos bytes. El cifrado, en cambio, los codifica para que solo los usuarios autorizados puedan leerlos."
+ },
+ "TECHPLUS-T1-063": {
+  "stem": "El inicio de sesión de administrador de un enrutador doméstico todavía tiene los valores predeterminados de fábrica. ¿Qué puede hacer un atacante cercano?",
+  "options": [
+   "Cortar la línea del ISP",
+   "Romper WPA3 al instante",
+   "Leer páginas HTTPS",
+   "Cambiar la configuración del enrutador"
+  ],
+  "explanation": "Las contraseñas de administrador predeterminadas están publicadas en línea, por lo que un atacante en la red puede iniciar sesión y cambiar la configuración de DNS, Wi-Fi o firewall."
+ },
+ "TECHPLUS-T1-064": {
+  "stem": "¿Por qué se debe revisar el código generado por AI antes de usarlo?",
+  "options": [
+   "Se ejecuta más lento",
+   "Siempre tiene derechos de autor",
+   "Nunca compila",
+   "Puede contener errores"
+  ],
+  "explanation": "Las herramientas de AI pueden producir código que parece correcto pero tiene errores o fallas de seguridad, por lo que una persona debe probarlo y revisarlo."
+ },
+ "TECHPLUS-T1-065": {
+  "stem": "Un navegador advierte que el certificado de un sitio no es válido. ¿Cuál es la respuesta más segura?",
+  "options": [
+   "Borrar la caché",
+   "Salir del sitio",
+   "Desactivar las advertencias",
+   "Ingresar los datos rápidamente"
+  ],
+  "explanation": "Un certificado no válido significa que no se puede confirmar la identidad del sitio, por lo que la conexión podría estar interceptada."
+ },
+ "TECHPLUS-T1-066": {
+  "stem": "¿Qué banda de Wi-Fi ofrece mayor alcance pero más interferencia de dispositivos antiguos y hornos de microondas?",
+  "options": [
+   "2.4 GHz",
+   "5 GHz",
+   "6 GHz",
+   "60 GHz"
+  ],
+  "explanation": "Las frecuencias más bajas llegan más lejos y atraviesan mejor las paredes, pero la banda de 2.4 GHz está saturada por muchos dispositivos y electrodomésticos."
+ },
+ "TECHPLUS-T1-067": {
+  "stem": "¿Qué dispositivo comparte principalmente archivos y servicios con muchas otras computadoras en una red?",
+  "options": [
+   "Servidor",
+   "Estación de trabajo",
+   "Lector de libros electrónicos",
+   "Tableta"
+  ],
+  "explanation": "Un servidor proporciona servicios a los clientes. Una estación de trabajo es una computadora potente para el trabajo de una persona."
+ },
+ "TECHPLUS-T1-068": {
+  "stem": "¿Qué tecnología permite que dos teléfonos intercambien una tarjeta de contacto cuando se tocan entre sí?",
+  "options": [
+   "Infrarrojo",
+   "Wi-Fi",
+   "NFC",
+   "Celular"
+  ],
+  "explanation": "La comunicación de campo cercano solo funciona a unos pocos centímetros, por lo que es adecuada para compartir con un toque y pagar con un toque."
+ },
+ "TECHPLUS-T1-069": {
+  "stem": "En un diagrama de flujo, ¿qué indica una forma de rombo?",
+  "options": [
+   "Un paso de proceso",
+   "Un inicio o fin",
+   "Una decisión",
+   "Una entrada"
+  ],
+  "explanation": "Un rombo contiene una pregunta de sí/no con una rama para cada respuesta. Los óvalos marcan el inicio y el fin."
+ },
+ "TECHPLUS-T1-070": {
+  "stem": "¿Por qué guardar una copia de una copia de seguridad fuera del sitio o en la nube?",
+  "options": [
+   "Se restaura mucho más rápido",
+   "No necesita contraseña para abrirse",
+   "Usa menos espacio en disco",
+   "Sobrevive a un incendio o un robo"
+  ],
+  "explanation": "Una copia local puede perderse junto con el edificio o el dispositivo; una copia fuera del sitio sobrevive al mismo desastre."
+ },
+ "TECHPLUS-T2-001": {
+  "stem": "¿Qué parte del ciclo de computación ocurre cuando la CPU suma dos números?",
+  "options": [
+   "Salida",
+   "Redes",
+   "Entrada",
+   "Procesamiento"
+  ],
+  "explanation": "La CPU trabaja con los datos durante el procesamiento. Los números llegaron como entrada, y el resultado que se muestra en pantalla es la salida."
+ },
+ "TECHPLUS-T2-002": {
+  "stem": "¿Qué placa conecta entre sí la CPU, la memoria y las tarjetas de expansión?",
+  "options": [
+   "Placa base",
+   "Tarjeta elevadora",
+   "Backplane",
+   "Placa secundaria"
+  ],
+  "explanation": "La placa base, o placa del sistema, lleva los zócalos, las ranuras y los circuitos que enlazan los componentes principales."
+ },
+ "TECHPLUS-T2-003": {
+  "stem": "¿Qué tipo de lenguaje le pide a una base de datos que devuelva los registros que coinciden?",
+  "options": [
+   "De marcado",
+   "De scripting",
+   "Ensamblador",
+   "De consulta"
+  ],
+  "explanation": "Los lenguajes de consulta como SQL recuperan y modifican datos en una base de datos."
+ },
+ "TECHPLUS-T2-004": {
+  "stem": "Una aplicación de ejercicio vende datos anónimos de tendencias a investigadores. ¿De qué es ejemplo esto?",
+  "options": [
+   "Copia de seguridad de datos",
+   "Correlación de datos",
+   "Captura de datos",
+   "Monetización de datos"
+  ],
+  "explanation": "La monetización convierte los datos en ingresos, ya sea vendiéndolos o usándolos para vender otros servicios."
+ },
+ "TECHPLUS-T2-005": {
+  "stem": "En IaaS, ¿qué capa administra el cliente?",
+  "options": [
+   "Hipervisor",
+   "Energía del centro de datos",
+   "Sistema operativo",
+   "Servidores físicos"
+  ],
+  "explanation": "La infraestructura como servicio proporciona el hardware y la virtualización; el cliente instala el OS y le aplica parches, junto con todo lo que está por encima."
+ },
+ "TECHPLUS-T2-006": {
+  "stem": "Un equipo edita un documento en conjunto en tiempo real en línea. ¿Qué categoría de software corresponde?",
+  "options": [
+   "Espacio de trabajo en línea",
+   "Soporte remoto",
+   "Cliente de correo electrónico",
+   "Herramienta de diagramas"
+  ],
+  "explanation": "Los espacios de trabajo en línea y el uso compartido de documentos permiten que varias personas trabajen en el mismo archivo a la vez."
+ },
+ "TECHPLUS-T2-007": {
+  "stem": "Un hash muestra que un archivo descargado se modificó durante la transmisión. ¿Qué objetivo de CIA protege esta verificación?",
+  "options": [
+   "Disponibilidad",
+   "Autorización",
+   "Integridad",
+   "Confidencialidad"
+  ],
+  "explanation": "La integridad significa que los datos no se han alterado. Comparar hashes revela los cambios."
+ },
+ "TECHPLUS-T2-008": {
+  "stem": "¿Qué interfaz hace que los usuarios escriban comandos en lugar de hacer clic en íconos?",
+  "options": [
+   "Interfaz gráfica",
+   "Asistente de voz",
+   "Pantalla táctil",
+   "Línea de comandos"
+  ],
+  "explanation": "Una consola o interfaz de línea de comandos recibe comandos escritos. Una GUI usa ventanas, íconos y un puntero."
+ },
+ "TECHPLUS-T2-009": {
+  "stem": "¿Qué hace un administrador de contraseñas?",
+  "options": [
+   "Elimina malware",
+   "Bloquea sitios de phishing",
+   "Restablece cuentas de correo electrónico olvidadas",
+   "Almacena contraseñas únicas y seguras"
+  ],
+  "explanation": "Un administrador de contraseñas crea y recuerda una contraseña segura diferente para cada sitio, detrás de una sola contraseña principal."
+ },
+ "TECHPLUS-T2-010": {
+  "stem": "¿Cuánto es el valor hexadecimal 5D en decimal?",
+  "options": [
+   "18",
+   "80",
+   "93",
+   "513"
+  ],
+  "explanation": "5D es 5 x 16 + 13 = 93. Sumar los dígitos da 18, y tratar 5D solo como 5 x 16 da 80."
+ },
+ "TECHPLUS-T2-011": {
+  "stem": "Una computadora de escritorio necesita red cableada pero no tiene un puerto integrado. ¿Qué se puede agregar?",
+  "options": [
+   "Más módulos de RAM",
+   "Tarjeta de expansión NIC",
+   "Una segunda CPU",
+   "Controlador de GPU"
+  ],
+  "explanation": "Una tarjeta de interfaz de red puede estar integrada en la placa o ser una tarjeta de expansión en una ranura PCIe."
+ },
+ "TECHPLUS-T2-012": {
+  "stem": "¿Qué lenguaje trabaja más cerca de las propias instrucciones de la CPU?",
+  "options": [
+   "Ensamblador",
+   "Python",
+   "HTML",
+   "JavaScript"
+  ],
+  "explanation": "El lenguaje ensamblador usa mnemónicos cortos que corresponden casi uno a uno con las instrucciones de máquina."
+ },
+ "TECHPLUS-T2-013": {
+  "stem": "¿A qué se refiere \"big data\"?",
+  "options": [
+   "Datos demasiado grandes para las herramientas habituales",
+   "Datos en una hoja de cálculo",
+   "Archivos de copias de seguridad",
+   "Cualquier base de datos de más de 1 GB"
+  ],
+  "explanation": "Big data son datos tan grandes, que llegan tan rápido o tan variados que las herramientas comunes no pueden procesarlos bien."
+ },
+ "TECHPLUS-T2-014": {
+  "stem": "¿Qué modelo de implementación ejecuta todos los sistemas en hardware que la empresa posee en su propio edificio?",
+  "options": [
+   "Híbrido",
+   "Nube pública",
+   "On premises",
+   "Comunitario"
+  ],
+  "explanation": "On premises significa que la organización aloja y opera sus propios sistemas. El modelo híbrido los combina con servicios en la nube."
+ },
+ "TECHPLUS-T2-015": {
+  "stem": "¿Qué software está diseñado para dibujar diagramas de flujo y mapas de red?",
+  "options": [
+   "Cliente de correo electrónico",
+   "Diagramación visual",
+   "Procesamiento de texto",
+   "Hoja de cálculo"
+  ],
+  "explanation": "Las herramientas de diagramación ofrecen formas y conectores para diagramas, planos de planta y mapas de red."
+ },
+ "TECHPLUS-T2-016": {
+  "stem": "Un solo inicio de sesión da acceso al correo electrónico, a los archivos y al chat sin más solicitudes. ¿Qué es esto?",
+  "options": [
+   "Historial de contraseñas",
+   "Inicio de sesión único",
+   "Inicio de sesión multifactor",
+   "Privilegio mínimo"
+  ],
+  "explanation": "El inicio de sesión único permite que una sola autenticación cubra muchos servicios conectados."
+ },
+ "TECHPLUS-T2-017": {
+  "stem": "Un usuario puede abrir una carpeta compartida pero no puede guardar cambios en ella. ¿Qué controla esto?",
+  "options": [
+   "Compresión",
+   "Extensión de archivo",
+   "Permisos",
+   "Reglas de nomenclatura"
+  ],
+  "explanation": "Los permisos de carpetas y archivos definen quién puede leer, modificar o eliminar. El acceso de solo lectura impide guardar."
+ },
+ "TECHPLUS-T2-018": {
+  "stem": "Un sistema no acepta ninguna de las últimas cinco contraseñas de un usuario. ¿Qué configuración es esta?",
+  "options": [
+   "Política de bloqueo de cuentas",
+   "Longitud de la contraseña",
+   "Caducidad de la contraseña",
+   "Historial de contraseñas"
+  ],
+  "explanation": "El historial de contraseñas impide que las personas vuelvan a usar contraseñas antiguas de forma cíclica."
+ },
+ "TECHPLUS-T2-019": {
+  "stem": "¿Qué sistema numérico usa solo los dígitos del 0 al 7?",
+  "options": [
+   "Decimal",
+   "Binario",
+   "Hexadecimal",
+   "Octal"
+  ],
+  "explanation": "El octal es base 8, por lo que sus dígitos van del 0 al 7. El binario usa 0 y 1, y el hexadecimal agrega de la A a la F."
+ },
+ "TECHPLUS-T2-020": {
+  "stem": "¿Qué almacenamiento guarda firmware que no se modifica en el uso diario?",
+  "options": [
+   "ROM",
+   "RAM",
+   "Archivo de intercambio",
+   "Caché"
+  ],
+  "explanation": "La memoria de solo lectura es no volátil y contiene firmware. La RAM y la caché pierden los datos sin energía."
+ },
+ "TECHPLUS-T2-021": {
+  "stem": "¿Qué tipo de datos contiene una sola letra, como Y?",
+  "options": [
+   "Float",
+   "Booleano",
+   "Char",
+   "Cadena"
+  ],
+  "explanation": "Un char contiene un solo carácter. Una cadena contiene una secuencia de caracteres, como una palabra completa."
+ },
+ "TECHPLUS-T2-022": {
+  "stem": "¿Qué uso de la base de datos extrae solo los pedidos realizados en marzo?",
+  "options": [
+   "Consulta",
+   "Importación",
+   "Creación",
+   "Copia de seguridad"
+  ],
+  "explanation": "Una consulta le pide a la base de datos los registros que cumplen condiciones, como una fecha de pedido en marzo."
+ },
+ "TECHPLUS-T2-023": {
+  "stem": "¿Qué servicio envía datos como pulsos de luz a través de hebras de vidrio?",
+  "options": [
+   "DSL",
+   "Celular",
+   "Cable coaxial",
+   "Fibra óptica"
+  ],
+  "explanation": "La fibra transporta luz, lo que ofrece velocidades muy altas a grandes distancias y resiste la interferencia eléctrica."
+ },
+ "TECHPLUS-T2-024": {
+  "stem": "Se sospecha que una extensión está haciendo más lento el navegador. ¿Cuál es la prueba segura más rápida?",
+  "options": [
+   "Borrar el historial",
+   "Reiniciar el enrutador",
+   "Deshabilitarla",
+   "Reinstalar el OS"
+  ],
+  "explanation": "Deshabilitar una extensión la mantiene instalada pero detiene su ejecución, de modo que el usuario puede ver si la velocidad se recupera."
+ },
+ "TECHPLUS-T2-025": {
+  "stem": "¿Qué herramienta proporciona no repudio para un documento aprobado?",
+  "options": [
+   "Confirmación de lectura",
+   "Firma digital",
+   "Filtro de spam",
+   "Compresión de archivos"
+  ],
+  "explanation": "Una firma digital vincula la aprobación a la clave privada del firmante, por lo que el firmante no puede negarla de forma creíble. Una confirmación de lectura solo muestra que se abrió un mensaje."
+ },
+ "TECHPLUS-T2-026": {
+  "stem": "¿Cuántos bits hay en un byte?",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "64"
+  ],
+  "explanation": "Un byte tiene 8 bits. Por eso un enlace de 100 Mbps mueve unos 12.5 megabytes por segundo."
+ },
+ "TECHPLUS-T2-027": {
+  "stem": "¿Qué unidad tiene platos giratorios y un cabezal de lectura/escritura móvil?",
+  "options": [
+   "SSD",
+   "Unidad NVMe",
+   "HDD",
+   "Unidad flash"
+  ],
+  "explanation": "Una unidad de disco duro es magnética y tiene piezas móviles. Los SSD, las unidades NVMe y las unidades flash usan chips de memoria."
+ },
+ "TECHPLUS-T2-028": {
+  "stem": "Un campo de formulario almacena el nombre completo de una persona. ¿Qué tipo de datos corresponde?",
+  "options": [
+   "Entero",
+   "Char",
+   "Arreglo",
+   "Cadena"
+  ],
+  "explanation": "Los nombres son texto, que se almacena como una cadena."
+ },
+ "TECHPLUS-T2-029": {
+  "stem": "Una aplicación de ventas sigue funcionando en una laptop sin internet y se sincroniza después. ¿Qué opción de disponibilidad es esta?",
+  "options": [
+   "En línea",
+   "Solo lectura",
+   "Solo en la nube",
+   "Sin conexión"
+  ],
+  "explanation": "La disponibilidad sin conexión almacena los datos localmente para que el trabajo continúe y luego los sincroniza cuando vuelve la conexión."
+ },
+ "TECHPLUS-T2-030": {
+  "stem": "¿Qué se ejecuta en segundo plano sin ventana, como el spooler de impresión?",
+  "options": [
+   "Widget",
+   "Controlador",
+   "Servicio",
+   "Acceso directo del escritorio"
+  ],
+  "explanation": "Los servicios se inician con el OS y se ejecutan sin interfaz de usuario, dando soporte a otros programas."
+ },
+ "TECHPLUS-T2-031": {
+  "stem": "¿Qué protege todos los archivos si se extrae la unidad de una laptop y se lee en otra computadora?",
+  "options": [
+   "Bloqueo de pantalla",
+   "Carpetas ocultas del sistema",
+   "Cifrado de disco completo",
+   "Compresión de archivos"
+  ],
+  "explanation": "El cifrado a nivel de disco hace que toda la unidad sea ilegible sin la clave. Un bloqueo de pantalla no protege una unidad extraída."
+ },
+ "TECHPLUS-T2-032": {
+  "stem": "¿Qué identificador le indica a una computadora qué aplicación de un servidor debe recibir el tráfico?",
+  "options": [
+   "Número de puerto",
+   "SSID",
+   "Máscara de subred",
+   "Dirección MAC"
+  ],
+  "explanation": "La dirección IP localiza el host y el número de puerto elige el servicio en él, como 443 para HTTPS."
+ },
+ "TECHPLUS-T2-033": {
+  "stem": "Una CPU aparece listada con 3.6 GHz. ¿Qué describe esa cifra?",
+  "options": [
+   "Cantidad de núcleos",
+   "Tamaño de la caché",
+   "Velocidad de la memoria",
+   "Velocidad de reloj"
+  ],
+  "explanation": "Los gigahercios miden ciclos por segundo, la velocidad de reloj del procesador. Los núcleos y la caché son especificaciones aparte."
+ },
+ "TECHPLUS-T2-034": {
+  "stem": "Una familia quiere un solo equipo en la red doméstica donde todas las PC puedan guardar archivos. ¿Qué es adecuado?",
+  "options": [
+   "Chip ROM",
+   "NAS",
+   "Unidad óptica",
+   "SSD interno"
+  ],
+  "explanation": "El almacenamiento conectado a la red es un dispositivo de almacenamiento en la red local que comparten muchas computadoras."
+ },
+ "TECHPLUS-T2-035": {
+  "stem": "¿Qué función del navegador impide que se abran ventanas nuevas por sí solas?",
+  "options": [
+   "Configuración de zoom",
+   "Modo privado",
+   "Administrador de contraseñas",
+   "Bloqueador de ventanas emergentes"
+  ],
+  "explanation": "Un bloqueador de ventanas emergentes evita que los sitios abran ventanas adicionales sin que el usuario lo solicite."
+ },
+ "TECHPLUS-T2-036": {
+  "stem": "¿Qué es un bloque de código reutilizable y con nombre que puede recibir entradas y devolver un resultado?",
+  "options": [
+   "Comentario",
+   "Arreglo",
+   "Función",
+   "Variable"
+  ],
+  "explanation": "Una función agrupa pasos bajo un nombre para que se puedan llamar muchas veces con distintas entradas."
+ },
+ "TECHPLUS-T2-037": {
+  "stem": "Una tabla Orders tiene un CustomerID que apunta a la tabla Customers. ¿Qué es CustomerID en Orders?",
+  "options": [
+   "Clave primaria",
+   "Clave foránea",
+   "Esquema",
+   "Restricción"
+  ],
+  "explanation": "Una clave foránea hace referencia a la clave primaria de otra tabla, lo que vincula ambas."
+ },
+ "TECHPLUS-T2-038": {
+  "stem": "Los registros (logs) anotan qué cuenta abrió cada archivo y cuándo. ¿Qué parte de AAA es esta?",
+  "options": [
+   "Autenticación (Authentication)",
+   "Contabilidad (Accounting)",
+   "Autorización (Authorization)",
+   "Cifrado (Encryption)"
+  ],
+  "explanation": "La contabilidad (accounting) registra lo que hacen los usuarios, mediante logs, el historial del navegador o el rastreo de ubicación."
+ },
+ "TECHPLUS-T2-039": {
+  "stem": "¿Qué dispositivo conecta los dispositivos inalámbricos a una red cableada?",
+  "options": [
+   "Panel de parcheo (patch panel)",
+   "Módem",
+   "Firewall",
+   "Punto de acceso (access point)"
+  ],
+  "explanation": "Un punto de acceso (access point) conecta los clientes Wi-Fi a la LAN cableada. Muchos enrutadores domésticos tienen uno integrado."
+ },
+ "TECHPLUS-T2-040": {
+  "stem": "¿Qué función del sistema operativo crea y formatea particiones en una unidad nueva?",
+  "options": [
+   "Administración de tareas",
+   "Administración de aplicaciones",
+   "Administración de discos",
+   "Administración de dispositivos"
+  ],
+  "explanation": "La administración de discos prepara el almacenamiento: particiones, formatos y letras de unidad o puntos de montaje."
+ },
+ "TECHPLUS-T2-041": {
+  "stem": "El personal que usa el Wi-Fi de un hotel necesita un enlace protegido a los servidores de la empresa. ¿Qué debe usar?",
+  "options": [
+   "Bluetooth",
+   "Navegación privada",
+   "Bloqueador de ventanas emergentes (pop-ups)",
+   "VPN"
+  ],
+  "explanation": "Una red privada virtual (VPN) cifra todo el tráfico entre el dispositivo y la red de la empresa."
+ },
+ "TECHPLUS-T2-042": {
+  "stem": "La primera teoría de un técnico falla al probarla. ¿Qué sigue?",
+  "options": [
+   "Reemplazar todo el dispositivo",
+   "Documentar la solución",
+   "Verificar la funcionalidad completa",
+   "Nueva teoría o escalar"
+  ],
+  "explanation": "Si la teoría no se confirma, el técnico establece una nueva teoría o escala el problema. La verificación y la documentación vienen después de una solución."
+ },
+ "TECHPLUS-T2-043": {
+  "stem": "¿Por qué conectar una computadora de escritorio a una UPS?",
+  "options": [
+   "Energía de batería durante cortes",
+   "Carga más rápida de laptops",
+   "Puertos USB adicionales",
+   "Mejor alcance de Wi-Fi"
+  ],
+  "explanation": "Un sistema de alimentación ininterrumpida (UPS) mantiene la computadora funcionando con batería el tiempo suficiente para guardar el trabajo y apagarla."
+ },
+ "TECHPLUS-T2-044": {
+  "stem": "Un objeto Customer tiene un nombre y una dirección de correo electrónico. ¿Cómo se llaman estos elementos?",
+  "options": [
+   "Métodos",
+   "Contadores de bucle",
+   "Propiedades",
+   "Funciones"
+  ],
+  "explanation": "Las propiedades (atributos) son los datos que contiene un objeto. Los métodos son lo que el objeto puede hacer."
+ },
+ "TECHPLUS-T2-045": {
+  "stem": "¿Qué base de datos no relacional almacena cada elemento como un nombre único emparejado con un valor?",
+  "options": [
+   "De documentos",
+   "Clave/valor (key/value)",
+   "Relacional",
+   "Archivo plano (flat file)"
+  ],
+  "explanation": "Los almacenes clave/valor buscan un valor por su clave. Las bases de datos de documentos almacenan registros completos, a menudo como JSON."
+ },
+ "TECHPLUS-T2-046": {
+  "stem": "Una aplicación web indica que necesita un navegador compatible. ¿Cuál es la mejor respuesta?",
+  "options": [
+   "Usar un navegador de la lista",
+   "Activar el modo privado",
+   "Borrar las cookies",
+   "Agregar una barra de herramientas"
+  ],
+  "explanation": "Algunas aplicaciones se prueban solo en ciertos navegadores; usar uno de la lista del proveedor evita errores."
+ },
+ "TECHPLUS-T2-047": {
+  "stem": "Un sitio web muestra un aviso que pide permitir cookies de rastreo. ¿Por qué lo pide?",
+  "options": [
+   "Las leyes de privacidad exigen consentimiento",
+   "Las cookies aceleran el sitio",
+   "El navegador está desactualizado",
+   "Las cookies bloquean malware"
+  ],
+  "explanation": "Leyes como el GDPR de la UE exigen consentimiento antes de instalar la mayoría de las cookies de rastreo."
+ },
+ "TECHPLUS-T2-048": {
+  "stem": "¿Qué red abarca ciudades y conecta oficinas en distintas regiones?",
+  "options": [
+   "WAN",
+   "PAN",
+   "WLAN",
+   "LAN"
+  ],
+  "explanation": "Una red de área amplia (WAN) cubre grandes distancias. Una LAN da servicio a un edificio o un hogar."
+ },
+ "TECHPLUS-T2-049": {
+  "stem": "Después de reparar una impresora, ¿por qué el técnico imprime una página de prueba y comprueba que otros usuarios pueden imprimir?",
+  "options": [
+   "Para identificar el problema",
+   "Para verificar la funcionalidad completa",
+   "Para investigar en la base de conocimientos",
+   "Para establecer una teoría"
+  ],
+  "explanation": "Verificar la funcionalidad completa del sistema confirma que la solución funcionó y que nada más se dañó. Las medidas preventivas pertenecen al mismo paso."
+ },
+ "TECHPLUS-T2-050": {
+  "stem": "Un escáner aparece como dispositivo desconocido. ¿Cuál es el siguiente paso probable?",
+  "options": [
+   "Restablecer el BIOS a los valores predeterminados",
+   "Activar la transmisión (casting)",
+   "Instalar el controlador (driver) del proveedor",
+   "Reemplazar el cable USB"
+  ],
+  "explanation": "Los dispositivos que no tienen un controlador integrado en el sistema operativo necesitan el controlador del fabricante para funcionar."
+ },
+ "TECHPLUS-T2-051": {
+  "stem": "El código ejecuta un bloque si un usuario ha iniciado sesión y otro si no. ¿Qué concepto lógico es este?",
+  "options": [
+   "Bucles (looping)",
+   "Ramificación (branching)",
+   "Compilación",
+   "Secuencia"
+  ],
+  "explanation": "La ramificación (if/else) elige una ruta según una condición."
+ },
+ "TECHPLUS-T2-052": {
+  "stem": "Una regla hace que la base de datos rechace un pedido con una cantidad negativa. ¿Qué es esta regla?",
+  "options": [
+   "Restricción (constraint)",
+   "Informe",
+   "Diseño de esquema",
+   "Clave foránea (foreign key)"
+  ],
+  "explanation": "Las restricciones imponen reglas sobre los datos, como campos obligatorios, valores únicos o rangos permitidos."
+ },
+ "TECHPLUS-T2-053": {
+  "stem": "¿Qué tipo de sistema operativo está diseñado para compartir archivos y ejecutar servicios para muchos usuarios a la vez?",
+  "options": [
+   "De tiempo real",
+   "Integrado (embedded)",
+   "De servidor",
+   "Móvil"
+  ],
+  "explanation": "Los sistemas operativos de servidor atienden a muchos clientes de red y ejecutan servicios como el uso compartido de archivos."
+ },
+ "TECHPLUS-T2-054": {
+  "stem": "Una red Wi-Fi doméstica pide a todos los usuarios la misma frase de contraseña. ¿Qué tipo de seguridad es esta?",
+  "options": [
+   "Clave precompartida (pre-shared key)",
+   "Portal cautivo",
+   "Red abierta",
+   "Inicio de sesión único (single sign-on)"
+  ],
+  "explanation": "WPA2-Personal y WPA3-Personal usan una clave precompartida que todos en la red escriben."
+ },
+ "TECHPLUS-T2-055": {
+  "stem": "Un sitio de compras muestra artículos que \"también te podrían gustar\" según pedidos anteriores. ¿Qué uso de IA es este?",
+  "options": [
+   "Chatbot de IA",
+   "Generación de código",
+   "Predicciones",
+   "Contenido generativo"
+  ],
+  "explanation": "Las funciones de recomendación predicen lo que un usuario quiere a partir de su comportamiento anterior."
+ },
+ "TECHPLUS-T2-056": {
+  "stem": "¿Qué protege una laptop dejada en una biblioteca para que no se la lleven?",
+  "options": [
+   "Firewall",
+   "Protector de pantalla",
+   "Antimalware",
+   "Candado de cable"
+  ],
+  "explanation": "Un candado de cable sujeta la laptop a un escritorio. Las protecciones de software no impiden el robo físico."
+ },
+ "TECHPLUS-T2-057": {
+  "stem": "¿Cuál de estos estándares Wi-Fi es el más antiguo?",
+  "options": [
+   "802.11be",
+   "802.11ac",
+   "802.11n",
+   "802.11ax"
+  ],
+  "explanation": "El IEEE aprobó 802.11n en 2009, 802.11ac en 2013, 802.11ax en 2021 y 802.11be en 2024. Los estándares más nuevos son más rápidos y manejan más dispositivos."
+ },
+ "TECHPLUS-T2-058": {
+  "stem": "¿Qué dispositivo superpone imágenes digitales sobre el entorno real del usuario?",
+  "options": [
+   "Lector de libros electrónicos (e-reader)",
+   "Visor de AR",
+   "Dispositivo de streaming para Smart TV",
+   "Visor de VR"
+  ],
+  "explanation": "La realidad aumentada (AR) agrega imágenes a la vista real. La realidad virtual (VR) reemplaza la vista con una escena totalmente digital."
+ },
+ "TECHPLUS-T2-059": {
+  "stem": "¿Qué puerto de video transmite solo una señal analógica?",
+  "options": [
+   "DisplayPort",
+   "VGA",
+   "HDMI",
+   "USB-C"
+  ],
+  "explanation": "VGA es analógico. HDMI, DisplayPort y el video por USB-C son digitales."
+ },
+ "TECHPLUS-T2-060": {
+  "stem": "¿Por qué agregar comentarios al código?",
+  "options": [
+   "Para acelerarlo",
+   "Para compilarlo",
+   "Para cifrarlo",
+   "Para explicarlo a los lectores"
+  ],
+  "explanation": "La computadora ignora los comentarios; estos documentan para otras personas qué hace el código y por qué."
+ },
+ "TECHPLUS-T2-061": {
+  "stem": "¿Cuál es la mejor manera de saber que una copia de seguridad realmente funciona?",
+  "options": [
+   "Probar una restauración",
+   "Cifrarla",
+   "Hacer la copia dos veces",
+   "Revisar el tamaño del archivo"
+  ],
+  "explanation": "Una copia de seguridad solo queda comprobada cuando se restauran datos de ella con éxito."
+ },
+ "TECHPLUS-T2-062": {
+  "stem": "Se rechaza un nombre de archivo que contiene dos puntos (:). ¿Por qué?",
+  "options": [
+   "Restricción de nombres",
+   "Falta de permiso",
+   "Extensión incorrecta",
+   "El disco está lleno"
+  ],
+  "explanation": "Los sistemas de archivos reservan algunos caracteres. Windows, por ejemplo, no permite dos puntos en un nombre de archivo."
+ },
+ "TECHPLUS-T2-063": {
+  "stem": "Un enrutador nuevo transmite un nombre de red de fábrica que incluye su marca y modelo. ¿Por qué cambiarle el nombre?",
+  "options": [
+   "Cifra el tráfico inalámbrico",
+   "Duplica la velocidad de la red",
+   "Da a los atacantes menos información",
+   "Bloquea todos los dispositivos invitados"
+  ],
+  "explanation": "Un SSID de fábrica puede revelar a un atacante el fabricante y el modelo, lo que apunta a su inicio de sesión predeterminado y a fallas conocidas. Un nombre nuevo revela menos, pero no cifra nada, así que WPA2 o WPA3 sigue siendo necesario."
+ },
+ "TECHPLUS-T2-064": {
+  "stem": "Un sitio de soporte responde preguntas escritas en una ventana pequeña a cualquier hora. ¿Qué es lo más probable que esté usando?",
+  "options": [
+   "Caché web",
+   "Chatbot de IA",
+   "Soporte remoto",
+   "Filtro de correo electrónico"
+  ],
+  "explanation": "Un chatbot de IA responde preguntas en forma de conversación. Los casos difíciles a menudo se transfieren a una persona."
+ },
+ "TECHPLUS-T2-065": {
+  "stem": "¿Qué licencia permite a cualquiera ver y modificar el código fuente?",
+  "options": [
+   "Código abierto (open source)",
+   "OEM",
+   "Propietaria",
+   "Perpetua"
+  ],
+  "explanation": "Las licencias de código abierto publican el código para que otros lo estudien, modifiquen y compartan según los términos de la licencia."
+ },
+ "TECHPLUS-T2-066": {
+  "stem": "El Wi-Fi es débil en un dormitorio trasero detrás de una pared de concreto. ¿Qué causa la pérdida?",
+  "options": [
+   "Latencia",
+   "Atenuación",
+   "Sobrecarga de cifrado",
+   "Limitación de ancho de banda (throttling)"
+  ],
+  "explanation": "La atenuación es el debilitamiento de una señal al atravesar materiales y distancia."
+ },
+ "TECHPLUS-T2-067": {
+  "stem": "Una pulsera de actividad registra el ritmo cardíaco y se sincroniza con un teléfono. ¿Qué categoría le corresponde mejor?",
+  "options": [
+   "Equipo de ejercicio",
+   "Dispositivo portátil (wearable)",
+   "Dispositivo médico",
+   "Consola de videojuegos"
+  ],
+  "explanation": "Un dispositivo portátil (wearable) se lleva puesto en el cuerpo y normalmente se empareja con un teléfono. El equipo de ejercicio se refiere a máquinas como las caminadoras."
+ },
+ "TECHPLUS-T2-068": {
+  "stem": "Un presentador muestra la pantalla de una laptop en el televisor de una sala de reuniones sin cable. ¿Cómo se llama esto?",
+  "options": [
+   "Anclaje a red (tethering)",
+   "Transmisión (casting)",
+   "Emparejamiento (pairing)",
+   "Acoplamiento (docking)"
+  ],
+  "explanation": "La transmisión (casting) envía video de forma inalámbrica a otra pantalla. El emparejamiento (pairing) es el paso de Bluetooth que vincula dos dispositivos."
+ },
+ "TECHPLUS-T2-069": {
+  "stem": "¿Qué esquema en lenguaje sencillo de los pasos de un programa se escribe antes del código real?",
+  "options": [
+   "Lenguaje de marcado (markup)",
+   "Pseudocódigo",
+   "Código máquina",
+   "Bytecode"
+  ],
+  "explanation": "El pseudocódigo describe la lógica con palabras sencillas, para que se pueda planificar y revisar antes de programar."
+ },
+ "TECHPLUS-T2-070": {
+  "stem": "¿Qué medio de copia de seguridad local es lo bastante pequeño para caber dentro de una cámara?",
+  "options": [
+   "Disco duro externo",
+   "Equipo NAS",
+   "Tarjeta SD",
+   "Biblioteca de cintas"
+  ],
+  "explanation": "Una tarjeta Secure Digital (SD) es un almacenamiento flash diminuto que se usa en cámaras y teléfonos, y es un destino común para copias de seguridad locales."
+ },
+ "TECHPLUS-D-001": {
+  "stem": "¿Dónde puede un usuario ver el tamaño, el tipo y la fecha de modificación de un archivo?",
+  "options": [
+   "Lista de tareas",
+   "Propiedades del archivo",
+   "Registro de eventos",
+   "Device Manager"
+  ],
+  "explanation": "La vista de propiedades muestra los atributos de un archivo, como el tamaño, el tipo, las fechas y el estado de solo lectura."
+ },
+ "TECHPLUS-D-002": {
+  "stem": "¿Cuál es la forma segura de recuperar una contraseña de trabajo olvidada?",
+  "options": [
+   "Adivinar hasta que se bloquee",
+   "Pedirle a un compañero la suya",
+   "Reutilizar una antigua",
+   "Proceso oficial de restablecimiento"
+  ],
+  "explanation": "Se debe usar el proceso de restablecimiento de la organización, que verifica la identidad antes de emitir una nueva contraseña."
+ },
+ "TECHPLUS-D-003": {
+  "stem": "¿Qué software se usa para crear diapositivas para una charla?",
+  "options": [
+   "Cliente de correo electrónico",
+   "Presentaciones",
+   "Hoja de cálculo",
+   "Base de datos"
+  ],
+  "explanation": "El software de presentaciones organiza texto, imágenes y gráficos en diapositivas para una audiencia."
+ },
+ "TECHPLUS-D-004": {
+  "stem": "Los archivos de nómina están cifrados para que solo Recursos Humanos (HR) pueda leerlos. ¿Qué objetivo de la tríada CIA es este?",
+  "options": [
+   "Confidencialidad",
+   "Integridad",
+   "Autenticación",
+   "Disponibilidad"
+  ],
+  "explanation": "La confidencialidad mantiene los datos fuera del alcance de las personas que no deben verlos."
+ },
+ "TECHPLUS-D-005": {
+  "stem": "Un equipo quiere un servicio de entorno de ejecución y base de datos listo para crear una aplicación, sin un sistema operativo que mantener. ¿Qué modelo corresponde?",
+  "options": [
+   "IaaS",
+   "SaaS",
+   "Híbrido",
+   "PaaS"
+  ],
+  "explanation": "Platform as a Service (PaaS) proporciona el entorno de ejecución, la base de datos y las herramientas; el proveedor mantiene los servidores y el sistema operativo. Con IaaS, el sistema operativo quedaría a cargo del equipo."
+ },
+ "TECHPLUS-D-006": {
+  "stem": "¿Cuál es el número decimal 44 en binario?",
+  "options": [
+   "100110",
+   "101010",
+   "101100",
+   "110100"
+  ],
+  "explanation": "44 es 32 + 8 + 4, así que las posiciones de 32, 8 y 4 están activadas: 101100. 110100 es 52, que activa la posición de 16 en lugar de la de 8."
+ },
+ "TECHPLUS-D-007": {
+  "stem": "¿Qué componente ejecuta las instrucciones de los programas en una computadora?",
+  "options": [
+   "PSU",
+   "CPU",
+   "NIC",
+   "RAM"
+  ],
+  "explanation": "La unidad central de procesamiento (CPU) ejecuta las instrucciones. La RAM las almacena mientras se ejecutan."
+ },
+ "TECHPLUS-D-008": {
+  "stem": "¿Qué tipo de lenguaje se ejecuta a menudo línea por línea para automatizar tareas pequeñas?",
+  "options": [
+   "Código máquina",
+   "Lenguaje de marcado (markup)",
+   "Ensamblador (assembly)",
+   "Lenguaje de scripting"
+  ],
+  "explanation": "Los lenguajes de scripting normalmente son interpretados y se usan para automatizar tareas rápidamente."
+ },
+ "TECHPLUS-D-009": {
+  "stem": "Una tienda observa que las ventas de paraguas suben en los días de lluvia. ¿Qué actividad de datos encontró esta relación?",
+  "options": [
+   "Normalización",
+   "Correlación",
+   "Monetización",
+   "Cifrado"
+  ],
+  "explanation": "La correlación de datos busca relaciones entre dos conjuntos de datos, como el clima y las ventas."
+ },
+ "TECHPLUS-D-010": {
+  "stem": "¿Qué herramienta integrada es una utilidad del sistema y no una aplicación?",
+  "options": [
+   "Liberador de espacio en disco (Disk cleanup)",
+   "Navegador web",
+   "Hoja de cálculo",
+   "Editor de fotos"
+  ],
+  "explanation": "Las utilidades del sistema ayudan a mantener la propia computadora, por ejemplo al liberar espacio en disco o hacer copias de seguridad."
+ },
+ "TECHPLUS-D-011": {
+  "stem": "¿Qué práctica mantiene privada una contraseña?",
+  "options": [
+   "No compartirla nunca",
+   "Enviársela a uno mismo por correo electrónico",
+   "Usarla como nombre de la red Wi-Fi",
+   "Guardarla en una nota adhesiva"
+  ],
+  "explanation": "Las contraseñas se mantienen en secreto: nada de notas en el monitor, nada de mensajes y nada de compartirlas con otros."
+ },
+ "TECHPLUS-D-012": {
+  "stem": "¿Qué herramienta envía mensajes breves escritos que llegan al instante?",
+  "options": [
+   "Procesador de texto",
+   "Mensajería instantánea",
+   "Cliente de correo electrónico",
+   "Servidor de archivos compartido"
+  ],
+  "explanation": "La mensajería instantánea entrega los mensajes en tiempo real. El correo electrónico se almacena y se lee más tarde."
+ },
+ "TECHPLUS-D-013": {
+  "stem": "¿Qué paso de AAA compara una contraseña con el registro almacenado?",
+  "options": [
+   "Auditoría de cuentas",
+   "Autenticación (Authentication)",
+   "Autorización (Authorization)",
+   "Contabilidad (Accounting)"
+  ],
+  "explanation": "La autenticación demuestra quién es alguien, por ejemplo con una contraseña. Luego, la autorización decide lo que esa persona puede hacer."
+ },
+ "TECHPLUS-D-014": {
+  "stem": "¿Cómo se llama el sistema operativo que se ejecuta dentro de una máquina virtual?",
+  "options": [
+   "Sistema operativo anfitrión (host OS)",
+   "Módulo del kernel",
+   "Firmware",
+   "Sistema operativo invitado (guest OS)"
+  ],
+  "explanation": "El anfitrión (host) ejecuta el hipervisor; cada VM ejecuta su propio sistema operativo invitado (guest)."
+ },
+ "TECHPLUS-D-015": {
+  "stem": "¿Cuál es el número octal 17 en decimal?",
+  "options": [
+   "15",
+   "17",
+   "21",
+   "23"
+  ],
+  "explanation": "El octal 17 es 1 x 8 + 7 = 15. Si se lee como decimal, se queda en 17."
+ },
+ "TECHPLUS-D-016": {
+  "stem": "¿Qué opción de almacenamiento coloca los archivos en los servidores de un proveedor a través de Internet?",
+  "options": [
+   "Unidad externa",
+   "Servidor de archivos",
+   "NAS",
+   "Almacenamiento en la nube"
+  ],
+  "explanation": "A un servicio de almacenamiento en la nube se accede a través de Internet. Un servidor de archivos y un NAS se encuentran en la red local."
+ },
+ "TECHPLUS-D-017": {
+  "stem": "¿Qué tipo de dato almacena una cantidad de personas, como 42?",
+  "options": [
+   "Entero (integer)",
+   "Cadena (string)",
+   "Flotante (float)",
+   "Booleano (boolean)"
+  ],
+  "explanation": "Los números enteros, sin fracción, son de tipo integer."
+ },
+ "TECHPLUS-D-018": {
+  "stem": "¿Qué hace que un informe sea significativo para los gerentes que lo leen?",
+  "options": [
+   "Responde claramente su pregunta",
+   "Es el que más tarda en ejecutarse",
+   "Usa la mayor cantidad de gráficos",
+   "Enumera completo cada registro sin procesar"
+  ],
+  "explanation": "Los informes significativos convierten los datos en respuestas claras para la decisión en cuestión."
+ },
+ "TECHPLUS-D-019": {
+  "stem": "¿Qué función del sistema de archivos protege los archivos de una laptop si roban la unidad?",
+  "options": [
+   "Cifrado",
+   "Atributo oculto",
+   "Accesos directos",
+   "Compresión"
+  ],
+  "explanation": "Los archivos cifrados no se pueden leer sin la clave. Un atributo oculto solo mantiene los archivos fuera de la vista normal."
+ },
+ "TECHPLUS-D-020": {
+  "stem": "Según la guía actual de contraseñas del NIST (SP 800-63B-4), ¿cuándo se debe obligar a un usuario a cambiar una contraseña?",
+  "options": [
+   "Después de cada inicio de sesión",
+   "Cada 90 días",
+   "Cuando se sospecha que está comprometida",
+   "Cada 30 días"
+  ],
+  "explanation": "NIST SP 800-63B-4 indica forzar un cambio solo cuando hay evidencia de que la contraseña está comprometida, ya que los cambios forzados frecuentes llevan a contraseñas más débiles."
+ },
+ "TECHPLUS-D-021": {
+  "stem": "¿Qué software organiza una reunión por video con pantalla compartida?",
+  "options": [
+   "Navegador web",
+   "Mensajería instantánea",
+   "Soporte remoto",
+   "Conferencias"
+  ],
+  "explanation": "El software de conferencias gestiona reuniones de audio y video, a menudo con pantalla compartida y chat."
+ },
+ "TECHPLUS-D-022": {
+  "stem": "¿Qué tipo de cuenta se debe reservar para instalar software y cambiar la configuración del sistema?",
+  "options": [
+   "Usuario estándar",
+   "Invitado",
+   "Quiosco compartido",
+   "Administrador"
+  ],
+  "explanation": "Los derechos de administrador se necesitan para las instalaciones y los cambios del sistema, por lo que solo se usan en esos casos; el trabajo diario se hace con una cuenta estándar."
+ },
+ "TECHPLUS-D-023": {
+  "stem": "¿Qué servicio proporciona Internet para el hogar a través de la red telefónica 5G?",
+  "options": [
+   "Celular",
+   "Satelital",
+   "DSL",
+   "Fibra"
+  ],
+  "explanation": "El Internet celular usa la red móvil mediante un hotspot o un receptor inalámbrico fijo."
+ },
+ "TECHPLUS-D-024": {
+  "stem": "¿Cómo se llama una instancia de un programa en ejecución?",
+  "options": [
+   "Proceso",
+   "Carpeta",
+   "Biblioteca",
+   "Controlador (driver)"
+  ],
+  "explanation": "Cuando un programa se inicia, el sistema operativo crea un proceso con su propia memoria y tiempo de CPU."
+ },
+ "TECHPLUS-D-025": {
+  "stem": "Una cámara inteligente nueva vino con el inicio de sesión admin/admin. ¿Cuál es el riesgo?",
+  "options": [
+   "Los atacantes conocen los valores predeterminados",
+   "Hace más lenta la transmisión",
+   "Desperdicia almacenamiento",
+   "Bloquea las actualizaciones"
+  ],
+  "explanation": "Los nombres de usuario y contraseñas predeterminados están ampliamente publicados, por lo que se deben cambiar durante la configuración."
+ },
+ "TECHPLUS-D-026": {
+  "stem": "¿Cuál es el número binario 11100110 en decimal? Escriba solo el número.",
+  "explanation": "128 + 64 + 32 + 4 + 2 = 230."
+ },
+ "TECHPLUS-D-027": {
+  "stem": "Un proyector no muestra imagen desde una laptop. ¿Cuál es una comprobación inicial sencilla?",
+  "options": [
+   "Cable de red",
+   "Firmware del proyector",
+   "RAM de la laptop",
+   "Configuración de la fuente de entrada"
+  ],
+  "explanation": "Los proyectores y televisores tienen varias entradas; si se selecciona la fuente incorrecta, la pantalla se ve en blanco."
+ },
+ "TECHPLUS-D-028": {
+  "stem": "¿Qué hace una variable en un programa?",
+  "options": [
+   "Termina el programa",
+   "Contiene un valor que puede cambiar",
+   "Explica el código",
+   "Repite un bloque de código"
+  ],
+  "explanation": "Una variable es un lugar con nombre para un valor que el programa puede leer y actualizar."
+ },
+ "TECHPLUS-D-029": {
+  "stem": "¿Qué propiedad muestran los datos guardados que permanecen después de cerrar la aplicación y reiniciar el dispositivo?",
+  "options": [
+   "Latencia",
+   "Escalabilidad",
+   "Persistencia",
+   "Volatilidad"
+  ],
+  "explanation": "La persistencia significa que los datos sobreviven después de que el programa termina, porque se escriben en el almacenamiento."
+ },
+ "TECHPLUS-D-030": {
+  "stem": "Un usuario quiere que las búsquedas escritas en la barra de direcciones vayan a otro sitio de búsqueda. ¿Qué se debe cambiar?",
+  "options": [
+   "Motor de búsqueda predeterminado",
+   "Página de inicio",
+   "Tamaño de la caché",
+   "Lista de extensiones"
+  ],
+  "explanation": "La configuración del motor de búsqueda predeterminado decide a dónde van las búsquedas de la barra de direcciones."
+ },
+ "TECHPLUS-D-031": {
+  "stem": "Una persona que llama afirma ser de TI y pide la contraseña de un usuario para resolver un problema. ¿Qué debe hacer el usuario?",
+  "options": [
+   "Negarse y reportarlo",
+   "Enviarla por mensaje de texto",
+   "Leerla en voz alta despacio",
+   "Darla una vez y luego cambiarla"
+  ],
+  "explanation": "El personal real de TI nunca necesita la contraseña de un usuario; esas llamadas son ingeniería social."
+ },
+ "TECHPLUS-D-032": {
+  "stem": "¿Qué dispositivo convierte la señal de la línea del proveedor en datos para un enrutador doméstico?",
+  "options": [
+   "Módem",
+   "Switch",
+   "Hub",
+   "Punto de acceso (access point)"
+  ],
+  "explanation": "Un módem modula y demodula la señal en la línea de cable, DSL u otra línea WAN."
+ },
+ "TECHPLUS-D-033": {
+  "stem": "¿Qué función del sistema operativo instala, actualiza y elimina programas?",
+  "options": [
+   "Administración de aplicaciones",
+   "Administración de discos",
+   "Administración de procesos",
+   "Control de acceso"
+  ],
+  "explanation": "La administración de aplicaciones abarca la instalación, actualización y desinstalación de software."
+ },
+ "TECHPLUS-D-034": {
+  "stem": "¿Qué tipo de cifrado es cifrar una sola hoja de cálculo antes de enviarla por correo electrónico?",
+  "options": [
+   "A nivel de disco",
+   "Solo en el transporte",
+   "A nivel de red",
+   "A nivel de archivo"
+  ],
+  "explanation": "El cifrado a nivel de archivo protege un archivo vaya a donde vaya; el cifrado a nivel de disco protege toda la unidad."
+ },
+ "TECHPLUS-D-035": {
+  "stem": "Un archivo de 400 MB se descarga por un enlace estable de 100 Mbps. ¿Aproximadamente cuántos segundos tarda?",
+  "options": [
+   "3.2",
+   "4",
+   "32",
+   "320"
+  ],
+  "explanation": "400 megabytes son 3,200 megabits, y 3,200 / 100 = 32 segundos. Olvidar los 8 bits por byte da 4."
+ },
+ "TECHPLUS-D-036": {
+  "stem": "¿Qué dispositivos son dispositivos de salida? (Elija dos.)",
+  "options": [
+   "Teclado",
+   "Monitor",
+   "Bocinas (altavoces)",
+   "Cámara web"
+  ],
+  "explanation": "Las bocinas y los monitores envían información hacia el usuario. Los teclados y las cámaras introducen datos."
+ },
+ "TECHPLUS-D-037": {
+  "stem": "Un usuario con baja visión quiere texto más grande en todos los sitios. ¿Qué configuración ayuda?",
+  "options": [
+   "Configuración de ventanas emergentes (pop-ups)",
+   "Configuración de privacidad",
+   "Opciones de accesibilidad",
+   "Configuración de sincronización"
+  ],
+  "explanation": "La configuración de accesibilidad y de apariencia abarca el zoom, el tamaño del texto, el contraste y los lectores de pantalla."
+ },
+ "TECHPLUS-D-038": {
+  "stem": "Un arreglo (array) contiene las puntuaciones 70, 85 y 90, y el primer índice es 0. ¿Qué hay en el índice 1?",
+  "options": [
+   "1",
+   "70",
+   "85",
+   "90"
+  ],
+  "explanation": "Con indexación basada en cero, el índice 0 es 70 y el índice 1 es 85."
+ },
+ "TECHPLUS-D-039": {
+  "stem": "En una tabla de productos, ¿cómo se llama la columna Price?",
+  "options": [
+   "Campo",
+   "Registro",
+   "Fila",
+   "Informe"
+  ],
+  "explanation": "Las columnas son campos; cada fila es un registro que contiene un producto."
+ },
+ "TECHPLUS-D-040": {
+  "stem": "¿Por qué instalar pronto las actualizaciones del sistema operativo?",
+  "options": [
+   "Liberan espacio en disco",
+   "Corrigen fallas conocidas",
+   "Aceleran el Wi-Fi",
+   "Restablecen las contraseñas"
+  ],
+  "explanation": "Los parches cierran agujeros de seguridad que los atacantes ya conocen."
+ },
+ "TECHPLUS-D-041": {
+  "stem": "¿Qué función del sistema operativo pide iniciar sesión e impide que los usuarios accedan a los archivos de los demás?",
+  "options": [
+   "Administración de tareas",
+   "Administración de discos",
+   "Administración de dispositivos",
+   "Control de acceso"
+  ],
+  "explanation": "El control de acceso autentica a los usuarios y aplica lo que cada uno puede abrir o modificar."
+ },
+ "TECHPLUS-D-042": {
+  "stem": "¿En qué estado se describen los datos que se encuentran en el almacenamiento de un teléfono?",
+  "options": [
+   "En uso",
+   "En vuelo",
+   "En tránsito",
+   "En reposo"
+  ],
+  "explanation": "Los datos almacenados están en reposo. Los datos que se mueven a través de una red están en tránsito."
+ },
+ "TECHPLUS-D-043": {
+  "stem": "¿Qué servicio convierte el nombre de un sitio web en una dirección IP?",
+  "options": [
+   "DNS",
+   "DHCP",
+   "NAT",
+   "SMTP"
+  ],
+  "explanation": "El Domain Name System (DNS) resuelve nombres a direcciones. DHCP asigna direcciones a los dispositivos."
+ },
+ "TECHPLUS-D-044": {
+  "stem": "¿Qué función integrada almacena los inicios de sesión de los sitios y puede sugerir contraseñas nuevas y seguras?",
+  "options": [
+   "Modo de lectura",
+   "Autocompletar formularios",
+   "Barra de marcadores",
+   "Administrador de contraseñas"
+  ],
+  "explanation": "El administrador de contraseñas del navegador guarda las credenciales y puede generar contraseñas largas y aleatorias."
+ },
+ "TECHPLUS-D-045": {
+  "stem": "¿Qué modelo usa el software que se paga mensualmente y deja de funcionar cuando terminan los pagos?",
+  "options": [
+   "Código abierto (open source)",
+   "Dominio público",
+   "Suscripción",
+   "Perpetua"
+  ],
+  "explanation": "Una suscripción otorga el uso solo mientras se paga. Una licencia perpetua se compra una vez y se conserva."
+ },
+ "TECHPLUS-D-046": {
+  "stem": "¿Qué unidad mediría el tamaño del almacenamiento total de un centro de datos grande?",
+  "options": [
+   "Kilobytes",
+   "Megahertz",
+   "Gigabits por segundo",
+   "Petabytes"
+  ],
+  "explanation": "Un petabyte equivale a unos mil terabytes, la escala del almacenamiento de un centro de datos. Los megahertz y los Gbps miden velocidad."
+ },
+ "TECHPLUS-D-047": {
+  "stem": "¿Qué herramienta coloca un conector RJ45 en el extremo de un cable de red?",
+  "options": [
+   "Multímetro",
+   "Conector de bucle (loopback plug)",
+   "Probador de cables",
+   "Crimpadora"
+  ],
+  "explanation": "Una crimpadora presiona el conector sobre los hilos. Luego, un probador de cables comprueba el resultado."
+ },
+ "TECHPLUS-D-048": {
+  "stem": "Se ejecuta este pseudocódigo:\n\n$$\\begin{array}{l}\\texttt{SET total TO 0}\\\\\\texttt{FOR n FROM 1 TO 4}\\\\\\texttt{\\ \\ ADD n TO total}\\\\\\texttt{END FOR}\\\\\\texttt{PRINT total}\\end{array}$$\n\n¿Qué imprime?",
+  "options": [
+   "4",
+   "6",
+   "9",
+   "10"
+  ],
+  "explanation": "El bucle suma 1, 2, 3 y 4, así que total termina en 10. Detenerse un paso antes da 6."
+ },
+ "TECHPLUS-D-049": {
+  "stem": "Un catálogo de productos almacena cada artículo como un archivo JSON con atributos diferentes por artículo. ¿Qué tipo de base de datos corresponde?",
+  "options": [
+   "De documentos",
+   "Relacional",
+   "Clave/valor (key/value)",
+   "Hoja de cálculo"
+  ],
+  "explanation": "Las bases de datos de documentos contienen registros flexibles como JSON, por lo que los artículos no necesitan compartir los mismos campos."
+ },
+ "TECHPLUS-D-050": {
+  "stem": "Una cámara web nueva aparece en una lista donde se puede desactivar o actualizar. ¿Qué función del sistema operativo es esta?",
+  "options": [
+   "Administración de discos",
+   "Administración de procesos",
+   "Administración de aplicaciones",
+   "Administración de dispositivos"
+  ],
+  "explanation": "La administración de dispositivos lleva el control del hardware conectado y de sus controladores (drivers)."
+ },
+ "TECHPLUS-D-051": {
+  "stem": "¿Por qué activar el cifrado del dispositivo en un teléfono de la empresa?",
+  "options": [
+   "Acelera las aplicaciones",
+   "Protege los datos si se pierde",
+   "Bloquea el spam y las llamadas automáticas",
+   "Ahorra batería"
+  ],
+  "explanation": "El cifrado de dispositivos móviles mantiene los datos almacenados ilegibles para quien encuentre o robe el teléfono."
+ },
+ "TECHPLUS-D-052": {
+  "stem": "¿Qué protocolos se usan para enviar o leer correo electrónico? (Elija dos.)",
+  "options": [
+   "SMTP",
+   "IMAP",
+   "FTP",
+   "SSH"
+  ],
+  "explanation": "SMTP envía correo e IMAP permite que un cliente lea el correo guardado en el servidor. FTP transfiere archivos y SSH proporciona shells remotos."
+ },
+ "TECHPLUS-D-053": {
+  "stem": "¿Qué función guarda la dirección de una página para que el usuario pueda volver a ella más tarde?",
+  "options": [
+   "Cookie",
+   "Marcador (bookmark)",
+   "Grupo de pestañas",
+   "Página en caché"
+  ],
+  "explanation": "Un marcador (favorito) almacena la URL de una página para más tarde. Las cookies almacenan datos del sitio, no los enlaces del usuario."
+ },
+ "TECHPLUS-D-054": {
+  "stem": "¿Qué es instalar software de pago en más computadoras de las que permite la licencia?",
+  "options": [
+   "Piratería",
+   "Sideloading",
+   "Liberar como código abierto",
+   "Uso legítimo (fair use)"
+  ],
+  "explanation": "Usar software más allá de los términos de su licencia es piratería, lo cual es ilegal y puede traer malware."
+ },
+ "TECHPLUS-D-055": {
+  "stem": "¿Qué tipo de sistema operativo está diseñado para el uso táctil en teléfonos y tabletas?",
+  "options": [
+   "Integrado (embedded)",
+   "Móvil",
+   "De servidor",
+   "Mainframe"
+  ],
+  "explanation": "Los sistemas operativos móviles están diseñados en torno al uso táctil, las aplicaciones de una tienda y la duración de la batería."
+ },
+ "TECHPLUS-D-056": {
+  "stem": "¿Por qué evitar una red Wi-Fi abierta para operaciones bancarias?",
+  "options": [
+   "Siempre es más lenta",
+   "El tráfico puede no estar cifrado",
+   "Bloquea HTTPS",
+   "Agota la batería"
+  ],
+  "explanation": "Las redes abiertas pueden no cifrar el enlace de radio, así que otras personas cercanas podrían ver el tráfico."
+ },
+ "TECHPLUS-D-057": {
+  "stem": "¿Cuándo debe un técnico buscar en la base de conocimientos de un proveedor?",
+  "options": [
+   "Después de documentar",
+   "Solo después de escalar",
+   "Mientras forma una teoría",
+   "Antes de cualquier prueba"
+  ],
+  "explanation": "Investigar en la base de conocimientos o en Internet es parte de establecer una teoría de la causa probable."
+ },
+ "TECHPLUS-D-058": {
+  "stem": "¿Qué forma de puerto es reversible y además la usan muchas laptops para cargarse?",
+  "options": [
+   "USB-C",
+   "USB-A",
+   "USB-B",
+   "VGA"
+  ],
+  "explanation": "USB-C se puede conectar en cualquier orientación y transporta datos, video y energía."
+ },
+ "TECHPLUS-D-059": {
+  "stem": "¿Qué concepto muestran los pasos que siempre se ejecutan uno tras otro en el orden escrito?",
+  "options": [
+   "Secuencia",
+   "Ramificación (branching)",
+   "Recursión",
+   "Bucles (looping)"
+  ],
+  "explanation": "La secuencia es el orden simple de las instrucciones de arriba hacia abajo, sin decisiones ni repeticiones."
+ },
+ "TECHPLUS-D-060": {
+  "stem": "Los mensajes de correo electrónico tienen encabezados definidos pero un cuerpo de texto libre. ¿Qué tipo de datos es este?",
+  "options": [
+   "Semiestructurados",
+   "No estructurados",
+   "Estructurados",
+   "Relacionales"
+  ],
+  "explanation": "Los datos semiestructurados tienen algunas etiquetas o campos, pero no un formato de tabla rígido."
+ },
+ "TECHPLUS-D-061": {
+  "stem": "¿Qué cambio normalmente aumenta la velocidad del Wi-Fi para una laptop cerca del enrutador?",
+  "options": [
+   "Ocultar el SSID",
+   "Pasar a la banda de 2.4 GHz",
+   "Usar la banda de 5 GHz",
+   "Desactivar el cifrado"
+  ],
+  "explanation": "La banda de 5 GHz ofrece más canales y mayor rendimiento a corta distancia. Ocultar el SSID no cambia nada en la velocidad."
+ },
+ "TECHPLUS-D-062": {
+  "stem": "Un teléfono configura un temporizador cuando su dueño se lo pide en voz alta. ¿Qué uso de IA es este?",
+  "options": [
+   "Correlación de datos",
+   "Contenido generado por IA",
+   "Asistente de IA",
+   "Bloqueador de ventanas emergentes (pop-ups)"
+  ],
+  "explanation": "Los asistentes de IA realizan solicitudes habladas o escritas, como recordatorios, temporizadores y búsquedas."
+ },
+ "TECHPLUS-D-063": {
+  "stem": "Apareció una barra de herramientas después de instalar un juego gratuito y el usuario nunca la quiso. ¿Qué se debe hacer?",
+  "options": [
+   "Compartirla",
+   "Anclarla a la barra de tareas",
+   "Dejarla en ejecución",
+   "Desinstalarla"
+  ],
+  "explanation": "El software no deseado, innecesario o malicioso se debe eliminar; a menudo rastrea a los usuarios o muestra anuncios."
+ },
+ "TECHPLUS-D-064": {
+  "stem": "¿Qué tipo de sistema operativo es la opción habitual para la PC de un empleado de oficina?",
+  "options": [
+   "De servidor",
+   "Integrado (embedded)",
+   "De tiempo real",
+   "De escritorio"
+  ],
+  "explanation": "Los sistemas operativos de escritorio ejecutan las aplicaciones de un solo usuario en una PC o estación de trabajo."
+ },
+ "TECHPLUS-D-065": {
+  "stem": "¿Qué protocolo Wi-Fi es obsoleto y fácil de vulnerar, por lo que nunca se debe usar?",
+  "options": [
+   "SAE",
+   "WPA2",
+   "WPA3",
+   "WEP"
+  ],
+  "explanation": "Wired Equivalent Privacy (WEP) tiene fallas conocidas que permiten a los atacantes recuperar la clave rápidamente."
+ },
+ "TECHPLUS-D-066": {
+  "stem": "¿Qué dispositivo está diseñado principalmente para leer libros digitales con una batería de larga duración?",
+  "options": [
+   "Estación de trabajo",
+   "Smart TV",
+   "Laptop",
+   "Lector de libros electrónicos (e-reader)"
+  ],
+  "explanation": "Los lectores de libros electrónicos usan pantallas de bajo consumo hechas para leer texto durante largos períodos."
+ },
+ "TECHPLUS-D-067": {
+  "stem": "Un puerto de switch admite un módulo para cable de fibra. ¿Cómo se llama ese módulo?",
+  "options": [
+   "Lightning",
+   "SFP",
+   "RJ45",
+   "Thunderbolt"
+  ],
+  "explanation": "Un transceptor small form-factor pluggable (SFP) conecta la fibra a un puerto de switch."
+ },
+ "TECHPLUS-D-068": {
+  "stem": "¿Qué enfoque agrupa los datos con el código que actúa sobre ellos, como en una unidad Customer u Order?",
+  "options": [
+   "Diagramas de flujo",
+   "Pseudocódigo",
+   "Orientado a objetos",
+   "Procedimental secuencial"
+  ],
+  "explanation": "La programación orientada a objetos agrupa propiedades y métodos en objetos como Customer u Order."
+ },
+ "TECHPLUS-D-069": {
+  "stem": "¿Qué copia de seguridad guarda solo los documentos y fotos elegidos por el usuario?",
+  "options": [
+   "Imagen del sistema",
+   "Clon de disco",
+   "Copia de seguridad de archivos",
+   "Copia de seguridad bare-metal"
+  ],
+  "explanation": "Las copias de seguridad de archivos copian los archivos y carpetas seleccionados. Una imagen del sistema copia toda la unidad."
+ },
+ "TECHPLUS-D-070": {
+  "stem": "¿Por qué los dispositivos Wi-Fi más antiguos de una red a veces hacen más lentos a los más nuevos?",
+  "options": [
+   "Bloquean el DNS",
+   "Usan estándares más lentos",
+   "Cambian el SSID",
+   "Usan más energía"
+  ],
+  "explanation": "Los estándares más antiguos envían datos más lentamente, así que ocupan más tiempo de aire en el canal compartido."
+ },
+ "TECHPLUS-D-071": {
+  "stem": "¿Cuáles son precauciones sensatas al usar un chatbot de IA público en el trabajo? (Elija dos.)",
+  "options": [
+   "Confiar en sus consejos legales",
+   "Compartir registros de clientes",
+   "Verificar los datos que da",
+   "Mantener fuera los datos confidenciales"
+  ],
+  "explanation": "El proveedor puede almacenar las instrucciones (prompts), así que los datos sensibles se mantienen fuera, y las respuestas pueden estar equivocadas, así que se verifican los datos."
+ },
+ "TECHPLUS-D-072": {
+  "stem": "¿Qué hábitos protegen la privacidad en las redes sociales? (Elija dos.)",
+  "options": [
+   "Publicar las fechas de viaje",
+   "Aceptar todas las solicitudes de amistad",
+   "Limitar quién ve las publicaciones",
+   "No incluir la dirección del domicilio"
+  ],
+  "explanation": "Restringir la audiencia y no incluir datos personales reducen lo que los desconocidos y los estafadores pueden averiguar."
+ },
+ "TECHPLUS-D-073": {
+  "stem": "¿Para qué se usan las carpetas en un sistema de archivos? (Elija dos.)",
+  "options": [
+   "Acelerar la CPU",
+   "Establecer permisos compartidos",
+   "Agrupar archivos relacionados",
+   "Aumentar el alcance del Wi-Fi"
+  ],
+  "explanation": "Las carpetas organizan los archivos, y los permisos establecidos en una carpeta pueden aplicarse a todo lo que contiene."
+ },
+ "TECHPLUS-D-074": {
+  "stem": "¿Qué pasos protegen un enrutador doméstico nuevo? (Elija dos.)",
+  "options": [
+   "Cambiar la contraseña de administrador",
+   "Usar una red abierta",
+   "Mantener el inicio de sesión predeterminado",
+   "Configurar WPA3 o WPA2"
+  ],
+  "explanation": "Un cifrado sólido y una contraseña de administrador cambiada cierran las dos formas más fáciles de entrar."
+ }
+}

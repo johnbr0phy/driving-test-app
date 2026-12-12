@@ -44,6 +44,8 @@ import { recordClassAnswerById, v2Pick } from "@/lib/classProgress";
 import { ReportExamQuestion } from "@/components/ReportExamQuestion";
 import { AchievementCelebration } from "@/components/AchievementCelebration";
 import { useV2Ui } from "@/lib/v2/ui";
+import { useStudyTranslation } from "@/hooks/useStudyTranslation";
+import { STUDY_LANGUAGE_LABELS } from "@/lib/v2/studyTranslations";
 
 /**
  * Phone-first mastery drill: one question, one tap, instant feedback, big
@@ -52,6 +54,7 @@ import { useV2Ui } from "@/lib/v2/ui";
 export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drillKeyParam: string | null }) {
   const router = useRouter();
   const ui = useV2Ui();
+  const study = useStudyTranslation(exam.id);
   const t = ui.drill;
   const routes = v2Routes(exam);
   // Primary school exams get the warmer celebration copy.
@@ -250,6 +253,21 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
           ) : sharePrompt.showing ? (
             <SharePromptStep onShared={sharePrompt.shared} onSkip={() => { sharePrompt.skip(); load(); }} />
           ) : question ? (
+            <>
+            {study.language && (
+              <div className="mb-3 flex items-center justify-end gap-2">
+                {study.loading && <span role="status" className="text-xs text-gray-500 dark:text-gray-400">{STUDY_LANGUAGE_LABELS[study.language].loading}</span>}
+                <button
+                  type="button"
+                  onClick={study.toggle}
+                  aria-pressed={study.on}
+                  lang={study.on ? study.language : undefined}
+                  className={`v2-tap rounded-full border-2 px-3 text-sm font-semibold ${study.on ? "border-brand bg-brand-light text-brand-dark" : "border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-200"}`}
+                >
+                  {study.on ? STUDY_LANGUAGE_LABELS[study.language].hide : STUDY_LANGUAGE_LABELS[study.language].show}
+                </button>
+              </div>
+            )}
             <Card className="w-full">
               <CardContent className="p-4 md:p-8">
                 <QuestionView focusOnChange
@@ -264,9 +282,13 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
                   layout="stack"
                   actions={!done && !guestPrompt.showing && !sharePrompt.showing ? <NextButton ref={nextRef} onClick={() => { if (earnedMastery || !(guestPrompt.takeStep() || sharePrompt.takeStep())) load(); }}>{t.nextQuestion}</NextButton> : null}
                   footer={<ReportExamQuestion key={question.id} examId={exam.id} questionId={question.id} picked={v2Pick(question.format, answer)} />}
+                  translation={study.map?.[question.id] ?? null}
+                  translationLang={study.language ?? undefined}
+                  translationHeading={study.language ? STUDY_LANGUAGE_LABELS[study.language].heading : undefined}
                 />
               </CardContent>
             </Card>
+            </>
           ) : null}
           {missedSkill && !guestPrompt.showing && !sharePrompt.showing && (
             <div className="v2-pop mt-4 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-4 py-3">

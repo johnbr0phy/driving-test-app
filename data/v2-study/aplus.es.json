@@ -1,0 +1,2087 @@
+{
+ "APLUS-T1-001": {
+  "stem": "Un técnico le ha hecho preguntas a un usuario sobre una laptop que no se conecta a la red Wi-Fi y ha establecido una teoría de causa probable. ¿Qué es lo SIGUIENTE que debe hacer el técnico?",
+  "options": [
+   "Documentar los hallazgos, las acciones y los resultados",
+   "Verificar la funcionalidad completa del sistema",
+   "Probar la teoría para determinar la causa",
+   "Implementar medidas preventivas"
+  ],
+  "explanation": "El paso 3 de la metodología de CompTIA es probar la teoría antes de planificar o implementar una solución. La documentación y la verificación se realizan solo después de que se ha implementado una solución."
+ },
+ "APLUS-T1-002": {
+  "stem": "Un técnico debe conectar un gabinete NVMe externo a una laptop con un puerto Thunderbolt 4. ¿Qué velocidad máxima de transferencia de datos ofrece Thunderbolt 4?",
+  "options": [
+   "10 Gbps",
+   "40 Gbps",
+   "20 Gbps",
+   "480 Mbps"
+  ],
+  "explanation": "Thunderbolt 4 admite hasta 40 Gbps, lo mismo que Thunderbolt 3 y la especificación original de USB4. 20 Gbps es la velocidad máxima de USB 3.2 Gen 2x2, no de Thunderbolt 4."
+ },
+ "APLUS-T1-003": {
+  "stem": "Un técnico necesita administrar de forma segura la línea de comandos de un servidor Linux desde una oficina remota. ¿Qué puerto debe estar abierto en el firewall del servidor?",
+  "options": [
+   "23",
+   "3389",
+   "22",
+   "161"
+  ],
+  "explanation": "SSH usa TCP 22 y cifra la sesión. Telnet en el puerto 23 también proporciona un shell remoto, pero envía todo, incluidas las contraseñas, en texto sin cifrar."
+ },
+ "APLUS-T1-004": {
+  "stem": "Un técnico debe agregar memoria a una laptop cuyo módulo existente es DDR5. ¿Cuál de los siguientes debe pedir el técnico?",
+  "options": [
+   "DIMM DDR5 de tamaño completo",
+   "SODIMM DDR5",
+   "DIMM DDR5 registrado ECC",
+   "SODIMM DDR4"
+  ],
+  "explanation": "Las laptops usan el factor de forma SODIMM de perfil pequeño, y la generación debe coincidir con la ranura DDR5 existente. Un DIMM de tamaño completo solo cabe en computadoras de escritorio, y DDR4 tiene una muesca diferente y no encaja en una ranura DDR5."
+ },
+ "APLUS-T1-005": {
+  "stem": "Una empresa quiere alquilar servidores virtuales, almacenamiento y redes a un proveedor, pero instalar y aplicar parches a los sistemas operativos por su cuenta. ¿Qué modelo de servicio en la nube corresponde?",
+  "options": [
+   "PaaS",
+   "SaaS",
+   "IaaS",
+   "Nube privada"
+  ],
+  "explanation": "La infraestructura como servicio (Infrastructure as a Service) suministra cómputo, almacenamiento y redes, mientras el cliente administra el sistema operativo y lo que está por encima. En PaaS, el proveedor administra el sistema operativo y el entorno de ejecución (runtime)."
+ },
+ "APLUS-T1-006": {
+  "stem": "Mientras soluciona problemas en una computadora de escritorio que se congela de forma aleatoria, un técnico prueba una teoría y descubre que no era la causa. ¿Qué es lo SIGUIENTE que debe hacer el técnico?",
+  "options": [
+   "Establecer una nueva teoría o escalar el problema",
+   "Implementar el plan de acción original",
+   "Documentar el resultado y cerrar el ticket",
+   "Verificar la funcionalidad completa del sistema"
+  ],
+  "explanation": "Cuando una teoría no se confirma, la metodología indica que se debe restablecer una nueva teoría o escalar el problema. Implementar un plan basado en una teoría no confirmada desperdicia tiempo y puede causar nuevos problemas."
+ },
+ "APLUS-T1-007": {
+  "stem": "Un usuario se queja de que un SSD externo copia archivos lentamente. El técnico descubre que está conectado a un puerto USB 2.0. ¿Cuál es la velocidad máxima de ese puerto?",
+  "options": [
+   "12 Mbps",
+   "5 Gbps",
+   "10 Gbps",
+   "480 Mbps"
+  ],
+  "explanation": "USB 2.0 Hi-Speed llega como máximo a 480 Mbps, lo que crea un cuello de botella para un SSD moderno. 5 Gbps corresponde a USB 3.x Gen 1, por lo que conectar la unidad a un puerto USB 3.x o USB-C ayudaría."
+ },
+ "APLUS-T1-008": {
+  "stem": "Los usuarios ya no pueden abrir carpetas compartidas en un servidor de archivos Windows después de un cambio en una regla del firewall. ¿Qué puerto fue MÁS probablemente bloqueado?",
+  "options": [
+   "445",
+   "389",
+   "3389",
+   "143"
+  ],
+  "explanation": "El uso compartido de archivos e impresoras SMB funciona en TCP 445. El puerto 3389 es Remote Desktop, que no afectaría a las unidades asignadas ni a las carpetas compartidas."
+ },
+ "APLUS-T1-009": {
+  "stem": "Un técnico planea reparar un volumen de arranque que está fallando en la laptop de un contador, la cual contiene hojas de cálculo de clientes sin sincronizar. ¿Qué debe hacer el técnico PRIMERO antes de realizar cambios?",
+  "options": [
+   "Ejecutar chkdsk con el modificador de reparación",
+   "Actualizar el firmware UEFI del sistema",
+   "Reinstalar el sistema operativo",
+   "Hacer una copia de seguridad de los datos del usuario"
+  ],
+  "explanation": "El paso 1 de la metodología incluye hacer una copia de seguridad de los datos antes de realizar cambios. Ejecutar primero una reparación del disco puede hacer que los datos sean más difíciles o imposibles de recuperar."
+ },
+ "APLUS-T1-010": {
+  "stem": "El proyector de una sala de conferencias debe recibir tanto video como audio de una laptop a través de un solo cable. ¿Qué conector debe usar el técnico?",
+  "options": [
+   "HDMI",
+   "VGA",
+   "DVI-D",
+   "USB 2.0 Type-A"
+  ],
+  "explanation": "HDMI transporta video y audio digitales en un solo cable. VGA es solo video analógico, y DVI-D transporta video digital sin un canal de audio estándar."
+ },
+ "APLUS-T1-011": {
+  "stem": "Una auditoría de seguridad señala Telnet y FTP en los servidores de la empresa porque ambos envían credenciales en texto sin cifrar. ¿Qué dos protocolos deben reemplazarlos? (Elija dos.)",
+  "options": [
+   "TFTP",
+   "SNMPv1",
+   "SSH",
+   "HTTP",
+   "SFTP",
+   "LDAP"
+  ],
+  "explanation": "SSH reemplaza a Telnet con un shell remoto cifrado, y SFTP transporta las transferencias de archivos dentro de SSH. TFTP parece una mejora para la transferencia de archivos, pero no tiene ninguna autenticación ni cifrado."
+ },
+ "APLUS-T1-012": {
+  "stem": "Un técnico está reemplazando el panel de pantalla agrietado de una laptop. ¿Qué dos conexiones normalmente pasan por la bisagra hacia la tapa y deben desconectarse? (Elija dos.)",
+  "options": [
+   "Módulo de memoria SODIMM",
+   "Cables de la antena Wi-Fi",
+   "Batería de botón CMOS",
+   "Unidad de almacenamiento M.2",
+   "Cable de datos de la pantalla",
+   "Cable plano del teclado"
+  ],
+  "explanation": "Los cables de la antena Wi-Fi y el cable de la pantalla (eDP) van desde la base a través de la bisagra hacia la tapa, por lo que ambos deben liberarse para retirar el panel. El cable plano del teclado es tentador, pero permanece en la base junto con la memoria, el SSD y la batería CMOS."
+ },
+ "APLUS-T1-013": {
+  "stem": "Después de que un técnico reemplaza una fuente de alimentación defectuosa, la estación de trabajo arranca normalmente. Según la metodología de solución de problemas de CompTIA, ¿qué es lo SIGUIENTE que debe hacer el técnico?",
+  "options": [
+   "Documentar los hallazgos, las acciones y los resultados",
+   "Verificar la funcionalidad e implementar medidas preventivas",
+   "Pedir al usuario que dé su aprobación y cerrar el ticket de inmediato",
+   "Establecer una nueva teoría de causa probable"
+  ],
+  "explanation": "El paso 5 es verificar la funcionalidad completa del sistema y, si corresponde, implementar medidas preventivas. La documentación es el paso final y se realiza solo después de la verificación."
+ },
+ "APLUS-T1-014": {
+  "stem": "Los desarrolladores quieren implementar código web sin administrar servidores ni parches del sistema operativo, mientras el proveedor suministra el entorno de ejecución (runtime) y la base de datos. ¿Qué modelo de nube deben usar?",
+  "options": [
+   "PaaS",
+   "IaaS",
+   "SaaS",
+   "Nube híbrida"
+  ],
+  "explanation": "La plataforma como servicio (Platform as a Service) proporciona un entorno de ejecución y servicios administrados, de modo que los desarrolladores solo aportan el código y los datos. IaaS dejaría el sistema operativo y la aplicación de parches en manos de los desarrolladores."
+ },
+ "APLUS-T1-015": {
+  "stem": "Un técnico está cableando una computadora de escritorio que tiene un SSD SATA y una unidad óptica antigua con un conector de alimentación periférico de 4 pines. ¿Qué dos conectores de alimentación se necesitan? (Elija dos.)",
+  "options": [
+   "EPS12V de 8 pines",
+   "Alimentación principal ATX de 24 pines",
+   "Alimentación SATA de 15 pines",
+   "PCIe de 6+2 pines",
+   "Molex de 4 pines",
+   "Conector de ventilador de CPU de 4 pines"
+  ],
+  "explanation": "El SSD SATA usa el conector plano de alimentación SATA de 15 pines, y el conector periférico de 4 pines de la unidad antigua usa un conector Molex. El conector EPS12V de 8 pines parece un conector de unidad o de GPU, pero solo alimenta la CPU."
+ },
+ "APLUS-T1-016": {
+  "stem": "Un técnico de la mesa de ayuda no puede acceder a la computadora de escritorio Windows de un usuario remoto con Remote Desktop Connection. ¿Qué puerto debe verificar el técnico en el firewall?",
+  "options": [
+   "443",
+   "3389",
+   "445",
+   "23"
+  ],
+  "explanation": "Remote Desktop Protocol escucha en TCP 3389. El puerto 445 es el uso compartido de archivos SMB, una confusión común porque ambos son servicios de Windows."
+ },
+ "APLUS-T1-017": {
+  "stem": "Coloque en orden los pasos de la metodología de solución de problemas de CompTIA.",
+  "options": [
+   "Identificar el problema",
+   "Establecer una teoría de causa probable",
+   "Probar la teoría para determinar la causa",
+   "Establecer un plan de acción",
+   "Verificar la funcionalidad completa del sistema",
+   "Documentar los hallazgos, las acciones y los resultados"
+  ],
+  "explanation": "La metodología pasa de identificar el problema a formular una teoría, y luego la prueba antes de planificar e implementar una solución. La verificación, con medidas preventivas si corresponde, va antes de la documentación, que siempre es el paso final."
+ },
+ "APLUS-T1-018": {
+  "stem": "Un técnico agrega dos DIMM DDR5 idénticos a una placa base con cuatro ranuras codificadas por colores. ¿Dónde deben instalarse los módulos para que funcionen en modo de doble canal (dual-channel)?",
+  "options": [
+   "En dos ranuras adyacentes de colores diferentes",
+   "En las dos ranuras que estén más cerca de la CPU",
+   "En las dos ranuras del mismo color",
+   "En cualquier ranura; el doble canal siempre es automático"
+  ],
+  "explanation": "Las placas codifican las ranuras por colores para que, al usar colores iguales, quede un módulo en cada canal, lo que habilita el funcionamiento de doble canal. Las ranuras adyacentes normalmente comparten un canal, lo que deja el par en modo de un solo canal."
+ },
+ "APLUS-T1-019": {
+  "stem": "Un técnico está actualizando una laptop que tiene un SSD SATA de 2.5 pulgadas y una ranura M.2 vacía que admite PCIe. ¿Cuál de las siguientes unidades ofrecería el MEJOR rendimiento?",
+  "options": [
+   "SSD M.2 NVMe",
+   "SSD M.2 SATA",
+   "SSD SATA de 2.5 pulgadas",
+   "Disco duro de 2.5 pulgadas de 7200 rpm"
+  ],
+  "explanation": "Una unidad NVMe usa carriles PCIe y es varias veces más rápida que SATA. Un SSD M.2 SATA cabe en la misma ranura, pero sigue limitado a la interfaz SATA de 6 Gbps."
+ },
+ "APLUS-T1-020": {
+  "stem": "Para cada puerto, especifique qué tipo de servicio lo usa.",
+  "rows": [
+   "TCP 587",
+   "TCP 22",
+   "UDP 67",
+   "TCP 3389",
+   "UDP 53",
+   "TCP 993"
+  ],
+  "columns": [
+   "Correo electrónico",
+   "Acceso remoto",
+   "Direccionamiento y nombres"
+  ],
+  "explanation": "587 (envío SMTP) y 993 (IMAP sobre TLS) son de correo electrónico, 22 (SSH) y 3389 (RDP) son de acceso remoto, y 67 (DHCP) y 53 (DNS) asignan direcciones y resuelven nombres. El 993 es el que más a menudo se clasifica mal, pero es un puerto de correo, no un puerto de acceso remoto."
+ },
+ "APLUS-T1-021": {
+  "stem": "Una PC de escritorio vuelve al 1 de enero y pierde su orden de arranque cada vez que se desconecta durante la noche. ¿Cuál es la causa MÁS probable?",
+  "options": [
+   "Un servicio Windows Time dañado",
+   "Una fuente de alimentación que está fallando",
+   "Un controlador del chipset desactualizado",
+   "Una batería CMOS agotada"
+  ],
+  "explanation": "La batería CMOS mantiene el reloj de tiempo real y la configuración del firmware cuando la PC no tiene alimentación de CA. Un problema con el servicio Windows Time no borraría la configuración de UEFI, como el orden de arranque."
+ },
+ "APLUS-T1-022": {
+  "stem": "Una empresa está construyendo un servidor de base de datos que debe detectar y corregir errores de memoria de un solo bit. ¿Qué tipo de RAM debe pedir el técnico?",
+  "options": [
+   "Memoria ECC",
+   "DIMM sin búfer y sin ECC",
+   "Módulos SODIMM",
+   "Memoria con disipadores de calor más grandes"
+  ],
+  "explanation": "La memoria con código de corrección de errores (ECC) detecta y corrige errores de un solo bit, por eso la usan los servidores. Los DIMM estándar sin ECC no pueden corregir errores, sin importar su velocidad o su refrigeración."
+ },
+ "APLUS-T1-023": {
+  "stem": "Una pequeña empresa quiere que el correo electrónico y las aplicaciones de oficina se entreguen a través de un navegador, con el proveedor administrando todo, incluido el software. ¿Qué modelo de servicio en la nube es este?",
+  "options": [
+   "IaaS",
+   "PaaS",
+   "Nube comunitaria",
+   "SaaS"
+  ],
+  "explanation": "El software como servicio (Software as a Service) entrega aplicaciones completas que el proveedor ejecuta y mantiene, como Microsoft 365 o Google Workspace. PaaS proporciona una plataforma de desarrollo, no aplicaciones terminadas para el usuario final."
+ },
+ "APLUS-T1-024": {
+  "stem": "Una estación de trabajo se apaga sin previo aviso unos 20 minutos después de empezar a renderizar video. El disipador de la CPU se retiró y se volvió a instalar la semana pasada. ¿Cuál es la causa MÁS probable?",
+  "options": [
+   "Una batería CMOS agotada",
+   "Memoria virtual insuficiente",
+   "Pasta térmica ausente o mal aplicada",
+   "Un cable de datos SATA suelto en la unidad de arranque"
+  ],
+  "explanation": "Volver a montar un disipador sin pasta térmica nueva deja una mala transferencia de calor, por lo que la CPU se sobrecalienta bajo carga y el sistema se apaga para protegerse. Poca memoria virtual causa lentitud o errores en las aplicaciones, no apagados repentinos."
+ },
+ "APLUS-T1-025": {
+  "stem": "¿Cuál de los siguientes protocolos y puertos usa un cliente para consultar un servicio de directorio como Active Directory sin cifrado?",
+  "options": [
+   "SMB en 445",
+   "SNMP en 161",
+   "LDAP en 389",
+   "NetBIOS en 137"
+  ],
+  "explanation": "LDAP en TCP/UDP 389 es el protocolo de acceso a directorios que usa Active Directory. SMB en 445 también es un protocolo de Windows, pero se encarga del uso compartido de archivos e impresoras."
+ },
+ "APLUS-T1-026": {
+  "stem": "Un usuario quiere un solo cable desde una laptop para cargarla y conectar dos monitores, Ethernet por cable y un teclado en el escritorio. ¿Cuál de las siguientes opciones debe recomendar el técnico?",
+  "options": [
+   "Concentrador (hub) USB 2.0 con cuatro puertos",
+   "Divisor HDMI con dos salidas",
+   "Adaptador Bluetooth para teclado y mouse",
+   "Estación de acoplamiento (docking station) Thunderbolt 4"
+  ],
+  "explanation": "Una estación de acoplamiento Thunderbolt o USB-C transporta suministro de energía, video, red y USB a través de un solo cable. Un hub USB 2.0 no puede manejar dos pantallas ni cargar la laptop, y un divisor HDMI solo duplica una señal de video."
+ },
+ "APLUS-T1-027": {
+  "stem": "Un técnico intenta instalar un DIMM DDR4 en una placa base DDR5 nueva, pero el módulo no encaja en la ranura. ¿Cuál es la razón MÁS probable?",
+  "options": [
+   "La placa requiere módulos SODIMM",
+   "Primero se debe habilitar XMP en UEFI",
+   "La ranura necesita un adaptador elevador (riser)",
+   "Su muesca está desplazada"
+  ],
+  "explanation": "Los DIMM DDR4 y DDR5 tienen 288 pines, pero la muesca está desplazada, por lo que ninguno cabe en la ranura del otro. XMP es un perfil de velocidad y no tiene nada que ver con encajar físicamente un módulo."
+ },
+ "APLUS-T1-028": {
+  "stem": "Después de que un usuario instala un módulo DDR5 adicional, la PC enciende y los ventiladores giran, pero emite pitidos repetidos y no muestra imagen. ¿Qué debe hacer el técnico PRIMERO?",
+  "options": [
+   "Reemplazar la fuente de alimentación",
+   "Volver a insertar el nuevo módulo de memoria",
+   "Actualizar (flashear) el firmware de la placa base",
+   "Reemplazar la tarjeta gráfica"
+  ],
+  "explanation": "Los códigos de pitidos POST repetidos justo después de una ampliación de RAM normalmente indican un problema de memoria, por lo que volver a insertar el nuevo módulo es la prueba más rápida. Que los ventiladores giren demuestra que la fuente de alimentación está entregando energía."
+ },
+ "APLUS-T1-029": {
+  "stem": "Un técnico debe instalar puntos de acceso en un techo donde no hay tomas de corriente. ¿Cuál de los siguientes debe alimentarlos a través de los tendidos de Ethernet?",
+  "options": [
+   "Un hub no administrado de ocho puertos",
+   "Un switch compatible con PoE",
+   "Un panel de conexiones (patch panel) Cat 6",
+   "Un módem de cable DOCSIS"
+  ],
+  "explanation": "Los switches Power over Ethernet entregan alimentación de CC y datos por el mismo cable de par trenzado. Un panel de conexiones solo sirve para terminar el cableado y no suministra energía."
+ },
+ "APLUS-T1-030": {
+  "stem": "Un técnico percibe olor a quemado en una PC antigua que se reinicia de forma aleatoria y ve capacitores abultados y con fugas cerca del zócalo de la CPU. ¿Qué debe hacer el técnico?",
+  "options": [
+   "Reemplazar la placa base",
+   "Aplicar pasta térmica nueva",
+   "Reinstalar el sistema operativo",
+   "Reemplazar la batería CMOS"
+  ],
+  "explanation": "Los capacitores hinchados o con fugas son fallas físicas de la placa base que causan inestabilidad y no se pueden arreglar con software. La pasta térmica nueva resuelve el sobrecalentamiento, no los componentes dañados de la placa."
+ },
+ "APLUS-T1-031": {
+  "stem": "Para cada nivel de RAID, especifique el número mínimo de unidades que requiere.",
+  "rows": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10"
+  ],
+  "columns": [
+   "Dos",
+   "Tres",
+   "Cuatro"
+  ],
+  "explanation": "RAID 0 y RAID 1 necesitan dos unidades, RAID 5 necesita tres para contener la paridad distribuida, y RAID 6 y RAID 10 necesitan cuatro. RAID 6 es el error habitual: su segundo bloque de paridad requiere una cuarta unidad."
+ },
+ "APLUS-T1-032": {
+  "stem": "Un hospital guarda los expedientes de los pacientes en su propia nube privada, pero traslada su sitio web público a un proveedor público durante los picos de tráfico. ¿Qué modelo de implementación es este?",
+  "options": [
+   "Pública",
+   "Híbrida",
+   "Privada",
+   "Comunitaria"
+  ],
+  "explanation": "Una nube híbrida combina infraestructura privada y pública, lo que permite que los datos confidenciales permanezcan en lo privado mientras otras cargas de trabajo se expanden hacia un proveedor público. Una nube solo privada no involucraría al proveedor público."
+ },
+ "APLUS-T1-033": {
+  "stem": "Una nueva cámara PTZ requiere 25 W, pero el switch existente suministra solo 15.4 W por puerto. ¿Qué estándar debe admitir como mínimo un switch de reemplazo?",
+  "options": [
+   "802.3af",
+   "802.3ab",
+   "802.11ax",
+   "802.3at"
+  ],
+  "explanation": "802.3at (PoE+) proporciona hasta 30 W por puerto, lo suficiente para 25 W. 802.3af es el PoE original de 15.4 W que el switch actual ya ofrece, y 802.3ab es Gigabit Ethernet sobre cobre, no un estándar de alimentación."
+ },
+ "APLUS-T1-034": {
+  "stem": "Una laptop conectada a una estación de acoplamiento USB-C muestra correctamente ambos monitores externos, pero su batería se descarga lentamente mientras está acoplada. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "options": [
+   "La potencia nominal de la estación de acoplamiento es demasiado baja",
+   "El controlador de pantalla de la laptop está desactualizado",
+   "El cable Ethernet está desconectado",
+   "Los monitores tienen seleccionada la entrada incorrecta"
+  ],
+  "explanation": "Cuando la potencia nominal de suministro de energía USB-C de una estación de acoplamiento es inferior a lo que consume la laptop, la laptop funciona pero no puede cargarse. Los monitores ya funcionan, por lo que un problema del controlador de pantalla o de la entrada no es la causa."
+ },
+ "APLUS-T1-035": {
+  "stem": "Una computadora de escritorio no muestra luces ni movimiento de los ventiladores cuando se presiona el botón de encendido. Se confirmó que la toma de corriente y el cable de alimentación están en buen estado. ¿Qué es lo SIGUIENTE que debe hacer el técnico?",
+  "options": [
+   "Reemplazar la batería CMOS",
+   "Volver a insertar los módulos de memoria y la tarjeta gráfica",
+   "Probar la fuente de alimentación con un probador de PSU",
+   "Reinstalar el sistema operativo"
+  ],
+  "explanation": "Con una toma de corriente y un cable en buen estado comprobado, un sistema completamente muerto apunta a la fuente de alimentación, lo que un probador de PSU puede confirmar. Una memoria defectuosa aun así permitiría que se encendieran los ventiladores y las luces."
+ },
+ "APLUS-T1-036": {
+  "stem": "Un editor de video tiene cuatro unidades idénticas y quiere tanto el rendimiento de la segmentación (striping) como la protección contra la falla de una unidad. ¿Qué nivel de RAID debe configurar el técnico?",
+  "options": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "explanation": "RAID 10 crea espejos de pares de unidades y segmenta los datos entre ellos, lo que ofrece velocidad y redundancia con un mínimo de cuatro unidades. RAID 0 es rápido pero no tiene redundancia, por lo que una sola falla hace que se pierda todo."
+ },
+ "APLUS-T1-037": {
+  "stem": "Una pequeña oficina necesita un switch que admita VLAN y que permita al administrador ver estadísticas de tráfico por puerto. ¿Cuál de los siguientes se debe comprar?",
+  "options": [
+   "Switch no administrado",
+   "Hub",
+   "Switch administrado",
+   "Panel de conexiones (patch panel)"
+  ],
+  "explanation": "Los switches administrados ofrecen VLAN, monitoreo de puertos y configuración remota. Un switch no administrado reenvía tramas, pero no tiene una interfaz de configuración para VLAN."
+ },
+ "APLUS-T1-038": {
+  "stem": "Una PC muestra una advertencia S.M.A.R.T. al iniciar y su disco duro hace un sonido de clic repetitivo. ¿Qué debe hacer el técnico PRIMERO?",
+  "options": [
+   "Desfragmentar el disco duro",
+   "Hacer de inmediato una copia de seguridad de los datos del usuario",
+   "Reconstruir el registro de arranque maestro (MBR)",
+   "Actualizar el controlador de almacenamiento"
+  ],
+  "explanation": "Las advertencias S.M.A.R.T. y los clics indican una falla mecánica inminente, por lo que preservar los datos es lo primero. Desfragmentar somete a esfuerzo a una unidad que está fallando y podría causar la pérdida total de los datos."
+ },
+ "APLUS-T1-039": {
+  "stem": "Un técnico instala un SSD M.2 en una computadora de escritorio, pero UEFI no lo detecta. El manual de la placa base dice que la ranura solo admite SATA. ¿Cuál es la causa MÁS probable?",
+  "options": [
+   "El SSD necesita un cable de alimentación Molex",
+   "El SSD es una unidad NVMe",
+   "La batería CMOS está agotada",
+   "Primero se debe habilitar RAID 0"
+  ],
+  "explanation": "M.2 es un factor de forma, y una ranura M.2 que solo admite SATA no puede hacer funcionar una unidad NVMe (PCIe). Las unidades M.2 toman la alimentación de la ranura, por lo que no interviene ningún cable de alimentación aparte."
+ },
+ "APLUS-T1-040": {
+  "stem": "Varias agencias estatales con los mismos requisitos regulatorios construyen y comparten conjuntamente una infraestructura en la nube. ¿Qué modelo de implementación en la nube describe esto?",
+  "options": [
+   "Híbrida",
+   "Pública",
+   "Privada",
+   "Comunitaria"
+  ],
+  "explanation": "Una nube comunitaria es compartida por organizaciones con intereses comunes, como el cumplimiento normativo o la misión. No es pública porque el acceso está limitado a las organizaciones miembro."
+ },
+ "APLUS-T1-041": {
+  "stem": "Un técnico está colocando varios puntos de acceso de 2.4 GHz en una oficina y quiere evitar la superposición de canales. ¿Qué canales se deben usar?",
+  "options": [
+   "1, 6 y 11",
+   "1, 5 y 9",
+   "2, 7 y 12",
+   "1, 4, 8 y 11"
+  ],
+  "explanation": "En Norteamérica, los canales 1, 6 y 11 son los únicos canales de 20 MHz que no se superponen en la banda de 2.4 GHz. Los canales separados por cuatro o cinco números aún se superponen parcialmente."
+ },
+ "APLUS-T1-042": {
+  "stem": "Un representante de ventas necesita acceso a Internet en una laptop mientras viaja a lugares donde no hay Wi-Fi disponible. El teléfono del representante tiene datos celulares ilimitados. ¿Cuál de los siguientes debe configurar el técnico?",
+  "options": [
+   "Emparejamiento NFC entre los dispositivos",
+   "Un hotspot móvil en el teléfono",
+   "Modo avión en la laptop",
+   "Un perfil de audio Bluetooth"
+  ],
+  "explanation": "Un hotspot (anclaje a red o tethering) comparte la conexión celular del teléfono con la laptop a través de Wi-Fi, USB o Bluetooth. NFC solo funciona a unos pocos centímetros y se usa para emparejamiento y pagos, no para compartir Internet."
+ },
+ "APLUS-T1-043": {
+  "stem": "Un servidor de archivos con un arreglo RAID 5 de cuatro discos informa que un disco falló, pero los usuarios aún pueden abrir sus archivos. ¿Qué debe hacer el técnico?",
+  "options": [
+   "Restaurar todos los datos desde la última copia de seguridad",
+   "Convertir el arreglo a RAID 0",
+   "Reemplazar el disco que falló y reconstruir el arreglo",
+   "Eliminar el arreglo y volver a crearlo con los cuatro discos"
+  ],
+  "explanation": "RAID 5 tolera la falla de un disco mediante la paridad, por lo que reemplazar en caliente (hot-swap) el disco que falló y reconstruir el arreglo restablece la redundancia sin pérdida de datos. Restaurar desde una copia de seguridad es innecesario porque el arreglo sigue funcionando en estado degradado."
+ },
+ "APLUS-T1-044": {
+  "stem": "Un cliente quiere un disco duro de reemplazo para una laptop en la que la duración de la batería y el bajo nivel de ruido importan más que la velocidad. ¿Qué velocidad de rotación es la MÁS adecuada?",
+  "options": [
+   "5,400 rpm",
+   "7,200 rpm",
+   "10,000 rpm",
+   "15,000 rpm"
+  ],
+  "explanation": "Una unidad de 5,400 rpm consume menos energía y funciona de forma más silenciosa, lo que es adecuado para una laptop enfocada en la batería. Las unidades de 7,200 rpm y más rápidas mejoran el rendimiento a costa de consumo de energía, calor y ruido."
+ },
+ "APLUS-T1-045": {
+  "stem": "¿Cuál de los siguientes estándares inalámbricos fue el primero en agregar compatibilidad con la banda de 6 GHz, comercializada como Wi-Fi 6E?",
+  "options": [
+   "802.11ac",
+   "802.11n",
+   "802.11g",
+   "802.11ax"
+  ],
+  "explanation": "Wi-Fi 6E es 802.11ax extendido a 6 GHz. 802.11ac (Wi-Fi 5) funciona solo en 5 GHz, por lo que no puede usar canales de 6 GHz."
+ },
+ "APLUS-T1-046": {
+  "stem": "Después de instalar un segundo SSD NVMe, un técnico no encuentra la unidad en File Explorer. Disk Management la muestra como desconocida y no inicializada. ¿Qué es lo SIGUIENTE que debe hacer el técnico?",
+  "options": [
+   "Habilitar el modo RAID en UEFI",
+   "Reemplazar el SSD M.2",
+   "Reinstalar los controladores del chipset y del controlador de almacenamiento",
+   "Inicializar, particionar y formatear la unidad"
+  ],
+  "explanation": "Una unidad nueva que aparece como no inicializada se detecta, pero no tiene tabla de particiones, por lo que necesita inicializarse, particionarse y formatearse. Como el sistema operativo ya ve la unidad, reemplazarla es innecesario."
+ },
+ "APLUS-T1-047": {
+  "stem": "Un cliente quiere el factor de forma de placa base común más pequeño para una PC compacta de cine en casa. ¿Qué factor de forma debe recomendar el técnico?",
+  "options": [
+   "ATX",
+   "Micro-ATX",
+   "Mini-ITX",
+   "Extended ATX"
+  ],
+  "explanation": "Las placas Mini-ITX miden aproximadamente 6.7 por 6.7 pulgadas, el más pequeño de los factores de forma comunes para computadoras de escritorio. Micro-ATX es más pequeño que ATX, pero aun así es más grande que ITX."
+ },
+ "APLUS-T1-048": {
+  "stem": "El proyector de una sala de conferencias muestra el mensaje No Signal. La laptop está conectada por HDMI y su propia pantalla funciona normalmente. ¿Qué debe revisar el técnico PRIMERO?",
+  "options": [
+   "La fuente de entrada seleccionada en el proyector",
+   "Las horas de uso de la lámpara del proyector",
+   "La versión del controlador de gráficos y la configuración de pantalla de la laptop",
+   "La corrección trapezoidal (keystone) del proyector"
+  ],
+  "explanation": "No Signal con una laptop que funciona casi siempre significa que el proyector tiene seleccionada la entrada incorrecta, que es lo obvio que se debe revisar primero. Una lámpara dañada no mostraría ninguna imagen, en lugar de un mensaje No Signal."
+ },
+ "APLUS-T1-049": {
+  "stem": "¿Cuál de las siguientes tecnologías inalámbricas se usa para pagar con solo acercar el dispositivo (tap-to-pay) en una terminal de punto de venta y funciona solo a unos pocos centímetros?",
+  "options": [
+   "Bluetooth Low Energy",
+   "Wi-Fi Direct",
+   "NFC",
+   "Infrarrojo"
+  ],
+  "explanation": "La comunicación de campo cercano (near-field communication) tiene un alcance de aproximadamente 4 cm, lo que es adecuado para pagos sin contacto. Bluetooth Low Energy alcanza muchos metros, por lo que no es la tecnología de tap-to-pay."
+ },
+ "APLUS-T1-050": {
+  "stem": "Los usuarios de un edificio de apartamentos reportan Wi-Fi lento causado por docenas de redes vecinas de 2.4 GHz. Todos los dispositivos admiten Wi-Fi 6E. ¿Cuál de las siguientes acciones debe realizar el técnico?",
+  "options": [
+   "Reducir la potencia de transmisión al mínimo",
+   "Mover los clientes a la banda de 6 GHz",
+   "Cambiar el punto de acceso a 802.11b",
+   "Deshabilitar el cifrado WPA3"
+  ],
+  "explanation": "La banda de 6 GHz ofrece muchos canales libres que las redes vecinas más antiguas no pueden usar. Bajar a 802.11b reduciría aún más la velocidad y seguiría en la congestionada banda de 2.4 GHz."
+ },
+ "APLUS-T1-051": {
+  "stem": "Los servidores en la nube de un minorista en línea agregan capacidad automáticamente durante el tráfico de temporada festiva y la liberan después. ¿Qué característica de la nube demuestra esto?",
+  "options": [
+   "Elasticidad rápida",
+   "Utilización medida",
+   "Alta disponibilidad",
+   "Sincronización de archivos"
+  ],
+  "explanation": "La elasticidad rápida significa que los recursos se amplían y se reducen rápidamente para ajustarse a la demanda. La utilización medida describe cómo se factura ese uso, no el escalado en sí."
+ },
+ "APLUS-T1-052": {
+  "stem": "Mientras reemplaza una CPU, un técnico nota que los pines están en el zócalo de la placa base y no en el procesador. ¿Qué tipo de zócalo es este?",
+  "options": [
+   "LGA",
+   "PGA",
+   "BGA",
+   "Cartucho tipo ranura"
+  ],
+  "explanation": "Los zócalos de matriz de contactos (land grid array, LGA) colocan los pines en la placa base y contactos planos en la CPU. La matriz de pines (pin grid array, PGA) es lo contrario, con los pines en el procesador."
+ },
+ "APLUS-T1-053": {
+  "stem": "La imagen del proyector de un salón de clases se ha ido oscureciendo de forma constante durante varios meses, incluso con el brillo al máximo. ¿Cuál es la causa MÁS probable?",
+  "options": [
+   "El cable HDMI está fallando",
+   "La resolución está configurada demasiado alta",
+   "El controlador de pantalla de la laptop está desactualizado o dañado",
+   "La lámpara está llegando al final de su vida útil"
+  ],
+  "explanation": "Las lámparas de los proyectores pierden brillo gradualmente a medida que envejecen, y el contador de horas de la lámpara puede confirmarlo. Un cable que está fallando normalmente causa parpadeo, destellos o pérdida de señal, en lugar de un oscurecimiento lento."
+ },
+ "APLUS-T1-054": {
+  "stem": "Un cliente en una zona rural no tiene cable, DSL ni fibra, pero tiene línea de vista hacia la torre de un proveedor a 8 km de distancia y necesita baja latencia para videollamadas. ¿Qué servicio se ajusta MEJOR?",
+  "options": [
+   "Satélite geoestacionario",
+   "Inalámbrico fijo de un WISP",
+   "Acceso telefónico (dial-up)",
+   "Metro Ethernet"
+  ],
+  "explanation": "Un ISP inalámbrico ofrece conexión inalámbrica fija con línea de vista y baja latencia. El satélite geoestacionario está disponible casi en cualquier lugar, pero su retardo de ida y vuelta de aproximadamente 600 ms afecta a las videollamadas."
+ },
+ "APLUS-T1-055": {
+  "stem": "Después de que un usuario instala un cargador de arranque (bootloader) sin firmar, la PC se niega a arrancar e informa una infracción de seguridad. ¿Qué configuración de UEFI es la que MÁS probablemente lo está bloqueando?",
+  "options": [
+   "Fast Boot",
+   "Orden de los dispositivos de arranque",
+   "Secure Boot",
+   "Perfil de ventiladores"
+  ],
+  "explanation": "Secure Boot solo permite cargadores de arranque firmados con claves de confianza, por lo que se bloquea un cargador sin firmar. Fast Boot solo acorta la inicialización del hardware y no verifica firmas."
+ },
+ "APLUS-T1-056": {
+  "stem": "Un monitor del vestíbulo que muestra el mismo logotipo de la empresa todo el día ahora muestra una tenue imagen fantasma del logotipo sobre otro contenido. ¿Cómo se llama esta condición?",
+  "options": [
+   "Píxeles muertos",
+   "Burn-in (quemado de pantalla)",
+   "Parpadeo de la pantalla",
+   "Profundidad de color incorrecta"
+  ],
+  "explanation": "El burn-in es una imagen fantasma persistente causada por mostrar el mismo contenido estático durante largos periodos, especialmente en paneles OLED y de plasma. Los píxeles muertos son puntos individuales que permanecen negros y no forman una imagen."
+ },
+ "APLUS-T1-057": {
+  "stem": "Los nuevos audífonos Bluetooth de un usuario no aparecen en la lista de dispositivos disponibles en el teléfono del usuario. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "options": [
+   "Restablecer el teléfono a los valores de fábrica para borrar los emparejamientos antiguos",
+   "Habilitar NFC en el teléfono",
+   "Reemplazar la batería de los audífonos",
+   "Poner los audífonos en modo de emparejamiento"
+  ],
+  "explanation": "Un dispositivo Bluetooth solo es detectable mientras está en modo de emparejamiento, por lo que este es el primer paso más sencillo. Un restablecimiento de fábrica es drástico y nunca debe hacerse antes de la solución obvia."
+ },
+ "APLUS-T1-058": {
+  "stem": "¿Cuál de los siguientes tipos de red describe MEJOR una red que conecta varios edificios de oficinas dentro de una sola ciudad?",
+  "options": [
+   "LAN",
+   "PAN",
+   "MAN",
+   "SAN"
+  ],
+  "explanation": "Una red de área metropolitana abarca una ciudad o un área del tamaño de un campus, más grande que una LAN pero más pequeña que una WAN. Una LAN cubre un solo edificio o sitio."
+ },
+ "APLUS-T1-059": {
+  "stem": "Un gerente de finanzas le pregunta a un técnico por qué la factura mensual de la nube cambia según cuánto almacenamiento y cómputo se consumieron. ¿Qué característica explica esto?",
+  "options": [
+   "Elasticidad rápida",
+   "Agrupación de recursos compartidos",
+   "Utilización medida",
+   "Alta disponibilidad"
+  ],
+  "explanation": "La utilización medida significa que los clientes pagan por lo que realmente usan, por lo que las facturas varían según el consumo. La elasticidad rápida hace que el uso cambie, pero el modelo de facturación es la medición."
+ },
+ "APLUS-T1-060": {
+  "stem": "Un técnico está instalando una tarjeta gráfica de gama alta en una computadora de escritorio. ¿Qué ranura de expansión proporciona el ancho de banda para el que está diseñada la tarjeta?",
+  "options": [
+   "PCIe x1",
+   "PCIe x4",
+   "M.2 Key E",
+   "PCIe x16"
+  ],
+  "explanation": "Las tarjetas gráficas dedicadas están diseñadas para ranuras PCIe x16, que proporcionan la mayor cantidad de carriles. Una ranura x1 o x4 no admite la tarjeta o limita gravemente su ancho de banda."
+ },
+ "APLUS-T1-061": {
+  "stem": "Un monitor conectado con un cable VGA de repente muestra todo con un fuerte tinte morado. ¿Qué debe revisar el técnico PRIMERO?",
+  "options": [
+   "El inversor de la retroiluminación del monitor",
+   "La configuración del perfil de calibración de color del sistema operativo",
+   "El cable de video, en busca de conexiones sueltas o pines doblados",
+   "El ventilador de refrigeración de la tarjeta gráfica"
+  ],
+  "explanation": "Un tinte de color repentino en una conexión VGA analógica normalmente significa que falta un canal de color debido a un cable suelto o un pin doblado. Una retroiluminación que está fallando hace que la imagen se vea tenue u oscura, no descolorida."
+ },
+ "APLUS-T1-062": {
+  "stem": "Un técnico debe pasar cable de red por el espacio sobre un falso techo que se usa para la circulación de aire. ¿Qué tipo de cubierta de cable se requiere?",
+  "options": [
+   "Plenum",
+   "PVC",
+   "Para enterramiento directo",
+   "Riser (vertical)"
+  ],
+  "explanation": "Las cubiertas con clasificación plenum resisten el fuego y producen poco humo tóxico, como exigen los códigos contra incendios en los espacios de manejo de aire. El cable riser está clasificado para conductos verticales entre pisos, no para espacios plenum."
+ },
+ "APLUS-T1-063": {
+  "stem": "El touchpad de una laptop ha empezado a abultarse hacia arriba y la carcasa ya no cierra de forma plana. ¿Qué debe hacer el técnico PRIMERO?",
+  "options": [
+   "Apagarla y retirar la batería hinchada",
+   "Volver a calibrar el touchpad en Settings",
+   "Reemplazar el conjunto del touchpad",
+   "Generar un informe del estado de la batería"
+  ],
+  "explanation": "Un touchpad abultado es un signo clásico de una batería de iones de litio hinchada, que representa un riesgo de incendio y debe retirarse y reciclarse de forma segura. Reemplazar el touchpad ignora la batería que lo empuja hacia arriba desde abajo."
+ },
+ "APLUS-T1-064": {
+  "stem": "La configuración de BitLocker en una computadora de escritorio nueva informa que no se encontró ningún TPM compatible, aunque la CPU incluye TPM 2.0 de firmware. ¿Qué debe hacer el técnico PRIMERO?",
+  "options": [
+   "Instalar un módulo TPM dedicado en el conector de la placa",
+   "Habilitar fTPM o PTT en UEFI",
+   "Deshabilitar Secure Boot en UEFI",
+   "Convertir la unidad de GPT a MBR"
+  ],
+  "explanation": "El TPM de firmware (AMD fTPM o Intel PTT) a menudo está deshabilitado de forma predeterminada y debe activarse en la configuración de UEFI. Comprar un módulo dedicado es innecesario cuando la CPU ya proporciona TPM 2.0."
+ },
+ "APLUS-T1-065": {
+  "stem": "Un técnico está configurando el correo en un teléfono. Para cada puerto de correo entrante, especifique si es el puerto cifrado con TLS o el puerto original sin cifrar.",
+  "rows": [
+   "IMAP en TCP 143",
+   "IMAP en TCP 993",
+   "POP3 en TCP 110",
+   "POP3 en TCP 995"
+  ],
+  "columns": [
+   "Cifrado (TLS)",
+   "Sin cifrar"
+  ],
+  "explanation": "IMAP usa el 993 y POP3 usa el 995 cuando están envueltos en TLS desde el primer paquete. Los puertos 143 y 110 son los puertos originales de texto sin cifrar; STARTTLS puede actualizarlos a una conexión cifrada, por eso resultan tentadores, pero comienzan sin cifrar."
+ },
+ "APLUS-T1-066": {
+  "stem": "Un técnico debe tender Ethernet de cobre de 10 Gbps hasta un switch ubicado a 90 m de distancia. ¿Cuál es la categoría de cable mínima que admite esto?",
+  "options": [
+   "Cat 5e STP",
+   "Cat 6",
+   "Cat 5",
+   "Cat 6a"
+  ],
+  "explanation": "Cat 6a admite 10 Gbps hasta 100 m. Cat 6 también admite 10 Gbps, pero solo hasta unos 55 m, por lo que no alcanza a 90 m."
+ },
+ "APLUS-T1-067": {
+  "stem": "Una tableta registra los toques un poco lejos de donde el usuario toca, y el puntero se desplaza por sí solo. ¿Qué debe intentar el técnico PRIMERO?",
+  "options": [
+   "Reemplazar la batería del dispositivo",
+   "Volver a calibrar el digitalizador de la pantalla táctil",
+   "Realizar un restablecimiento de fábrica",
+   "Reemplazar el panel LCD"
+  ],
+  "explanation": "Los puntos de toque imprecisos y el desplazamiento del cursor son síntomas de calibración del digitalizador, y volver a calibrar es la solución menos invasiva. Un restablecimiento de fábrica borra los datos del usuario y no debe ser el primer paso."
+ },
+ "APLUS-T1-068": {
+  "stem": "Un técnico está reemplazando la CPU de una computadora de escritorio. Coloque los pasos en el orden en que el técnico debe realizarlos.",
+  "options": [
+   "Apagar y desconectar la PC",
+   "Retirar el disipador y la CPU antigua",
+   "Colocar la nueva CPU en el zócalo",
+   "Aplicar pasta térmica a la CPU",
+   "Montar el disipador y conectar su ventilador"
+  ],
+  "explanation": "La alimentación se desconecta antes de tocar cualquier cosa, y el disipador debe retirarse antes de poder sacar la CPU antigua. La pasta térmica se aplica solo después de colocar la nueva CPU, y montar el disipador al final extiende la pasta en una capa delgada y uniforme."
+ },
+ "APLUS-T1-069": {
+  "stem": "Una empresa quiere que los empleados accedan a un escritorio de Windows administrado de forma centralizada desde clientes ligeros (thin clients) y tabletas personales. ¿Qué solución debe recomendar el técnico?",
+  "options": [
+   "Un hipervisor de tipo 2 en cada tableta",
+   "Infraestructura de escritorio virtual",
+   "Un servicio de sincronización de archivos",
+   "Sesiones de Microsoft Remote Assistance"
+  ],
+  "explanation": "VDI aloja los escritorios en servidores centrales y los transmite a cualquier cliente, por lo que los clientes ligeros y las tabletas obtienen el mismo escritorio administrado. Un hipervisor local en cada tableta no estaría alojado de forma centralizada y no es práctico en tabletas."
+ },
+ "APLUS-T1-070": {
+  "stem": "Un smartphone solo se carga cuando el cable se sostiene en cierto ángulo, y varios cables que se sabe que funcionan se comportan de la misma manera. ¿Cuál es la causa MÁS probable?",
+  "options": [
+   "Una batería degradada",
+   "Malware que consume energía",
+   "Un sistema operativo desactualizado con un error de carga",
+   "Suciedad o daño en el puerto de carga"
+  ],
+  "explanation": "Una carga que depende del ángulo del cable apunta a una conexión floja, normalmente por pelusa o un puerto de carga dañado. Una batería degradada retendría menos carga, pero no le afectaría la posición del cable."
+ },
+ "APLUS-T1-071": {
+  "stem": "Para cada conector, especifique el tipo de cable que termina.",
+  "rows": [
+   "F-type",
+   "RJ45",
+   "LC",
+   "BNC",
+   "SC",
+   "RJ11"
+  ],
+  "columns": [
+   "Par trenzado",
+   "Coaxial",
+   "Fibra óptica"
+  ],
+  "explanation": "F-type y BNC son conectores coaxiales, RJ45 y RJ11 son conectores modulares de par trenzado, y LC y SC son conectores de fibra. RJ11 es el error tentador: es más pequeño que RJ45, pero aun así termina cable telefónico de par trenzado."
+ },
+ "APLUS-T1-072": {
+  "stem": "Un usuario puede recibir correo electrónico en una tableta, pero los mensajes salientes fallan. El proveedor requiere envío SMTP autenticado con STARTTLS. ¿Qué puerto debe usar el servidor de correo saliente?",
+  "options": [
+   "25",
+   "587",
+   "110",
+   "993"
+  ],
+  "explanation": "El puerto 587 es el puerto de envío SMTP para clientes autenticados que usan STARTTLS. El puerto 25 es para la retransmisión de servidor a servidor y los ISP comúnmente lo bloquean para el uso de clientes."
+ },
+ "APLUS-T1-073": {
+  "stem": "Un usuario pregunta por qué Task Manager muestra 16 procesadores lógicos en una CPU con 8 núcleos físicos. ¿Qué explica esto?",
+  "options": [
+   "Multihilo simultáneo",
+   "Controladores de memoria de doble canal",
+   "Unidades de ejecución de la GPU integrada",
+   "Archivos de paginación de RAM virtual"
+  ],
+  "explanation": "El multihilo simultáneo (Intel Hyper-Threading) permite que cada núcleo físico ejecute dos hilos, por lo que el sistema operativo ve dos procesadores lógicos por núcleo. Los canales de memoria y los núcleos de la GPU no se cuentan como procesadores lógicos."
+ },
+ "APLUS-T1-074": {
+  "stem": "Un usuario dejó caer un smartphone en un lavabo y lo sacó mientras aún estaba encendido. ¿Qué dos cosas debe aconsejar el técnico PRIMERO? (Elija dos.)",
+  "options": [
+   "Apagar el teléfono ahora",
+   "Secar los puertos con aire caliente",
+   "Conectarlo para probar la carga",
+   "Mantenerlo fuera del cargador",
+   "Ejecutar un análisis de malware en él",
+   "Reiniciarlo para comprobar si hay daños"
+  ],
+  "explanation": "Apagar el teléfono y mantenerlo sin alimentación evita que la corriente provoque cortocircuitos en los circuitos mojados mientras se seca. El aire caliente de una secadora de cabello es tentador, pero el calor puede dañar la batería y los sellos, y empuja el agua más adentro."
+ },
+ "APLUS-T1-075": {
+  "stem": "Una empresa necesita un enlace de fibra de 10 km entre dos edificios. ¿Cuál de los siguientes tipos de cable debe especificar el técnico?",
+  "options": [
+   "Fibra multimodo OM3",
+   "Fibra monomodo",
+   "Cat 6a blindado",
+   "Cable coaxial RG-59"
+  ],
+  "explanation": "La fibra monomodo transporta señales a lo largo de muchos kilómetros. La fibra multimodo es más barata, pero está limitada a unos pocos cientos de metros a altas velocidades."
+ },
+ "APLUS-T1-076": {
+  "stem": "Un técnico está instalando una tarjeta gráfica que tiene un conector de alimentación suplementaria de 8 pines. ¿Qué conector de la fuente de alimentación se debe usar?",
+  "options": [
+   "EPS12V de 8 pines",
+   "ATX de 24 pines",
+   "Adaptador Molex de 4 pines",
+   "PCIe de 6+2 pines"
+  ],
+  "explanation": "Las tarjetas gráficas usan conectores PCIe de 6 pines o de 6+2 pines (8 pines). El conector EPS12V de 8 pines alimenta la CPU y tiene una forma diferente, por lo que forzarlo en una GPU es un error grave."
+ },
+ "APLUS-T1-077": {
+  "stem": "Un técnico necesita un hipervisor que se ejecute directamente sobre el hardware del servidor y no como una aplicación en un sistema operativo anfitrión. ¿Qué dos productos son hipervisores de tipo 1? (Elija dos.)",
+  "options": [
+   "Oracle VirtualBox",
+   "VMware ESXi",
+   "VMware Workstation Pro",
+   "Microsoft Hyper-V",
+   "Parallels Desktop",
+   "Docker Engine"
+  ],
+  "explanation": "ESXi y Hyper-V se ejecutan directamente sobre el hardware; incluso en Windows Pro, Hyper-V coloca al anfitrión Windows en una partición por encima de sí mismo. VirtualBox, Workstation Pro y Parallels son aplicaciones de tipo 2 en un sistema operativo anfitrión, y Docker ejecuta contenedores, no máquinas virtuales."
+ },
+ "APLUS-T1-078": {
+  "stem": "¿Qué dos síntomas indican que el conjunto del fusor de una impresora láser está fallando? (Elija dos.)",
+  "options": [
+   "Una línea vertical en cada página",
+   "El tóner se borra de la página impresa al frotarla",
+   "Se alimentan varias hojas a la vez",
+   "Símbolos ininteligibles en lugar de texto",
+   "Las páginas salen dobladas o arrugadas",
+   "Las páginas se imprimen completamente en blanco"
+  ],
+  "explanation": "Los rodillos calientes del fusor derriten el tóner sobre el papel, por lo que un fusor que está fallando deja tóner que se borra al frotarlo y puede doblar las páginas al pasar. Una línea vertical que se repite proviene de un tambor rayado, no del fusor."
+ },
+ "APLUS-T1-079": {
+  "stem": "Una empresa permite que los empleados usen sus teléfonos personales para el correo corporativo y quiere borrar solo los datos de la empresa si se pierde un teléfono. ¿Cuál de las siguientes opciones debe implementar el técnico?",
+  "options": [
+   "Una política de restablecimiento de fábrica de todo el dispositivo",
+   "Una aplicación de localización en cada teléfono",
+   "MDM con un perfil de trabajo separado",
+   "Cuentas POP3 para el correo corporativo"
+  ],
+  "explanation": "La administración de dispositivos móviles con un perfil de trabajo o contenedor permite un borrado selectivo de los datos corporativos en los teléfonos BYOD. Un restablecimiento de todo el dispositivo borraría los datos personales del empleado, lo cual no es apropiado para BYOD."
+ },
+ "APLUS-T1-080": {
+  "stem": "La estación de trabajo de un usuario muestra la dirección IPv4 169.254.33.10 y no puede acceder a Internet. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "options": [
+   "La dirección del servidor DNS es incorrecta",
+   "La estación de trabajo tiene una dirección pública estática",
+   "La puerta de enlace predeterminada está mal escrita",
+   "Ningún servidor DHCP respondió"
+  ],
+  "explanation": "Windows asigna una dirección APIPA del rango 169.254.0.0/16 cuando ningún servidor DHCP responde. Un servidor DNS incorrecto no cambiaría la dirección IP en sí."
+ },
+ "APLUS-T1-081": {
+  "stem": "Un servidor de archivos debe seguir funcionando si falla una de sus fuentes de alimentación. ¿Qué debe instalar el técnico?",
+  "options": [
+   "Una fuente de alimentación modular",
+   "Una sola PSU de mayor potencia",
+   "Fuentes de alimentación redundantes",
+   "Una PSU de doble voltaje 115/230 V"
+  ],
+  "explanation": "Las fuentes de alimentación redundantes comparten la carga para que el servidor siga funcionando si falla una unidad, y a menudo las unidades que fallan se pueden reemplazar en caliente (hot-swap). Una sola PSU de mayor potencia o modular sigue siendo un punto único de falla."
+ },
+ "APLUS-T1-082": {
+  "stem": "Una impresora láser produce una delgada línea vertical negra en la misma posición en cada página. ¿Cuál es la causa MÁS probable?",
+  "options": [
+   "Un rayón en el tambor de imagen",
+   "Un rodillo de recogida desgastado",
+   "Una configuración incorrecta del tamaño de papel",
+   "Un elemento calefactor del fusor que está fallando"
+  ],
+  "explanation": "Un rayón en el tambor retiene tóner en el mismo lugar mientras gira, lo que imprime una línea vertical constante; esto se soluciona reemplazando el cartucho de tóner o el tambor. Un rodillo de recogida desgastado causa problemas de alimentación del papel, no marcas de impresión."
+ },
+ "APLUS-T1-083": {
+  "stem": "¿Cuáles dos de las siguientes direcciones se encuentran dentro de los rangos IPv4 privados de RFC 1918? (Elija dos.)",
+  "options": [
+   "172.32.1.1",
+   "10.45.2.1",
+   "169.254.8.20",
+   "192.169.1.10",
+   "172.20.14.5",
+   "11.0.0.5"
+  ],
+  "explanation": "Los rangos privados son 10.0.0.0/8, 172.16.0.0/12 (de 172.16 a 172.31) y 192.168.0.0/16. 169.254.8.20 tampoco se enruta en Internet, pero es una dirección APIPA de enlace local, no una dirección privada de RFC 1918, y 172.32.1.1 queda justo fuera del bloque 172.16/12."
+ },
+ "APLUS-T1-084": {
+  "stem": "Después de que una impresora láser procesa los datos de la página, ejecuta el resto de su proceso de formación de imagen. Coloque esos pasos en orden.",
+  "options": [
+   "Carga",
+   "Exposición",
+   "Revelado",
+   "Transferencia",
+   "Fusión",
+   "Limpieza"
+  ],
+  "explanation": "El tambor se carga, el láser expone la imagen descargando ciertas áreas, y el tóner se revela sobre esas áreas antes de transferirse al papel y fundirse mediante calor y presión. La limpieza va al final y elimina el tóner y la carga sobrantes antes de la siguiente rotación."
+ },
+ "APLUS-T1-085": {
+  "stem": "Después de agregar una impresora nueva en una estación de trabajo, cada trabajo de impresión produce páginas con símbolos y caracteres aleatorios. ¿Qué debe hacer el técnico PRIMERO?",
+  "options": [
+   "Reemplazar el cartucho de tóner",
+   "Limpiar el conjunto del fusor",
+   "Instalar el controlador correcto para la impresora",
+   "Ejecutar la rutina de calibración integrada de la impresora"
+  ],
+  "explanation": "Una salida ininteligible justo después de instalar una impresora normalmente significa que se está usando el controlador o el lenguaje de descripción de página (PCL vs PostScript) incorrecto. Los consumibles como el tóner afectan la calidad de impresión, no los caracteres que se imprimen."
+ },
+ "APLUS-T1-086": {
+  "stem": "Un técnico habilita Hyper-V en Windows 11 Pro, pero las máquinas virtuales no se inician y aparece un mensaje que indica que la virtualización está deshabilitada. ¿Qué debe hacer el técnico PRIMERO?",
+  "options": [
+   "Actualizar a Windows 11 Enterprise",
+   "Aumentar el tamaño del archivo de paginación",
+   "Deshabilitar Secure Boot",
+   "Habilitar VT-x o AMD-V en UEFI"
+  ],
+  "explanation": "Las extensiones de virtualización por hardware deben habilitarse en el firmware antes de que un hipervisor pueda ejecutar máquinas virtuales. Windows 11 Pro ya admite Hyper-V, por lo que actualizar la edición es innecesario."
+ },
+ "APLUS-T1-087": {
+  "stem": "Un usuario se cambió a un teléfono nuevo y el correo electrónico funciona, pero los contactos y los eventos del calendario de la cuenta corporativa no aparecieron. ¿Cuál de los siguientes debe revisar el técnico PRIMERO?",
+  "options": [
+   "El número de puerto del servidor SMTP saliente",
+   "Si Bluetooth está habilitado en el teléfono",
+   "Los permisos de servicios de ubicación de la aplicación de correo",
+   "La sincronización de contactos y calendario de la cuenta"
+  ],
+  "explanation": "El correo, los contactos y los calendarios se sincronizan por separado, y cada uno se puede activar o desactivar por cuenta. El puerto SMTP solo afecta el envío de correo, que no es el problema reportado."
+ },
+ "APLUS-T1-088": {
+  "stem": "Un técnico quiere que una impresora de red siempre reciba la misma dirección IP del servidor DHCP del enrutador SOHO. ¿Cuál de los siguientes se debe configurar?",
+  "options": [
+   "Un tiempo de concesión más corto",
+   "Una reserva DHCP",
+   "Un registro DNS CNAME",
+   "APIPA en la impresora"
+  ],
+  "explanation": "Una reserva vincula la dirección MAC de la impresora a una dirección fija del ámbito. Una concesión más corta solo hace que las renovaciones sean más frecuentes y no garantiza la misma dirección."
+ },
+ "APLUS-T1-089": {
+  "stem": "Una impresora láser de una oficina con mucho uso muestra el mensaje 'perform maintenance' (realizar mantenimiento) después de 200,000 páginas. ¿Qué debe instalar el técnico?",
+  "options": [
+   "Un cartucho de tóner nuevo",
+   "Un controlador PCL actualizado",
+   "Un módulo de impresión dúplex",
+   "Un kit de mantenimiento"
+  ],
+  "explanation": "Los kits de mantenimiento reemplazan las piezas de desgaste, como el fusor, los rodillos y las almohadillas de separación, en los intervalos de conteo de páginas que indica el fabricante. El tóner es un consumible que la impresora informa por separado."
+ },
+ "APLUS-T1-090": {
+  "stem": "Una impresora láser con frecuencia toma varias hojas de papel a la vez de la bandeja principal. ¿Qué componente debe revisar el técnico PRIMERO?",
+  "options": [
+   "El conjunto del fusor",
+   "La almohadilla de separación",
+   "El tambor de imagen",
+   "La banda de transferencia"
+  ],
+  "explanation": "La almohadilla de separación usa la fricción para dejar pasar solo una hoja más allá del rodillo de recogida, por lo que una almohadilla desgastada causa alimentaciones incorrectas de varias páginas. El fusor y el tambor actúan sobre el papel después de que se alimenta y no pueden hacer que se tomen hojas adicionales."
+ },
+ "APLUS-T1-091": {
+  "stem": "Una pequeña empresa compró laptops con Windows 11 Home y ahora necesita unirlas a su dominio de Active Directory. ¿Cuál de las siguientes opciones debe recomendar el técnico?",
+  "options": [
+   "Instalar la actualización de características de Windows más reciente antes de unirlas",
+   "Actualizar las laptops a Windows 11 Pro",
+   "Crear una cuenta de administrador local equivalente en cada laptop",
+   "Habilitar Remote Desktop y volver a unirlas desde la consola del servidor"
+  ],
+  "explanation": "Las ediciones Windows Home no pueden unirse a un dominio de Active Directory; Pro, Pro for Workstations y Enterprise sí pueden. Una actualización de características mantiene la misma edición, por lo que no agrega la capacidad de unirse a un dominio."
+ },
+ "APLUS-T1-092": {
+  "stem": "Una empresa quiere impedir el acceso a su sala de servidores siguiendo a otra persona (tailgating) obligando a cada persona a pasar por dos puertas interconectadas, una a la vez. ¿Cuál de las siguientes opciones cumple MEJOR este requisito?",
+  "options": [
+   "Vestíbulo de control de acceso",
+   "Lector de credenciales en la puerta de la sala de servidores",
+   "Cámara de videovigilancia en la entrada",
+   "Alarma con sensor de movimiento dentro de la sala"
+  ],
+  "explanation": "Un vestíbulo de control de acceso (mantrap) usa dos puertas interconectadas para que solo pase una persona autenticada a la vez, lo que impide el tailgating. Un lector de credenciales en una sola puerta todavía permite que una segunda persona entre detrás por la puerta abierta."
+ },
+ "APLUS-T1-093": {
+  "stem": "Un usuario reporta un error de pantalla azul cada vez que se carga Windows después de instalar un nuevo controlador de gráficos. La PC inicia normalmente en Safe Mode. ¿Cuál de las siguientes acciones es lo SIGUIENTE que debe realizar el técnico?",
+  "options": [
+   "Reemplazar la tarjeta gráfica por una nueva",
+   "Revertir el controlador de pantalla en Device Manager",
+   "Volver a instalar la imagen de la estación de trabajo a partir de la imagen estándar de la empresa",
+   "Ejecutar chkdsk /r en la unidad del sistema"
+  ],
+  "explanation": "Los errores de detención comenzaron justo después del cambio de controlador y Safe Mode carga un controlador de pantalla básico, por lo que revertir el controlador es la solución menos invasiva. Volver a instalar la imagen también funcionaría, pero descarta los datos y la configuración del usuario cuando una simple reversión resuelve la causa."
+ },
+ "APLUS-T1-094": {
+  "stem": "Un técnico de la mesa de ayuda de nivel 1 no puede resolver el problema de VPN de un usuario dentro del tiempo que permite el proceso de la mesa de servicio. ¿Cuál de las siguientes acciones debe realizar el técnico?",
+  "options": [
+   "Decirle al usuario que reinstale el software cliente de VPN esta noche",
+   "Escalar el ticket al nivel 2 con notas detalladas",
+   "Cerrar el ticket y pedir uno nuevo",
+   "Reducir la gravedad del ticket para ganar tiempo"
+  ],
+  "explanation": "El escalamiento pasa el problema a personal con más experiencia, y las notas claras evitan que repitan el trabajo que ya se hizo. Cerrar el ticket hace que se pierda el historial y deja al usuario sin ayuda."
+ },
+ "APLUS-T1-095": {
+  "stem": "Un ingeniero necesita Windows en una estación de trabajo de doble procesador con 4 TB de RAM, volúmenes ReFS y compatibilidad con memoria persistente. ¿Qué edición debe instalar el técnico?",
+  "options": [
+   "Windows 11 Pro",
+   "Windows 11 Home",
+   "Windows 11 Education",
+   "Windows 11 Pro for Workstations"
+  ],
+  "explanation": "Pro for Workstations admite hasta 6 TB de RAM, ReFS y memoria persistente para hardware de gama alta. Windows 11 Pro es la opción tentadora, pero llega como máximo a 2 TB de RAM y no tiene compatibilidad completa para crear volúmenes ReFS."
+ },
+ "APLUS-T1-096": {
+  "stem": "Un usuario inicia sesión con una contraseña y luego introduce un código de seis dígitos de una aplicación del teléfono que cambia cada 30 segundos. ¿Qué representa el código?",
+  "options": [
+   "Token físico generado por un llavero (key fob) independiente",
+   "Token de software de una aplicación de autenticación",
+   "Código de un solo uso por SMS",
+   "Factor biométrico de inherencia"
+  ],
+  "explanation": "Un código basado en tiempo producido por una aplicación en el teléfono es un token de software (soft token), un factor de algo que se tiene. Un token físico (hard token) es un llavero físico independiente, y un código SMS lo envía el operador en lugar de generarse en el dispositivo."
+ },
+ "APLUS-T1-097": {
+  "stem": "Una laptop con Windows 11 tarda diez minutos en estar lista para usarse después de iniciar sesión, y Task Manager muestra docenas de aplicaciones de inicio de terceros que consumen memoria. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "options": [
+   "Deshabilitar en Task Manager las aplicaciones de inicio innecesarias",
+   "Realizar una instalación limpia de Windows 11 desde un medio USB",
+   "Ejecutar Disk Cleanup en la unidad del sistema",
+   "Instalar un módulo SODIMM adicional"
+  ],
+  "explanation": "Deshabilitar los elementos de inicio innecesarios elimina la presión sobre la memoria sin costo y es la solución más rápida para probar primero. Agregar RAM es un paso válido más adelante, pero cuesta dinero y deja intacta la lista de inicio sobrecargada."
+ },
+ "APLUS-T1-098": {
+  "stem": "Una empresa necesita llevar un registro del número de serie, el usuario asignado, la fecha de compra y el vencimiento de la garantía de cada laptop. ¿Cuál de los siguientes debe usar el departamento de TI?",
+  "options": [
+   "Un artículo de la base de conocimientos",
+   "Una política de uso aceptable",
+   "Una base de datos de administración de activos",
+   "Un diagrama de topología de red de todos los dispositivos"
+  ],
+  "explanation": "Una base de datos de administración de activos vinculada a etiquetas de activos registra el inventario, los usuarios asignados, las fechas de adquisición y los detalles de garantía y licencias. Un diagrama de topología de red muestra cómo se conectan los dispositivos, no quién los tiene ni el estado de su garantía."
+ },
+ "APLUS-T1-099": {
+  "stem": "Un usuario pregunta qué agrega Windows 11 Pro con respecto a Windows 11 Home. ¿Qué dos características están disponibles en Pro pero NO en Home? (Elija dos.)",
+  "options": [
+   "Inicio de sesión con Windows Hello",
+   "Cifrado de unidades BitLocker",
+   "Snap layouts para ventanas",
+   "Análisis de Microsoft Defender Antivirus",
+   "Alojar sesiones de Remote Desktop",
+   "Aplicaciones de Microsoft Store"
+  ],
+  "explanation": "Pro agrega BitLocker y la capacidad de alojar sesiones entrantes de Remote Desktop, junto con la unión a dominios y Group Policy. Home solo tiene el Device Encryption más sencillo, mientras que Windows Hello, Defender Antivirus, Snap layouts y Store vienen con todas las ediciones."
+ },
+ "APLUS-T1-100": {
+  "stem": "Un administrador quiere que la carpeta Documents de cada usuario se almacene en un servidor de archivos para hacer copias de seguridad centralizadas, aunque siga apareciendo como local. ¿Qué característica de Active Directory se debe configurar?",
+  "options": [
+   "Script de inicio de sesión",
+   "Unidad organizativa",
+   "Redirección de carpetas",
+   "Grupo de seguridad"
+  ],
+  "explanation": "La redirección de carpetas, aplicada mediante Group Policy, mueve de forma transparente carpetas conocidas, como Documents, a un recurso compartido de red. Un script de inicio de sesión podría asignar una unidad, pero no redirige la carpeta Documents en sí."
+ },
+ "APLUS-T1-101": {
+  "stem": "Varias aplicaciones en una estación de trabajo con Windows 10 fallan de forma aleatoria, y los registros de Event Viewer muestran que los archivos protegidos del sistema operativo están dañados. ¿Qué comando debe ejecutar el técnico?",
+  "options": [
+   "sfc /scannow",
+   "gpupdate /force",
+   "chkdsk /f",
+   "diskpart"
+  ],
+  "explanation": "System File Checker examina los archivos protegidos de Windows y reemplaza las copias dañadas desde el almacén de componentes. chkdsk repara errores del sistema de archivos y del disco, no archivos individuales del sistema dañados."
+ },
+ "APLUS-T1-102": {
+  "stem": "Los empleados nuevos deben firmar un documento que indica qué actividades están permitidas en las computadoras, el correo electrónico y el acceso a internet de la empresa. ¿Qué tipo de documento es este?",
+  "options": [
+   "Acuerdo de nivel de servicio",
+   "Informe de incidente",
+   "Procedimiento operativo estándar",
+   "Política de uso aceptable"
+  ],
+  "explanation": "Una política de uso aceptable define lo que los usuarios pueden y no pueden hacer con los sistemas de la organización, y los empleados la aceptan al firmarla. Un procedimiento operativo estándar da instrucciones paso a paso para una tarea, no reglas de conducta para los usuarios."
+ },
+ "APLUS-T1-103": {
+  "stem": "Un usuario informa que una estación de trabajo se reinició inesperadamente durante la noche. El técnico quiere revisar los errores críticos registrados alrededor de esa hora. ¿Qué herramienta debe usar el técnico?",
+  "options": [
+   "Task Scheduler",
+   "Resource Monitor",
+   "Event Viewer",
+   "Disk Cleanup"
+  ],
+  "explanation": "Event Viewer guarda los registros System y Application, incluidos los eventos Kernel-Power y de bugcheck que explican un reinicio inesperado. Resource Monitor muestra solo el uso de recursos en tiempo real, no eventos pasados."
+ },
+ "APLUS-T1-104": {
+  "stem": "Un administrador de dominio debe aplicar a las computadoras de contabilidad una configuración de Group Policy diferente de la de las computadoras de marketing. ¿Cuál de las siguientes acciones debe realizar el administrador PRIMERO?",
+  "options": [
+   "Agregar los usuarios de contabilidad a Domain Admins",
+   "Escribir un script de inicio de sesión distinto para cada PC",
+   "Unir las computadoras de contabilidad a un grupo de trabajo separado",
+   "Mover las computadoras de contabilidad a su propia OU"
+  ],
+  "explanation": "Los Group Policy Objects se vinculan a unidades organizativas, por lo que colocar las computadoras de contabilidad en una OU dedicada permite que un GPO separado las tenga como destino. Otorgar derechos de Domain Admins da privilegios excesivos y no delimita el alcance de la política."
+ },
+ "APLUS-T1-105": {
+  "stem": "Una usuaria de dominio recibe un mensaje que indica que Windows inició sesión con un perfil temporal, y los archivos de su escritorio parecen haber desaparecido. Los demás usuarios de la PC no están afectados. ¿Cuál de las siguientes acciones debe realizar el técnico?",
+  "options": [
+   "Desfragmentar la unidad del sistema",
+   "Habilitar Fast Startup en Power Options",
+   "Reconstruir el perfil dañado de la usuaria",
+   "Restablecer la contraseña de dominio de la usuaria"
+  ],
+  "explanation": "Un perfil temporal significa que Windows no pudo cargar el perfil de la usuaria, por lo que la solución es reconstruirlo y migrar sus datos. Restablecer la contraseña no ayuda porque la autenticación ya fue exitosa."
+ },
+ "APLUS-T1-106": {
+  "stem": "Una computadora de escritorio tarda varios minutos en llegar a la pantalla de inicio de sesión, y el técnico sospecha de un servicio de terceros. ¿Qué herramienta le permite al técnico ocultar los servicios de Microsoft y deshabilitar el resto para hacer un arranque limpio?",
+  "options": [
+   "System Information (msinfo32)",
+   "Registry Editor (regedit)",
+   "System Configuration (msconfig)",
+   "Performance Monitor (perfmon.msc)"
+  ],
+  "explanation": "La pestaña Services de msconfig tiene una casilla Hide all Microsoft services, de modo que los servicios de terceros restantes se pueden deshabilitar para un arranque limpio. System Information solo informa la configuración y no puede cambiar servicios."
+ },
+ "APLUS-T1-107": {
+  "stem": "Un nuevo empleado de la mesa de ayuda necesita restablecer contraseñas solo para los usuarios del departamento de ventas. ¿Qué enfoque sigue el principio de mínimo privilegio?",
+  "options": [
+   "Delegar los derechos de restablecimiento de contraseñas en la OU de ventas",
+   "Agregar al empleado al grupo Domain Admins",
+   "Compartir la contraseña de la cuenta de administrador integrada",
+   "Otorgar control total sobre todo el dominio"
+  ],
+  "explanation": "El mínimo privilegio otorga solo los derechos necesarios para el trabajo, por lo que delegar el restablecimiento de contraseñas en la OU de ventas es lo correcto. La membresía en Domain Admins funcionaría, pero otorga mucho más acceso del que requiere la tarea."
+ },
+ "APLUS-T1-108": {
+  "stem": "El último día de un empleado es el viernes. ¿Qué documento ayuda a TI a asegurarse de que las cuentas del empleado se deshabiliten y de que se devuelvan la laptop y el gafete?",
+  "options": [
+   "Lista de verificación de offboarding",
+   "Pantalla de bienvenida",
+   "Formulario de solicitud de cambio",
+   "Lista de verificación de configuración de usuario nuevo"
+  ],
+  "explanation": "Una lista de verificación de offboarding enumera cada paso para un usuario que se va, como deshabilitar cuentas y recoger el equipo. Una lista de verificación de usuario nuevo cubre el proceso opuesto, el onboarding."
+ },
+ "APLUS-T1-109": {
+  "stem": "Para cada tarea, especifique la herramienta de Windows que debe usar un técnico.",
+  "rows": [
+   "Revisar los errores de un reinicio durante la noche",
+   "Reiniciar el Print Spooler detenido",
+   "Inicializar un SSD recién instalado",
+   "Configurar un servicio para que se inicie automáticamente",
+   "Extender el volumen C: hacia el espacio libre"
+  ],
+  "columns": [
+   "Event Viewer",
+   "Consola Services",
+   "Disk Management"
+  ],
+  "explanation": "Event Viewer contiene los registros que explican un reinicio, la consola Services inicia servicios y configura su tipo de inicio, y Disk Management inicializa discos y extiende volúmenes. Es tentador colocar el Print Spooler bajo Event Viewer, donde se registra su falla, pero se reinicia en services.msc."
+ },
+ "APLUS-T1-110": {
+  "stem": "El mouse USB de una laptop deja de responder después de unos minutos de inactividad y vuelve a funcionar solo después de desconectarlo y conectarlo de nuevo. ¿Qué configuración de Power Options debe deshabilitar el técnico?",
+  "options": [
+   "USB selective suspend",
+   "Fast startup",
+   "Hibernar después de un tiempo establecido",
+   "Turn off hard disk after"
+  ],
+  "explanation": "USB selective suspend apaga los puertos USB inactivos, lo que puede dejar algunos dispositivos sin respuesta. Fast startup afecta solo el comportamiento del apagado y del arranque, no la energía de los USB inactivos."
+ },
+ "APLUS-T1-111": {
+  "stem": "Un técnico está reforzando la seguridad de un enrutador inalámbrico de una oficina pequeña. ¿Cuáles dos cambios MEJOR aumentan su seguridad? (Elija dos.)",
+  "options": [
+   "Deshabilitar la difusión del SSID",
+   "Cambiar la contraseña predeterminada",
+   "Habilitar el emparejamiento WPS por botón",
+   "Usar WPA3 con cifrado AES",
+   "Cambiar el cifrado a WEP",
+   "Habilitar UPnP para todos los dispositivos"
+  ],
+  "explanation": "Las credenciales predeterminadas de los enrutadores se publican en internet, y WPA3 con AES es el estándar inalámbrico robusto actual. Ocultar el SSID es tentador, pero el nombre sigue apareciendo en el tráfico de los clientes y se descubre fácilmente."
+ },
+ "APLUS-T1-112": {
+  "stem": "Un comité asesor de cambios revisa una solicitud para reemplazar el firewall principal y pregunta cómo restaurará el equipo la configuración anterior si el cambio falla. ¿Qué elemento está solicitando el comité?",
+  "options": [
+   "Plan de reversión",
+   "Alcance del cambio",
+   "Aceptación del usuario final",
+   "Análisis de riesgos"
+  ],
+  "explanation": "Un plan de reversión documenta cómo regresar los sistemas a su estado anterior si un cambio causa problemas. El análisis de riesgos estima la probabilidad y el impacto de una falla, pero no describe cómo deshacer el cambio."
+ },
+ "APLUS-T1-113": {
+  "stem": "Sin reiniciar, un técnico necesita confirmar en una sola ventana la versión del BIOS de una PC, la memoria física instalada y el estado de Secure Boot. ¿Qué utilidad debe ejecutar el técnico?",
+  "options": [
+   "Device Manager",
+   "msinfo32",
+   "Disk Management",
+   "Resource Monitor"
+  ],
+  "explanation": "System Information (msinfo32) muestra la versión y el modo del BIOS, la RAM instalada y el estado de Secure Boot en su página System Summary. Device Manager enumera el hardware y los controladores, pero no el firmware ni el estado de Secure Boot."
+ },
+ "APLUS-T1-114": {
+  "stem": "¿Qué protocolo de autenticación separa la autenticación, la autorización y la contabilidad, cifra toda la carga útil y se usa comúnmente para la administración de dispositivos de red?",
+  "options": [
+   "RADIUS",
+   "Kerberos",
+   "TACACS+",
+   "LDAP"
+  ],
+  "explanation": "TACACS+ usa TCP, cifra todo el paquete y separa las tres funciones de AAA, lo cual es adecuado para la administración de dispositivos. RADIUS combina la autenticación y la autorización y cifra solo la contraseña."
+ },
+ "APLUS-T1-115": {
+  "stem": "Después de una actualización de calidad mensual de Windows, una aplicación de contabilidad de línea de negocio falla al iniciarse para todos los usuarios. El proveedor aún no tiene un parche. ¿Cuál de las siguientes es la MEJOR solución temporal?",
+  "options": [
+   "Aumentar el tamaño del archivo de paginación",
+   "Deshabilitar User Account Control",
+   "Volver a crear la imagen de cada estación de trabajo afectada",
+   "Desinstalar la actualización de calidad reciente"
+  ],
+  "explanation": "Las fallas comenzaron con la actualización, por lo que revertirla restaura la aplicación mientras el proveedor trabaja en una solución. Volver a crear la imagen probablemente reinstalaría la misma actualización y desperdicia tiempo."
+ },
+ "APLUS-T1-116": {
+  "stem": "Antes de implementar un nuevo parche de base de datos en producción, un técnico quiere confirmar que no dañará la aplicación de nómina. ¿Cuál de las siguientes acciones debe realizar el técnico?",
+  "options": [
+   "Obtener primero la aceptación del usuario final",
+   "Documentar el cambio en la base de conocimientos",
+   "Aplicar el parche en producción fuera del horario laboral",
+   "Probar el parche en un entorno sandbox"
+  ],
+  "explanation": "Las pruebas en sandbox ejecutan el cambio en una copia aislada del entorno, de modo que los problemas aparecen antes de que se afecte la producción. Aplicar el parche en producción fuera del horario laboral sigue arriesgando dañar la nómina sin ninguna prueba previa."
+ },
+ "APLUS-T1-117": {
+  "stem": "Un SSD NVMe recién agregado aparece en Device Manager, pero no en File Explorer. ¿Qué herramienta de Windows debe usar el técnico para que se pueda utilizar?",
+  "options": [
+   "Defragment and Optimize Drives",
+   "Disk Cleanup",
+   "Device Manager",
+   "Disk Management"
+  ],
+  "explanation": "Una unidad nueva debe inicializarse y recibir un volumen formateado y una letra de unidad, lo cual hace Disk Management. Device Manager ya muestra un controlador que funciona, así que lo que falta es la partición, no el dispositivo."
+ },
+ "APLUS-T1-118": {
+  "stem": "Una empresa quiere que los empleados se conecten al Wi-Fi con sus credenciales de dominio individuales para que el acceso se pueda revocar por usuario. ¿Qué debe configurar el técnico?",
+  "options": [
+   "WPA3-Personal con una frase de contraseña larga",
+   "Filtrado de direcciones MAC en el punto de acceso",
+   "Un SSID oculto con WPA2-Personal",
+   "WPA3-Enterprise con un servidor RADIUS"
+  ],
+  "explanation": "El modo Enterprise usa 802.1X con un servidor RADIUS, de modo que cada usuario se autentica con su propia cuenta y se puede deshabilitar de forma individual. El modo Personal usa una sola frase de contraseña compartida, por lo que revocar a un usuario implica cambiarla para todos."
+ },
+ "APLUS-T1-119": {
+  "stem": "Un usuario conecta una cámara web, unos auriculares con micrófono y varias unidades a un hub USB y recibe una advertencia sobre recursos insuficientes del controlador USB. ¿Cuál de las siguientes acciones debe realizar el técnico?",
+  "options": [
+   "Mover algunos dispositivos a puertos de un controlador diferente",
+   "Reinstalar las aplicaciones y los controladores de la cámara web y los auriculares",
+   "Deshabilitar USB selective suspend",
+   "Reemplazar todos los cables USB"
+  ],
+  "explanation": "El controlador se quedó sin endpoints, por lo que distribuir los dispositivos entre puertos atendidos por otro controlador resuelve la advertencia. USB selective suspend es una configuración de ahorro de energía y no agrega recursos al controlador."
+ },
+ "APLUS-T1-120": {
+  "stem": "El personal informa que Windows Search no puede encontrar texto dentro de documentos guardados en una nueva carpeta D:\\Projects. ¿Qué utilidad del Control Panel debe usar el técnico para agregar la carpeta al índice de búsqueda?",
+  "options": [
+   "File Explorer Options",
+   "Internet Options",
+   "Programs and Features",
+   "Indexing Options"
+  ],
+  "explanation": "Indexing Options controla qué ubicaciones indexa Windows, incluido el contenido de los archivos, por lo que agregar D:\\Projects corrige las búsquedas. File Explorer Options cambia el comportamiento de la vista y de la búsqueda, pero no agrega ubicaciones indexadas."
+ },
+ "APLUS-T1-121": {
+  "stem": "Para cada método de inicio de sesión, especifique qué factor de autenticación representa.",
+  "rows": [
+   "Contraseña de la cuenta",
+   "Escaneo de huella digital",
+   "Tarjeta inteligente",
+   "Código de una aplicación de autenticación",
+   "Reconocimiento facial",
+   "PIN de seis dígitos"
+  ],
+  "columns": [
+   "Algo que usted sabe",
+   "Algo que usted tiene",
+   "Algo que usted es"
+  ],
+  "explanation": "Las contraseñas y los PIN son conocimiento, una tarjeta inteligente y un código generado por una aplicación demuestran posesión, y las huellas digitales y los rostros son inherencia. El código de autenticación es el error tentador: se escribe como una contraseña, pero demuestra que usted tiene el teléfono."
+ },
+ "APLUS-T1-122": {
+  "stem": "Un técnico debe reemplazar un switch principal siguiendo el proceso de gestión de cambios de la empresa. Coloque los pasos en orden.",
+  "options": [
+   "Enviar un formulario de solicitud de cambio",
+   "Obtener la aprobación del comité de cambios",
+   "Implementar el cambio según lo programado",
+   "Confirmar la aceptación del usuario final"
+  ],
+  "explanation": "El formulario de solicitud documenta el propósito, el alcance, el riesgo y el plan de reversión, y el comité de cambios debe aprobarlo antes de que comience cualquier trabajo. La aceptación del usuario final confirma que el cambio funciona para las personas afectadas, por lo que va después de la implementación."
+ },
+ "APLUS-T1-123": {
+  "stem": "Después de un corte de energía, una computadora de escritorio muestra \"No operating system found\", pero la unidad NVMe aparece en la configuración de UEFI. ¿Cuál de las siguientes acciones debe intentar el técnico PRIMERO?",
+  "options": [
+   "Reemplazar la unidad NVMe",
+   "Reemplazar la batería CMOS",
+   "Ejecutar Startup Repair desde WinRE",
+   "Reinstalar Windows desde un medio USB"
+  ],
+  "explanation": "El firmware todavía detecta la unidad, por lo que lo más probable es que la configuración de arranque esté dañada, y Startup Repair en WinRE puede reconstruirla. Reemplazar la unidad es prematuro porque el hardware claramente se está detectando."
+ },
+ "APLUS-T1-124": {
+  "stem": "Un técnico debe copiar un recurso compartido de un departamento a un nuevo servidor de archivos de modo que el destino coincida exactamente con el origen, eliminando los archivos que ya no existen allí. ¿Qué comando debe usar el técnico?",
+  "options": [
+   "xcopy con el modificador /E",
+   "robocopy con el modificador /MIR",
+   "copy con el modificador /V",
+   "move con el modificador /Y"
+  ],
+  "explanation": "robocopy /MIR replica un árbol de directorios, copia las subcarpetas y elimina del destino los archivos que no están en el origen. xcopy /E copia las subcarpetas, incluidas las vacías, pero nunca elimina los archivos sobrantes en el destino."
+ },
+ "APLUS-T1-125": {
+  "stem": "¿Cuáles dos síntomas sugieren con MÁS fuerza una infección por un criptominero en una computadora de escritorio? (Elija dos.)",
+  "options": [
+   "Archivos renombrados con una extensión nueva",
+   "CPU cerca del 100% en reposo",
+   "La página de inicio del navegador cambia constantemente",
+   "Nota de rescate en el escritorio",
+   "Ventiladores funcionando a máxima velocidad",
+   "Advertencias de certificado en todos los sitios"
+  ],
+  "explanation": "Los criptomineros consumen ciclos de CPU o GPU las 24 horas, por lo que la utilización se mantiene alta en reposo y los ventiladores se aceleran. Los archivos renombrados y una nota de rescate apuntan a ransomware, y una página de inicio que cambia apunta a un secuestrador de navegador."
+ },
+ "APLUS-T1-126": {
+  "stem": "Un servidor recibe una copia de seguridad completa cada domingo por la noche y copias de seguridad incrementales de lunes a sábado por la noche. La unidad falla el jueves por la mañana. ¿Qué copias de seguridad se necesitan para restaurar?",
+  "options": [
+   "Solo la copia completa del domingo más la copia incremental del miércoles",
+   "Solo la copia incremental del miércoles",
+   "La copia completa del domingo más las incrementales de lunes a miércoles",
+   "Solo la copia completa del domingo"
+  ],
+  "explanation": "Cada copia de seguridad incremental contiene solo los cambios desde la copia anterior, por lo que se requieren todas las que siguen a la copia completa. Usar solo la copia más reciente después de la completa funcionaría con copias diferenciales, no con incrementales."
+ },
+ "APLUS-T1-127": {
+  "stem": "El navegador de un usuario ahora abre un motor de búsqueda desconocido, redirige las búsquedas a sitios de compras y muestra ventanas emergentes a pesar del bloqueador de ventanas emergentes. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "options": [
+   "Una extensión maliciosa del navegador",
+   "Un certificado vencido en la página de inicio",
+   "Archivos temporales de internet dañados",
+   "Un controlador del adaptador de red desactualizado"
+  ],
+  "explanation": "Un motor de búsqueda predeterminado cambiado, redirecciones aleatorias y ventanas emergentes que evaden el bloqueador son síntomas clásicos de un secuestrador de navegador, que generalmente proviene de una extensión maliciosa. Una caché dañada puede hacer que las páginas carguen lento, pero no cambia el motor de búsqueda ni inyecta anuncios."
+ },
+ "APLUS-T1-128": {
+  "stem": "Un administrador cambió un GPO, pero una estación de trabajo todavía muestra la asignación de unidad anterior. ¿Cuáles dos comandos debe ejecutar el técnico para volver a aplicar la política y confirmar qué GPO se aplicaron? (Elija dos.)",
+  "options": [
+   "sfc /scannow",
+   "gpupdate /force",
+   "ipconfig /renew",
+   "net user /domain",
+   "gpresult /r",
+   "chkdsk /f"
+  ],
+  "explanation": "gpupdate /force vuelve a aplicar de inmediato la política de equipo y de usuario, y luego gpresult /r enumera los GPO que se aplicaron. ipconfig /renew es tentador como actualización, pero renueva una concesión de DHCP, no Group Policy."
+ },
+ "APLUS-T1-129": {
+  "stem": "Un técnico sospecha de un rootkit porque los síntomas persisten mientras los análisis antivirus dentro de Windows informan que el sistema está limpio. ¿Cuál de las siguientes acciones debe realizar el técnico a CONTINUACIÓN?",
+  "options": [
+   "Ejecutar de nuevo un análisis rápido en modo normal",
+   "Habilitar Windows Defender Firewall en todos los perfiles de red",
+   "Analizar sin conexión desde un medio de rescate antimalware de arranque",
+   "Borrar la caché y las cookies del navegador"
+  ],
+  "explanation": "Un rootkit se oculta del sistema operativo en ejecución, por lo que analizar desde un medio de arranque o un entorno de recuperación examina el disco mientras el rootkit no está cargado. Repetir un análisis dentro del sistema operativo infectado permite que el rootkit siga ocultándose."
+ },
+ "APLUS-T1-130": {
+  "stem": "El dueño de una pequeña empresa pregunta qué exige la regla de copias de seguridad 3-2-1. ¿Cuál de las siguientes es la descripción correcta?",
+  "options": [
+   "Se guardan tres copias diarias, dos copias semanales y una copia mensual",
+   "Tres servidores, dos arreglos RAID, una nube",
+   "Tres copias, dos tipos de medios, una copia fuera del sitio",
+   "Tres copias diarias guardadas durante veintiún días"
+  ],
+  "explanation": "La regla 3-2-1 exige tres copias de los datos en dos tipos diferentes de medios, con una copia almacenada fuera del sitio. Los niveles de retención diario, semanal y mensual describen la rotación abuelo-padre-hijo, no la regla 3-2-1."
+ },
+ "APLUS-T1-131": {
+  "stem": "Mientras navega, un usuario ve una alerta en pantalla completa que afirma que la PC está infectada e insiste en que llame a un número de soporte gratuito. El antivirus instalado no informa nada. Esto se describe MEJOR como:",
+  "options": [
+   "Una notificación de actualización pendiente del sistema operativo",
+   "Una detección legítima de Microsoft Defender",
+   "Una alerta antivirus falsa de scareware",
+   "Un recordatorio de activación de Windows"
+  ],
+  "explanation": "Las alertas que no provienen del software de seguridad instalado y que presionan para llamar a un número de teléfono o hacer un pago son advertencias antivirus falsas y fraudulentas. Microsoft Defender informa mediante las notificaciones de Windows Security y nunca pide a los usuarios que llamen a un número."
+ },
+ "APLUS-T1-132": {
+  "stem": "Un técnico está realizando una instalación limpia de Windows 11 en la PC existente de un usuario. Coloque los pasos en el orden en que el técnico debe realizarlos.",
+  "options": [
+   "Hacer una copia de seguridad de los datos del usuario",
+   "Arrancar desde el medio de instalación",
+   "Seleccionar y particionar la unidad de destino",
+   "Completar la configuración e iniciar sesión",
+   "Instalar los controladores y las actualizaciones de Windows"
+  ],
+  "explanation": "Una instalación limpia borra la unidad, por lo que la copia de seguridad debe ir primero, seguida del arranque desde el medio y la selección de la unidad. Los controladores y las actualizaciones solo se pueden instalar una vez que la configuración termina y alguien inicia sesión."
+ },
+ "APLUS-T1-133": {
+  "stem": "Durante una investigación, no se encuentra ningún ejecutable malicioso en el disco, pero una entrada del registro inicia comandos de PowerShell que se ejecutan completamente en memoria. ¿Qué amenaza describe esto?",
+  "options": [
+   "Caballo de Troya",
+   "Virus del sector de arranque",
+   "Virus de macro",
+   "Malware sin archivos"
+  ],
+  "explanation": "El malware sin archivos vive en la memoria y abusa de herramientas legítimas como PowerShell, y a menudo persiste mediante entradas del registro en lugar de archivos. Un troyano es un programa malicioso disfrazado de software legítimo y sí deja un archivo."
+ },
+ "APLUS-T1-134": {
+  "stem": "Mientras documenta una estación de trabajo, un técnico necesita su dirección MAC, los detalles de la concesión de DHCP y los servidores DNS configurados. ¿Qué comando muestra toda esta información?",
+  "options": [
+   "ipconfig /all",
+   "ipconfig /displaydns",
+   "netstat -a",
+   "hostname"
+  ],
+  "explanation": "ipconfig /all enumera la dirección física de cada adaptador, los tiempos de concesión de DHCP, la puerta de enlace y los servidores DNS. ipconfig /displaydns muestra solo las búsquedas de nombres DNS almacenadas en caché, no la configuración de los adaptadores."
+ },
+ "APLUS-T1-135": {
+  "stem": "Un empleado recibe una llamada telefónica de alguien que dice ser del soporte de TI y que le pide su código de MFA para reparar la cuenta. ¿Qué ataque es este?",
+  "options": [
+   "Vishing",
+   "Smishing",
+   "Whaling",
+   "Tailgating"
+  ],
+  "explanation": "El vishing es phishing por voz realizado mediante una llamada telefónica. El smishing usa mensajes de texto, y el whaling se dirige específicamente a altos ejecutivos."
+ },
+ "APLUS-T1-136": {
+  "stem": "Un usuario recibe advertencias de certificado en todos los sitios web HTTPS, incluidos los bancos principales. El reloj del sistema es correcto, y los certificados muestran el mismo emisor desconocido. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "options": [
+   "Un servidor DNS con falla en la LAN",
+   "Una caché del navegador llena",
+   "Una contraseña de usuario de dominio vencida",
+   "Un certificado raíz fraudulento"
+  ],
+  "explanation": "Cuando el certificado de todos los sitios es emitido por la misma autoridad desconocida, es probable que un malware haya instalado un certificado raíz fraudulento para interceptar el tráfico. Una falla de DNS detendría por completo la resolución de nombres en lugar de producir advertencias de certificado."
+ },
+ "APLUS-T1-137": {
+  "stem": "Un administrador quiere una rotación de cintas que guarde copias de seguridad diarias durante una semana, semanales durante un mes y mensuales durante un año. ¿Qué esquema cumple este requisito?",
+  "options": [
+   "Copia de seguridad completa sintética",
+   "Abuelo-padre-hijo",
+   "Replicación en el sitio",
+   "Copia de seguridad diferencial"
+  ],
+  "explanation": "La rotación abuelo-padre-hijo usa conjuntos diarios (hijo), semanales (padre) y mensuales (abuelo) con una retención cada vez mayor. Una copia completa sintética es un tipo de copia de seguridad que combina las incrementales en una nueva copia completa, no un esquema de rotación."
+ },
+ "APLUS-T1-138": {
+  "stem": "Un usuario informa lentitud intermitente al acceder a una aplicación en la nube. El técnico quiere estadísticas de pérdida de paquetes para cada salto de enrutador a lo largo de la ruta. ¿Qué comando es el MEJOR?",
+  "options": [
+   "tracert",
+   "ping -t",
+   "pathping",
+   "ipconfig /flushdns"
+  ],
+  "explanation": "pathping traza la ruta y luego envía sondeos repetidos a cada salto, e informa la pérdida y la latencia por enrutador. tracert muestra los saltos, pero no estadísticas de pérdida recopiladas a lo largo del tiempo."
+ },
+ "APLUS-T1-139": {
+  "stem": "Los viajeros en un aeropuerto se conectan a una red llamada Airport_Free_WiFi que un atacante configuró para imitar el hotspot real y capturar el tráfico. ¿Qué ataque es este?",
+  "options": [
+   "Whaling",
+   "Evil twin",
+   "Exploit de día cero",
+   "Ataque de diccionario"
+  ],
+  "explanation": "Un evil twin es un punto de acceso fraudulento que suplanta un SSID legítimo para que las víctimas se conecten y se pueda interceptar su tráfico. Un ataque de diccionario adivina contraseñas a partir de una lista de palabras y no implica una red falsa."
+ },
+ "APLUS-T1-140": {
+  "stem": "Todos los documentos de un usuario fueron renombrados con la extensión .locked, y un archivo de texto en el escritorio exige un pago en criptomonedas. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "options": [
+   "Ejecutar de inmediato un análisis antivirus completo",
+   "Restaurar los archivos desde la copia de seguridad de anoche",
+   "Desconectar la computadora de la red",
+   "Pagar el rescate para recuperar los archivos"
+  ],
+  "explanation": "Esto es ransomware, y aislar primero el sistema evita que cifre los recursos compartidos de la red o que se propague. La restauración desde la copia de seguridad viene después, porque restaurar en un sistema que sigue infectado haría que los archivos se cifraran de nuevo."
+ },
+ "APLUS-T1-141": {
+  "stem": "Un técnico está instalando un módulo DDR5 en una computadora de escritorio en un día seco de invierno. ¿Cuáles dos prácticas protegen MEJOR el módulo contra descargas electrostáticas? (Elija dos.)",
+  "options": [
+   "Usar gafas de seguridad mientras trabaja",
+   "Dejarlo en su bolsa antiestática",
+   "Trabajar sobre un área de piso alfombrado",
+   "Mantener la PC encendida y conectada",
+   "Sujetar una pulsera antiestática al chasis",
+   "Sostener el módulo por sus pines dorados"
+  ],
+  "explanation": "Una pulsera antiestática sujeta al chasis mantiene al técnico y a la PC al mismo potencial, y la bolsa antiestática protege el módulo hasta que se instala. Las gafas de seguridad protegen los ojos, pero no hacen nada para evitar una descarga estática."
+ },
+ "APLUS-T1-142": {
+  "stem": "Una oficina en crecimiento de 25 usuarios comparte archivos en un grupo de trabajo de Windows. El dueño quiere inicio de sesión único y cuentas y políticas administradas de forma centralizada. ¿Qué debe recomendar el técnico?",
+  "options": [
+   "Crear cuentas locales iguales en cada estación de trabajo",
+   "Cambiar todos los perfiles de red de Public a Private",
+   "Habilitar un HomeGroup en todas las estaciones de trabajo",
+   "Implementar un controlador de dominio y unir las PC a él"
+  ],
+  "explanation": "Un dominio autentica las cuentas de forma centralizada en un controlador de dominio y permite la administración mediante Group Policy. Las cuentas locales iguales en un grupo de trabajo todavía deben mantenerse por separado en cada PC, y HomeGroup se eliminó de Windows."
+ },
+ "APLUS-T1-143": {
+  "stem": "Un desarrollador web descubre que escribir ' OR 1=1 -- en el campo de nombre de usuario de un formulario de inicio de sesión evade la autenticación. ¿Qué ataque demuestra esto?",
+  "options": [
+   "Cross-site scripting",
+   "Ataque de fuerza bruta",
+   "Inyección SQL",
+   "Ataque on-path"
+  ],
+  "explanation": "Inyectar sintaxis SQL en un campo de entrada para alterar la consulta a la base de datos es inyección SQL. El cross-site scripting inyecta un script que se ejecuta en los navegadores de otros usuarios en lugar de manipular una consulta a la base de datos."
+ },
+ "APLUS-T1-144": {
+  "stem": "Windows Update falla repetidamente en una estación de trabajo, Microsoft Defender se desactivó y no se puede volver a habilitar, y el usuario no puede acceder a los sitios web de los proveedores de seguridad. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "options": [
+   "Una infección de malware",
+   "Espacio libre insuficiente en la unidad del sistema",
+   "Una clave de licencia de Windows vencida",
+   "Una caché de descargas de Windows Update dañada"
+  ],
+  "explanation": "Las actualizaciones fallidas, el antivirus deshabilitado y los sitios de seguridad bloqueados, en conjunto, apuntan a un malware que se protege a sí mismo. El poco espacio en disco puede hacer que fallen las actualizaciones, pero no desactivaría Defender ni bloquearía los sitios web de los proveedores."
+ },
+ "APLUS-T1-145": {
+  "stem": "Una regleta de enchufes debajo de un escritorio en la sala de servidores comienza a arder con llamas visibles. ¿Qué tipo de extintor de incendios se debe usar?",
+  "options": [
+   "Extintor de químico húmedo Clase K",
+   "Extintor de polvo seco Clase D",
+   "Extintor de dióxido de carbono Clase C",
+   "Extintor de agua Clase A"
+  ],
+  "explanation": "Los incendios eléctricos requieren un agente no conductor, como el CO2 de un extintor Clase C, que además no deja residuos en los equipos. El agua conduce la electricidad y podría electrocutar al usuario."
+ },
+ "APLUS-T1-146": {
+  "stem": "Un técnico debe asignar \\\\FS01\\Sales como la unidad S: para un usuario de modo que se vuelva a conectar en cada inicio de sesión. ¿Qué comando debe ejecutar el técnico?",
+  "options": [
+   "net user S: \\\\FS01\\Sales /add",
+   "net use S: \\\\FS01\\Sales /persistent:yes",
+   "net use S: \\\\FS01\\Sales /delete",
+   "net share S=\\\\FS01\\Sales /grant:everyone"
+  ],
+  "explanation": "net use asigna una letra de unidad a un recurso compartido, y /persistent:yes restaura la asignación en cada inicio de sesión. net user administra cuentas de usuario, y net share crea recursos compartidos en el equipo local en lugar de asignar recursos remotos."
+ },
+ "APLUS-T1-147": {
+  "stem": "Una auditoría encuentra varias PC de la oficina que todavía ejecutan Windows 10 sin Extended Security Updates, por lo que ya no reciben parches de seguridad de Microsoft. ¿Qué vulnerabilidad describe MEJOR esto?",
+  "options": [
+   "Vulnerabilidad de día cero",
+   "Amenaza interna",
+   "Dispositivo BYOD personal que no cumple las normas",
+   "Sistema operativo al final de su vida útil"
+  ],
+  "explanation": "Windows 10 llegó al final de su soporte en octubre de 2025, por lo que sin ESU es un sistema operativo al final de su vida útil que no recibirá correcciones. Un día cero es una falla desconocida que aún no tiene parche, no un producto conocido que salió del soporte."
+ },
+ "APLUS-T1-148": {
+  "stem": "Un técnico verificó que una estación de trabajo está infectada con malware. ¿Cuáles dos acciones ponen el sistema en cuarentena? (Elija dos.)",
+  "options": [
+   "Deshabilitar System Restore",
+   "Desconectar su cable Ethernet",
+   "Educar al usuario final",
+   "Apagar su adaptador Wi-Fi",
+   "Actualizar las definiciones antimalware",
+   "Crear un nuevo punto de restauración"
+  ],
+  "explanation": "La cuarentena aísla la PC de la red, por lo que se quitan tanto la conexión cableada como la inalámbrica. Deshabilitar System Restore es el paso que sigue inmediatamente a la cuarentena, no parte de ella."
+ },
+ "APLUS-T1-149": {
+  "stem": "Un técnico necesita saber cómo manipular y desechar de forma segura un cartucho de tóner de impresora láser que tiene una fuga. ¿Cuál de los siguientes debe consultar el técnico?",
+  "options": [
+   "La política de uso aceptable de la empresa",
+   "La página de configuración de red de la impresora",
+   "El EULA de la impresora",
+   "La hoja de datos de seguridad (SDS) del tóner"
+  ],
+  "explanation": "Una hoja de datos de seguridad describe los peligros de un producto, las precauciones de manipulación, la limpieza de derrames y los requisitos de eliminación. Una política de uso aceptable rige el comportamiento de los usuarios y no dice nada sobre la manipulación de químicos."
+ },
+ "APLUS-T1-150": {
+  "stem": "Un vendedor conecta una laptop con Windows al Wi-Fi gratuito de un aeropuerto. El técnico quiere que el descubrimiento de red y el uso compartido de archivos estén bloqueados en esa red. ¿Qué configuración se debe usar?",
+  "options": [
+   "Establecer el perfil de red en Private",
+   "Establecer el perfil de red en Public",
+   "Marcar la conexión como de uso medido",
+   "Configurar un servidor proxy manual"
+  ],
+  "explanation": "El perfil Public aplica reglas más estrictas de Windows Defender Firewall y desactiva el descubrimiento de red y el uso compartido de archivos. El perfil Private está pensado para redes de confianza y permite que la laptop sea descubierta."
+ },
+ "APLUS-T1-151": {
+  "stem": "Una carpeta está compartida con el permiso de recurso compartido Read para Everyone, y un usuario tiene NTFS Modify sobre ella. ¿Cuál es el permiso efectivo del usuario al acceder a ella a través de la red?",
+  "options": [
+   "Read",
+   "Modify",
+   "Full Control",
+   "Sin acceso"
+  ],
+  "explanation": "A través de la red, Windows aplica el más restrictivo de los permisos de recurso compartido y NTFS, por lo que el usuario obtiene Read. Modify se aplicaría solo cuando el usuario inicia sesión localmente, donde no se evalúan los permisos de recurso compartido."
+ },
+ "APLUS-T1-152": {
+  "stem": "Antes de remediar una PC con Windows infectada, un técnico deshabilita System Restore. ¿Cuál de las siguientes opciones explica MEJOR por qué se realiza este paso?",
+  "options": [
+   "Los puntos de restauración pueden albergar el malware",
+   "Libera espacio en disco para el software antimalware",
+   "Los puntos de restauración hacen más lentos los análisis antimalware",
+   "System Restore impide que se cargue el modo seguro"
+  ],
+  "explanation": "Los puntos de restauración pueden capturar archivos infectados, por lo que se eliminan para evitar que el malware regrese mediante una restauración posterior. Liberar espacio en disco es un efecto secundario, no el motivo del paso."
+ },
+ "APLUS-T1-153": {
+  "stem": "Un empleado remoto trabaja mediante un hotspot celular con un plan de datos limitado y se queja de que las actualizaciones grandes de Windows consumen su cuota. ¿Qué debe configurar el técnico?",
+  "options": [
+   "Establecer la conexión como de uso medido",
+   "Cambiar el perfil de red a Public",
+   "Deshabilitar Windows Defender Firewall",
+   "Conectarse mediante la VPN corporativa"
+  ],
+  "explanation": "Una conexión de uso medido le indica a Windows que posponga la mayoría de las descargas de actualizaciones y la sincronización en segundo plano para ahorrar datos. El perfil Public cambia la configuración del firewall y del descubrimiento, pero no limita el uso de datos."
+ },
+ "APLUS-T1-154": {
+  "stem": "Varios usuarios inician sesión en la misma PC con Windows 11 Pro. Un usuario quiere que una sola carpeta esté cifrada para que otros usuarios locales no puedan abrirla, sin cifrar toda la unidad. ¿Qué debe usar el técnico?",
+  "options": [
+   "Cifrado de unidad BitLocker",
+   "Encrypting File System",
+   "BitLocker To Go",
+   "El atributo Hidden de la carpeta"
+  ],
+  "explanation": "EFS cifra archivos y carpetas individuales en NTFS y los vincula al certificado del usuario, por lo que otras cuentas no pueden leerlos. BitLocker cifra todo el volumen y no protege los archivos de otros usuarios que inician sesión en el sistema desbloqueado."
+ },
+ "APLUS-T1-155": {
+  "stem": "Cortes de energía breves varias veces al mes hacen que las estaciones de trabajo de la oficina se apaguen inesperadamente y pierdan el trabajo no guardado. ¿Cuál de los siguientes debe recomendar el técnico?",
+  "options": [
+   "Regleta de enchufes con disyuntor",
+   "Sistema de alimentación ininterrumpida",
+   "Supresor de sobretensiones",
+   "Fuente de alimentación redundante"
+  ],
+  "explanation": "Un UPS suministra energía de batería durante los cortes para que los sistemas sigan funcionando o se apaguen de forma ordenada. Un supresor de sobretensiones solo absorbe los picos de voltaje y no proporciona energía cuando falla el suministro eléctrico."
+ },
+ "APLUS-T1-156": {
+  "stem": "Durante la remediación, el malware de una PC en cuarentena se vuelve a cargar cada vez que Windows se inicia normalmente, lo que impide eliminarlo. Después de actualizar las definiciones antimalware, ¿cómo debe ejecutar el técnico el análisis?",
+  "options": [
+   "Analizar con la conexión de red habilitada de nuevo",
+   "Analizar después de volver a habilitar System Restore",
+   "Analizar con la sesión iniciada como el usuario",
+   "Analizar desde Safe Mode o Windows PE"
+  ],
+  "explanation": "Safe Mode o un entorno de preinstalación cargan solo los controladores y servicios mínimos, por lo que el malware no puede ejecutarse ni proteger sus archivos durante el análisis. Volver a conectar la red antes de que el sistema esté limpio arriesga propagar la infección."
+ },
+ "APLUS-T1-157": {
+  "stem": "Un usuario no puede copiar un video de 12 GB a una unidad flash FAT32 que debe funcionar tanto en computadoras con Windows como con macOS. ¿Qué debe hacer el técnico?",
+  "options": [
+   "Volver a formatear la unidad como NTFS",
+   "Volver a formatear la unidad como ext4",
+   "Volver a formatear la unidad como APFS",
+   "Volver a formatear la unidad como exFAT"
+  ],
+  "explanation": "FAT32 limita los archivos a 4 GB, mientras que exFAT admite archivos grandes y permite lectura y escritura tanto en Windows como en macOS. NTFS maneja archivos grandes, pero macOS lo monta como solo lectura de forma predeterminada."
+ },
+ "APLUS-T1-158": {
+  "stem": "El personal de ventas transporta unidades flash USB que contienen datos de clientes entre laptops con Windows. ¿Cuál de los siguientes debe usar un técnico para cifrar las unidades flash completas?",
+  "options": [
+   "Encrypting File System",
+   "Permisos de recurso compartido NTFS",
+   "BitLocker To Go",
+   "User Account Control"
+  ],
+  "explanation": "BitLocker To Go cifra unidades extraíbles y las desbloquea con una contraseña o una tarjeta inteligente en otras PC con Windows. EFS funciona por archivo en NTFS y está vinculado a una sola cuenta de usuario, por lo que no es adecuado para unidades portátiles."
+ },
+ "APLUS-T1-159": {
+  "stem": "Durante un incidente de seguridad, un técnico retira un disco duro de la computadora de un sospechoso y lo entrega al equipo forense. ¿Qué documento registra a todas las personas que manipularon la unidad?",
+  "options": [
+   "Resumen del informe de incidente",
+   "Lista de inventario de activos",
+   "Formulario de cadena de custodia",
+   "Certificado de destrucción"
+  ],
+  "explanation": "Un formulario de cadena de custodia registra a cada persona que tuvo en su poder la evidencia, junto con cuándo y por qué, para que siga siendo admisible. Un informe de incidente describe lo que sucedió, pero no da seguimiento a la manipulación de la evidencia."
+ },
+ "APLUS-T1-160": {
+  "stem": "El instalador de una aplicación de 64 bits falla en una PC antigua con Windows 10, y System Information indica un sistema operativo basado en x86 en un procesador compatible con x64. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "options": [
+   "El procesador no admite virtualización por hardware",
+   "El instalador debe ejecutarse como administrador",
+   "Una aplicación de 64 bits no puede ejecutarse en un sistema operativo de 32 bits",
+   "La unidad del sistema usa el sistema de archivos FAT32"
+  ],
+  "explanation": "Una PC basada en x86 en System Information significa una instalación de Windows de 32 bits, que no puede ejecutar código de 64 bits ni siquiera en una CPU de 64 bits. Ejecutar como administrador corrige errores de permisos, no incompatibilidades de arquitectura."
+ },
+ "APLUS-T1-161": {
+  "stem": "Una aplicación de servidor de licencias en una PC con Windows 11 funciona localmente, pero otras computadoras de la LAN no pueden llegar a su puerto. ¿Cuál de las siguientes es la MEJOR solución?",
+  "options": [
+   "Crear una regla de firewall de salida para el puerto",
+   "Deshabilitar la protección en tiempo real de Microsoft Defender Antivirus",
+   "Desactivar el firewall para todos los perfiles de red",
+   "Crear una regla de firewall de entrada para el puerto"
+  ],
+  "explanation": "Windows Defender Firewall bloquea las conexiones entrantes de forma predeterminada, por lo que una regla de entrada para el puerto de la aplicación las permite y mantiene la protección activa. Desactivar el firewall por completo funcionaría, pero elimina la protección, y una regla de salida no afecta el tráfico entrante."
+ },
+ "APLUS-T1-162": {
+  "stem": "Un técnico investigó y verificó los síntomas de malware en una PC con Windows. Coloque en orden los pasos restantes de eliminación de malware de CompTIA.",
+  "options": [
+   "Poner en cuarentena el sistema infectado",
+   "Deshabilitar System Restore",
+   "Remediar el sistema infectado",
+   "Programar análisis y ejecutar actualizaciones",
+   "Habilitar System Restore y crear un punto de restauración",
+   "Educar al usuario final"
+  ],
+  "explanation": "El aislamiento va primero para que el malware no pueda propagarse; luego se deshabilita System Restore para que no se conserven puntos de restauración infectados, y la remediación actualiza las herramientas y elimina el malware. Los análisis y las actualizaciones se programan antes de volver a habilitar System Restore con un punto limpio, y la educación del usuario cierra el proceso."
+ },
+ "APLUS-T1-163": {
+  "stem": "Una clínica médica almacena los diagnósticos y los historiales de tratamiento de los pacientes en su sistema de citas. ¿Qué tipo de datos regulados debe proteger la clínica?",
+  "options": [
+   "Datos con licencia de código abierto",
+   "Información de directorio pública",
+   "Datos de tarjetas de pago bajo PCI DSS",
+   "Información de salud protegida (PHI)"
+  ],
+  "explanation": "Los diagnósticos y los historiales de tratamiento son información de salud protegida, que las regulaciones de privacidad de la salud exigen que las organizaciones resguarden. PCI DSS se aplica a los datos de transacciones con tarjetas de crédito, no a los expedientes médicos."
+ },
+ "APLUS-T1-164": {
+  "stem": "Una clínica dental todavía ejecuta PC con Windows 10 22H2 a finales de 2026 y no ha comprado Extended Security Updates. ¿Cuál de las siguientes es la preocupación MÁS importante?",
+  "options": [
+   "Las PC dejarán de arrancar cuando venza la activación",
+   "Microsoft Defender se eliminará automáticamente de las PC",
+   "Sus volúmenes NTFS cambiarán al modo de solo lectura",
+   "Las PC ya no reciben parches de seguridad"
+  ],
+  "explanation": "Windows 10 llegó al final de su soporte el 14 de octubre de 2025, por lo que sin ESU no recibe actualizaciones de seguridad y se convierte en un riesgo de cumplimiento y de malware. El sistema operativo sigue arrancando y funcionando; simplemente deja de recibir parches."
+ },
+ "APLUS-T1-165": {
+  "stem": "Un usuario estándar intenta instalar una utilidad, y Windows oscurece la pantalla y pide credenciales de administrador. ¿Qué característica de Windows produce este aviso?",
+  "options": [
+   "User Account Control",
+   "Microsoft Defender SmartScreen",
+   "Windows Hello",
+   "Credential Manager"
+  ],
+  "explanation": "User Account Control pide consentimiento o credenciales de administrador antes de realizar cambios que requieren elevación. SmartScreen advierte sobre descargas no reconocidas, pero no solicita credenciales de administrador."
+ },
+ "APLUS-T1-166": {
+  "stem": "Una PC se infectó después de que un usuario abrió un archivo adjunto de phishing. El técnico limpió el sistema y creó un nuevo punto de restauración. ¿Cuál de los siguientes es el paso FINAL?",
+  "options": [
+   "Investigar y verificar los síntomas del malware",
+   "Programar análisis antimalware semanales",
+   "Actualizar las definiciones antimalware",
+   "Educar al usuario final"
+  ],
+  "explanation": "Educar al usuario final es el séptimo y último paso del proceso de eliminación de malware de CompTIA y ayuda a evitar que la infección se repita. Programar análisis es el paso cinco y va antes de volver a habilitar System Restore."
+ },
+ "APLUS-T1-167": {
+  "stem": "Un técnico debe implementar Windows 11 en 40 computadoras de escritorio nuevas sin medios USB ni ópticos, arrancando cada una desde el servidor de implementación. ¿Qué método de arranque se debe habilitar en UEFI?",
+  "options": [
+   "Arrancar desde la partición de recuperación",
+   "Arrancar desde una unidad externa de conexión en caliente",
+   "Arranque de red PXE",
+   "Arrancar desde medios ópticos"
+  ],
+  "explanation": "PXE permite que la NIC obtenga una imagen de arranque desde un servidor de implementación en la red, por lo que no se necesitan medios locales. Una partición de recuperación solo restaura la imagen de fábrica que ya está en ese disco."
+ },
+ "APLUS-T1-168": {
+  "stem": "Los empleados de un mostrador de recepción público a menudo se alejan de las estaciones de trabajo con la sesión todavía iniciada. ¿Cuál de las siguientes opciones debe configurar el técnico para reducir MEJOR este riesgo?",
+  "options": [
+   "Bloqueo de cuenta después de intentos fallidos repetidos de inicio de sesión",
+   "Bloqueo de pantalla después de un tiempo de inactividad corto",
+   "Horario de inicio de sesión restringido",
+   "Cuenta de invitado deshabilitada"
+  ],
+  "explanation": "Un bloqueo de pantalla automático protege una sesión desatendida que ya está iniciada. El bloqueo de cuenta solo detiene los intentos de adivinar contraseñas y no hace nada por una sesión que se deja abierta."
+ },
+ "APLUS-T1-169": {
+  "stem": "Un usuario quiere instalar en una estación de trabajo de la empresa un software de edición de fotos comprado con una licencia personal para el hogar. ¿Cuál de las siguientes respuestas debe darle el técnico al usuario?",
+  "options": [
+   "El EULA es nulo en computadoras unidas a un dominio",
+   "El uso corporativo requiere una licencia corporativa válida",
+   "Las licencias de código abierto se aplican al software comercial",
+   "Las licencias personales cubren cualquier computadora que use el usuario"
+  ],
+  "explanation": "Las licencias personales normalmente restringen el uso a fines no comerciales o domésticos, por lo que el uso empresarial necesita una licencia corporativa comprada correctamente. Una licencia personal no acompaña al usuario a cualquier computadora que use."
+ },
+ "APLUS-T1-170": {
+  "stem": "Después de una actualización, la aplicación bancaria de un usuario en un teléfono Android se cierra de inmediato cada vez que se abre. Las demás aplicaciones funcionan normalmente. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "options": [
+   "Reemplazar la batería del teléfono",
+   "Forzar la detención de la aplicación y borrar su caché",
+   "Revertir la versión del sistema operativo Android",
+   "Restablecer el teléfono a la configuración de fábrica"
+  ],
+  "explanation": "Cuando solo falla una aplicación, forzar su detención y borrar su caché es el primer paso menos disruptivo, seguido de reinstalar la aplicación si es necesario. Un restablecimiento de fábrica borra todo el dispositivo por un problema limitado a una aplicación."
+ },
+ "APLUS-T1-171": {
+  "stem": "Un técnico está preparando una nueva unidad de 4 TB como disco del sistema de Windows 11 en una computadora UEFI. ¿Qué estilo de partición debe elegir el técnico?",
+  "options": [
+   "GPT",
+   "MBR",
+   "exFAT",
+   "Partición extendida"
+  ],
+  "explanation": "Windows 11 arranca en modo UEFI desde GPT, que además admite discos de más de 2 TB y hasta 128 particiones. MBR está limitado a 2 TB y cuatro particiones primarias, y exFAT es un sistema de archivos, no un estilo de partición."
+ },
+ "APLUS-T1-172": {
+  "stem": "Recientemente, un malware se propagó por la oficina cuando unidades USB infectadas ejecutaron programas automáticamente al insertarse. ¿Qué configuración preventiva debe aplicar el técnico?",
+  "options": [
+   "Habilitar BitLocker To Go en todas las unidades",
+   "Deshabilitar la cuenta de invitado",
+   "Deshabilitar AutoRun y AutoPlay",
+   "Cambiar la contraseña predeterminada del administrador"
+  ],
+  "explanation": "Deshabilitar AutoRun y AutoPlay impide que los medios extraíbles ejecuten contenido automáticamente al insertarse. BitLocker To Go cifra las unidades, pero no impide que una unidad ejecute malware."
+ },
+ "APLUS-T1-173": {
+  "stem": "Un cliente está enojado porque la reparación de una laptop está retrasada y le levanta la voz al técnico. ¿Cuáles dos respuestas demuestran MEJOR profesionalismo? (Elija dos.)",
+  "options": [
+   "Culpar al proveedor de piezas por el retraso",
+   "Escucharlo sin interrumpirlo",
+   "Discutir los hechos para corregirlo",
+   "Repetirle su inquietud con otras palabras",
+   "Irse hasta que se calme",
+   "Revisar su teléfono mientras él habla"
+  ],
+  "explanation": "Escuchar sin interrumpir y repetir la inquietud con otras palabras le demuestran al cliente que se le ha escuchado y ayudan a calmar la situación. Culpar al proveedor suena a excusa y no atiende su inquietud."
+ },
+ "APLUS-T1-174": {
+  "stem": "Un usuario informa que la pantalla de una tableta se queda en modo vertical cuando el dispositivo se gira de lado en cualquier aplicación. ¿Cuál de los siguientes debe revisar el técnico PRIMERO?",
+  "options": [
+   "Si el sistema operativo necesita una actualización",
+   "Si el bloqueo de rotación está habilitado",
+   "Si el digitalizador necesita una recalibración",
+   "Si el acelerómetro falló"
+  ],
+  "explanation": "Una pantalla que no gira automáticamente se debe, en la mayoría de los casos, a la configuración del bloqueo de rotación, que se revisa en segundos. Un acelerómetro dañado es posible, pero solo se debe considerar después de descartar esa configuración sencilla."
+ },
+ "APLUS-T1-175": {
+  "stem": "La PC con Windows 10 Pro de un usuario cumple los requisitos de hardware de Windows 11. El usuario quiere conservar todas las aplicaciones, archivos y configuraciones instalados. ¿Qué tipo de instalación debe realizar el técnico?",
+  "options": [
+   "Instalación limpia",
+   "Actualización en el lugar",
+   "Implementación de imagen",
+   "Reset this PC con Remove everything"
+  ],
+  "explanation": "Una actualización en el lugar ejecuta la instalación desde dentro de Windows y conserva las aplicaciones, los archivos y las configuraciones. Una instalación limpia o un restablecimiento con Remove everything borra las aplicaciones y los datos del usuario."
+ },
+ "APLUS-T1-176": {
+  "stem": "Un empleado informa que le robaron un smartphone de la empresa que contiene correo electrónico confidencial y que no se puede recuperar. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "options": [
+   "Restaurar el teléfono desde una copia de seguridad remota",
+   "Enviar una aplicación antivirus al dispositivo",
+   "Restablecer la frase de contraseña del Wi-Fi de la oficina",
+   "Borrar el dispositivo de forma remota mediante MDM"
+  ],
+  "explanation": "Un borrado remoto mediante MDM elimina los datos corporativos antes de que un ladrón pueda acceder a ellos. Restaurar desde una copia de seguridad ayuda al usuario a poner en marcha un reemplazo más adelante, pero no hace nada para proteger los datos del dispositivo robado."
+ },
+ "APLUS-T1-177": {
+  "stem": "Un técnico escribe un script que vuelve a asignar unidades de red al iniciar sesión usando cmdlets de Windows PowerShell. ¿Qué extensión de archivo debe usar el script?",
+  "options": [
+   ".bat",
+   ".vbs",
+   ".sh",
+   ".ps1"
+  ],
+  "explanation": "Los scripts de PowerShell usan la extensión .ps1. Un archivo .bat se ejecuta en Command Prompt y no puede ejecutar cmdlets de PowerShell directamente."
+ },
+ "APLUS-T1-178": {
+  "stem": "Un iPhone falla repetidamente al instalar la actualización más reciente de iOS y muestra un error cada vez. El dispositivo tiene 900 MB de almacenamiento libre. ¿Cuál de las siguientes acciones debe realizar el técnico?",
+  "options": [
+   "Restablecer la configuración de red del dispositivo",
+   "Habilitar Low Power Mode durante la actualización",
+   "Liberar espacio de almacenamiento y volver a intentar la actualización",
+   "Desactivar el Wi-Fi y usar datos celulares"
+  ],
+  "explanation": "Las actualizaciones del sistema operativo necesitan varios gigabytes de espacio libre para descargarse e instalarse, por lo que liberar almacenamiento es la solución. Restablecer la configuración de red atiende problemas de conectividad, no la falta de espacio."
+ },
+ "APLUS-T1-179": {
+  "stem": "Un usuario de Mac quiere copias de seguridad automáticas cada hora en una unidad externa y la posibilidad de restaurar versiones anteriores de documentos eliminados. ¿Qué característica integrada debe configurar el técnico?",
+  "options": [
+   "Time Machine",
+   "Disk Utility",
+   "FileVault",
+   "iCloud Keychain"
+  ],
+  "explanation": "Time Machine conserva instantáneas por hora, diarias y semanales en una unidad externa o de red para restaurar versiones. FileVault cifra el disco de arranque, pero no crea copias de seguridad."
+ },
+ "APLUS-T1-180": {
+  "stem": "Una empresa está desechando discos duros con fallas que nunca se volverán a usar, y los datos deben ser irrecuperables. ¿Cuáles dos métodos son apropiados? (Elija dos.)",
+  "options": [
+   "Hacer un formateo rápido de cada unidad",
+   "Triturar las unidades",
+   "Eliminar las particiones",
+   "Desmagnetizar las unidades",
+   "Reinstalar el sistema operativo en ellas",
+   "Vaciar la Papelera de reciclaje"
+  ],
+  "explanation": "La trituración destruye los platos, y la desmagnetización altera los datos magnéticos para que no se puedan leer. Un formateo rápido o la eliminación de las particiones solo quita los punteros del sistema de archivos, por lo que los datos todavía se pueden recuperar con herramientas comunes."
+ },
+ "APLUS-D-001": {
+  "stem": "A un servidor web se le acaba de asignar una dirección IPv6. ¿Qué registro DNS debe crear el técnico para que los clientes puedan resolver su nombre a esa dirección?",
+  "options": [
+   "A",
+   "MX",
+   "CNAME",
+   "AAAA"
+  ],
+  "explanation": "Un registro AAAA asigna un nombre de host a una dirección IPv6. Un registro A hace el mismo trabajo, pero solo para direcciones IPv4."
+ },
+ "APLUS-D-002": {
+  "stem": "Una PC no puede abrir un sitio web por su nombre. Coloque las pruebas de ping en el orden en que un técnico debe ejecutarlas, de lo local a lo remoto.",
+  "options": [
+   "Hacer ping a 127.0.0.1",
+   "Hacer ping a la propia dirección IP de la PC",
+   "Hacer ping a la puerta de enlace predeterminada",
+   "Hacer ping a la dirección IP de un servidor remoto",
+   "Hacer ping al sitio web por su nombre"
+  ],
+  "explanation": "Trabajar de adentro hacia afuera aísla la falla: el loopback prueba la pila TCP/IP, la propia dirección de la PC prueba la configuración de su NIC, la puerta de enlace prueba la red local y una IP remota prueba el enrutamiento. La prueba por nombre va al final porque agrega DNS; si la IP remota responde, pero el nombre falla, el problema es DNS."
+ },
+ "APLUS-D-003": {
+  "stem": "Un bufete de abogados quiere que los documentos confidenciales se impriman solo cuando el remitente esté de pie junto a la impresora. ¿Qué característica debe habilitar el técnico?",
+  "options": [
+   "Registro de auditoría para cada trabajo de impresión",
+   "Impresión dúplex automática",
+   "Impresión segura con liberación por gafete",
+   "Servicio de red de escaneo a carpeta"
+  ],
+  "explanation": "La impresión segura retiene los trabajos hasta que el usuario se autentica en el dispositivo con un gafete o un PIN, de modo que las páginas nunca quedan desatendidas en la bandeja. Los registros de auditoría registran la actividad, pero no impiden que otros vean los documentos."
+ },
+ "APLUS-D-004": {
+  "stem": "Un analista de seguridad necesita abrir un archivo adjunto de correo electrónico sospechoso para ver qué hace. ¿Qué enfoque es el MEJOR?",
+  "options": [
+   "Abrirlo en el host con el antivirus en pausa",
+   "Ejecutarlo en una VM sandbox aislada",
+   "Usar una VM con el portapapeles y las carpetas compartidos",
+   "Copiarlo primero a un recurso compartido de red asignado"
+  ],
+  "explanation": "Una VM sandbox con la red deshabilitada aísla el malware del host y de la red para que se pueda observar de forma segura. Compartir el portapapeles o las carpetas con el host debilita ese aislamiento."
+ },
+ "APLUS-D-005": {
+  "stem": "Un técnico necesita encontrar qué puerto del patch panel se conecta a una toma de pared sin etiqueta en un cubículo. ¿Cuál de las siguientes herramientas se debe usar?",
+  "options": [
+   "Generador de tonos y sonda",
+   "Conector loopback",
+   "Crimpadora",
+   "Analizador de Wi-Fi"
+  ],
+  "explanation": "El generador de tonos inyecta una señal en la toma, y la sonda localiza el cable correspondiente en el armario de cableado. Un conector loopback prueba el envío y la recepción del propio puerto, no hacia dónde va cada cable."
+ },
+ "APLUS-D-006": {
+  "stem": "Los usuarios inalámbricos en la sala de descanso de una oficina pierden la conectividad cada vez que el horno de microondas está funcionando. ¿Qué debe hacer el técnico para resolver esto de la MEJOR manera?",
+  "options": [
+   "Mover los clientes a la banda de 5 GHz",
+   "Cambiar el nombre del SSID de 2.4 GHz",
+   "Cambiar el cifrado WPA3 a WPA2",
+   "Aumentar el tiempo de concesión de DHCP"
+  ],
+  "explanation": "Los hornos de microondas emiten interferencia alrededor de 2.4 GHz, por lo que mover los clientes a 5 GHz la evita. Cambiar el nombre del SSID o el cifrado no hace nada contra la interferencia de radiofrecuencia."
+ },
+ "APLUS-D-007": {
+  "stem": "Un almacén necesita imprimir formularios de envío de varias partes con copias de papel carbón. ¿Qué tipo de impresora debe recomendar el técnico?",
+  "options": [
+   "Láser",
+   "De impacto",
+   "De inyección de tinta",
+   "Térmica"
+  ],
+  "explanation": "Las impresoras de impacto (de matriz de puntos) golpean la página a través de una cinta, por lo que la presión se transfiere a cada copia de carbón. Las impresoras láser, de inyección de tinta y térmicas no aplican la presión necesaria para los formularios de varias partes."
+ },
+ "APLUS-D-008": {
+  "stem": "Un técnico planea ejecutar tres VM que necesitan 8 GB de RAM cada una en una estación de trabajo cuyo sistema operativo host necesita 8 GB. ¿Cuál es la RAM mínima requerida?",
+  "options": [
+   "16 GB",
+   "24 GB",
+   "32 GB",
+   "64 GB"
+  ],
+  "explanation": "Cada VM en ejecución necesita la RAM que tiene asignada además del requisito propio del host: 3 x 8 GB más 8 GB es igual a 32 GB. 24 GB cubre solo las VM y no deja nada para el host."
+ },
+ "APLUS-D-009": {
+  "stem": "Un técnico está terminando cables Cat 6 en la parte trasera de un nuevo patch panel en un armario de cableado. ¿Cuál de las siguientes herramientas se requiere?",
+  "options": [
+   "Crimpadora",
+   "Conector loopback RJ45",
+   "Herramienta de punchdown",
+   "Generador de tonos y sonda"
+  ],
+  "explanation": "Una herramienta de punchdown asienta cada hilo en el bloque IDC del panel y recorta el excedente. Una crimpadora coloca conectores RJ45 en los extremos de los cables, no hilos en un patch panel."
+ },
+ "APLUS-D-010": {
+  "stem": "Los usuarios informan llamadas VoIP entrecortadas con palabras cortadas durante las horas de mayor actividad, mientras que la navegación web todavía parece normal. ¿Qué debe configurar el técnico para resolver esto de la MEJOR manera?",
+  "options": [
+   "Reservas de DHCP para cada teléfono",
+   "Un tiempo de espera de caché DNS más largo",
+   "Reenvío de puertos para el tráfico HTTPS",
+   "QoS para priorizar el tráfico de voz"
+  ],
+  "explanation": "El audio entrecortado durante la congestión apunta a jitter y latencia, y QoS prioriza los paquetes de voz en tiempo real sobre los datos masivos. Las reservas de DHCP dan a los teléfonos direcciones constantes, pero no hacen nada por la sincronización de los paquetes."
+ },
+ "APLUS-D-011": {
+  "stem": "Una aplicación de Mac está congelada con un cursor de espera giratorio y no se cierra desde su menú. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "options": [
+   "Ejecutar First Aid en el disco en Disk Utility",
+   "Presionar Command+Option+Esc y usar Force Quit",
+   "Presionar Control+Alt+Delete para abrir Task Manager",
+   "Abrir Mission Control y cerrar la ventana"
+  ],
+  "explanation": "Command+Option+Esc abre la ventana Force Quit Applications, la forma de macOS de terminar una aplicación que no responde. Control+Alt+Delete y Task Manager son herramientas de Windows, y First Aid de Disk Utility repara discos en lugar de terminar procesos."
+ },
+ "APLUS-D-012": {
+  "stem": "Un usuario doméstico aloja un servidor de juegos en TCP 25565 detrás de un enrutador SOHO, pero sus amigos en internet no pueden conectarse. ¿Qué configuración debe hacer el técnico?",
+  "options": [
+   "Habilitar el filtrado de direcciones MAC",
+   "Reenviar el puerto a la IP interna del servidor",
+   "Cambiar el canal inalámbrico",
+   "Activar el filtrado de contenido"
+  ],
+  "explanation": "El reenvío de puertos envía el tráfico entrante del puerto público del enrutador a la dirección privada del servidor; una reserva de DHCP mantiene estable esa dirección. El filtrado MAC controla qué dispositivos locales pueden unirse y no abre el acceso entrante."
+ },
+ "APLUS-D-013": {
+  "stem": "El teléfono de un usuario se calienta, responde con lentitud y activó una notificación de límite de uso de datos después de que el usuario instaló por sideloading un juego desde un sitio web no oficial. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "options": [
+   "Reducción de velocidad de los datos celulares por parte del operador",
+   "Una aplicación maliciosa instalada por sideloading",
+   "Una batería de iones de litio que está fallando",
+   "Un sistema operativo móvil desactualizado"
+  ],
+  "explanation": "El calor, la lentitud y el alto tráfico de red justo después del sideloading apuntan a una aplicación pirata que ejecuta tareas ocultas, como criptominería o exfiltración de datos. Una batería que está fallando puede causar calor, pero no generaría un uso inusual de datos."
+ },
+ "APLUS-D-014": {
+  "stem": "Un usuario de Linux que es dueño de backup.sh recibe Permission denied al ejecutar ./backup.sh, y ls -l muestra -rw-r--r--. ¿Qué comando debe ejecutar el técnico?",
+  "options": [
+   "chown \\$USER backup.sh",
+   "sudo apt-get install backup.sh",
+   "mv backup.sh /usr/bin/",
+   "chmod u+x backup.sh"
+  ],
+  "explanation": "Al archivo le falta el bit de ejecución, y chmod u+x se lo otorga al propietario. chown cambia el propietario, pero el usuario ya es dueño del archivo, por lo que no corregiría el error."
+ },
+ "APLUS-D-015": {
+  "stem": "Un técnico está instalando un nuevo enrutador inalámbrico SOHO para una oficina pequeña. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO para protegerlo?",
+  "options": [
+   "Deshabilitar la difusión del SSID",
+   "Cambiar el canal inalámbrico",
+   "Cambiar las credenciales de administrador predeterminadas",
+   "Habilitar UPnP"
+  ],
+  "explanation": "Las credenciales predeterminadas de los enrutadores están documentadas públicamente, por lo que cambiarlas es el primer paso de refuerzo. Ocultar el SSID ofrece poca seguridad, y habilitar UPnP permite que los dispositivos abran puertos automáticamente, lo que debilita la seguridad."
+ },
+ "APLUS-D-016": {
+  "stem": "La solución de MDM marca un iPhone corporativo como no conforme porque se le hizo jailbreak. ¿Cuál de las siguientes opciones explica MEJOR el riesgo de seguridad?",
+  "options": [
+   "Reduce permanentemente la capacidad de la batería",
+   "Deshabilita el radio Bluetooth",
+   "Impide que el dispositivo reciba llamadas telefónicas o mensajes de texto",
+   "Evade los controles de seguridad del sistema operativo y el sandboxing de aplicaciones"
+  ],
+  "explanation": "El jailbreak o el rooting otorgan acceso root y eliminan las protecciones del sistema operativo que mantienen aisladas las aplicaciones, lo que permite que las aplicaciones maliciosas lleguen a los datos corporativos. No impide que funcionen las llamadas ni el Bluetooth."
+ },
+ "APLUS-D-017": {
+  "stem": "Un técnico necesita administrar de forma remota la línea de comandos de un servidor Linux mediante una conexión cifrada. ¿Cuál de los siguientes debe usar el técnico?",
+  "options": [
+   "SSH",
+   "Telnet",
+   "RDP",
+   "VNC"
+  ],
+  "explanation": "SSH proporciona una sesión remota de línea de comandos cifrada y es el estándar para administrar servidores Linux. Telnet ofrece el mismo tipo de acceso al shell, pero envía todo, incluidas las contraseñas, en texto sin cifrar."
+ },
+ "APLUS-D-018": {
+  "stem": "Para cada comando de Linux, especifique para qué se usa principalmente.",
+  "rows": [
+   "chmod",
+   "ps",
+   "df",
+   "chown",
+   "top",
+   "du"
+  ],
+  "columns": [
+   "Permisos y propiedad",
+   "Procesos en ejecución",
+   "Espacio en disco"
+  ],
+  "explanation": "chmod y chown cambian los permisos y la propiedad, ps y top muestran los procesos en ejecución, y df y du informan el espacio en disco. Es fácil ubicar mal du, pero mide cuánto espacio usa un directorio, mientras que df muestra el espacio libre por sistema de archivos."
+ },
+ "APLUS-D-019": {
+  "stem": "Un usuario descarga una imagen ISO desde el sitio web de un proveedor y quiere confirmar que el archivo no fue alterado. ¿Cuál de las siguientes acciones debe realizar el usuario?",
+  "options": [
+   "Verificar que el tamaño del archivo parezca correcto",
+   "Descargarlo una segunda vez usando el modo de navegación privada",
+   "Habilitar el bloqueador de ventanas emergentes del navegador",
+   "Comparar su hash SHA-256 con el valor publicado"
+  ],
+  "explanation": "Que el hash del archivo coincida con el hash publicado por el proveedor demuestra que el contenido no cambió. El tamaño de un archivo puede seguir siendo el mismo aunque el contenido haya sido manipulado."
+ },
+ "APLUS-D-020": {
+  "stem": "Una usuaria recibe alertas sobre inicios de sesión en su cuenta en la nube desde otro país, y sus contactos informan mensajes extraños enviados desde ella. ¿Cuáles dos acciones debe realizar el técnico PRIMERO? (Elija dos.)",
+  "options": [
+   "Restablecer su smartphone a la configuración de fábrica",
+   "Cambiar la contraseña de la cuenta",
+   "Desinstalar la aplicación de correo de su teléfono",
+   "Activar MFA para la cuenta",
+   "Deshabilitar los servicios de ubicación en ella",
+   "Borrar los archivos en caché de su navegador"
+  ],
+  "explanation": "Una contraseña nueva deja fuera al atacante, y MFA evita que las credenciales robadas vuelvan a funcionar. Un restablecimiento de fábrica del teléfono es tentador, pero no hace nada contra un atacante que inicia sesión desde otro dispositivo."
+ }
+}

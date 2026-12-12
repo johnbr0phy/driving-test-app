@@ -1,0 +1,2071 @@
+{
+ "SECPLUS-T1-001": {
+  "stem": "Una empresa quiere que cada nuevo servidor Windows comience con la misma configuración reforzada que cumple con las recomendaciones de CIS. ¿Qué debe crear PRIMERO el equipo de seguridad?",
+  "options": [
+   "Un runbook de recuperación ante desastres",
+   "Una configuración de línea base segura",
+   "Un registro de excepciones de vulnerabilidades",
+   "Un diagrama de topología de red para el centro de datos"
+  ],
+  "explanation": "Una línea base segura define la configuración reforzada aprobada que luego se implementa y se mantiene en cada servidor. Un runbook o un diagrama de topología documentan otras cosas y no establecen estándares de configuración."
+ },
+ "SECPLUS-T1-002": {
+  "stem": "Los investigadores descubren que un adversario mantuvo acceso sigiloso a la red de un contratista de defensa durante tres años usando malware personalizado y exploits previamente desconocidos. ¿Qué actor de amenazas es el MÁS probable responsable?",
+  "options": [
+   "Atacante sin habilidades",
+   "Grupo hacktivista",
+   "Estado-nación",
+   "Crimen organizado"
+  ],
+  "explanation": "Años de acceso encubierto, herramientas personalizadas y exploits de día cero apuntan a una amenaza persistente avanzada con el financiamiento y la sofisticación de un estado-nación que realiza espionaje. El crimen organizado tiene motivación financiera y normalmente monetiza el acceso rápidamente en lugar de esconderse durante años."
+ },
+ "SECPLUS-T1-003": {
+  "stem": "Una empresa multinacional permite que cada unidad de negocio regional redacte y haga cumplir sus propias políticas de seguridad con poca supervisión de la sede central. ¿Qué estructura de gobernanza describe esto?",
+  "options": [
+   "Supervisión por una entidad gubernamental",
+   "Gobernanza descentralizada",
+   "Gobernanza mediante comité dirigido por la junta directiva",
+   "Gobernanza centralizada"
+  ],
+  "explanation": "La gobernanza descentralizada delega las decisiones de seguridad a las unidades de negocio individuales. Con una gobernanza centralizada, la sede central establecería y haría cumplir un solo conjunto de políticas para todas las regiones."
+ },
+ "SECPLUS-T1-004": {
+  "stem": "Una empresa migra sus servidores de aplicaciones a un proveedor de IaaS. Según la matriz de responsabilidad compartida, ¿qué tarea sigue siendo responsabilidad del cliente?",
+  "options": [
+   "La seguridad física del centro de datos",
+   "Reemplazar el hardware averiado del host del hipervisor",
+   "Suministrar energía y refrigeración a los racks",
+   "Aplicar parches a los sistemas operativos invitados"
+  ],
+  "explanation": "En IaaS, el cliente administra todo desde el sistema operativo invitado hacia arriba, incluida la aplicación de parches. La seguridad física, el hardware del host y las instalaciones siguen a cargo del proveedor, por eso esas opciones tentadoras son incorrectas."
+ },
+ "SECPLUS-T1-005": {
+  "stem": "Un equipo de software publica un valor SHA-256 junto a cada descarga. El hash calculado por un usuario no coincide con el valor publicado. ¿Qué parte de la tríada CIA se ha violado?",
+  "options": [
+   "Integridad",
+   "Confidencialidad",
+   "Disponibilidad",
+   "Contabilidad (Accounting)"
+  ],
+  "explanation": "Un hash que no coincide muestra que el archivo fue alterado, lo cual es una pérdida de integridad. La confidencialidad se refiere a la divulgación no autorizada, y nada aquí muestra que el contenido del archivo haya quedado expuesto."
+ },
+ "SECPLUS-T1-006": {
+  "stem": "Un administrador está construyendo un nuevo servidor web Linux a partir de una imagen mínima. ¿Qué TRES pasos lo refuerzan? (Elija tres.)",
+  "options": [
+   "Deshabilitar los servicios que no se necesitan",
+   "Aplicar los parches de seguridad más recientes",
+   "Cambiar las contraseñas de las cuentas predeterminadas",
+   "Habilitar Telnet para acceso de respaldo",
+   "Ejecutar el servicio web como root",
+   "Permitir todos los puertos entrantes para monitoreo"
+  ],
+  "explanation": "Eliminar los servicios innecesarios reduce la superficie de ataque, aplicar parches cierra fallas conocidas y cambiar los valores predeterminados impide que se adivinen las credenciales. Habilitar Telnet agrega un protocolo de administración en texto claro y debilita el servidor."
+ },
+ "SECPLUS-T1-007": {
+  "stem": "Un proveedor publicó un aviso de seguridad y un CVE para una falla de ejecución remota de código en el dispositivo VPN de la empresa, y hay firmware corregido disponible. ¿Qué mitigación es la MÁS apropiada?",
+  "options": [
+   "Aislar el dispositivo de forma permanente",
+   "Aplicar el parche del proveedor",
+   "Agregar una lista de aplicaciones permitidas",
+   "Monitorear los registros en busca de explotación"
+  ],
+  "explanation": "Una vulnerabilidad publicada y documentada con una corrección disponible se mitiga mejor aplicando el parche del firmware con prontitud. El monitoreo solo detecta la explotación después de que ocurre y deja la falla abierta."
+ },
+ "SECPLUS-T1-008": {
+  "stem": "Antes de recibir una laptop y credenciales de red, un nuevo empleado debe firmar un documento que enumera los usos permitidos del correo electrónico, internet y los dispositivos de la empresa. ¿Qué política es esta?",
+  "options": [
+   "Política de uso aceptable",
+   "Política de continuidad del negocio",
+   "Política de seguridad de la información",
+   "Política de gestión de cambios"
+  ],
+  "explanation": "Una política de uso aceptable define lo que los usuarios pueden y no pueden hacer con los recursos de la organización y comúnmente se firma durante la incorporación. La política de seguridad de la información, más amplia, establece la dirección general de seguridad en lugar de reglas de uso individuales."
+ },
+ "SECPLUS-T1-009": {
+  "stem": "Un equipo de DevOps define sus redes en la nube, reglas de firewall y servidores en plantillas de infraestructura como código bajo control de versiones. ¿Qué DOS beneficios de seguridad proporciona esto de la forma MÁS directa? (Elija dos.)",
+  "options": [
+   "Implementaciones consistentes y repetibles",
+   "Cambios registrados en el control de versiones",
+   "No es necesario el escaneo de vulnerabilidades",
+   "Protección automática contra días cero",
+   "Cifrado de cada archivo almacenado"
+  ],
+  "explanation": "Las plantillas reconstruyen la misma configuración cada vez, lo que limita la desviación, y el control de versiones da a cada cambio un historial revisable. IaC no elimina la necesidad de escanear, porque una plantilla puede implementar fielmente una imagen vulnerable."
+ },
+ "SECPLUS-T1-010": {
+  "stem": "Una oficina pequeña está reemplazando un punto de acceso WPA2 antiguo. ¿Qué DOS configuraciones fortalecen MEJOR la nueva red inalámbrica? (Elija dos.)",
+  "options": [
+   "Habilitar WPA3 con SAE",
+   "Deshabilitar Wi-Fi Protected Setup",
+   "Usar TKIP por compatibilidad",
+   "Depender solo del filtrado de direcciones MAC",
+   "Habilitar WEP para impresoras antiguas"
+  ],
+  "explanation": "WPA3 con SAE resiste los ataques de diccionario fuera de línea, y deshabilitar WPS elimina una función de PIN que es fácil de atacar por fuerza bruta. El filtrado MAC es tentador, pero las direcciones MAC son triviales de falsificar."
+ },
+ "SECPLUS-T1-011": {
+  "stem": "El sitio web público de una agencia municipal es desfigurado con consignas que protestan contra una nueva ley de zonificación, y el grupo responsable publica un manifiesto en línea. ¿Qué actor de amenazas se ajusta MEJOR a esta actividad?",
+  "options": [
+   "Hacktivista",
+   "Crimen organizado",
+   "Estado-nación",
+   "Atacante sin habilidades"
+  ],
+  "explanation": "Los hacktivistas están impulsados por creencias filosóficas o políticas y buscan publicidad, lo que coincide con una desfiguración de protesta acompañada de un manifiesto. El crimen organizado está motivado por la ganancia financiera y rara vez promueve una causa."
+ },
+ "SECPLUS-T1-012": {
+  "stem": "Una gerente de compras aprueba un contrato por correo electrónico y luego afirma que nunca envió la aprobación. ¿Qué control impediría MEJOR que ella lo negara de manera creíble?",
+  "options": [
+   "Cifrar los mensajes con la clave pública del destinatario",
+   "Exigir TLS para todas las conexiones del servidor de correo",
+   "Firmar digitalmente los mensajes con su clave privada",
+   "Aplicar hash a cada mensaje con SHA-256"
+  ],
+  "explanation": "Una firma digital hecha con la clave privada del remitente proporciona no repudio porque solo ella posee esa clave. Cifrar con la clave pública del destinatario protege la confidencialidad, pero no prueba nada sobre quién envió el mensaje."
+ },
+ "SECPLUS-T1-013": {
+  "stem": "Un documento exige que todas las contraseñas contengan al menos 14 caracteres y que los datos en reposo usen AES-256. ¿Qué tipo de documento de gobernanza es MÁS probable que sea?",
+  "options": [
+   "Política",
+   "Estándar",
+   "Directriz",
+   "Procedimiento"
+  ],
+  "explanation": "Los estándares establecen requisitos técnicos específicos y obligatorios, como la longitud de las contraseñas y la solidez del cifrado. Una política expresa la intención de alto nivel, mientras que una directriz es solo una recomendación."
+ },
+ "SECPLUS-T1-014": {
+  "stem": "Antes de implementar Wi-Fi en un almacén grande, un ingeniero quiere mapear la intensidad de la señal y encontrar zonas muertas e interferencias. ¿Qué debe realizar el ingeniero?",
+  "options": [
+   "Un estudio del sitio (site survey) que produzca un mapa de calor",
+   "Una captura de paquetes del enlace ascendente cableado",
+   "Un análisis de NetFlow en el enrutador central",
+   "Una revisión de traps SNMP en cada punto de acceso"
+  ],
+  "explanation": "Un estudio del sitio inalámbrico mide la cobertura y la interferencia, y a menudo se visualiza como un mapa de calor. Las capturas de paquetes y NetFlow muestran el tráfico, no la cobertura de RF."
+ },
+ "SECPLUS-T1-015": {
+  "stem": "Un desarrollador implementa código como funciones que se ejecutan solo cuando un evento las activa, y el equipo nunca administra los servidores subyacentes. ¿Qué arquitectura es esta?",
+  "options": [
+   "Microservicios",
+   "Contenedorización",
+   "Serverless",
+   "Virtualización"
+  ],
+  "explanation": "Serverless (función como servicio) ejecuta código basado en eventos mientras el proveedor administra todos los servidores y el escalado. Los microservicios son tentadores, pero describen la división de una aplicación en servicios que aún pueden ejecutarse en servidores que administra el equipo."
+ },
+ "SECPLUS-T1-016": {
+  "stem": "Dos días después de recibir un aviso de despido, un administrador de bases de datos elimina tablas de producción usando credenciales que siguen activas. ¿Qué motivación describe MEJOR la acción de este empleado interno?",
+  "options": [
+   "Venganza",
+   "Espionaje",
+   "Ganancia financiera",
+   "Creencias filosóficas"
+  ],
+  "explanation": "Destruir datos justo después de ser despedido es un motivo clásico de venganza para un actor de amenazas interno. El espionaje implicaría copiar datos discretamente para un competidor o un gobierno en lugar de destruirlos."
+ },
+ "SECPLUS-T1-017": {
+  "stem": "¿Qué función de WPA3 reemplaza el protocolo de enlace de clave precompartida de WPA2 y protege contra ataques de diccionario fuera de línea?",
+  "options": [
+   "Simultaneous Authentication of Equals (SAE)",
+   "Temporal Key Integrity Protocol (TKIP)",
+   "Configuración por botón de Wi-Fi Protected Setup (WPS)",
+   "Wired Equivalent Privacy (WEP)"
+  ],
+  "explanation": "SAE (Dragonfly) es el protocolo de enlace de WPA3-Personal que resiste la adivinación de contraseñas fuera de línea y agrega confidencialidad directa (forward secrecy). TKIP es un cifrado obsoleto de la era de WPA, no un protocolo de enlace de WPA3."
+ },
+ "SECPLUS-T1-018": {
+  "stem": "El gerente del SOC quiere que los analistas sigan las mismas acciones paso a paso, contactos y pasos de aislamiento cada vez que se active una alerta de ransomware. ¿Qué documento se debe crear?",
+  "options": [
+   "Análisis de impacto en el negocio",
+   "Playbook",
+   "Registro de riesgos",
+   "Política de respuesta a incidentes"
+  ],
+  "explanation": "Un playbook es un procedimiento que proporciona acciones de respuesta repetibles y paso a paso para un escenario específico. La política de respuesta a incidentes define la autoridad y los objetivos, pero no los pasos detallados."
+ },
+ "SECPLUS-T1-019": {
+  "stem": "Un minorista en línea divide su aplicación monolítica en servicios pequeños que se pueden implementar de forma independiente y que se comunican mediante API. ¿Qué ventaja de resiliencia proporciona este diseño de microservicios?",
+  "options": [
+   "Todos los componentes comparten una sola base de código y base de datos",
+   "Un servicio que falla no hace caer a los demás",
+   "Menos API significa una superficie de ataque más pequeña",
+   "La aplicación de parches requiere solo un reinicio de la aplicación"
+  ],
+  "explanation": "Los microservicios aíslan las funciones, de modo que un servicio que falla puede reiniciarse o escalarse sin hacer caer toda la aplicación. En realidad, agregan API y, por lo tanto, superficie de ataque, así que la opción de la superficie de ataque más pequeña es incorrecta."
+ },
+ "SECPLUS-T1-020": {
+  "stem": "Una empresa quiere que los empleados se autentiquen en el Wi-Fi con sus credenciales individuales del directorio en lugar de una frase de contraseña compartida. ¿Qué configuración cumple MEJOR este requisito?",
+  "options": [
+   "WPA3-Personal con una frase de contraseña más larga",
+   "WPA3-Enterprise con 802.1X y un servidor RADIUS",
+   "WPA2-Personal con una frase de contraseña única que se rota cada treinta días",
+   "Filtrado de direcciones MAC en cada punto de acceso"
+  ],
+  "explanation": "El modo Enterprise usa 802.1X/EAP con un servidor RADIUS para que cada usuario se autentique con sus propias credenciales. Cualquier modo Personal sigue dependiendo de una sola frase de contraseña compartida, sin importar cuán larga sea o con qué frecuencia se rote."
+ },
+ "SECPLUS-T1-021": {
+  "stem": "Un equipo de marketing se suscribe a un servicio no aprobado para compartir archivos con una tarjeta corporativa y almacena allí listas de clientes sin el conocimiento de TI. Este es un ejemplo de:",
+  "options": [
+   "Una amenaza interna maliciosa",
+   "Shadow IT",
+   "Crimen organizado",
+   "Un ataque a la cadena de suministro a través de un proveedor"
+  ],
+  "explanation": "Shadow IT es la tecnología que los empleados adoptan fuera de la aprobación y el control de la organización, generalmente por conveniencia y no para causar daño. Un empleado interno malicioso tiene la intención de causar daño, y nada en este escenario lo sugiere."
+ },
+ "SECPLUS-T1-022": {
+  "stem": "Después de una interrupción, los auditores necesitan determinar qué administrador cambió la configuración de un enrutador y cuándo. ¿Qué elemento de AAA proporciona esta información?",
+  "options": [
+   "Autenticación",
+   "Contabilidad (Accounting)",
+   "Autorización",
+   "Atestación"
+  ],
+  "explanation": "La contabilidad (accounting) registra lo que hicieron los usuarios autenticados y cuándo, creando el rastro que necesitan los auditores. La autorización solo determina lo que el administrador tenía permitido hacer, no lo que realmente hizo."
+ },
+ "SECPLUS-T1-023": {
+  "stem": "Un empleado es despedido y RR. HH. notifica a TI. ¿Qué TRES acciones forman parte del proceso de baja (offboarding)? (Elija tres.)",
+  "options": [
+   "Deshabilitar las cuentas del usuario",
+   "Recoger el gafete y la laptop",
+   "Revocar los tokens de acceso remoto",
+   "Asignar capacitación de concientización en seguridad",
+   "Hacer que el usuario firme la AUP",
+   "Crear un nuevo buzón de correo electrónico"
+  ],
+  "explanation": "El offboarding elimina el acceso: se deshabilitan las cuentas, se recuperan los activos físicos y los gafetes, y se revoca el acceso remoto. La firma de la política de uso aceptable y la capacitación corresponden a la incorporación (onboarding)."
+ },
+ "SECPLUS-T1-024": {
+  "stem": "Una organización compra teléfonos inteligentes, conserva el control total de su administración y permite a los empleados un uso personal razonable de ellos. ¿Qué modelo de implementación es este?",
+  "options": [
+   "BYOD",
+   "COPE",
+   "CYOD",
+   "Propiedad de la empresa, solo para el negocio (COBO)"
+  ],
+  "explanation": "Los dispositivos de propiedad corporativa con uso personal habilitado (COPE) son propiedad de la empresa y el personal también puede usarlos de forma personal. CYOD permite a los usuarios elegir de una lista aprobada, pero por sí solo no define el uso personal."
+ },
+ "SECPLUS-T1-025": {
+  "stem": "Se encontraron en el estacionamiento varias unidades USB etiquetadas como Payroll Q4, y un empleado conectó una a una estación de trabajo que luego envió señales (beaconing) a una IP externa. ¿Qué DOS controles reducirían MEJOR el riesgo de que este ataque vuelva a tener éxito? (Elija dos.)",
+  "options": [
+   "Bloquear el almacenamiento USB con control de dispositivos",
+   "Capacitar al personal para que entregue los medios encontrados",
+   "Cifrar el disco duro interno de cada laptop",
+   "Exigir contraseñas de dominio más largas",
+   "Habilitar WPA3 en el Wi-Fi de la oficina"
+  ],
+  "explanation": "El control de dispositivos impide que se monte el almacenamiento USB desconocido, y la capacitación de concientización evita que las personas conecten unidades encontradas. El cifrado de disco completo protege los datos de una laptop perdida, pero no hace nada contra el malware entregado por medios extraíbles."
+ },
+ "SECPLUS-T1-026": {
+  "stem": "Una empresa de servicios de agua debe proteger una red de control crítica para la seguridad contra todas las amenazas provenientes de internet. ¿Qué arquitectura de red proporciona el aislamiento MÁS FUERTE?",
+  "options": [
+   "Segmentación por VLAN en los switches corporativos",
+   "Una red aislada físicamente (air-gapped) sin conexiones externas",
+   "Un firewall con estado con una regla de denegación predeterminada",
+   "Una VPN de sitio a sitio hacia la sede central"
+  ],
+  "explanation": "Un air gap separa físicamente la red, de modo que no existe una ruta para los ataques remotos. Las VLAN y los firewalls son segmentación lógica y aún dejan una ruta de red que una mala configuración o un exploit podrían abrir."
+ },
+ "SECPLUS-T1-027": {
+  "stem": "Bajo una política BYOD, ¿qué capacidad de MDM protege MEJOR los datos corporativos y a la vez respeta el contenido personal del empleado?",
+  "options": [
+   "Contenedorización con borrado selectivo",
+   "Borrado completo del dispositivo ante cualquier infracción de la política",
+   "Deshabilitar la cámara y la tienda de aplicaciones personal",
+   "Exigir una tarjeta SIM corporativa en cada teléfono"
+  ],
+  "explanation": "La contenedorización de MDM separa las aplicaciones y los datos de trabajo para que solo se borre el contenedor corporativo. Un borrado completo del dispositivo destruiría los datos personales del empleado en un dispositivo que le pertenece."
+ },
+ "SECPLUS-T1-028": {
+  "stem": "Un procesador de pagos debe cumplir con PCI DSS, un requisito establecido por las marcas de tarjetas y no por algún gobierno. ¿Qué consideración externa describe MEJOR esto?",
+  "options": [
+   "De la industria",
+   "Local/regional",
+   "Nacional",
+   "Regulatoria"
+  ],
+  "explanation": "PCI DSS es un estándar de la industria que se hace cumplir mediante contratos con las marcas de tarjetas. Es tentador llamarlo regulatorio, pero ninguna agencia gubernamental lo emite ni lo hace cumplir."
+ },
+ "SECPLUS-T1-029": {
+  "stem": "Un CISO quiere comparar los controles de seguridad actuales de la organización con el NIST Cybersecurity Framework para identificar los controles faltantes. ¿Qué actividad se debe realizar?",
+  "options": [
+   "Prueba de penetración",
+   "Análisis de impacto en el negocio",
+   "Escaneo de vulnerabilidades",
+   "Análisis de brechas"
+  ],
+  "explanation": "Un análisis de brechas mide el estado actual contra un marco o línea base objetivo y enumera las diferencias. Un análisis de impacto en el negocio identifica las funciones críticas y las necesidades de recuperación, no los controles faltantes."
+ },
+ "SECPLUS-T1-030": {
+  "stem": "Un escaneo de una botnet registra inicios de sesión exitosos en docenas de cámaras IP de la empresa usando el nombre de usuario admin y la contraseña admin. ¿Qué paso de refuerzo lo habría evitado MEJOR?",
+  "options": [
+   "Cambiar las contraseñas predeterminadas",
+   "Instalar protección de endpoints",
+   "Habilitar el cifrado de disco completo",
+   "Implementar un firewall basado en host"
+  ],
+  "explanation": "Se accedió a las cámaras con credenciales predeterminadas de fábrica, por lo que cambiar las contraseñas predeterminadas elimina directamente el vector de ataque. El cifrado protege los datos almacenados, pero no hace nada para detener un inicio de sesión válido."
+ },
+ "SECPLUS-T1-031": {
+  "stem": "Un desarrollador descubre que un formulario web pasa el texto proporcionado por el usuario directamente a una consulta de base de datos. ¿Qué control mitiga MEJOR el riesgo resultante?",
+  "options": [
+   "Validación de entrada del lado del servidor con consultas parametrizadas",
+   "Solo verificaciones de longitud con JavaScript del lado del cliente",
+   "Cifrar la base de datos en reposo",
+   "Ocultar todos los mensajes de error de la base de datos a los usuarios finales"
+  ],
+  "explanation": "La validación del lado del servidor junto con las consultas parametrizadas previene la inyección SQL. Las verificaciones del lado del cliente se eluden fácilmente, y el cifrado en reposo no hace nada para detener una consulta maliciosa."
+ },
+ "SECPLUS-T1-032": {
+  "stem": "¿Cuál de las siguientes opciones describe MEJOR el principio central de las redes definidas por software?",
+  "options": [
+   "Cifrar el tráfico de las sucursales a través de internet pública",
+   "Asignar manualmente cada puerto del switch a una VLAN",
+   "Aislar los hosts con cableado físico dedicado",
+   "Separar el plano de control del plano de datos"
+  ],
+  "explanation": "SDN desacopla el plano de control (las decisiones de enrutamiento, tomadas de forma centralizada en software) del plano de datos que reenvía los paquetes. Cifrar el tráfico de las sucursales a través de internet describe una VPN o SD-WAN, no SDN en sí."
+ },
+ "SECPLUS-T1-033": {
+  "stem": "Un analista de riesgos debe calcular la expectativa de pérdida anualizada para un escenario de inundación. ¿Qué DOS valores se multiplican para obtenerla? (Elija dos.)",
+  "options": [
+   "Expectativa de pérdida única",
+   "Tasa anualizada de ocurrencia",
+   "Factor de exposición",
+   "Valor del activo",
+   "Objetivo de tiempo de recuperación en horas"
+  ],
+  "explanation": "ALE es igual a SLE por ARO. El factor de exposición y el valor del activo se multiplican para obtener la SLE, por lo que alimentan el cálculo pero no son sus entradas directas."
+ },
+ "SECPLUS-T1-034": {
+  "stem": "Los atacantes comprometieron la herramienta de monitoreo remoto de un proveedor de servicios administrados y la usaron para enviar ransomware a todos los clientes que atiende el proveedor. ¿Qué superficie de ataque fue explotada?",
+  "options": [
+   "Acceso no seguro a la red cableada",
+   "Aplicaciones heredadas sin soporte",
+   "Cadena de suministro a través de un MSP",
+   "Credenciales predeterminadas en los endpoints"
+  ],
+  "explanation": "Los proveedores de servicios administrados tienen acceso de confianza a muchos clientes, por lo que comprometer al proveedor es un ataque a la cadena de suministro contra todos ellos. No se necesitaron credenciales predeterminadas porque los atacantes aprovecharon el acceso legítimo del MSP."
+ },
+ "SECPLUS-T1-035": {
+  "stem": "Un evaluador de penetración observa que las cookies de sesión pueden ser leídas por scripts del lado del cliente y se envían por HTTP sin cifrar. ¿Qué atributos de cookie se deben establecer?",
+  "options": [
+   "Secure y HttpOnly",
+   "Domain y Path",
+   "Expires y Max-Age",
+   "SameSite=None y Partitioned"
+  ],
+  "explanation": "Secure limita la cookie a HTTPS y HttpOnly bloquea el acceso de JavaScript, lo que reduce el robo de sesiones mediante XSS. Domain y Path solo delimitan a dónde se envía la cookie."
+ },
+ "SECPLUS-T1-036": {
+  "stem": "Un equipo de seguridad necesita dispositivos que puedan bloquear activamente el tráfico malicioso en tiempo real antes de que llegue a los servidores web. ¿Qué DOS se deben implementar en línea? (Elija dos.)",
+  "options": [
+   "Sistema de prevención de intrusiones",
+   "Firewall de aplicaciones web",
+   "IDS conectado a un tap de red",
+   "Tap de red pasivo",
+   "Dispositivo de captura de paquetes"
+  ],
+  "explanation": "Un IPS y un WAF se ubican en la ruta del tráfico y pueden descartar solicitudes maliciosas. Un IDS en un tap solo ve una copia del tráfico, por lo que puede alertar pero no puede bloquear."
+ },
+ "SECPLUS-T1-037": {
+  "stem": "En una arquitectura de confianza cero, ¿qué componente evalúa una solicitud de acceso contra la política y la inteligencia de amenazas y decide conceder, denegar o revocar el acceso?",
+  "options": [
+   "Punto de aplicación de políticas",
+   "Motor de políticas",
+   "Administrador de políticas",
+   "Reducción del alcance de amenazas"
+  ],
+  "explanation": "El motor de políticas en el plano de control toma la decisión de acceso usando datos de políticas, identidad y amenazas. El administrador de políticas solo ejecuta esa decisión estableciendo o desmantelando la ruta de la sesión."
+ },
+ "SECPLUS-T1-038": {
+  "stem": "¿Qué rol de datos es responsable de clasificar un conjunto de datos y aprobar quién puede acceder a él, generalmente un gerente de negocio de alto nivel?",
+  "options": [
+   "Propietario de datos",
+   "Procesador de datos",
+   "Administrador de datos (data steward)",
+   "Custodio de datos"
+  ],
+  "explanation": "El propietario de datos tiene la responsabilidad final de las decisiones de clasificación y acceso. El custodio implementa esas decisiones técnicamente, pero no las toma."
+ },
+ "SECPLUS-T1-039": {
+  "stem": "Los usuarios deben poder verificar que un instalador descargado provino del proveedor y no fue alterado en tránsito. ¿Qué control proporciona esto?",
+  "options": [
+   "Firma de código",
+   "Sandboxing",
+   "Ofuscación",
+   "Validación de entrada"
+  ],
+  "explanation": "Un certificado de firma de código permite a los usuarios verificar al editor y la integridad del archivo. La ofuscación solo hace que el código sea más difícil de leer y no prueba nada sobre su origen."
+ },
+ "SECPLUS-T1-040": {
+  "stem": "Para cada mensaje que recibió un empleado, seleccione la técnica de ingeniería social que representa.",
+  "rows": [
+   "Mensaje de texto que insta a tocar un enlace para resolver una entrega",
+   "Mensaje de voz que exige devolver la llamada sobre impuestos",
+   "Correo masivo con un falso restablecimiento de contraseña",
+   "Correo al CEO sobre una demanda falsa",
+   "Llamada de un falso equipo de fraudes del banco"
+  ],
+  "columns": [
+   "Phishing",
+   "Smishing",
+   "Vishing",
+   "Whaling"
+  ],
+  "explanation": "El smishing usa SMS, el vishing usa llamadas de voz y mensajes de voz, los señuelos amplios por correo electrónico son phishing, y un señuelo dirigido a un alto ejecutivo es whaling. El correo al CEO es la opción tentadora de phishing, pero dirigirse específicamente a un ejecutivo lo convierte en whaling."
+ },
+ "SECPLUS-T1-041": {
+  "stem": "Un analista de seguridad quiere detonar un archivo adjunto sospechoso de un correo electrónico para observar su comportamiento sin poner en riesgo los sistemas de producción. ¿Qué debe usar el analista?",
+  "options": [
+   "Un servidor de salto (jump server)",
+   "Una subred protegida (screened subnet)",
+   "Un balanceador de carga",
+   "Un sandbox"
+  ],
+  "explanation": "Un sandbox es un entorno aislado para ejecutar y observar de forma segura código no confiable. Una subred protegida aísla los servicios expuestos al público, no la detonación de malware."
+ },
+ "SECPLUS-T1-042": {
+  "stem": "Una bomba de infusión de un hospital ejecuta un sistema operativo en tiempo real sobre hardware embebido propietario. ¿Qué consideración es la MÁS probable que limite las opciones del equipo de seguridad?",
+  "options": [
+   "Capacidad de cómputo excedente para agentes de seguridad",
+   "Actualizaciones automáticas frecuentes que interrumpen al personal clínico",
+   "Soporte integrado para agentes EDR empresariales",
+   "Disponibilidad limitada de parches por parte del fabricante"
+  ],
+  "explanation": "Los dispositivos embebidos y con RTOS dependen del fabricante para las actualizaciones de firmware y generalmente carecen de la capacidad de cómputo para ejecutar agentes de seguridad. Rara vez tienen capacidad excedente o soporte para EDR, por lo que esas opciones describen lo opuesto a la realidad."
+ },
+ "SECPLUS-T1-043": {
+  "stem": "Un administrador de bases de datos realiza copias de seguridad nocturnas y aplica los permisos de acceso que ha aprobado la unidad de negocio. ¿Qué rol de datos está desempeñando el administrador?",
+  "options": [
+   "Propietario",
+   "Custodio",
+   "Titular de los datos",
+   "Controlador"
+  ],
+  "explanation": "Un custodio se encarga de la protección técnica diaria de los datos, como las copias de seguridad y la aplicación del acceso. El propietario decide las protecciones; el custodio las lleva a cabo."
+ },
+ "SECPLUS-T1-044": {
+  "stem": "Una persona que llama afirmando ser del departamento de fraudes del banco le pide a una usuaria que le lea el código de un solo uso que se acaba de enviar a su teléfono. ¿Qué ataque está ocurriendo?",
+  "options": [
+   "Smishing",
+   "Vishing",
+   "Compromiso del correo electrónico empresarial",
+   "Watering hole"
+  ],
+  "explanation": "El vishing es phishing por voz, en el que el atacante usa una llamada telefónica y un pretexto convincente para extraer información. El código llegó por mensaje de texto, pero el ataque en sí es la llamada de voz, por lo que no es smishing."
+ },
+ "SECPLUS-T1-045": {
+  "stem": "Una implementación de confianza cero coloca una puerta de enlace delante de una aplicación financiera que permite o bloquea cada sesión según lo indique el plano de control. ¿Qué componente es esta puerta de enlace?",
+  "options": [
+   "Punto de aplicación de políticas",
+   "Motor de políticas",
+   "Administrador de políticas",
+   "Servicio de identidad adaptativa"
+  ],
+  "explanation": "El punto de aplicación de políticas se ubica en el plano de datos entre el sujeto y el recurso, y hace cumplir las decisiones que recibe. El motor de políticas toma decisiones en el plano de control, pero no se ubica en la ruta del tráfico."
+ },
+ "SECPLUS-T1-046": {
+  "stem": "Durante una auditoría, el equipo de seguridad no puede decir cuántas laptops están en uso ni quién es responsable de cada una. ¿Qué proceso es el que MÁS falta?",
+  "options": [
+   "Aplicación de la política de prevención de pérdida de datos en los endpoints",
+   "Gestión de excepciones de vulnerabilidades",
+   "Aprobaciones del comité asesor de cambios",
+   "Inventario de activos con propietarios asignados"
+  ],
+  "explanation": "La gestión de activos lleva el control del inventario, la enumeración y la asignación de un propietario para cada dispositivo. DLP protege los datos en movimiento y en uso, pero no lleva el control del hardware ni de los propietarios."
+ },
+ "SECPLUS-T1-047": {
+  "stem": "Cuentas por pagar recibe un mensaje desde el buzón genuino del gerente de finanzas de un proveedor en el que se pide que las facturas futuras se paguen a una nueva cuenta bancaria. ¿Qué ataque es el MÁS probable?",
+  "options": [
+   "Typosquatting",
+   "Compromiso del correo electrónico empresarial",
+   "Suplantación de marca",
+   "Campaña de desinformación"
+  ],
+  "explanation": "El compromiso del correo electrónico empresarial usa un buzón empresarial real que fue tomado para solicitar pagos fraudulentos o cambios de cuenta. La suplantación de marca falsifica la identidad de una empresa desde el exterior, pero este mensaje provino de la cuenta legítima."
+ },
+ "SECPLUS-T1-048": {
+  "stem": "Un minorista contrata a una empresa de nómina en la nube para calcular los salarios usando datos de los empleados, siguiendo estrictamente las instrucciones del minorista. Según el GDPR, ¿qué rol tiene la empresa de nómina?",
+  "options": [
+   "Procesador de datos",
+   "Controlador de datos",
+   "Titular de los datos",
+   "Propietario de datos"
+  ],
+  "explanation": "Un procesador maneja datos personales en nombre del controlador y bajo sus instrucciones. El minorista decide por qué y cómo se usan los datos, por lo que el minorista es el controlador."
+ },
+ "SECPLUS-T1-049": {
+  "stem": "Un administrador se entera de que una sola vulnerabilidad del kernel en un host podría afectar a todas las cargas de trabajo que se ejecutan en él. ¿Qué arquitectura está MÁS expuesta porque las cargas de trabajo comparten el kernel del host?",
+  "options": [
+   "Máquinas virtuales en un hipervisor de Tipo 1",
+   "Servidores físicos aislados (air-gapped)",
+   "Contenedorización",
+   "Hosts bare-metal dedicados"
+  ],
+  "explanation": "Los contenedores comparten el kernel del sistema operativo del host, por lo que una falla del kernel puede afectar a todos los contenedores de ese host. Las máquinas virtuales son tentadoras, pero cada VM ejecuta su propio kernel invitado aislado por el hipervisor."
+ },
+ "SECPLUS-T1-050": {
+  "stem": "Una empresa planea vender SSD retirados a un reacondicionador. ¿Qué enfoque garantiza MEJOR que los datos no se puedan recuperar y que a la vez las unidades sigan siendo reutilizables?",
+  "options": [
+   "Borrado seguro criptográfico o del fabricante",
+   "Desmagnetizar cada unidad",
+   "Triturar físicamente las unidades",
+   "Formatear rápidamente las unidades y eliminar todas las particiones"
+  ],
+  "explanation": "El borrado seguro o el borrado criptográfico sanea los medios flash y los deja utilizables. La desmagnetización no afecta las celdas flash de los SSD, y la trituración impide su reutilización."
+ },
+ "SECPLUS-T1-051": {
+  "stem": "Ingenieros de varias empresas aeroespaciales resultaron infectados después de visitar un foro especializado de la industria en el que los atacantes habían inyectado un kit de exploits. ¿Qué técnica usaron los atacantes?",
+  "options": [
+   "Watering hole",
+   "Typosquatting",
+   "Spear phishing",
+   "Pretexting"
+  ],
+  "explanation": "Un ataque de watering hole compromete un sitio en el que el grupo objetivo ya confía y que ya visita. El spear phishing enviaría un mensaje elaborado a las víctimas en lugar de esperar en un sitio compartido."
+ },
+ "SECPLUS-T1-052": {
+  "stem": "Un proveedor externo destruye los discos duros viejos de un hospital en su nombre. ¿Qué debe obtener el hospital para documentar que la destrucción se llevó a cabo?",
+  "options": [
+   "Un acuerdo de nivel de servicio",
+   "Un memorando de entendimiento",
+   "Un certificado de destrucción",
+   "Un recibo de orden de compra del proveedor"
+  ],
+  "explanation": "La certificación de destrucción es la evidencia formal de que los medios fueron saneados o destruidos. Un SLA define los niveles de servicio esperados, pero no prueba nada sobre un trabajo específico."
+ },
+ "SECPLUS-T1-053": {
+  "stem": "Una excliente que vive en la UE le pide a una empresa que borre toda la información personal que tiene sobre ella. ¿Qué derecho de privacidad está ejerciendo?",
+  "options": [
+   "Derecho de rectificación",
+   "Derecho a la portabilidad de los datos",
+   "Derecho de acceso",
+   "Derecho al olvido"
+  ],
+  "explanation": "El derecho al olvido (supresión) permite a un titular de los datos solicitar la eliminación de sus datos personales. El derecho de acceso solo le permite ver lo que se tiene, no eliminarlo."
+ },
+ "SECPLUS-T1-054": {
+  "stem": "Los empleados informan que visitantes no autorizados están siguiendo a los portadores de gafetes a través de la puerta principal del centro de datos. ¿Qué control físico evitaría MEJOR este tailgating?",
+  "options": [
+   "Cámaras adicionales de videovigilancia",
+   "Bolardos en la entrada del edificio",
+   "Iluminación más intensa en la entrada",
+   "Vestíbulo de control de acceso"
+  ],
+  "explanation": "Un vestíbulo de control de acceso deja pasar solo a una persona a la vez, lo que detiene físicamente el tailgating. La videovigilancia puede grabar el tailgating después de que ocurre, pero no lo evita."
+ },
+ "SECPLUS-T1-055": {
+  "stem": "Una empresa implementa cientos de sensores para edificios inteligentes que vienen con credenciales predeterminadas y mecanismos de actualización débiles. ¿Qué enfoque reduce MEJOR el riesgo que representan para los sistemas corporativos?",
+  "options": [
+   "Colocarlos en un segmento de red IoT aislado",
+   "Unirlos al dominio corporativo de Active Directory",
+   "Permitir el soporte del proveedor a través de puertos entrantes abiertos",
+   "Ponerlos en la misma VLAN que los servidores de archivos"
+  ],
+  "explanation": "Aislar los dispositivos IoT en su propio segmento limita lo que un atacante puede alcanzar si se compromete un dispositivo débil. Ponerlos en la VLAN de los servidores de archivos o abrir puertos entrantes, en cambio, amplía la superficie de ataque."
+ },
+ "SECPLUS-T1-056": {
+  "stem": "Un equipo quiere encontrar patrones de codificación inseguros en el código fuente antes de que la aplicación se compile o se ejecute. ¿Qué técnica deben usar?",
+  "options": [
+   "Pruebas dinámicas de seguridad de aplicaciones",
+   "Análisis estático de código",
+   "Fuzzing de la aplicación en ejecución",
+   "Un escaneo de vulnerabilidades de red no autenticado"
+  ],
+  "explanation": "El análisis estático (SAST) revisa el código fuente sin ejecutarlo. Tanto las pruebas dinámicas como el fuzzing requieren una aplicación en ejecución."
+ },
+ "SECPLUS-T1-057": {
+  "stem": "Los registros del proxy muestran que los usuarios navegan a micros0ft-support.com e ingresan sus credenciales en una página que imita el portal de inicio de sesión del proveedor. ¿Qué técnica explica MEJOR cómo llegaron los usuarios al sitio?",
+  "options": [
+   "Envenenamiento de la caché DNS",
+   "Watering hole",
+   "Typosquatting",
+   "Ataque en la ruta (on-path)"
+  ],
+  "explanation": "El typosquatting registra dominios de apariencia similar, como un cero en lugar de la letra o, para captar clics mal escritos o descuidados. El envenenamiento de DNS enviaría a los usuarios a una IP maliciosa mientras seguirían viendo el nombre de dominio real."
+ },
+ "SECPLUS-T1-058": {
+  "stem": "Una empresa está iniciando un programa formal de gestión de riesgos. Coloque los pasos en el orden en que deben ocurrir.",
+  "options": [
+   "Identificar las amenazas a los activos clave",
+   "Analizar la probabilidad y el impacto",
+   "Seleccionar una estrategia de respuesta al riesgo",
+   "Implementar los controles elegidos",
+   "Monitorear los riesgos e informar"
+  ],
+  "explanation": "Los riesgos deben identificarse antes de poder analizarse, y el análisis determina qué respuesta elegir. Los controles se implementan después de elegir la respuesta, y el monitoreo continúa después para detectar cambios."
+ },
+ "SECPLUS-T1-059": {
+  "stem": "Un IPS en línea que protege una red de pagos falla, y la política de la empresa establece que la seguridad tiene prioridad sobre la disponibilidad. ¿Cómo se debe configurar el comportamiento del IPS?",
+  "options": [
+   "Fail-closed, bloqueando todo el tráfico",
+   "Fail-open, dejando pasar todo el tráfico",
+   "Cambiar a monitoreo pasivo",
+   "Redirigir el tráfico a través del balanceador de carga"
+  ],
+  "explanation": "Fail-closed detiene todo el tráfico cuando el dispositivo falla, lo que preserva la seguridad a costa de la disponibilidad. Fail-open mantiene el tráfico fluyendo pero sin inspección, lo cual es adecuado para entornos que priorizan la disponibilidad, no para este."
+ },
+ "SECPLUS-T1-060": {
+  "stem": "Un escáner de vulnerabilidades informa pocos hallazgos en los servidores Windows, pero los administradores saben que faltan varios parches. ¿Qué cambio mejoraría MÁS la precisión?",
+  "options": [
+   "Cambiar a un escaneo externo no autenticado",
+   "Ejecutar escaneos con credenciales",
+   "Limitar el escaneo a los 100 puertos principales",
+   "Pausar las actualizaciones de plugins durante el escaneo"
+  ],
+  "explanation": "Los escaneos con credenciales inician sesión y leen el software instalado y los niveles de parches, lo que reduce los falsos negativos. Un escaneo externo no autenticado ve aún menos del host."
+ },
+ "SECPLUS-T1-061": {
+  "stem": "El personal de ventas se conecta habitualmente al Wi-Fi abierto de los hoteles, y una captura de paquetes muestra tráfico de aplicaciones internas en texto sin cifrar. ¿Qué mitigación protege MEJOR estos datos en tránsito?",
+  "options": [
+   "Deshabilitar los radios Bluetooth",
+   "Una lista de aplicaciones permitidas",
+   "Prevención de intrusiones basada en host",
+   "Cifrado mediante una VPN siempre activa"
+  ],
+  "explanation": "Las redes inalámbricas no seguras exponen el tráfico a la interceptación (sniffing), y cifrarlo mediante una VPN siempre activa protege los datos en tránsito. Un IPS basado en host bloquea la actividad maliciosa en la laptop, pero no oculta el tráfico en texto sin cifrar de quienes escuchan a escondidas."
+ },
+ "SECPLUS-T1-062": {
+  "stem": "Para cada control, seleccione la categoría de control de seguridad a la que pertenece.",
+  "rows": [
+   "Bolardos en la entrada del vestíbulo",
+   "Cifrado de disco completo en las laptops",
+   "Evaluación anual de riesgos empresariales",
+   "Capacitación de concientización en seguridad",
+   "Regla de firewall que bloquea Telnet"
+  ],
+  "columns": [
+   "Técnico",
+   "Gerencial",
+   "Operativo",
+   "Físico"
+  ],
+  "explanation": "Los bolardos son físicos; el cifrado de disco y las reglas de firewall son controles técnicos que aplican los sistemas; una evaluación de riesgos es un control gerencial (de supervisión); la capacitación de concientización es operativa porque la llevan a cabo personas. La capacitación a menudo se confunde con un control gerencial, pero los controles gerenciales establecen la dirección en lugar de realizar el trabajo diario."
+ },
+ "SECPLUS-T1-063": {
+  "stem": "Un comité de riesgos califica cada amenaza como alta, media o baja según el criterio de expertos en lugar de valores en dólares. ¿Qué enfoque de análisis se está usando?",
+  "options": [
+   "Cuantitativo",
+   "Cualitativo",
+   "Expectativa de pérdida única",
+   "Tasa anualizada de ocurrencia"
+  ],
+  "explanation": "El análisis cualitativo usa calificaciones relativas como alta, media y baja. El análisis cuantitativo asigna valores monetarios usando métricas como SLE y ALE."
+ },
+ "SECPLUS-T1-064": {
+  "stem": "Un hospital regional quiere inteligencia de amenazas que se comparta específicamente entre organizaciones de atención médica sobre los ataques que están viendo. ¿Qué fuente se ajusta MEJOR?",
+  "options": [
+   "Un mercado de la dark web",
+   "Un feed antivirus propietario de un proveedor",
+   "Búsquedas OSINT públicas en redes sociales",
+   "Un ISAC de la industria"
+  ],
+  "explanation": "Los Centros de Intercambio y Análisis de Información (ISAC) comparten inteligencia de amenazas específica de un sector entre sus miembros. Un feed propietario de un proveedor es de propósito general en lugar de estar construido en torno a los pares de una sola industria."
+ },
+ "SECPLUS-T1-065": {
+  "stem": "Un equipo quiere inspeccionar el tráfico de red en busca de ataques sin agregar latencia ni un punto de falla al enlace de producción. ¿Qué implementación cumple MEJOR este requisito?",
+  "options": [
+   "Un IPS implementado en línea",
+   "Un WAF delante del servidor web",
+   "Un IDS conectado a un tap de red",
+   "Un servidor proxy en modo transparente"
+  ],
+  "explanation": "Un IDS pasivo en un tap o puerto SPAN ve copias del tráfico, por lo que no puede ralentizar ni interrumpir el enlace. Un IPS en línea puede bloquear ataques, pero se ubica en la ruta del tráfico, lo que agrega latencia y un posible punto de falla."
+ },
+ "SECPLUS-T1-066": {
+  "stem": "Una alerta del IDS muestra una solicitud a un servicio heredado que contiene 2,000 bytes 0x90 repetidos seguidos de shellcode. ¿Qué ataque es el MÁS probable que se esté intentando?",
+  "options": [
+   "Desbordamiento de búfer",
+   "Inyección SQL",
+   "Recorrido de directorios (directory traversal)",
+   "Cross-site scripting"
+  ],
+  "explanation": "Una larga serie de bytes NOP 0x90 seguida de shellcode es un NOP sled que se usa para desbordar un búfer e inyectar código en la memoria. La inyección SQL contendría sintaxis de base de datos, como comillas y cláusulas OR."
+ },
+ "SECPLUS-T1-067": {
+  "stem": "Un escáner señala una vulnerabilidad de Apache en un servidor, pero el administrador confirma que el servidor ejecuta IIS y no tiene Apache instalado. ¿Qué es este hallazgo?",
+  "options": [
+   "Un falso negativo",
+   "Un falso positivo",
+   "Un verdadero positivo",
+   "Una vulnerabilidad de día cero"
+  ],
+  "explanation": "Un falso positivo informa una vulnerabilidad que no existe. Un falso negativo es lo opuesto: una vulnerabilidad real que el escáner pasó por alto."
+ },
+ "SECPLUS-T1-068": {
+  "stem": "Un servidor de archivos valorado en \\$200,000 perdería el 40% de su valor en una inundación. ¿Cuál es la expectativa de pérdida única?",
+  "options": [
+   "\\$120,000",
+   "\\$500,000",
+   "\\$80,000",
+   "\\$40,000"
+  ],
+  "explanation": "SLE = valor del activo x factor de exposición = \\$200,000 x 0.40 = \\$80,000. La cifra de \\$120,000 es el valor que sobrevive a la inundación, no la pérdida."
+ },
+ "SECPLUS-T1-069": {
+  "stem": "Un museo quiere una alarma que detecte a los intrusos por su calor corporal mientras se mueven por una galería oscura. ¿Qué tipo de sensor se ajusta MEJOR a este requisito?",
+  "options": [
+   "De presión",
+   "Ultrasónico",
+   "Infrarrojo",
+   "De microondas"
+  ],
+  "explanation": "Los sensores infrarrojos pasivos detectan cambios en las firmas de calor, como un cuerpo cálido que cruza el campo de visión. Los sensores de microondas y ultrasónicos detectan el movimiento a partir de señales reflejadas, no el calor corporal."
+ },
+ "SECPLUS-T1-070": {
+  "stem": "Un programa verifica que un usuario puede escribir en un archivo temporal, pero un atacante reemplaza el archivo por un enlace simbólico a /etc/shadow antes de que ocurra la escritura. ¿Qué vulnerabilidad es esta?",
+  "options": [
+   "Inyección de memoria en un proceso",
+   "Condición de carrera (TOC/TOU)",
+   "Recorrido de directorios (directory traversal)",
+   "Reutilización de recursos de máquinas virtuales"
+  ],
+  "explanation": "El intervalo entre el momento de la verificación y el momento del uso permite al atacante cambiar el recurso después de que fue validado, lo cual es una condición de carrera. El recorrido de directorios manipula las rutas en la entrada, no la sincronización."
+ },
+ "SECPLUS-T1-071": {
+  "stem": "Un aviso de un proveedor hace referencia a CVE-2024-3094. ¿Qué representa este identificador?",
+  "options": [
+   "Una puntuación de gravedad de 0 a 10",
+   "Un ID único para una vulnerabilidad divulgada públicamente",
+   "El número interno de compilación de un parche del proveedor",
+   "Un elemento de una lista de verificación de cumplimiento de un benchmark de refuerzo de CIS"
+  ],
+  "explanation": "Common Vulnerabilities and Exposures asigna identificadores únicos a las vulnerabilidades conocidas públicamente. La puntuación de gravedad de 0 a 10 proviene de CVSS, no de CVE."
+ },
+ "SECPLUS-T1-072": {
+  "stem": "Los administradores deben gestionar servidores en una zona de red segura, pero las conexiones directas desde sus estaciones de trabajo están prohibidas. ¿A través de qué dispositivo deben conectarse primero?",
+  "options": [
+   "Proxy de reenvío (forward proxy)",
+   "Balanceador de carga",
+   "Servidor de salto (jump server)",
+   "Tap de red"
+  ],
+  "explanation": "Un jump server es un host reforzado y monitoreado en la zona segura que se usa como el único punto de entrada para la administración. Un forward proxy es tentador, pero intermedia solicitudes web salientes en lugar de sesiones administrativas."
+ },
+ "SECPLUS-T1-073": {
+  "stem": "Una filtración de datos tiene una expectativa de pérdida única de \\$50,000 y se espera una vez cada cuatro años. ¿Cuál es la expectativa de pérdida anualizada?",
+  "options": [
+   "\\$25,000",
+   "\\$200,000",
+   "\\$12,500",
+   "\\$50,000"
+  ],
+  "explanation": "Una vez cada cuatro años es una ARO de 0.25, por lo que ALE = SLE x ARO = \\$50,000 x 0.25 = \\$12,500. Multiplicar por 4 en lugar de por 0.25 da el valor incorrecto de \\$200,000."
+ },
+ "SECPLUS-T1-074": {
+  "stem": "Dos servidores comparten la misma puntuación base CVSS crítica; uno está expuesto a internet y el otro se encuentra en una red de laboratorio aislada. ¿Cómo debe priorizar el analista?",
+  "options": [
+   "Remediar primero el servidor expuesto a internet",
+   "Remediar ambos simultáneamente sin importar la exposición",
+   "Remediar primero el servidor del laboratorio porque no está monitoreado",
+   "Posponer ambos hasta la próxima auditoría anual"
+  ],
+  "explanation": "Las variables ambientales, como la exposición, ajustan la prioridad en el mundo real más allá de la puntuación base CVSS. El host aislado del laboratorio es mucho menos accesible, por lo que tiene una prioridad más baja."
+ },
+ "SECPLUS-T1-075": {
+  "stem": "El registro de un servidor web contiene la solicitud /login?user=admin'--&pass=x seguida de una sesión de administrador exitosa. ¿Qué ataque indica esta entrada?",
+  "options": [
+   "Inyección SQL",
+   "Cross-site scripting",
+   "Reproducción de credenciales (credential replay)",
+   "Desbordamiento de búfer"
+  ],
+  "explanation": "La comilla y el doble guion cierran la cadena de la consulta y convierten en comentario la verificación de la contraseña, una inyección SQL clásica. La reproducción de credenciales reutilizaría credenciales válidas capturadas en lugar de inyectar sintaxis de consulta."
+ },
+ "SECPLUS-T1-076": {
+  "stem": "Una empresa configura los puertos de los switches para que los dispositivos reciban acceso a la red solo después de autenticarse con EAP contra un servidor RADIUS. En este diseño 802.1X, ¿qué componente es el autenticador?",
+  "options": [
+   "El suplicante del cliente",
+   "El servidor RADIUS",
+   "La autoridad de certificación",
+   "El switch"
+  ],
+  "explanation": "En 802.1X, el switch o el punto de acceso es el autenticador que retransmite los mensajes EAP entre el suplicante y el servidor de autenticación. El servidor RADIUS es tentador, pero es el servidor de autenticación que toma la decisión."
+ },
+ "SECPLUS-T1-077": {
+  "stem": "No se puede aplicar un parche a un servidor crítico hasta que el proveedor certifique la actualización el próximo trimestre. ¿Qué respuesta es la MÁS apropiada mientras tanto?",
+  "options": [
+   "Aceptar el riesgo sin documentación",
+   "Desinstalar de inmediato la aplicación del proveedor del servidor",
+   "Aplicar controles compensatorios como la segmentación",
+   "Deshabilitar el registro para reducir la superficie de ataque"
+  ],
+  "explanation": "Los controles compensatorios, como la segmentación, reducen el riesgo hasta que sea posible aplicar el parche, generalmente bajo una excepción documentada. Aceptar el riesgo sin documentación omite el proceso de excepción requerido."
+ },
+ "SECPLUS-T1-078": {
+  "stem": "Un activo valorado en \\$400,000 tiene una expectativa de pérdida única calculada de \\$100,000. ¿Cuál es su factor de exposición?",
+  "options": [
+   "4%",
+   "75%",
+   "25%",
+   "40%"
+  ],
+  "explanation": "Factor de exposición = SLE / valor del activo = \\$100,000 / \\$400,000 = 25%. La cifra del 75% es la porción del valor que queda después de la pérdida."
+ },
+ "SECPLUS-T1-079": {
+  "stem": "Un administrador de bases de datos inserta un registro de cliente falso con una dirección de correo electrónico única que nunca se usa de forma legítima; cualquier mensaje dirigido a ella indica una filtración. ¿Qué tecnología de engaño es esta?",
+  "options": [
+   "Honeypot",
+   "Honeyfile",
+   "Honeynet",
+   "Honeytoken"
+  ],
+  "explanation": "Un honeytoken son datos falsos, como un registro o una credencial ficticios, cuyo uso prueba que se accedió a los datos o que fueron robados. Un honeyfile es un archivo señuelo que genera una alerta al abrirse, no un registro plantado dentro de una base de datos."
+ },
+ "SECPLUS-T1-080": {
+  "stem": "Los visitantes de un foro informan que ver una publicación envía sus cookies de sesión a un dominio desconocido; la publicación contiene <script>fetch('//x.io/?c='+document.cookie)</script>. ¿Qué vulnerabilidad fue explotada?",
+  "options": [
+   "Inyección SQL",
+   "Cross-site scripting almacenado",
+   "Falsificación de solicitudes entre sitios (CSRF)",
+   "Recorrido de directorios (directory traversal)"
+  ],
+  "explanation": "Un script guardado en una publicación y ejecutado en los navegadores de otros usuarios es cross-site scripting almacenado. La falsificación de solicitudes hace que el navegador de la víctima envíe una acción no deseada, no que ejecute un script del atacante para robar cookies."
+ },
+ "SECPLUS-T1-081": {
+  "stem": "Después de aplicar los parches para un hallazgo crítico, ¿qué debe hacer el equipo de seguridad para validar la remediación?",
+  "options": [
+   "Cerrar el ticket con base en el informe de parches",
+   "Volver a escanear los sistemas afectados",
+   "Reducir la puntuación CVSS del hallazgo",
+   "Notificar al proveedor que la aplicación de parches está completa"
+  ],
+  "explanation": "Volver a escanear verifica que la vulnerabilidad realmente desapareció. Un informe de parches muestra que se envió un parche, no que se instaló y corrigió el problema."
+ },
+ "SECPLUS-T1-082": {
+  "stem": "Una aplicación web pública es objeto repetidamente de intentos de inyección SQL y cross-site scripting. ¿Qué dispositivo de seguridad es el MÁS adecuado para bloquear estos ataques?",
+  "options": [
+   "Firewall de aplicaciones web",
+   "Firewall con estado de capa 4",
+   "Balanceador de carga de red",
+   "Concentrador VPN de sitio a sitio"
+  ],
+  "explanation": "Un WAF inspecciona las solicitudes HTTP y bloquea los ataques de la capa de aplicación, como la inyección SQL y XSS. Un firewall de capa 4 solo ve direcciones y puertos, por lo que no puede reconocer contenido malicioso dentro del tráfico web permitido."
+ },
+ "SECPLUS-T1-083": {
+  "stem": "Durante un ejercicio, los atacantes y los defensores comparten hallazgos en tiempo real para que las detecciones se ajusten mientras avanza el ataque. ¿Qué enfoque de prueba de penetración es este?",
+  "options": [
+   "Defensivo",
+   "Físico",
+   "Ofensivo",
+   "Integrado"
+  ],
+  "explanation": "Las pruebas integradas (purple team) combinan equipos ofensivos y defensivos que trabajan juntos. Las pruebas ofensivas por sí solas simulan a los atacantes sin un ajuste colaborativo de las defensas."
+ },
+ "SECPLUS-T1-084": {
+  "stem": "Un inquilino de un hipervisor compartido explota una falla en el controlador de gráficos virtual y obtiene ejecución de código en el host, alcanzando los sistemas invitados de otros inquilinos. ¿Qué vulnerabilidad es esta?",
+  "options": [
+   "Reutilización de recursos",
+   "Escape de VM",
+   "Jailbreaking",
+   "Configuración incorrecta de la nube"
+  ],
+  "explanation": "Salir de un sistema invitado hacia el hipervisor y otros sistemas invitados es un escape de máquina virtual. La reutilización de recursos expone datos sobrantes en la memoria o el almacenamiento reasignados en lugar de dar ejecución de código en el host."
+ },
+ "SECPLUS-T1-085": {
+  "stem": "Un equipo de seguridad ejecuta su programa de gestión de vulnerabilidades para un nuevo conjunto de servidores. Coloque las actividades en el orden en que ocurren.",
+  "options": [
+   "Identificar las vulnerabilidades con un escaneo",
+   "Analizar y priorizar los hallazgos",
+   "Remediar o aplicar controles compensatorios",
+   "Volver a escanear para validar la remediación",
+   "Informar los resultados a las partes interesadas"
+  ],
+  "explanation": "Los hallazgos deben existir antes de poder priorizarse, y solo se remedian los hallazgos priorizados. La validación mediante un nuevo escaneo confirma la corrección, y el informe va al final para que refleje resultados verificados en lugar de afirmaciones sobre parches."
+ },
+ "SECPLUS-T1-086": {
+  "stem": "Un equipo de redes planea una actualización del firmware de un switch central. Antes de aprobarla, el comité asesor de cambios pregunta cómo se restaurará el servicio si la actualización falla. ¿Qué documento responde a esto?",
+  "options": [
+   "Plan de reversión (backout plan)",
+   "Análisis de impacto",
+   "Procedimiento operativo estándar",
+   "Resultados de las pruebas"
+  ],
+  "explanation": "Un plan de reversión define cómo revertir un cambio y restaurar el estado anterior si falla. Un análisis de impacto estima los efectos y el riesgo del cambio, pero no describe los pasos de reversión."
+ },
+ "SECPLUS-T1-087": {
+  "stem": "Un firewall debe bloquear una aplicación específica de redes sociales aunque esta usa el puerto 443 como todo el resto del tráfico web. ¿Qué capacidad se requiere?",
+  "options": [
+   "Filtrado de puertos de capa 4",
+   "Filtrado de paquetes sin estado",
+   "Traducción de direcciones de red",
+   "Reconocimiento de aplicaciones de capa 7"
+  ],
+  "explanation": "Los firewalls de próxima generación inspeccionan el tráfico en la capa 7 y pueden identificar aplicaciones individuales sin importar el puerto. El filtrado de capa 4 tendría que bloquear todo el puerto 443 y no puede distinguir entre aplicaciones."
+ },
+ "SECPLUS-T1-088": {
+  "stem": "Un BIA establece un RTO de 4 horas y un RPO de 1 hora. Las copias de seguridad se ejecutan cada 2 horas y la restauración tarda 3 horas. ¿Qué afirmación es correcta?",
+  "options": [
+   "Solo no se cumple el RPO",
+   "No se cumple ninguno de los dos objetivos",
+   "Solo no se cumple el RTO",
+   "Se cumplen ambos objetivos"
+  ],
+  "explanation": "Una restauración de 3 horas cabe dentro del RTO de 4 horas, pero los intervalos de copia de seguridad de 2 horas pueden perder hasta 2 horas de datos, lo que excede el RPO de 1 hora. El RPO mide la pérdida de datos tolerable, no el tiempo de restauración."
+ },
+ "SECPLUS-T1-089": {
+  "stem": "Los investigadores atribuyen una intrusión de varios años con malware personalizado a un actor estado-nación. ¿Qué DOS atributos distinguen típicamente a este tipo de actor de amenazas? (Elija dos.)",
+  "options": [
+   "Recursos y financiamiento abundantes",
+   "Alta sofisticación técnica",
+   "Busca atención pública para una causa",
+   "Depende de herramientas disponibles públicamente",
+   "Generalmente trabaja dentro del objetivo"
+  ],
+  "explanation": "Los actores estado-nación están bien financiados y son muy sofisticados, por eso pueden desarrollar exploits personalizados y persistir durante años. Buscar atención para una causa describe a un hacktivista, no a un grupo patrocinado por un estado."
+ },
+ "SECPLUS-T1-090": {
+  "stem": "Un equipo de seguridad necesita correlacionar en un solo lugar los registros de firewalls, servidores y aplicaciones, y generar alertas sobre patrones sospechosos. ¿Qué herramienta satisface MEJOR esta necesidad?",
+  "options": [
+   "Recolector de NetFlow",
+   "Escáner SCAP",
+   "SIEM",
+   "DLP"
+  ],
+  "explanation": "Un SIEM agrega y correlaciona datos de registro de muchas fuentes y genera alertas. Un recolector de NetFlow solo resume los flujos de tráfico de red."
+ },
+ "SECPLUS-T2-001": {
+  "stem": "Una organización quiere automatizar la verificación de los sistemas contra benchmarks de configuración usando contenido estandarizado y legible por máquina. ¿Qué marco admite esto?",
+  "options": [
+   "SNMPv3",
+   "SAML 2.0",
+   "SCAP",
+   "TAXII"
+  ],
+  "explanation": "Security Content Automation Protocol proporciona formatos estándar para la verificación automatizada de configuraciones y vulnerabilidades contra benchmarks. TAXII transporta inteligencia de amenazas, no verificaciones de configuración."
+ },
+ "SECPLUS-T2-002": {
+  "stem": "Se descubrió que una actualización de software firmada digitalmente por un proveedor contenía una puerta trasera insertada en su servidor de compilación, lo que afectó a miles de clientes. ¿Qué tipo de vulnerabilidad describe MEJOR esto?",
+  "options": [
+   "Día cero del sistema operativo",
+   "Manipulación por parte del proveedor de hardware",
+   "Side loading",
+   "Actualización maliciosa"
+  ],
+  "explanation": "Una actualización firmada y de confianza que contiene código del atacante es una actualización maliciosa entregada a través de un proveedor de software en la cadena de suministro. La manipulación por parte del proveedor de hardware involucra componentes físicos, no una compilación de software."
+ },
+ "SECPLUS-T2-003": {
+  "stem": "Un empleado envía por error por correo electrónico una hoja de cálculo con registros de clientes al destinatario externo equivocado. ¿Qué tipo de comportamiento anómalo representa esto?",
+  "options": [
+   "No intencional",
+   "Inesperado",
+   "Malicioso",
+   "Riesgoso"
+  ],
+  "explanation": "Un error honesto sin intención de causar daño es un comportamiento no intencional. El comportamiento riesgoso es una elección deliberada que ignora la política, como eludir un control por conveniencia."
+ },
+ "SECPLUS-T2-004": {
+  "stem": "Una VPN de sitio a sitio debe cifrar todo el paquete IP original, incluidos sus encabezados, entre dos puertas de enlace. ¿Qué configuración de IPSec se debe usar?",
+  "options": [
+   "AH en modo de transporte",
+   "ESP en modo de transporte",
+   "ESP en modo de túnel",
+   "AH en modo de túnel"
+  ],
+  "explanation": "ESP proporciona cifrado, y el modo de túnel envuelve todo el paquete original en un nuevo encabezado, lo cual es adecuado para las VPN de puerta de enlace a puerta de enlace. El modo de transporte protege solo la carga útil, y AH proporciona integridad sin cifrado."
+ },
+ "SECPLUS-T2-005": {
+  "stem": "Un equipo necesita actualizar el firmware de un switch central según el proceso de gestión de cambios de la empresa. Coloque los pasos en el orden en que deben ocurrir.",
+  "options": [
+   "Enviar una solicitud de cambio formal",
+   "Analizar el impacto y las dependencias",
+   "Obtener la aprobación del comité asesor de cambios",
+   "Implementar durante la ventana de mantenimiento",
+   "Verificar los resultados y actualizar la documentación"
+  ],
+  "explanation": "La solicitud inicia el proceso, el análisis de impacto le da al CAB lo que necesita para decidir, y solo un cambio aprobado se implementa en su ventana. La verificación y la documentación van al final para que los diagramas y las líneas base coincidan con lo que realmente se cambió."
+ },
+ "SECPLUS-T2-006": {
+  "stem": "Un analista necesita ver qué hosts internos se comunicaron con una IP externa, cuántos datos se transfirieron y cuándo, sin el contenido completo de los paquetes. ¿Qué fuente de datos es la MEJOR?",
+  "options": [
+   "Traps SNMP",
+   "Capturas completas de paquetes",
+   "Registros de depuración de aplicaciones",
+   "Registros de NetFlow"
+  ],
+  "explanation": "NetFlow registra metadatos sobre las conversaciones: extremos, puertos, conteos de bytes y horas. Las capturas completas de paquetes también incluyen las cargas útiles, que el analista no necesita y cuyo almacenamiento cuesta mucho más."
+ },
+ "SECPLUS-T2-007": {
+  "stem": "La política de seguridad móvil de una empresa tiene como objetivo mantener las aplicaciones maliciosas fuera de los teléfonos de los empleados. ¿Qué DOS prácticas eluden la verificación de aplicaciones integrada en el teléfono y deben prohibirse? (Elija dos.)",
+  "options": [
+   "Instalar aplicaciones mediante side loading desde sitios web",
+   "Hacer jailbreak o root al dispositivo",
+   "Habilitar las actualizaciones automáticas del sistema operativo",
+   "Usar el desbloqueo por huella digital",
+   "Instalar aplicaciones desde la tienda oficial"
+  ],
+  "explanation": "El side loading instala aplicaciones que nunca pasaron la revisión de la tienda, y el jailbreak o root elimina las restricciones del sistema operativo que hacen cumplir la verificación de aplicaciones. Las actualizaciones automáticas reducen el riesgo en lugar de aumentarlo."
+ },
+ "SECPLUS-T2-008": {
+  "stem": "Durante un análisis de impacto en el negocio, ¿qué DOS objetivos establecen cuánto tiempo de inactividad y cuánta pérdida de datos puede tolerar un proceso? (Elija dos.)",
+  "options": [
+   "Objetivo de tiempo de recuperación",
+   "Objetivo de punto de recuperación",
+   "Tiempo medio de reparación",
+   "Tiempo medio entre fallas",
+   "Expectativa de pérdida anualizada"
+  ],
+  "explanation": "El RTO establece el tiempo de inactividad máximo aceptable y el RPO establece la pérdida de datos máxima aceptable medida en tiempo. MTTR es un promedio medido del tiempo de reparación, no una tolerancia que establece el negocio."
+ },
+ "SECPLUS-T2-009": {
+  "stem": "Un minorista con 200 sucursales quiere reemplazar los costosos circuitos MPLS por enlaces de internet comunes y, al mismo tiempo, administrar y priorizar de forma centralizada las rutas del tráfico. ¿Qué tecnología se ajusta MEJOR?",
+  "options": [
+   "Líneas dedicadas arrendadas",
+   "VPN TLS sin cliente",
+   "Control de acceso a la red",
+   "SD-WAN"
+  ],
+  "explanation": "SD-WAN usa software para administrar de forma centralizada múltiples enlaces de internet y privados, eligiendo las rutas según la política. Una VPN TLS sin cliente es tentadora, pero atiende a usuarios remotos individuales a través de un navegador, no el enrutamiento entre sucursales."
+ },
+ "SECPLUS-T2-010": {
+  "stem": "Un equipo de redes quiere que los enrutadores notifiquen de forma proactiva al servidor de monitoreo en el momento en que una interfaz deja de funcionar. ¿Qué mecanismo hace esto?",
+  "options": [
+   "Traps SNMP",
+   "Muestreo de NetFlow",
+   "Duplicación de puertos (port mirroring)",
+   "Sondeo SNMP GET"
+  ],
+  "explanation": "Los traps SNMP son alertas no solicitadas que los agentes envían al administrador cuando ocurre un evento. El sondeo GET espera a que el administrador pregunte, por lo que no es proactivo."
+ },
+ "SECPLUS-T2-011": {
+  "stem": "La inteligencia de amenazas informa sobre la explotación activa de una falla recién descubierta en un navegador para la cual el proveedor no ha publicado un parche. ¿Qué control reduce MEJOR el riesgo hasta que haya una corrección disponible?",
+  "options": [
+   "Aplicar ahora el parche del proveedor",
+   "IPS basado en host",
+   "Cifrado de disco completo",
+   "Cambiar las credenciales predeterminadas"
+  ],
+  "explanation": "Con un zero-day no hay parche, así que un sistema de prevención de intrusiones basado en host que detecta y bloquea el comportamiento del exploit es el mejor control provisional. Aplicar un parche no es posible porque todavía no existe ninguno."
+ },
+ "SECPLUS-T2-012": {
+  "stem": "Una empresa aloja mail.example.com, shop.example.com y vpn.example.com y quiere un solo certificado que cubra todos ellos y cualquier subdominio futuro. ¿Qué tipo de certificado debe solicitar?",
+  "options": [
+   "Certificado autofirmado",
+   "Certificado de firma de código",
+   "Certificado raíz",
+   "Certificado wildcard (comodín)"
+  ],
+  "explanation": "Un certificado wildcard para *.example.com cubre cualquier subdominio de primer nivel, incluidos los que se agreguen después. Los navegadores externos no confían en un certificado autofirmado, por lo que no es adecuado para servicios públicos."
+ },
+ "SECPLUS-T2-013": {
+  "stem": "¿Qué documento registra los riesgos identificados junto con sus responsables de riesgo, indicadores clave de riesgo, umbrales y respuestas planificadas?",
+  "options": [
+   "Declaración de trabajo",
+   "Registro de riesgos",
+   "Análisis de impacto en el negocio",
+   "Política de uso aceptable"
+  ],
+  "explanation": "Un registro de riesgos da seguimiento a cada riesgo identificado con su responsable, indicadores, umbrales y respuesta planificada. Un análisis de impacto en el negocio mide el efecto de las interrupciones en los procesos, pero no es la lista continua de riesgos."
+ },
+ "SECPLUS-T2-014": {
+  "stem": "Una empresa quiere impedir que los empleados envíen por correo electrónico a destinatarios externos archivos que contengan números de tarjetas de crédito de clientes. ¿Qué control logra esto MEJOR?",
+  "options": [
+   "Prevención de pérdida de datos",
+   "Monitoreo de integridad de archivos",
+   "Filtrado de DNS",
+   "Control de acceso a la red"
+  ],
+  "explanation": "DLP inspecciona el contenido en busca de patrones sensibles, como números de tarjeta, y bloquea las transferencias no autorizadas. El monitoreo de integridad de archivos detecta cambios en los archivos, no datos que salen de la organización."
+ },
+ "SECPLUS-T2-015": {
+  "stem": "Una organización mayormente remota quiere redes entregadas desde la nube combinadas con secure web gateway, CASB y acceso zero trust en un solo servicio. ¿Qué marco describe esto MEJOR?",
+  "options": [
+   "Redes definidas por software",
+   "Secure access service edge",
+   "Gestión unificada de amenazas",
+   "Arquitectura de subred apantallada"
+  ],
+  "explanation": "SASE entrega SD-WAN y servicios de seguridad como SWG, CASB y ZTNA desde la nube cerca del usuario. UTM es tentador, pero es un dispositivo local que agrupa funciones de seguridad en un solo borde de la red."
+ },
+ "SECPLUS-T2-016": {
+  "stem": "Los desarrolladores crean repetidamente buckets de almacenamiento en la nube con acceso público de lectura, lo que expone archivos de clientes. ¿Qué mitigación impide MEJOR que estas configuraciones incorrectas persistan?",
+  "options": [
+   "Lista de aplicaciones permitidas",
+   "Firewalls basados en host",
+   "Aplicación forzada de la configuración",
+   "Desmantelar los buckets antiguos"
+  ],
+  "explanation": "La aplicación forzada de la configuración verifica y corrige automáticamente los ajustes frente a una línea base segura, y detecta los buckets públicos a medida que aparecen. Desmantelar los buckets antiguos no hace nada respecto a los nuevos que se configuren mal."
+ },
+ "SECPLUS-T2-017": {
+  "stem": "Un firewall tiene una regla de permitir para HTTPS seguida de una regla final de denegar todo. Llega tráfico en TCP 8080 que no coincide con ninguna regla de permitir explícita. ¿Qué sucede?",
+  "options": [
+   "Se permite porque la regla HTTPS coincide primero",
+   "Se reenvía a la subred apantallada",
+   "Lo bloquea la regla de denegar todo",
+   "Se registra y se permite de forma predeterminada"
+  ],
+  "explanation": "Las reglas de firewall se procesan de arriba hacia abajo, y el tráfico que no coincide con ninguna regla de permitir cae en la regla de denegar todo (denegación implícita). La regla HTTPS solo coincide con el puerto 443, no con el 8080."
+ },
+ "SECPLUS-T2-018": {
+  "stem": "El CISO quiere una métrica que alerte a la dirección cuando las tasas de clics en phishing superen el 5%, lo que indica una exposición creciente. ¿Cómo se llama esta métrica?",
+  "options": [
+   "Objetivo de punto de recuperación",
+   "Indicador clave de riesgo",
+   "Indicador clave de desempeño",
+   "Responsable del riesgo"
+  ],
+  "explanation": "Un indicador clave de riesgo señala un riesgo creciente antes de que se convierta en un incidente. Un indicador clave de desempeño mide qué tan bien un proceso está logrando sus objetivos, en lugar de advertir sobre un riesgo."
+ },
+ "SECPLUS-T2-019": {
+  "stem": "Una empresa va a implementar un servidor web público que debe ser accesible desde internet y, al mismo tiempo, mantener protegida la red interna. ¿Dónde se debe colocar el servidor?",
+  "options": [
+   "En la VLAN interna de servidores",
+   "Detrás del firewall interno de la base de datos",
+   "En la red de administración",
+   "En una subred apantallada"
+  ],
+  "explanation": "Una subred apantallada (DMZ) se ubica entre internet y la red interna, de modo que un servidor público comprometido no da acceso directo al interior. Colocarlo en la VLAN interna expondría los sistemas internos a ataques originados en internet."
+ },
+ "SECPLUS-T2-020": {
+  "stem": "Un IPS no detecta un ataque nuevo porque todavía no existe un patrón coincidente en su base de datos. ¿Qué método de detección lo habría detectado con MÁS probabilidad?",
+  "options": [
+   "Detección basada en firmas",
+   "Listas de acceso basadas en puertos",
+   "Filtrado estático por lista de permitidos",
+   "Detección basada en comportamiento"
+  ],
+  "explanation": "La detección basada en comportamiento o en anomalías marca las desviaciones respecto a una línea base aprendida, por lo que puede detectar ataques nuevos. La detección basada en firmas necesita un patrón conocido, que es exactamente lo que faltaba."
+ },
+ "SECPLUS-T2-021": {
+  "stem": "Un malware que se propagó por SMB en el puerto 445 infectó 300 hosts en una hora sin que ningún usuario abriera un archivo ni hiciera clic en un enlace. ¿Qué tipo de malware es MÁS probable?",
+  "options": [
+   "Virus",
+   "Gusano",
+   "Bomba lógica",
+   "Troyano"
+  ],
+  "explanation": "Un gusano se autorreplica a través de la red explotando servicios, sin necesidad de acción del usuario. Un virus necesita que un usuario ejecute un archivo anfitrión infectado para propagarse."
+ },
+ "SECPLUS-T2-022": {
+  "stem": "Roban una laptop del auto de un empleado. ¿Qué nivel de cifrado garantizaría MEJOR que no se pueda leer ningún dato de su unidad, incluidos el sistema operativo y el espacio de intercambio (swap)?",
+  "options": [
+   "Cifrado a nivel de archivo",
+   "Cifrado de disco completo",
+   "Cifrado a nivel de registro",
+   "Cifrado de transporte"
+  ],
+  "explanation": "El cifrado de disco completo protege todo lo que hay en la unidad, incluidos el OS, los archivos temporales y el espacio de intercambio (swap). El cifrado a nivel de archivo protege solo los archivos seleccionados y deja legibles los demás datos."
+ },
+ "SECPLUS-T2-023": {
+  "stem": "La dirección de una startup de rápido crecimiento está dispuesta a aceptar un riesgo considerable para expandirse rápidamente a nuevos mercados. ¿Qué apetito de riesgo describe esto?",
+  "options": [
+   "Conservador",
+   "Evasivo",
+   "Expansivo",
+   "Neutral"
+  ],
+  "explanation": "Un apetito de riesgo expansivo acepta un riesgo mayor en busca de crecimiento y recompensa. Un apetito conservador favorecería minimizar el riesgo aunque eso frene la expansión."
+ },
+ "SECPLUS-T2-024": {
+  "stem": "Los empleados remotos suelen trabajar fuera de la red corporativa, pero su navegación web aún debe filtrarse por categoría. ¿Qué solución se ajusta MEJOR?",
+  "options": [
+   "Solo un proxy local centralizado",
+   "DNS sinkholing en el resolvedor interno",
+   "Una regla de firewall basada en puertos en el borde de la oficina",
+   "Filtrado web basado en agentes"
+  ],
+  "explanation": "Un agente en cada dispositivo aplica el filtrado dondequiera que el usuario se conecte. Un proxy local solo filtra el tráfico que pasa por la red corporativa."
+ },
+ "SECPLUS-T2-025": {
+  "stem": "Un analista ve que una laptop está renombrando rápidamente archivos de una unidad compartida con la extensión .lock y dejando notas README_RESTORE.txt. ¿Qué acción debe tomar el analista PRIMERO?",
+  "options": [
+   "Aislar la laptop de la red",
+   "Aplicar parches al sistema operativo de la laptop",
+   "Restaurar los archivos desde la copia de seguridad",
+   "Cambiar la contraseña del usuario"
+  ],
+  "explanation": "El renombrado masivo de archivos y las notas de rescate indican ransomware, y aislar primero el host detiene el cifrado adicional de los datos compartidos. Restaurar las copias de seguridad antes de la contención permite que el malware vuelva a cifrar los archivos restaurados."
+ },
+ "SECPLUS-T2-026": {
+  "stem": "Un arquitecto de seguridad quiere proteger registros sensibles mientras se procesan en la memoria de un servidor. ¿Qué estado de los datos aborda esto?",
+  "options": [
+   "Datos en reposo",
+   "Datos en uso",
+   "Datos en tránsito",
+   "Datos archivados"
+  ],
+  "explanation": "Los datos que se procesan en memoria son datos en uso. Los datos en reposo están almacenados en disco u otros medios, que no es donde están estos registros mientras se procesan."
+ },
+ "SECPLUS-T2-027": {
+  "stem": "Un administrador de Windows debe exigir la complejidad de contraseñas y deshabilitar el almacenamiento USB en todas las computadoras unidas al dominio. ¿Qué herramienta se debe usar?",
+  "options": [
+   "Group Policy",
+   "SELinux",
+   "Borrado selectivo de MDM",
+   "Un servidor RADIUS"
+  ],
+  "explanation": "Group Policy aplica de forma centralizada la configuración de seguridad a los miembros de un dominio de Windows. SELinux es un marco de control de acceso obligatorio de Linux y no administra hosts Windows."
+ },
+ "SECPLUS-T2-028": {
+  "stem": "¿Qué término describe el nivel aceptable de variación respecto al apetito de riesgo de la organización para un riesgo específico?",
+  "options": [
+   "Riesgo inherente",
+   "Tolerancia al riesgo",
+   "Riesgo residual",
+   "Entrada del registro de riesgos"
+  ],
+  "explanation": "La tolerancia al riesgo es cuánta desviación respecto al apetito de riesgo general aceptará la organización para un riesgo determinado. El riesgo residual es el riesgo que queda después de los controles, no la variación aceptable."
+ },
+ "SECPLUS-T2-029": {
+  "stem": "Dos servidores que nunca se han comunicado deben acordar una clave de sesión simétrica compartida a través de una red no confiable sin transmitir la clave en sí. ¿Qué método deben usar?",
+  "options": [
+   "Cifrado AES-256",
+   "Hashing SHA-256",
+   "Diffie-Hellman",
+   "Estiramiento de claves PBKDF2"
+  ],
+  "explanation": "Diffie-Hellman permite que dos partes deriven la misma clave secreta a través de un canal inseguro sin enviarla nunca. AES-256 es el cifrado simétrico que usaría la clave, pero no puede establecer la clave de forma segura por sí solo."
+ },
+ "SECPLUS-T2-030": {
+  "stem": "Después de que despidieran a un desarrollador, un script de nómina que él escribió eliminó todos los registros de empleados el primer día en que la base de datos de RR. HH. ya no mostraba su ID. ¿Qué tipo de malware es este?",
+  "options": [
+   "Gusano",
+   "Rootkit",
+   "Spyware",
+   "Bomba lógica"
+  ],
+  "explanation": "Una bomba lógica es código que permanece inactivo hasta que se cumple una condición, en este caso la eliminación del desarrollador de la base de datos. No se autopropaga como un gusano."
+ },
+ "SECPLUS-T2-031": {
+  "stem": "Una auditoría encuentra varios protocolos inseguros en uso. Para cada uno, seleccione la alternativa segura que debe reemplazarlo.",
+  "rows": [
+   "Telnet para la administración del enrutador",
+   "FTP para transferencias de archivos",
+   "HTTP para el portal de la intranet",
+   "LDAP para consultas al directorio"
+  ],
+  "columns": [
+   "SSH",
+   "SFTP",
+   "HTTPS",
+   "LDAPS"
+  ],
+  "explanation": "SSH reemplaza a Telnet, SFTP reemplaza a FTP, HTTPS reemplaza a HTTP y LDAPS (LDAP sobre TLS en el puerto 636) reemplaza al LDAP simple. SSH también es tentador para FTP, pero el protocolo de transferencia de archivos construido sobre él es SFTP."
+ },
+ "SECPLUS-T2-032": {
+  "stem": "Una empresa europea se entera de que los registros de clientes almacenados en una región de la nube en el extranjero están sujetos a las leyes de ese país. ¿Qué concepto describe esto?",
+  "options": [
+   "Enmascaramiento de datos",
+   "Clasificación de datos",
+   "Soberanía de datos",
+   "Retención de datos"
+  ],
+  "explanation": "La soberanía de datos significa que los datos están sujetos a las leyes del país donde están almacenados físicamente. La clasificación de datos es tentadora, pero etiqueta los datos según su sensibilidad y no aborda qué leyes nacionales se aplican."
+ },
+ "SECPLUS-T2-033": {
+  "stem": "Para cada decisión, seleccione la estrategia de gestión de riesgos que representa.",
+  "rows": [
+   "Comprar un ciberseguro para los costos del ransomware",
+   "Cancelar el lanzamiento de un producto riesgoso",
+   "Aprobar una excepción para un sistema sin parches",
+   "Agregar MFA al acceso remoto",
+   "Dejar de almacenar datos de tarjetas de clientes"
+  ],
+  "columns": [
+   "Evitar",
+   "Transferir",
+   "Aceptar",
+   "Mitigar"
+  ],
+  "explanation": "El seguro transfiere el impacto financiero, cancelar el lanzamiento y dejar de almacenar datos de tarjetas evitan el riesgo por completo, una excepción documentada lo acepta y MFA lo mitiga. Dejar de almacenar tarjetas parece mitigación, pero eliminar la actividad es evitación."
+ },
+ "SECPLUS-T2-034": {
+  "stem": "El antivirus de un servidor informa que está limpio, pero una imagen forense de la memoria revela un proceso oculto y una tabla de llamadas al sistema del kernel modificada que oculta archivos del atacante. ¿Qué malware es MÁS probable que esté presente?",
+  "options": [
+   "Rootkit",
+   "Bloatware",
+   "Keylogger",
+   "Bomba lógica"
+  ],
+  "explanation": "Un rootkit se engancha en el kernel para ocultar procesos y archivos al sistema operativo y al antivirus. Un keylogger registra las pulsaciones de teclas, pero por sí solo no altera la tabla de llamadas al sistema."
+ },
+ "SECPLUS-T2-035": {
+  "stem": "Una empresa quiere impedir que los usuarios resuelvan dominios maliciosos conocidos en todos los dispositivos que usan su resolvedor interno. ¿Qué control cumple MEJOR con esto?",
+  "options": [
+   "Filtrado de DNS",
+   "Aplicación de DMARC",
+   "Monitoreo de integridad de archivos",
+   "Reenvío de traps SNMP"
+  ],
+  "explanation": "El filtrado de DNS rechaza o envía a un sinkhole las búsquedas de dominios maliciosos conocidos en el resolvedor. DMARC protege los dominios de correo electrónico contra la suplantación y no afecta la resolución de nombres."
+ },
+ "SECPLUS-T2-036": {
+  "stem": "Un equipo de pagos debe proteger los números de tarjeta almacenados, pero el personal autorizado necesita recuperar los valores originales para procesar reembolsos. ¿Qué DOS métodos permiten recuperar los datos originales? (Elija dos.)",
+  "options": [
+   "Tokenización con una bóveda segura",
+   "Cifrado simétrico con AES",
+   "Hashing unidireccional con SHA-256",
+   "Truncamiento a los últimos cuatro dígitos",
+   "Redacción (eliminación) de los registros almacenados"
+  ],
+  "explanation": "Un token se asigna de vuelta al original mediante la bóveda, y los datos cifrados se pueden descifrar con la clave. El hashing es unidireccional por diseño, por lo que no se puede recuperar el número de tarjeta original a partir de él."
+ },
+ "SECPLUS-T2-037": {
+  "stem": "¿Qué algoritmo asimétrico ofrece una fortaleza comparable a RSA con claves mucho más pequeñas, lo que lo hace muy adecuado para dispositivos móviles e IoT?",
+  "options": [
+   "ECC",
+   "ChaCha20",
+   "AES",
+   "SHA-256"
+  ],
+  "explanation": "La criptografía de curva elíptica es asimétrica y alcanza una seguridad del nivel de RSA con claves mucho más cortas, lo que ahorra capacidad de procesamiento y batería. ChaCha20 también funciona bien en hardware móvil, pero es un cifrado de flujo simétrico."
+ },
+ "SECPLUS-T2-038": {
+  "stem": "Un sistema heredado no se puede parchear, y la dirección documenta formalmente la aprobación para seguir operándolo fuera de la política de parches. ¿Qué describe esto MEJOR?",
+  "options": [
+   "Mitigación mediante un control compensatorio",
+   "Evitación mediante el desmantelamiento del sistema",
+   "Transferencia mediante un ciberseguro",
+   "Aceptación con una excepción"
+  ],
+  "explanation": "Aprobar formalmente la operación fuera de la política es aceptación del riesgo con una excepción. Desmantelar el sistema sería evitación, lo cual la dirección decidió no hacer."
+ },
+ "SECPLUS-T2-039": {
+  "stem": "Los atacantes están enviando correos electrónicos de phishing que suplantan el dominio de la empresa. ¿Qué TRES mecanismos de autenticación de correo electrónico publicados en DNS ayudan a los servidores receptores a detectar los mensajes suplantados? (Elija tres.)",
+  "options": [
+   "SPF",
+   "DKIM",
+   "DMARC",
+   "DNSSEC",
+   "Registro MX",
+   "Registro CNAME"
+  ],
+  "explanation": "SPF enumera los servidores autorizados a enviar en nombre del dominio, DKIM firma los mensajes y DMARC indica a los receptores cómo manejar el correo que no pasa esas verificaciones. DNSSEC protege la integridad de las respuestas DNS, pero no autentica a los remitentes de correo electrónico."
+ },
+ "SECPLUS-T2-040": {
+  "stem": "Un malware que un usuario ejecutó desde un archivo adjunto de phishing instaló un controlador del sistema porque la cuenta de uso diario del usuario tenía derechos de administrador local. ¿Qué mitigación lo habría evitado MEJOR?",
+  "options": [
+   "Cifrado de disco completo",
+   "Segmentación de la red",
+   "Firewall basado en host",
+   "Mínimo privilegio"
+  ],
+  "explanation": "Realizar el trabajo diario con una cuenta estándar bajo el principio de mínimo privilegio habría bloqueado la instalación del controlador. Un firewall basado en host filtra el tráfico, pero no impide que un programa ejecutado localmente use derechos de administrador."
+ },
+ "SECPLUS-T2-041": {
+  "stem": "Un administrador quiere recibir una alerta cada vez que se modifiquen binarios críticos del sistema o archivos de configuración en un servidor web. ¿Qué herramienta cumple MEJOR con esta necesidad?",
+  "options": [
+   "Prevención de pérdida de datos",
+   "Monitoreo de integridad de archivos",
+   "Un firewall de aplicaciones web",
+   "Un analizador de NetFlow"
+  ],
+  "explanation": "FIM calcula el hash de los archivos monitoreados y alerta cuando cambian de forma inesperada. Un WAF filtra las solicitudes HTTP, pero no vigila los archivos en el disco."
+ },
+ "SECPLUS-T2-042": {
+  "stem": "Las regulaciones exigen que la base de datos de clientes de una empresa sea accesible solo para usuarios ubicados dentro de su país de origen. ¿Qué control aplica MEJOR este requisito?",
+  "options": [
+   "Hashing con sal de todos los registros de clientes almacenados",
+   "Permisos basados en roles para el departamento de ventas",
+   "Restricciones de acceso basadas en geolocalización",
+   "Enmascarar los números de cuenta en los informes impresos"
+  ],
+  "explanation": "Las restricciones geográficas usan la geolocalización del usuario, como la ubicación de la IP, para permitir o denegar el acceso por país. Los permisos basados en roles controlan lo que puede hacer un rol, pero no desde dónde se conecta el usuario."
+ },
+ "SECPLUS-T2-043": {
+  "stem": "Una empresa quiere un permiso contractual para inspeccionar los controles de seguridad y los registros de un proveedor de nube cuando sea necesario. ¿Qué cláusula se debe incluir?",
+  "options": [
+   "Cláusula de derecho a auditar",
+   "Cláusula de fuerza mayor",
+   "Cláusula de indemnización",
+   "Cláusula de no divulgación"
+  ],
+  "explanation": "Una cláusula de derecho a auditar le da al cliente la capacidad contractual de examinar los controles del proveedor. Una cláusula de no divulgación protege la información confidencial, pero no otorga derechos de inspección."
+ },
+ "SECPLUS-T2-044": {
+  "stem": "Los usuarios siguen instalando un convertidor de PDF gratuito que, en secreto, instala junto con él una herramienta de acceso remoto. ¿Qué mitigación impide MEJOR que se ejecuten archivos ejecutables no aprobados como este?",
+  "options": [
+   "Lista de aplicaciones permitidas",
+   "Reglas de firewall basadas en host",
+   "Cifrado de disco completo",
+   "Segmentación de la red"
+  ],
+  "explanation": "El convertidor es un troyano, y una lista de aplicaciones permitidas deja ejecutar solo los programas aprobados, así que nunca se ejecuta. Las reglas de firewall basadas en host podrían bloquear algunas conexiones de retorno, pero no impedirían que el programa se instale."
+ },
+ "SECPLUS-T2-045": {
+  "stem": "La política de la empresa exige que un tercero de confianza guarde una copia de la clave privada de cifrado de cada empleado para que los datos se puedan recuperar si se pierde la clave. ¿Cómo se llama esto?",
+  "options": [
+   "Custodia de claves (key escrow)",
+   "Estiramiento de claves",
+   "Intercambio de claves",
+   "Revocación de certificados"
+  ],
+  "explanation": "La custodia de claves (key escrow) almacena copias de las claves con una parte de confianza para que los datos cifrados se puedan recuperar cuando sea necesario. El estiramiento de claves fortalece contraseñas o claves débiles y no tiene nada que ver con la recuperación."
+ },
+ "SECPLUS-T2-046": {
+  "stem": "Una empresa quiere verificar que los dispositivos tengan antivirus y parches actualizados antes de permitirles entrar en la red cableada. ¿Qué solución debe implementar?",
+  "options": [
+   "Un filtro de contenido web",
+   "Una subred apantallada",
+   "Una regla de correlación del SIEM para dispositivos nuevos",
+   "Control de acceso a la red (NAC)"
+  ],
+  "explanation": "NAC realiza una evaluación de la postura y admite, pone en cuarentena o remedia los dispositivos antes de conceder el acceso. Una regla del SIEM puede alertar sobre dispositivos nuevos, pero no puede impedir que se conecten."
+ },
+ "SECPLUS-T2-047": {
+  "stem": "Las laptops nuevas de un proveedor llegan con juegos de prueba, barras de herramientas y un agente de actualización del proveedor obsoleto que tiene una vulnerabilidad conocida. ¿Qué técnica de endurecimiento aborda esto MEJOR?",
+  "options": [
+   "Implementar prevención de intrusiones basada en host",
+   "Cambiar las contraseñas predeterminadas",
+   "Habilitar el cifrado de disco",
+   "Eliminar el software innecesario"
+  ],
+  "explanation": "El bloatware preinstalado aumenta la superficie de ataque, y eliminar el software innecesario elimina por completo el agente vulnerable. Un IPS de host puede detectar la explotación, pero deja instalado el código vulnerable."
+ },
+ "SECPLUS-T2-048": {
+  "stem": "Durante la selección de proveedores, una gerente de compras se entera de que su cónyuge es dueño de una de las empresas que licitan por el contrato. ¿Qué debe declarar ella?",
+  "options": [
+   "Un incumplimiento del SLA",
+   "Un hallazgo de debida diligencia",
+   "Una violación de las reglas de enfrentamiento",
+   "Un conflicto de intereses"
+  ],
+  "explanation": "Una relación financiera personal con un licitante es un conflicto de intereses que se debe declarar. La debida diligencia evalúa al proveedor en sí, no las relaciones personales del evaluador."
+ },
+ "SECPLUS-T2-049": {
+  "stem": "Las fórmulas patentadas que le dan a una empresa su ventaja competitiva, protegidas manteniéndolas confidenciales en lugar de patentarlas, se describen MEJOR como ¿qué tipo de datos?",
+  "options": [
+   "Secreto comercial",
+   "Datos regulados",
+   "Información legal",
+   "Información financiera"
+  ],
+  "explanation": "Un secreto comercial es información de propiedad exclusiva valiosa protegida mediante el secreto. Datos regulados es tentador, pero ese término abarca datos regidos por leyes como HIPAA o PCI DSS, no secretos comerciales."
+ },
+ "SECPLUS-T2-050": {
+  "stem": "Un SOC quiere correlacionar la telemetría de endpoints, correo electrónico, red y cargas de trabajo en la nube en una sola plataforma de detección y respuesta. ¿Qué solución se ajusta MEJOR?",
+  "options": [
+   "EDR",
+   "HIDS",
+   "XDR",
+   "NGFW"
+  ],
+  "explanation": "La detección y respuesta extendida unifica la telemetría de endpoints, red, correo electrónico y nube. EDR se centra solo en los endpoints."
+ },
+ "SECPLUS-T2-051": {
+  "stem": "Un lector de credenciales registra el ID de una empleada en la puerta del centro de datos mientras esa empleada estaba en su casa. Días antes, un desconocido se quedó muy cerca de ella en la fila de una cafetería. ¿Qué ataque es MÁS probable?",
+  "options": [
+   "Tailgating",
+   "Fuerza bruta contra la cerradura de la puerta",
+   "Ataque ambiental",
+   "Clonación de RFID"
+  ],
+  "explanation": "Pararse cerca de una víctima con un lector oculto puede copiar una credencial de proximidad, lo que es clonación de RFID. El tailgating mostraría a alguien que entra siguiendo a una persona autorizada, no el uso de la credencial de la empleada ausente."
+ },
+ "SECPLUS-T2-052": {
+  "stem": "Un usuario que normalmente trabaja de 9 a 5 de repente descarga gigabytes de archivos a las 2 a.m. ¿Qué capacidad está diseñada para marcar esta desviación?",
+  "options": [
+   "Antivirus basado en firmas",
+   "Seguridad de puertos",
+   "Fijación de certificados (certificate pinning)",
+   "Análisis del comportamiento de usuarios"
+  ],
+  "explanation": "UBA establece una línea base de la actividad normal del usuario y marca anomalías como horarios o volúmenes de datos inusuales. El antivirus basado en firmas busca malware conocido, no comportamiento anormal del usuario."
+ },
+ "SECPLUS-T2-053": {
+  "stem": "Dos universidades firman un documento no vinculante que expresa su intención mutua de compartir inteligencia de amenazas. ¿Qué tipo de acuerdo es este?",
+  "options": [
+   "Acuerdo marco de servicios",
+   "Acuerdo de nivel de servicio",
+   "Memorando de acuerdo",
+   "Memorando de entendimiento"
+  ],
+  "explanation": "Un MOU expresa una intención compartida y, por lo general, no es legalmente vinculante. Un MOA es más formal y define responsabilidades específicas que cada parte acepta."
+ },
+ "SECPLUS-T2-054": {
+  "stem": "Un banco necesita hardware dedicado y resistente a manipulaciones para generar y almacenar miles de claves para sus servidores de pago con procesamiento criptográfico de alta velocidad. ¿Qué solución es la MEJOR?",
+  "options": [
+   "Chip Trusted Platform Module",
+   "Enclave seguro",
+   "Módulo de seguridad de hardware",
+   "Sistema de gestión de claves"
+  ],
+  "explanation": "Un HSM es un dispositivo dedicado, a menudo conectado a la red, diseñado para generar, almacenar y usar muchas claves a gran escala. Un TPM es un chip en una placa base que protege las claves y la integridad del arranque de ese único dispositivo, no un almacén de claves empresarial."
+ },
+ "SECPLUS-T2-055": {
+  "stem": "¿Qué etiqueta de clasificación de datos está destinada a información que se puede divulgar libremente sin perjudicar a la organización?",
+  "options": [
+   "Restringida",
+   "Pública",
+   "Confidencial",
+   "Crítica"
+  ],
+  "explanation": "Los datos públicos no causan daño si se divulgan, como el material de marketing. Las etiquetas restringida y confidencial marcan datos cuya divulgación causaría daño, y crítica marca datos esenciales para las operaciones."
+ },
+ "SECPLUS-T2-056": {
+  "stem": "Un empleado fue despedido ayer, pero la cuenta sigue activa y se usó para iniciar sesión anoche. ¿Qué proceso falló?",
+  "options": [
+   "Verificación de identidad durante la incorporación",
+   "Federación",
+   "Desaprovisionamiento de cuentas",
+   "Vencimiento de contraseñas"
+  ],
+  "explanation": "El desaprovisionamiento deshabilita o elimina las cuentas cuando los usuarios se van. La verificación de identidad comprueba quién es una persona cuando se crea la cuenta, no cuando se va."
+ },
+ "SECPLUS-T2-057": {
+  "stem": "Un servidor web está inundado de grandes respuestas DNS ANY que llegan desde miles de resolvedores abiertos, aunque el servidor nunca envió consultas DNS. ¿Qué ataque es este?",
+  "options": [
+   "Envenenamiento de la caché DNS",
+   "Secuestro de dominio",
+   "DDoS amplificado",
+   "Repetición de credenciales"
+  ],
+  "explanation": "Los atacantes falsifican la dirección de la víctima en consultas pequeñas para que los resolvedores abiertos le reflejen respuestas mucho más grandes, un DDoS amplificado y reflejado. El envenenamiento de DNS corrompe los registros del resolvedor en lugar de inundar un objetivo."
+ },
+ "SECPLUS-T2-058": {
+  "stem": "Una empresa tiene un contrato marco con un consultor y ahora necesita definir los entregables, el cronograma y el costo de un proyecto. ¿Qué documento se debe emitir?",
+  "options": [
+   "Memorando de entendimiento",
+   "Declaración de trabajo",
+   "Acuerdo marco de servicios",
+   "Acuerdo de no divulgación"
+  ],
+  "explanation": "Una declaración de trabajo (orden de trabajo) define el alcance, los entregables y el cronograma de un encargo específico. El MSA ya establece los términos generales y no se vuelve a emitir para cada proyecto."
+ },
+ "SECPLUS-T2-059": {
+  "stem": "Dos servidores de bases de datos comparten almacenamiento, y uno asume automáticamente la carga de trabajo cuando el otro falla. ¿Qué enfoque de alta disponibilidad es este?",
+  "options": [
+   "Balanceo de carga round-robin",
+   "Recuperación en sitio frío",
+   "Clúster de conmutación por error (failover)",
+   "Diversidad de plataformas"
+  ],
+  "explanation": "Un clúster de conmutación por error tiene nodos que comparten recursos y asumen el trabajo de un miembro que falla. El balanceo de carga es tentador, pero distribuye las solicitudes entre servidores independientes en lugar de pasar una carga de trabajo compartida de un nodo a otro."
+ },
+ "SECPLUS-T2-060": {
+  "stem": "Los empleados deben iniciar sesión una sola vez con sus credenciales corporativas para acceder a la aplicación SaaS de un socio mediante aserciones basadas en XML. ¿Qué estándar admite esto?",
+  "options": [
+   "LDAP",
+   "Kerberos",
+   "SAML",
+   "RADIUS"
+  ],
+  "explanation": "SAML intercambia aserciones XML entre un proveedor de identidad y un proveedor de servicios para SSO federado. LDAP es un protocolo de consulta de directorios que no federa entre organizaciones."
+ },
+ "SECPLUS-T2-061": {
+  "stem": "Los usuarios que escriben la URL correcta del banco son enviados a un sitio falso, y la caché del resolvedor local asigna el dominio del banco a una dirección IP desconocida. ¿Qué ataque ha ocurrido?",
+  "options": [
+   "Typosquatting",
+   "Ataque de abrevadero (watering hole)",
+   "Envenenamiento de la caché DNS",
+   "Campaña de suplantación de marca"
+  ],
+  "explanation": "Las entradas corruptas en la caché del resolvedor que envían un dominio escrito correctamente a la IP de un atacante son envenenamiento de DNS. El typosquatting depende de que los usuarios escriban un dominio parecido, lo cual no ocurrió aquí."
+ },
+ "SECPLUS-T2-062": {
+  "stem": "Un comercio reemplaza los números de tarjeta de crédito almacenados con valores sustitutos aleatorios y guarda la correspondencia en una bóveda segura separada. ¿Qué técnica de ofuscación es esta?",
+  "options": [
+   "Enmascaramiento de datos",
+   "Tokenización",
+   "Esteganografía",
+   "Hashing"
+  ],
+  "explanation": "La tokenización cambia los datos sensibles por un token aleatorio y guarda el valor real en una bóveda protegida para que los sistemas autorizados puedan recuperarlo. El enmascaramiento de datos oculta parte de un valor, como todos los dígitos excepto los últimos cuatro, y no se puede asignar de vuelta al original."
+ },
+ "SECPLUS-T2-063": {
+  "stem": "Dos empresas forman una empresa conjunta y necesitan un documento que defina el reparto de ganancias, las responsabilidades y cómo se toman las decisiones. ¿Qué acuerdo se ajusta MEJOR?",
+  "options": [
+   "Acuerdo de no divulgación",
+   "Acuerdo de socios comerciales",
+   "Acuerdo marco de servicios y orden de trabajo",
+   "Memorando de entendimiento"
+  ],
+  "explanation": "Un BPA define cómo los socios comparten las ganancias, las responsabilidades y la toma de decisiones. Un MOU expresa una intención, pero no rige el reparto continuo de ganancias y responsabilidades."
+ },
+ "SECPLUS-T2-064": {
+  "stem": "Una aplicación móvil necesita permiso para leer el calendario de un usuario desde otro servicio sin recibir nunca la contraseña del usuario. ¿Qué protocolo proporciona esta autorización delegada?",
+  "options": [
+   "LDAP",
+   "SAML",
+   "TACACS+",
+   "OAuth"
+  ],
+  "explanation": "OAuth emite tokens de acceso que otorgan un acceso limitado y delegado a los recursos sin compartir credenciales. SAML se usa principalmente para aserciones de autenticación de SSO web, no para tokens de autorización de API."
+ },
+ "SECPLUS-T2-065": {
+  "stem": "Una empresa necesita un sitio de recuperación que ya tenga hardware y conectividad de red, pero que necesite restaurar datos recientes antes de reanudar las operaciones. ¿Qué tipo de sitio se ajusta?",
+  "options": [
+   "Sitio caliente",
+   "Sitio frío",
+   "Sitio móvil",
+   "Sitio tibio"
+  ],
+  "explanation": "Un sitio tibio tiene equipos y conectividad, pero no datos actuales, lo que equilibra el costo frente al tiempo de recuperación. Un sitio caliente está completamente replicado y listo de inmediato, mientras que un sitio frío solo tiene espacio y energía."
+ },
+ "SECPLUS-T2-066": {
+  "stem": "Un monitor de red muestra que la dirección IP de la puerta de enlace predeterminada de repente está asignada a la dirección MAC de la estación de trabajo de un usuario, y esa estación de trabajo está reenviando todo el tráfico de la subred. ¿Qué ataque está en curso?",
+  "options": [
+   "Desautenticación inalámbrica",
+   "Repetición de credenciales",
+   "Ataque en ruta (on-path)",
+   "Amplificación de DNS"
+  ],
+  "explanation": "El envenenamiento ARP que hace que una estación de trabajo suplante a la puerta de enlace la coloca en la ruta entre los hosts y el enrutador. Los ataques de desautenticación desconectan a los clientes inalámbricos en lugar de retransmitir su tráfico."
+ },
+ "SECPLUS-T2-067": {
+  "stem": "El acceso a un sistema de registros debe depender del departamento del usuario, la sensibilidad del archivo, el estado de cumplimiento del dispositivo y la hora de la solicitud. ¿Qué modelo se ajusta MEJOR?",
+  "options": [
+   "Control de acceso discrecional",
+   "Control de acceso basado en roles",
+   "Control de acceso basado en atributos",
+   "Control de acceso obligatorio"
+  ],
+  "explanation": "ABAC evalúa en una política muchos atributos del sujeto, del objeto y del entorno. El control de acceso basado en roles otorga derechos solo según el puesto de trabajo y no puede ponderar en conjunto atributos del dispositivo o de la hora."
+ },
+ "SECPLUS-T2-068": {
+  "stem": "Después de firmar un contrato, una empresa revisa los informes SOC 2 trimestrales de su proveedor y las cifras de tiempo de actividad frente al SLA. ¿Qué actividad es esta?",
+  "options": [
+   "Debida diligencia",
+   "Selección de proveedores",
+   "Monitoreo de proveedores",
+   "Análisis de la cadena de suministro"
+  ],
+  "explanation": "La revisión continua del desempeño de un proveedor y de sus informes de aseguramiento después de la contratación es monitoreo de proveedores. La debida diligencia es la evaluación que se realiza antes de seleccionar al proveedor."
+ },
+ "SECPLUS-T2-069": {
+  "stem": "Unos atacantes robaron una base de datos de hashes de contraseñas y la están descifrando rápidamente con tablas arcoíris precalculadas. ¿Qué cambio anularía MÁS directamente esta técnica para los hashes futuros?",
+  "options": [
+   "Cifrar la base de datos con AES",
+   "Almacenar los hashes en un servidor separado",
+   "Exigir periodos de vencimiento de contraseñas más largos",
+   "Agregar una sal única a cada contraseña"
+  ],
+  "explanation": "Una sal aleatoria única hace que cada hash sea diferente incluso para contraseñas idénticas, por lo que las tablas arcoíris precalculadas ya no coinciden. Cifrar la base de datos la protege en reposo, pero no cambia la forma en que se descifran los hashes robados."
+ },
+ "SECPLUS-T2-070": {
+  "stem": "Los registros del controlador de dominio muestran inicios de sesión NTLM en muchos servidores usando el hash de un administrador capturado desde una estación de trabajo comprometida, sin que nunca se escribiera la contraseña. ¿Qué ataque es este?",
+  "options": [
+   "Password spraying",
+   "Ataque de colisión de cumpleaños",
+   "Pass-the-hash",
+   "Ataque de fuerza bruta sin conexión"
+  ],
+  "explanation": "Pass-the-hash es una repetición de credenciales que reutiliza un hash NTLM capturado para autenticarse sin conocer la contraseña. La fuerza bruta sin conexión intentaría descifrar el hash, lo cual no fue necesario aquí."
+ },
+ "SECPLUS-T2-071": {
+  "stem": "Actualmente los usuarios inician sesión solo con una contraseña. ¿Qué DOS adiciones convertirían, cada una, el inicio de sesión en autenticación multifactor? (Elija dos.)",
+  "options": [
+   "Escaneo de huella digital",
+   "Código de una aplicación de autenticación",
+   "Respuesta a una pregunta de seguridad personal",
+   "Una segunda contraseña diferente",
+   "PIN de cuatro dígitos"
+  ],
+  "explanation": "Una huella digital es algo que usted es y un código de una aplicación de autenticación es algo que usted tiene, cada uno un factor diferente de la contraseña. Una pregunta de seguridad, una segunda contraseña o un PIN son solo otro elemento de algo que usted sabe."
+ },
+ "SECPLUS-T2-072": {
+  "stem": "El centro de datos principal de una empresa y su sitio de respaldo están ubicados en la misma zona costera de inundación. ¿Qué principio de resiliencia viola esta disposición?",
+  "options": [
+   "Dispersión geográfica",
+   "Diversidad de plataformas",
+   "Planificación de capacidad",
+   "Registro en diario (journaling)"
+  ],
+  "explanation": "La dispersión geográfica coloca los sitios lo bastante separados como para que un solo desastre regional no pueda afectar a ambos. La diversidad de plataformas es tentadora, pero se refiere a usar tecnologías diferentes, no ubicaciones diferentes."
+ },
+ "SECPLUS-T2-073": {
+  "stem": "Antes de una prueba de penetración, el cliente y los evaluadores documentan los objetivos aprobados, el horario de las pruebas, los sistemas fuera del alcance y los contactos de emergencia. ¿Cómo se llama este documento?",
+  "options": [
+   "Acuerdo de nivel de servicio",
+   "Acuerdo de no divulgación",
+   "Reglas de enfrentamiento",
+   "Declaración de trabajo"
+  ],
+  "explanation": "Las reglas de enfrentamiento definen el alcance, los tiempos y los límites de una prueba. Una declaración de trabajo abarca los entregables y el costo, pero no los límites operativos detallados para los evaluadores."
+ },
+ "SECPLUS-T2-074": {
+  "stem": "Los usuarios eluden la regla de historial de contraseñas cambiando su contraseña varias veces seguidas para reutilizar una antigua. ¿Qué configuración detiene MEJOR esto?",
+  "options": [
+   "Antigüedad máxima de la contraseña",
+   "Complejidad de la contraseña",
+   "Antigüedad mínima de la contraseña",
+   "Umbral de bloqueo de cuenta"
+  ],
+  "explanation": "Una antigüedad mínima de la contraseña impide los cambios sucesivos rápidos que recorren el historial. La antigüedad máxima obliga a hacer cambios, pero no impide que los usuarios vuelvan rápidamente a una contraseña anterior."
+ },
+ "SECPLUS-T2-075": {
+  "stem": "Un WAF y el proveedor de identidad registraron las siguientes entradas. Para cada entrada, seleccione el ataque que MÁS probablemente indica.",
+  "rows": [
+   "GET /view?file=../../../etc/passwd",
+   "user=admin' OR '1'='1 en un formulario de inicio de sesión",
+   "Una cuenta, 4,000 contraseñas fallidas",
+   "600 cuentas, un inicio de sesión fallido cada una",
+   "GET /img?path=..%2f..%2fwin.ini"
+  ],
+  "columns": [
+   "Inyección SQL",
+   "Recorrido de directorios",
+   "Password spraying",
+   "Fuerza bruta"
+  ],
+  "explanation": "Las secuencias de punto-punto-barra, simples o codificadas en URL como %2f, son recorrido de directorios; una comilla seguida de OR '1'='1 es inyección SQL. Muchos intentos contra una sola cuenta son fuerza bruta, mientras que una contraseña común probada en muchas cuentas es spraying, que es fácil de confundir con la fuerza bruta."
+ },
+ "SECPLUS-T2-076": {
+  "stem": "Para evitar que una caída de un proveedor deje fuera de servicio todos los servicios, una empresa ejecuta las mismas cargas de trabajo en dos proveedores diferentes de nube pública. ¿Qué estrategia es esta?",
+  "options": [
+   "Nube híbrida",
+   "Multinube",
+   "Arquitectura sin servidor (serverless)",
+   "Escalado vertical"
+  ],
+  "explanation": "La multinube usa más de un proveedor de nube para evitar depender de un solo proveedor. La nube híbrida es tentadora, pero combina infraestructura local con un proveedor de nube."
+ },
+ "SECPLUS-T2-077": {
+  "stem": "Los administradores tienen derechos permanentes de administrador de dominio. El equipo de seguridad quiere que los derechos elevados se otorguen solo cuando se necesiten y se revoquen automáticamente después. ¿Qué enfoque se ajusta MEJOR?",
+  "options": [
+   "Vencimiento de contraseñas cada 30 días",
+   "Acceso basado en roles con grupos de administradores permanentes",
+   "Acceso privilegiado justo a tiempo",
+   "Una cuenta de administrador compartida almacenada en una bóveda"
+  ],
+  "explanation": "Los permisos justo a tiempo en PAM otorgan una elevación temporal y limitada en el tiempo y eliminan el privilegio permanente. Una cuenta compartida guardada en una bóveda sigue dejando un privilegio permanente."
+ },
+ "SECPLUS-T2-078": {
+  "stem": "Un fabricante evalúa si las fuentes de componentes del propio proveedor de chips podrían introducir piezas falsificadas o manipuladas. ¿Qué actividad de evaluación de proveedores es esta?",
+  "options": [
+   "Revisión del derecho a auditar",
+   "Pruebas de penetración",
+   "Análisis de la cadena de suministro",
+   "Cuestionario para proveedores"
+  ],
+  "explanation": "El análisis de la cadena de suministro examina el riesgo que introducen los proveedores anteriores en la cadena de un proveedor. Un cuestionario le pregunta al proveedor sobre sus propios controles y rara vez revela el riesgo de los subproveedores."
+ },
+ "SECPLUS-T2-079": {
+  "stem": "Unos atacantes que robaron una base de datos de hashes de contraseñas la están descifrando rápidamente con GPU y tablas precalculadas. ¿Qué DOS cambios ralentizarían MÁS directamente el descifrado de los hashes futuros? (Elija dos.)",
+  "options": [
+   "Agregar una sal única por contraseña",
+   "Usar un algoritmo de estiramiento de claves",
+   "Codificar los hashes con Base64",
+   "Cambiar de SHA-256 a MD5",
+   "Acortar el periodo de vencimiento de las contraseñas"
+  ],
+  "explanation": "Una sal única anula las tablas arcoíris precalculadas, y el estiramiento de claves, como bcrypt o PBKDF2, hace que cada intento sea mucho más lento. Base64 es solo una codificación y no agrega trabajo para el atacante."
+ },
+ "SECPLUS-T2-080": {
+  "stem": "Mientras tiene la sesión iniciada en el portal bancario de la empresa, un usuario abre una página maliciosa que envía en silencio un formulario de transferencia de fondos usando la sesión activa del usuario. ¿Qué ataque es este?",
+  "options": [
+   "Cross-site scripting",
+   "Escalada de privilegios",
+   "Falsificación de solicitudes del lado del servidor",
+   "Falsificación de solicitudes entre sitios"
+  ],
+  "explanation": "La falsificación de solicitudes entre sitios abusa de la sesión autenticada de la víctima para que el navegador envíe una solicitud no deseada. La falsificación de solicitudes del lado del servidor engaña al servidor, no al navegador del usuario, para que haga solicitudes."
+ },
+ "SECPLUS-T2-081": {
+  "stem": "Una empresa automatiza mediante scripts la creación de cuentas de nuevos empleados, la pertenencia a grupos y la configuración del buzón, activados desde el sistema de RR. HH. ¿Qué beneficio se obtiene de forma MÁS directa?",
+  "options": [
+   "Eliminación de toda la deuda técnica",
+   "Eliminación de la necesidad de auditorías",
+   "Menor complejidad del entorno en general",
+   "Ahorro de tiempo y aprovisionamiento uniforme"
+  ],
+  "explanation": "Automatizar el aprovisionamiento de usuarios ahorra tiempo y aplica la misma configuración cada vez. La automatización suele agregar complejidad y puede crear deuda técnica en lugar de eliminarla."
+ },
+ "SECPLUS-T2-082": {
+  "stem": "Un arquitecto ejecuta el nivel web en servidores Linux y Windows para que una sola vulnerabilidad del sistema operativo no pueda deshabilitar todo el servicio. ¿Qué concepto se aplica?",
+  "options": [
+   "Dispersión geográfica",
+   "Planificación de capacidad",
+   "Diversidad de plataformas",
+   "Continuidad de las operaciones"
+  ],
+  "explanation": "La diversidad de plataformas usa diferentes sistemas operativos o proveedores para que una sola falla no afecte a todo. La dispersión geográfica es tentadora, pero distribuye los sistemas entre ubicaciones en lugar de entre tecnologías."
+ },
+ "SECPLUS-T2-083": {
+  "stem": "Después de reprobar repetidamente los exámenes, un regulador revoca la autorización de un banco para operar en un estado. ¿Qué consecuencia del incumplimiento es esta?",
+  "options": [
+   "Impactos contractuales",
+   "Multas",
+   "Daño a la reputación",
+   "Pérdida de la licencia"
+  ],
+  "explanation": "Revocar la autorización para operar es pérdida de la licencia. Las multas son sanciones monetarias y por sí solas no eliminarían el derecho a operar."
+ },
+ "SECPLUS-T2-084": {
+  "stem": "Una captura de paquetes muestra a un cliente y un servidor que admiten TLS 1.2 negociando SSL 3.0 después de que un intermediario eliminó del handshake los conjuntos de cifrado más fuertes. ¿Qué ataque ocurrió?",
+  "options": [
+   "Ataque de cumpleaños",
+   "Ataque de degradación (downgrade)",
+   "Ataque de colisión de hash",
+   "Ataque de repetición"
+  ],
+  "explanation": "Forzar a dos partes capaces a usar un protocolo más débil y vulnerable es un ataque de degradación (downgrade). Un ataque de repetición reenvía tráfico válido capturado en lugar de alterar el handshake."
+ },
+ "SECPLUS-T2-085": {
+  "stem": "Un equipo de seguridad depende de un solo servidor de orquestación para ejecutar todos los playbooks de respuesta automatizada. ¿Qué preocupación debe plantear PRIMERO?",
+  "options": [
+   "Retención de empleados",
+   "Punto único de falla",
+   "Efecto multiplicador de la fuerza laboral",
+   "Tiempo de reacción"
+  ],
+  "explanation": "Si el único servidor de orquestación falla, todas las respuestas automatizadas se detienen. La retención de empleados, el multiplicador de la fuerza laboral y el tiempo de reacción son beneficios de la automatización, no riesgos."
+ },
+ "SECPLUS-T2-086": {
+  "stem": "¿Qué tecnología registra transacciones en un libro mayor público y abierto donde cada bloque contiene el hash del bloque anterior, lo que hace evidente cualquier manipulación?",
+  "options": [
+   "Lista de revocación de certificados",
+   "Sistema de gestión de claves",
+   "Bóveda de tokenización",
+   "Blockchain"
+  ],
+  "explanation": "Una blockchain es un libro mayor público distribuido en el que cada bloque se encadena al hash del bloque anterior, por lo que alterar un bloque rompe todos los bloques posteriores. Una lista de revocación de certificados es una lista firmada por la CA de certificados revocados, no un libro mayor encadenado."
+ },
+ "SECPLUS-T2-087": {
+  "stem": "Durante la planificación de la continuidad, un gerente verifica que exista suficiente personal con capacitación cruzada para operar los sistemas críticos si los empleados clave no están disponibles. ¿Qué área de la planificación de capacidad es esta?",
+  "options": [
+   "Personas",
+   "Tecnología",
+   "Infraestructura",
+   "Energía"
+  ],
+  "explanation": "La planificación de capacidad abarca personas, tecnología e infraestructura, y contar con personal con las habilidades adecuadas es el elemento de personas. Tecnología es tentadora, pero se refiere a la capacidad de los sistemas y del software, no al personal."
+ },
+ "SECPLUS-T2-088": {
+  "stem": "Cada año, los empleados deben confirmar por escrito que han leído las políticas de seguridad y que las cumplirán. ¿Qué elemento del monitoreo del cumplimiento es este?",
+  "options": [
+   "Monitoreo continuo y automatizado del cumplimiento",
+   "Auditoría independiente de terceros",
+   "Debido cuidado",
+   "Atestación y reconocimiento"
+  ],
+  "explanation": "La confirmación por escrito de que los usuarios entienden y aceptan las políticas es atestación y reconocimiento. El debido cuidado es el esfuerzo continuo por mantener las protecciones, no una declaración firmada por el usuario."
+ },
+ "SECPLUS-T2-089": {
+  "stem": "¿Qué ataque criptográfico aprovecha la alta probabilidad de que dos entradas diferentes produzcan la misma salida de hash, especialmente contra resúmenes cortos como MD5?",
+  "options": [
+   "Ataque de degradación (downgrade)",
+   "Ataque de repetición",
+   "Password spraying",
+   "Ataque de cumpleaños"
+  ],
+  "explanation": "El ataque de cumpleaños usa la paradoja del cumpleaños para encontrar colisiones de hash mucho más rápido que la fuerza bruta, por lo que los resúmenes cortos son los que corren más riesgo. Un ataque de degradación debilita la negociación del protocolo y no apunta a colisiones de hash."
+ },
+ "SECPLUS-T2-090": {
+  "stem": "Un analista recibe una alerta de que un servidor de archivos podría estar infectado con malware. Coloque las fases de respuesta a incidentes en el orden en que deben ocurrir.",
+  "options": [
+   "Detección",
+   "Análisis",
+   "Contención",
+   "Erradicación",
+   "Recuperación",
+   "Lecciones aprendidas"
+  ],
+  "explanation": "El incidente se detecta y se analiza para confirmar su alcance; luego se contiene para detener la propagación antes de erradicar el malware. Los sistemas se recuperan solo después de eliminar la causa, y las lecciones aprendidas cierran el incidente."
+ },
+ "SECPLUS-D-001": {
+  "stem": "Los miembros del equipo recorren un escenario de ransomware en una sala de conferencias y analizan sus funciones sin tocar ningún sistema. ¿Qué actividad es esta?",
+  "options": [
+   "Una simulación",
+   "Una prueba de conmutación por error (failover)",
+   "Un ejercicio de mesa (tabletop)",
+   "Una prueba de penetración a escala completa"
+  ],
+  "explanation": "Un ejercicio de mesa (tabletop) es un recorrido basado en la discusión de un plan de incidentes. Una simulación va más allá al poner en práctica eventos realistas, a menudo con sistemas o actividad inyectada."
+ },
+ "SECPLUS-D-002": {
+  "stem": "Los registros de autenticación muestran un inicio de sesión fallido para cada una de 900 cuentas en diez minutos, todos desde una IP y todos probando Winter2026!, sin bloqueos. ¿Qué ataque es este?",
+  "options": [
+   "Ataque de fuerza bruta",
+   "Ataque de repetición de credenciales",
+   "Ataque de cumpleaños",
+   "Password spraying"
+  ],
+  "explanation": "El password spraying prueba una contraseña común en muchas cuentas para mantenerse por debajo de los umbrales de bloqueo. La fuerza bruta ataca una sola cuenta con muchas contraseñas y por lo general activa el bloqueo de la cuenta."
+ },
+ "SECPLUS-D-003": {
+  "stem": "Una empresa prueba sus capacidades de recuperación de varias maneras. Para cada actividad, seleccione el método de prueba que describe.",
+  "rows": [
+   "El personal analiza un escenario alrededor de una mesa",
+   "El sistema nuevo se ejecuta junto al de producción con datos reales",
+   "Las cargas de trabajo pasan al clúster en espera",
+   "El equipo responde a eventos preparados en sistemas de prueba"
+  ],
+  "columns": [
+   "Ejercicio de mesa (tabletop)",
+   "Simulación",
+   "Prueba de conmutación por error (failover)",
+   "Procesamiento en paralelo"
+  ],
+  "explanation": "Un recorrido solo de discusión es un ejercicio de mesa, ejecutar el sistema nuevo junto al de producción con datos reales es procesamiento en paralelo, mover las cargas de trabajo al sistema en espera es una prueba de conmutación por error, y responder de forma práctica a eventos preparados es una simulación. Es fácil confundir la simulación con un ejercicio de mesa, pero un ejercicio de mesa nunca toca los sistemas."
+ },
+ "SECPLUS-D-004": {
+  "stem": "Examinadores estatales llegan a una cooperativa de crédito para revisar sus controles de seguridad, su documentación y sus registros de auditoría. ¿Qué tipo de evaluación es esta?",
+  "options": [
+   "Prueba de penetración",
+   "Autoevaluación interna del cumplimiento",
+   "Revisión del comité de auditoría",
+   "Examen regulatorio"
+  ],
+  "explanation": "Una revisión realizada por un regulador gubernamental es un examen regulatorio externo. Una autoevaluación la realiza el propio personal de la organización, no los examinadores."
+ },
+ "SECPLUS-D-005": {
+  "stem": "Un navegador debe comprobar en tiempo real si el certificado de un servidor ha sido revocado sin descargar una lista grande de la autoridad de certificación. ¿Qué protocolo usa?",
+  "options": [
+   "OCSP",
+   "CRL",
+   "CSR",
+   "Kerberos"
+  ],
+  "explanation": "OCSP permite que un cliente consulte en tiempo real el estado de un solo certificado. Una CRL se debe descargar completa y solo está tan actualizada como su última publicación."
+ },
+ "SECPLUS-D-006": {
+  "stem": "Sin que se haya activado ninguna alerta, los analistas buscan de forma proactiva en los registros señales de un adversario que usa una técnica recién reportada. ¿Qué actividad es esta?",
+  "options": [
+   "Análisis de causa raíz",
+   "Ajuste de alertas",
+   "Escaneo de vulnerabilidades",
+   "Búsqueda de amenazas (threat hunting)"
+  ],
+  "explanation": "La búsqueda de amenazas (threat hunting) es la búsqueda proactiva de amenazas que evadieron las detecciones existentes. El análisis de causa raíz ocurre después de un incidente para determinar por qué ocurrió."
+ },
+ "SECPLUS-D-007": {
+  "stem": "Un SIEM muestra estos eventos de la cuenta de un usuario durante una sola mañana. ¿Cuáles DOS son indicadores de que la cuenta podría estar comprometida? (Elija dos.)",
+  "options": [
+   "Inicios de sesión en Chicago y Singapur con 18 minutos de diferencia",
+   "Sesiones activas desde dos países al mismo tiempo",
+   "Inicio de sesión desde la oficina a las 8:55 a.m.",
+   "Restablecimiento de contraseña después de un aviso de vencimiento",
+   "Inicio de sesión por VPN desde su proveedor de internet habitual de su casa"
+  ],
+  "explanation": "Los inicios de sesión demasiado alejados como para viajar entre ellos son un viaje imposible, y las sesiones simultáneas desde diferentes países son uso de sesiones concurrentes; ambos son indicadores clásicos. Un restablecimiento de contraseña después de un aviso de vencimiento es un comportamiento esperado."
+ },
+ "SECPLUS-D-008": {
+  "stem": "Un administrador de bases de datos debe recuperar las transacciones hasta el momento anterior a una caída, más allá de lo que contiene la última copia de seguridad completa. ¿Qué técnica permite esto?",
+  "options": [
+   "Rotación semanal de cintas fuera del sitio",
+   "Registro en diario (journaling)",
+   "Una instantánea mensual de la máquina virtual",
+   "Cifrar los medios de copia de seguridad"
+  ],
+  "explanation": "El registro en diario (journaling) registra cada cambio a medida que ocurre, por lo que las transacciones se pueden volver a aplicar después de restaurar la última copia de seguridad. Las instantáneas son tentadoras, pero una instantánea mensual solo captura un punto en el tiempo."
+ },
+ "SECPLUS-D-009": {
+  "stem": "Los evaluadores reciben diagramas de red, código fuente y credenciales válidas antes de evaluar una aplicación web. ¿Qué entorno de prueba de penetración es este?",
+  "options": [
+   "Entorno integrado",
+   "Entorno parcialmente conocido",
+   "Entorno conocido",
+   "Entorno desconocido"
+  ],
+  "explanation": "Darles a los evaluadores información completa es una prueba en entorno conocido (caja blanca). Un entorno parcialmente conocido proporciona solo detalles limitados, como un rango de red."
+ },
+ "SECPLUS-D-010": {
+  "stem": "El asesor legal prevé una demanda e indica a TI que deje de eliminar el correo electrónico de empleados específicos según el calendario de retención habitual. ¿Cómo se llama esto?",
+  "options": [
+   "Cadena de custodia",
+   "Producción de e-discovery",
+   "Una retención legal",
+   "Saneamiento de datos"
+  ],
+  "explanation": "Una retención legal suspende la eliminación normal para que se conserven los datos potencialmente relevantes. E-discovery es el proceso posterior de identificar y producir esos datos para el caso."
+ },
+ "SECPLUS-D-011": {
+  "stem": "Un investigador registra a cada persona que manipuló una laptop incautada, junto con las horas y los motivos. ¿Cuál es el propósito de esta documentación?",
+  "options": [
+   "Establecer una retención legal",
+   "Calcular el factor de exposición",
+   "Realizar un análisis de causa raíz",
+   "Mantener la cadena de custodia"
+  ],
+  "explanation": "La cadena de custodia documenta quién manipuló la evidencia y cuándo, lo que preserva su admisibilidad. Una retención legal evita que se eliminen los datos, pero no da seguimiento a la manipulación de la evidencia física."
+ },
+ "SECPLUS-D-012": {
+  "stem": "Durante una investigación, el analista descubre que el registro de seguridad del servidor web no tiene entradas entre las 01:00 y las 03:30, aunque el servidor estaba en línea y atendiendo tráfico. ¿Qué indicador es este?",
+  "options": [
+   "Registro fuera de ciclo",
+   "Contenido bloqueado",
+   "Bloqueo de cuenta",
+   "Registros faltantes"
+  ],
+  "explanation": "Un vacío en los registros mientras el sistema estaba activo sugiere que un atacante borró o detuvo el registro para ocultar su actividad. El registro fuera de ciclo significa entradas que aparecen en horarios inusuales, no entradas que faltan."
+ },
+ "SECPLUS-D-013": {
+  "stem": "Después de que un ataque de ransomware cifró tanto los servidores como el recurso compartido de copias de seguridad, una empresa rediseña sus copias de seguridad. ¿Qué DOS prácticas garantizan MEJOR que pueda recuperarse la próxima vez? (Elija dos.)",
+  "options": [
+   "Mantener una copia inmutable o sin conexión",
+   "Probar las restauraciones con un calendario regular",
+   "Almacenar las copias de seguridad en el mismo servidor de archivos",
+   "Dar a todos los usuarios acceso de escritura a las copias de seguridad",
+   "Hacer copia de seguridad de los datos críticos una vez por trimestre"
+  ],
+  "explanation": "Una copia inmutable o sin conexión no puede ser cifrada por un ransomware que llegue a la red, y las pruebas regulares de restauración demuestran que las copias de seguridad realmente funcionan. Las copias de seguridad trimestrales seguirían ejecutándose, pero podrían perder hasta tres meses de datos."
+ },
+ "SECPLUS-D-014": {
+  "stem": "Un evaluador de penetración comienza el reconocimiento para un encargo. ¿Cuáles DOS actividades son reconocimiento pasivo? (Elija dos.)",
+  "options": [
+   "Leer los registros de inscripción de WHOIS",
+   "Buscar nombres del personal en redes sociales",
+   "Escanear los puertos del servidor web",
+   "Obtener los banners de versión de los servicios abiertos",
+   "Enviar un correo electrónico de phishing de prueba"
+  ],
+  "explanation": "Los registros de WHOIS y las redes sociales son fuentes públicas que nunca tocan los sistemas del objetivo. El escaneo de puertos y la obtención de banners envían tráfico al objetivo, lo que los convierte en reconocimiento activo."
+ },
+ "SECPLUS-D-015": {
+  "stem": "Un administrador web necesita un certificado TLS de confianza pública para un servidor nuevo. Coloque los pasos en el orden en que ocurren.",
+  "options": [
+   "Generar un par de claves pública y privada",
+   "Crear una solicitud de firma de certificado",
+   "Enviar la CSR a la CA",
+   "La CA valida el control del dominio",
+   "La CA firma y emite el certificado",
+   "Instalar el certificado en el servidor"
+  ],
+  "explanation": "La CSR contiene la clave pública, por lo que el par de claves debe existir primero. La CA valida al solicitante antes de firmar, y el certificado firmado se instala al final junto con la clave privada, que nunca salió del servidor."
+ },
+ "SECPLUS-D-016": {
+  "stem": "Un analista quiere confirmar si se denegó a una IP externa específica cuando intentó llegar al servidor SSH interno. ¿Qué registro se debe revisar PRIMERO?",
+  "options": [
+   "Registros de aplicaciones",
+   "Registros del firewall",
+   "Registros del antivirus del endpoint",
+   "Registros del lector de credenciales"
+  ],
+  "explanation": "Los registros del firewall registran las conexiones permitidas y denegadas por origen, destino y puerto. Los registros de aplicaciones solo mostrarían el intento si hubiera llegado al servicio SSH."
+ },
+ "SECPLUS-D-017": {
+  "stem": "Una planta ejecuta un controlador al final de su vida útil en un sistema operativo que ya no se puede parchear ni puede ejecutar agentes de seguridad, pero aún debe intercambiar datos con una HMI. ¿Cuáles DOS mitigaciones son las MÁS apropiadas? (Elija dos.)",
+  "options": [
+   "Aislarlo en un segmento restringido",
+   "Monitorear su tráfico en busca de anomalías",
+   "Instalar un agente EDR moderno",
+   "Permitir el acceso del proveedor desde internet",
+   "Unirlo al dominio corporativo"
+  ],
+  "explanation": "La segmentación limita quién puede llegar al controlador a esa única HMI, y el monitoreo del tráfico compensa la falta de protecciones en el host. Un agente EDR no es una opción porque el enunciado dice que el sistema no puede ejecutar agentes de seguridad."
+ },
+ "SECPLUS-D-018": {
+  "stem": "Un centro de datos debe mantener sus servidores en funcionamiento durante varias horas durante un corte prolongado del suministro eléctrico. ¿Qué solución es la MÁS apropiada?",
+  "options": [
+   "Un generador de respaldo",
+   "Un UPS por sí solo",
+   "Un protector contra sobretensiones",
+   "Fuentes de alimentación dobles"
+  ],
+  "explanation": "Los generadores suministran energía durante horas o días mientras tengan combustible. Un UPS es tentador, pero sus baterías están diseñadas para cubrir solo minutos hasta que arranque un generador o los sistemas se apaguen de forma ordenada."
+ },
+ "SECPLUS-D-019": {
+  "stem": "Una campaña de phishing simulada muestra que el 18% de los empleados hizo clic en el enlace, pero solo el 2% reportó el mensaje. ¿Qué debe enfatizar la capacitación de concientización en el paso SIGUIENTE?",
+  "options": [
+   "Seguridad en entornos de trabajo híbrido",
+   "Reconocer y reportar mensajes sospechosos",
+   "Requisitos de complejidad de contraseñas",
+   "Manejo adecuado de medios extraíbles y cables"
+  ],
+  "explanation": "Los resultados muestran un reconocimiento débil y muy pocos reportes, por lo que la capacitación debe centrarse en identificar y reportar el phishing. Los temas de contraseñas y medios extraíbles no abordan la brecha observada."
+ },
+ "SECPLUS-D-020": {
+  "stem": "Un analista forense llega a un servidor en funcionamiento que se sospecha que está comprometido. Coloque las fuentes de evidencia en el orden en que se deben recopilar, de acuerdo con el orden de volatilidad.",
+  "options": [
+   "Registros y caché de la CPU",
+   "Memoria del sistema (RAM)",
+   "Archivos de intercambio (swap) y temporales",
+   "Unidades de disco locales",
+   "Medios de copia de seguridad archivados"
+  ],
+  "explanation": "La evidencia se recopila de la más volátil a la menos volátil: los registros y la caché cambian en nanosegundos, la RAM se pierde al apagar, los archivos de intercambio y temporales se sobrescriben rápidamente, los discos persisten y las copias de seguridad archivadas son las más estables."
+ }
+}

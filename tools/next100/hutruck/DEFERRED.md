@@ -19,3 +19,20 @@ Next run, in this order:
 3. Read the KRESZ state that starts 2027-01-01 and drop any fact it changes.
 4. Finish facts.py, write topics.json and spec.json (the draft's 12/5/13/4/8/8 split fits the three
    equal papers), and run check_facts.py.
+
+## 2026-12-12 (fourth run, restart): deferral cleared with a narrower scope
+- Step 1: no truck electrics or drivetrain source could be read (SZTE textbook copy stops before
+  those chapters; BME and Autótechnika documents have no such text; the MATE textbook fails to load).
+  The KAV syllabus shows these topics are under half of the structure paper, so the ERO category
+  was dropped and the gap is stated in spec.json and sources.md.
+- Step 2: 165/2014, 190/2008 and the Mvt. were read in the third run; 561/2006 re-read from KAV's
+  law collection. ADR beyond KRESZ was not read.
+- Step 3: the 2027-01-01 KRESZ state could not be seen; still open.
+- Step 4: facts.py (124 facts), topics.json and spec.json written; check_facts.py prints PASS.
+
+## 2026-12-12 (fourth run, fact gate): deferred again
+The fact gate cut facts as common sense or above the candidate's level, and the fix round could
+not refill three categories: MOT 3 of 10, FEK 9 of 17, MUN 5 of 17 needed. No readable source
+gives engine, brake or work-safety facts at the candidate's level. To retry: find a readable copy
+of a KAV-approved truck structure and operation textbook (the chapters on engines, air brakes and
+safe work), then add facts for those three categories.

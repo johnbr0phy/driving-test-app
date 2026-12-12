@@ -385,3 +385,7 @@ re-added or reworded.
   (a record) and the polarity test figure (repeats the 0.5 ohm limit).
 - Searched and not used: TasNetworks low voltage testing procedure (a distributor's procedure, not
   opened); Queensland Health engineering procedure quoting 1 megohm (not a regulator, not opened).
+- 2026-12-12 source-check fixes: COP 5 isolation steps (F013) re-read, rack-out item now asks what is
+  done before locking and tagging; NSW ALT 3/2026 re-read, it gives only the hotplate and water heater
+  examples (socket and fitting repair cases are ERAC ALT example 3); NSW FLOOD 4/2023 re-read, it says
+  plugged-in appliances are removed from outlets (F402 reworded).

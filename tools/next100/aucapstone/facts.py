@@ -96,7 +96,7 @@ FACTS = [
 
     # ---- TST: testing, verification and inspection ----
     ("F401", "TST", "sequence", "After a flood, the tests run in this order: main earthing conductor continuity, bonding to water piping, earthing of fixed appliances, insulation resistance of all circuits, then RCD operation.", "NSW FLOOD 4/2023"),
-    ("F402", "TST", "rule", "Before testing a flood-affected installation, switches are turned on and plug-in appliances are removed.", "NSW FLOOD 4/2023"),
+    ("F402", "TST", "rule", "Before testing a flood-affected installation, switches are turned on and plugged-in appliances are removed from their outlets.", "NSW FLOOD 4/2023"),
     ("F403", "TST", "condition", "Part of a flood-affected installation that fails testing may be isolated and tagged off while the rest is energised.", "NSW FLOOD 4/2023"),
     ("F404", "TST", "number", "In Victoria, new consumer's mains other than long underground runs must test at no less than 50 megohms insulation resistance with a 500 V d.c. tester.", "ESV ESGR regs 228 and 241"),
     ("F405", "TST", "rule", "The visual inspection of a new installation includes checking that the MEN connection has been made.", "WA MEN"),

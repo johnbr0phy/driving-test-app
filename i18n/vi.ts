@@ -240,6 +240,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    aucapSafeWork: "Safe Work, Isolation & Live Work",
+    aucapEarthing: "RCDs, MEN, Main Switches & Alterations",
+    aucapSpecial: "Wet Areas, Construction Sites & Special Installations",
+    aucapTesting: "Testing, Verification & Inspection",
+    aucapTheory: "Electrical Theory & Circuits",
     cswipDuties: "Inspector Duties & Quality Levels",
     cswipProcesses: "Welding Processes",
     cswipConsumables: "Welding Consumables",

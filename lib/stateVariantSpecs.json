@@ -518,6 +518,242 @@
         "3": "License Law, Practice & Disclosures"
       },
       "note": "PSI Missouri candidate handbook (7/18/2024): 100 national items (70% to pass) and 40 state items (75% to pass), scored separately; the practice form uses the stricter 75. Built by tools/realestate/build.py from tools/realestate/states/mo.json, sources in docs/re-state-sources/mo.md. ID block 40000. The 40000-40249 range is legacy and closed: other exams use 40250 and up. New state versions take a block from lib/stateIdBands.ts."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 52000,
+      "examLabel": "Indiana Broker",
+      "fullName": "Indiana real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 9,
+        "reValuation": 11,
+        "reContractsAgency": 30,
+        "rePractice": 43,
+        "reDisclosures": 12,
+        "reFinancing": 8,
+        "reMath": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Indiana Real Estate Candidate Handbook (March 2025) and content outlines. Not affiliated with the Indiana Real Estate Commission or Pearson VUE; confirm rules in official Indiana Real Estate Commission materials.",
+      "passLine": "A scaled score of 75 passes each part.",
+      "trainingCovers": "national topics plus Indiana license law, agency and brokerage rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Indiana handbook #091500 (March 2025) and outlines #091501: 80 national and 50 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/in.json, sources in docs/re-state-sources/in.md. ID block 52000 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 52050,
+      "examLabel": "Minnesota Salesperson",
+      "fullName": "Minnesota real estate salesperson exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 10,
+        "reOwnershipTitle": 20,
+        "reValuation": 6,
+        "reContractsAgency": 30,
+        "rePractice": 31,
+        "reDisclosures": 14,
+        "reFinancing": 13,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Minnesota candidate information bulletin (October 2023). Not affiliated with the Minnesota Department of Commerce or PSI; confirm rules in official Minnesota Department of Commerce materials.",
+      "passLine": "75% passes each part.",
+      "trainingCovers": "national topics plus Minnesota license law, agency and closing rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI Minnesota bulletin (October 2023): 80 national and 50 state scored items. The state outline counts sum to 40, so they are scaled to 50. Built by tools/statefamily/build.py from tools/realestate/states/mn.json, sources in docs/re-state-sources/mn.md. ID block 52050 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "idBase": 52100,
+      "examLabel": "Wisconsin Salesperson",
+      "fullName": "Wisconsin real estate salesperson exam",
+      "total": 140,
+      "general": 69,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 8,
+        "reOwnershipTitle": 12,
+        "reValuation": 5,
+        "reContractsAgency": 55,
+        "rePractice": 31,
+        "reDisclosures": 13,
+        "reFinancing": 10,
+        "reMath": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Wisconsin Real Estate Candidate Handbook (June 2026) and content outlines. Not affiliated with the Wisconsin Department of Safety and Professional Services or Pearson VUE; confirm rules in official DSPS materials.",
+      "passLine": "A scaled score of 75 passes.",
+      "trainingCovers": "the Wisconsin exam outline, including agency, approved forms and disclosures",
+      "testsHeading": "Full-length practice exam · 140 questions on the Wisconsin exam outline",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Wisconsin handbook 095000 (June 2026), outline A: one integrated 140-item state exam with no national portion; 69 items come from the national bank and 71 are Wisconsin items, placed by outline section. Built by tools/statefamily/build.py from tools/realestate/states/wi.json, sources in docs/re-state-sources/wi.md. ID block 52100 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "idBase": 52150,
+      "examLabel": "South Carolina Associate",
+      "fullName": "South Carolina real estate salesperson (associate) exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 10,
+        "reOwnershipTitle": 11,
+        "reValuation": 6,
+        "reContractsAgency": 36,
+        "rePractice": 33,
+        "reDisclosures": 7,
+        "reFinancing": 11,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI South Carolina candidate information bulletin (August 2026). Not affiliated with the South Carolina Real Estate Commission or PSI; confirm rules in official South Carolina Real Estate Commission materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national topics plus South Carolina license law, agency and trust account rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI South Carolina bulletin 440 (August 2026): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/sc.json, sources in docs/re-state-sources/sc.md. ID block 52150 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 52200,
+      "examLabel": "Alabama Salesperson",
+      "fullName": "Alabama real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 9,
+        "reValuation": 11,
+        "reContractsAgency": 23,
+        "rePractice": 41,
+        "reDisclosures": 10,
+        "reFinancing": 8,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Alabama Real Estate Candidate Handbook (February 2026) and content outlines. Not affiliated with the Alabama Real Estate Commission or Pearson VUE; confirm rules in official Alabama Real Estate Commission materials.",
+      "passLine": "A scaled 70 passes; fail either part and you retake both.",
+      "trainingCovers": "national topics plus Alabama license law, brokerage and recovery fund rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Alabama handbook #093300 and outlines #093301 (February 2026): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/al.json, sources in docs/re-state-sources/al.md. ID block 52200 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 52250,
+      "examLabel": "Kentucky Sales Associate",
+      "fullName": "Kentucky real estate sales associate exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 9,
+        "reOwnershipTitle": 8,
+        "reValuation": 6,
+        "reContractsAgency": 33,
+        "rePractice": 49,
+        "reDisclosures": 10,
+        "reFinancing": 9,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Kentucky candidate information bulletin (October 2023). Not affiliated with the Kentucky Real Estate Commission or PSI; confirm rules in official Kentucky Real Estate Commission materials.",
+      "passLine": "75% passes each part.",
+      "trainingCovers": "national topics plus Kentucky license law, agency and property management rules",
+      "setNames": {
+        "1": "Property, Title & Disclosures",
+        "3": "License Law & Practice"
+      },
+      "setCategories": {
+        "1": [
+          "rePropertyCharacteristics",
+          "reOwnershipTitle",
+          "reDisclosures"
+        ],
+        "3": [
+          "rePractice"
+        ]
+      },
+      "note": "PSI Kentucky bulletin 2312 (October 2023): 80 national and 50 state scored items. Disclosures train with set 1 so set 3 stays under 60. Built by tools/statefamily/build.py from tools/realestate/states/ky.json, sources in docs/re-state-sources/ky.md. ID block 52250 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "idBase": 52300,
+      "examLabel": "Oregon Broker",
+      "fullName": "Oregon real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 14,
+        "reValuation": 6,
+        "reContractsAgency": 32,
+        "rePractice": 39,
+        "reDisclosures": 8,
+        "reFinancing": 13,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Oregon candidate information bulletin (January 2026). Not affiliated with the Oregon Real Estate Agency or PSI; confirm rules in official Oregon Real Estate Agency materials.",
+      "passLine": "75% passes each part.",
+      "trainingCovers": "national topics plus Oregon license law, agency and trust account rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI Oregon bulletin 3376 (January 2026): 80 national and 50 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/or.json, sources in docs/re-state-sources/or.md. ID block 52300 (lib/stateIdBands.ts)."
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "idBase": 52350,
+      "examLabel": "Oklahoma Provisional Sales Associate",
+      "fullName": "Oklahoma real estate provisional sales associate exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 11,
+        "reValuation": 11,
+        "reContractsAgency": 25,
+        "rePractice": 33,
+        "reDisclosures": 15,
+        "reFinancing": 7,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Oklahoma Real Estate Candidate Handbook (July 2024). Not affiliated with the Oklahoma Real Estate Commission or Pearson VUE; confirm rules in official Oklahoma Real Estate Commission materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national topics plus Oklahoma license law, broker relationships and disclosure rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Oklahoma handbook #093800 (July 2024): 80 national and 40 state scored items. Built by tools/statefamily/build.py from tools/realestate/states/ok.json, sources in docs/re-state-sources/ok.md. ID block 52350 (lib/stateIdBands.ts)."
     }
   ],
   "insurance": [

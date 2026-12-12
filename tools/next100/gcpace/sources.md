@@ -140,7 +140,15 @@ confirm no fact.
   name@project-id.iam.gserviceaccount.com; the iam.automaticIamGrantsForDefaultServiceAccounts
   constraint is enforced by default for organizations created after May 3, 2024; service agents
   are created and managed by Google, are not listed in the project, and their roles should not be
-  revoked unless a role recommendation says so.
+  revoked unless a role recommendation says so. Re-read 2026-12-12 (#service-agents section, page
+  last updated 2026-12-03) for GCPACE-IAM-029: a warning box says not to revoke the roles granted
+  to service agents unless a role recommendation suggests it, since some Google Cloud services will
+  no longer work; a custom organization policy can stop users revoking them; service agents are not
+  created in your projects, so they are not shown with the project's service accounts.
+- [IAM-REC] **Overview of role recommendations**, https://docs.cloud.google.com/iam/docs/recommender-overview,
+  fetched 2026-12-12 (page last updated 2026-10-22), read to check GCPACE-IAM-029. The IAM
+  recommender does make role recommendations for service agents, but only for basic roles (Owner,
+  Editor or Viewer); it makes none for service agents with other roles. Supports F126; no new fact.
 - [SA-SHORT] **Create short-lived credentials (direct)**,
   https://docs.cloud.google.com/iam/docs/create-short-lived-credentials-direct, fetched 2026-12-12.
   Types: OAuth 2.0 access tokens, OIDC ID tokens, self-signed JWTs, self-signed blobs; access token

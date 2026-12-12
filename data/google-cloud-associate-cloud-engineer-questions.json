@@ -2636,14 +2636,14 @@
     "state": "ALL",
     "questionId": "GCPACE-IAM-029",
     "category": "gcpaceAccess",
-    "question": "Google gives a service agent roles in a project. When should an admin remove those roles?",
-    "optionA": "When a role recommendation says to",
-    "optionB": "Right away, for least privilege",
-    "optionC": "After 90 days without use",
-    "optionD": "Never, since they hold no roles",
+    "question": "Google's service account guidance says admins should not revoke the roles granted to a service agent, except in which case?",
+    "optionA": "A role recommendation suggests it",
+    "optionB": "A Project Owner approves it",
+    "optionC": "The project moves to a new folder",
+    "optionD": "A billing budget alert fires",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Service agents' roles should not be revoked unless a role recommendation says so."
+    "explanation": "Google's service account types page warns not to revoke the roles granted to service agents unless a role recommendation suggests it, because some Google Cloud services can stop working."
   },
   {
     "type": "GCPACE",

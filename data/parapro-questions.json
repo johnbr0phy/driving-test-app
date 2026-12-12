@@ -18,14 +18,14 @@
     "state": "ALL",
     "questionId": "PARAPRO-RCS-002",
     "category": "paraproReading",
-    "question": "A passage covers how a school garden is planned, planted and used for lessons. A student says the main idea is the sentence about watering. What is wrong with that choice?",
-    "optionA": "It gives a fact, not an opinion",
-    "optionB": "It names one step, not the whole topic",
-    "optionC": "It comes late, not at the start",
+    "question": "A passage is about a school garden. Its opening sentence says how often the plants are watered. Why is that sentence not the main idea?",
+    "optionA": "It states a fact, not the author's view",
+    "optionB": "It names one task, not the whole topic",
+    "optionC": "It comes first, not last, in the text",
     "optionD": "It is too broad, not too narrow",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A main idea covers the whole passage. Watering is one step in the garden work, so that sentence is a supporting detail, wherever it appears."
+    "explanation": "A main idea covers the whole passage. Watering is one task in the garden work, so that sentence is a supporting detail even though it comes first. A main idea can be a fact and can come first."
   },
   {
     "type": "PARAPRO",
@@ -258,12 +258,12 @@
     "category": "paraproReading",
     "question": "In 'Reptiles, such as snakes and lizards, are cold-blooded,' what kind of context clue helps with reptiles?",
     "optionA": "Antonym",
-    "optionB": "Restatement",
+    "optionB": "Cause and effect",
     "optionC": "Example",
     "optionD": "Synonym",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Such as introduces examples of the unknown word. A context clue may also define the word or give a synonym or antonym."
+    "explanation": "Such as introduces examples of the unknown word. A such as phrase gives examples, not a restatement of the word's meaning. A context clue may also define the word or give a synonym or antonym."
   },
   {
     "type": "PARAPRO",
@@ -522,14 +522,14 @@
     "state": "ALL",
     "questionId": "PARAPRO-RCS-038",
     "category": "paraproReading",
-    "question": "Which statement is an opinion?",
-    "optionA": "Mars is the fourth planet from the Sun.",
-    "optionB": "Mars is the most exciting planet to study.",
-    "optionC": "Mars has the tallest known volcano.",
-    "optionD": "Mars is smaller than Earth.",
+    "question": "Which statement about Mars is an opinion?",
+    "optionA": "Mars is a rocky planet with two moons.",
+    "optionB": "Mars is a lovely planet with tall volcanoes.",
+    "optionC": "Mars is a dusty planet with thin air.",
+    "optionD": "Mars is a red planet with polar ice caps.",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Judgment words such as best, most exciting and should signal an opinion. The other statements, even those with fourth and tallest, can be checked."
+    "explanation": "Judgment words such as lovely, best and wonderful signal an opinion. Describing words such as rocky, dusty, thin and red name features that can be checked, so those statements are facts."
   },
   {
     "type": "PARAPRO",
@@ -550,14 +550,14 @@
     "state": "ALL",
     "questionId": "PARAPRO-RCS-040",
     "category": "paraproReading",
-    "question": "Why is 'The $40 field trip costs too much' an opinion, even though it gives a price?",
-    "optionA": "It gives an exact dollar figure",
-    "optionB": "It names a school event",
-    "optionC": "It leaves out the trip's date",
-    "optionD": "It judges the price as too high",
+    "question": "Why is 'The $40 field trip is a bargain' an opinion, even though it gives a price?",
+    "optionA": "The figure $40 can be checked",
+    "optionB": "The words field trip name an event",
+    "optionC": "The statement gives no trip date",
+    "optionD": "The word bargain judges the price",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A statement with a checkable figure is still an opinion if it also judges that figure. The price can be checked; whether it is too much is a judgment."
+    "explanation": "A statement with a checkable figure is still an opinion if it also judges that figure. The price can be checked; whether it is a bargain is a judgment."
   },
   {
     "type": "PARAPRO",
@@ -565,13 +565,13 @@
     "questionId": "PARAPRO-RCS-041",
     "category": "paraproReading",
     "question": "Which statement about a field trip is a fact?",
-    "optionA": "At $40, it is the school's costliest trip.",
-    "optionB": "At $40, the school trip is too pricey.",
-    "optionC": "The $40 school trip is a great deal.",
-    "optionD": "$40 is a fair price for the school trip.",
+    "optionA": "The $40 trip costs more than the zoo trip.",
+    "optionB": "The $40 trip is better value than the zoo trip.",
+    "optionC": "The $40 trip costs more than it should.",
+    "optionD": "The $40 trip costs about what it is worth.",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A figure or a ranking that can be checked is a fact. Calling the same figure a great deal, too pricey or fair judges it, which makes it an opinion."
+    "explanation": "Comparing one price with another price can be checked, so it is a fact. Better value, should and what it is worth judge the price, so those statements are opinions even though each gives a figure."
   },
   {
     "type": "PARAPRO",
@@ -872,14 +872,14 @@
     "state": "ALL",
     "questionId": "PARAPRO-RIN-019",
     "category": "paraproPhonics",
-    "question": "Which pair of words are homonyms?",
+    "question": "Which pair of words are homophones?",
     "optionA": "big and large",
     "optionB": "hot and cold",
     "optionC": "flour and flower",
     "optionD": "run and running",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Homonyms sound alike but have different meanings. Big and large are synonyms, which share a meaning."
+    "explanation": "Homophones sound alike but differ in spelling and meaning. Big and large are synonyms, which share a meaning."
   },
   {
     "type": "PARAPRO",
@@ -2622,14 +2622,14 @@
     "state": "ALL",
     "questionId": "PARAPRO-WRP-008",
     "category": "paraproWriting",
-    "question": "An essay argues that each class should keep a pet. Which sentence best fits its conclusion?",
-    "optionA": "Pets also teach students about money.",
-    "optionB": "First, consider the cost of a fish tank.",
-    "optionC": "This essay will show why pets help.",
-    "optionD": "A class pet is worth the work it takes.",
+    "question": "An essay argues that each class should keep a pet because pets teach responsibility. Which sentence best fits its conclusion?",
+    "optionA": "A class pet is a good way to teach budgeting.",
+    "optionB": "A class pet's water bowl needs filling each day.",
+    "optionC": "Some students have never cared for a class pet.",
+    "optionD": "A class pet is well worth the work it takes.",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A conclusion restates the main point and wraps up the essay without introducing a new main argument. Teaching about money is a new argument, and the other two sentences open the essay or a body paragraph."
+    "explanation": "A conclusion restates the main point and wraps up the essay without introducing a new main argument. Budgeting is a new argument, the water bowl is a body-paragraph detail, and the line about students who never had a pet opens an essay."
   },
   {
     "type": "PARAPRO",

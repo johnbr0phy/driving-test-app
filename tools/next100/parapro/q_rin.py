@@ -92,10 +92,10 @@ Q = [
      "Segmenting breaks a spoken word into its separate sounds. Blending joins separate sounds into a word.",
      "F049 CCSS RF.1"),
 
-    ("Which pair of words are homonyms?",
+    ("Which pair of words are homophones?",
      "flour and flower",
      ["big and large", "hot and cold", "run and running"],
-     "Homonyms sound alike but have different meanings. Big and large are synonyms, which share a meaning.",
+     "Homophones sound alike but differ in spelling and meaning. Big and large are synonyms, which share a meaning.",
      "F044 ETS 1755 I.B.4"),
     ("A dictionary page has the guide words 'lamp' and 'leaf.' Which word is on that page?",
      "lawn",

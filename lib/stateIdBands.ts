@@ -18,6 +18,9 @@ export const STATE_ID_BLOCK = 50;
 export const STATE_ID_BANDS: readonly { from: number; to: number }[] = [
   { from: 35200, to: 39999 },
   { from: 52000, to: 53999 },
+  // Life & health and P&C state versions (Dec 2026): life & health blocks from 90000,
+  // P&C blocks from 92000, so parallel builds of other families never meet them.
+  { from: 90000, to: 93999 },
 ];
 
 /**

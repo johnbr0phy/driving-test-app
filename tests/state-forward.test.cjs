@@ -64,7 +64,11 @@ test('search finds the CNA state versions and leaves CCNA and KCNA alone', () =>
   assert.equal(top('cna'), '/cna/dashboard');
   assert.equal(top('texas cna'), '/cna/tx/dashboard');
   assert.equal(top('ohio nurse aide exam'), '/cna/oh/dashboard');
-  assert.equal(top('oregon cna'), '/cna/dashboard');
+  assert.equal(top('oregon cna'), '/cna/or/dashboard');
+  // A state with no CNA version yet stays on the national test.
+  const { states } = require('../data/states.ts');
+  const uncovered = states.find((s) => !getExamVariant('cna', s.code));
+  if (uncovered) assert.equal(top(`${uncovered.name.toLowerCase()} cna`), '/cna/dashboard');
   assert.equal(top('ccna'), '/ccna/dashboard');
   assert.equal(top('kcna'), '/kubernetes-cloud-native-associate/dashboard');
 });

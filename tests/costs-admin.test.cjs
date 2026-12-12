@@ -23,6 +23,22 @@ test('Vercel charge rows sum by billing day and by service, in cents', () => {
   assert.equal(out.skipped, 2);
 });
 
+test('The Vercel Pro and Flat Rate CDN 10M fees are left out of Vercel costs (they are fixed bills)', () => {
+  const rows = [
+    { BilledCost: '0.6667', BillingCurrency: 'USD', ChargePeriodStart: '2026-12-01T08:00:00.000Z', ServiceName: 'Pro' },
+    { BilledCost: '0.6667', BillingCurrency: 'USD', ChargePeriodStart: '2026-12-01T08:00:00.000Z', ServiceName: 'Flat Rate CDN 10M' },
+    { BilledCost: '3.3333', BillingCurrency: 'USD', ChargePeriodStart: '2026-12-01T08:00:00.000Z', ServiceName: 'Flat Rate CDN 50M' },
+    { BilledCost: '1.00', BillingCurrency: 'USD', ChargePeriodStart: '2026-12-01T08:00:00.000Z', ServiceName: 'Build CPU Minutes' },
+  ];
+  const out = C.sumVercelCharges(rows.map((r) => JSON.stringify(r)).join('\n'));
+  // Another CDN tier is not a known fixed bill, so it still counts.
+  assert.deepEqual(out.byDay, { '2026-12-01': 433 });
+  assert.deepEqual(out.byService, { 'Flat Rate CDN 50M': 333, 'Build CPU Minutes': 100 });
+  assert.equal(out.skipped, 0);
+  assert.ok(C.VERCEL_FIXED_SERVICES.has('Pro'));
+  assert.ok(C.VERCEL_FIXED_SERVICES.has('Flat Rate CDN 10M'));
+});
+
 test('Google billing export rows sum by day, in cents, USD only', () => {
   const out = C.sumBillingExport([
     { day: '2026-12-08', currency: 'USD', usd: '1.004' },

@@ -1,0 +1,132 @@
+{
+ "_": "Topic plan for the ukcpc2 bank (Driver CPC Part 2 case studies, 2026-12-12). DVSA publishes no topic weights; the test is 7 case studies of 5 to 10 questions each, set on the Driver CPC syllabus (Directive 2003/59/EC Annex I as retained) and the Highway Code. This plan is Tigertest's spread of that syllabus for lorry and bus drivers. Most stems are short work situations, so caseShareMin is 0.6. check_facts.py counts a stem as a case only when it names a person with one of its CASE words (man, woman, adult and the like) and has a sentence before the question, so case stems name the driver that way (A man drives a 40-tonne lorry ... What must he do?). Dec 12 2026: the fact gate cut F166 (dropped load on a motorway) and F167 (red lights still flashing at a level crossing), so breakdowns and incidents keeps 3 facts (at most 6 questions) and drops to target 6; its 2 questions move to parking, level crossings and passengers (+1) and distances, weather and tyres (+1), keeping the total at 200. Dec 12 2026, second change: spec.json now has Hours 15, Tacho 12, Road 12, Loads 7, Fitness 4 per test (Road lost one because the fact gate left it 30 facts), so the pools are Hours 60, Tacho 48, Road 48, Loads 28, Fitness 16. Road topics drop 4 (speed limits 14 to 13, distances 17 to 15, parking 15 to 14) and Hours topics gain 4 (driving limits, daily rest, weekly rest, GB domestic rules +1 each), total still 200. Every max is now at most 2 questions per fact in that topic: breaks from driving (4 facts) and Driver CPC periodic training (4 facts) cap at 8, and load security (4 facts) drops from target 10 to 8 with its 2 questions moving to weights and overloading (+2).",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "driving limits",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 10
+  },
+  {
+   "name": "breaks from driving",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 8
+  },
+  {
+   "name": "daily rest",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 10
+  },
+  {
+   "name": "weekly rest",
+   "group": 1,
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "multi-manning, ferries and unforeseen events",
+   "group": 1,
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "GB domestic rules and which rules apply",
+   "group": 1,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "tachograph cards and charts",
+   "group": 2,
+   "target": 16,
+   "min": 14,
+   "max": 18
+  },
+  {
+   "name": "tachograph entries and printouts",
+   "group": 2,
+   "target": 14,
+   "min": 12,
+   "max": 16
+  },
+  {
+   "name": "working time",
+   "group": 2,
+   "target": 18,
+   "min": 16,
+   "max": 20
+  },
+  {
+   "name": "load security",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 8
+  },
+  {
+   "name": "weights and overloading",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "vehicle security and clandestine entrants",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "speed limits and motorway lanes",
+   "group": 4,
+   "target": 13,
+   "min": 11,
+   "max": 15
+  },
+  {
+   "name": "distances, weather and tyres",
+   "group": 4,
+   "target": 15,
+   "min": 13,
+   "max": 17
+  },
+  {
+   "name": "parking, level crossings and passengers",
+   "group": 4,
+   "target": 14,
+   "min": 12,
+   "max": 16
+  },
+  {
+   "name": "breakdowns and incidents",
+   "group": 4,
+   "target": 6,
+   "min": 5,
+   "max": 6
+  },
+  {
+   "name": "medical fitness, alcohol and fatigue",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Driver CPC periodic training",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 8
+  }
+ ]
+}

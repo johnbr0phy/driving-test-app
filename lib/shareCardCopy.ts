@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ukcpc2: { description: "Practise the Driver CPC Part 2 case studies test: drivers' hours, tachographs, loads and road rules for lorry and bus drivers." },
   imacma1: { description: "Original CMA Part 1 multiple-choice practice on reporting, budgeting, variances, costing, controls and analytics." },
   ukplab1: { description: "PLAB 1 practice: single best answer clinical cases at Foundation Year 2 level, answered from NICE, the Resuscitation Council UK and GMC guidance." },
   az305: { description: "Original AZ-305 design questions on identity, governance, monitoring, data storage, backup and high availability, compute, messaging, migrations and networks, weighted like the four skill areas." },

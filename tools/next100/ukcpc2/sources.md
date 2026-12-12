@@ -92,7 +92,8 @@ for Life are paid and were not used).
   fetched 2026-12-12. Gave: rule 124 speed limits for buses and coaches (12 m threshold) and goods
   vehicles over 7.5 tonnes in England and Wales and in Scotland; rule 126 two-second gap, doubled on
   wet roads, up to ten times on ice, four-second gap for a large vehicle in a tunnel, 5 metres when
-  stopped in a tunnel; rule 149 hand-held phone ban and 999 or 112 exception.
+  stopped in a tunnel; rule 149 hand-held phone ban and 999 or 112 exception; rule 141 any vehicle
+  may enter a bus lane to stop, load or unload where this is not prohibited (F152).
 - GOV.UK, "The Highway Code: Motorways (253 to 274)",
   https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273, fetched 2026-12-12. Gave: rule
   265, goods vehicles over 7.5 tonnes, vehicles towing trailers and passenger vehicles with more than
@@ -147,3 +148,117 @@ for Life are paid and were not used).
   https://www.gov.uk/government/publications/seat-belts-in-minibuses-coaches-and-other-buses/seat-belts-in-minibuses-coaches-and-other-buses,
   fetched 2026-12-12. Gives belt fitting rules by date of first use (maker and operator level,
   left out).
+
+## Added on the second research run (2026-12-12)
+- GOV.UK, "Speed limits", https://www.gov.uk/speed-limits, fetched 2026-12-12. Gave the national
+  limits table: buses and coaches up to 12 m 70 mph on motorways, over 12 m 60 mph, 50 single and
+  60 dual carriageway; goods over 7.5 t 50/60/60 in England and Wales and 40/50/60 in Scotland;
+  goods up to 7.5 t 70 on motorways, 60 if articulated or towing; built-up areas 30 mph, 20 mph in
+  Wales.
+- GOV.UK, "The Highway Code: Annex 6. Vehicle maintenance, safety and security",
+  https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security,
+  fetched 2026-12-12. Gave: large vehicles and PCVs 1 mm tread across three-quarters of the width in
+  a continuous band; tyres over 10 years old not on front axles of goods vehicles over 3.5 t or
+  passenger vehicles with more than 8 passenger seats, nor on rear axles of 9 to 16 seat vehicles
+  unless twin wheels; date marking legible; inflation to maker's figure for the load.
+- GOV.UK, "The Highway Code: Driving in adverse weather conditions (226 to 237)",
+  https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237,
+  fetched 2026-12-12. Gave: headlights when visibility under 100 metres; stopping distances at least
+  double in the wet and up to ten times on ice; fog light rules.
+- GOV.UK, "The Highway Code: Waiting and parking (238 to 252)",
+  https://www.gov.uk/guidance/the-highway-code/waiting-and-parking-238-to-252, fetched 2026-12-12.
+  Gave: vehicles over 7.5 t not parked on verges, pavements or land between carriageways without
+  police permission, except essential loading while attended; night lights for goods vehicles over
+  2,500 kg and projecting loads. (The bus lane loading permission, F152, is rule 141 on the general
+  rules page, not this page; corrected 2026-12-12.)
+- Re-read 2026-12-12 for detail (already listed above): GOV.UK assimilated rules summary and goods
+  guide section 1 (extensions of 1 and 2 hours to reach home, 30-minute break first, 90-hour cap;
+  ferry and train interruption conditions; travel time as other work), GB domestic rules (bus
+  45-minute alternative within 8.5 hours, 4-hour weekly exemption), buses and coaches page,
+  tachograph rules (forgotten card, card slots, second chart, country symbols, print roll, mixed
+  analogue and digital use, leave under rest mode), working time annex (5.6 weeks' leave, more than
+  one employer).
+
+## Re-read after the fact gate (2026-12-12)
+- GOV.UK, "The Highway Code: Breakdowns and incidents (274 to 287)",
+  https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287, re-fetched
+  2026-12-12. Rule 280 now says: if anything falls onto a motorway or other high-speed road, do not
+  remove it, stop in a place of relative safety (rule 275) and call 999; the old "next emergency
+  telephone" wording is gone, so F166 was rewritten to the current rule. Rule 286 confirmed: report
+  to the police as soon as reasonably practicable and within 24 hours if details were not given
+  (F162). Rule 287 confirmed: produce the insurance certificate within seven days (F163). The cut
+  facts F159 to F161, F164 and F165 were not re-checked.
+- GOV.UK, "The Highway Code: Road works, level crossings and tramways (288 to 307)",
+  https://www.gov.uk/guidance/the-highway-code/road-works-level-crossings-and-tramways-288-to-307,
+  re-fetched 2026-12-12. Rule 293: wait if a train goes by and the red lights keep flashing,
+  another train is coming (F167).
+- GOV.UK, "The Highway Code: Waiting and parking (238 to 252)",
+  https://www.gov.uk/guidance/the-highway-code/waiting-and-parking-238-to-252, re-fetched
+  2026-12-12. Rule 248: must not park on a road at night facing against the traffic flow unless in
+  a recognised parking space (F168). Rule 249: all vehicles must show parking lights on a road or
+  lay-by with a speed limit over 30 mph (F169). Rule 250 confirmed the 2500 kg laden figure in F151.
+
+## Re-read in the fix pass (2026-12-12)
+- GOV.UK, "Drivers' hours: goods vehicles, 1. Assimilated and AETR rules on drivers' hours",
+  https://gov.uk/guidance/drivers-hours-goods-vehicles/1-eu-and-aetr-rules-on-drivers-hours
+  (page updated 1 July 2026), re-fetched 2026-12-12. Off-road driving is recorded as "other work",
+  but all off-road driving between rest periods counts toward the daily driving limit when there is
+  also public-road driving between them; with no public-road driving it is other work (F005
+  reworded, HRS-008 and HRS-009 now ask what counts toward the limit). Two consecutive reduced
+  weekly rests: outside the UK and the driver's country of residence (F021 confirmed). Break in a
+  moving vehicle if no other work (F010 confirmed).
+- GOV.UK, "Drivers' hours: GB domestic rules", https://www.gov.uk/drivers-hours/gb-domestic-rules,
+  re-fetched 2026-12-12. Bus and coach drivers who drive less than 4 hours a day in a week are
+  exempt from all GB domestic rules that week (F042 confirmed); 45 minutes not driving in the first
+  8.5 hours of work, then a break of at least 30 minutes (F039 confirmed).
+- GOV.UK, "Drivers' hours: goods vehicles, Annex 2. Working time rules",
+  https://www.gov.uk/guidance/drivers-hours-goods-vehicles/annex-2-working-time-rules (updated
+  1 July 2026), re-fetched 2026-12-12. The 2005 Regulations apply to mobile workers under
+  assimilated or AETR rules; GB domestic drivers come under four provisions of the Working Time
+  Regulations 1998, where individuals can opt out of the 48-hour average (F077 reworded; TAC-033 to
+  TAC-040 and TAC-048 now name the 2005 Regulations or the assimilated rules). 60 hours in one week,
+  10 hours with night work, 00:00 to 04:00 goods night time, 6 hours without a break, tell each
+  employer in writing: confirmed.
+- GOV.UK, "Drivers' hours: goods vehicles, 4. Tachograph rules",
+  https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules (updated 1 July 2026),
+  re-fetched 2026-12-12. Centrefield entries at the first use of the chart, when changing vehicles
+  and when completing it; registration entered before departing on a new vehicle; ditto marks not
+  acceptable where start and finish places are the same (F059 narrowed). Records for the current day
+  and previous 28 days are for AETR or domestic journeys under the assimilated rules (F061 narrowed).
+  Time away from the vehicle may be recorded on either type of tachograph, no need to record it on
+  both (F070 reworded). Manual records not permitted for a forgotten card (F054 confirmed).
+- GOV.UK (DVSA), "Securing loads on HGVs and goods vehicles: 2. Load securing: the basics"
+  (updated 24 September 2026), re-fetched 2026-12-12. Still says the system must withstand the
+  entire load weight forwards and half sideways and rearwards, as the minimum for normal driving; no
+  0.8 figure on the page (F100 and LDS-001 key kept).
+- GOV.UK, "The Highway Code: Motorways (253 to 273)", https://www.gov.uk/highway-code/motorways-253-to-273
+  (updated 22 October 2025), re-fetched 2026-12-12. Rule 265 also bans goods vehicles over 3.5 up to
+  7.5 tonnes that must have a speed limiter, and passenger vehicles up to 7.5 tonnes with more than
+  8 passenger seats that must have a speed limiter (F137 corrected; ROD-013 key changed from a
+  7-tonne lorry to a 3-tonne van).
+- GOV.UK, "The Highway Code: General rules, techniques and advice (103 to 158)" (updated
+  22 October 2025), re-fetched 2026-12-12. Rule 141: you may enter a bus lane to stop, load or
+  unload where this is not prohibited (F152 retagged to this page).
+- DVLA general information page not re-fetched: F182 narrowed to "some short-term conditions" on
+  the source checker's reading of that page.
+
+## Fact source tags
+- "GOV.UK assimilated rules summary": https://www.gov.uk/drivers-hours/eu-rules
+- "GOV.UK assimilated rules goods guide": drivers' hours goods vehicles, section 1
+- "GOV.UK GB domestic rules", "GOV.UK buses and coaches hours", "GOV.UK tachograph rules",
+  "GOV.UK working time annex": the pages of those names above
+- "DVSA load securing basics", "DVSA load security responsibility", "DVSA HGV overloading",
+  "Home Office clandestine entrant checks": the load and security sections above
+- "Highway Code ..." tags: the Highway Code section of that name; "GOV.UK speed limits" as above
+- "DVLA assessing fitness to drive", "GOV.UK Driver CPC training hours", "GOV.UK Driver CPC card"
+
+## Could not confirm
+- HSE coupling and uncoupling guidance (https://www.hse.gov.uk/workplacetransport/information/coupling.htm)
+  and falls from vehicles were found but not read; no fact uses them.
+- Speed limiter settings: no GOV.UK page giving them opened; left out.
+
+## Left out
+- Fees, fines, penalty amounts and penalty points (change; not driver practice).
+- Operator-only duties (download intervals, record retention periods, return-home scheduling
+  beyond the driver's own rule), maker-specific vehicle figures, and the paid DVSA guides.
+- Passenger rights regulations aimed at operators (assistance booking notice, compensation).

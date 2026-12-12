@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukcpc2: {
+    answer:
+      "The Driver CPC Part 2 case studies test is the DVSA computer test that lorry and bus drivers take to get their initial Driver CPC. It has 7 case studies, short stories about situations drivers meet at work, each with 5 to 10 multiple-choice questions. You have 1 hour 15 minutes and need 40 out of 50 to pass.",
+    rows: [
+      { label: "Format", value: "7 case studies, 5 to 10 questions each" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "40 out of 50" },
+    ],
+    basedOn: "the GOV.UK guide to the Driver CPC part 2 case studies test, checked December 2026",
+    source: { name: "GOV.UK: Driver CPC part 2 - case studies test", url: "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-2-case-studies-test" },
+  },
   imacma1: {
     answer:
       "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a constructed-response section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",

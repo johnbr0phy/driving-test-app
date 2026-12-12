@@ -240,6 +240,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukcpc2Hours: "Drivers' Hours & Rest",
+    ukcpc2Tacho: "Tachographs & Working Time",
+    ukcpc2Road: "Road Rules, Passengers & Incidents",
+    ukcpc2Loads: "Loads, Weights & Vehicle Security",
+    ukcpc2Fitness: "Fitness, Licences & Periodic Training",
     imacma1ExtReporting: "External Financial Reporting Decisions",
     imacma1Planning: "Planning, Budgeting & Forecasting",
     imacma1Performance: "Performance Management",

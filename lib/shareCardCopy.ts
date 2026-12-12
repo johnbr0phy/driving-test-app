@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  pmhnp: { description: "Free PMHNP-BC practice: original questions across ANCC's five domains, from psychopharmacology to ethics." },
   pl300: { description: "Original PL-300 practice questions on Power Query, storage modes, relationships, DAX, report design, AI visuals, workspaces, refresh and row-level security, weighted like the four skill areas." },
   ncccooverhead: { description: "160 original practice questions for the CCO Overhead Crane Operator written exam, weighted like its outline." },
   ncccotower: { description: "200 original practice questions for the CCO Tower Crane Operator written exam, weighted like its outline." },

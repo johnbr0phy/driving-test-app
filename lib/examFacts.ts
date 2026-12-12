@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pmhnp: {
+    answer:
+      "The PMHNP-BC exam is ANCC's board certification exam for psychiatric-mental health nurse practitioners across the lifespan. It has 175 multiple-choice questions, 150 scored and 25 unscored pretest questions, with 3.5 hours to answer them. ANCC reports a scaled score, and 350 out of 500 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "175 (150 scored, 25 pretest)" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Passing score", value: "350 on a 500-point scale" },
+      { label: "Retakes", value: "After 60 days, up to 3 tests in 12 months" },
+    ],
+    basedOn: "ANCC's PMHNP certification page, test content outline (updated July 2026) and ANCC Certification Handbook, checked December 2026",
+    source: { name: "ANCC: Psychiatric-Mental Health Nurse Practitioner certification", url: "https://www.nursingworld.org/our-certifications/psychiatric-mental-health-nurse-practitioner/" },
+  },
   pl300: {
     answer:
       "Microsoft Exam PL-300, Microsoft Power BI Data Analyst, earns the Microsoft Certified: Power BI Data Analyst Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers preparing data with Power Query, modeling data and writing DAX, building and analyzing reports, and managing and securing Power BI. Microsoft does not publish a fixed question count.",

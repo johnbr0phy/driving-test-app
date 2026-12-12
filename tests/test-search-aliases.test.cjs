@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["pmhnp", "US", "pmhnp"],
+  ["pmhnp-bc", "US", "pmhnp"],
+  ["psychiatric nurse practitioner exam", "US", "pmhnp"],
   ["pl-300", "GLOBAL", "pl300"],
   ["power bi data analyst", "US", "pl300"],
   ["power bi exam", "GLOBAL", "pl300"],

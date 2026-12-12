@@ -242,6 +242,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pmhnpNeuro: "Neurobiology & Physical Assessment",
+    pmhnpPharm: "Pharmacology & Psychogenomics",
+    pmhnpScreen: "Assessment, Screening & Risk",
+    pmhnpEmergency: "Emergencies & Substance Use",
+    pmhnpDiagnosis: "Diagnosis & Lab Monitoring",
+    pmhnpTreatment: "Psychopharmacologic Management",
+    pmhnpTherapy: "Psychotherapy & Change Theories",
+    pmhnpEthics: "Ethics, Confidentiality & Legal",
     pl300Prepare: "Get, Profile & Clean Data",
     pl300Transform: "Transform & Load Data",
     pl300Model: "Data Model Design & Performance",

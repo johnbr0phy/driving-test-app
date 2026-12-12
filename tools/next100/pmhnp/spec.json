@@ -1,0 +1,260 @@
+{
+  "id": "pmhnp",
+  "stateCode": "PMHNP",
+  "idBase": "auto",
+  "slug": "/pmhnp",
+  "landingPath": "/pmhnp-practice-test",
+  "bankFile": "data/pmhnp-questions.json",
+  "sourcesDir": "tools/next100/pmhnp",
+  "name": "PMHNP-BC Psychiatric-Mental Health Nurse Practitioner Practice Test",
+  "shortName": "PMHNP-BC",
+  "examLabel": "ANCC PMHNP-BC exam",
+  "fullName": "ANCC Psychiatric-Mental Health Nurse Practitioner (Across the Lifespan) board certification exam",
+  "questionIdPrefix": "PMHNP-",
+  "icon": "stethoscope",
+  "passPct": 70,
+  "blueprintComment": "ANCC Psychiatric-Mental Health Nurse Practitioner Test Content Outline, effective April 28, 2023, updated July 28, 2026 (fetched 2026-12-12): 175 questions, 150 scored and 25 pretest, 3.5 hours. I Scientific Foundation 33, II Advanced Practice Skills 41, III Diagnosis and Treatment 33, IV Psychotherapy and Related Theories 17, V Ethics, Legal Principles, and Cultural Care 26 of 150. Scaled to 50 (11.0, 13.67, 11.0, 5.67, 8.67) by largest remainder, with the three equal remainders broken toward the two domains with more scored items: I 11, II 14, III 11, IV 5, V 9. Domain I is split into neurobiology and physical assessment 4 and pharmacology and psychogenomics 7; II into assessment, screening and risk 7 and emergencies and substance use 7; III into diagnosis and lab monitoring 5 and psychopharmacologic management 6. ANCC passes at a scaled score of 350 of 500, with no percentage; 70 is Tigertest's practice marker.",
+  "categories": [
+    {
+      "key": "pmhnpNeuro",
+      "label": "Neurobiology & Physical Assessment",
+      "perTest": 4,
+      "segment": "NEU"
+    },
+    {
+      "key": "pmhnpPharm",
+      "label": "Pharmacology & Psychogenomics",
+      "perTest": 7,
+      "segment": "PHA"
+    },
+    {
+      "key": "pmhnpScreen",
+      "label": "Assessment, Screening & Risk",
+      "perTest": 7,
+      "segment": "ASM"
+    },
+    {
+      "key": "pmhnpEmergency",
+      "label": "Emergencies & Substance Use",
+      "perTest": 7,
+      "segment": "EMR"
+    },
+    {
+      "key": "pmhnpDiagnosis",
+      "label": "Diagnosis & Lab Monitoring",
+      "perTest": 5,
+      "segment": "DXL"
+    },
+    {
+      "key": "pmhnpTreatment",
+      "label": "Psychopharmacologic Management",
+      "perTest": 6,
+      "segment": "TRT"
+    },
+    {
+      "key": "pmhnpTherapy",
+      "label": "Psychotherapy & Change Theories",
+      "perTest": 5,
+      "segment": "PSY"
+    },
+    {
+      "key": "pmhnpEthics",
+      "label": "Ethics, Confidentiality & Legal",
+      "perTest": 9,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Neuroscience & Pharmacology",
+      "categories": [
+        "pmhnpNeuro",
+        "pmhnpPharm"
+      ]
+    },
+    {
+      "name": "Assessment, Emergencies & Substance Use",
+      "categories": [
+        "pmhnpScreen",
+        "pmhnpEmergency"
+      ]
+    },
+    {
+      "name": "Diagnosis & Treatment",
+      "categories": [
+        "pmhnpDiagnosis",
+        "pmhnpTreatment"
+      ]
+    },
+    {
+      "name": "Psychotherapy & Ethics",
+      "categories": [
+        "pmhnpTherapy",
+        "pmhnpEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PMHNP-BC progress and track every question you miss",
+    "trainingSub": "Four sets that follow the five domains of ANCC's PMHNP test content outline, from neuroscience and psychopharmacology to psychotherapy, ethics and confidentiality. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the PMHNP-BC exam's domain proportions",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Neuroscience & Pharmacology.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your PMHNP-BC exam."
+    ],
+    "sourceLine": "Based on ANCC's PMHNP test content outline, FDA drug labels, USPSTF, SAMHSA, VA/DoD and HHS guidance. Original questions; state laws on duty to warn and minors' consent vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 205,
+    "saturation": 55,
+    "lightness": 16,
+    "comment": "PMHNP-BC psychiatric nurse practitioner theme (US): deep calm blue"
+  },
+  "mascot": "nclex",
+  "catalog": {
+    "blurb": "Practice for the ANCC PMHNP-BC board certification exam: psychopharmacology, clozapine and mood stabilizer monitoring, serotonin syndrome and other psychiatric emergencies, screening tools, bipolar and psychotic disorders, opioid and alcohol use disorders, motivational interviewing and HIPAA confidentiality, weighted like ANCC's five domains.",
+    "org": "ANCC (American Nurses Credentialing Center) · PMHNP Test Content Outline",
+    "group": "Healthcare certification exams",
+    "aliases": "pmhnp pmhnp-bc psychiatric mental health nurse practitioner psych np psychiatric nurse practitioner board certification ancc pmhnp exam across the lifespan family psychiatric mental health nurse practitioner fpmhnp psychiatric np boards mental health nurse practitioner",
+    "searchCases": [
+      [
+        "pmhnp",
+        "US"
+      ],
+      [
+        "pmhnp-bc",
+        "US"
+      ],
+      [
+        "psychiatric nurse practitioner exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "fnp",
+      "ncmhce"
+    ]
+  },
+  "shareCard": {
+    "description": "Free PMHNP-BC practice: original questions across ANCC's five domains, from psychopharmacology to ethics."
+  },
+  "teacherLed": "a psychiatric-mental health nurse practitioner program",
+  "facts": {
+    "answer": "The PMHNP-BC exam is ANCC's board certification exam for psychiatric-mental health nurse practitioners across the lifespan. It has 175 multiple-choice questions, 150 scored and 25 unscored pretest questions, with 3.5 hours to answer them. ANCC reports a scaled score, and 350 out of 500 is needed to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "175 (150 scored, 25 pretest)"
+      },
+      {
+        "label": "Time",
+        "value": "3.5 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "350 on a 500-point scale"
+      },
+      {
+        "label": "Retakes",
+        "value": "After 60 days, up to 3 tests in 12 months"
+      }
+    ],
+    "basedOn": "ANCC's PMHNP certification page, test content outline (updated July 2026) and ANCC Certification Handbook, checked December 2026",
+    "source": {
+      "name": "ANCC: Psychiatric-Mental Health Nurse Practitioner certification",
+      "url": "https://www.nursingworld.org/our-certifications/psychiatric-mental-health-nurse-practitioner/"
+    }
+  },
+  "landing": {
+    "title": "Free PMHNP-BC Practice Test 2026 - ANCC Psychiatric NP Exam Prep",
+    "metaDescription": "PMHNP-BC practice: 200 original questions on psychopharmacology, clozapine, screening, emergencies, psychotherapy and HIPAA, weighted like ANCC's outline. Start free.",
+    "description": "Practice for the ANCC Psychiatric-Mental Health Nurse Practitioner (Across the Lifespan) board certification exam: 200 original questions across the five domains of ANCC's test content outline, from neurobiology, psychopharmacology and psychogenomics to screening tools, psychiatric emergencies, bipolar and psychotic disorders, substance use treatment, motivational interviewing and confidentiality law. Four 50-question tests in the real exam's domain proportions with an explanation on every question.",
+    "keywords": "PMHNP practice test, PMHNP-BC practice exam, ANCC PMHNP exam questions, psychiatric nurse practitioner board exam, PMHNP boards 2026, psych NP certification practice, psychiatric mental health nurse practitioner exam",
+    "currency": "USD",
+    "subtitle": "200 PMHNP-BC questions in ANCC's domain proportions. Free to start, no account needed.",
+    "featureList": [
+      "200 PMHNP-BC practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like ANCC's five exam domains",
+      "4 training sets by domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by domain, from Neuroscience & Pharmacology to Psychotherapy & Ethics. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like ANCC's PMHNP test content outline, with an explanation of the right answer on every question. Aim for 70% or more as a practice marker.",
+    "blueprintHeading": "Built on ANCC's PMHNP Test Content Outline",
+    "blueprintIntro": "ANCC publishes how many of the 150 scored questions come from each of its five domains, and the practice tests here keep that split in 50 questions. Advanced practice skills such as screening, risk assessment and emergency management carry the most questions, followed by scientific foundations and diagnosis and treatment.",
+    "contentAreas": [
+      {
+        "name": "I. Scientific Foundation",
+        "weight": "33 of 150 (22%)"
+      },
+      {
+        "name": "II. Advanced Practice Skills",
+        "weight": "41 of 150 (27%)"
+      },
+      {
+        "name": "III. Diagnosis and Treatment",
+        "weight": "33 of 150 (22%)"
+      },
+      {
+        "name": "IV. Psychotherapy and Related Theories",
+        "weight": "17 of 150 (11%)"
+      },
+      {
+        "name": "V. Ethics, Legal Principles, and Cultural Care",
+        "weight": "26 of 150 (17%)"
+      }
+    ],
+    "studyHeading": "How to Pass the PMHNP-BC Exam",
+    "studyTips": [
+      {
+        "title": "Know the monitoring schedules cold",
+        "body": "Lithium, valproate, carbamazepine, lamotrigine and clozapine each have their own labs, levels and warning signs. Learn what to check at baseline, how often to recheck, and which result means continue, interrupt or stop."
+      },
+      {
+        "title": "Tell the toxic states apart",
+        "body": "Serotonin syndrome, neuroleptic malignant syndrome, anticholinergic toxicity and opioid withdrawal can look alike. Learn the onset, the reflexes, the muscle tone and the first step for each."
+      },
+      {
+        "title": "Learn the rules behind confidentiality",
+        "body": "Know what counts as psychotherapy notes, when information can go to family or to someone under threat, when a parent is not a minor's personal representative, and where state law decides."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you sit the exam, then drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "PMHNP-BC Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the PMHNP-BC exam?",
+        "a": "The exam has 175 multiple-choice questions: 150 are scored and 25 are unscored pretest questions that you cannot tell apart from the rest, so answer every one. You have 3.5 hours, and the exam is taken on computer at a Prometric test center."
+      },
+      {
+        "q": "What is the passing score for the PMHNP-BC exam?",
+        "a": "ANCC reports a scaled score from a maximum of 500, and you need 350 or higher to pass. The scale is not a percentage of questions correct, so Tigertest uses 70% only as a practice marker."
+      },
+      {
+        "q": "What does the PMHNP-BC exam cover?",
+        "a": "ANCC's test content outline has five domains: Scientific Foundation 33 questions, Advanced Practice Skills 41, Diagnosis and Treatment 33, Psychotherapy and Related Theories 17, and Ethics, Legal Principles, and Cultural Care 26. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Can I retake the PMHNP-BC exam if I fail?",
+        "a": "ANCC's Certification Handbook lets you retest 60 days after your last attempt, with no more than three attempts in any 12-month period. A failing score report shows how you did in each content area, which tells you what to study next."
+      },
+      {
+        "q": "Are these the real ANCC exam questions?",
+        "a": "No. ANCC's exam questions are confidential. Every question here is written by Tigertest from ANCC's published outline and from free primary sources such as FDA drug labels, USPSTF recommendations, SAMHSA guides, VA/DoD guidelines and HHS privacy guidance. Tigertest is not affiliated with ANCC. Laws on duty to warn and minors' consent vary by state."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your PMHNP-BC?",
+    "ctaText": "Start for free. No account required. 200 questions across all five domains of ANCC's outline.",
+    "teachClass": "a PMHNP program cohort",
+    "teachWhat": "exam domains"
+  }
+}

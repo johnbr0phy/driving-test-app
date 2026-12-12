@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  calrbs: { description: "Practice for the California ABC RBS alcohol server exam: 150 original questions on California liquor law, checking ID, intoxication and refusing service." },
   texescore: { description: "Practice for the TExES Core Subjects EC-6 (391) exam: ELAR, math, social studies, science, and fine arts, health and PE, in the framework's proportions." },
   pmhnp: { description: "Free PMHNP-BC practice: original questions across ANCC's five domains, from psychopharmacology to ethics." },
   pl300: { description: "Original PL-300 practice questions on Power Query, storage modes, relationships, DAX, report design, AI visuals, workspaces, refresh and row-level security, weighted like the four skill areas." },

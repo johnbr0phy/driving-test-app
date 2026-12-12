@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  calrbs: {
+    answer:
+      "The California RBS exam is the ABC's Alcohol Server Certification exam. Servers and managers at on-sale premises complete training with an ABC-approved provider, then take the exam online in ABC's RBS Portal within 30 days. It has 50 multiple-choice questions, takes up to two hours, and needs 70% to pass, with three attempts.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "Up to 2 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Attempts", value: "3 within 30 days of training" },
+    ],
+    basedOn: "the California ABC RBS Training Program page and RBS frequently asked questions, checked December 2026",
+    source: { name: "California ABC: RBS frequently asked questions", url: "https://www.abc.ca.gov/education/rbs/frequently-asked-questions" },
+  },
   ftcegk: {
     answer:
       "The FTCE General Knowledge Test (082) is one of the Florida Teacher Certification Examinations. It has four subtests: an essay and three multiple-choice subtests, English Language Skills (about 30 questions in 40 minutes), Reading (about 30 questions in 55 minutes) and Mathematics (about 35 questions in 1 hour 40 minutes, with an on-screen four-function calculator and a reference sheet). Each multiple-choice subtest is passed with a scaled score of at least 200, and all four subtests must be passed.",

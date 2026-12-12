@@ -9609,6 +9609,20 @@
     --brand-gradient-to: 28 40% 96%;
   }
 
+  /* California RBS theme: deep California amber */
+  [data-theme="calrbs"] {
+    --brand: 286 85% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 286 40% 96%;
+    --brand-hover: 286 85% 48%;
+    --brand-dark: 286 85% 46%;
+    --brand-darker: 286 80% 43%;
+    --brand-muted: 286 30% 68%;
+    --brand-border: 286 30% 80%;
+    --brand-border-light: 286 25% 90%;
+    --brand-gradient-to: 276 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9655,6 +9669,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="calrbs"] {
+    --brand-light: 286 40% 13%;
+    --brand-gradient-to: 276 40% 11%;
+    --brand-border-light: 286 25% 24%;
+    --brand-border: 286 30% 34%;
+    --brand-muted: 286 30% 45%;
+    --brand-dark: 286 85% 67%;
+    --brand-darker: 286 80% 78%;
   }
 
   .dark [data-theme="ftcegk"] {

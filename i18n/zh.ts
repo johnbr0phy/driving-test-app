@@ -242,6 +242,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    rbsBody: "Alcohol & the Body",
+    rbsIntox: "Intoxication & Refusing Service",
+    rbsMinors: "Minors & Checking ID",
+    rbsLaw: "California Liquor Law & Liability",
+    rbsMgmt: "Management Policies & Service Practices",
     ftceLanguageStructure: "ELS: Language Structure",
     ftceVocabulary: "ELS: Vocabulary Application",
     ftceConventions: "ELS: Standard English Conventions",

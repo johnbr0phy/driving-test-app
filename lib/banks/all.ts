@@ -532,3 +532,4 @@ import "./pmhnp";
 import "./texescore";
 import "./ftcegk";
 import "./calrbs";
+import "./clepalg";

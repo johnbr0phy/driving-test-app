@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  clepalg: {
+    answer:
+      "CLEP College Algebra is a College Board credit-by-exam test that covers a one-semester college algebra course. It has about 60 questions, some of them unscored pretest items, with a 90-minute time limit and an onscreen scientific calculator. Scores run from 20 to 80, and the American Council on Education recommends credit for a score of 50 or higher, 3 semester hours, though each college sets its own policy.",
+    rows: [
+      { label: "Questions", value: "About 60, some unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Score scale", value: "20 to 80" },
+      { label: "Credit score", value: "50 recommended (ACE), 3 credits" },
+      { label: "Calculator", value: "Onscreen scientific (TI-30XS)" },
+    ],
+    basedOn: "the College Board CLEP College Algebra exam page, Understand Scores page and ACE credit recommendations, checked December 2026",
+    source: { name: "College Board: CLEP College Algebra", url: "https://clep.collegeboard.org/exam/college-algebra" },
+  },
   calrbs: {
     answer:
       "The California RBS exam is the ABC's Alcohol Server Certification exam. Servers and managers at on-sale premises complete training with an ABC-approved provider, then take the exam online in ABC's RBS Portal within 30 days. It has 50 multiple-choice questions, takes up to two hours, and needs 70% to pass, with three attempts.",

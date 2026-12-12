@@ -242,6 +242,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    clepalgOperations: "Algebraic Operations",
+    clepalgEquations: "Equations & Inequalities",
+    clepalgFunctions: "Functions & Their Properties",
+    clepalgNumbers: "Number Systems & Operations",
     rbsBody: "Alcohol & the Body",
     rbsIntox: "Intoxication & Refusing Service",
     rbsMinors: "Minors & Checking ID",

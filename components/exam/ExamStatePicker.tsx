@@ -17,13 +17,16 @@
 // state is one line in the hero with a Change control.
 
 import { useEffect, useRef } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useAuth } from "@/contexts/AuthContext";
 import { useSuggestedState } from "@/components/dashboard/DmvStatePicker";
-import { ExamConfig, examFamilyId, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
+import { ExamConfig, examBaseLanguage, examFamilyId, examLanguages, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
+import { useTestLanguage } from "@/hooks/useTestLanguage";
+import { mayForwardToVariant } from "@/lib/stateForward";
 import { states } from "@/data/states";
 
 /** Stored for anyone outside the listed states (and by pickers before Dec 2026); it stays on the national bank. */
@@ -105,13 +108,19 @@ export function ExamStatePrompt({ exam }: { exam: ExamConfig }) {
   // Like the DMV: the visitor's IP state is set as if they had chosen it,
   // whether or not it has a state version yet. The hero line says which.
   const geoState = geo.state;
+  // Someone already studying the national exam (or studying it in a language
+  // the state version lacks) is not sent to an empty state version on a guess:
+  // the card asks instead (lib/stateForward.ts).
+  const mayForward = useMayForward(exam);
+  const geoVariant = getExamVariant(familyId, geoState);
+  const geoHeld = !!geoVariant && !mayForward(geoVariant);
   const applied = useRef(false);
   useEffect(() => {
-    if (!needsState || !geoState || applied.current) return;
+    if (!needsState || !geoState || geoHeld || applied.current) return;
     applied.current = true;
     choose(geoState, "geo");
-  }, [needsState, geoState, choose]);
-  if (!needsState || !geo.done || geoState) return null;
+  }, [needsState, geoState, geoHeld, choose]);
+  if (!needsState || !geo.done || (geoState && !geoHeld)) return null;
   // A short family names its states; a long one counts them.
   const names =
     variants.length <= 6
@@ -131,10 +140,20 @@ export function ExamStatePrompt({ exam }: { exam: ExamConfig }) {
         />
       </div>
       <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-        {names} have state-specific practice so far. Other states get the national topics.
+        {names} {variants.length === 1 ? "has" : "have"} state-specific practice so far. Other states get the national topics.
       </p>
     </div>
   );
+}
+
+/** Whether the family dashboard may send this person on to a state version by itself (lib/stateForward.ts). */
+function useMayForward(exam: ExamConfig) {
+  const family = getExamById(examFamilyId(exam)) ?? exam;
+  const { lang } = useTestLanguage(family.id, examLanguages(family), examBaseLanguage(family));
+  const completedTests = useStore((s) => s.completedTests);
+  const currentTests = useStore((s) => s.currentTests);
+  const trainingSets = useStore((s) => s.trainingSets);
+  return (variant: ExamConfig) => mayForwardToVariant(family, variant, lang, { completedTests, currentTests, trainingSets });
 }
 
 /** One line in the dashboard hero: the chosen state, its coverage and a Change control. */
@@ -144,6 +163,9 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
   if (!hydrated || getExamVariants(familyId).length === 0 || !code) return null;
   const name = stateOptions(familyId).find((s) => s.code === code)?.name;
   if (!name) return null;
+  // On the national dashboard with a state that has its own version (kept
+  // here because of national progress): link to it instead of "not covered".
+  const ownVersion = exam.jurisdiction ? undefined : getExamVariant(familyId, code);
 
   return (
     <div className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-3 text-xs">
@@ -153,7 +175,9 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
           ? exam.statePracticeCount
             ? ` · ${exam.questionsPerTest} questions including ${name} law`
             : ` · every question written from ${name} law`
-          : " · national topics only, state law not covered yet"}
+          : ownVersion
+            ? <>{" · national version · "}<Link href={`${ownVersion.slug}/dashboard`} className="text-brand-dark font-medium underline underline-offset-2">open the {name} version</Link></>
+            : " · national topics only, state law not covered yet"}
       </span>
       <StateSelect
         familyId={familyId}

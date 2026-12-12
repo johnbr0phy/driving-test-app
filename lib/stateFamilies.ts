@@ -68,6 +68,15 @@ export const STATE_FAMILY_REGISTRY = [
     terms: { exam: "notary exam", title: "Notary Practice Test", licence: "notary commission" },
     searchPattern: /\bnotar\w*/,
   },
+  {
+    id: "cna",
+    stateOnly: false,
+    bankStem: "cna",
+    bankModule: "cnaStates",
+    bankLabel: "nurse aide",
+    terms: { exam: "CNA exam", title: "CNA Practice Test", licence: "nurse aide certification" },
+    searchPattern: /\bcna\b|\bnurs(e|ing) (aide|assistant)s?\b/,
+  },
 ] as const satisfies readonly StateFamilyEntry[];
 
 export type StateFamily = (typeof STATE_FAMILY_REGISTRY)[number]["id"];

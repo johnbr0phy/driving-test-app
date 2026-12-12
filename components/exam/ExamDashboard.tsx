@@ -41,6 +41,7 @@ import { useExamLocks } from "@/hooks/useExamLocks";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { useExamPaywall } from "@/components/exam/ExamLockScreen";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
+import { mayForwardToVariant } from "@/lib/stateForward";
 
 function getTigerFace(complete: number, total: number, examId: string): string {
   const pct = Math.round((complete / total) * 100);
@@ -115,11 +116,19 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   }, [hydrated, exam, setPrimaryExam, markExamStarted]);
 
   // State variants: opening a state's dashboard makes it the remembered
-  // choice, and the family dashboard forwards to the remembered state.
+  // choice, and the family dashboard forwards to the remembered state, once
+  // progress has loaded and unless that would leave national work behind or
+  // the state version is not in the language they study in (lib/stateForward.ts).
   const familyId = examFamilyId(exam);
   const chosenState = useStore((state) => state.examStates[familyId]);
   const setExamState = useStore((state) => state.setExamState);
-  const forwardTo = !exam.variantOf ? getExamVariant(familyId, chosenState) : undefined;
+  const currentTests = useStore((state) => state.currentTests);
+  const chosenVariant = !exam.variantOf ? getExamVariant(familyId, chosenState) : undefined;
+  const progressLoaded = hydrated && !authLoading && (!user || firestoreLoaded);
+  const forwardTo =
+    chosenVariant && progressLoaded && mayForwardToVariant(source, chosenVariant, lang, { completedTests, currentTests, trainingSets })
+      ? chosenVariant
+      : undefined;
   useEffect(() => {
     if (!hydrated) return;
     if (exam.variantOf && exam.jurisdiction) setExamState(familyId, exam.jurisdiction.code);

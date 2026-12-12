@@ -9,6 +9,7 @@ import "./cdlx";
 import "./cet";
 import "./civics";
 import "./cna";
+import "./cnaStates";
 import "./cosmetology";
 import "./cpr";
 import "./crcst";

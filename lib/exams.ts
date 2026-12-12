@@ -18727,7 +18727,7 @@ const aucapstone: ExamConfig = {
 const awsmla: ExamConfig = {
   id: "awsmla",
   stateCode: "AWSMLA",
-  idBase: 68000,
+  idBase: 68900,
   slug: "/aws-machine-learning-engineer",
   landingPath: "/aws-machine-learning-engineer-associate-practice-test",
   name: "AWS Machine Learning Engineer Associate Practice Test",
@@ -18755,10 +18755,10 @@ const awsmla: ExamConfig = {
     awsmlaOps: 12,
   },
   trainingSets: [
-    { setNumber: 1, id: 68001, name: "Data Preparation", categories: ["awsmlaData"], size: 56, weightLabel: "14 of 50 test questions" },
-    { setNumber: 2, id: 68002, name: "Model & FM Development", categories: ["awsmlaModel"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 3, id: 68003, name: "Deployment & Orchestration", categories: ["awsmlaDeploy"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 4, id: 68004, name: "Monitoring & Security", categories: ["awsmlaOps"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 1, id: 68901, name: "Data Preparation", categories: ["awsmlaData"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 68902, name: "Model & FM Development", categories: ["awsmlaModel"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 68903, name: "Deployment & Orchestration", categories: ["awsmlaDeploy"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 68904, name: "Monitoring & Security", categories: ["awsmlaOps"], size: 48, weightLabel: "12 of 50 test questions" },
   ],
   categoryLabels: {
     awsmlaData: "Data Preparation for ML & AI",
@@ -18782,13 +18782,13 @@ const awsmla: ExamConfig = {
     analyticsKey: "awsmla",
   },
 };
-// IDs: tests 68001-68004, sets 68001-68004 (fast build 2026-12-12).
+// IDs: tests 68901-68904, sets 68901-68904 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const databricksde: ExamConfig = {
   id: "databricksde",
   stateCode: "DBDE",
-  idBase: 68100,
+  idBase: 69000,
   slug: "/databricks-data-engineer-associate",
   landingPath: "/databricks-data-engineer-associate-practice-test",
   name: "Databricks Data Engineer Associate Practice Test",
@@ -18818,10 +18818,10 @@ const databricksde: ExamConfig = {
     databricksdeGovern: 7,
   },
   trainingSets: [
-    { setNumber: 1, id: 68101, name: "Platform & Ingestion", categories: ["databricksdePlatform", "databricksdeIngest"], size: 56, weightLabel: "14 of 50 test questions" },
-    { setNumber: 2, id: 68102, name: "Transformation & Modeling", categories: ["databricksdeTransform"], size: 44, weightLabel: "11 of 50 test questions" },
-    { setNumber: 3, id: 68103, name: "Lakeflow Jobs & CI/CD", categories: ["databricksdeJobs", "databricksdeCicd"], size: 52, weightLabel: "13 of 50 test questions" },
-    { setNumber: 4, id: 68104, name: "Optimization & Governance", categories: ["databricksdeOptimize", "databricksdeGovern"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 1, id: 69001, name: "Platform & Ingestion", categories: ["databricksdePlatform", "databricksdeIngest"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 69002, name: "Transformation & Modeling", categories: ["databricksdeTransform"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 69003, name: "Lakeflow Jobs & CI/CD", categories: ["databricksdeJobs", "databricksdeCicd"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 69004, name: "Optimization & Governance", categories: ["databricksdeOptimize", "databricksdeGovern"], size: 48, weightLabel: "12 of 50 test questions" },
   ],
   categoryLabels: {
     databricksdePlatform: "Databricks Intelligence Platform",
@@ -18848,13 +18848,13 @@ const databricksde: ExamConfig = {
     analyticsKey: "databricksde",
   },
 };
-// IDs: tests 68101-68104, sets 68101-68104 (fast build 2026-12-12).
+// IDs: tests 69001-69004, sets 69001-69004 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const terraform: ExamConfig = {
   id: "terraform",
   stateCode: "TERRAFORM",
-  idBase: 68200,
+  idBase: 69100,
   slug: "/terraform-associate",
   landingPath: "/terraform-associate-practice-test",
   name: "Terraform Associate Practice Test",
@@ -18884,11 +18884,11 @@ const terraform: ExamConfig = {
     terraformHcp: 5,
   },
   trainingSets: [
-    { setNumber: 1, id: 68201, name: "IaC & Terraform Fundamentals", categories: ["terraformIac", "terraformFundamentals"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 2, id: 68202, name: "Core Workflow: init to destroy", categories: ["terraformWorkflow"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 3, id: 68203, name: "Terraform Configuration", categories: ["terraformConfig"], size: 44, weightLabel: "11 of 50 test questions" },
-    { setNumber: 4, id: 68204, name: "Modules & State", categories: ["terraformModules", "terraformState"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 5, id: 68205, name: "Import, Logging & HCP Terraform", categories: ["terraformMaintain", "terraformHcp"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 1, id: 69101, name: "IaC & Terraform Fundamentals", categories: ["terraformIac", "terraformFundamentals"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 69102, name: "Core Workflow: init to destroy", categories: ["terraformWorkflow"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 69103, name: "Terraform Configuration", categories: ["terraformConfig"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 69104, name: "Modules & State", categories: ["terraformModules", "terraformState"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 69105, name: "Import, Logging & HCP Terraform", categories: ["terraformMaintain", "terraformHcp"], size: 36, weightLabel: "9 of 50 test questions" },
   ],
   categoryLabels: {
     terraformIac: "Infrastructure as Code with Terraform",
@@ -18916,13 +18916,13 @@ const terraform: ExamConfig = {
     analyticsKey: "terraform",
   },
 };
-// IDs: tests 68201-68204, sets 68201-68205 (fast build 2026-12-12).
+// IDs: tests 69101-69104, sets 69101-69105 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const issacpt: ExamConfig = {
   id: "issacpt",
   stateCode: "ISSACPT",
-  idBase: 68300,
+  idBase: 69200,
   slug: "/issa-cpt",
   landingPath: "/issa-cpt-practice-test",
   name: "ISSA Certified Personal Trainer Practice Test",
@@ -18950,10 +18950,10 @@ const issacpt: ExamConfig = {
     issacptPractice: 4,
   },
   trainingSets: [
-    { setNumber: 1, id: 68301, name: "Anatomy & Exercise Science", categories: ["issacptSciences"], size: 60, weightLabel: "15 of 50 test questions" },
-    { setNumber: 2, id: 68302, name: "Client Assessments", categories: ["issacptAssess"], size: 36, weightLabel: "9 of 50 test questions" },
-    { setNumber: 3, id: 68303, name: "Program Design & Special Populations", categories: ["issacptProgram", "issacptSpecial"], size: 60, weightLabel: "15 of 50 test questions" },
-    { setNumber: 4, id: 68304, name: "Nutrition & Professional Practice", categories: ["issacptNutrition", "issacptPractice"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 1, id: 69201, name: "Anatomy & Exercise Science", categories: ["issacptSciences"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 69202, name: "Client Assessments", categories: ["issacptAssess"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 69203, name: "Program Design & Special Populations", categories: ["issacptProgram", "issacptSpecial"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 69204, name: "Nutrition & Professional Practice", categories: ["issacptNutrition", "issacptPractice"], size: 44, weightLabel: "11 of 50 test questions" },
   ],
   categoryLabels: {
     issacptSciences: "Basic & Applied Sciences",
@@ -18979,7 +18979,7 @@ const issacpt: ExamConfig = {
     analyticsKey: "issacpt",
   },
 };
-// IDs: tests 68301-68304, sets 68301-68304 (fast build 2026-12-12).
+// IDs: tests 69201-69204, sets 69201-69204 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const clepalg: ExamConfig = {

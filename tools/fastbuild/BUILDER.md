@@ -50,7 +50,10 @@ Fields: id, the category's segment, type (number, sequence, role, rule, conditio
 definition), the fact as one plain sentence, and its source tag. Each fact carries at most two
 questions, so `check_facts.py` needs 60% as many facts per category as its pool. Write 75%, so cuts
 need no replacements. A category with a pool of 12 or fewer gets as many facts as its pool
-(Dec 7 2026, coa: deferred one short). Definitions are at most 30%: test what people do, not
+(Dec 7 2026, coa: deferred one short). The 75% holds in every category, not only on the whole
+sheet: the gate cuts unevenly, and a `perTest` change can move a question only into a category
+that has spare facts. A sheet at its minimum in every category cannot be rebalanced, so one
+category one fact short defers the exam (Dec 12 2026, careco). Definitions are at most 30%: test what people do, not
 what words mean. Mix the types.
 
 **The level test.** Every fact must pass all five, or it is not on the sheet:
@@ -133,6 +136,25 @@ Format facts (count, time, pass mark, booking, retakes) go in `facts`, `landing`
 in questions. Landing copy: say what Tigertest adds; never claim everything is free, never
 guarantee a pass, never state a fee or figure not from the owner.
 
+- **Theme colour** (Dec 12 2026: the scaffolder moved 4 of 5 themes 50 to 60 degrees off the
+  spec's hue, because the spec's colour was taken). Pick a colour dark enough for white text, then
+  check it is free before you write `theme`. Taken means another theme within 8 degrees of hue,
+  under 15 apart in saturation and under 8 apart in lightness. This prints the clashing themes, or
+  `free`, for hue 44, saturation 80, lightness 14:
+  ```bash
+  python3 -I -c "import re,sys;h,s,l=map(float,sys.argv[1:4]);c=open('app/globals.css').read().split('/* Dark mode.')[0];print([m[0] for m in re.findall(r'\[data-theme=\"([^\"]+)\"\]\s*\{[^}]*?--brand:\s*([\d.]+)\s+([\d.]+)%\s+([\d.]+)%',c) if min(abs(float(m[1])-h),360-abs(float(m[1])-h))<=8 and abs(float(m[2])-s)<15 and abs(float(m[3])-l)<8] or 'free')" 44 80 14
+  ```
+  Change the saturation or lightness first, then the hue by a few degrees, until it prints `free`.
+- **Search aliases** (Dec 12 2026, pl300: its title "Data Analyst" and two aliases made "data
+  analyst certification" open pl300, not dataplus). Before you write `catalog.aliases`, run every
+  generic phrase in the title and the aliases (everyday words with no exam code or owner name)
+  through the current search:
+  ```bash
+  node -e 'require("tsx/cjs");const {searchAllTests}=require("./lib/testSearch.ts");console.log(searchAllTests(process.argv[1],"US").hits.slice(0,3).map(h=>h.key))' "data analyst certification"
+  ```
+  When another exam comes first, leave that phrase out of the aliases. The exam code and the
+  owner's name carry the exam's own searches.
+
 ## 4. Questions: `q_<segment>.py`, from the fact sheet only
 ```python
 Q = [
@@ -189,7 +211,12 @@ then three wrong options of the same shape and length.
   checked against the stem: not another item on the same list, nor true under a neighbouring
   section or an older or newer version (Dec 8 to 10 2026: nobat, nojeger, flcam, cble). For "first step"
   items and wherever figures or guidance differ by source or version, name the source in the
-  stem (ncle, nbefuneral).
+  stem (ncle, nbefuneral). When the key follows the current source and older teaching differs
+  (a changed label, dose rule or guideline), name the source and its year in the stem ("Per the
+  current FDA label (2026)") (Dec 12 2026, pmhnp TRT-012: a blind reader used the older teaching).
+  A menu, ribbon or button location in software is a fact that changes and that readers recall
+  differently: ask what the feature does, or check the location on the maker's current page and
+  name the version in the stem (Dec 12 2026, pl300: theme import, Design or View ribbon).
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
   step at the wrong time. No strawmen, no "All/None of the above", no "Both A and B".
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,
@@ -201,7 +228,16 @@ then three wrong options of the same shape and length.
   - the key is the only hedged option ("only what is necessary", "yes, if fully informed")
     against flat extremes ("never", "always", "without any explanation");
   - the key is the odd one out by kind (the one person among organizations, the one routine
-    item among big decisions, the one narrow source among broad ones).
+    item among big decisions, the one narrow source among broad ones);
+  - the key is the meeting point: each wrong option changes one element of the key, so the key
+    shares the most words with the other three (Dec 12 2026, 4 of 6 exams: ftcegk RKI items,
+    calrbs LAW-012, LAW-031). When an answer has two elements (who and when, the rule and its
+    limit), build the options as a 2 by 2 grid of two independent elements, so each element value
+    appears in exactly two options: A1 B1, A1 B2, A2 B1, A2 B2;
+  - the key is the only plain option: every wrong option carries "only", "only if", "never" or
+    another limit, or the key is the only lenient (or only strict) option among the four (Dec 12
+    2026, calrbs MGT-001, MGT-024, LAW-028 and 8 more found by a bank-wide scan). Split such
+    conditions two and two: two options with a limit and two without, two lenient and two strict.
   Make at least two wrong options sound as reasonable: a wrong rule, the right move with the wrong condition or scope.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time.
@@ -217,7 +253,11 @@ then three wrong options of the same shape and length.
 ## 5. Check as you go
 After writing each category, reread only its option lists, stems covered. Any item where you
 can still spot the key (one of the giveaway shapes above) gets rewritten before you move on.
-Then run:
+When the whole bank is written, scan every option list once for the two Dec 12 2026 shapes: the
+key sharing the most words with the others, and limit words ("only", "never", "must", "unless")
+on three options but not the key, or on the key alone. On Dec 12 2026 these two shapes were the
+main surface cues: calrbs needed a fourth options-only round, and ftcegk and texescore needed
+three and a last re-read. Then run:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
 ```

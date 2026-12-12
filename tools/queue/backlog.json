@@ -1218,7 +1218,8 @@
       "search": [
         "pl-300",
         "power bi"
-      ]
+      ],
+      "notDuplicate": "Microsoft Power BI Data Analyst certification; dp900 is Azure Data Fundamentals, matched only on the search term power bi."
     },
     {
       "id": "az204",
@@ -6436,6 +6437,72 @@
         "usmle",
         "usmle step 1",
         "step 1"
+      ]
+    },
+    {
+      "id": "careco",
+      "name": "Ontario Real Estate Salesperson RECO Exams",
+      "owner": "RECO (Humber Real Estate College)",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "bcrealestate",
+        "realestate"
+      ],
+      "sells": 1.0,
+      "search": [
+        "reco exam",
+        "ontario real estate exam"
+      ],
+      "notDuplicate": "Ontario salesperson pre-registration course exams under TRESA; realestate is the generic US salesperson exam and bcrealestate is British Columbia's."
+    },
+    {
+      "id": "calrbs",
+      "name": "California RBS Responsible Beverage Service Exam",
+      "owner": "California ABC",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "alcohol",
+        "smartserve"
+      ],
+      "sells": 1.0,
+      "search": [
+        "california rbs",
+        "abc rbs exam"
+      ],
+      "notDuplicate": "California ABC Responsible Beverage Service certification exam under state law; alcohol is the generic US server exam with no state law."
+    },
+    {
+      "id": "pmhnp",
+      "name": "ANCC PMHNP-BC Psychiatric-Mental Health Nurse Practitioner",
+      "owner": "ANCC",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fnp",
+        "ncmhce"
+      ],
+      "sells": 1.0,
+      "search": [
+        "pmhnp",
+        "pmhnp-bc"
+      ]
+    },
+    {
+      "id": "texescore",
+      "name": "TExES Core Subjects EC-6 (391)",
+      "owner": "Texas Education Agency",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "texesppr",
+        "praxis5001"
+      ],
+      "sells": 1.0,
+      "search": [
+        "texes core subjects",
+        "texes 391"
       ]
     }
   ]

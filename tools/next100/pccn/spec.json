@@ -1,0 +1,289 @@
+{
+ "id": "pccn",
+ "stateCode": "PCCN",
+ "idBase": "auto",
+ "slug": "/pccn",
+ "landingPath": "/pccn-practice-test",
+ "bankFile": "data/pccn-questions.json",
+ "sourcesDir": "tools/next100/pccn",
+ "name": "PCCN Practice Test",
+ "shortName": "PCCN",
+ "examLabel": "PCCN exam",
+ "fullName": "PCCN (Adult) Progressive Care Nursing Certification Exam",
+ "questionIdPrefix": "PCCN-",
+ "icon": "heart",
+ "passPct": 70,
+ "blueprintComment": "AACN PCCN (Adult) Test Plan in the PCCN Exam Handbook (Direct Care, November 2026), for exams taken on and after February 6, 2024 (checked 2026-12-12): Clinical Judgment 80% (Cardiovascular 20, Respiratory 14, Endocrine 6, Hematology/Immunology/Oncology 3, Neurology 7, Gastrointestinal 7, Renal 4, Musculoskeletal 2, Multisystem 15, Behavioral/Psychosocial 3) and Professional Caring and Ethical Practice 20%. Combined into seven categories (20, 14, 9, 11, 12, 15, 20) and scaled to 50 by largest remainder (the three tied .5 remainders broken by larger weight): 10, 7, 4, 5, 6, 8, 10. The real exam is 150 items (125 scored) in 3 hours with a raw-number cut score of 82 of the 125 scored items (AACN exam stats page, effective January 31, 2024, modified Angoff); 70% is kept here as a readiness marker, as for CCRN.",
+ "categories": [
+  {
+   "key": "pccnCardio",
+   "label": "Cardiovascular",
+   "perTest": 10,
+   "segment": "CAR"
+  },
+  {
+   "key": "pccnResp",
+   "label": "Respiratory",
+   "perTest": 7,
+   "segment": "RES"
+  },
+  {
+   "key": "pccnEndoHeme",
+   "label": "Endocrine & Hematology/Immunology",
+   "perTest": 4,
+   "segment": "END"
+  },
+  {
+   "key": "pccnGiRenal",
+   "label": "Gastrointestinal & Renal",
+   "perTest": 5,
+   "segment": "GIR"
+  },
+  {
+   "key": "pccnNeuroBehav",
+   "label": "Neurology, Musculoskeletal & Behavioral",
+   "perTest": 6,
+   "segment": "NEU"
+  },
+  {
+   "key": "pccnMulti",
+   "label": "Multisystem",
+   "perTest": 8,
+   "segment": "MUL"
+  },
+  {
+   "key": "pccnProf",
+   "label": "Professional Caring & Ethical Practice",
+   "perTest": 10,
+   "segment": "PRO"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Cardiovascular",
+   "categories": [
+    "pccnCardio"
+   ]
+  },
+  {
+   "name": "Respiratory & Multisystem",
+   "categories": [
+    "pccnResp",
+    "pccnMulti"
+   ]
+  },
+  {
+   "name": "Endocrine, GI, Renal & Neurology",
+   "categories": [
+    "pccnEndoHeme",
+    "pccnGiRenal",
+    "pccnNeuroBehav"
+   ]
+  },
+  {
+   "name": "Professional Caring & Ethics",
+   "categories": [
+    "pccnProf"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your PCCN progress and track every question you miss",
+  "trainingSub": "Four sets that follow the AACN PCCN (Adult) test plan, from dysrhythmias and heart failure to sepsis, stroke and the Synergy Model. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions in the PCCN test plan's proportions",
+  "heroSubs": [
+   "Four training sets, four practice tests. Start with Cardiovascular.",
+   "Master each set, then test yourself.",
+   "Keep going. Every topic you master shows up on the tests.",
+   "Review your mistakes, then retake any test you haven't passed.",
+   "All done. Check AACN for PCCN testing dates, then book."
+  ],
+  "sourceLine": "Based on the AACN PCCN (Adult) test plan and guidelines such as AHA/ACC, Surviving Sepsis and the ADA hyperglycemic crises report. Original questions; follow your unit's protocols. Not affiliated with AACN or AACN Certification Corporation."
+ },
+ "region": "US",
+ "nonDriving": true,
+ "theme": {
+  "hue": 261,
+  "saturation": 70,
+  "lightness": 50,
+  "comment": "PCCN Progressive Care Nurse theme (US): step-down monitor violet"
+ },
+ "mascot": "nclex",
+ "catalog": {
+  "blurb": "Practice for the AACN PCCN (Adult) progressive care nursing certification on the test plan for exams from February 6, 2024: cardiovascular, respiratory, endocrine, hematology, GI, renal, neuro, behavioral and multisystem care, plus professional caring and ethical practice (20%), weighted like the real exam.",
+  "org": "AACN Certification Corporation · PCCN (Adult) Test Plan",
+  "group": "Healthcare certification exams",
+  "aliases": "pccn progressive care certified nurse progressive care nursing certification progressive care nurse exam step down nurse stepdown nurse certification telemetry nurse certification pcu nurse intermediate care nurse aacn pccn adult pccn practice questions pccn review",
+  "searchCases": [
+   [
+    "pccn",
+    "US"
+   ],
+   [
+    "progressive care nurse",
+    "US"
+   ],
+   [
+    "step down nurse",
+    "US"
+   ]
+  ],
+  "related": [
+   "ccrn",
+   "cmsrn"
+  ]
+ },
+ "shareCard": {
+  "description": "Free PCCN practice questions on the AACN progressive care test plan: dysrhythmias, heart failure, sepsis, stroke and more."
+ },
+ "teacherLed": "a PCCN review course",
+ "facts": {
+  "answer": "The PCCN (Adult) exam is the AACN Certification Corporation certification exam for registered nurses who care for acutely ill adults in progressive care, step-down, telemetry and similar units. It has 150 multiple-choice questions, 125 scored and 25 unscored, with 3 hours to finish. 80% of the scored questions test clinical judgment and 20% test professional caring and ethical practice.",
+  "rows": [
+   {
+    "label": "Questions",
+    "value": "150 multiple choice (125 scored, 25 unscored)"
+   },
+   {
+    "label": "Time",
+    "value": "3 hours"
+   },
+   {
+    "label": "Test plan",
+    "value": "Clinical judgment 80%, professional caring and ethics 20%"
+   },
+   {
+    "label": "Pass mark",
+    "value": "82 of 125 scored questions correct (about 66%)"
+   },
+   {
+    "label": "Eligibility",
+    "value": "RN or APRN license and 1,750 hours in 2 years or 2,000 hours in 5 years of direct care"
+   }
+  ],
+  "basedOn": "the AACN PCCN Exam Handbook (Direct Care, November 2026) and its PCCN (Adult) Test Plan, checked December 2026",
+  "source": {
+   "name": "AACN: PCCN Exam Handbook",
+   "url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/pccnexamhandbook.pdf"
+  }
+ },
+ "landing": {
+  "title": "Free PCCN Practice Test 2026 - Progressive Care Nurse Certification Prep",
+  "metaDescription": "PCCN practice: 200 original questions on dysrhythmias, heart failure, COPD, sepsis, DKA, stroke, ethics and the Synergy Model. Start free.",
+  "description": "Practice for the AACN PCCN (Adult) progressive care nursing certification exam: 200 original questions across the PCCN test plan, from dysrhythmias, acute coronary syndrome and heart failure to COPD, pulmonary embolism, DKA, GI bleeding, acute kidney injury, stroke, alcohol withdrawal, sepsis and professional caring and ethical practice. Four 50-question tests in the test plan's proportions and an explanation on every question.",
+  "keywords": "PCCN practice test, PCCN practice questions, progressive care nurse certification, PCCN exam prep, step down nurse certification, telemetry nurse certification exam, AACN PCCN 2026",
+  "currency": "USD",
+  "subtitle": "200 PCCN questions on the AACN progressive care test plan. Free to start, no account needed.",
+  "featureList": [
+   "200 PCCN progressive care nursing practice questions",
+   "4 practice tests of 50 questions",
+   "Tests weighted like the AACN PCCN (Adult) test plan",
+   "4 training sets by body system",
+   "Instant feedback with explanations"
+  ],
+  "howTrain": "Four training sets by test plan area, from Cardiovascular to Professional Caring & Ethics. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests weighted like the PCCN test plan, with a 70% readiness line and an explanation of the right answer on every question.",
+  "blueprintHeading": "Built on the AACN PCCN (Adult) Test Plan",
+  "blueprintIntro": "AACN publishes what share of the 125 scored PCCN questions comes from each body system and from professional caring and ethical practice. The practice tests here keep that split in 50 questions. Cardiovascular care is the largest area at 20%, with multisystem problems such as sepsis and shock next at 15%.",
+  "contentAreas": [
+   {
+    "name": "Cardiovascular",
+    "weight": "20%"
+   },
+   {
+    "name": "Respiratory",
+    "weight": "14%"
+   },
+   {
+    "name": "Endocrine",
+    "weight": "6%"
+   },
+   {
+    "name": "Hematology/Immunology/Oncology",
+    "weight": "3%"
+   },
+   {
+    "name": "Neurology",
+    "weight": "7%"
+   },
+   {
+    "name": "Gastrointestinal",
+    "weight": "7%"
+   },
+   {
+    "name": "Renal",
+    "weight": "4%"
+   },
+   {
+    "name": "Musculoskeletal",
+    "weight": "2%"
+   },
+   {
+    "name": "Multisystem",
+    "weight": "15%"
+   },
+   {
+    "name": "Behavioral/Psychosocial",
+    "weight": "3%"
+   },
+   {
+    "name": "Professional Caring and Ethical Practice",
+    "weight": "20%"
+   }
+  ],
+  "studyHeading": "How to Pass the PCCN Exam",
+  "studyTips": [
+   {
+    "title": "Own the rhythm strip",
+    "body": "Cardiovascular care is a fifth of the exam and most of it is telemetry. Learn the PR and QRS limits, how to tell Mobitz I from Mobitz II, when cardioversion must be synchronized and which drugs to avoid in a wide-complex tachycardia."
+   },
+   {
+    "title": "Know the numbers that trigger action",
+    "body": "Progressive care questions turn on thresholds: the potassium level that holds insulin in DKA, the glucose level that adds dextrose, the MAP goal in septic shock, the hourly limit on sodium correction. Learn the number and what you do when it is crossed."
+   },
+   {
+    "title": "Study the Synergy Model, not just ethics",
+    "body": "Professional caring and ethical practice is 20% of the scored questions. AACN builds this part on the Synergy Model, so learn the eight nurse competencies and how each one shows up at the bedside: advocacy, caring practices, response to diversity, facilitation of learning, collaboration, systems thinking and clinical inquiry."
+   },
+   {
+    "title": "Fix your misses, then retest",
+    "body": "Tigertest tracks your accuracy by test plan area. Aim for 80% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest area."
+   }
+  ],
+  "faqHeading": "PCCN Exam Frequently Asked Questions",
+  "faqs": [
+   {
+    "q": "How many questions are on the PCCN exam?",
+    "a": "The PCCN exam has 150 multiple-choice questions and you have 3 hours. 125 questions are scored and 25 are unscored questions being tried out for future exams, and you will not know which are which."
+   },
+   {
+    "q": "What does the PCCN exam cover?",
+    "a": "The PCCN (Adult) Test Plan, which applies to exams taken on and after February 6, 2024, puts 80% of the scored questions on clinical judgment: cardiovascular 20%, respiratory 14%, multisystem 15%, neurology 7%, gastrointestinal 7%, endocrine 6%, renal 4%, hematology, immunology and oncology 3%, behavioral and psychosocial 3% and musculoskeletal 2%. The other 20% cover professional caring and ethical practice. The practice tests here keep those proportions in 50 questions."
+   },
+   {
+    "q": "What score do you need to pass the PCCN exam?",
+    "a": "AACN sets a raw cut score rather than a percentage. Its exam statistics page lists a PCCN cut score of 82 correct out of the 125 scored questions, about 66%, effective January 31, 2024, set by a panel of subject matter experts using the modified Angoff method. The practice tests here use a 70% readiness line so you go in with a margin."
+   },
+   {
+    "q": "Who can take the PCCN exam?",
+    "a": "You need a current RN or APRN license and direct care practice with acutely ill adult patients: either 1,750 hours in the past 2 years, with 875 of them in the most recent year, or 2,000 hours in the past 5 years, with 144 of them in the most recent year. Check the AACN handbook for the license rules and current requirements before you apply."
+   },
+   {
+    "q": "How is PCCN different from CCRN?",
+    "a": "Both are AACN Certification Corporation exams of the same length and format. CCRN is for nurses caring for critically ill patients, while PCCN is for nurses caring for acutely ill adults in progressive care, step-down, telemetry and similar units. The PCCN test plan gives more weight to cardiovascular and multisystem care. Tigertest has a separate CCRN practice test."
+   },
+   {
+    "q": "Are these the real PCCN exam questions?",
+    "a": "No. PCCN exam questions are confidential. Every question here is written by Tigertest from the published test plan and from clinical sources such as AHA/ACC guidelines, the Surviving Sepsis Campaign, the ADA hyperglycemic crises report and OpenStax nursing texts. Tigertest is not affiliated with AACN or AACN Certification Corporation. Always follow your own unit's protocols."
+   },
+   {
+    "q": "Can I take the PCCN exam right now?",
+    "a": "On December 10, 2026, AACN said it had paused PCCN testing, along with CCRN (Adult and Pediatric), CMC and ACNPC-AG, in early November 2026 after exam content was compromised, and that testing is suspended until further notice. Check the AACN newsroom and your PSI account for the latest before you schedule. You can keep practicing here in the meantime."
+   }
+  ],
+  "ctaHeading": "Ready to Earn Your PCCN?",
+  "ctaText": "Start for free. No account required. 200 questions across the whole PCCN test plan.",
+  "teachClass": "a PCCN review class",
+  "teachWhat": "test plan areas"
+ }
+}

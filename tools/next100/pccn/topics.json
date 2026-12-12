@@ -1,0 +1,254 @@
+{
+ "_": "Topic plan for the PCCN (Adult) bank (2026-12-12). Topics follow the conditions listed under each system of the PCCN (Adult) Test Plan in the November 2026 PCCN Exam Handbook (system weights from that plan, combined into seven categories); the spread inside each category is Tigertest's. tools/fastbuild/check_facts.py --used enforces min and max questions per topic, and caseShareMin.",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "dysrhythmias and conduction",
+   "segment": "CAR",
+   "group": 1,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "acute coronary syndrome",
+   "segment": "CAR",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "heart failure",
+   "segment": "CAR",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "resuscitation and ACLS",
+   "segment": "CAR",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "cardiac procedures and vascular disease",
+   "segment": "CAR",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "COPD and asthma",
+   "segment": "RES",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "pneumonia and aspiration",
+   "segment": "RES",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "pneumothorax and chest tubes",
+   "segment": "RES",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "pulmonary embolism",
+   "segment": "RES",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "blood gases, oxygen and ventilation",
+   "segment": "RES",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "DKA and HHS",
+   "segment": "END",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "glucose control and insulin",
+   "segment": "END",
+   "group": 3,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "thyroid, adrenal and pituitary",
+   "segment": "END",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "blood products, clotting and neutropenia",
+   "segment": "END",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "GI bleeding",
+   "segment": "GIR",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "liver disease and pancreatitis",
+   "segment": "GIR",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "acute kidney injury",
+   "segment": "GIR",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "electrolytes",
+   "segment": "GIR",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "stroke",
+   "segment": "NEU",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "seizures and intracranial pressure",
+   "segment": "NEU",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "alcohol and opioid withdrawal",
+   "segment": "NEU",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "musculoskeletal and mobility",
+   "segment": "NEU",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "sepsis and septic shock",
+   "segment": "MUL",
+   "group": 6,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "shock and fluid resuscitation",
+   "segment": "MUL",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "healthcare-associated conditions",
+   "segment": "MUL",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "pain, sedation and end of life",
+   "segment": "MUL",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "advocacy and ethics",
+   "segment": "PRO",
+   "group": 7,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "caring practices and diversity",
+   "segment": "PRO",
+   "group": 7,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "facilitation of learning",
+   "segment": "PRO",
+   "group": 7,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "collaboration and systems thinking",
+   "segment": "PRO",
+   "group": 7,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "clinical inquiry",
+   "segment": "PRO",
+   "group": 7,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  }
+ ]
+}

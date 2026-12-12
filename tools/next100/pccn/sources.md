@@ -101,9 +101,143 @@ commercial question material are used, not even reworded.
   only if pH under 7.0; HHS glucose fall no faster than 90 to 120 mg/dL per hour, sodium no
   more than 10 mmol/L in 24 h; HHS resolution osmolality under 300.
 
+- OpenStax Medical-Surgical Nursing (LibreTexts mirror), second run, fetched 2026-12-12:
+  chapter 11 contents and sections 11.5 COPD, 11.6 Pneumothorax, 11.7 Pneumonia and Aspiration
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/11%3A_Gas_Exchange_Airway_Management_and_Respiratory_System_Disorders/11.05%3A_Disorders_of_the_Lower_Respiratory_System-_Chronic_Obstructive_Pulmonary_Disease
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/11%3A_Gas_Exchange_Airway_Management_and_Respiratory_System_Disorders/11.06%3A_Disorders_of_the_Lower_Respiratory_System-_Pneumothorax
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/11%3A_Gas_Exchange_Airway_Management_and_Respiratory_System_Disorders/11.07%3A_Disorders_of_the_Lower_Respiratory_System-_Pneumonia_and_Aspiration
+  Gave: FEV1/FVC under 0.7; GOLD grades by FEV1; check for rising CO2 30 to 60 minutes after
+  oxygen starts in COPD; respiratory acidosis the most common COPD gas; SABA acute, LABA
+  maintenance; rinse after inhaled steroid; short steroid course and antibiotics for purulent
+  sputum in exacerbations; tension pneumothorax signs and immediate needle decompression;
+  three-sided dressing for a dislodged chest tube; water seal bubbling expected with air, not with
+  fluid only; CURB-65 items and cut-offs; NPO until swallow screen; upright 30 degrees or more.
+  11.1 had no numbers. No SpO2 target or oxygen flow rates are given in chapter 11.
+  10.3 Electrolyte Imbalance and 10.4 Acid-Base Imbalance:
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/10%3A_Fluid_Electrolyte_and_Acid-Base_Imbalances/10.03%3A_Electrolyte_Imbalance
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/10%3A_Fluid_Electrolyte_and_Acid-Base_Imbalances/10.04%3A_Acid-Base_Imbalance
+  Gave: peaked T waves in hyperkalemia; IV insulin shifts potassium; IV potassium never pushed;
+  Chvostek and Trousseau (cuff above systolic for 3 minutes); seizure precautions and long QT in
+  hypocalcemia; sodium rise over 0.5 mEq/L per hour risks neurologic damage; telemetry for heart
+  block in hypermagnesemia; phosphate binders; ABG normals; ROME rule; vomiting and NG suction
+  cause metabolic alkalosis. The page's potassium table swaps the T wave signs between hypo- and
+  hyperkalemia, and its lab ranges differ between sections; only the diagnostic rows (peaked T in
+  hyperkalemia) are used, and no lab normal range from this page is used.
+  21.2 Diabetes, 21.3 Thyroid, 21.4 Pituitary, 21.5 Adrenal:
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/21%3A_Endocrine_System_and_Endocrine_System_Disorders/21.02%3A_Diabetes_Mellitus
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/21%3A_Endocrine_System_and_Endocrine_System_Disorders/21.03%3A_Thyroid_and_Parathyroid_Disorders
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/21%3A_Endocrine_System_and_Endocrine_System_Disorders/21.04%3A_Pituitary_Disorders
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/21%3A_Endocrine_System_and_Endocrine_System_Disorders/21.05%3A_Adrenal_Disorders
+  Gave: insulin onset, peak and duration table; thyroid storm and myxedema coma signs; adrenal
+  crisis cause and treatment (IV fluids, dextrose, hydrocortisone) and its electrolytes; SIADH
+  labs and fluid restriction; DI over 3 L a day and desmopressin. 21.4 calls tolvaptan a receptor
+  "agonist" (an error; not used). No hypoglycemia numbers on 21.2.
+
+- OpenStax Medical-Surgical Nursing (LibreTexts mirror, book root
+  https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)), more
+  sections fetched 2026-12-12:
+  15.2 Ischemic Stroke and 15.3 Hemorrhagic Stroke. Gave: thrombolysis within 4.5 hours of last
+  known well; BP at or below 180/105 after thrombolysis; permissive BP up to 220/120 without
+  reperfusion; repeat imaging at 24 hours before antiplatelets or anticoagulants; NPO until
+  swallow screen; thrombectomy up to 24 hours; signs of hemorrhagic transformation; thunderclap
+  headache. Its pre-thrombolysis BP line ("180/110") conflicts with AHA/ASA (185/110), its NIHSS
+  line says lower scores are worse (an error) and 15.3 has a "150 to 20" typo; none of these used.
+  17.5 Seizures. Gave: over 5 minutes is an emergency; side-lying, nothing in the mouth; record
+  onset, duration, aura and postictal period.
+  35.4 Neurologic, 35.6 Renal, 35.7 Integumentary, 35.8 Musculoskeletal and 35.1 critical care
+  overview. Gave: falling LOC the first sign of rising ICP; Cushing triad; HOB 30 degrees, head
+  midline, no sharp hip flexion; nephrotoxins (aminoglycosides, vancomycin, NSAIDs, contrast);
+  telemetry and emergency dialysis for hyperkalemia; skin check each shift, Braden (lower is
+  higher risk), turning every 2 hours, sacral and heel foam dressings, vasopressors raise risk;
+  strength graded 0 to 5; early mobility; notify the organ procurement organization when death is
+  anticipated, bedside nurse does not raise donation.
+  13.3 Bone Fractures. Gave: compartment syndrome signs, notify at once, fasciotomy; fat embolism
+  24 to 72 hours after fracture.
+  16.4 Thrombocytopenia, 16.5 Neutropenia, 16.6 Thrombotic Disorders, 16.7 Transfusion. Gave: HIT
+  management (stop all heparin, argatroban or bivalirudin, no acute warfarin), 4T under 3 low
+  probability; neutropenic diet and flower limits, filgrastim; D-dimer for low suspicion, CTPA, PE
+  signs, high Fowler and oxygen, no SCD on a leg with DVT; saline only with blood, check at 15
+  minutes, stop the transfusion first in a reaction, TACO and acute hemolytic signs, ABO
+  compatibility. 16.6 lists PTT "18 to 24 s" and an INR written "1:2"; no lab ranges from it used.
+  19.6 Hepatic and Biliary. Gave: asterixis and ammonia; daily weight and girth with sodium limit
+  in ascites; lipase and amylase in pancreatitis, fluid resuscitation first 24 hours.
+  23.1 Shock, 23.2 Hypovolemic Shock, 23.4 Neurogenic Shock. Gave: urine under 30 mL/h; signs of
+  hypovolemic shock; flat with legs raised, not Trendelenburg; lactate under 2 normal; citrate
+  toxicity; orthostatic 20/10 within 3 minutes; neurogenic shock hypotension with bradycardia
+  and warm skin.
+  22.4 Infection. Gave: C. difficile contact precautions and soap and water; remove devices early.
+  7.3 Pain and 7.5 Substance Use. Gave: only the patient presses PCA, two-nurse check, sedation
+  scoring before respiratory depression, naloxone reverses analgesia, acetaminophen daily limits,
+  bowel regimen; opioid withdrawal signs; opioids not withheld for acute pain in OUD.
+  5.1 Ethics, 5.2 Patient Care and Safety, 5.4 Legal and Ethical issues, 3.5 Patient Education,
+  2.2 Culture. Gave: ethical principles, decision capacity, advance notice of moral objection,
+  clarify unclear orders and use the chain of command, ethics committee, report impaired
+  practice, trained interpreters, teach-back, sixth-grade reading level. 5.2's HIPAA lines and
+  5.4's line that a DNR can never be a verbal order are not used (both go beyond the law and
+  vary by hospital).
+
+- StatPearls, Alcohol Withdrawal, fetched 2026-12-12:
+  https://www.statpearls.com/point-of-care/17335
+  Gave: seizures 8 to 48 hours after the last drink; CIWA-Ar bands (over 15 severe);
+  benzodiazepines first line, lorazepam with liver impairment, phenobarbital option; thiamine IV
+  or IM; replace magnesium and phosphorus.
+
+- StatPearls, Upper Gastrointestinal Bleeding, fetched 2026-12-12 (the NCBI Bookshelf copy showed
+  a robot check, so the publisher's own page was read):
+  https://www.statpearls.com/point-of-care/30795
+  Gave: BUN to creatinine over 30; two large-bore IVs; transfuse under 7 g/dL (8 with
+  cardiovascular disease); endoscopy within 24 hours (ACG, ESGE), variceal within 12 hours
+  (AASLD); PPI 80 mg then 8 mg/h; octreotide and antibiotics 2 to 5 days in cirrhosis; balloon
+  tamponade up to 24 hours; aspirin for secondary prevention not routinely stopped.
+
+- KDIGO AKI staging, reproduced as Table 2 of Cureus 2020;12(12):e12204, fetched 2026-12-12 (the
+  NCBI Bookshelf AKI chapter showed a robot check):
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC7817088/table/TAB2
+  Gave: creatinine and urine output criteria for stages 1 to 3.
+
+- GOLD 2025 Pocket Guide, fetched 2026-12-12:
+  https://goldcopd.org/wp-content/uploads/2024/11/Pocket-Guide-2025-v1.0-12Nov2024_WMV-Draft.pdf
+  Gave: NIV the first mode of ventilatory support in exacerbations; life-threatening
+  exacerbation PaCO2 over 60 or pH 7.25 or lower; steroids normally no more than 5 days.
+
+- AHA/ASA 2019 Acute Ischemic Stroke guideline slide set, fetched 2026-12-12:
+  https://professional.heart.org/en/science-news/-/media/ebecb299606e4bdcaee8c2427ea7727e.ashx
+  Gave: BP under 185/110 before alteplase, at or below 180/105 for 24 hours after; permissive BP
+  to 220/120; alteplase 0.9 mg/kg, max 90 mg, 10% bolus; thrombectomy windows; dysphagia screen;
+  antithrombotics delayed 24 hours after alteplase. A 2026 AHA/ASA AIS guideline exists
+  (Stroke, January 2026, PubMed 41582814) but only its abstract could be read, with no numbers;
+  facts from the 2019 set name it, and the same values are in OpenStax 15.2.
+
+- AACN Synergy Model page and PDF, fetched 2026-12-12:
+  https://aacn.org/nursing-excellence/aacn-standards/synergy-model
+  https://www.aacn.org/-/media/aacn-website/nursing-excellence/standards/aacnsynergymodelforpatientcare.pdf
+  Gave: patient characteristics drive nurse competencies, match gives optimal outcomes; the eight
+  patient characteristics and eight nurse competencies with level 1 and level 5 anchors.
+
+- AACN Exam Statistics and Cut Scores, fetched 2026-12-12:
+  https://www.aacn.org/certification/preparation-tools-and-handbooks/exam-stats-and-scores
+  Gave: PCCN 150 items, 125 scored, cut score 82 effective January 31, 2024, modified Angoff with
+  PSI. Spec only.
+
+- AACN newsroom, "AACN certification testing temporarily suspended", dated December 10, 2026,
+  fetched 2026-12-12:
+  https://www.aacn.org/newsroom/2026-aacn-certification-testing-temporarily-suspended
+  Gave: PCCN, CCRN (Adult and Pediatric), CMC and ACNPC-AG testing paused in early November 2026
+  after exam content was compromised, suspended until further notice. Spec FAQ only.
+
 ## Could not be confirmed
+
+- A free, current source for delirium screening (CAM) and for toxic ingestion care; both are on
+  the test plan but no topic or fact was built for them.
+- Numbers from the 2026 AHA/ASA ischemic stroke guideline (abstract only).
+- An SpO2 target for COPD from GOLD 2025 (the pocket guide gives none).
+- Dialysis and fistula care from a free source.
+- The handbook's exact license wording; the spec says "a current RN or APRN license" and points
+  to the handbook.
 
 ## Left out
 
 - Fees, renewal fees and CERP counts (change often).
 - AACN sample questions and practice exam items.
+- Cultural generalizations from OpenStax 2.2 (stereotypes, not facts).
+- Statistics (stroke risk after TIA, seizure rates after hemorrhage, pass rates).

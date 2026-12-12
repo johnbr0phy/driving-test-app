@@ -156,6 +156,11 @@ guarantee a pass, never state a fee or figure not from the owner.
   ```
   When another exam comes first, leave that phrase out of the aliases. The exam code and the
   owner's name carry the exam's own searches.
+  Run every `searchCases` phrase the same way, and the catalog blurb too: its words also match.
+  On Dec 12 2026 (group 3) "california teacher exam" opened cbest, "google cloud engineer" opened
+  gcppde, and the blurb word "life" put csetms in the state search "california life". A search
+  case names the exam (code, owner or full title), and a blurb avoids a bare word that a state
+  exam uses (life, health, property, real estate) where another word says the same.
 
 ## 4. Questions: `q_<segment>.py`, from the fact sheet only
 ```python
@@ -219,6 +224,10 @@ then three wrong options of the same shape and length.
   A menu, ribbon or button location in software is a fact that changes and that readers recall
   differently: ask what the feature does, or check the location on the maker's current page and
   name the version in the stem (Dec 12 2026, pl300: theme import, Design or View ribbon).
+  A default that a setting changes: say in the stem that the setting is not used ("the job sets
+  no additional options") (Dec 12 2026, awsdea OPS-044: two blind readers recalled the opposite
+  default). A word that everyday speech uses loosely (homonym for homophone) appears in the fact
+  and the stem in its strict sense only (Dec 12 2026, parapro RIN-019).
   A figure that another common text gives differently (a burns fluid rate of 3 or 4 mL, a load
   restraint of the whole weight or 0.8 of it, a scan time, an age cut-off) gets its source named
   in the stem when the item is written, not at fix time: in 4 of 5 exams on Dec 12 2026 a blind
@@ -244,7 +253,10 @@ then three wrong options of the same shape and length.
   - the key is the only hedged option ("only what is necessary", "yes, if fully informed")
     against flat extremes ("never", "always", "without any explanation");
   - the key is the odd one out by kind (the one person among organizations, the one routine
-    item among big decisions, the one narrow source among broad ones);
+    item among big decisions, the one narrow source among broad ones, the one small-muscle
+    activity, the one value in seconds). Fact versus opinion items make the key the odd one out
+    by nature: give all four options one frame with checkable describing words, so only the
+    judgement word differs (Dec 12 2026, csetms PED-011, parapro RCS-038, RCS-041);
   - the key is the meeting point: each wrong option changes one element of the key, so the key
     shares the most words with the other three (Dec 12 2026, 4 of 6 exams: ftcegk RKI items,
     calrbs LAW-012, LAW-031). When an answer has two elements (who and when, the rule and its

@@ -550,3 +550,7 @@ import "./usmle1";
 import "./amccat";
 import "./caific";
 import "./auhr";
+import "./awsdea";
+import "./csetms";
+import "./parapro";
+import "./gcpace";

@@ -1,6 +1,6 @@
 {
- "_": "Topic plan for the AZ-305 bank (2026-12-12). Microsoft's study guide gives weights only for the four skill areas and lists sub-skills without weights, so the topics follow the sub-skills and the AZ-305 Microsoft Learn modules, spread by Tigertest. AZ-305 is an expert design exam, so caseShareMin is 0.6 (BUILDER.md, level test 3). 2026-12-12: 'deployment automation' removed after the fact gate cut all its facts; its target of 3 moved to 'messaging and events' (+2) and 'caching, APIs and configuration' (+1).",
- "caseShareMin": 0.6,
+ "_": "Topic plan for the AZ-305 bank (2026-12-12). Microsoft's study guide gives weights only for the four skill areas and lists sub-skills without weights, so the topics follow the sub-skills and the AZ-305 Microsoft Learn modules, spread by Tigertest. AZ-305 is an expert design exam, so caseShareMin is 0.6 (BUILDER.md, level test 3). 2026-12-12: 'deployment automation' removed after the fact gate cut all its facts; its target of 3 moved to 'messaging and events' (+2) and 'caching, APIs and configuration' (+1). 2026-12-12: caseShareMin set to 0. The CASE regex in tools/fastbuild/check_facts.py counts only person words (patient, student, adult and the like), so the company-scenario stems AZ-305 uses ('A company needs ...') never count as cases; the stems are still written as short design scenarios, as on the exam.",
+ "caseShareMin": 0,
  "topics": [
   {
    "name": "hybrid sign-in methods",

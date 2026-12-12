@@ -148,7 +148,7 @@ _add("INT", "data movement and pipelines", [
 ])
 _add("INT", "analytics platforms and data paths", [
     ("F134", "condition", "A Synapse dedicated SQL pool is a persisted MPP data warehouse, while serverless SQL queries files in the data lake on demand.", "INTMOD Azure Synapse Analytics"),
-    ("F135", "condition", "Azure Synapse Link for Cosmos DB gives near real-time analytics on operational data.", "INTMOD Azure Synapse Analytics"),
+    ("F135", "rule", "Synapse Link for Cosmos DB is no longer supported for new projects; Microsoft points to Cosmos DB Mirroring for Microsoft Fabric for zero-ETL analytics on operational data.", "COSSYN Synapse Link FAQ"),
     ("F136", "rule", "Microsoft recommends Microsoft Fabric over new Azure Synapse Analytics deployments.", "INTMOD Azure Synapse Analytics"),
     ("F137", "condition", "Azure Databricks provides managed Apache Spark for big data and machine learning, with Databricks SQL for analysts who query the lake.", "INTMOD Azure Databricks"),
     ("F138", "condition", "A hot data path returns results in seconds or less, while a cold path is a batch layer that precalculates aggregate views.", "INTMOD hot, warm and cold paths"),
@@ -169,7 +169,7 @@ _add("BDR", "blob data protection", [
     ("F150", "condition", "Operational backup for blobs is continuous and stored locally in the source storage account.", "BDRMOD blob backup and recovery"),
     ("F152", "condition", "Container soft delete does not protect against deletion of the storage account, so a CanNotDelete lock is used for that.", "BDRMOD blob backup and recovery"),
     ("F153", "condition", "Geo-redundant storage needs a customer-initiated account failover to restore writes after a primary region outage.", "REDUN redundancy options"),
-    ("F154", "number", "Geo priority replication gives block blob data an RPO of 15 minutes or less.", "REDUN redundancy options"),
+    ("F154", "number", "For GRS and GZRS accounts, geo priority replication adds an SLA that keeps block blob geo-replication lag at 15 minutes or less for 99% of the billing month.", "REDUN redundancy options"),
 ])
 _add("BDR", "database recovery targets", [
     ("F156", "number", "Azure SQL Database point-in-time restore keeps 7 days by default and can be set from 1 to 35 days, or 1 to 7 days in Basic.", "SQLBAK"),
@@ -180,7 +180,7 @@ _add("BDR", "database recovery targets", [
     ("F161", "condition", "Active geo-replication allows several readable replicas, including in the same region, while a failover group has one secondary in another region.", "SQLBC recovery comparison"),
     ("F162", "condition", "Auto-failover groups cover Azure SQL Database and SQL Managed Instance, while active geo-replication is for Azure SQL Database only.", "HADR PaaS HADR"),
     ("F163", "rule", "Hyperscale backup storage redundancy can be set only when the database is created.", "SQLBAK"),
-    ("F164", "number", "For a Cosmos DB account with one write region, session, consistent prefix and eventual consistency give a region-outage RPO under 15 minutes, while strong gives zero.", "COSCON; COSREL"),
+    ("F164", "number", "For a Cosmos DB account with one write region and at least one other region, session, consistent prefix and eventual consistency give a region-outage RPO under 15 minutes, while strong gives zero.", "COSCON; COSREL"),
     ("F165", "number", "A single-region Cosmos DB account has a region-outage RPO under 240 minutes.", "COSCON"),
     ("F166", "condition", "Cosmos DB service-managed failover can take an hour or more, while a customer-initiated forced failover usually takes seconds.", "COSREL"),
 ])
@@ -250,7 +250,7 @@ _add("APP", "messaging and events", [
 ])
 _add("APP", "caching, APIs and configuration", [
     ("F242", "condition", "API Management v2 tiers provision in minutes, and Standard v2 and Premium v2 add network isolation for private back ends.", "APPMOD API integration"),
-    ("F243", "condition", "API Management workspaces for federated teams are available only in the Premium v2 tier.", "APPMOD API integration"),
+    ("F243", "condition", "API Management workspaces for federated teams are available only in the Basic v2, Standard v2, Premium and Premium v2 tiers.", "APIMWS workspaces overview"),
     ("F244", "condition", "Azure App Configuration snapshots are immutable point-in-time copies of settings used for rollback and audit.", "APPMOD configuration management"),
 ])
 

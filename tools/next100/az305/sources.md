@@ -40,6 +40,10 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
   secondary region for HA, GZRS for DR resilience. Archive tier not supported on ZRS, GZRS, RA-GZRS.
   Premium block blob and page blob accounts listed only under LRS and ZRS. Azure Files does not
   support RA-GRS or RA-GZRS. Geo priority replication gives block blob RPO of 15 minutes or less.
+  Correction 2026-12-12 (source check, Microsoft geo priority replication page last updated
+  2026-05-20, not re-read here): it applies only to GRS and GZRS accounts and is an SLA that keeps
+  block blob Last Sync Time at 15 minutes or less for 99.0% of the billing month, not a flat RPO
+  guarantee. Object replication also has a priority option, so it is not used as a distractor.
 - Access tiers for blob data
   https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview
   fetched 2026-12-12 (page last updated 2026-06-15). Hot, cool (minimum 30 days), cold (90 days),
@@ -377,7 +381,7 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
     https://learn.microsoft.com/en-us/training/modules/design-data-integration/5-solution-azure-synapse-analytics
     (unit dated 2025-06-10). Dedicated SQL pools (MPP, persisted warehouse) vs serverless SQL
     (on-demand lake queries), Spark pools, pipelines, Synapse Link for Cosmos DB near real-time
-    analytics; Microsoft recommends Microsoft Fabric over new Synapse deployments; Data Factory
+    analytics (outdated: see COSSYN, no longer supported for new projects); Microsoft recommends Microsoft Fabric over new Synapse deployments; Data Factory
     supports cross-region data flows and sharing across factories, Synapse does not.
 
 ## Infrastructure design (added 2026-12-12, second run)
@@ -450,7 +454,8 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
     https://learn.microsoft.com/en-us/training/modules/design-application-architecture/7-design-api-integration
     (unit dated 2025-05-08, updated 2026-10-28). API Management classic, v2 and Consumption tiers;
     v2 provisions in minutes; Standard v2 and Premium v2 add network isolation for private back
-    ends; workspaces only in Premium v2.
+    ends; workspaces only in Premium v2 (outdated: see APIMWS, now Basic v2, Standard v2, Premium
+    and Premium v2).
   - Design an automated app deployment solution
     https://learn.microsoft.com/en-us/training/modules/design-application-architecture/8-design-automated-app-deployment-solution
     (unit dated 2025-05-08, updated 2026-10-28). ARM deployments idempotent, what-if preview; Bicep
@@ -523,6 +528,30 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
     https://learn.microsoft.com/en-us/training/modules/design-migrations/8-migrate-offline-data
     (unit dated 2025-03-10, updated 2026-10-28). Import/Export ships your own disks, export only
     from Blob Storage; Data Box 120 TB usable for 40 to 480 TB, 525 TB configuration.
+
+## Source-check corrections (added 2026-12-12)
+
+- COSSYN: Frequently asked questions about Azure Synapse Link (Azure Cosmos DB)
+  https://learn.microsoft.com/en-us/azure/cosmos-db/synapse-link-frequently-asked-questions
+  fetched 2026-12-12 (stored copy, page last updated 2026-04-27). "Synapse Link for Cosmos DB is
+  no longer supported for new projects. Don't use this feature." It points to Azure Cosmos DB
+  Mirroring for Microsoft Fabric (GA), which gives the same zero-ETL benefits. Replaces the INTMOD
+  Synapse Link claim (F135).
+- Migrate from Azure Synapse Link to Azure Cosmos DB mirroring in Microsoft Fabric
+  https://learn.microsoft.com/en-us/fabric/mirroring/azure-cosmos-db-migrate-synapse-link
+  fetched 2026-12-12 (stored copy, footer last updated 2026-03-18). Mirroring replaces the
+  Synapse Link experience; replicates from the transactional store into OneLake Delta tables with
+  no RU consumption for replication. Only the NoSQL API has a migration path so far.
+- APIMWS: Workspaces in Azure API Management
+  https://learn.microsoft.com/en-us/azure/api-management/workspaces-overview
+  fetched 2026-12-12 (stored copy, page last updated 2026-09-16). Workspaces are available in the
+  Basic v2 and Standard v2 tiers, in addition to Premium and Premium v2. The page's "applies to"
+  line still lists only Premium and Premium v2; the note is the newer statement. Consumption and
+  Developer are not listed. Replaces the APPMOD claim (F243), which the AZ-305 unit still carries.
+- Managed disk performance tiers (source check, disks-change-performance page, stored copy
+  2026-12-09, not re-read here): Premium SSD performance tiers change IOPS and throughput without
+  changing disk size. So the Premium SSD v2 item (F111) now asks for IOPS and throughput each set
+  to its own value.
 
 ## Availability and Cosmos DB (added 2026-12-12, second run)
 

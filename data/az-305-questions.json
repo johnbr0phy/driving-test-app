@@ -1180,7 +1180,7 @@
     "state": "ALL",
     "questionId": "AZ305-NRL-009",
     "category": "az305NonRelational",
-    "question": "A database VM needs more IOPS and throughput next month, with no capacity change or downtime. Which disk type fits?",
+    "question": "A database VM disk needs IOPS and throughput each set to its own value, apart from capacity, without downtime. Which disk type fits?",
     "optionA": "Premium SSD v2",
     "optionB": "Premium SSD",
     "optionC": "Standard SSD",
@@ -1348,14 +1348,14 @@
     "state": "ALL",
     "questionId": "AZ305-INT-005",
     "category": "az305Integration",
-    "question": "A company needs near real-time analytics on Cosmos DB operational data. Which feature fits?",
-    "optionA": "Azure Synapse Link",
-    "optionB": "Nightly Data Factory copy",
-    "optionC": "Read scale-out replicas",
+    "question": "A new design needs zero-ETL analytics on Cosmos DB operational data. Which feature does Microsoft recommend?",
+    "optionA": "Mirroring in Microsoft Fabric",
+    "optionB": "Azure Synapse Link",
+    "optionC": "Nightly Data Factory copy",
     "optionD": "Periodic backup restore",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Azure Synapse Link for Cosmos DB gives near real-time analytics on operational data. A nightly copy is a batch job."
+    "explanation": "Microsoft recommends Cosmos DB Mirroring for Microsoft Fabric, which gives zero-ETL analytics on operational data. Synapse Link for Cosmos DB is no longer supported for new projects, and a nightly copy is a batch job."
   },
   {
     "type": "AZ305",
@@ -1544,14 +1544,14 @@
     "state": "ALL",
     "questionId": "AZ305-BDR-011",
     "category": "az305Backup",
-    "question": "A company needs geo-replicated block blob data with an RPO of 15 minutes or less. Which feature fits?",
-    "optionA": "Standard geo-redundant storage",
-    "optionB": "Object replication",
+    "question": "A GRS account's block blob data needs an SLA that keeps geo-replication lag at 15 minutes or less. Which feature fits?",
+    "optionA": "Read-access geo-redundancy",
+    "optionB": "Customer-initiated failover",
     "optionC": "Geo priority replication",
-    "optionD": "Zone-redundant storage",
+    "optionD": "Blob versioning",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Geo priority replication gives block blob data an RPO of 15 minutes or less."
+    "explanation": "For GRS and GZRS accounts, geo priority replication adds an SLA that keeps block blob geo-replication lag at 15 minutes or less for 99% of the billing month. Read access to the secondary carries no lag SLA."
   },
   {
     "type": "AZ305",
@@ -1656,14 +1656,14 @@
     "state": "ALL",
     "questionId": "AZ305-BDR-019",
     "category": "az305Backup",
-    "question": "A Cosmos DB account has one write region and must lose no data in a region outage. Which consistency level fits?",
+    "question": "A Cosmos DB account has one write region and one or more read regions, and must lose no data in a region outage. Which consistency level fits?",
     "optionA": "Session",
     "optionB": "Consistent prefix",
     "optionC": "Strong",
     "optionD": "Eventual",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "For a Cosmos DB account with one write region, session, consistent prefix and eventual consistency give a region-outage RPO under 15 minutes, while strong gives zero."
+    "explanation": "For a Cosmos DB account with one write region and at least one other region, session, consistent prefix and eventual consistency give a region-outage RPO under 15 minutes, while strong gives zero."
   },
   {
     "type": "AZ305",
@@ -2356,14 +2356,14 @@
     "state": "ALL",
     "questionId": "AZ305-APP-013",
     "category": "az305AppArch",
-    "question": "Several API teams need their own federated workspaces in one API Management instance. Which tier is needed?",
-    "optionA": "Premium v2",
-    "optionB": "Standard v2",
-    "optionC": "Basic v2",
-    "optionD": "Consumption",
+    "question": "Several API teams need their own federated workspaces in one API Management instance. Which tier does NOT support workspaces?",
+    "optionA": "Consumption",
+    "optionB": "Basic v2",
+    "optionC": "Standard v2",
+    "optionD": "Premium v2",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "API Management workspaces for federated teams are available only in the Premium v2 tier."
+    "explanation": "Workspaces are available in the Basic v2, Standard v2, Premium and Premium v2 tiers. Consumption is not one of them."
   },
   {
     "type": "AZ305",
@@ -2651,13 +2651,13 @@
     "questionId": "AZ305-NET-010",
     "category": "az305Network",
     "question": "A regional app needs load balancing for TCP traffic on port 1433 across VMs. Which service fits?",
-    "optionA": "Application Gateway",
+    "optionA": "NAT Gateway",
     "optionB": "Azure Load Balancer",
     "optionC": "Azure Front Door",
     "optionD": "Traffic Manager",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Azure Load Balancer is the regional layer 4 choice for any TCP or UDP traffic. Application Gateway handles HTTP(S)."
+    "explanation": "Azure Load Balancer is the regional layer 4 choice for TCP or UDP traffic. Front Door and Traffic Manager are global, and NAT Gateway gives outbound internet access."
   },
   {
     "type": "AZ305",
@@ -2762,14 +2762,14 @@
     "state": "ALL",
     "questionId": "AZ305-NET-018",
     "category": "az305Network",
-    "question": "A partner network needs access to one storage account, without peering the two networks. What fits?",
+    "question": "A partner network must reach one storage account through a network interface in its own network, without peering. What fits?",
     "optionA": "Virtual network peering",
     "optionB": "Private Link",
     "optionC": "Service endpoint",
     "optionD": "Gateway transit",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Private Link exposes a single resource to a network without peering the networks."
+    "explanation": "Private Link exposes a single resource to a network without peering the networks, through a private endpoint in that network. A service endpoint still uses the account's public endpoint."
   },
   {
     "type": "AZ305",

@@ -40,7 +40,7 @@ Q = [
      ["Azure Files", "Managed disks", "Table Storage"],
      "Blob Storage fits large, read-heavy sequential workloads, while Azure Files fits random access workloads.",
      "F110 NRMOD design for Azure Files"),
-    ("A database VM needs more IOPS and throughput next month, with no capacity change or downtime. Which disk type fits?",
+    ("A database VM disk needs IOPS and throughput each set to its own value, apart from capacity, without downtime. Which disk type fits?",
      "Premium SSD v2",
      ["Premium SSD", "Standard SSD", "Standard HDD"],
      "Premium SSD v2 sets capacity, IOPS and throughput independently and changes them without downtime.",

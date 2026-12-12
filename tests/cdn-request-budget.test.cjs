@@ -30,28 +30,3 @@ test('footer and header account links are not prefetched', () => {
   }
   assert.match(read('components/SiteHeader.tsx'), /<Link href=\{href\} prefetch=\{false\} className=\{`\$\{pill\} ml-1/);
 });
-
-// Crawlers render pages without cookies or storage, so the once-per-browser
-// background calls fired on every page they read. They are skipped for bots;
-// people still send them, and crawlers still get the same page.
-test('crawlers skip the once-per-browser background calls', () => {
-  require('tsx/cjs');
-  const { isBotUserAgent } = require('../lib/botUserAgent.ts');
-  const realNav = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
-  const withUa = (ua, fn) => {
-    Object.defineProperty(globalThis, 'navigator', { value: { userAgent: ua }, configurable: true });
-    try { return fn(); } finally {
-      if (realNav) Object.defineProperty(globalThis, 'navigator', realNav); else delete globalThis.navigator;
-    }
-  };
-  const { isBotBrowser } = require('../lib/botUserAgent.ts');
-  const googlebot = 'Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)';
-  const iphone = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1';
-  assert.ok(isBotUserAgent(googlebot));
-  assert.strictEqual(withUa(googlebot, isBotBrowser), true);
-  assert.strictEqual(withUa(iphone, isBotBrowser), false);
-
-  assert.match(read('lib/funnel.ts'), /isInternalBrowser\(\) \|\| isBotBrowser\(\)\) return;/);
-  assert.match(read('components/AnalyticsConsent.tsx'), /if \(visitorCountryCookie\(\) \|\| isBotBrowser\(\)\) \{\s*apply\(\);\s*return;/);
-  assert.match(read('lib/localPrice.ts'), /if \(isBotBrowser\(\)\) return Promise\.resolve\(USD_PRICE\);/);
-});

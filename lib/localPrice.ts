@@ -4,7 +4,6 @@
 // by lib/analytics.ts (GA4 purchase value and currency).
 
 import { USD_PRICE, type PremiumPrice } from "@/lib/pricing";
-import { isBotBrowser } from "@/lib/botUserAgent";
 
 export const PRICE_COUNTRY_COOKIE = "tt-price-country";
 const STORAGE_KEY = "tigertest-price";
@@ -31,9 +30,6 @@ export function knownPremiumPrice(): PremiumPrice | null {
 export function loadPremiumPrice(): Promise<PremiumPrice> {
   const known = knownPremiumPrice();
   if (known && !previewCountry()) return Promise.resolve(known);
-  // Crawlers keep no sessionStorage, so they fetched the price on every page.
-  // They get the US price the server-rendered page already shows.
-  if (isBotBrowser()) return Promise.resolve(USD_PRICE);
   pending ??= (async () => {
     try {
       const country = previewCountry();

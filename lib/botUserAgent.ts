@@ -50,15 +50,16 @@ export function isBotUserAgent(ua: string | null | undefined, now = Date.now()):
 }
 
 /**
- * In the browser: true when a crawler or automation is rendering the page.
- * Background calls that only serve people (the first-visit funnel beacon, the
- * country lookup, the local Premium price) are skipped for these: each one is
- * a billed CDN request, and crawlers render thousands of pages a day without
- * keeping cookies or storage, so they fired on every page. The page itself
- * is the same for them.
+ * In the browser: true only for a named crawler or AI fetcher (CRAWLER_UA:
+ * Googlebot, bingbot, GPTBot, ClaudeBot, PerplexityBot...). Not the old-Chrome
+ * or automation rules, so real people are never caught. Used only to skip the
+ * first-visit funnel beacon (lib/funnel.ts), which the server already drops
+ * for these user agents: crawlers keep no storage, so it fired on every page
+ * they rendered, and each send is a billed Vercel CDN request. Nothing on the
+ * page reads the beacon, so crawlers get exactly the same page.
  */
-export function isBotBrowser(): boolean {
-  return typeof navigator !== 'undefined' && isBotUserAgent(navigator.userAgent);
+export function isCrawlerBrowser(): boolean {
+  return typeof navigator !== 'undefined' && CRAWLER_UA.test(navigator.userAgent);
 }
 
 /** For API routes: true when the request came from a bot and must not be counted. */

@@ -89,6 +89,10 @@
       "schedule": "20 16 * * *"
     },
     {
+      "path": "/api/cron/payment-watch",
+      "schedule": "50 * * * *"
+    },
+    {
       "path": "/api/cron/watchdog",
       "schedule": "30 11 * * *"
     },

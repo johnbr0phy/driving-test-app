@@ -61,3 +61,10 @@ test("text is escaped", () => {
   assert.match(d.html, /&lt;b&gt;odd&lt;\/b&gt;/);
   assert.strictEqual(buildOwnerDigest({ ...empty, prs: null }).footer, "GitHub could not be read, so open pull requests are not listed.");
 });
+
+test("a caller can repeat sooner than three days", () => {
+  const p = [{ id: "no-payments", title: "t", detail: "d" }];
+  const told = { alertedIds: ["no-payments"], alertedAt: hoursAgo(25) };
+  assert.strictEqual(shouldAlert(p, told, NOW), false);
+  assert.strictEqual(shouldAlert(p, told, NOW, 1), true);
+});

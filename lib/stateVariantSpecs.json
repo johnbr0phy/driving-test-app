@@ -4957,6 +4957,73 @@
       "note": "Format from the D&S Diversified Technologies (Headmaster) Wyoming Nurse Aide Candidate Handbook (Version 2): 60 questions in 60 minutes, pass at 76%; weights are the handbook's item counts out of 60. State items use W.S. 35-20-103, -105, -108, -111, -115 and -117 and Wyoming State Board of Nursing Rules Chapter 2, Sections 7, 8 and 13."
     }
   ],
+  "security": [
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 36000,
+      "examLabel": "California Guard Card Power to Arrest Exam",
+      "fullName": "California security guard Power to Arrest and Appropriate Use of Force course exam",
+      "total": 60,
+      "general": 29,
+      "passPct": 100,
+      "blueprint": {
+        "sgRole": 13,
+        "sgLegal": 27,
+        "sgObservation": 7,
+        "sgReports": 6,
+        "sgEmergency": 5,
+        "sgSafety": 2
+      },
+      "vendor": "Private patrol operator or BSIS-approved training facility",
+      "sourceLine": "Source-checked practice on the BSIS Power to Arrest and Appropriate Use of Force course and manual. Not affiliated with the Bureau of Security and Investigative Services; confirm rules in official BSIS materials.",
+      "note": "60 items: 29 national security guard items and 31 California items from the BSIS Power to Arrest and Appropriate Use of Force manual (Penal Code 834, 837, 846, 849.5, 490.5, 602), Business and Professions Code 7583.6 and 7583.7, and 16 CCR 606 and 628. BSIS publishes no question count; the course exam is open book and needs 100% (16 CCR 628(b)), so passPct is 100."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 36050,
+      "examLabel": "Florida Class D Security Officer",
+      "fullName": "Florida Class D security officer end-of-course exam",
+      "total": 170,
+      "general": 140,
+      "passPct": 70,
+      "blueprint": {
+        "sgRole": 30,
+        "sgLegal": 40,
+        "sgObservation": 28,
+        "sgReports": 26,
+        "sgEmergency": 30,
+        "sgSafety": 16
+      },
+      "vendor": "Licensed training school",
+      "sourceLine": "Source-checked practice on the FDACS 40-hour Class D Security Officer Training Curriculum Guide and Chapter 493, Florida Statutes. Not affiliated with the Florida Department of Agriculture and Consumer Services; confirm rules in official FDACS Division of Licensing materials.",
+      "passLine": "Aim for 70%.",
+      "note": "170 items like the end-of-course exam in the FDACS Security Officer Training Curriculum Guide (FDACS-P-01878, Rev. 11/18, 170 questions, at least 2 hours, given by the licensed Class DS school): 140 national security guard items and 30 Florida items (ss. 493.6105, 493.6106, 493.6111, 493.6113, 493.6118, 493.6301, 493.6303, 493.6305, 776.012, 776.031, 812.015, 843.085 F.S.). The guide and the training certificate publish no pass mark, so 70% matches the national security guard exam."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 36100,
+      "examLabel": "Texas Level II Security Officer",
+      "fullName": "Texas Level II non-commissioned security officer course exam",
+      "total": 70,
+      "general": 44,
+      "passPct": 70,
+      "blueprint": {
+        "sgRole": 10,
+        "sgLegal": 26,
+        "sgObservation": 10,
+        "sgReports": 9,
+        "sgEmergency": 10,
+        "sgSafety": 5
+      },
+      "vendor": "Licensed training school or guard company",
+      "sourceLine": "Source-checked practice on the Texas DPS Level II security officer course and Texas law. Not affiliated with the Texas Department of Public Safety; confirm rules in official DPS Private Security materials.",
+      "passLine": "Aim for 70%.",
+      "note": "70 items: 44 national security guard items and 26 Texas items (Occupations Code ch. 1702, 37 TAC ch. 35, Code of Criminal Procedure 14.01 and 14.06, Penal Code ch. 9). DPS publishes no Level II question count or pass mark, so the form size fits the 6-hour course and 70% matches the national exam."
+    }
+  ],
   "_order": [
     "realestate-ca",
     "realestate-nj",

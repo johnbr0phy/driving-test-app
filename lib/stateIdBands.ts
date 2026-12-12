@@ -16,6 +16,7 @@ export const STATE_ID_BLOCK = 50;
  * Only state versions may use ids here.
  */
 export const STATE_ID_BANDS: readonly { from: number; to: number }[] = [
+  // CNA states use 37500 to 39999; security guard states (Dec 2026) take blocks from 36000.
   { from: 35200, to: 39999 },
   { from: 52000, to: 53999 },
   // Life & health and P&C state versions (Dec 2026): life & health blocks from 90000,

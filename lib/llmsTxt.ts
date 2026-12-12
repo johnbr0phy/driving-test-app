@@ -154,7 +154,8 @@ function carryHubSection(): string {
 
 /** State versions of the real estate and insurance exams, one landing each. */
 function stateExamSection(): string {
-  const blocks = STATE_FAMILIES.map((family) => {
+  // A family with no state rows yet (security guard, Dec 2026) has no block.
+  const blocks = STATE_FAMILIES.filter((family) => stateVariants(family).length > 0).map((family) => {
     const lines = stateVariants(family).map(
       (v) => `- [${v.jurisdiction!.name} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)}): ${v.questionsPerTest} questions checked against ${v.jurisdiction!.name} law, ${v.statePracticeCount} shorter mixed tests and a full-length practice exam at ${v.passPct}% to pass.`
     );

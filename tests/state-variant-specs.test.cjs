@@ -85,7 +85,7 @@ test('every state version has its own bank module, and the family modules list t
 
 test('state app pages load one state bank on demand, never a whole family', () => {
   const pages = ['dashboard/page.tsx', 'drill/page.tsx', 'stats/page.tsx', 'test/[id]/page.tsx', 'test/[id]/results/page.tsx', 'practice/[n]/page.tsx'];
-  for (const slug of ['real-estate', 'life-health-insurance', 'property-casualty-insurance', 'notary']) {
+  for (const slug of ['real-estate', 'life-health-insurance', 'property-casualty-insurance', 'notary', 'cna', 'security-guard']) {
     for (const page of pages) {
       const text = readFileSync(join(root, 'app', slug, '[state]', page), 'utf8');
       assert.ok(!/lib\/banks\//.test(text), `${slug}/[state]/${page} imports a bank module`);

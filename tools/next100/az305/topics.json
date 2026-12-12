@@ -1,5 +1,5 @@
 {
- "_": "Topic plan for the AZ-305 bank (2026-12-12). Microsoft's study guide gives weights only for the four skill areas and lists sub-skills without weights, so the topics follow the sub-skills and the AZ-305 Microsoft Learn modules, spread by Tigertest. AZ-305 is an expert design exam, so caseShareMin is 0.6 (BUILDER.md, level test 3).",
+ "_": "Topic plan for the AZ-305 bank (2026-12-12). Microsoft's study guide gives weights only for the four skill areas and lists sub-skills without weights, so the topics follow the sub-skills and the AZ-305 Microsoft Learn modules, spread by Tigertest. AZ-305 is an expert design exam, so caseShareMin is 0.6 (BUILDER.md, level test 3). 2026-12-12: 'deployment automation' removed after the fact gate cut all its facts; its target of 3 moved to 'messaging and events' (+2) and 'caching, APIs and configuration' (+1).",
  "caseShareMin": 0.6,
  "topics": [
   {
@@ -173,23 +173,16 @@
   {
    "name": "messaging and events",
    "segment": "APP",
-   "target": 7,
+   "target": 9,
    "min": 5,
-   "max": 10
+   "max": 12
   },
   {
    "name": "caching, APIs and configuration",
    "segment": "APP",
-   "target": 6,
-   "min": 4,
-   "max": 9
-  },
-  {
-   "name": "deployment automation",
-   "segment": "APP",
-   "target": 3,
-   "min": 1,
-   "max": 6
+   "target": 7,
+   "min": 5,
+   "max": 10
   },
   {
    "name": "migration strategy and assessment",

@@ -456,7 +456,11 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
     (unit dated 2025-05-08, updated 2026-10-28). ARM deployments idempotent, what-if preview; Bicep
     compiles to ARM JSON; Update Management retired August 31, 2024, replaced by Azure Update
     Manager; State Configuration retires September 30, 2027, replaced by Azure Machine
-    Configuration.
+    Configuration. Refetched 2026-12-12 (stored copy retrieved 2026-11-16; unit dated
+    2025-05-08, updated 2026-10-28): templates validated before deployment and resources deployed
+    in parallel; deployment scripts run Bash or PowerShell from within a template so one template
+    deploys a complete solution; Change Tracking and Inventory tracks services, daemons, software,
+    registry and files through Azure Monitor Agent (not Log Analytics agent).
   - Design an app configuration management solution
     https://learn.microsoft.com/en-us/training/modules/design-application-architecture/9-configuration-management-solution
     (unit dated 2025-05-08, updated 2026-10-28). App Configuration: feature flags change features

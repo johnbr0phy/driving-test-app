@@ -1,7 +1,7 @@
 import { getApps } from 'firebase-admin/app';
 import type { Firestore } from 'firebase-admin/firestore';
 import { getStripe } from '@/lib/stripe';
-import { monthKey } from '@/lib/apiBudget';
+import { UNTRACKED_USD, monthKey } from '@/lib/apiBudget';
 import {
   API_DAILY_SINCE, COST_SOURCES, addDailyUsd, costDays, lastDays, sumBillingExport, sumVercelCharges,
   type CostSource, type CostsPayload, type SourceStatus,
@@ -152,12 +152,19 @@ async function apiCosts(db: Firestore, months: string[]) {
     db.collection('openaiSpend').get(),
   ]);
   claudeDocs.forEach((snap, i) => {
+    if (!snap.exists) return;
     const data = snap.data() ?? {};
     addDailyUsd(claude, data.days);
-    claudeMonth[months[i]] = Math.round((data.totalUsd ?? 0) * 100);
+    claudeMonth[months[i]] = Math.round(((data.totalUsd ?? 0) + (UNTRACKED_USD[months[i]] ?? 0)) * 100);
   });
-  for (const snap of openaiDocs.docs) addDailyUsd(openai, snap.data().days);
-  return { claude, openai, claudeMonth };
+  let openaiUndated = 0;
+  for (const snap of openaiDocs.docs) {
+    const data = snap.data();
+    const daysUsd = Object.values((data.days ?? {}) as Record<string, number>).reduce((n, v) => n + (Number.isFinite(v) ? v : 0), 0);
+    openaiUndated += Math.max(0, Math.round(((data.totalUsd ?? 0) - daysUsd) * 100));
+    addDailyUsd(openai, data.days);
+  }
+  return { claude, openai, claudeMonth, openaiUndated };
 }
 
 function settled<T>(r: PromiseSettledResult<T>, label: string): T | { status: SourceStatus } {
@@ -166,13 +173,57 @@ function settled<T>(r: PromiseSettledResult<T>, label: string): T | { status: So
   return { status: { state: 'error', note: r.reason instanceof Error ? r.reason.message : 'Read failed.' } };
 }
 
-export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<CostsPayload> {
-  const days = lastDays(undefined, now);
+/** Vercel's billing API answers one window at a time; long windows go in 31-day pieces, read side by side. */
+const VERCEL_CHUNK_DAYS = 31;
+
+async function vercelCostsChunked(days: string[]) {
+  const chunks: string[][] = [];
+  for (let i = 0; i < days.length; i += VERCEL_CHUNK_DAYS) chunks.push(days.slice(i, i + VERCEL_CHUNK_DAYS));
+  const results = await Promise.allSettled(chunks.map((c) => vercelCosts(c[0], nextDay(c[c.length - 1]))));
+  const byDay: Record<string, number> = {};
+  const byService: Record<string, number> = {};
+  const failedDays: string[] = [];
+  let skipped = 0;
+  let firstFailure: SourceStatus | null = null;
+  for (const [i, r] of results.entries()) {
+    const out = settled(r, 'vercel');
+    if (out.status.state !== 'ok' || !('byDay' in out)) {
+      failedDays.push(...chunks[i]);
+      firstFailure ??= out.status;
+      continue;
+    }
+    for (const [d, c] of Object.entries(out.byDay)) byDay[d] = (byDay[d] ?? 0) + c;
+    for (const [n, c] of Object.entries(out.byService)) byService[n] = (byService[n] ?? 0) + c;
+    skipped += out.skipped;
+  }
+  if (failedDays.length === days.length) return { status: firstFailure ?? ({ state: 'error', note: 'Read failed.' } as SourceStatus), failedDays };
+  const notes = [
+    failedDays.length ? `${failedDays.length} days could not be read (${firstFailure?.note ?? 'read failed'})` : '',
+    skipped ? `${skipped} rows skipped (not USD or unreadable).` : '',
+  ].filter(Boolean);
+  return {
+    status: { state: 'ok', ...(notes.length ? { note: notes.join(' ') } : {}) } as SourceStatus,
+    byDay,
+    byService,
+    failedDays,
+  };
+}
+
+const nextDay = (day: string) => new Date(Date.parse(`${day}T00:00:00.000Z`) + 86_400_000).toISOString().slice(0, 10);
+
+/**
+ * Every cost source over `days` (UTC, oldest first), each failing on its own.
+ * Shared by the Costs tab (31 days) and the Money page (about six months,
+ * lib/server/moneyAdmin.ts). Besides the sums it says what each source can
+ * vouch for: Vercel days it could not read, the Claude ledger's month totals
+ * (which cover days before daily recording began) and OpenAI spend that has
+ * no day.
+ */
+export async function readCostSources(db: Firestore, days: string[]) {
   const from = days[0];
-  const tomorrow = new Date(Date.parse(`${days[days.length - 1]}T00:00:00.000Z`) + 86_400_000).toISOString().slice(0, 10);
   const months = [...new Set(days.map((d) => d.slice(0, 7)))];
 
-  const [v, f, s, a] = await Promise.allSettled([vercelCosts(from, tomorrow), firebaseCosts(from), stripeFees(from), apiCosts(db, months)]);
+  const [v, f, s, a] = await Promise.allSettled([vercelCostsChunked(days), firebaseCosts(from), stripeFees(from), apiCosts(db, months)]);
   const vercel = settled(v, 'vercel');
   const firebase = settled(f, 'firebase');
   const stripe = settled(s, 'stripe');
@@ -189,7 +240,25 @@ export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<
   const apiStatus: SourceStatus = api
     ? { state: 'ok', note: `Recorded by day since ${API_DAILY_SINCE}.` }
     : { state: 'error', note: 'Could not read the API spend ledger.' };
-  const rows = costDays(days, bySource);
+  return {
+    bySource,
+    sources: { vercel: vercel.status, firebase: firebase.status, claude: apiStatus, openai: apiStatus, stripe: stripe.status } as Record<CostSource, SourceStatus>,
+    vercelServices: Object.entries(('byService' in vercel && vercel.byService) || {})
+      .map(([name, cents]) => ({ name, cents }))
+      .filter((r) => r.cents !== 0)
+      .sort((x, y) => y.cents - x.cents),
+    vercelFailedDays: ('failedDays' in vercel && vercel.failedDays) || [],
+    /** Claude ledger month totals in cents (untracked spend included), for months that have a ledger doc. */
+    claudeMonth: api?.claudeMonth ?? {},
+    /** OpenAI spend in cents that the ledgers hold with no day (0 when every dollar has a day). */
+    openaiUndated: api?.openaiUndated ?? 0,
+  };
+}
+
+export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<CostsPayload> {
+  const days = lastDays(undefined, now);
+  const read = await readCostSources(db, days);
+  const rows = costDays(days, read.bySource);
 
   const month = monthKey(now);
   const monthToDate = Object.fromEntries(COST_SOURCES.map((src) => [
@@ -197,15 +266,12 @@ export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<
     rows.filter((r) => r.day.startsWith(month)).reduce((n, r) => n + r[src], 0),
   ])) as Record<CostSource, number>;
   // The ledger's month total also covers days before daily recording began.
-  if (api) monthToDate.claude = Math.max(monthToDate.claude, api.claudeMonth[month] ?? 0);
+  if (read.claudeMonth[month] !== undefined) monthToDate.claude = Math.max(monthToDate.claude, read.claudeMonth[month]);
 
   return {
     days: rows,
-    sources: { vercel: vercel.status, firebase: firebase.status, claude: apiStatus, openai: apiStatus, stripe: stripe.status },
-    vercelServices: Object.entries(('byService' in vercel && vercel.byService) || {})
-      .map(([name, cents]) => ({ name, cents }))
-      .filter((r) => r.cents !== 0)
-      .sort((x, y) => y.cents - x.cents),
+    sources: read.sources,
+    vercelServices: read.vercelServices,
     monthToDate,
     apiDailySince: API_DAILY_SINCE,
     builtAt: now.toISOString(),

@@ -223,8 +223,8 @@ function Mentions({ brief }: { brief: DailyBrief }) {
   );
 }
 
-/** Claude's daily update (lib/server/dailyBrief), or how to get the first one. */
-function BriefCard({ brief, paused, onWrite, writing, error }: {
+/** Claude's daily update (lib/server/dailyBrief), or how to get the first one. Shown on the Home page. */
+export function BriefCard({ brief, paused, onWrite, writing, error }: {
   brief: DailyBrief | null;
   paused: boolean;
   onWrite?: () => void;
@@ -282,8 +282,10 @@ function BriefCard({ brief, paused, onWrite, writing, error }: {
   );
 }
 
-export function OpportunitiesView({ data, onRefresh, refreshing, updating = false, onWriteBrief, writingBrief = false, briefError = null }: {
+export function OpportunitiesView({ data, onRefresh, refreshing, updating = false, onWriteBrief, writingBrief = false, briefError = null, showBrief = true }: {
   data: OpportunitiesPayload & { brief?: DailyBrief | null; briefPaused?: boolean };
+  /** False on the Growth page's Overview: the brief card lives on the Home page. */
+  showBrief?: boolean;
   onRefresh: () => void;
   refreshing: boolean;
   updating?: boolean;
@@ -334,7 +336,7 @@ export function OpportunitiesView({ data, onRefresh, refreshing, updating = fals
         updating={updating}
       />
 
-        <BriefCard brief={data.brief ?? null} paused={!!data.briefPaused} onWrite={onWriteBrief} writing={writingBrief} error={briefError} />
+        {showBrief && <BriefCard brief={data.brief ?? null} paused={!!data.briefPaused} onWrite={onWriteBrief} writing={writingBrief} error={briefError} />}
 
         {/* The fixed notes behind the update, folded away */}
         {data.insights.length > 0 && (
@@ -343,7 +345,7 @@ export function OpportunitiesView({ data, onRefresh, refreshing, updating = fals
             className="inline-flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-100 mb-4 -mt-2"
           >
             <ChevronDown className={`h-3.5 w-3.5 transition-transform ${showNotes ? "rotate-180" : ""}`} aria-hidden />
-            {showNotes ? "Hide" : "Show"} the {data.insights.length} notes behind it
+            {showNotes ? "Hide" : "Show"} the {data.insights.length} notes behind {showBrief ? "it" : "the daily brief"}
           </button>
         )}
         {showNotes && data.insights.length > 0 && (

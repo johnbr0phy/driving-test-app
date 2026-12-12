@@ -16,7 +16,7 @@ Keep this file short (under about 40 KB). Add a rule here only if it applies acr
 | `v2-engine.md` | Sectioned, timed exams (`lib/v2/`): question model, formats, runners, store and sync, dashboard, drills, Basics, walkthroughs and explainers, moving v1 to v2, how to add a v2 exam |
 | `premium.md` | Premium gating (v1 locks, v2 Premium list, mocks), local prices, guest checkout, Common Mistakes |
 | `classes-quizzes-mcp.md` | Instructor classes, quizzes, the MCP server and its study tools |
-| `admin.md` | `/admin` tabs, caching, funnel, conversion, enrollments, internal-account and bot filtering |
+| `admin.md` | `/admin` pages (Home, Money, Growth, Ops) and sections, Home snapshot, profit and fixed bills, caching, funnel, conversion, enrollments, internal-account and bot filtering |
 | `question-quality.md` | CI bank checks, reports, pick statistics, flags, freshness, source watch, Claude audit, search gaps, build tests, exam upkeep, exam change scan (`/scan-changes`), watchdog, owner digest |
 | `seo.md` | Landings, topic/state/most-missed/teacher pages, JSON-LD, sitemaps, IndexNow, GEO, try-one-now, the weekly SEO/GEO audit (`npm run seo:audit`) |
 | `ui.md` | Site header, focus bar, footer, logo, themes, Stageshow demos, interface vs test language, dark mode |

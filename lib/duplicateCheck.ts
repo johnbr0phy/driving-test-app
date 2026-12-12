@@ -17,7 +17,9 @@
  * no state family yet ("Florida CNA exam" next to the national CNA exam) as a
  * review: John found CNA, security guard and cosmetology built as separate state
  * exams. Make the national exam a family first, then add the state as a row in
- * lib/stateVariantSpecs.json with an ID block from lib/stateIdBands.ts.
+ * lib/stateVariantSpecs.json with an ID block from lib/stateIdBands.ts. A state
+ * of a family with no row for it yet (security guard, a family with no states
+ * yet) is a review that says to add the row.
  */
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -26,6 +28,7 @@ import { EXAMS_V2 } from "./v2/registry";
 import { TEST_CATALOG } from "./testCatalog";
 import { searchAllTests } from "./testSearch";
 import { regionOfTest, type Region } from "./region";
+import { STATE_FAMILIES } from "./stateFamilies";
 import { states } from "@/data/states";
 
 export interface DuplicateCandidate {
@@ -76,7 +79,7 @@ const STATE_WORDS = new Set(states.flatMap((s) => words(s.name)));
 const WEAK_FAMILY_WORDS = new Set(["insurance", "agent", "sales", "salesperson", "producer", "lines", "property"]);
 
 /** US exams with no state versions and no state in their name, with the words that identify each. */
-const FAMILY_IDS = new Set(EXAM_VARIANTS.map((v) => v.variantOf));
+const FAMILY_IDS = new Set<string | undefined>([...STATE_FAMILIES, ...EXAM_VARIANTS.map((v) => v.variantOf)]);
 const NATIONAL_WITHOUT_FAMILY = EXAMS.filter(
   (e) => !FAMILY_IDS.has(e.id) && regionOfTest(e.id) === "US" && statesIn(`${e.name} ${e.shortName ?? ""}`).length === 0,
 ).map((e) => ({
@@ -84,6 +87,12 @@ const NATIONAL_WITHOUT_FAMILY = EXAMS.filter(
   name: e.name,
   strong: [...new Set(significant(e.shortName || e.name, STATE_WORDS))].filter((w) => !WEAK_FAMILY_WORDS.has(w)),
 }));
+
+/** State families (lib/stateFamilies.ts) with the words that identify each, for states they have no row for yet. */
+const STATE_FAMILY_WORDS = STATE_FAMILIES.flatMap((familyId) => {
+  const e = EXAMS.find((x) => x.id === familyId);
+  return e ? [{ id: e.id, name: e.name, strong: [...new Set(significant(e.shortName || e.name, STATE_WORDS))].filter((w) => !WEAK_FAMILY_WORDS.has(w)) }] : [];
+});
 
 export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()): DuplicateResult {
   const block: string[] = [];
@@ -160,6 +169,22 @@ export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()):
             `${st.name} version of "${e.name}" (${e.id}), which has no state family yet: make ${e.id} a family first, then add ${st.name} as a row. Do not build a standalone state exam.`,
           );
         }
+      }
+    }
+  }
+
+  // 6. A US state version of a state family that has no row for that state yet
+  //    ("California guard card exam" once security guard is a family): it is a
+  //    new row, never a standalone exam.
+  if (candStates.length > 0) {
+    const textWords = new Set(words(text));
+    for (const f of STATE_FAMILY_WORDS) {
+      if (f.id === id || f.strong.length === 0 || !f.strong.every((w) => textWords.has(w))) continue;
+      for (const st of candStates) {
+        if (EXAM_VARIANTS.some((v) => v.variantOf === f.id && v.jurisdiction?.code === st.code)) continue;
+        review.push(
+          `${st.name} version of "${f.name}" (${f.id}), a state family with no ${st.name} row yet: add ${st.name} as a row in lib/stateVariantSpecs.json. Do not build a standalone state exam.`,
+        );
       }
     }
   }

@@ -72,3 +72,40 @@ test('search finds the CNA state versions and leaves CCNA and KCNA alone', () =>
   assert.equal(top('ccna'), '/ccna/dashboard');
   assert.equal(top('kcna'), '/kubernetes-cloud-native-associate/dashboard');
 });
+
+// Security guard became a family on Dec 12, 2026, with California, Florida and Texas
+// as its first state versions. The national exam keeps its ids, slug and landing, and
+// anyone with national progress stays on it.
+const security = getExamById('security');
+const secCa = getExamVariant('security', 'CA');
+
+test('the national security guard exam keeps its ids and California is a state version', () => {
+  assert.equal(security.stateCode, 'SECGUARD');
+  assert.equal(security.slug, '/security-guard');
+  assert.equal(security.landingPath, '/security-guard-practice-test');
+  assert.deepEqual(security.trainingSets.map((s) => s.id), [3601, 3602, 3603, 3604, 3605]);
+  assert.equal(security.variantOf, undefined);
+  assert.equal(secCa.id, 'security-ca');
+  assert.equal(secCa.variantOf, 'security');
+  assert.equal(secCa.stateCode, 'SECGUARD_CA');
+  assert.equal(secCa.slug, '/security-guard/ca');
+  assert.equal(getExamVariant('security', 'FL').id, 'security-fl');
+  assert.equal(getExamVariant('security', 'TX').id, 'security-tx');
+  assert.equal(getExamVariant('security', 'NY'), undefined);
+});
+
+test('someone with national security guard progress stays on the national exam', () => {
+  assert.equal(mayForwardToVariant(security, secCa, 'en', none), true);
+  const work = { ...none, completedTests: [{ state: 'SECGUARD', testNumber: 3601 }] };
+  assert.equal(examHasWork(security, work), true);
+  assert.equal(mayForwardToVariant(security, secCa, 'en', work), false);
+});
+
+test('security guard searches reach the state versions, and armed guard searches keep theirs', () => {
+  const top = (q) => searchAllTests(q, 'US').hits[0]?.href;
+  assert.equal(top('unarmed security guard'), '/security-guard/dashboard');
+  assert.equal(top('california security guard test'), '/security-guard/ca/dashboard');
+  assert.equal(top('texas security guard'), '/security-guard/tx/dashboard');
+  assert.equal(top('new york security guard'), '/security-guard/dashboard');
+  assert.equal(top('armed security guard test'), '/armed-guard/dashboard');
+});

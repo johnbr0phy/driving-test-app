@@ -17,6 +17,8 @@ const ALREADY_ON_SITE = [
   // Twelve more CNA states on Dec 12, 2026.
   { name: "Texas CNA exam", search: ["texas cna practice test"] },
   { name: "Ohio CNA exam", search: ["ohio cna practice test"] },
+  // California, Florida and Texas became the first security guard states on Dec 12, 2026.
+  { name: "California guard card exam", search: ["california security guard test"] },
 ];
 
 for (const c of ALREADY_ON_SITE) {
@@ -49,9 +51,9 @@ test("a review needs a notDuplicate note to be buildable", () => {
 // John, 2026-12-12: CNA, security guard and cosmetology state exams were built as
 // standalone exams next to the national one. A US state version of a national exam
 // with no state family must come back as a review that says to make the family first.
-// (CNA has had its family since Dec 12, 2026: Florida is above, under ALREADY_ON_SITE.)
+// (CNA has had its family since Dec 12, 2026: Florida is above, under ALREADY_ON_SITE.
+// Security guard became a family the same day, with California, Florida and Texas as states.)
 const STATE_OF_NATIONAL = [
-  { name: "California guard card exam", search: ["california security guard test"], family: "security" },
   { name: "Texas cosmetology written exam", search: [], family: "cosmetology" },
 ];
 
@@ -64,6 +66,24 @@ for (const c of STATE_OF_NATIONAL) {
       r.reasons.some((x) => x.includes(`(${c.family}), which has no state family yet`)),
       r.reasons.join("; "),
     );
+  });
+}
+
+// A state of a family that has no row for it yet is a new row, never a standalone exam.
+const STATE_OF_FAMILY = [
+  { name: "New York security guard exam", search: ["new york security guard test"], family: "security", state: "New York" },
+];
+
+for (const c of STATE_OF_FAMILY) {
+  test(`flags "${c.name}" as a missing ${c.state} row of the ${c.family} family`, () => {
+    const r = checkDuplicate({ id: "candidate", region: "US", name: c.name, search: c.search });
+    assert.notEqual(r.verdict, "clear");
+    assert.equal(r.buildable, false);
+    assert.ok(
+      r.reasons.some((x) => x.includes(`(${c.family}), a state family with no ${c.state} row yet`)),
+      r.reasons.join("; "),
+    );
+    assert.ok(!r.reasons.some((x) => x.includes("no state family yet")), r.reasons.join("; "));
   });
 }
 

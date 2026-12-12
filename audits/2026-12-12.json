@@ -1,0 +1,53 @@
+{
+ "runId": "2026-12-12-c394b9",
+ "at": "2026-12-12T20:11:49.088Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 20
+ },
+ "checked": 10,
+ "blindChecked": 10,
+ "disagreements": 8,
+ "adjudicated": 10,
+ "findings": [
+  {
+   "examId": "hukresz",
+   "questionId": "HUKRZ-WRN-009",
+   "file": "data/hungary-kresz-questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 193 answers, 35% correct, 85% among strong students; option B (bank order) is the most picked wrong answer at 32%. Flags: splitAnswer. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "C"
+    ],
+    "confidence": "medium",
+    "defensibleOthers": [
+     "B"
+    ],
+    "problem": "The sign is the Vienna Convention 'uneven road surface' warning (single bump). Option C paraphrases it as 'very poor' surface, while 'uneven' is the official meaning. Option B is also arguable because the same bump sign is used where speed humps lie ahead, often with a supplementary plate, and the question does not say whether a plate is shown."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "medium",
+    "correctAnswer": [
+     "A",
+     "B"
+    ],
+    "reason": "The single-bump triangle is the KRESZ 'Bukkanó' (bump/hump) warning sign under s16 and Appendix 1. It warns of a raised section of the carriageway. In practice it is the sign posted before speed humps, and it is distinct from the two-bump 'Egyenetlen úttest' (uneven road) sign, so B is at least as defensible as the keyed crest reading in A. The options and explanation (which wrongly calls it a 'crest sign') do not let a well-prepared candidate pick a single answer, and the near-even A/B split supports this.",
+    "fix": "Rewrite the options so that only the official meaning is correct. A) There is a bump (hump) in the road surface ahead [key]; B) The road surface is generally poor and uneven for a long stretch; C) The road climbs steeply; D) A level crossing without barriers is ahead. Explanation: 'This is the Bukkanó (bump) warning sign. It warns of a raised section of the road, often a speed hump, that can jolt the vehicle and may hide the road beyond. Slow down before it. It differs from the two-bump uneven-road sign.'"
+   },
+   "signalExamId": "hukresz",
+   "n": 193
+  }
+ ],
+ "signalsCleared": 9
+}

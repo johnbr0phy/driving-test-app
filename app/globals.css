@@ -9497,6 +9497,62 @@
     --brand-gradient-to: 240 40% 96%;
   }
 
+  /* NCCCO Lattice Boom Crane theme: crawler crane rust orange */
+  [data-theme="ncccolattice"] {
+    --brand: 341 45% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 341 40% 96%;
+    --brand-hover: 341 45% 44%;
+    --brand-dark: 341 45% 42%;
+    --brand-darker: 341 40% 39%;
+    --brand-muted: 341 30% 68%;
+    --brand-border: 341 30% 80%;
+    --brand-border-light: 341 25% 90%;
+    --brand-gradient-to: 331 40% 96%;
+  }
+
+  /* NCCCO Telescopic Boom Crane theme: hydraulic crane yellow */
+  [data-theme="ncccotelescopic"] {
+    --brand: 332 45% 50%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 332 40% 96%;
+    --brand-hover: 332 45% 46%;
+    --brand-dark: 332 45% 44%;
+    --brand-darker: 332 40% 41%;
+    --brand-muted: 332 30% 68%;
+    --brand-border: 332 30% 80%;
+    --brand-border-light: 332 25% 90%;
+    --brand-gradient-to: 322 40% 96%;
+  }
+
+  /* NCCCO Tower Crane theme: steel sky blue */
+  [data-theme="ncccotower"] {
+    --brand: 256 55% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 256 40% 96%;
+    --brand-hover: 256 55% 52%;
+    --brand-dark: 256 55% 50%;
+    --brand-darker: 256 50% 47%;
+    --brand-muted: 256 30% 68%;
+    --brand-border: 256 30% 80%;
+    --brand-border-light: 256 25% 90%;
+    --brand-gradient-to: 246 40% 96%;
+  }
+
+  /* NCCCO Overhead Crane theme: shop floor green */
+  [data-theme="ncccooverhead"] {
+    --brand: 257 85% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 257 40% 96%;
+    --brand-hover: 257 85% 52%;
+    --brand-dark: 257 85% 50%;
+    --brand-darker: 257 80% 47%;
+    --brand-muted: 257 30% 68%;
+    --brand-border: 257 30% 80%;
+    --brand-border-light: 257 25% 90%;
+    --brand-gradient-to: 247 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9543,6 +9599,48 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ncccooverhead"] {
+    --brand-light: 257 40% 13%;
+    --brand-gradient-to: 247 40% 11%;
+    --brand-border-light: 257 25% 24%;
+    --brand-border: 257 30% 34%;
+    --brand-muted: 257 30% 45%;
+    --brand-dark: 257 85% 71%;
+    --brand-darker: 257 80% 81%;
+  }
+
+  .dark [data-theme="ncccotower"] {
+    --brand-light: 256 40% 13%;
+    --brand-gradient-to: 246 40% 11%;
+    --brand-border-light: 256 25% 24%;
+    --brand-border: 256 30% 34%;
+    --brand-muted: 256 30% 45%;
+    --brand-dark: 256 55% 71%;
+    --brand-darker: 256 50% 81%;
+  }
+
+  .dark [data-theme="ncccotelescopic"] {
+    --brand-light: 332 40% 13%;
+    --brand-gradient-to: 322 40% 11%;
+    --brand-border-light: 332 25% 24%;
+    --brand-border: 332 30% 34%;
+    --brand-muted: 332 30% 45%;
+    --brand-dark: 332 45% 65%;
+    --brand-darker: 332 40% 78%;
+  }
+
+  .dark [data-theme="ncccolattice"] {
+    --brand: 341 45% 50%;
+    --brand-hover: 341 45% 44%;
+    --brand-light: 341 40% 13%;
+    --brand-gradient-to: 331 40% 11%;
+    --brand-border-light: 341 25% 24%;
+    --brand-border: 341 30% 34%;
+    --brand-muted: 341 30% 45%;
+    --brand-dark: 341 45% 65%;
+    --brand-darker: 341 40% 78%;
   }
 
   .dark [data-theme="cpo"] {

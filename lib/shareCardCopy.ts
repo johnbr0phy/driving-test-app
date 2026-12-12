@@ -1,4 +1,8 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ncccooverhead: { description: "160 original practice questions for the CCO Overhead Crane Operator written exam, weighted like its outline." },
+  ncccotower: { description: "200 original practice questions for the CCO Tower Crane Operator written exam, weighted like its outline." },
+  ncccotelescopic: { description: "112 original practice questions for the CCO Telescopic Boom Crane specialty written exams (TLL and TSS), weighted like their outline." },
+  ncccolattice: { description: "112 original practice questions for the CCO Lattice Boom Crane specialty written exam, weighted like its outline." },
   cpo: { description: "Practice questions for the PHTA Certified Pool & Spa Operator exam: disinfection, water balance, filtration, contamination response and pool safety." },
   huhorgasz: { title: "Hungarian Angling Exam", description: "Practise closed seasons, minimum sizes, catch limits, angling rules and fish identification in Hungarian for the állami horgászvizsga." },
   cble: { description: "Practice for the CBP Customs Broker License Exam: entry, classification, valuation, drawback, FTZs and broker compliance, with the real 75% pass mark." },

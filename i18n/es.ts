@@ -240,6 +240,15 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cswipDuties: "Inspector Duties & Quality Levels",
+    cswipProcesses: "Welding Processes",
+    cswipConsumables: "Welding Consumables",
+    cswipMaterials: "Materials, Cracking & Preheat",
+    cswipDefects: "Weld Imperfections & Distortion",
+    cswipDestructive: "Destructive Testing",
+    cswipNdt: "Non-Destructive Testing",
+    cswipSymbols: "Weld Symbols & Drawings",
+    cswipQualification: "Procedures & Welder Approval",
     rbsBody: "Alcohol & the Body",
     rbsIntox: "Intoxication & Refusing Service",
     rbsMinors: "Minors & Checking ID",

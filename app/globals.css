@@ -9623,6 +9623,20 @@
     --brand-gradient-to: 276 40% 96%;
   }
 
+  /* CSWIP 3.1 Welding Inspector theme (UK): dark bronze heat tint */
+  [data-theme="cswip"] {
+    --brand: 73 55% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 73 40% 96%;
+    --brand-hover: 73 55% 8%;
+    --brand-dark: 73 55% 6%;
+    --brand-darker: 73 50% 4%;
+    --brand-muted: 73 30% 68%;
+    --brand-border: 73 30% 80%;
+    --brand-border-light: 73 25% 90%;
+    --brand-gradient-to: 63 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9669,6 +9683,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cswip"] {
+    --brand: 73 55% 31.6%;
+    --brand-hover: 73 55% 23.6%;
+    --brand-light: 73 40% 13%;
+    --brand-gradient-to: 63 40% 11%;
+    --brand-border-light: 73 25% 24%;
+    --brand-border: 73 30% 34%;
+    --brand-muted: 73 30% 45%;
+    --brand-dark: 73 55% 65%;
+    --brand-darker: 73 50% 78%;
   }
 
   .dark [data-theme="calrbs"] {

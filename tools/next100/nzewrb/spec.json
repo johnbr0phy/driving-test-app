@@ -1,0 +1,267 @@
+{
+  "id": "nzewrb",
+  "stateCode": "NZEWRB",
+  "idBase": "auto",
+  "slug": "/nz-ewrb-electrician",
+  "landingPath": "/nz-ewrb-electrician-practice-test",
+  "bankFile": "data/nz-ewrb-electrician-questions.json",
+  "sourcesDir": "tools/next100/nzewrb",
+  "name": "EWRB Electrician Exam Practice Test",
+  "shortName": "EWRB Electrician",
+  "examLabel": "EWRB Electrician registration exams",
+  "fullName": "EWRB Electrician Theory and Regulations Examinations (New Zealand electrician registration)",
+  "questionIdPrefix": "NZEW-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "blueprintComment": "MBIE and EWRB Teaching Guidelines for Electrician, version 1, November 2026 (checked 2026-12-06): two capstone exams, the Electrician Theory Examination (prescription sections 11 to 27, A and B knowledge levels with some C and D) and the open-book Electricians Regulations Examination (section 28: Electricity (Safety) Regulations 2010, Electricity Act 1992, AS/NZS 3000 and cited standards). The Board publishes no weights, question count or pass mark, so the split of 50 is Tigertest's, one category per group of prescription sections: supply systems, MEN and wiring practice 7, safe working and isolation 6, three-phase, transformers and electronics 7, motors and starters 7, testing and test instruments 7, risk categories and certification 7, registration, licensing and supervision 9. The 70% line is Tigertest's study target.",
+  "categories": [
+    {
+      "key": "ewrbSupply",
+      "label": "Supply Systems, MEN & Wiring Practice",
+      "perTest": 7,
+      "segment": "SUP"
+    },
+    {
+      "key": "ewrbSafety",
+      "label": "Safe Working & Isolation",
+      "perTest": 6,
+      "segment": "SAF"
+    },
+    {
+      "key": "ewrbTransformers",
+      "label": "Three-Phase, Transformers & Electronics",
+      "perTest": 7,
+      "segment": "TRF"
+    },
+    {
+      "key": "ewrbMotors",
+      "label": "Motors & Starters",
+      "perTest": 7,
+      "segment": "MOT"
+    },
+    {
+      "key": "ewrbTesting",
+      "label": "Testing & Test Instruments",
+      "perTest": 7,
+      "segment": "TST"
+    },
+    {
+      "key": "ewrbCertification",
+      "label": "Risk Categories & Certification",
+      "perTest": 7,
+      "segment": "CRT"
+    },
+    {
+      "key": "ewrbLicensing",
+      "label": "Registration, Licensing & Supervision",
+      "perTest": 9,
+      "segment": "REG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Supply, MEN & Safe Working",
+      "categories": [
+        "ewrbSupply",
+        "ewrbSafety"
+      ]
+    },
+    {
+      "name": "Three-Phase, Transformers & Motors",
+      "categories": [
+        "ewrbTransformers",
+        "ewrbMotors"
+      ]
+    },
+    {
+      "name": "Testing & Certification",
+      "categories": [
+        "ewrbTesting",
+        "ewrbCertification"
+      ]
+    },
+    {
+      "name": "Licensing & Supervision",
+      "categories": [
+        "ewrbLicensing"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your EWRB Electrician progress and track every question you miss",
+    "trainingSub": "Four sets that follow the EWRB theory and regulations prescriptions for Electricians, from the MEN system and safe isolation to motors, testing, certification and supervision. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across both EWRB exam prescriptions, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Supply, MEN & Safe Working.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your EWRB exams with Aspeq."
+    ],
+    "sourceLine": "Based on the EWRB Teaching Guidelines for Electrician (November 2026) and the Board's guidance on the Electricity (Safety) Regulations 2010. Original questions; always check the current regulations and cited standards."
+  },
+  "region": "NZ",
+  "nonDriving": true,
+  "theme": {
+    "hue": 37,
+    "saturation": 80,
+    "lightness": 12,
+    "comment": "EWRB Electrician theme (New Zealand): deep copper conductor"
+  },
+  "mascot": "caelec",
+  "catalog": {
+    "blurb": "Practice for the EWRB Electrician Theory and Regulations Examinations in New Zealand: the MEN system and wiring practice, safe isolation, three-phase and transformers, motors and starters, testing and test instruments, risk categories and certification (CoC, ESC and RoI), and registration, licensing and supervision under the Electricity Act and the Electricity (Safety) Regulations 2010.",
+    "org": "Electrical Workers Registration Board (EWRB) · exams run by Aspeq",
+    "group": "New Zealand licences",
+    "aliases": "ewrb exam ewrb electrician ewrb regulations exam ewrb theory exam nz electrician exam new zealand electrician registration electrician regulations examination electrician theory examination aspeq electrical exam electrical workers registration board capstone exam electrical apprentice nz unit standard 1702 21766 electricity safety regulations 2010 nz wiring rules exam",
+    "searchCases": [
+      [
+        "ewrb exam",
+        "NZ"
+      ],
+      [
+        "ewrb electrician",
+        "NZ"
+      ],
+      [
+        "nz electrician exam",
+        "NZ"
+      ]
+    ],
+    "related": [
+      "caelec",
+      "uk18ed",
+      "nzsitesafe"
+    ]
+  },
+  "shareCard": {
+    "title": "EWRB Electrician Exam Practice",
+    "description": "Original practice questions for New Zealand's EWRB Electrician theory and regulations exams."
+  },
+  "teacherLed": "an electrical apprenticeship or EWRB exam preparation course",
+  "facts": {
+    "answer": "To register as an Electrician in New Zealand you pass two written EWRB exams, the Electrician Theory Examination and the open-book Electricians Regulations Examination, plus a practical, and meet the experience requirement. The exams are multiple choice, run by Aspeq Limited on computer at its exam venues, with results within 24 hours. EWRB does not publish a question count or pass mark on its website.",
+    "rows": [
+      {
+        "label": "Exams",
+        "value": "Electrician Theory and Electricians Regulations"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice, on computer"
+      },
+      {
+        "label": "Run by",
+        "value": "Aspeq Limited"
+      },
+      {
+        "label": "Regulations exam",
+        "value": "Open book (AS/NZS 3000 and the Regulations)"
+      },
+      {
+        "label": "Results",
+        "value": "Within 24 hours"
+      }
+    ],
+    "basedOn": "the EWRB Teaching Guidelines for Electrician (November 2026) and the EWRB Exams and practical assessments page, checked December 2026",
+    "source": {
+      "name": "EWRB: Exams and practical assessments",
+      "url": "https://www.ewrb.govt.nz/courses-and-exams/exams-and-practical-assessments/"
+    }
+  },
+  "landing": {
+    "title": "Free EWRB Electrician Exam Practice Test 2026 - NZ Theory and Regulations",
+    "metaDescription": "EWRB Electrician exam practice: 200 original questions on the MEN system, safe isolation, motors, testing, CoC and ESC certification and supervision. Start free.",
+    "description": "Practice for New Zealand's EWRB Electrician Theory Examination and Electricians Regulations Examination: 200 original questions across the Board's theory and regulations prescriptions, from supply systems, the MEN system and wiring practice to safe isolation, three-phase and transformers, induction motors and starters, testing and test instruments, risk categories and certification, and registration, licensing and supervision. Four 50-question tests with a 70% practice line and an explanation on every question.",
+    "keywords": "EWRB exam practice, EWRB electrician regulations exam, EWRB theory exam questions, NZ electrician exam, New Zealand electrician registration exam, Aspeq electrical exam, electrician regulations practice test NZ, Electricity Safety Regulations 2010 quiz",
+    "currency": "NZD",
+    "subtitle": "200 EWRB Electrician questions across the theory and regulations prescriptions. Free to start, no account needed.",
+    "featureList": [
+      "200 EWRB Electrician practice questions",
+      "4 practice tests of 50 questions with a 70% practice line",
+      "Covers both the theory and the regulations prescriptions",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Supply, MEN & Safe Working to Licensing & Supervision. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests mixing theory and regulations topics, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the EWRB Examination Prescriptions",
+    "blueprintIntro": "The Board's Teaching Guidelines for Electrician set out what the theory and regulations exams can cover, section by section, but publish no weights. The practice tests here spread 50 questions over seven groups of those sections, with regulations, certification and supervision alongside the theory.",
+    "contentAreas": [
+      {
+        "name": "Supply systems, MEN and wiring practice",
+        "weight": "7 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Safe working and isolation",
+        "weight": "6 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Three-phase, transformers and electronics",
+        "weight": "7 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Motors and starters",
+        "weight": "7 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Testing and test instruments",
+        "weight": "7 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Risk categories and certification",
+        "weight": "7 of 50 (Tigertest split)"
+      },
+      {
+        "name": "Registration, licensing and supervision",
+        "weight": "9 of 50 (Tigertest split)"
+      }
+    ],
+    "studyHeading": "How to Prepare for the EWRB Electrician Exams",
+    "studyTips": [
+      {
+        "title": "Know your way around the Regulations and AS/NZS 3000",
+        "body": "The regulations exam is open book, but there is no time to read the whole book. Learn where the risk categories, certification, testing and supervision rules sit, and flag your copy (annotations and flags only are allowed)."
+      },
+      {
+        "title": "Learn the paperwork by risk category",
+        "body": "Low-risk, general and high-risk work need different documents. Know when a Certificate of Compliance, an Electrical Safety Certificate and a Record of Inspection are needed, who issues each one, and the time limits for giving them to the client."
+      },
+      {
+        "title": "Practise the theory you cannot look up",
+        "body": "The theory exam expects you to know test values, RCD rules and the MEN system without a reference. Work three-phase, transformer and motor speed calculations until they are quick."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim well above the 70% practice line on all four tests before you book with Aspeq. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "EWRB Electrician Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Which exams do I need to register as an Electrician in New Zealand?",
+        "a": "The EWRB requires a Board-approved Electrician theory examination, an Electrician regulations examination and a practical examination or the three-stage practical assessment, plus 4 years of practical experience and on-job training, or 1 year registered as an Electrical Installer with 1 year of installer experience. A Board-approved competency-based training programme can replace these where one is available."
+      },
+      {
+        "q": "What is the pass mark for the EWRB Electrician exams?",
+        "a": "EWRB does not publish a question count or pass mark on its website, and the Aspeq booking system gives the details for your exam. The 70% line in these practice tests is a study target, not the official cut score."
+      },
+      {
+        "q": "Is the EWRB regulations exam open book?",
+        "a": "Yes. The Teaching Guidelines say the regulations exams are open book and can cover any part of the regulations prescription. Reference material is generally limited to AS/NZS 3000 and the Electricity (Safety) Regulations, Aspeq tells you which texts you may take in when you book, and notes in them are limited to annotations and flags."
+      },
+      {
+        "q": "How do I book an EWRB exam, and what if I fail?",
+        "a": "Exams are run by Aspeq Limited. You register in the Aspeq system with your EW number and book online, and your training provider confirms you are eligible. Online exams run through the year with results within 24 hours. After 3 attempts at an exam within 3 months, the Board requires a 3-month stand-down from the third unsuccessful attempt."
+      },
+      {
+        "q": "Are these the real EWRB exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Board's published prescriptions and its guidance on the Electricity Act 1992 and the Electricity (Safety) Regulations 2010. Tigertest is not affiliated with the Electrical Workers Registration Board or Aspeq. Always check the current regulations and the standards they cite."
+      }
+    ],
+    "ctaHeading": "Ready to Register as an Electrician?",
+    "ctaText": "Start for free. No account required. 200 questions across the EWRB theory and regulations prescriptions.",
+    "teachClass": "an electrical apprenticeship class",
+    "teachWhat": "prescription topics"
+  }
+}

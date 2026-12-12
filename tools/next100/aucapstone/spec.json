@@ -1,0 +1,240 @@
+{
+  "id": "aucapstone",
+  "stateCode": "AUCAP",
+  "idBase": "auto",
+  "slug": "/capstone-electrician",
+  "landingPath": "/capstone-electrician-practice-test",
+  "bankFile": "data/capstone-electrician-questions.json",
+  "sourcesDir": "tools/next100/aucapstone",
+  "name": "Capstone Electrician Theory Practice Test",
+  "shortName": "Capstone Electrician",
+  "examLabel": "electrician Capstone or Licensed Electrician's Assessment theory",
+  "fullName": "Australian licensed electrician theory: Capstone assessment and Victoria's Licensed Electrician's Theory (LET)",
+  "questionIdPrefix": "AUCAP-",
+  "icon": "hardhat",
+  "passPct": 75,
+  "blueprintComment": "No owner publishes topic weights for the Capstone theory or the Victorian LET (Energy Safe Victoria: written exam on a broad range of electrical knowledge, 2 hours 15 minutes, 75% to pass, page reviewed 18 August 2026, checked 2026-12-12). Areas follow the UEEEL0039 knowledge evidence and the LET reference list (AS/NZS 3000, 3008.1.1, 3012, 4836, Victorian regulations), weighted by how much checked regulator guidance each has: RCDs, MEN, main switches and alterations 13, wet areas and construction sites 12, safe work and isolation 9, testing and verification 8, theory 8, out of 50 (rebalanced 2026-12-12 after the fact gate cut safe-work and testing facts).",
+  "categories": [
+    {
+      "key": "aucapSafeWork",
+      "label": "Safe Work, Isolation & Live Work",
+      "perTest": 9,
+      "segment": "SAF"
+    },
+    {
+      "key": "aucapEarthing",
+      "label": "RCDs, MEN, Main Switches & Alterations",
+      "perTest": 13,
+      "segment": "ERT"
+    },
+    {
+      "key": "aucapSpecial",
+      "label": "Wet Areas, Construction Sites & Special Installations",
+      "perTest": 12,
+      "segment": "SPL"
+    },
+    {
+      "key": "aucapTesting",
+      "label": "Testing, Verification & Inspection",
+      "perTest": 8,
+      "segment": "TST"
+    },
+    {
+      "key": "aucapTheory",
+      "label": "Electrical Theory & Circuits",
+      "perTest": 8,
+      "segment": "THY"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Safe Work & Isolation",
+      "categories": [
+        "aucapSafeWork"
+      ]
+    },
+    {
+      "name": "RCDs, MEN & Alterations",
+      "categories": [
+        "aucapEarthing"
+      ]
+    },
+    {
+      "name": "Wet Areas & Construction Sites",
+      "categories": [
+        "aucapSpecial"
+      ]
+    },
+    {
+      "name": "Testing & Verification",
+      "categories": [
+        "aucapTesting"
+      ]
+    },
+    {
+      "name": "Electrical Theory",
+      "categories": [
+        "aucapTheory"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Capstone electrician progress and track every question you miss",
+    "trainingSub": "Five sets that follow the licensing topics in the electrician qualification, from isolation and test for dead to RCDs and the MEN, wet areas, construction sites, testing and circuit theory. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across every licensing topic, 75% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Safe Work & Isolation.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your Capstone."
+    ],
+    "sourceLine": "Based on the electrician licensing unit UEEEL0039, regulator guidance from Energy Safe Victoria, ERAC, SafeWork NSW and Building Commission NSW, and the LET reference list. Original questions; some rules vary by state or territory."
+  },
+  "region": "AU",
+  "nonDriving": true,
+  "theme": {
+    "hue": 280,
+    "saturation": 60,
+    "lightness": 22,
+    "comment": "Capstone electrician theme (Australia): deep electric violet, hue 280"
+  },
+  "mascot": "caelec",
+  "catalog": {
+    "blurb": "Practice for the theory part of the Australian electrician Capstone and Victoria's Licensed Electrician's Assessment (LET): isolation and test for dead, energised work, earthing and MEN, RCDs, wet areas and bonding, construction sites, testing and verification, and a.c., d.c. and three phase circuit theory, with the LET's 75% pass mark.",
+    "org": "Electrician Capstone (UEE30820) · Energy Safe Victoria Licensed Electrician's Assessment",
+    "group": "Australia work certificates",
+    "aliases": "capstone electrician capstone electrician capstone test capstone assessment electrical capstone theory lea electrician licensed electrician assessment let licensed electricians theory energy safe victoria lea uee30820 certificate iii electrotechnology electrician licence exam australia a grade electrician licence wiring rules test as/nzs 3000 practice unrestricted electrical licence",
+    "searchCases": [
+      [
+        "capstone electrician",
+        "AU"
+      ],
+      [
+        "lea electrician",
+        "AU"
+      ],
+      [
+        "electrician capstone",
+        "AU"
+      ]
+    ],
+    "related": [
+      "auwhite"
+    ]
+  },
+  "teacherLed": "an electrical apprenticeship program",
+  "facts": {
+    "answer": "The Capstone is the final licensing assessment an Australian electrical apprentice passes before an unrestricted electrician's licence is issued. It has written and practical parts covering the safety-critical capabilities set by the electrical regulators (ERAC), and each RTO sets its own paper. In Victoria the equivalent is the Licensed Electrician's Assessment: a 2 hour 15 minute theory exam (LET), a Safe Working Practice assessment and a practical, each needing 75%.",
+    "rows": [
+      {
+        "label": "Victorian LET time",
+        "value": "2 hours 15 minutes, including reading time"
+      },
+      {
+        "label": "Pass mark (Victoria)",
+        "value": "75% on each of the three LEA assessments"
+      },
+      {
+        "label": "LET references",
+        "value": "AS/NZS 3000, 3008.1.1, 3012, 4836 and the Victorian regulations"
+      },
+      {
+        "label": "Other states",
+        "value": "Capstone run by the RTO, format set by the RTO"
+      }
+    ],
+    "basedOn": "Energy Safe Victoria's Licensed Electrician's Assessment page and the UEEEL0039 assessment requirements, checked 12 December 2026",
+    "source": {
+      "name": "Energy Safe Victoria: Undertaking the Licensed Electrician's Assessment",
+      "url": "https://www.energysafe.vic.gov.au/licensing/training-and-assessments/undertaking-licenced-electricians-assessment"
+    }
+  },
+  "landing": {
+    "title": "Free Capstone Electrician Practice Test 2026 - LEA Theory Prep",
+    "metaDescription": "Electrician Capstone and LEA theory practice: 200 original questions on isolation, RCDs, MEN, wet areas, construction sites, testing and circuit theory. Start free.",
+    "description": "Practice for the theory part of the Australian electrician Capstone and Victoria's Licensed Electrician's Assessment (LET): 200 original questions on isolation and test for dead, energised work and safety observers, earthing and the MEN connection, RCD types and when they are required, wet area zones and bathroom bonding, construction site wiring and test intervals, testing and verification, and a.c., d.c. and three phase circuit theory. Four 50-question tests with the LET's 75% pass mark and an explanation on every question.",
+    "keywords": "capstone electrician practice test, electrician capstone exam, LEA practice test, licensed electrician's theory, LET practice exam Victoria, electrical licence exam Australia, wiring rules practice questions, UEE30820 capstone",
+    "currency": "AUD",
+    "subtitle": "200 electrician licensing theory questions with the LET's 75% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Capstone and LEA theory practice questions",
+      "4 practice tests of 50 questions with the 75% pass mark",
+      "Tests spread across every licensing topic",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Safe Work & Isolation to Electrical Theory. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across all five licensing topics, with the Victorian LET's 75% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Electrician Licensing Requirements",
+    "blueprintIntro": "Neither the Capstone nor the Victorian LET publishes topic weights. The tests here follow the knowledge the licensing unit UEEEL0039 requires and the standards Energy Safe Victoria lists for the LET, with the most questions on RCDs, the MEN and when alterations trigger new protection.",
+    "contentAreas": [
+      {
+        "name": "Safe work, isolation and energised work",
+        "weight": "10 of 50"
+      },
+      {
+        "name": "RCDs, MEN, main switches and alterations",
+        "weight": "13 of 50"
+      },
+      {
+        "name": "Wet areas, construction sites and special installations",
+        "weight": "11 of 50"
+      },
+      {
+        "name": "Testing, verification and inspection",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Electrical theory and three phase",
+        "weight": "7 of 50"
+      }
+    ],
+    "studyHeading": "How to Pass the Capstone Theory",
+    "studyTips": [
+      {
+        "title": "Know isolation cold",
+        "body": "Learn the isolation steps in order, who may remove a danger tag or an out-of-service tag, and how to prove a tester before and after you test for dead. These are the safety-critical items every Capstone covers."
+      },
+      {
+        "title": "Learn the RCD rules",
+        "body": "Know which RCD types may be installed now, when an alteration or a new switchboard triggers RCD protection, and the trip ratings and times for Type I and Type II devices."
+      },
+      {
+        "title": "Work with your standards",
+        "body": "The Victorian LET lets you bring AS/NZS 3000, 3008.1.1, 3012, 4836 and the regulations. Tab the sections on verification, wet areas and construction sites so you can find a rule fast, and check what your own RTO allows for the Capstone."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 85% or better on all four practice tests so you have room above the 75% line, then drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Capstone and LEA Theory Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the electrician Capstone?",
+        "a": "It is the final assessment at the end of an electrical apprenticeship that confirms you have the safety-critical skills the electrical regulators require before an unrestricted electrician's licence is issued. It has written and practical parts, run by your registered training organisation, which sets the paper and its pass rules."
+      },
+      {
+        "q": "What is the LEA in Victoria?",
+        "a": "Energy Safe Victoria's Licensed Electrician's Assessment has three parts: the Licensed Electrician's Theory (a written exam of 2 hours 15 minutes including reading time), Safe Working Practice and the Licensed Electrician's Practical. You need 75% or higher on each, and apprentices need an authorisation letter from their RTO before booking."
+      },
+      {
+        "q": "Which standards can I take into the LET?",
+        "a": "Energy Safe Victoria lists AS/NZS 3000:2018, AS/NZS 3008.1.1, AS/NZS 3012:2019, AS/NZS 4836:2023 and the Electricity Safety (General) Regulations 2019 for the theory. You bring your own paper copies; highlighting and clean tabs are allowed, but no notes. AS/NZS 3008.1.1:2025 is used from 1 July 2026."
+      },
+      {
+        "q": "What happens if I fail the LET?",
+        "a": "With a result from 41% to under 75% you wait 14 days before you can sit it again. With 40% or less, or after six or more attempts, Energy Safe Victoria may set conditions first, such as a paper review or a training course."
+      },
+      {
+        "q": "Are these the real Capstone or LET questions?",
+        "a": "No. Every question here is written by Tigertest from regulator guidance, codes of practice and the licensing unit, and is not copied from any RTO paper or Energy Safe Victoria sample paper. Tigertest is not affiliated with Energy Safe Victoria, ERAC or any RTO. Some rules differ between states, so questions on a state's rule name the state."
+      }
+    ],
+    "ctaHeading": "Ready for Your Capstone?",
+    "ctaText": "Start for free. No account required. 200 questions across every licensing topic.",
+    "teachClass": "an electrical apprenticeship class",
+    "teachWhat": "licensing topics"
+  }
+}

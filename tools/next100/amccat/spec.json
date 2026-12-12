@@ -1,0 +1,250 @@
+{
+  "id": "amccat",
+  "stateCode": "AMCCAT",
+  "idBase": "auto",
+  "slug": "/amc-mcq",
+  "landingPath": "/amc-mcq-practice-test",
+  "bankFile": "data/amc-mcq-questions.json",
+  "sourcesDir": "tools/next100/amccat",
+  "name": "AMC MCQ Practice Test",
+  "shortName": "AMC MCQ",
+  "examLabel": "AMC CAT MCQ Examination",
+  "fullName": "Australian Medical Council Computer Adaptive Test (CAT) Multiple Choice Question Examination, standard pathway",
+  "questionIdPrefix": "AMCCAT-",
+  "icon": "stethoscope",
+  "passPct": 50,
+  "blueprintComment": "AMC Multiple Choice Question Examination Specifications V8 (September 2025), checked 2026-12-12: 150 A-type MCQs, five options, one 3.5-hour session, scaled score 0 to 500 with a pass of 250 (the AMC raised the standard slightly in December 2025 without giving a new cut). Patient-group weights: Adult health Medicine 30%, Adult health Surgery 20%, Women's health 12.5%, Child health 12.5%, Mental health 12.5%, Population health and ethics 12.5%. Scaled to 50 by largest remainder: 15, 10, then 6.25 four times; the one extra item goes to Women's health (obstetrics and gynaecology), so 15/10/7/6/6/6. Adaptive delivery and scaled scoring are not modelled: Tigertest tests are fixed 50-question forms with a 50% readiness line of our own, not the AMC scale.",
+  "categories": [
+    {
+      "key": "amccatMedicine",
+      "label": "Adult Health: Medicine",
+      "perTest": 15,
+      "segment": "MED"
+    },
+    {
+      "key": "amccatSurgery",
+      "label": "Adult Health: Surgery",
+      "perTest": 10,
+      "segment": "SUR"
+    },
+    {
+      "key": "amccatWomens",
+      "label": "Women's Health",
+      "perTest": 7,
+      "segment": "WOM"
+    },
+    {
+      "key": "amccatChild",
+      "label": "Child Health",
+      "perTest": 6,
+      "segment": "CHD"
+    },
+    {
+      "key": "amccatMental",
+      "label": "Mental Health",
+      "perTest": 6,
+      "segment": "MEN"
+    },
+    {
+      "key": "amccatPopulation",
+      "label": "Population Health & Ethics",
+      "perTest": 6,
+      "segment": "POP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Adult Medicine",
+      "categories": [
+        "amccatMedicine"
+      ]
+    },
+    {
+      "name": "Women's & Child Health",
+      "categories": [
+        "amccatWomens",
+        "amccatChild"
+      ]
+    },
+    {
+      "name": "Mental Health, Population Health & Ethics",
+      "categories": [
+        "amccatMental",
+        "amccatPopulation"
+      ]
+    },
+    {
+      "name": "Adult Surgery",
+      "categories": [
+        "amccatSurgery"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AMC MCQ progress and track every question you miss",
+    "trainingSub": "Four sets that follow the patient groups of the AMC MCQ specifications, from adult medicine to women's and child health, mental health, population health and ethics, and surgery. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the AMC blueprint's proportions",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Adult Medicine.",
+      "Master each patient group, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AMC MCQ exam."
+    ],
+    "sourceLine": "Based on the AMC MCQ Examination Specifications (V8, 2025) and Australian clinical guidelines. Original questions; not affiliated with the Australian Medical Council."
+  },
+  "region": "AU",
+  "nonDriving": true,
+  "theme": {
+    "hue": 320,
+    "saturation": 70,
+    "lightness": 14,
+    "comment": "AMC CAT MCQ theme (Australia): deep plum"
+  },
+  "mascot": "pance",
+  "catalog": {
+    "blurb": "Practice for the Australian Medical Council (AMC) CAT MCQ exam for international medical graduates on the standard pathway: adult medicine and surgery, women's health, child health, mental health, and population health and ethics, weighted like the AMC's published blueprint and written at the level of an Australian intern.",
+    "org": "Australian Medical Council (AMC) · CAT MCQ Examination Specifications V8 (2025)",
+    "group": "International doctor, nurse and pharmacist licensing exams",
+    "aliases": "amc mcq amc cat amc part 1 amc exam australian medical council amc cat mcq amc computer adaptive test amc standard pathway",
+    "searchCases": [
+      [
+        "amc mcq",
+        "AU"
+      ],
+      [
+        "australian medical council",
+        "AU"
+      ],
+      [
+        "amc cat",
+        "AU"
+      ]
+    ],
+    "related": [
+      "gulfmd",
+      "usmle1"
+    ]
+  },
+  "shareCard": {
+    "description": "Original AMC CAT MCQ practice questions for international medical graduates, weighted like the AMC blueprint."
+  },
+  "teacherLed": "an AMC MCQ preparation course",
+  "facts": {
+    "answer": "The AMC CAT MCQ Examination is the Australian Medical Council's computer adaptive multiple-choice exam for international medical graduates on the standard pathway. It has 150 one-best-answer questions with five options each in one 3.5-hour session, scored on a scale of 0 to 500 with a pass of 250.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "150 multiple choice, 5 options each"
+      },
+      {
+        "label": "Time",
+        "value": "3.5 hours, one session"
+      },
+      {
+        "label": "Pass mark",
+        "value": "250 on a 0 to 500 scale"
+      },
+      {
+        "label": "Delivery",
+        "value": "Computer adaptive, Pearson VUE"
+      }
+    ],
+    "basedOn": "the AMC MCQ examination page and the AMC MCQ Examination Specifications V8 (September 2025), checked December 2026",
+    "source": {
+      "name": "Australian Medical Council: CAT MCQ Examination",
+      "url": "https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/"
+    }
+  },
+  "landing": {
+    "title": "Free AMC MCQ Practice Test 2026 - AMC CAT Exam Prep",
+    "metaDescription": "AMC CAT MCQ practice: 200 original questions on adult medicine and surgery, women's and child health, mental health and ethics. Start free.",
+    "description": "Practice for the Australian Medical Council (AMC) CAT MCQ Examination on the standard pathway: 200 original questions across the six patient groups of the AMC specifications, from chest pain, sepsis and diabetes to the acute abdomen, pregnancy, sick children, mental health, immunisation, screening and consent. Four 50-question tests in the AMC blueprint's proportions, written as short clinical cases at the level of an Australian intern, with an explanation on every question.",
+    "keywords": "AMC MCQ practice test, AMC CAT exam questions, AMC part 1 practice, Australian Medical Council exam, IMG exam Australia, AMC standard pathway MCQ, AMC MCQ 2026",
+    "currency": "AUD",
+    "subtitle": "200 AMC-style clinical questions across all six patient groups. Free to start, no account needed.",
+    "featureList": [
+      "200 original AMC CAT MCQ practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the AMC blueprint by patient group",
+      "4 training sets by patient group",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by patient group, from Adult Medicine to Adult Surgery. Master a group, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the AMC blueprint, mostly short clinical cases, with an explanation of the right answer on every question. The real exam is adaptive and scaled; these tests are fixed forms, so use them to find weak areas.",
+    "blueprintHeading": "Built on the AMC MCQ Specifications",
+    "blueprintIntro": "The AMC's MCQ specifications weight the 150 questions by patient group, and the practice tests here keep that split in 50 questions. Adult medicine carries the most, then adult surgery, with women's health, child health, mental health, and population health and ethics sharing the rest equally. Every group tests data gathering, data interpretation and management.",
+    "contentAreas": [
+      {
+        "name": "Adult health: Medicine",
+        "weight": "30%"
+      },
+      {
+        "name": "Adult health: Surgery",
+        "weight": "20%"
+      },
+      {
+        "name": "Women's health (obstetrics and gynaecology)",
+        "weight": "12.5%"
+      },
+      {
+        "name": "Child health",
+        "weight": "12.5%"
+      },
+      {
+        "name": "Mental health",
+        "weight": "12.5%"
+      },
+      {
+        "name": "Population health and ethics",
+        "weight": "12.5%"
+      }
+    ],
+    "studyHeading": "How to Pass the AMC MCQ Exam",
+    "studyTips": [
+      {
+        "title": "Think like an Australian intern",
+        "body": "The AMC sets the exam at the level of a graduating Australian medical student about to start intern year. Most questions are short cases that ask for the next step, the most likely diagnosis or the best test, so practise deciding, not just recalling."
+      },
+      {
+        "title": "Learn Australian practice where it differs",
+        "body": "Immunisation schedules, cancer screening ages, antenatal care and professional conduct follow Australian guidance. Study the Australian Immunisation Handbook, the national screening programs and the Medical Board of Australia code of conduct for those areas."
+      },
+      {
+        "title": "Do not skip population health and ethics",
+        "body": "Population health and ethics carries as many questions as child health or mental health. Consent, capacity, confidentiality, screening and vaccination are worth steady marks."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by patient group. After each test, drill the questions you missed and retrain your weakest group. The real exam has no going back to change answers, so practise committing to an answer."
+      }
+    ],
+    "faqHeading": "AMC MCQ Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the AMC MCQ exam?",
+        "a": "The AMC reports a scaled score from 0 to 500, and the pass mark on that scale is 250. In December 2025 the AMC announced a slight increase to the pass standard, built into the same scale. Because the exam is adaptive and scaled, there is no fixed percentage of correct answers that passes."
+      },
+      {
+        "q": "How many questions are on the AMC CAT MCQ exam?",
+        "a": "There are 150 multiple-choice questions, each with five options and one best answer, in a single 3.5-hour session at a Pearson VUE test centre. You cannot go back to review or change an answer, and there is no negative marking. Not answering all 150 questions can lead to a fail for insufficient data."
+      },
+      {
+        "q": "What does the AMC MCQ exam cover?",
+        "a": "The AMC specifications weight questions by patient group: adult medicine 30%, adult surgery 20%, and women's health, child health, mental health, and population health and ethics 12.5% each. Across all groups the questions test data gathering, data interpretation and synthesis, and management."
+      },
+      {
+        "q": "Is the AMC MCQ exam adaptive?",
+        "a": "Yes. The AMC CAT MCQ is computer adaptive: a correct answer leads to a harder question and an incorrect answer to an easier one. Tigertest's practice tests are fixed 50-question forms in the same proportions, so they cannot reproduce the adaptive scoring; use them to find and fix weak areas."
+      },
+      {
+        "q": "Are these real AMC exam questions?",
+        "a": "No. Every question is written by Tigertest from the AMC's published specifications and from free Australian and international clinical guidelines. None is copied or reworded from AMC sample questions or commercial prep material. Tigertest is not affiliated with the Australian Medical Council."
+      }
+    ],
+    "ctaHeading": "Ready to Pass the AMC MCQ?",
+    "ctaText": "Start for free. No account required. 200 questions across all six patient groups.",
+    "teachClass": "an AMC MCQ preparation class",
+    "teachWhat": "patient groups"
+  }
+}

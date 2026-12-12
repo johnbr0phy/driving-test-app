@@ -1,0 +1,255 @@
+{
+  "id": "eparrp",
+  "stateCode": "EPARRP",
+  "idBase": "auto",
+  "slug": "/epa-lead-renovator",
+  "landingPath": "/epa-lead-renovator-rrp-practice-test",
+  "bankFile": "data/epa-lead-renovator-questions.json",
+  "sourcesDir": "tools/next100/eparrp",
+  "name": "EPA Lead Renovator (RRP) Practice Test",
+  "shortName": "EPA Lead Renovator (RRP)",
+  "examLabel": "EPA RRP renovator initial course test",
+  "fullName": "EPA Lead Renovation, Repair and Painting (RRP) Certified Renovator initial course test",
+  "questionIdPrefix": "RRP-",
+  "icon": "house",
+  "passPct": 70,
+  "blueprintComment": "EPA model course Lead Safety for Renovation, Repair, and Painting, initial renovator, 2026 edition (student manual EPA-740-B-26-002, with the January 2026 dust-lead action levels), and the federal RRP rule, 40 CFR 745 Subpart E (checked 2026-12-12). EPA publishes no question count, weights or pass mark for the classroom course test (only the e-learning portion test: at least 20 questions, 80%), so the split and the 70% pass line are Tigertest's own, following the eight course modules: Modules 1 and 2 (lead and the rule) 12, Module 3 (pre-renovation education and testing) 8, Module 4 (signs and containment) 8, Module 5 (work practices and waste) 7, Module 6 (cleaning and cleaning verification) 10, Modules 7 and 8 (renovator duties, records and training workers) 5. Federal rule throughout; authorized states may differ.",
+  "categories": [
+    {
+      "key": "eparrpRule",
+      "label": "The RRP Rule & Who It Covers",
+      "perTest": 12,
+      "segment": "REG"
+    },
+    {
+      "key": "eparrpBefore",
+      "label": "Pre-Renovation Education & Testing",
+      "perTest": 8,
+      "segment": "PRE"
+    },
+    {
+      "key": "eparrpContain",
+      "label": "Signs & Containment",
+      "perTest": 8,
+      "segment": "CON"
+    },
+    {
+      "key": "eparrpWork",
+      "label": "Lead-Safe Work Practices & Waste",
+      "perTest": 7,
+      "segment": "WRK"
+    },
+    {
+      "key": "eparrpClean",
+      "label": "Cleaning & Cleaning Verification",
+      "perTest": 10,
+      "segment": "CLN"
+    },
+    {
+      "key": "eparrpRecords",
+      "label": "Renovator Duties, Records & Training",
+      "perTest": 5,
+      "segment": "REC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "The RRP Rule",
+      "categories": [
+        "eparrpRule"
+      ]
+    },
+    {
+      "name": "Before the Work & Records",
+      "categories": [
+        "eparrpBefore",
+        "eparrpRecords"
+      ]
+    },
+    {
+      "name": "Containment & Work Practices",
+      "categories": [
+        "eparrpContain",
+        "eparrpWork"
+      ]
+    },
+    {
+      "name": "Cleaning & Verification",
+      "categories": [
+        "eparrpClean"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your EPA Lead Renovator progress and track every question you miss",
+    "trainingSub": "Four sets that follow the modules of EPA's model RRP renovator course, from who the rule covers and pre-renovation education to containment, prohibited practices, cleaning and cleaning verification. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests \u00b7 50 questions across the RRP course modules, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with The RRP Rule.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your RRP renovator course."
+    ],
+    "sourceLine": "Based on EPA's 2026 model renovator course and the federal RRP rule (40 CFR 745 Subpart E). Original questions; authorized states and HUD-assisted housing can add rules."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 230,
+    "saturation": 10,
+    "lightness": 24,
+    "comment": "EPA Lead Renovator (RRP) theme (US): lead grey slate"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for the test at the end of the EPA lead-safe certified renovator (RRP) initial course: target housing and child-occupied facilities, minor repair limits, Renovate Right, test kits and paint chips, signs and containment, prohibited practices, waste, cleaning verification and records, under the federal RRP rule.",
+    "org": "US EPA \u00b7 Renovation, Repair and Painting (RRP) rule, 40 CFR 745 Subpart E",
+    "group": "Workplace & job certifications",
+    "aliases": "rrp rrp certification rrp renovator lead renovator lead safe renovator lead safe certification certified renovator lead paint certification renovation repair and painting lead safe work practices renovate right 40 cfr 745 lead-safe certified renovator initial course",
+    "searchCases": [
+      [
+        "lead renovator",
+        "US"
+      ],
+      [
+        "rrp certification",
+        "US"
+      ],
+      [
+        "certified renovator",
+        "US"
+      ]
+    ],
+    "related": [
+      "osha",
+      "hazwoper",
+      "epa608"
+    ]
+  },
+  "shareCard": {
+    "description": "Original practice questions for the EPA RRP certified renovator course test: the rule, Renovate Right, test kits, containment, prohibited practices and cleaning verification."
+  },
+  "teacherLed": "an EPA RRP renovator training course",
+  "facts": {
+    "answer": "The EPA RRP certified renovator initial course is an accredited course of at least 8 hours, with at least 2 hours of hands-on training, that ends with a course test and a hands-on skills assessment. You must pass both to be certified. EPA publishes no question count or pass mark for the classroom test; the accredited training provider gives it, using EPA's exam or its own. The certificate lasts 5 years, and a refresher course keeps it current.",
+    "rows": [
+      {
+        "label": "Required by",
+        "value": "EPA's RRP rule, 40 CFR 745 Subpart E"
+      },
+      {
+        "label": "Initial course",
+        "value": "At least 8 hours, at least 2 hours hands-on"
+      },
+      {
+        "label": "Assessment",
+        "value": "Course test plus hands-on skills assessment"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Set by the training provider; e-learning portion test 80%"
+      },
+      {
+        "label": "Refresher",
+        "value": "Before the 5-year certificate expires"
+      }
+    ],
+    "basedOn": "EPA's renovator training page, the 2026 model course and 40 CFR 745.225, checked December 2026",
+    "source": {
+      "name": "EPA: Model Renovator Initial Training Course",
+      "url": "https://www.epa.gov/lead/renovator-training"
+    }
+  },
+  "landing": {
+    "title": "Free EPA Lead Renovator (RRP) Practice Test 2026 - Certified Renovator Prep",
+    "metaDescription": "EPA RRP lead renovator practice: 200 original questions on the RRP rule, Renovate Right, test kits, containment, prohibited practices and cleaning verification. Start free.",
+    "description": "Practice for the test at the end of the EPA lead-safe certified renovator initial course: 200 original questions on the federal Renovation, Repair and Painting rule (40 CFR 745 Subpart E) and EPA's 2026 model course, from target housing, child-occupied facilities and minor repair limits to Renovate Right, test kits and paint chips, signs and containment, prohibited practices, waste, cleaning verification, dust-lead action levels and records. Four 50-question tests across the course modules with a 70% pass line and an explanation on every question.",
+    "keywords": "EPA RRP practice test, lead renovator test questions, RRP certification exam, certified renovator practice test, lead safe certification test, EPA lead paint certification, RRP renovator 2026",
+    "currency": "USD",
+    "subtitle": "200 RRP renovator questions on the federal rule and EPA's 2026 course. Free to start, no account needed.",
+    "featureList": [
+      "200 EPA RRP renovator practice questions",
+      "4 practice tests of 50 questions with a 70% pass line",
+      "Covers all eight modules of EPA's 2026 model course",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from The RRP Rule to Cleaning & Verification. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests spread across the modules of EPA's renovator course, with a 70% pass line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on EPA's Model Renovator Course",
+    "blueprintIntro": "EPA's model course Lead Safety for Renovation, Repair, and Painting has eight modules, and the course test is set from them and the federal RRP rule. EPA does not publish weights for the test, so the practice tests here spread 50 questions across the modules, with the most on the rule, cleaning verification and the work itself.",
+    "contentAreas": [
+      {
+        "name": "Modules 1 and 2. Lead and the RRP rule",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Module 3. Before beginning work",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Module 4. Contain dust during work",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Module 5. During the work",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Module 6. Cleaning and checking your work",
+        "weight": "10 of 50"
+      },
+      {
+        "name": "Modules 7 and 8. Records and training workers",
+        "weight": "5 of 50"
+      }
+    ],
+    "studyHeading": "How to Pass the EPA RRP Renovator Course Test",
+    "studyTips": [
+      {
+        "title": "Learn the numbers",
+        "body": "The test leans on figures: pre-1978 housing, 6 and 20 square feet for minor repair, 60 and 7 days for Renovate Right, 6 and 10 feet of sheeting, 20 feet for closing windows, 1,100 degrees for heat guns, 40 square feet per cleaning cloth and 3 years for records."
+      },
+      {
+        "title": "Know who does what",
+        "body": "Many questions turn on roles: what only the certified renovator may do, what a worker trained on the job may do, what the firm must keep, and when an inspector, risk assessor or dust sampling technician takes over."
+      },
+      {
+        "title": "Walk through a job in order",
+        "body": "Practise the sequence of a real job: test or presume lead, educate the owner and occupants, post signs, set up containment, work without prohibited practices, clean in the right order, inspect, then do cleaning verification."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before your course, then drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "EPA RRP Renovator Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the EPA RRP renovator test?",
+        "a": "EPA does not publish one for the classroom course test. Your accredited training provider gives the test, using EPA's own exam or one it has written, and you must also pass a hands-on skills assessment. EPA's rule sets one figure: an e-learning portion of the course must end with a test of at least 20 questions with a pass mark of 80%. The 70% line here is Tigertest's own, so aim higher."
+      },
+      {
+        "q": "How long is the RRP initial renovator course?",
+        "a": "EPA's rule requires at least 8 training hours, with at least 2 hours of hands-on training. The course ends with the course test and the hands-on skills assessment. Part of the course may be taken online with an accredited provider, but the hands-on part is in person."
+      },
+      {
+        "q": "How long does RRP certification last?",
+        "a": "The initial course certificate lasts 5 years. To stay certified, take a refresher course before it expires. A refresher with hands-on training renews it for 5 years and one without hands-on training for 3 years, and at least every other refresher must include hands-on training. If your certification lapses, you take the 8-hour initial course again."
+      },
+      {
+        "q": "Does my state have its own RRP program?",
+        "a": "Some states are authorized by EPA to run the RRP program themselves, and their rules can be stricter than the federal rule. The questions here follow the federal rule and EPA's model course, and say so where HUD's Lead Safe Housing Rule adds more. Check your state's program before you book."
+      },
+      {
+        "q": "Are these the real RRP test questions?",
+        "a": "No. EPA releases its course exam only to accredited training providers. Every question here is written by Tigertest from the federal RRP rule and EPA's free 2026 model course materials, so it covers the same content without copying any exam. Tigertest is not affiliated with EPA."
+      }
+    ],
+    "ctaHeading": "Ready for Your RRP Renovator Course?",
+    "ctaText": "Start for free. No account required. 200 questions across every module of EPA's renovator course.",
+    "teachClass": "an RRP renovator class",
+    "teachWhat": "course modules"
+  }
+}

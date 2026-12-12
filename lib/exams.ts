@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -18724,6 +18724,264 @@ const aucapstone: ExamConfig = {
 // IDs: tests 67901-67904, sets 67901-67905 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
+const awsmla: ExamConfig = {
+  id: "awsmla",
+  stateCode: "AWSMLA",
+  idBase: 68900,
+  slug: "/aws-machine-learning-engineer",
+  landingPath: "/aws-machine-learning-engineer-associate-practice-test",
+  name: "AWS Machine Learning Engineer Associate Practice Test",
+  shortName: "AWS ML Engineer",
+  examLabel: "AWS Certified Machine Learning Engineer - Associate exam",
+  fullName: "AWS Certified Machine Learning Engineer - Associate (MLA-C02)",
+  questionIdPrefix: "MLA-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 72,
+  // AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam guide (no version or date on
+  // the page; fetched 2026-12-12). MLA-C01 was last offered in English on 2026-09-28 and MLA-C02 has
+  // been delivered in English (beta) since 2026-09-29, so this bank follows MLA-C02. 50 scored and
+  // 15 unscored questions, scaled 100 to 1,000, 720 to pass (shown as 72%). Domains: 1 Data
+  // Preparation for ML and AI 28%; 2 ML Model and Foundation Model (FM) Development 24%; 3
+  // Deployment and Orchestration of ML and AI Workflows 24%; 4 Operating, Monitoring, and Securing
+  // ML and AI Solutions 24%. Scaled to 50: 14, 12, 12, 12. The real exam uses multiple-choice and
+  // multiple-response items (AWS associate exams may also use ordering and matching); this v1 bank
+  // is single-answer only and does not model those formats.
+  blueprint: {
+    awsmlaData: 14,
+    awsmlaModel: 12,
+    awsmlaDeploy: 12,
+    awsmlaOps: 12,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68901, name: "Data Preparation", categories: ["awsmlaData"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 68902, name: "Model & FM Development", categories: ["awsmlaModel"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 68903, name: "Deployment & Orchestration", categories: ["awsmlaDeploy"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 68904, name: "Monitoring & Security", categories: ["awsmlaOps"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    awsmlaData: "Data Preparation for ML & AI",
+    awsmlaModel: "Model & Foundation Model Development",
+    awsmlaDeploy: "Deployment & Orchestration",
+    awsmlaOps: "Monitoring, Cost & Security",
+  },
+  copy: {
+    guestPrompt: "to save your AWS ML Engineer progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the four domains of the MLA-C02 exam guide, from Feature Store, data transforms and RAG chunking to SageMaker AI training, tuning, deployment, Bedrock evaluation, Guardrails and VPC security. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the MLA-C02 domain weights, 72% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Data Preparation.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AWS Machine Learning Engineer exam.",
+    ],
+    sourceLine: "Based on the AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam guide and AWS documentation. Original questions; AWS features and limits change, so check the current docs.",
+    analyticsKey: "awsmla",
+  },
+};
+// IDs: tests 68901-68904, sets 68901-68904 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const databricksde: ExamConfig = {
+  id: "databricksde",
+  stateCode: "DBDE",
+  idBase: 69000,
+  slug: "/databricks-data-engineer-associate",
+  landingPath: "/databricks-data-engineer-associate-practice-test",
+  name: "Databricks Data Engineer Associate Practice Test",
+  shortName: "Databricks Data Engineer",
+  examLabel: "Databricks Certified Data Engineer Associate exam",
+  fullName: "Databricks Certified Data Engineer Associate (exam guide of August 2026)",
+  questionIdPrefix: "DBDE-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Databricks Certified Data Engineer Associate exam guide, August 2026 (exam version published May
+  // 4, 2026, guide updated August 6, 2026; checked 2026-12-12): 45 scored multiple-choice questions
+  // plus up to 10 unscored, 90 minutes. Databricks does not publish a passing score, so 70% is
+  // Tigertest's study line. Sections: 1 Databricks Intelligence Platform 6%; 2 Data Ingestion and
+  // Loading 21%; 3 Data Transformation and Modeling 22%; 4 Working with Lakeflow Jobs 16%; 5
+  // Implementing CI/CD 10%; 6 Troubleshooting, Monitoring, and Optimization 10%; 7 Governance and
+  // Security 15%. Scaled to 50 by largest remainder: 3, 10.5, 11, 8, 5, 5, 7.5; the tie between
+  // sections 2 and 7 goes to the larger section 2, giving 3, 11, 11, 8, 5, 5, 7.
+  blueprint: {
+    databricksdePlatform: 3,
+    databricksdeIngest: 11,
+    databricksdeTransform: 11,
+    databricksdeJobs: 8,
+    databricksdeCicd: 5,
+    databricksdeOptimize: 5,
+    databricksdeGovern: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69001, name: "Platform & Ingestion", categories: ["databricksdePlatform", "databricksdeIngest"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 69002, name: "Transformation & Modeling", categories: ["databricksdeTransform"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 69003, name: "Lakeflow Jobs & CI/CD", categories: ["databricksdeJobs", "databricksdeCicd"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 69004, name: "Optimization & Governance", categories: ["databricksdeOptimize", "databricksdeGovern"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    databricksdePlatform: "Databricks Intelligence Platform",
+    databricksdeIngest: "Data Ingestion & Loading",
+    databricksdeTransform: "Data Transformation & Modeling",
+    databricksdeJobs: "Working with Lakeflow Jobs",
+    databricksdeCicd: "CI/CD with Git Folders & Bundles",
+    databricksdeOptimize: "Troubleshooting, Monitoring & Optimization",
+    databricksdeGovern: "Governance & Security",
+  },
+  copy: {
+    guestPrompt: "to save your Databricks Data Engineer progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the seven sections of the August 2026 exam guide, from Auto Loader, COPY INTO and Lakeflow Connect to pipeline expectations, Lakeflow Jobs triggers, bundles, liquid clustering and Unity Catalog privileges. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the exam guide's section weights, 70% study line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Platform & Ingestion.",
+      "Master each section, then test yourself.",
+      "Keep going. Every section you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Databricks Data Engineer Associate exam.",
+    ],
+    sourceLine: "Based on the Databricks Certified Data Engineer Associate exam guide (August 2026) and the Databricks documentation. Original questions; Databricks features and defaults change, so check the current docs.",
+    analyticsKey: "databricksde",
+  },
+};
+// IDs: tests 69001-69004, sets 69001-69004 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const terraform: ExamConfig = {
+  id: "terraform",
+  stateCode: "TERRAFORM",
+  idBase: 69100,
+  slug: "/terraform-associate",
+  landingPath: "/terraform-associate-practice-test",
+  name: "Terraform Associate Practice Test",
+  shortName: "Terraform Associate",
+  examLabel: "HashiCorp Certified: Terraform Associate (004) exam",
+  fullName: "HashiCorp Certified: Terraform Associate (004)",
+  questionIdPrefix: "TFA-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // HashiCorp Exam Content List - Terraform Associate (004) (developer.hashicorp.com, checked
+  // 2026-12-12): tests Terraform 1.12 and includes HCP Terraform content; 8 objectives with 37
+  // sub-objectives (1 IaC 3, 2 fundamentals 4, 3 core workflow 7, 4 configuration 8, 5 modules 4, 6
+  // state 4, 7 maintain 3, 8 HCP Terraform 4). HashiCorp publishes no objective weights and no pass
+  // mark (score and threshold are not shared), so each objective is weighted by its count of
+  // sub-objectives, 37 scaled to 50 by largest remainder: 4, 6, 10, 11, 5, 5, 4, 5. 70% is
+  // Tigertest's own practice pass line.
+  blueprint: {
+    terraformIac: 4,
+    terraformFundamentals: 6,
+    terraformWorkflow: 10,
+    terraformConfig: 11,
+    terraformModules: 5,
+    terraformState: 5,
+    terraformMaintain: 4,
+    terraformHcp: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69101, name: "IaC & Terraform Fundamentals", categories: ["terraformIac", "terraformFundamentals"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 69102, name: "Core Workflow: init to destroy", categories: ["terraformWorkflow"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 69103, name: "Terraform Configuration", categories: ["terraformConfig"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 69104, name: "Modules & State", categories: ["terraformModules", "terraformState"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 69105, name: "Import, Logging & HCP Terraform", categories: ["terraformMaintain", "terraformHcp"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    terraformIac: "Infrastructure as Code with Terraform",
+    terraformFundamentals: "Terraform Fundamentals",
+    terraformWorkflow: "Core Terraform Workflow",
+    terraformConfig: "Terraform Configuration",
+    terraformModules: "Terraform Modules",
+    terraformState: "Terraform State Management",
+    terraformMaintain: "Maintain Infrastructure with Terraform",
+    terraformHcp: "HCP Terraform",
+  },
+  copy: {
+    guestPrompt: "to save your Terraform Associate progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the eight objectives of the Terraform Associate (004) content list, from providers, the lock file and the init, plan and apply workflow to variables, expressions, custom conditions, modules, backends, import and HCP Terraform. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across all eight 004 objectives, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with IaC & Terraform Fundamentals.",
+      "Master each objective, then test yourself.",
+      "Keep going. Every objective you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Terraform Associate exam.",
+    ],
+    sourceLine: "Based on HashiCorp's Terraform Associate (004) content list and the Terraform 1.12 and HCP Terraform documentation. Original questions; HCP Terraform features change, so check the current docs.",
+    analyticsKey: "terraform",
+  },
+};
+// IDs: tests 69101-69104, sets 69101-69105 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const issacpt: ExamConfig = {
+  id: "issacpt",
+  stateCode: "ISSACPT",
+  idBase: 69200,
+  slug: "/issa-cpt",
+  landingPath: "/issa-cpt-practice-test",
+  name: "ISSA Certified Personal Trainer Practice Test",
+  shortName: "ISSA CPT",
+  examLabel: "ISSA Certified Personal Trainer final exam",
+  fullName: "ISSA Certified Personal Trainer (CPT) course final exam",
+  questionIdPrefix: "ISSA-",
+  icon: "activity",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ISSA names six content domains for its personal training exam (ISSA blog, How to study for a
+  // personal trainer test, 2024-12-04, checked 2026-12-12): Basic and Applied Sciences; Assessments;
+  // Program Design; Special Populations; Nutrition; Professional Practice. ISSA publishes no weights
+  // or item count. The split to 50 is Tigertest's own, weighted to the sciences, which the ISSA
+  // study post describes in most detail, and to assessments and program design: Sciences 15,
+  // Assessments 9, Program Design 10, Special Populations 5, Nutrition 7, Professional Practice 4.
+  // Pass mark 70% from the ISSA FAQ (personal training final exam).
+  blueprint: {
+    issacptSciences: 15,
+    issacptAssess: 9,
+    issacptProgram: 10,
+    issacptSpecial: 5,
+    issacptNutrition: 7,
+    issacptPractice: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69201, name: "Anatomy & Exercise Science", categories: ["issacptSciences"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 69202, name: "Client Assessments", categories: ["issacptAssess"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 69203, name: "Program Design & Special Populations", categories: ["issacptProgram", "issacptSpecial"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 69204, name: "Nutrition & Professional Practice", categories: ["issacptNutrition", "issacptPractice"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    issacptSciences: "Basic & Applied Sciences",
+    issacptAssess: "Assessments",
+    issacptProgram: "Program Design",
+    issacptSpecial: "Special Populations",
+    issacptNutrition: "Nutrition",
+    issacptPractice: "Professional Practice",
+  },
+  copy: {
+    guestPrompt: "to save your ISSA CPT progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the six content domains ISSA names for its personal training exam, from muscle fibers and joint actions to blood pressure, sets and reps, special populations, macronutrients and scope of practice. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the six ISSA domains, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Anatomy & Exercise Science.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your ISSA CPT final exam.",
+    ],
+    sourceLine: "Based on the six content domains ISSA names for its personal training exam, with facts from free public standards: the Physical Activity Guidelines for Americans, the ACSM resistance training position stand, AHA, CDC and the Dietary Reference Intakes. Original questions, not ISSA's.",
+    analyticsKey: "issacpt",
+  },
+};
+// IDs: tests 69201-69204, sets 69201-69204 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
 const clepalg: ExamConfig = {
   id: "clepalg",
   stateCode: "CLEPALG",
@@ -18995,6 +19253,340 @@ const imacma1: ExamConfig = {
 };
 // IDs: tests 68301-68304, sets 68301-68305 (fast build 2026-12-12).
 // Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ukcpc2: ExamConfig = {
+  id: "ukcpc2",
+  stateCode: "UKCPC2",
+  idBase: 69300,
+  slug: "/driver-cpc-case-studies",
+  landingPath: "/driver-cpc-part-2-case-studies-practice-test",
+  name: "Driver CPC Part 2 Case Studies Practice Test",
+  shortName: "CPC Case Studies",
+  examLabel: "Driver CPC Part 2 case studies test",
+  fullName: "UK DVSA Driver CPC Part 2 case studies test (lorry and bus)",
+  questionIdPrefix: "UKCPC2-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // GOV.UK, Become a qualified lorry or bus driver: Driver CPC part 2 case studies test (checked
+  // 2026-12-12): 7 case studies with 5 to 10 multiple-choice questions each, 1 hour 15 minutes, pass
+  // mark 40 out of 50, questions set from the Highway Code, Know your traffic signs and the DVSA
+  // guide for the vehicle type. DVSA publishes no topic weights, so this split follows the Driver
+  // CPC syllabus (Directive 2003/59/EC Annex I as retained): drivers' hours 15, tachographs and
+  // working time 12, road rules, passengers and incidents 12, loads, weights and vehicle security 7,
+  // fitness and periodic training 4. Not the Part 1 theory test (uklgv, ukpcv).
+  blueprint: {
+    ukcpc2Hours: 15,
+    ukcpc2Tacho: 12,
+    ukcpc2Road: 12,
+    ukcpc2Loads: 7,
+    ukcpc2Fitness: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69301, name: "Drivers' Hours & Rest", categories: ["ukcpc2Hours"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 69302, name: "Tachographs & Working Time", categories: ["ukcpc2Tacho"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 69303, name: "Road Rules, Passengers & Incidents", categories: ["ukcpc2Road"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 69304, name: "Loads, Security & Fitness", categories: ["ukcpc2Loads", "ukcpc2Fitness"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ukcpc2Hours: "Drivers' Hours & Rest",
+    ukcpc2Tacho: "Tachographs & Working Time",
+    ukcpc2Road: "Road Rules, Passengers & Incidents",
+    ukcpc2Loads: "Loads, Weights & Vehicle Security",
+    ukcpc2Fitness: "Fitness, Licences & Periodic Training",
+  },
+  copy: {
+    guestPrompt: "to save your Driver CPC case studies progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets built on the Driver CPC syllabus, from drivers' hours and tachographs to road rules, loads and fitness to drive. Most questions put you in a working situation and ask what the rules require. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions, 80% to pass like the real case studies test",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Drivers' Hours & Rest.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Driver CPC Part 2 test.",
+    ],
+    sourceLine: "Based on the Driver CPC syllabus, GB drivers' hours, tachograph and working time guidance, DVSA load guidance and the Highway Code. Original questions; not the DVSA case studies.",
+    analyticsKey: "ukcpc2",
+  },
+};
+// IDs: tests 69301-69304, sets 69301-69304 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cam1: ExamConfig = {
+  id: "cam1",
+  stateCode: "CAM1",
+  idBase: 69400,
+  slug: "/ontario-m1",
+  landingPath: "/ontario-m1-practice-test",
+  name: "Ontario M1 Motorcycle Practice Test",
+  shortName: "Ontario M1",
+  examLabel: "Ontario M1 knowledge test",
+  fullName: "Ontario M1 motorcycle knowledge test (Class M, Level One)",
+  questionIdPrefix: "CAM1-",
+  icon: "bike",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // DriveTest (Knowledge Tests and Motorcycles pages, checked 2026-12-12): multiple choice, two or
+  // three sections covering traffic signs, knowledge of motorcycles and rules of the road, 80% total
+  // to pass, untimed (about 30 minutes). No question count or section weights are published, so the
+  // 5/7/7/8/8/6/4/5 split of 50 is Tigertest's own, weighted to the Official MTO Motorcycle Handbook
+  // with signs and rules from the Official MTO Driver's Handbook.
+  blueprint: {
+    cam1Licensing: 5,
+    cam1Gear: 7,
+    cam1Technique: 7,
+    cam1Position: 8,
+    cam1Hazards: 8,
+    cam1Passengers: 6,
+    cam1Rules: 4,
+    cam1Signs: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69401, name: "Licensing, Gear & Controls", categories: ["cam1Licensing", "cam1Gear"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 69402, name: "Riding Technique & Road Rules", categories: ["cam1Technique", "cam1Rules"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 69403, name: "Lane Position, Passengers & Groups", categories: ["cam1Position", "cam1Passengers"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 4, id: 69404, name: "Road Hazards & Signs", categories: ["cam1Hazards", "cam1Signs"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cam1Licensing: "Graduated Licensing & M1 Conditions",
+    cam1Gear: "Gear, Controls & Inspection",
+    cam1Technique: "Braking, Turning & Shifting",
+    cam1Position: "Lane Position & Traffic",
+    cam1Hazards: "Road Hazards & Emergencies",
+    cam1Passengers: "Passengers, Cargo & Group Riding",
+    cam1Rules: "Rules of the Road",
+    cam1Signs: "Road Signs",
+  },
+  copy: {
+    guestPrompt: "to save your Ontario M1 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the Official MTO Motorcycle Handbook, from M1 conditions and riding gear to braking, lane position, group riding, road hazards and signs. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions, 80% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Licensing, Gear & Controls.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your M1 knowledge test at a DriveTest Centre.",
+    ],
+    sourceLine: "Based on the Official MTO Motorcycle Handbook and the Official MTO Driver's Handbook, checked December 2026. Original questions, not the real test.",
+    analyticsKey: "cam1",
+  },
+};
+// IDs: tests 69401-69404, sets 69401-69404 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const hkiiqe2: ExamConfig = {
+  id: "hkiiqe2",
+  stateCode: "HKIIQE2",
+  idBase: 69500,
+  slug: "/iiqe-paper-2",
+  landingPath: "/iiqe-paper-2-practice-test",
+  name: "IIQE Paper 2 Practice Test",
+  shortName: "IIQE Paper 2",
+  examLabel: "IIQE Paper 2",
+  fullName: "IIQE Paper II: General Insurance",
+  questionIdPrefix: "HKIIQE2-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Insurance Authority Study Notes for the General Insurance Examination, 2022 Edition with the
+  // Corrigendum effective 13 November 2023 (PEAK copy, checked 2026-12-12): chapter weights 1
+  // Insurance Products 46%, 2 Underwriting and Policy Wording 34%, 3 Claims 10%, 4 Customer Service
+  // 10%. Scaled to 50: 23, 17, 5, 5. Chapter 1 is split 5 (motor), 6 (health and package policies),
+  // 6 (property, pecuniary and engineering), 6 (liability and marine). Chapter 2 is split 9 (2.1 and
+  // 2.2) and 8 (2.3 and 2.4). Chapters 3 and 4 give 10 together, split 5 (3.1 valid claims) and 5
+  // (3.2 settlement and disputes with Chapter 4 customer service).
+  blueprint: {
+    hkiiqe2Motor: 5,
+    hkiiqe2Health: 6,
+    hkiiqe2Property: 6,
+    hkiiqe2Liability: 6,
+    hkiiqe2Underwriting: 9,
+    hkiiqe2Policy: 8,
+    hkiiqe2Claims: 5,
+    hkiiqe2Service: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69501, name: "Motor & Health Insurance", categories: ["hkiiqe2Motor", "hkiiqe2Health"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 69502, name: "Property, Liability & Marine", categories: ["hkiiqe2Property", "hkiiqe2Liability"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 69503, name: "Proposals & Underwriting", categories: ["hkiiqe2Underwriting"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 69504, name: "Policy Wording & Claims", categories: ["hkiiqe2Policy", "hkiiqe2Claims"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 5, id: 69505, name: "Disputes & Customer Service", categories: ["hkiiqe2Service"], size: 20, weightLabel: "5 of 50 test questions" },
+  ],
+  categoryLabels: {
+    hkiiqe2Motor: "Motor Insurance",
+    hkiiqe2Health: "Health, Household and Travel Insurance",
+    hkiiqe2Property: "Property, Pecuniary and Engineering Insurance",
+    hkiiqe2Liability: "Liability and Marine Insurance",
+    hkiiqe2Underwriting: "Proposals, Material Facts and Underwriting",
+    hkiiqe2Policy: "Policy Wording, Renewals and Cancellation",
+    hkiiqe2Claims: "Valid Claims and Duties after a Loss",
+    hkiiqe2Service: "Settlement, Disputes and Customer Service",
+  },
+  copy: {
+    guestPrompt: "to save your IIQE Paper 2 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the four chapters of the Insurance Authority Study Notes for General Insurance, from motor, health, property, liability and marine products to underwriting, policy wording, claims and customer service. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the Study Notes' chapter proportions, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Motor & Health Insurance.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your IIQE Paper II sitting.",
+    ],
+    sourceLine: "Based on the Insurance Authority Study Notes for the General Insurance Examination (2022 Edition) and Hong Kong law. Original questions; the real paper is in English and Chinese.",
+    analyticsKey: "hkiiqe2",
+  },
+};
+// IDs: tests 69501-69504, sets 69501-69505 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const usmle1: ExamConfig = {
+  id: "usmle1",
+  stateCode: "USMLE1",
+  idBase: 69600,
+  slug: "/usmle-step-1",
+  landingPath: "/usmle-step-1-practice-test",
+  name: "USMLE Step 1 Practice Test",
+  shortName: "USMLE Step 1",
+  examLabel: "USMLE Step 1 exam",
+  fullName: "United States Medical Licensing Examination (USMLE) Step 1",
+  questionIdPrefix: "USMLE1-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 60,
+  // USMLE Step 1 Content Outline and Specifications (usmle.org, no revision date on the page;
+  // checked 2026-12-12). System ranges: Human Development 1-3, Blood and Lymphoreticular/Immune
+  // 9-13, Behavioral Health and Nervous Systems/Special Senses 10-14, Musculoskeletal, Skin and
+  // Subcutaneous 8-12, Cardiovascular 7-11, Respiratory and Renal/Urinary 11-15, Gastrointestinal
+  // 6-10, Reproductive and Endocrine 12-16, Multisystem 8-12, Biostatistics and Epidemiology 4-6,
+  // Social Sciences 6-9. Midpoints (sum 101.5) scaled to 50 by largest remainder: 1, 5, 6, 5, 4, 6,
+  // 4, 7, 5, 3, 4. Step 1 is pass/fail (minimum passing standard 196 on the three-digit scale), so
+  // passPct 60 is Tigertest's own readiness line, as for gulfmd.
+  blueprint: {
+    usmle1Development: 1,
+    usmle1BloodImmune: 5,
+    usmle1NervousBehavior: 6,
+    usmle1Musculoskeletal: 5,
+    usmle1Cardio: 4,
+    usmle1RespRenal: 6,
+    usmle1Gastro: 4,
+    usmle1ReproEndo: 7,
+    usmle1Multisystem: 5,
+    usmle1Biostat: 3,
+    usmle1Social: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69601, name: "Development, Blood & Nervous System", categories: ["usmle1Development", "usmle1BloodImmune", "usmle1NervousBehavior"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 69602, name: "Musculoskeletal, Skin & Heart", categories: ["usmle1Musculoskeletal", "usmle1Cardio"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 69603, name: "Lungs, Kidneys & Gut", categories: ["usmle1RespRenal", "usmle1Gastro"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 69604, name: "Endocrine, Reproduction & Multisystem", categories: ["usmle1ReproEndo", "usmle1Multisystem"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 5, id: 69605, name: "Biostatistics & Ethics", categories: ["usmle1Biostat", "usmle1Social"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    usmle1Development: "Human Development",
+    usmle1BloodImmune: "Blood, Lymphoreticular & Immune Systems",
+    usmle1NervousBehavior: "Behavioral Health & Nervous Systems",
+    usmle1Musculoskeletal: "Musculoskeletal, Skin & Subcutaneous Tissue",
+    usmle1Cardio: "Cardiovascular System",
+    usmle1RespRenal: "Respiratory & Renal/Urinary Systems",
+    usmle1Gastro: "Gastrointestinal System",
+    usmle1ReproEndo: "Reproductive & Endocrine Systems",
+    usmle1Multisystem: "Multisystem Processes & Disorders",
+    usmle1Biostat: "Biostatistics & Epidemiology",
+    usmle1Social: "Social Sciences: Communication & Ethics",
+  },
+  copy: {
+    guestPrompt: "to save your USMLE Step 1 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the organ systems of the USMLE Step 1 content outline, from blood and the nervous system to biostatistics and ethics. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 vignette questions in the Step 1 system weights, 60% readiness line",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Development, Blood & Nervous System.",
+      "Master each system, then test yourself.",
+      "Keep going. Every system you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Keep your weakest systems fresh until test day.",
+    ],
+    sourceLine: "Based on the USMLE Step 1 Content Outline and Specifications. Original questions written from open medical references and FDA labels; not USMLE or NBME items.",
+    analyticsKey: "usmle1",
+  },
+};
+// IDs: tests 69601-69604, sets 69601-69605 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const amccat: ExamConfig = {
+  id: "amccat",
+  stateCode: "AMCCAT",
+  idBase: 69700,
+  slug: "/amc-mcq",
+  landingPath: "/amc-mcq-practice-test",
+  name: "AMC MCQ Practice Test",
+  shortName: "AMC MCQ",
+  examLabel: "AMC CAT MCQ Examination",
+  fullName: "Australian Medical Council Computer Adaptive Test (CAT) Multiple Choice Question Examination, standard pathway",
+  questionIdPrefix: "AMCCAT-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 50,
+  // AMC Multiple Choice Question Examination Specifications V8 (September 2025), checked 2026-12-12:
+  // 150 A-type MCQs, five options, one 3.5-hour session, scaled score 0 to 500 with a pass of 250
+  // (the AMC raised the standard slightly in December 2025 without giving a new cut). Patient-group
+  // weights: Adult health Medicine 30%, Adult health Surgery 20%, Women's health 12.5%, Child health
+  // 12.5%, Mental health 12.5%, Population health and ethics 12.5%. Scaled to 50 by largest
+  // remainder: 15, 10, then 6.25 four times; the one extra item goes to Women's health (obstetrics
+  // and gynaecology), so 15/10/7/6/6/6. Adaptive delivery and scaled scoring are not modelled:
+  // Tigertest tests are fixed 50-question forms with a 50% readiness line of our own, not the AMC
+  // scale.
+  blueprint: {
+    amccatMedicine: 15,
+    amccatSurgery: 10,
+    amccatWomens: 7,
+    amccatChild: 6,
+    amccatMental: 6,
+    amccatPopulation: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69701, name: "Adult Medicine", categories: ["amccatMedicine"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 69702, name: "Women's & Child Health", categories: ["amccatWomens", "amccatChild"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 69703, name: "Mental Health, Population Health & Ethics", categories: ["amccatMental", "amccatPopulation"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 69704, name: "Adult Surgery", categories: ["amccatSurgery"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    amccatMedicine: "Adult Health: Medicine",
+    amccatSurgery: "Adult Health: Surgery",
+    amccatWomens: "Women's Health",
+    amccatChild: "Child Health",
+    amccatMental: "Mental Health",
+    amccatPopulation: "Population Health & Ethics",
+  },
+  copy: {
+    guestPrompt: "to save your AMC MCQ progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the patient groups of the AMC MCQ specifications, from adult medicine to women's and child health, mental health, population health and ethics, and surgery. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the AMC blueprint's proportions",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Adult Medicine.",
+      "Master each patient group, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AMC MCQ exam.",
+    ],
+    sourceLine: "Based on the AMC MCQ Examination Specifications (V8, 2025) and Australian clinical guidelines. Original questions; not affiliated with the Australian Medical Council.",
+    analyticsKey: "amccat",
+  },
+};
+// IDs: tests 69701-69704, sets 69701-69704 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
 
 const caific: ExamConfig = {
   id: "caific",
@@ -36366,7 +36958,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

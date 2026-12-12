@@ -1,0 +1,235 @@
+{
+  "id": "ukcpc2",
+  "stateCode": "UKCPC2",
+  "idBase": "auto",
+  "slug": "/driver-cpc-case-studies",
+  "landingPath": "/driver-cpc-part-2-case-studies-practice-test",
+  "bankFile": "data/uk-cpc-case-studies-questions.json",
+  "sourcesDir": "tools/next100/ukcpc2",
+  "name": "Driver CPC Part 2 Case Studies Practice Test",
+  "shortName": "CPC Case Studies",
+  "examLabel": "Driver CPC Part 2 case studies test",
+  "fullName": "UK DVSA Driver CPC Part 2 case studies test (lorry and bus)",
+  "questionIdPrefix": "UKCPC2-",
+  "icon": "truck",
+  "passPct": 80,
+  "blueprintComment": "GOV.UK, Become a qualified lorry or bus driver: Driver CPC part 2 case studies test (checked 2026-12-12): 7 case studies with 5 to 10 multiple-choice questions each, 1 hour 15 minutes, pass mark 40 out of 50, questions set from the Highway Code, Know your traffic signs and the DVSA guide for the vehicle type. DVSA publishes no topic weights, so this split follows the Driver CPC syllabus (Directive 2003/59/EC Annex I as retained): drivers' hours 15, tachographs and working time 12, road rules, passengers and incidents 12, loads, weights and vehicle security 7, fitness and periodic training 4. Not the Part 1 theory test (uklgv, ukpcv).",
+  "categories": [
+    {
+      "key": "ukcpc2Hours",
+      "label": "Drivers' Hours & Rest",
+      "perTest": 15,
+      "segment": "HRS"
+    },
+    {
+      "key": "ukcpc2Tacho",
+      "label": "Tachographs & Working Time",
+      "perTest": 12,
+      "segment": "TAC"
+    },
+    {
+      "key": "ukcpc2Road",
+      "label": "Road Rules, Passengers & Incidents",
+      "perTest": 12,
+      "segment": "ROD"
+    },
+    {
+      "key": "ukcpc2Loads",
+      "label": "Loads, Weights & Vehicle Security",
+      "perTest": 7,
+      "segment": "LDS"
+    },
+    {
+      "key": "ukcpc2Fitness",
+      "label": "Fitness, Licences & Periodic Training",
+      "perTest": 4,
+      "segment": "FIT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Drivers' Hours & Rest",
+      "categories": [
+        "ukcpc2Hours"
+      ]
+    },
+    {
+      "name": "Tachographs & Working Time",
+      "categories": [
+        "ukcpc2Tacho"
+      ]
+    },
+    {
+      "name": "Road Rules, Passengers & Incidents",
+      "categories": [
+        "ukcpc2Road"
+      ]
+    },
+    {
+      "name": "Loads, Security & Fitness",
+      "categories": [
+        "ukcpc2Loads",
+        "ukcpc2Fitness"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Driver CPC case studies progress and track every question you miss",
+    "trainingSub": "Four sets built on the Driver CPC syllabus, from drivers' hours and tachographs to road rules, loads and fitness to drive. Most questions put you in a working situation and ask what the rules require. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions, 80% to pass like the real case studies test",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Drivers' Hours & Rest.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Driver CPC Part 2 test."
+    ],
+    "sourceLine": "Based on the Driver CPC syllabus, GB drivers' hours, tachograph and working time guidance, DVSA load guidance and the Highway Code. Original questions; not the DVSA case studies."
+  },
+  "region": "UK",
+  "nonDriving": false,
+  "theme": {
+    "hue": 36,
+    "saturation": 80,
+    "lightness": 12,
+    "comment": "Driver CPC case studies theme (UK): dark amber, like a tachograph display at night"
+  },
+  "mascot": "uklgv",
+  "catalog": {
+    "blurb": "Practice for the DVSA Driver CPC Part 2 case studies test for lorry and bus drivers: drivers' hours, tachographs and working time, road rules and incidents, load security, weights and clandestine entrants, and fitness to drive, with the real 80% pass mark.",
+    "org": "DVSA · Driver CPC Part 2 case studies test",
+    "group": "UK driving and instructor theory tests",
+    "aliases": "driver cpc part 2 cpc module 2 cpc case study cpc case studies dvsa driver cpc case studies lorry cpc bus cpc coach cpc hgv cpc pcv cpc initial qualification",
+    "searchCases": [
+      [
+        "driver cpc part 2",
+        "UK"
+      ],
+      [
+        "cpc module 2",
+        "UK"
+      ],
+      [
+        "cpc case study",
+        "UK"
+      ]
+    ],
+    "related": [
+      "uklgv",
+      "ukpcv"
+    ]
+  },
+  "shareCard": {
+    "description": "Practise the Driver CPC Part 2 case studies test: drivers' hours, tachographs, loads and road rules for lorry and bus drivers."
+  },
+  "teacherLed": "a lorry or bus driver training program",
+  "facts": {
+    "answer": "The Driver CPC Part 2 case studies test is the DVSA computer test that lorry and bus drivers take to get their initial Driver CPC. It has 7 case studies, short stories about situations drivers meet at work, each with 5 to 10 multiple-choice questions. You have 1 hour 15 minutes and need 40 out of 50 to pass.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "7 case studies, 5 to 10 questions each"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour 15 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "40 out of 50"
+      }
+    ],
+    "basedOn": "the GOV.UK guide to the Driver CPC part 2 case studies test, checked December 2026",
+    "source": {
+      "name": "GOV.UK: Driver CPC part 2 - case studies test",
+      "url": "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-2-case-studies-test"
+    }
+  },
+  "landing": {
+    "title": "Free Driver CPC Part 2 Practice Test 2026 - Case Studies Test Prep",
+    "metaDescription": "Driver CPC Part 2 case studies practice: 200 original questions on drivers' hours, tachographs, loads, road rules and incidents for lorry and bus drivers. Start free.",
+    "description": "Practice for the DVSA Driver CPC Part 2 case studies test (module 2) for lorry and bus drivers: 200 original questions set in everyday work situations, covering assimilated and GB domestic drivers' hours, tachograph cards and charts, working time, load securing, weights and overloading, clandestine entrant checks, speed limits, level crossings, breakdowns, incidents and fitness to drive. Four 50-question tests with the 80% pass mark and an explanation on every question.",
+    "keywords": "Driver CPC part 2 practice test, CPC module 2 case study, CPC case studies test, Driver CPC case study questions, lorry CPC case studies, bus CPC case studies, DVSA case studies test 2026",
+    "currency": "GBP",
+    "subtitle": "200 case-based questions for lorry and bus drivers with the real 40 out of 50 pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Driver CPC Part 2 practice questions",
+      "4 practice tests of 50 questions with the 80% pass mark",
+      "Questions set in real driving work situations",
+      "4 training sets by syllabus topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by syllabus topic, from Drivers' Hours & Rest to Loads, Security & Fitness. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across the Driver CPC syllabus, with the same 40 out of 50 pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Driver CPC Syllabus",
+    "blueprintIntro": "DVSA sets the case studies on the Driver CPC syllabus and the Highway Code but publishes no topic weights. The practice tests here spread 50 questions across the syllabus, with the most on drivers' hours, tachographs and road rules, because those decide most working situations.",
+    "contentAreas": [
+      {
+        "name": "Drivers' hours and rest",
+        "weight": "15 of 50 here"
+      },
+      {
+        "name": "Tachographs and working time",
+        "weight": "12 of 50 here"
+      },
+      {
+        "name": "Road rules, passengers and incidents",
+        "weight": "12 of 50 here"
+      },
+      {
+        "name": "Loads, weights and vehicle security",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Fitness, licences and periodic training",
+        "weight": "4 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the Driver CPC Part 2 Case Studies Test",
+    "studyTips": [
+      {
+        "title": "Read the whole story first",
+        "body": "Each case study describes a working day or a journey, then asks several questions about it. Read the story through before the first question, note times, distances, weights and the type of vehicle, and go back to the story for each question."
+      },
+      {
+        "title": "Know which hours rules apply",
+        "body": "Many questions turn on whether the assimilated rules or the GB domestic rules apply, and the limits differ. Learn the daily and weekly driving limits, the 45-minute break, daily and weekly rest, and the bus service rules for routes of 50 km or less."
+      },
+      {
+        "title": "Get the tachograph details right",
+        "body": "Know what to do when a driver card is lost or faulty, which printouts and manual entries to make, how many days of records to carry, and how UTC differs from UK summer time."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 90% or better on all four practice tests before you book, so you have room above the 80% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Driver CPC Part 2 Case Studies Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the Driver CPC Part 2 case studies test?",
+        "a": "You need 40 out of 50. The test is taken on a computer and has 7 case studies, each a short story about a situation you could meet at work, with 5 to 10 multiple-choice questions about it. You have 1 hour 15 minutes."
+      },
+      {
+        "q": "Is the case studies test the same as the theory test?",
+        "a": "No. The lorry or bus theory test is Driver CPC part 1, with multiple-choice questions and hazard perception. The case studies test is part 2, a separate test with questions set around working situations. Tigertest has separate practice for the LGV and PCV theory tests."
+      },
+      {
+        "q": "What do the case studies cover?",
+        "a": "DVSA says the questions are based on the Highway Code, Know your traffic signs and its guide to driving the vehicle type. They follow the Driver CPC syllabus: drivers' hours and tachographs, working time, loading and load security, vehicle security, road safety, incidents and fitness to drive."
+      },
+      {
+        "q": "How long is my pass letter valid?",
+        "a": "GOV.UK says your case studies pass letter is valid for 2 years. If you fail, you can book the test again after 3 clear working days."
+      },
+      {
+        "q": "Are these the real DVSA case studies?",
+        "a": "No. DVSA case studies are not published. Every question here is written by Tigertest from GOV.UK guidance on drivers' hours, tachographs and working time, DVSA guidance on loads and weights, Home Office vehicle security guidance and the Highway Code. Tigertest is not affiliated with DVSA."
+      }
+    ],
+    "ctaHeading": "Ready to Pass Your Driver CPC Case Studies?",
+    "ctaText": "Start for free. No account required. 200 questions across the Driver CPC syllabus.",
+    "teachClass": "a lorry or bus driver training class",
+    "teachWhat": "working situations"
+  }
+}

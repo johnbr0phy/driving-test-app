@@ -9651,6 +9651,62 @@
     --brand-gradient-to: 270 40% 96%;
   }
 
+  /* AWS Machine Learning Engineer Associate theme (global): deep violet */
+  [data-theme="awsmla"] {
+    --brand: 280 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 280 40% 96%;
+    --brand-hover: 280 55% 6%;
+    --brand-dark: 280 55% 5%;
+    --brand-darker: 280 50% 4%;
+    --brand-muted: 280 30% 68%;
+    --brand-border: 280 30% 80%;
+    --brand-border-light: 280 25% 90%;
+    --brand-gradient-to: 270 40% 96%;
+  }
+
+  /* Databricks Data Engineer Associate theme (global): deep ember */
+  [data-theme="databricksde"] {
+    --brand: 16 85% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 16 40% 96%;
+    --brand-hover: 16 85% 5%;
+    --brand-dark: 16 85% 5%;
+    --brand-darker: 16 80% 4%;
+    --brand-muted: 16 30% 68%;
+    --brand-border: 16 30% 80%;
+    --brand-border-light: 16 25% 90%;
+    --brand-gradient-to: 6 40% 96%;
+  }
+
+  /* Terraform Associate theme (global): deep violet */
+  [data-theme="terraform"] {
+    --brand: 282 90% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 282 40% 96%;
+    --brand-hover: 282 90% 6%;
+    --brand-dark: 282 90% 5%;
+    --brand-darker: 282 85% 4%;
+    --brand-muted: 282 30% 68%;
+    --brand-border: 282 30% 80%;
+    --brand-border-light: 282 25% 90%;
+    --brand-gradient-to: 272 40% 96%;
+  }
+
+  /* ISSA CPT theme (US): deep slate indigo */
+  [data-theme="issacpt"] {
+    --brand: 246 30% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 246 40% 96%;
+    --brand-hover: 246 30% 10%;
+    --brand-dark: 246 30% 8%;
+    --brand-darker: 246 25% 5%;
+    --brand-muted: 246 30% 68%;
+    --brand-border: 246 30% 80%;
+    --brand-border-light: 246 25% 90%;
+    --brand-gradient-to: 236 40% 96%;
+  }
+
   /* CLEP College Algebra theme (US): deep graph-paper indigo */
   [data-theme="clepalg"] {
     --brand: 261 70% 48%;
@@ -9705,6 +9761,76 @@
     --brand-border: 266 30% 80%;
     --brand-border-light: 266 25% 90%;
     --brand-gradient-to: 256 40% 96%;
+  }
+
+  /* Driver CPC case studies theme (UK): dark amber, like a tachograph display at night */
+  [data-theme="ukcpc2"] {
+    --brand: 86 70% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 86 40% 96%;
+    --brand-hover: 86 70% 8%;
+    --brand-dark: 86 70% 6%;
+    --brand-darker: 86 65% 4%;
+    --brand-muted: 86 30% 68%;
+    --brand-border: 86 30% 80%;
+    --brand-border-light: 86 25% 90%;
+    --brand-gradient-to: 76 40% 96%;
+  }
+
+  /* Ontario M1 motorcycle theme (Canada): deep plum */
+  [data-theme="cam1"] {
+    --brand: 320 70% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 320 40% 96%;
+    --brand-hover: 320 70% 10%;
+    --brand-dark: 320 70% 8%;
+    --brand-darker: 320 65% 5%;
+    --brand-muted: 320 30% 68%;
+    --brand-border: 320 30% 80%;
+    --brand-border-light: 320 25% 90%;
+    --brand-gradient-to: 310 40% 96%;
+  }
+
+  /* IIQE Paper 2 theme (Hong Kong): deep bronze for general insurance */
+  [data-theme="hkiiqe2"] {
+    --brand: 326 100% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 326 40% 96%;
+    --brand-hover: 326 100% 8%;
+    --brand-dark: 326 100% 6%;
+    --brand-darker: 326 95% 4%;
+    --brand-muted: 326 30% 68%;
+    --brand-border: 326 30% 80%;
+    --brand-border-light: 326 25% 90%;
+    --brand-gradient-to: 316 40% 96%;
+  }
+
+  /* USMLE Step 1 theme (US): deep anatomy-atlas violet */
+  [data-theme="usmle1"] {
+    --brand: 294 75% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 294 40% 96%;
+    --brand-hover: 294 75% 8%;
+    --brand-dark: 294 75% 6%;
+    --brand-darker: 294 70% 4%;
+    --brand-muted: 294 30% 68%;
+    --brand-border: 294 30% 80%;
+    --brand-border-light: 294 25% 90%;
+    --brand-gradient-to: 284 40% 96%;
+  }
+
+  /* AMC CAT MCQ theme (Australia): deep plum */
+  [data-theme="amccat"] {
+    --brand: 281 45% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 281 40% 96%;
+    --brand-hover: 281 45% 48%;
+    --brand-dark: 281 45% 46%;
+    --brand-darker: 281 40% 43%;
+    --brand-muted: 281 30% 68%;
+    --brand-border: 281 30% 80%;
+    --brand-border-light: 281 25% 90%;
+    --brand-gradient-to: 271 40% 96%;
   }
 
   /* Canadian Investment Funds Course theme (Canada): deep olive gold */
@@ -9781,6 +9907,112 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="amccat"] {
+    --brand-light: 281 40% 13%;
+    --brand-gradient-to: 271 40% 11%;
+    --brand-border-light: 281 25% 24%;
+    --brand-border: 281 30% 34%;
+    --brand-muted: 281 30% 45%;
+    --brand-dark: 281 45% 67%;
+    --brand-darker: 281 40% 78%;
+  }
+
+  .dark [data-theme="usmle1"] {
+    --brand: 294 75% 48.3%;
+    --brand-hover: 294 75% 40.3%;
+    --brand-light: 294 40% 13%;
+    --brand-gradient-to: 284 40% 11%;
+    --brand-border-light: 294 25% 24%;
+    --brand-border: 294 30% 34%;
+    --brand-muted: 294 30% 45%;
+    --brand-dark: 294 75% 65%;
+    --brand-darker: 294 70% 78%;
+  }
+
+  .dark [data-theme="hkiiqe2"] {
+    --brand: 326 100% 44.4%;
+    --brand-hover: 326 100% 36.4%;
+    --brand-light: 326 40% 13%;
+    --brand-gradient-to: 316 40% 11%;
+    --brand-border-light: 326 25% 24%;
+    --brand-border: 326 30% 34%;
+    --brand-muted: 326 30% 45%;
+    --brand-dark: 326 100% 65%;
+    --brand-darker: 326 95% 78%;
+  }
+
+  .dark [data-theme="cam1"] {
+    --brand: 320 70% 49%;
+    --brand-hover: 320 70% 41%;
+    --brand-light: 320 40% 13%;
+    --brand-gradient-to: 310 40% 11%;
+    --brand-border-light: 320 25% 24%;
+    --brand-border: 320 30% 34%;
+    --brand-muted: 320 30% 45%;
+    --brand-dark: 320 70% 65%;
+    --brand-darker: 320 65% 78%;
+  }
+
+  .dark [data-theme="ukcpc2"] {
+    --brand: 86 70% 29.9%;
+    --brand-hover: 86 70% 21.9%;
+    --brand-light: 86 40% 13%;
+    --brand-gradient-to: 76 40% 11%;
+    --brand-border-light: 86 25% 24%;
+    --brand-border: 86 30% 34%;
+    --brand-muted: 86 30% 45%;
+    --brand-dark: 86 70% 65%;
+    --brand-darker: 86 65% 78%;
+  }
+
+  .dark [data-theme="issacpt"] {
+    --brand: 246 30% 50%;
+    --brand-hover: 246 30% 42%;
+    --brand-light: 246 40% 13%;
+    --brand-gradient-to: 236 40% 11%;
+    --brand-border-light: 246 25% 24%;
+    --brand-border: 246 30% 34%;
+    --brand-muted: 246 30% 45%;
+    --brand-dark: 246 30% 65%;
+    --brand-darker: 246 25% 78%;
+  }
+
+  .dark [data-theme="terraform"] {
+    --brand: 282 90% 50%;
+    --brand-hover: 282 90% 42%;
+    --brand-light: 282 40% 13%;
+    --brand-gradient-to: 272 40% 11%;
+    --brand-border-light: 282 25% 24%;
+    --brand-border: 282 30% 34%;
+    --brand-muted: 282 30% 45%;
+    --brand-dark: 282 90% 65%;
+    --brand-darker: 282 85% 78%;
+  }
+
+  .dark [data-theme="databricksde"] {
+    --brand: 16 85% 44.3%;
+    --brand-hover: 16 85% 36.3%;
+    --brand-light: 16 40% 13%;
+    --brand-gradient-to: 6 40% 11%;
+    --brand-border-light: 16 25% 24%;
+    --brand-border: 16 30% 34%;
+    --brand-muted: 16 30% 45%;
+    --brand-dark: 16 85% 65%;
+    --brand-darker: 16 80% 78%;
+  }
+
+  .dark [data-theme="awsmla"] {
+    --brand: 280 55% 50%;
+    --brand-hover: 280 55% 42%;
+    --brand-light: 280 40% 13%;
+    --brand-gradient-to: 270 40% 11%;
+    --brand-border-light: 280 25% 24%;
+    --brand-border: 280 30% 34%;
+    --brand-muted: 280 30% 45%;
+    --brand-dark: 280 55% 65%;
+    --brand-darker: 280 50% 78%;
   }
 
   .dark [data-theme="auhr"] {

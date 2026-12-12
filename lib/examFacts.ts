@@ -44,6 +44,123 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  amccat: {
+    answer:
+      "The AMC CAT MCQ Examination is the Australian Medical Council's computer adaptive multiple-choice exam for international medical graduates on the standard pathway. It has 150 one-best-answer questions with five options each in one 3.5-hour session, scored on a scale of 0 to 500 with a pass of 250.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice, 5 options each" },
+      { label: "Time", value: "3.5 hours, one session" },
+      { label: "Pass mark", value: "250 on a 0 to 500 scale" },
+      { label: "Delivery", value: "Computer adaptive, Pearson VUE" },
+    ],
+    basedOn: "the AMC MCQ examination page and the AMC MCQ Examination Specifications V8 (September 2025), checked December 2026",
+    source: { name: "Australian Medical Council: CAT MCQ Examination", url: "https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/" },
+  },
+  usmle1: {
+    answer:
+      "USMLE Step 1 is the first exam of the United States Medical Licensing Examination, owned by FSMB and NBME. It tests whether you understand and can apply the basic sciences, with emphasis on mechanisms of health, disease and treatment. It is a one-day, 8-hour exam of up to 20 questions per 30-minute block, reported as pass or fail.",
+    rows: [
+      { label: "Format", value: "14 blocks of 30 minutes" },
+      { label: "Questions", value: "Up to 20 per block" },
+      { label: "Testing day", value: "One 8-hour session" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the USMLE Step 1 overview, exam content and scoring pages on usmle.org, checked December 2026",
+    source: { name: "USMLE: Step 1", url: "https://www.usmle.org/step-1/" },
+  },
+  hkiiqe2: {
+    answer:
+      "IIQE Paper II, General Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Result", value: "PASS or FAIL, score not disclosed" },
+    ],
+    basedOn: "the PEAK Exam Centre IIQE handbook effective 1 September 2026 and the Insurance Authority Study Notes (2022 Edition), checked December 2026",
+    source: { name: "PEAK Exam Centre: Handbook for the Insurance Intermediaries Qualifying Examination", url: "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf" },
+  },
+  cam1: {
+    answer:
+      "The M1 knowledge test is the written test you pass at a DriveTest Centre to get Level One of an Ontario motorcycle licence. It is multiple choice, covers traffic signs, knowledge of motorcycles and the rules of the road, and you need an 80% total score; it is not timed. You must be at least 16 and pass a vision test, then hold the M1 for at least 60 days before the Level One road test. The M1 licence is valid for 90 days.",
+    rows: [
+      { label: "Format", value: "Multiple choice: signs, motorcycles and rules of the road" },
+      { label: "Passing score", value: "80% total" },
+      { label: "Time", value: "Not timed (about 30 minutes)" },
+      { label: "Minimum age", value: "16" },
+      { label: "Also required", value: "Vision test and ID" },
+      { label: "Languages", value: "20 for the computer M1 test" },
+      { label: "Next step", value: "Level One road test after 60 days; M1 valid 90 days" },
+      { label: "Given by", value: "DriveTest, for the Ontario Ministry of Transportation" },
+    ],
+    basedOn: "DriveTest's knowledge test and motorcycle licence pages and ontario.ca's Get a motorcycle licence page, checked December 2026",
+    source: { name: "DriveTest: Knowledge Tests", url: "https://drivetest.ca/tests/knowledge-tests/" },
+  },
+  ukcpc2: {
+    answer:
+      "The Driver CPC Part 2 case studies test is the DVSA computer test that lorry and bus drivers take to get their initial Driver CPC. It has 7 case studies, short stories about situations drivers meet at work, each with 5 to 10 multiple-choice questions. You have 1 hour 15 minutes and need 40 out of 50 to pass.",
+    rows: [
+      { label: "Format", value: "7 case studies, 5 to 10 questions each" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "40 out of 50" },
+    ],
+    basedOn: "the GOV.UK guide to the Driver CPC part 2 case studies test, checked December 2026",
+    source: { name: "GOV.UK: Driver CPC part 2 - case studies test", url: "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-2-case-studies-test" },
+  },
+  issacpt: {
+    answer:
+      "The ISSA Certified Personal Trainer certification is earned by passing ISSA's own course final exam, an online, open-book exam with no time limit that is not proctored. You need at least 70% to pass, written sections are graded in 3 to 5 business days, and failed portions can be resubmitted. It is a different test from the NCCA-accredited NCCPT exam, which is proctored and closed book.",
+    rows: [
+      { label: "Format", value: "Online, open book, not proctored" },
+      { label: "Time limit", value: "None" },
+      { label: "Passing score", value: "70% minimum" },
+      { label: "Question types", value: "Multiple choice and written sections" },
+      { label: "Also required", value: "Course quizzes and current CPR/AED" },
+    ],
+    basedOn: "the ISSA FAQ, ISSA accreditation and course pages, checked December 2026",
+    source: { name: "ISSA: Top 10 Frequently Asked Questions", url: "https://www.issaonline.com/pages/faqs" },
+  },
+  terraform: {
+    answer:
+      "The HashiCorp Certified: Terraform Associate (004) exam is a one-hour, online proctored multiple-choice exam for cloud engineers who use Terraform. It tests Terraform 1.12 and includes HCP Terraform content. HashiCorp shows pass or fail at the end of the exam but does not publish a passing score or share your percentage. The certification is valid for 2 years.",
+    rows: [
+      { label: "Format", value: "Multiple choice, online proctored" },
+      { label: "Time", value: "1 hour" },
+      { label: "Version tested", value: "Terraform 1.12, plus HCP Terraform" },
+      { label: "Passing score", value: "Not published; pass or fail shown at once" },
+      { label: "Valid for", value: "2 years" },
+    ],
+    basedOn: "the HashiCorp Terraform Associate (004) exam page, exam content list and certification FAQ, checked December 2026",
+    source: { name: "HashiCorp: Terraform Associate certification", url: "https://developer.hashicorp.com/certifications/terraform-associate" },
+  },
+  databricksde: {
+    answer:
+      "The Databricks Certified Data Engineer Associate exam tests whether you can ingest, transform, orchestrate, deploy, tune and govern data workloads on the Databricks Data Intelligence Platform. It has 45 scored multiple-choice questions plus up to 10 unscored ones in 90 minutes. Databricks does not publish a passing score. The certification is valid for 2 years.",
+    rows: [
+      { label: "Questions", value: "45 scored multiple choice, plus up to 10 unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Passing score", value: "Not published by Databricks" },
+      { label: "Delivery", value: "Online proctored or at a test center" },
+      { label: "Languages", value: "English, Japanese, Brazilian Portuguese, Korean" },
+      { label: "Valid for", value: "2 years" },
+    ],
+    basedOn: "the Databricks Certified Data Engineer Associate exam guide (August 2026) and the Databricks certification page, checked December 2026",
+    source: { name: "Databricks: Data Engineer Associate certification", url: "https://www.databricks.com/learn/certification/data-engineer-associate" },
+  },
+  awsmla: {
+    answer:
+      "The AWS Certified Machine Learning Engineer - Associate exam now runs as MLA-C02, which replaced MLA-C01 in English after September 28, 2026. The exam guide gives 50 scored and 15 unscored multiple-choice and multiple-response questions, scored from 100 to 1,000 with 720 needed to pass. During the MLA-C02 beta the exam has 85 questions in 170 minutes.",
+    rows: [
+      { label: "Exam code", value: "MLA-C02 (MLA-C01 ended in English on Sept 28, 2026)" },
+      { label: "Questions", value: "50 scored and 15 unscored; the beta has 85 in 170 minutes" },
+      { label: "Question types", value: "Multiple choice and multiple response" },
+      { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctored" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS MLA-C02 exam guide and the AWS certification page, checked December 2026",
+    source: { name: "AWS: AWS Certified Machine Learning Engineer - Associate", url: "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/" },
+  },
   auhr: {
     answer:
       "The NSW Heavy Vehicle Knowledge Test is a computer based test of 45 questions on road rules and road safety for heavy vehicle drivers. One rigid test covers the light, medium and heavy rigid classes (LR, MR and HR), and a separate test covers the combination classes. It is set from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide.",

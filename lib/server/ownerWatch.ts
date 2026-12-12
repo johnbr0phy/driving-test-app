@@ -2,6 +2,7 @@ import type { Firestore } from "firebase-admin/firestore";
 import type { DigestPr, HandledWeek, JobHeartbeat, JobProblem, WatchdogState } from "@/lib/ownerWatch";
 import FRESHNESS from "@/lib/examFreshness.json";
 import REVIEWS from "@/lib/examReviews.json";
+import type { GscTotals } from "@/lib/server/weeklyMoney";
 
 // Firestore and GitHub reads for the watchdog and the weekly owner digest
 // (lib/ownerWatch.ts has the rules).
@@ -170,4 +171,22 @@ export async function readHandledWeek(db: Firestore, now = Date.now()): Promise<
     sources: sources.docs.filter((d) => d.data().triage?.verdict !== "needs_person").length,
     upkeep,
   };
+}
+
+/**
+ * Google clicks from the newest weekly Search Console report
+ * (scripts/gsc-report.ts writes gscReports/{date}): 28 days against the 28
+ * before. Null when there is no report or it cannot be read, and the digest
+ * then leaves the line out.
+ */
+export async function readGscTotals(db: Firestore): Promise<GscTotals | null> {
+  try {
+    const snap = await db.collection("gscReports").orderBy("date", "desc").limit(1).get();
+    const t = snap.docs[0]?.data().totals;
+    if (!t || typeof t.clicks !== "number" || typeof t.prevClicks !== "number") return null;
+    return { clicks: t.clicks, prevClicks: t.prevClicks };
+  } catch (e) {
+    console.error("[owner-digest] Search Console report not read:", e);
+    return null;
+  }
 }

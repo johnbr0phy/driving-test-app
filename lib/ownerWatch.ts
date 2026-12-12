@@ -5,7 +5,8 @@
 //    or keeps failing, and John gets one email about it (jobAlerts()).
 // 2. The owner digest (/api/cron/owner-digest, Mondays): one email listing
 //    only what needs a person (buildOwnerDigest()): stopped jobs and open pull
-//    requests. Question quality never appears there; what the automation
+//    requests, under a short "Last week" money section (sales, costs, profit,
+//    Google clicks) that is for information only. Question quality never appears there; what the automation
 //    settled by itself is a count in the last line, nothing more.
 //
 // Pure functions only, pinned by tests/owner-watch.test.cjs. The Firestore and
@@ -93,6 +94,12 @@ export interface DigestInput {
   jobs: JobProblem[];
   /** What the automation settled on its own in the last 7 days, for the footer. */
   handled: HandledWeek;
+  /**
+   * How the business did last week (lib/server/weeklyMoney.ts lastWeekSection):
+   * shown first, for information only, so it never counts as something that
+   * needs John. Left out when absent.
+   */
+  lastWeek?: { title: string; lines: string[] } | null;
 }
 
 /**
@@ -127,6 +134,8 @@ export interface OwnerDigest {
   subject: string;
   sections: DigestSection[];
   footer: string;
+  /** The "Last week" money section, as given, or null. */
+  lastWeek: { title: string; lines: string[] } | null;
   html: string;
 }
 
@@ -183,7 +192,11 @@ export function buildOwnerDigest(input: DigestInput): OwnerDigest {
           return `<p><strong>${esc(s.title)}</strong>${where}</p><ul>${items}</ul>`;
         })
         .join("");
-  const html = `${body}${footer ? `<p style="color:#666">${esc(footer)}</p>` : ""}`;
+  const lastWeek = input.lastWeek && input.lastWeek.lines.length ? input.lastWeek : null;
+  const money = lastWeek
+    ? `<p><strong>${esc(lastWeek.title)}</strong></p><ul>${lastWeek.lines.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>`
+    : "";
+  const html = `${money}${body}${footer ? `<p style="color:#666">${esc(footer)}</p>` : ""}`;
 
-  return { count, subject, sections, footer, html };
+  return { count, subject, sections, footer, lastWeek, html };
 }

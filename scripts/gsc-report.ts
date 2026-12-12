@@ -16,11 +16,16 @@
  *   - Competing pages: queries where two or more of our pages each get a real
  *     share of impressions. Pick one page for the query and link the other to it.
  *   - Question queries: searches phrased as questions (how, what, can, is...),
- *     each marked Add FAQ, Title fix or No page, from where we rank and the
- *     ranking page's FAQ JSON-LD (lib/gscQuestions.ts).
+ *     each marked Add FAQ, Title fix, No page or Page not read, from where the
+ *     ranking page ranks for it and that page's FAQ JSON-LD (lib/gscQuestions.ts).
+ *   - Google AI Overviews and AI Mode: clicks and impressions with
+ *     `scope: "generativeAi"`, in total and by page (lib/gscGenerativeAi.ts). An
+ *     API error there is reported in the section and never fails the report.
  *   - Falling pages: clicks down 30% or more on the previous 28 days.
  *   - Indexing: landings Google has not indexed, with its reason (URL
- *     Inspection API, 2,000 a day per property, so landings only).
+ *     Inspection API, 2,000 a day per property, so landings only). A sample:
+ *     the first --inspect single-segment practice landings in sitemap order,
+ *     not a site-wide rate.
  *   - Sitemaps: errors and warnings Google reports.
  *   - Core update: for 60 days after a Google core update in CORE_UPDATES,
  *     daily totals and equal windows before and after its impact day, by page
@@ -33,6 +38,7 @@
 import { createSign } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { generativeAiBody, generativeAiResult, generativeAiSection, type AiRow, type GenerativeAi } from "@/lib/gscGenerativeAi";
 import { EXPECTED_CTR, QUESTION_ACTION_HINT, QUESTION_QUERY, faqMatch, faqQuestionsFromHtml, questionAction, type QuestionAction } from "@/lib/gscQuestions";
 
 const args = process.argv.slice(2);
@@ -115,6 +121,31 @@ async function query(site: string, start: string, end: string, dimensions: strin
     });
     rows.push(...(r.rows ?? []));
     if (!r.rows || r.rows.length < 25000) return rows;
+  }
+}
+
+/** Generative AI rows (AI Overviews and AI Mode), all pages of them. */
+async function aiQuery(site: string, start: string, end: string, dimensions: ("page" | "date" | "country" | "device")[]): Promise<AiRow[]> {
+  const rows: AiRow[] = [];
+  for (let startRow = 0; ; startRow += 25000) {
+    const r = await call<{ rows?: AiRow[] }>(`/webmasters/v3/sites/${encodeURIComponent(site)}/searchAnalytics/query`, generativeAiBody(start, end, dimensions, startRow));
+    rows.push(...(r.rows ?? []));
+    if (!r.rows || r.rows.length < 25000) return rows;
+  }
+}
+
+/** The AI section's data. An API error becomes the section's message, never a failed report. */
+async function generativeAi(site: string, start: string, end: string, prevStart: string, prevEnd: string): Promise<GenerativeAi> {
+  try {
+    const [totals, prevTotals, pages] = await Promise.all([
+      aiQuery(site, start, end, []),
+      aiQuery(site, prevStart, prevEnd, []),
+      aiQuery(site, start, end, ["page"]),
+    ]);
+    return generativeAiResult(totals, prevTotals, pages);
+  } catch (e) {
+    console.error(`[gsc-report] generative AI data unavailable: ${String(e).slice(0, 200)}`);
+    return { status: "error", error: String(e instanceof Error ? e.message : e).slice(0, 160) };
   }
 }
 
@@ -293,12 +324,13 @@ async function main() {
     }));
 
   // Question queries: what people ask that we show up for. The ranking page's
-  // FAQ JSON-LD says whether it already answers the question.
+  // FAQ JSON-LD says whether it already answers the question. A page that could
+  // not be fetched is null (unknown), never an empty FAQ.
   const questionRows = queries
     .filter((q) => QUESTION_QUERY.test(q.query) && q.impressions >= 20)
     .sort((a, b) => b.impressions - a.impressions)
     .slice(0, 60);
-  const faqCache = new Map<string, string[]>();
+  const faqCache = new Map<string, string[] | null>();
   {
     const urls = [...new Set(questionRows.map((q) => top(q).page))].filter((u) => u === SITE || u.startsWith(`${SITE}/`));
     let i = 0;
@@ -308,26 +340,31 @@ async function main() {
           const u = urls[i++];
           try {
             const res = await fetch(u, { signal: AbortSignal.timeout(30_000) });
-            faqCache.set(u, res.ok ? faqQuestionsFromHtml(await res.text()) : []);
+            faqCache.set(u, res.ok ? faqQuestionsFromHtml(await res.text()) : null);
           } catch {
-            faqCache.set(u, []);
+            faqCache.set(u, null);
           }
         }
       })
     );
   }
+  // Position, clicks and click rate are the ranking page's own for the query,
+  // not the query's totals over all our pages: the action is about that page.
   const questions = questionRows.map((q) => {
-    const page = top(q).page;
-    const answeredBy = faqMatch(q.query, faqCache.get(page) ?? []);
+    const p = top(q);
+    const faqs = faqCache.get(p.page);
+    const faqRead = faqs != null;
+    const answeredBy = faqs ? faqMatch(q.query, faqs) : null;
+    const ctr = p.impressions ? p.clicks / p.impressions : 0;
     return {
       query: q.query,
-      page: shortHost(page),
-      impressions: q.impressions,
-      clicks: q.clicks,
-      ctr: q.ctr,
-      position: q.position,
+      page: shortHost(p.page),
+      impressions: p.impressions,
+      clicks: p.clicks,
+      ctr,
+      position: p.position,
       answeredBy,
-      action: questionAction({ position: q.position, ctr: q.ctr, answeredBy }),
+      action: questionAction({ position: p.position, ctr, answeredBy, faqRead }),
     };
   });
 
@@ -339,6 +376,7 @@ async function main() {
     .slice(0, 20);
 
   const updateCheck = await coreUpdateCheck(site, end);
+  const ai = await generativeAi(site, start, end, prevStart, prevEnd);
 
   // Sitemaps as Google sees them.
   const sitemaps = ((await call<{ sitemap?: { path: string; errors?: string; warnings?: string; lastDownloaded?: string; isPending?: boolean }[] }>(
@@ -402,7 +440,8 @@ async function main() {
     questions,
     falling,
     sitemaps,
-    indexing: { inspected, notIndexed },
+    generativeAi: ai,
+    indexing: { inspected, sample: `first ${INSPECT} single-segment practice landings in sitemap order`, notIndexed },
     coreUpdate: updateCheck,
   };
 
@@ -423,13 +462,25 @@ async function main() {
   L.push("", "## Our pages competing for one query", "", "Pick the page that should rank, point the other at it with a link, and keep the other's title off the query.", "");
   L.push("| Query | Impressions | Pages (impressions, position) |", "| --- | --- | --- |");
   for (const r of competing) L.push(`| ${r.query} | ${r.impressions} | ${r.pages.map((p) => `${p.page} (${p.impressions}, ${pos(p.position)})`).join("; ")} |`);
-  const ORDER: QuestionAction[] = ["Add FAQ", "Title fix", "No page", "Answered"];
-  const open = questions.filter((q) => q.action !== "Answered");
-  L.push("", "## Question queries", "", `Searches phrased as questions with 20+ impressions: ${open.length} to act on, ${questions.length - open.length} already answered in the page's FAQ.`, "");
-  for (const a of ORDER) if (a !== "Answered" && open.some((q) => q.action === a)) L.push(`- **${a}**: ${QUESTION_ACTION_HINT[a]}`);
+  const ORDER: QuestionAction[] = ["Add FAQ", "Title fix", "No page", "Page not read", "Answered"];
+  const open = questions.filter((q) => q.action !== "Answered" && q.action !== "Page not read");
+  const unread = questions.filter((q) => q.action === "Page not read");
+  const answered = questions.length - open.length - unread.length;
+  L.push(
+    "",
+    "## Question queries",
+    "",
+    `Searches phrased as questions with 20+ impressions: ${open.length} to act on, ${answered} already answered in the page's FAQ` +
+      (unread.length ? `, ${unread.length} unknown (the ranking page could not be fetched).` : "."),
+    "",
+    "Impressions, click rate and position are the ranking page's own for the query.",
+    ""
+  );
+  for (const a of ORDER) if (a !== "Answered" && questions.some((q) => q.action === a)) L.push(`- **${a}**: ${QUESTION_ACTION_HINT[a]}`);
   L.push("", "| Query | Action | Page | Impressions | Click rate | Position |", "| --- | --- | --- | --- | --- | --- |");
-  for (const r of [...open].sort((a, b) => ORDER.indexOf(a.action) - ORDER.indexOf(b.action) || b.impressions - a.impressions))
+  for (const r of [...open, ...unread].sort((a, b) => ORDER.indexOf(a.action) - ORDER.indexOf(b.action) || b.impressions - a.impressions))
     L.push(`| ${r.query} | ${r.action} | ${r.page} | ${r.impressions} | ${pct(r.ctr)} | ${pos(r.position)} |`);
+  L.push(...generativeAiSection(ai, shortHost));
   L.push("", "## Falling pages (clicks down 30%+)", "", "| Page | Clicks | Before |", "| --- | --- | --- |");
   for (const r of falling) L.push(`| ${r.page} | ${r.clicks} | ${r.before} |`);
   L.push("", "## Sitemaps", "", "| Sitemap | Errors | Warnings | Last read |", "| --- | --- | --- | --- |");
@@ -445,6 +496,12 @@ async function main() {
     for (const r of requestNext) L.push(`- ${SITE}${r.page}`);
   }
   L.push("", `## Landings not indexed (${notIndexed.length} of ${inspected} inspected)`, "");
+  if (inspected)
+    L.push(
+      `A sample, not a site-wide rate: the first ${INSPECT} single-segment practice landings (/<name>-practice-test) in sitemap order. ` +
+        "Translated, nested and topic pages are not in it.",
+      ""
+    );
   if (notIndexed.length) {
     L.push("Find the cause (thin, duplicate, orphaned, canonical elsewhere) and fix that, not the page alone.", "", "| Page | Google's reason | Google's canonical | Last crawl |", "| --- | --- | --- | --- |");
     for (const r of notIndexed) L.push(`| ${r.page} | ${r.coverage || r.verdict} | ${r.googleCanonical ?? ""} | ${r.lastCrawl ?? "never"} |`);

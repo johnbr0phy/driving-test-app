@@ -1,0 +1,1387 @@
+[
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALREG-001",
+      "category": "insuranceRegulation",
+      "question": "Who appoints the Alabama Commissioner of Insurance?",
+      "optionA": "Alabama Senate",
+      "optionB": "Voters statewide",
+      "optionC": "Alabama Supreme Court",
+      "optionD": "Governor",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Code § 27-2-2 says the Governor appoints the commissioner, for a term concurrent with the Governor's own. Some states elect their commissioner, but Alabama voters do not.",
+      "sourceQuestionId": "LHAL-ALREG-001"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIC-001",
+      "category": "insuranceRegulation",
+      "question": "What is the minimum age for an Alabama resident producer license?",
+      "optionA": "16 years",
+      "optionB": "18 years",
+      "optionC": "19 years",
+      "optionD": "21 years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Ala. Code § 27-7-5 requires a resident individual applicant to be at least 18 years old. Age 21 is not required for a producer license.",
+      "sourceQuestionId": "LHAL-ALLIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIC-002",
+      "category": "insuranceRegulation",
+      "question": "An Alabama temporary producer license, issued without an exam, may last no longer than:",
+      "optionA": "90 days",
+      "optionB": "One year",
+      "optionC": "Six months",
+      "optionD": "30 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Ala. Code § 27-7-23(b) limits a temporary license to no more than six months, renewable once only for a producer's disabling illness or injury. Ninety days is a common rule in other states, not Alabama's.",
+      "sourceQuestionId": "LHAL-ALLIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIC-003",
+      "category": "insuranceRegulation",
+      "question": "An insurer appoints a new Alabama producer. How soon must it file the appointment notice?",
+      "optionA": "Within 15 days",
+      "optionB": "Within 5 days",
+      "optionC": "Within 30 days",
+      "optionD": "Within 45 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Ala. Code § 27-7-30(a) requires the notice within 15 days of the earlier of the agency contract or the first application. Thirty days is the deadline for reporting a termination, not an appointment.",
+      "sourceQuestionId": "LHAL-ALLIC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIC-004",
+      "category": "insuranceRegulation",
+      "question": "An insurer ends an Alabama producer's appointment. How soon after it takes effect must the Commissioner be told?",
+      "optionA": "Within 10 days",
+      "optionB": "Within 15 days",
+      "optionC": "At renewal",
+      "optionD": "Within 30 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Code § 27-7-30(e) requires notice to the commissioner within 30 days after the termination takes effect. Fifteen days is the separate deadline for mailing the producer a copy under § 27-7-30.1(a).",
+      "sourceQuestionId": "LHAL-ALLIC-004"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIC-005",
+      "category": "insuranceRegulation",
+      "question": "How much continuing education must an Alabama producer complete each two-year renewal period?",
+      "optionA": "20 hours, including 2 of ethics",
+      "optionB": "30 hours, including 3 of ethics",
+      "optionC": "24 hours, including 3 of ethics",
+      "optionD": "24 hours, including 6 of ethics",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Ala. Admin. Code r. 482-1-110-.05(1) requires at least 24 classroom hours each renewal period, 3 of them on producer ethics. The 12-hour figure is only for office-only employees, and no rule asks for 6 ethics hours.",
+      "sourceQuestionId": "LHAL-ALLIC-005"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALREG-002",
+      "category": "insuranceRegulation",
+      "question": "After a hearing, what is Alabama's general maximum civil fine per producer licensing violation?",
+      "optionA": "$1,000",
+      "optionB": "$5,000",
+      "optionC": "$25,000",
+      "optionD": "$10,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Code § 27-7-19(c) allows a civil fine of up to $10,000 per violation, unless another section sets a greater fine. Lower figures such as $1,000 or $5,000 are other states' caps.",
+      "sourceQuestionId": "LHAL-ALREG-002"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALUTP-001",
+      "category": "insuranceRegulation",
+      "question": "Under Alabama's domestic abuse insurance law, which insurer action is prohibited?",
+      "optionA": "Charging more because the applicant was abused",
+      "optionB": "Denying a claim the insured's own abuse caused",
+      "optionC": "Declining a buyer with no insurable interest",
+      "optionD": "Ending continuation coverage after 18 months",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Ala. Code § 27-55-3(a)(3) bars a premium differential based on abuse status. The same section lets an insurer deny a claim caused by the insured's own abuse, decline an applicant with no insurable interest and end continuation coverage after 18 months.",
+      "sourceQuestionId": "LHAL-ALUTP-001"
+    }
+  },
+  {
+    "nationalId": "LH-REG-001",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-001",
+      "sourceQuestionId": "LH-REG-001"
+    }
+  },
+  {
+    "nationalId": "LH-REG-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-003",
+      "sourceQuestionId": "LH-REG-003",
+      "question": "An insurer incorporated in Ohio has received a certificate of authority from Alabama and sells policies there. In Alabama, it is considered:",
+      "explanation": "Ala. Code § 27-1-2 defines a foreign insurer as one formed under the laws of a jurisdiction other than Alabama, and an authorized (admitted) insurer as one holding a subsisting Alabama certificate of authority. Non-admitted would apply only without a certificate, and it is domestic only in Ohio."
+    }
+  },
+  {
+    "nationalId": "LH-REG-004",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-004",
+      "sourceQuestionId": "LH-REG-004"
+    }
+  },
+  {
+    "nationalId": "LH-REG-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-005",
+      "sourceQuestionId": "LH-REG-005"
+    }
+  },
+  {
+    "nationalId": "LH-REG-006",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-006",
+      "sourceQuestionId": "LH-REG-006"
+    }
+  },
+  {
+    "nationalId": "LH-REG-007",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-007",
+      "sourceQuestionId": "LH-REG-007"
+    }
+  },
+  {
+    "nationalId": "LH-REG-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-008",
+      "sourceQuestionId": "LH-REG-008"
+    }
+  },
+  {
+    "nationalId": "LH-REG-014",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-014",
+      "sourceQuestionId": "LH-REG-014"
+    }
+  },
+  {
+    "nationalId": "LH-REG-015",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-015",
+      "sourceQuestionId": "LH-REG-015"
+    }
+  },
+  {
+    "nationalId": "LH-REG-016",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-REG-016",
+      "sourceQuestionId": "LH-REG-016"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-001",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-001",
+      "sourceQuestionId": "LH-GEN-001"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-002",
+      "sourceQuestionId": "LH-GEN-002"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-003",
+      "sourceQuestionId": "LH-GEN-003"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-004",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-004",
+      "sourceQuestionId": "LH-GEN-004"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-005",
+      "sourceQuestionId": "LH-GEN-005"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-006",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-006",
+      "sourceQuestionId": "LH-GEN-006"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-007",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-007",
+      "sourceQuestionId": "LH-GEN-007"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-008",
+      "sourceQuestionId": "LH-GEN-008"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-009",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-009",
+      "sourceQuestionId": "LH-GEN-009"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-010",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-010",
+      "sourceQuestionId": "LH-GEN-010"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-011",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-011",
+      "sourceQuestionId": "LH-GEN-011"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-012",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-012",
+      "sourceQuestionId": "LH-GEN-012"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-013",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-013",
+      "sourceQuestionId": "LH-GEN-013"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-014",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-014",
+      "sourceQuestionId": "LH-GEN-014"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-015",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-015",
+      "sourceQuestionId": "LH-GEN-015"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-016",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-016",
+      "sourceQuestionId": "LH-GEN-016"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-017",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-017",
+      "sourceQuestionId": "LH-GEN-017"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-018",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-018",
+      "sourceQuestionId": "LH-GEN-018"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-019",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-019",
+      "sourceQuestionId": "LH-GEN-019"
+    }
+  },
+  {
+    "nationalId": "LH-GEN-020",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-GEN-020",
+      "sourceQuestionId": "LH-GEN-020"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIF-001",
+      "category": "lifeBasics",
+      "question": "At what age may an Alabama minor contract for insurance on their own life?",
+      "optionA": "14 years",
+      "optionB": "15 years",
+      "optionC": "16 years",
+      "optionD": "18 years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Ala. Code § 27-14-5 lets a minor aged 15 or more, by nearest birthday, contract for life insurance or annuities on their own life. Waiting until 18 is not required.",
+      "sourceQuestionId": "LHAL-ALLIF-001"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALRPL-001",
+      "category": "lifeBasics",
+      "question": "After a replacement application arrives, how soon must the replacing insurer notify the existing insurer?",
+      "optionA": "Within 3 business days",
+      "optionB": "Within 10 business days",
+      "optionC": "Within 30 calendar days",
+      "optionD": "Within 5 business days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Admin. Code r. 482-1-133-.06(1)(b) gives the replacing insurer five business days to notify any affected existing insurer. Three business days is the deadline for mailing an applicant a copy of an electronically presented notice.",
+      "sourceQuestionId": "LHAL-ALRPL-001"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-002",
+      "sourceQuestionId": "LH-LIFE-002"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-004",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-004",
+      "sourceQuestionId": "LH-LIFE-004"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-005",
+      "sourceQuestionId": "LH-LIFE-005"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-006",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-006",
+      "sourceQuestionId": "LH-LIFE-006"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-008",
+      "sourceQuestionId": "LH-LIFE-008"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-010",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-010",
+      "sourceQuestionId": "LH-LIFE-010"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-015",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-015",
+      "sourceQuestionId": "LH-LIFE-015"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-016",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-016",
+      "sourceQuestionId": "LH-LIFE-016"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-020",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-LIFE-020",
+      "sourceQuestionId": "LH-LIFE-020"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-001",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-001",
+      "sourceQuestionId": "LH-TYPE-001"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-002",
+      "sourceQuestionId": "LH-TYPE-002"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-003",
+      "sourceQuestionId": "LH-TYPE-003"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-004",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-004",
+      "sourceQuestionId": "LH-TYPE-004"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-005",
+      "sourceQuestionId": "LH-TYPE-005"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-007",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-007",
+      "sourceQuestionId": "LH-TYPE-007"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-008",
+      "sourceQuestionId": "LH-TYPE-008"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-010",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-010",
+      "sourceQuestionId": "LH-TYPE-010"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-012",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-012",
+      "sourceQuestionId": "LH-TYPE-012"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-013",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-013",
+      "sourceQuestionId": "LH-TYPE-013"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-014",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-014",
+      "sourceQuestionId": "LH-TYPE-014"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-017",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-017",
+      "sourceQuestionId": "LH-TYPE-017"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-019",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-019",
+      "sourceQuestionId": "LH-TYPE-019"
+    }
+  },
+  {
+    "nationalId": "LH-TYPE-021",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-TYPE-021",
+      "sourceQuestionId": "LH-TYPE-021"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIF-002",
+      "category": "lifeProvisions",
+      "question": "What grace period must an Alabama individual life policy allow for premiums after the first?",
+      "optionA": "10 days",
+      "optionB": "20 days",
+      "optionC": "60 days",
+      "optionD": "30 days or one month",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Code § 27-15-3 requires a grace period of 30 days, or one month of at least 30 days, and the policy stays in force during it. Ten days is a health policy figure for monthly premiums.",
+      "sourceQuestionId": "LHAL-ALLIF-002"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLIF-003",
+      "category": "lifeProvisions",
+      "question": "An Alabama life policy becomes incontestable, except for nonpayment, after being in force how long?",
+      "optionA": "One year from the issue date",
+      "optionB": "Three years in the insured's lifetime",
+      "optionC": "Two years in the insured's lifetime",
+      "optionD": "Two years from the application signing date",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Ala. Code § 27-15-4 makes the policy incontestable after it has been in force during the insured's lifetime for two years from its date of issue. The clock runs from issue, not from the application.",
+      "sourceQuestionId": "LHAL-ALLIF-003"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALRPL-002",
+      "category": "lifeProvisions",
+      "question": "How long does the owner of a replacement life policy have to return it for a full refund?",
+      "optionA": "10 days",
+      "optionB": "15 days",
+      "optionC": "20 days",
+      "optionD": "30 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Admin. Code r. 482-1-133-.06(1)(d) requires notice of the right to return a replacement policy within 30 days of delivery for an unconditional full refund. Ten days is a common free look for other sales.",
+      "sourceQuestionId": "LHAL-ALRPL-002"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-001",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-001",
+      "sourceQuestionId": "LH-PROV-001"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-002",
+      "sourceQuestionId": "LH-PROV-002"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-003",
+      "sourceQuestionId": "LH-PROV-003"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-004",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-004",
+      "sourceQuestionId": "LH-PROV-004",
+      "explanation": "Alabama life policies must allow a grace period of 30 days, or one month of at least 30 days, during which the policy stays in force, and the overdue premium may be deducted from the proceeds (Ala. Code § 27-15-3). So the insurer pays $100,000 - $1,200 = $98,800, not the full face amount."
+    }
+  },
+  {
+    "nationalId": "LH-PROV-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-005",
+      "sourceQuestionId": "LH-PROV-005"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-006",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-006",
+      "sourceQuestionId": "LH-PROV-006"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-007",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-007",
+      "sourceQuestionId": "LH-PROV-007"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-008",
+      "sourceQuestionId": "LH-PROV-008"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-009",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-009",
+      "sourceQuestionId": "LH-PROV-009"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-010",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-010",
+      "sourceQuestionId": "LH-PROV-010"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-012",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-012",
+      "sourceQuestionId": "LH-PROV-012"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-013",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-013",
+      "sourceQuestionId": "LH-PROV-013"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-014",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-014",
+      "sourceQuestionId": "LH-PROV-014"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-015",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-015",
+      "sourceQuestionId": "LH-PROV-015"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-018",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-018",
+      "sourceQuestionId": "LH-PROV-018"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-019",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-019",
+      "sourceQuestionId": "LH-PROV-019"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-020",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-020",
+      "sourceQuestionId": "LH-PROV-020"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-023",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-023",
+      "sourceQuestionId": "LH-PROV-023"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-025",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-025",
+      "sourceQuestionId": "LH-PROV-025"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-026",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-026",
+      "sourceQuestionId": "LH-PROV-026"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-027",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-027",
+      "sourceQuestionId": "LH-PROV-027"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-028",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-028",
+      "sourceQuestionId": "LH-PROV-028"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-029",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-029",
+      "sourceQuestionId": "LH-PROV-029"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-030",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-030",
+      "sourceQuestionId": "LH-PROV-030"
+    }
+  },
+  {
+    "nationalId": "LH-PROV-032",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-PROV-032",
+      "sourceQuestionId": "LH-PROV-032"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALANN-001",
+      "category": "annuitiesRetirement",
+      "question": "Before selling annuities in Alabama, a producer must finish a one-time course of how many credits?",
+      "optionA": "Four credits",
+      "optionB": "Two credits",
+      "optionC": "Ten credits",
+      "optionD": "Six credits",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Ala. Admin. Code r. 482-1-137-.06.1(2) requires a one-time four-credit annuity training course from an approved provider. A one-credit course applied only to producers updating older training in 2022.",
+      "sourceQuestionId": "LHAL-ALANN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALANN-002",
+      "category": "annuitiesRetirement",
+      "question": "How long must Alabama annuity suitability records be kept after the transaction is completed?",
+      "optionA": "Five years",
+      "optionB": "Three years",
+      "optionC": "Two years",
+      "optionD": "Ten years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Ala. Admin. Code r. 482-1-137-.08(1) requires records for three years after the insurer completes the transaction. Five years is the retention period under the replacement rule, not the suitability rule.",
+      "sourceQuestionId": "LHAL-ALANN-002"
+    }
+  },
+  {
+    "nationalId": "LH-ANN-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-ANN-002",
+      "sourceQuestionId": "LH-ANN-002"
+    }
+  },
+  {
+    "nationalId": "LH-ANN-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-ANN-003",
+      "sourceQuestionId": "LH-ANN-003"
+    }
+  },
+  {
+    "nationalId": "LH-ANN-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-ANN-005",
+      "sourceQuestionId": "LH-ANN-005"
+    }
+  },
+  {
+    "nationalId": "LH-ANN-006",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-ANN-006",
+      "sourceQuestionId": "LH-ANN-006"
+    }
+  },
+  {
+    "nationalId": "LH-ANN-007",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-ANN-007",
+      "sourceQuestionId": "LH-ANN-007"
+    }
+  },
+  {
+    "nationalId": "LH-ANN-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-ANN-008",
+      "sourceQuestionId": "LH-ANN-008"
+    }
+  },
+  {
+    "nationalId": "LH-ANN-017",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-ANN-017",
+      "sourceQuestionId": "LH-ANN-017"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALUTP-002",
+      "category": "healthBasics",
+      "question": "Alabama law bars insurers from requiring abuse information on which application?",
+      "optionA": "Property loss claim form",
+      "optionB": "Life beneficiary change form",
+      "optionC": "Initial health underwriting application",
+      "optionD": "Auto policy renewal form",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Ala. Code § 27-55-3(c) forbids requiring an applicant to disclose abuse information on the initial health or medical underwriting application. The section expressly lets property and liability insurers act on claims caused by an insured's own abuse.",
+      "sourceQuestionId": "LHAL-ALUTP-002"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-001",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-001",
+      "sourceQuestionId": "LH-HLTH-001"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-002",
+      "sourceQuestionId": "LH-HLTH-002"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-003",
+      "sourceQuestionId": "LH-HLTH-003"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-004",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-004",
+      "sourceQuestionId": "LH-HLTH-004"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-005",
+      "sourceQuestionId": "LH-HLTH-005"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-006",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-006",
+      "sourceQuestionId": "LH-HLTH-006"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-008",
+      "sourceQuestionId": "LH-HLTH-008"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-009",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-009",
+      "sourceQuestionId": "LH-HLTH-009"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-011",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-011",
+      "sourceQuestionId": "LH-HLTH-011"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-012",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-012",
+      "sourceQuestionId": "LH-HLTH-012"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-017",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-017",
+      "sourceQuestionId": "LH-HLTH-017"
+    }
+  },
+  {
+    "nationalId": "LH-HLTH-018",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HLTH-018",
+      "sourceQuestionId": "LH-HLTH-018"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALAH-001",
+      "category": "healthProvisions",
+      "question": "When must an Alabama family health policy start covering a newborn child?",
+      "optionA": "From the moment of birth",
+      "optionB": "After 14 days of life",
+      "optionC": "After 31 days of life",
+      "optionD": "From the next due date",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Ala. Code § 27-19-38 requires newborn benefits from the moment of birth, including care for diagnosed congenital defects and birth abnormalities. A 31-day window is a common notice period, not when coverage starts.",
+      "sourceQuestionId": "LHAL-ALAH-001"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-001",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-001",
+      "sourceQuestionId": "LH-HPRV-001",
+      "explanation": "Ala. Code § 27-19-6 requires a grace period of at least 10 days for monthly premium policies, so coverage continues through June 11. The 7-day minimum applies only to weekly premium policies, and 31 days applies to other modes."
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-002",
+      "sourceQuestionId": "LH-HPRV-002"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-003",
+      "sourceQuestionId": "LH-HPRV-003"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-005",
+      "sourceQuestionId": "LH-HPRV-005",
+      "explanation": "Ala. Code § 27-19-14 bars suit until 60 days after written proof of loss is furnished and after three years from the time proof of loss is required. Suing immediately is not allowed under this provision."
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-006",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-006",
+      "sourceQuestionId": "LH-HPRV-006"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-007",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-007",
+      "sourceQuestionId": "LH-HPRV-007"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-008",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-008",
+      "sourceQuestionId": "LH-HPRV-008"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-009",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-009",
+      "sourceQuestionId": "LH-HPRV-009"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-010",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-010",
+      "sourceQuestionId": "LH-HPRV-010"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-012",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-012",
+      "sourceQuestionId": "LH-HPRV-012"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-013",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-013",
+      "sourceQuestionId": "LH-HPRV-013"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-016",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-016",
+      "sourceQuestionId": "LH-HPRV-016"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-018",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-018",
+      "sourceQuestionId": "LH-HPRV-018"
+    }
+  },
+  {
+    "nationalId": "LH-HPRV-019",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HPRV-019",
+      "sourceQuestionId": "LH-HPRV-019"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALMS-001",
+      "category": "healthPolicyTypes",
+      "question": "An Alabama Medicare supplement policy may exclude a preexisting condition for no longer than:",
+      "optionA": "3 months",
+      "optionB": "12 months",
+      "optionC": "24 months",
+      "optionD": "6 months",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Admin. Code r. 482-1-071 bars excluding losses incurred more than six months after the coverage starts because of a preexisting condition. Twelve months is a common limit in other health coverage.",
+      "sourceQuestionId": "LHAL-ALMS-001"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALMS-002",
+      "category": "healthPolicyTypes",
+      "question": "How long does Alabama's Medicare supplement open enrollment period last?",
+      "optionA": "Three months",
+      "optionB": "Seven months",
+      "optionC": "Six months",
+      "optionD": "Twelve months",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Ala. Admin. Code r. 482-1-071-.11A sets a six-month period starting the first month a person is 65 or older and enrolled in Part B. Seven months is Medicare's initial enrollment period, not Medigap open enrollment.",
+      "sourceQuestionId": "LHAL-ALMS-002"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "AL",
+      "questionId": "LHAL-ALLTC-001",
+      "category": "healthPolicyTypes",
+      "question": "An Alabama long-term care policy may be called guaranteed renewable only if the insurer:",
+      "optionA": "Declines renewal at age 80",
+      "optionB": "Changes benefits on 30 days' notice",
+      "optionC": "Cancels after a health decline",
+      "optionD": "Revises rates only by class",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Ala. Admin. Code r. 482-1-091-.06(1)(b) allows the term only when the insurer cannot change any provision or decline renewal, except to revise rates on a class basis. Any right to cancel or change benefits rules the term out.",
+      "sourceQuestionId": "LHAL-ALLTC-001"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-001",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-001",
+      "sourceQuestionId": "LH-HTYP-001"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-002",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-002",
+      "sourceQuestionId": "LH-HTYP-002"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-003",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-003",
+      "sourceQuestionId": "LH-HTYP-003"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-004",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-004",
+      "sourceQuestionId": "LH-HTYP-004"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-005",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-005",
+      "sourceQuestionId": "LH-HTYP-005"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-009",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-009",
+      "sourceQuestionId": "LH-HTYP-009"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-010",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-010",
+      "sourceQuestionId": "LH-HTYP-010"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-011",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-011",
+      "sourceQuestionId": "LH-HTYP-011"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-012",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-012",
+      "sourceQuestionId": "LH-HTYP-012"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-013",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-013",
+      "sourceQuestionId": "LH-HTYP-013"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-015",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-015",
+      "sourceQuestionId": "LH-HTYP-015"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-017",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-017",
+      "sourceQuestionId": "LH-HTYP-017"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-018",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-018",
+      "sourceQuestionId": "LH-HTYP-018"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-019",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-019",
+      "sourceQuestionId": "LH-HTYP-019"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-021",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-021",
+      "sourceQuestionId": "LH-HTYP-021"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-022",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-022",
+      "sourceQuestionId": "LH-HTYP-022"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-023",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-023",
+      "sourceQuestionId": "LH-HTYP-023"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-026",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-026",
+      "sourceQuestionId": "LH-HTYP-026"
+    }
+  },
+  {
+    "nationalId": "LH-HTYP-028",
+    "overrides": {
+      "state": "AL",
+      "questionId": "LHAL-HTYP-028",
+      "sourceQuestionId": "LH-HTYP-028"
+    }
+  }
+]

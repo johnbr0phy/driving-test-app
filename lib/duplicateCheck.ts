@@ -12,14 +12,20 @@
  *    backlog entry carries `notDuplicate`, one sentence on why the real exam is
  *    a different test from each hit listed.
  *  - "clear": nothing on Tigertest is close.
+ *
+ * Since Dec 12 2026 it also flags a US state version of a national exam that has
+ * no state family yet ("Florida CNA exam" next to the national CNA exam) as a
+ * review: John found CNA, security guard and cosmetology built as separate state
+ * exams. Make the national exam a family first, then add the state as a row in
+ * lib/stateVariantSpecs.json with an ID block from lib/stateIdBands.ts.
  */
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { ALL_EXAMS, EXAM_VARIANTS } from "./exams";
+import { ALL_EXAMS, EXAMS, EXAM_VARIANTS } from "./exams";
 import { EXAMS_V2 } from "./v2/registry";
 import { TEST_CATALOG } from "./testCatalog";
 import { searchAllTests } from "./testSearch";
-import type { Region } from "./region";
+import { regionOfTest, type Region } from "./region";
 import { states } from "@/data/states";
 
 export interface DuplicateCandidate {
@@ -68,6 +74,16 @@ const STATE_WORDS = new Set(states.flatMap((s) => words(s.name)));
 
 /** Family words that are too generic to tie a candidate to a family on their own. */
 const WEAK_FAMILY_WORDS = new Set(["insurance", "agent", "sales", "salesperson", "producer", "lines", "property"]);
+
+/** US exams with no state versions and no state in their name, with the words that identify each. */
+const FAMILY_IDS = new Set(EXAM_VARIANTS.map((v) => v.variantOf));
+const NATIONAL_WITHOUT_FAMILY = EXAMS.filter(
+  (e) => !FAMILY_IDS.has(e.id) && regionOfTest(e.id) === "US" && statesIn(`${e.name} ${e.shortName ?? ""}`).length === 0,
+).map((e) => ({
+  id: e.id,
+  name: e.name,
+  strong: [...new Set(significant(e.shortName || e.name, STATE_WORDS))].filter((w) => !WEAK_FAMILY_WORDS.has(w)),
+}));
 
 export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()): DuplicateResult {
   const block: string[] = [];
@@ -126,6 +142,25 @@ export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()):
       const overlap = [...candWords].filter((w) => tw.has(w));
       if (hit.key.includes("-") && overlap.length > 0) block.push(`search "${q}" opens state version "${hit.title}" (${hit.key})`);
       else if (overlap.length > 0) review.push(`search "${q}" finds "${hit.title}" (${hit.key})`);
+    }
+  }
+
+  // 5. A US state version of a national exam that has no state family yet
+  //    ("Florida CNA exam" next to the national CNA exam). Every strong word of
+  //    the national exam's name must appear, so "Texas food handler" matches the
+  //    food handler exam but a passing word does not.
+  const candStates = statesIn(text);
+  if (candStates.length > 0) {
+    const textWords = new Set(words(text));
+    for (const e of NATIONAL_WITHOUT_FAMILY) {
+      if (e.id === id) continue;
+      if (e.strong.length > 0 && e.strong.every((w) => textWords.has(w))) {
+        for (const st of candStates) {
+          review.push(
+            `${st.name} version of "${e.name}" (${e.id}), which has no state family yet: make ${e.id} a family first, then add ${st.name} as a row. Do not build a standalone state exam.`,
+          );
+        }
+      }
     }
   }
 

@@ -42,8 +42,10 @@ test('every stats page counts one view once it really shows', () => {
   assert.match(read('app/api/analytics/stats-view/route.ts'), /if \(isBotRequest\(request\)\)/);
 });
 
-test('the admin card is on the Growth tab and its route is admin-only and cached', () => {
-  assert.match(read('components/admin/GrowthTab.tsx'), /<StatsViewsCard \/>/);
+test('the admin card is off the Growth tab and its route is admin-only and cached', () => {
+  // John took Stats page traffic and Tiger Time engagement off Growth (Dec 12 2026).
+  // Tracking and the admin routes stay; the cards are not rendered.
+  assert.doesNotMatch(read('components/admin/GrowthTab.tsx'), /StatsViewsCard|TigerTimeEngagementCard/);
   const route = read('app/api/admin/stats-views/route.ts');
   assert.match(route, /requireAdmin\(request\)/);
   assert.match(route, /cachedAdminPayload\(/);

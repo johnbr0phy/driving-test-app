@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     // The daily update is read fresh every time, so a new one shows at once.
-    // briefPaused: the API budget left no room for today's update (the cron skipped).
+    // briefPaused: the API budget left no room for an AI update, so it is written by rules.
     const [brief, budgetLeft, { payload, cache, at }] = await Promise.all([
       latestBrief(getAdminDb()).catch(() => null),
       briefBudgetLeft(getAdminDb()).catch(() => false),

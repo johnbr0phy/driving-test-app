@@ -11,7 +11,9 @@ import { mergeMentions, searchMentions, type WebMention } from '@/lib/server/web
 // page's numbers (plus the previous update's numbers, to say what changed)
 // and writes a headline and a few short bullets. Written each weekday morning
 // by /api/cron/daily-brief, or on demand from the page. One doc per Eastern
-// day in dailyBriefs/{YYYY-MM-DD}; the page shows the newest.
+// day in dailyBriefs/{YYYY-MM-DD}; the page shows the newest. When the AI
+// cannot be used (budget spent, no credit, an outage) writeRuleBrief() writes
+// it from the same numbers with plain rules, saved with model 'rules'.
 
 // Sonnet since Dec 2026: the update summarises numbers it is given, so the larger model added cost, not quality.
 export const BRIEF_MODEL = 'claude-sonnet-5-5';
@@ -21,6 +23,7 @@ export interface DailyBrief {
   headline: string;
   bullets: string[];
   generatedAt: string;
+  // The model that wrote it, or RULES_MODEL when writeRuleBrief() did.
   model: string;
   // The numbers the update was written from, so tomorrow's can compare.
   numbers: BriefNumbers;
@@ -35,7 +38,7 @@ export function briefDate(now = new Date()): string {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(now);
 }
 
-type BriefNumbers = ReturnType<typeof briefNumbers> & {
+export type BriefNumbers = ReturnType<typeof briefNumbers> & {
   // New pages found on the web since the previous update.
   newWebMentions?: Omit<WebMention, 'isNew'>[];
 };
@@ -253,6 +256,125 @@ export async function latestBrief(db: Firestore, before?: string): Promise<Daily
   return snap.empty ? null : (snap.docs[0].data() as DailyBrief);
 }
 
+/** The model field of an update written by writeRuleBrief(), without AI. */
+export const RULES_MODEL = 'rules';
+
+const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
+const whole = (n: number) => Math.round(n).toLocaleString('en-US');
+const usd = (n: number) => `$${whole(n)}`;
+const count = (n: number, one: string, many = `${one}s`) => `${whole(n)} ${Math.round(n) === 1 ? one : many}`;
+/** "up from $80", "down from 12", "the same as the week before". */
+function versus(cur: number, prev: number | null | undefined, fmt: (n: number) => string, same: string) {
+  if (!isNum(prev)) return '';
+  if (Math.round(cur) === Math.round(prev)) return `, ${same}`;
+  return `, ${cur > prev ? 'up' : 'down'} from ${fmt(prev)}`;
+}
+
+/**
+ * The update without AI: the same numbers turned into a headline and 3 to 5
+ * short bullets by plain rules, most important first (a first class or
+ * school, money, new accounts, the busiest exam, a country on the move,
+ * refunds, tracking problems, then searches that found nothing). Only uses
+ * numbers it is given; any field may be missing in a cached payload.
+ */
+export function writeRuleBrief(numbers: BriefNumbers, previous: DailyBrief | null): { headline: string; bullets: string[] } {
+  const n = (numbers ?? {}) as Partial<BriefNumbers>;
+  const bullets: string[] = [];
+  let headline = '';
+
+  // A first ever class or school leads, named.
+  const schools = n.teachersAndSchools ?? null;
+  const newClasses = schools?.newClassesSincePreviousUpdate ?? [];
+  const newSchools = schools?.newSchoolsLinkingSincePreviousUpdate ?? [];
+  if (newClasses.length > 0) {
+    const c = newClasses[0];
+    const at = c.school ? ` at ${c.school}` : '';
+    const first = schools?.allTime?.classes === newClasses.length;
+    const title = first
+      ? `First ever class: ${c.exam}${at}`
+      : newClasses.length === 1 ? `A new ${c.exam} class${at}` : `${whole(newClasses.length)} new classes, led by ${c.exam}${at}`;
+    headline = title;
+    const students = isNum(c.students) ? `, ${count(c.students, 'student')} so far` : '';
+    bullets.push(newClasses.length === 1 ? `New class: ${c.exam}${at}${students}.` : `${whole(newClasses.length)} new classes, the first ${c.exam}${at}${students}.`);
+  }
+  if (newSchools.length > 0) {
+    const r = newSchools[0];
+    const first = schools?.allTime?.schoolsLinkingToUs === newSchools.length;
+    const visits = isNum(r.visits) ? `, ${count(r.visits, 'visit')} so far` : '';
+    if (!headline) headline = first ? `First ever school linking to us: ${r.site}` : `${r.site} now links to Tigertest`;
+    bullets.push(`${first ? 'First school link' : 'New school link'}: ${r.site}${visits}${newSchools.length > 1 ? `, plus ${count(newSchools.length - 1, 'other')}` : ''}.`);
+  }
+
+  // Money: the week against the week before, then the month.
+  const w = n.last7Days;
+  const m = n.last30Days;
+  if (w && isNum(w.revenueDollars)) {
+    const buys = isNum(w.purchases) ? ` from ${count(w.purchases, 'purchase')}` : '';
+    let line = `${usd(w.revenueDollars)} in sales this week${buys}${versus(w.revenueDollars, w.previous7DaysRevenueDollars, usd, 'level with the week before')}.`;
+    if (m && isNum(m.revenueDollars)) {
+      line += ` ${usd(m.revenueDollars)} over 30 days${isNum(m.previous30DaysRevenueDollars) ? `, against ${usd(m.previous30DaysRevenueDollars)} before` : ''}.`;
+    }
+    bullets.push(line);
+    if (!headline) {
+      const prev = w.previous7DaysRevenueDollars;
+      headline = isNum(prev) && Math.round(prev) !== Math.round(w.revenueDollars)
+        ? `Sales ${w.revenueDollars > prev ? 'up' : 'down'} this week: ${usd(w.revenueDollars)}, against ${usd(prev)}`
+        : w.revenueDollars > 0 ? `${usd(w.revenueDollars)} in sales this week` : 'A quiet week for sales';
+    }
+  }
+
+  if (w && isNum(w.newAccounts)) {
+    bullets.push(`${count(w.newAccounts, 'new account')} this week${versus(w.newAccounts, w.previous7DaysNewAccounts, whole, 'the same as the week before')}.`);
+  }
+
+  // The exam with the most answers this week (30 days when the week is empty).
+  const exams = (n.busiestExams ?? []).filter((e) => e && isNum(e.answers30d));
+  const byWeek = [...exams].sort((a, b) => (b.answers7d ?? 0) - (a.answers7d ?? 0));
+  const top = byWeek[0] && (byWeek[0].answers7d ?? 0) > 0 ? byWeek[0] : exams[0];
+  if (top && (top.answers30d > 0 || (top.answers7d ?? 0) > 0)) {
+    const week = isNum(top.answers7d) && top.answers7d > 0;
+    bullets.push(`Busiest exam: ${top.exam}${top.country ? ` (${top.country})` : ''}, ${count(week ? top.answers7d : top.answers30d, 'answer')} ${week ? 'this week' : 'in 30 days'}.`);
+  }
+
+  // The country whose answers moved most over 30 days.
+  const before = new Map((previous?.numbers?.byCountry ?? []).map((c) => [c.country, c.answers30d]));
+  let moved: { country: string; cur: number; prev: number; exam?: string } | null = null;
+  for (const c of n.byCountry ?? []) {
+    if (!c || !isNum(c.answers30d)) continue;
+    const prev = isNum(c.previous30dAnswers) ? c.previous30dAnswers : before.get(c.country);
+    if (!isNum(prev) || prev === c.answers30d) continue;
+    if (!moved || Math.abs(c.answers30d - prev) > Math.abs(moved.cur - moved.prev)) {
+      moved = { country: c.country, cur: c.answers30d, prev, exam: c.busiestExams?.[0] };
+    }
+  }
+  if (moved) {
+    bullets.push(`${moved.country}: ${count(moved.cur, 'answer')} over 30 days, ${moved.cur > moved.prev ? 'up' : 'down'} from ${whole(moved.prev)}${moved.exam ? `, mostly ${moved.exam}` : ''}.`);
+  }
+
+  const refunds = n.refunds;
+  if (refunds && isNum(refunds.count) && refunds.count > 0) {
+    bullets.push(`${count(refunds.count, 'refund')} in Stripe${isNum(refunds.cents) ? `, ${usd(refunds.cents / 100)} in all` : ''}.`);
+  }
+
+  const problems = (n.trackingProblems ?? []).filter(Boolean);
+  if (problems.length > 0) {
+    bullets.push(`Tracking needs a look: ${problems.slice(0, 2).join('; ')}${problems.length > 2 ? `, plus ${whole(problems.length - 2)} more` : ''}.`);
+  }
+
+  // Searches that found no test: the tests to build next, or a missing alias.
+  const nothing = (n.homepageSearches?.foundNothing ?? [])
+    .filter((q) => q && q.query && isNum(q.timesTyped) && q.timesTyped > 0)
+    .slice(0, 4);
+  const searches = nothing.length > 0
+    ? `Searches: no test found for ${nothing.map((q) => `"${q.query}" (${whole(q.timesTyped)})`).join(', ')}.`
+    : null;
+
+  const kept = bullets.slice(0, searches ? 4 : 5);
+  if (searches) kept.push(searches);
+  if (kept.length === 0) kept.push('Not enough numbers today to say more.');
+  return { headline: headline || 'Today\'s numbers, without the AI', bullets: kept.map((b) => b.replace(/\s*\u2014\s*/g, ', ')) };
+}
+
 /** Most one update may cost; the month's share is JOB_BUDGETS_USD['daily-brief'] (lib/apiBudget.ts). */
 export const BRIEF_RUN_CAP_USD = 3;
 
@@ -261,17 +383,24 @@ export async function briefBudgetLeft(db: Firestore): Promise<boolean> {
   return await new AiSession(db, 'daily-brief', BRIEF_RUN_CAP_USD).allowance() > 0;
 }
 
-/** Writes and saves today's update, replacing one already written today. */
+/** Writes and saves today's update, replacing one already written today. Falls back to writeRuleBrief() when the AI cannot be used. */
 export async function createBrief(db: Firestore, payload: OpportunitiesPayload): Promise<DailyBrief> {
-  if (!(await briefBudgetLeft(db))) throw new Error('The API budget for the daily update is used up this month');
   const date = briefDate();
   const ai = new AiSession(db, 'daily-brief', BRIEF_RUN_CAP_USD);
+  // No budget (this job's share, or no provider with credit) means the update is written by rules.
+  let aiProblem: string | null = null;
+  try {
+    if (!(await ai.allowance() > 0)) aiProblem = 'The API budget for the daily update is used up this month';
+  } catch (error) {
+    aiProblem = `AI budget unreadable: ${error instanceof Error ? error.message : 'unknown'}`;
+  }
+  if (aiProblem) console.error(`[daily-brief] writing without AI: ${aiProblem}`);
   const previous = await latestBrief(db, date);
   // The web search is the costly part, so it runs on Mondays only (Eastern);
   // other days keep the links already found. Runs while the numbers are gathered.
   const monday = new Date(`${date}T12:00:00Z`).getUTCDay() === 1;
-  const mentionsSearch = (monday ? searchMentions(BRIEF_MODEL, date, ai) : Promise.resolve([])).then(
-    (found) => ({ found, error: null as string | null }),
+  const mentionsSearch = (monday && !aiProblem ? searchMentions(BRIEF_MODEL, date, ai) : Promise.resolve([])).then(
+    (found) => ({ found, error: monday && aiProblem ? 'No AI budget for the web search today' : null as string | null }),
     (error) => {
       console.error('[daily-brief] web mentions unavailable', error);
       return { found: null, error: error instanceof Error ? error.message : 'Web search failed' };
@@ -292,13 +421,24 @@ export async function createBrief(db: Firestore, payload: OpportunitiesPayload):
   const numbers: BriefNumbers = briefNumbers(payload, schools, searches);
   const search = await mentionsSearch;
   // New means not in the previous day's update; a rewrite today keeps this morning's finds.
+  // When the search could not run, the previous update's links carry over.
   const earlierToday = ((await db.doc(`dailyBriefs/${date}`).get()).data() as DailyBrief | undefined)?.mentions ?? [];
   const found = [...(search.found ?? []), ...earlierToday.map(({ isNew: _n, ...m }) => m)];
   const mentions = mergeMentions(found, previous?.mentions ?? []);
   numbers.newWebMentions = mentions.filter((m) => m.isNew).map(({ isNew: _n, ...m }) => m);
-  const { headline, bullets } = await writeBrief(numbers, previous, ai);
+  let written: { headline: string; bullets: string[] } | null = null;
+  let model = RULES_MODEL;
+  if (!aiProblem) {
+    try {
+      written = await writeBrief(numbers, previous, ai);
+      model = ai.lastModel;
+    } catch (error) {
+      console.error('[daily-brief] writing without AI: the AI call failed', error);
+    }
+  }
+  const { headline, bullets } = written ?? writeRuleBrief(numbers, previous);
   const brief: DailyBrief = {
-    date, headline, bullets, generatedAt: new Date().toISOString(), model: ai.lastModel, numbers, mentions,
+    date, headline, bullets, generatedAt: new Date().toISOString(), model, numbers, mentions,
     ...(search.error ? { mentionsError: search.error } : {}),
   };
   await db.doc(`dailyBriefs/${date}`).set(brief);

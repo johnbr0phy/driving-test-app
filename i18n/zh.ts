@@ -242,6 +242,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    awsdeaIngest: "Data Ingestion",
+    awsdeaTransform: "Transformation & Processing",
+    awsdeaStore: "Data Store Management",
+    awsdeaOrchestrate: "Orchestration & Programming",
+    awsdeaOps: "Data Operations & Support",
+    awsdeaSecurity: "Data Security & Governance",
     auhrLicence: "Licences, Alcohol & Speed Limits",
     auhrRoad: "Spacing, Stopping & Road Rules",
     auhrFatigue: "Fatigue & Work Diaries",

@@ -541,3 +541,4 @@ import "./ukplab1";
 import "./imacma1";
 import "./caific";
 import "./auhr";
+import "./awsdea";

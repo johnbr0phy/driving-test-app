@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  awsdea: {
+    answer:
+      "The AWS Certified Data Engineer - Associate exam (DEA-C01) tests building and running data pipelines on AWS. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",
+    rows: [
+      { label: "Questions", value: "65 (50 scored, 15 unscored), multiple choice or multiple response" },
+      { label: "Time", value: "130 minutes" },
+      { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctored" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS DEA-C01 exam guide (version 1.2, November 2026) and the AWS certification page, checked December 2026",
+    source: { name: "AWS: AWS Certified Data Engineer - Associate", url: "https://aws.amazon.com/certification/certified-data-engineer-associate" },
+  },
   auhr: {
     answer:
       "The NSW Heavy Vehicle Knowledge Test is a computer based test of 45 questions on road rules and road safety for heavy vehicle drivers. One rigid test covers the light, medium and heavy rigid classes (LR, MR and HR), and a separate test covers the combination classes. It is set from the Heavy Vehicle Driver Handbook, the Road User Handbook and the Load Restraint Guide.",

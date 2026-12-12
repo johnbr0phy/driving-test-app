@@ -1,0 +1,37 @@
+# North Dakota CNA exam (cna-nd): sources
+
+State version `cna-nd` of the CNA family (`/cna/nd/*`, landing `/cna-practice-test/north-dakota`). The national CNA exam (`/cna`, ids 1101 to 1104) stays as it is and is the family's "Other state" version.
+
+The North Dakota bank is 72 questions: 62 national items reused from `tools/cna/national.json` (same wording, new ids `CNAND-...`, `sourceQuestionId` set to the national id) and 10 original North Dakota items `CNAND-NDLAW-001` to `-010`, written for Tigertest from the law below. No official, sample, past or commercial prep question was read or used.
+
+## Official exam facts
+
+From the official pages below, read 2026-12-12. These rows feed the state landing (`/cna-practice-test/north-dakota`) through `tools/build_state_exam_facts.py`.
+
+| Fact | Value | Source |
+|---|---|---|
+| Exam provider | D&S Diversified Technologies (Headmaster) gives the North Dakota nurse aide written and skill exams | Headmaster North Dakota Nurse Aide Candidate Handbook, https://hdmaster.com/assets/nd-cna-candidate-handbook-10.19.26.pdf |
+| Format | Knowledge test of 72 multiple-choice questions in 90 minutes, plus a skill test of 3 or 4 tasks in 30 minutes | Headmaster North Dakota Nurse Aide Candidate Handbook, https://hdmaster.com/assets/nd-cna-candidate-handbook-10.19.26.pdf |
+| Pass score | Knowledge test 75% or better; each skill task needs all key steps and 80% of other steps | Headmaster North Dakota Nurse Aide Candidate Handbook, https://hdmaster.com/assets/nd-cna-candidate-handbook-10.19.26.pdf |
+| Content areas | Of 72: nursing skills 11, role 11, safety 8, communication 6, personal care 6, rights 6, care impaired 5, disease 5, infection control 5, mental health 4, data 3, growth 2 | Headmaster North Dakota Nurse Aide Candidate Handbook, https://hdmaster.com/assets/nd-cna-candidate-handbook-10.19.26.pdf |
+| Languages | An audio version of the knowledge test is available on request; the handbook lists no other language | Headmaster North Dakota Nurse Aide Candidate Handbook, https://hdmaster.com/assets/nd-cna-candidate-handbook-10.19.26.pdf |
+| Retakes | Not more than three attempts; after a third failure, an approved training program must be completed first | NDAC 33-43-01-08(3) and (4), https://ndlegis.gov/information/acdata/pdf/33-43-01.pdf |
+| Renewal | Registry status lasts 24 months; under 8 paid nursing hours in a 24-month period means new training and testing or a new test | NDAC 33-43-01-11(1)(d) and (e), https://ndlegis.gov/information/acdata/pdf/33-43-01.pdf |
+
+## Exam and certification (facts, landing and FAQ only)
+
+- North Dakota HHS, "Nurse Aide Registry", https://www.hhs.nd.gov/health-facilities/nurse-aide-registry , read 2026-12-12. Registry run by the Health Facilities Unit; CNA listings have a flexible expiry based on the last day worked; no fee for CNA applications; links NDCC chapter 23-44 and NDAC 33-43-01. It does not name the test vendor.
+- North Dakota HHS, "North Dakota Certified Nurse Aide", https://www.hhs.nd.gov/node/2155 , read 2026-12-12. The Health Facilities Unit is the CMS-designated registry agency, approves training programs and investigates abuse allegations in long-term care; links the Headmaster candidate handbook and Headmaster's online test results, which confirms Headmaster as the current vendor.
+- Headmaster, North Dakota handbook landing, https://hdmaster.com/testing/cnatesting/ndakota/ndformpages/ndforms/ND%20CandidateHandbook.pdf , read 2026-12-12. Says the North Dakota Department of Health approved Headmaster to give the written and skill exams starting in 1999; lists the handbook "Effective October 2026".
+- Headmaster, North Dakota Nurse Aide Candidate Handbook, Version 6, effective for testing July 1, 2024, updated October 2026, https://hdmaster.com/assets/nd-cna-candidate-handbook-10.19.26.pdf , read 2026-12-12 (stored copy dated 2026-12-03; the first 100,000 of 106,139 characters were read). Knowledge test 72 multiple-choice questions, 90 minutes, 75% to pass, audio version on request. Skill test 3 or 4 tasks in 30 minutes. Three attempts from the date of training completion, then retraining. Initial certification two years; renewal notices mailed 60 days before the renewal date. No background check is described.
+
+## Law used in the North Dakota questions
+
+- North Dakota Administrative Code chapter 33-43-01, "Nurse Aide Training, Competency Evaluation, and Registry", https://ndlegis.gov/information/acdata/pdf/33-43-01.pdf , read 2026-12-12. 33-43-01-11(1)(a) a trainee may work under a licensed nurse's supervision for no more than four months without registry status (NDLAW-005); 33-43-01-11(1)(d) registry status is limited to 24 months; 33-43-01-11(1)(e) fewer than eight hours of paid nursing or nursing-related work in a continuous 24-month period requires an approved training and competency evaluation program or a competency evaluation (NDLAW-006); 33-43-01-23(2)(c) a hearing may be requested within 30 days of notice of a validated finding, (3) the finding becomes final if none is requested, (6)(a) validated findings go on the registry within 10 days (NDLAW-007); 33-43-01-23(6)(b) and 33-43-01-24 a person with a single neglect finding may petition in writing for removal after one year, one review only (NDLAW-008); 33-43-01-08(3) and (4) three attempts at the competency evaluation.
+- Section 50-10.2-02, North Dakota Century Code, "Rights of health care facility residents", https://www.ndlegis.gov/cencode/t50c10-2.pdf , read 2026-12-12. (1)(e) send and receive unopened personal mail and electronic mail (NDLAW-001); (1)(m) and (8) restraints only in a documented emergency or to prevent injury, authorized and documented by a physician, nurse practitioner or physician assistant for a limited time, never for punishment or staff convenience (NDLAW-002); (1)(p) a resident may refuse to perform services for the facility unless agreed and reflected in the plan of care (NDLAW-003); (5) funds held in trust need a written quarterly accounting of transactions (NDLAW-004).
+- Chapter 50-25.2, North Dakota Century Code, "Vulnerable Adult Protective Services", https://www.ndlegis.gov/cencode/t50c25-2.pdf , read 2026-12-12. 50-25.2-03 caregivers and medical personnel who know of, or observe conditions that would reasonably lead to, abuse or neglect of a vulnerable adult must report to the department or its designee or to law enforcement as soon as possible, orally or in writing (NDLAW-009); 50-25.2-09 good-faith reporters other than the alleged perpetrator are immune from civil or criminal liability (NDLAW-010); 50-25.2-10 a mandated reporter who willfully fails to report commits an infraction, and a willfully false report is a misdemeanor.
+
+## National items checked against North Dakota law
+
+- The national bank's client rights and legal and ethical items are left out of the North Dakota bank: the 10 North Dakota items cover those areas from North Dakota law instead.
+- CNA-BNS-022 keys a physician's order before any physical restraint; section 50-10.2-02(8) lets a physician, nurse practitioner or physician assistant authorize an emergency or injury-prevention restraint, so the national item is narrower than North Dakota law but not wrong for an aide. North Dakota also registers medication assistants (NDAC 33-43-01-17 to -20) who may give some medications; that is a separate registry category, not a basic CNA task, so CNA-TEAM-001 still holds. The rest are care skills that North Dakota law does not change.

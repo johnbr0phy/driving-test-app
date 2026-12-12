@@ -242,6 +242,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    imacma1ExtReporting: "External Financial Reporting Decisions",
+    imacma1Planning: "Planning, Budgeting & Forecasting",
+    imacma1Performance: "Performance Management",
+    imacma1Cost: "Cost Management",
+    imacma1Controls: "Internal Controls",
+    imacma1Tech: "Technology & Analytics",
     ukplab1Acute: "Acute Care & Resuscitation",
     ukplab1Cardio: "Cardiovascular Medicine",
     ukplab1Resp: "Respiratory Medicine",

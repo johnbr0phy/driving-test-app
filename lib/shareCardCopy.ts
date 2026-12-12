@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  imacma1: { description: "Original CMA Part 1 multiple-choice practice on reporting, budgeting, variances, costing, controls and analytics." },
   ukplab1: { description: "PLAB 1 practice: single best answer clinical cases at Foundation Year 2 level, answered from NICE, the Resuscitation Council UK and GMC guidance." },
   az305: { description: "Original AZ-305 design questions on identity, governance, monitoring, data storage, backup and high availability, compute, messaging, migrations and networks, weighted like the four skill areas." },
   ncccooverhead: { description: "160 original practice questions for the CCO Overhead Crane Operator written exam, weighted like its outline." },

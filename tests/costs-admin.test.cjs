@@ -65,7 +65,9 @@ test('the costs route is admin-only and cached, and the tab is wired', () => {
   const tab = read('components/admin/CostsTab.tsx');
   assert.match(tab, /useTopN\(newestFirst\)/);
   assert.match(tab, /<ShowAllButton/);
-  assert.match(read('app/admin/page.tsx'), /\{ id: "costs", label: "Costs" \}/);
+  // Since Dec 2026 Costs is a section of the Money page (lib/adminTabs.ts).
+  assert.match(read('lib/adminTabs.ts'), /\{ id: "costs", label: "Costs" \}/);
+  assert.match(read('app/admin/page.tsx'), /case "money\/costs": return <CostsTab \/>/);
   // The Vercel key is read from the environment, never written in the code.
   const server = read('lib/server/costsAdmin.ts');
   assert.match(server, /process\.env\.VERCEL_BILLING_TOKEN/);

@@ -2,7 +2,7 @@
 Q = [
     # inventory under US GAAP and IFRS
     ("Under IFRS (IAS 2), which inventory cost formula is a company NOT allowed to use?",
-     "Last-in, first-out (LIFO)", ["First-in, first-out", "Weighted average cost", "Specific identification"],
+     "Last-in, first-out", ["First-in, first-out", "Weighted average cost", "Specific identification"],
      "IAS 2 prohibits LIFO. US GAAP still accepts it, which is one of the best-known differences between the two frameworks.",
      "F001 EY US GAAP vs IFRS 2026 inventory; KPMG inventory 2026"),
     ("A company that reports under US GAAP and uses LIFO moves to IFRS reporting. What happens to its inventory method?",
@@ -73,8 +73,8 @@ Q = [
      "Right-of-use asset and lease liability", ["Rent expense, off balance sheet", "Lease liability with no asset", "Prepaid rent asset each year"],
      "ASC 842 puts a right-of-use asset and a lease liability on the balance sheet for operating leases as well as finance leases. Only short-term leases can be left off by election.",
      "F014 JofA 2016 new lease standards; KPMG ASC 842 for lessees"),
-    ("Apart from elected short-term leases, which ASC 842 leases put a right-of-use asset on the lessee's balance sheet?",
-     "Operating and finance leases", ["Finance leases, not operating", "Operating leases, not finance", "Leases over five years long"],
+    ("Apart from elected short-term leases, does an ASC 842 lessee record a right-of-use asset for finance and for operating leases?",
+     "Finance yes, operating yes", ["Finance yes, operating no", "Finance no, operating yes", "Finance no, operating no"],
      "Under ASC 842 the lessee recognizes a right-of-use asset and lease liability for both operating and finance leases. Short-term leases it elects to exclude are the exception.",
      "F014 JofA 2016 new lease standards"),
     ("Under ASC 842, a lessee signs a 10-month lease with a 6-month renewal it is reasonably certain to exercise. Can it use the short-term election?",

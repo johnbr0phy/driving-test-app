@@ -23,9 +23,9 @@ Q = [
      "F304 OpenStax PMA ch.2 summary"),
 
     # overhead application and allocation
-    ("After overhead is applied for the year, the manufacturing overhead account has a debit balance. What does this mean?",
-     "Overhead was underapplied", ["Overhead was overapplied", "Too much overhead went to jobs", "Actual overhead was below applied"],
-     "A debit balance means actual overhead was more than overhead applied, so overhead was underapplied.",
+    ("At year end, actual manufacturing overhead is more than the overhead applied to jobs. What is the result?",
+     "Underapplied; debit balance", ["Underapplied; credit balance", "Overapplied; debit balance", "Overapplied; credit balance"],
+     "When actual overhead is more than overhead applied, overhead was underapplied and the manufacturing overhead account is left with a debit balance.",
      "F305 OpenStax PMA 4.6"),
     ("Underapplied overhead of $8,000 is immaterial and is closed to cost of goods sold. What is the effect?",
      "COGS rises by $8,000", ["COGS falls by $8,000", "Finished goods rise by $8,000", "Net income rises by $8,000"],
@@ -122,7 +122,7 @@ Q = [
      "Normal spoilage cost is part of the cost of good units produced. Abnormal spoilage is charged to a loss account in the period.",
      "F321 IMA LOS 2024 D.2"),
     ("Which costs does life-cycle costing add to a product's production costs?",
-     "Upstream design and downstream service costs", ["Fixed and variable factory overhead", "Direct materials and direct labor", "Financing and income tax costs"],
+     "Design and customer service costs", ["Fixed and variable overhead costs", "Direct material and labor costs", "Financing and income tax costs"],
      "Life-cycle costing includes upstream costs such as research and design and downstream costs such as marketing, distribution and customer service.",
      "F325 IMA LOS 2024 D.2"),
 

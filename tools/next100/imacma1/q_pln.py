@@ -22,7 +22,7 @@ Q = [
      "BCG describes cash cows as milked for cash to reinvest elsewhere. Stars are the units that get significant investment.",
      "F132 BCG growth-share matrix page"),
     ("In BCG's growth-share matrix, a unit has a low relative share in a high-growth market. What is done with it?",
-     "Invest in it or drop it, by its prospects", ["Milk it for cash to fund other units", "Liquidate, divest or reposition it", "Fund it heavily until growth slows"],
+     "Invest in it or discard it", ["Harvest its cash for other units", "Divest it or reposition it", "Fund it heavily to hold share"],
      "That unit is a question mark. It is invested in or discarded depending on its chance of becoming a star. Liquidating or repositioning is the treatment for a dog.",
      "F133 BCG growth-share matrix page"),
 

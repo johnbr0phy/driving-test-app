@@ -396,14 +396,14 @@
     "state": "ALL",
     "questionId": "DEA-TRN-001",
     "category": "awsdeaTransform",
-    "question": "A Glue job keeps its default bookmark setting and reads the same S3 path each night. What does each run process?",
+    "question": "A Glue job is created through the API with no bookmark option set. It reads one S3 path each night. What does each run process?",
     "optionA": "Every file in the path",
     "optionB": "Only files added since the last run",
     "optionC": "Only files changed since the last run",
     "optionD": "Files from the last 24 hours",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "AWS Glue job bookmarks are disabled by default, so a job without them reprocesses the whole dataset on every run."
+    "explanation": "With no bookmark option set, a Glue job uses Disable, the default, so it reprocesses the whole dataset on every run. Only Enable limits a run to new data since the last checkpoint."
   },
   {
     "type": "AWSDEA",
@@ -1210,12 +1210,12 @@
     "category": "awsdeaStore",
     "question": "A Glue partition index is on (year, month). Which filter can use it?",
     "optionA": "month = '12'",
-    "optionB": "year IN ('2024', '2025', '2026')",
+    "optionB": "month BETWEEN '06' AND '12'",
     "optionC": "year = '2026' AND month = '12'",
     "optionD": "year = '2026' OR month = '12'",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A partition index is used only when the filter includes the index's first key, and OR or IN on an indexed key skips it."
+    "explanation": "A partition index is used only when the filter gives the index's first key, here year, with AND between the parts. A filter without year cannot use it, even with a supported operator such as BETWEEN, and a filter joined by OR skips it."
   },
   {
     "type": "AWSDEA",
@@ -1544,14 +1544,14 @@
     "state": "ALL",
     "questionId": "DEA-ORC-007",
     "category": "awsdeaOrchestrate",
-    "question": "A step starts an Amazon EMR cluster and must run exactly once, never skipped or repeated. Which workflow type fits?",
-    "optionA": "Asynchronous Express",
-    "optionB": "Synchronous Express",
-    "optionC": "Standard",
-    "optionD": "Any Express type",
+    "question": "A Step Functions state starts an Amazon EMR cluster. A repeat would start a second cluster. Which workflow type fits, and why?",
+    "optionA": "Standard: at-least-once runs",
+    "optionB": "Express: exactly-once runs",
+    "optionC": "Standard: exactly-once runs",
+    "optionD": "Express: at-least-once runs",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Non-idempotent steps, such as starting an EMR cluster, belong in a Standard workflow, which runs each state exactly once. Asynchronous Express runs at least once and synchronous Express at most once."
+    "explanation": "Non-idempotent steps, such as starting an EMR cluster, belong in a Standard workflow, which runs each state exactly once. Asynchronous Express runs a state at least once and synchronous Express at most once, so no Express type gives exactly-once runs."
   },
   {
     "type": "AWSDEA",
@@ -1782,7 +1782,7 @@
     "state": "ALL",
     "questionId": "DEA-OPS-008",
     "category": "awsdeaOps",
-    "question": "What does Athena guidance say about the Parquet row group size?",
+    "question": "What Parquet row group size does AWS advise for files that Athena queries?",
     "optionA": "Lower it to 16 MB",
     "optionB": "Raise it to 1 GB",
     "optionC": "Match it to file size",
@@ -2286,7 +2286,7 @@
     "state": "ALL",
     "questionId": "DEA-OPS-044",
     "category": "awsdeaOps",
-    "question": "By default, how do rows left out by a DQDL where clause show in row-level results?",
+    "question": "A DQDL rule has a where clause. By default, how do rows that do not match the clause show in row-level results?",
     "optionA": "Labelled Failed",
     "optionB": "Labelled SKIPPED",
     "optionC": "Left out of the output",
@@ -2552,14 +2552,14 @@
     "state": "ALL",
     "questionId": "DEA-SEC-019",
     "category": "awsdeaSecurity",
-    "question": "A KMS key uses imported key material. Which rotation does it support?",
+    "question": "Under the 2026 KMS rules, a symmetric KMS key uses imported key material. Which rotation does it support?",
     "optionA": "Automatic only",
     "optionB": "Both kinds",
     "optionC": "On-demand only",
     "optionD": "Neither kind",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "KMS keys with imported key material support on-demand rotation but not automatic rotation."
+    "explanation": "Under the current KMS docs, symmetric keys with imported key material support on-demand rotation after new material is imported, but automatic rotation is only for keys with KMS-generated material."
   },
   {
     "type": "AWSDEA",

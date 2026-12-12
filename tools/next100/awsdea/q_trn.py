@@ -1,8 +1,8 @@
 Q = [
     # Glue job bookmarks
-    ("A Glue job keeps its default bookmark setting and reads the same S3 path each night. What does each run process?",
+    ("A Glue job is created through the API with no bookmark option set. It reads one S3 path each night. What does each run process?",
      "Every file in the path", ["Only files added since the last run", "Only files changed since the last run", "Files from the last 24 hours"],
-     "AWS Glue job bookmarks are disabled by default, so a job without them reprocesses the whole dataset on every run.",
+     "With no bookmark option set, a Glue job uses Disable, the default, so it reprocesses the whole dataset on every run. Only Enable limits a run to new data since the last checkpoint.",
      "F040 GLUE-BKM"),
     ("Job bookmarks are on, and a Glue job's S3 source file is overwritten with new content. What happens on the next run?",
      "Whole file is read again", ["File is skipped as already read", "Only its new rows are read", "Job fails on the changed file"],

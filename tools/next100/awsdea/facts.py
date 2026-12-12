@@ -27,7 +27,7 @@ FACTS = [
     ("F026", "ING", "rule", "Lambda event source mappings deliver each Kinesis record at least once, so a duplicate record can reach the function.", "LAM-KIN"),
 
     # TRN: transformation and processing (task 1.2)
-    ("F040", "TRN", "rule", "AWS Glue job bookmarks are disabled by default, so a job without them reprocesses the whole dataset on every run.", "GLUE-BKM"),
+    ("F040", "TRN", "rule", "AWS Glue job bookmarks default to Disable when no bookmark option is set, so such a job reprocesses the whole dataset on every run.", "GLUE-BKM"),
     ("F041", "TRN", "rule", "For Amazon S3 sources, Glue job bookmarks track object last-modified times, so a file that is changed is processed again.", "GLUE-BKM"),
     ("F042", "TRN", "rule", "For JDBC sources, Glue job bookmarks track a bookmark key, by default a sequentially increasing primary key, so they catch new rows but not updated rows.", "GLUE-BKM; GLUE-WP"),
     ("F043", "TRN", "rule", "A Glue job saves its bookmark state only when the script calls job.commit, and each source needs a transformation_ctx.", "GLUE-BKM"),
@@ -170,7 +170,7 @@ FACTS = [
     ("F214", "SEC", "rule", "KMS key rotation changes only the key material; the key ID stays the same and old material is kept so older ciphertext still decrypts.", "KMS-ROT"),
     ("F215", "SEC", "rule", "Rotating a KMS key does not re-encrypt existing data or rotate data keys that were already generated.", "KMS-ROT"),
     ("F216", "SEC", "condition", "Asymmetric, HMAC and custom key store KMS keys cannot rotate automatically, so they are rotated by creating a new key and moving the alias.", "KMS-ROT"),
-    ("F217", "SEC", "condition", "KMS keys with imported key material support on-demand rotation but not automatic rotation.", "KMS-ROT"),
+    ("F217", "SEC", "condition", "Under the 2026 KMS docs, symmetric KMS keys with imported key material support on-demand rotation but not automatic rotation.", "KMS-ROT; KMS-ROT-OD"),
     ("F218", "SEC", "rule", "Resources encrypted under an AWS managed KMS key cannot be shared with other accounts, so cross-account sharing needs a customer managed key.", "KMS-CONCEPTS"),
     ("F219", "SEC", "rule", "An IAM policy grants access to a KMS key only if the key policy allows IAM policies or names the principal.", "KMS-ACCESS"),
     ("F220", "SEC", "rule", "For a KMS key used from another account, the key policy alone is not enough; the caller's IAM policy must also allow the call.", "KMS-ACCESS"),

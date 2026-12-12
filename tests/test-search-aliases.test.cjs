@@ -7,6 +7,18 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["overhead crane", "US", "ncccooverhead"],
+  ["bridge crane", "US", "ncccooverhead"],
+  ["nccco overhead", "US", "ncccooverhead"],
+  ["tower crane", "US", "ncccotower"],
+  ["nccco tower", "US", "ncccotower"],
+  ["hammerhead crane", "US", "ncccotower"],
+  ["telescopic boom", "US", "ncccotelescopic"],
+  ["boom truck", "US", "ncccotelescopic"],
+  ["nccco telescopic", "US", "ncccotelescopic"],
+  ["lattice boom", "US", "ncccolattice"],
+  ["crawler crane", "US", "ncccolattice"],
+  ["nccco lattice", "US", "ncccolattice"],
   ["cpo certification", "US", "cpo"],
   ["certified pool operator", "US", "cpo"],
   ["pool operator", "US", "cpo"],
@@ -1010,6 +1022,11 @@ const CASES = [
   ["cmfas m9", "SG", "sgm9"],
   ["module 9 life insurance", "SG", "sgm9"],
   ["investment linked policy exam", "SG", "sgm9"],
+  ["overhead crane", "US", "ncccooverhead"],
+  ["tower crane operator", "US", "ncccotower"],
+  ["lattice boom crane", "US", "ncccolattice"],
+  ["telescopic boom crane", "US", "ncccotelescopic"],
+  ["crane certification", "US", "nccco"],
 ];
 
 for (const [q, region, id] of CASES) {

@@ -1,0 +1,154 @@
+{
+  "id": "ncccooverhead",
+  "stateCode": "NCCCOOVH",
+  "idBase": "auto",
+  "slug": "/nccco-overhead-crane",
+  "landingPath": "/nccco-overhead-crane-practice-test",
+  "bankFile": "data/nccco-overhead-crane-questions.json",
+  "sourcesDir": "tools/next100/ncccooverhead",
+  "name": "CCO Overhead Crane Operator Practice Test",
+  "shortName": "CCO Overhead Crane Operator",
+  "examLabel": "CCO Overhead Crane Operator written exam",
+  "fullName": "NCCCO (CCO) Overhead Crane Operator written exam",
+  "questionIdPrefix": "NCOVH-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 40,
+  "blueprintComment": "CCO Overhead Crane Operator candidate handbook (read 2026-12-12). The written exam has 65 multiple-choice questions in 60 minutes, calculator permitted, in four domains: Pre-Operation/Inspection Activities about 30%, Work Requirements about 30%, Load Handling about 33%, Shutdown and Secure about 7%. Practice tests here are 40 questions. Raw shares of 40: 12, 12, 13.2, 2.8; by largest remainder 12, 12, 13, 3. CCO publishes no percentage pass mark in the handbook; 70% is a practice line, not CCO's passing score.",
+  "categories": [
+    {"key": "ncovhPreOp", "label": "Pre-Operation & Inspection", "perTest": 12, "segment": "PRE"},
+    {"key": "ncovhWork", "label": "Work Requirements", "perTest": 12, "segment": "WRK"},
+    {"key": "ncovhLoad", "label": "Load Handling", "perTest": 13, "segment": "LDH"},
+    {"key": "ncovhShutdown", "label": "Shutdown & Secure", "perTest": 3, "segment": "SHD"}
+  ],
+  "trainingSets": [
+    {"name": "Pre-Operation & Inspection", "categories": ["ncovhPreOp"]},
+    {"name": "Rigging, Signals & Work Requirements", "categories": ["ncovhWork"]},
+    {"name": "Load Handling", "categories": ["ncovhLoad"]},
+    {"name": "Shutdown & Secure", "categories": ["ncovhShutdown"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your NCCCO Overhead Crane progress and track every question you miss",
+    "trainingSub": "Four sets that follow CCO's Overhead Crane Operator written outline, from the pre-shift check and limit switches to slings, hand signals, moving the load and locking out the crane. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 40 questions weighted like the real exam, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Pre-Operation & Inspection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Overhead Crane Operator exam."
+    ],
+    "sourceLine": "Based on CCO's Overhead Crane Operator candidate handbook, OSHA 1910.179, 1910.184 and 1910.147, the OSHA alliance crane safety tip sheets and DOE hoisting and rigging training. Original questions; not affiliated with CCO, and your crane's own manual comes first."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 140,
+    "saturation": 55,
+    "lightness": 30,
+    "comment": "NCCCO Overhead Crane theme: shop floor green"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for the CCO (NCCCO) Overhead Crane Operator written exam: the pre-shift check, limit switches, brakes, pendants and runway disconnects, fire extinguishers, sling use and inspection, hand signals, moving and landing the load, and lockout before repairs, weighted like CCO's outline.",
+    "org": "CCO (National Commission for the Certification of Crane Operators) · Overhead Crane Operator written exam outline",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "nccco overhead crane cco overhead crane overhead crane operator bridge crane gantry crane test overhead crane certification overhead crane test pendant crane bridge crane operator hoist operator overhead crane practice test",
+    "searchCases": [
+      ["overhead crane", "US"],
+      ["bridge crane", "US"],
+      ["nccco overhead", "US"]
+    ],
+    "related": ["nccco", "ncccorigger", "ncccotower"]
+  },
+  "shareCard": {
+    "description": "160 original practice questions for the CCO Overhead Crane Operator written exam, weighted like its outline."
+  },
+  "teacherLed": "a crane operator training program",
+  "facts": {
+    "answer": "The CCO Overhead Crane Operator written exam has 65 multiple-choice questions in 60 minutes, and a calculator is permitted. It covers Pre-Operation and Inspection, Work Requirements, Load Handling, and Shutdown and Secure. Certification also needs a practical exam, on a cab-operated or a pendant or remote-controlled crane, and candidates must be at least 18.",
+    "rows": [
+      {"label": "Written exam", "value": "65 multiple choice, 60 minutes, calculator permitted"},
+      {"label": "Domains", "value": "Pre-operation 30%, Work requirements 30%, Load handling 33%, Shutdown 7%"},
+      {"label": "Practical exam", "value": "Required, on a cab-operated or pendant/remote crane"},
+      {"label": "Age", "value": "18 or older"}
+    ],
+    "basedOn": "CCO's Overhead Crane Operator candidate handbook on ccocert.org, checked December 2026",
+    "source": {
+      "name": "CCO: Candidate Handbooks, Applications and Forms",
+      "url": "https://ccocert.org/en/handbooks-forms/"
+    }
+  },
+  "landing": {
+    "title": "Free NCCCO Overhead Crane Practice Test 2026 - CCO Overhead Crane Operator Exam Prep",
+    "metaDescription": "NCCCO Overhead Crane Operator practice: 160 original questions on pre-shift checks, slings, hand signals and load handling. Four 40-question tests. Start free.",
+    "description": "Practice for the CCO (NCCCO) Overhead Crane Operator written exam: 160 original questions on the pre-shift check, limit switches, brakes, pendants and runway disconnects, fire extinguishers, sling use and inspection, hand signals, moving and landing the load, and locking out the crane before repairs. Four 40-question tests weighted like CCO's outline, with an explanation on every question.",
+    "keywords": "NCCCO overhead crane practice test, CCO overhead crane operator exam, overhead crane certification test, bridge crane operator test, overhead crane exam questions 2026, pendant crane test, overhead crane operator practice questions",
+    "currency": "USD",
+    "subtitle": "160 Overhead Crane Operator questions built on CCO's written exam outline. Free to start, no account needed.",
+    "featureList": [
+      "160 NCCCO Overhead Crane Operator practice questions",
+      "4 practice tests of 40 questions",
+      "Weighted like CCO's Overhead Crane Operator outline",
+      "Covers OSHA 1910.179 and 1910.184",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets that follow CCO's outline, from Pre-Operation & Inspection to Shutdown & Secure. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 40-question tests in CCO's domain proportions, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on CCO's Overhead Crane Operator Outline",
+    "blueprintIntro": "CCO's Overhead Crane Operator handbook gives the written exam four domains in 65 questions over 60 minutes. The tests here keep the same domain weights in 40 questions each.",
+    "contentAreas": [
+      {"name": "Pre-Operation & Inspection", "weight": "about 30%"},
+      {"name": "Work Requirements", "weight": "about 30%"},
+      {"name": "Load Handling", "weight": "about 33%"},
+      {"name": "Shutdown & Secure", "weight": "about 7%"}
+    ],
+    "studyHeading": "How to Prepare for the Overhead Crane Operator Exam",
+    "studyTips": [
+      {
+        "title": "Know the pre-shift check by heart",
+        "body": "Pre-operation is about a third of the exam. Walk through the check in order: out-of-order tag, controls that match their markings, brakes, hook and latch, rope or chain, limit switch, oil, sounds and labels. Know what to do when an item fails."
+      },
+      {
+        "title": "Learn the overhead crane hand signals",
+        "body": "Bridge travel, trolley travel, hoist, lower, stop, emergency stop, move slowly, multiple hoists and magnet disconnected all have standard signals. Practise them until you can name each one from a description."
+      },
+      {
+        "title": "Treat slings and side pulls as exam favorites",
+        "body": "Know when a wire rope or web sling comes out of service, why low sling angles raise tension, why the hook goes over the center of gravity, and why side pulls need a responsible person's approval."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before the real exam. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "NCCCO Overhead Crane Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CCO Overhead Crane Operator written exam?",
+        "a": "CCO's Overhead Crane Operator handbook gives the written exam 65 multiple-choice questions in 60 minutes, with a calculator permitted. The practice tests here are 40 questions each, weighted the same way."
+      },
+      {
+        "q": "What does the Overhead Crane Operator exam cover?",
+        "a": "CCO's outline has four domains: Pre-Operation and Inspection (about 30%), Work Requirements (about 30%), Load Handling (about 33%) and Shutdown and Secure (about 7%). That means the pre-shift check, limit switches and brakes, rigging and slings, hand signals, moving and landing the load, and parking and lockout."
+      },
+      {
+        "q": "Is there a practical exam too?",
+        "a": "Yes. CCO overhead crane certification needs the written exam and a practical exam. CCO's handbook says the practical exam may be taken on a cab-operated crane or a pendant or remote-controlled crane."
+      },
+      {
+        "q": "Which OSHA rules apply to overhead cranes?",
+        "a": "OSHA 1910.179 covers overhead and gantry cranes in general industry, including markings, brakes, limit switches, inspections and how the load is handled. OSHA 1910.184 covers slings, and 1910.147 covers lockout and tagout."
+      },
+      {
+        "q": "Are these the real CCO exam questions?",
+        "a": "No. CCO's questions are confidential. Every question here is written by Tigertest from the published outline and the standards CCO names. Tigertest is not affiliated with CCO, and the 70% line is a study target, not CCO's passing score."
+      }
+    ],
+    "ctaHeading": "Ready for Your Overhead Crane Operator Exam?",
+    "ctaText": "Start for free. No account required. 160 questions across CCO's overhead crane outline.",
+    "teachClass": "a crane operator class",
+    "teachWhat": "lifts"
+  }
+}

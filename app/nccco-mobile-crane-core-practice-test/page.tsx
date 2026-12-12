@@ -2,6 +2,7 @@ import "@/lib/banks/nccco";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { Smartphone, Monitor } from "lucide-react";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
@@ -249,6 +250,26 @@ export default function NcccoLandingPage() {
       </div>
 
       <ExamSampleQuestions examId="nccco" count={4} />
+
+      {/* Other CCO crane exams */}
+      <div className="max-w-3xl mx-auto px-6 pb-12">
+        <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-4">More CCO Crane Practice Tests</h2>
+        <p className="text-gray-600 dark:text-gray-300 mb-4">Mobile crane certification also needs a specialty written exam. Practice the specialty papers and the other CCO operator exams here:</p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+          <li>
+            <Link href="/nccco-lattice-boom-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Lattice Boom Crane (LAT) practice test</Link>
+          </li>
+          <li>
+            <Link href="/nccco-telescopic-boom-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Telescopic Boom Crane (TLL and TSS) practice test</Link>
+          </li>
+          <li>
+            <Link href="/nccco-tower-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Tower Crane Operator practice test</Link>
+          </li>
+          <li>
+            <Link href="/nccco-overhead-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Overhead Crane Operator practice test</Link>
+          </li>
+        </ul>
+      </div>
 
       <ExamRelatedTests examId="nccco" />
 

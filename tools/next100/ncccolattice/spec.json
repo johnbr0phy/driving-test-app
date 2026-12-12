@@ -1,0 +1,156 @@
+{
+  "id": "ncccolattice",
+  "stateCode": "NCCCOLAT",
+  "idBase": "auto",
+  "slug": "/nccco-lattice-boom",
+  "landingPath": "/nccco-lattice-boom-crane-practice-test",
+  "bankFile": "data/nccco-lattice-boom-questions.json",
+  "sourcesDir": "tools/next100/ncccolattice",
+  "name": "CCO Lattice Boom Crane Specialty Practice Test",
+  "shortName": "CCO Lattice Boom Crane",
+  "examLabel": "CCO Lattice Boom Crane (LAT) specialty written exam",
+  "fullName": "NCCCO (CCO) Mobile Crane Operator Lattice Boom Crane (LAT) specialty written exam",
+  "questionIdPrefix": "NCLAT-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 28,
+  "blueprintComment": "CCO Mobile Crane Operator candidate handbook (published 15 January 2025, read 2026-12-12). The Lattice Boom Crane (LAT) specialty written exam has 28 multiple-choice questions in 60 minutes, calculator permitted, and shares one outline with the two telescopic specialties: Site about 23%, Operations about 23%, Technical Knowledge about 19%, Manufacturers' Load Charts about 35%. Each practice test matches the real 28 questions. Raw shares of 28: 6.44, 6.44, 5.32, 9.8; by largest remainder 6, 7, 5, 10 (the Site and Operations tie goes to Operations, which lists more items). CCO publishes no percentage pass mark in the handbook; 70% is a practice line, not CCO's passing score.",
+  "categories": [
+    {"key": "nclatSite", "label": "Site", "perTest": 6, "segment": "SIT"},
+    {"key": "nclatOperations", "label": "Operations", "perTest": 7, "segment": "OPS"},
+    {"key": "nclatTechnical", "label": "Technical Knowledge", "perTest": 5, "segment": "TEC"},
+    {"key": "nclatCharts", "label": "Manufacturers' Load Charts", "perTest": 10, "segment": "CHT"}
+  ],
+  "trainingSets": [
+    {"name": "Site, Ground & Assembly", "categories": ["nclatSite"]},
+    {"name": "Lattice Crane Operations", "categories": ["nclatOperations"]},
+    {"name": "Load Charts & Capacity", "categories": ["nclatCharts"]},
+    {"name": "Wire Rope & Technical Knowledge", "categories": ["nclatTechnical"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your NCCCO Lattice Boom Crane progress and track every question you miss",
+    "trainingSub": "Four sets that follow CCO's mobile crane specialty written outline for lattice boom cranes, from ground prep and boom pins to limiting devices, wire rope and load chart math. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 28 questions like the real specialty exam, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Site, Ground & Assembly.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Lattice Boom Crane exam."
+    ],
+    "sourceLine": "Based on CCO's Mobile Crane Operator candidate handbook, OSHA 1926 Subpart CC and 1910.180, NIOSH crane guidance and US military crane manuals. Original questions with illustrative load charts; not affiliated with CCO, and your crane's own load chart and manual come first."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 22,
+    "saturation": 72,
+    "lightness": 34,
+    "comment": "NCCCO Lattice Boom Crane theme: crawler crane rust orange"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for the CCO (NCCCO) Lattice Boom Crane (LAT) specialty written exam: ground prep and blocking, boom assembly and pin removal, boom stops and limiting devices, anti-two-block rules, crawler operation, standing and running rope inspection, and load chart reading with gross and net capacity, weighted like CCO's specialty outline.",
+    "org": "CCO (National Commission for the Certification of Crane Operators) · Mobile Crane Operator specialty written exam outline",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "nccco lattice boom cco lattice boom lattice boom crane lat specialty lattice crane test crawler crane test crawler crane operator lattice boom crawler crane certification mobile crane specialty nccco specialty exam lattice boom practice test crane load chart test",
+    "searchCases": [
+      ["lattice boom", "US"],
+      ["crawler crane", "US"],
+      ["nccco lattice", "US"]
+    ],
+    "related": ["nccco", "ncccotelescopic", "ncccorigger"]
+  },
+  "shareCard": {
+    "description": "112 original practice questions for the CCO Lattice Boom Crane specialty written exam, weighted like its outline."
+  },
+  "teacherLed": "a crane operator training program",
+  "facts": {
+    "answer": "The Lattice Boom Crane (LAT) exam is one of CCO's Mobile Crane Operator specialty written exams. It has 28 multiple-choice questions in 60 minutes, and a calculator is permitted. Candidates take it with the 95-question Core exam, and certification also needs a practical exam on the same crane type. Candidates must be at least 18.",
+    "rows": [
+      {"label": "Specialty written exam", "value": "28 multiple choice, 60 minutes, calculator permitted"},
+      {"label": "Taken with", "value": "Mobile Crane Operator Core exam, 95 questions in 90 minutes"},
+      {"label": "Domains", "value": "Site 23%, Operations 23%, Technical knowledge 19%, Load charts 35% (approximate)"},
+      {"label": "Other specialties", "value": "Telescopic Boom Swing Cab (TLL), Telescopic Boom Fixed Cab (TSS), Service Truck Crane"},
+      {"label": "Practical exam", "value": "Required on the crane type, separate from the written exams"},
+      {"label": "Age", "value": "18 or older"}
+    ],
+    "basedOn": "CCO's Mobile Crane Operator candidate handbook (January 2025) on ccocert.org, checked December 2026",
+    "source": {
+      "name": "CCO: Candidate Handbooks, Applications and Forms",
+      "url": "https://ccocert.org/en/handbooks-forms/"
+    }
+  },
+  "landing": {
+    "title": "Free NCCCO Lattice Boom Crane Practice Test 2026 - CCO LAT Specialty Exam Prep",
+    "metaDescription": "NCCCO Lattice Boom Crane (LAT) practice: 112 original questions on boom assembly, limiting devices, wire rope and load charts. Four 28-question tests. Start free.",
+    "description": "Practice for the CCO (NCCCO) Lattice Boom Crane specialty written exam: 112 original questions on ground prep and blocking, boom assembly and pin removal, boom stops and limiting devices, two-blocking, crawler operation, standing and running rope inspection, and reading load charts for gross and net capacity. Four 28-question tests weighted like CCO's specialty outline, with an explanation on every question.",
+    "keywords": "NCCCO lattice boom practice test, CCO lattice boom crane exam, LAT specialty exam questions, crawler crane practice test, lattice boom crane test 2026, NCCCO specialty exam, crane load chart practice questions",
+    "currency": "USD",
+    "subtitle": "112 Lattice Boom Crane questions built on CCO's mobile crane specialty outline. Free to start, no account needed.",
+    "featureList": [
+      "112 NCCCO Lattice Boom Crane practice questions",
+      "4 practice tests of 28 questions, the length of the real specialty exam",
+      "Weighted like CCO's specialty written outline",
+      "Load chart questions with illustrative charts",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets, one per outline domain, from Site, Ground & Assembly to Wire Rope & Technical Knowledge. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 28-question tests in CCO's specialty domain proportions, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on CCO's Mobile Crane Specialty Outline",
+    "blueprintIntro": "CCO's Mobile Crane Operator handbook gives the lattice and telescopic specialty exams one shared outline of four domains, each exam 28 questions in 60 minutes. The tests here keep the same length and domain weights, with questions aimed at lattice boom and crawler cranes.",
+    "contentAreas": [
+      {"name": "Site", "weight": "about 23%"},
+      {"name": "Operations", "weight": "about 23%"},
+      {"name": "Technical Knowledge", "weight": "about 19%"},
+      {"name": "Manufacturers' Load Charts", "weight": "about 35%"}
+    ],
+    "studyHeading": "How to Prepare for the Lattice Boom Crane Exam",
+    "studyTips": [
+      {
+        "title": "Make load charts your strongest domain",
+        "body": "Load charts are about a third of the exam and a calculator is permitted. Practise reading capacity at a listed radius and boom length, using the next longer radius when yours is not listed, and taking every deduction the chart notes require before you compare the load with net capacity."
+      },
+      {
+        "title": "Know the pin removal rules cold",
+        "body": "Lattice boom assembly and disassembly is where people get crushed. Learn when pendant pins and boom section pins may come out, where nobody stands while pins are removed, and what the A/D director must cover with the crew first."
+      },
+      {
+        "title": "Learn each device and what to do when it fails",
+        "body": "Boom stops, jib stops, boom hoist limiting devices and anti-two-block devices each have a job and a rule for when they stop working. Know which ones halt the job outright and which allow temporary measures for a set number of days."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before the real exam. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "NCCCO Lattice Boom Crane Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CCO Lattice Boom Crane specialty exam?",
+        "a": "CCO's Mobile Crane Operator handbook gives each specialty written exam 28 multiple-choice questions in 60 minutes, with a calculator permitted. The practice tests here are the same length."
+      },
+      {
+        "q": "Do I also need the Core exam?",
+        "a": "Yes. Mobile crane certification needs the Core written exam, which is 95 questions in 90 minutes, plus at least one specialty written exam and a practical exam on the crane type. Tigertest has a separate NCCCO Mobile Crane Core practice test."
+      },
+      {
+        "q": "What does the Lattice Boom Crane exam cover?",
+        "a": "CCO's specialty outline has four domains: Site (about 23%), Operations (about 23%), Technical Knowledge (about 19%) and Manufacturers' Load Charts (about 35%). For lattice cranes that means ground prep and blocking, boom assembly and disassembly, limiting devices and stops, crawler operation, standing and running rope, and reading the chart."
+      },
+      {
+        "q": "Is the lattice exam different from the telescopic exams?",
+        "a": "The written outline is the same for Lattice Boom Crane, Telescopic Boom Swing Cab and Telescopic Boom Fixed Cab. The questions differ by crane type, so lattice candidates see pendants, boom pins, crawlers and boom stops, while telescopic candidates see outriggers, telescoping and boom length indicators."
+      },
+      {
+        "q": "Are these the real CCO exam questions?",
+        "a": "No. CCO's questions are confidential. Every question here is written by Tigertest from the published outline and the OSHA standards CCO names, and the load charts in the questions are illustrative, not from any real crane. Tigertest is not affiliated with CCO, and the 70% line is a study target, not CCO's passing score."
+      }
+    ],
+    "ctaHeading": "Ready for Your Lattice Boom Crane Exam?",
+    "ctaText": "Start for free. No account required. 112 questions across CCO's specialty outline.",
+    "teachClass": "a crane operator class",
+    "teachWhat": "lifts"
+  }
+}

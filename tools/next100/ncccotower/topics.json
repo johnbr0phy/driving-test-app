@@ -1,0 +1,159 @@
+{
+ "_": "Topic plan for the CCO Tower Crane Operator bank (2026-12-12). Groups follow CCO's Tower Crane Operator written outline (candidate handbook, read 2026-12-12): 1 Site, 2 Erection, Climbing and Dismantling, 3 and 4 Operations (split in two categories because it is half the exam), 5 Technical Knowledge. Topics come from the outline's items and the OSHA texts its reference list names. tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "site setup and foundations",
+   "group": 1,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "power lines and site control",
+   "group": 1,
+   "target": 12,
+   "min": 9,
+   "max": 16
+  },
+  {
+   "name": "erection crew and procedures",
+   "group": 2,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "foundations, wind and plumb",
+   "group": 2,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "climbing and tie-ins",
+   "group": 2,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "counterweight, ballast and rails",
+   "group": 2,
+   "target": 6,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "erection inspections and load test",
+   "group": 2,
+   "target": 12,
+   "min": 9,
+   "max": 16
+  },
+  {
+   "name": "fall protection",
+   "group": 2,
+   "target": 6,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "inspections and records",
+   "group": 3,
+   "target": 12,
+   "min": 9,
+   "max": 16
+  },
+  {
+   "name": "signals and communication",
+   "group": 3,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "hand signals",
+   "group": 3,
+   "target": 10,
+   "min": 7,
+   "max": 14
+  },
+  {
+   "name": "weather and out of service",
+   "group": 3,
+   "target": 10,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "load weight and rigging",
+   "group": 3,
+   "target": 12,
+   "min": 9,
+   "max": 16
+  },
+  {
+   "name": "safety devices",
+   "group": 4,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "operational aids",
+   "group": 4,
+   "target": 14,
+   "min": 11,
+   "max": 18
+  },
+  {
+   "name": "power lines",
+   "group": 4,
+   "target": 4,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "hoisting personnel",
+   "group": 4,
+   "target": 10,
+   "min": 7,
+   "max": 12
+  },
+  {
+   "name": "special conditions",
+   "group": 4,
+   "target": 12,
+   "min": 9,
+   "max": 14
+  },
+  {
+   "name": "tower crane types and terms",
+   "group": 5,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "wire rope",
+   "group": 5,
+   "target": 8,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "units",
+   "group": 5,
+   "target": 5,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "lockout and tagout",
+   "group": 5,
+   "target": 7,
+   "min": 4,
+   "max": 8
+  }
+ ]
+}

@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -18403,6 +18403,246 @@ const cpo: ExamConfig = {
 };
 // IDs: tests 66801-66804, sets 66801-66805 (fast build 2026-12-10).
 // Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ncccolattice: ExamConfig = {
+  id: "ncccolattice",
+  stateCode: "NCCCOLAT",
+  idBase: 66900,
+  slug: "/nccco-lattice-boom",
+  landingPath: "/nccco-lattice-boom-crane-practice-test",
+  name: "CCO Lattice Boom Crane Specialty Practice Test",
+  shortName: "CCO Lattice Boom Crane",
+  examLabel: "CCO Lattice Boom Crane (LAT) specialty written exam",
+  fullName: "NCCCO (CCO) Mobile Crane Operator Lattice Boom Crane (LAT) specialty written exam",
+  questionIdPrefix: "NCLAT-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 28,
+  passPct: 70,
+  // CCO Mobile Crane Operator candidate handbook (published 15 January 2025, read 2026-12-12). The
+  // Lattice Boom Crane (LAT) specialty written exam has 28 multiple-choice questions in 60 minutes,
+  // calculator permitted, and shares one outline with the two telescopic specialties: Site about
+  // 23%, Operations about 23%, Technical Knowledge about 19%, Manufacturers' Load Charts about 35%.
+  // Each practice test matches the real 28 questions. Raw shares of 28: 6.44, 6.44, 5.32, 9.8; by
+  // largest remainder 6, 7, 5, 10 (the Site and Operations tie goes to Operations, which lists more
+  // items). CCO publishes no percentage pass mark in the handbook; 70% is a practice line, not CCO's
+  // passing score.
+  blueprint: {
+    nclatSite: 6,
+    nclatOperations: 7,
+    nclatTechnical: 5,
+    nclatCharts: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66901, name: "Site, Ground & Assembly", categories: ["nclatSite"], size: 24, weightLabel: "6 of 28 test questions" },
+    { setNumber: 2, id: 66902, name: "Lattice Crane Operations", categories: ["nclatOperations"], size: 28, weightLabel: "7 of 28 test questions" },
+    { setNumber: 3, id: 66903, name: "Load Charts & Capacity", categories: ["nclatCharts"], size: 40, weightLabel: "10 of 28 test questions" },
+    { setNumber: 4, id: 66904, name: "Wire Rope & Technical Knowledge", categories: ["nclatTechnical"], size: 20, weightLabel: "5 of 28 test questions" },
+  ],
+  categoryLabels: {
+    nclatSite: "Site",
+    nclatOperations: "Operations",
+    nclatTechnical: "Technical Knowledge",
+    nclatCharts: "Manufacturers' Load Charts",
+  },
+  copy: {
+    guestPrompt: "to save your NCCCO Lattice Boom Crane progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow CCO's mobile crane specialty written outline for lattice boom cranes, from ground prep and boom pins to limiting devices, wire rope and load chart math. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 28 questions like the real specialty exam, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Site, Ground & Assembly.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Lattice Boom Crane exam.",
+    ],
+    sourceLine: "Based on CCO's Mobile Crane Operator candidate handbook, OSHA 1926 Subpart CC and 1910.180, NIOSH crane guidance and US military crane manuals. Original questions with illustrative load charts; not affiliated with CCO, and your crane's own load chart and manual come first.",
+    analyticsKey: "ncccolattice",
+  },
+};
+// IDs: tests 66901-66904, sets 66901-66904 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ncccotelescopic: ExamConfig = {
+  id: "ncccotelescopic",
+  stateCode: "NCCCOTEL",
+  idBase: 67000,
+  slug: "/nccco-telescopic-boom",
+  landingPath: "/nccco-telescopic-boom-crane-practice-test",
+  name: "CCO Telescopic Boom Crane Specialty Practice Test",
+  shortName: "CCO Telescopic Boom Crane",
+  examLabel: "CCO Telescopic Boom Crane (TLL and TSS) specialty written exams",
+  fullName: "NCCCO (CCO) Mobile Crane Operator Telescopic Boom Swing Cab (TLL) and Fixed Cab (TSS) specialty written exams",
+  questionIdPrefix: "NCTEL-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 28,
+  passPct: 70,
+  // CCO Mobile Crane Operator candidate handbook (published 15 January 2025, read 2026-12-12). The
+  // Telescopic Boom Swing Cab (TLL) and Telescopic Boom Fixed Cab (TSS) specialty written exams each
+  // have 28 multiple-choice questions in 60 minutes, calculator permitted, and share one outline
+  // (also used by the Lattice Boom Crane specialty), so one bank serves both: Site about 23%,
+  // Operations about 23%, Technical Knowledge about 19%, Manufacturers' Load Charts about 35%. Each
+  // practice test matches the real 28 questions. Raw shares of 28: 6.44, 6.44, 5.32, 9.8; by largest
+  // remainder 6, 7, 5, 10 (the Site and Operations tie goes to Operations, which lists more items).
+  // CCO publishes no percentage pass mark in the handbook; 70% is a practice line, not CCO's passing
+  // score.
+  blueprint: {
+    ncteleSite: 6,
+    ncteleOperations: 7,
+    ncteleTechnical: 5,
+    ncteleCharts: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67001, name: "Site, Outriggers & Setup", categories: ["ncteleSite"], size: 24, weightLabel: "6 of 28 test questions" },
+    { setNumber: 2, id: 67002, name: "Telescopic Crane Operations", categories: ["ncteleOperations"], size: 28, weightLabel: "7 of 28 test questions" },
+    { setNumber: 3, id: 67003, name: "Load Charts & Capacity", categories: ["ncteleCharts"], size: 40, weightLabel: "10 of 28 test questions" },
+    { setNumber: 4, id: 67004, name: "Wire Rope & Technical Knowledge", categories: ["ncteleTechnical"], size: 20, weightLabel: "5 of 28 test questions" },
+  ],
+  categoryLabels: {
+    ncteleSite: "Site",
+    ncteleOperations: "Operations",
+    ncteleTechnical: "Technical Knowledge",
+    ncteleCharts: "Manufacturers' Load Charts",
+  },
+  copy: {
+    guestPrompt: "to save your NCCCO Telescopic Boom Crane progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow CCO's mobile crane specialty written outline for telescopic boom cranes, swing cab and fixed cab, from outrigger setup and on-rubber work to anti-two-block rules, wire rope and load chart math. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 28 questions like the real specialty exam, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Site, Outriggers & Setup.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Telescopic Boom Crane exam.",
+    ],
+    sourceLine: "Based on CCO's Mobile Crane Operator candidate handbook, OSHA 1926 Subpart CC and 1910.180, NIOSH crane guidance and US military crane manuals. Original questions with illustrative load charts; not affiliated with CCO, and your crane's own load chart and manual come first.",
+    analyticsKey: "ncccotelescopic",
+  },
+};
+// IDs: tests 67001-67004, sets 67001-67004 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ncccotower: ExamConfig = {
+  id: "ncccotower",
+  stateCode: "NCCCOTWR",
+  idBase: 67100,
+  slug: "/nccco-tower-crane",
+  landingPath: "/nccco-tower-crane-practice-test",
+  name: "CCO Tower Crane Operator Practice Test",
+  shortName: "CCO Tower Crane Operator",
+  examLabel: "CCO Tower Crane Operator written exam",
+  fullName: "NCCCO (CCO) Tower Crane Operator written exam",
+  questionIdPrefix: "NCTWR-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // CCO Tower Crane Operator candidate handbook (read 2026-12-12). The written exam has 55
+  // multiple-choice questions in 60 minutes, no calculator, in four domains: Site about 10%,
+  // Erection, Climbing and Dismantling about 25%, Operations about 50%, Technical Knowledge about
+  // 15%. Practice tests here use the Tigertest default of 50 questions. Raw shares of 50: 5, 12.5,
+  // 25, 7.5; Operations is split into two categories (13 and 12) because it is half the exam, and
+  // the 0.5 remainders go to Erection (13) and Technical (7). CCO publishes no percentage pass mark
+  // in the handbook; 70% is a practice line, not CCO's passing score.
+  blueprint: {
+    nctwrSite: 5,
+    nctwrErection: 13,
+    nctwrOpsInspection: 13,
+    nctwrOpsAids: 12,
+    nctwrTechnical: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67101, name: "Site & Technical Knowledge", categories: ["nctwrSite", "nctwrTechnical"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 67102, name: "Erection, Climbing & Dismantling", categories: ["nctwrErection"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 67103, name: "Inspections, Signals & Weather", categories: ["nctwrOpsInspection"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 67104, name: "Operator Aids, Power Lines & Special Lifts", categories: ["nctwrOpsAids"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nctwrSite: "Site",
+    nctwrErection: "Erection, Climbing & Dismantling",
+    nctwrOpsInspection: "Operations: Inspections, Signals & Weather",
+    nctwrOpsAids: "Operations: Aids, Power Lines & Special Lifts",
+    nctwrTechnical: "Technical Knowledge",
+  },
+  copy: {
+    guestPrompt: "to save your NCCCO Tower Crane progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow CCO's Tower Crane Operator written outline, from site control and erection to inspections, hand signals, operator aids and personnel lifts. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like the real exam, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Site & Technical Knowledge.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Tower Crane Operator exam.",
+    ],
+    sourceLine: "Based on CCO's Tower Crane Operator candidate handbook, OSHA 1926 Subpart CC (including 1926.1435 for tower cranes), OSHA 1910.147 and an HSE tower crane safety bulletin. Original questions; not affiliated with CCO, and your crane's own manual and load chart come first.",
+    analyticsKey: "ncccotower",
+  },
+};
+// IDs: tests 67101-67104, sets 67101-67104 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ncccooverhead: ExamConfig = {
+  id: "ncccooverhead",
+  stateCode: "NCCCOOVH",
+  idBase: 67200,
+  slug: "/nccco-overhead-crane",
+  landingPath: "/nccco-overhead-crane-practice-test",
+  name: "CCO Overhead Crane Operator Practice Test",
+  shortName: "CCO Overhead Crane Operator",
+  examLabel: "CCO Overhead Crane Operator written exam",
+  fullName: "NCCCO (CCO) Overhead Crane Operator written exam",
+  questionIdPrefix: "NCOVH-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 40,
+  passPct: 70,
+  // CCO Overhead Crane Operator candidate handbook (read 2026-12-12). The written exam has 65
+  // multiple-choice questions in 60 minutes, calculator permitted, in four domains:
+  // Pre-Operation/Inspection Activities about 30%, Work Requirements about 30%, Load Handling about
+  // 33%, Shutdown and Secure about 7%. Practice tests here are 40 questions. Raw shares of 40: 12,
+  // 12, 13.2, 2.8; by largest remainder 12, 12, 13, 3. CCO publishes no percentage pass mark in the
+  // handbook; 70% is a practice line, not CCO's passing score.
+  blueprint: {
+    ncovhPreOp: 12,
+    ncovhWork: 12,
+    ncovhLoad: 13,
+    ncovhShutdown: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 67201, name: "Pre-Operation & Inspection", categories: ["ncovhPreOp"], size: 48, weightLabel: "12 of 40 test questions" },
+    { setNumber: 2, id: 67202, name: "Rigging, Signals & Work Requirements", categories: ["ncovhWork"], size: 48, weightLabel: "12 of 40 test questions" },
+    { setNumber: 3, id: 67203, name: "Load Handling", categories: ["ncovhLoad"], size: 52, weightLabel: "13 of 40 test questions" },
+    { setNumber: 4, id: 67204, name: "Shutdown & Secure", categories: ["ncovhShutdown"], size: 12, weightLabel: "3 of 40 test questions" },
+  ],
+  categoryLabels: {
+    ncovhPreOp: "Pre-Operation & Inspection",
+    ncovhWork: "Work Requirements",
+    ncovhLoad: "Load Handling",
+    ncovhShutdown: "Shutdown & Secure",
+  },
+  copy: {
+    guestPrompt: "to save your NCCCO Overhead Crane progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow CCO's Overhead Crane Operator written outline, from the pre-shift check and limit switches to slings, hand signals, moving the load and locking out the crane. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 40 questions weighted like the real exam, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Pre-Operation & Inspection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Overhead Crane Operator exam.",
+    ],
+    sourceLine: "Based on CCO's Overhead Crane Operator candidate handbook, OSHA 1910.179, 1910.184 and 1910.147, the OSHA alliance crane safety tip sheets and DOE hoisting and rigging training. Original questions; not affiliated with CCO, and your crane's own manual comes first.",
+    analyticsKey: "ncccooverhead",
+  },
+};
+// IDs: tests 67201-67204, sets 67201-67204 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
 
 const htl: ExamConfig = {
   id: "htl",
@@ -37860,7 +38100,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

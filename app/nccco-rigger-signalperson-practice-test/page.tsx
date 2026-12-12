@@ -328,6 +328,29 @@ export default function NcccoriggerLandingPage() {
 
       <ExamSampleQuestions examId="ncccorigger" />
 
+      {/* Other CCO crane exams */}
+      <div className="max-w-3xl mx-auto px-6 pb-12">
+        <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-4">More CCO Crane Practice Tests</h2>
+        <p className="text-gray-600 dark:text-gray-300 mb-4">Riggers and signalpersons work alongside crane operators. Practice the CCO crane operator written exams here:</p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+          <li>
+            <Link href="/nccco-mobile-crane-core-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Mobile Crane Operator Core practice test</Link>
+          </li>
+          <li>
+            <Link href="/nccco-lattice-boom-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Lattice Boom Crane (LAT) practice test</Link>
+          </li>
+          <li>
+            <Link href="/nccco-telescopic-boom-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Telescopic Boom Crane (TLL and TSS) practice test</Link>
+          </li>
+          <li>
+            <Link href="/nccco-tower-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Tower Crane Operator practice test</Link>
+          </li>
+          <li>
+            <Link href="/nccco-overhead-crane-practice-test" className="text-brand-dark hover:text-brand-darker underline">NCCCO Overhead Crane Operator practice test</Link>
+          </li>
+        </ul>
+      </div>
+
       <ExamRelatedTests examId="ncccorigger" />
 
       {/* Final CTA */}

@@ -1,0 +1,264 @@
+{
+ "_": "Topic plan for the Terraform Associate (004) bank (2026-12-12). Topics are the 37 sub-objectives 1a to 8d of HashiCorp's Exam Content List for 004; targets split each category's pool by the topic's share of the category's facts. Associate level recall and short scenarios, so no caseShareMin.",
+ "topics": [
+  {
+   "name": "1a explain IaC",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "1b advantages of IaC patterns",
+   "group": 1,
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "1c multi-cloud, hybrid and service-agnostic workflows",
+   "group": 1,
+   "target": 7,
+   "min": 3,
+   "max": 12
+  },
+  {
+   "name": "2a install and version providers",
+   "group": 2,
+   "target": 10,
+   "min": 5,
+   "max": 17
+  },
+  {
+   "name": "2b how Terraform uses providers",
+   "group": 2,
+   "target": 5,
+   "min": 2,
+   "max": 9
+  },
+  {
+   "name": "2c multiple providers",
+   "group": 2,
+   "target": 6,
+   "min": 3,
+   "max": 11
+  },
+  {
+   "name": "2d how Terraform uses state",
+   "group": 2,
+   "target": 3,
+   "min": 1,
+   "max": 6
+  },
+  {
+   "name": "3a Terraform workflow",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "3b terraform init",
+   "group": 3,
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "3c terraform validate",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "3d terraform plan and the graph",
+   "group": 3,
+   "target": 13,
+   "min": 6,
+   "max": 20
+  },
+  {
+   "name": "3e terraform apply",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "3f terraform destroy",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "3g terraform fmt",
+   "group": 3,
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "4a resource and data blocks",
+   "group": 4,
+   "target": 7,
+   "min": 3,
+   "max": 13
+  },
+  {
+   "name": "4b references and addresses",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "4c variables and outputs",
+   "group": 4,
+   "target": 5,
+   "min": 2,
+   "max": 9
+  },
+  {
+   "name": "4d complex types",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "4e expressions and functions",
+   "group": 4,
+   "target": 10,
+   "min": 5,
+   "max": 17
+  },
+  {
+   "name": "4f resource dependencies",
+   "group": 4,
+   "target": 3,
+   "min": 1,
+   "max": 6
+  },
+  {
+   "name": "4g custom conditions",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "4h sensitive data and Vault",
+   "group": 4,
+   "target": 7,
+   "min": 3,
+   "max": 13
+  },
+  {
+   "name": "5a module sources",
+   "group": 5,
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "5b variable scope in modules",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "5c using modules",
+   "group": 5,
+   "target": 8,
+   "min": 4,
+   "max": 12
+  },
+  {
+   "name": "5d module versions",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "6a local backend",
+   "group": 6,
+   "target": 3,
+   "min": 1,
+   "max": 6
+  },
+  {
+   "name": "6b state locking",
+   "group": 6,
+   "target": 3,
+   "min": 1,
+   "max": 6
+  },
+  {
+   "name": "6c remote state backends",
+   "group": 6,
+   "target": 7,
+   "min": 3,
+   "max": 12
+  },
+  {
+   "name": "6d drift and refactoring state",
+   "group": 6,
+   "target": 7,
+   "min": 3,
+   "max": 12
+  },
+  {
+   "name": "7a import",
+   "group": 7,
+   "target": 6,
+   "min": 3,
+   "max": 11
+  },
+  {
+   "name": "7b inspect state with the CLI",
+   "group": 7,
+   "target": 6,
+   "min": 3,
+   "max": 11
+  },
+  {
+   "name": "7c verbose logging",
+   "group": 7,
+   "target": 4,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "8a create infrastructure with HCP Terraform",
+   "group": 8,
+   "target": 4,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "8b collaboration and governance",
+   "group": 8,
+   "target": 5,
+   "min": 2,
+   "max": 9
+  },
+  {
+   "name": "8c workspaces and projects",
+   "group": 8,
+   "target": 6,
+   "min": 3,
+   "max": 11
+  },
+  {
+   "name": "8d HCP Terraform integration",
+   "group": 8,
+   "target": 4,
+   "min": 2,
+   "max": 8
+  }
+ ]
+}

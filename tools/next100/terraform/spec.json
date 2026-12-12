@@ -1,0 +1,161 @@
+{
+  "id": "terraform",
+  "stateCode": "TERRAFORM",
+  "idBase": "auto",
+  "slug": "/terraform-associate",
+  "landingPath": "/terraform-associate-practice-test",
+  "bankFile": "data/terraform-associate-questions.json",
+  "sourcesDir": "tools/next100/terraform",
+  "name": "Terraform Associate Practice Test",
+  "shortName": "Terraform Associate",
+  "examLabel": "HashiCorp Certified: Terraform Associate (004) exam",
+  "fullName": "HashiCorp Certified: Terraform Associate (004)",
+  "questionIdPrefix": "TFA-",
+  "icon": "cloud",
+  "passPct": 70,
+  "blueprintComment": "HashiCorp Exam Content List - Terraform Associate (004) (developer.hashicorp.com, checked 2026-12-12): tests Terraform 1.12 and includes HCP Terraform content; 8 objectives with 37 sub-objectives (1 IaC 3, 2 fundamentals 4, 3 core workflow 7, 4 configuration 8, 5 modules 4, 6 state 4, 7 maintain 3, 8 HCP Terraform 4). HashiCorp publishes no objective weights and no pass mark (score and threshold are not shared), so each objective is weighted by its count of sub-objectives, 37 scaled to 50 by largest remainder: 4, 6, 10, 11, 5, 5, 4, 5. 70% is Tigertest's own practice pass line.",
+  "categories": [
+    { "key": "terraformIac", "label": "Infrastructure as Code with Terraform", "perTest": 4, "segment": "IAC" },
+    { "key": "terraformFundamentals", "label": "Terraform Fundamentals", "perTest": 6, "segment": "FUN" },
+    { "key": "terraformWorkflow", "label": "Core Terraform Workflow", "perTest": 10, "segment": "WFL" },
+    { "key": "terraformConfig", "label": "Terraform Configuration", "perTest": 11, "segment": "CFG" },
+    { "key": "terraformModules", "label": "Terraform Modules", "perTest": 5, "segment": "MOD" },
+    { "key": "terraformState", "label": "Terraform State Management", "perTest": 5, "segment": "STA" },
+    { "key": "terraformMaintain", "label": "Maintain Infrastructure with Terraform", "perTest": 4, "segment": "MNT" },
+    { "key": "terraformHcp", "label": "HCP Terraform", "perTest": 5, "segment": "HCP" }
+  ],
+  "trainingSets": [
+    { "name": "IaC & Terraform Fundamentals", "categories": ["terraformIac", "terraformFundamentals"] },
+    { "name": "Core Workflow: init to destroy", "categories": ["terraformWorkflow"] },
+    { "name": "Terraform Configuration", "categories": ["terraformConfig"] },
+    { "name": "Modules & State", "categories": ["terraformModules", "terraformState"] },
+    { "name": "Import, Logging & HCP Terraform", "categories": ["terraformMaintain", "terraformHcp"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Terraform Associate progress and track every question you miss",
+    "trainingSub": "Five sets that follow the eight objectives of the Terraform Associate (004) content list, from providers, the lock file and the init, plan and apply workflow to variables, expressions, custom conditions, modules, backends, import and HCP Terraform. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across all eight 004 objectives, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with IaC & Terraform Fundamentals.",
+      "Master each objective, then test yourself.",
+      "Keep going. Every objective you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Terraform Associate exam."
+    ],
+    "sourceLine": "Based on HashiCorp's Terraform Associate (004) content list and the Terraform 1.12 and HCP Terraform documentation. Original questions; HCP Terraform features change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 282,
+    "saturation": 90,
+    "lightness": 10,
+    "comment": "Terraform Associate theme (global): deep violet"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for the HashiCorp Certified: Terraform Associate (004) exam on Terraform 1.12: providers and the lock file, init, validate, plan, apply and destroy, variables, outputs, expressions, custom conditions, sensitive data, modules, backends and state locking, moved, removed and import blocks, logging, and HCP Terraform workspaces, projects and policies.",
+    "org": "HashiCorp · Terraform Associate (004) content list",
+    "group": "IT certifications",
+    "aliases": "terraform associate terraform associate 004 terraform 004 terraform-associate-004 terraform associate 003 hashicorp certified terraform associate hashicorp terraform certification hashicorp terraform associate terraform certification terraform exam terraform practice exam hcp terraform terraform cloud",
+    "searchCases": [
+      ["terraform", "GLOBAL"],
+      ["terraform associate", "US"],
+      ["hashicorp", "GLOBAL"]
+    ],
+    "related": ["awssaa", "kcna", "awssoa"]
+  },
+  "shareCard": {
+    "description": "Original Terraform Associate (004) practice questions on providers, the core workflow, configuration, modules, state and HCP Terraform, across all eight exam objectives."
+  },
+  "facts": {
+    "answer": "The HashiCorp Certified: Terraform Associate (004) exam is a one-hour, online proctored multiple-choice exam for cloud engineers who use Terraform. It tests Terraform 1.12 and includes HCP Terraform content. HashiCorp shows pass or fail at the end of the exam but does not publish a passing score or share your percentage. The certification is valid for 2 years.",
+    "rows": [
+      { "label": "Format", "value": "Multiple choice, online proctored" },
+      { "label": "Time", "value": "1 hour" },
+      { "label": "Version tested", "value": "Terraform 1.12, plus HCP Terraform" },
+      { "label": "Passing score", "value": "Not published; pass or fail shown at once" },
+      { "label": "Valid for", "value": "2 years" }
+    ],
+    "basedOn": "the HashiCorp Terraform Associate (004) exam page, exam content list and certification FAQ, checked December 2026",
+    "source": {
+      "name": "HashiCorp: Terraform Associate certification",
+      "url": "https://developer.hashicorp.com/certifications/terraform-associate"
+    }
+  },
+  "landing": {
+    "title": "Free Terraform Associate Practice Test 2026 - 004 Exam Prep",
+    "metaDescription": "Terraform Associate (004) practice: 200 original questions on providers, init, plan and apply, variables, modules, state, import and HCP Terraform. Start free.",
+    "description": "Practice for the HashiCorp Certified: Terraform Associate (004) exam, which tests Terraform 1.12 and HCP Terraform: 200 original questions across all eight objectives of HashiCorp's content list, from provider requirements, the dependency lock file and the init, validate, plan, apply and destroy workflow to variables, complex types, for expressions, dynamic blocks, custom conditions, sensitive and ephemeral values, modules, backends, state locking, moved, removed and import blocks, TF_LOG and HCP Terraform workspaces, projects, run triggers and policies. Four 50-question tests with a 70% practice pass line and an explanation on every question.",
+    "keywords": "Terraform Associate practice test, Terraform Associate 004 practice exam, HashiCorp Terraform certification questions, Terraform Associate exam questions 2026, HCP Terraform exam questions, Terraform 1.12 practice questions, Terraform certification prep",
+    "currency": "USD",
+    "subtitle": "200 Terraform Associate (004) questions across all eight exam objectives. Free to start, no account needed.",
+    "featureList": [
+      "200 Terraform Associate (004) practice questions",
+      "4 practice tests of 50 questions with a 70% practice pass line",
+      "Every test covers all eight 004 objectives",
+      "5 training sets by objective",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by objective, from IaC & Terraform Fundamentals to Import, Logging & HCP Terraform. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that cover all eight objectives of the 004 content list, with an explanation of the right answer on every question. HashiCorp does not publish a passing score, so the tests use 70% as a practice pass line.",
+    "blueprintHeading": "Built on the Terraform Associate (004) Content List",
+    "blueprintIntro": "HashiCorp lists eight objectives and 37 sub-objectives for the 004 exam but publishes no weights. The practice tests give each objective a share of the 50 questions in line with its number of sub-objectives.",
+    "contentAreas": [
+      { "name": "1. Infrastructure as Code (IaC) with Terraform", "weight": "4 of 50 here" },
+      { "name": "2. Terraform fundamentals", "weight": "6 of 50 here" },
+      { "name": "3. Core Terraform workflow", "weight": "10 of 50 here" },
+      { "name": "4. Terraform configuration", "weight": "11 of 50 here" },
+      { "name": "5. Terraform modules", "weight": "5 of 50 here" },
+      { "name": "6. Terraform state management", "weight": "5 of 50 here" },
+      { "name": "7. Maintain infrastructure with Terraform", "weight": "4 of 50 here" },
+      { "name": "8. HCP Terraform", "weight": "5 of 50 here" }
+    ],
+    "studyHeading": "How to Pass the Terraform Associate Exam",
+    "studyTips": [
+      {
+        "title": "Run the commands yourself",
+        "body": "Write a small configuration and run init, validate, fmt, plan, apply and destroy with their main flags: -out, -upgrade, -replace, -refresh-only, -auto-approve and -detailed-exitcode. Watch what each one changes in the working directory and in state."
+      },
+      {
+        "title": "Learn the 1.12 language features",
+        "body": "The 004 exam tests Terraform 1.12. Know count versus for_each, for expressions, dynamic blocks, validation, preconditions, postconditions and check blocks, and how sensitive, ephemeral and write-only values differ in what reaches state."
+      },
+      {
+        "title": "Know state from both sides",
+        "body": "Learn backends, partial configuration, locking and force-unlock, then the modern refactoring blocks: moved, removed and import, with terraform state list, show, mv and rm as the CLI tools. Know what each does to the real object."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by objective. Aim for 80% or better on all four practice tests before you book, so you have room to spare. After each test, drill the questions you missed and retrain your weakest objective."
+      }
+    ],
+    "faqHeading": "Terraform Associate Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the Terraform Associate exam?",
+        "a": "HashiCorp does not publish a passing score and does not share your score percentage. You see pass or fail as soon as you finish, and a report by objective follows. The practice tests here use 70% as a practice pass line, so aim higher than that before you book."
+      },
+      {
+        "q": "Should I study for Terraform Associate 003 or 004?",
+        "a": "The current exam is 004, which tests Terraform 1.12 and includes HCP Terraform content. Compared with 003, it adds objectives on resource dependencies, custom conditions, sensitive data with Vault, and HCP Terraform workspaces and projects. These practice questions follow the 004 content list."
+      },
+      {
+        "q": "What does the Terraform Associate (004) exam cover?",
+        "a": "Eight objectives: infrastructure as code with Terraform, Terraform fundamentals, the core workflow, Terraform configuration, modules, state management, maintaining infrastructure (import, state inspection and logging), and HCP Terraform. Provider-specific knowledge, such as one cloud's resource types, is not required."
+      },
+      {
+        "q": "How long is the exam and how is it delivered?",
+        "a": "It is a one-hour multiple-choice exam taken online with a proctor. The certification is valid for 2 years. If you fail, you wait 7 days before another attempt, and you can take it at most 4 times in a rolling 365 days."
+      },
+      {
+        "q": "Are these the real HashiCorp exam questions?",
+        "a": "No. Every question here is written by Tigertest from HashiCorp's public 004 content list and the Terraform and HCP Terraform documentation. It does not copy the exam or HashiCorp's sample questions. Tigertest is not affiliated with HashiCorp. HCP Terraform features change, so check the current documentation."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your Terraform Associate Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all eight 004 objectives.",
+    "teachClass": "a Terraform or infrastructure as code class",
+    "teachWhat": "objectives"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "id": "flagger",
+  "stateCode": "FLAGGER",
+  "idBase": "auto",
+  "slug": "/flagger",
+  "landingPath": "/flagger-certification-practice-test",
+  "bankFile": "data/flagger-questions.json",
+  "sourcesDir": "tools/next100/flagger",
+  "name": "Flagger Certification Practice Test",
+  "shortName": "Flagger",
+  "examLabel": "flagger certification test",
+  "fullName": "Traffic Control Flagger Certification (MUTCD 11th Edition, Part 6)",
+  "questionIdPrefix": "FLAG-",
+  "icon": "flag",
+  "passPct": 80,
+  "blueprintComment": "No national flagger exam blueprint exists. ATSSA's flagger course (checked 2026-12-12) lists apparel, flagging signals, equipment standards, safety and emergency awareness and jobsite scenarios, and state DOT courses (CDOT Flagger Training Manual, January 2026) test MUTCD 11th Edition (December 2023) Part 6 with an 80% pass mark. Categories are Tigertest's own, from MUTCD Part 6 Chapters 6B, 6C, 6D, 6E, 6H, 6K and 6L: zones and role 6, equipment and apparel 8, signals 9, stations 9, one-lane two-way control and AFADs 9, signs and devices 9 (sum 50). National MUTCD rules only; state rules are not tested.",
+  "categories": [
+    {
+      "key": "flaggerZones",
+      "label": "Work Zones & the Flagger's Role",
+      "perTest": 6,
+      "segment": "ROL"
+    },
+    {
+      "key": "flaggerEquipment",
+      "label": "Flagger Equipment & Apparel",
+      "perTest": 8,
+      "segment": "EQP"
+    },
+    {
+      "key": "flaggerSignals",
+      "label": "Flagging Signals",
+      "perTest": 9,
+      "segment": "SIG"
+    },
+    {
+      "key": "flaggerStations",
+      "label": "Flagger Stations & Positioning",
+      "perTest": 9,
+      "segment": "STA"
+    },
+    {
+      "key": "flaggerOneLane",
+      "label": "One-Lane Two-Way Control & AFADs",
+      "perTest": 9,
+      "segment": "ONE"
+    },
+    {
+      "key": "flaggerDevices",
+      "label": "Signs & Channelizing Devices",
+      "perTest": 9,
+      "segment": "DEV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Work Zones & Equipment",
+      "categories": [
+        "flaggerZones",
+        "flaggerEquipment"
+      ]
+    },
+    {
+      "name": "Flagging Signals",
+      "categories": [
+        "flaggerSignals"
+      ]
+    },
+    {
+      "name": "Flagger Stations",
+      "categories": [
+        "flaggerStations"
+      ]
+    },
+    {
+      "name": "One-Lane Control & AFADs",
+      "categories": [
+        "flaggerOneLane"
+      ]
+    },
+    {
+      "name": "Signs & Devices",
+      "categories": [
+        "flaggerDevices"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your flagger certification progress and track every question you miss",
+    "trainingSub": "Five sets that follow MUTCD Part 6, from work zone areas and high-visibility apparel to paddle, flag and flashlight signals, flagger stations, AFADs, pilot cars and work zone devices. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions on MUTCD Part 6 flagging, 80% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Work Zones & Equipment.",
+      "Master each set, then test yourself.",
+      "Keep going. Every set you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You're ready for your flagger certification test."
+    ],
+    "sourceLine": "Based on the national MUTCD 11th Edition (FHWA, December 2023), Part 6 Temporary Traffic Control. Original questions; your state may add its own flagger rules, so check your course manual."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 36,
+    "saturation": 85,
+    "lightness": 12,
+    "comment": "Flagger certification theme (US): deep work zone amber"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for a traffic control flagger certification test on the national MUTCD 11th Edition, Part 6: work zone areas, high-visibility apparel, the STOP/SLOW paddle, paddle, flag and flashlight signals, flagger stations and stopping distance, one-lane two-way control, pilot cars, AFADs and work zone signs and devices.",
+    "org": "ATSSA and state DOT flagger courses · MUTCD 11th Edition Part 6 (FHWA)",
+    "group": "Workplace & job certifications",
+    "aliases": "flagger flagger certification flagger certification test flagger test flagger exam traffic control flagger flagging certification flagger training atssa flagger work zone flagger mutcd part 6 flagger card flagger practice test",
+    "searchCases": [
+      [
+        "flagger",
+        "US"
+      ],
+      [
+        "flagger certification",
+        "US"
+      ],
+      [
+        "traffic control flagger",
+        "US"
+      ]
+    ],
+    "related": [
+      "osha",
+      "forklift",
+      "hazwoper"
+    ]
+  },
+  "shareCard": {
+    "description": "Original flagger certification practice questions on MUTCD Part 6: paddle and flag signals, flagger stations, AFADs, pilot cars, apparel and work zone devices."
+  },
+  "facts": {
+    "answer": "Flagger certification is given by ATSSA and by state DOT-approved training providers, and it follows MUTCD Part 6. ATSSA's course runs about 4 hours, ends with a short written exam and a practical demonstration, and the card is good for 3 years. You must be 18 or older. State programs differ: Colorado, for example, uses an open-book written exam with an 80% pass mark and a closed-book practical.",
+    "rows": [
+      {
+        "label": "Standard",
+        "value": "MUTCD 11th Edition (2023), Part 6"
+      },
+      {
+        "label": "Course length",
+        "value": "About 4 hours (ATSSA)"
+      },
+      {
+        "label": "Exam",
+        "value": "Short written exam plus a practical demonstration"
+      },
+      {
+        "label": "Minimum age",
+        "value": "18"
+      },
+      {
+        "label": "Card valid for",
+        "value": "3 years (ATSSA); varies by state"
+      }
+    ],
+    "basedOn": "the ATSSA flagger course page, the Utah LTAP ATSSA flagger course page and the CDOT Flagger Training Manual (January 2026), checked December 2026",
+    "source": {
+      "name": "ATSSA: Flagger courses",
+      "url": "https://www.atssa.com/training-certification/featured-courses/flagger-courses/"
+    }
+  },
+  "landing": {
+    "title": "Free Flagger Certification Practice Test 2026 - MUTCD Part 6 Prep",
+    "metaDescription": "Flagger certification practice: 200 original questions on MUTCD Part 6 paddle and flag signals, flagger stations, AFADs, pilot cars and apparel. Start free.",
+    "description": "Practice for your traffic control flagger certification test with 200 original questions on the national MUTCD 11th Edition, Part 6: work zone areas and buffer space, high-visibility apparel, the STOP/SLOW paddle and emergency flags, paddle, flag and flashlight signals, where to stand and how far ahead of the work, one-lane two-way control with flag transfer, pilot cars and AFADs, and the signs, cones, drums and lights around a flagger station. Four 50-question tests with an 80% pass line and an explanation on every question.",
+    "keywords": "flagger certification practice test, flagger test questions, flagger exam 2026, traffic control flagger test, ATSSA flagger practice, MUTCD Part 6 flagger questions, flagging certification study guide",
+    "currency": "USD",
+    "subtitle": "200 flagger questions on MUTCD Part 6, with an 80% pass line. Free to start, no account needed.",
+    "featureList": [
+      "200 flagger certification practice questions",
+      "4 practice tests of 50 questions with an 80% pass line",
+      "Built on the MUTCD 11th Edition, Part 6",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Work Zones & Equipment to Signs & Devices. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across all six topics, with an 80% pass line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on MUTCD Part 6",
+    "blueprintIntro": "Flagger courses from ATSSA and state DOTs teach from Part 6 of the federal MUTCD. There is no official weighting, so the practice tests spread each 50 questions across the six areas a flagger uses at the station.",
+    "contentAreas": [
+      {
+        "name": "Work Zones & the Flagger's Role",
+        "weight": "12%"
+      },
+      {
+        "name": "Flagger Equipment & Apparel",
+        "weight": "16%"
+      },
+      {
+        "name": "Flagging Signals",
+        "weight": "18%"
+      },
+      {
+        "name": "Flagger Stations & Positioning",
+        "weight": "18%"
+      },
+      {
+        "name": "One-Lane Two-Way Control & AFADs",
+        "weight": "18%"
+      },
+      {
+        "name": "Signs & Channelizing Devices",
+        "weight": "18%"
+      }
+    ],
+    "studyHeading": "How to Pass the Flagger Certification Test",
+    "studyTips": [
+      {
+        "title": "Practise the three signals with each device",
+        "body": "Stop, proceed and slow look different with a paddle, a flag and a flashlight. Learn which hand holds what, where the arm points and what the free hand does, then say each one out loud."
+      },
+      {
+        "title": "Know where to stand",
+        "body": "Many questions ask where the flagger stands and when. Learn the shoulder or closed-lane rule, when you may step into the lane, why you stand alone, and how stopping sight distance sets the station."
+      },
+      {
+        "title": "Learn the one-lane methods",
+        "body": "Flag transfer, pilot cars, AFADs and a single flagger each have their own limits. Learn when each one fits and what keeps the two ends from releasing traffic at the same time."
+      },
+      {
+        "title": "Check your state's course",
+        "body": "These questions test the national MUTCD. Your state may add rules on top, such as its own card or practical test. Aim for 90% or better on the practice tests before your course exam, and drill every question you miss."
+      }
+    ],
+    "faqHeading": "Flagger Certification Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is on the flagger certification test?",
+        "a": "Flagger courses test MUTCD Part 6: high-visibility apparel, the STOP/SLOW paddle and flags, the stop, proceed and slow signals, where the flagger stands, how far the station is from the work, one-lane two-way control, pilot cars and automated flagger assistance devices, and the signs and devices in a work zone. Most courses also include a practical demonstration of the signals."
+      },
+      {
+        "q": "What is the passing score for the flagger test?",
+        "a": "It depends on who runs the course. Colorado's program, for example, needs 80% on the written exam plus a practical demonstration. The practice tests here use an 80% pass line. Check the pass mark with your own course provider."
+      },
+      {
+        "q": "How long is a flagger card good for?",
+        "a": "An ATSSA flagger certification is good for 3 years. Some states issue their own card with a different term, so check with your state DOT or course provider."
+      },
+      {
+        "q": "Do flagger rules differ by state?",
+        "a": "The MUTCD sets the national rules, and every state adopts it, sometimes with its own additions. These questions test the national MUTCD 11th Edition. Where your state adds a rule, your course manual takes priority."
+      },
+      {
+        "q": "Are these the real flagger exam questions?",
+        "a": "No. Every question here is written by Tigertest from the MUTCD 11th Edition, Part 6, so it covers the same rules without copying any ATSSA, state or course provider test. Tigertest is not affiliated with ATSSA, FHWA or any state DOT."
+      }
+    ],
+    "ctaHeading": "Ready to Pass Your Flagger Certification?",
+    "ctaText": "Start for free. No account required. 200 questions on MUTCD Part 6 flagging.",
+    "teachClass": "a flagger certification class",
+    "teachWhat": "topics"
+  }
+}

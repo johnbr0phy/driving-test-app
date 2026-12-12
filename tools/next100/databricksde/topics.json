@@ -1,0 +1,167 @@
+{
+ "_": "Topic plan for the Databricks Data Engineer Associate bank (2026-12-12): topics follow the objectives of the seven sections of the August 2026 exam guide; group is the guide section. Targets sum to each category's pool (perTest x 4). Not a case-based exam, so caseShareMin is 0.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "Delta Lake and Unity Catalog basics",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "compute choice",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Auto Loader",
+   "group": 2,
+   "target": 16,
+   "min": 13,
+   "max": 19
+  },
+  {
+   "name": "COPY INTO",
+   "group": 2,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "Lakeflow Connect and other ingestion",
+   "group": 2,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "semi-structured data and VARIANT",
+   "group": 2,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "pipeline expectations",
+   "group": 3,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "Spark tuning and adaptive query execution",
+   "group": 3,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "MERGE and deduplication",
+   "group": 3,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "materialized views, streaming tables and pipelines",
+   "group": 3,
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "AUTO CDC and slowly changing dimensions",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "job triggers and schedules",
+   "group": 4,
+   "target": 15,
+   "min": 12,
+   "max": 18
+  },
+  {
+   "name": "task control flow",
+   "group": 4,
+   "target": 12,
+   "min": 9,
+   "max": 15
+  },
+  {
+   "name": "task values",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "bundle configuration and deployment modes",
+   "group": 5,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "bundle CLI commands",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Git folders",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "run monitoring and repair",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Spark UI, memory and cluster issues",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "liquid clustering and predictive optimization",
+   "group": 6,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "privileges and ownership",
+   "group": 7,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "row filters, column masks and ABAC",
+   "group": 7,
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "managed and external tables",
+   "group": 7,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  }
+ ]
+}

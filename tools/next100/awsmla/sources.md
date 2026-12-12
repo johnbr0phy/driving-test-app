@@ -249,3 +249,179 @@ fetch date; recheck the page before editing a fact or a question that rests on i
   AWS-published monitoring solutions for bias and attribution drift, and Bedrock Evaluations
   (FM evaluation only, not tabular bias) plus Bedrock Guardrails. Decision: bias metrics are
   tested as metrics (what CI or DPL measures), not as Clarify console or SDK steps.
+- Feature Store storage configurations
+  https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store-storage-configurations.html
+  fetched 2026-12-12. Tag "FS storage". Gave: online store for real-time lookup at inference;
+  offline store holds historical data for training and batch inference; a feature group can
+  enable online, offline or both, and the two stay in sync.
+- Feature Store concepts
+  https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store-concepts.html
+  fetched 2026-12-12. Tag "FS concepts". Gave: a feature group needs a record identifier name
+  that matches one of its feature definitions; every record has an event time; record identifier
+  plus event time identify a record; feature types integral, string, fractional; ingestion
+  usually by PutRecord; online store keeps only the latest event time per record (an older event
+  time does not replace it), read with GetRecord; offline store keeps all records in your S3
+  bucket, for when sub-second reads are not needed (exploration, training, batch inference).
+- Data and model quality monitoring with Amazon SageMaker Model Monitor
+  https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html
+  fetched 2026-12-12. Tag "SM Model Monitor". Gave: no longer open to new customers (existing
+  customers continue); four monitor types: data quality, model quality, bias drift, feature
+  attribution drift; steps: data capture, baseline from the training dataset (metrics and
+  suggested constraints), monitoring schedule, reports with violations and CloudWatch; data
+  capture stops at high disk use (keep below 75%); single-model endpoints only, no multi-model
+  endpoints; inference pipelines monitored as a whole; tabular data only.
+- Model Monitor FAQs
+  https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor-faqs.html
+  fetched 2026-12-12. Tag "SM Model Monitor FAQ". Gave: baseline job writes statistics.json and
+  constraints.json, constraints can be edited; data capture is asynchronous; captured data in
+  S3 as JSON Lines by endpoint and variant; ground truth needs a unique id per record
+  (inferenceId, else eventId) and its S3 path date is the label date.
+- Online store (Feature Store)
+  https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store-storage-configurations-online-store.html
+  fetched 2026-12-12. Tag "FS online store". Gave: Standard is the default low-latency tier;
+  Standard_V2 supports partial updates with UpdateRecord (Standard to Standard_V2 is one-way);
+  InMemory gives very low latency on ElastiCache (Redis OSS), default max 50 GiB, online-only
+  (no offline store replication), no customer managed KMS keys.
+- Offline store (Feature Store)
+  https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store-storage-configurations-offline-store.html
+  fetched 2026-12-12. Tag "FS offline store". Gave: table formats Glue (default, Hive type) and
+  Iceberg (recommended for very large tables); Iceberg tables use Parquet and register in the
+  Glue Data Catalog; Iceberg compaction merges small files for faster queries without stopping
+  reads or writes; Iceberg needs String type for the event time feature.
+- Provisioned Throughput in Amazon Bedrock
+  https://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html
+  fetched 2026-12-12. Tag "Bedrock PT". Gave: buys model units (MUs) of input and output tokens
+  per minute at a fixed hourly price; terms no commitment, 1 month or 6 months (term ones cannot
+  be deleted early), longer terms cheaper per hour; billing runs until deleted; the page says a
+  customized model needs Provisioned Throughput (not used as a fact: on-demand deployment of some
+  custom models is described elsewhere, so the rule is not single-valued).
+- Choosing a generative AI service (AWS Decision Guide)
+  https://docs.aws.amazon.com/decision-guides/latest/decision-guides/genai-guide.html
+  fetched 2026-12-12. Tag "AWS genai guide". Gave: supervised fine-tuning uses labeled examples;
+  reinforcement fine-tuning uses reward functions instead of labeled pairs; continued
+  pre-training uses unlabeled domain data; distillation moves knowledge from a larger teacher to
+  a smaller, cheaper student; Knowledge Bases run the full RAG workflow; many use cases need only
+  good prompts and RAG; Custom Model Import brings in models customized elsewhere (for example
+  SageMaker AI); SageMaker AI for models not in Bedrock or full fine-tuning; JumpStart offers PEFT
+  and LoRA; Bedrock Agents is now Agents Classic, closed to new customers from 2026-07-30, use
+  AgentCore; Guardrails block denied topics, filter harmful content, redact sensitive information
+  and run contextual grounding checks, regardless of model.
+- Use a fine-tuned model for inference (Bedrock)
+  https://docs.aws.amazon.com/bedrock/latest/userguide/model-customization-inference.html
+  fetched 2026-12-12: the fetch returned no body text; nothing used.
+- How content chunking works for knowledge bases (Bedrock)
+  https://docs.aws.amazon.com/bedrock/latest/userguide/kb-chunking.html
+  fetched 2026-12-12. Tag "KB chunking". Gave: default chunking about 300 tokens, honoring
+  sentence boundaries; fixed-size sets max tokens per chunk and an overlap percentage;
+  hierarchical has parent and child chunk sizes, retrieves child chunks then replaces them with
+  their parent chunks (so fewer results than requested may come back), not recommended with S3
+  vector buckets; semantic chunking uses max tokens, a buffer size (1 = current, previous and
+  next sentence) and a breakpoint percentile threshold (higher gives fewer, larger chunks), and
+  costs extra because it uses a foundation model; no chunking makes each document one chunk and
+  loses page numbers in citations.
+- Detect and filter harmful content by using Amazon Bedrock Guardrails
+  https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html
+  fetched 2026-12-12. Tag "Bedrock Guardrails". Gave: content filters (Hate, Insults, Sexual,
+  Violence, Misconduct, Prompt Attack) with a strength per category; denied topics; word filters
+  (case-insensitive whole word and phrase); sensitive information filters that block or mask PII
+  and custom regex; contextual grounding checks for responses not grounded in the source or
+  irrelevant to the query; Automated Reasoning checks against logical rules; guardrails evaluate
+  input prompts and model completions; ApplyGuardrail works without invoking a model; a working
+  draft, then numbered versions, used by guardrail ID and version.
+- Evaluate the performance of Amazon Bedrock resources
+  https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation.html
+  fetched 2026-12-12. Tag "Bedrock evaluation". Gave: programmatic jobs with built-in or custom
+  prompt datasets; human-worker jobs (your employees or subject-matter experts); judge-model jobs
+  where a second LLM scores each response with an explanation; RAG evaluations of knowledge base
+  retrieval and generation, with ground truth in the dataset.
+- Model evaluation task types in Amazon Bedrock
+  https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-tasks.html
+  fetched 2026-12-12. Tag "Bedrock eval tasks". Gave: general text generation accuracy uses the
+  real world knowledge (RWK) score, robustness word error rate; text summarization accuracy uses
+  BERTScore, robustness BERTScore and deltaBERTScore; question and answer accuracy uses NLP-F1,
+  robustness F1 and deltaF1; text classification accuracy uses classification accuracy; toxicity
+  for generation, summarization and Q and A.
+- Evaluate the performance of RAG sources using Amazon Bedrock evaluations
+  https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation-kb.html
+  fetched 2026-12-12. Tag "Bedrock RAG eval". Gave: retrieve-only jobs report on retrieved data;
+  retrieve-and-generate jobs report on retrieved data and generated responses; both can use a
+  Bedrock knowledge base or bring your own inference responses from an external RAG source.
+- Creating a model evaluation job that uses human workers (Bedrock)
+  https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation-human.html
+  fetched 2026-12-12: table of contents only; nothing used.
+- Create a human-based model evaluation job (Bedrock)
+  https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-jobs-management-create-human.html
+  fetched 2026-12-12. Tag "Bedrock human eval". Gave: up to two inference sources per human job
+  (a Bedrock model or your own responses); rating methods Likert scale (individual or
+  comparison), choice buttons, ordinal ranking, thumbs up or down; number of workers per prompt;
+  at most 1000 prompts in a custom prompt dataset; work team of named workers by email.
+- Evaluate model performance using another LLM as a judge (Bedrock)
+  https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation-judge.html
+  fetched 2026-12-12. Tag "Bedrock judge". Gave: a generator model and an evaluator model; the
+  evaluator scores each prompt and response pair and explains the score; built-in metrics each use
+  a different evaluator prompt, and custom metrics can be defined; full report goes to the S3
+  bucket you name; with your own responses, Bedrock skips invoking a model.
+- Transform Data (SageMaker Data Wrangler)
+  https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler-transform.html
+  fetched 2026-12-12 (first 100,000 of 104,969 characters). Tag "Data Wrangler transforms".
+  Gave: random oversampling duplicates minority samples; random undersampling removes majority
+  samples; SMOTE interpolates new synthetic minority samples; ordinal encoding maps categories to
+  integers; one-hot makes indicator columns; similarity encoding for many noisy categorical
+  values (embeddings, similar strings to similar vectors); numeric missing values imputed with
+  mean or median, categorical with the most frequent value; outlier fixes clip, remove or
+  invalidate; standard deviation method flags values beyond N standard deviations; quantile
+  method; robust standard deviation; standard scaler (subtract mean, unit variance), robust
+  scaler, min-max scaler (to a range), max absolute scaler (divide by max absolute value);
+  randomized, ordered (sequential, first share to training), stratified (proportional by a
+  column) and split by key (same key never in two splits); text vectorize to TF-IDF; time
+  series resample (downsampling widens the interval), forward fill, backward fill, lag and
+  rolling window features.
+- API keys (Amazon Bedrock)
+  https://docs.aws.amazon.com/bedrock/latest/userguide/api-keys.html
+  fetched 2026-12-12. Tag "Bedrock API keys". Gave: short-term key lasts up to 12 hours or the
+  session, inherits the generating principal's permissions, works only in the Region where it
+  was made, recommended for production; long-term key lasts to a set expiry, creates an IAM user
+  with attached policies, recommended only for exploration; passed as Authorization: Bearer or
+  AWS_BEARER_TOKEN_BEDROCK; bedrock:CallWithBearerToken controls use; calls are logged in
+  CloudTrail but keys are not.
+- StoppingCondition (SageMaker API reference)
+  https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_StoppingCondition.html
+  fetched 2026-12-12. Tag "SM StoppingCondition". Gave: MaxRuntimeInSeconds default 1 day, max
+  28 days; MaxWaitTimeInSeconds for managed Spot training covers waiting for Spot capacity plus
+  run time and must be at least MaxRuntimeInSeconds; on stop, SIGTERM gives the algorithm 120
+  seconds to save model artifacts.
+- Run Training and Inference Containers in Internet-Free Mode
+  https://docs.aws.amazon.com/sagemaker/latest/dg/mkt-algo-model-internet-free.html
+  fetched 2026-12-12. Tag "SM network isolation". Gave: EnableNetworkIsolation on
+  CreateTrainingJob, CreateHyperParameterTuningJob or CreateModel; containers cannot make any
+  outbound call to any service, including S3; no AWS credentials in the container; SageMaker still
+  downloads and uploads S3 data with the execution role; multi-instance training traffic limited
+  to peers; with a VPC, data transfers go through the subnet but containers stay isolated.
+- Protect Communications Between ML Compute Instances in a Distributed Training Job
+  https://docs.aws.amazon.com/sagemaker/latest/dg/train-encrypt.html
+  fetched 2026-12-12. Tag "SM inter-container encryption". Gave: EnableInterContainerTraffic
+  Encryption for training and tuning jobs; can increase training time and cost for distributed
+  deep learning; no effect on single-instance jobs; most built-in algorithms (XGBoost, DeepAR,
+  Linear Learner) typically not slowed; security group needs UDP 500 and ESP 50 from itself.
+- Give SageMaker AI Training Jobs Access to Resources in Your Amazon VPC
+  https://docs.aws.amazon.com/sagemaker/latest/dg/train-vpc.html
+  fetched 2026-12-12. Tag "SM training VPC". Gave: VpcConfig lists subnets and security group IDs;
+  SageMaker creates network interfaces in them; private subnets with no internet need an S3
+  gateway endpoint to reach training data; distributed training needs a security group rule
+  allowing inbound traffic from the same group; interface endpoints (PrivateLink) for AWS
+  services, NAT gateway for services without one or for outside resources.
+
+## Could not confirm or left out
+
+- The hourly web fetch limit was reached on 2026-12-12 before the SageMaker CloudWatch metrics
+  page (monitoring-cloudwatch.html) could be read; ModelLatency and Invocation error metrics are
+  not on the fact sheet.
+- Kinesis, Data Firehose, Glue DataBrew, Glue Data Quality, Ground Truth and AgentCore pages were
+  not read (search budget); their skills are not tested in this v1 bank.
+- On-demand inference for customized Bedrock models: two AWS pages differ, so left out.
+- Bedrock Agents: Agents Classic is closed to new customers (2026-07-30) and AgentCore pages were
+  not read; agents are not tested.
+- SageMaker Clarify and Model Monitor are closed to new customers; bias and monitoring are tested
+  as what the metrics and monitor types measure, not as console steps.
+- Topics the MLA-C01 to C02 comparison removed (Neo, pruning, bring your own container, EFS and
+  FSx training input) are left out.

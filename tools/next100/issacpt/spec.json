@@ -1,0 +1,259 @@
+{
+ "id": "issacpt",
+ "stateCode": "ISSACPT",
+ "idBase": "auto",
+ "slug": "/issa-cpt",
+ "landingPath": "/issa-cpt-practice-test",
+ "bankFile": "data/issa-cpt-questions.json",
+ "sourcesDir": "tools/next100/issacpt",
+ "name": "ISSA Certified Personal Trainer Practice Test",
+ "shortName": "ISSA CPT",
+ "examLabel": "ISSA Certified Personal Trainer final exam",
+ "fullName": "ISSA Certified Personal Trainer (CPT) course final exam",
+ "questionIdPrefix": "ISSA-",
+ "icon": "activity",
+ "passPct": 70,
+ "blueprintComment": "ISSA names six content domains for its personal training exam (ISSA blog, How to study for a personal trainer test, 2024-12-04, checked 2026-12-12): Basic and Applied Sciences; Assessments; Program Design; Special Populations; Nutrition; Professional Practice. ISSA publishes no weights or item count. The split to 50 is Tigertest's own, weighted to the sciences, which the ISSA study post describes in most detail, and to assessments and program design: Sciences 15, Assessments 9, Program Design 10, Special Populations 5, Nutrition 7, Professional Practice 4. Pass mark 70% from the ISSA FAQ (personal training final exam).",
+ "categories": [
+  {
+   "key": "issaSciences",
+   "label": "Basic & Applied Sciences",
+   "perTest": 15,
+   "segment": "SCI"
+  },
+  {
+   "key": "issaAssess",
+   "label": "Assessments",
+   "perTest": 9,
+   "segment": "ASM"
+  },
+  {
+   "key": "issaProgram",
+   "label": "Program Design",
+   "perTest": 10,
+   "segment": "PRG"
+  },
+  {
+   "key": "issaSpecial",
+   "label": "Special Populations",
+   "perTest": 5,
+   "segment": "SPC"
+  },
+  {
+   "key": "issaNutrition",
+   "label": "Nutrition",
+   "perTest": 7,
+   "segment": "NUT"
+  },
+  {
+   "key": "issaPractice",
+   "label": "Professional Practice",
+   "perTest": 4,
+   "segment": "PRO"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Anatomy & Exercise Science",
+   "categories": [
+    "issaSciences"
+   ]
+  },
+  {
+   "name": "Client Assessments",
+   "categories": [
+    "issaAssess"
+   ]
+  },
+  {
+   "name": "Program Design & Special Populations",
+   "categories": [
+    "issaProgram",
+    "issaSpecial"
+   ]
+  },
+  {
+   "name": "Nutrition & Professional Practice",
+   "categories": [
+    "issaNutrition",
+    "issaPractice"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your ISSA CPT progress and track every question you miss",
+  "trainingSub": "Four sets that follow the six content domains ISSA names for its personal training exam, from muscle fibers and joint actions to blood pressure, sets and reps, special populations, macronutrients and scope of practice. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions across the six ISSA domains, 70% to pass",
+  "heroSubs": [
+   "Four training sets, four practice tests. Start with Anatomy & Exercise Science.",
+   "Master each domain, then test yourself.",
+   "Keep going. Every domain you master shows up on the tests.",
+   "Review your mistakes, then retake any test you haven't passed.",
+   "All done. Take your ISSA CPT final exam."
+  ],
+  "sourceLine": "Based on the six content domains ISSA names for its personal training exam, with facts from free public standards: the Physical Activity Guidelines for Americans, the ACSM resistance training position stand, AHA, CDC and the Dietary Reference Intakes. Original questions, not ISSA's."
+ },
+ "region": "US",
+ "nonDriving": true,
+ "theme": {
+  "hue": 246,
+  "saturation": 30,
+  "lightness": 14,
+  "comment": "ISSA CPT theme (US): deep slate indigo"
+ },
+ "mascot": "nasm",
+ "catalog": {
+  "blurb": "Practice for the ISSA Certified Personal Trainer final exam: muscle fibers, joint actions and muscle roles, blood pressure and BMI, sets, reps, rest and progression, the Physical Activity Guidelines, special populations, macronutrients and scope of practice, across ISSA's six content domains.",
+  "org": "International Sports Sciences Association (ISSA) · Certified Personal Trainer course final exam",
+  "group": "Workplace & job certifications",
+  "aliases": "issa cpt issa-cpt issacpt issa certified personal trainer issa personal trainer issa personal training exam issa cpt final exam issa final exam issa personal trainer exam issa certification exam international sports sciences association personal trainer",
+  "searchCases": [
+   [
+    "issa cpt",
+    "US"
+   ],
+   [
+    "issa personal trainer",
+    "US"
+   ],
+   [
+    "issa final exam",
+    "US"
+   ]
+  ],
+  "related": [
+   "nccptcpt",
+   "nasm",
+   "acecpt",
+   "nscacpt"
+  ]
+ },
+ "shareCard": {
+  "description": "Original ISSA CPT practice questions on anatomy, assessments, program design, special populations, nutrition and scope of practice, across ISSA's six content domains."
+ },
+ "facts": {
+  "answer": "The ISSA Certified Personal Trainer certification is earned by passing ISSA's own course final exam, an online, open-book exam with no time limit that is not proctored. You need at least 70% to pass, written sections are graded in 3 to 5 business days, and failed portions can be resubmitted. It is a different test from the NCCA-accredited NCCPT exam, which is proctored and closed book.",
+  "rows": [
+   {
+    "label": "Format",
+    "value": "Online, open book, not proctored"
+   },
+   {
+    "label": "Time limit",
+    "value": "None"
+   },
+   {
+    "label": "Passing score",
+    "value": "70% minimum"
+   },
+   {
+    "label": "Question types",
+    "value": "Multiple choice and written sections"
+   },
+   {
+    "label": "Also required",
+    "value": "Course quizzes and current CPR/AED"
+   }
+  ],
+  "basedOn": "the ISSA FAQ, ISSA accreditation and course pages, checked December 2026",
+  "source": {
+   "name": "ISSA: Top 10 Frequently Asked Questions",
+   "url": "https://www.issaonline.com/pages/faqs"
+  }
+ },
+ "landing": {
+  "title": "Free ISSA CPT Practice Test 2026 - ISSA Personal Trainer Exam Prep",
+  "metaDescription": "ISSA Certified Personal Trainer practice: 200 original questions on anatomy, assessments, program design, special populations, nutrition and scope of practice. Start free.",
+  "description": "Practice for the ISSA Certified Personal Trainer final exam: 200 original questions across the six content domains ISSA names, from muscle fiber types, joint actions and muscle roles to blood pressure and BMI, sets, reps, rest and progression, the Physical Activity Guidelines for Americans, youth, older adults, pregnancy and diabetes, macronutrients and the trainer's scope of practice. Four 50-question tests with a 70% pass line and an explanation on every question.",
+  "keywords": "ISSA CPT practice test, ISSA personal trainer exam questions, ISSA final exam practice, ISSA certified personal trainer study guide, ISSA CPT 2026, personal trainer anatomy and program design questions",
+  "currency": "USD",
+  "subtitle": "200 ISSA CPT questions across the six exam domains. Free to start, no account needed.",
+  "featureList": [
+   "200 ISSA Certified Personal Trainer practice questions",
+   "4 practice tests of 50 questions with a 70% pass line",
+   "Questions across all six ISSA content domains",
+   "4 training sets by domain",
+   "Instant feedback with explanations"
+  ],
+  "howTrain": "Four training sets by domain, from Anatomy & Exercise Science to Nutrition & Professional Practice. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests that mix all six ISSA domains, with a 70% pass line to match the ISSA final exam minimum and an explanation of the right answer on every question.",
+  "blueprintHeading": "Built on ISSA's Six Content Domains",
+  "blueprintIntro": "ISSA says its personal training exam covers six domains, each taught in the course textbook. ISSA does not publish how many questions come from each, so the practice tests here use Tigertest's own split, weighted toward the sciences, assessments and program design.",
+  "contentAreas": [
+   {
+    "name": "Basic and Applied Sciences",
+    "weight": "Not published"
+   },
+   {
+    "name": "Assessments",
+    "weight": "Not published"
+   },
+   {
+    "name": "Program Design",
+    "weight": "Not published"
+   },
+   {
+    "name": "Special Populations",
+    "weight": "Not published"
+   },
+   {
+    "name": "Nutrition",
+    "weight": "Not published"
+   },
+   {
+    "name": "Professional Practice",
+    "weight": "Not published"
+   }
+  ],
+  "studyHeading": "How to Pass the ISSA CPT Final Exam",
+  "studyTips": [
+   {
+    "title": "Open book is not easy mode",
+    "body": "You can use your notes, but there is no time to look up every answer. Learn the core numbers, such as blood pressure stages, rep ranges, rest periods and weekly activity targets, so you only look up the hard ones."
+   },
+   {
+    "title": "Know your muscles and movements",
+    "body": "Learn which muscle is the prime mover, synergist and antagonist in common lifts, the three muscle fiber types, and which plane each joint action happens in. The sciences carry many questions."
+   },
+   {
+    "title": "Practise the written sections",
+    "body": "The final has written sections that ISSA grades by hand. Practise turning a short client case into a plan: screening, goals, sets and reps, progression and when to refer."
+   },
+   {
+    "title": "Fix your misses, then retest",
+    "body": "Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you sit the final, then drill the questions you missed and retrain your weakest domain."
+   }
+  ],
+  "faqHeading": "ISSA Certified Personal Trainer Exam Frequently Asked Questions",
+  "faqs": [
+   {
+    "q": "What is the passing score for the ISSA CPT final exam?",
+    "a": "ISSA's FAQ says you need at least 70% on the personal training final exam. The practice tests here use 70% as the pass line to match. Written sections are graded by hand, usually in 3 to 5 business days."
+   },
+   {
+    "q": "Is the ISSA CPT exam open book?",
+    "a": "Yes. ISSA's own final exam is online, open note and not proctored, with no time limit. ISSA also offers the separate NCCPT exam, which is NCCA-accredited, proctored and closed book."
+   },
+   {
+    "q": "Is the ISSA exam the same as the NCCPT exam?",
+    "a": "No. The ISSA course final leads to the ISSA-issued CPT certification. The NCCPT-CPT exam is a separate, proctored test at Prometric for candidates who want an NCCA-accredited credential. Tigertest has a separate NCCPT practice test."
+   },
+   {
+    "q": "What does the ISSA CPT exam cover?",
+    "a": "ISSA lists six content domains: basic and applied sciences, assessments, program design, special populations, nutrition and professional practice. The final mixes multiple-choice questions with written sections."
+   },
+   {
+    "q": "What happens if I fail part of the ISSA final?",
+    "a": "ISSA lets you resubmit failed portions of the final exam. Check your course portal for how many attempts you have left and how long your enrollment runs."
+   },
+   {
+    "q": "Are these the real ISSA exam questions?",
+    "a": "No. Every question here is written by Tigertest from free public sources, such as the Physical Activity Guidelines for Americans, the ACSM resistance training position stand, AHA, CDC and the Dietary Reference Intakes, mapped to the domains ISSA names. Tigertest is not affiliated with ISSA."
+   }
+  ],
+  "ctaHeading": "Ready to Earn Your ISSA Personal Trainer Certification?",
+  "ctaText": "Start for free. No account required. 200 questions across all six ISSA domains.",
+  "teachClass": "a personal trainer course",
+  "teachWhat": "domains"
+ }
+}

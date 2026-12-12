@@ -190,9 +190,9 @@ KNOWN_BANKS = {
     "cdl-questions.json": dict(rows=600, max_avg=43,
         why="six tests from a 600-question bank; long-form options average 43 chars after the Nov 2026 key-length fix"),
 }
-# State versions (real estate, life & health, P&C): one full-length test per state, each row
+# State versions (real estate, life & health, P&C, CNA): one full-length test per state, each row
 # carrying the state code and the national question it came from (sourceQuestionId).
-VARIANT_FILE = re.compile(r"^(real-estate|life-health|property-casualty)-([a-z]{2})-questions\.json$")
+VARIANT_FILE = re.compile(r"^(real-estate|life-health|property-casualty|cna)-([a-z]{2})-questions\.json$")
 
 
 def main() -> int:

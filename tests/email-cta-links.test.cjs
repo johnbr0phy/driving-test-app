@@ -23,7 +23,7 @@ function routeFile(pathname) {
   const shared = /^\/([^/]+)\/(dashboard|stats|drill)$/.exec(pathname);
   if (shared && examForAppSlug(shared[1])) return `app/[slug]/${shared[2]}/page.tsx`;
   if (examRedirectTarget(pathname.slice(1))) return 'app/[slug]/page.tsx';
-  const variant = /^\/(real-estate|life-health-insurance|property-casualty-insurance|notary)\/[a-z]{2}\/(dashboard|stats)$/.exec(pathname);
+  const variant = /^\/(real-estate|life-health-insurance|property-casualty-insurance|notary|cna)\/[a-z]{2}\/(dashboard|stats)$/.exec(pathname);
   if (variant) {
     const file = `app/${variant[1]}/[state]/${variant[2]}/page.tsx`;
     if (fs.existsSync(file)) return file;

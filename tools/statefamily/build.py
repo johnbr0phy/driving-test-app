@@ -31,6 +31,7 @@ FAMILIES = {
     "realestate": {"folder": "realestate", "stem": "real-estate", "label": "real-estate"},
     "insurance": {"folder": "insurance", "stem": "life-health", "label": "life and health"},
     "pnc": {"folder": "pnc", "stem": "property-casualty", "label": "property and casualty"},
+    "cna": {"folder": "cna", "stem": "cna", "label": "nurse aide"},
 }
 
 

@@ -5,6 +5,7 @@ require('tsx/cjs');
 require('../lib/banks/realEstateStates.ts');
 require('../lib/banks/lifeHealthStates.ts');
 require('../lib/banks/propertyCasualtyStates.ts');
+require('../lib/banks/cnaStates.ts');
 const { EXAM_VARIANTS, examTestLength } = require('../lib/exams.ts');
 const { getExamQuestions } = require('../lib/examData.ts');
 const { examTestQuestions } = require('../lib/examTestGenerator.ts');
@@ -20,7 +21,7 @@ function stateItem(q, state) {
 
 test('short state tests cover the approved full-length form exactly once, with a mix of general and state law', () => {
   for (const exam of EXAM_VARIANTS) {
-    if (!['realestate', 'insurance', 'pnc'].includes(exam.variantOf)) continue;
+    if (!['realestate', 'insurance', 'pnc', 'cna'].includes(exam.variantOf)) continue;
     const bank = getExamQuestions(exam.id);
     const full = examTestQuestions(exam, 1);
     assert.deepEqual(ids(full).sort(), ids(bank).sort(), `${exam.id}: full-length test 1`);

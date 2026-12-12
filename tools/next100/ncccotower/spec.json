@@ -1,0 +1,155 @@
+{
+  "id": "ncccotower",
+  "stateCode": "NCCCOTWR",
+  "idBase": "auto",
+  "slug": "/nccco-tower-crane",
+  "landingPath": "/nccco-tower-crane-practice-test",
+  "bankFile": "data/nccco-tower-crane-questions.json",
+  "sourcesDir": "tools/next100/ncccotower",
+  "name": "CCO Tower Crane Operator Practice Test",
+  "shortName": "CCO Tower Crane Operator",
+  "examLabel": "CCO Tower Crane Operator written exam",
+  "fullName": "NCCCO (CCO) Tower Crane Operator written exam",
+  "questionIdPrefix": "NCTWR-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "CCO Tower Crane Operator candidate handbook (read 2026-12-12). The written exam has 55 multiple-choice questions in 60 minutes, no calculator, in four domains: Site about 10%, Erection, Climbing and Dismantling about 25%, Operations about 50%, Technical Knowledge about 15%. Practice tests here use the Tigertest default of 50 questions. Raw shares of 50: 5, 12.5, 25, 7.5; Operations is split into two categories (13 and 12) because it is half the exam, and the 0.5 remainders go to Erection (13) and Technical (7). CCO publishes no percentage pass mark in the handbook; 70% is a practice line, not CCO's passing score.",
+  "categories": [
+    {"key": "nctwrSite", "label": "Site", "perTest": 5, "segment": "SIT"},
+    {"key": "nctwrErection", "label": "Erection, Climbing & Dismantling", "perTest": 13, "segment": "ECD"},
+    {"key": "nctwrOpsInspection", "label": "Operations: Inspections, Signals & Weather", "perTest": 13, "segment": "OPA"},
+    {"key": "nctwrOpsAids", "label": "Operations: Aids, Power Lines & Special Lifts", "perTest": 12, "segment": "OPB"},
+    {"key": "nctwrTechnical", "label": "Technical Knowledge", "perTest": 7, "segment": "TEC"}
+  ],
+  "trainingSets": [
+    {"name": "Site & Technical Knowledge", "categories": ["nctwrSite", "nctwrTechnical"]},
+    {"name": "Erection, Climbing & Dismantling", "categories": ["nctwrErection"]},
+    {"name": "Inspections, Signals & Weather", "categories": ["nctwrOpsInspection"]},
+    {"name": "Operator Aids, Power Lines & Special Lifts", "categories": ["nctwrOpsAids"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your NCCCO Tower Crane progress and track every question you miss",
+    "trainingSub": "Four sets that follow CCO's Tower Crane Operator written outline, from site control and erection to inspections, hand signals, operator aids and personnel lifts. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions weighted like the real exam, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Site & Technical Knowledge.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Tower Crane Operator exam."
+    ],
+    "sourceLine": "Based on CCO's Tower Crane Operator candidate handbook, OSHA 1926 Subpart CC (including 1926.1435 for tower cranes), OSHA 1910.147 and an HSE tower crane safety bulletin. Original questions; not affiliated with CCO, and your crane's own manual and load chart come first."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 205,
+    "saturation": 70,
+    "lightness": 34,
+    "comment": "NCCCO Tower Crane theme: steel sky blue"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for the CCO (NCCCO) Tower Crane Operator written exam: foundations, plumb and counterweight, climbing and tie-ins, erection inspections and load tests, shift and monthly inspections, hand signals, wind and out-of-service rules, Category I and II operator aids, power line clearances and personnel lifts, weighted like CCO's outline.",
+    "org": "CCO (National Commission for the Certification of Crane Operators) · Tower Crane Operator written exam outline",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "nccco tower crane cco tower crane tower crane operator tower crane test tower crane certification hammerhead crane luffing tower crane self erecting crane tower crane exam tower crane practice test crane operator test",
+    "searchCases": [
+      ["tower crane", "US"],
+      ["nccco tower", "US"],
+      ["hammerhead crane", "US"]
+    ],
+    "related": ["nccco", "ncccorigger", "ncccooverhead"]
+  },
+  "shareCard": {
+    "description": "200 original practice questions for the CCO Tower Crane Operator written exam, weighted like its outline."
+  },
+  "teacherLed": "a crane operator training program",
+  "facts": {
+    "answer": "The CCO Tower Crane Operator written exam has 55 multiple-choice questions in 60 minutes, and no calculator is used. It covers Site, Erection, Climbing and Dismantling, Operations, and Technical Knowledge, with Operations about half the exam. Certification also needs a practical exam, and candidates must be at least 18.",
+    "rows": [
+      {"label": "Written exam", "value": "55 multiple choice, 60 minutes, no calculator"},
+      {"label": "Domains", "value": "Site 10%, Erection, climbing and dismantling 25%, Operations 50%, Technical knowledge 15%"},
+      {"label": "Practical exam", "value": "Required, separate from the written exam"},
+      {"label": "Age", "value": "18 or older"}
+    ],
+    "basedOn": "CCO's Tower Crane Operator candidate handbook on ccocert.org, checked December 2026",
+    "source": {
+      "name": "CCO: Candidate Handbooks, Applications and Forms",
+      "url": "https://ccocert.org/en/handbooks-forms/"
+    }
+  },
+  "landing": {
+    "title": "Free NCCCO Tower Crane Practice Test 2026 - CCO Tower Crane Operator Exam Prep",
+    "metaDescription": "NCCCO Tower Crane Operator practice: 200 original questions on erection, climbing, inspections, signals and operator aids. Four 50-question tests. Start free.",
+    "description": "Practice for the CCO (NCCCO) Tower Crane Operator written exam: 200 original questions on foundations, plumb and counterweight, climbing and tie-ins, erection inspections and load tests, shift and monthly inspections, hand signals, wind and out-of-service rules, Category I and II operator aids, power line clearances and personnel lifts. Four 50-question tests weighted like CCO's outline, with an explanation on every question.",
+    "keywords": "NCCCO tower crane practice test, CCO tower crane operator exam, tower crane certification test, tower crane exam questions 2026, hammerhead crane test, luffing tower crane test, tower crane operator practice questions",
+    "currency": "USD",
+    "subtitle": "200 Tower Crane Operator questions built on CCO's written exam outline. Free to start, no account needed.",
+    "featureList": [
+      "200 NCCCO Tower Crane Operator practice questions",
+      "4 practice tests of 50 questions",
+      "Weighted like CCO's Tower Crane Operator outline",
+      "Covers OSHA 1926.1435 tower crane rules",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets that follow CCO's outline, from Site & Technical Knowledge to Operator Aids, Power Lines & Special Lifts. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests in CCO's domain proportions, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on CCO's Tower Crane Operator Outline",
+    "blueprintIntro": "CCO's Tower Crane Operator handbook gives the written exam four domains in 55 questions over 60 minutes, with Operations about half. The tests here keep the same domain weights in 50 questions each.",
+    "contentAreas": [
+      {"name": "Site", "weight": "about 10%"},
+      {"name": "Erection, Climbing & Dismantling", "weight": "about 25%"},
+      {"name": "Operations", "weight": "about 50%"},
+      {"name": "Technical Knowledge", "weight": "about 15%"}
+    ],
+    "studyHeading": "How to Prepare for the Tower Crane Operator Exam",
+    "studyTips": [
+      {
+        "title": "Spend half your time on Operations",
+        "body": "Operations is about half the exam. Learn the shift, monthly and annual inspections, the standard hand signals including trolley travel, what to do in high wind, and how to find a load's weight before you lift."
+      },
+      {
+        "title": "Know which aids stop the job and for how long",
+        "body": "Tower crane safety devices such as brakes, end stops and the emergency stop take the crane out of service when they fail. Operational aids allow temporary measures: Category I aids get 7 days and Category II aids 30 days. Learn the stand-in for each."
+      },
+      {
+        "title": "Learn erection and climbing as a sequence",
+        "body": "Foundations designed by the manufacturer or an engineer, a plumb tower, the right counterweight, a pre-erection inspection and a load test after erection come in order. Climbing adds an engineer's check of the building that carries the braces."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before the real exam. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "NCCCO Tower Crane Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CCO Tower Crane Operator written exam?",
+        "a": "CCO's Tower Crane Operator handbook gives the written exam 55 multiple-choice questions in 60 minutes, with no calculator. The practice tests here are 50 questions each, weighted the same way."
+      },
+      {
+        "q": "What does the Tower Crane Operator exam cover?",
+        "a": "CCO's outline has four domains: Site (about 10%), Erection, Climbing and Dismantling (about 25%), Operations (about 50%) and Technical Knowledge (about 15%). That means site control and power lines, foundations, plumb and counterweight, climbing, inspections, signals, weather, operator aids and wire rope."
+      },
+      {
+        "q": "Is there a practical exam too?",
+        "a": "Yes. CCO tower crane certification needs both the written exam and a practical exam. The practical exam is taken separately on a tower crane."
+      },
+      {
+        "q": "Which OSHA rules apply to tower cranes?",
+        "a": "OSHA 1926 Subpart CC covers cranes in construction, and section 1926.1435 adds rules just for tower cranes: erecting, climbing and dismantling, required safety devices, Category I and II operational aids, and pre-erection, monthly and annual inspections."
+      },
+      {
+        "q": "Are these the real CCO exam questions?",
+        "a": "No. CCO's questions are confidential. Every question here is written by Tigertest from the published outline and the OSHA standards CCO names. Tigertest is not affiliated with CCO, and the 70% line is a study target, not CCO's passing score."
+      }
+    ],
+    "ctaHeading": "Ready for Your Tower Crane Operator Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across CCO's tower crane outline.",
+    "teachClass": "a crane operator class",
+    "teachWhat": "lifts"
+  }
+}

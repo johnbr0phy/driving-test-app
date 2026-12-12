@@ -1,0 +1,239 @@
+{
+  "id": "ncccotelescopic",
+  "stateCode": "NCCCOTEL",
+  "idBase": "auto",
+  "slug": "/nccco-telescopic-boom",
+  "landingPath": "/nccco-telescopic-boom-crane-practice-test",
+  "bankFile": "data/nccco-telescopic-boom-questions.json",
+  "sourcesDir": "tools/next100/ncccotelescopic",
+  "name": "CCO Telescopic Boom Crane Specialty Practice Test",
+  "shortName": "CCO Telescopic Boom Crane",
+  "examLabel": "CCO Telescopic Boom Crane (TLL and TSS) specialty written exams",
+  "fullName": "NCCCO (CCO) Mobile Crane Operator Telescopic Boom Swing Cab (TLL) and Fixed Cab (TSS) specialty written exams",
+  "questionIdPrefix": "NCTEL-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 28,
+  "blueprintComment": "CCO Mobile Crane Operator candidate handbook (published 15 January 2025, read 2026-12-12). The Telescopic Boom Swing Cab (TLL) and Telescopic Boom Fixed Cab (TSS) specialty written exams each have 28 multiple-choice questions in 60 minutes, calculator permitted, and share one outline (also used by the Lattice Boom Crane specialty), so one bank serves both: Site about 23%, Operations about 23%, Technical Knowledge about 19%, Manufacturers' Load Charts about 35%. Each practice test matches the real 28 questions. Raw shares of 28: 6.44, 6.44, 5.32, 9.8; by largest remainder 6, 7, 5, 10 (the Site and Operations tie goes to Operations, which lists more items). CCO publishes no percentage pass mark in the handbook; 70% is a practice line, not CCO's passing score.",
+  "categories": [
+    {
+      "key": "ncteleSite",
+      "label": "Site",
+      "perTest": 6,
+      "segment": "SIT"
+    },
+    {
+      "key": "ncteleOperations",
+      "label": "Operations",
+      "perTest": 7,
+      "segment": "OPS"
+    },
+    {
+      "key": "ncteleTechnical",
+      "label": "Technical Knowledge",
+      "perTest": 5,
+      "segment": "TEC"
+    },
+    {
+      "key": "ncteleCharts",
+      "label": "Manufacturers' Load Charts",
+      "perTest": 10,
+      "segment": "CHT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Site, Outriggers & Setup",
+      "categories": [
+        "ncteleSite"
+      ]
+    },
+    {
+      "name": "Telescopic Crane Operations",
+      "categories": [
+        "ncteleOperations"
+      ]
+    },
+    {
+      "name": "Load Charts & Capacity",
+      "categories": [
+        "ncteleCharts"
+      ]
+    },
+    {
+      "name": "Wire Rope & Technical Knowledge",
+      "categories": [
+        "ncteleTechnical"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NCCCO Telescopic Boom Crane progress and track every question you miss",
+    "trainingSub": "Four sets that follow CCO's mobile crane specialty written outline for telescopic boom cranes, swing cab and fixed cab, from outrigger setup and on-rubber work to anti-two-block rules, wire rope and load chart math. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 28 questions like the real specialty exam, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Site, Outriggers & Setup.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO Telescopic Boom Crane exam."
+    ],
+    "sourceLine": "Based on CCO's Mobile Crane Operator candidate handbook, OSHA 1926 Subpart CC and 1910.180, NIOSH crane guidance and US military crane manuals. Original questions with illustrative load charts; not affiliated with CCO, and your crane's own load chart and manual come first."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 48,
+    "saturation": 80,
+    "lightness": 30,
+    "comment": "NCCCO Telescopic Boom Crane theme: hydraulic crane yellow"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for the CCO (NCCCO) Telescopic Boom Crane specialty written exams, swing cab (TLL) and fixed cab (TSS): outrigger setup and blocking, lifting on rubber, pick and carry, anti-two-block and boom length indicator rules, wire rope inspection, and load chart reading with on-rubber and outrigger ratings and gross and net capacity, weighted like CCO's specialty outline.",
+    "org": "CCO (National Commission for the Certification of Crane Operators) · Mobile Crane Operator specialty written exam outline",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "nccco telescopic boom cco telescopic boom telescopic boom crane tll tss tll specialty tss specialty swing cab fixed cab boom truck hydraulic crane test rough terrain crane test truck crane test telescopic crane certification mobile crane specialty nccco specialty exam telescopic boom practice test crane load chart test",
+    "searchCases": [
+      [
+        "telescopic boom",
+        "US"
+      ],
+      [
+        "boom truck",
+        "US"
+      ],
+      [
+        "nccco telescopic",
+        "US"
+      ]
+    ],
+    "related": [
+      "nccco",
+      "ncccolattice",
+      "ncccorigger"
+    ]
+  },
+  "shareCard": {
+    "description": "112 original practice questions for the CCO Telescopic Boom Crane specialty written exams (TLL and TSS), weighted like their outline."
+  },
+  "teacherLed": "a crane operator training program",
+  "facts": {
+    "answer": "CCO's Mobile Crane Operator program has two telescopic specialty written exams: Telescopic Boom Swing Cab (TLL) and Telescopic Boom Fixed Cab (TSS). Each has 28 multiple-choice questions in 60 minutes, and a calculator is permitted. Both share one outline and differ only in the cab. Candidates take a specialty with the 95-question Core exam, and certification also needs a practical exam on the crane type. Candidates must be at least 18.",
+    "rows": [
+      {
+        "label": "Each specialty written exam",
+        "value": "28 multiple choice, 60 minutes, calculator permitted"
+      },
+      {
+        "label": "Taken with",
+        "value": "Mobile Crane Operator Core exam, 95 questions in 90 minutes"
+      },
+      {
+        "label": "Domains",
+        "value": "Site 23%, Operations 23%, Technical knowledge 19%, Load charts 35% (approximate)"
+      },
+      {
+        "label": "Other specialties",
+        "value": "Lattice Boom Crane (LAT), Service Truck Crane"
+      },
+      {
+        "label": "Practical exam",
+        "value": "Required on the crane type, separate from the written exams"
+      },
+      {
+        "label": "Age",
+        "value": "18 or older"
+      }
+    ],
+    "basedOn": "CCO's Mobile Crane Operator candidate handbook (January 2025) on ccocert.org, checked December 2026",
+    "source": {
+      "name": "CCO: Candidate Handbooks, Applications and Forms",
+      "url": "https://ccocert.org/en/handbooks-forms/"
+    }
+  },
+  "landing": {
+    "title": "Free NCCCO Telescopic Boom Crane Practice Test 2026 - CCO TLL and TSS Exam Prep",
+    "metaDescription": "NCCCO Telescopic Boom Crane (TLL and TSS) practice: 112 original questions on outriggers, on-rubber lifts, anti-two-block rules and load charts. Start free.",
+    "description": "Practice for the CCO (NCCCO) Telescopic Boom Crane specialty written exams, swing cab (TLL) and fixed cab (TSS): 112 original questions on outrigger setup and blocking, lifting on rubber, pick and carry, anti-two-block devices and boom length indicators, wire rope inspection, and reading load charts for on-rubber and outrigger capacity. Four 28-question tests weighted like CCO's specialty outline, with an explanation on every question.",
+    "keywords": "NCCCO telescopic boom practice test, CCO TLL exam, CCO TSS exam, telescopic boom swing cab practice test, telescopic boom fixed cab test, boom truck crane practice test, NCCCO specialty exam 2026, crane load chart practice questions",
+    "currency": "USD",
+    "subtitle": "112 Telescopic Boom Crane questions for CCO's swing cab and fixed cab specialties. Free to start, no account needed.",
+    "featureList": [
+      "112 NCCCO Telescopic Boom Crane practice questions",
+      "4 practice tests of 28 questions, the length of the real specialty exam",
+      "Weighted like CCO's specialty written outline",
+      "Load chart questions with illustrative charts",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets, one per outline domain, from Site, Outriggers & Setup to Wire Rope & Technical Knowledge. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 28-question tests in CCO's specialty domain proportions, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on CCO's Mobile Crane Specialty Outline",
+    "blueprintIntro": "CCO's Mobile Crane Operator handbook gives the telescopic and lattice specialty exams one shared outline of four domains, each exam 28 questions in 60 minutes. Swing cab (TLL) and fixed cab (TSS) differ only in the cab, so one practice bank covers both, with questions aimed at telescopic boom cranes.",
+    "contentAreas": [
+      {
+        "name": "Site",
+        "weight": "about 23%"
+      },
+      {
+        "name": "Operations",
+        "weight": "about 23%"
+      },
+      {
+        "name": "Technical Knowledge",
+        "weight": "about 19%"
+      },
+      {
+        "name": "Manufacturers' Load Charts",
+        "weight": "about 35%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Telescopic Boom Crane Exam",
+    "studyTips": [
+      {
+        "title": "Make load charts your strongest domain",
+        "body": "Load charts are about a third of the exam and a calculator is permitted. Practise reading capacity at a listed radius and boom length, using the next longer radius when yours is not listed, and taking every deduction the chart notes require before you compare the load with net capacity."
+      },
+      {
+        "title": "Know your outrigger and on-rubber rules",
+        "body": "Outriggers are fully extended or set exactly as the chart allows, with the weight off the tires and every float attached and in view. If they cannot be fully extended, you work from the on-rubber chart unless the manufacturer gives partial-extension ratings."
+      },
+      {
+        "title": "Watch the hook when you telescope",
+        "body": "Extending a telescopic boom can bring the hook up toward the boom tip, which is why OSHA calls for a spotter during extension when the anti-two-block device is out. Learn what that device must do, the temporary measures when it fails, and how to find boom length when the indicator is out."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before the real exam. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "NCCCO Telescopic Boom Crane Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CCO telescopic boom specialty exams?",
+        "a": "CCO's Mobile Crane Operator handbook gives each specialty written exam, including Telescopic Boom Swing Cab (TLL) and Telescopic Boom Fixed Cab (TSS), 28 multiple-choice questions in 60 minutes, with a calculator permitted. The practice tests here are the same length."
+      },
+      {
+        "q": "Do I also need the Core exam?",
+        "a": "Yes. Mobile crane certification needs the Core written exam, which is 95 questions in 90 minutes, plus at least one specialty written exam and a practical exam on the crane type. Tigertest has a separate NCCCO Mobile Crane Core practice test."
+      },
+      {
+        "q": "What do the telescopic boom exams cover?",
+        "a": "CCO's specialty outline has four domains: Site (about 23%), Operations (about 23%), Technical Knowledge (about 19%) and Manufacturers' Load Charts (about 35%). For telescopic cranes that means outrigger setup and blocking, lifting on rubber and pick and carry, anti-two-block devices and boom length indicators, wire rope, and reading on-rubber and outrigger charts."
+      },
+      {
+        "q": "What is the difference between TLL and TSS?",
+        "a": "Both are telescopic boom specialties with the same written outline. TLL is the swing cab crane, with the operator's cab on the rotating upper, and TSS is the fixed cab crane, often a boom truck, with the controls on the carrier. Pick the one that matches the crane you will run; this practice bank covers the shared written outline."
+      },
+      {
+        "q": "Are these the real CCO exam questions?",
+        "a": "No. CCO's questions are confidential. Every question here is written by Tigertest from the published outline and the OSHA standards CCO names, and the load charts in the questions are illustrative, not from any real crane. Tigertest is not affiliated with CCO, and the 70% line is a study target, not CCO's passing score."
+      }
+    ],
+    "ctaHeading": "Ready for Your Telescopic Boom Crane Exam?",
+    "ctaText": "Start for free. No account required. 112 questions across CCO's specialty outline.",
+    "teachClass": "a crane operator class",
+    "teachWhat": "lifts"
+  }
+}

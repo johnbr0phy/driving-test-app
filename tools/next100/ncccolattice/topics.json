@@ -1,0 +1,117 @@
+{
+ "_": "Topic plan for the CCO Lattice Boom Crane (LAT) specialty bank (2026-12-12). Groups 1 to 4 are the four domains of CCO's mobile crane specialty written outline (Site, Operations, Technical Knowledge, Manufacturers' Load Charts; Mobile Crane Operator candidate handbook, January 2025), in outline order. Topics come from the outline's own items and the OSHA texts its reference list names. tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "ground, mats and blocking",
+   "group": 1,
+   "target": 8,
+   "min": 5,
+   "max": 12
+  },
+  {
+   "name": "assembly and disassembly",
+   "group": 1,
+   "target": 9,
+   "min": 6,
+   "max": 13
+  },
+  {
+   "name": "boom pins and pendants",
+   "group": 1,
+   "target": 7,
+   "min": 4,
+   "max": 11
+  },
+  {
+   "name": "limiting devices, stops and two-blocking",
+   "group": 2,
+   "target": 12,
+   "min": 9,
+   "max": 16
+  },
+  {
+   "name": "operating rules",
+   "group": 2,
+   "target": 8,
+   "min": 5,
+   "max": 12
+  },
+  {
+   "name": "travel and pick and carry",
+   "group": 2,
+   "target": 4,
+   "min": 1,
+   "max": 8
+  },
+  {
+   "name": "shutdown and weather",
+   "group": 2,
+   "target": 4,
+   "min": 1,
+   "max": 8
+  },
+  {
+   "name": "terms and components",
+   "group": 3,
+   "target": 5,
+   "min": 2,
+   "max": 9
+  },
+  {
+   "name": "standing and running rope inspection",
+   "group": 3,
+   "target": 7,
+   "min": 4,
+   "max": 11
+  },
+  {
+   "name": "wire rope use",
+   "group": 3,
+   "target": 5,
+   "min": 2,
+   "max": 9
+  },
+  {
+   "name": "operational aids",
+   "group": 3,
+   "target": 3,
+   "min": 1,
+   "max": 7
+  },
+  {
+   "name": "capacity basis and chart limits",
+   "group": 4,
+   "target": 11,
+   "min": 8,
+   "max": 15
+  },
+  {
+   "name": "reading the chart",
+   "group": 4,
+   "target": 13,
+   "min": 10,
+   "max": 17
+  },
+  {
+   "name": "parts of line and line pull",
+   "group": 4,
+   "target": 4,
+   "min": 1,
+   "max": 8
+  },
+  {
+   "name": "gross, net and deductions",
+   "group": 4,
+   "target": 7,
+   "min": 4,
+   "max": 11
+  },
+  {
+   "name": "load weight verification",
+   "group": 4,
+   "target": 5,
+   "min": 2,
+   "max": 9
+  }
+ ]
+}

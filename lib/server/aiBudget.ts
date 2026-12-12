@@ -1,12 +1,11 @@
 import { randomUUID } from 'node:crypto';
 import type { Firestore } from 'firebase-admin/firestore';
-import { AiUnavailable, budgetWindow, remainingUsd, type CreditGrant, type Provider } from '@/lib/ai/budget';
+import { AiUnavailable, budgetWindow, remainingUsd, type Provider } from '@/lib/ai/budget';
 
 export class AiLedger {
   constructor(private db: Firestore, readonly job: string) {}
   private async window(provider: Provider) {
-    const grant = provider === 'openai' ? (await this.db.doc('apiCreditGrants/openai').get()).data() as CreditGrant | undefined : null;
-    return budgetWindow(provider, grant ?? null);
+    return budgetWindow(provider);
   }
   async available(provider: Provider): Promise<number> {
     const w = await this.window(provider);

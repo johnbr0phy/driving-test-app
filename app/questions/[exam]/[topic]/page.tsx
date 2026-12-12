@@ -223,7 +223,7 @@ export default async function TopicQuestionsPage({ params }: Params) {
               .filter((t) => t.slug !== topicSlug)
               .map((t) => (
                 <li key={t.slug}>
-                  <Link href={topicPath(exam, t)} className="text-brand-dark underline underline-offset-2">
+                  <Link prefetch={false} href={topicPath(exam, t)} className="text-brand-dark underline underline-offset-2">
                     {t.label}
                   </Link>
                 </li>
@@ -321,7 +321,7 @@ async function TopicQuestionsPageV2({ exam, topic }: { exam: ExamV2Config; topic
               .filter((t) => t.slug !== topic.slug)
               .map((t) => (
                 <li key={t.slug}>
-                  <Link href={topicPathV2(exam, t)} className="text-brand-dark underline underline-offset-2">
+                  <Link prefetch={false} href={topicPathV2(exam, t)} className="text-brand-dark underline underline-offset-2">
                     {t.title}
                   </Link>
                 </li>

@@ -40,6 +40,21 @@ test("actions", () => {
   assert.strictEqual(questionAction({ position: 35, ctr: 0, answeredBy: null }), "No page");
 });
 
+test("a page that could not be fetched is unknown, never Add FAQ", () => {
+  assert.strictEqual(questionAction({ position: 9, ctr: 0.01, answeredBy: null, faqRead: false }), "Page not read");
+  assert.strictEqual(questionAction({ position: 35, ctr: 0, answeredBy: null, faqRead: false }), "Page not read");
+  // A low click rate on page 1 is a title problem whatever the FAQ says.
+  assert.strictEqual(questionAction({ position: 2, ctr: 0.02, answeredBy: null, faqRead: false }), "Title fix");
+  assert.strictEqual(questionAction({ position: 9, ctr: 0.01, answeredBy: null, faqRead: true }), "Add FAQ");
+});
+
+test("the report uses the ranking page's own numbers and keeps fetch failures unknown", () => {
+  const src = fs.readFileSync(path.join(__dirname, "../scripts/gsc-report.ts"), "utf8");
+  assert.match(src, /faqCache = new Map<string, string\[\] \| null>/);
+  assert.doesNotMatch(src, /faqCache\.set\(u, \[\]\)/);
+  assert.match(src, /position: p\.position/);
+});
+
 test("the report has the section and heartbeat count", () => {
   const src = fs.readFileSync(path.join(__dirname, "../scripts/gsc-report.ts"), "utf8");
   assert.match(src, /## Question queries/);

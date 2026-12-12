@@ -44,6 +44,58 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ncccooverhead: {
+    answer:
+      "The CCO Overhead Crane Operator written exam has 65 multiple-choice questions in 60 minutes, and a calculator is permitted. It covers Pre-Operation and Inspection, Work Requirements, Load Handling, and Shutdown and Secure. Certification also needs a practical exam, on a cab-operated or a pendant or remote-controlled crane, and candidates must be at least 18.",
+    rows: [
+      { label: "Written exam", value: "65 multiple choice, 60 minutes, calculator permitted" },
+      { label: "Domains", value: "Pre-operation 30%, Work requirements 30%, Load handling 33%, Shutdown 7%" },
+      { label: "Practical exam", value: "Required, on a cab-operated or pendant/remote crane" },
+      { label: "Age", value: "18 or older" },
+    ],
+    basedOn: "CCO's Overhead Crane Operator candidate handbook on ccocert.org, checked December 2026",
+    source: { name: "CCO: Candidate Handbooks, Applications and Forms", url: "https://ccocert.org/en/handbooks-forms/" },
+  },
+  ncccotower: {
+    answer:
+      "The CCO Tower Crane Operator written exam has 55 multiple-choice questions in 60 minutes, and no calculator is used. It covers Site, Erection, Climbing and Dismantling, Operations, and Technical Knowledge, with Operations about half the exam. Certification also needs a practical exam, and candidates must be at least 18.",
+    rows: [
+      { label: "Written exam", value: "55 multiple choice, 60 minutes, no calculator" },
+      { label: "Domains", value: "Site 10%, Erection, climbing and dismantling 25%, Operations 50%, Technical knowledge 15%" },
+      { label: "Practical exam", value: "Required, separate from the written exam" },
+      { label: "Age", value: "18 or older" },
+    ],
+    basedOn: "CCO's Tower Crane Operator candidate handbook on ccocert.org, checked December 2026",
+    source: { name: "CCO: Candidate Handbooks, Applications and Forms", url: "https://ccocert.org/en/handbooks-forms/" },
+  },
+  ncccotelescopic: {
+    answer:
+      "CCO's Mobile Crane Operator program has two telescopic specialty written exams: Telescopic Boom Swing Cab (TLL) and Telescopic Boom Fixed Cab (TSS). Each has 28 multiple-choice questions in 60 minutes, and a calculator is permitted. Both share one outline and differ only in the cab. Candidates take a specialty with the 95-question Core exam, and certification also needs a practical exam on the crane type. Candidates must be at least 18.",
+    rows: [
+      { label: "Each specialty written exam", value: "28 multiple choice, 60 minutes, calculator permitted" },
+      { label: "Taken with", value: "Mobile Crane Operator Core exam, 95 questions in 90 minutes" },
+      { label: "Domains", value: "Site 23%, Operations 23%, Technical knowledge 19%, Load charts 35% (approximate)" },
+      { label: "Other specialties", value: "Lattice Boom Crane (LAT), Service Truck Crane" },
+      { label: "Practical exam", value: "Required on the crane type, separate from the written exams" },
+      { label: "Age", value: "18 or older" },
+    ],
+    basedOn: "CCO's Mobile Crane Operator candidate handbook (January 2025) on ccocert.org, checked December 2026",
+    source: { name: "CCO: Candidate Handbooks, Applications and Forms", url: "https://ccocert.org/en/handbooks-forms/" },
+  },
+  ncccolattice: {
+    answer:
+      "The Lattice Boom Crane (LAT) exam is one of CCO's Mobile Crane Operator specialty written exams. It has 28 multiple-choice questions in 60 minutes, and a calculator is permitted. Candidates take it with the 95-question Core exam, and certification also needs a practical exam on the same crane type. Candidates must be at least 18.",
+    rows: [
+      { label: "Specialty written exam", value: "28 multiple choice, 60 minutes, calculator permitted" },
+      { label: "Taken with", value: "Mobile Crane Operator Core exam, 95 questions in 90 minutes" },
+      { label: "Domains", value: "Site 23%, Operations 23%, Technical knowledge 19%, Load charts 35% (approximate)" },
+      { label: "Other specialties", value: "Telescopic Boom Swing Cab (TLL), Telescopic Boom Fixed Cab (TSS), Service Truck Crane" },
+      { label: "Practical exam", value: "Required on the crane type, separate from the written exams" },
+      { label: "Age", value: "18 or older" },
+    ],
+    basedOn: "CCO's Mobile Crane Operator candidate handbook (January 2025) on ccocert.org, checked December 2026",
+    source: { name: "CCO: Candidate Handbooks, Applications and Forms", url: "https://ccocert.org/en/handbooks-forms/" },
+  },
   cpo: {
     answer:
       "The Certified Pool & Spa Operator (CPO) certification is run by the Pool & Hot Tub Alliance (PHTA). You take a 16-hour course, either two classroom days or an online part plus one class day, and then pass the CPO exam. No industry experience is required, and the certification is valid for 5 years.",

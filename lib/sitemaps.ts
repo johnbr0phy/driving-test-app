@@ -36,6 +36,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { REGIONS, regionHomePath } from "@/lib/region";
 import { landingUpdatedAt, latestLandingUpdate } from "@/lib/landingDates";
 import { allStateLandings } from "./stateLandings";
+import { withoutHeld } from "./indexHold";
 import { EXAM_HUBS } from "./examHubs";
 import { teachPagePath, teachPageTests } from "./teachPages";
 import { STATE_EXAM_LANDINGS_UPDATED_AT, TOPIC_PAGES_UPDATED_AT } from "./seoDates";
@@ -46,7 +47,17 @@ export function isSitemapSegment(value: string): value is SitemapSegment {
   return (SITEMAP_SEGMENTS as readonly string[]).includes(value);
 }
 
+/**
+ * One sitemap segment, without the pages held from the index
+ * (lib/indexHold.ts). The sitemap routes, IndexNow and the Search Console
+ * report all read this, so a held page is left out of all three.
+ */
 export async function buildSegment(segment: SitemapSegment): Promise<SitemapEntry[]> {
+  return withoutHeld(await buildSegmentAll(segment));
+}
+
+/** One sitemap segment including held pages. Only tests should call this. */
+export async function buildSegmentAll(segment: SitemapSegment): Promise<SitemapEntry[]> {
   switch (segment) {
     case "dmv":
       return [

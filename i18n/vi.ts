@@ -240,6 +240,23 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ncovhPreOp: "Pre-Operation & Inspection",
+    ncovhWork: "Work Requirements",
+    ncovhLoad: "Load Handling",
+    ncovhShutdown: "Shutdown & Secure",
+    nctwrSite: "Site",
+    nctwrErection: "Erection, Climbing & Dismantling",
+    nctwrOpsInspection: "Operations: Inspections, Signals & Weather",
+    nctwrOpsAids: "Operations: Aids, Power Lines & Special Lifts",
+    nctwrTechnical: "Technical Knowledge",
+    ncteleSite: "Site",
+    ncteleOperations: "Operations",
+    ncteleTechnical: "Technical Knowledge",
+    ncteleCharts: "Manufacturers' Load Charts",
+    nclatSite: "Site",
+    nclatOperations: "Operations",
+    nclatTechnical: "Technical Knowledge",
+    nclatCharts: "Manufacturers' Load Charts",
     cpoDisinfection: "Disinfection",
     cpoBalance: "Water Balance & Testing",
     cpoCirculation: "Circulation & Filtration",

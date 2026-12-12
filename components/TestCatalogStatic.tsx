@@ -50,6 +50,7 @@ export function TestCatalogStatic({
                 {shown.map((t) => (
                   <li key={t.id}>
                     <Link
+                      prefetch={false}
                       href={landingIn(t, lang)}
                       className="text-gray-900 dark:text-gray-50 hover:text-brand-dark hover:underline"
                     >
@@ -60,7 +61,7 @@ export function TestCatalogStatic({
                 {more > 0 && (
                   <li>
                     {/* The search homepages are English only, so this line is too. */}
-                    <Link href={`/tests#${groupAnchor(group.title)}`} className="text-sm font-medium text-brand-dark hover:underline">
+                    <Link prefetch={false} href={`/tests#${groupAnchor(group.title)}`} className="text-sm font-medium text-brand-dark hover:underline">
                       +{more} more
                     </Link>
                   </li>

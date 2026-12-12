@@ -1,0 +1,52 @@
+/**
+ * New pages held back from search until they are ready (docs/claude/seo.md,
+ * "Index hold").
+ *
+ * A path listed here is left out of the sitemap (so of IndexNow, which reads
+ * the sitemap, and of the weekly Search Console indexing sample) and of
+ * llms.txt and llms-full.txt, and gets an `X-Robots-Tag: noindex, follow`
+ * header (next.config.ts). robots.txt does not block it, so crawlers can still
+ * read the noindex. The page itself keeps working for anyone with the link.
+ *
+ * Opt-in only: the list is empty by default, so every existing and in-flight
+ * page keeps its sitemap entry, its llms lines and its indexing. Add a new
+ * exam's landing path while it is not ready (its bank or facts are thin, or it
+ * may duplicate an existing page), and remove it on the day it is ready. Then
+ * bump its date in lib/landingDates.json so the deploy sends it to IndexNow.
+ *
+ * Never list a page that is already live and indexed: that would take it out
+ * of the sitemap and noindex it. tests/index-hold.test.cjs checks the shape of
+ * each entry.
+ */
+export const HELD_FROM_INDEX: readonly string[] = [];
+
+/** The path of a site URL or path, without query, hash or trailing slash. */
+function pathOf(urlOrPath: string): string {
+  const path = urlOrPath.replace(/^https?:\/\/[^/]+/, "").replace(/[?#].*$/, "");
+  return path.length > 1 ? path.replace(/\/$/, "") : path || "/";
+}
+
+/** True when the URL or path is held from the index. */
+export function isHeld(urlOrPath: string, held: readonly string[] = HELD_FROM_INDEX): boolean {
+  if (!held.length) return false;
+  return held.includes(pathOf(urlOrPath));
+}
+
+/** The entries whose URL is not held. Returns the same array when nothing is held. */
+export function withoutHeld<T extends { url: string }>(entries: T[], held: readonly string[] = HELD_FROM_INDEX): T[] {
+  if (!held.length) return entries;
+  return entries.filter((e) => !isHeld(e.url, held));
+}
+
+/**
+ * llms.txt text without the lines that link to a held page. A line links to a
+ * page when it holds "](<SITE_URL><path>)".
+ */
+export function withoutHeldLines(text: string, siteUrl: string, held: readonly string[] = HELD_FROM_INDEX): string {
+  if (!held.length) return text;
+  const links = held.map((p) => `](${siteUrl}${p})`);
+  return text
+    .split("\n")
+    .filter((line) => !links.some((l) => line.includes(l)))
+    .join("\n");
+}

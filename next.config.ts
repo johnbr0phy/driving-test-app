@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import { urlLanguageHeaders } from "./lib/urlLanguage";
 import { SITE_URL } from "./lib/siteUrl";
+import { HELD_FROM_INDEX } from "./lib/indexHold";
 
 // Captured once at build/server-start — used as the Last-Modified header
 // on SEO-facing routes so Bingbot, ChatGPT-Bot, etc. see a fresh value
@@ -267,6 +268,13 @@ const nextConfig: NextConfig = {
             value: BUILD_LAST_MODIFIED,
           },
         ],
+      })),
+      // New pages held from the index until ready (lib/indexHold.ts): noindex
+      // as a header, which crawlers can still read because robots.txt does not
+      // block the page. Empty by default, so this adds no rule.
+      ...HELD_FROM_INDEX.map((source) => ({
+        source,
+        headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
       })),
     ];
   },

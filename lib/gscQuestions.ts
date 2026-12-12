@@ -63,14 +63,19 @@ export function faqMatch(query: string, faqs: string[]): string | null {
   return b && b.score >= 2 / 3 ? b.faq : null;
 }
 
-export type QuestionAction = "Title fix" | "Add FAQ" | "No page" | "Answered";
+export type QuestionAction = "Title fix" | "Add FAQ" | "No page" | "Page not read" | "Answered";
 
 /**
- * What to do with a question query, given where we rank, our click rate and
- * whether the ranking page's FAQ already answers it.
+ * What to do with a question query, given where the ranking page ranks for it,
+ * that page's click rate for it and whether that page's FAQ already answers
+ * it. Position and click rate are the ranking page's own for the query, not
+ * the query's totals over all our pages. `faqRead: false` means the page could
+ * not be fetched, so whether its FAQ answers the question is unknown: that is
+ * "Page not read", never "Add FAQ".
  */
-export function questionAction(q: { position: number; ctr: number; answeredBy: string | null }): QuestionAction {
+export function questionAction(q: { position: number; ctr: number; answeredBy: string | null; faqRead?: boolean }): QuestionAction {
   if (q.position < 5.5 && q.ctr < 0.5 * EXPECTED_CTR[Math.max(0, Math.round(q.position) - 1)]) return "Title fix";
+  if (q.faqRead === false) return "Page not read";
   if (q.answeredBy) return "Answered";
   if (q.position > 20) return "No page";
   return "Add FAQ";
@@ -78,7 +83,8 @@ export function questionAction(q: { position: number; ctr: number; answeredBy: s
 
 export const QUESTION_ACTION_HINT: Record<QuestionAction, string> = {
   "Title fix": "Ranks on page 1 but few click: put the question's words in the title and description.",
-  "Add FAQ": "Add the question and a short answer to the page's FAQ (official source for any fee or pass mark).",
+  "Add FAQ": "Add the question and a short answer to the page's visible FAQ (official source for any fee or pass mark). Google no longer shows FAQ rich results, so the visible answer is what counts.",
   "No page": "Nothing ranks well: answer it on the closest landing's FAQ, or a topic page if several questions share it.",
+  "Page not read": "The report could not fetch the ranking page, so it cannot tell whether the FAQ answers this. Check the page, or wait for next week's run.",
   Answered: "The page's FAQ already answers it.",
 };

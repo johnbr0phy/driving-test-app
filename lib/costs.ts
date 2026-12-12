@@ -47,6 +47,16 @@ export function lastDays(n = COST_DAYS, now = new Date()): string[] {
   return out;
 }
 
+/**
+ * Vercel services billed at a flat monthly price that John enters as a fixed
+ * bill on the Money page (John, Dec 12 2026: the $20 Pro plan and the $20
+ * Flat Rate CDN 10M tier). The charges feed spreads them over every day, so
+ * counting them here as well would count them twice. The CDN name is exact on
+ * purpose: if Vercel moves the team to another tier, its new fee shows in the
+ * Vercel column until the fixed bill is updated.
+ */
+export const VERCEL_FIXED_SERVICES: ReadonlySet<string> = new Set(["Pro", "Flat Rate CDN 10M"]);
+
 export type VercelCharge = {
   BilledCost?: string | number;
   BillingCurrency?: string;
@@ -58,7 +68,8 @@ export type VercelCharge = {
  * Sums Vercel FOCUS charge rows (GET /v1/billing/charges, one JSON object a
  * line) by day and by service, in US cents. A Vercel billing day starts at
  * 08:00 UTC and is filed under the date it starts on. Rows in another
- * currency are skipped and counted.
+ * currency are skipped and counted. Plan fees in VERCEL_FIXED_SERVICES are
+ * left out, because they are entered as fixed bills on the Money page.
  */
 export function sumVercelCharges(jsonl: string): { byDay: Record<string, number>; byService: Record<string, number>; skipped: number } {
   const dayUsd: Record<string, number> = {};
@@ -79,8 +90,9 @@ export function sumVercelCharges(jsonl: string): { byDay: Record<string, number>
       skipped++;
       continue;
     }
-    dayUsd[day] = (dayUsd[day] ?? 0) + usd;
     const name = row.ServiceName || "Other";
+    if (VERCEL_FIXED_SERVICES.has(name)) continue;
+    dayUsd[day] = (dayUsd[day] ?? 0) + usd;
     serviceUsd[name] = (serviceUsd[name] ?? 0) + usd;
   }
   const cents = (m: Record<string, number>) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k, toCents(v)]));

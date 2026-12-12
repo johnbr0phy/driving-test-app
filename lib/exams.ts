@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -19731,6 +19731,270 @@ const auhr: ExamConfig = {
 // IDs: tests 68501-68504, sets 68501-68504 (fast build 2026-12-12).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const awsdea: ExamConfig = {
+  id: "awsdea",
+  stateCode: "AWSDEA",
+  idBase: 68600,
+  slug: "/aws-data-engineer",
+  landingPath: "/aws-data-engineer-associate-practice-test",
+  name: "AWS Data Engineer Associate Practice Test",
+  shortName: "AWS Data Engineer",
+  examLabel: "AWS Certified Data Engineer - Associate exam",
+  fullName: "AWS Certified Data Engineer - Associate (DEA-C01)",
+  questionIdPrefix: "DEA-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 72,
+  // AWS Certified Data Engineer - Associate (DEA-C01) exam guide, version 1.2 of 2026-11-26 (checked
+  // 2026-12-12): 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass (shown as
+  // 72%). Domains: 1 Data Ingestion and Transformation 34%; 2 Data Store Management 26%; 3 Data
+  // Operations and Support 22%; 4 Data Security and Governance 18%. Scaled to 50: 17, 13, 11, 9.
+  // Domain 1 split by task statement (1.1 ingestion 7, 1.2 transformation 6, 1.3 and 1.4
+  // orchestration and programming 4) so training sets stay 35 to 60 questions; orchestration trains
+  // with domain 3.
+  blueprint: {
+    awsdeaIngest: 7,
+    awsdeaTransform: 6,
+    awsdeaStore: 13,
+    awsdeaOrchestrate: 4,
+    awsdeaOps: 11,
+    awsdeaSecurity: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68601, name: "Ingestion & Transformation", categories: ["awsdeaIngest", "awsdeaTransform"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 68602, name: "Data Stores & Catalogs", categories: ["awsdeaStore"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 68603, name: "Orchestration & Operations", categories: ["awsdeaOrchestrate", "awsdeaOps"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 68604, name: "Security & Governance", categories: ["awsdeaSecurity"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    awsdeaIngest: "Data Ingestion",
+    awsdeaTransform: "Transformation & Processing",
+    awsdeaStore: "Data Store Management",
+    awsdeaOrchestrate: "Orchestration & Programming",
+    awsdeaOps: "Data Operations & Support",
+    awsdeaSecurity: "Data Security & Governance",
+  },
+  copy: {
+    guestPrompt: "to save your AWS Data Engineer progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the four domains of the DEA-C01 exam guide, from Kinesis, Firehose and AWS Glue to Redshift, Athena, Step Functions, Lake Formation and KMS. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the DEA-C01 domain weights, 72% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Ingestion & Transformation.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AWS Data Engineer exam.",
+    ],
+    sourceLine: "Based on the AWS Certified Data Engineer - Associate (DEA-C01) exam guide and AWS documentation. Original questions; AWS features and limits change, so check the current docs.",
+    analyticsKey: "awsdea",
+  },
+};
+// IDs: tests 68601-68604, sets 68601-68604 (fast build 2026-12-12).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const csetms: ExamConfig = {
+  id: "csetms",
+  stateCode: "CSETMS",
+  idBase: 68700,
+  slug: "/cset-multiple-subjects",
+  landingPath: "/cset-multiple-subjects-practice-test",
+  name: "CSET Multiple Subjects Practice Test",
+  shortName: "CSET Multiple Subjects",
+  examLabel: "CSET: Multiple Subjects",
+  fullName: "CSET: Multiple Subjects (California Subject Examinations for Teachers, Subtests I, II and III)",
+  questionIdPrefix: "CSETMS-",
+  icon: "graduation",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // CTC and Pearson CSET: Multiple Subjects test structure (CS_101teststructure.pdf) and Subject
+  // Matter Requirements (CS_multisubject_SMR_225.pdf), fetched 2026-12-12: 143 multiple-choice items
+  // in three subtests. Subtest I (101): Reading, Language and Literature 26, History and Social
+  // Science 26. Subtest II (214): Science 26, Mathematics 26. Subtest III (225): Physical Education
+  // 13, Human Development 13, Visual and Performing Arts 13. The 11 constructed-response items (4,
+  // 4, 3) are not modelled. Scaled to 50 by largest remainder: 9, 9, 9, 9, 5, 5, 4 (the three tied
+  // 4.55 remainders go to the first two in outline order). The CTC passing standard is a scaled
+  // score of 220 per subtest, so 70% is a Tigertest readiness line.
+  blueprint: {
+    csmsReading: 9,
+    csmsHistory: 9,
+    csmsScience: 9,
+    csmsMath: 9,
+    csmsPhysEd: 5,
+    csmsHumanDev: 5,
+    csmsArts: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68701, name: "Reading, Language & Literature", categories: ["csmsReading"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 68702, name: "History & Social Science", categories: ["csmsHistory"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 68703, name: "Science", categories: ["csmsScience"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 68704, name: "Mathematics", categories: ["csmsMath"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 68705, name: "PE, Human Development & the Arts", categories: ["csmsPhysEd", "csmsHumanDev", "csmsArts"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    csmsReading: "Reading, Language & Literature",
+    csmsHistory: "History & Social Science",
+    csmsScience: "Science",
+    csmsMath: "Mathematics",
+    csmsPhysEd: "Physical Education",
+    csmsHumanDev: "Human Development",
+    csmsArts: "Visual & Performing Arts",
+  },
+  copy: {
+    guestPrompt: "to save your CSET Multiple Subjects progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the three CSET Multiple Subjects subtests, from reading and California history to science, math, physical education, child development and the arts. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CSET's subtest balance",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Reading, Language & Literature.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CSET Multiple Subjects.",
+    ],
+    sourceLine: "Based on the CTC Subject Matter Requirements for the Multiple Subject Teaching Credential. Original multiple-choice questions; written responses are not modelled.",
+    analyticsKey: "csetms",
+  },
+};
+// IDs: tests 68701-68704, sets 68701-68705 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const parapro: ExamConfig = {
+  id: "parapro",
+  stateCode: "PARAPRO",
+  idBase: 68800,
+  slug: "/parapro",
+  landingPath: "/parapro-practice-test",
+  name: "ParaPro Assessment Practice Test",
+  shortName: "ParaPro",
+  examLabel: "ParaPro Assessment",
+  fullName: "ETS ParaPro Assessment (1755) for paraprofessionals",
+  questionIdPrefix: "PARAPRO-",
+  icon: "graduation",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ETS Praxis Study Companion, ParaPro Assessment (1755), copyright 2024, fetched 2026-12-06: 90
+  // selected-response questions in 150 minutes, Reading 30, Mathematics 30, Writing 30, about
+  // two-thirds basic skills and one-third classroom application in each subject. ETS sets no pass
+  // mark (each state or district sets its own), so 70% is a readiness line. Scaled to 50: Reading 17
+  // (skills 11, classroom foundations 6), Mathematics 17 (split by the outline's NS/BA 14, GM 5, DA
+  // 4 topics: 10, 4, 3), Writing 16 (skills 11, process and application 5), largest remainder.
+  blueprint: {
+    paraproReading: 11,
+    paraproPhonics: 6,
+    paraproNumber: 10,
+    paraproGeometry: 4,
+    paraproData: 3,
+    paraproGrammar: 11,
+    paraproWriting: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 68801, name: "Reading Comprehension", categories: ["paraproReading"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 68802, name: "Phonics & Word Skills", categories: ["paraproPhonics"], size: 24, weightLabel: "6 of 50 test questions" },
+    { setNumber: 3, id: 68803, name: "Number Sense & Basic Algebra", categories: ["paraproNumber"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 68804, name: "Geometry, Measurement & Data", categories: ["paraproGeometry", "paraproData"], size: 28, weightLabel: "7 of 50 test questions" },
+    { setNumber: 5, id: 68805, name: "Grammar, Usage & Mechanics", categories: ["paraproGrammar"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 6, id: 68806, name: "The Writing Process", categories: ["paraproWriting"], size: 20, weightLabel: "5 of 50 test questions" },
+  ],
+  categoryLabels: {
+    paraproReading: "Reading Comprehension",
+    paraproPhonics: "Phonics & Word Skills",
+    paraproNumber: "Number Sense & Basic Algebra",
+    paraproGeometry: "Geometry & Measurement",
+    paraproData: "Data Analysis",
+    paraproGrammar: "Grammar, Usage & Mechanics",
+    paraproWriting: "The Writing Process",
+  },
+  copy: {
+    guestPrompt: "to save your ParaPro progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Six sets that follow the ETS ParaPro content topics in reading, math and writing, from reading comprehension and phonics to fractions, data and grammar. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the ParaPro's reading, math and writing balance",
+    heroSubs: [
+      "Six training sets, four practice tests. Start with Reading Comprehension.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ParaPro Assessment.",
+    ],
+    sourceLine: "Based on the ETS ParaPro Assessment (1755) Study Companion content topics. Original questions; passing scores are set by each state or district.",
+    analyticsKey: "parapro",
+  },
+};
+// IDs: tests 68801-68804, sets 68801-68806 (fast build 2026-12-12).
+// Dashboard: 6 sets + 4 tests = 10 steps.
+
+const gcpace: ExamConfig = {
+  id: "gcpace",
+  stateCode: "GCPACE",
+  idBase: 69800,
+  slug: "/google-cloud-associate-cloud-engineer",
+  landingPath: "/google-cloud-associate-cloud-engineer-practice-test",
+  name: "Google Cloud Associate Cloud Engineer Practice Test",
+  shortName: "Associate Cloud Engineer",
+  examLabel: "Google Cloud Associate Cloud Engineer exam",
+  fullName: "Google Cloud Associate Cloud Engineer certification exam",
+  questionIdPrefix: "GCPACE-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Google Cloud Associate Cloud Engineer exam guide (the standard exam guide PDF linked from the
+  // certification page; no version or date printed; checked 2026-12-12) and certification page: 50
+  // to 60 multiple choice and multiple select questions in 2 hours, pass or fail with no published
+  // passing score, so the practice tests use a 70% line. Sections: 1 Setting up a cloud solution
+  // environment ~20%; 2 Planning and implementing a cloud solution ~30%; 3 Ensuring the successful
+  // operation of a cloud solution ~30%; 4 Configuring access and security ~20%. Scaled to 50: 10,
+  // 15, 15, 10. Google gives no subsection weights, and sections 2 and 3 cover the same four areas
+  // (implement, then operate), so their 30 questions are split by area in proportion to the guide's
+  // task bullets: compute 2.1 and 3.1 11, storage and data 2.2 and 3.2 6, networking 2.3 and 3.3 6,
+  // tooling, monitoring and logging 2.4 and 3.4 7. Section 1 (1.1 projects and accounts, 1.2
+  // billing) is one category of 10, section 4 (4.1 IAM, 4.2 service accounts) one of 10.
+  blueprint: {
+    gcpaceSetup: 10,
+    gcpaceCompute: 11,
+    gcpaceStorage: 6,
+    gcpaceNetwork: 6,
+    gcpaceOps: 7,
+    gcpaceAccess: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 69801, name: "Projects, Policies & Billing", categories: ["gcpaceSetup"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 69802, name: "Compute Engine, GKE & Cloud Run", categories: ["gcpaceCompute"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 69803, name: "Storage, Data & Networking", categories: ["gcpaceStorage", "gcpaceNetwork"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 69804, name: "IAM & Service Accounts", categories: ["gcpaceAccess"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 69805, name: "Monitoring, Logging & Tooling", categories: ["gcpaceOps"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gcpaceSetup: "Setup: Projects, Policies & Billing",
+    gcpaceCompute: "Compute: VMs, GKE & Cloud Run",
+    gcpaceStorage: "Storage & Data",
+    gcpaceNetwork: "Networking",
+    gcpaceOps: "Monitoring, Logging & Tooling",
+    gcpaceAccess: "IAM & Service Accounts",
+  },
+  copy: {
+    guestPrompt: "to save your Associate Cloud Engineer progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the four sections of the Associate Cloud Engineer exam guide, from projects, organization policies and budgets to Compute Engine, GKE, Cloud Storage, VPC firewall rules, IAM and Cloud Logging. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the exam guide's section weights, 70% practice line",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Projects, Policies & Billing.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Associate Cloud Engineer exam.",
+    ],
+    sourceLine: "Based on the Google Cloud Associate Cloud Engineer exam guide and Google Cloud documentation. Original questions; Google Cloud features, defaults and names change, so check the current docs.",
+    analyticsKey: "gcpace",
+  },
+};
+// IDs: tests 69801-69804, sets 69801-69805 (fast build 2026-12-12).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -36958,7 +37222,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

@@ -44,6 +44,56 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gcpace: {
+    answer:
+      "The Google Cloud Associate Cloud Engineer exam has 50 to 60 multiple choice and multiple select questions in 2 hours. Google reports pass or fail and does not publish a passing score. The certification is valid for 3 years, has no prerequisites, and Google recommends 6 months or more of hands-on Google Cloud experience. The exam guide weights setting up a cloud solution environment about 20%, planning and implementing about 30%, operating a cloud solution about 30%, and configuring access and security about 20%.",
+    rows: [
+      { label: "Questions", value: "50 to 60, multiple choice and multiple select" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "Pass or fail; no published cut score" },
+      { label: "Delivery", value: "Online proctored or at a test center" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the Associate Cloud Engineer certification page and standard exam guide, checked December 2026",
+    source: { name: "Google Cloud: Associate Cloud Engineer", url: "https://cloud.google.com/certification/cloud-engineer" },
+  },
+  parapro: {
+    answer:
+      "The ParaPro Assessment (ETS test 1755) is the test many US states and school districts use to qualify paraprofessionals such as teacher aides. It has 90 selected-response questions in 150 minutes: 30 on reading, 30 on mathematics and 30 on writing. About two-thirds of each subject tests basic skills and about one-third tests using them in the classroom. ETS does not set a passing score; each state or district sets its own.",
+    rows: [
+      { label: "Questions", value: "90 selected response" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Subjects", value: "Reading 30, Mathematics 30, Writing 30" },
+      { label: "Pass mark", value: "Set by each state or district" },
+    ],
+    basedOn: "the ETS Praxis Study Companion for the ParaPro Assessment (1755) and the ETS ParaPro score requirements page, checked December 2026",
+    source: { name: "ETS: ParaPro Assessment (1755) Study Companion", url: "https://www.ets.org/content/dam/ets-org/pdfs/parapro/1755.pdf" },
+  },
+  csetms: {
+    answer:
+      "The CSET: Multiple Subjects is the California Subject Examinations for Teachers test that shows subject knowledge for the Multiple Subject Teaching Credential, the credential for elementary classrooms. It has three subtests taken together or separately: Subtest I (101) on reading, language and literature and history and social science, Subtest II (214) on science and mathematics, and Subtest III (225) on physical education, human development and the visual and performing arts. In all there are 143 multiple-choice questions and 11 written responses, and each subtest is passed with a scaled score of 220.",
+    rows: [
+      { label: "Questions", value: "143 multiple choice, 11 written responses" },
+      { label: "Subtests", value: "I: 52 MC, II: 52 MC, III: 39 MC" },
+      { label: "Time", value: "3 h, 3 h, 2 h 15 min; 5 h for all three" },
+      { label: "Pass mark", value: "Scaled score of 220 per subtest" },
+    ],
+    basedOn: "the CTC and Pearson CSET: Multiple Subjects test page, test structure and Subject Matter Requirements, checked December 2026",
+    source: { name: "CTC Exams: CSET Multiple Subjects test structure", url: "https://www.ctcexams.nesinc.com/Content/StudyGuide/CA_SG_obj_101.htm" },
+  },
+  awsdea: {
+    answer:
+      "The AWS Certified Data Engineer - Associate exam (DEA-C01) tests building and running data pipelines on AWS. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",
+    rows: [
+      { label: "Questions", value: "65 (50 scored, 15 unscored), multiple choice or multiple response" },
+      { label: "Time", value: "130 minutes" },
+      { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctored" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS DEA-C01 exam guide (version 1.2, November 2026) and the AWS certification page, checked December 2026",
+    source: { name: "AWS: AWS Certified Data Engineer - Associate", url: "https://aws.amazon.com/certification/certified-data-engineer-associate" },
+  },
   amccat: {
     answer:
       "The AMC CAT MCQ Examination is the Australian Medical Council's computer adaptive multiple-choice exam for international medical graduates on the standard pathway. It has 150 one-best-answer questions with five options each in one 3.5-hour session, scored on a scale of 0 to 500 with a pass of 250.",

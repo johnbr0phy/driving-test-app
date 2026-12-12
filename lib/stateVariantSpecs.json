@@ -1,6 +1,1360 @@
 {
-  "_": "State versions built from data. One row per state: see docs/claude/v1-engine.md. lib/exams.ts turns each row into an ExamConfig (stateVariantFromSpec).",
-  "realestate": [],
-  "insurance": [],
-  "pnc": []
+  "_": "State versions built from data. One row per state: see docs/claude/v1-engine.md. lib/exams.ts turns each row into an ExamConfig (stateVariantFromSpec). _order keeps the first 48 states in the order they had as hand-written configs (lists and sitemaps); a new row goes after them, no _order entry needed.",
+  "realestate": [
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 3900,
+      "examLabel": "California Salesperson",
+      "fullName": "California real estate salesperson exam",
+      "total": 150,
+      "general": 0,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 15,
+        "reValuation": 20,
+        "reContractsAgency": 38,
+        "rePractice": 35,
+        "reDisclosures": 9,
+        "reFinancing": 15,
+        "reMath": 6
+      },
+      "vendor": "DRE",
+      "sourceLine": "Source-checked practice weighted to the California DRE salesperson outline (checked Oct 2026). Not affiliated with the DRE; confirm rules in official DRE materials.",
+      "trainingCovers": "including California law",
+      "testsHeading": "Full-length practice exam · 150 questions weighted to the DRE outline",
+      "note": "The reviewed 150-item form, weighted to the DRE salesperson outline."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 3950,
+      "examLabel": "New Jersey Salesperson",
+      "fullName": "New Jersey real estate salesperson exam",
+      "total": 110,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 8,
+        "reOwnershipTitle": 8,
+        "reValuation": 5,
+        "reContractsAgency": 30,
+        "rePractice": 32,
+        "reDisclosures": 6,
+        "reFinancing": 11,
+        "reMath": 10
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI New Jersey salesperson outline (bulletin updated Feb 2026). Not affiliated with NJ REC or PSI; confirm rules in official materials.",
+      "trainingCovers": "general and New Jersey law",
+      "generalWord": "General",
+      "note": "The reviewed 110-item form: 80 general and 30 New Jersey items, per the PSI candidate bulletin (updated Feb 2026)."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 4000,
+      "examLabel": "Texas Sales Agent",
+      "fullName": "Texas real estate sales agent exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 13,
+        "reValuation": 11,
+        "reContractsAgency": 33,
+        "rePractice": 25,
+        "reDisclosures": 13,
+        "reFinancing": 7,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Texas outlines (national Mar 2025, state Jan 2026). Not affiliated with TREC or Pearson VUE; confirm rules in official TREC materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national and Texas law",
+      "note": "80 national and 40 Texas items, the scored counts in the Pearson VUE Texas candidate handbook (Sept 2026; state outline effective Jan 1, 2026)."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 4050,
+      "examLabel": "Florida Sales Associate",
+      "fullName": "Florida real estate sales associate exam",
+      "total": 100,
+      "general": 0,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 14,
+        "reValuation": 10,
+        "reContractsAgency": 16,
+        "rePractice": 22,
+        "reDisclosures": 6,
+        "reFinancing": 12,
+        "reMath": 9
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the DBPR sales associate outline (candidate booklet Jan 2025). Not affiliated with DBPR, FREC or Pearson VUE; confirm rules in official materials.",
+      "trainingCovers": "including Chapter 475 and FREC rules",
+      "heroLead": "Principles plus Florida law and math.",
+      "testsHeading": "Full-length practice exam · 100 questions weighted to the DBPR outline",
+      "note": "100 items like the real exam: 52 principles and 48 Florida law items, mapped from the 19 areas in the DBPR candidate booklet (Jan 2025)."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "idBase": 4100,
+      "examLabel": "New York Salesperson",
+      "fullName": "New York real estate salesperson exam",
+      "total": 75,
+      "general": 0,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 6,
+        "reOwnershipTitle": 11,
+        "reValuation": 6,
+        "reContractsAgency": 14,
+        "rePractice": 15,
+        "reDisclosures": 11,
+        "reFinancing": 7,
+        "reMath": 5
+      },
+      "vendor": "DOS",
+      "sourceLine": "Source-checked practice weighted to the NY DOS 77-hour salesperson course. Not affiliated with NY DOS; confirm rules in official DOS materials.",
+      "passLine": "Aim for 70%.",
+      "trainingCovers": "including license law, agency disclosure and the Human Rights Law",
+      "testsHeading": "Full-length practice exam · 75 questions weighted to the 77-hour course",
+      "note": "75 items weighted by the hours of the DOS 77-hour qualifying course (19 NYCRR 176.3, eff. Dec 2022). DOS does not publish the count or pass mark; 75 and 70% are the figures course providers report."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 4450,
+      "examLabel": "Pennsylvania Salesperson",
+      "fullName": "Pennsylvania real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 12,
+        "reValuation": 11,
+        "reContractsAgency": 27,
+        "rePractice": 35,
+        "reDisclosures": 10,
+        "reFinancing": 7,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Pennsylvania outlines (national Apr 2025, state Mar 2026). Not affiliated with the PA State Real Estate Commission or Pearson VUE; confirm rules in official PA State Real Estate Commission materials.",
+      "passLine": "75% passes each part.",
+      "note": "80 national (outline eff. Apr 1, 2025) and 40 Pennsylvania items (state outline eff. Mar 16, 2026), the Pearson VUE scored counts; 75% on each portion."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "idBase": 4500,
+      "examLabel": "Illinois Broker",
+      "fullName": "Illinois real estate broker exam",
+      "total": 140,
+      "general": 100,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 14,
+        "reValuation": 9,
+        "reContractsAgency": 40,
+        "rePractice": 30,
+        "reDisclosures": 16,
+        "reFinancing": 11,
+        "reMath": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Illinois broker outlines (IDFPR booklet, June 2026). Not affiliated with IDFPR or PSI; confirm rules in official IDFPR materials.",
+      "passLine": "75% passes each part.",
+      "note": "PSI broker outlines (IDFPR booklet 6/24/2026): 100 national items at the PSI weights plus 40 state items, passed separately (70% national, 75% state); 75% here, the stricter mark."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 4550,
+      "examLabel": "Ohio Salesperson",
+      "fullName": "Ohio real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 9,
+        "reValuation": 6,
+        "reContractsAgency": 40,
+        "rePractice": 32,
+        "reDisclosures": 8,
+        "reFinancing": 8,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Ohio salesperson bulletin (July 2026). Not affiliated with the Ohio Division of Real Estate or PSI; confirm rules in official Ohio Division of Real Estate materials.",
+      "passLine": "70% passes each part.",
+      "note": "PSI Ohio bulletin (7/1/2026): 80 national items at the salesperson weights plus 40 Ohio items (governance 4, licensing 6, law and rules 16, agency 14); 70% on each portion."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "idBase": 4600,
+      "examLabel": "Georgia Salesperson",
+      "fullName": "Georgia real estate salesperson exam",
+      "total": 150,
+      "general": 99,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 15,
+        "reValuation": 8,
+        "reContractsAgency": 39,
+        "rePractice": 39,
+        "reDisclosures": 8,
+        "reFinancing": 20,
+        "reMath": 9
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Georgia salesperson bulletin (July 2026). Not affiliated with GREC or PSI; confirm rules in official GREC materials.",
+      "passLine": "75% passes each part.",
+      "note": "PSI Georgia bulletin (7/1/2026): 100 national + 52 state items (laws and rules 16, practice 21, finance and closing 15), scaled to 150. The 100 and 75% are course-provider figures."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 4650,
+      "examLabel": "North Carolina Broker",
+      "fullName": "North Carolina real estate broker license exam",
+      "total": 140,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 9,
+        "reOwnershipTitle": 15,
+        "reValuation": 15,
+        "reContractsAgency": 37,
+        "rePractice": 34,
+        "reDisclosures": 13,
+        "reFinancing": 10,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the NCREC RELINC bulletin (April 2026). Not affiliated with NCREC or Pearson VUE; confirm rules in official NCREC materials.",
+      "passLine": "75% passes each part.",
+      "note": "NCREC RELINC (April 2026): 80 national and 60 state scored items, each section passed at 75 separately; national picks at the exact national outline counts."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 4700,
+      "examLabel": "Michigan Salesperson",
+      "fullName": "Michigan real estate salesperson exam",
+      "total": 115,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 9,
+        "reOwnershipTitle": 13,
+        "reValuation": 6,
+        "reContractsAgency": 30,
+        "rePractice": 30,
+        "reDisclosures": 9,
+        "reFinancing": 11,
+        "reMath": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Michigan salesperson bulletin (July 2026). Not affiliated with Michigan LARA or PSI; confirm rules in official Michigan LARA materials.",
+      "note": "PSI Michigan salesperson bulletin (updated 7/6/2026): 115 scored items, one 70% pass mark; 80 national items on the PSI outline plus the 35-item state portion."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 4750,
+      "examLabel": "Virginia Salesperson",
+      "fullName": "Virginia real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 10,
+        "reOwnershipTitle": 13,
+        "reValuation": 6,
+        "reContractsAgency": 35,
+        "rePractice": 26,
+        "reDisclosures": 16,
+        "reFinancing": 8,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Virginia real estate bulletin (Feb 2026). Not affiliated with the Virginia Real Estate Board or PSI; confirm rules in official Virginia Real Estate Board materials.",
+      "passLine": "75% passes each part.",
+      "note": "PSI Virginia bulletin (rev. 2/18/2026): 80 national and 40 state items, passed separately (56/80 national, 30/40 state); 75% here, the stricter state mark."
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "idBase": 4800,
+      "examLabel": "Washington Broker",
+      "fullName": "Washington real estate broker exam",
+      "total": 130,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 12,
+        "reOwnershipTitle": 11,
+        "reValuation": 8,
+        "reContractsAgency": 32,
+        "rePractice": 43,
+        "reDisclosures": 7,
+        "reFinancing": 10,
+        "reMath": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Washington broker bulletin (March 2024). Not affiliated with Washington DOL or PSI; confirm rules in official Washington DOL materials.",
+      "passLine": "70% passes each part.",
+      "note": "PSI Washington broker bulletin (3/28/2024): 100 national items at the PSI broker weights plus 30 Washington items; 70 on each portion (WAC 308-124A-760)."
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "idBase": 4850,
+      "examLabel": "Arizona Salesperson",
+      "fullName": "Arizona real estate salesperson exam",
+      "total": 140,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 17,
+        "reOwnershipTitle": 14,
+        "reValuation": 11,
+        "reContractsAgency": 29,
+        "rePractice": 28,
+        "reDisclosures": 18,
+        "reFinancing": 16,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Arizona outlines (national Apr 2025, state Jan 2026). Not affiliated with ADRE or Pearson VUE; confirm rules in official ADRE materials.",
+      "passLine": "75% passes each part.",
+      "note": "80 national (Pearson VUE outline, Apr 2025) and 60 Arizona items (state outline eff. Jan 1, 2026), the scored counts in Candidate Handbook #090300 (Feb 2026); 75% pass."
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "idBase": 4900,
+      "examLabel": "Tennessee Affiliate Broker",
+      "fullName": "Tennessee real estate affiliate broker exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 8,
+        "reOwnershipTitle": 12,
+        "reValuation": 6,
+        "reContractsAgency": 33,
+        "rePractice": 40,
+        "reDisclosures": 7,
+        "reFinancing": 8,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Tennessee affiliate broker bulletin (July 2025). Not affiliated with TREC or PSI; confirm rules in official TREC materials.",
+      "passLine": "70% passes each part.",
+      "note": "PSI Tennessee bulletin (7/1/2025): 80 national and 40 state scored items, the affiliate broker outlines; 70% on each part."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "idBase": 5950,
+      "examLabel": "Louisiana Salesperson",
+      "fullName": "Louisiana real estate salesperson exam",
+      "total": 135,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 20,
+        "reValuation": 11,
+        "reContractsAgency": 33,
+        "rePractice": 35,
+        "reDisclosures": 11,
+        "reFinancing": 7,
+        "reMath": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Louisiana outlines (national Apr 2025, state Sept 2021). Not affiliated with the LREC or Pearson VUE; confirm rules in official LREC materials.",
+      "passLine": "70 passes each part.",
+      "trainingCovers": "national topics plus license law, agency and civil law",
+      "setNames": {
+        "1": "Property, Ownership & Civil Law",
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "Pearson VUE Louisiana outlines (#091901, 04/2025): 80 national items (salesperson outline effective Apr 2025) and 55 state items (state outline effective Sept 2021); scaled 70 on each part. Built by tools/realestate/build.py from tools/realestate/states/la.json, sources in docs/re-state-sources/la.md. ID block 5950 (after the P&C block ending at 5900)."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "idBase": 40200,
+      "examLabel": "Colorado Broker",
+      "fullName": "Colorado real estate broker exam",
+      "total": 150,
+      "general": 78,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 9,
+        "reValuation": 6,
+        "reContractsAgency": 44,
+        "rePractice": 51,
+        "reDisclosures": 11,
+        "reFinancing": 13,
+        "reMath": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Colorado candidate information bulletin (October 2023). Not affiliated with the Colorado Division of Real Estate or PSI; confirm rules in official Colorado Division of Real Estate materials.",
+      "passLine": "The national part needs 75%.",
+      "trainingCovers": "national topics plus forms, closings, trust accounts and brokerage relationships",
+      "setNames": {
+        "1": "Property, Title & Disclosures",
+        "3": "License Law & Practice"
+      },
+      "setCategories": {
+        "1": [
+          "rePropertyCharacteristics",
+          "reOwnershipTitle",
+          "reDisclosures"
+        ],
+        "3": [
+          "rePractice"
+        ]
+      },
+      "note": "PSI Colorado candidate information bulletin (October 2023): 78 national and 72 state scored items. Built by tools/realestate/build.py from tools/realestate/states/co.json, sources in docs/re-state-sources/co.md. ID block 40200 (legacy range, see lib/stateIdBands.ts)."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 40150,
+      "examLabel": "Maryland Salesperson",
+      "fullName": "Maryland real estate salesperson exam",
+      "total": 110,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 9,
+        "reOwnershipTitle": 8,
+        "reValuation": 6,
+        "reContractsAgency": 29,
+        "rePractice": 36,
+        "reDisclosures": 7,
+        "reFinancing": 9,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Maryland candidate information bulletin (August 2024). Not affiliated with the Maryland Real Estate Commission or PSI; confirm rules in official Maryland Real Estate Commission materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national topics plus license law, brokerage relationships and supervision",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI Maryland candidate information bulletin (August 2024): 80 national and 30 state scored items. Built by tools/realestate/build.py from tools/realestate/states/md.json, sources in docs/re-state-sources/md.md. ID block 40150 (legacy range, see lib/stateIdBands.ts)."
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "idBase": 40050,
+      "examLabel": "Massachusetts Salesperson",
+      "fullName": "Massachusetts real estate salesperson exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 9,
+        "reValuation": 6,
+        "reContractsAgency": 32,
+        "rePractice": 32,
+        "reDisclosures": 16,
+        "reFinancing": 8,
+        "reMath": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Massachusetts candidate information bulletin (June 2025). Not affiliated with the Massachusetts Board of Real Estate Brokers and Salespersons or PSI; confirm rules in official Massachusetts Board of Real Estate Brokers and Salespersons materials.",
+      "passLine": "70% passes each part.",
+      "trainingCovers": "national topics plus license law, consumer protection and landlord-tenant law",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI Massachusetts candidate information bulletin (June 2025): 80 national and 40 state scored items. Built by tools/realestate/build.py from tools/realestate/states/ma.json, sources in docs/re-state-sources/ma.md. ID block 40050 (legacy range, see lib/stateIdBands.ts)."
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "idBase": 40000,
+      "examLabel": "Missouri Salesperson",
+      "fullName": "Missouri real estate salesperson exam",
+      "total": 140,
+      "general": 100,
+      "passPct": 75,
+      "blueprint": {
+        "rePropertyCharacteristics": 11,
+        "reOwnershipTitle": 11,
+        "reValuation": 8,
+        "reContractsAgency": 41,
+        "rePractice": 43,
+        "reDisclosures": 9,
+        "reFinancing": 10,
+        "reMath": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Missouri candidate handbook (July 2024). Not affiliated with the MREC or PSI; confirm rules in official MREC materials.",
+      "passLine": "The state part needs 75%.",
+      "trainingCovers": "national topics plus license law, brokerage relationships and commission rules",
+      "setNames": {
+        "3": "License Law, Practice & Disclosures"
+      },
+      "note": "PSI Missouri candidate handbook (7/18/2024): 100 national items (70% to pass) and 40 state items (75% to pass), scored separately; the practice form uses the stricter 75. Built by tools/realestate/build.py from tools/realestate/states/mo.json, sources in docs/re-state-sources/mo.md. ID block 40000. The 40000-40249 range is legacy and closed: other exams use 40250 and up. New state versions take a block from lib/stateIdBands.ts."
+    }
+  ],
+  "insurance": [
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 4150,
+      "examLabel": "Texas Life, Accident & Health",
+      "fullName": "Texas life and health insurance license exam",
+      "total": 130,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 23,
+        "generalInsurance": 9,
+        "lifeBasics": 7,
+        "lifePolicyTypes": 10,
+        "lifeProvisions": 17,
+        "annuitiesRetirement": 8,
+        "healthBasics": 16,
+        "healthProvisions": 17,
+        "healthPolicyTypes": 23
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Texas life, accident and health outline (Sept 2026). Not affiliated with TDI or Pearson VUE; confirm rules in official TDI materials.",
+      "note": "100 general and 30 Texas items, the scored counts in the Pearson VUE Texas content outline (#124401, effective Sept 1, 2026)."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 4200,
+      "examLabel": "Florida 2-15 Life, Health & Annuity",
+      "fullName": "Florida life and health insurance license exam",
+      "total": 150,
+      "general": 0,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 22,
+        "generalInsurance": 13,
+        "lifeBasics": 11,
+        "lifePolicyTypes": 11,
+        "lifeProvisions": 21,
+        "annuitiesRetirement": 11,
+        "healthBasics": 16,
+        "healthProvisions": 23,
+        "healthPolicyTypes": 22
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Florida 2-15 outline (Jan 2026). Not affiliated with Florida DFS or Pearson VUE; confirm rules in official DFS materials.",
+      "heroLead": "General topics plus Florida law.",
+      "testsHeading": "Full-length practice exam · 150 questions weighted to the 2-15 outline",
+      "note": "150 items like the real 2-15 exam: 100 general knowledge and 50 Florida law, weighted to the Pearson VUE Florida outline (effective Jan 1, 2026)."
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 4250,
+      "examLabel": "California Life, Accident & Health",
+      "fullName": "California life and health insurance license exam",
+      "total": 150,
+      "general": 0,
+      "passPct": 60,
+      "blueprint": {
+        "insuranceRegulation": 14,
+        "generalInsurance": 26,
+        "lifeBasics": 12,
+        "lifePolicyTypes": 12,
+        "lifeProvisions": 18,
+        "annuitiesRetirement": 11,
+        "healthBasics": 12,
+        "healthProvisions": 22,
+        "healthPolicyTypes": 23
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice weighted to the 2025 CDI life and accident and health objectives. Not affiliated with CDI or PSI; confirm rules in official CDI materials.",
+      "heroLead": "General topics plus California law.",
+      "testsHeading": "Full-length practice exam · 150 questions like the combined CDI exam",
+      "note": "150 items like CDI's combined Life and Accident & Health exam (75 + 75), weighted by the 2025 CDI examination objectives. PSI passes at 60%."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "idBase": 4950,
+      "examLabel": "New York Life, Accident & Health",
+      "fullName": "New York life, accident and health agent/broker exam",
+      "total": 150,
+      "general": 101,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 11,
+        "generalInsurance": 6,
+        "lifeBasics": 17,
+        "lifePolicyTypes": 12,
+        "lifeProvisions": 15,
+        "annuitiesRetirement": 16,
+        "healthBasics": 16,
+        "healthProvisions": 23,
+        "healthPolicyTypes": 34
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI New York life, accident and health outline (Series 17-55). Not affiliated with NY DFS or PSI; confirm rules in official NY DFS materials.",
+      "note": "PSI New York Series 17-55 (bulletin rev. 4/28/2023): 150 items in 2.5 hours, 70% to pass, one integrated exam; 49 New York items sit inside the areas whose outline cites NY law."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 5000,
+      "examLabel": "Pennsylvania Life, Accident & Health",
+      "fullName": "Pennsylvania life, accident and health producer exam",
+      "total": 150,
+      "general": 101,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 30,
+        "generalInsurance": 14,
+        "lifeBasics": 12,
+        "lifePolicyTypes": 12,
+        "lifeProvisions": 19,
+        "annuitiesRetirement": 16,
+        "healthBasics": 12,
+        "healthProvisions": 16,
+        "healthPolicyTypes": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Pennsylvania life, accident and health outline (Series 16-03, March 2026). Not affiliated with the Pennsylvania Insurance Department or PSI; confirm rules in official Pennsylvania Insurance Department materials.",
+      "note": "PSI Series 16-03 outline (eff. 3/1/2026): 150 items in 170 minutes, 70% to pass, with Pennsylvania law woven through its 13 areas; 49 PA items sit where the outline cites it."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "idBase": 5050,
+      "examLabel": "Illinois Life and A&H",
+      "fullName": "Illinois life and accident & health producer exams",
+      "total": 150,
+      "general": 88,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 43,
+        "generalInsurance": 12,
+        "lifeBasics": 7,
+        "lifePolicyTypes": 10,
+        "lifeProvisions": 16,
+        "annuitiesRetirement": 9,
+        "healthBasics": 17,
+        "healthProvisions": 15,
+        "healthPolicyTypes": 21
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Illinois outlines (#121402, Oct 2026). Not affiliated with the Illinois Department of Insurance or Pearson VUE; confirm rules in official Illinois Department of Insurance materials.",
+      "passLine": "70% passes each part.",
+      "note": "Life and A&H are separate Illinois exams (general 50 + 50, state 31 + 39 = 170, Pearson VUE #121402); capped at 150 keeping the ratio: 88 general, 62 Illinois. Each part passes at 70."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 5100,
+      "examLabel": "Ohio Life, Accident & Health",
+      "fullName": "Ohio life, accident and health insurance agent exam",
+      "total": 150,
+      "general": 101,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 21,
+        "generalInsurance": 9,
+        "lifeBasics": 13,
+        "lifePolicyTypes": 10,
+        "lifeProvisions": 13,
+        "annuitiesRetirement": 17,
+        "healthBasics": 17,
+        "healthProvisions": 14,
+        "healthPolicyTypes": 36
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Ohio life, accident and health outline (Series 11-35, March 2026). Not affiliated with the Ohio Department of Insurance or PSI; confirm rules in official Ohio Department of Insurance materials.",
+      "note": "PSI Series 11-35 (bulletin updated 3/24/2026): one integrated 150-item exam, 70% to pass; Ohio law runs through the outline, so 49 Ohio items sit in the sections that cite it."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "idBase": 5150,
+      "examLabel": "Georgia Life, Accident & Sickness",
+      "fullName": "Georgia life, accident and sickness agent exam",
+      "total": 125,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 25,
+        "generalInsurance": 10,
+        "lifeBasics": 9,
+        "lifePolicyTypes": 10,
+        "lifeProvisions": 15,
+        "annuitiesRetirement": 7,
+        "healthBasics": 12,
+        "healthProvisions": 16,
+        "healthPolicyTypes": 21
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Georgia life, accident and sickness outline (#121102). Not affiliated with the Georgia Insurance Commissioner's office or Pearson VUE; confirm rules in official Georgia Insurance Commissioner's office materials.",
+      "note": "Georgia L&H combo (12-GA-05): 100 general items at the Pearson VUE outline weights plus 25 Georgia items (outline #121102, eff. Oct 22, 2024); 70% to pass."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 5200,
+      "examLabel": "North Carolina Life and A&H",
+      "fullName": "North Carolina life and accident and health agent exams",
+      "total": 110,
+      "general": 82,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 15,
+        "generalInsurance": 10,
+        "lifeBasics": 7,
+        "lifePolicyTypes": 15,
+        "lifeProvisions": 15,
+        "annuitiesRetirement": 8,
+        "healthBasics": 10,
+        "healthProvisions": 15,
+        "healthPolicyTypes": 15
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE North Carolina outlines (#123415, March 2026). Not affiliated with NCDOI or Pearson VUE; confirm rules in official NCDOI materials.",
+      "note": "NC tests life and A&H separately (55 items each: 41 general + 14 NC, outline #123415 eff. March 2, 2026); this combined form is both, 82 general + 28 NC."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 5250,
+      "examLabel": "Michigan Life, Accident & Health",
+      "fullName": "Michigan life, accident and health producer exam",
+      "total": 150,
+      "general": 110,
+      "passPct": 75,
+      "blueprint": {
+        "insuranceRegulation": 18,
+        "generalInsurance": 15,
+        "lifeBasics": 14,
+        "lifePolicyTypes": 8,
+        "lifeProvisions": 15,
+        "annuitiesRetirement": 11,
+        "healthBasics": 18,
+        "healthProvisions": 18,
+        "healthPolicyTypes": 33
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Michigan life, accident and health outline (series 16-80, bulletin June 2025). Not affiliated with Michigan DIFS or PSI; confirm rules in official Michigan DIFS materials.",
+      "note": "PSI Michigan 16-80 outline: 150 items in 2.5 hours, 75% to pass. One integrated exam with Michigan law woven into its sections, so the 40 Michigan items follow the outline's MCL citations."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 5300,
+      "examLabel": "New Jersey Life and A&H",
+      "fullName": "New Jersey life and accident & health producer exams",
+      "total": 150,
+      "general": 88,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 47,
+        "generalInsurance": 13,
+        "lifeBasics": 7,
+        "lifePolicyTypes": 6,
+        "lifeProvisions": 22,
+        "annuitiesRetirement": 6,
+        "healthBasics": 16,
+        "healthProvisions": 17,
+        "healthPolicyTypes": 16
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI New Jersey life and A&H producer outlines (bulletin Sept 2026). Not affiliated with NJ DOBI or PSI; confirm rules in official NJ DOBI materials.",
+      "note": "NJ tests life (83: 50 general + 33 NJ) and A&H (88: 50 + 38) as separate PSI exams; both together (171) capped at 150 keeping the ratio: 88 general, 62 NJ. PSI bulletin 9/8/2026."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 5350,
+      "examLabel": "Virginia Life, Annuities & Health",
+      "fullName": "Virginia life, annuities and health insurance agent exam",
+      "total": 140,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 16,
+        "generalInsurance": 10,
+        "lifeBasics": 10,
+        "lifePolicyTypes": 13,
+        "lifeProvisions": 17,
+        "annuitiesRetirement": 14,
+        "healthBasics": 14,
+        "healthProvisions": 21,
+        "healthPolicyTypes": 25
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Source-checked practice on the Prometric Virginia life, annuities and health outline (Series 11-01, May 2026). Not affiliated with the Virginia Bureau of Insurance or Prometric; confirm rules in official Virginia Bureau of Insurance materials.",
+      "note": "Prometric Series 11-01 (140 scored items, 2.5 hours, 70% cut per Prometric's 2025-26 report). Virginia law runs through the outline; 40 Virginia items is the reported split."
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "idBase": 5400,
+      "examLabel": "Washington Life & Disability",
+      "fullName": "Washington life and disability insurance producer exam",
+      "total": 150,
+      "general": 105,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 30,
+        "generalInsurance": 9,
+        "lifeBasics": 13,
+        "lifePolicyTypes": 12,
+        "lifeProvisions": 22,
+        "annuitiesRetirement": 11,
+        "healthBasics": 16,
+        "healthProvisions": 19,
+        "healthPolicyTypes": 18
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Washington life and disability outline (April 2026). Not affiliated with the Washington OIC or PSI; confirm rules in official Washington OIC materials.",
+      "note": "PSI Washington Life and Disability Producer outline (eff. 4/1/2026): 150 items, 45 of them Washington law; one combined score, 70% to pass."
+    }
+  ],
+  "pnc": [
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 4300,
+      "examLabel": "Texas General Lines P&C",
+      "fullName": "Texas property and casualty insurance license exam",
+      "total": 130,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 44,
+        "pcPolicy": 26,
+        "pcHomeowners": 18,
+        "pcAuto": 14,
+        "pcCommercial": 11,
+        "pcLiability": 10,
+        "pcOther": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Texas property and casualty outline (Sept 2026). Not affiliated with TDI or Pearson VUE; confirm rules in official TDI materials.",
+      "partNames": {
+        "1": [
+          "Risk, Contracts & Agency Basics",
+          "Texas Law & Policy Provisions"
+        ]
+      },
+      "note": "100 general and 30 Texas items, the scored counts in the Pearson VUE Texas content outline (#124401, effective Sept 1, 2026)."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 4350,
+      "examLabel": "Florida 2-20 General Lines",
+      "fullName": "Florida property and casualty insurance license exam",
+      "total": 150,
+      "general": 0,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 47,
+        "pcPolicy": 22,
+        "pcHomeowners": 19,
+        "pcAuto": 23,
+        "pcCommercial": 9,
+        "pcLiability": 13,
+        "pcOther": 17
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Florida 2-20 outline (Jan 2026). Not affiliated with Florida DFS or Pearson VUE; confirm rules in official DFS materials.",
+      "partNames": {
+        "1": [
+          "Florida Law & Risk Basics",
+          "Contracts, Agency & Policy Provisions"
+        ]
+      },
+      "heroLead": "General topics plus Florida law.",
+      "testsHeading": "Full-length practice exam · 150 questions weighted to the 2-20 outline",
+      "note": "150 items (the real 2-20 has 160 scored): 96 general knowledge and 54 Florida law, weighted to the Pearson VUE Florida outline (Jan 1, 2026)."
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 4400,
+      "examLabel": "California Property & Casualty",
+      "fullName": "California property and casualty insurance license exam",
+      "total": 150,
+      "general": 0,
+      "passPct": 60,
+      "blueprint": {
+        "pcGeneral": 24,
+        "pcPolicy": 23,
+        "pcHomeowners": 24,
+        "pcAuto": 22,
+        "pcCommercial": 20,
+        "pcLiability": 25,
+        "pcOther": 12
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice weighted to the 2025 CDI property and casualty objectives. Not affiliated with CDI or PSI; confirm rules in official CDI materials.",
+      "heroLead": "General topics plus California law.",
+      "testsHeading": "Full-length practice exam · 150 questions like the combined CDI exam",
+      "note": "150 items like CDI's combined Property and Casualty exam (75 + 75), weighted by the 2025 CDI examination objectives. PSI passes at 60%."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "idBase": 5450,
+      "examLabel": "New York Property & Casualty",
+      "fullName": "New York property and casualty agent/broker exam",
+      "total": 150,
+      "general": 105,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 27,
+        "pcPolicy": 20,
+        "pcHomeowners": 30,
+        "pcAuto": 16,
+        "pcCommercial": 24,
+        "pcLiability": 20,
+        "pcOther": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI New York property and casualty outline (Series 17-56). Not affiliated with NY DFS or PSI; confirm rules in official NY DFS materials.",
+      "note": "PSI New York Series 17-56 (bulletin rev. 4/28/2023): 150 items in 2.5 hours, 70% to pass, one integrated exam; 45 New York items sit inside the areas whose outline cites NY law."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 5500,
+      "examLabel": "Pennsylvania Property & Casualty",
+      "fullName": "Pennsylvania property and casualty producer exam",
+      "total": 150,
+      "general": 103,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 47,
+        "pcPolicy": 16,
+        "pcHomeowners": 16,
+        "pcAuto": 22,
+        "pcCommercial": 18,
+        "pcLiability": 18,
+        "pcOther": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Pennsylvania property and casualty outline (Series 16-06, March 2026). Not affiliated with the Pennsylvania Insurance Department or PSI; confirm rules in official Pennsylvania Insurance Department materials.",
+      "partNames": {
+        "1": [
+          "Risk Basics & Pennsylvania Licensing",
+          "Pennsylvania Rules & Policy Provisions"
+        ]
+      },
+      "note": "PSI Series 16-06 outline (eff. 3/1/2026): 150 items in 170 minutes, 70% to pass, with Pennsylvania law woven through its 13 areas; 47 PA items sit where the outline cites it."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "idBase": 5550,
+      "examLabel": "Illinois Property and Casualty",
+      "fullName": "Illinois property and casualty producer exams",
+      "total": 150,
+      "general": 90,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 65,
+        "pcPolicy": 25,
+        "pcHomeowners": 16,
+        "pcAuto": 20,
+        "pcCommercial": 8,
+        "pcLiability": 11,
+        "pcOther": 5
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Illinois outlines (#121402, Oct 2026). Not affiliated with the Illinois Department of Insurance or Pearson VUE; confirm rules in official Illinois Department of Insurance materials.",
+      "passLine": "70% passes each part.",
+      "partNames": {
+        "1": [
+          "Risk Basics & Illinois Licensing",
+          "Illinois Conduct & Policy Provisions"
+        ]
+      },
+      "note": "Property and Casualty are separate Illinois exams (general 50 + 50, state 30 + 37 = 167, Pearson VUE #121402); capped at 150 keeping the ratio: 90 general, 60 Illinois. Each part passes at 70."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 5600,
+      "examLabel": "Ohio Property & Casualty",
+      "fullName": "Ohio property and casualty insurance agent exam",
+      "total": 150,
+      "general": 115,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 32,
+        "pcPolicy": 20,
+        "pcHomeowners": 30,
+        "pcAuto": 21,
+        "pcCommercial": 21,
+        "pcLiability": 16,
+        "pcOther": 10
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Ohio property and casualty outline (Series 11-36, March 2026). Not affiliated with the Ohio Department of Insurance or PSI; confirm rules in official Ohio Department of Insurance materials.",
+      "note": "PSI Series 11-36 (bulletin updated 3/24/2026): one integrated 150-item exam, 70% to pass; the 35 Ohio items are the Ohio-law topics the outline cites."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "idBase": 5650,
+      "examLabel": "Georgia Property & Casualty",
+      "fullName": "Georgia property and casualty agent exam",
+      "total": 125,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 44,
+        "pcPolicy": 28,
+        "pcHomeowners": 14,
+        "pcAuto": 14,
+        "pcCommercial": 11,
+        "pcLiability": 8,
+        "pcOther": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Georgia property and casualty outline (#121102). Not affiliated with the Georgia Insurance Commissioner's office or Pearson VUE; confirm rules in official Georgia Insurance Commissioner's office materials.",
+      "partNames": {
+        "1": [
+          "Risk Basics & Georgia Licensing",
+          "Policy Provisions & Conditions"
+        ]
+      },
+      "note": "Georgia P&C combo (12-GA-06): 100 general items at the Pearson VUE outline weights plus 25 Georgia items (outline #121102, eff. Oct 22, 2024); 70% to pass."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 5700,
+      "examLabel": "North Carolina Property and Casualty",
+      "fullName": "North Carolina property and casualty agent exams",
+      "total": 110,
+      "general": 82,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 24,
+        "pcPolicy": 13,
+        "pcHomeowners": 19,
+        "pcAuto": 17,
+        "pcCommercial": 13,
+        "pcLiability": 15,
+        "pcOther": 9
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE North Carolina outlines (#123415, March 2026). Not affiliated with NCDOI or Pearson VUE; confirm rules in official NCDOI materials.",
+      "note": "NC tests property (42 general + 13 NC) and casualty (40 + 15) separately, 55 items each (outline #123415 eff. March 2, 2026); this combined form is both, 82 general + 28 NC."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 5750,
+      "examLabel": "Michigan Property & Casualty",
+      "fullName": "Michigan property and casualty producer exam",
+      "total": 150,
+      "general": 113,
+      "passPct": 74,
+      "blueprint": {
+        "pcGeneral": 32,
+        "pcPolicy": 29,
+        "pcHomeowners": 26,
+        "pcAuto": 22,
+        "pcCommercial": 19,
+        "pcLiability": 18,
+        "pcOther": 4
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Michigan property and casualty outline (series 16-81, bulletin June 2025). Not affiliated with Michigan DIFS or PSI; confirm rules in official Michigan DIFS materials.",
+      "partNames": {
+        "1": [
+          "Risk Basics & Michigan Producers",
+          "Policy Provisions & Michigan Fire Law"
+        ]
+      },
+      "note": "PSI Michigan 16-81 outline: 150 items in 2.5 hours, 74% to pass. One integrated exam; auto is mostly Michigan no-fault (2019 PA 21/22 as amended)."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 5800,
+      "examLabel": "New Jersey Property and Casualty",
+      "fullName": "New Jersey property and casualty producer exams",
+      "total": 150,
+      "general": 88,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 59,
+        "pcPolicy": 19,
+        "pcHomeowners": 17,
+        "pcAuto": 19,
+        "pcCommercial": 13,
+        "pcLiability": 18,
+        "pcOther": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI New Jersey property and casualty producer outlines (bulletin Sept 2026). Not affiliated with NJ DOBI or PSI; confirm rules in official NJ DOBI materials.",
+      "partNames": {
+        "1": [
+          "Risk Basics & New Jersey Licensing",
+          "New Jersey Regulation & Policy Provisions"
+        ]
+      },
+      "note": "NJ tests property (79: 50 general + 29 NJ) and casualty (91: 50 + 41) as separate PSI exams; both together (170) capped at 150 keeping the ratio: 88 general, 62 NJ. PSI bulletin 9/8/2026."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 5850,
+      "examLabel": "Virginia Property & Casualty",
+      "fullName": "Virginia property and casualty insurance agent exam",
+      "total": 135,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 34,
+        "pcPolicy": 16,
+        "pcHomeowners": 25,
+        "pcAuto": 21,
+        "pcCommercial": 17,
+        "pcLiability": 17,
+        "pcOther": 5
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Source-checked practice on the Prometric Virginia property and casualty outline (Series 11-03, March 2025). Not affiliated with the Virginia Bureau of Insurance or Prometric; confirm rules in official Virginia Bureau of Insurance materials.",
+      "note": "Prometric Series 11-03 (135 scored items, 2.5 hours, 70% cut per Prometric's 2025-26 report). Virginia law runs through the outline; 35 Virginia items from the lines citing it."
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "idBase": 5900,
+      "examLabel": "Washington Property & Casualty",
+      "fullName": "Washington property and casualty insurance producer exam",
+      "total": 150,
+      "general": 105,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 40,
+        "pcPolicy": 23,
+        "pcHomeowners": 21,
+        "pcAuto": 32,
+        "pcCommercial": 14,
+        "pcLiability": 13,
+        "pcOther": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Washington property and casualty outline (April 2026). Not affiliated with the Washington OIC or PSI; confirm rules in official Washington OIC materials.",
+      "partNames": {
+        "1": [
+          "Risk, Contracts & Policy Provisions",
+          "Washington Law & Producer Rules"
+        ]
+      },
+      "note": "PSI Washington Property and Casualty Producer outline (eff. 4/1/2026): 150 items, 45 of them Washington law; one combined score, 70% to pass. No workers' comp (state fund)."
+    }
+  ],
+  "notary": [
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 61900,
+      "examLabel": "California Notary Public exam",
+      "fullName": "California Notary Public examination (Secretary of State, given by CPS HR Consulting)",
+      "questionIdPrefix": "CANOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "canotAdmin": 6,
+        "canotActs": 15,
+        "canotIdentity": 5,
+        "canotImmigration": 5,
+        "canotMisconduct": 11,
+        "canotFees": 8
+      },
+      "categoryLabels": {
+        "canotAdmin": "Administrative Procedures",
+        "canotActs": "Notarial Acts & Documentation",
+        "canotIdentity": "Identification & Subscribing Witnesses",
+        "canotImmigration": "Immigration & Foreign Language",
+        "canotMisconduct": "Misconduct & Penalties",
+        "canotFees": "Fees & Conflicts of Interest"
+      },
+      "sets": [
+        {
+          "name": "Commission, Identification & Witnesses",
+          "categories": [
+            "canotAdmin",
+            "canotIdentity"
+          ]
+        },
+        {
+          "name": "Notarial Acts, Journal & Seal",
+          "categories": [
+            "canotActs"
+          ]
+        },
+        {
+          "name": "Fees, Conflicts & Immigration",
+          "categories": [
+            "canotImmigration",
+            "canotFees"
+          ]
+        },
+        {
+          "name": "Misconduct & Penalties",
+          "categories": [
+            "canotMisconduct"
+          ]
+        }
+      ],
+      "trainingSub": "Four sets that follow the content areas of the California Notary Public exam, from the commission and identification rules to certificates, the journal and seal, fees and penalties. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions in the California exam's proportions, 70% to pass",
+      "heroDone": "All done. Take your handbook knowledge to the exam site.",
+      "sourceLine": "Based on the California Secretary of State's 2026 Notary Public Handbook and the exam content areas published by CPS HR Consulting. Original questions; the law can change, so check the current handbook.",
+      "note": "CPS HR Consulting Notary Exam Information page (cpshr.us, no revision date; checked 2026-12-02): 45 items in one hour, 40 scored plus 5 non-scored, scaled score of 70 to pass. Scored items: Administrative Procedures 5, Notarial Acts/Documentation 12, Identification/Subscribing Witness Notarizations 4, Immigration/Foreign Language 4, Misconduct/Fees 15. Scaled to 50 by largest remainder: 6, 15, 5, 5, 19. Misconduct/Fees is split here into Misconduct & Penalties 11 and Fees & Conflicts of Interest 8 so no training set is oversized. The real pass mark is a scaled 70, not 70 percent; the practice tests use 70% as the nearest plain target."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "idBase": 62000,
+      "examLabel": "New York Notary Public exam",
+      "fullName": "New York State Notary Public examination (Department of State, Division of Licensing Services)",
+      "questionIdPrefix": "NYNOT-",
+      "testCount": 4,
+      "questionsPerTest": 50,
+      "passPct": 70,
+      "blueprint": {
+        "nynAppointment": 9,
+        "nynPowers": 10,
+        "nynOaths": 9,
+        "nynViolations": 9,
+        "nynIdRecords": 7,
+        "nynTerms": 6
+      },
+      "categoryLabels": {
+        "nynAppointment": "Appointment & Qualifications",
+        "nynPowers": "Powers, Duties & Certificates",
+        "nynOaths": "Oaths, Affidavits & Acknowledgments",
+        "nynViolations": "Restrictions, Violations & Fees",
+        "nynIdRecords": "Identification, Records & Electronic Notarization",
+        "nynTerms": "Legal Terms"
+      },
+      "sets": [
+        {
+          "name": "Appointment & Qualifications",
+          "categories": [
+            "nynAppointment"
+          ]
+        },
+        {
+          "name": "Powers, Duties & Certificates",
+          "categories": [
+            "nynPowers"
+          ]
+        },
+        {
+          "name": "Oaths, Affidavits & Acknowledgments",
+          "categories": [
+            "nynOaths"
+          ]
+        },
+        {
+          "name": "Electronic Notarization & Legal Terms",
+          "categories": [
+            "nynIdRecords",
+            "nynTerms"
+          ]
+        },
+        {
+          "name": "Restrictions, Violations & Fees",
+          "categories": [
+            "nynViolations"
+          ]
+        }
+      ],
+      "trainingSub": "Five sets that follow the Department of State's Notary Public License Law booklet, from appointment and powers to oaths, electronic notarization, legal terms and violations. Missed questions come back until you master them.",
+      "testsHeading": "Practice tests · 50 questions across the license law booklet, 70% target",
+      "heroDone": "All done. Pick an exam date from the Department of State schedule.",
+      "sourceLine": "Based on the New York Department of State's Notary Public License Law booklet (September 2026). Original questions; the law can change, so check the current booklet.",
+      "note": "New York Department of State exam information sheet (July to December 2026, updated 11/24/26; checked 2026-12-02): multiple choice, 1 hour, reported pass or fail, topics are the license law, general terms and the duties of a notary as set out in the Notary Public License Law booklet (September 2026). The Department publishes no category weights, question count or pass mark, so the split follows how much of the booklet each part takes: Appointment 9, Powers and Certificates 10, Oaths and Acknowledgments 9, Restrictions and Fees 9, Identification, Records and Electronic 7, Legal Terms 6 per 50. The 70% pass line is a practice target, not a published figure."
+    }
+  ],
+  "_order": [
+    "realestate-ca",
+    "realestate-nj",
+    "realestate-tx",
+    "realestate-fl",
+    "realestate-ny",
+    "insurance-tx",
+    "insurance-fl",
+    "insurance-ca",
+    "pnc-tx",
+    "pnc-fl",
+    "pnc-ca",
+    "realestate-pa",
+    "realestate-il",
+    "realestate-oh",
+    "realestate-ga",
+    "realestate-nc",
+    "realestate-mi",
+    "realestate-va",
+    "realestate-wa",
+    "realestate-az",
+    "realestate-tn",
+    "realestate-la",
+    "realestate-co",
+    "realestate-md",
+    "realestate-ma",
+    "realestate-mo",
+    "insurance-ny",
+    "insurance-pa",
+    "insurance-il",
+    "insurance-oh",
+    "insurance-ga",
+    "insurance-nc",
+    "insurance-mi",
+    "insurance-nj",
+    "insurance-va",
+    "insurance-wa",
+    "pnc-ny",
+    "pnc-pa",
+    "pnc-il",
+    "pnc-oh",
+    "pnc-ga",
+    "pnc-nc",
+    "pnc-mi",
+    "pnc-nj",
+    "pnc-va",
+    "pnc-wa",
+    "notary-ca",
+    "notary-ny"
+  ]
 }

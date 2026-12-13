@@ -57,10 +57,10 @@
       "questionId": "LHMS-MSREG-004",
       "category": "insuranceRegulation",
       "question": "What determines the renewal month for a Mississippi individual insurance producer's license?",
-      "optionA": "Birth month",
-      "optionB": "First appointment month",
-      "optionC": "First policy month",
-      "optionD": "Application month",
+      "optionA": "Licensee's birth month",
+      "optionB": "First appointment",
+      "optionC": "First sale month",
+      "optionD": "Application date",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "Mississippi uses the licensee's month of birth to calculate the new expiration date. The first insurer appointment does not set it.",
@@ -73,14 +73,14 @@
       "state": "MS",
       "questionId": "LHMS-MSREG-005",
       "category": "insuranceRegulation",
-      "question": "A Mississippi resident producer holds a 22-month license. How many continuing education hours are required?",
+      "question": "How much continuing education does a Mississippi resident producer need for a 22-month license term?",
       "optionA": "30 hours",
       "optionB": "24 hours",
       "optionC": "18 hours",
       "optionD": "12 hours",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "A license in force for 19 to 24 months requires 24 hours including ethics. The shorter term has a different requirement.",
+      "explanation": "A license in force for 19 to 24 months requires 24 hours, including three hours of ethics. The shorter term requires 12 hours.",
       "sourceQuestionId": "LHMS-MSREG-005"
     }
   },
@@ -107,11 +107,11 @@
       "state": "MS",
       "questionId": "LHMS-MSREG-007",
       "category": "insuranceRegulation",
-      "question": "An agent signs a misleading ad by mistake. What must the agent explain under Mississippi's advertising rule?",
-      "optionA": "Why the insurer chose this agency",
-      "optionB": "Why the product suits this market",
-      "optionC": "Why the ad ran in local media",
-      "optionD": "Why the agent should keep the license",
+      "question": "A Mississippi producer inadvertently signs a misleading ad. Which sanction must the producer show cause to avoid?",
+      "optionA": "Appointment termination",
+      "optionB": "License suspension",
+      "optionC": "Commission forfeiture",
+      "optionD": "License revocation",
       "correctAnswer": "D",
       "correctIndex": 3,
       "explanation": "The advertising rule requires the signer to show why the license should not be revoked. An unintentional error can still trigger that process.",
@@ -125,10 +125,10 @@
       "questionId": "LHMS-MSREG-008",
       "category": "insuranceRegulation",
       "question": "Whom should a Mississippi life applicant name as payee on the premium check?",
-      "optionA": "Insurer writing the policy",
-      "optionB": "Individual selling agent",
-      "optionC": "State licensing office",
-      "optionD": "Applicant's beneficiary",
+      "optionA": "Insurer issuing coverage",
+      "optionB": "Agent collecting the check",
+      "optionC": "Agency handling the sale",
+      "optionD": "Broker arranging coverage",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "The check must name the issuing company. Payment to the agent personally or leaving the payee blank conflicts with the rule.",
@@ -141,10 +141,10 @@
       "state": "MS",
       "questionId": "LHMS-MSREG-009",
       "category": "insuranceRegulation",
-      "question": "When must a Mississippi life policy owner receive the guaranty association summary?",
-      "optionA": "After a death claim",
+      "question": "When must a Mississippi life insurer give the buyer the guaranty association summary?",
+      "optionA": "With the application",
       "optionB": "At policy delivery",
-      "optionC": "After an insolvency order",
+      "optionC": "At claim settlement",
       "optionD": "At the first renewal",
       "correctAnswer": "B",
       "correctIndex": 1,
@@ -216,7 +216,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-GEN-003",
-      "sourceQuestionId": "LH-GEN-003"
+      "sourceQuestionId": "LH-GEN-003",
+      "optionA": "Law of large numbers",
+      "optionD": "Indemnity principle"
     }
   },
   {
@@ -224,7 +226,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-GEN-004",
-      "sourceQuestionId": "LH-GEN-004"
+      "sourceQuestionId": "LH-GEN-004",
+      "question": "People at higher risk apply for coverage more often than others. Which underwriting problem is this?",
+      "explanation": "Adverse selection can leave the insurer with a greater share of high risks than expected. Risk classification is a tool for managing that problem.",
+      "optionB": "Risk classification"
     }
   },
   {
@@ -248,7 +253,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-GEN-009",
-      "sourceQuestionId": "LH-GEN-009"
+      "sourceQuestionId": "LH-GEN-009",
+      "question": "Where can a buyer compare independent assessments of insurers' ability to pay annuity claims?",
+      "optionA": "Company sales illustrations",
+      "optionB": "State guaranty association",
+      "optionC": "NAIC model law index",
+      "optionD": "A.M. Best financial strength ratings"
     }
   },
   {
@@ -256,7 +266,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-GEN-011",
-      "sourceQuestionId": "LH-GEN-011"
+      "sourceQuestionId": "LH-GEN-011",
+      "question": "Dana pays one $400 premium before her death triggers a $250,000 payout. Which term describes that unequal exchange?",
+      "explanation": "In an aleatory contract, chance determines the value each party receives. Unilateral describes who makes an enforceable promise.",
+      "optionC": "Adhesive"
     }
   },
   {
@@ -264,7 +277,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-GEN-012",
-      "sourceQuestionId": "LH-GEN-012"
+      "sourceQuestionId": "LH-GEN-012",
+      "question": "An insured can stop paying premiums without being sued for future payments. Which term describes who makes the binding promise?",
+      "explanation": "Unilateral refers to the insurer making the binding promise. Conditional means the obligation to pay depends on meeting the policy terms.",
+      "optionA": "Conditional",
+      "optionB": "Aleatory",
+      "optionD": "Bilateral"
     }
   },
   {
@@ -272,7 +290,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-GEN-015",
-      "sourceQuestionId": "LH-GEN-015"
+      "sourceQuestionId": "LH-GEN-015",
+      "explanation": "Representations reflect the applicant's knowledge and belief. A warranty promises literal accuracy, a different standard."
     }
   },
   {
@@ -280,7 +299,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-GEN-017",
-      "sourceQuestionId": "LH-GEN-017"
+      "sourceQuestionId": "LH-GEN-017",
+      "question": "A customer relied on years of accepted late payments. Which doctrine bars the insurer from reversing course to the customer's detriment?",
+      "explanation": "Estoppel can bar an insurer from contradicting conduct on which a customer reasonably relied to their detriment. Waiver means voluntarily giving up a known right."
     }
   },
   {
@@ -288,7 +309,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-006",
-      "sourceQuestionId": "LH-LIFE-006"
+      "sourceQuestionId": "LH-LIFE-006",
+      "question": "A farmer's heirs might need to sell land to pay taxes after his death. What need could life insurance meet?",
+      "optionD": "Business succession"
     }
   },
   {
@@ -296,7 +319,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-008",
-      "sourceQuestionId": "LH-LIFE-008"
+      "sourceQuestionId": "LH-LIFE-008",
+      "question": "A company arranges key person life insurance with its engineer's consent. Who typically owns the policy and collects the proceeds?",
+      "explanation": "In a typical key person arrangement, the company owns the policy and names itself as beneficiary. The beneficiary designation directs the proceeds to the company to offset its loss.",
+      "optionA": "Engineer owns it, company collects",
+      "optionB": "Company owns it and collects",
+      "optionC": "Company owns it, family collects",
+      "optionD": "Engineer owns it, family collects"
     }
   },
   {
@@ -304,7 +333,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-009",
-      "sourceQuestionId": "LH-LIFE-009"
+      "sourceQuestionId": "LH-LIFE-009",
+      "question": "Four partners use a standard cross-purchase agreement with one life policy per buyer and insured. How many policies are needed?",
+      "explanation": "Each of four partners buys three policies, for 4 x 3 = 12. An entity purchase would need just four, one per partner."
     }
   },
   {
@@ -312,7 +343,11 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-010",
-      "sourceQuestionId": "LH-LIFE-010"
+      "sourceQuestionId": "LH-LIFE-010",
+      "optionA": "Cross-purchase agreement",
+      "optionB": "Stock redemption plan",
+      "optionC": "Split-dollar arrangement",
+      "optionD": "Key person plan"
     }
   },
   {
@@ -320,7 +355,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-012",
-      "sourceQuestionId": "LH-LIFE-012"
+      "sourceQuestionId": "LH-LIFE-012",
+      "question": "A company pays a reasonable executive bonus for employee-owned life coverage. How is the bonus generally taxed?",
+      "explanation": "The company can generally deduct reasonable compensation under Section 162. The employee reports the bonus as income even when it funds life premiums.",
+      "optionA": "Deductible, tax-free to employee",
+      "optionB": "Nondeductible, tax-free to employee",
+      "optionC": "Nondeductible, taxable to employee",
+      "optionD": "Deductible, taxable to employee"
     }
   },
   {
@@ -328,7 +369,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-014",
-      "sourceQuestionId": "LH-LIFE-014"
+      "sourceQuestionId": "LH-LIFE-014",
+      "question": "Ellen buys insurance on her husband with his consent and names herself beneficiary. Which ownership arrangement is this?",
+      "explanation": "Third-party ownership means the owner and the insured are different people. Naming herself beneficiary does not give her husband joint ownership.",
+      "optionA": "Third-party ownership",
+      "optionB": "Joint ownership",
+      "optionC": "Collateral assignment",
+      "optionD": "Trust ownership"
     }
   },
   {
@@ -336,7 +383,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-015",
-      "sourceQuestionId": "LH-LIFE-015"
+      "sourceQuestionId": "LH-LIFE-015",
+      "question": "An employer sponsors a group life policy. What document describes each covered employee's benefits?",
+      "explanation": "The employer holds the master contract. Each insured employee receives a certificate describing the protection under it.",
+      "optionA": "Individual policy",
+      "optionB": "Policy rider",
+      "optionC": "Insurance certificate",
+      "optionD": "Master application"
     }
   },
   {
@@ -344,7 +397,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-016",
-      "sourceQuestionId": "LH-LIFE-016"
+      "sourceQuestionId": "LH-LIFE-016",
+      "question": "Raj leaves work with heart disease. Which group life privilege lets him keep coverage without a new health review?",
+      "explanation": "Conversion lets an eligible departing worker obtain individual coverage without evidence of insurability. Raj must apply and pay the first premium within the conversion period. COBRA covers group health plans.",
+      "optionA": "Portability under COBRA",
+      "optionB": "Reinstatement by the employer",
+      "optionC": "Individual conversion",
+      "optionD": "Automatic group renewal"
     }
   },
   {
@@ -352,7 +411,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-017",
-      "sourceQuestionId": "LH-LIFE-017"
+      "sourceQuestionId": "LH-LIFE-017",
+      "question": "A firm provides $150,000 of employer-paid group term life. Under the usual Section 79 exclusion, what cost is taxable?",
+      "explanation": "Section 79 generally excludes the cost of the first $50,000. The employee reports the IRS table cost of the excess $100,000, not the face amount.",
+      "optionA": "Cost of $150,000 of coverage",
+      "optionB": "Cost of $50,000 of coverage",
+      "optionC": "Cost of $100,000 of coverage",
+      "optionD": "Cost of $75,000 of coverage"
     }
   },
   {
@@ -360,7 +425,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-018",
-      "sourceQuestionId": "LH-LIFE-018"
+      "sourceQuestionId": "LH-LIFE-018",
+      "question": "A physician certifies life expectancy of 18 months. How are proceeds generally taxed when the insured sells her own policy to a qualified viatical provider?",
+      "explanation": "A physician's certification of expected death within 24 months can qualify a terminally ill seller for the exclusion. A sale to a qualifying viatical settlement provider is then treated like payment on death.",
+      "optionA": "Ordinary income in full",
+      "optionB": "Capital gain above basis",
+      "optionC": "Ordinary income above basis",
+      "optionD": "Excluded from income"
     }
   },
   {
@@ -368,7 +439,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-019",
-      "sourceQuestionId": "LH-LIFE-019"
+      "sourceQuestionId": "LH-LIFE-019",
+      "question": "Which rider lets a terminally ill insured draw on the death benefit of a policy they own?",
+      "explanation": "The insurer advances part of the death benefit under the accelerated benefits rider. This reduces what the beneficiary receives later. Waiving premiums relieves a payment obligation without advancing the benefit.",
+      "optionB": "Accelerated benefits rider",
+      "optionC": "Guaranteed insurability rider",
+      "optionD": "Accidental death rider"
     }
   },
   {
@@ -376,7 +452,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-LIFE-020",
-      "sourceQuestionId": "LH-LIFE-020"
+      "sourceQuestionId": "LH-LIFE-020",
+      "explanation": "The blackout period is the gap between the end of child-in-care benefits and eligibility for aged survivor benefits. Disability or caring for a qualifying disabled child can change the timing.",
+      "question": "A widow's Social Security survivor benefits stop when her son turns 16 and resume when she turns 60. What is this gap called?"
     }
   },
   {
@@ -384,7 +462,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-002",
-      "sourceQuestionId": "LH-TYPE-002"
+      "sourceQuestionId": "LH-TYPE-002",
+      "question": "A young parent needs $1 million for the next 20 years. Which policy typically has the lowest initial premium?",
+      "explanation": "Term provides temporary protection without building cash value. Permanent coverage generally costs more initially for the same death benefit.",
+      "optionA": "20-year level term"
     }
   },
   {
@@ -392,7 +473,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-003",
-      "sourceQuestionId": "LH-TYPE-003"
+      "sourceQuestionId": "LH-TYPE-003",
+      "question": "A term policyholder's health declines before renewal. What does the renewability provision allow?",
+      "explanation": "Renewability lets the insured extend coverage within the policy's limits without proving insurability again. The premium may rise, and switching to permanent insurance requires a conversion privilege.",
+      "optionA": "Exchange for permanent coverage",
+      "optionB": "Extend coverage without a medical review",
+      "optionC": "Keep the original premium rate",
+      "optionD": "Receive a refund of prior premiums"
     }
   },
   {
@@ -400,7 +487,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-005",
-      "sourceQuestionId": "LH-TYPE-005"
+      "sourceQuestionId": "LH-TYPE-005",
+      "question": "Which term feature can leave a surviving policyholder with a lump sum when coverage expires?",
+      "explanation": "Return of premium term refunds qualifying premiums if the insured survives the term. Conversion lets the owner switch to permanent insurance."
     }
   },
   {
@@ -408,7 +497,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-006",
-      "sourceQuestionId": "LH-TYPE-006"
+      "sourceQuestionId": "LH-TYPE-006",
+      "question": "A rider's initial $50,000 death benefit rises by $5,000 each year. Which type of term coverage does it provide?",
+      "explanation": "Increasing term adds to the face amount on a schedule. Annual renewability concerns the duration of coverage, not the size of the death benefit."
     }
   },
   {
@@ -416,7 +507,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-009",
-      "sourceQuestionId": "LH-TYPE-009"
+      "sourceQuestionId": "LH-TYPE-009",
+      "question": "A single premium exceeds a new whole life policy's seven-pay limit. How does federal tax law classify it?",
+      "explanation": "Failing the seven-pay test makes the policy a modified endowment contract. A single payment often exceeds the limit, but the test controls.",
+      "optionA": "Qualified annuity contract",
+      "optionB": "Modified endowment contract",
+      "optionC": "Tax-sheltered annuity",
+      "optionD": "Qualified retirement plan"
     }
   },
   {
@@ -424,7 +521,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-013",
-      "sourceQuestionId": "LH-TYPE-013"
+      "sourceQuestionId": "LH-TYPE-013",
+      "question": "A universal life policy uses Option B. With a $200,000 specified amount, $35,000 account value and no loans, what death benefit applies?",
+      "explanation": "The increasing death benefit equals $200,000 plus $35,000, or $235,000. A level benefit would generally stay at $200,000.",
+      "optionA": "$200,000",
+      "optionB": "$165,000",
+      "optionC": "$35,000",
+      "optionD": "$235,000"
     }
   },
   {
@@ -432,7 +535,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-014",
-      "sourceQuestionId": "LH-TYPE-014"
+      "sourceQuestionId": "LH-TYPE-014",
+      "question": "How does a universal life insurer normally collect the monthly cost of insurance?",
+      "explanation": "The insurer deducts the mortality charge from policy value. The target premium is a suggested payment amount, not a separate monthly bill for insurance costs.",
+      "optionA": "Bill it on top of the target premium",
+      "optionB": "Take it from annual dividends",
+      "optionC": "Apply a surrender charge",
+      "optionD": "Deduct it from the account value"
     }
   },
   {
@@ -440,7 +549,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-017",
-      "sourceQuestionId": "LH-TYPE-017"
+      "sourceQuestionId": "LH-TYPE-017",
+      "optionA": "Fixed-premium variable life",
+      "question": "Which policy combines level scheduled premiums with direct investment in stock subaccounts at the owner's risk?"
     }
   },
   {
@@ -448,7 +559,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-019",
-      "sourceQuestionId": "LH-TYPE-019"
+      "sourceQuestionId": "LH-TYPE-019",
+      "question": "An indexed universal life account starts at $10,000. The index falls 5% with a 0% crediting floor. After $200 in charges and no deposits, what remains?",
+      "explanation": "The floor prevents a negative index credit, so the index decline costs the account nothing. Policy charges still reduce the value to $10,000 - $200 = $9,800.",
+      "optionA": "$9,300",
+      "optionB": "$9,800",
+      "optionC": "$10,000",
+      "optionD": "$9,500"
     }
   },
   {
@@ -456,7 +573,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-021",
-      "sourceQuestionId": "LH-TYPE-021"
+      "sourceQuestionId": "LH-TYPE-021",
+      "question": "A couple needs one life policy that pays estate expenses only after both spouses have died. Which fits?",
+      "explanation": "Survivorship life pays at the second death. Joint first-to-die coverage would pay while the other spouse was still alive.",
+      "optionA": "Joint first-to-die life",
+      "optionB": "Family income insurance",
+      "optionC": "Survivorship life",
+      "optionD": "Spousal term rider"
     }
   },
   {
@@ -464,7 +587,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-TYPE-022",
-      "sourceQuestionId": "LH-TYPE-022"
+      "sourceQuestionId": "LH-TYPE-022",
+      "question": "In a traditional family life policy, how is coverage usually divided?",
+      "explanation": "The basic policy provides permanent coverage on the primary insured. Term riders extend temporary protection to a spouse and children.",
+      "optionA": "Whole life on breadwinner, term on dependents",
+      "optionB": "Term on breadwinner, whole life on dependents",
+      "optionC": "Whole life in equal amounts on all members",
+      "optionD": "One survivorship policy on both parents"
     }
   },
   {
@@ -472,7 +601,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-001",
-      "sourceQuestionId": "LH-PROV-001"
+      "sourceQuestionId": "LH-PROV-001",
+      "question": "Under a life policy's entire contract provision, which document forms part of the contract along with the policy?",
+      "explanation": "An attached application is part of the agreement. A sales illustration or separate report does not automatically become a contract term.",
+      "optionA": "Agent's sales illustration",
+      "optionB": "Insurer's marketing brochure",
+      "optionC": "Attached application",
+      "optionD": "Unattached medical report"
     }
   },
   {
@@ -488,7 +623,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-003",
-      "sourceQuestionId": "LH-PROV-003"
+      "sourceQuestionId": "LH-PROV-003",
+      "question": "Maria owns an unassigned policy on her adult son. Who can replace a revocable beneficiary?",
+      "explanation": "The owner controls a revocable designation. Her son has no right to change it simply because he is the insured.",
+      "optionA": "Her son alone",
+      "optionB": "Beneficiary alone",
+      "optionC": "Maria alone"
     }
   },
   {
@@ -496,7 +636,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-006",
-      "sourceQuestionId": "LH-PROV-006"
+      "sourceQuestionId": "LH-PROV-006",
+      "optionA": "$250,000"
     }
   },
   {
@@ -504,7 +645,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-010",
-      "sourceQuestionId": "LH-PROV-010"
+      "sourceQuestionId": "LH-PROV-010",
+      "question": "A policy excludes suicide for two years and death while piloting for the full term. Which claim is covered?",
+      "explanation": "The suicide exclusion expires after two years. The stated aviation exclusion continues in year three.",
+      "optionA": "Suicide in year three",
+      "optionB": "Suicide in year one",
+      "optionC": "Death while piloting in year three",
+      "optionD": "Death while piloting in year one"
     }
   },
   {
@@ -512,7 +659,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-013",
-      "sourceQuestionId": "LH-PROV-013"
+      "sourceQuestionId": "LH-PROV-013",
+      "question": "Tom names a friend as primary beneficiary and his own children as contingent beneficiaries. His friend dies first. Who collects?",
+      "explanation": "The contingent designation takes effect when the sole primary beneficiary has already died. Proceeds pass under the policy, outside Tom's estate.",
+      "optionB": "Friend's estate",
+      "optionC": "Tom's children",
+      "optionD": "Friend's children"
     }
   },
   {
@@ -520,7 +672,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-014",
-      "sourceQuestionId": "LH-PROV-014"
+      "sourceQuestionId": "LH-PROV-014",
+      "question": "Ken wants to replace an irrevocable beneficiary. Whose consent is required?",
+      "explanation": "An irrevocable beneficiary has a protected interest. The owner cannot substitute a different beneficiary simply by notifying the insurer.",
+      "optionA": "Selling agent",
+      "optionB": "Current beneficiary",
+      "optionC": "Proposed beneficiary",
+      "optionD": "Underwriter"
     }
   },
   {
@@ -528,7 +686,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-018",
-      "sourceQuestionId": "LH-PROV-018"
+      "sourceQuestionId": "LH-PROV-018",
+      "question": "A woman buys coverage on her own life. Which beneficiary designation sends the proceeds through probate?",
+      "explanation": "Naming the insured owner's estate directs the money to the estate for administration. Naming surviving people directly normally bypasses probate.",
+      "optionA": "Surviving children",
+      "optionB": "Surviving spouse",
+      "optionC": "Family trust",
+      "optionD": "Insured's estate"
     }
   },
   {
@@ -536,7 +700,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-021",
-      "sourceQuestionId": "LH-PROV-021"
+      "sourceQuestionId": "LH-PROV-021",
+      "question": "A whole life policy has $40,000 of cash value before deducting a $6,000 loan. With no other charges, what happens on full surrender?",
+      "explanation": "Full surrender ends coverage. The insurer deducts the outstanding loan from the value, leaving $40,000 - $6,000 = $34,000.",
+      "optionA": "Coverage continues, $34,000 paid",
+      "optionB": "Coverage ends, $34,000 paid",
+      "optionC": "Coverage ends, $40,000 paid",
+      "optionD": "Coverage continues, $40,000 paid"
     }
   },
   {
@@ -544,7 +714,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-022",
-      "sourceQuestionId": "LH-PROV-022"
+      "sourceQuestionId": "LH-PROV-022",
+      "question": "Dividends below the remaining cost basis earn interest with the insurer. What is generally taxable as income?",
+      "explanation": "Policy dividends within basis generally return excess premium. Interest earned on the retained dividends is taxable even when left with the insurer.",
+      "optionA": "Both dividends and interest",
+      "optionB": "Interest alone",
+      "optionC": "Neither amount",
+      "optionD": "Dividends alone"
     }
   },
   {
@@ -552,7 +728,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-024",
-      "sourceQuestionId": "LH-PROV-024"
+      "sourceQuestionId": "LH-PROV-024",
+      "question": "An owner uses a dividend for one-year term insurance. What increases until the next anniversary?",
+      "explanation": "The dividend buys temporary protection on top of the base coverage. Paid-up whole life additions can build cash value, while one-year term insurance does not.",
+      "optionA": "Guaranteed cash value",
+      "optionB": "Total death benefit",
+      "optionC": "Available loan value",
+      "optionD": "Base policy premium"
     }
   },
   {
@@ -560,7 +742,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-025",
-      "sourceQuestionId": "LH-PROV-025"
+      "sourceQuestionId": "LH-PROV-025",
+      "question": "Which settlement option pays earnings while leaving the proceeds with the insurer for later distribution?",
+      "optionB": "Life income"
     }
   },
   {
@@ -576,7 +760,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-028",
-      "sourceQuestionId": "LH-PROV-028"
+      "sourceQuestionId": "LH-PROV-028",
+      "explanation": "Joint and survivor income continues until both people have died. A life income option with a period certain guarantees payments for a minimum term but need not cover the second lifetime.",
+      "optionA": "Life with period certain",
+      "optionB": "Fixed period",
+      "optionC": "Single life income",
+      "optionD": "Joint and survivor"
     }
   },
   {
@@ -584,7 +773,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-PROV-031",
-      "sourceQuestionId": "LH-PROV-031"
+      "sourceQuestionId": "LH-PROV-031",
+      "question": "A $100,000 policy carries a double indemnity rider. What is the total payout for a covered accidental death?"
     }
   },
   {
@@ -592,7 +782,11 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-004",
-      "sourceQuestionId": "LH-ANN-004"
+      "sourceQuestionId": "LH-ANN-004",
+      "question": "Selling which annuity generally requires both insurance authority and securities registration?",
+      "explanation": "A variable annuity's investment options expose the buyer to market risk and the contract is a security. Conventional fixed annuities are insurance products.",
+      "optionC": "Variable deferred annuity",
+      "optionD": "Immediate fixed annuity"
     }
   },
   {
@@ -600,7 +794,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-007",
-      "sourceQuestionId": "LH-ANN-007"
+      "sourceQuestionId": "LH-ANN-007",
+      "question": "A couple receives $2,400 monthly under a 75% joint and survivor annuity. What monthly payment follows the first death?",
+      "explanation": "The survivor receives 75% of $2,400, or $1,800 each month. The $600 difference is the reduction.",
+      "optionA": "$600",
+      "optionB": "$2,400",
+      "optionC": "$0",
+      "optionD": "$1,800"
     }
   },
   {
@@ -608,7 +808,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-010",
-      "sourceQuestionId": "LH-ANN-010"
+      "sourceQuestionId": "LH-ANN-010",
+      "question": "Before payouts start, a 62-year-old withdraws $20,000 from a new nonqualified annuity worth $80,000 with a $50,000 basis. How is it taxed?",
+      "explanation": "Under the earnings-first rule, the $30,000 gain comes out first, so all $20,000 is ordinary income. Prorating the withdrawal by the fraction of gain would incorrectly give $7,500.",
+      "optionA": "Ordinary income on all $20,000",
+      "optionB": "Tax-free return of basis",
+      "optionC": "Ordinary income on $7,500",
+      "optionD": "Long-term gain on $20,000"
     }
   },
   {
@@ -616,7 +822,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-013",
-      "sourceQuestionId": "LH-ANN-013"
+      "sourceQuestionId": "LH-ANN-013",
+      "question": "A whole life policy with a $40,000 cost basis is surrendered for $55,000. What is taxable?",
+      "optionB": "$15,000 as capital gain",
+      "optionC": "$55,000 as capital gain"
     }
   },
   {
@@ -624,7 +833,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-014",
-      "sourceQuestionId": "LH-ANN-014"
+      "sourceQuestionId": "LH-ANN-014",
+      "question": "An owner borrows $8,000 against a modified endowment contract with $5,000 of gain. How much is included in income?",
+      "explanation": "Loans from modified endowment contracts count as distributions. The $5,000 gain comes out first and is taxable, and the remaining $3,000 comes from basis.",
+      "optionA": "$8,000",
+      "optionB": "$5,000",
+      "optionC": "$3,000",
+      "optionD": "$0"
     }
   },
   {
@@ -632,7 +847,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-015",
-      "sourceQuestionId": "LH-ANN-015"
+      "sourceQuestionId": "LH-ANN-015",
+      "question": "A buyer pays $50,000 for a $500,000 policy and $30,000 in later premiums. Under transfer-for-value rules without exceptions, what death proceeds are taxable?",
+      "explanation": "The buyer excludes the price plus later premiums, or $80,000. The taxable portion is $500,000 - $80,000 = $420,000."
     }
   },
   {
@@ -640,7 +857,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-016",
-      "sourceQuestionId": "LH-ANN-016"
+      "sourceQuestionId": "LH-ANN-016",
+      "question": "How does federal income tax generally treat personal life premiums and a lump-sum death benefit paid to a child named as beneficiary?",
+      "explanation": "Personal life premiums generally do not qualify for a deduction. A lump-sum death benefit paid to family is generally excluded from income, though separately earned interest is taxable.",
+      "optionA": "No deduction, benefit exempt",
+      "optionB": "Premiums deductible, benefit taxable",
+      "optionC": "Premiums deductible, benefit exempt",
+      "optionD": "No deduction, benefit taxable"
     }
   },
   {
@@ -648,7 +871,11 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-017",
-      "sourceQuestionId": "LH-ANN-017"
+      "sourceQuestionId": "LH-ANN-017",
+      "explanation": "Roth IRA contributions use after-tax money, and qualified withdrawals are tax-free. Withdrawals of pretax contributions and earnings from traditional accounts are generally taxable.",
+      "optionB": "Traditional IRA",
+      "optionC": "Deferred annuity",
+      "optionD": "Pretax 401(k)"
     }
   },
   {
@@ -656,7 +883,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-ANN-019",
-      "sourceQuestionId": "LH-ANN-019"
+      "sourceQuestionId": "LH-ANN-019",
+      "question": "An employee takes a gross $50,000 pretax 401(k) payout eligible for rollover. What withholding and usual rollover deadline apply?",
+      "explanation": "The entire $50,000 is pretax, so the plan withholds 20%, or $10,000, and pays the employee $40,000. The employee generally has 60 days from receipt and must replace the withheld amount to roll over the full $50,000.",
+      "optionA": "$5,000 and 60 days",
+      "optionB": "$10,000 and 60 days",
+      "optionC": "$10,000 and 90 days",
+      "optionD": "$5,000 and 90 days"
     }
   },
   {
@@ -664,7 +897,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-001",
-      "sourceQuestionId": "LH-HLTH-001"
+      "sourceQuestionId": "LH-HLTH-001",
+      "optionD": "Accident and death"
     }
   },
   {
@@ -672,7 +906,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-002",
-      "sourceQuestionId": "LH-HLTH-002"
+      "sourceQuestionId": "LH-HLTH-002",
+      "question": "A carpenter needs to replace lost wages during an illness or injury. Which coverage fits?",
+      "optionC": "Accidental death and dismemberment",
+      "optionA": "Disability income",
+      "optionB": "Major medical",
+      "optionD": "Hospital indemnity"
     }
   },
   {
@@ -680,7 +919,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-003",
-      "sourceQuestionId": "LH-HLTH-003"
+      "sourceQuestionId": "LH-HLTH-003",
+      "question": "An HMO uses a gatekeeper. What does a member usually need before a covered, nonurgent dermatology visit?",
+      "explanation": "The gatekeeper coordinates care and refers members to specialists. Paying the bill first does not replace a required referral.",
+      "optionA": "Claim filing receipt",
+      "optionB": "Specialist deductible",
+      "optionC": "Emergency authorization",
+      "optionD": "Primary care referral"
     }
   },
   {
@@ -688,7 +933,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-004",
-      "sourceQuestionId": "LH-HLTH-004"
+      "sourceQuestionId": "LH-HLTH-004",
+      "optionC": "Salary",
+      "optionD": "Bundled payment"
     }
   },
   {
@@ -696,7 +943,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-006",
-      "sourceQuestionId": "LH-HLTH-006"
+      "sourceQuestionId": "LH-HLTH-006",
+      "explanation": "A point-of-service plan combines coordinated network care with an option to use outside providers at higher cost. An EPO usually excludes routine out-of-network visits."
     }
   },
   {
@@ -704,7 +952,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-007",
-      "sourceQuestionId": "LH-HLTH-007"
+      "sourceQuestionId": "LH-HLTH-007",
+      "explanation": "Traditional indemnity coverage reimburses eligible expenses without requiring a network. HMOs and EPOs generally restrict routine care to network providers."
     }
   },
   {
@@ -720,7 +969,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-015",
-      "sourceQuestionId": "LH-HLTH-015"
+      "sourceQuestionId": "LH-HLTH-015",
+      "question": "The first in-network bill has a $6,000 allowed amount. With a $1,000 deductible, 20% coinsurance and $5,000 out-of-pocket limit, what does the patient pay?",
+      "explanation": "After the $1,000 deductible, the patient owes 20% of $5,000, another $1,000. The $2,000 total is below the limit. Applying coinsurance to the full bill would give $2,200."
     }
   },
   {
@@ -728,7 +979,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-016",
-      "sourceQuestionId": "LH-HLTH-016"
+      "sourceQuestionId": "LH-HLTH-016",
+      "question": "Which coverage does an otherwise eligible person need to contribute to an HSA?",
+      "explanation": "HSA contributions require coverage under a qualifying high-deductible health plan and no disqualifying coverage. Enrollment in Medicare prevents new contributions.",
+      "optionA": "Standalone dental insurance",
+      "optionB": "Medicare Part B",
+      "optionC": "Qualified high-deductible plan",
+      "optionD": "General-purpose health FSA"
     }
   },
   {
@@ -736,7 +993,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-017",
-      "sourceQuestionId": "LH-HLTH-017"
+      "sourceQuestionId": "LH-HLTH-017",
+      "question": "Married parents use the birthday rule. The mother was born March 10, 1985, and the father July 2, 1980. Which plan pays first for their child?",
+      "explanation": "March comes before July, so the mother's plan pays first. The rule uses month and day, regardless of which parent is older.",
+      "optionA": "Mother's plan",
+      "optionB": "Father's plan",
+      "optionC": "Lower-premium plan",
+      "optionD": "Higher-deductible plan"
     }
   },
   {
@@ -744,7 +1007,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-018",
-      "sourceQuestionId": "LH-HLTH-018"
+      "sourceQuestionId": "LH-HLTH-018",
+      "question": "Where permitted, a plan pays an injury claim and pursues the responsible driver in the member's place. What is this?",
+      "explanation": "Subrogation allows a payer to exercise the injured person's recovery rights against a third party where law and policy terms permit. Coordination of benefits sets payment order between plans.",
+      "optionC": "Indemnification"
     }
   },
   {
@@ -752,7 +1018,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HLTH-019",
-      "sourceQuestionId": "LH-HLTH-019"
+      "sourceQuestionId": "LH-HLTH-019",
+      "question": "What must a worker generally establish for workers' compensation to cover an accident?",
+      "explanation": "Workers' compensation generally covers injuries arising out of and in the course of employment without requiring proof of employer negligence.",
+      "optionA": "Employer negligence",
+      "optionB": "Exhaustion of sick leave",
+      "optionC": "An injury arising from work",
+      "optionD": "Fault by a coworker"
     }
   },
   {
@@ -760,7 +1032,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-006",
-      "sourceQuestionId": "LH-HPRV-006"
+      "sourceQuestionId": "LH-HPRV-006",
+      "question": "A disability begins after the policy's time limit on defenses expires. How should the insurer treat an innocent medical history error?",
+      "explanation": "The time limit bars using a nonfraudulent application error to void the policy or deny this later loss. A separate age adjustment clause may still apply to an age error.",
+      "optionA": "Rescind and refund premiums",
+      "optionB": "Reduce the monthly payment",
+      "optionC": "Pay an otherwise valid claim",
+      "optionD": "Cancel the policy retroactively"
     }
   },
   {
@@ -768,7 +1046,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-007",
-      "sourceQuestionId": "LH-HPRV-007"
+      "sourceQuestionId": "LH-HPRV-007",
+      "question": "An agent signs a letter waiving a health policy exclusion. Under the standard entire contract clause, what makes a change effective?",
+      "explanation": "An executive officer must approve the change, with that approval endorsed on or attached to the policy. An agent's letter alone cannot waive an exclusion.",
+      "optionA": "Agent's signed policy amendment",
+      "optionB": "Endorsed approval by an executive officer",
+      "optionC": "Policyholder's written consent",
+      "optionD": "State approval of the agent's letter"
     }
   },
   {
@@ -776,7 +1060,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-008",
-      "sourceQuestionId": "LH-HPRV-008"
+      "sourceQuestionId": "LH-HPRV-008",
+      "explanation": "The model law requires a provision allowing reasonable examinations during a claim at the insurer's expense and autopsy where lawful. Illegal occupation and relation of earnings to insurance are optional clauses.",
+      "optionA": "Physical examinations and autopsy",
+      "optionD": "Earnings limit on benefits"
     }
   },
   {
@@ -784,7 +1071,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-010",
-      "sourceQuestionId": "LH-HPRV-010"
+      "sourceQuestionId": "LH-HPRV-010",
+      "question": "Paul misstated his age. He paid $300 for a $2,000 benefit that costs $400 at his true age. What does the age adjustment clause pay?",
+      "explanation": "At Paul's true age, his $300 premium buys $300 ÷ $400 = 75% of the stated benefit. The insurer pays 75% of $2,000, or $1,500."
     }
   },
   {
@@ -792,7 +1081,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-012",
-      "sourceQuestionId": "LH-HPRV-012"
+      "sourceQuestionId": "LH-HPRV-012",
+      "question": "An insurer uses the unpaid premium clause to deduct $150 due from an approved $2,000 claim. What does it pay?",
+      "explanation": "The clause allows the insurer to subtract premiums due and unpaid when paying a claim. Here, $2,000 - $150 = $1,850.",
+      "optionA": "$2,150",
+      "optionB": "$1,850",
+      "optionC": "$2,000",
+      "optionD": "$150"
     }
   },
   {
@@ -800,7 +1095,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-013",
-      "sourceQuestionId": "LH-HPRV-013"
+      "sourceQuestionId": "LH-HPRV-013",
+      "question": "An injured surgeon cannot operate but can teach medicine full-time at equal pay. What happens to total disability benefits under an any-occupation test?",
+      "explanation": "The insured can perform a suitable job given the surgeon's training and experience. Inability to operate alone no longer meets this policy's definition.",
+      "optionA": "They stop altogether",
+      "optionB": "They continue until recovery",
+      "optionC": "They convert to a pension",
+      "optionD": "They continue at half rate"
     }
   },
   {
@@ -808,7 +1109,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-014",
-      "sourceQuestionId": "LH-HPRV-014"
+      "sourceQuestionId": "LH-HPRV-014",
+      "question": "Lou's paid disability recurs from the same cause after three months at work. Under a six-month recurrence clause, what happens?",
+      "explanation": "The same cause recurred within the stated window, so the policy treats it as a continuation. A different cause could require another elimination period.",
+      "optionA": "A new waiting period begins",
+      "optionB": "The recurrence is excluded",
+      "optionC": "Benefits resume without a new wait",
+      "optionD": "Only partial benefits resume"
     }
   },
   {
@@ -816,7 +1123,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-015",
-      "sourceQuestionId": "LH-HPRV-015"
+      "sourceQuestionId": "LH-HPRV-015",
+      "question": "A disability policy has a 15-day sickness probationary period and a 30-day elimination period. What if illness first appears on day 10?",
+      "explanation": "The illness began during the initial exclusion period. A 30-day elimination period delays payments for a covered disability and cannot turn this illness into a covered one.",
+      "optionA": "Benefits start on day 31",
+      "optionB": "Benefits start on day 16",
+      "optionC": "No benefits are due",
+      "optionD": "Benefits start on day 40"
     }
   },
   {
@@ -824,7 +1137,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-016",
-      "sourceQuestionId": "LH-HPRV-016"
+      "sourceQuestionId": "LH-HPRV-016",
+      "question": "Divorce costs a covered spouse eligibility under a COBRA plan. What is the standard maximum continuation period?",
+      "explanation": "A former spouse losing coverage through divorce generally has up to 36 months of COBRA continuation. The usual period following a job loss is 18 months."
     }
   },
   {
@@ -832,7 +1147,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-017",
-      "sourceQuestionId": "LH-HPRV-017"
+      "sourceQuestionId": "LH-HPRV-017",
+      "question": "After a layoff, Rita elects COBRA. If her plan's full monthly cost is $600, what is the usual maximum monthly charge?",
+      "explanation": "For ordinary COBRA continuation, the plan may charge up to 102% of the total cost, including the former employer share. That is 1.02 x $600 = $612."
     }
   },
   {
@@ -840,7 +1157,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-019",
-      "sourceQuestionId": "LH-HPRV-019"
+      "sourceQuestionId": "LH-HPRV-019",
+      "question": "Which limit does the Affordable Care Act generally prohibit on essential health benefits?",
+      "explanation": "The law prohibits lifetime dollar caps on essential health benefits. Deductibles and copayments are forms of cost sharing that may still apply.",
+      "optionA": "Annual deductible",
+      "optionB": "Specialist copayment",
+      "optionC": "Lifetime dollar ceiling",
+      "optionD": "Monthly premium"
     }
   },
   {
@@ -848,7 +1171,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HPRV-020",
-      "sourceQuestionId": "LH-HPRV-020"
+      "sourceQuestionId": "LH-HPRV-020",
+      "question": "Kim pays all disability premiums after tax. Her employer funds medical reimbursements. Which benefits are generally taxable?",
+      "explanation": "Benefits from disability premiums Kim paid with after-tax money generally escape income tax. Reimbursement of qualifying medical expenses is generally excluded even under an employer-funded plan.",
+      "optionA": "Disability payments alone",
+      "optionB": "Medical reimbursements alone",
+      "optionC": "Both types of benefit"
     }
   },
   {
@@ -858,10 +1186,10 @@
       "questionId": "LHMS-MSHPRO-001",
       "category": "healthProvisions",
       "question": "Under Mississippi's guaranteed renewable health rule, which change may an insurer make on its own?",
-      "optionA": "Rate adjustment by class",
-      "optionB": "New exclusion for past claims",
-      "optionC": "Individual deductible increase",
-      "optionD": "Benefit reduction for one member",
+      "optionA": "Class-wide rate increase",
+      "optionB": "New claim exclusion",
+      "optionC": "Higher deductible for one buyer",
+      "optionD": "Shorter benefit period",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "The rule permits changes in premium rates by class. It does not allow the insurer to cut the promised benefits unilaterally.",
@@ -874,14 +1202,14 @@
       "state": "MS",
       "questionId": "LHMS-MSHPRO-002",
       "category": "healthProvisions",
-      "question": "A Mississippi resident buys a noncancelable health policy at 48. What minimum continuation period applies with timely premiums?",
-      "optionA": "Seven years",
-      "optionB": "Two years",
-      "optionC": "Four years",
-      "optionD": "Five years",
+      "question": "A buyer gets a noncancelable health policy in Mississippi on his 48th birthday. With timely premiums, until what minimum age can he keep it?",
+      "optionA": "Age 55",
+      "optionB": "Age 50",
+      "optionC": "Age 52",
+      "optionD": "Age 53",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "A policy issued after age 44 must allow at least five years of continuation under the rule. Simply reaching age 50 would give this buyer just two years.",
+      "explanation": "Mississippi requires at least five years of continuation for a noncancelable policy issued after age 44. Five years from the buyer's 48th birthday takes him to age 53.",
       "sourceQuestionId": "LHMS-MSHPRO-002"
     }
   },
@@ -898,7 +1226,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-003",
-      "sourceQuestionId": "LH-HTYP-003"
+      "sourceQuestionId": "LH-HTYP-003",
+      "question": "An illness cuts a manager's earnings by 40% despite full-time work. Which benefit is based on that loss?",
+      "explanation": "Residual disability benefits depend on a qualifying reduction in earnings. Presumptive benefits instead depend on a specified severe loss."
     }
   },
   {
@@ -906,7 +1236,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-004",
-      "sourceQuestionId": "LH-HTYP-004"
+      "sourceQuestionId": "LH-HTYP-004",
+      "question": "A policy lists permanent loss of both hands as presumptive total disability. The insured returns to work using voice software. What benefit applies?",
+      "explanation": "The policy treats the listed loss as total disability regardless of work status. A residual benefit would depend on lost earnings.",
+      "optionA": "Only a partial benefit",
+      "optionB": "Full disability benefit",
+      "optionC": "Residual income benefit",
+      "optionD": "No disability benefit"
     }
   },
   {
@@ -914,7 +1250,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-006",
-      "sourceQuestionId": "LH-HTYP-006"
+      "sourceQuestionId": "LH-HTYP-006",
+      "explanation": "The business owns the policy and receives the benefit to offset the financial loss caused by a vital employee's disability. A disability buy-sell policy instead finances a buyout."
     }
   },
   {
@@ -922,7 +1259,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-008",
-      "sourceQuestionId": "LH-HTYP-008"
+      "sourceQuestionId": "LH-HTYP-008",
+      "question": "A worker has nonoccupational disability coverage. How does it treat an injury sustained on the job?",
+      "explanation": "Nonoccupational coverage excludes work-related disabilities. A policy covering both work and nonwork injuries may instead coordinate benefits with workers' compensation.",
+      "optionA": "Pays a full benefit",
+      "optionB": "Pays a secondary benefit",
+      "optionC": "Excludes the claim",
+      "optionD": "Offsets other benefits"
     }
   },
   {
@@ -930,7 +1273,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-009",
-      "sourceQuestionId": "LH-HTYP-009"
+      "sourceQuestionId": "LH-HTYP-009",
+      "question": "An AD&D schedule pays half the $100,000 principal sum for loss of one hand. What does that covered loss pay?",
+      "explanation": "The stated schedule pays 50% of $100,000, or $50,000. The full principal sum would apply to covered accidental death.",
+      "optionA": "$100,000",
+      "optionB": "$50,000",
+      "optionC": "$25,000",
+      "optionD": "$200,000"
     }
   },
   {
@@ -938,7 +1287,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-010",
-      "sourceQuestionId": "LH-HTYP-010"
+      "sourceQuestionId": "LH-HTYP-010",
+      "question": "Hank dies from a heart attack before his car hits a tree. What does his AD&D policy pay?",
+      "optionA": "Full principal sum",
+      "optionB": "Half the principal sum",
+      "optionC": "No death benefit",
+      "optionD": "Double the principal sum"
     }
   },
   {
@@ -946,7 +1300,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-011",
-      "sourceQuestionId": "LH-HTYP-011"
+      "sourceQuestionId": "LH-HTYP-011",
+      "question": "Which policy combines broad hospital, surgical and outpatient protection with a deductible and coinsurance?",
+      "explanation": "Major medical coverage combines a broad range of services and shares costs with the insured. Hospital indemnity coverage instead pays a scheduled amount.",
+      "optionA": "Major medical insurance",
+      "optionB": "Basic hospital coverage",
+      "optionC": "Hospital indemnity plan",
+      "optionD": "Surgical expense coverage"
     }
   },
   {
@@ -954,7 +1314,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-012",
-      "sourceQuestionId": "LH-HTYP-012"
+      "sourceQuestionId": "LH-HTYP-012",
+      "question": "Lisa has met $600 of an $800 deductible. The plan pays 75% afterward. How much does it pay on a $2,200 allowed bill?",
+      "explanation": "Only $200 of the deductible remains. The plan pays 75% of the remaining $2,000, or $1,500. Paying $1,650 would skip the remaining deductible.",
+      "optionA": "$1,050",
+      "optionB": "$1,650",
+      "optionC": "$1,500",
+      "optionD": "$700"
     }
   },
   {
@@ -970,7 +1336,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-018",
-      "sourceQuestionId": "LH-HTYP-018"
+      "sourceQuestionId": "LH-HTYP-018",
+      "question": "A first-time Original Medicare inpatient stays 95 days. What can cover hospital days 91 through 95 in the same benefit period?",
+      "explanation": "After 90 inpatient hospital days in one benefit period, a patient can use lifetime reserve days with daily coinsurance. Those reserve days do not renew each benefit period.",
+      "optionA": "Part A lifetime reserve days",
+      "optionB": "Part A standard days",
+      "optionC": "Part B outpatient benefits",
+      "optionD": "Part A nursing facility days"
     }
   },
   {
@@ -978,7 +1350,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-019",
-      "sourceQuestionId": "LH-HTYP-019"
+      "sourceQuestionId": "LH-HTYP-019",
+      "question": "Rose enters skilled nursing after two inpatient hospital days. Without a waiver, does she meet Original Medicare's prior hospitalization rule?",
+      "explanation": "The usual rule requires at least three consecutive inpatient days, excluding discharge day. Observation time does not count. Some arrangements allow a waiver.",
+      "optionA": "Yes, any admission counts",
+      "optionB": "Yes, two days qualify",
+      "optionC": "No, three days are required",
+      "optionD": "No, five days are required"
     }
   },
   {
@@ -986,7 +1364,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-021",
-      "sourceQuestionId": "LH-HTYP-021"
+      "sourceQuestionId": "LH-HTYP-021",
+      "question": "Carl is 62 and has received Social Security Disability Insurance for 24 months. When does Medicare normally start?",
+      "explanation": "Medicare generally begins after 24 months of disability benefits, even before age 65. A separate waiting period for disability payments does not restart here.",
+      "optionA": "At age 65",
+      "optionB": "In month 25",
+      "optionC": "At age 67",
+      "optionD": "In month 30"
     }
   },
   {
@@ -994,7 +1378,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-023",
-      "sourceQuestionId": "LH-HTYP-023"
+      "sourceQuestionId": "LH-HTYP-023",
+      "question": "Maria first enrolled in Part B at 65 four months ago. How can her health affect Medigap acceptance or pricing?",
+      "explanation": "During the six-month Medigap open enrollment period, an insurer cannot deny coverage or charge more based on health. A waiting period for a preexisting condition may still apply.",
+      "optionA": "Denial only",
+      "optionB": "Higher premium only",
+      "optionC": "Neither denial nor a higher premium",
+      "optionD": "Both denial and a higher premium"
     }
   },
   {
@@ -1002,7 +1392,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-024",
-      "sourceQuestionId": "LH-HTYP-024"
+      "sourceQuestionId": "LH-HTYP-024",
+      "question": "Which expense falls outside the standard benefits of Medicare supplement Plan G?",
+      "explanation": "Plan G helps cover specified Original Medicare costs such as hospital coinsurance and the first three pints of blood. Long-term custodial care falls outside those standardized benefits.",
+      "optionA": "Long-term custodial care",
+      "optionB": "Part A hospital coinsurance",
+      "optionC": "Part B coinsurance",
+      "optionD": "First three pints of blood"
     }
   },
   {
@@ -1010,7 +1406,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-025",
-      "sourceQuestionId": "LH-HTYP-025"
+      "sourceQuestionId": "LH-HTYP-025",
+      "explanation": "Paying legitimate care expenses can reduce countable resources to meet Medicaid's financial requirements. A look-back instead reviews earlier transfers, including gifts for less than fair value."
     }
   },
   {
@@ -1018,7 +1415,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-026",
-      "sourceQuestionId": "LH-HTYP-026"
+      "sourceQuestionId": "LH-HTYP-026",
+      "question": "Which pair counts toward the federal activities of daily living test for tax-qualified long-term care?",
+      "explanation": "Bathing and dressing both count. For this test, a licensed health care practitioner must have certified within the past 12 months that lost function requires substantial help with at least two activities for at least 90 days. Payment also depends on the care plan and policy terms.",
+      "optionA": "Cooking and eating",
+      "optionB": "Shopping and dressing",
+      "optionC": "Bathing and driving",
+      "optionD": "Dressing and bathing"
     }
   },
   {
@@ -1026,7 +1429,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-027",
-      "sourceQuestionId": "LH-HTYP-027"
+      "sourceQuestionId": "LH-HTYP-027",
+      "explanation": "Custodial care helps with everyday activities and does not require a skilled professional. Respite care describes relief for a usual caregiver."
     }
   },
   {
@@ -1034,7 +1438,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "LHMS-HTYP-028",
-      "sourceQuestionId": "LH-HTYP-028"
+      "sourceQuestionId": "LH-HTYP-028",
+      "question": "Which renewal provision must a federally tax-qualified long-term care policy include?",
+      "explanation": "Tax qualification requires guaranteed renewability. This protects the right to continue the policy by paying premiums but does not guarantee a fixed price.",
+      "optionA": "Optionally renewable",
+      "optionB": "Conditionally renewable",
+      "optionC": "Guaranteed renewable",
+      "optionD": "Renewable with proof of health"
     }
   },
   {

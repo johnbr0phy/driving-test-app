@@ -12,11 +12,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Arkansas Secretary of State; exam reached through the link in the online application | Notary Handbook 2025 |
-| Format | Online multiple-choice exam, 30 questions | Notary Handbook 2025; Notary FAQs 2024 |
-| Pass score | 80% minimum (at least 24 of 30 correct) | Notary Handbook 2025; Notary FAQs 2024 |
-| Required course | None for a traditional commission; training required only for eNotaries | Notary FAQs 2024; Notary Handbook 2025 |
-| Study source | The Notary Handbook, plus SOS FAQs, Apostille and Certification brochure and free online training | Notary Handbook 2025 |
+| Exam provider | Arkansas Secretary of State; exam reached through the link in the online application | Notary Handbook 2025, https://sos.arkansas.gov/uploads/bcs/NotaryHandbook2025.pdf |
+| Format | Online multiple-choice exam, 30 questions | Notary Handbook 2025; Notary FAQs 2024, https://sos.arkansas.gov/uploads/bcs/NotaryHandbook2025.pdf |
+| Pass score | 80% minimum (at least 24 of 30 correct) | Notary Handbook 2025; Notary FAQs 2024, https://sos.arkansas.gov/uploads/bcs/NotaryHandbook2025.pdf |
+| Required course | None for a traditional commission; training required only for eNotaries | Notary FAQs 2024; Notary Handbook 2025, https://www.sos.arkansas.gov/uploads/bcs/Notary_FAQs_2024_Updated.pdf |
+| Study source | The Notary Handbook, plus SOS FAQs, Apostille and Certification brochure and free online training | Notary Handbook 2025, https://sos.arkansas.gov/uploads/bcs/NotaryHandbook2025.pdf |
 
 ## Sources (all fetched 2026-12-12)
 

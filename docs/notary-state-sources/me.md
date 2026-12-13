@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Secretary of State or an entity it approves | 4 M.R.S. §1923(1) |
-| Format | Examination based on the course of study; renewal exam is online, and a wrong answer must be corrected before the next category | 4 M.R.S. §1923; Maine SOS Notary FAQ |
-| Required course | Course of study offered regularly by the Secretary of State or an approved entity (laws, rules, procedures, ethics) | 4 M.R.S. §1923(2) |
-| Study source | Maine Secretary of State "Course of Study" | Maine SOS Notary FAQ; Course of Study PDF |
+| Exam provider | Secretary of State or an entity it approves | 4 M.R.S. §1923(1), https://legislature.maine.gov/statutes/4/title4sec1923.html |
+| Format | Examination based on the course of study; renewal exam is online, and a wrong answer must be corrected before the next category | 4 M.R.S. §1923; Maine SOS Notary FAQ, https://legislature.maine.gov/statutes/4/title4sec1923.html |
+| Required course | Course of study offered regularly by the Secretary of State or an approved entity (laws, rules, procedures, ethics) | 4 M.R.S. §1923(2), https://legislature.maine.gov/statutes/4/title4sec1923.html |
+| Study source | Maine Secretary of State "Course of Study" | Maine SOS Notary FAQ; Course of Study PDF, https://www.maine.gov/sos/cec/notary/npfaqs.html |
 
 ## Sources
 

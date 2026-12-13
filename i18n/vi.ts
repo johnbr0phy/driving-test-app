@@ -241,6 +241,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    s99Accounts: "Accounts, Transfers and Custody",
+    s99Trades: "Trading, Margin and Settlement",
+    s99Records: "Statements, Financial Controls and Records",
+    s99Conduct: "Professional Conduct and Ethics",
     cireRegulation: "Regulatory framework",
     cireProspects: "Prospective client relationships",
     cireClientScope: "Scope of client relationship",

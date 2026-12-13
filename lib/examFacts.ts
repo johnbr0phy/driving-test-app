@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  series99: {
+    answer:
+      "FINRA's Series 99 tests the work of entry-level operations professionals at broker-dealers. Candidates have 90 minutes for 55 multiple-choice questions. FINRA scores 50 of them and uses the other five to try out questions.",
+    rows: [
+      { label: "Questions", value: "50 scored and 5 unscored, each with 4 choices" },
+      { label: "Time", value: "1 hour and 30 minutes" },
+      { label: "Passing score", value: "68 on FINRA's equated scale" },
+      { label: "Exam mix", value: "35 on operations and 15 on professional conduct" },
+      { label: "Corequisite", value: "Securities Industry Essentials (SIE) for the standard exam route" },
+    ],
+    basedOn: "FINRA's Series 99 exam page and content outline, checked December 2026",
+    source: { name: "FINRA Series 99 Operations Professional Exam", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series99" },
+  },
   cacire: {
     answer:
       "The Canadian Investment Regulatory Exam (CIRE) is a proctored CIRO exam with 110 multiple-choice questions in two hours. It covers nine elements, from regulation and client relationships to derivatives and ethics. CIRO reports a pass or fail result and does not publish a minimum passing grade.",

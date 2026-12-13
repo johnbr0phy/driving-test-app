@@ -1,6 +1,10 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
   cfal2: { title: "CFA Level II", description: "Practice equity valuation, fixed income, FSA, derivatives and the Standards with worked cases." },
   ukecs: { description: "Practice for the ECS Health, Safety and Environmental assessment: 182 original questions in the real assessment's topic split, with the 43 of 50 pass mark." },
+  nccercore: { description: "Practice for the NCCER Core tests: safety, construction math, hand and power tools, drawings and materials handling." },
+  fltlsae: { description: "Practice for the Florida TLSAE drug and alcohol course test: BAC, DUI and implied consent laws, traffic rules and sharing the road." },
+  ardmsabd: { description: "Free-to-start practice for the ARDMS Abdomen (AB) exam: 200 original questions weighted like the Inteleos content outline." },
+  nasmcnc: { description: "Original NASM CNC practice questions on energy balance, protein, micronutrients, supplements, motivational interviewing, food labels and popular diets." },
   cacire: { title: "CIRO CIRE Practice Test", description: "Work through Canadian trading rules and client decisions in 50-question practice tests." },
   medsurgbc: { title: "ANCC MEDSURG-BC practice", description: "Practice clinical decisions in 200 original questions, from assessment and care planning to delegation." },
   arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },

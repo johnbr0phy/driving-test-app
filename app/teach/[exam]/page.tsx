@@ -4,6 +4,12 @@ import { practiceLabel } from "@/lib/practiceLabel";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { TEACHES } from "@/components/exam/ExamClassFaq";
+import { SampleQuestionCards, quizJsonLd } from "@/components/exam/ExamSampleQuestions";
+import { pickTeachSamples } from "@/components/teach/teachSamples";
+import { pickTeachSamplesV2 } from "@/components/teach/teachSamplesV2";
+import { SampleCardsV2, quizJsonLdV2 } from "@/components/v2/SampleQuestionsV2";
+import { loadExamBank } from "@/lib/examBankLoader";
+import { getExamQuestions } from "@/lib/examData";
 import { EXAM_FACTS } from "@/lib/examFacts";
 import { getExamById } from "@/lib/exams";
 import { HUB_PAGES_UPDATED_AT } from "@/lib/seoDates";
@@ -11,6 +17,8 @@ import { ORGANIZATION_ID } from "@/lib/siteSchema";
 import { SITE_URL } from "@/lib/siteUrl";
 import { teachPagePath, teachPageTestBySlug, teachPageTests } from "@/lib/teachPages";
 import { EXAMS_V2 } from "@/lib/v2/registry";
+import type { ExamV2Config, QuestionV2 } from "@/lib/v2/types";
+import type { Question } from "@/types";
 
 // One page per test that is usually taught in a class (lib/teachPages.ts).
 export const dynamicParams = false;
@@ -38,9 +46,30 @@ function copy(slug: string) {
     { q: `Is the ${test.shortName} class free?`, a: `Yes. Classes are free for teachers. A student in your ${test.shortName} class also gets that test's full stats and every step of it at no charge.` },
     { q: `Do my ${test.shortName} students need accounts?`, a: `No. A student opens your class link, types the name you know them by and starts the ${practiceLabel(test.shortName)} practice right away. An account is optional and keeps their progress across devices.` },
     { q: "What do I see as the teacher?", a: `Who practiced and when, each student's ${test.shortName} practice test scores, the topics the class is weakest on${someTopics ? ` (${someTopics})` : ""}, and every question the class answered with how many missed it and which wrong answer they picked.` },
-    { q: "Can I use my own questions too?", a: `Yes. Any account can turn its own ${course ?? test.shortName} material into a Tigertest quiz and limit it to one class, so only your students can play it alongside the ${test.shortName} practice.` },
+    { q: "Can I use my own questions too?", a: `Yes. You can turn your own class notes, worksheets or old quizzes into a Tigertest quiz and limit it to one class, so only your students can play it alongside the ${test.shortName} practice.` },
   ];
-  return { test, course, title, description, faqs, topics };
+  return { test, course, title, description, faqs, topics, v1, v2 };
+}
+
+type Samples = { kind: "v1"; list: Question[] } | { kind: "v2"; exam: ExamV2Config; list: QuestionV2[] };
+
+/** A few real questions from the exam's own bank (components/teach/teachSamples.ts). None when the bank cannot load. */
+async function samples(v1: ReturnType<typeof getExamById>, v2: ExamV2Config | undefined): Promise<Samples | null> {
+  try {
+    if (v1) {
+      await loadExamBank({ kind: "v1", exam: v1 });
+      const list = pickTeachSamples(v1.id, getExamQuestions(v1.id));
+      return list.length > 0 ? { kind: "v1", list } : null;
+    }
+    if (v2) {
+      await loadExamBank({ kind: "v2", exam: v2 });
+      const list = pickTeachSamplesV2(v2);
+      return list.length > 0 ? { kind: "v2", exam: v2, list } : null;
+    }
+  } catch {
+    // A bank that fails to load leaves the page without samples, as before.
+  }
+  return null;
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
@@ -60,14 +89,18 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function TeachExamPage({ params }: Params) {
   const c = copy((await params).exam);
   if (!c) notFound();
-  const { test, course, title, description, faqs, topics } = c;
+  const { test, course, title, description, faqs, topics, v1, v2 } = c;
   const url = `${SITE_URL}${teachPagePath(test)}`;
   const facts = EXAM_FACTS[test.id];
+  const sample = await samples(v1, v2);
+  const sampleName = `${test.shortName} questions your class will practice`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "WebPage", "@id": `${url}#webpage`, url, name: title, description, dateModified: HUB_PAGES_UPDATED_AT, inLanguage: "en", isPartOf: { "@id": `${SITE_URL}/#website` }, publisher: { "@id": ORGANIZATION_ID } },
       { "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+      ...(sample?.kind === "v1" ? [quizJsonLd(url, sampleName, test.name, sample.list)] : []),
+      ...(sample?.kind === "v2" ? [quizJsonLdV2(sample.exam.id, url, "questions", sampleName, sample.list)] : []),
     ],
   };
   const steps = [
@@ -125,6 +158,19 @@ export default async function TeachExamPage({ params }: Params) {
           </ul>
         )}
       </div>
+
+      {sample && (
+        <section aria-labelledby="class-questions" className="max-w-3xl mx-auto px-6 py-8">
+          <h2 id="class-questions" className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-50 mb-3">
+            Sample {sampleName}
+          </h2>
+          <p className="text-gray-600 dark:text-gray-300 mb-8">
+            {sample.list.length} of the {test.questions.toLocaleString("en-US")} questions, one from each of {sample.list.length} topics, with the answer explained. Your class
+            report shows how many students missed each question and which wrong answer they picked.
+          </p>
+          {sample.kind === "v1" ? <SampleQuestionCards sample={sample.list} headingLevel={3} /> : <SampleCardsV2 examId={sample.exam.id} sample={sample.list} headingLevel={3} />}
+        </section>
+      )}
 
       <div className="max-w-3xl mx-auto px-6 py-12">
         <h2 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-50 mb-8">Questions teachers ask</h2>

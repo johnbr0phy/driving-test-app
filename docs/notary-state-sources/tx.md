@@ -10,11 +10,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Texas Secretary of State, notary education course in the SOS Notary Portal (SOSPortal > Notary > Notary Education) | Become a notary page; Notary Public page |
-| Format | Online education course with questions presented during the course; course may not exceed two hours | 1 TAC §87.8(c) (Texas Register, Dec 26, 2025) |
-| Pass score | At least 70% of the questions presented | 1 TAC §87.8(c), §87.9(c) |
-| Required course | Yes: traditional course before applying and continuing education before renewing; separate RON course for online notaries; $20 nonrefundable per attempt; take within 90 days of paying; max 3 completions in 3 months; completion valid one year before application | 1 TAC §87.5, §87.8, §87.9, §87.13; Become a notary page |
-| Study source | SOS notary education materials and training transcripts (SOS says reading them does not satisfy the requirement) | Notary education materials page |
+| Exam provider | Texas Secretary of State, notary education course in the SOS Notary Portal (SOSPortal > Notary > Notary Education) | Become a notary page; Notary Public page, https://www.sos.texas.gov/notary-and-apostille/become-a-notary-or-renew-a-commission |
+| Format | Online education course with questions presented during the course; course may not exceed two hours | 1 TAC §87.8(c) (Texas Register, Dec 26, 2025), https://www.sos.texas.gov/texreg/archive/December262025/Adopted%20Rules/1.ADMINISTRATION.html |
+| Pass score | At least 70% of the questions presented | 1 TAC §87.8(c), §87.9(c), https://www.sos.texas.gov/texreg/archive/December262025/Adopted%20Rules/1.ADMINISTRATION.html |
+| Required course | Yes: traditional course before applying and continuing education before renewing; separate RON course for online notaries; $20 nonrefundable per attempt; take within 90 days of paying; max 3 completions in 3 months; completion valid one year before application | 1 TAC §87.5, §87.8, §87.9, §87.13; Become a notary page, https://www.sos.texas.gov/texreg/archive/December262025/Adopted%20Rules/1.ADMINISTRATION.html |
+| Study source | SOS notary education materials and training transcripts (SOS says reading them does not satisfy the requirement) | Notary education materials page, https://www.sos.texas.gov/notary-and-apostille/notary-education-materials |
 
 ## Sources
 

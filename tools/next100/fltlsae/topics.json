@@ -1,34 +1,41 @@
 {
- "_": "Topic plan for the Florida TLSAE bank (2026-12-10). FLHSMV sets the course topics in s. 322.095 and Rule 15A-8.0061 but publishes no weights or question split, so this spread is Tigertest's own. Group = category: 1 ALC, 2 DUI, 3 TRF, 4 RSK, 5 SHR.",
+ "_": "Topic plan for the Florida TLSAE bank (2026-12-10). FLHSMV sets the course topics in s. 322.095 and Rule 15A-8.0061 but publishes no weights or question split, so this spread is Tigertest's own. Group = category: 1 ALC, 2 DUI, 3 TRF, 4 RSK, 5 SHR. 2026-12-13: group 1 gained the topic 'alcohol tests, under-21 rules and containers' (8 new statute facts); group 1 targets still total 36. 2026-12-13 (question build): the fact gate cut F035, F040, F042 and F044; F139 (the under-21 0.02 limit) moved from 'implied consent and suspensions' to 'DUI definition and BAC evidence', which had 4 facts for a minimum of 9 questions.",
  "caseShareMin": 0,
  "topics": [
   {
    "name": "standard drinks",
-   "group": 1,
-   "target": 10,
-   "min": 8,
-   "max": 12
-  },
-  {
-   "name": "absorption and metabolism",
-   "group": 1,
-   "target": 10,
-   "min": 8,
-   "max": 14
-  },
-  {
-   "name": "BAC and driving skills",
    "group": 1,
    "target": 8,
    "min": 6,
    "max": 10
   },
   {
-   "name": "drugs and driving",
+   "name": "absorption and metabolism",
    "group": 1,
    "target": 8,
    "min": 6,
-   "max": 8
+   "max": 12
+  },
+  {
+   "name": "BAC and driving skills",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "drugs and driving",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "alcohol tests, under-21 rules and containers",
+   "group": 1,
+   "target": 8,
+   "min": 5,
+   "max": 12
   },
   {
    "name": "DUI definition and BAC evidence",

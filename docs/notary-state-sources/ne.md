@@ -10,11 +10,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Nebraska Secretary of State writes and administers the exam | Neb. Rev. Stat. 64-101.01; Steps to Obtain an Initial Notary Commission |
-| Format | Online test, 20 questions, completed without help from others (rule calls it an open-resource test) | Steps to Obtain an Initial Notary Commission; 433 NAC 6-006.02 |
-| Pass score | 85% or better | Steps to Obtain an Initial Notary Commission; 433 NAC 6-006.01 |
-| Required course | None stated for a general commission (approved course and exam required only for electronic and online notary registration) | Neb. Rev. Stat. 64-305, 64-404 |
-| Study source | Exam covers Neb. Rev. Stat. 64-101 to 64-118, the Uniform Recognition of Acknowledgments Act (64-209 to 64-215), other relevant statutes and the Secretary of State's rules | 433 NAC 6-006.01(A); 64-101.01 |
+| Exam provider | Nebraska Secretary of State writes and administers the exam | Neb. Rev. Stat. 64-101.01; Steps to Obtain an Initial Notary Commission, https://sos.nebraska.gov/sites/default/files/doc/business-services/Notary/StepstoObtainanInitialNotaryCommission.pdf |
+| Format | Online test, 20 questions, completed without help from others (rule calls it an open-resource test) | Steps to Obtain an Initial Notary Commission; 433 NAC 6-006.02, https://sos.nebraska.gov/sites/default/files/doc/business-services/Notary/StepstoObtainanInitialNotaryCommission.pdf |
+| Pass score | 85% or better | Steps to Obtain an Initial Notary Commission; 433 NAC 6-006.01, https://sos.nebraska.gov/sites/default/files/doc/business-services/Notary/StepstoObtainanInitialNotaryCommission.pdf |
+| Required course | None stated for a general commission (approved course and exam required only for electronic and online notary registration) | Neb. Rev. Stat. 64-305, 64-404, https://nebraskalegislature.gov/laws/laws-index/chap64-full.html |
+| Study source | Exam covers Neb. Rev. Stat. 64-101 to 64-118, the Uniform Recognition of Acknowledgments Act (64-209 to 64-215), other relevant statutes and the Secretary of State's rules | 433 NAC 6-006.01(A); 64-101.01, https://sos.nebraska.gov/sites/default/files/doc/Chapter-6_effective_7.1.21.pdf |
 
 ## Sources
 

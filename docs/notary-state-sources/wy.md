@@ -12,11 +12,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Wyoming Secretary of State (exam on the application), or an approved entity | WY Notary Application instructions; W.S. 32-3-121(a); SOS notary page |
-| Format | 20 true/false questions, part of the application/renewal form | WY Notary Application instructions |
-| Pass score | At least 14 correct (70%) | WY Notary Application instructions; Notary Education Presentation |
-| Required course | Review of the SOS Notary Education Presentation each term, certified on the application | WY SOS Notary Rules ch. 6 sec. 5; W.S. 32-3-121(c) |
-| Study source | Notary Education Presentation; Wyoming Revised Uniform Law on Notarial Acts | WY Notary Application instructions; SOS notary page |
+| Exam provider | Wyoming Secretary of State (exam on the application), or an approved entity | WY Notary Application instructions; W.S. 32-3-121(a); SOS notary page, https://sos.wyo.gov/Forms/NotariesPublic/WYNotaryApp.pdf |
+| Format | 20 true/false questions, part of the application/renewal form | WY Notary Application instructions, https://sos.wyo.gov/Forms/NotariesPublic/WYNotaryApp.pdf |
+| Pass score | At least 14 correct (70%) | WY Notary Application instructions; Notary Education Presentation, https://sos.wyo.gov/Forms/NotariesPublic/WYNotaryApp.pdf |
+| Required course | Review of the SOS Notary Education Presentation each term, certified on the application | WY SOS Notary Rules ch. 6 sec. 5; W.S. 32-3-121(c), https://sos.wyo.gov/Services/Docs/Notary-Rules_current.pdf |
+| Study source | Notary Education Presentation; Wyoming Revised Uniform Law on Notarial Acts | WY Notary Application instructions; SOS notary page, https://sos.wyo.gov/Forms/NotariesPublic/WYNotaryApp.pdf |
 
 ## Sources
 

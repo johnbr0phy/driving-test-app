@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Office of Professional Regulation (Office-approved examination) | 26 V.S.A. § 5341; Rule 4-2(e) |
-| Format | Vermont Notary Public Jurisprudence Examination completed within the online application | OPR Application Instructions |
-| Required course | None for the initial commission; at least 1 hour of continuing education per two-year renewal (plus 1 hour for the special endorsement) | Rule 9-1 |
-| Study source | Vermont notary statutes, rules and ethics | 26 V.S.A. § 5341; OPR Notary FAQs |
+| Exam provider | Office of Professional Regulation (Office-approved examination) | 26 V.S.A. § 5341; Rule 4-2(e), https://legislature.vermont.gov/statutes/fullchapter/26/103 |
+| Format | Vermont Notary Public Jurisprudence Examination completed within the online application | OPR Application Instructions, https://outside.vermont.gov/dept/sos/office_professional_regulation/professions/notary_public/notary_public_application_instructions.pdf |
+| Required course | None for the initial commission; at least 1 hour of continuing education per two-year renewal (plus 1 hour for the special endorsement) | Rule 9-1, https://outside.vermont.gov/dept/sos/office_professional_regulation/professions/notary_public/notary_public_administrative_rules.pdf |
+| Study source | Vermont notary statutes, rules and ethics | 26 V.S.A. § 5341; OPR Notary FAQs, https://legislature.vermont.gov/statutes/fullchapter/26/103 |
 
 ## Sources
 

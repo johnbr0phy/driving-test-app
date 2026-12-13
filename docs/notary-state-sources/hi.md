@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Department of the Attorney General (written exam it prescribes) | HAR §5-11-32; AG Notaries Public page |
-| Format | Written, closed-book | AG Notaries Public page |
-| Pass score | 80 percent | HAR §5-11-32; Notary Public Manual (2026) |
-| Study source | HRS ch. 456, HRS 502-41 to 502-74 (and other listed sections), HAR ch. 5-11, notarial practice | AG Notaries Public page; HAR §5-11-32 |
+| Exam provider | Department of the Attorney General (written exam it prescribes) | HAR §5-11-32; AG Notaries Public page, https://ag.hawaii.gov/wp-content/uploads/2022/03/HAR-Ch-5-11.pdf |
+| Format | Written, closed-book | AG Notaries Public page, https://ag.hawaii.gov/?p=1356 |
+| Pass score | 80 percent | HAR §5-11-32; Notary Public Manual (2026), https://ag.hawaii.gov/wp-content/uploads/2022/03/HAR-Ch-5-11.pdf |
+| Study source | HRS ch. 456, HRS 502-41 to 502-74 (and other listed sections), HAR ch. 5-11, notarial practice | AG Notaries Public page; HAR §5-11-32, https://ag.hawaii.gov/?p=1356 |
 
 ## Sources
 

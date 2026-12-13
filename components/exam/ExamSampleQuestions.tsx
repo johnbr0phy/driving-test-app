@@ -363,7 +363,17 @@ export function spreadSampleKeys(list: Question[]): Question[] {
 }
 
 /** Question cards with the answer marked and explained; `note` adds a line per question (a miss rate). */
-export function SampleQuestionCards({ sample, note }: { sample: Question[]; note?: (q: Question) => string | undefined }) {
+export function SampleQuestionCards({
+  sample,
+  note,
+  headingLevel = 2,
+}: {
+  sample: Question[];
+  note?: (q: Question) => string | undefined;
+  /** 3 when the cards sit under a section heading of their own (teacher pages). */
+  headingLevel?: 2 | 3;
+}) {
+  const Heading = headingLevel === 3 ? "h3" : "h2";
   const options = (q: Question) => [q.optionA, q.optionB, q.optionC, q.optionD];
   const key = (q: Question) => Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));
   return (
@@ -371,9 +381,9 @@ export function SampleQuestionCards({ sample, note }: { sample: Question[]; note
       {sample.map((q, n) => (
         <li key={q.questionId} className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
           {note?.(q) && <p className="mb-2 text-sm font-semibold text-brand-dark">{note(q)}</p>}
-          <h2 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-4">
+          <Heading className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-4">
             {n + 1}. {q.question}
-          </h2>
+          </Heading>
           <ul className="space-y-2 mb-4">
             {options(q).map((opt, i) => (
               <li

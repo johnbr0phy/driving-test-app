@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Indiana Secretary of State, through its online Learner Hub | Indiana SOS New Notary System FAQs; INBiz Notaries page |
-| Format | Online exam after the education course; 30 questions | Indiana SOS New Notary System FAQs |
-| Pass score | At least 80% (24 of 30 correct) | Indiana SOS New Notary System FAQs |
-| Required course | Notary education course before commission; continuing education every two years (three courses per eight-year term) | IC 33-42-12-2; INBiz Notaries page |
+| Exam provider | Indiana Secretary of State, through its online Learner Hub | Indiana SOS New Notary System FAQs; INBiz Notaries page, https://www.in.gov/sos/business/files/New-Notary-System-FAQs-5-4-26.pdf |
+| Format | Online exam after the education course; 30 questions | Indiana SOS New Notary System FAQs, https://www.in.gov/sos/business/files/New-Notary-System-FAQs-5-4-26.pdf |
+| Pass score | At least 80% (24 of 30 correct) | Indiana SOS New Notary System FAQs, https://www.in.gov/sos/business/files/New-Notary-System-FAQs-5-4-26.pdf |
+| Required course | Notary education course before commission; continuing education every two years (three courses per eight-year term) | IC 33-42-12-2; INBiz Notaries page, https://inbiz.in.gov/certification/notary |
 
 ## Sources
 

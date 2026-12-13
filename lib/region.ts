@@ -134,6 +134,11 @@ export type TestRegion = Region | "GLOBAL";
 const TEST_REGIONS: Record<string, TestRegion> = {
   cfal2: "GLOBAL",
   ukecs: "UK",
+  nccercore: "US",
+  fltlsae: "US",
+  pangfweng: "GLOBAL",
+  ardmsabd: "US",
+  nasmcnc: "US",
   cacire: "CA",
   cslbb: "US",
   medsurgbc: "US",
@@ -329,6 +334,10 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 export const NON_DRIVING_TESTS = new Set([
   "cfal2",
   "ukecs",
+  "nccercore",
+  "pangfweng",
+  "ardmsabd",
+  "nasmcnc",
   "cacire",
   "cslbb",
   "medsurgbc",

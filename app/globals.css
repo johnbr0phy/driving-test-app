@@ -10043,6 +10043,76 @@
     --brand-gradient-to: 311 40% 96%;
   }
 
+  /* NASM CNC theme (US): deep olive green */
+  [data-theme="nasmcnc"] {
+    --brand: 78 40% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 78 40% 96%;
+    --brand-hover: 78 40% 8%;
+    --brand-dark: 78 40% 6%;
+    --brand-darker: 78 35% 4%;
+    --brand-muted: 78 30% 68%;
+    --brand-border: 78 30% 80%;
+    --brand-border-light: 78 25% 90%;
+    --brand-gradient-to: 68 40% 96%;
+  }
+
+  /* ARDMS Abdomen theme: deep ultrasound violet */
+  [data-theme="ardmsabd"] {
+    --brand: 273 85% 11%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 273 40% 96%;
+    --brand-hover: 273 85% 7%;
+    --brand-dark: 273 85% 5%;
+    --brand-darker: 273 80% 4%;
+    --brand-muted: 273 30% 68%;
+    --brand-border: 273 30% 80%;
+    --brand-border-light: 273 25% 90%;
+    --brand-gradient-to: 263 40% 96%;
+  }
+
+  /* Palo Alto NGFW Engineer theme (global): dark burnt orange */
+  [data-theme="pangfweng"] {
+    --brand: 30 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 30 40% 96%;
+    --brand-hover: 30 100% 6%;
+    --brand-dark: 30 100% 5%;
+    --brand-darker: 30 95% 4%;
+    --brand-muted: 30 30% 68%;
+    --brand-border: 30 30% 80%;
+    --brand-border-light: 30 25% 90%;
+    --brand-gradient-to: 20 40% 96%;
+  }
+
+  /* Florida TLSAE theme: dusk violet over the Florida roads */
+  [data-theme="fltlsae"] {
+    --brand: 277 85% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 277 40% 96%;
+    --brand-hover: 277 85% 52%;
+    --brand-dark: 277 85% 50%;
+    --brand-darker: 277 80% 47%;
+    --brand-muted: 277 30% 68%;
+    --brand-border: 277 30% 80%;
+    --brand-border-light: 277 25% 90%;
+    --brand-gradient-to: 267 40% 96%;
+  }
+
+  /* NCCER Core theme: dark timber brown */
+  [data-theme="nccercore"] {
+    --brand: 30 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 30 40% 96%;
+    --brand-hover: 30 40% 6%;
+    --brand-dark: 30 40% 5%;
+    --brand-darker: 30 35% 4%;
+    --brand-muted: 30 30% 68%;
+    --brand-border: 30 30% 80%;
+    --brand-border-light: 30 25% 90%;
+    --brand-gradient-to: 20 40% 96%;
+  }
+
   /* ECS Health, Safety and Environmental assessment theme (UK): deep site-safety magenta, hue 324 */
   [data-theme="ukecs"] {
     --brand: 277 85% 56%;
@@ -10137,6 +10207,64 @@
     --brand-muted: 277 30% 45%;
     --brand-dark: 277 85% 71%;
     --brand-darker: 277 80% 81%;
+  }
+
+  .dark [data-theme="nccercore"] {
+    --brand: 30 40% 42.4%;
+    --brand-hover: 30 40% 34.4%;
+    --brand-light: 30 40% 13%;
+    --brand-gradient-to: 20 40% 11%;
+    --brand-border-light: 30 25% 24%;
+    --brand-border: 30 30% 34%;
+    --brand-muted: 30 30% 45%;
+    --brand-dark: 30 40% 65%;
+    --brand-darker: 30 35% 78%;
+  }
+
+  .dark [data-theme="fltlsae"] {
+    --brand-light: 277 40% 13%;
+    --brand-gradient-to: 267 40% 11%;
+    --brand-border-light: 277 25% 24%;
+    --brand-border: 277 30% 34%;
+    --brand-muted: 277 30% 45%;
+    --brand-dark: 277 85% 71%;
+    --brand-darker: 277 80% 81%;
+  }
+
+  .dark [data-theme="pangfweng"] {
+    --brand: 30 100% 36%;
+    --brand-hover: 30 100% 28%;
+    --brand-light: 30 40% 13%;
+    --brand-gradient-to: 20 40% 11%;
+    --brand-border-light: 30 25% 24%;
+    --brand-border: 30 30% 34%;
+    --brand-muted: 30 30% 45%;
+    --brand-dark: 30 100% 65%;
+    --brand-darker: 30 95% 78%;
+  }
+
+  .dark [data-theme="ardmsabd"] {
+    --brand: 273 85% 50%;
+    --brand-hover: 273 85% 42%;
+    --brand-light: 273 40% 13%;
+    --brand-gradient-to: 263 40% 11%;
+    --brand-border-light: 273 25% 24%;
+    --brand-border: 273 30% 34%;
+    --brand-muted: 273 30% 45%;
+    --brand-dark: 273 85% 65%;
+    --brand-darker: 273 80% 78%;
+  }
+
+  .dark [data-theme="nasmcnc"] {
+    --brand: 78 40% 34.9%;
+    --brand-hover: 78 40% 26.9%;
+    --brand-light: 78 40% 13%;
+    --brand-gradient-to: 68 40% 11%;
+    --brand-border-light: 78 25% 24%;
+    --brand-border: 78 30% 34%;
+    --brand-muted: 78 30% 45%;
+    --brand-dark: 78 40% 65%;
+    --brand-darker: 78 35% 78%;
   }
 
   .dark [data-theme="cacire"] {

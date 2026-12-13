@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Required course | Course of study on notarization, 3 hours of instruction with at least 180 minutes of instructional time, finished within 30 days; required before a first or renewed notary or electronic notary commission (from January 1, 2024 under the rule) | 14 Ill. Adm. Code 176.205, 176.225; 5 ILCS 312/2-101.5 |
-| Format | Examination at the end of the course of study; applicant must get a passing score | 5 ILCS 312/2-101.5; 14 Ill. Adm. Code 176.205(a) |
-| Exam provider | Course taught by providers or instructors certified by the Secretary of State; exam taken at the end of that course | 14 Ill. Adm. Code 176.205(b), (c) |
-| Study source | Course and exam content: the Illinois Notary Public Act, 14 Ill. Adm. Code 176 and other laws on notarial work | 14 Ill. Adm. Code 176.205(d), 176.225 |
+| Required course | Course of study on notarization, 3 hours of instruction with at least 180 minutes of instructional time, finished within 30 days; required before a first or renewed notary or electronic notary commission (from January 1, 2024 under the rule) | 14 Ill. Adm. Code 176.205, 176.225; 5 ILCS 312/2-101.5, https://ilga.gov/commission/jcar/admincode/014/014001760C02050R.html |
+| Format | Examination at the end of the course of study; applicant must get a passing score | 5 ILCS 312/2-101.5; 14 Ill. Adm. Code 176.205(a), https://ilga.gov/legislation/ilcs/documents/000503120K2-101.5.htm |
+| Exam provider | Course taught by providers or instructors certified by the Secretary of State; exam taken at the end of that course | 14 Ill. Adm. Code 176.205(b), (c), https://ilga.gov/commission/jcar/admincode/014/014001760C02050R.html |
+| Study source | Course and exam content: the Illinois Notary Public Act, 14 Ill. Adm. Code 176 and other laws on notarial work | 14 Ill. Adm. Code 176.205(d), 176.225, https://ilga.gov/commission/jcar/admincode/014/014001760C02050R.html |
 
 ## Sources
 

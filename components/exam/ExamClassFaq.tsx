@@ -10,6 +10,9 @@ import { teachPathFor } from "@/lib/teachPages";
 
 export const TEACHES: Record<string, string> = {
   ukecs: "an electrical apprenticeship or ECS card training program",
+  nccercore: "an NCCER Core construction skills program",
+  ardmsabd: "a diagnostic medical sonography program",
+  nasmcnc: "a nutrition coaching course",
   cslbb: "a California general building contractor training program",
   medsurgbc: "an ANCC medical-surgical nursing review course",
   faaamg: "an aviation maintenance technician school",

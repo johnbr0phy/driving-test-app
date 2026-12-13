@@ -10085,6 +10085,34 @@
     --brand-gradient-to: 20 40% 96%;
   }
 
+  /* ECS Health, Safety and Environmental assessment theme (UK): deep site-safety magenta, hue 324 */
+  [data-theme="ukecs"] {
+    --brand: 277 85% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 277 40% 96%;
+    --brand-hover: 277 85% 52%;
+    --brand-dark: 277 85% 50%;
+    --brand-darker: 277 80% 47%;
+    --brand-muted: 277 30% 68%;
+    --brand-border: 277 30% 80%;
+    --brand-border-light: 277 25% 90%;
+    --brand-gradient-to: 267 40% 96%;
+  }
+
+  /* CFA Level II theme (global): muted periwinkle, lighter than the Level I slate blue */
+  [data-theme="cfal2"] {
+    --brand: 265 35% 54%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 265 40% 96%;
+    --brand-hover: 265 35% 50%;
+    --brand-dark: 265 35% 48%;
+    --brand-darker: 265 30% 45%;
+    --brand-muted: 265 30% 68%;
+    --brand-border: 265 30% 80%;
+    --brand-border-light: 265 25% 90%;
+    --brand-gradient-to: 255 40% 96%;
+  }
+
   /* Florida CAM theme: palm-shaded teal */
   [data-theme="flcam"] {
     --brand: 266 100% 52%;
@@ -10257,6 +10285,26 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cfal2"] {
+    --brand-light: 265 40% 13%;
+    --brand-gradient-to: 255 40% 11%;
+    --brand-border-light: 265 25% 24%;
+    --brand-border: 265 30% 34%;
+    --brand-muted: 265 30% 45%;
+    --brand-dark: 265 35% 69%;
+    --brand-darker: 265 30% 79%;
+  }
+
+  .dark [data-theme="ukecs"] {
+    --brand-light: 277 40% 13%;
+    --brand-gradient-to: 267 40% 11%;
+    --brand-border-light: 277 25% 24%;
+    --brand-border: 277 30% 34%;
+    --brand-muted: 277 30% 45%;
+    --brand-dark: 277 85% 71%;
+    --brand-darker: 277 80% 81%;
   }
 
   .dark [data-theme="sgm8a"] {

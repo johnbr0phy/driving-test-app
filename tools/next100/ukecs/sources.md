@@ -256,6 +256,8 @@ Research started: 2026-12-12.
   coating, pipe lagging, most insulating board, large debris) only by an HSE-licensed contractor;
   if in doubt assume licensed and stop; face fit test for the model and size; disposable overalls
   never reused; never sweep, use a Type H vacuum or wet rags; waste double-bagged.
+  Re-read 2026-12-13 (page updated 2021-03-01): "These diseases typically take decades to develop
+  and cannot be cured."
 - HSE, "Asbestos - FAQs", https://www.hse.gov.uk/asbestos/faq.htm (fetched 2026-12-12). Gave:
   asbestos cement is non-licensed work with suitable training; NNLW notified before work starts
   with no minimum notice period; NNLW medical is a chest examination and lung function test;
@@ -499,3 +501,27 @@ Pages read, all fetched 2026-12-12:
   clearance distance or goalpost height. Facts F821 to F824.
 - GS6 (HSE, 4th edition): the only PDF copy returned by search (a council planning file) failed to
   load again. GS6 barrier distances and goalpost heights are NOT used.
+
+## Source check fixes (2026-12-13)
+
+Searches this run: 2. Pages read, all fetched 2026-12-13:
+
+- The Reporting of Injuries, Diseases and Dangerous Occurrences Regulations 2013, Schedule 2,
+  Part 1 (legislation.gov.uk), https://legislation.gov.uk/uksi/2013/1471/schedule/2/part/1.
+  Gave: paragraph 18, the complete or partial collapse (including falling, buckling or overturning)
+  of a substantial part of any scaffold more than 5 metres in height; any supporting part of any
+  slung or suspended scaffold which causes a working platform to fall (whether or not in use); or
+  any part of any scaffold where there would be a significant risk of drowning to a person falling
+  from it. The "only if over 5 m" in the HSE examples page entry above is the general case only.
+  Fact F212 corrected.
+- HSE, "Dangerous occurrences", https://hse.gov.uk/riddor/dangerous-occurences.htm. Gave the same
+  three scaffold cases as Schedule 2 paragraph 18, height measured from the base. Fact F212.
+- HSE, "A worker's guide to asbestos safety" (re-read, see the entry above): diseases typically take
+  decades to develop and cannot be cured.
+- Not re-read, corrected from the source check: RIDDOR burns wording is a burn (including scalding)
+  covering more than 10% of the body, or causing significant damage to the eyes, respiratory system
+  or other vital organs (fact F207). RCD checks: the HSE construction page says only "checked
+  daily"; the HSE electricity FAQ says the test button is pressed regularly (fact F712 now keeps
+  the two apart). The HSE enforcement guide entry above already gives that a prohibition notice can
+  take effect immediately or be deferred (fact F015 corrected). The HSE ladders page gives 30
+  minutes as a guide, not a limit (WAH-006 wording).

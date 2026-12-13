@@ -44,6 +44,31 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cfal2: {
+    answer:
+      "CFA Level II is the second of three exams in the CFA Program run by CFA Institute. It is built of 22 item sets, each a vignette followed by four multiple-choice questions, 88 questions in all, of which 20 sets are scored and 2 are unscored trial sets. The exam runs in two sessions of 132 minutes with an optional break. The topic weights are Quantitative Methods 5 to 10%, Economics 5 to 10%, Financial Statement Analysis 10 to 15%, Corporate Finance 5 to 10%, Equities 10 to 15%, Fixed Income 10 to 15%, Derivatives and Risk Management 5 to 10%, Alternative Investments 5 to 10%, Portfolio Construction 10 to 15% and Ethical and Professional Standards 10 to 15%.",
+    rows: [
+      { label: "Format", value: "22 item sets of 4 questions (88 questions)" },
+      { label: "Scored", value: "20 item sets; 2 are unscored trial sets" },
+      { label: "Time", value: "Two sessions of 132 minutes" },
+      { label: "Topics", value: "10, Quantitative Methods to Ethics" },
+      { label: "Run by", value: "CFA Institute" },
+    ],
+    basedOn: "the CFA Institute Level II exam page and Level II topic weights, checked December 2026",
+    source: { name: "CFA Institute: Level II exam", url: "https://cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam" },
+  },
+  ukecs: {
+    answer:
+      "The ECS Health, Safety and Environmental assessment is the health and safety test electricians and other electrotechnical workers take to get an ECS card from the JIB (England, Wales and Northern Ireland) or SJIB (Scotland). It has 50 multiple-choice questions in 30 minutes, and you need 43 correct to pass.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "30 minutes" },
+      { label: "Pass mark", value: "43 of 50" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the SJIB ECS HSE assessment FAQs and the ECS Health, Safety and Environmental Assessment revision guide, checked December 2026",
+    source: { name: "SJIB: ECS HSE assessment FAQs", url: "https://sjib.org.uk/ecs-hse-assessment/assessments-faqs/" },
+  },
   coa: {
     answer:
       "The Certified Ophthalmic Assistant (COA) exam is the entry-level certification exam of IJCAHPO, the International Joint Commission on Allied Health Personnel in Ophthalmology. It has 200 scored multiple-choice questions and a 3-hour time limit, and is taken on computer at a Pearson VUE test centre. IJCAHPO does not publish the passing score.",

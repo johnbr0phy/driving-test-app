@@ -1,0 +1,244 @@
+{
+ "_": "Topic plan for the cfal2 bank (2026-12-12). CFA Institute's Level II page gives ten topic areas with weight ranges; spec.json has one category per area (pools 16 or 24, from the range midpoints). The topics inside each area follow the 2027 Level II learning modules named in CFA Institute's 2027 errata notice. Targets sum to each category's pool. Level II is a professional exam that tests applying models to cases, so caseShareMin is 0.6 (BUILDER.md, level test 3). Note: the CASE regex in tools/fastbuild/check_facts.py counts only person words (client, analyst and manager do not count), so stems must name a person the regex knows, or the gate must decide as it did for az305. Thin areas: Portfolio Construction's 'Economics and Investment Markets' module and Standard VII have no fact. 2026-12-13: 'integration of FSA techniques' removed (no Level II fact found beyond the Level I DuPont and IFRS 16 basics the fact gate cut); its target of 2 moved to 'analysis of financial institutions' (7 to 9). 2026-12-13: 'market risk and hedging' cut to target and min 2 (only F128 survived the fact gate; F129 to F131 were cut); its other 3 went to multifactor models and ETFs as written.",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "multiple regression and misspecification",
+   "segment": "QNT",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "time-series analysis",
+   "segment": "QNT",
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "machine learning",
+   "segment": "QNT",
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "big data projects",
+   "segment": "QNT",
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "FX quotes, forwards and arbitrage",
+   "segment": "ECO",
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "parity conditions and carry trade",
+   "segment": "ECO",
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "exchange rate policy and crises",
+   "segment": "ECO",
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "economic growth",
+   "segment": "ECO",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "intercorporate investments and business combinations",
+   "segment": "FSA",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "pensions and share-based compensation",
+   "segment": "FSA",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "analysis of financial institutions",
+   "segment": "FSA",
+   "target": 9,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "cost of capital: beta, WACC and cost of debt",
+   "segment": "CRP",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "discount rate consistency and private companies",
+   "segment": "CRP",
+   "target": 7,
+   "min": 5,
+   "max": 8
+  },
+  {
+   "name": "valuation model choice and private companies",
+   "segment": "EQT",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "free cash flow and growth",
+   "segment": "EQT",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "residual income valuation",
+   "segment": "EQT",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "price and enterprise value multiples",
+   "segment": "EQT",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "term structure and spot rates",
+   "segment": "FIX",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "arbitrage-free valuation and OAS",
+   "segment": "FIX",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "credit analysis models",
+   "segment": "FIX",
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "credit default swaps",
+   "segment": "FIX",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "forwards and swaps",
+   "segment": "DER",
+   "target": 11,
+   "min": 8,
+   "max": 13
+  },
+  {
+   "name": "option pricing",
+   "segment": "DER",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "commodities and commodity derivatives",
+   "segment": "ALT",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "real estate valuation and REIT measures",
+   "segment": "ALT",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "active management and attribution",
+   "segment": "PRT",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "multifactor models",
+   "segment": "PRT",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "market risk and hedging",
+   "segment": "PRT",
+   "target": 2,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "exchange-traded funds",
+   "segment": "PRT",
+   "target": 4,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "Standard I: professionalism",
+   "segment": "ETH",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Standard II: integrity of capital markets",
+   "segment": "ETH",
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "Standard III: duties to clients",
+   "segment": "ETH",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Standard IV: duties to employers",
+   "segment": "ETH",
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "Standards V and VI: analysis, conflicts and priority",
+   "segment": "ETH",
+   "target": 4,
+   "min": 2,
+   "max": 6
+  }
+ ]
+}

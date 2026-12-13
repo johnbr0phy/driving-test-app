@@ -10,79 +10,27 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
+import { insuranceStatePractice } from "@/lib/stateLandings";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const statePractice = [
-  {
-    name: "Texas",
-    href: "/life-health-insurance-practice-test/texas",
-    body: "130 source-checked questions on the Pearson VUE Texas outline: 100 general and 30 Texas questions, including HMO rules.",
-  },
-  {
-    name: "Florida",
-    href: "/life-health-insurance-practice-test/florida",
-    body: "150 questions like the real 2-15 exam: general knowledge plus Florida law for life, annuities (including variable) and health.",
-  },
-  {
-    name: "California",
-    href: "/life-health-insurance-practice-test/california",
-    body: "150 questions like CDI's combined life and accident and health exam, with California law, senior protections and Cal-COBRA.",
-  },
-  // state variants batch 2 (generated)
-  {
-    name: "New York",
-    href: "/life-health-insurance-practice-test/new-york",
-    body: "150 questions like PSI's combined Series 17-55 exam, with New York Insurance Law, Regulations 60, 187 and 194, DBL and Paid Family Leave woven in.",
-  },
-  {
-    name: "Pennsylvania",
-    href: "/life-health-insurance-practice-test/pennsylvania",
-    body: "150 questions like PSI's Series 16-03 exam, with Pennsylvania free look, grace, reinstatement, Medigap, long-term care and the 2024 rebating and CE rules.",
-  },
-  {
-    name: "Illinois",
-    href: "/life-health-insurance-practice-test/illinois",
-    body: "Both Illinois lines, Life and Accident & Health, in one 150-question test: 88 general and 62 Illinois questions on licensing, replacement, Medicare supplement and long-term care.",
-  },
-  {
-    name: "Ohio",
-    href: "/life-health-insurance-practice-test/ohio",
-    body: "150 questions like PSI's combined life, accident and health exam (Series 11-35), with Ohio rules on licensing, replacement, health insuring corporations, dependents and long-term care.",
-  },
-  {
-    name: "Georgia",
-    href: "/life-health-insurance-practice-test/georgia",
-    body: "125 questions like Pearson VUE's Georgia life, accident and sickness combo exam: 100 general and 25 Georgia law questions.",
-  },
-  {
-    name: "North Carolina",
-    href: "/life-health-insurance-practice-test/north-carolina",
-    body: "Both North Carolina exams in one 110-question test: the Life Agent and Accident and Health Agent exams, with 28 North Carolina law questions.",
-  },
-  {
-    name: "Michigan",
-    href: "/life-health-insurance-practice-test/michigan",
-    body: "150 questions like PSI's combined life, accident and health exam (16-80), with Michigan Insurance Code rules on licensing, life policy provisions, dependents and long-term care.",
-  },
-  {
-    name: "New Jersey",
-    href: "/life-health-insurance-practice-test/new-jersey",
-    body: "Both New Jersey producer exams, Life and Accident & Health, in one 150-question test: 88 general and 62 New Jersey questions, including replacement, prompt pay and temporary disability.",
-  },
-  {
-    name: "Virginia",
-    href: "/life-health-insurance-practice-test/virginia",
-    body: "140 questions like Prometric's combined Series 11-01 exam: general topics with Virginia licensing, policy, Medicare supplement and long-term care law.",
-  },
-  {
-    name: "Washington",
-    href: "/life-health-insurance-practice-test/washington",
-    body: "150 questions like PSI's life and disability combo exam: 105 general and 45 Washington insurance law questions.",
-  },
-  // end batch 2
-];
+const statePractice = insuranceStatePractice("insurance", {
+  "California": "150 questions like CDI's combined life and accident and health exam, with California law, senior protections and Cal-COBRA.",
+  "Florida": "150 questions like the real 2-15 exam: general knowledge plus Florida law for life, annuities (including variable) and health.",
+  "Georgia": "125 questions like Pearson VUE's Georgia life, accident and sickness combo exam: 100 general and 25 Georgia law questions.",
+  "Illinois": "Both Illinois lines, Life and Accident & Health, in one 150-question test: 88 general and 62 Illinois questions on licensing, replacement, Medicare supplement and long-term care.",
+  "Michigan": "150 questions like PSI's combined life, accident and health exam (16-80), with Michigan Insurance Code rules on licensing, life policy provisions, dependents and long-term care.",
+  "New Jersey": "Both New Jersey producer exams, Life and Accident & Health, in one 150-question test: 88 general and 62 New Jersey questions, including replacement, prompt pay and temporary disability.",
+  "New York": "150 questions like PSI's combined Series 17-55 exam, with New York Insurance Law, Regulations 60, 187 and 194, DBL and Paid Family Leave woven in.",
+  "North Carolina": "Both North Carolina exams in one 110-question test: the Life Agent and Accident and Health Agent exams, with 28 North Carolina law questions.",
+  "Ohio": "150 questions like PSI's combined life, accident and health exam (Series 11-35), with Ohio rules on licensing, replacement, health insuring corporations, dependents and long-term care.",
+  "Pennsylvania": "150 questions like PSI's Series 16-03 exam, with Pennsylvania free look, grace, reinstatement, Medigap, long-term care and the 2024 rebating and CE rules.",
+  "Texas": "130 source-checked questions on the Pearson VUE Texas outline: 100 general and 30 Texas questions, including HMO rules.",
+  "Virginia": "140 questions like Prometric's combined Series 11-01 exam: general topics with Virginia licensing, policy, Medicare supplement and long-term care law.",
+  "Washington": "150 questions like PSI's life and disability combo exam: 105 general and 45 Washington insurance law questions.",
+});
+const stateCoverage = `We offer practice for ${statePractice.length} states. Choose your state above for three shorter tests and a full practice exam covering general topics and state law. If your state is missing, use the 200 general questions here and study your state laws separately.`;
 
 const title = "Free Life and Health Insurance Practice Test 2026";
 const metaDescription =
@@ -150,7 +98,7 @@ const jsonLd = {
           name: "Does this cover my state's exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Three shorter tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every Pearson VUE, PSI or Prometric exam; the state portion (license law, free-look lengths, replacement rules, guaranty limits) is separate, and no question here states one state's rule as universal.",
+            text: stateCoverage,
           },
         },
         {
@@ -255,12 +203,12 @@ export default function InsuranceLandingPage() {
       {/* State practice */}
       <div className="max-w-5xl mx-auto px-6 pb-16 md:pb-24">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 text-center mb-4">
-          State Practice: 13 States
+          State Practice: {statePractice.length} States
         </h2>
         <p className="text-lg text-gray-600 dark:text-gray-300 text-center max-w-2xl mx-auto mb-10">
           In each state, three shorter tests and a full-length exam cover national topics and state insurance law. Progress is saved separately for each state.
         </p>
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {statePractice.map((s) => (
             <a
               key={s.href}
@@ -379,7 +327,7 @@ export default function InsuranceLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does this cover my state&apos;s exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Three shorter tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every Pearson VUE, PSI or Prometric exam; the state portion (license law, free-look lengths, replacement rules, guaranty limits) is separate, and no question here states one state&apos;s rule as universal.
+              {stateCoverage}
             </p>
           </div>
           <div>

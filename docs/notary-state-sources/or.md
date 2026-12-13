@@ -10,11 +10,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Oregon Secretary of State (Corporation Division); exam given by SOS or an approved entity | ORS 194.325; SOS Notary Qualifications page |
-| Format | Online, open book; yes/no, true/false and multiple choice; retakes unlimited | Oregon Notary Public Guide Ch. 1 |
-| Pass score | Miss no more than 4 of 20 (stated on the SOS exam form; may be an older version) | SOS notary-commission-app-exam.pdf |
-| Required course | Notary Basics, completed within 6 months before applying; required before every new commission from Jan 1, 2025 | SOS Notary Training page; Guide FAQ 4-5 |
-| Study source | Oregon Notary Public Guide, ORS chapter 194, OAR chapter 160 division 100 | SOS exam form; Guide |
+| Exam provider | Oregon Secretary of State (Corporation Division); exam given by SOS or an approved entity | ORS 194.325; SOS Notary Qualifications page, https://sos.oregon.gov/business/Pages/notary-qualification.aspx |
+| Format | Online, open book; yes/no, true/false and multiple choice; retakes unlimited | Oregon Notary Public Guide Ch. 1, https://sos.oregon.gov/business/notary/Documents/notary-guide.pdf |
+| Pass score | Miss no more than 4 of 20 (stated on the SOS exam form; may be an older version) | SOS notary-commission-app-exam.pdf, https://sos.oregon.gov/business/Documents/notary-forms/notary-commission-app-exam.pdf |
+| Required course | Notary Basics, completed within 6 months before applying; required before every new commission from Jan 1, 2025 | SOS Notary Training page; Guide FAQ 4-5, https://sos.oregon.gov/business/notary/Pages/notary-training.aspx |
+| Study source | Oregon Notary Public Guide, ORS chapter 194, OAR chapter 160 division 100 | SOS exam form; Guide, https://sos.oregon.gov/business/Documents/notary-forms/notary-commission-app-exam.pdf |
 
 ## Sources
 

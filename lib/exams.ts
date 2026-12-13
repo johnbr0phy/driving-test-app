@@ -136,6 +136,10 @@ export interface ExamConfig {
   questionsPerTest: number;
   /** Null when the owner publishes no numeric threshold; show raw scores only. */
   passPct: number | null;
+  /** True when the owner publishes no single numeric pass mark, so passPct is
+   *  only Tigertest's practice target. State landings and llms.txt then call it
+   *  a practice target, not the score needed to pass. */
+  passIsTarget?: boolean;
   /** Questions per content area in each practice test (sums to questionsPerTest). */
   blueprint: Record<string, number>;
   trainingSets: ExamTrainingSetDef[];
@@ -38092,6 +38096,8 @@ export interface StateVariantSpec {
   general: number;
   /** Raw scores when the owner publishes no numeric passing threshold. */
   passPct: number | null;
+  /** Set when the state publishes no single numeric pass mark (stateExamFacts.json says so): passPct is a practice target. */
+  passIsTarget?: boolean;
   /** Category counts of the built bank (the category counts of data/<stem>-<st>-questions.json). */
   blueprint: Record<string, number>;
   /** Each category belongs to exactly one separately scored paper. */
@@ -38139,6 +38145,8 @@ export interface StateOnlyVariantSpec {
   testCount: number;
   questionsPerTest: number;
   passPct: number;
+  /** Set when the state publishes no single numeric pass mark (stateExamFacts.json says so): passPct is a practice target. */
+  passIsTarget?: boolean;
   /** Category counts per test; each category's bank holds blueprint x testCount questions. */
   blueprint: Record<string, number>;
   categoryLabels: Record<string, string>;
@@ -38335,6 +38343,7 @@ function stateOnlyVariantFromSpec(familyId: string, spec: StateOnlyVariantSpec):
     testCount: spec.testCount,
     questionsPerTest: spec.questionsPerTest,
     passPct: spec.passPct,
+    ...(spec.passIsTarget ? { passIsTarget: true } : {}),
     blueprint: spec.blueprint,
     trainingSets: spec.sets.map((set, i) => {
       const perSet = set.categories.reduce((n, c) => n + spec.blueprint[c], 0);
@@ -38407,6 +38416,7 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
     testCount: 1,
     questionsPerTest: spec.total,
     passPct: spec.passPct,
+    ...(spec.passIsTarget ? { passIsTarget: true } : {}),
     blueprint: spec.blueprint,
     trainingSets: t.sets.map((set, i) => {
       const categories = spec.setCategories?.[String(i + 1)] ?? set.categories;

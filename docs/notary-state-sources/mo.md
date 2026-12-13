@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Missouri Secretary of State administers the examination | RSMo 486.630.3(2) |
-| Pass score | 80% or better | RSMo 486.630.3(2); SOS Notary FAQ |
-| Required course | Applicant attests to reading the Missouri Notary Public Handbook or completing training prescribed by the Secretary (Online or Written Notary Training Course) | RSMo 486.630.3(1); SOS Notary FAQ |
-| Study source | Missouri Notary Public Handbook; exam and training based on notarial laws, procedures and ethics | RSMo 486.630.3, .4 |
+| Exam provider | Missouri Secretary of State administers the examination | RSMo 486.630.3(2), https://revisor.mo.gov/main/OneSection.aspx?bid=48481&hl=&section=486.630 |
+| Pass score | 80% or better | RSMo 486.630.3(2); SOS Notary FAQ, https://revisor.mo.gov/main/OneSection.aspx?bid=48481&hl=&section=486.630 |
+| Required course | Applicant attests to reading the Missouri Notary Public Handbook or completing training prescribed by the Secretary (Online or Written Notary Training Course) | RSMo 486.630.3(1); SOS Notary FAQ, https://revisor.mo.gov/main/OneSection.aspx?bid=48481&hl=&section=486.630 |
+| Study source | Missouri Notary Public Handbook; exam and training based on notarial laws, procedures and ethics | RSMo 486.630.3, .4, https://revisor.mo.gov/main/OneSection.aspx?bid=48481&hl=&section=486.630 |
 
 ## Sources
 

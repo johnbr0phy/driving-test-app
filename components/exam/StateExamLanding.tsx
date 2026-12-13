@@ -76,7 +76,9 @@ function pageCopy(variant: ExamConfig) {
         },
         {
           q: `What score do I need on the ${state} practice test?`,
-          a: `Each practice test passes at ${variant.passPct} percent, the line Tigertest uses for ${state}. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`,
+          a: variant.passIsTarget
+            ? `${state} does not publish a single numeric pass mark for this exam, so ${variant.passPct} percent on each practice test is a Tigertest practice target. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`
+            : `Each practice test passes at ${variant.passPct} percent, the line Tigertest uses for ${state}. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`,
         },
         {
           q: `Does this cover ${state} notary law?`,
@@ -104,7 +106,9 @@ function pageCopy(variant: ExamConfig) {
       q: `What score do I need on the ${state} practice exam?`,
       a: variant.passPct === null
         ? "The practice exam shows how many questions you got right, with no pass mark. Use your results by topic to choose what to study next."
-        : `The practice exam passes at ${variant.passPct} percent, the line Tigertest uses for ${state}. A practice score does not predict your result on the real exam, so use it to find the content areas to drill.`,
+        : variant.passIsTarget
+          ? `${state} does not publish a single numeric pass mark for this exam, so ${variant.passPct} percent on the practice exam is a Tigertest practice target. A practice score does not predict your result on the real exam, so use it to find the content areas to drill.`
+          : `The practice exam passes at ${variant.passPct} percent, the line Tigertest uses for ${state}. A practice score does not predict your result on the real exam, so use it to find the content areas to drill.`,
     },
     provider
       ? {
@@ -331,7 +335,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
         </div>
         <div className="mt-6 bg-gray-50 dark:bg-gray-950 rounded-2xl p-6 border border-gray-200 dark:border-gray-800">
           <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">
-            {stateOnly ? `Each of the ${variant.testCount} practice tests` : variant.statePapers ? "Combined practice" : "Full-length practice exam"}: {variant.questionsPerTest} questions, {variant.passPct === null ? "raw scores only" : `${variant.passPct}% to pass`}
+            {stateOnly ? `Each of the ${variant.testCount} practice tests` : variant.statePapers ? "Combined practice" : "Full-length practice exam"}: {variant.questionsPerTest} questions, {variant.passPct === null ? "raw scores only" : variant.passIsTarget ? `${variant.passPct}% practice target` : `${variant.passPct}% to pass`}
           </h3>
           <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-1 text-gray-600 dark:text-gray-300">
             {blueprint.map((b) => (

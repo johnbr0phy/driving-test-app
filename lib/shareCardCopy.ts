@@ -3,6 +3,8 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   fltlsae: { description: "Practice for the Florida TLSAE drug and alcohol course test: BAC, DUI and implied consent laws, traffic rules and sharing the road." },
   ardmsabd: { description: "Free-to-start practice for the ARDMS Abdomen (AB) exam: 200 original questions weighted like the Inteleos content outline." },
   nasmcnc: { description: "Original NASM CNC practice questions on energy balance, protein, micronutrients, supplements, motivational interviewing, food labels and popular diets." },
+  cacire: { title: "CIRO CIRE Practice Test", description: "Work through Canadian trading rules and client decisions in 50-question practice tests." },
+  medsurgbc: { title: "ANCC MEDSURG-BC practice", description: "Practice clinical decisions in 200 original questions, from assessment and care planning to delegation." },
   arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },
   faaamg: { description: "Practice the 12 General subjects for the FAA aviation mechanic certificate with four mixed tests and explanations." },
   cacsc2: { description: "Original practice questions on every Exam 2 topic of the Canadian Securities Course, with explanations." },

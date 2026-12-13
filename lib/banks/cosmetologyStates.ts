@@ -3,3 +3,6 @@
 // lib/banks/all.ts. App pages never import this: they load one state's chunk
 // on demand through lib/stateBankLoader.ts.
 import "./states/cosmetology-ca";
+import "./states/cosmetology-tx";
+import "./states/cosmetology-pa";
+import "./states/cosmetology-fl";

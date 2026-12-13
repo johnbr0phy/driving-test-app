@@ -9959,6 +9959,62 @@
     --brand-gradient-to: 275 40% 96%;
   }
 
+  /* FDNY S-13 standpipe supervision, dark copper */
+  [data-theme="fdnys13"] {
+    --brand: 27 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 27 40% 96%;
+    --brand-hover: 27 100% 6%;
+    --brand-dark: 27 100% 5%;
+    --brand-darker: 27 95% 4%;
+    --brand-muted: 27 30% 68%;
+    --brand-border: 27 30% 80%;
+    --brand-border-light: 27 25% 90%;
+    --brand-gradient-to: 17 40% 96%;
+  }
+
+  /* ANCC MEDSURG-BC deep violet */
+  [data-theme="medsurgbc"] {
+    --brand: 257 30% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 257 40% 96%;
+    --brand-hover: 257 30% 8%;
+    --brand-dark: 257 30% 6%;
+    --brand-darker: 257 25% 4%;
+    --brand-muted: 257 30% 68%;
+    --brand-border: 257 30% 80%;
+    --brand-border-light: 257 25% 90%;
+    --brand-gradient-to: 247 40% 96%;
+  }
+
+  /* California General Building (B), dark blueprint indigo */
+  [data-theme="cslbb"] {
+    --brand: 241 62% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 241 40% 96%;
+    --brand-hover: 241 62% 6%;
+    --brand-dark: 241 62% 5%;
+    --brand-darker: 241 57% 4%;
+    --brand-muted: 241 30% 68%;
+    --brand-border: 241 30% 80%;
+    --brand-border-light: 241 25% 90%;
+    --brand-gradient-to: 231 40% 96%;
+  }
+
+  /* Canadian Investment Regulatory Exam, dark maple */
+  [data-theme="cacire"] {
+    --brand: 358 26% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 358 40% 96%;
+    --brand-hover: 358 26% 6%;
+    --brand-dark: 358 26% 5%;
+    --brand-darker: 358 21% 4%;
+    --brand-muted: 358 30% 68%;
+    --brand-border: 358 30% 80%;
+    --brand-border-light: 358 25% 90%;
+    --brand-gradient-to: 348 40% 96%;
+  }
+
   /* Austria driving theory theme (violet; the Austrian reds and raspberry were all taken on 2026-12-13) */
   [data-theme="attheorie"] {
     --brand: 279 100% 56%;
@@ -10161,6 +10217,54 @@
     --brand-muted: 78 30% 45%;
     --brand-dark: 78 40% 65%;
     --brand-darker: 78 35% 78%;
+  }
+
+  .dark [data-theme="cacire"] {
+    --brand: 358 26% 50%;
+    --brand-hover: 358 26% 42%;
+    --brand-light: 358 40% 13%;
+    --brand-gradient-to: 348 40% 11%;
+    --brand-border-light: 358 25% 24%;
+    --brand-border: 358 30% 34%;
+    --brand-muted: 358 30% 45%;
+    --brand-dark: 358 26% 65%;
+    --brand-darker: 358 21% 78%;
+  }
+
+  .dark [data-theme="cslbb"] {
+    --brand: 241 62% 50%;
+    --brand-hover: 241 62% 42%;
+    --brand-light: 241 40% 13%;
+    --brand-gradient-to: 231 40% 11%;
+    --brand-border-light: 241 25% 24%;
+    --brand-border: 241 30% 34%;
+    --brand-muted: 241 30% 45%;
+    --brand-dark: 241 62% 67%;
+    --brand-darker: 241 57% 78%;
+  }
+
+  .dark [data-theme="medsurgbc"] {
+    --brand: 257 30% 50%;
+    --brand-hover: 257 30% 42%;
+    --brand-light: 257 40% 13%;
+    --brand-gradient-to: 247 40% 11%;
+    --brand-border-light: 257 25% 24%;
+    --brand-border: 257 30% 34%;
+    --brand-muted: 257 30% 45%;
+    --brand-dark: 257 30% 65%;
+    --brand-darker: 257 25% 78%;
+  }
+
+  .dark [data-theme="fdnys13"] {
+    --brand: 27 100% 37.5%;
+    --brand-hover: 27 100% 29.5%;
+    --brand-light: 27 40% 13%;
+    --brand-gradient-to: 17 40% 11%;
+    --brand-border-light: 27 25% 24%;
+    --brand-border: 27 30% 34%;
+    --brand-muted: 27 30% 45%;
+    --brand-dark: 27 100% 65%;
+    --brand-darker: 27 95% 78%;
   }
 
   .dark [data-theme="arrtbdo"] {

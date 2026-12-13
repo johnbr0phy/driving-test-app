@@ -18,7 +18,7 @@ const rows = families.flatMap((family) => specFile[family].map((row) => ({ famil
 const rowFor = (id) => rows.find((r) => r.id === id).row;
 
 // Every field the template reads. A misspelt field would be ignored silently, so it is refused here.
-const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'blueprint', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
+const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'blueprint', 'statePapers', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
 const STATE_ONLY_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'questionIdPrefix', 'testCount', 'questionsPerTest', 'passPct', 'blueprint', 'categoryLabels', 'sets', 'trainingSub', 'testsHeading', 'heroLead', 'heroDone', 'sourceLine', 'stateQuestions', 'note'];
 const STATE_ONLY = new Set(['notary']);
 
@@ -43,6 +43,20 @@ test('rows use only the fields the template reads', () => {
     const allowed = STATE_ONLY.has(family) ? STATE_ONLY_FIELDS : NATIONAL_PLUS_STATE_FIELDS;
     for (const key of Object.keys(row)) assert.ok(allowed.includes(key), `${id}: unknown field "${key}"`);
   }
+});
+
+test('separate state papers must partition the blueprint with nonempty labels and valid timers', () => {
+  const row = rowFor('cosmetology-fl');
+  const [first, second] = row.statePapers;
+  const invalid = (papers) => assert.throws(
+    () => stateVariantFromSpec('cosmetology', { ...row, statePapers: papers }),
+    /invalid state paper allocation/
+  );
+  invalid([first]);
+  invalid([{ ...first, categories: first.categories.slice(1) }, second]);
+  invalid([first, { ...second, categories: [...second.categories, first.categories[0]] }]);
+  invalid([first, { ...second, minutes: 0 }]);
+  invalid([first, { ...second, label: ' ' }]);
 });
 
 test('a state-only row must cover its blueprint with its sets', () => {

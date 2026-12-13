@@ -12,6 +12,8 @@ export const TEACHES: Record<string, string> = {
   nccercore: "an NCCER Core construction skills program",
   ardmsabd: "a diagnostic medical sonography program",
   nasmcnc: "a nutrition coaching course",
+  cslbb: "a California general building contractor training program",
+  medsurgbc: "an ANCC medical-surgical nursing review course",
   faaamg: "an aviation maintenance technician school",
   cacsc2: "a Canadian Securities Course study group",
   attheorie: "a class B course at an Austrian driving school (Fahrschule)",

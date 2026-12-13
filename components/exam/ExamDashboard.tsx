@@ -24,7 +24,7 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
 import { computeMissSummary } from "@/lib/missedQuestions";
-import { ExamConfig, TrainingPart, examFamilyId, examLandingPath, examTestLength, getExamById, examTrainingParts, getExamVariant, isMockTest, trainingPartName, trainingPartOf } from "@/lib/exams";
+import { ExamConfig, TrainingPart, examFamilyId, examLandingPath, examTestLength, getExamById, examTrainingParts, getExamVariant, isMockTest, statePaperAt, trainingPartName, trainingPartOf } from "@/lib/exams";
 import { useTestSetMigration } from "@/hooks/useTestSetMigration";
 import { ExamStateLine, ExamStatePrompt } from "@/components/exam/ExamStatePicker";
 import { LanguageLabel, TestLanguageChoice, TestSettingsLine } from "@/components/TestLanguageChoice";
@@ -290,8 +290,9 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     const locked = locks.testLocked(testId);
 
     // The translated string only covers 50-question tests (ham has 35, CA real estate 150).
-    let subtitle = mock
-      ? ui.mockSub(len, exam.mockExams!.minutes)
+    const minutes = statePaperAt(exam, n)?.minutes ?? (mock ? exam.mockExams?.minutes : undefined);
+    let subtitle = minutes
+      ? ui.mockSub(len, minutes)
       : len === 50 ? t("testCard.fiftyQuestions") : ui.questionsCount(len);
     if (activelyInProgress) {
       subtitle = `${answeredCount}/${len} ${t("testCard.answered")}`;

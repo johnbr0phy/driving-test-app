@@ -20,6 +20,8 @@ const TEACHER_LED = new Set([
   "nccercore",
   "ardmsabd",
   "nasmcnc",
+  "cslbb",
+  "medsurgbc",
   "faaamg",
   "cacsc2",
   "attheorie",

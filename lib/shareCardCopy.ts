@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  sgm8a: { title: "CMFAS M8A Practice Test", description: "Practise Collective Investment Schemes II with 200 questions on structured products, derivatives, fund payoffs and client cases." },
   cacire: { title: "CIRO CIRE Practice Test", description: "Work through Canadian trading rules and client decisions in 50-question practice tests." },
   medsurgbc: { title: "ANCC MEDSURG-BC practice", description: "Practice clinical decisions in 200 original questions, from assessment and care planning to delegation." },
   arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },

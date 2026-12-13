@@ -241,6 +241,12 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sgm8aProducts: "Introduction to Structured Products",
+    sgm8aRisks: "Structured Product Risks",
+    sgm8aDerivatives: "Understanding Derivatives",
+    sgm8aFunds: "Introduction to Structured Funds",
+    sgm8aExamples: "Examples of Structured Funds",
+    sgm8aCases: "Case Studies",
     rshdetShop: "Common Occupational Skills",
     rshdetEngine: "Engines and Supporting Systems",
     rshdetChassis: "Steering, Suspension, Brakes, Tracks and Wheels",

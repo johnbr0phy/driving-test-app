@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sgm8a: {
+    answer:
+      "CMFAS M8A is the Singapore College of Insurance exam on Collective Investment Schemes II. You have one hour for 50 multiple-choice questions. You need 35 correct answers to pass.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour" },
+      { label: "Pass mark", value: "70% (35 of 50)" },
+      { label: "Format", value: "In English, on a computer, closed book" },
+    ],
+    basedOn: "the Singapore College of Insurance M8A exam details, checked December 2026",
+    source: { name: "Singapore College of Insurance, M8A Collective Investment Schemes II", url: "https://www.scicollege.org.sg/Exam/ExamDetails/M8A" },
+  },
   carshdet: {
     answer:
       "Canada's Red Seal Heavy Duty Equipment Technician exam has 135 multiple-choice questions. You have four hours to write it and need 70% to pass. Electrical and electronic systems and fluid power account for 50 questions together.",

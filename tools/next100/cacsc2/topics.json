@@ -1,5 +1,5 @@
 {
- "_": "Topic plan for the CSC Exam 2 bank (2026-12-12). Groups follow CSI's Exam 2 weightings: 1 investment analysis, 2 portfolio analysis, 3 mutual funds, 4 alternative, managed and structured products, 5 ETFs, 6 institutional client, 7 fee-based accounts and retail client, 8 taxation. Targets per group sum to the category pool. Revised 2026-12-12 after the fact gate: perTest 9, 7, 7, 8, 5, 5, 4, 5 (pools 36, 28, 28, 32, 20, 20, 16, 20); topic targets sum to each pool and no max exceeds twice the topic's facts. Revised again 2026-12-12 after fact gate round 2: topic ranges trimmed to the facts left, and a permitted clients and buy-side roles topic added to the institutional group (NI 31-103). Revised again 2026-12-12 after fact gate round 3: F418, F420, F525 to F527, F621 and F622 cut; the permitted clients and buy-side roles topic lost all its facts and was merged into the other two institutional topics; ETF and retail client ranges trimmed to the facts left. Spec unchanged, so ETF, INS and RET stay short of their fact minimums.",
+ "_": "Topic plan for the CSC Exam 2 bank (2026-12-12). Groups follow CSI's Exam 2 weightings: 1 investment analysis, 2 portfolio analysis, 3 mutual funds, 4 alternative, managed and structured products, 5 ETFs, 6 institutional client, 7 fee-based accounts and retail client, 8 taxation. Targets per group sum to the category pool. Revised 2026-12-12 after the fact gate: perTest 9, 7, 7, 8, 5, 5, 4, 5 (pools 36, 28, 28, 32, 20, 20, 16, 20); topic targets sum to each pool and no max exceeds twice the topic's facts. Revised again 2026-12-12 after fact gate round 2: topic ranges trimmed to the facts left, and a permitted clients and buy-side roles topic added to the institutional group (NI 31-103). Revised again 2026-12-12 after fact gate round 3: F418, F420, F525 to F527, F621 and F622 cut; the permitted clients and buy-side roles topic lost all its facts and was merged into the other two institutional topics; ETF and retail client ranges trimmed to the facts left. Spec unchanged, so ETF, INS and RET stay short of their fact minimums. Revised again 2026-12-12 after the retry top-up (F421 to F423, F528 to F530, F623 to F626): an institutional client suitability topic added (NI 31-103 waiver), institutional and retail ranges rebalanced.",
  "topics": [
   {
    "name": "financial statement ratios",
@@ -125,27 +125,34 @@
    "group": 6,
    "target": 7,
    "min": 5,
-   "max": 8
+   "max": 10
   },
   {
    "name": "institutional trade matching and settlement",
    "group": 6,
-   "target": 13,
-   "min": 10,
-   "max": 14
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "institutional client suitability",
+   "group": 6,
+   "target": 2,
+   "min": 1,
+   "max": 2
   },
   {
    "name": "fee-based accounts and the retail client",
    "group": 7,
-   "target": 7,
-   "min": 5,
-   "max": 8
+   "target": 8,
+   "min": 6,
+   "max": 10
   },
   {
    "name": "estate planning",
    "group": 7,
-   "target": 9,
-   "min": 7,
+   "target": 8,
+   "min": 6,
    "max": 10
   },
   {

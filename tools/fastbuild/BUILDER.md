@@ -313,6 +313,12 @@ python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts
 ```
 Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors.
 
+Every rewrite is a new item. On Dec 13 2026 the attheorie and cacsc2 retries fixed cues and
+blind-review findings, and the rewrites brought new cues three rounds running. So after any fix,
+reread the changed items options-only before their blind reread, and stop at round 4: tag what is
+left and name it in the PR. On a retry, top up the fact sheet and pass the fact gate before you
+write or change a single question, even when the old bank is still on disk.
+
 Then make the reviewer files (the reviewers never see the bank):
 ```bash
 python3 -I tools/blind_answers.py make <bankFile> /tmp/fastbuild/<id>/blind

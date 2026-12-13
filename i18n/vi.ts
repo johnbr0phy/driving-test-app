@@ -241,6 +241,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyf02Patrol: "Patrols & Records",
+    fdnyf02Exit: "Exits & Emergencies",
+    fdnyf02Systems: "Alarms & Water Systems",
+    fdnyf02Equipment: "Extinguishers & Batteries",
     gcpaceSetup: "Setup: Projects, Policies & Billing",
     gcpaceCompute: "Compute: VMs, GKE & Cloud Run",
     gcpaceStorage: "Storage & Data",

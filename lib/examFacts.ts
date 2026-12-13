@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyf02: {
+    answer:
+      "The FDNY F-02 Certificate of Fitness covers fire guard duties in homeless and emergency shelters across New York City. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    rows: [
+      { label: "Exam owner", value: "New York City Fire Department (FDNY)" },
+      { label: "Format", value: "25 multiple-choice questions on a touchscreen" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Pass mark", value: "At least 70%" },
+      { label: "Scope", value: "Fire guard duties in shelters citywide" },
+    ],
+    basedOn: "the FDNY F-02 Notice of Exam and Study Material, revised July 2026, pages 3 and 4",
+    source: { name: "FDNY F-02 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf" },
+  },
   gcpace: {
     answer:
       "The Google Cloud Associate Cloud Engineer exam has 50 to 60 multiple choice and multiple select questions in 2 hours. Google reports pass or fail and does not publish a passing score. The certification is valid for 3 years, has no prerequisites, and Google recommends 6 months or more of hands-on Google Cloud experience. The exam guide weights setting up a cloud solution environment about 20%, planning and implementing about 30%, operating a cloud solution about 30%, and configuring access and security about 20%.",

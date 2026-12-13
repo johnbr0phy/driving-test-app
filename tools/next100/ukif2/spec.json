@@ -1,0 +1,290 @@
+{
+  "id": "ukif2",
+  "stateCode": "UKIF2",
+  "idBase": 70600,
+  "slug": "/cii-if2",
+  "landingPath": "/cii-if2-practice-test",
+  "bankFile": "data/ukif2-questions.json",
+  "sourcesDir": "tools/next100/ukif2",
+  "name": "CII IF2 General Insurance Business Practice Test",
+  "shortName": "CII IF2",
+  "examLabel": "CII IF2",
+  "fullName": "CII IF2 General Insurance Business",
+  "questionIdPrefix": "UKIF2-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "CII IF2 General insurance business, October 2026 syllabus for 2027. Indicative counts for outcomes 1 to 7 are 36, 31, 2, 21, 2, 5 and 3 of 100. Largest remainders with ties in syllabus order give 18, 16, 1, 11, 1, 2 and 1 of 50. Tigertest splits outcomes 1, 2 and 4 into smaller topics. Standard pass mark 70%.",
+  "categories": [
+    {
+      "key": "ukif2Personal",
+      "label": "Motor, health, home and travel",
+      "perTest": 9,
+      "segment": "PER"
+    },
+    {
+      "key": "ukif2Property",
+      "label": "Commercial property and interruption",
+      "perTest": 3,
+      "segment": "PRO"
+    },
+    {
+      "key": "ukif2Business",
+      "label": "Liability, other cover and services",
+      "perTest": 6,
+      "segment": "BUS"
+    },
+    {
+      "key": "ukif2Risk",
+      "label": "Risk and disclosure",
+      "perTest": 7,
+      "segment": "RSK"
+    },
+    {
+      "key": "ukif2Terms",
+      "label": "Arranging cover and policy terms",
+      "perTest": 9,
+      "segment": "DOC"
+    },
+    {
+      "key": "ukif2Premium",
+      "label": "Premium calculations",
+      "perTest": 1,
+      "segment": "PRM"
+    },
+    {
+      "key": "ukif2Claims",
+      "label": "Checking claims and setting reserves",
+      "perTest": 3,
+      "segment": "CLM"
+    },
+    {
+      "key": "ukif2Settlement",
+      "label": "Settlement, disputes and fraud",
+      "perTest": 8,
+      "segment": "SET"
+    },
+    {
+      "key": "ukif2Conditions",
+      "label": "Applying claim conditions",
+      "perTest": 1,
+      "segment": "CND"
+    },
+    {
+      "key": "ukif2Technology",
+      "label": "Technology and data protection",
+      "perTest": 2,
+      "segment": "ICT"
+    },
+    {
+      "key": "ukif2Service",
+      "label": "Customer service",
+      "perTest": 1,
+      "segment": "CSR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Personal and Property Cover",
+      "categories": [
+        "ukif2Personal",
+        "ukif2Property"
+      ]
+    },
+    {
+      "name": "Liability, Services and Risk",
+      "categories": [
+        "ukif2Business",
+        "ukif2Risk"
+      ]
+    },
+    {
+      "name": "Policy Terms, Premiums and Claims",
+      "categories": [
+        "ukif2Terms",
+        "ukif2Premium",
+        "ukif2Claims"
+      ]
+    },
+    {
+      "name": "Settlement, Data and Service",
+      "categories": [
+        "ukif2Settlement",
+        "ukif2Conditions",
+        "ukif2Technology",
+        "ukif2Service"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CII IF2 progress and track the questions you miss",
+    "trainingSub": "Follow a policy from the first risk assessment to the final claim payment. Practise each topic and revisit missed questions.",
+    "testsHeading": "Practice tests with 50 questions each and a 70% pass mark",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Personal and Property Cover.",
+      "Check which losses each policy covers before moving on to underwriting.",
+      "Use the explanations to review the terms you missed.",
+      "Revisit your missed questions before taking another practice test.",
+      "All steps complete. Review your results by topic."
+    ],
+    "sourceLine": "Original questions for CII IF2 sittings from 1 January to 31 December 2027, based on English law and UK insurance practice. Policy terms vary."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 260,
+    "saturation": 25,
+    "lightness": 12,
+    "comment": "Deep violet for CII General Insurance Business"
+  },
+  "mascot": "insurance",
+  "catalog": {
+    "blurb": "CII IF2 General Insurance Business covers policies, underwriting, premiums, claims, technology and customer service.",
+    "org": "Chartered Insurance Institute",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "cii if2 if 2 chartered insurance institute if2",
+    "searchCases": [
+      [
+        "if2",
+        "UK"
+      ],
+      [
+        "cii if2",
+        "UK"
+      ],
+      [
+        "chartered insurance institute if2",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukif1",
+      "ukr01",
+      "cemap"
+    ]
+  },
+  "facts": {
+    "answer": "General Insurance Business (IF2) is a Level 3 unit from the Chartered Insurance Institute. This practice covers sittings from 1 January to 31 December 2027. The CII exam has 100 multiple-choice questions in two hours. The standard pass mark is 70%, with marks adjusted for difficulty.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100, with one correct answer from four options"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Standard pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Credits",
+        "value": "15 CII credits"
+      }
+    ],
+    "basedOn": "the CII unit page, the IF2 syllabus and examination guide for 2027 and the CII guide to exam results, checked December 2026",
+    "source": {
+      "name": "CII General Insurance Business (IF2)",
+      "url": "https://www.cii.co.uk/learning/qualifications/certificate-in-insurance-qualification/unit-general-insurance-business-if2/"
+    }
+  },
+  "landing": {
+    "title": "Free CII IF2 Practice Test - 2027 Syllabus Published October 2026",
+    "metaDescription": "Practise CII IF2 General Insurance Business for 2027. Work through 200 questions on products, underwriting and claims with explanations. Free to start.",
+    "description": "Prepare for General Insurance Business (IF2) with 200 original questions based on the 2027 CII syllabus. Review four training sets and take four 50-question tests with explanations.",
+    "keywords": "CII IF2 practice test, CII General Insurance Business, IF2 revision 2027, IF2 mock test, Certificate in Insurance IF2",
+    "currency": "GBP",
+    "subtitle": "For CII IF2 exams from 1 January to 31 December 2027. Practise with 200 original questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions based on the 2027 IF2 syllabus",
+      "Four practice tests of 50 questions each",
+      "A practice pass mark of 35 out of 50",
+      "Four training sets covering all seven learning outcomes",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with the main policies. Then work through the information an underwriter needs, how insurers assess losses and how they handle complaints. Missed questions come back for review.",
+    "howTest": "Each of the four tests has 50 questions, half the length of the CII exam. The topic mix follows the CII study guide. You need 35 correct answers to pass a practice test.",
+    "blueprintHeading": "How CII divides the IF2 exam",
+    "blueprintIntro": "These are CII's guide counts for the 2027 exam. The actual count for each outcome generally varies by up to two questions. Products, underwriting and claims account for 88 of the 100 questions in the guide.",
+    "contentAreas": [
+      {
+        "name": "Insurance products and associated services",
+        "weight": "36 of 100"
+      },
+      {
+        "name": "Underwriting and policy wording",
+        "weight": "31 of 100"
+      },
+      {
+        "name": "Calculating premiums",
+        "weight": "2 of 100"
+      },
+      {
+        "name": "Claims",
+        "weight": "21 of 100"
+      },
+      {
+        "name": "Applying policy conditions to claims",
+        "weight": "2 of 100"
+      },
+      {
+        "name": "Technology, security and data protection",
+        "weight": "5 of 100"
+      },
+      {
+        "name": "Customer service",
+        "weight": "3 of 100"
+      }
+    ],
+    "studyHeading": "How to revise for IF2",
+    "studyTips": [
+      {
+        "title": "Trace a loss through the policy",
+        "body": "For a shop fire, separate the cost of replacing stock from the income the shop loses while closed. Look for the cover that responds to each loss."
+      },
+      {
+        "title": "Identify the customer",
+        "body": "Decide whether the customer is buying cover for personal or business use. Compare a consumer's duty when answering questions with a firm's duty to present its risk fairly."
+      },
+      {
+        "title": "Check the claim calculation",
+        "body": "Write down the loss, the excess and any limit. Check whether the policy applies the excess per person or per claim before doing the arithmetic."
+      },
+      {
+        "title": "Compare similar cases",
+        "body": "Review each missed question and pinpoint the detail that changes the answer. For instance, compare an accident caused by a known uninsured driver with one where the driver cannot be traced."
+      }
+    ],
+    "faqHeading": "CII IF2 exam questions",
+    "faqs": [
+      {
+        "q": "Which syllabus do these tests follow?",
+        "a": "These tests follow the syllabus for sittings from 1 January to 31 December 2027. For a December 2026 exam, use the CII's 2026 syllabus and updates. Both editions use English law and practice unless stated otherwise. IF2 excludes life insurance."
+      },
+      {
+        "q": "How long is the IF2 exam?",
+        "a": "The CII allows two hours for 100 multiple-choice questions. Each question has four options and one correct answer. Each Tigertest practice test has 50 questions."
+      },
+      {
+        "q": "What is the IF2 pass mark?",
+        "a": "The standard pass mark is 70%. The CII may adjust marks to allow for differences in paper difficulty. Tigertest uses a fixed pass mark of 35 out of 50."
+      },
+      {
+        "q": "Do wrong answers cost marks?",
+        "a": "A correct answer earns one mark. A wrong or missing answer earns zero. The CII makes no further deduction for a wrong answer."
+      },
+      {
+        "q": "Can I use a calculator?",
+        "a": "Yes. CII permits a silent, non-programmable calculator powered by battery or solar energy. It prohibits devices that can be programmed to store data or formulae."
+      },
+      {
+        "q": "Does the CII supply these practice questions?",
+        "a": "No. Tigertest writes original questions using the published syllabus, legislation and UK insurance guidance. Tigertest is independent of the Chartered Insurance Institute."
+      }
+    ],
+    "ctaHeading": "Practise General Insurance Business",
+    "ctaText": "Start with personal and property cover or try the first 50-question test."
+  }
+}

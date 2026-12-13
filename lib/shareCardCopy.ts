@@ -1,6 +1,7 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
   cfal2: { title: "CFA Level II", description: "Practice equity valuation, fixed income, FSA, derivatives and the Standards with worked cases." },
   ukecs: { description: "Practice for the ECS Health, Safety and Environmental assessment: 182 original questions in the real assessment's topic split, with the 43 of 50 pass mark." },
+  sgm8a: { title: "CMFAS M8A Practice Test", description: "Practise Collective Investment Schemes II with 200 questions on structured products, derivatives, fund payoffs and client cases." },
   publicadjuster: { description: "Free public adjuster license exam practice: policy provisions, homeowners and commercial property forms, flood, loss adjustment and the public adjuster contract." },
   nccercore: { description: "Practice for the NCCER Core tests: safety, construction math, hand and power tools, drawings and materials handling." },
   fltlsae: { description: "Practice for the Florida TLSAE drug and alcohol course test: BAC, DUI and implied consent laws, traffic rules and sharing the road." },

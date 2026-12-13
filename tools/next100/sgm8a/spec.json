@@ -1,0 +1,117 @@
+{
+  "id": "sgm8a",
+  "stateCode": "SGM8A",
+  "idBase": 70700,
+  "slug": "/cmfas-m8a",
+  "landingPath": "/cmfas-m8a-practice-test",
+  "bankFile": "data/sgm8a-questions.json",
+  "sourcesDir": "tools/next100/sgm8a",
+  "name": "CMFAS M8A Practice Test",
+  "shortName": "CMFAS M8A",
+  "examLabel": "CMFAS M8A exam",
+  "fullName": "Singapore CMFAS Module 8A, Collective Investment Schemes II",
+  "questionIdPrefix": "SGM8A-",
+  "icon": "calculator",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Singapore College of Insurance M8A, Collective Investment Schemes II, public outline checked 13 December 2026. SCI lists six chapters without chapter weights. The practice split of 6, 6, 13, 8, 7 and 10 gives half the questions to fund structures, examples and client cases. The standalone exam has 50 questions in one hour. Each practice case includes its own details.",
+  "categories": [
+    {"key": "sgm8aProducts", "label": "Introduction to Structured Products", "perTest": 6, "segment": "PRO"},
+    {"key": "sgm8aRisks", "label": "Structured Product Risks", "perTest": 6, "segment": "RSK"},
+    {"key": "sgm8aDerivatives", "label": "Understanding Derivatives", "perTest": 13, "segment": "DER"},
+    {"key": "sgm8aFunds", "label": "Introduction to Structured Funds", "perTest": 8, "segment": "STR"},
+    {"key": "sgm8aExamples", "label": "Examples of Structured Funds", "perTest": 7, "segment": "EXA"},
+    {"key": "sgm8aCases", "label": "Case Studies", "perTest": 10, "segment": "CAS"}
+  ],
+  "trainingSets": [
+    {"name": "Structured Products and Risks", "categories": ["sgm8aProducts", "sgm8aRisks"]},
+    {"name": "Understanding Derivatives", "categories": ["sgm8aDerivatives"]},
+    {"name": "Structured Funds and Examples", "categories": ["sgm8aFunds", "sgm8aExamples"]},
+    {"name": "Case Studies", "categories": ["sgm8aCases"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your M8A progress and track the questions you miss",
+    "trainingSub": "Practise reading product terms, working out derivative payoffs and matching a fund to a client's needs. Missed questions come back for review.",
+    "testsHeading": "Four M8A practice tests with 50 questions each and a 70% pass mark",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Structured Products and Risks.",
+      "Check the payoff for both a rising and a falling market.",
+      "Use the case studies to practise matching a fund to a client.",
+      "Review the questions you missed before your next practice test.",
+      "You've finished all four sets and tests. Revisit any topic to practise again."
+    ],
+    "sourceLine": "Original questions based on the Singapore College of Insurance M8A outline, Singapore regulations and official guides to financial products."
+  },
+  "region": "SG",
+  "nonDriving": true,
+  "theme": {"hue": 259, "saturation": 30, "lightness": 12, "comment": "Singapore CMFAS M8A in deep indigo"},
+  "catalog": {
+    "blurb": "Singapore CMFAS M8A questions on structured funds, derivatives, risk and client suitability.",
+    "org": "Singapore College of Insurance (SCI), Collective Investment Schemes II",
+    "group": "Singapore licensing exams",
+    "aliases": "cmfas m8a cmfas module 8a sci m8a m8a exam",
+    "searchCases": [["cmfas m8a", "SG"], ["cmfas module 8a", "SG"], ["m8a exam", "SG"]],
+    "related": ["sgm8", "sgm9a", "sgm5"]
+  },
+  "shareCard": {
+    "title": "CMFAS M8A Practice Test",
+    "description": "Practise Collective Investment Schemes II with 200 questions on structured products, derivatives, fund payoffs and client cases."
+  },
+  "facts": {
+    "answer": "CMFAS M8A is the Singapore College of Insurance exam on Collective Investment Schemes II. You have one hour for 50 multiple-choice questions. You need 35 correct answers to pass.",
+    "rows": [
+      {"label": "Questions", "value": "50 multiple choice"},
+      {"label": "Time", "value": "1 hour"},
+      {"label": "Pass mark", "value": "70% (35 of 50)"},
+      {"label": "Format", "value": "In English, on a computer, closed book"}
+    ],
+    "basedOn": "the Singapore College of Insurance M8A exam details, checked December 2026",
+    "source": {"name": "Singapore College of Insurance, M8A Collective Investment Schemes II", "url": "https://www.scicollege.org.sg/Exam/ExamDetails/M8A"}
+  },
+  "landing": {
+    "title": "Free CMFAS M8A Practice Test 2026 - Collective Investment Schemes II",
+    "metaDescription": "Practise Singapore CMFAS M8A with 200 questions on structured funds, derivatives and client cases. Take four 50-question tests with explanations. Start free.",
+    "description": "Prepare for the Singapore College of Insurance M8A exam with 200 original questions. Compare structured notes and deposits, trace cash flows through derivatives and work out what a fund pays when markets move. Each of four practice tests has 50 questions and uses the SCI pass mark of 70%.",
+    "keywords": "CMFAS M8A practice test, SCI M8A, Collective Investment Schemes II, Singapore CMFAS Module 8A, structured funds practice questions",
+    "currency": "SGD",
+    "subtitle": "Work through 200 original questions on structured products, derivatives and fund payoffs for Singapore's Collective Investment Schemes II exam. Free to start, no account needed.",
+    "featureList": [
+      "200 original CMFAS M8A questions",
+      "Four practice tests of 50 questions each",
+      "Four training sets covering all six SCI chapters",
+      "Cases on fund performance and client needs",
+      "An explanation for every answer"
+    ],
+    "howTrain": "Start with the terms of a structured product, then follow the money through its derivatives. The last two sets cover fund designs and client cases. Questions you miss come back for review.",
+    "howTest": "Each practice test mixes 50 questions from all six chapters. Aim for 35 correct answers. To practise at the exam pace, allow yourself one hour.",
+    "blueprintHeading": "What's on the M8A Exam?",
+    "blueprintIntro": "SCI lists six chapters for M8A and gives no question counts by chapter. The numbers below show how Tigertest divides each practice test. Half the questions cover structured funds and case studies.",
+    "contentAreas": [
+      {"name": "Introduction to Structured Products", "weight": "6 of 50"},
+      {"name": "Risk Considerations of Structured Products", "weight": "6 of 50"},
+      {"name": "Understanding Derivatives", "weight": "13 of 50"},
+      {"name": "Introduction to Structured Funds", "weight": "8 of 50"},
+      {"name": "Examples of Structured Funds", "weight": "7 of 50"},
+      {"name": "Case Studies", "weight": "10 of 50"}
+    ],
+    "studyHeading": "How to Prepare for CMFAS M8A",
+    "studyTips": [
+      {"title": "Separate income from principal", "body": "Write down what determines the coupon and what determines the final repayment. A fixed coupon can still leave the principal exposed to a fall in the market."},
+      {"title": "Draw both sides of a trade", "body": "For a swap, draw an arrow for each payment. For an option, identify the buyer's right and the writer's obligation before you calculate the payoff."},
+      {"title": "Test a fund near its trigger", "body": "Compare two outcomes just above and below a barrier. Then check which dates count. An anniversary test can give a different result from continuous monitoring."},
+      {"title": "Match the dates to the client", "body": "Compare the client's cash needs with the fund's maturity date. Check how an early exit is priced and which charges fall outside any capital guarantee."}
+    ],
+    "faqHeading": "CMFAS M8A Questions and Answers",
+    "faqs": [
+      {"q": "How many questions are on M8A?", "a": "The standalone SCI exam has 50 multiple-choice questions in one hour. It is a closed-book computer exam in English."},
+      {"q": "How many correct answers do I need?", "a": "The pass mark is 70%, or 35 correct answers out of 50. SCI awards one mark for a correct answer and zero for a wrong or blank answer."},
+      {"q": "How does M8A differ from M8?", "a": "M8 covers investment assets, markets, risk and return, unit trusts and other fund products. M8A focuses on structured products, derivatives and structured funds, including how to assess a fund for a client."},
+      {"q": "Does CM-CIS include M8A?", "a": "Yes. SCI lists M8A's six chapters in Part II of CM-CIS. The combined exam has 50 questions in each part, with a separate 70% pass mark for each. These practice tests cover the M8A topics."},
+      {"q": "Which CMFAS modules do I need?", "a": "SCI directs candidates to MAS Notice FAA-N26 and their firm's compliance department. Check which modules apply to your role before registering."},
+      {"q": "How can I practise for free?", "a": "You can start without an account and take the first practice test for free. Premium unlocks the remaining locked steps."}
+    ],
+    "ctaHeading": "Ready to Practise M8A?",
+    "ctaText": "Start with structured products and risks, or try a 50-question test."
+  }
+}

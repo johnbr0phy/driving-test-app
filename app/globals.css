@@ -10113,6 +10113,62 @@
     --brand-gradient-to: 255 40% 96%;
   }
 
+  /* Series 99 Operations Professional in dark green */
+  [data-theme="series99"] {
+    --brand: 152 15% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 152 40% 96%;
+    --brand-hover: 152 15% 10%;
+    --brand-dark: 152 15% 8%;
+    --brand-darker: 152 10% 5%;
+    --brand-muted: 152 30% 68%;
+    --brand-border: 152 30% 80%;
+    --brand-border-light: 152 25% 90%;
+    --brand-gradient-to: 142 40% 96%;
+  }
+
+  /* Deep violet for CII General Insurance Business */
+  [data-theme="ukif2"] {
+    --brand: 261 25% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 261 40% 96%;
+    --brand-hover: 261 25% 44%;
+    --brand-dark: 261 25% 42%;
+    --brand-darker: 261 20% 39%;
+    --brand-muted: 261 30% 68%;
+    --brand-border: 261 30% 80%;
+    --brand-border-light: 261 25% 90%;
+    --brand-gradient-to: 251 40% 96%;
+  }
+
+  /* Heavy Duty Equipment Technician in Canada, dark red iron */
+  [data-theme="carshdet"] {
+    --brand: 345 18% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 18% 12%;
+    --brand-dark: 345 18% 10%;
+    --brand-darker: 345 13% 7%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
+  /* Singapore CMFAS M8A in deep indigo */
+  [data-theme="sgm8a"] {
+    --brand: 266 100% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 100% 48%;
+    --brand-dark: 266 100% 46%;
+    --brand-darker: 266 95% 43%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
   /* Florida TLSAE theme: dusk violet over the Florida roads */
   [data-theme="fltlsae"] {
     --brand: 277 85% 56%;
@@ -10221,6 +10277,52 @@
     --brand-muted: 277 30% 45%;
     --brand-dark: 277 85% 71%;
     --brand-darker: 277 80% 81%;
+  }
+
+  .dark [data-theme="sgm8a"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 100% 68%;
+    --brand-darker: 266 95% 78%;
+  }
+
+  .dark [data-theme="carshdet"] {
+    --brand: 345 18% 50%;
+    --brand-hover: 345 18% 42%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 18% 65%;
+    --brand-darker: 345 13% 78%;
+  }
+
+  .dark [data-theme="ukif2"] {
+    --brand: 261 25% 50%;
+    --brand-hover: 261 25% 44%;
+    --brand-light: 261 40% 13%;
+    --brand-gradient-to: 251 40% 11%;
+    --brand-border-light: 261 25% 24%;
+    --brand-border: 261 30% 34%;
+    --brand-muted: 261 30% 45%;
+    --brand-dark: 261 25% 65%;
+    --brand-darker: 261 20% 78%;
+  }
+
+  .dark [data-theme="series99"] {
+    --brand: 152 15% 42.3%;
+    --brand-hover: 152 15% 34.3%;
+    --brand-light: 152 40% 13%;
+    --brand-gradient-to: 142 40% 11%;
+    --brand-border-light: 152 25% 24%;
+    --brand-border: 152 30% 34%;
+    --brand-muted: 152 30% 45%;
+    --brand-dark: 152 15% 65%;
+    --brand-darker: 152 10% 78%;
   }
 
   .dark [data-theme="publicadjuster"] {

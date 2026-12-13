@@ -74,6 +74,9 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
 const BORROWED_SETS: Record<string, string> = {
   cfal2: "series7",
   ukecs: "uk18ed",
+  carshdet: "caauto",
+  ukif2: "insurance",
+  series99: "series7",
   publicadjuster: "pnc",
   fltlsae: "dmv",
   pangfweng: "secplus",

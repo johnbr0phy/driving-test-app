@@ -241,6 +241,15 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cireRegulation: "Regulatory framework",
+    cireProspects: "Prospective client relationships",
+    cireClientScope: "Scope of client relationship",
+    cireComplaints: "Client complaints handling",
+    cireAnalysis: "Market and company analysis",
+    cireTrading: "Market integrity, trade execution and settlement",
+    cireProducts: "Securities, managed products and mutual funds",
+    cireDerivatives: "Derivatives",
+    cireEthics: "Conflicts of interest and ethics",
     cslbbPlanning: "Planning and Estimating",
     cslbbFraming: "Framing and Structural Components",
     cslbbCore: "Core Trades",

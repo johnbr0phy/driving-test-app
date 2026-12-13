@@ -10001,6 +10001,20 @@
     --brand-gradient-to: 231 40% 96%;
   }
 
+  /* Canadian Investment Regulatory Exam, dark maple */
+  [data-theme="cacire"] {
+    --brand: 358 26% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 358 40% 96%;
+    --brand-hover: 358 26% 6%;
+    --brand-dark: 358 26% 5%;
+    --brand-darker: 358 21% 4%;
+    --brand-muted: 358 30% 68%;
+    --brand-border: 358 30% 80%;
+    --brand-border-light: 358 25% 90%;
+    --brand-gradient-to: 348 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10047,6 +10061,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cacire"] {
+    --brand: 358 26% 50%;
+    --brand-hover: 358 26% 42%;
+    --brand-light: 358 40% 13%;
+    --brand-gradient-to: 348 40% 11%;
+    --brand-border-light: 358 25% 24%;
+    --brand-border: 358 30% 34%;
+    --brand-muted: 358 30% 45%;
+    --brand-dark: 358 26% 65%;
+    --brand-darker: 358 21% 78%;
   }
 
   .dark [data-theme="cslbb"] {

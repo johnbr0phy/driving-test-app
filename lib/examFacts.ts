@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cacire: {
+    answer:
+      "The Canadian Investment Regulatory Exam (CIRE) is a proctored CIRO exam with 110 multiple-choice questions in two hours. It covers nine elements, from regulation and client relationships to derivatives and ethics. CIRO reports a pass or fail result and does not publish a minimum passing grade.",
+    rows: [
+      { label: "Questions", value: "110 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Delivery", value: "Proctored online or in person" },
+      { label: "Pass mark", value: "CIRO does not publish one" },
+    ],
+    basedOn: "the January 2025 CIRO CIRE syllabus and CIRO's New Candidates guidance, checked December 2026",
+    source: { name: "CIRO Canadian Investment Regulatory Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/canadian-investment-regulatory-exam-cire" },
+  },
   cslbb: {
     answer:
       "The California CSLB General Building (B) trade exam covers estimating, framing, core trades, finish trades and safety. You have three and a half hours to choose one best answer from four options per question. The test center gives you the passing percentage.",

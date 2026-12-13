@@ -187,7 +187,10 @@ function variantTitleHits(terms: string[]): SearchHit[] {
     const code = v.jurisdiction.code.toLowerCase();
     const byCode = terms.length > 1 && terms.includes(code);
     if (!(run && run[2]) && !byCode) return [];
-    const title = v.name.toLowerCase();
+    // Candidates often search by an individual paper on a combined landing page.
+    const title = v.statePapers
+      ? [v.name, v.examLabel, ...v.statePapers.map((paper) => paper.label)].join(" ").toLowerCase()
+      : v.name.toLowerCase();
     const titleWords = words(title);
     if (!terms.every((t) => (byCode && t === code) || termIn(t, title, titleWords))) return [];
     const test = TEST_CATALOG.find((t) => t.id === v.variantOf);

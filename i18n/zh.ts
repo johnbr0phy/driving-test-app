@@ -243,6 +243,16 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cfal2Quant: "Quantitative Methods",
+    cfal2Econ: "Economics",
+    cfal2Fsa: "Financial Statement Analysis",
+    cfal2Corp: "Corporate Finance",
+    cfal2Equity: "Equities",
+    cfal2Fixed: "Fixed Income",
+    cfal2Deriv: "Derivatives & Risk Management",
+    cfal2Alts: "Alternative Investments",
+    cfal2Portfolio: "Portfolio Construction",
+    cfal2Ethics: "Ethical & Professional Standards",
     ecsGeneral: "General Health & Safety and Reporting",
     ecsManual: "Manual Handling",
     ecsPpe: "Personal Protective Equipment",

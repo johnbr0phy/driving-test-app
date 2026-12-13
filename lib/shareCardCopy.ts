@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  cfal2: { title: "CFA Level II", description: "Practice equity valuation, fixed income, FSA, derivatives and the Standards with worked cases." },
   ukecs: { description: "Practice for the ECS Health, Safety and Environmental assessment: 182 original questions in the real assessment's topic split, with the 43 of 50 pass mark." },
   arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },
   faaamg: { description: "Practice the 12 General subjects for the FAA aviation mechanic certificate with four mixed tests and explanations." },

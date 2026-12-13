@@ -48,7 +48,7 @@ Q = [
  "Blood in the anterior chamber", ["Blood under the conjunctiva", "Pus in the anterior chamber", "Blood in the vitreous"],
  "A hyphema is blood in the anterior chamber, usually after blunt trauma.",
  "F241 Moran CORE Ocular Injuries and Emergencies module"),
-("A patient has a hyphema after blunt trauma. Which two problems is the eye followed for?",
+("Per the Moran CORE emergencies module, a patient has a hyphema after blunt trauma. Which two problems is the eye followed for?",
  "Pressure spikes and corneal blood staining", ["Retinal detachment and dislocation of the lens", "Pressure spikes and dislocation of the lens", "Retinal detachment and corneal blood staining"],
  "A hyphema is followed closely for rises in eye pressure and for blood staining of the cornea.",
  "F241 Moran CORE Ocular Injuries and Emergencies module"),

@@ -12,8 +12,8 @@ Q = [
  "Keratometry", ["Anesthetic drops", "Applanation tonometry", "Fluorescein drops"],
  "Keratometry comes before any anesthetic drop or tonometer touches the cornea, because it needs an undisturbed tear film.",
  "F245 CEHJ 2025 biometry guide"),
-("Per the CEHJ 2025 biometry guide, how long are contact lenses left out before keratometry?",
- "2 weeks or more", ["24 hours or more", "3 days or more", "4 hours or more"],
- "The CEHJ 2025 biometry guide advises leaving contact lenses out for 2 weeks or more before keratometry.",
+("Per the CEHJ 2025 biometry guide, how long must a patient go without wearing contact lenses before keratometry?",
+ "2 weeks or more", ["1 week or more", "4 weeks or more", "48 hours or more"],
+ "The CEHJ 2025 biometry guide says patients must not wear contact lenses for 2 weeks or more before keratometry.",
  "F246 CEHJ 2025 biometry guide"),
 ]

@@ -1,8 +1,8 @@
 CAT = "coaMotility"; SEG = "MOT"
 Q = [
-("In the single cover test, the uncovered eye moves to take up fixation. What does this show?",
- "A tropia in that eye", ["A phoria in that eye", "A tropia in the covered eye", "A phoria in the covered eye"],
- "In the cover test the examiner watches the uncovered eye. A refixation movement means that eye had a tropia.",
+("In the cover test, one eye is covered and the other eye, left open, moves to take up fixation. What does this show?",
+ "A tropia in the eye left open", ["A phoria in the eye left open", "A tropia in the covered eye", "A phoria in the covered eye"],
+ "In the cover test the examiner watches the eye left open. A refixation movement means that eye had a tropia.",
  "F177 EyeRounds basic cover tests"),
 ("In the cover-uncover test, which eye does the examiner watch, and when?",
  "Covered eye, as the cover comes off", ["Covered eye, as the cover goes on", "Uncovered eye, as the cover comes off", "Uncovered eye, as the cover goes on"],

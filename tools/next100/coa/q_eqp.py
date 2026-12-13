@@ -12,8 +12,8 @@ Q = [
  "Silica gel sachet", ["Alcohol-soaked pad", "Cotton lens cloth", "Spare lamp bulb"],
  "A sachet of silica gel or anti-mould pellets inside the dust cover keeps fungus from growing on the optics in humid conditions.",
  "F215 CEHJ 2010 slit lamp care"),
-("How are stiff slit lamp rails freed?",
- "Oil on a tissue, wiped on", ["Oil sprayed straight onto the rails", "Alcohol wiped along the rails", "Grease packed into the rails"],
- "Light oil is sprayed onto a tissue and wiped on. Oil is not sprayed directly onto the parts.",
+("How is light oil put on a slit lamp's rails and other moving parts?",
+ "Sprayed on a tissue, then wiped on", ["Sprayed straight onto the rails", "Dripped onto the rails from the can", "Brushed on with a small paintbrush"],
+ "Light oil is sprayed onto a tissue and wiped onto the moving parts. It is not sprayed directly onto them.",
  "F216 CEHJ 2010 slit lamp care"),
 ]

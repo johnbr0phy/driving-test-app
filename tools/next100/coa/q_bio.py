@@ -5,7 +5,7 @@ Q = [
  "Lens power calculation needs the axial length of the eye and the keratometry readings.",
  "F079 CEHJ 2006 mistakes in biometry"),
 ("A contact A-scan probe presses on the cornea. How does this affect the axial length?",
- "Falsely short, by flattening the cornea", ["Falsely long, by flattening the cornea", "Falsely short, by tilting the beam", "Falsely long, by tilting the beam"],
+ "Falsely short, by pressing in the cornea", ["Falsely long, by pressing in the cornea", "Falsely short, by tilting the beam", "Falsely long, by tilting the beam"],
  "Pressing on the cornea shortens the measured axial length. The immersion method, with the probe in fluid in a scleral shell, avoids this.",
  "F080 CEHJ 2006 mistakes in biometry"),
 ("A patient's two eyes differ in axial length by 0.5 mm. What should be done?",

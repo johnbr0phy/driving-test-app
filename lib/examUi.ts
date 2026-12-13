@@ -89,7 +89,7 @@ const enMock: ExamUiMock = {
   mockSub: (q, min) => `${q} questions · ${min} min, timed`,
   mockStartTitle: (shortName, n) => `${shortName} full-length mock ${n}`,
   mockStartBody: (q, min) =>
-    `${q} questions in ${min} minutes, like the real exam. The clock starts when you begin and keeps running if you leave. When time runs out, the test is scored and unanswered questions count as wrong.`,
+    `You have ${min} minutes for ${q} practice questions. The clock starts when you begin and keeps running if you leave. When time runs out, the test is scored and unanswered questions count as wrong.`,
   mockStart: "Start the clock",
   timeLeft: (clock) => `${clock} left`,
   timeUp: "Time's up. Scoring your test.",

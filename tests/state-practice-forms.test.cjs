@@ -94,3 +94,37 @@ test('Florida cosmetology has two separately timed written papers with distinct 
   assert.deepEqual(ids([...theory, ...clinical]).sort(), ids(examTestQuestions(exam, 1)).sort());
   assert.throws(() => examTestQuestions(exam, 7), /between 1 and 6/);
 });
+
+test('Kentucky uses separate untimed Life and Health papers', () => {
+  const { getExamVariant, statePaperAt } = require('../lib/exams.ts');
+  const { routesForExam } = require('../lib/examRoutes.ts');
+  const exam = getExamVariant('insurance', 'KY');
+  const routes = routesForExam(exam);
+  assert.equal(exam.passPct, 70);
+  const papers = ['Life Agent', 'Health Agent'].map((label, i) => {
+    const n = 5 + i;
+    const paper = statePaperAt(exam, n);
+    assert.equal(paper.label, label);
+    assert.equal(paper.minutes, null);
+    const questions = examTestQuestions(exam, n);
+    assert.equal(examTestLength(exam, n), 50);
+    assert.equal(questions.length, 50);
+    assert.equal(questions.filter(q => stateItem(q, 'KY')).length, [3, 4][i]);
+    assert.equal(routes.stateTestLabel(exam.idBase + n), label);
+    assert.equal(routes.results(exam.idBase + n), exam.slug + '/test/' + n + '/results');
+    assert.ok(questions.every(q => exam.categoryLabels[q.category]?.trim()));
+    return questions;
+  });
+  assert.deepEqual(ids(papers.flat()).sort(), ids(examTestQuestions(exam, 1)).sort());
+});
+
+test('Pennsylvania Manicurist uses its own outline and 10 law questions', () => {
+  const { getExamVariant } = require('../lib/exams.ts');
+  const exam = getExamVariant('nailtech', 'PA');
+  assert.equal(exam.slug, '/nail-technician/pa');
+  assert.equal(exam.passPct, null);
+  const bank = examTestQuestions(exam, 1);
+  assert.equal(bank.length, 60);
+  assert.equal(bank.filter(q => q.category === 'paNailLaw').length, 10);
+  assert.ok(bank.every(q => exam.categoryLabels[q.category]?.trim()));
+});

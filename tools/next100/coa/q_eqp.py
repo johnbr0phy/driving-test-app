@@ -13,7 +13,7 @@ Q = [
  "A sachet of silica gel or anti-mould pellets inside the dust cover keeps fungus from growing on the optics in humid conditions.",
  "F215 CEHJ 2010 slit lamp care"),
 ("How is light oil put on a slit lamp's rails and other moving parts?",
- "Sprayed on a tissue, then wiped on", ["Sprayed straight onto the rails", "Dripped onto the rails from the can", "Brushed on with a small paintbrush"],
+ "Sprayed on a tissue, then wiped on", ["Sprayed on the rails, then wiped off", "Dabbed on with a cotton swab", "Dripped on, then spread by a finger"],
  "Light oil is sprayed onto a tissue and wiped onto the moving parts. It is not sprayed directly onto them.",
  "F216 CEHJ 2010 slit lamp care"),
 ]

@@ -31,7 +31,7 @@ Q = [
  "A 24-2 program tests the central 24 degrees, and the 2 means the test points straddle the horizontal and vertical midlines instead of lying on them.",
  "F037 Iowa visual field testing tutorial"),
 ("A 60-year-old patient who wears progressive glasses has automated perimetry. What does the tested eye look through?",
- "A trial lens with distance power and an add", ["The patient's own progressive glasses", "A trial lens with distance power only", "The patient's own distance glasses"],
+ "A trial lens with distance power and an add", ["A trial lens with distance power and no add", "Their progressive glasses, through the add", "Their distance glasses, with no add"],
  "Per the Iowa tutorial, a trial lens gives the refractive correction plus a standard presbyopic adjustment based on age. Spectacles are not worn because their frames can cause false field defects.",
  "F038 Iowa visual field testing tutorial"),
 ("During perimetry a drooping upper lid covers part of the pupil. What is done?",

@@ -1,0 +1,269 @@
+{
+  "id": "nasmcnc",
+  "stateCode": "NASMCNC",
+  "idBase": "auto",
+  "slug": "/nasm-cnc",
+  "landingPath": "/nasm-cnc-practice-test",
+  "bankFile": "data/nasm-cnc-questions.json",
+  "sourcesDir": "tools/next100/nasmcnc",
+  "name": "NASM Certified Nutrition Coach Practice Test",
+  "shortName": "NASM CNC",
+  "examLabel": "NASM Certified Nutrition Coach final exam",
+  "fullName": "NASM Certified Nutrition Coach (CNC) course final exam",
+  "questionIdPrefix": "NCNC-",
+  "icon": "utensils",
+  "passPct": 70,
+  "blueprintComment": "NASM's Certified Nutrition Coach course lists 24 chapters in three sections (trainer.nasm.org/nutrition-certification, checked 2026-12-12): Nutritional Science, chapters 1 to 13; Behavior Change Strategies, 14 to 17; Nutrition Coaching, 18 to 24. The final exam is 100 multiple-choice questions in 90 minutes, online and open book, 70% to pass, up to three attempts (nasm.org product page). NASM publishes no weights by chapter or section. The split to 50 is Tigertest's own, by chapter count and by what free primary sources teach: Scope and Evidence 2, Energy Balance 5, Protein 6, Carbohydrates, Fats and Alcohol 5, Micronutrients and Hydration 7, Nutrient Timing and Supplements 7, Behavior Change 8, Labels 5, Diets and Weight Management 5.",
+  "categories": [
+    {
+      "key": "nasmcncScope",
+      "label": "Scope of Practice & Evidence",
+      "perTest": 2,
+      "segment": "PRO"
+    },
+    {
+      "key": "nasmcncEnergy",
+      "label": "Energy Balance & Metabolism",
+      "perTest": 5,
+      "segment": "ENM"
+    },
+    {
+      "key": "nasmcncProtein",
+      "label": "Protein",
+      "perTest": 6,
+      "segment": "PRT"
+    },
+    {
+      "key": "nasmcncCarbFat",
+      "label": "Carbohydrates, Fats & Alcohol",
+      "perTest": 5,
+      "segment": "CFA"
+    },
+    {
+      "key": "nasmcncMicro",
+      "label": "Micronutrients & Hydration",
+      "perTest": 7,
+      "segment": "MIC"
+    },
+    {
+      "key": "nasmcncSupps",
+      "label": "Nutrient Timing & Supplements",
+      "perTest": 7,
+      "segment": "SUP"
+    },
+    {
+      "key": "nasmcncBehavior",
+      "label": "Behavior Change & Motivational Interviewing",
+      "perTest": 8,
+      "segment": "BEH"
+    },
+    {
+      "key": "nasmcncLabels",
+      "label": "Food & Supplement Labels",
+      "perTest": 5,
+      "segment": "LAB"
+    },
+    {
+      "key": "nasmcncDiets",
+      "label": "Diets, Hot Topics & Weight Management",
+      "perTest": 5,
+      "segment": "DIE"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Scope, Energy Balance & Protein",
+      "categories": [
+        "nasmcncScope",
+        "nasmcncEnergy",
+        "nasmcncProtein"
+      ]
+    },
+    {
+      "name": "Carbs, Fats, Vitamins & Hydration",
+      "categories": [
+        "nasmcncCarbFat",
+        "nasmcncMicro"
+      ]
+    },
+    {
+      "name": "Supplements & Behavior Change",
+      "categories": [
+        "nasmcncSupps",
+        "nasmcncBehavior"
+      ]
+    },
+    {
+      "name": "Labels, Diets & Weight Management",
+      "categories": [
+        "nasmcncLabels",
+        "nasmcncDiets"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NASM CNC progress and track every question you miss",
+    "trainingSub": "Four sets that follow the chapters of NASM's Certified Nutrition Coach course, from scope of practice, energy balance and protein to vitamins, hydration, supplements, motivational interviewing, food labels and popular diets. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the CNC chapters, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Scope, Energy Balance & Protein.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your NASM CNC final exam."
+    ],
+    "sourceLine": "Based on the chapter list of NASM's Certified Nutrition Coach course, with facts from free public sources: the ISSN protein position stand, NIH Office of Dietary Supplements fact sheets, FDA label rules and SAMHSA's motivational interviewing guide. Original questions, not NASM's."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 78,
+    "saturation": 40,
+    "lightness": 12,
+    "comment": "NASM CNC theme (US): deep olive green"
+  },
+  "mascot": "nasm",
+  "catalog": {
+    "blurb": "Practice for the NASM Certified Nutrition Coach final exam: scope of practice, energy balance, protein targets, vitamins and minerals, hydration, supplements such as creatine and caffeine, motivational interviewing, food and supplement labels and popular diets, across the chapters of NASM's CNC course.",
+    "org": "National Academy of Sports Medicine (NASM) · Certified Nutrition Coach course final exam",
+    "group": "Workplace & job certifications",
+    "aliases": "nasm cnc nasm-cnc nasmcnc cnc exam nasm certified nutrition coach nasm nutrition coach nasm nutrition certification nasm cnc final exam nasm nutrition exam national academy of sports medicine nutrition coach",
+    "searchCases": [
+      [
+        "nasm cnc",
+        "US"
+      ],
+      [
+        "nasm certified nutrition coach",
+        "US"
+      ],
+      [
+        "nasm nutrition coach",
+        "US"
+      ]
+    ],
+    "related": [
+      "nasm",
+      "issacpt",
+      "acecpt",
+      "rdexam"
+    ]
+  },
+  "shareCard": {
+    "description": "Original NASM CNC practice questions on energy balance, protein, micronutrients, supplements, motivational interviewing, food labels and popular diets."
+  },
+  "teacherLed": "a nutrition coaching course",
+  "facts": {
+    "answer": "The NASM Certified Nutrition Coach (CNC) credential is earned by passing NASM's online course final exam: 100 multiple-choice questions in 90 minutes. The exam is open book, the passing score is 70%, and you get up to three attempts within one year of purchase. There are no prerequisites.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100 multiple choice"
+      },
+      {
+        "label": "Time limit",
+        "value": "90 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      },
+      {
+        "label": "Format",
+        "value": "Online, open book"
+      },
+      {
+        "label": "Attempts",
+        "value": "Up to 3, within one year of purchase"
+      }
+    ],
+    "basedOn": "NASM's Certified Nutrition Coach product and course pages and the NASM support site, checked December 2026",
+    "source": {
+      "name": "NASM: Certified Nutrition Coach (CNC)",
+      "url": "https://www.nasm.org/products/certified-nutrition-coach"
+    }
+  },
+  "landing": {
+    "title": "Free NASM CNC Practice Test 2026 - Certified Nutrition Coach Exam Prep",
+    "metaDescription": "NASM Certified Nutrition Coach practice: 200 original questions on energy balance, protein, micronutrients, supplements, behavior change and food labels. Start free.",
+    "description": "Practice for the NASM Certified Nutrition Coach final exam: 200 original questions across the chapters of NASM's CNC course, from scope of practice, energy balance and protein targets to vitamins and minerals, hydration, creatine and caffeine, motivational interviewing, food and supplement labels, intermittent fasting and weight management. Four 50-question tests with the 70% pass mark and an explanation on every question.",
+    "keywords": "NASM CNC practice test, NASM nutrition coach exam questions, NASM Certified Nutrition Coach practice exam, NASM CNC final exam, NASM CNC study guide, NASM nutrition certification 2026",
+    "currency": "USD",
+    "subtitle": "200 NASM CNC questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 NASM Certified Nutrition Coach practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Questions across the three sections of the CNC course",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Scope, Energy Balance & Protein to Labels, Diets & Weight Management. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every topic, with the same 70% pass mark as the NASM final exam and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Chapters of NASM's CNC Course",
+    "blueprintIntro": "NASM's Certified Nutrition Coach course has 24 chapters in three sections: nutritional science, behavior change strategies and nutrition coaching. NASM does not publish how many exam questions come from each, so the practice tests here use Tigertest's own split, weighted toward the science chapters and motivational interviewing.",
+    "contentAreas": [
+      {
+        "name": "Nutritional Science (chapters 1 to 13)",
+        "weight": "Not published"
+      },
+      {
+        "name": "Behavior Change Strategies (chapters 14 to 17)",
+        "weight": "Not published"
+      },
+      {
+        "name": "Nutrition Coaching (chapters 18 to 24)",
+        "weight": "Not published"
+      }
+    ],
+    "studyHeading": "How to Pass the NASM CNC Final Exam",
+    "studyTips": [
+      {
+        "title": "Open book is not easy mode",
+        "body": "You have 90 minutes for 100 questions, under a minute each. That leaves no time to look up every answer. Learn the core numbers, such as protein targets per kilogram, supplement doses and Daily Values, so you only look up the hard ones."
+      },
+      {
+        "title": "Know where your scope ends",
+        "body": "A nutrition coach educates and supports behavior change. Diagnosing, treating a medical condition and medical nutrition therapy belong to licensed professionals. Expect questions that ask when to refer a client."
+      },
+      {
+        "title": "Practice the coaching language",
+        "body": "Motivational interviewing has its own terms: open questions, affirmations, reflections and summaries, change talk and sustain talk. Learn to tell a simple reflection from a complex one and to spot change talk in what a client says."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you sit the final, so you have room above the 70% line. After each test, drill the questions you missed."
+      }
+    ],
+    "faqHeading": "NASM Certified Nutrition Coach Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the NASM CNC exam?",
+        "a": "NASM says the Certified Nutrition Coach exam has 100 multiple-choice questions and you get 90 minutes to finish it. It is taken online after you complete the course."
+      },
+      {
+        "q": "What is the passing score for the NASM CNC exam?",
+        "a": "You need 70% or higher. NASM gives you up to three attempts, and you have one year from purchase to pass. The practice tests here use the same 70% pass mark."
+      },
+      {
+        "q": "Is the NASM CNC exam open book?",
+        "a": "Yes. NASM says you may use the course material during the final exam. With 100 questions in 90 minutes there is little time to look things up, so it pays to know the main figures and terms before you start."
+      },
+      {
+        "q": "What does the NASM CNC exam cover?",
+        "a": "The course has 24 chapters in three sections. Nutritional science covers scope of practice, evidence, energy balance, protein, carbohydrates, fats, alcohol, micronutrients, hydration, nutrient timing and supplements. Behavior change covers the psychology of weight control, coaching, motivational interviewing and goal setting. Nutrition coaching covers assessment, labels and portions, diets, hot topics, plateaus and programming. NASM does not publish a weighting."
+      },
+      {
+        "q": "Does the practice test cover every CNC chapter?",
+        "a": "Not every one yet. Questions are written only from free primary sources that we could read, so goal setting, dietary assessment and body composition testing are not covered, and carbohydrates and fats are covered through intake targets and labels more than digestion. Use your NASM course text for those chapters."
+      },
+      {
+        "q": "Are these the real NASM exam questions?",
+        "a": "No. Every question here is written by Tigertest from free public sources, such as the International Society of Sports Nutrition protein position stand, NIH Office of Dietary Supplements fact sheets, FDA labeling pages and SAMHSA's guide to motivational interviewing, mapped to the chapters NASM lists. Tigertest is not affiliated with NASM."
+      }
+    ],
+    "ctaHeading": "Ready to Become a Certified Nutrition Coach?",
+    "ctaText": "Start for free. No account required. 200 questions across the CNC course chapters.",
+    "teachClass": "a nutrition coaching class",
+    "teachWhat": "chapters"
+  }
+}

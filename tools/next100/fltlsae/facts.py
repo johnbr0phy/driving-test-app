@@ -3,7 +3,9 @@
 # Tags: FS = Florida Statutes 2026 (Chapter 316 or 322 entire-chapter pages), NIAAA SD = "What Is A
 # Standard Drink?", NIAAA CORE = Core Resource "The Basics", NIAAA MYTHS = College Drinking Prevention
 # "Alcohol Myths", WA LCB = Washington LCB "Alcohol's Effect on Individuals", NIDA DD = Drugged Driving
-# DrugFacts, CDC IMPAIRED = CDC "Impaired Driving: Get the Facts" BAC chart.
+# DrugFacts, CDC IMPAIRED = CDC "Impaired Driving: Get the Facts" BAC chart, CDC CANNABIS FAQ = CDC
+# "Cannabis Frequently Asked Questions", NHTSA DRUG = NHTSA "Drug-Impaired Driving" page. Tags ending
+# "(2025)" on F035 to F044 are the 2025 single-section pages on flsenate.gov, fetched 2026-12-13.
 
 FACTS = [
     # ---- ALC: alcohol, drugs and the body ----
@@ -11,7 +13,7 @@ FACTS = [
     ("F003", "ALC", "number", "NIAAA: a 5-ounce glass of table wine at about 12% alcohol is one standard drink.", "NIAAA SD"),
     ("F004", "ALC", "number", "NIAAA: a 1.5-ounce shot of 80-proof (40%) spirits is one standard drink.", "NIAAA SD"),
     ("F005", "ALC", "number", "NIAAA: 8 to 10 ounces of malt liquor or hard seltzer at about 7% is one standard drink.", "NIAAA SD"),
-    ("F008", "ALC", "condition", "NIAAA: light beer averages about 4.3% alcohol, nearly as much as regular beer at 5%.", "NIAAA CORE"),
+    ("F008", "ALC", "condition", "NIAAA: light beer has nearly as much alcohol as regular beer, about 85% as much.", "NIAAA CORE"),
     ("F010", "ALC", "rule", "Alcohol is absorbed far faster than the body metabolizes it, so BAC keeps building when drinks come before earlier ones are metabolized.", "NIAAA CORE absorption"),
     ("F011", "ALC", "rule", "The body metabolizes alcohol at a steady rate that caffeine, cold showers or other sobering tricks do not speed up.", "NIAAA CORE metabolism; NIAAA MYTHS 3"),
     ("F014", "ALC", "condition", "After the same drinks, a woman tends to reach a higher BAC than a man of the same weight because her body holds proportionally less water.", "NIAAA CORE heavy drinking"),
@@ -27,6 +29,14 @@ FACTS = [
     ("F027", "ALC", "number", "CDC: at a BAC of about 0.02 a driver already shows a decline in visual tracking of moving targets and in doing two tasks at once.", "CDC IMPAIRED"),
     ("F028", "ALC", "number", "CDC: at a BAC of about 0.05 a driver has trouble steering and responds more slowly to emergency driving situations.", "CDC IMPAIRED"),
     ("F029", "ALC", "number", "CDC: at a BAC of about 0.08 a driver loses speed control, concentration and short-term memory.", "CDC IMPAIRED"),
+    # Added 2026-12-13 (top-up after the Dec 10 deferral). New facts only: none restates a fact on
+    # the sheet or one cut earlier (F002, F006, F007, F009, F012, F013, F019, F022, F023, F025, F030 to F034).
+    ("F036", "ALC", "number", "Under s. 322.2616, the 10-day temporary permit given to a Florida driver under 21 suspended at 0.02 does not take effect until 12 hours after it is issued.", "FS 322.2616(2)(b)4 (2025)"),
+    ("F037", "ALC", "number", "Under s. 322.2616, a suspended Florida driver under 21 cannot get a business or employment license until 30 days after the temporary permit expires.", "FS 322.2616(11) (2025)"),
+    ("F038", "ALC", "rule", "When a Florida officer has probable cause that an impaired driver caused death or serious bodily injury, the officer must require a blood test and may use reasonable force.", "FS 316.1933(1)(a) (2025)"),
+    ("F039", "ALC", "number", "CDC: cannabis edibles and drinks can take up to 2 hours to be felt.", "CDC CANNABIS FAQ edibles"),
+    ("F041", "ALC", "rule", "Under Florida s. 316.1936, an open container violation is a moving violation for the driver but a nonmoving violation for a passenger; neither is criminal.", "FS 316.1936(6) (2025)"),
+    ("F043", "ALC", "rule", "A Florida driver tested for DUI may also have an independent test done at the driver's own expense by a physician, nurse or other person of the driver's choice.", "FS 316.1932(1)(f)3 (2025)"),
 
     # ---- DUI: Florida DUI and implied consent ----
     ("F101", "DUI", "rule", "Florida DUI is driving or being in actual physical control while normal faculties are impaired, or with a BAC of 0.08 or more.", "FS 316.193 (2026)"),
@@ -134,7 +144,7 @@ FACTS = [
     ("F408", "SHR", "number", "After a full stop at a Florida stop sign, cyclists may cross in groups of 10 or fewer, and drivers let one group through.", "FS 316.2065(6)(b)"),
     ("F409", "SHR", "number", "A Florida bicycle at night needs a front white light visible 500 feet and a rear red lamp and reflector visible 600 feet.", "FS 316.2065(7)"),
     ("F411", "SHR", "number", "In Florida a child bicycle passenger under 4, or 40 pounds or less, must ride in a child seat or carrier.", "FS 316.2065(3)(b)"),
-    ("F413", "SHR", "rule", "A Florida driver at a crosswalk stops for a pedestrian on the driver's half of the road or close enough from the other half to be in danger.", "FS 316.130(7)"),
+    ("F413", "SHR", "rule", "A Florida driver at a crosswalk where a sign or signal tells drivers to stop stops for a pedestrian on the driver's half of the road or close enough from the other half to be in danger.", "FS 316.130(7)"),
     ("F414", "SHR", "rule", "In Florida you may not pass a vehicle stopped at a crosswalk to let a pedestrian cross.", "FS 316.130(9)"),
     ("F415", "SHR", "rule", "A Florida pedestrian crossing outside a crosswalk must yield to vehicles.", "FS 316.130(10)"),
     ("F416", "SHR", "rule", "Between two Florida intersections with working signals, pedestrians may cross only in a marked crosswalk.", "FS 316.130(11)"),
@@ -149,10 +159,11 @@ _t = {
     "standard drinks": ["F001", "F003", "F004", "F005", "F008"],
     "absorption and metabolism": ["F010", "F011", "F014", "F015", "F016", "F017", "F018"],
     "BAC and driving skills": ["F027", "F028", "F029"],
-    "drugs and driving": ["F020", "F021", "F024", "F026"],
-    "DUI definition and BAC evidence": ["F101", "F104", "F105", "F106"],
+    "drugs and driving": ["F020", "F021", "F024", "F026", "F039"],
+    "alcohol tests, under-21 rules and containers": ["F036", "F037", "F038", "F041", "F043"],
+    "DUI definition and BAC evidence": ["F101", "F104", "F105", "F106", "F139"],
     "DUI penalties": ["F108", "F109", "F110", "F111", "F112", "F113", "F114", "F115", "F116", "F117", "F118", "F119", "F120", "F121", "F122", "F123", "F124", "F125"],
-    "implied consent and suspensions": ["F127", "F128", "F129", "F130", "F131", "F132", "F133", "F134", "F135", "F136", "F137", "F138", "F139", "F140", "F141"],
+    "implied consent and suspensions": ["F127", "F128", "F129", "F130", "F131", "F132", "F133", "F134", "F135", "F136", "F137", "F138", "F140", "F141"],
     "open containers": ["F142", "F143", "F144", "F145"],
     "speed limits": ["F201", "F202", "F203", "F204", "F205"],
     "right of way and passing": ["F209", "F210", "F212", "F214", "F216"],

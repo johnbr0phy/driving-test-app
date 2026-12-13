@@ -177,6 +177,53 @@ sample questions, course-provider final exams, prep banks or commercial question
   and balance. Its elimination time (about 2 hours a drink) conflicts with the Washington LCB page
   (about one drink an hour), so no elimination rate is used.
 
+## Top-up of 2026-12-13: alcohol and drug rules for new drivers (facts F035 to F044)
+
+Six web searches; every page below was returned by a search in this run and then read.
+
+- Florida Statutes 322.2616 (2025), "Suspension of license; persons under 21 years of age; right to
+  review". https://flsenate.gov/Laws/Statutes/2025/322.2616 fetched 2026-12-13. (2)(b)4: the 10-day
+  temporary permit does not become effective until 12 hours after issue; (2)(c): at 0.05 or higher
+  the DUI program evaluates the driver and tells the parents or guardians of drivers under 19 (not
+  used); (11): a business or employment license may not be issued until 30 days after the last
+  temporary permit expires; (19): a violation is neither a traffic infraction nor a criminal offense,
+  and detention under the section is not an arrest. The 2026 entire-chapter page
+  (https://flsenate.gov/Laws/Statutes/2026/Chapter322/All) was too long to read through to this
+  section on 2026-12-13, so these facts carry the 2025 tag.
+- FLHSMV, "Teens and Young Adults DUIs".
+  https://flhsmv.gov/driver-licenses-id-cards/education-courses/dui-and-iid/teens-young-adults-duis
+  fetched 2026-12-13. Owner summary of 322.2616: 0.02 or more, 6 months first, 1 year second; refusal
+  12 months, then 18 months. Agrees with F139 and F140; no new fact taken.
+- Florida Statutes 316.1933 (2025), "Blood test for impairment or intoxication in cases of death or
+  serious bodily injury; right to use reasonable force". https://flsenate.gov/Laws/Statutes/2025/0316.1933
+  fetched 2026-12-13. (1)(a): with probable cause that a vehicle driven by an impaired person caused
+  death or serious bodily injury, the officer shall require a blood test and may use reasonable
+  force; the test need not be incidental to a lawful arrest. Who may draw blood: not used.
+- Florida Statutes 316.1932 (2025), "Tests for alcohol, chemical substances, or controlled substances;
+  implied consent; refusal". https://flsenate.gov/Laws/Statutes/2025/0316.1932 fetched 2026-12-13.
+  (1)(c): a person incapable of refusal (unconscious or similar) is deemed not to have withdrawn
+  consent to a blood test; (1)(f)3: the tested person may, at their own expense, have a physician,
+  registered nurse or other person of their choosing run an independent test, and failing to get one
+  does not keep the officer's test out of evidence.
+- Florida Statutes 316.1936 (2025), "Possession of open containers of alcoholic beverages in
+  vehicles prohibited; penalties". https://flsenate.gov/Laws/Statutes/2025/0316.1936 fetched
+  2026-12-13. (1)(a): open container is one immediately capable of being consumed from or with a
+  broken seal; (6): operator violation is a noncriminal moving traffic violation, passenger
+  violation a nonmoving traffic violation. No fine amount used.
+- CDC, "Cannabis Frequently Asked Questions" (last reviewed 2025-01-31). https://www.cdc.gov/cannabis/faq/
+  fetched 2026-12-13. Edibles and drinks can take up to 2 hours to be felt. Use-disorder shares and
+  outbreak counts left out (statistics).
+- NHTSA, "Drug-Impaired Driving". https://www.nhtsa.gov/drug-impaired-driving fetched 2026-12-13
+  (this page opened; the drunk-driving page stayed unread). Warnings against operating heavy
+  machinery include driving a vehicle. Also read: NHTSA campaign page "Prescription and
+  Over-the-Counter Medicines", https://www.nhtsa.gov/es/campaign/prescription-and-over-counter-medicines
+  fetched 2026-12-13, which says the same. Roadside-survey percentages left out. NHTSA's line that
+  impaired driving on any drug is illegal in every state is not used: Florida's 316.193 names
+  alcohol, s. 877.111 chemical substances and chapter 893 controlled substances only.
+- Not used on purpose: the 316.193(9) release rule (binds the jail), 316.193(4) higher maximums at
+  0.15 (extends F110), who may draw blood (another role), the 322.2616(2)(c) parent notice (the
+  program's duty), and anything that restates a fact cut on Dec 10.
+
 ## Course format (spec and landing only, never in questions)
 
 - 322.095 and Rule 15A-8.0061: at least 4 hours of content with at most 30 minutes of breaks,

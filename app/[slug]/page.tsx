@@ -488,6 +488,24 @@ export default async function StateDMVPracticeTestPage({
                   </p>
                 </div>
               )}
+
+              {landingInfo.relatedCourse && (
+                <div>
+                  <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
+                    {landingInfo.relatedCourse.title}
+                  </h3>
+                  <p className="text-gray-600 dark:text-gray-300 mb-3">
+                    {landingInfo.relatedCourse.text}
+                  </p>
+                  <Link
+                    href={landingInfo.relatedCourse.href}
+                    className="inline-flex items-center gap-2 text-brand-dark hover:text-brand-darker font-medium"
+                  >
+                    {landingInfo.relatedCourse.linkText}
+                    <ChevronRight className="h-4 w-4" />
+                  </Link>
+                </div>
+              )}
             </div>
           </CardContent>
         </Card>

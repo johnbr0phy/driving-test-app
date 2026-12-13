@@ -568,6 +568,8 @@ import "./cslbb";
 import "./cacire";
 import "./attheorie";
 import "./cacsc2";
+import "./flcam";
+import "./coa";
 import "./nasmcnc";
 import "./ardmsabd";
 import "./pangfweng";

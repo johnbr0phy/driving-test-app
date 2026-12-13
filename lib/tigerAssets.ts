@@ -75,6 +75,7 @@ const BORROWED_SETS: Record<string, string> = {
   carshdet: "caauto",
   ukif2: "insurance",
   series99: "series7",
+  publicadjuster: "pnc",
   fltlsae: "dmv",
   pangfweng: "secplus",
   ardmsabd: "arrt",

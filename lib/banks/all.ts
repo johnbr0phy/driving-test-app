@@ -577,3 +577,4 @@ import "./series99";
 import "./ukif2";
 import "./carshdet";
 import "./sgm8a";
+import "./publicadjuster";

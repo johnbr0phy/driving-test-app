@@ -10,79 +10,27 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
+import { insuranceStatePractice } from "@/lib/stateLandings";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const statePractice = [
-  {
-    name: "Texas",
-    href: "/property-casualty-insurance-practice-test/texas",
-    body: "130 source-checked questions on the Pearson VUE Texas outline: 100 general and 30 Texas questions, including TWIA, the FAIR Plan and PIP.",
-  },
-  {
-    name: "Florida",
-    href: "/property-casualty-insurance-practice-test/florida",
-    body: "150 questions weighted to the 2-20 general lines outline: general knowledge plus Florida law, PIP, hurricane rules and Citizens.",
-  },
-  {
-    name: "California",
-    href: "/property-casualty-insurance-practice-test/california",
-    body: "150 questions like CDI's combined property and casualty exam, with Prop 103, the earthquake offer, wildfire rules and the FAIR Plan.",
-  },
-  // state variants batch 2 (generated)
-  {
-    name: "New York",
-    href: "/property-casualty-insurance-practice-test/new-york",
-    body: "150 questions like PSI's Series 17-56 exam, with New York no-fault, UM/SUM, Regulation 79, 3425/3426 cancellation rules, workers' comp, DBL and excess lines.",
-  },
-  {
-    name: "Pennsylvania",
-    href: "/property-casualty-insurance-practice-test/pennsylvania",
-    body: "150 questions like PSI's Series 16-06 exam, with Pennsylvania tort election, first-party benefits, UM/UIM stacking, cancellation rules, workers' comp and the FAIR Plan.",
-  },
-  {
-    name: "Illinois",
-    href: "/property-casualty-insurance-practice-test/illinois",
-    body: "Both Illinois lines, Property and Casualty, in one 150-question test: 90 general and 60 Illinois questions on cancellation and nonrenewal, the FAIR Plan, UM/UIM and licensing.",
-  },
-  {
-    name: "Ohio",
-    href: "/property-casualty-insurance-practice-test/ohio",
-    body: "150 questions like PSI's combined property and casualty exam (Series 11-36), including Ohio's valued policy law, mine subsidence, UM/UIM, auto cancellation and the state workers' comp fund.",
-  },
-  {
-    name: "Georgia",
-    href: "/property-casualty-insurance-practice-test/georgia",
-    body: "125 questions like Pearson VUE's Georgia property and casualty combo exam: 100 general and 25 Georgia questions, including UM options and the 2025 DUI rule.",
-  },
-  {
-    name: "North Carolina",
-    href: "/property-casualty-insurance-practice-test/north-carolina",
-    body: "Both North Carolina exams in one 110-question test: Property Agent and Casualty Agent, with 28 North Carolina questions on the Rate Bureau, coastal and FAIR plans, required UM/UIM and workers' comp.",
-  },
-  {
-    name: "Michigan",
-    href: "/property-casualty-insurance-practice-test/michigan",
-    body: "150 questions like PSI's combined property and casualty exam (16-81), including the 2019 no-fault reform (PIP choices, $3,000 mini-tort), the Essential Insurance Act and workers' comp.",
-  },
-  {
-    name: "New Jersey",
-    href: "/property-casualty-insurance-practice-test/new-jersey",
-    body: "Both New Jersey producer exams, Property and Casualty, in one 150-question test: 88 general and 62 New Jersey questions, from tort options, PIP and SAIP to the FAIR Plan and workers' comp.",
-  },
-  {
-    name: "Virginia",
-    href: "/property-casualty-insurance-practice-test/virginia",
-    body: "135 questions like Prometric's Series 11-03 exam: general topics with Virginia licensing, homeowners, auto UM and cancellation, and workers' comp law.",
-  },
-  {
-    name: "Washington",
-    href: "/property-casualty-insurance-practice-test/washington",
-    body: "150 questions like PSI's property and casualty combo exam: 105 general and 45 Washington questions, including UIM and the 60-day cancellation notice.",
-  },
-  // end batch 2
-];
+const statePractice = insuranceStatePractice("pnc", {
+  "California": "150 questions like CDI's combined property and casualty exam, with Prop 103, the earthquake offer, wildfire rules and the FAIR Plan.",
+  "Florida": "150 questions weighted to the 2-20 general lines outline: general knowledge plus Florida law, PIP, hurricane rules and Citizens.",
+  "Georgia": "125 questions like Pearson VUE's Georgia property and casualty combo exam: 100 general and 25 Georgia questions, including UM options and the 2025 DUI rule.",
+  "Illinois": "Both Illinois lines, Property and Casualty, in one 150-question test: 90 general and 60 Illinois questions on cancellation and nonrenewal, the FAIR Plan, UM/UIM and licensing.",
+  "Michigan": "150 questions like PSI's combined property and casualty exam (16-81), including the 2019 no-fault reform (PIP choices, $3,000 mini-tort), the Essential Insurance Act and workers' comp.",
+  "New Jersey": "Both New Jersey producer exams, Property and Casualty, in one 150-question test: 88 general and 62 New Jersey questions, from tort options, PIP and SAIP to the FAIR Plan and workers' comp.",
+  "New York": "150 questions like PSI's Series 17-56 exam, with New York no-fault, UM/SUM, Regulation 79, 3425/3426 cancellation rules, workers' comp, DBL and excess lines.",
+  "North Carolina": "Both North Carolina exams in one 110-question test: Property Agent and Casualty Agent, with 28 North Carolina questions on the Rate Bureau, coastal and FAIR plans, required UM/UIM and workers' comp.",
+  "Ohio": "150 questions like PSI's combined property and casualty exam (Series 11-36), including Ohio's valued policy law, mine subsidence, UM/UIM, auto cancellation and the state workers' comp fund.",
+  "Pennsylvania": "150 questions like PSI's Series 16-06 exam, with Pennsylvania tort election, first-party benefits, UM/UIM stacking, cancellation rules, workers' comp and the FAIR Plan.",
+  "Texas": "130 source-checked questions on the Pearson VUE Texas outline: 100 general and 30 Texas questions, including TWIA, the FAIR Plan and PIP.",
+  "Virginia": "135 questions like Prometric's Series 11-03 exam: general topics with Virginia licensing, homeowners, auto UM and cancellation, and workers' comp law.",
+  "Washington": "150 questions like PSI's property and casualty combo exam: 105 general and 45 Washington questions, including UIM and the 60-day cancellation notice.",
+});
+const stateCoverage = `We offer practice for ${statePractice.length} states. Choose your state above for three shorter tests and a full practice exam covering general topics and state law. If your state is missing, use the 200 general questions here and study your state laws separately.`;
 
 const title = "Free Property & Casualty Insurance Practice Test 2026";
 const metaDescription =
@@ -150,7 +98,7 @@ const jsonLd = {
           name: "Does this cover my state's exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Three shorter tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every state's exam; the state portion (license law, cancellation notice periods, minimum auto limits, financial responsibility rules) is separate.",
+            text: stateCoverage,
           },
         },
         {
@@ -253,12 +201,12 @@ export default function PncLandingPage() {
       {/* State practice */}
       <div className="max-w-5xl mx-auto px-6 pb-16 md:pb-24">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 text-center mb-4">
-          State Practice: 13 States
+          State Practice: {statePractice.length} States
         </h2>
         <p className="text-lg text-gray-600 dark:text-gray-300 text-center max-w-2xl mx-auto mb-10">
           In each state, three shorter tests and a full-length exam cover national topics and state insurance law. Progress is saved separately for each state.
         </p>
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {statePractice.map((s) => (
             <a
               key={s.href}
@@ -377,7 +325,7 @@ export default function PncLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does this cover my state&apos;s exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Three shorter tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every state&apos;s exam; the state portion (license law, cancellation notice periods, minimum auto limits, financial responsibility rules) is separate.
+              {stateCoverage}
             </p>
           </div>
           <div>

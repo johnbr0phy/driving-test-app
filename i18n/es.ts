@@ -241,6 +241,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ardmsabdAnatomy: "Anatomy & Normal Variants",
+    ardmsabdPerfusion: "Perfusion, Vessels & Function",
+    ardmsabdPathHepatobiliary: "Liver, Biliary, Pancreas & Spleen Pathology",
+    ardmsabdPathOther: "Urinary, Bowel, Neck & Scrotal Pathology",
+    ardmsabdVascularTrauma: "Vascular Abnormalities & Trauma",
+    ardmsabdPostop: "Transplants & Postoperative Anatomy",
+    ardmsabdPhysics: "Abdominal Physics",
+    ardmsabdClinical: "Clinical Care, Practice & Quality Assurance",
     nasmcncScope: "Scope of Practice & Evidence",
     nasmcncEnergy: "Energy Balance & Metabolism",
     nasmcncProtein: "Protein",

@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ardmsabd: {
+    answer:
+      "The ARDMS Abdomen (AB) exam is the abdominal sonography specialty exam for the RDMS credential, taken along with the SPI physics exam. It has about 165 questions, three hours to finish, and is scored on a scale of 300 to 700 where 555 passes.",
+    rows: [
+      { label: "Questions", value: "About 165, multiple choice and hotspot" },
+      { label: "Time", value: "Three hours" },
+      { label: "Passing score", value: "555 on a 300 to 700 scale" },
+    ],
+    basedOn: "the Inteleos Abdomen (AB) exam page and Abdomen content outline version 24.1, checked December 2026",
+    source: { name: "Inteleos: Abdomen (AB) exam", url: "https://www.inteleos.org/exam/abdomen/" },
+  },
   nasmcnc: {
     answer:
       "The NASM Certified Nutrition Coach (CNC) credential is earned by passing NASM's online course final exam: 100 multiple-choice questions in 90 minutes. The exam is open book, the passing score is 70%, and you get up to three attempts within one year of purchase. There are no prerequisites.",

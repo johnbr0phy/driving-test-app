@@ -16,31 +16,31 @@
   "blueprintComment": "Florida Statutes 322.095 (2026, as amended by ch. 2025-104) and Rule 15A-8.0061 list the TLSAE topics (alcohol and drug effects on the body and on the driver, Florida traffic and DUI law, motorcyclist, bicyclist and pedestrian safety, risky driver behaviour and electronic devices) but set no weights, question count or pass mark; each approved provider sets its own end-of-course test. Tigertest spread per 50: alcohol and drugs 9, Florida DUI law 14, Florida traffic laws 13, sharing the road 7, phones and risky driving 7. The 80% mark is Tigertest's study target, not an official figure.",
   "categories": [
     {
-      "key": "tlsaeAlcohol",
-      "label": "Alcohol, Drugs & the Body",
+      "key": "fltlsaeAlcohol",
+      "label": "Alcohol, Drugs & Driving",
       "perTest": 9,
       "segment": "ALC"
     },
     {
-      "key": "tlsaeDui",
+      "key": "fltlsaeDui",
       "label": "Florida DUI & Implied Consent Laws",
       "perTest": 14,
       "segment": "DUI"
     },
     {
-      "key": "tlsaeTraffic",
+      "key": "fltlsaeTraffic",
       "label": "Florida Traffic Laws",
       "perTest": 13,
       "segment": "TRF"
     },
     {
-      "key": "tlsaeShare",
+      "key": "fltlsaeShare",
       "label": "Pedestrians, Bicyclists & Motorcyclists",
       "perTest": 7,
       "segment": "SHR"
     },
     {
-      "key": "tlsaeRisk",
+      "key": "fltlsaeRisk",
       "label": "Phones, Reckless & Aggressive Driving",
       "perTest": 7,
       "segment": "RSK"
@@ -48,28 +48,28 @@
   ],
   "trainingSets": [
     {
-      "name": "Alcohol, Drugs & the Body",
+      "name": "Alcohol, Drugs & Driving",
       "categories": [
-        "tlsaeAlcohol"
+        "fltlsaeAlcohol"
       ]
     },
     {
       "name": "Florida DUI Laws",
       "categories": [
-        "tlsaeDui"
+        "fltlsaeDui"
       ]
     },
     {
       "name": "Florida Traffic Laws",
       "categories": [
-        "tlsaeTraffic"
+        "fltlsaeTraffic"
       ]
     },
     {
       "name": "Sharing the Road & Risky Driving",
       "categories": [
-        "tlsaeShare",
-        "tlsaeRisk"
+        "fltlsaeShare",
+        "fltlsaeRisk"
       ]
     }
   ],
@@ -78,7 +78,7 @@
     "trainingSub": "Four sets that follow the topics Florida law sets for the TLSAE course: alcohol and drugs, DUI and implied consent, traffic laws, and sharing the road. Missed questions come back until you master them.",
     "testsHeading": "Practice tests \u00b7 50 questions across every TLSAE topic, 80% to aim for",
     "heroSubs": [
-      "Four training sets, four practice tests. Start with Alcohol, Drugs & the Body.",
+      "Four training sets, four practice tests. Start with Alcohol, Drugs & Driving.",
       "Master each topic, then test yourself.",
       "Keep going. Every topic you master shows up on the tests.",
       "Review your mistakes, then retake any test you haven't passed.",
@@ -157,13 +157,13 @@
       "4 training sets by topic",
       "Instant feedback with explanations"
     ],
-    "howTrain": "Four training sets by topic, from Alcohol, Drugs & the Body to Sharing the Road & Risky Driving. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTrain": "Four training sets by topic, from Alcohol, Drugs & Driving to Sharing the Road & Risky Driving. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
     "howTest": "Four 50-question tests across every TLSAE topic, with an explanation of the right answer on every question. Aim for 80% or better before your course test.",
     "blueprintHeading": "Built on the Topics Florida Law Sets for the TLSAE",
     "blueprintIntro": "Section 322.095 of the Florida Statutes and FLHSMV Rule 15A-8.0061 list what every TLSAE course must teach, but they give no weights. Tigertest spreads its 50-question tests over those topics, with the most questions on Florida DUI and traffic law.",
     "contentAreas": [
       {
-        "name": "Alcohol, drugs and the body",
+        "name": "Alcohol, drugs and driving",
         "weight": "9 of 50 (Tigertest)"
       },
       {

@@ -79,6 +79,8 @@ const BORROWED_SETS: Record<string, string> = {
   arrtbdo: "arrt",
   faaamg: "faapvt",
   fdnyf02: "ffi",
+  cacsc2: "sie",
+  attheorie: "driving",
   gcpace: "aws",
   parapro: "praxis",
   csetms: "praxis",

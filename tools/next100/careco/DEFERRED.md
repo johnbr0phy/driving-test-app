@@ -19,3 +19,11 @@ Add it with a source line in sources.md and a TOPICS entry in an existing REP to
 ## Kept
 
 The research is kept: facts.py, topics.json, spec.json and sources.md stay as they are, so the build can resume once the REP fact is added.
+
+## Retry 2026-12-12 (next 50 retry run): still deferred
+
+The top-up added three REP facts from O. Reg. 567/05 (s. 22(5) impartial treatment of several clients,
+s. 22.0.1 designated representative consent, s. 13.1(1) help described to a self-represented party).
+A fresh fact gate cut all three: two as common sense (the fair, compliant answer) and one as a restatement
+of F054. REP stays at 14 of 15. The new reads stay in sources.md. Next run needs a REP fact that is a
+number, a timing rule or a case rule a guesser would not reach by picking the fair answer.

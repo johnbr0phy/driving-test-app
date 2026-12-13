@@ -46,3 +46,4 @@ import "./states/insurance-ri";
 import "./states/insurance-de";
 import "./states/insurance-ne";
 import "./states/insurance-me";
+import "./states/insurance-ky";

@@ -243,6 +243,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pubadjProvisions: "Insurance Concepts, Valuation & Policy Provisions",
+    pubadjHomeowners: "Homeowners Policies",
+    pubadjDwellingFlood: "Dwelling, Standard Fire & Flood Policies",
+    pubadjCommercial: "Commercial Property & Business Income",
+    pubadjAdjusting: "Adjusting Losses & Fair Claims Handling",
+    pubadjRole: "Public Adjuster Role, Contract & Conduct",
     nccercoreSafety: "Basic Safety",
     nccercoreMath: "Construction Math",
     nccercoreHandTools: "Hand Tools",

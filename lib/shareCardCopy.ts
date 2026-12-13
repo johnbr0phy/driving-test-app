@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  publicadjuster: { description: "Free public adjuster license exam practice: policy provisions, homeowners and commercial property forms, flood, loss adjustment and the public adjuster contract." },
   nccercore: { description: "Practice for the NCCER Core tests: safety, construction math, hand and power tools, drawings and materials handling." },
   fltlsae: { description: "Practice for the Florida TLSAE drug and alcohol course test: BAC, DUI and implied consent laws, traffic rules and sharing the road." },
   ardmsabd: { description: "Free-to-start practice for the ARDMS Abdomen (AB) exam: 200 original questions weighted like the Inteleos content outline." },

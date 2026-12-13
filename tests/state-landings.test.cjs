@@ -34,3 +34,14 @@ test('state facts are short rows keyed by a real state version', () => {
   assert.ok(stateExamFacts('notary-ca').rows.length > 3);
   assert.ok(stateExamFacts('notary-ny').rows.length > 3);
 });
+
+test('insurance state cards include every registered landing even without a custom summary', () => {
+  const { insuranceStatePractice } = require('../lib/stateLandings.ts');
+  for (const family of ['insurance', 'pnc']) {
+    const cards = insuranceStatePractice(family, { Texas: 'Local summary', Unknown: 'Ignore me' });
+    const paths = allStateLandings().filter(p => p.variant.variantOf === family).map(p => p.path);
+    assert.deepEqual(cards.map(c => c.href), paths);
+    assert.equal(cards.find(c => c.name === 'Texas').body, 'Local summary');
+    assert.match(cards.find(c => c.name === 'Arkansas').body, /150 practice questions.*Arkansas law/);
+  }
+});

@@ -43,6 +43,18 @@ export function stateLandingPath(variant: ExamConfig): string {
   return `${family.landingPath}/${stateSlug(variant.jurisdiction!.name)}`;
 }
 
+/** Custom summaries supplement the registry. They never decide which states get links. */
+export function insuranceStatePractice(family: "insurance" | "pnc", summaries: Readonly<Record<string, string>>) {
+  return stateVariants(family).map((exam) => {
+    const name = exam.jurisdiction!.name;
+    return {
+      name,
+      href: stateLandingPath(exam),
+      body: summaries[name] ?? `${exam.questionsPerTest} practice questions covering general insurance topics and ${name} law.`,
+    };
+  });
+}
+
 export function stateVariantBySlug(family: StateFamily, slug: string): ExamConfig | undefined {
   return stateVariants(family).find((e) => stateSlug(e.jurisdiction!.name) === slug);
 }

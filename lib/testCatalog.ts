@@ -1692,6 +1692,8 @@ const SEARCH_ALIASES: Record<string, string> = {
  */
 export const SEARCH_LEADS: Record<string, string> = {
   arrt: "arrt",
+  // Preserve the established CMSRN search. ANCC and MEDSURG-BC queries have their own intent.
+  "medical nurse surgical": "cmsrn",
   // Generic crane searches keep the mobile crane core, the most taken CCO exam, first; the specialty, tower and overhead tests lead on their own names.
   crane: "nccco",
   "crane operator": "nccco",

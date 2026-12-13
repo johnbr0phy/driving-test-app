@@ -10,6 +10,8 @@ const CASES = [
   ["cslb b general building", "US", "cslbb"],
   ["cslb general building", "US", "cslbb"],
   ["cslbb", "US", "cslbb"],
+  ["ancc medical surgical nurse exam", "US", "medsurgbc"],
+  ["msncb cmsrn", "US", "cmsrn"],
   ["ancc medsurg-bc", "US", "medsurgbc"],
   ["medsurgbc", "US", "medsurgbc"],
   ["ancc med surg", "US", "medsurgbc"],

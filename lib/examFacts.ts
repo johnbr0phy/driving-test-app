@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnys13: {
+    answer:
+      "The New York City Fire Department gives the S-13 exam for citywide standpipe supervision. The timed computer exam has 75 multiple-choice questions with four options each. You need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "75 multiple choice with one correct answer each" },
+      { label: "Pass mark", value: "At least 70%" },
+      { label: "Format", value: "Timed touchscreen exam" },
+      { label: "References", value: "FDNY supplies the inspection, testing, maintenance and records tables listed in the notice" },
+    ],
+    basedOn: "the FDNY S-13 notice of examination and study material, pages 5 and 10, checked December 2026",
+    source: { name: "FDNY S-13 study material and exam notice", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s13-noe-study-materials.pdf" },
+  },
   arrtbdo: {
     answer:
       "ARRT administers the Bone Densitometry Equipment Operator (BDO) exam for state licensing agencies. You have 90 minutes for 85 questions. ARRT reports the number you answered correctly on the 60 scored items to your state, which decides whether you pass.",

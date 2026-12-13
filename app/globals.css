@@ -9959,6 +9959,20 @@
     --brand-gradient-to: 275 40% 96%;
   }
 
+  /* FDNY S-13 standpipe supervision, dark copper */
+  [data-theme="fdnys13"] {
+    --brand: 27 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 27 40% 96%;
+    --brand-hover: 27 100% 6%;
+    --brand-dark: 27 100% 5%;
+    --brand-darker: 27 95% 4%;
+    --brand-muted: 27 30% 68%;
+    --brand-border: 27 30% 80%;
+    --brand-border-light: 27 25% 90%;
+    --brand-gradient-to: 17 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10005,6 +10019,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fdnys13"] {
+    --brand: 27 100% 37.5%;
+    --brand-hover: 27 100% 29.5%;
+    --brand-light: 27 40% 13%;
+    --brand-gradient-to: 17 40% 11%;
+    --brand-border-light: 27 25% 24%;
+    --brand-border: 27 30% 34%;
+    --brand-muted: 27 30% 45%;
+    --brand-dark: 27 100% 65%;
+    --brand-darker: 27 95% 78%;
   }
 
   .dark [data-theme="arrtbdo"] {

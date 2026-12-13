@@ -241,6 +241,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    s13Sup: "Supervision and impairments",
+    s13Sys: "Standpipes and fittings",
+    s13Pmp: "Water tanks and pumps",
+    s13Itm: "Inspection, testing and maintenance",
     arrtbdoBone: "Bone Health and Risk",
     arrtbdoPrep: "Patient Preparation",
     arrtbdoProtection: "Radiation Protection",

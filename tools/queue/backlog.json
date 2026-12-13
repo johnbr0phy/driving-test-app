@@ -2,6 +2,38 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "ukif2",
+      "name": "CII IF2 General Insurance Business",
+      "owner": "Chartered Insurance Institute",
+      "region": "UK",
+      "engine": "v1",
+      "siblings": [
+        "ukif1"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cii if2",
+        "general insurance business"
+      ],
+      "notDuplicate": "CII IF2 covers general insurance business. IF1 covers legal and regulatory principles under a different syllabus. The search match for Contractor Business and Law is a US construction licence."
+    },
+    {
+      "id": "sgm8a",
+      "name": "CMFAS M8A Collective Investment Schemes II",
+      "owner": "Singapore College of Insurance",
+      "region": "SG",
+      "engine": "v1",
+      "siblings": [
+        "sgm8"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cmfas m8a",
+        "collective investment schemes ii"
+      ],
+      "notDuplicate": "SCI Module 8A covers structured funds and is distinct from the basic Collective Investment Schemes M8 examination."
+    },
+    {
       "id": "medsurgbc",
       "name": "ANCC Medical-Surgical Nursing (MEDSURG-BC)",
       "owner": "American Nurses Credentialing Center",
@@ -3689,6 +3721,7 @@
     },
     {
       "id": "carshdet",
+      "notDuplicate": "The Red Seal Heavy Duty Equipment Technician exam has its own standard for off-road heavy equipment. Truck and Transport Mechanic covers a separate trade.",
       "name": "Red Seal Heavy Duty Equipment Technician",
       "owner": "Red Seal",
       "region": "CA",

@@ -17,7 +17,8 @@ const LETTERS = ["A", "B", "C", "D"] as const;
  * explanation in plain text. Searches like "LTO exam questions and answers"
  * and assistants asked for example questions both want this text on the page,
  * not behind a tap. Picks the last question of each category in ID order, so
- * the sample is stable between builds; questions drawn as a sign image are
+ * the sample is stable between builds (a state version prefers, and lists
+ * first, its own state law questions over ones shared with the national bank); questions drawn as a sign image are
  * skipped (the stem alone would read "What does this sign mean?"), and so are
  * "A and B" / "all of the above" items, whose options cannot move. Banks often
  * store every key at one letter, so each sample's options are rotated (order
@@ -34,8 +35,15 @@ export function pickSampleQuestions(bank: Question[], count: number): Question[]
     list.push(q);
     byCategory.set(q.category, list);
   }
-  return [...byCategory.values()]
-    .map((list) => list[list.length - 1])
+  // A state version's bank mixes questions shared with the national bank
+  // (sourceQuestionId names the national question) with its own state law
+  // questions (no sourceQuestionId, or its own ID). Show the state's own
+  // questions first so each state's page differs from the others; a bank with
+  // no shared questions keeps the plain pick.
+  const own = (q: Question) => !q.sourceQuestionId || q.sourceQuestionId === q.questionId;
+  const picks = [...byCategory.values()].map((list) => [...list].reverse().find(own) ?? list[list.length - 1]);
+  const mixed = picks.some(own) && picks.some((q) => !own(q));
+  return (mixed ? [...picks.filter(own), ...picks.filter((q) => !own(q))] : picks)
     .slice(0, count)
     .map((q, n) => rotateKeyTo(q, KEY_SPREAD[n % KEY_SPREAD.length]));
 }

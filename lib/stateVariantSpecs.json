@@ -2599,6 +2599,113 @@
       "vendor": "Pearson VUE",
       "sourceLine": "Source-checked practice on the Pearson VUE Wyoming life and health outline (Jan 2026). Not affiliated with the Wyoming Insurance Department or Pearson VUE; confirm rules in official Wyoming Insurance Department materials.",
       "note": "Pearson VUE Life and Accident and Health combination exam: 100 general items by outline weight plus 35 Wyoming items and 15 unscored pretest items, 150 questions in 2.5 hours, 70% to pass. The form is 100 national + 35 Wyoming items at the outline weights (15 common, 10 life, 10 health)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 35900,
+      "examLabel": "Kentucky Life Agent and Health Agent Exams",
+      "fullName": "Kentucky Life Agent and Health Agent exams",
+      "total": 100,
+      "general": 93,
+      "passPct": 70,
+      "blueprint": {
+        "kyLifePlans": 9,
+        "kyLifeFeatures": 8,
+        "kyLifeValues": 9,
+        "kyLifeUnderwriting": 9,
+        "kyLifeRetirement": 6,
+        "kyLifePractice": 6,
+        "kyLifeLaw": 3,
+        "kyHealthDisability": 8,
+        "kyHealthMedical": 8,
+        "kyHealthTerms": 7,
+        "kyHealthApplications": 7,
+        "kyHealthGroup": 7,
+        "kyHealthBenefits": 9,
+        "kyHealthLaw": 4
+      },
+      "categoryLabels": {
+        "kyLifePlans": "Life insurance needs and policies",
+        "kyLifeFeatures": "Annuities, provisions and riders",
+        "kyLifeValues": "Premiums, dividends and benefits",
+        "kyLifeUnderwriting": "Applications, claims and group life",
+        "kyLifeRetirement": "Business, retirement and taxes",
+        "kyLifePractice": "Insurers, agents and Social Security",
+        "kyLifeLaw": "Kentucky life insurance law",
+        "kyHealthDisability": "Accident and disability coverage",
+        "kyHealthMedical": "Medical expenses and providers",
+        "kyHealthTerms": "Common and required provisions",
+        "kyHealthApplications": "Optional clauses and underwriting",
+        "kyHealthGroup": "Group and special policies",
+        "kyHealthBenefits": "Long-term care, public plans and taxes",
+        "kyHealthLaw": "Kentucky health insurance law"
+      },
+      "vendor": "Kentucky Department of Insurance",
+      "setNames": {
+        "1": "Life Policies and Annuities",
+        "2": "Life Applications and Kentucky Law",
+        "3": "Health Coverage and Policy Terms",
+        "4": "Group Health and Kentucky Law"
+      },
+      "setCategories": {
+        "1": [
+          "kyLifePlans",
+          "kyLifeFeatures",
+          "kyLifeValues"
+        ],
+        "2": [
+          "kyLifeUnderwriting",
+          "kyLifeRetirement",
+          "kyLifePractice",
+          "kyLifeLaw"
+        ],
+        "3": [
+          "kyHealthDisability",
+          "kyHealthMedical",
+          "kyHealthTerms"
+        ],
+        "4": [
+          "kyHealthApplications",
+          "kyHealthGroup",
+          "kyHealthBenefits",
+          "kyHealthLaw"
+        ]
+      },
+      "statePapers": [
+        {
+          "label": "Life Agent",
+          "minutes": null,
+          "categories": [
+            "kyLifePlans",
+            "kyLifeFeatures",
+            "kyLifeValues",
+            "kyLifeUnderwriting",
+            "kyLifeRetirement",
+            "kyLifePractice",
+            "kyLifeLaw"
+          ]
+        },
+        {
+          "label": "Health Agent",
+          "minutes": null,
+          "categories": [
+            "kyHealthDisability",
+            "kyHealthMedical",
+            "kyHealthTerms",
+            "kyHealthApplications",
+            "kyHealthGroup",
+            "kyHealthBenefits",
+            "kyHealthLaw"
+          ]
+        }
+      ],
+      "testsHeading": "Combined practice with 100 questions",
+      "passLine": "Aim for 35 correct on each separate paper.",
+      "trainingCovers": "life and health policies, applications and Kentucky law",
+      "sourceLine": "Based on Kentucky Department of Insurance study outlines and 806 KAR 9:025. Independent practice.",
+      "heroLead": "Practice Life and Health separately. Each exam has 50 questions and requires 35 correct answers.",
+      "note": "The official 70% threshold applies to each 50-question exam. The combined review uses the same target for study only."
     }
   ],
   "pnc": [
@@ -7350,6 +7457,64 @@
       "heroLead": "The Texas written exam allows 90 minutes for 60 scored questions and 10 more minutes for 6 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 60 questions",
       "note": "Texas Manicurist, PSI bulletin 713, November 30, 2026. 35 adapted national items and 25 new items. Written practice only, excluding the 6 unscored items."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 35850,
+      "examLabel": "Pennsylvania Nail Technician (Manicurist) Written Exam",
+      "fullName": "Pennsylvania Nail Technician (Manicurist) theory and procedural skills examination",
+      "total": 60,
+      "general": 32,
+      "passPct": null,
+      "blueprint": {
+        "paNailLaw": 10,
+        "paNailSafety": 6,
+        "paNailCare": 11,
+        "paNailAnalysis": 9,
+        "paNailMassage": 7,
+        "paNailServices": 9,
+        "paNailEnhancements": 8
+      },
+      "categoryLabels": {
+        "paNailLaw": "Pennsylvania Law",
+        "paNailSafety": "Salon Safety",
+        "paNailCare": "Sanitation and Client Contact",
+        "paNailAnalysis": "Nail Structure and Analysis",
+        "paNailMassage": "Massage and Limb Anatomy",
+        "paNailServices": "Manicures and Pedicures",
+        "paNailEnhancements": "Nail Enhancements"
+      },
+      "vendor": "Pearson VUE",
+      "setNames": {
+        "1": "Pennsylvania Law & Safety",
+        "2": "Sanitation & Client Contact",
+        "3": "Nail Analysis & Massage",
+        "4": "Nail Services & Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "paNailLaw",
+          "paNailSafety"
+        ],
+        "2": [
+          "paNailCare"
+        ],
+        "3": [
+          "paNailAnalysis",
+          "paNailMassage"
+        ],
+        "4": [
+          "paNailServices",
+          "paNailEnhancements"
+        ]
+      },
+      "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75.",
+      "trainingCovers": "Pennsylvania law, safety, nail analysis, services and enhancements",
+      "testsHeading": "Full practice exam with 60 questions",
+      "sourceLine": "Based on the Pennsylvania State Board of Cosmetology exam materials and the November 2026 Pearson VUE outline. Independent practice.",
+      "heroLead": "Practice 50 general questions and 10 on Pennsylvania law. The real exam also has 15 unscored questions.",
+      "note": "The 50 general practice items cover safety (17), analysis (9), services (16) and enhancements (8). The remaining 10 cover Pennsylvania rules."
     }
   ]
 }

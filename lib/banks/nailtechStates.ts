@@ -4,3 +4,4 @@
 // on demand through lib/stateBankLoader.ts.
 import "./states/nailtech-ca";
 import "./states/nailtech-tx";
+import "./states/nailtech-pa";

@@ -45,7 +45,8 @@ function pageCopy(variant: ExamConfig) {
   const papers = variant.statePapers;
   const paperSummary = papers?.map((paper, i) => {
     const length = examTestLength(variant, variant.testCount + lengths.length + i + 1);
-    return `${paper.label} has ${length} questions in ${paper.minutes} minutes.`;
+    const timing = paper.minutes === null ? " with no practice timer" : ` in ${paper.minutes} minutes`;
+    return `${paper.label} has ${length} questions${timing}.`;
   }).join(" ");
   // Blueprint keys are per state (txLaw, paLaw, flBarLaw, psiSafety...). Read them by suffix
   // so every state row gets a real answer, not just the ones named here.
@@ -283,7 +284,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             {stateOnly
               ? `Study ${mixed ? `general notary practice and ${state} notary law` : `${state} notary law`} in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`
               : variant.statePapers
-                ? "Study by topic, then take each timed paper separately. The combined practice lets you review all the questions without a timer."
+                ? "Study by topic, then take each paper separately. The combined practice lets you review all the questions without a timer."
                 : variant.theoryProvider
                   ? `Study the ${variant.theoryProvider} written exam topics in ${variant.trainingSets.length} sets, then practice with three short tests and one full test.`
                 : `Study national topics and ${state} law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`}

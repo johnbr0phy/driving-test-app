@@ -47,7 +47,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
   const [answers, setAnswers] = useState<{ [key: number]: string }>({});
   const [loading, setLoading] = useState(true);
   const paper = statePaperAt(exam, testNumber);
-  const mock = !!paper || isMockTest(exam, testNumber);
+  const mock = paper ? paper.minutes !== null : isMockTest(exam, testNumber);
   const mockMinutes = paper?.minutes ?? exam.mockExams?.minutes ?? 0;
   const [started, setStarted] = useState(false);
   const [startedAt, setStartedAt] = useState<number | null>(null);

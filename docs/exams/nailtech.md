@@ -5,3 +5,7 @@
 ## Texas written exam
 
 `nailtech-tx` uses the existing state picker, `NAILTECH_TX`, block 35550 and prefix `NAILTX-`. The 60 scored questions follow [PSI 713](../nailtech-state-sources/tx.md), with four training sets, three short tests and the full form. The written threshold is 70%. No practical simulation. Rebuild with `python3 -I tools/statefamily/build.py nailtech`.
+
+## Pennsylvania Nail Technician written exam
+
+- `nailtech-pa` (block 35850) uses the [Pennsylvania outline](../nailtech-state-sources/pa.md). The Pennsylvania theory and procedural skills exam has 60 scored and 15 unscored items. Practice omits the 15 unscored items. General topic counts fit the published ranges. This written exam does not test physical performance. The scaled pass mark does not establish a raw passing percentage.

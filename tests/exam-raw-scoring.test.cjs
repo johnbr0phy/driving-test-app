@@ -105,3 +105,44 @@ test('downloadable score cards use the exam pass mark and preserve raw, training
     }
   } finally { globalThis.React = previousReact; globalThis.fetch = previousFetch; }
 });
+
+test('state results distinguish raw practice scores from official scaled passing scores', () => {
+  const Module = require('node:module');
+  const React = require('react');
+  const { renderToStaticMarkup } = require('react-dom/server');
+  const { getExamVariant } = require('../lib/exams.ts');
+  const { routesForExam } = require('../lib/examRoutes.ts');
+  const { examUi } = require('../lib/examUi.ts');
+  const original = Module._load;
+  const previousReact = globalThis.React;
+  globalThis.React = React;
+  try {
+    const stubs = {
+      'next/navigation': { useRouter: () => ({}) },
+      '@/store/useStore': { useStore: select => select({ trainingSets: {} }) },
+      '@/components/AchievementCelebration': { AchievementCelebration: ({ description }) => description },
+      '@/components/DailyRank': { DailyRankCard: () => null },
+      '@/components/ShareButton': { ShareButton: () => null },
+      '@/components/Fireworks': { Fireworks: () => null },
+    };
+    Module._load = function(request, parent, main) {
+      return stubs[request] ?? original.call(this, request, parent, main);
+    };
+    const { ResultsHeroDebrief } = require('../components/results/ResultsHeroDebrief.tsx');
+    for (const [family, state, n, total] of [['cosmetology', 'FL', 5, 65], ['nailtech', 'PA', 1, 60]]) {
+      const exam = getExamVariant(family, state);
+      const results = {
+        routes: routesForExam(exam), testId: exam.idBase + n, displayTestNumber: () => n,
+        testSession: { id: 'session', answers: [], questions: [] },
+        passed: null, passPct: exam.passPct, attemptNumber: 1, weakCategories: [],
+        percentage: 100, totalQuestions: total, score: total, language: 'en', t: key => key,
+      };
+      const html = renderToStaticMarkup(React.createElement(ResultsHeroDebrief, { results }));
+      assert.ok(html.includes(examUi('en').rawPracticeScore), exam.id);
+      assert.doesNotMatch(html, /does not publish|passing threshold/i);
+    }
+  } finally {
+    Module._load = original;
+    globalThis.React = previousReact;
+  }
+});

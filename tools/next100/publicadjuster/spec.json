@@ -1,0 +1,252 @@
+{
+  "id": "publicadjuster",
+  "stateCode": "PUBLICADJUSTER",
+  "idBase": 71700,
+  "slug": "/public-adjuster",
+  "landingPath": "/public-adjuster-practice-test",
+  "bankFile": "data/public-adjuster-questions.json",
+  "sourcesDir": "tools/next100/publicadjuster",
+  "name": "Public Adjuster Practice Test",
+  "shortName": "Public Adjuster",
+  "examLabel": "public adjuster license exam",
+  "fullName": "Public Adjuster license exam, general part (multi-state)",
+  "questionIdPrefix": "PUBADJ-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "blueprintComment": "No national public adjuster exam exists; each licensing state sets its own through a vendor. The blueprint is the general part shared by five official outlines read on 2026-12-13: Indiana (revised 7/17/2018, 60 questions: regulations 7, basics 10, adjusting losses 15, dwelling 2, homeowners 11, commercial package 6, building construction 9), Massachusetts (Prometric series 16-58, 100 items: regulation 10, basics 5, adjusting losses 25, dwelling 12, homeowners 18, commercial package 14, businessowners 15, flood 1), California (June 11 2014, 100 questions: regulation 16, basics 12, homeowners 25, dwelling 8, commercial 25, businessowners 5, ocean marine 3, surety 2, other coverages 4), Tennessee (Pearson VUE, effective October 7 2026, 50 questions: state law 15, product knowledge 16, terms 16, provisions 3) and Mississippi (50 questions). Mean of the Indiana, Massachusetts and California shares scaled to 50: regulation 6.3, basics 5.6, adjusting and construction 10.8, dwelling and flood 4.7, homeowners 10.2, commercial 12.3. Tigertest split per 50: concepts, valuation and provisions 9 (basics plus the valuation and dispute resolution lines of adjusting losses), homeowners 9, dwelling, standard fire and flood 6, commercial property and business income 8 (cut from 12 because businessowners, crime, marine and surety forms were not read), adjusting losses and fair claims handling 9, public adjuster role, contract and conduct 9 (each state's own statute share replaced by NAIC Model 228). The 70% pass mark is Tennessee's published scaled 70; other states set their own.",
+  "categories": [
+    {
+      "key": "pubadjProvisions",
+      "label": "Insurance Concepts, Valuation & Policy Provisions",
+      "perTest": 9,
+      "segment": "PRV"
+    },
+    {
+      "key": "pubadjHomeowners",
+      "label": "Homeowners Policies",
+      "perTest": 9,
+      "segment": "HOM"
+    },
+    {
+      "key": "pubadjDwellingFlood",
+      "label": "Dwelling, Standard Fire & Flood Policies",
+      "perTest": 6,
+      "segment": "DWF"
+    },
+    {
+      "key": "pubadjCommercial",
+      "label": "Commercial Property & Business Income",
+      "perTest": 8,
+      "segment": "CPR"
+    },
+    {
+      "key": "pubadjAdjusting",
+      "label": "Adjusting Losses & Fair Claims Handling",
+      "perTest": 9,
+      "segment": "ADJ"
+    },
+    {
+      "key": "pubadjRole",
+      "label": "Public Adjuster Role, Contract & Conduct",
+      "perTest": 9,
+      "segment": "ROL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Insurance Concepts & Policy Provisions",
+      "categories": [
+        "pubadjProvisions"
+      ]
+    },
+    {
+      "name": "Homeowners Policies",
+      "categories": [
+        "pubadjHomeowners"
+      ]
+    },
+    {
+      "name": "Dwelling, Flood & Commercial Property",
+      "categories": [
+        "pubadjDwellingFlood",
+        "pubadjCommercial"
+      ]
+    },
+    {
+      "name": "Adjusting Losses & Fair Claims",
+      "categories": [
+        "pubadjAdjusting"
+      ]
+    },
+    {
+      "name": "The Public Adjuster's Role & Contract",
+      "categories": [
+        "pubadjRole"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your public adjuster exam progress and track every question you miss",
+    "trainingSub": "Five sets on the general part that state public adjuster exams share, from policy provisions and homeowners forms to loss adjustment and the public adjuster contract. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions on the general part of a state public adjuster exam, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Insurance Concepts & Policy Provisions.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Study your own state's public adjuster law, then book your exam."
+    ],
+    "sourceLine": "Based on the public adjuster exam outlines of Indiana, Massachusetts, California, Tennessee and Mississippi, the NAIC Public Adjuster Licensing Model Act and the NFIP flood policy. Original questions; 50 per test. State laws differ, so check your own state's outline. Not affiliated with any insurance department, the NAIC or an exam vendor."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 168,
+    "saturation": 60,
+    "lightness": 22,
+    "comment": "Public Adjuster theme: deep restoration teal, apart from the adjuster family"
+  },
+  "mascot": "pnc",
+  "catalog": {
+    "blurb": "Practice for the general part of a state public adjuster license exam: actual cash value and replacement cost, coinsurance, appraisal, the mortgage clause, homeowners, dwelling, flood and commercial property forms, business income, duties after loss, fair claims handling rules and the public adjuster's contract, fees and conduct under the NAIC model act.",
+    "org": "State insurance departments · public adjuster license",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "public adjuster license exam public insurance adjuster exam public adjuster test prep PA license exam public adjuster practice questions property claims adjuster for policyholders NAIC public adjuster model act",
+    "searchCases": [
+      [
+        "public adjuster",
+        "US"
+      ],
+      [
+        "public adjuster exam",
+        "US"
+      ],
+      [
+        "public insurance adjuster license",
+        "US"
+      ]
+    ],
+    "related": [
+      "adjuster",
+      "pnc"
+    ]
+  },
+  "shareCard": {
+    "description": "Free public adjuster license exam practice: policy provisions, homeowners and commercial property forms, flood, loss adjustment and the public adjuster contract."
+  },
+  "facts": {
+    "answer": "There is no national public adjuster exam. Each state that licenses public adjusters sets its own exam through a vendor such as Pearson VUE, Prometric or PSI, with a general part on property insurance and loss adjustment and a part on that state's law. Tennessee's exam, for example, has 50 scored questions in 1 hour with a scaled score of 70 to pass, and Massachusetts has 100 scored questions in 2 hours.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "Set by each state: 50 in Tennessee, 60 in Indiana, 100 in Massachusetts and California"
+      },
+      {
+        "label": "Time",
+        "value": "Set by each state: 1 hour in Tennessee, 2 hours in Massachusetts, 2 hours 30 minutes in California"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Set by each state; a scaled 70 in Tennessee"
+      }
+    ],
+    "basedOn": "the public adjuster exam outlines of Indiana, Massachusetts, California, Tennessee and Mississippi and the NAIC Public Adjuster Licensing Model Act, checked December 2026",
+    "source": {
+      "name": "NAIC Public Adjuster Licensing Model Act (Model 228)",
+      "url": "https://content.naic.org/sites/default/files/model-law-228.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Public Adjuster Practice Test 2026 - License Exam Prep",
+    "metaDescription": "Public adjuster license exam practice: 200 original questions on policy provisions, homeowners, flood and commercial property forms, loss adjustment and the public adjuster contract. Start free.",
+    "description": "Practice for the general part of a state public adjuster license exam: 200 original questions on actual cash value and replacement cost, coinsurance, appraisal, the mortgage clause, homeowners, dwelling, standard fire, flood and commercial property forms, business income, duties after loss, fair claims handling and the public adjuster's contract, fees and conduct. Four 50-question tests with a 70% pass mark and an explanation on every question. State law is not covered here.",
+    "keywords": "public adjuster practice test, public adjuster license exam, public adjuster exam questions, public insurance adjuster exam prep, public adjuster test 2026, public adjuster study guide, how to become a public adjuster",
+    "currency": "USD",
+    "subtitle": "200 public adjuster exam questions on the general part every state tests. Free to start, no account needed.",
+    "featureList": [
+      "200 public adjuster license exam practice questions",
+      "4 practice tests of 50 questions with a 70% pass mark",
+      "Tests weighted from five state public adjuster outlines",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Insurance Concepts & Policy Provisions to The Public Adjuster's Role & Contract. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted from the state public adjuster outlines, with a 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the State Public Adjuster Exam Outlines",
+    "blueprintIntro": "There is no national public adjuster exam, so no single official weighting exists. Tigertest read the public adjuster outlines of Indiana, Massachusetts, California, Tennessee and Mississippi and built the general part they share: property insurance, policy forms, loss adjustment and the public adjuster's role and contract. Your state adds its own law on top, which these tests do not cover.",
+    "contentAreas": [
+      {
+        "name": "Insurance Concepts, Valuation & Policy Provisions",
+        "weight": "9 of 50 (Tigertest)"
+      },
+      {
+        "name": "Homeowners Policies",
+        "weight": "9 of 50 (Tigertest)"
+      },
+      {
+        "name": "Dwelling, Standard Fire & Flood Policies",
+        "weight": "6 of 50 (Tigertest)"
+      },
+      {
+        "name": "Commercial Property & Business Income",
+        "weight": "8 of 50 (Tigertest)"
+      },
+      {
+        "name": "Adjusting Losses & Fair Claims Handling",
+        "weight": "9 of 50 (Tigertest)"
+      },
+      {
+        "name": "Public Adjuster Role, Contract & Conduct",
+        "weight": "9 of 50 (Tigertest)"
+      }
+    ],
+    "studyHeading": "How to Pass the Public Adjuster Exam",
+    "studyTips": [
+      {
+        "title": "Learn the numbers in the forms",
+        "body": "Much of the exam is the day counts, percentages and limits in the standard policies: 20 days to name an appraiser, 60 days for a proof of loss, the 80% replacement cost test, 60 days of vacancy. Learn which form each figure comes from, because homeowners, dwelling, commercial and flood policies differ."
+      },
+      {
+        "title": "Work coinsurance and loss settlement by hand",
+        "body": "Practise the coinsurance steps until they are automatic: value times the percentage, limit divided by that figure, times the loss, then the deductible. Do the same for the homeowners 80% rule and for actual cash value against replacement cost."
+      },
+      {
+        "title": "Know whose side each adjuster is on",
+        "body": "A public adjuster works for the insured on first-party property claims and is paid by the insured. Learn the model act's contract rules: the written contract and disclosure, the right to rescind, the fee caps and what a public adjuster may never do, such as settle without the insured's consent."
+      },
+      {
+        "title": "Add your state's law last",
+        "body": "Tigertest covers the general part. Before you book, read your own state's public adjuster statute and the vendor's outline for licence terms, fee caps, bond amounts and deadlines, because every state sets its own. Aim for 80% or better on all four practice tests first."
+      }
+    ],
+    "faqHeading": "Public Adjuster Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there a national public adjuster exam?",
+        "a": "No. Public adjusters are licensed state by state, and each state sets its own exam through a vendor such as Pearson VUE, Prometric or PSI. Most exams have a general part on property insurance, policy forms and loss adjustment and a part on that state's law. This practice test covers the general part."
+      },
+      {
+        "q": "How many questions are on the public adjuster exam and what is the pass mark?",
+        "a": "It depends on the state. Tennessee's exam has 50 scored questions in 1 hour and reports a scaled score with 70 to pass. Indiana's outline lists 60 questions in one hour, Massachusetts has 100 scored questions in 2 hours, and California has 100 questions in 2 hours 30 minutes. Check the candidate handbook for your state."
+      },
+      {
+        "q": "What does the public adjuster exam cover?",
+        "a": "The state outlines share a core: insurance concepts and contract provisions, homeowners and dwelling policies, commercial property, flood insurance, adjusting losses (duties after loss, proof of loss, valuation, appraisal) and the rules for public adjusters, plus the state's own insurance law. Some states also test building construction."
+      },
+      {
+        "q": "How is a public adjuster different from a company or independent adjuster?",
+        "a": "A company adjuster is the insurer's employee and an independent adjuster is hired by the insurer on contract; both represent the insurer. A public adjuster is hired and paid by the policyholder and represents the policyholder on first-party property claims."
+      },
+      {
+        "q": "Does this practice test cover my state's law?",
+        "a": "No. Fee caps, bond amounts, contract rules, licence terms and claim deadlines differ by state. Where a question uses a figure from the NAIC model act or a standard policy form, it names that source. Study your own state's statute and outline as well."
+      },
+      {
+        "q": "Are these the real exam questions?",
+        "a": "No. State exam questions are confidential. Every question here is written by Tigertest from the published state outlines, the NAIC model laws, the federal flood policy and standard policy forms. Tigertest is not affiliated with any insurance department, the NAIC or an exam vendor."
+      }
+    ],
+    "ctaHeading": "Ready to Pass Your Public Adjuster Exam?",
+    "ctaText": "Start for free. No account required. 200 questions on the general part of the public adjuster exam."
+  }
+}

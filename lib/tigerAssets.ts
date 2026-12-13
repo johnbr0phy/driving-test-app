@@ -73,6 +73,7 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  */
 const BORROWED_SETS: Record<string, string> = {
   flcam: "realestate",
+  publicadjuster: "pnc",
   fltlsae: "dmv",
   pangfweng: "secplus",
   ardmsabd: "arrt",

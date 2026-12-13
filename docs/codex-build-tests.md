@@ -1,13 +1,15 @@
 # Building tests with Codex / ChatGPT
 
-How a coding agent that is not Claude Code builds Tigertest practice tests. John runs it by hand.
-It follows the same rules as Claude's `/build-tests` run; this file only says what differs.
+Use [`$codex-fast-build`](../.agents/skills/codex-fast-build/SKILL.md) for Codex exam builds
+and quality passes. The separate Claude
+`/fast-build` command continues to use its own skill and saved workflow. Run the
+steps here in your own checkout. Keep working files and answer keys outside the repo.
 
-John starts a run by saying: **"Read docs/codex-build-tests.md and build these tests: id, id, id"**.
-The ids come from `tools/queue/backlog.json`. No ids given: stop and ask for them. Do not run
+For a new build, use the requested exam IDs from `tools/queue/backlog.json`.
+If no IDs were given, ask for them. Do not run
 `scripts/build-queue.ts` and do not ask for the database key.
 
-## Rules
+## New builds
 
 1. **Read first, in this order:** `AGENTS.md`, `CLAUDE.md`, `.claude/skills/build-tests/SKILL.md`,
    `.claude/skills/exam-bank/SKILL.md`, `.claude/skills/exam-bank/references/wiring.md`,
@@ -36,9 +38,97 @@ The ids come from `tools/queue/backlog.json`. No ids given: stop and ask for the
    reason and go to the next. Never write from prep sites, sample questions or memory.
 7. **Stop means stop.** Commit what is complete, push, and report done / half built / not started.
 
-## The second review
+## Codex fast-build for v1
 
-The agent that wrote a bank cannot review it. For every bank:
+1. Check for an existing family and jurisdiction before reserving an ID. Run the duplicate
+   checker. For a state variant, use the existing state machinery and check local exceptions
+   to each national rule. For a correction, start from the merged branch and save the original
+   bank for the identity check below. The new-build skip rules above do not apply to repairs.
+2. For standalone exams, follow the primary-source, outline and fact gates in
+   [the builder guide](../tools/fastbuild/BUILDER.md). Record exact references and make
+   a second reader check the facts before writing. Stop an unsupported exam and record the
+   gaps. Run `python3 -I tools/fastbuild/build_bank.py tools/next100/<id>` and validate with
+   `python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts`.
+   For state forms, edit the family sources and rebuild with
+   `python3 -I tools/statefamily/build.py <family>`. Keep jurisdiction-specific edits in
+   state overrides. Check the full rendered form, including inherited rows.
+3. Run the private review below on **each** resulting bank. On a new standalone build,
+   scaffold only after it passes. For corrections, preserve question IDs, correct answer
+   positions, categories, order and state mappings. Rebuild and verify again after fixes.
+4. Use the existing wiring checks and the PR steps below. Record counts of reviewed and
+   changed rows, disagreements and their resolutions. Keep a missing review visible in a
+   draft PR. Never mark a partial review complete.
+
+### Independent review
+
+Prepare the packets from a finished v1 bank. Use a new directory on each attempt.
+Omit `--before` for a new bank. For a correction, use the bank from the base commit.
+
+```bash
+bank=data/life-health-ks-questions.json
+work=$(mktemp -d)
+git show "origin/main:$bank" > "$work/before.json"
+python3 -I tools/codex/review_bank.py prepare "$bank" "$work/run" --before "$work/before.json"
+```
+
+Use readers who have not written or seen the answers, including findings from earlier audits.
+Pass them just their assigned `rev/` directory. Only the coordinator may see the private keys.
+
+1. **Choices alone.** Give `options/rev/blind.json` to a fresh reader. Follow the
+   [options-only format](../tools/options_only.py) and save `answers.json` beside it.
+   Revisit every correct surface guess with a second reader. A real giveaway needs
+   rewriting. For a false positive, record the question ID, `cue: false` and a specific
+   `why` in `surface_resolutions`. Check scores on the entire bank. A low aggregate
+   never excuses a weak item. Run
+   `python3 -I tools/codex/review_bank.py check-options "$bank" "$work/run"`
+   before handing out the blind packet.
+2. **Sources and difficulty.** Read `items.json` beside the official references. Use
+   `audit.json` to locate inherited content, key echoes, repeated tasks, missing time limits
+   and shifts in certainty. These signals cannot establish correctness. For **every** row,
+   identify the rule being tested, what the stem needs to state, why the other three
+   choices fail and whether the explanation preserves the rule's exceptions. Verify
+   every calculation and check nearby items for contradictory instructions.
+   - An owner need not be the payee. A symptom alone need not satisfy the required
+     duration or certification. State every condition required for the conclusion.
+   - For a sequence, distinguish "first", "before" and "immediately before". Check the
+     full sequence and any safety limits against the local rule, including in the explanation.
+   - A different name or word order can hide a repeated calculation. Use a distinct
+     decision or skill. Check the actual subtopics of each domain against the outline.
+   - Read the question with the options visible. A reader should need subject knowledge
+     even when a single option repeats an acronym, describes the only hazard, or is shorter.
+3. **Keyless answers.** A different fresh reader answers every item in
+   `blind/rev/questions.json`, following the [blind format](../tools/blind_answers.py).
+   Save `answers.json` beside it. Recompute quantities, identify alternative correct answers
+   and mark unclear wording for a rewrite. Settle each disagreement or note at the source.
+4. **Record evidence.** In `review.json`, fill `sources` with contiguous ranges in bank order,
+   each with `first` and `last` question IDs and a precise `reference` to the section(s)
+   checked. Cover every item exactly once. Record topic coverage in `outline`, each
+   flagged ID's disposition in `decisions` and support for retained keys in
+   `blind_resolutions`. If the shortest-choice strategy gains more than four marks per
+   50, explain the check in `length_review`. Correct weak distractors without padding.
+5. **Verify.** Run the command below. Missing responses, stale content, an unresolved
+   flag, a requested reread or a failed score block completion. Rebuild and use fresh
+   packets when the bank changes. The tool checks coverage and consistency. Reviewers
+   establish factual support from the cited documents.
+
+```bash
+python3 -I tools/codex/review_bank.py verify "$bank" "$work/run"
+```
+
+For a recheck, create a new folder using
+`python3 -I tools/codex/review_bank.py prepare "$bank" "$work/recheck" --previous "$work/run"`.
+When `changed.json` exists in a reader directory, the reader returns picks just for those IDs
+in a new `answers.json`. Otherwise the reader answers the full file. Only exact matches,
+including explanations, can carry a pick forward. The tool maps the old chosen text to its
+new shuffled letter and scores the full bank. Reconfirm source coverage and decisions before
+running the checks on the new folder.
+
+Run the isolated regression tests with `python3 -I tools/codex/test_review_bank.py`.
+The private review runs alongside existing bank validation and does not change shared CI.
+
+## Other exam formats
+
+Keep the existing review procedure for other bank formats. The author cannot act as blind reader.
 
 ```bash
 python3 -I tools/blind_answers.py make <bank> <dir>
@@ -52,9 +142,8 @@ disagreement against `sources.md`. A second fresh session does the options-only 
 (`check_option_reuse.py`, `check_length_rank.py`, `check_stem_length.py`) and fix what they find
 in the bank's source files, never by raising a limit or adding the bank to a baseline.
 
-If you cannot start a fresh session, say so in the PR body under "Second review: NOT DONE" and do
-not write an entry in `tools/queue/reviews.json`. A Claude session will do the review before John
-merges.
+If you cannot start a fresh session, flag the incomplete second review in the PR body.
+Leave the PR in draft and do not record a completed review in `tools/queue/reviews.json`.
 
 ## Before the PR
 
@@ -62,7 +151,9 @@ merges.
 bash scripts/automerge-checks.sh
 ```
 
-Plus `tools/check_sources.py` and `validate_bank.py` (v1) or `validate_v2_bank.py` (v2) per test.
+Run `tools/check_sources.py` for each bank with a source file and the appropriate
+`validate_bank.py` (v1) or `validate_v2_bank.py` (v2) per test. Verify state source maps
+and run `python3 -I tools/statefamily/build.py <family> --check` for state versions.
 Vercel previews are off, so do not wait for one: say in the PR that the production build and the
 landing screenshots are not checked. Steps 5 (progress sheet) and the `--mark` commands need the
 database key: skip them and list the ids in the PR body so a desktop Claude session can record

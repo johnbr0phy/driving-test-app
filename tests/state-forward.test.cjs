@@ -109,3 +109,32 @@ test('security guard searches reach the state versions, and armed guard searches
   assert.equal(top('new york security guard'), '/security-guard/dashboard');
   assert.equal(top('armed security guard test'), '/armed-guard/dashboard');
 });
+
+// Scored questions per section from the April 2026 PSI California bulletin.
+// New state id blocks keep work on the existing NIC exams separate.
+const CA_THEORY = [
+  ['cosmetology', 6000, 'cosmetology', [30, 19, 2, 3, 10, 12, 4, 4, 8, 8]],
+  ['esthetician', 40500, 'esthetician', [30, 14, 13, 2, 5, 11]],
+  ['barber', 11100, 'barber', [26, 13, 4, 7, 6, 6, 4, 19]],
+  ['nailtech', 34500, 'manicurist', [30, 11, 6, 13]],
+];
+
+for (const [family, base, term, counts] of CA_THEORY) {
+  test(`${family}: California uses the PSI theory outline, with national progress preserved`, () => {
+    const national = getExamById(family);
+    const ca = getExamVariant(family, 'CA');
+    assert.equal(national.idBase, base);
+    assert.equal(ca.theoryProvider, 'PSI');
+    assert.equal(ca.passPct, null);
+    assert.doesNotMatch(ca.copy.heroSubs.join(' '), /null%|75%/);
+    assert.equal(ca.slug, `${national.slug}/ca`);
+    assert.deepEqual(Object.values(ca.blueprint), counts);
+    assert.deepEqual(ca.trainingSets.flatMap((s) => s.categories).sort(), Object.keys(ca.blueprint).sort());
+    assert.ok(Object.keys(ca.blueprint).every((k) => ca.categoryLabels[k]));
+    assert.equal(mayForwardToVariant(national, ca, 'en', none), true);
+    const work = { ...none, completedTests: [{ state: national.stateCode, testNumber: base + 1 }] };
+    assert.equal(mayForwardToVariant(national, ca, 'en', work), false);
+    assert.equal(searchAllTests(`california ${term}`, 'US').hits[0]?.href, `${ca.slug}/dashboard`);
+    assert.equal(searchAllTests(`texas ${term}`, 'US').hits[0]?.href, `${national.slug}/dashboard`);
+  });
+}

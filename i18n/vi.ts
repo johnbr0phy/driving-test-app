@@ -1,3 +1,4 @@
+import { PSI_LABELS } from "@/lib/psiTheory";
 import type { TranslationKeys } from './en';
 
 export const vi: TranslationKeys = {
@@ -1418,6 +1419,7 @@ export const vi: TranslationKeys = {
     lgCare: "First Aid, CPR & AED",
     lgFacility: "Facility Safety & Legal",
     // Cosmetology categories
+    ...PSI_LABELS,
     cosInfection: "Infection Control & Safety",
     cosAnatomy: "Anatomy & Physiology",
     cosChemistry: "Chemistry & Electricity",

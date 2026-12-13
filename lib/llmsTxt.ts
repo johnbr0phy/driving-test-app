@@ -152,16 +152,21 @@ function carryHubSection(): string {
   return `## Concealed carry practice tests by state\n\nOverview: ${siteUrl}${hub.path}\n\nA written test is required for a concealed carry permit only in some states. Facts from each state's official sources, checked ${hub.checked}; rules change, so confirm on the state's official site. Not legal advice.\n\n${lines.join("\n")}`;
 }
 
-/** State versions of the real estate and insurance exams, one landing each. */
+/** One landing per state version of a practice exam. */
 function stateExamSection(): string {
   // A family with no state rows yet (security guard, Dec 2026) has no block.
   const blocks = STATE_FAMILIES.filter((family) => stateVariants(family).length > 0).map((family) => {
-    const lines = stateVariants(family).map(
-      (v) => `- [${v.jurisdiction!.name} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)}): ${v.questionsPerTest} questions checked against ${v.jurisdiction!.name} law, ${v.statePracticeCount} shorter mixed tests and a full-length practice exam at ${v.passPct}% to pass.`
-    );
+    const lines = stateVariants(family).map((v) => {
+      const state = v.jurisdiction!.name;
+      const link = `- [${state} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)})`;
+      const scoring = v.passPct === null ? "with raw scores" : `at ${v.passPct}% to pass`;
+      if (v.theoryProvider) return `${link}: ${v.questionsPerTest} questions on the ${v.theoryProvider} written exam outline, ${v.statePracticeCount} shorter tests and a full practice exam ${scoring}.`;
+      if (!v.statePracticeCount) return `${link}: ${v.testCount} practice tests of ${v.questionsPerTest} questions each, including ${state} law.`;
+      return `${link}: ${v.questionsPerTest} questions checked against ${state} law, ${v.statePracticeCount} shorter mixed tests and a full-length practice exam ${scoring}.`;
+    });
     return `### ${FAMILY_TERMS[family].title} by state\n\n${lines.join("\n")}`;
   });
-  return `## State exams: real estate and insurance\n\nEach state version has its own questions on that state's law, free to start; the last training steps are part of Premium.\n\n${blocks.join("\n\n")}`;
+  return `## Practice exams by state\n\nEach state version has its own study sets. All are free to start. Premium opens the remaining steps.\n\n${blocks.join("\n\n")}`;
 }
 
 /** Topic question pages (lib/topicPages.ts): ten questions with answers per content area. */

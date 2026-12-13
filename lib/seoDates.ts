@@ -12,7 +12,7 @@ export const HUB_PAGES_UPDATED_AT = "2026-12-12"; // Associate Cloud Engineer (g
 export const QUIZZES_PAGES_UPDATED_AT = "2026-10-22"; // /quizzes library and /create
 
 // State landings of real estate and insurance (lib/stateLandings.ts).
-export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-07"; // California and New Jersey real estate now carry official exam facts and the FAQ reads more of each state's fact rows; FAQ leads with the real exam (vendor, questions, pass mark, retakes) from each state's official facts; before that added short state practice tests
+export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-13"; // Added California PSI theory exams and insurance exams for Kansas and Mississippi.
 // Topic and most-missed question pages (lib/topicPages.ts).
 export const TOPIC_PAGES_UPDATED_AT = "2026-11-14"; // CCRN (Adult) added; v2 exams (ASVAB subtests and AFQT, TEAS, HESI, GED, SAT, ACT, NCLEX, EMT) added; CDL endorsement titles; first published 2026-11-10
 

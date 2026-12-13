@@ -6,6 +6,10 @@ const { checkDuplicate } = require("../lib/duplicateCheck.ts");
 // John, 2026-12-03: these were built although the site already had them.
 // The duplicate check must block each one before any work starts.
 const ALREADY_ON_SITE = [
+  { name: "California Cosmetology exam", search: ["california cosmetology"] },
+  { name: "California Esthetician exam", search: ["california esthetician"] },
+  { name: "California Barber exam", search: ["california barber"] },
+  { name: "California Manicurist exam", search: ["california manicurist"] },
   { name: "Florida Real Estate Sales Associate exam", search: ["florida real estate exam"] },
   { name: "California Real Estate Salesperson exam", search: ["california real estate exam"] },
   { name: "Texas Real Estate Sales Agent exam", search: ["texas real estate exam"] },
@@ -54,7 +58,7 @@ test("a review needs a notDuplicate note to be buildable", () => {
 // (CNA has had its family since Dec 12, 2026: Florida is above, under ALREADY_ON_SITE.
 // Security guard became a family the same day, with California, Florida and Texas as states.)
 const STATE_OF_NATIONAL = [
-  { name: "Texas cosmetology written exam", search: [], family: "cosmetology" },
+  { name: "Texas food handler exam", search: [], family: "foodhandler" },
 ];
 
 for (const c of STATE_OF_NATIONAL) {
@@ -71,6 +75,7 @@ for (const c of STATE_OF_NATIONAL) {
 
 // A state of a family that has no row for it yet is a new row, never a standalone exam.
 const STATE_OF_FAMILY = [
+  { name: "Texas cosmetology written exam", search: [], family: "cosmetology", state: "Texas" },
   { name: "New York security guard exam", search: ["new york security guard test"], family: "security", state: "New York" },
 ];
 

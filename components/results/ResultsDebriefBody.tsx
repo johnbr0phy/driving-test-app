@@ -290,7 +290,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
             <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">
               {nextTestIsLocked
                 ? t("results.postDrillUpgradeSub")
-                : nextStateLabel ? "Keep practicing national topics and state law."
+                : nextStateLabel ? "Keep practicing the topics on your state's exam."
                 : t("results.postDrillNextSub").replace("{{n}}", String(displayTestNumber(nextTestId)))}
             </p>
             <Button

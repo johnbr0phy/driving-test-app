@@ -2,11 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 require('tsx/cjs');
 
-require('../lib/banks/realEstateStates.ts');
-require('../lib/banks/lifeHealthStates.ts');
-require('../lib/banks/propertyCasualtyStates.ts');
-require('../lib/banks/cnaStates.ts');
-require('../lib/banks/securityStates.ts');
+const { STATE_FAMILY_REGISTRY } = require('../lib/stateFamilies.ts');
+for (const family of STATE_FAMILY_REGISTRY) require(`../lib/banks/${family.bankModule}.ts`);
 const { EXAM_VARIANTS, examTestLength } = require('../lib/exams.ts');
 const { getExamQuestions } = require('../lib/examData.ts');
 const { examTestQuestions } = require('../lib/examTestGenerator.ts');
@@ -20,9 +17,10 @@ function stateItem(q, state) {
   return q.sourceQuestionId === q.questionId || q.sourceQuestionId.startsWith(`RE-${state}-`);
 }
 
-test('short state tests cover the approved full-length form exactly once, with a mix of general and state law', () => {
+test('short state tests cover the approved full-length form exactly once, with a mix of general and local questions', () => {
   for (const exam of EXAM_VARIANTS) {
-    if (!['realestate', 'insurance', 'pnc', 'cna', 'security'].includes(exam.variantOf)) continue;
+    if (STATE_FAMILY_REGISTRY.find((f) => f.id === exam.variantOf).stateOnly) continue;
+    assert.equal(exam.statePracticeCount, 3, exam.id);
     const bank = getExamQuestions(exam.id);
     const full = examTestQuestions(exam, 1);
     assert.deepEqual(ids(full).sort(), ids(bank).sort(), `${exam.id}: full-length test 1`);

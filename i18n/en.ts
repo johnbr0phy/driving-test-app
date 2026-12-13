@@ -1,3 +1,4 @@
+import { PSI_LABELS } from "@/lib/psiTheory";
 export const en = {
   // Interface language (Settings, footer) and a test's question language (its dashboard)
   languageChoice: {
@@ -1418,6 +1419,7 @@ export const en = {
     lgCare: "First Aid, CPR & AED",
     lgFacility: "Facility Safety & Legal",
     // Cosmetology categories
+    ...PSI_LABELS,
     cosInfection: "Infection Control & Safety",
     cosAnatomy: "Anatomy & Physiology",
     cosChemistry: "Chemistry & Electricity",

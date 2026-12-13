@@ -36,6 +36,10 @@ const OTHER_LABEL = "Other states";
 
 /** What the hero line says for Other states, where the family has a truer line than "not covered yet". */
 const OTHER_NOTE: Record<string, string> = {
+  cosmetology: "National NIC theory practice. Check which exam your state uses.",
+  esthetician: "National NIC theory practice. Check which exam your state uses.",
+  barber: "National NIC theory practice. Check which exam your state uses.",
+  nailtech: "National NIC theory practice. Check which exam your state uses.",
   notary: "Your state has no notary exam. These general questions cover notary basics.",
 };
 
@@ -172,9 +176,11 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
       <span className="text-gray-500 dark:text-gray-400 min-w-0">
         <span className="font-semibold text-gray-800 dark:text-gray-100">{name}</span>
         {exam.jurisdiction
-          ? exam.statePracticeCount
-            ? ` · ${exam.questionsPerTest} questions including ${name} law`
-            : ` · every question written from ${name} law`
+          ? exam.theoryProvider
+            ? ` · ${exam.questionsPerTest} questions on the ${exam.theoryProvider} theory outline`
+            : exam.statePracticeCount
+              ? ` · ${exam.questionsPerTest} questions including ${name} law`
+              : ` · every question written from ${name} law`
           : ownVersion
             ? <>{" · national version · "}<Link href={`${ownVersion.slug}/dashboard`} className="text-brand-dark font-medium underline underline-offset-2">open the {name} version</Link></>
             : code === OTHER_STATE && OTHER_NOTE[familyId]

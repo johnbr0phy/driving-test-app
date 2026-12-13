@@ -34,3 +34,5 @@ import "./states/insurance-ut";
 import "./states/insurance-ia";
 import "./states/insurance-nv";
 import "./states/insurance-ar";
+import "./states/insurance-ks";
+import "./states/insurance-ms";

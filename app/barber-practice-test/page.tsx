@@ -139,6 +139,12 @@ export default function BarberLandingPage() {
         </div>
       </div>
 
+      <p className="max-w-4xl mx-auto px-6 pt-6 text-gray-700 dark:text-gray-300">
+        Taking the PSI exam in California?{" "}
+        <Link href="/barber-practice-test/california" className="font-semibold underline underline-offset-2">
+          Try the California Barber practice test
+        </Link>.
+      </p>
       <ExamFacts examId="barber" />
 
       {/* How it works */}

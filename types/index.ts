@@ -1486,6 +1486,20 @@ export type QuestionCategory =
   | "lgCare"
   | "lgFacility"
 
+  // PSI state board theory categories
+  | "psiSafety"
+  | "psiConsult"
+  | "psiStyle"
+  | "psiCut"
+  | "psiColor"
+  | "psiTexture"
+  | "psiSkin"
+  | "psiShave"
+  | "psiLash"
+  | "psiRemove"
+  | "psiNails"
+  | "psiMakeup"
+
   // Cosmetology categories
   | "cosInfection"
   | "cosAnatomy"

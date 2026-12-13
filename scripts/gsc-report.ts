@@ -25,15 +25,17 @@
  *   - Indexing: landings Google has not indexed, with its reason (URL
  *     Inspection API, 2,000 a day per property, so landings only). A sample:
  *     the first --inspect single-segment practice landings in sitemap order,
- *     not a site-wide rate.
+ *     then up to --inspect-states state landings (/<exam>-practice-test/<state>
+ *     and /notary/<state>), not a site-wide rate.
  *   - Sitemaps: errors and warnings Google reports.
  *   - Core update: for 60 days after a Google core update in CORE_UPDATES,
  *     daily totals and equal windows before and after its impact day, by page
  *     family and by page.
  *
  * Key: GSC_SERVICE_ACCOUNT_KEY, else FIREBASE_SERVICE_ACCOUNT_KEY (service
- * account JSON). Writes gscReports/{date} in Firestore as the watchdog heartbeat
- * when Firestore is reachable. Run weekly by .github/workflows/gsc-report.yml.
+ * account JSON). Writes gscReports/{date} in Firestore: the watchdog heartbeat
+ * and the report itself (`md`), the only copy kept, because the repo is public
+ * and the report holds traffic data. scripts/gsc-latest.ts prints it. Run weekly by .github/workflows/gsc-report.yml.
  */
 import { createSign } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -48,6 +50,7 @@ const arg = (name: string) => {
 };
 const OUT = arg("out");
 const INSPECT = Number(arg("inspect") ?? 600);
+const INSPECT_STATES = Number(arg("inspect-states") ?? 300);
 const API = "https://searchconsole.googleapis.com";
 const SITE = "https://www.tigertest.io";
 
@@ -388,12 +391,21 @@ async function main() {
   let inspected = 0;
   if (INSPECT > 0) {
     const urls: string[] = [];
+    const states: string[] = [];
+    // Only real state landings (lib/stateLandings), not topic pages of the same shape.
+    const { allStateLandings } = await import("@/lib/stateLandings");
+    const statePaths = new Set(allStateLandings().map((l) => `${SITE}${l.path}`));
     const index = await (await fetch(`${SITE}/sitemap.xml`)).text();
     for (const seg of [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])) {
       const xml = await (await fetch(seg)).text();
-      for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) if (/^https:\/\/www\.tigertest\.io\/[^/]+-practice-test$/.test(m[1])) urls.push(m[1]);
+      for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+        if (/^https:\/\/www\.tigertest\.io\/[^/]+-practice-test$/.test(m[1])) urls.push(m[1]);
+        else if (statePaths.has(m[1])) states.push(m[1]);
+      }
     }
-    const todo = [...new Set(urls)].slice(0, INSPECT);
+    // State landings are the most template-like pages, so they are inspected
+    // every run too, after the national landings.
+    const todo = [...new Set(urls)].slice(0, INSPECT).concat([...new Set(states)].slice(0, INSPECT_STATES));
     let i = 0;
     await Promise.all(
       Array.from({ length: 4 }, async () => {
@@ -441,7 +453,7 @@ async function main() {
     falling,
     sitemaps,
     generativeAi: ai,
-    indexing: { inspected, sample: `first ${INSPECT} single-segment practice landings in sitemap order`, notIndexed },
+    indexing: { inspected, sample: `first ${INSPECT} single-segment practice landings, then up to ${INSPECT_STATES} state landings, in sitemap order`, notIndexed },
     coreUpdate: updateCheck,
   };
 
@@ -498,8 +510,8 @@ async function main() {
   L.push("", `## Landings not indexed (${notIndexed.length} of ${inspected} inspected)`, "");
   if (inspected)
     L.push(
-      `A sample, not a site-wide rate: the first ${INSPECT} single-segment practice landings (/<name>-practice-test) in sitemap order. ` +
-        "Translated, nested and topic pages are not in it.",
+      `A sample, not a site-wide rate: the first ${INSPECT} single-segment practice landings (/<name>-practice-test), then up to ${INSPECT_STATES} state landings (/<name>-practice-test/<state>, /notary/<state>), in sitemap order. ` +
+        "Translated, teacher and topic pages are not in it.",
       ""
     );
   if (notIndexed.length) {
@@ -515,7 +527,8 @@ async function main() {
     writeFileSync(join(OUT, `${date}.md`), md);
   }
 
-  // Watchdog heartbeat; a report without Firestore still counts as a run.
+  // Watchdog heartbeat and the only kept copy of the report (the repo is
+  // public), so a failed write fails the run unless --out kept a local copy.
   try {
     const { getAdminDb } = await import("@/lib/firebase-admin");
     await getAdminDb()
@@ -526,9 +539,12 @@ async function main() {
         site,
         totals: report.totals,
         counts: { page2: page2.length, lowCtr: lowCtr.length, competing: competing.length, questions: open.length, falling: falling.length, notIndexed: notIndexed.length, inspected },
+        // The report itself. Firestore caps a document at 1 MiB.
+        md: md.slice(0, 700_000),
       });
   } catch (e) {
     console.error(`[gsc-report] heartbeat not written: ${String(e).slice(0, 200)}`);
+    if (!OUT) throw e;
   }
 }
 

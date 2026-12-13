@@ -243,6 +243,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    msbcDiagnostics: "Fluids, Electrolytes and Tests",
+    msbcAssessment: "Assessment and Diagnosis",
+    msbcSafety: "Medicines and Patient Safety",
+    msbcCare: "Care Planning and Teaching",
+    msbcPractice: "Professional Role",
     s13Sup: "Supervision and impairments",
     s13Sys: "Standpipes and fittings",
     s13Pmp: "Water tanks and pumps",

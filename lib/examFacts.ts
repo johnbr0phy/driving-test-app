@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  medsurgbc: {
+    answer:
+      "The American Nurses Credentialing Center awards the MEDSURG-BC credential. The computer-based exam allows three hours for 150 questions. ANCC scores 125 of them and uses the other 25 to evaluate future questions.",
+    rows: [
+      { label: "Questions", value: "150 total, 125 scored and 25 unscored" },
+      { label: "Time", value: "3 hours" },
+      { label: "Passing score", value: "350 on the ANCC scale, which has a maximum of 500" },
+    ],
+    basedOn: "the ANCC Medical-Surgical Nursing exam page, content outline and certification handbook, checked December 2026",
+    source: { name: "ANCC Medical-Surgical Nursing certification", url: "https://www.nursingworld.org/our-certifications/medical-surgical-nurse/" },
+  },
   fdnys13: {
     answer:
       "The New York City Fire Department gives the S-13 exam for citywide standpipe supervision. The timed computer exam has 75 multiple-choice questions with four options each. You need at least 70% to pass.",

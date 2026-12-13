@@ -1,0 +1,37 @@
+{
+ "runId": "2026-12-13-e6b5ca",
+ "at": "2026-12-13T19:34:16.953Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 20
+ },
+ "checked": 10,
+ "blindChecked": 10,
+ "disagreements": 4,
+ "adjudicated": 10,
+ "findings": [
+  {
+   "examId": "hukresz",
+   "questionId": "HUKRZ-WRN-009",
+   "verdict": "ambiguous",
+   "confidence": "medium",
+   "reason": "The single-bump triangle is the KRESZ 'Bukkanó' (bump/hump) warning sign under s16 and Appendix 1. It warns of a raised section of the carriageway. In practice it is the sign posted before speed humps, and it is distinct from the two-bump 'Egyenetlen úttest' (uneven road) sign, so B is at least as defensible as the keyed crest reading in A. The options and explanation (which wrongly calls it a 'crest sign') do not let a well-prepared candidate pick a single answer, and the near-even A/B split supports this.",
+   "fix": "Rewrite the options so that only the official meaning is correct. A) There is a bump (hump) in the road surface ahead [key]; B) The road surface is generally poor and uneven for a long stretch; C) The road climbs steeply; D) A level crossing without barriers is ahead. Explanation: 'This is the Bukkanó (bump) warning sign. It warns of a raised section of the road, often a speed hump, that can jolt the vehicle and may hide the road beyond. Slow down before it. It differs from the two-bump uneven-road sign.'",
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "hukresz",
+   "runId": "2026-12-12-c394b9",
+   "status": "open",
+   "createdAt": "2026-12-12T20:11:49.088Z",
+   "attempts": 1,
+   "id": "hukresz__HUKRZ-WRN-009",
+   "file": "data/hungary-kresz-questions.json",
+   "question": "The question shows a picture of a road sign: Red-bordered triangle with one black bump.\n\nQuestion: In Hungary, this warning sign tells you that:\nA) A rise ahead limits your view\nB) Speed humps are built in ahead\nC) The road surface is very poor\nD) The road climbs steeply\n\nAnswer key: A\nExplanation: The crest sign means the shape of the land hides the road beyond the top. Do not overtake and be ready for something hidden over the brow.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 10
+}

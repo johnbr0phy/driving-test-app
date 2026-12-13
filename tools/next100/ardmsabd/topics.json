@@ -1,0 +1,144 @@
+{
+ "_": "Topic plan for the ARDMS Abdomen bank (2026-12-12). The Inteleos outline v24.1 lists organs under each task; this plan groups them into study topics so no organ system is left without questions. tools/fastbuild/check_facts.py --used enforces min and max questions per topic and caseShareMin. The AB exam mixes recall, image and short clinical items, so the case share is set at 0.3.",
+ "caseShareMin": 0.3,
+ "topics": [
+  {
+   "name": "liver anatomy and vessels",
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "biliary and pancreatic anatomy",
+   "target": 4,
+   "min": 2,
+   "max": 7
+  },
+  {
+   "name": "spleen",
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "urinary tract",
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "adrenals, aorta and visceral arteries",
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "hepatic and portal Doppler",
+   "target": 17,
+   "min": 14,
+   "max": 20
+  },
+  {
+   "name": "cirrhosis and portal hypertension",
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "gallbladder and bile duct disease",
+   "target": 14,
+   "min": 11,
+   "max": 17
+  },
+  {
+   "name": "liver masses and fatty liver",
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "pancreas",
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "bowel, appendix and pylorus",
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "thyroid, parathyroid and neck",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "scrotum",
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "breast, abdominal wall and superficial structures",
+   "target": 6,
+   "min": 3,
+   "max": 9
+  },
+  {
+   "name": "trauma and free fluid",
+   "target": 6,
+   "min": 3,
+   "max": 9
+  },
+  {
+   "name": "kidney transplant",
+   "target": 12,
+   "min": 9,
+   "max": 15
+  },
+  {
+   "name": "liver transplant, TIPS and postsurgical anatomy",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "transducers and Doppler settings",
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "artifacts",
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "patient preparation and positioning",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "documentation and urgent findings",
+   "target": 5,
+   "min": 2,
+   "max": 8
+  },
+  {
+   "name": "measurements",
+   "target": 6,
+   "min": 3,
+   "max": 9
+  },
+  {
+   "name": "procedures, labs and other imaging",
+   "target": 8,
+   "min": 5,
+   "max": 11
+  }
+ ]
+}

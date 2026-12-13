@@ -1,0 +1,319 @@
+{
+ "id": "huvagyon",
+ "stateCode": "HUVAGYON",
+ "idBase": "auto",
+ "slug": "/vagyonor-vizsga",
+ "landingPath": "/hu/vagyonor-vizsga-teszt",
+ "bankFile": "data/hu-vagyonor-questions.json",
+ "sourcesDir": "tools/next100/huvagyon",
+ "name": "Személy- és vagyonőr vizsga teszt",
+ "shortName": "Vagyonőr vizsga",
+ "examLabel": "Személy- és vagyonőr vizsga",
+ "fullName": "Személy- és vagyonőr képesítő vizsga, írásbeli rész",
+ "questionIdPrefix": "HUVAGY-",
+ "icon": "shield",
+ "passPct": 40,
+ "language": "hu",
+ "locale": "hu-HU",
+ "review": "model",
+ "english": {
+  "name": "Hungary Security Guard Exam (Személy- és vagyonőr)",
+  "shortName": "Hungarian security guard exam",
+  "fullName": "Hungarian personal and property guard (személy- és vagyonőr) qualification exam, written part, in Hungarian"
+ },
+ "blueprintComment": "Real exam: the képesítő vizsga of the Személy- és vagyonőr szakképesítés (programkövetelmény 10323009, 200 to 250 training hours), taken at an accredited exam centre. Written part: 60 minutes, 100 points, 40% of the result, with multiple choice, completion, matching, grouping, ordering and true or false tasks; the project task (a situational practical, 20 minutes) gives the other 60%. The programkövetelmény lists eight topic areas for the written part and no weights, so the split is Tigertest's own: per test 9 law (guard card, licence, companies), 11 guard powers, self-defence and equipment, 9 site guarding and surveillance, 9 duty rules, reports and complaints, 7 event security, 5 cash transport, bank, shop and car park guarding. Psychology basics are left out: no official text is named for them. PASS MARK NOT CONFIRMED: the programkövetelmény points to 12/2020 Korm. rendelet 290. § for evaluation, which could not be read (page cut); a second try on 2026-12-13 reached only the 2021-07-01 text, cut after 77. §. passPct 40 is therefore a practice target, not a confirmed pass mark, and the landing copy states no pass mark. The separate police-run rendészeti exam (68/2012 BM rendelet: practical and oral, 51% each) is a different exam and is only mentioned. Rules as in the 2005. évi CXXXIII. törvény text in force from 2026-10-01.",
+ "categories": [
+  {
+   "key": "hvJog",
+   "label": "Jogi ismeretek: igazolvány, engedély, vállalkozás",
+   "english": "Law: Guard Card, Licence & Security Companies",
+   "perTest": 9,
+   "segment": "JOG"
+  },
+  {
+   "key": "hvIntezkedes",
+   "label": "Intézkedések, jogos védelem és támadáselhárító eszközök",
+   "english": "Guard Powers, Self-Defence & Defensive Equipment",
+   "perTest": 11,
+   "segment": "INT"
+  },
+  {
+   "key": "hvObjektum",
+   "label": "Objektumőrzés, beléptetés és megfigyelőrendszerek",
+   "english": "Site Guarding, Access Control & Surveillance",
+   "perTest": 9,
+   "segment": "OBJ"
+  },
+  {
+   "key": "hvSzolgalat",
+   "label": "Szolgálatellátás, jelentés és panasz",
+   "english": "Duty Rules, Reports & Complaints",
+   "perTest": 9,
+   "segment": "SZO"
+  },
+  {
+   "key": "hvRendezveny",
+   "label": "Rendezvénybiztosítás",
+   "english": "Event Security",
+   "perTest": 7,
+   "segment": "REN"
+  },
+  {
+   "key": "hvSpecialis",
+   "label": "Pénzszállítás, bank-, bolti és parkolóőr",
+   "english": "Cash Transport, Bank, Shop & Car Park Guarding",
+   "perTest": 5,
+   "segment": "SPE"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Jogi ismeretek: igazolvány, engedély, vállalkozás",
+   "categories": [
+    "hvJog"
+   ]
+  },
+  {
+   "name": "Intézkedések és jogos védelem",
+   "categories": [
+    "hvIntezkedes"
+   ]
+  },
+  {
+   "name": "Objektumőrzés és megfigyelőrendszerek",
+   "categories": [
+    "hvObjektum"
+   ]
+  },
+  {
+   "name": "Szolgálatellátás, jelentés és panasz",
+   "categories": [
+    "hvSzolgalat"
+   ]
+  },
+  {
+   "name": "Rendezvény, pénzszállítás, bank és bolt",
+   "categories": [
+    "hvRendezveny",
+    "hvSpecialis"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "hogy elmentsd a vagyonőrvizsga-felkészülésed, és lásd, melyik kérdést rontottad el",
+  "trainingHeading": "Gyakorló témakörök",
+  "trainingSub": "Öt témakör követi a programkövetelmény írásbeli témáit: jogi ismeretek, intézkedések és jogos védelem, objektumőrzés, szolgálatellátás, rendezvénybiztosítás és speciális őrzési feladatok. Azonnal látod a helyes választ, a rontott kérdések pedig visszatérnek, amíg meg nem tanulod őket.",
+  "testsHeading": "Próbavizsgák · 50 kérdés",
+  "heroSubs": [
+   "Öt témakör, négy próbavizsga. Kezdd a Jogi ismeretek témakörrel.",
+   "Tanulj egyszerre egy témát, aztán teszteld magad.",
+   "Folytasd. Egy próbavizsga megmutatja, melyik témát kell még gyakorolnod.",
+   "Nézd át a hibáidat, és ismételd meg a próbavizsgát, amelyik még nem sikerült.",
+   "Minden témakört és próbavizsgát teljesítettél."
+  ],
+  "sourceLine": "Saját kérdések a 2005. évi CXXXIII. törvény, a 2012. évi CXX. törvény, a Btk. és a kapcsolódó rendeletek hatályos szövege alapján. Nem a hivatalos vizsgakérdések.",
+  "weightLabel": "{n} kérdés a(z) {total} kérdéses próbavizsgákból"
+ },
+ "region": "HU",
+ "nonDriving": true,
+ "theme": {
+  "hue": 260,
+  "saturation": 35,
+  "lightness": 12,
+  "comment": "Hungarian security guard exam (személy- és vagyonőr) theme: dark night-shift indigo"
+ },
+ "mascot": "security",
+ "catalog": {
+  "blurb": "Four 50-question practice tests in Hungarian for the written part of the Hungarian személy- és vagyonőr qualification exam: guard card and operating licence, guard powers, jogos védelem and végszükség, site guarding and camera rules, duty rules, reports and complaints, event work and cash transport. Written from the 2005. évi CXXXIII. törvény and the related laws and decrees as in force in late 2026.",
+  "org": "Személy- és vagyonőr képesítő vizsga · in Hungarian",
+  "group": "Hungary licences and professional exams",
+  "aliases": "vagyonőr vizsga vagyonor vizsga vagyonőr teszt vagyonor teszt személy- és vagyonőr szemely- es vagyonor személy és vagyonőr vizsga vagyonőr vizsgakérdések vagyonőr képesítő vizsga vagyonőr írásbeli biztonsági őr vizsga biztonsagi or vizsga vagyonőr tanfolyam teszt vagyonvédelmi törvény SzVMt személy- és vagyonőr gyakorló teszt",
+  "searchCases": [
+   [
+    "vagyonőr vizsga",
+    "HU"
+   ],
+   [
+    "személy- és vagyonőr",
+    "HU"
+   ],
+   [
+    "vagyonőr teszt",
+    "HU"
+   ],
+   [
+    "biztonsági őr vizsga",
+    "HU"
+   ]
+  ],
+  "related": [
+   "hukresz",
+   "huelsoseg",
+   "huhorgasz"
+  ]
+ },
+ "shareCard": {
+  "title": "Hungarian Security Guard Exam",
+  "description": "Practise guard powers, jogos védelem, access control, camera rules, reports and event work in Hungarian for the személy- és vagyonőr exam."
+ },
+ "teacherLed": "a személy- és vagyonőr tanfolyam (guard qualification course)",
+ "facts": {
+  "answer": "To work as a security guard in Hungary you need the személy- és vagyonőr qualification and a guard card (személy- és vagyonőri igazolvány) issued by the police. The qualification (programkövetelmény 10323009) takes 200 to 250 training hours, needs completed primary schooling to enter, and ends with a képesítő vizsga at an accredited exam centre. The exam has a 60-minute written part worth 40% of the result and a 20-minute situational practical task worth 60%. Guards also complete a separate police-run rendészeti course and exam, and a refresher course with an exam every five years.",
+  "rows": [
+   {
+    "label": "Qualification",
+    "value": "Személy- és vagyonőr, programkövetelmény 10323009"
+   },
+   {
+    "label": "Training",
+    "value": "200 to 250 hours; entry needs primary schooling"
+   },
+   {
+    "label": "Written part",
+    "value": "60 minutes, 100 points, 40% of the result"
+   },
+   {
+    "label": "Practical part",
+    "value": "Situational task, 20 minutes, 60% of the result"
+   },
+   {
+    "label": "Guard card",
+    "value": "Issued by the police, valid for an unlimited time"
+   },
+   {
+    "label": "Tigertest practice tests",
+    "value": "4 x 50 questions in Hungarian"
+   }
+  ],
+  "basedOn": "The programkövetelmény of the Személy- és vagyonőr qualification (10323009), the 2005. évi CXXXIII. törvény as in force from October 2026, the 2012. évi CXX. törvény and the 68/2012 BM decree, checked December 2026",
+  "source": {
+   "name": "Programkövetelmény: Személy- és vagyonőr, 10323009 (in Hungarian)",
+   "url": "https://api.ikk.hu/v1/media/3219"
+  }
+ },
+ "landing": {
+  "metaTitle": "Vagyonőr vizsga teszt 2026 - Személy- és vagyonőr gyakorlás",
+  "metaDescription": "Gyakorolj a személy- és vagyonőr vizsga írásbeli részére 200 saját kérdéssel: vagyonvédelmi törvény, intézkedések, jogos védelem, beléptetés, kamerák, rendezvény.",
+  "keywords": "vagyonőr vizsga, vagyonőr teszt, személy- és vagyonőr vizsga, vagyonőr vizsgakérdések, biztonsági őr vizsga, vagyonvédelmi törvény, jogos védelem, vagyonőr tanfolyam",
+  "breadcrumb": {
+   "home": "Főoldal",
+   "allTests": "Összes teszt",
+   "current": "Vagyonőr vizsga"
+  },
+  "h1": "Személy- és vagyonőr vizsga teszt 2026",
+  "subtitle": "200 gyakorlókérdés a vagyonőr képesítő vizsga írásbeli részéhez, minden válaszhoz magyarázattal. Ingyen kezdhetsz, regisztráció nélkül.",
+  "facts": {
+   "h2": "A személy- és vagyonőr vizsga röviden",
+   "answer": "Vagyonőrként az dolgozhat, akinek megvan a személy- és vagyonőr szakképesítése, és a rendőrségtől személy- és vagyonőri igazolványt kapott. A képzés a programkövetelmény szerint 200 és 250 óra közötti, alapfokú iskolai végzettséggel kezdhető, és akkreditált vizsgaközpontban tett képesítő vizsgával zárul. A vizsga 60 perces írásbeli részből és 20 perces szituációs gyakorlati feladatból áll; az írásbeli az eredmény 40, a gyakorlati rész a 60 százalékát adja. Ettől külön kell teljesíteni a rendőrség által szervezett rendészeti képzést és vizsgát, majd ötévente a kiegészítő képzést.",
+   "tigertest": "A Tigertesten 200 saját, magyar nyelvű gyakorlókérdés van az írásbeli rész jogi és szakmai témáihoz, a hatályos törvények alapján. Az első két témakör és az első próbavizsga ingyenes, a többi a Premium része. A gyakorlati feladatot és a pszichológiai alapismereteket a kérdések nem fedik le.",
+   "rows": [
+    {
+     "label": "Szakképesítés",
+     "value": "Személy- és vagyonőr (10323009)"
+    },
+    {
+     "label": "Képzés",
+     "value": "200-250 óra, alapfokú végzettséggel"
+    },
+    {
+     "label": "Írásbeli rész",
+     "value": "60 perc, 100 pont, az eredmény 40%-a"
+    },
+    {
+     "label": "Gyakorlati rész",
+     "value": "Szituációs feladat, 20 perc, az eredmény 60%-a"
+    },
+    {
+     "label": "Vizsgahely",
+     "value": "Akkreditált vizsgaközpont"
+    },
+    {
+     "label": "Igazolvány",
+     "value": "A rendőrség adja ki, határozatlan időre"
+    }
+   ],
+   "footnote": "A Személy- és vagyonőr programkövetelmény (10323009), a 2005. évi CXXXIII. törvény 2026. október 1-jétől hatályos szövege, a 2012. évi CXX. törvény és a 68/2012. (XII. 14.) BM rendelet alapján, 2026 decemberében ellenőrizve. A Tigertest nem áll kapcsolatban a rendőrséggel, a kamarával vagy a vizsgaközpontokkal. A megfelelési határt és a vizsga napi rendjét a vizsgaközpontod közli.",
+   "source": {
+    "name": "Személy- és vagyonőr programkövetelmény (10323009)",
+    "url": "https://api.ikk.hu/v1/media/3219"
+   }
+  },
+  "howItWorks": {
+   "h2": "Így gyakorolj",
+   "cards": [
+    {
+     "h3": "Egyszerre egy témakör",
+     "p": "Öt témakör fedi le az írásbeli rész témáit: jogi ismeretek; intézkedések és jogos védelem; objektumőrzés és megfigyelőrendszerek; szolgálatellátás, jelentés és panasz; rendezvénybiztosítás, pénzszállítás, bank és bolt. A rontott kérdések visszatérnek, amíg meg nem tanulod őket."
+    },
+    {
+     "h3": "Próbavizsga",
+     "p": "Négy 50 kérdéses próbavizsga keveri az összes témát. A végén látod, mely témákban hibáztál, és minden kérdéshez magyarázatot kapsz a jogszabályhely megjelölésével."
+    }
+   ]
+  },
+  "topics": {
+   "h2": "A próbavizsgák témái",
+   "p": "A programkövetelmény felsorolja az írásbeli rész témaköreit, de nem közli, melyikből hány pont szerezhető. Az alábbi elosztás a Tigertest saját beosztása.",
+   "items": [
+    "Jogi ismeretek: igazolvány, engedély, vállalkozás (9 kérdés az 50-ből)",
+    "Intézkedések, jogos védelem és támadáselhárító eszközök (11 kérdés az 50-ből)",
+    "Objektumőrzés, beléptetés és megfigyelőrendszerek (9 kérdés az 50-ből)",
+    "Szolgálatellátás, jelentés és panasz (9 kérdés az 50-ből)",
+    "Rendezvénybiztosítás (7 kérdés az 50-ből)",
+    "Pénzszállítás, bank-, bolti és parkolóőr (5 kérdés az 50-ből)"
+   ]
+  },
+  "howToPass": {
+   "h2": "Hogyan készülj a vagyonőr vizsgára",
+   "steps": [
+    {
+     "h3": "1. Tanuld meg, mit tehet a vagyonőr, és mit nem",
+     "p": "A vagyonőrnek nincs hatósági jogköre. Tudd pontosan, mikor kérhet igazolást, mikor hívhat fel csomag bemutatására, kit foghat el, és mikor alkalmazhat kényszerítő testi erőt."
+    },
+    {
+     "h3": "2. Válaszd szét a jogos védelmet és a végszükséget",
+     "p": "A gázspray, a gumibot, az őrkutya és a lőfegyver csak jogos védelmi helyzetben vagy végszükségben használható. Gyakorold a Btk. feltételeit esetekkel: mi a támadás, mi a veszély, és mi számít túllépésnek."
+    },
+    {
+     "h3": "3. Jegyezd meg a határidőket és a számokat",
+     "p": "Szolgálati idő, pihenőidő, a jelentés és a panasz határideje, a felvételek megőrzése, a visszatartás leghosszabb ideje: ezeket könnyű összekeverni, ezért tanuld őket párban."
+    },
+    {
+     "h3": "4. Javítsd a hibáidat, és készülj a gyakorlati részre is",
+     "p": "A Tigertest témánként mutatja az eredményed. Az írásbeli mellett a vizsga nagyobbik része szituációs gyakorlati feladat, ezt a tanfolyamon az oktatóddal gyakorold."
+    }
+   ]
+  },
+  "faqTitle": "Gyakori kérdések a vagyonőr vizsgáról",
+  "faqs": [
+   {
+    "q": "Miből áll a személy- és vagyonőr képesítő vizsga?",
+    "a": "A programkövetelmény szerint két részből. Az írásbeli vizsga 60 perces, 100 pontos, és az eredmény 40 százalékát adja. A projektfeladat egy 20 perces szituációs gyakorlati feladat, öt perc felkészüléssel és tizenöt perc végrehajtással, ez adja a másik 60 százalékot."
+   },
+   {
+    "q": "Milyen feladatok vannak az írásbelin?",
+    "a": "Az írásbeli feleletválasztós, szövegkiegészítő, párosító, csoportosító, sorrendbe állító és igaz-hamis feladatokból állhat. A Tigertest minden kérdése feleletválasztós, négy válaszlehetőséggel, de ugyanazt a tananyagot kéri számon."
+   },
+   {
+    "q": "Milyen témákból kérdeznek?",
+    "a": "A programkövetelmény az írásbelihez a jogi ismereteket, a pszichológiai és kommunikációs alapismereteket, az objektumőrzést, az intézkedéstaktikát, a szolgálatellátás általános szabályait, valamint a rendezvénybiztosító, a parkolóőr, a bankőr és a bolti őr feladatait sorolja fel. A Tigertest a jogi és szakmai részt fedi le, a pszichológiai alapismereteket nem."
+   },
+   {
+    "q": "Mi a rendészeti vizsga, és ugyanaz-e, mint a képesítő vizsga?",
+    "a": "Nem ugyanaz. A rendészeti feladatokat ellátó személyek képzését és vizsgáját a rendőrség szervezi a 68/2012. (XII. 14.) BM rendelet szerint; ez gyakorlati és szóbeli részből áll, írásbeli nélkül. A vagyonőrnek ezen felül ötévente kiegészítő képzésen kell részt vennie és vizsgát kell tennie."
+   },
+   {
+    "q": "Ki adja ki a vagyonőri igazolványt?",
+    "a": "A rendőrség. Az igazolvány feltétele a nagykorúság, a cselekvőképesség, a szakképesítés és az, hogy ne álljon fenn törvényi kizáró ok. Az igazolvány határozatlan ideig érvényes, és csak a személyazonosító okmánnyal együtt jogosít munkavégzésre."
+   },
+   {
+    "q": "Ezek a hivatalos vizsgakérdések?",
+    "a": "Nem. Minden kérdést a Tigertest írt a 2005. évi CXXXIII. törvény, a 2012. évi CXX. törvény, a Büntető Törvénykönyv és a kapcsolódó rendeletek hatályos szövege alapján, hivatalos vizsgakérdés felhasználása nélkül. A Tigertest nem áll kapcsolatban a rendőrséggel, a kamarával vagy a vizsgaközpontokkal."
+   }
+  ],
+  "finalCta": {
+   "h2": "Gyakorolj a személy- és vagyonőr vizsgára",
+   "p": "Ingyen kezdhetsz, regisztráció nélkül. 200 magyar kérdés az írásbeli rész jogi és szakmai témáiból."
+  }
+ }
+}

@@ -19,6 +19,9 @@ export interface StateLandingInfo {
   // from. When present, the state page renders a manual-citation block that
   // anchors Tigertest to the official source (GEO/authority signal).
   examManualChapters?: string;
+  // Optional: a course or test the state requires alongside the permit test,
+  // with a link to Tigertest's own practice for it (Florida: TLSAE).
+  relatedCourse?: { title: string; text: string; href: string; linkText: string };
   // Optional: the words people in this state search for (CA "ca permit
   // test", GA "dds practice test", NY "ny permit practice test"), used in
   // the page title, description and H1 in place of the generic ones, plus
@@ -173,6 +176,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "A 16-year-old license holder may drive only between 6 a.m. and 11 p.m., and a 17-year-old only between 5 a.m. and 1 a.m., unless driving to or from work or with a licensed driver 21 or older."
     ],
     neighboringSlugs: ["georgia", "alabama"],
+    relatedCourse: {
+      title: "Drug and Alcohol Course (TLSAE)",
+      text: "First-time Florida applicants 18 or older must complete the 4-hour Traffic Law and Substance Abuse Education (TLSAE) course before they apply, unless they hold a license from another state or country or took a Department of Education driver education course. Tigertest's practice covers the four topics the course must teach.",
+      href: "/florida-tlsae-practice-test",
+      linkText: "Practice for the Florida TLSAE course test",
+    },
     seo: {
       title: "Florida Permit Practice Test 2026 - Free FLHSMV 50-Question Test | Tigertest",
       description: "Free Florida permit practice test: 50-question practice tests like the FLHSMV Class E knowledge exam, which has 50 questions and needs 40 right to pass. 200 questions from the Florida Driver's Handbook.",

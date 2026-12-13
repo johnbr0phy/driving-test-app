@@ -68,6 +68,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     ],
     basedOn: "the SJIB ECS HSE assessment FAQs and the ECS Health, Safety and Environmental Assessment revision guide, checked December 2026",
     source: { name: "SJIB: ECS HSE assessment FAQs", url: "https://sjib.org.uk/ecs-hse-assessment/assessments-faqs/" },
+  },
   nccercore: {
     answer:
       "NCCER Core: Introduction to Basic Construction Skills is the entry-level curriculum that comes before NCCER's craft training. Trainees take a written test on each module, and NCCER's Core level test covers the whole curriculum in 89 questions: three hours, closed book, with a passing score of 70.",

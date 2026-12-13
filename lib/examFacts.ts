@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pangfweng: {
+    answer:
+      "The Palo Alto Networks Certified Next-Generation Firewall Engineer exam tests deploying and configuring PAN-OS firewalls and Panorama. It replaced the PCNSE, which retired on July 31, 2025. The pass point is 860 on a scale of 300 to 1000, and the certification is valid for two years.",
+    rows: [
+      { label: "Passing score", value: "860 on a scale of 300 to 1000" },
+      { label: "Domains", value: "Networking 40%, Device Settings 40%, Integration and Automation 20%" },
+      { label: "Language", value: "English" },
+      { label: "Delivery", value: "Pearson VUE" },
+      { label: "Retakes", value: "Wait 15 days after a first fail, 30 after a second, 90 after a third" },
+      { label: "Valid for", value: "2 years" },
+    ],
+    basedOn: "the Palo Alto Networks NGFW Engineer datasheet (November 2025) and certification handbook, checked December 2026",
+    source: { name: "Palo Alto Networks: Certified Next-Generation Firewall Engineer", url: "https://www.paloaltonetworks.com/services/education/palo-alto-networks-ngfw-engineer" },
+  },
   ardmsabd: {
     answer:
       "The ARDMS Abdomen (AB) exam is the abdominal sonography specialty exam for the RDMS credential, taken along with the SPI physics exam. It has about 165 questions, three hours to finish, and is scored on a scale of 300 to 700 where 555 passes.",

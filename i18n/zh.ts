@@ -243,6 +243,18 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pangfwInterfaces: "Interfaces & Zones",
+    pangfwHa: "High Availability",
+    pangfwRouting: "Routing",
+    pangfwGlobalProtect: "GlobalProtect",
+    pangfwTunnels: "IPSec & Quantum-Resistant Tunnels",
+    pangfwAuth: "Authentication & Admin Roles",
+    pangfwVsys: "Virtual Systems",
+    pangfwLogging: "Logging & Software Updates",
+    pangfwCerts: "Certificates & Decryption",
+    pangfwUserId: "User-ID & Web Proxy",
+    pangfwDeploy: "Deployment & Automation",
+    pangfwPanorama: "Panorama",
     ardmsabdAnatomy: "Anatomy & Normal Variants",
     ardmsabdPerfusion: "Perfusion, Vessels & Function",
     ardmsabdPathHepatobiliary: "Liver, Biliary, Pancreas & Spleen Pathology",

@@ -243,6 +243,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fltlsaeAlcohol: "Alcohol, Drugs & Driving",
+    fltlsaeDui: "Florida DUI & Implied Consent Laws",
+    fltlsaeTraffic: "Florida Traffic Laws",
+    fltlsaeShare: "Pedestrians, Bicyclists & Motorcyclists",
+    fltlsaeRisk: "Phones, Reckless & Aggressive Driving",
     pangfwInterfaces: "Interfaces & Zones",
     pangfwHa: "High Availability",
     pangfwRouting: "Routing",

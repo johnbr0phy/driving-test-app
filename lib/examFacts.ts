@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fltlsae: {
+    answer:
+      "The Traffic Law and Substance Abuse Education (TLSAE) course is the drug and alcohol course Florida requires of first-time driver license applicants aged 18 or older who have never been licensed elsewhere and have not taken a school driver education course. Florida law sets at least 4 hours of content and the topics it covers. Each FLHSMV-approved provider sets its own end-of-course test; FLHSMV publishes no official question count or pass mark.",
+    rows: [
+      { label: "Who takes it", value: "First-time applicants 18 or older" },
+      { label: "Length", value: "At least 4 hours of content" },
+      { label: "Topics", value: "Alcohol and drugs, Florida driving and DUI law, sharing the road, phones and risky driving" },
+    ],
+    basedOn: "Florida Statutes 322.095 and FLHSMV Rule 15A-8.0061, checked December 2026",
+    source: { name: "Florida Statutes 322.095: Traffic law and substance abuse education program", url: "https://www.flsenate.gov/Laws/Statutes/2024/322.095" },
+  },
   pangfweng: {
     answer:
       "The Palo Alto Networks Certified Next-Generation Firewall Engineer exam tests deploying and configuring PAN-OS firewalls and Panorama. It replaced the PCNSE, which retired on July 31, 2025. The pass point is 860 on a scale of 300 to 1000, and the certification is valid for two years.",

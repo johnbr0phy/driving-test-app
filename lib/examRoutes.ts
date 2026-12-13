@@ -3,7 +3,7 @@
  * other exams. DMV_ROUTES reproduces the original behaviour exactly; HTL
  * maps the same flow onto its namespaced IDs (201-204) under /htl.
  */
-import { ALL_EXAMS, ExamConfig, examDashboardTestIds, examTestIds, getExamById, hasTestSets, localizeExam } from "./exams";
+import { ALL_EXAMS, ExamConfig, examDashboardTestIds, examTestIds, getExamById, hasTestSets, localizeExam, statePaperAt } from "./exams";
 import type { Language } from "@/i18n";
 import { isDrillFree as isDmvDrillFree } from "./missedQuestions";
 
@@ -87,7 +87,11 @@ export function routesForExam(exam: ExamConfig, lang: Language = "en"): ExamRout
     dashboardTestIds: examDashboardTestIds(exam),
     displayTestNumber: (id) => id - exam.idBase,
     stateTestLabel: exam.statePracticeCount
-      ? (id) => id === exam.idBase + 1 ? "Full-length exam" : `Practice test ${id - exam.idBase - 1}`
+      ? (id) => {
+          const n = id - exam.idBase;
+          if (n === 1) return exam.statePapers ? "Combined practice" : "Full-length exam";
+          return statePaperAt(exam, n)?.label ?? `Practice test ${n - 1}`;
+        }
       : undefined,
     isTestLocked: () => false,
     isDrillFree: () => true,

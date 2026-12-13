@@ -69,6 +69,53 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the SJIB ECS HSE assessment FAQs and the ECS Health, Safety and Environmental Assessment revision guide, checked December 2026",
     source: { name: "SJIB: ECS HSE assessment FAQs", url: "https://sjib.org.uk/ecs-hse-assessment/assessments-faqs/" },
   },
+  cacire: {
+    answer:
+      "The Canadian Investment Regulatory Exam (CIRE) is a proctored CIRO exam with 110 multiple-choice questions in two hours. It covers nine elements, from regulation and client relationships to derivatives and ethics. CIRO reports a pass or fail result and does not publish a minimum passing grade.",
+    rows: [
+      { label: "Questions", value: "110 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Delivery", value: "Proctored online or in person" },
+      { label: "Pass mark", value: "CIRO does not publish one" },
+    ],
+    basedOn: "the January 2025 CIRO CIRE syllabus and CIRO's New Candidates guidance, checked December 2026",
+    source: { name: "CIRO Canadian Investment Regulatory Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/canadian-investment-regulatory-exam-cire" },
+  },
+  cslbb: {
+    answer:
+      "The California CSLB General Building (B) trade exam covers estimating, framing, core trades, finish trades and safety. You have three and a half hours to choose one best answer from four options per question. The test center gives you the passing percentage.",
+    rows: [
+      { label: "Format", value: "Closed book, four choices per question" },
+      { label: "Time", value: "3 hours 30 minutes" },
+      { label: "Calculator", value: "Provided" },
+      { label: "Pass mark", value: "Given at the test site" },
+    ],
+    basedOn: "the CSLB General Building (B) study guide, Get Licensed to Build and CSLB exam instructions, checked December 2026",
+    source: { name: "CSLB General Building (B) study guide", url: "https://www.cslb.ca.gov/Resources/StudyGuides/BStudyGuide.pdf" },
+  },
+  medsurgbc: {
+    answer:
+      "The American Nurses Credentialing Center awards the MEDSURG-BC credential. The computer-based exam allows three hours for 150 questions. ANCC scores 125 of them and uses the other 25 to evaluate future questions.",
+    rows: [
+      { label: "Questions", value: "150 total, 125 scored and 25 unscored" },
+      { label: "Time", value: "3 hours" },
+      { label: "Passing score", value: "350 on the ANCC scale, which has a maximum of 500" },
+    ],
+    basedOn: "the ANCC Medical-Surgical Nursing exam page, content outline and certification handbook, checked December 2026",
+    source: { name: "ANCC Medical-Surgical Nursing certification", url: "https://www.nursingworld.org/our-certifications/medical-surgical-nurse/" },
+  },
+  fdnys13: {
+    answer:
+      "The New York City Fire Department gives the S-13 exam for citywide standpipe supervision. The timed computer exam has 75 multiple-choice questions with four options each. You need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "75 multiple choice with one correct answer each" },
+      { label: "Pass mark", value: "At least 70%" },
+      { label: "Format", value: "Timed touchscreen exam" },
+      { label: "References", value: "FDNY supplies the inspection, testing, maintenance and records tables listed in the notice" },
+    ],
+    basedOn: "the FDNY S-13 notice of examination and study material, pages 5 and 10, checked December 2026",
+    source: { name: "FDNY S-13 study material and exam notice", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s13-noe-study-materials.pdf" },
+  },
   arrtbdo: {
     answer:
       "ARRT administers the Bone Densitometry Equipment Operator (BDO) exam for state licensing agencies. You have 90 minutes for 85 questions. ARRT reports the number you answered correctly on the 60 scored items to your state, which decides whether you pass.",

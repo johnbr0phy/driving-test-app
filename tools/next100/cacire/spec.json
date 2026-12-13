@@ -1,0 +1,289 @@
+{
+  "id": "cacire",
+  "stateCode": "CACIRE",
+  "idBase": 70500,
+  "slug": "/ciro-cire",
+  "landingPath": "/ciro-cire-practice-test",
+  "bankFile": "data/cacire-questions.json",
+  "sourcesDir": "tools/next100/cacire",
+  "name": "CIRO Canadian Investment Regulatory Exam Practice Test",
+  "shortName": "CIRO CIRE",
+  "examLabel": "Canadian Investment Regulatory Exam (CIRE)",
+  "fullName": "Canadian Investment Regulatory Exam (CIRE) from the Canadian Investment Regulatory Organization",
+  "questionIdPrefix": "CACIRE-",
+  "icon": "book",
+  "passPct": null,
+  "blueprintComment": "CIRO January 2025 CIRE syllabus p. 2 gives indicative counts 11, 11, 17, 6, 9, 13, 21, 6, 16 out of 110. Largest remainders give 5, 5, 8, 3, 4, 6, 9, 3, 7 out of 50. CIRO does not publish a passing grade.",
+  "categories": [
+    {
+      "key": "cireRegulation",
+      "label": "Regulatory framework",
+      "perTest": 5,
+      "segment": "REG"
+    },
+    {
+      "key": "cireProspects",
+      "label": "Prospective client relationships",
+      "perTest": 5,
+      "segment": "KYC"
+    },
+    {
+      "key": "cireClientScope",
+      "label": "Scope of client relationship",
+      "perTest": 8,
+      "segment": "REL"
+    },
+    {
+      "key": "cireComplaints",
+      "label": "Client complaints handling",
+      "perTest": 3,
+      "segment": "CMP"
+    },
+    {
+      "key": "cireAnalysis",
+      "label": "Market and company analysis",
+      "perTest": 4,
+      "segment": "ECO"
+    },
+    {
+      "key": "cireTrading",
+      "label": "Market integrity, trade execution and settlement",
+      "perTest": 6,
+      "segment": "TRD"
+    },
+    {
+      "key": "cireProducts",
+      "label": "Securities, managed products and mutual funds",
+      "perTest": 9,
+      "segment": "SEC"
+    },
+    {
+      "key": "cireDerivatives",
+      "label": "Derivatives",
+      "perTest": 3,
+      "segment": "DRV"
+    },
+    {
+      "key": "cireEthics",
+      "label": "Conflicts of interest and ethics",
+      "perTest": 7,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Regulation and New Clients",
+      "categories": [
+        "cireRegulation",
+        "cireProspects"
+      ]
+    },
+    {
+      "name": "Client Service and Complaints",
+      "categories": [
+        "cireClientScope",
+        "cireComplaints"
+      ]
+    },
+    {
+      "name": "Market Analysis and Trading",
+      "categories": [
+        "cireAnalysis",
+        "cireTrading"
+      ]
+    },
+    {
+      "name": "Securities and Funds",
+      "categories": [
+        "cireProducts"
+      ]
+    },
+    {
+      "name": "Derivatives and Ethics",
+      "categories": [
+        "cireDerivatives",
+        "cireEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CIRE practice scores and revisit missed questions",
+    "trainingSub": "Work through five sets covering all nine syllabus elements. Revisit missed items with explanations.",
+    "testsHeading": "Four 50-question practice tests with a score out of 50",
+    "heroSubs": [
+      "Start with Regulation and New Clients, then take a mixed test.",
+      "Check the difference between an advisory order and an execution-only instruction.",
+      "Try a mixed test and revisit the rules you missed.",
+      "Compare your scores by topic to choose your next set.",
+      "Review any missed questions before your CIRE exam."
+    ],
+    "sourceLine": "Original Tigertest questions based on the CIRO CIRE syllabus, Canadian securities rules and regulator guidance. Independent of CIRO."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 358,
+    "saturation": 26,
+    "lightness": 10,
+    "comment": "Canadian Investment Regulatory Exam, dark maple"
+  },
+  "mascot": "cacsc1",
+  "catalog": {
+    "blurb": "Practise for CIRO's Canadian Investment Regulatory Exam (CIRE) with client accounts, suitability, trade execution, investment products and conflicts of interest across all nine syllabus elements.",
+    "org": "Canadian Investment Regulatory Organization (CIRO)",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ciro cire canadian investment regulatory exam ciro cire practice test",
+    "searchCases": [
+      [
+        "ciro cire",
+        "CA"
+      ],
+      [
+        "cire",
+        "CA"
+      ],
+      [
+        "canadian investment regulatory exam",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cacsc1"
+    ]
+  },
+  "shareCard": {
+    "title": "CIRO CIRE Practice Test",
+    "description": "Work through Canadian trading rules and client decisions in 50-question practice tests."
+  },
+  "facts": {
+    "answer": "The Canadian Investment Regulatory Exam (CIRE) is a proctored CIRO exam with 110 multiple-choice questions in two hours. It covers nine elements, from regulation and client relationships to derivatives and ethics. CIRO reports a pass or fail result and does not publish a minimum passing grade.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "110 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Delivery",
+        "value": "Proctored online or in person"
+      },
+      {
+        "label": "Pass mark",
+        "value": "CIRO does not publish one"
+      }
+    ],
+    "basedOn": "the January 2025 CIRO CIRE syllabus and CIRO's New Candidates guidance, checked December 2026",
+    "source": {
+      "name": "CIRO Canadian Investment Regulatory Exam",
+      "url": "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/canadian-investment-regulatory-exam-cire"
+    }
+  },
+  "landing": {
+    "title": "Free CIRO CIRE Practice Test 2026 - Canadian Investment Regulatory Exam",
+    "metaDescription": "Prepare for the CIRO CIRE with 200 original questions across all nine syllabus areas. Try client scenarios and trade decisions with explanations. Free to start.",
+    "description": "Study for the Canadian Investment Regulatory Exam (CIRE) with five topic sets and four mixed practice tests. Decide when to update a client file, how an order will trade and which conflict rules apply. Each question has an explanation. The practice tests use the proportions in the CIRO syllabus and give a raw score.",
+    "keywords": "CIRO CIRE practice test, Canadian Investment Regulatory Exam questions, CIRE exam prep Canada, CIRO proficiency CIRE",
+    "currency": "CAD",
+    "subtitle": "Practise client decisions, investment products and trading rules with 200 CIRE questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original multiple-choice questions",
+      "Five sets covering all nine CIRE elements",
+      "Four mixed tests of 50 questions",
+      "Raw scores by topic",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with client accounts and regulation. When you miss an item, check who must act and when the rule applies.",
+    "howTest": "Take a 50-question mixed test. Use your score by subject to pick your next drill. CIRO does not publish a common passing grade.",
+    "blueprintHeading": "What the CIRE covers",
+    "blueprintIntro": "CIRO gives indicative question counts for a 110-question exam. Each shorter practice test uses the same proportions rounded to 50 questions. The counts below are CIRO's indicative figures.",
+    "contentAreas": [
+      {
+        "name": "Regulatory framework",
+        "weight": "11 of 110"
+      },
+      {
+        "name": "Prospective client relationships",
+        "weight": "11 of 110"
+      },
+      {
+        "name": "Scope of client relationship",
+        "weight": "17 of 110"
+      },
+      {
+        "name": "Client complaints handling",
+        "weight": "6 of 110"
+      },
+      {
+        "name": "Market and company analysis",
+        "weight": "9 of 110"
+      },
+      {
+        "name": "Market integrity, trade execution and settlement",
+        "weight": "13 of 110"
+      },
+      {
+        "name": "Securities, managed products and mutual funds",
+        "weight": "21 of 110"
+      },
+      {
+        "name": "Derivatives",
+        "weight": "6 of 110"
+      },
+      {
+        "name": "Conflicts of interest and ethics",
+        "weight": "16 of 110"
+      }
+    ],
+    "studyHeading": "How to study for the CIRE",
+    "studyTips": [
+      {
+        "title": "Identify the account first",
+        "body": "Decide whether the client gets advice, places orders independently or has delegated investment decisions. Look for a duty that still applies under an exemption."
+      },
+      {
+        "title": "Follow an order from entry to settlement",
+        "body": "Compare a limit order with an immediate-or-cancel instruction. One controls the price and the other controls what happens to an unfilled quantity."
+      },
+      {
+        "title": "Separate returns from money added",
+        "body": "When a portfolio grows, check how much came from deposits. Account performance should distinguish cash flows from investment gains."
+      },
+      {
+        "title": "Track conflicts by role",
+        "body": "Write down what the representative must report to the firm and what the firm must disclose to the client. Check whose consent the next step requires."
+      }
+    ],
+    "faqHeading": "CIRE exam questions",
+    "faqs": [
+      {
+        "q": "How long is the Canadian Investment Regulatory Exam?",
+        "a": "CIRO allows two hours for 110 multiple-choice questions. You can sit the proctored exam online or in person."
+      },
+      {
+        "q": "What score do I need to pass the CIRE?",
+        "a": "CIRO says the passing grade can vary by version and does not publish a minimum. Tigertest shows your number correct out of 50 and your results by subject."
+      },
+      {
+        "q": "Is the CIRE the Canadian Securities Course?",
+        "a": "No. The CIRE is a CIRO proficiency exam. The Canadian Securities Course is a separate course from the Canadian Securities Institute. Check CIRO's current requirements with your sponsoring dealer if you started earlier coursework."
+      },
+      {
+        "q": "Does passing the CIRE qualify me to give advice?",
+        "a": "CIRO approval depends on the role. For example, a new applicant for retail Registered Representative approval in securities generally also needs the Retail Securities Exam. Education, experience, dealer training and exemptions may affect your route."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "Tigertest writes independent questions from the public syllabus and primary sources. CIRO has no affiliation with Tigertest. The shorter practice tests cover the nine elements without reproducing the official assessment."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "Start the first test and the free training sets without an account. Premium unlocks the remaining practice steps and detailed stats."
+      }
+    ],
+    "ctaHeading": "Try a CIRE practice test",
+    "ctaText": "Answer 50 questions on Canadian investment rules and check your score by subject."
+  }
+}

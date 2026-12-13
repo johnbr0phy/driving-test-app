@@ -1038,7 +1038,7 @@ export const useStore = create<AppState>()(
         const examAttempts = testAttempts.filter((a) => a.state === exam.stateCode);
 
         // Content-area training sets + practice tests, equally weighted
-        const practiceCount = exam.testCount + (exam.statePracticeCount ?? 0);
+        const practiceCount = exam.testCount + (exam.statePracticeCount ?? 0) + (exam.statePapers?.length ?? 0);
         const componentCount = exam.trainingSets.length + practiceCount;
         const WEIGHT_PER_COMPONENT = 100 / componentCount;
         let totalPassProbability = 0;

@@ -87,7 +87,7 @@ test("gifts are wired into the webhook, the hourly cron and the watchdog", () =>
 const occ = require("../lib/giftOccasions.ts");
 
 test("every market has a December or other gift season, and none gets two at once", () => {
-  const regions = ["US","CA","UK","IE","AU","NZ","IN","PH","MY","SG","HK","AE","ZA","NG","KE","PK","SA","ES","PT","RO","SE","GR","DK","NO","HU","BE","FI","MT","DE","IT","FR","CH","PL","NL"];
+  const regions = ["US","CA","UK","IE","AU","NZ","IN","PH","MY","SG","HK","AE","ZA","NG","KE","PK","SA","ES","PT","RO","SE","GR","DK","NO","HU","BE","FI","MT","DE","IT","FR","CH","PL","NL","AT"];
   for (const r of regions) assert.ok(occ.GIFT_OCCASIONS.some((o) => o.markets.includes(r)), `${r} has no gift occasion`);
   const xmas = occ.giftOccasion("christmas");
   for (const r of ["IN", "MY", "AE", "SA", "PK", "ES"]) assert.ok(!xmas.markets.includes(r), `${r} should not get Christmas`);

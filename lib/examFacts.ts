@@ -79,6 +79,32 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the FDNY F-02 Notice of Exam and Study Material, revised July 2026, pages 3 and 4",
     source: { name: "FDNY F-02 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf" },
   },
+  cacsc2: {
+    answer:
+      "Exam 2 of the Canadian Securities Course (CSC) from the Canadian Securities Institute is a proctored, multiple-choice exam of 100 questions in 2 hours, written remotely or at a test centre. You need 60% to pass, and each of the two CSC exams allows 3 attempts.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Attempts", value: "3 per exam" },
+    ],
+    basedOn: "the CSI Canadian Securities Course exam and credits page and the new CSC FAQs, checked December 2026",
+    source: { name: "CSI: Canadian Securities Course exam and credits", url: "https://www.csi.ca/en/learning/courses/csc/exam-credits" },
+  },
+  attheorie: {
+    answer:
+      "Austria's class B theory test is a computer test taken at an authorised driving school. It has two modules, the Basismodul (GW) and the class B module, each with at least 20 main questions and follow-up questions, 30 minutes, and a pass mark of 80% of the points. A question counts only when every right answer is marked. The test is offered in German, English, Croatian and Slovenian.",
+    rows: [
+      { label: "Modules", value: "Basismodul GW and module B, each its own exam" },
+      { label: "Questions", value: "At least 20 main questions per module, plus follow-ups" },
+      { label: "Time", value: "30 minutes per module" },
+      { label: "Pass mark", value: "80% of the points in each module" },
+      { label: "Languages", value: "German, English, Croatian, Slovenian" },
+      { label: "Tigertest practice", value: "Four 50-question practice tests in German, 40 to pass. Start for free." },
+    ],
+    basedOn: "The FSG-Fahrprüfungsverordnung, oesterreich.gv.at (updated 1 September 2026) and ÖAMTC, checked December 2026",
+    source: { name: "oesterreich.gv.at: Theoretische Fahrprüfung", url: "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/1/1/Seite.040140.html" },
+  },
   gcpace: {
     answer:
       "The Google Cloud Associate Cloud Engineer exam has 50 to 60 multiple choice and multiple select questions in 2 hours. Google reports pass or fail and does not publish a passing score. The certification is valid for 3 years, has no prerequisites, and Google recommends 6 months or more of hands-on Google Cloud experience. The exam guide weights setting up a cloud solution environment about 20%, planning and implementing about 30%, operating a cloud solution about 30%, and configuring access and security about 20%.",

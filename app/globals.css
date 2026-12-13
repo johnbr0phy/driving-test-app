@@ -9959,6 +9959,34 @@
     --brand-gradient-to: 275 40% 96%;
   }
 
+  /* Austria driving theory theme (violet; the Austrian reds and raspberry were all taken on 2026-12-13) */
+  [data-theme="attheorie"] {
+    --brand: 279 100% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 279 40% 96%;
+    --brand-hover: 279 100% 52%;
+    --brand-dark: 279 100% 50%;
+    --brand-darker: 279 95% 47%;
+    --brand-muted: 279 30% 68%;
+    --brand-border: 279 30% 80%;
+    --brand-border-light: 279 25% 90%;
+    --brand-gradient-to: 269 40% 96%;
+  }
+
+  /* Canadian Securities Course Exam 2 theme (Canada): deep plum, a step from the Exam 1 burgundy */
+  [data-theme="cacsc2"] {
+    --brand: 321 55% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 321 40% 96%;
+    --brand-hover: 321 55% 8%;
+    --brand-dark: 321 55% 6%;
+    --brand-darker: 321 50% 4%;
+    --brand-muted: 321 30% 68%;
+    --brand-border: 321 30% 80%;
+    --brand-border-light: 321 25% 90%;
+    --brand-gradient-to: 311 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10039,6 +10067,28 @@
     --brand-muted: 343 30% 45%;
     --brand-dark: 343 30% 66%;
     --brand-darker: 343 25% 78%;
+  }
+
+  .dark [data-theme="cacsc2"] {
+    --brand: 321 55% 50%;
+    --brand-hover: 321 55% 42%;
+    --brand-light: 321 40% 13%;
+    --brand-gradient-to: 311 40% 11%;
+    --brand-border-light: 321 25% 24%;
+    --brand-border: 321 30% 34%;
+    --brand-muted: 321 30% 45%;
+    --brand-dark: 321 55% 65%;
+    --brand-darker: 321 50% 78%;
+  }
+
+  .dark [data-theme="attheorie"] {
+    --brand-light: 279 40% 13%;
+    --brand-gradient-to: 269 40% 11%;
+    --brand-border-light: 279 25% 24%;
+    --brand-border: 279 30% 34%;
+    --brand-muted: 279 30% 45%;
+    --brand-dark: 279 100% 71%;
+    --brand-darker: 279 95% 81%;
   }
 
   .dark [data-theme="gcpace"] {

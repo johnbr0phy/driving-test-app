@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Louisiana Secretary of State (Notary Division), statewide standards set with the courts; exams given at regional testing centers | R.S. 35:191.1; SOS press release 11/13/2024 |
-| Format | Written examination given at least twice a year, after a pre-assessment test with no minimum score; computer-based from spring 2025, at LSU Baton Rouge | R.S. 35:191(C); SOS press release 11/13/2024 |
-| Required course | None required by statute; SOS may set up an education program | R.S. 35:191.1 |
-| Study source | SOS study guide ($100) listing the sources of exam questions; 2025 edition used for 2025 exams | R.S. 35:191.1; SOS press release 11/13/2024 |
+| Exam provider | Louisiana Secretary of State (Notary Division), statewide standards set with the courts; exams given at regional testing centers | R.S. 35:191.1; SOS press release 11/13/2024, https://legis.la.gov/legis/Law.aspx?d=207697 |
+| Format | Written examination given at least twice a year, after a pre-assessment test with no minimum score; computer-based from spring 2025, at LSU Baton Rouge | R.S. 35:191(C); SOS press release 11/13/2024, https://legis.la.gov/legis/LawPrint.aspx?d=92603 |
+| Required course | None required by statute; SOS may set up an education program | R.S. 35:191.1, https://legis.la.gov/legis/Law.aspx?d=207697 |
+| Study source | SOS study guide ($100) listing the sources of exam questions; 2025 edition used for 2025 exams | R.S. 35:191.1; SOS press release 11/13/2024, https://legis.la.gov/legis/Law.aspx?d=207697 |
 
 Pass score: not stated in any source read.
 

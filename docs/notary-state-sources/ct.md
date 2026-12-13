@@ -12,10 +12,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Secretary of the State; the exam is part of the online application (eLicense) | CT SOTS Notary Public Licensing page; C.G.S. 3-94b |
-| Format | Written examination built into the application, completed under oath | CT SOTS Notary Public Licensing page; Notary Public Manual sec. 2 |
-| Pass score | Every question must be answered correctly | CT SOTS Notary Public Licensing page; Notary Public Manual sec. 2 |
-| Study source | Connecticut Notary Public Manual | CT SOTS Notary Public Licensing page |
+| Exam provider | Secretary of the State; the exam is part of the online application (eLicense) | CT SOTS Notary Public Licensing page; C.G.S. 3-94b, https://portal.ct.gov/sots/business-services/notary/notary-public-licensing |
+| Format | Written examination built into the application, completed under oath | CT SOTS Notary Public Licensing page; Notary Public Manual sec. 2, https://portal.ct.gov/sots/business-services/notary/notary-public-licensing |
+| Pass score | Every question must be answered correctly | CT SOTS Notary Public Licensing page; Notary Public Manual sec. 2, https://portal.ct.gov/sots/business-services/notary/notary-public-licensing |
+| Study source | Connecticut Notary Public Manual | CT SOTS Notary Public Licensing page, https://portal.ct.gov/sots/business-services/notary/notary-public-licensing |
 
 ## Sources
 

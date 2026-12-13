@@ -12,11 +12,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Written exam approved by the Secretary of State (initial); recommissioning exam approved and administered under the Secretary's direction | G.S. 10B-8(a), (b) |
-| Format | Recommissioning: online exam, 3 chances within 30 days | sosnc.gov renewal page |
-| Pass score | At least 80% correct (initial); 80% or better (recommissioning) | G.S. 10B-8(a); sosnc.gov renewal page |
-| Required course | At least 6 hours of Secretary-approved classroom instruction, within 3 months before applying; NC State Bar members exempt | G.S. 10B-8(a); G.S. 10B-5(b)(6) |
-| Study source | Most recent manual approved by the Secretary (2026 NC Notary Public Manual); applicant must buy and keep it | G.S. 10B-5(b)(7); b2b.sosnc.gov instructor page |
+| Exam provider | Written exam approved by the Secretary of State (initial); recommissioning exam approved and administered under the Secretary's direction | G.S. 10B-8(a), (b), https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-8.html |
+| Format | Recommissioning: online exam, 3 chances within 30 days | sosnc.gov renewal page, https://sosnc.gov/online_services/notary/reappointment |
+| Pass score | At least 80% correct (initial); 80% or better (recommissioning) | G.S. 10B-8(a); sosnc.gov renewal page, https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-8.html |
+| Required course | At least 6 hours of Secretary-approved classroom instruction, within 3 months before applying; NC State Bar members exempt | G.S. 10B-8(a); G.S. 10B-5(b)(6), https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-8.html |
+| Study source | Most recent manual approved by the Secretary (2026 NC Notary Public Manual); applicant must buy and keep it | G.S. 10B-5(b)(7); b2b.sosnc.gov instructor page, https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-5.html |
 
 ## Sources (all fetched 2026-12-12)
 

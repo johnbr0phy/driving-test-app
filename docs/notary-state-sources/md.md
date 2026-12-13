@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Secretary of State-authorized course and examination providers (published list) | SOS provider list PDF; SG § 18-102(b) |
+| Exam provider | Secretary of State-authorized course and examination providers (published list) | SOS provider list PDF; SG § 18-102(b), https://sos.maryland.gov/Documents/NotaryCourseofStudyandExaminationProviders.pdf |
 | Format | At least 20 multiple-choice questions, 4 choices each, one correct; immediate pass/fail scoring | COMAR 01.02.08.16 |
 | Pass score | At least 80 percent | COMAR 01.02.08.16F |
-| Required course | Course of study required for initial and renewal applicants; exam required for initial applicants (since Oct 1, 2021) | SG § 18-102(a) |
+| Required course | Course of study required for initial and renewal applicants; exam required for initial applicants (since Oct 1, 2021) | SG § 18-102(a), https://mgaleg.maryland.gov/2026RS/Statute_Web/gsg/18-102.pdf |
 | Study source | Maryland notary laws, regulations, ethics, procedures and the Handbook for Maryland Notaries Public | COMAR 01.02.08.16A |
 
 ## Sources

@@ -1,4 +1,8 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  nccercore: { description: "Practice for the NCCER Core tests: safety, construction math, hand and power tools, drawings and materials handling." },
+  fltlsae: { description: "Practice for the Florida TLSAE drug and alcohol course test: BAC, DUI and implied consent laws, traffic rules and sharing the road." },
+  ardmsabd: { description: "Free-to-start practice for the ARDMS Abdomen (AB) exam: 200 original questions weighted like the Inteleos content outline." },
+  nasmcnc: { description: "Original NASM CNC practice questions on energy balance, protein, micronutrients, supplements, motivational interviewing, food labels and popular diets." },
   cacire: { title: "CIRO CIRE Practice Test", description: "Work through Canadian trading rules and client decisions in 50-question practice tests." },
   medsurgbc: { title: "ANCC MEDSURG-BC practice", description: "Practice clinical decisions in 200 original questions, from assessment and care planning to delegation." },
   arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },

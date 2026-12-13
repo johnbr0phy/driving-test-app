@@ -44,6 +44,54 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sgm8a: {
+    answer:
+      "CMFAS M8A is the Singapore College of Insurance exam on Collective Investment Schemes II. You have one hour for 50 multiple-choice questions. You need 35 correct answers to pass.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour" },
+      { label: "Pass mark", value: "70% (35 of 50)" },
+      { label: "Format", value: "In English, on a computer, closed book" },
+    ],
+    basedOn: "the Singapore College of Insurance M8A exam details, checked December 2026",
+    source: { name: "Singapore College of Insurance, M8A Collective Investment Schemes II", url: "https://www.scicollege.org.sg/Exam/ExamDetails/M8A" },
+  },
+  carshdet: {
+    answer:
+      "Canada's Red Seal Heavy Duty Equipment Technician exam has 135 multiple-choice questions. You have four hours to write it and need 70% to pass. Electrical and electronic systems and fluid power account for 50 questions together.",
+    rows: [
+      { label: "Questions", value: "135 multiple choice, four options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the Red Seal Heavy Duty Equipment Technician exam breakdown and Red Seal Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal Heavy Duty Equipment Technician exam information", url: "https://red-seal.ca/eng/trades/heavydutyequiptech/exam-information.shtml" },
+  },
+  ukif2: {
+    answer:
+      "General Insurance Business (IF2) is a Level 3 unit from the Chartered Insurance Institute. This practice covers sittings from 1 January to 31 December 2027. The CII exam has 100 multiple-choice questions in two hours. The standard pass mark is 70%, with marks adjusted for difficulty.",
+    rows: [
+      { label: "Questions", value: "100, with one correct answer from four options" },
+      { label: "Time", value: "2 hours" },
+      { label: "Standard pass mark", value: "70%" },
+      { label: "Credits", value: "15 CII credits" },
+    ],
+    basedOn: "the CII unit page, the IF2 syllabus and examination guide for 2027 and the CII guide to exam results, checked December 2026",
+    source: { name: "CII General Insurance Business (IF2)", url: "https://www.cii.co.uk/learning/qualifications/certificate-in-insurance-qualification/unit-general-insurance-business-if2/" },
+  },
+  series99: {
+    answer:
+      "FINRA's Series 99 tests the work of entry-level operations professionals at broker-dealers. Candidates have 90 minutes for 55 multiple-choice questions. FINRA scores 50 of them and uses the other five to try out questions.",
+    rows: [
+      { label: "Questions", value: "50 scored and 5 unscored, each with 4 choices" },
+      { label: "Time", value: "1 hour and 30 minutes" },
+      { label: "Passing score", value: "68 on FINRA's equated scale" },
+      { label: "Exam mix", value: "35 on operations and 15 on professional conduct" },
+      { label: "Corequisite", value: "Securities Industry Essentials (SIE) for the standard exam route" },
+    ],
+    basedOn: "FINRA's Series 99 exam page and content outline, checked December 2026",
+    source: { name: "FINRA Series 99 Operations Professional Exam", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series99" },
+  },
   publicadjuster: {
     answer:
       "There is no national public adjuster exam. Each state that licenses public adjusters sets its own exam through a vendor such as Pearson VUE, Prometric or PSI, with a general part on property insurance and loss adjustment and a part on that state's law. Tennessee's exam, for example, has 50 scored questions in 1 hour with a scaled score of 70 to pass, and Massachusetts has 100 scored questions in 2 hours.",

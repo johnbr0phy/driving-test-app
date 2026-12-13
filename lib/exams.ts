@@ -105,8 +105,8 @@ export interface ExamConfig {
   testCount: number;
   /** Short mixed forms sharing the reviewed state bank with its original full-length test. */
   statePracticeCount?: number;
-  /** Individually timed state papers, using disjoint sections of the one bank. */
-  statePapers?: { label: string; minutes: number; categories: string[] }[];
+  /** Separate papers share one bank. A null duration explicitly selects untimed practice. */
+  statePapers?: { label: string; minutes: number | null; categories: string[] }[];
   /** State boards that use a different written theory outline from the national bank. */
   theoryProvider?: string;
   /** A state-only version that mixes in general questions (notary outside CA and NY): how
@@ -38096,6 +38096,8 @@ export interface StateVariantSpec {
   blueprint: Record<string, number>;
   /** Each category belongs to exactly one separately scored paper. */
   statePapers?: ExamConfig["statePapers"];
+  /** Labels for a jurisdiction using different subject groupings from the national form. */
+  categoryLabels?: Record<string, string>;
   /** Test vendor for "Go schedule your <vendor> exam", e.g. "PSI". */
   vendor: string;
   sourceLine: string;
@@ -38371,10 +38373,14 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
   const generalWord = spec.generalWord ?? t.generalWord;
   const general = generalWord.toLowerCase();
   const stateItems = spec.total - spec.general;
+  if (spec.categoryLabels && Object.keys(spec.blueprint).some(key => !spec.categoryLabels![key]?.trim())) {
+    throw new Error(`${familyId}-${lower}: missing state category label`);
+  }
   if (spec.statePapers) {
     const categories = spec.statePapers.flatMap(paper => paper.categories).sort();
     const valid = spec.statePapers.length >= 2 && spec.statePapers.every(paper =>
-      paper.label.trim() && Number.isInteger(paper.minutes) && paper.minutes > 0 && paper.categories.length
+      paper.label.trim() && paper.categories.length &&
+      (paper.minutes === null || (Number.isInteger(paper.minutes) && paper.minutes > 0))
     );
     if (!valid || JSON.stringify(categories) !== JSON.stringify(Object.keys(spec.blueprint).sort())) {
       throw new Error(`${familyId}-${lower}: invalid state paper allocation`);
@@ -38416,9 +38422,9 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
         ...(partNames ? { partNames } : {}),
       };
     }),
-    categoryLabels: t.theoryLabels
+    categoryLabels: spec.categoryLabels ?? (t.theoryLabels
       ? Object.fromEntries(Object.keys(spec.blueprint).map((key) => [key, t.theoryLabels![key]]))
-      : t.family.categoryLabels,
+      : t.family.categoryLabels),
     ...(t.theoryLabels ? { theoryProvider: spec.vendor } : {}),
     copy: {
       guestPrompt: `to save your ${spec.name} ${t.progress} progress and track every question you miss`,
@@ -38523,7 +38529,7 @@ export const examLandingPath = (exam: ExamConfig) => exam.landingPath ?? exam.sl
 export const examTestTotal = (exam: ExamConfig) =>
   exam.testCount + (exam.statePracticeCount ?? 0) + (exam.mockExams?.count ?? 0) + (exam.statePapers?.length ?? 0);
 
-/** Append separately timed papers after the existing combined and short practice URLs. */
+/** Append separate papers after the existing combined and short practice URLs. */
 export function statePaperAt(exam: ExamConfig, testNumber: number) {
   return exam.statePapers?.[testNumber - exam.testCount - (exam.statePracticeCount ?? 0) - 1];
 }

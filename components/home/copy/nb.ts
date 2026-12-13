@@ -64,5 +64,5 @@ export const countryNames: Record<string, string> = {
   US: "USA", CA: "Canada", UK: "Storbritannia", IE: "Irland", AU: "Australia", NZ: "New Zealand", IN: "India",
   PH: "Filippinene", MY: "Malaysia", SG: "Singapore", HK: "Hongkong", AE: "De forente arabiske emirater", ZA: "Sør-Afrika",
   NG: "Nigeria", KE: "Kenya", PK: "Pakistan", SA: "Saudi-Arabia", ES: "Spania", PT: "Portugal", RO: "Romania", SE: "Sverige", GR: "Hellas",
-  DK: "Danmark", NO: "Norge", HU: "Ungarn", BE: "Belgia", FI: "Finland", MT: "Malta", DE: "Tyskland", IT: "Italia", FR: "Frankrike", CH: "Sveits", PL: "Polen", NL: "Nederland",
+  DK: "Danmark", NO: "Norge", HU: "Ungarn", BE: "Belgia", FI: "Finland", MT: "Malta", DE: "Tyskland", IT: "Italia", FR: "Frankrike", CH: "Sveits", PL: "Polen", NL: "Nederland", AT: "Østerrike",
 };

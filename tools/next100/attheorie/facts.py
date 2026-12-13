@@ -26,7 +26,7 @@ _add("ZEI", "Vorschriftszeichen", [
 ])
 _add("ZEI", "Lichtzeichen", [
     ("F012", "rule", "Gelbes, nicht blinkendes Licht bedeutet „Halt“, weitergefahren wird nur, wenn ein sicheres Anhalten nicht mehr möglich ist.", "StVO § 38"),
-    ("F013", "sequence", "Bei Gelb oder Rot wird vor der Haltelinie angehalten, fehlt sie, vor dem Schutzweg oder der Radfahrerüberfahrt, sonst vor der Kreuzung.", "StVO § 38"),
+    ("F013", "sequence", "Bei Gelb oder Rot wird vor der Haltelinie angehalten, fehlt sie, vor dem Schutzweg oder der Radfahrerüberfahrt, an einer Kreuzung ohne beides vor der Kreuzung, sonst vor dem Lichtzeichen.", "StVO § 38 Abs. 1"),
     ("F015", "sequence", "Rotes und gelbes Licht gemeinsam bedeuten weiterhin „Halt“ und kündigen grünes Licht an.", "StVO § 38"),
     ("F016", "number", "Grünes Licht endet mit viermaligem grünem Blinken.", "StVO § 38"),
     ("F019", "rule", "Rechtsabbiegen bei Rot ist in Österreich nur Radfahrern an Kreuzungen mit entsprechender Zusatztafel nach dem Anhalten erlaubt, Pkw-Lenkern nie.", "StVO § 38"),
@@ -35,7 +35,7 @@ _add("ZEI", "Bodenmarkierungen", [
     ("F021", "rule", "Eine Sperrfläche darf nicht befahren werden, und auf ihr ist auch das Halten verboten.", "StVO § 9; § 24"),
     ("F022", "sign", "Eine gelbe durchgehende Linie am Fahrbahnrand bedeutet Halteverbot.", "StVO § 24"),
     ("F023", "sign", "Eine gelbe unterbrochene Linie am Fahrbahnrand bedeutet Parkverbot, kurzes Halten ist dort erlaubt.", "StVO § 24"),
-    ("F024", "sign", "Eine gelbe Zickzacklinie am Fahrbahnrand kennzeichnet ein Parkverbot.", "StVO § 24"),
+    ("F024", "sign", "Eine gelbe Zickzacklinie am Fahrbahnrand kennzeichnet ein Parkverbot.", "StVO § 24 Abs. 3 lit. a"),
     ("F204", "condition", "Bei einer Sperrlinie neben einer Leitlinie gilt die Sperrlinie nur, wenn sie dem eigenen Fahrstreifen näher liegt.", "StVO § 9 Abs. 1"),
     ("F205", "rule", "Wer sich vor einer Kreuzung falsch eingeordnet hat, muss trotzdem in die Richtung des Pfeils auf seinem Fahrstreifen weiterfahren.", "StVO § 9 Abs. 7"),
     ("F206", "condition", "Sind vorübergehende Bodenmarkierungen angebracht, etwa bei einer Baustelle, gelten nur diese.", "StVO § 9; § 55 Abs. 6"),
@@ -48,7 +48,7 @@ _add("VOR", "Vorrangregeln und Kreuzungen", [
     ("F032", "condition", "Wer eine Wohnstraße verlässt, muss dem Fahrzeugverkehr außerhalb der Wohnstraße den Vorrang geben.", "StVO § 76b"),
     ("F034", "role", "Wer nach links abbiegt, muss entgegenkommenden Fahrzeugen, die geradeaus fahren oder rechts abbiegen, den Vorrang geben, auch bei Grün.", "StVO § 19; § 38"),
     ("F035", "rule", "Bei „Vorrang geben“ muss nur angehalten werden, wenn es der Querverkehr erfordert, bei „Halt“ immer.", "StVO § 52 lit. c Z 23 und 24"),
-    ("F037", "role", "Beim Zeichen „Wartepflicht bei Gegenverkehr“ muss der Lenker in Richtung des roten Pfeils den Gegenverkehr vorlassen.", "StVO § 52 lit. c Z 5"),
+    ("F037", "role", "Beim Zeichen „Wartepflicht bei Gegenverkehr“ muss der Lenker in Richtung des roten Pfeils bei Gegenverkehr warten.", "StVO § 52 lit. a Z 5"),
     ("F038", "rule", "Wer auf einer Vorrangstraße fährt, hat an jeder Kreuzung Vorrang, bis das Zeichen „Ende der Vorrangstraße“ kommt.", "StVO § 52 lit. c Z 25a und 25b"),
     ("F040", "condition", "Fußgängern, die erkennbar einen Schutzweg benützen wollen, muss das ungehinderte Überqueren ermöglicht werden, auch wenn sie noch am Gehsteig stehen.", "StVO § 9"),
     ("F210", "role", "Radfahrern, die eine Radfahrerüberfahrt benützen oder erkennbar benützen wollen, muss das ungehinderte Überqueren ermöglicht werden.", "StVO § 9 Abs. 2"),
@@ -60,8 +60,8 @@ _add("VOR", "Einsatzfahrzeuge und Schienenfahrzeuge", [
     ("F045", "rule", "Gleise dürfen nicht unmittelbar vor oder unmittelbar nach dem Vorbeifahren eines Schienenfahrzeugs überquert werden.", "StVO § 28"),
 ])
 _add("VOR", "Eisenbahnkreuzungen", [
-    ("F047", "sequence", "Muss vor einer Eisenbahnkreuzung angehalten werden, hält man vor der Haltelinie, fehlt sie, vor dem Andreaskreuz oder dem Lichtzeichen, sonst vor dem Schranken.", "EisbKrV § 97"),
-    ("F048", "number", "Wo vor dem Andreaskreuz oder dem Lichtzeichen angehalten wird, bleiben mindestens 3 m bis zur nächsten Schiene frei.", "EisbKrV § 97"),
+    ("F047", "sequence", "Muss vor einer Eisenbahnkreuzung angehalten werden, hält man vor der Haltelinie, fehlt sie, vor dem letzten Andreaskreuz oder dem letzten Lichtzeichen vor der Eisenbahnkreuzung, sonst vor dem Schranken.", "EisbKrV § 97 Abs. 4 idF BGBl. II Nr. 235/2026"),
+    ("F048", "number", "Wo vor dem Andreaskreuz oder dem Lichtzeichen angehalten wird, bleiben mindestens 3 m bis zur nächstgelegenen Schiene frei.", "EisbKrV § 97 Abs. 4 idF BGBl. II Nr. 235/2026"),
     ("F050", "condition", "Nach dem Vorbeifahren eines Zuges darf die Eisenbahnkreuzung erst überquert werden, wenn kein zweiter Zug auf demselben oder einem anderen Gleis kommt.", "EisbKrV § 98"),
     ("F051", "condition", "Bei Nebel oder starkem Schneefall darf eine nur mit „Halt“ gesicherte Eisenbahnkreuzung nicht überquert werden, solange akustische Signale eines Zuges nicht wahrnehmbar wären.", "EisbKrV § 98"),
 ])
@@ -69,7 +69,7 @@ _add("VOR", "Eisenbahnkreuzungen", [
 # --- Fahrordnung, Geschwindigkeit und Autobahn ---------------------------------------------
 _add("FAH", "Fahrordnung und Fahrstreifen", [
     ("F060", "condition", "Im Ortsgebiet darf auf Fahrbahnen mit mehreren markierten Fahrstreifen in einer Richtung der Fahrstreifen frei gewählt werden, außerhalb gilt das Rechtsfahrgebot.", "StVO § 7"),
-    ("F061", "sequence", "Endet ein Fahrstreifen, wird im Reißverschlusssystem abwechselnd eingeordnet, und zwar unmittelbar vor der Verengung.", "StVO § 11"),
+    ("F061", "sequence", "Endet ein Fahrstreifen, wechseln die am Weiterfahren gehinderten Fahrzeuge im Reißverschlusssystem abwechselnd hinter je einem Fahrzeug des durchgehenden Fahrstreifens auf diesen, also erst am Ende ihres Fahrstreifens.", "StVO § 11 Abs. 5"),
     ("F062", "rule", "Wer in einer Einbahnstraße links einbiegen will, ordnet sich am linken Fahrbahnrand ein.", "StVO § 12"),
     ("F063", "rule", "Nach rechts wird im kurzen Bogen eingebogen, nach links im weiten Bogen.", "StVO § 13"),
 ])
@@ -79,7 +79,7 @@ _add("FAH", "Geschwindigkeit, Abstand und Bremsen", [
 ])
 _add("FAH", "Wohnstraße und Begegnungszone", [
     ("F068", "number", "In einer Wohnstraße darf nur mit Schrittgeschwindigkeit gefahren werden.", "StVO § 76b"),
-    ("F069", "rule", "Durch eine Wohnstraße darf nicht durchgefahren werden, erlaubt ist nur das Zu- und Abfahren.", "StVO § 76b"),
+    ("F069", "rule", "In einer Wohnstraße ist der Fahrzeugverkehr verboten, ausgenommen sind der Fahrradverkehr, Fahrzeuge bestimmter Dienste wie Feuerwehr oder Müllabfuhr im Dienst und das Zu- und Abfahren, mit dem Pkw darf also nicht durchgefahren werden.", "StVO § 76b Abs. 1"),
     ("F070", "number", "In einer Begegnungszone gilt höchstens 20 km/h, außer die Behörde hat 30 km/h verordnet.", "StVO § 76c"),
 ])
 _add("FAH", "Autobahn und Tunnel", [
@@ -119,7 +119,7 @@ _add("PFL", "Halten und Parken", [
     ("F113", "number", "Vor einem Schutzweg ohne Ampelregelung ist das Halten auf 5 m verboten.", "StVO § 24 Abs. 1"),
     ("F114", "number", "Im Bereich von 5 m vom Schnittpunkt zweier Fahrbahnränder einer Kreuzung ist das Halten verboten.", "StVO § 24 Abs. 1 lit. d"),
     ("F115", "number", "Vor und nach dem Haltestellenzeichen eines öffentlichen Verkehrsmittels ist das Halten auf je 15 m während der Betriebszeit verboten.", "StVO § 24 Abs. 1 lit. e"),
-    ("F116", "condition", "In der Haltestellenzone darf kurz gehalten werden, um Personen ein- oder aussteigen zu lassen.", "StVO § 24 Abs. 2a"),
+    ("F116", "condition", "Im Halteverbot an einer Haltestelle eines Massenbeförderungsmittels darf zum Aus- oder Einsteigen kurz gehalten werden.", "StVO § 24 Abs. 2a"),
     ("F117", "condition", "Auf einer Vorrangstraße außerhalb des Ortsgebiets ist bei starkem Nebel das Halten verboten.", "StVO § 24"),
     ("F118", "condition", "Auf einer Vorrangstraße außerhalb des Ortsgebiets ist bei Dunkelheit das Parken verboten.", "StVO § 24"),
     ("F119", "rule", "Vor Haus- und Grundstückseinfahrten ist das Parken verboten, kurzes Halten aber erlaubt.", "StVO § 24"),
@@ -127,14 +127,14 @@ _add("PFL", "Halten und Parken", [
     ("F121", "condition", "In einer Einbahnstraße darf links nur geparkt werden, wenn ein Fahrstreifen für den fließenden Verkehr frei bleibt.", "StVO § 24"),
     ("F122", "rule", "Vor einer Tankstelle, die von der Fahrbahn nicht baulich getrennt ist, ist das Parken verboten.", "StVO § 24"),
     ("F123", "number", "Wer auf einem Gehsteig parken darf, muss für Fußgänger mindestens 1,5 m Gehsteigbreite frei lassen.", "StVO § 23"),
-    ("F124", "number", "Auf einem dafür gekennzeichneten Gehsteig dürfen nur Fahrzeuge bis 3 500 kg höchstzulässigem Gesamtgewicht parken.", "StVO § 23"),
+    ("F124", "number", "Sehen Bodenmarkierungen das Aufstellen von Fahrzeugen auf dem Gehsteig vor, dürfen dort nur Fahrzeuge mit höchstens 3 500 kg Gesamtgewicht stehen.", "StVO § 23 Abs. 2"),
     ("F125", "rule", "Auf Radfahrstreifen und Radwegen ist schon das Halten verboten, nicht erst das Parken.", "StVO § 24"),
     ("F211", "number", "Wo nur das Parken verboten ist, darf ein Fahrzeug bis zu zehn Minuten oder für die Dauer einer Ladetätigkeit stehen bleiben.", "StVO § 2 Abs. 1 Z 27 und 28"),
     ("F212", "condition", "Im Ortsgebiet ist das Halten auf der Hauptfahrbahn verboten, wenn eine Nebenfahrbahn vorhanden und dort Platz frei ist.", "StVO § 24 Abs. 1"),
 ])
 _add("PFL", "Dokumente und Handy", [
     ("F127", "number", "Nach dem Verlust des Führerscheins berechtigt die Bestätigung der Verlustanzeige höchstens acht Wochen zum Lenken.", "FSG § 14"),
-    ("F130", "condition", "Ein fest montiertes Navigationsgerät darf während der Fahrt bedient werden, solange eine Hand am Lenkrad bleibt.", "KFG § 102 Abs. 3"),
+    ("F130", "condition", "Während des Fahrens ist ein Mobiltelefon ohne Freisprecheinrichtung nur als Navigationssystem erlaubt, und nur wenn es im Wageninneren befestigt ist.", "KFG § 102 Abs. 3"),
 ])
 
 # --- Alkohol, Vertrauensgrundsatz und Partnerkunde -----------------------------------------
@@ -143,25 +143,28 @@ _add("TAU", "Alkohol", [
     ("F141", "number", "Ab 0,8 Promille Blutalkohol oder 0,4 mg/l Atemalkohol gilt ein Lenker als durch Alkohol beeinträchtigt.", "StVO § 5"),
     ("F220", "condition", "Wer durch Alkohol beeinträchtigt ist, darf ein Fahrzeug weder lenken noch in Betrieb nehmen, schon das Starten des Motors ist also verboten.", "StVO § 5 Abs. 1"),
 ])
-_add("TAU", "Vertrauensgrundsatz und Kinder", [
+_add("TAU", "Vertrauensgrundsatz, Kinder und Menschen mit Behinderung", [
     ("F143", "rule", "Jeder Straßenbenützer darf grundsätzlich darauf vertrauen, dass andere die Verkehrsvorschriften einhalten.", "StVO § 3"),
     ("F145", "condition", "Der Vertrauensgrundsatz gilt nicht gegenüber Personen mit weißem Stock oder gelber Armbinde.", "StVO § 3"),
     ("F149", "role", "Eine Aufsichtsperson darf auf der Fahrbahn stehen bleiben, solange die Kinder sie überqueren.", "StVO § 29a"),
+    ("F231", "condition", "Wer einen Inhaber des Parkausweises für Menschen mit Behinderungen befördert, darf in einer Kurzparkzone ohne zeitliche Beschränkung parken.", "StVO § 29b Abs. 3 lit. b"),
+    ("F232", "condition", "Im Halte- und Parkverbot darf ein Fahrzeug mit einem Inhaber des Parkausweises für Menschen mit Behinderungen nur zum Aus- oder Einsteigen samt Ein- und Ausladen des Rollstuhls halten, nicht parken.", "StVO § 29b Abs. 2"),
+    ("F233", "condition", "Wo nur ein Parkverbot gilt, etwa bei einer gelben unterbrochenen Randlinie, darf ein Lenker parken, während er einen Inhaber des Parkausweises für Menschen mit Behinderungen befördert.", "StVO § 29b Abs. 3 lit. a"),
 ])
 _add("TAU", "Radfahrer und Fußgänger", [
     ("F150", "condition", "In einer Begegnungszone dürfen Fußgänger die ganze Fahrbahn benützen.", "StVO § 76c"),
     ("F151", "condition", "In einer Wohnstraße dürfen Kinder auf der Fahrbahn spielen.", "StVO § 76b"),
     ("F152", "condition", "In Fahrradstraßen, Wohnstraßen und Begegnungszonen dürfen Radfahrer nebeneinander fahren.", "StVO § 68"),
-    ("F153", "number", "Kinder unter 12 Jahren müssen beim Radfahren einen Helm tragen.", "StVO § 68"),
+    ("F153", "number", "Kinder unter 12 Jahren müssen auf jedem Fahrrad einen Helm tragen, auf einem Elektrofahrrad gilt die Helmpflicht für Personen unter 14 Jahren.", "StVO § 68 Abs. 6"),
     ("F154", "number", "Neben einem Kind unter 12 Jahren darf eine Begleitperson ab 16 Jahren nebeneinander radeln.", "StVO § 68"),
-    ("F155", "rule", "Ist eine Radfahranlage vorhanden, müssen Radfahrer sie benützen.", "StVO § 68"),
+    ("F155", "rule", "Mit einem einspurigen Fahrrad ohne Anhänger muss eine vorhandene Radfahranlage benützt werden, wenn sie in der beabsichtigten Fahrtrichtung befahren werden darf.", "StVO § 68 Abs. 1"),
     ("F217", "rule", "Wer in eine Fußgängerzone einfahren darf, etwa in den festgesetzten Ladezeiten, fährt nur an den dafür bestimmten Stellen ein und nur mit Schrittgeschwindigkeit.", "StVO § 76a Abs. 6"),
     ("F230", "role", "Wer nach rechts einbiegt, muss geradeaus weiterfahrenden Fahrzeugen aus derselben Richtung, etwa einem Radfahrer rechts neben ihm, den Vorrang geben.", "StVO § 19 Abs. 5"),
 ])
 
 # --- Klasse B: Probeführerschein, Insassen, Ladung und Anhänger ----------------------------
 _add("KLB", "Umfang der Klasse B und Anhänger", [
-    ("F160", "number", "Mit Klasse B dürfen Kraftwagen mit höchstens 3 500 kg höchstzulässigem Gesamtgewicht gelenkt werden.", "FSG § 2"),
+    ("F160", "number", "Mit Klasse B dürfen grundsätzlich Kraftwagen mit höchstens 3 500 kg höchstzulässigem Gesamtgewicht gelenkt werden.", "FSG § 2"),
     ("F161", "number", "Ein Fahrzeug der Klasse B darf außer dem Lenkerplatz höchstens acht Sitzplätze haben.", "FSG § 2"),
     ("F162", "condition", "Ein Anhänger, der kein leichter Anhänger ist, darf mit Klasse B gezogen werden, wenn die Kombination insgesamt höchstens 3 500 kg wiegt.", "FSG § 2"),
     ("F163", "condition", "Für Kombinationen über 3 500 kg bis 4 250 kg braucht ein B-Besitzer sieben zusätzliche Ausbildungseinheiten (Code 96).", "FSG § 2"),

@@ -1137,3 +1137,16 @@ test("california dre opens the California real estate version", () => {
   }
   assert.equal(searchAllTests("arizona dre", "US").hits[0]?.key, "realestate-az");
 });
+
+test("each new standalone paper and its siblings link to one another", () => {
+  const { relatedTests } = require("../lib/testCatalog.ts");
+  for (const group of [["faaamg", "faaama", "faaamp"], ["fdnyf02", "fdnyf03", "fdnys12"], ["arrtbdo", "lmrt", "arrt"]]) {
+    for (const id of group) {
+      const links = relatedTests(id).map((entry) => entry.id);
+      assert.deepEqual(links.slice(0, 2), group.filter((other) => other !== id));
+      assert.equal(links.length, new Set(links).size);
+      assert.ok(!links.includes(id));
+      assert.equal(relatedTests(id, 1).length, 1);
+    }
+  }
+});

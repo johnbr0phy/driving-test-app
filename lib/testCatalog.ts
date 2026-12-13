@@ -62,7 +62,7 @@ const dmv: TestCatalogEntry = {
 const EXAM_BLURBS: Record<string, string> = {
   arrtbdo: "ARRT Bone Densitometry Equipment Operator state licensing exam. Practice DXA positioning, patient preparation, radiation safety and image quality.",
   faaamg: "Study for the FAA Aviation Mechanic General (AMG) written test with questions on circuits, drawings, weight and balance, materials, inspection and human factors.",
-  fdnyf02: "Practice for the FDNY F-02 shelter fire guard exam. Work through rounds, patrol logs, fire doors, evacuation priorities, sprinkler systems and extinguisher checks in New York City shelters.",
+  fdnyf02: "Practice for the FDNY F-02 shelter fire guard exam. Work through rounds, patrol logs, fire doors, evacuation priorities, alarm signals and extinguisher checks in New York City shelters.",
   gcpace: "Practice for the Google Cloud Associate Cloud Engineer exam: projects, organization policies and billing budgets, Compute Engine, managed instance groups, GKE and Cloud Run, Cloud Storage classes and lifecycle, VPC networks and firewall rules, Cloud Logging and Monitoring, IAM roles and service accounts, weighted like the four sections of the exam guide.",
   parapro: "Practice for the ETS ParaPro Assessment (1755) for teacher aides and paraprofessionals: reading comprehension, phonics and word skills, fractions, percents and basic algebra, measurement and data, grammar and the writing process, balanced like the real 90-question test.",
   csetms: "Practice for the CSET: Multiple Subjects, California's subject exam for the elementary Multiple Subject Teaching Credential: foundational reading skills, California and US history, physical science, biology and earth science, geometry and measurement, physical education, human development and the arts, balanced like the 143 multiple-choice items of Subtests I, II and III.",
@@ -2263,6 +2263,13 @@ const RELATED_OVERRIDES: Record<string, string[]> = {
   cacore: ["capal", "hunter", "pcoc"],
   cahunteron: ["capal", "hunter", "cacore"],
 };
+// Candidates often prepare for these papers together. Hub order alone can put
+// an unrelated trade or nursing exam ahead of the other parts of the same series.
+const RELATED_SERIES = [
+  ["faaamg", "faaama", "faaamp"],
+  ["fdnyf02", "fdnyf03", "fdnys12"],
+  ["arrtbdo", "lmrt", "arrt"],
+];
 const RELATED_FALLBACK = ["dmv", "cdl", "teas", "cna"];
 
 /**
@@ -2286,6 +2293,11 @@ export function relatedTests(id: string, limit = 6): TestCatalogEntry[] {
     if (out.length >= 3) break;
     const entry = getCatalogEntry(extra);
     if (entry && entry.id !== id && !out.includes(entry)) out.push(entry);
+  }
+  const series = RELATED_SERIES.find((ids) => ids.includes(id));
+  if (series) {
+    const siblings = series.map(getCatalogEntry).filter((t): t is TestCatalogEntry => !!t && t.id !== id);
+    return [...siblings, ...out.filter((t) => !series.includes(t.id))].slice(0, limit);
   }
   return out.slice(0, limit);
 }

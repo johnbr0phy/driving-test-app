@@ -6,6 +6,7 @@
 # F274 to F276 (patient services) were added after the fourth fact gate on 2026-12-07; see 'After the fourth fact gate' in sources.md.
 # F279 (contact lenses) was added after the 2026-12-10 fact gate; see 'After the 2026-12-10 fact gate' in sources.md. F277 and F278 were cut by the gate.
 # F280 to F283 (history) were added after the second 2026-12-10 fact gate; see 'After the second 2026-12-10 fact gate' in sources.md.
+# F284 and F286 (history) were added on 2026-12-13 (F285 cut by the fact gate) after the HIS deferral; see 'Top-up 2026-12-13' in sources.md. F280, F281 and F283 were cut by the gate.
 FACTS = [
     ('F001', 'HIS', 'definition', "The chief complaint is a concise statement of the reason for the visit, usually recorded in the patient's own words.", 'CMS 1997 E/M Documentation Guidelines'),
     ('F003', 'HIS', 'rule', 'The history of present illness is described with eight elements: location, quality, severity, duration, timing, context, modifying factors, and associated signs and symptoms.', 'CMS 1997 E/M Documentation Guidelines'),
@@ -129,6 +130,8 @@ FACTS = [
     ('F201', 'HIS', 'sign', 'A patient reporting sudden loss of vision is asked about flashing lights, new floaters and a curtain or shadow across the vision, the symptoms of a retinal detachment.', 'Moran CORE History Taking module 2020 and Injuries module'),
     ('F204', 'HIS', 'condition', 'After blunt trauma with blood in the anterior chamber (hyphema), the history asks about sickle cell disease and bleeding disorders.', 'Moran CORE Ocular Injuries and Emergencies module'),
     ('F282', 'HIS', 'condition', 'The social history asks about stimulant drug use because stimulants can cause retinal vascular occlusion.', 'Moran CORE History Taking module 2020'),
+    ('F284', 'HIS', 'condition', 'Topiramate label: a patient with sudden blurred vision or eye pain is asked about topiramate, whose acute myopia and secondary angle-closure glaucoma typically begin within 1 month of starting it.', 'DailyMed topiramate tablet label rev 2/2026'),
+    ('F286', 'HIS', 'condition', 'Prednisone label: long-term corticosteroid use, recorded in the medication history, may produce posterior subcapsular cataracts and glaucoma.', 'DailyMed prednisone tablet label rev 9/2021'),
     ('F279', 'CLS', 'number', 'FDA: extended wear contact lenses are approved for overnight or continuous wear from one to six nights up to 30 days, and the eyes get at least one night without lenses after each scheduled removal.', 'FDA types of contact lenses'),
     ('F207', 'MIC', 'rule', 'CDC: alcohol-based sanitizer is preferred to soap and water in most clinical situations; soap and water is used when hands are visibly soiled, before eating, after using the restroom, and in C. difficile or norovirus outbreaks.', 'CDC hand hygiene for healthcare workers'),
     ('F208', 'MIC', 'number', 'CDC: hands are scrubbed with soap for at least 15 seconds; sanitizer is rubbed over all surfaces until dry, about 20 seconds.', 'CDC hand hygiene for healthcare workers'),
@@ -302,6 +305,8 @@ TOPICS = {
     'F204': 'ocular history and record entries',
     'F279': 'contact lens types and care',
     'F282': 'review of systems and past, family and social history',
+    'F284': 'medication and allergy history',
+    'F286': 'medication and allergy history',
     'F207': 'infection control',
     'F208': 'infection control',
     'F210': 'surgical hand antisepsis',

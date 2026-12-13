@@ -281,3 +281,21 @@ History and Documentation stood at 10 facts against a need of 12, so four facts 
   Past eye trauma may explain a cataract or retinal detachment (F280).
 
 Not re-added: facts on the same pages that an earlier gate cut (F192 diabetic follow-up, F199 children's birth history, F202 smoking and macular degeneration, F203 red eye questions).
+
+## Top-up 2026-12-13
+
+The 2026-12-10 build was deferred with History and Documentation at 11 facts against a need of 12; the gate cut F280, F281 and F283, which stay dropped. Three facts were added (one needed, two spare), each from a drug label read on its current DailyMed page on 2026-12-13. Each fact names its label in the fact itself.
+
+- DailyMed (National Library of Medicine), topiramate tablet label, revised 2/2026:
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f1e4475-6326-47a3-a317-b04b74b7c109
+  Section 5.1, acute myopia and secondary angle closure glaucoma: symptoms are acute onset of decreased visual acuity and/or ocular pain, and typically occur within 1 month of starting the drug (F284).
+- DailyMed (National Library of Medicine), Trusopt (dorzolamide hydrochloride ophthalmic solution) label, prescribing information revised 07/2021, page version 8/2023:
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26d26f80-aebf-441c-6383-327cb95eae4d
+  Section 5.1: dorzolamide is a sulfonamide and, although given topically, is absorbed systemically; sensitization may recur when a sulfonamide is given again, whatever the route (F285).
+- DailyMed (National Library of Medicine), prednisone tablet label, updated 9/2021:
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c69e83a3-5217-ab76-e053-2995a90ae7c0
+  Warnings: prolonged use of corticosteroids may produce posterior subcapsular cataracts and glaucoma with possible damage to the optic nerves (F286).
+
+Not taken: the ethambutol label (its current DailyMed text dates from 2007 to 2012 and its testing schedule is the prescriber's), the dorzolamide contact lens wait (a pharmacology point, not history), and the topiramate treatment step (the physician's).
+
+Fact gate 2026-12-13: F285 (dorzolamide and sulfa allergy) cut, level test 1: naming the drug a sulfonamide gives the answer away. F284 and F286 passed.

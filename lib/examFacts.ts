@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nccercore: {
+    answer:
+      "NCCER Core: Introduction to Basic Construction Skills is the entry-level curriculum that comes before NCCER's craft training. Trainees take a written test on each module, and NCCER's Core level test covers the whole curriculum in 89 questions: three hours, closed book, with a passing score of 70.",
+    rows: [
+      { label: "Level test questions", value: "89" },
+      { label: "Time", value: "3 hours, closed book" },
+      { label: "Passing score", value: "70" },
+      { label: "Calculator", value: "Basic, non-printing" },
+    ],
+    basedOn: "NCCER's Core Level Test specification sheet (6th edition, March 2024) and Core craft catalog page, checked December 2026",
+    source: { name: "NCCER: Core, Introduction to Basic Construction Skills", url: "https://www.nccer.org/craft-catalog/core/" },
+  },
   fltlsae: {
     answer:
       "The Traffic Law and Substance Abuse Education (TLSAE) course is the drug and alcohol course Florida requires of first-time driver license applicants aged 18 or older who have never been licensed elsewhere and have not taken a school driver education course. Florida law sets at least 4 hours of content and the topics it covers. Each FLHSMV-approved provider sets its own end-of-course test; FLHSMV publishes no official question count or pass mark.",

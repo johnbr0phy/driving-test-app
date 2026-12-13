@@ -1,0 +1,275 @@
+{
+  "id": "nccercore",
+  "stateCode": "NCCERCORE",
+  "idBase": "auto",
+  "slug": "/nccer-core",
+  "landingPath": "/nccer-core-practice-test",
+  "bankFile": "data/nccer-core-questions.json",
+  "sourcesDir": "tools/next100/nccercore",
+  "name": "NCCER Core Practice Test",
+  "shortName": "NCCER Core",
+  "examLabel": "NCCER Core test",
+  "fullName": "NCCER Core: Introduction to Basic Construction Skills module and level tests",
+  "questionIdPrefix": "NCCERCORE-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "blueprintComment": "NCCER Core Level Test specification sheet (Core 6th edition, sheet dated March 2024; checked 2026-12-12): 89 items, three hours, closed book, passing score 70. Items per module: 00101 Basic Safety 13, 00102 Construction Math 19, 00103 Hand Tools 13, 00104 Power Tools 10, 00105 Construction Drawings 11, 00107 Communication 9, 00108 Employability 8, 00109 Materials Handling 6. Scaled to 50 by largest remainder: 7, 11, 7, 6, 6, 5, 5, 3. Electives 00100 and 00106 carry no items.",
+  "categories": [
+    {
+      "key": "nccercoreSafety",
+      "label": "Basic Safety",
+      "perTest": 7,
+      "segment": "SAF"
+    },
+    {
+      "key": "nccercoreMath",
+      "label": "Construction Math",
+      "perTest": 11,
+      "segment": "MTH",
+      "pool": 48
+    },
+    {
+      "key": "nccercoreHandTools",
+      "label": "Hand Tools",
+      "perTest": 7,
+      "segment": "HND"
+    },
+    {
+      "key": "nccercorePowerTools",
+      "label": "Power Tools",
+      "perTest": 6,
+      "segment": "PWR"
+    },
+    {
+      "key": "nccercoreDrawings",
+      "label": "Construction Drawings",
+      "perTest": 6,
+      "segment": "DRW",
+      "pool": 28
+    },
+    {
+      "key": "nccercoreCommunication",
+      "label": "Basic Communication Skills",
+      "perTest": 5,
+      "segment": "COM",
+      "pool": 16
+    },
+    {
+      "key": "nccercoreEmployability",
+      "label": "Basic Employability Skills",
+      "perTest": 5,
+      "segment": "EMP",
+      "pool": 16
+    },
+    {
+      "key": "nccercoreMaterials",
+      "label": "Materials Handling",
+      "perTest": 3,
+      "segment": "MAT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Basic Safety & Communication",
+      "categories": [
+        "nccercoreSafety",
+        "nccercoreCommunication"
+      ]
+    },
+    {
+      "name": "Construction Math",
+      "categories": [
+        "nccercoreMath"
+      ]
+    },
+    {
+      "name": "Hand & Power Tools",
+      "categories": [
+        "nccercoreHandTools",
+        "nccercorePowerTools"
+      ]
+    },
+    {
+      "name": "Drawings, Employability & Materials Handling",
+      "categories": [
+        "nccercoreDrawings",
+        "nccercoreEmployability",
+        "nccercoreMaterials"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NCCER Core progress and track every question you miss",
+    "trainingSub": "Four sets that follow the modules of NCCER Core, from basic safety and construction math to hand and power tools, drawings and materials handling. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Core level test's proportions, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Basic Safety & Communication.",
+      "Master each module, then test yourself.",
+      "Keep going. Every module you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You are ready for your Core tests."
+    ],
+    "sourceLine": "Based on NCCER's Core level test specification and module list, with facts from OSHA publications, US government tool manuals and open trades textbooks. Original questions; not NCCER test items."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 30,
+    "saturation": 40,
+    "lightness": 10,
+    "comment": "NCCER Core theme: dark timber brown"
+  },
+  "catalog": {
+    "blurb": "Practice for the NCCER Core module and level tests: basic safety, construction math, hand tools, power tools, construction drawings, communication, employability and materials handling, weighted like the 89-item Core level test with its passing score of 70.",
+    "org": "NCCER · Core: Introduction to Basic Construction Skills, 6th edition",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "nccer nccer core nccer core curriculum nccer core test nccer core level test nccer core module test nccer core practice test nccer basic safety nccer construction math nccer hand tools nccer power tools nccer construction drawings nccer materials handling introduction to basic construction skills nccer 00101 nccer credential",
+    "searchCases": [
+      [
+        "nccer core",
+        "US"
+      ],
+      [
+        "nccer core curriculum test",
+        "US"
+      ],
+      [
+        "nccer basic safety",
+        "US"
+      ]
+    ],
+    "related": [
+      "osha",
+      "jelec"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the NCCER Core tests: safety, construction math, hand and power tools, drawings and materials handling."
+  },
+  "teacherLed": "an NCCER Core construction skills program",
+  "facts": {
+    "answer": "NCCER Core: Introduction to Basic Construction Skills is the entry-level curriculum that comes before NCCER's craft training. Trainees take a written test on each module, and NCCER's Core level test covers the whole curriculum in 89 questions: three hours, closed book, with a passing score of 70.",
+    "rows": [
+      {
+        "label": "Level test questions",
+        "value": "89"
+      },
+      {
+        "label": "Time",
+        "value": "3 hours, closed book"
+      },
+      {
+        "label": "Passing score",
+        "value": "70"
+      },
+      {
+        "label": "Calculator",
+        "value": "Basic, non-printing"
+      }
+    ],
+    "basedOn": "NCCER's Core Level Test specification sheet (6th edition, March 2024) and Core craft catalog page, checked December 2026",
+    "source": {
+      "name": "NCCER: Core, Introduction to Basic Construction Skills",
+      "url": "https://www.nccer.org/craft-catalog/core/"
+    }
+  },
+  "landing": {
+    "title": "Free NCCER Core Practice Test 2026 - Core Curriculum Module Prep",
+    "metaDescription": "NCCER Core practice: 200 original questions on basic safety, construction math, hand and power tools, drawings and materials handling. Start free.",
+    "description": "Practice for the NCCER Core module tests and level test: 200 original questions across eight Core modules, from basic safety and construction math to hand tools, power tools, construction drawings, communication, employability and materials handling. Four 50-question tests in the Core level test's proportions with the passing score of 70 and an explanation on every question.",
+    "keywords": "NCCER Core practice test, NCCER Core curriculum test, NCCER Core level test, NCCER module test practice, NCCER basic safety test, NCCER construction math, introduction to basic construction skills, NCCER Core 2026",
+    "currency": "USD",
+    "subtitle": "200 NCCER Core questions across eight modules, with the level test's passing score of 70. Free to start, no account needed.",
+    "featureList": [
+      "200 NCCER Core practice questions",
+      "4 practice tests of 50 questions with a 70% pass mark",
+      "Tests weighted like the Core level test by module",
+      "4 training sets by module",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by module, from Basic Safety & Communication to Drawings, Employability & Materials Handling. Master a module, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like NCCER's Core level test, with the same passing score of 70 and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NCCER Core Level Test Specification",
+    "blueprintIntro": "NCCER publishes how many of the 89 level test items come from each Core module, and the practice tests here keep that split in 50 questions. Construction math carries the most items, followed by basic safety and hand tools.",
+    "contentAreas": [
+      {
+        "name": "Basic Safety",
+        "weight": "13 of 89"
+      },
+      {
+        "name": "Introduction to Construction Math",
+        "weight": "19 of 89"
+      },
+      {
+        "name": "Hand Tools",
+        "weight": "13 of 89"
+      },
+      {
+        "name": "Power Tools",
+        "weight": "10 of 89"
+      },
+      {
+        "name": "Construction Drawings",
+        "weight": "11 of 89"
+      },
+      {
+        "name": "Basic Communication Skills",
+        "weight": "9 of 89"
+      },
+      {
+        "name": "Basic Employability Skills",
+        "weight": "8 of 89"
+      },
+      {
+        "name": "Materials Handling",
+        "weight": "6 of 89"
+      }
+    ],
+    "studyHeading": "How to Pass Your NCCER Core Tests",
+    "studyTips": [
+      {
+        "title": "Learn the safety numbers",
+        "body": "Basic safety questions turn on figures: the height where fall protection starts, how far a ladder extends above a landing, how deep a trench can be before it needs protection. Learn each number with the case it belongs to, because the wrong options are usually the number for another case."
+      },
+      {
+        "title": "Do the math by hand",
+        "body": "Construction math is the largest part of the level test. Practise fractions, decimals, percent and unit conversions until the steps are routine, and check each answer with a rough estimate. The level test allows only a basic calculator."
+      },
+      {
+        "title": "Know each tool's rule",
+        "body": "For hand and power tools, learn what each tool is for and the one rule that goes with it: which way hacksaw teeth point, what a ring test tells you, how long to wait after a misfire. Read the drawing line types the same way, one line and one meaning."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by module. Aim for 80% or better on all four practice tests, so you have room above the passing score of 70. After each test, drill the questions you missed and retrain your weakest module."
+      }
+    ],
+    "faqHeading": "NCCER Core Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What score do you need to pass the NCCER Core test?",
+        "a": "NCCER's Core level test specification gives a passing score of 70. The level test has 89 questions, lasts three hours and is closed book. A basic, non-printing calculator is allowed, and the NCCER testing system has one built in."
+      },
+      {
+        "q": "What does the NCCER Core test cover?",
+        "a": "The Core level test draws on eight modules: Basic Safety 13 questions, Introduction to Construction Math 19, Hand Tools 13, Power Tools 10, Construction Drawings 11, Basic Communication Skills 9, Basic Employability Skills 8 and Materials Handling 6. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Is there a hands-on part?",
+        "a": "Yes. NCCER uses performance profiles, which are hands-on tasks checked by your instructor, for every Core module except Basic Employability Skills. Tigertest prepares you for the written questions only."
+      },
+      {
+        "q": "Which edition of Core is this based on?",
+        "a": "The sixth edition of Core: Introduction to Basic Construction Skills, which NCCER revised in 2021. Your training program gives the module tests as you finish each module, so ask your instructor how and when your tests are scheduled."
+      },
+      {
+        "q": "Are these the real NCCER test questions?",
+        "a": "No. NCCER test questions are not public. Every question here is written by Tigertest from NCCER's published module list and level test specification, with facts taken from OSHA publications, US government tool manuals and open trades textbooks. Tigertest is not affiliated with NCCER, and your NCCER textbook is the final word for your test."
+      }
+    ],
+    "ctaHeading": "Ready for Your NCCER Core Tests?",
+    "ctaText": "Start for free. No account required. 200 questions across eight Core modules.",
+    "teachClass": "an NCCER Core class",
+    "teachWhat": "module reviews"
+  }
+}

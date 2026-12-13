@@ -241,6 +241,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nccercoreSafety: "Basic Safety",
+    nccercoreMath: "Construction Math",
+    nccercoreHandTools: "Hand Tools",
+    nccercorePowerTools: "Power Tools",
+    nccercoreDrawings: "Construction Drawings",
+    nccercoreCommunication: "Basic Communication Skills",
+    nccercoreEmployability: "Basic Employability Skills",
+    nccercoreMaterials: "Materials Handling",
     fltlsaeAlcohol: "Alcohol, Drugs & Driving",
     fltlsaeDui: "Florida DUI & Implied Consent Laws",
     fltlsaeTraffic: "Florida Traffic Laws",

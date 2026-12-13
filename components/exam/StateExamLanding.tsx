@@ -47,11 +47,19 @@ function pageCopy(variant: ExamConfig) {
     const length = examTestLength(variant, variant.testCount + lengths.length + i + 1);
     return `${paper.label} has ${length} questions in ${paper.minutes} minutes.`;
   }).join(" ");
-  const stateFocus = variant.blueprint.txLaw
-    ? `The ${state} test includes ${variant.blueprint.txLaw} questions on licensing and regulation and ${variant.blueprint.txInfection} on infection control.`
-    : variant.blueprint.psiSafety
-      ? `The ${state} test has ${variant.blueprint.psiSafety} questions on safety and infection control.`
-      : `Use the ${state} version to practice its own rules and written exam topics.`;
+  // Blueprint keys are per state (txLaw, paLaw, flBarLaw, psiSafety...). Read them by suffix
+  // so every state row gets a real answer, not just the ones named here.
+  const blueprintCount = (pattern: RegExp) =>
+    Object.entries(variant.blueprint).find(([key]) => pattern.test(key))?.[1];
+  const lawCount = blueprintCount(/Law$/);
+  const safetyCount = blueprintCount(/(Infection|Safety)$/);
+  const stateFocus = lawCount && safetyCount
+    ? `The ${state} test includes ${lawCount} questions on ${state} laws and rules and ${safetyCount} on safety and infection control.`
+    : safetyCount
+      ? `The ${state} test has ${safetyCount} questions on safety and infection control.`
+      : lawCount
+        ? `The ${state} test includes ${lawCount} questions on ${state} laws and rules.`
+        : `Use the ${state} version to practice its own rules and written exam topics.`;
   const coverage = provider
     ? `based on the ${provider} written exam outline for ${state}`
     : `checked against ${state} law and weighted like the state exam`;

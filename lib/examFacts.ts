@@ -67,6 +67,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     ],
     basedOn: "Florida Administrative Code rules 61E14-1.001 and 61E14-1.002 and section 468.433 of the 2026 Florida Statutes, checked December 2026",
     source: { name: "Florida Administrative Code rule 61E14-1.002: Examination for Manager's License", url: "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-61E14-1-002" },
+  },
   nccercore: {
     answer:
       "NCCER Core: Introduction to Basic Construction Skills is the entry-level curriculum that comes before NCCER's craft training. Trainees take a written test on each module, and NCCER's Core level test covers the whole curriculum in 89 questions: three hours, closed book, with a passing score of 70.",

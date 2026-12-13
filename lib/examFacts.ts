@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  flcam: {
+    answer:
+      "The Florida Community Association Manager (CAM) exam is the state license exam for people paid to manage condominium, cooperative and homeowners' associations with more than 10 units or a budget over $100,000. DBPR's Regulatory Council of Community Association Managers approves it. It covers five areas: laws and governing documents 20%, meetings 25%, budgets and finances 25%, insurance 12%, and management and maintenance 18%. You need a scaled score of 75 to pass.",
+    rows: [
+      { label: "Pass mark", value: "Scaled score of 75" },
+      { label: "Content areas", value: "5, from laws 20% to budgets 25%" },
+      { label: "Before the exam", value: "16 hours of live prelicensure education within 12 months" },
+      { label: "Minimum age", value: "18" },
+    ],
+    basedOn: "Florida Administrative Code rules 61E14-1.001 and 61E14-1.002 and section 468.433 of the 2026 Florida Statutes, checked December 2026",
+    source: { name: "Florida Administrative Code rule 61E14-1.002: Examination for Manager's License", url: "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-61E14-1-002" },
+  },
   cacire: {
     answer:
       "The Canadian Investment Regulatory Exam (CIRE) is a proctored CIRO exam with 110 multiple-choice questions in two hours. It covers nine elements, from regulation and client relationships to derivatives and ethics. CIRO reports a pass or fail result and does not publish a minimum passing grade.",

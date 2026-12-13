@@ -10043,6 +10043,20 @@
     --brand-gradient-to: 311 40% 96%;
   }
 
+  /* Florida CAM theme: palm-shaded teal */
+  [data-theme="flcam"] {
+    --brand: 266 100% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 100% 48%;
+    --brand-dark: 266 100% 46%;
+    --brand-darker: 266 95% 43%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10089,6 +10103,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="flcam"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 100% 68%;
+    --brand-darker: 266 95% 78%;
   }
 
   .dark [data-theme="cacire"] {

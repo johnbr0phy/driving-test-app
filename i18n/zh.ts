@@ -243,6 +243,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    flcamLaws: "Laws & Governing Documents",
+    flcamMeetings: "Meetings & Elections",
+    flcamBudgets: "Budgets & Finances",
+    flcamInsurance: "Insurance",
+    flcamManagement: "Management & Maintenance",
     cireRegulation: "Regulatory framework",
     cireProspects: "Prospective client relationships",
     cireClientScope: "Scope of client relationship",

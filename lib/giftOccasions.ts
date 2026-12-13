@@ -34,7 +34,7 @@ export interface GiftOccasion {
 
 const ALL: Region[] = [
   "US", "CA", "UK", "IE", "AU", "NZ", "IN", "PH", "MY", "SG", "HK", "AE", "ZA", "NG", "KE", "PK", "SA",
-  "ES", "PT", "RO", "SE", "GR", "DK", "NO", "HU", "BE", "FI", "MT", "DE", "IT", "FR", "CH", "PL", "NL",
+  "ES", "PT", "RO", "SE", "GR", "DK", "NO", "HU", "BE", "FI", "MT", "DE", "IT", "FR", "CH", "PL", "NL", "AT",
 ];
 /** December is not the main gift season here (decided Dec 5 2026). */
 const NOT_CHRISTMAS: Region[] = ["IN", "MY", "AE", "SA", "PK", "ES"];

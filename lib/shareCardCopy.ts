@@ -3,6 +3,8 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   medsurgbc: { title: "ANCC MEDSURG-BC practice", description: "Practice clinical decisions in 200 original questions, from assessment and care planning to delegation." },
   arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },
   faaamg: { description: "Practice the 12 General subjects for the FAA aviation mechanic certificate with four mixed tests and explanations." },
+  cacsc2: { description: "Original practice questions on every Exam 2 topic of the Canadian Securities Course, with explanations." },
+  attheorie: { title: "Austria Driving Theory Test (Class B)", description: "Practise Austrian signs, right of way, speed limits, alcohol limits and class B rules in German for the Basismodul and module B." },
   gcpace: { description: "Original Associate Cloud Engineer practice questions on projects and billing, Compute Engine, GKE, Cloud Storage, VPC firewall rules, IAM and service accounts, weighted like the four exam guide sections." },
   parapro: { description: "Practice for the ETS ParaPro Assessment: reading, math and writing questions with explanations." },
   csetms: { description: "Practice for the CSET: Multiple Subjects: questions from all three subtests with explanations." },

@@ -1,7 +1,7 @@
 // Which country's tests a visitor sees first. Each country has its own
 // indexable homepage: the US at "/", the others at /uk, /ie, /ca, /au, /nz, /in,
 // /ph, /my, /sg, /hk, /ae, /za, /ng, /ke, /pk, /sa,
-// /es, /pt, /ro, /se, /gr, /dk, /hu, /be, /fi, /mt, /de, /it, /fr, /ch, /pl and /nl. A view
+// /es, /pt, /ro, /se, /gr, /dk, /hu, /be, /fi, /mt, /de, /it, /fr, /ch, /pl, /nl and /at. A view
 // setting only: it never touches progress, and every test stays reachable from
 // every country. middleware.ts sets it from Vercel's request country on the
 // first visit and sends a visitor from any other country we cover from "/" to their
@@ -9,7 +9,7 @@
 
 import type { Language } from "@/i18n";
 
-export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL";
+export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT";
 
 /**
  * Every country with its own homepage. `lang` is the language its homepage is
@@ -52,6 +52,7 @@ export const REGIONS: { code: Region; name: string; short: string; inName: strin
   { code: "CH", name: "Switzerland", short: "CH", inName: "Switzerland", lang: "en", locale: "en-CH" },
   { code: "PL", name: "Poland", short: "PL", inName: "Poland", lang: "pl", locale: "pl-PL" },
   { code: "NL", name: "Netherlands", short: "NL", inName: "the Netherlands", lang: "nl", locale: "nl-NL" },
+  { code: "AT", name: "Austria", short: "AT", inName: "Austria", lang: "de", locale: "de-AT" },
 ];
 
 /** The chosen region, e.g. "UK". */
@@ -95,8 +96,8 @@ export function regionFromCountry(cc: string | null | undefined): Region | null 
     case "BE": return "BE";
     case "FI": return "FI";
     case "MT": return "MT";
-    // Germany only: Austria, Switzerland, Luxembourg and Liechtenstein have
-    // their own tests and rules, so they stay unmapped.
+    // Germany only: Switzerland, Luxembourg and Liechtenstein have their own
+    // tests and rules, so they stay unmapped (Austria has its own page below).
     case "DE": return "DE";
     // Italy only: San Marino and the Vatican issue their own licences.
     case "IT": return "IT";
@@ -109,6 +110,8 @@ export function regionFromCountry(cc: string | null | undefined): Region | null 
     case "PL": return "PL";
     // The Netherlands only (Caribbean Netherlands and the other kingdom countries stay unmapped).
     case "NL": return "NL";
+    // Austria only.
+    case "AT": return "AT";
     default: return null;
   }
 }
@@ -136,6 +139,8 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   arrtbdo: "US",
   faaamg: "US",
   fdnyf02: "US",
+  cacsc2: "CA",
+  attheorie: "AT",
   gcpace: "GLOBAL",
   parapro: "US",
   csetms: "US",
@@ -327,6 +332,7 @@ export const NON_DRIVING_TESTS = new Set([
   "arrtbdo",
   "faaamg",
   "fdnyf02",
+  "cacsc2",
   "gcpace",
   "parapro",
   "csetms",
@@ -827,6 +833,16 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     cta: { label: "Theory test", href: "/switzerland-driving-theory-test" },
     testsTitle: "Driving theory test",
     testsSub: "200 questions on Swiss road rules, in km/h for right-hand traffic. Four full 50-question tests, 45 to pass.",
+  },
+  // Written in German (REGIONS[].lang), Austrian usage (Vorrang, Probeführerschein). One test so
+  // far, so like CH it names the test rather than a country list.
+  AT: {
+    title: "Führerschein-Theorie Österreich: gratis starten | Tigertest",
+    description: "Übungstests für die Theorieprüfung Klasse B in Österreich, gratis zu starten: eigene Fragen zu StVO, Vorrang und Verkehrszeichen, jede Antwort erklärt.",
+    lead: "Übe für die theoretische Fahrprüfung Klasse B, Basismodul und Modul B. Eigene Fragen zu Vorrang, Verkehrszeichen, Geschwindigkeit, Alkohol und Probeführerschein nach StVO, KFG und FSG, jede Antwort erklärt. Ohne Anmeldung.",
+    cta: { label: "Führerschein-Theorie", href: "/at/fuehrerschein-theorie-test" },
+    testsTitle: "Führerschein-Theorie",
+    testsSub: "200 Fragen nach StVO 1960, KFG 1967 und FSG, in km/h für den Rechtsverkehr. Vier Probeprüfungen mit je 50 Fragen, 40 richtig zum Bestehen.",
   },
   MT: {
     title: "Free Malta Driving Theory Test Practice | Tigertest",

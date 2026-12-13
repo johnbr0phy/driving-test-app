@@ -10,11 +10,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Wisconsin Department of Financial Institutions (DFI), online Notary Public Education Course and final exam | DFI Notary Tutorial and Exam, Introduction |
-| Format | Online final exam of 30 questions drawn from the tutorial, taken in one sitting | DFI Final Exam Instructions |
-| Pass score | 90% or better | DFI Tutorial Introduction; Final Exam Instructions |
-| Required course | Tutorial of 7 chapters with quizzes; chapters may be skipped, but the final exam must be passed by all four-year applicants, new and renewing, no more than one year before the commission or renewal date | DFI Tutorial Introduction |
-| Study source | Wisconsin Notary Public Handbook (NOT70P), Wis. Stat. ch. 140, Wis. Admin. Code DFI-CCS 25 | Notary Public Handbook |
+| Exam provider | Wisconsin Department of Financial Institutions (DFI), online Notary Public Education Course and final exam | DFI Notary Tutorial and Exam, Introduction, https://apps.dfi.wi.gov/apps/NotaryTutorialExam/Introduction.aspx |
+| Format | Online final exam of 30 questions drawn from the tutorial, taken in one sitting | DFI Final Exam Instructions, https://apps.dfi.wi.gov/apps/NotaryTutorialExam/FinalExamInstructions.aspx |
+| Pass score | 90% or better | DFI Tutorial Introduction; Final Exam Instructions, https://apps.dfi.wi.gov/apps/NotaryTutorialExam/Introduction.aspx |
+| Required course | Tutorial of 7 chapters with quizzes; chapters may be skipped, but the final exam must be passed by all four-year applicants, new and renewing, no more than one year before the commission or renewal date | DFI Tutorial Introduction, https://apps.dfi.wi.gov/apps/NotaryTutorialExam/Introduction.aspx |
+| Study source | Wisconsin Notary Public Handbook (NOT70P), Wis. Stat. ch. 140, Wis. Admin. Code DFI-CCS 25 | Notary Public Handbook, https://dfi.wi.gov/Documents/ConsumerServices/NotaryPublic/NotaryHandbook.pdf |
 
 ## Sources
 

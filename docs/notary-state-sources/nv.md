@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Secretary of State, or a qualified third party it authorizes, as part of the mandatory training course | NRS 240.018; NAC 240.270 |
-| Format | Course of at least 3 hours of instruction plus an examination; in person or online | NRS 240.018 |
-| Required course | Mandatory for first-time applicants and for renewals; completion certificate valid 90 days | NRS 240.018(3); NAC 240.270 |
-| Study source | NRS chapter 240 and NAC chapter 240 | NRS 240.018 (course covers functions and duties of notaries) |
+| Exam provider | Secretary of State, or a qualified third party it authorizes, as part of the mandatory training course | NRS 240.018; NAC 240.270, https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-240.html |
+| Format | Course of at least 3 hours of instruction plus an examination; in person or online | NRS 240.018, https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-240.html |
+| Required course | Mandatory for first-time applicants and for renewals; completion certificate valid 90 days | NRS 240.018(3); NAC 240.270, https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-240.html |
+| Study source | NRS chapter 240 and NAC chapter 240 | NRS 240.018 (course covers functions and duties of notaries), https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-240.html |
 
 ## Sources
 

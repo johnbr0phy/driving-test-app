@@ -18,8 +18,8 @@ const rows = families.flatMap((family) => specFile[family].map((row) => ({ famil
 const rowFor = (id) => rows.find((r) => r.id === id).row;
 
 // Every field the template reads. A misspelt field would be ignored silently, so it is refused here.
-const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'blueprint', 'statePapers', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
-const STATE_ONLY_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'questionIdPrefix', 'testCount', 'questionsPerTest', 'passPct', 'blueprint', 'categoryLabels', 'sets', 'trainingSub', 'testsHeading', 'heroLead', 'heroDone', 'sourceLine', 'stateQuestions', 'note'];
+const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'passIsTarget', 'blueprint', 'statePapers', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
+const STATE_ONLY_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'questionIdPrefix', 'testCount', 'questionsPerTest', 'passPct', 'passIsTarget', 'blueprint', 'categoryLabels', 'sets', 'trainingSub', 'testsHeading', 'heroLead', 'heroDone', 'sourceLine', 'stateQuestions', 'note'];
 const STATE_ONLY = new Set(['notary']);
 
 test('every state version is built from one row, and every row is a state version', () => {
@@ -120,4 +120,14 @@ test('a state bank module registers that state and the loader points at the stat
   assert.equal(bank.length, exam.questionsPerTest);
   assert.ok(bank.every((q) => q.questionId.startsWith(exam.questionIdPrefix)));
   assert.match(readFileSync(join(root, 'lib/stateBankLoader.ts'), 'utf8'), /import\(`\.\/banks\/states\/\$\{variantId\}`\)/);
+});
+
+test('a practice-target pass line is a number and the state has official facts saying why', () => {
+  const facts = JSON.parse(readFileSync(join(root, 'lib/stateExamFacts.json'), 'utf8'));
+  for (const { row, id } of rows.filter((r) => r.row.passIsTarget !== undefined)) {
+    assert.equal(row.passIsTarget, true, `${id}: passIsTarget is only ever true`);
+    assert.equal(typeof row.passPct, 'number', `${id}: a practice target needs a number`);
+    assert.ok(facts[id], `${id}: no official facts to show the missing pass mark`);
+    assert.equal(EXAM_VARIANTS.find((e) => e.id === id).passIsTarget, true, id);
+  }
 });

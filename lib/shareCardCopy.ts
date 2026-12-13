@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  nasmcnc: { description: "Original NASM CNC practice questions on energy balance, protein, micronutrients, supplements, motivational interviewing, food labels and popular diets." },
   arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },
   faaamg: { description: "Practice the 12 General subjects for the FAA aviation mechanic certificate with four mixed tests and explanations." },
   cacsc2: { description: "Original practice questions on every Exam 2 topic of the Canadian Securities Course, with explanations." },

@@ -243,6 +243,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nasmcncScope: "Scope of Practice & Evidence",
+    nasmcncEnergy: "Energy Balance & Metabolism",
+    nasmcncProtein: "Protein",
+    nasmcncCarbFat: "Carbohydrates, Fats & Alcohol",
+    nasmcncMicro: "Micronutrients & Hydration",
+    nasmcncSupps: "Nutrient Timing & Supplements",
+    nasmcncBehavior: "Behavior Change & Motivational Interviewing",
+    nasmcncLabels: "Food & Supplement Labels",
+    nasmcncDiets: "Diets, Hot Topics & Weight Management",
     arrtbdoBone: "Bone Health and Risk",
     arrtbdoPrep: "Patient Preparation",
     arrtbdoProtection: "Radiation Protection",

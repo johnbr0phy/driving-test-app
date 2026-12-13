@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nasmcnc: {
+    answer:
+      "The NASM Certified Nutrition Coach (CNC) credential is earned by passing NASM's online course final exam: 100 multiple-choice questions in 90 minutes. The exam is open book, the passing score is 70%, and you get up to three attempts within one year of purchase. There are no prerequisites.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time limit", value: "90 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Format", value: "Online, open book" },
+      { label: "Attempts", value: "Up to 3, within one year of purchase" },
+    ],
+    basedOn: "NASM's Certified Nutrition Coach product and course pages and the NASM support site, checked December 2026",
+    source: { name: "NASM: Certified Nutrition Coach (CNC)", url: "https://www.nasm.org/products/certified-nutrition-coach" },
+  },
   arrtbdo: {
     answer:
       "ARRT administers the Bone Densitometry Equipment Operator (BDO) exam for state licensing agencies. You have 90 minutes for 85 questions. ARRT reports the number you answered correctly on the 60 scored items to your state, which decides whether you pass.",

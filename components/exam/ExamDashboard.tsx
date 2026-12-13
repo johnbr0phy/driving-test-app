@@ -221,6 +221,8 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     ...routes.testIds.map(testComplete),
   ].filter(Boolean).length;
   const totalSteps = parts.length + routes.testIds.length;
+  // Completing every step on a raw-score exam says nothing about passing it.
+  const completedRawPractice = lang === "en" && exam.passPct === null && completedSteps === totalSteps;
   const anyProgress =
     completedSteps > 0 ||
     exam.trainingSets.some((s) => hydrated && getTrainingSetProgress(s.id).correct > 0);
@@ -449,8 +451,12 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               priority
             />
             <div className="flex-1 min-w-0">
-              <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{ui.heroTitle(completedSteps, totalSteps)}</h1>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang)}</p>
+              <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{completedRawPractice ? "Practice complete" : ui.heroTitle(completedSteps, totalSteps)}</h1>
+              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+                {completedRawPractice
+                  ? "Check your results by topic and revisit any questions you missed."
+                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang)}
+              </p>
             </div>
             <div className="flex-shrink-0 text-right">
               <div className="text-2xl font-bold tabular-nums text-gray-900 dark:text-gray-50">{completedSteps}/{totalSteps}</div>

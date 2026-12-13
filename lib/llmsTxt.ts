@@ -160,7 +160,7 @@ function stateExamSection(): string {
       const state = v.jurisdiction!.name;
       const link = `- [${state} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)})`;
       const scoring = v.passPct === null ? "with raw scores" : v.passIsTarget ? `with a ${v.passPct}% practice target (no published pass mark)` : `at ${v.passPct}% to pass`;
-      if (v.statePapers) return `${link}: ${v.questionsPerTest} questions, ${v.statePapers.length} separately timed papers, ${v.statePracticeCount} short tests and combined practice ${scoring}.`;
+      if (v.statePapers) return `${link}: ${v.questionsPerTest} questions, ${v.statePapers.length} separate papers, ${v.statePracticeCount} short tests and combined practice ${scoring}.`;
       if (v.theoryProvider) return `${link}: ${v.questionsPerTest} questions on the ${v.theoryProvider} written exam outline, ${v.statePracticeCount} shorter tests and a full practice exam ${scoring}.`;
       if (!v.statePracticeCount) return `${link}: ${v.testCount} practice tests of ${v.questionsPerTest} questions each, including ${state} law.`;
       return `${link}: ${v.questionsPerTest} questions checked against ${state} law, ${v.statePracticeCount} shorter mixed tests and a full-length practice exam ${scoring}.`;

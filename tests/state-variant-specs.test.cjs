@@ -18,7 +18,7 @@ const rows = families.flatMap((family) => specFile[family].map((row) => ({ famil
 const rowFor = (id) => rows.find((r) => r.id === id).row;
 
 // Every field the template reads. A misspelt field would be ignored silently, so it is refused here.
-const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'passIsTarget', 'blueprint', 'statePapers', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
+const NATIONAL_PLUS_STATE_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'total', 'general', 'passPct', 'passIsTarget', 'blueprint', 'statePapers', 'categoryLabels', 'vendor', 'sourceLine', 'passLine', 'trainingCovers', 'setNames', 'partNames', 'setCategories', 'generalWord', 'heroLead', 'testsHeading', 'note'];
 const STATE_ONLY_FIELDS = ['code', 'name', 'idBase', 'examLabel', 'fullName', 'questionIdPrefix', 'testCount', 'questionsPerTest', 'passPct', 'passIsTarget', 'blueprint', 'categoryLabels', 'sets', 'trainingSub', 'testsHeading', 'heroLead', 'heroDone', 'sourceLine', 'stateQuestions', 'note'];
 const STATE_ONLY = new Set(['notary']);
 
@@ -56,6 +56,10 @@ test('separate state papers must partition the blueprint with nonempty labels an
   invalid([{ ...first, categories: first.categories.slice(1) }, second]);
   invalid([first, { ...second, categories: [...second.categories, first.categories[0]] }]);
   invalid([first, { ...second, minutes: 0 }]);
+  invalid([first, { ...second, minutes: undefined }]);
+  const untimed = stateVariantFromSpec('cosmetology', { ...row, statePapers: [first, { ...second, minutes: null }] });
+  assert.equal(untimed.statePapers[1].minutes, null);
+  assert.throws(() => stateVariantFromSpec('cosmetology', { ...row, categoryLabels: {} }), /missing state category label/);
   invalid([first, { ...second, label: ' ' }]);
 });
 

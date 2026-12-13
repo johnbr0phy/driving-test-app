@@ -1208,3 +1208,17 @@ test("each new standalone paper and its siblings link to one another", () => {
     }
   }
 });
+
+test("individual paper names open the matching state dashboard", () => {
+  for (const [query, key] of [
+    ["KY Life Agent Exam", "insurance-ky"],
+    ["Kentucky Health Agent exam", "insurance-ky"],
+    ["Idaho Accident and Health or Sickness", "insurance-id"],
+    ["Idaho Property Producer", "pnc-id"],
+    ["FL Cosmetology Written Clinical", "cosmetology-fl"],
+  ]) {
+    const result = searchAllTests(query, "US");
+    assert.equal(result.hits[0]?.key, key, query);
+    assert.ok(!result.partial, query);
+  }
+});

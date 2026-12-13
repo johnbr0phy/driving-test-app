@@ -8,3 +8,7 @@ State versions use three mixed practice tests followed by the original full-leng
 - [Maine 12-ME-01](../insurance-state-sources/lh-me.md) has 100 general questions and 36 state questions in 210 minutes. Pearson VUE reports a scaled passing score of 70. The 70% practice target does not convert a raw score to a scaled result.
 
 Both forms omit unscored items. Edit the state source files under `tools/insurance/states/` and rebuild with `python3 -I tools/statefamily/build.py insurance`.
+
+## Separate producer exams
+
+- `insurance-ky` (block 35900) uses the [Kentucky outline](../insurance-state-sources/lh-ky.md). The Kentucky Department of Insurance publishes separate Life and Health outlines. Life has 47 general and 3 Kentucky questions. Health has 46 general and 4 Kentucky questions. Each practice paper uses the published unit counts. The official schedule gives a time limit for consultants only. These agent practice papers have no timer. A combined practice result cannot establish a pass on either exam.

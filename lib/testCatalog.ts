@@ -1705,6 +1705,7 @@ const SEARCH_ALIASES: Record<string, string> = {
  * exam; anything naming "pta" or "assistant" has its own key and keeps NPTE-PTA.
  */
 export const SEARCH_LEADS: Record<string, string> = {
+  "8 collective investment module schemes": "sgm8",
   arrt: "arrt",
   // Preserve the established CMSRN search. ANCC and MEDSURG-BC queries have their own intent.
   "medical nurse surgical": "cmsrn",

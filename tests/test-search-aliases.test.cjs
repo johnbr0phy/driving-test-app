@@ -8,6 +8,8 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
   ["cmfas m8a", "SG", "sgm8a"],
+  ["module 8a collective investment schemes ii", "SG", "sgm8a"],
+  ["collective investment schemes ii", "SG", "sgm8a"],
   ["cmfas module 8a", "SG", "sgm8a"],
   ["m8a exam", "SG", "sgm8a"],
   ["red seal heavy duty equipment technician", "CA", "carshdet"],

@@ -4,3 +4,5 @@
 // on demand through lib/stateBankLoader.ts.
 import "./states/cosmetology-ca";
 import "./states/cosmetology-tx";
+import "./states/cosmetology-pa";
+import "./states/cosmetology-fl";

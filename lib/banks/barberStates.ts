@@ -4,3 +4,4 @@
 // on demand through lib/stateBankLoader.ts.
 import "./states/barber-ca";
 import "./states/barber-tx";
+import "./states/barber-fl";

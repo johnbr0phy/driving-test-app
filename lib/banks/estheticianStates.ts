@@ -4,3 +4,4 @@
 // on demand through lib/stateBankLoader.ts.
 import "./states/esthetician-ca";
 import "./states/esthetician-tx";
+import "./states/esthetician-pa";

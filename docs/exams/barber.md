@@ -5,3 +5,7 @@
 ## Texas written exam
 
 `barber-tx` uses the existing state picker, `BARBER_TX`, block 35500 and prefix `BARBERTX-`. The 85 scored questions follow [PSI 701](../barber-state-sources/tx.md), with four training sets, three short tests and the full form. The written threshold is 70%. No practical simulation. Rebuild with `python3 -I tools/statefamily/build.py barber`.
+
+## Florida written practice
+
+`barber-fl` uses the existing state picker, `BARBER_FL`, block 35700 and prefix `BARBERFL-`. The 100 questions follow the [Florida outline](../barber-state-sources/fl.md), with four training sets, three short tests and a full practice form. The full barber licence has a different examination from the restricted licence. This practice covers the full barber examination. Rebuild with `python3 -I tools/statefamily/build.py barber`.

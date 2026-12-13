@@ -5,3 +5,11 @@
 ## Texas written exam
 
 `cosmetology-tx` uses the existing state picker, `COSMO_TX`, block 35450 and prefix `COSMOTX-`. The 100 scored questions follow [PSI 703](../cosmetology-state-sources/tx.md), with four training sets, three short tests and the full form. The written threshold is 70%. No practical simulation. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Pennsylvania written practice
+
+`cosmetology-pa` uses the existing state picker, `COSMO_PA`, block 35650 and prefix `COSMOPA-`. The 110 questions follow the [Pennsylvania outline](../cosmetology-state-sources/pa.md), with four training sets, three short tests and a full practice form. Use the 100 general questions to practice the published topic bands and 10 questions for Pennsylvania law. The 25 unscored questions are omitted. The scoring scale cannot be reproduced from a raw percentage. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Florida written practice
+
+`cosmetology-fl` uses the existing state picker, `COSMO_FL`, block 35750 and prefix `COSMOFL-`. The 130 questions follow the [Florida outline](../cosmetology-state-sources/fl.md), with four training sets, three short tests and a full practice form. Each of the two written papers has its own timer and raw result. The combined practice form has no official equivalent. The official passing score is scaled. Topic counts follow the published percentages rounded to whole questions for each paper. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.

@@ -63,3 +63,34 @@ test('Texas PSI written exams keep the same answer when options are shuffled', (
     }
   }
 });
+
+test('Florida cosmetology has two separately timed written papers with distinct attempts', () => {
+  const { getExamVariant, statePaperAt, examDashboardTestIds, examTestIds } = require('../lib/exams.ts');
+  const { routesForExam } = require('../lib/examRoutes.ts');
+  const exam = getExamVariant('cosmetology', 'FL');
+  const routes = routesForExam(exam);
+  const storeId = (n) => exam.idBase + n;
+  assert.equal(exam.passPct, null);
+  assert.deepEqual(examTestIds(exam), [1, 2, 3, 4, 5, 6].map(storeId));
+  assert.deepEqual(examDashboardTestIds(exam), [2, 3, 4, 5, 6, 1].map(storeId));
+  assert.equal(routes.stateTestLabel(storeId(1)), 'Combined practice');
+  assert.equal(statePaperAt(exam, 4), undefined);
+  const theory = examTestQuestions(exam, 5);
+  const clinical = examTestQuestions(exam, 6);
+  for (const [n, label, questions] of [[5, 'Written Theory', theory], [6, 'Written Clinical', clinical]]) {
+    assert.equal(routes.test(storeId(n)), '/cosmetology/fl/test/' + n);
+    assert.equal(routes.results(storeId(n)), '/cosmetology/fl/test/' + n + '/results');
+    assert.equal(routes.stateTestLabel(storeId(n)), label);
+    assert.equal(statePaperAt(exam, n).minutes, 90);
+    assert.equal(examTestLength(exam, n), 65);
+    assert.equal(questions.length, 65);
+    assert.deepEqual(ids(questions), ids(examTestQuestions(exam, n)));
+  }
+  assert.deepEqual([...new Set(theory.map(q => q.category))].sort(),
+    ['flClients', 'flFacials', 'flLaw', 'flNails', 'flSafety']);
+  assert.deepEqual([...new Set(clinical.map(q => q.category))].sort(),
+    ['flCare', 'flColor', 'flCutting', 'flStyling', 'flTexture']);
+  assert.equal(new Set(ids([...theory, ...clinical])).size, 130);
+  assert.deepEqual(ids([...theory, ...clinical]).sort(), ids(examTestQuestions(exam, 1)).sort());
+  assert.throws(() => examTestQuestions(exam, 7), /between 1 and 6/);
+});

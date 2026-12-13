@@ -5,3 +5,7 @@
 ## Texas written exam
 
 `esthetician-tx` uses the existing state picker, `ESTH_TX`, block 35600 and prefix `ESTHTX-`. The 75 scored questions follow [PSI 715](../esthetician-state-sources/tx.md), with four training sets, three short tests and the full form. The written threshold is 70%. No practical simulation. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
+
+## Pennsylvania written practice
+
+`esthetician-pa` uses the existing state picker, `ESTH_PA`, block 35800 and prefix `ESTHPA-`. The 85 questions follow the [Pennsylvania outline](../esthetician-state-sources/pa.md), with four training sets, three short tests and a full practice form. Use the 75 general questions to practice the published topic bands and 10 questions for Pennsylvania law. The 15 unscored questions are omitted. The scoring scale cannot be reproduced from a raw percentage. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.

@@ -6226,6 +6226,142 @@
       "heroLead": "The Texas written exam allows 120 minutes for 100 scored questions and 10 more minutes for 10 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Texas Cosmetology Operator, PSI bulletin 703, November 30, 2026. 68 adapted national items and 32 new items. Written practice only, excluding the 10 unscored items."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 35650,
+      "examLabel": "Pennsylvania Cosmetologist Written Exam",
+      "fullName": "Pennsylvania Cosmetologist written exam",
+      "total": 110,
+      "general": 72,
+      "passPct": null,
+      "blueprint": {
+        "paLaw": 10,
+        "paSafety": 28,
+        "paTrichology": 5,
+        "paShampoo": 4,
+        "paStyling": 5,
+        "paCutting": 9,
+        "paColor": 14,
+        "paWaving": 12,
+        "paRelaxing": 12,
+        "paSkin": 5,
+        "paNails": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pennsylvania State Board of Cosmetology exam materials and the November 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Pennsylvania law, safety, hair, skin and nails",
+      "setNames": {
+        "1": "Pennsylvania Law & Safety",
+        "2": "Hair, Scalp, Styling & Cutting",
+        "3": "Color & Permanent Waving",
+        "4": "Relaxing, Skin & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "paLaw",
+          "paSafety"
+        ],
+        "2": [
+          "paTrichology",
+          "paShampoo",
+          "paStyling",
+          "paCutting"
+        ],
+        "3": [
+          "paColor",
+          "paWaving"
+        ],
+        "4": [
+          "paRelaxing",
+          "paSkin",
+          "paNails"
+        ]
+      },
+      "heroLead": "110 scored questions cover 100 general questions and 10 Pennsylvania law questions. The real exam also includes 25 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Pennsylvania Cosmetologist, November 2026. 72 adapted national items and 38 new items. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 35750,
+      "examLabel": "Florida Cosmetology Written Exams",
+      "fullName": "Florida Cosmetology written exams",
+      "total": 130,
+      "general": 51,
+      "passPct": null,
+      "blueprint": {
+        "flSafety": 22,
+        "flClients": 16,
+        "flFacials": 10,
+        "flNails": 10,
+        "flLaw": 7,
+        "flColor": 25,
+        "flTexture": 22,
+        "flCare": 3,
+        "flStyling": 8,
+        "flCutting": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Florida Department of Business and Professional Regulation exam materials and the February 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Florida law, safety, client services, hair, facials and nails",
+      "setNames": {
+        "1": "Safety & Client Services",
+        "2": "Facials, Nails & Florida Law",
+        "3": "Color, Perms & Relaxers",
+        "4": "Hair Care, Styling & Cutting"
+      },
+      "setCategories": {
+        "1": [
+          "flSafety",
+          "flClients"
+        ],
+        "2": [
+          "flFacials",
+          "flNails",
+          "flLaw"
+        ],
+        "3": [
+          "flColor",
+          "flTexture"
+        ],
+        "4": [
+          "flCare",
+          "flStyling",
+          "flCutting"
+        ]
+      },
+      "heroLead": "Practice Written Theory and Written Clinical separately. Each paper has 65 questions and a 90-minute timer.",
+      "testsHeading": "Combined practice with 130 questions",
+      "note": "Florida Cosmetology, February 2026. 51 adapted national items and 79 new items. Written practice only.",
+      "passLine": "Practice shows raw scores. Each paper requires a scaled score of 75.",
+      "statePapers": [
+        {
+          "label": "Written Theory",
+          "minutes": 90,
+          "categories": [
+            "flSafety",
+            "flClients",
+            "flFacials",
+            "flNails",
+            "flLaw"
+          ]
+        },
+        {
+          "label": "Written Clinical",
+          "minutes": 90,
+          "categories": [
+            "flColor",
+            "flTexture",
+            "flCare",
+            "flStyling",
+            "flCutting"
+          ]
+        }
+      ]
     }
   ],
   "esthetician": [
@@ -6297,6 +6433,57 @@
       "heroLead": "The Texas written exam allows 105 minutes for 75 scored questions and 10 more minutes for 7 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 75 questions",
       "note": "Texas Esthetician, PSI bulletin 715, November 30, 2026. 33 adapted national items and 42 new items. Written practice only, excluding the 7 unscored items."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 35800,
+      "examLabel": "Pennsylvania Esthetician Written Exam",
+      "fullName": "Pennsylvania Esthetician written exam",
+      "total": 85,
+      "general": 40,
+      "passPct": null,
+      "blueprint": {
+        "paEstLaw": 10,
+        "paEstSafety": 11,
+        "paEstCare": 12,
+        "paEstSkin": 12,
+        "paEstFacials": 15,
+        "paEstElectricity": 5,
+        "paEstHairRemoval": 12,
+        "paEstMakeup": 8
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pennsylvania State Board of Cosmetology exam materials and the November 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Pennsylvania law, safety, skin care and hair removal",
+      "setNames": {
+        "1": "Pennsylvania Law & Safety",
+        "2": "Sanitation, Clients & Skin",
+        "3": "Facials & Electrotherapy",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "paEstLaw",
+          "paEstSafety"
+        ],
+        "2": [
+          "paEstCare",
+          "paEstSkin"
+        ],
+        "3": [
+          "paEstFacials",
+          "paEstElectricity"
+        ],
+        "4": [
+          "paEstHairRemoval",
+          "paEstMakeup"
+        ]
+      },
+      "heroLead": "85 scored questions cover 75 general questions and 10 Pennsylvania law questions. The real exam also includes 15 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Pennsylvania Esthetician, November 2026. 40 adapted national items and 45 new items. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75."
     }
   ],
   "barber": [
@@ -6376,6 +6563,54 @@
       "heroLead": "The Texas written exam allows 90 minutes for 85 scored questions and 10 more minutes for 8 unscored questions. Practice covers the scored topics.",
       "testsHeading": "Full practice exam with 85 questions",
       "note": "Texas Class A Barber, PSI bulletin 701, November 30, 2026. 59 adapted national items and 26 new items. Written practice only, excluding the 8 unscored items."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 35700,
+      "examLabel": "Florida Barber Written Exam",
+      "fullName": "Florida Barber written exam",
+      "total": 100,
+      "general": 55,
+      "passPct": 70,
+      "blueprint": {
+        "flBarSafety": 30,
+        "flBarLaw": 25,
+        "flBarCut": 15,
+        "flBarChemical": 10,
+        "flBarHair": 10,
+        "flBarShave": 5,
+        "flBarShampoo": 5
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Florida Department of Business and Professional Regulation exam materials and the August 2024 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Florida law, safety, hair and shaving",
+      "setNames": {
+        "1": "Safety and sanitation",
+        "2": "Florida laws and rules",
+        "3": "Cutting, styling and shaving",
+        "4": "Hair, chemicals and shampooing"
+      },
+      "setCategories": {
+        "1": [
+          "flBarSafety"
+        ],
+        "2": [
+          "flBarLaw"
+        ],
+        "3": [
+          "flBarCut",
+          "flBarShave"
+        ],
+        "4": [
+          "flBarChemical",
+          "flBarHair",
+          "flBarShampoo"
+        ]
+      },
+      "heroLead": "Practice all 100 questions on the full Florida barber exam. The restricted barber exam has a different outline.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Florida Barber, August 2024. 55 adapted national items and 45 new items. Written practice only."
     }
   ],
   "nailtech": [

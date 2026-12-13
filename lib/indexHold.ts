@@ -18,7 +18,14 @@
  * of the sitemap and noindex it. tests/index-hold.test.cjs checks the shape of
  * each entry.
  */
-export const HELD_FROM_INDEX: readonly string[] = [];
+export const HELD_FROM_INDEX: readonly string[] = [
+  // Dec 13 2026, held at launch: each has under 21 questions of its own (the
+  // rest come from the national bank). Release when the state bank grows.
+  "/life-health-insurance-practice-test/new-hampshire",
+  "/life-health-insurance-practice-test/new-mexico",
+  "/property-casualty-insurance-practice-test/new-hampshire",
+  "/property-casualty-insurance-practice-test/new-mexico",
+];
 
 /** The path of a site URL or path, without query, hash or trailing slash. */
 function pathOf(urlOrPath: string): string {

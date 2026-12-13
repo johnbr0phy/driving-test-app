@@ -241,6 +241,17 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukif2Personal: "Motor, health, home and travel",
+    ukif2Property: "Commercial property and interruption",
+    ukif2Business: "Liability, other cover and services",
+    ukif2Risk: "Risk and disclosure",
+    ukif2Terms: "Arranging cover and policy terms",
+    ukif2Premium: "Premium calculations",
+    ukif2Claims: "Checking claims and setting reserves",
+    ukif2Settlement: "Settlement, disputes and fraud",
+    ukif2Conditions: "Applying claim conditions",
+    ukif2Technology: "Technology and data protection",
+    ukif2Service: "Customer service",
     s99Accounts: "Accounts, Transfers and Custody",
     s99Trades: "Trading, Margin and Settlement",
     s99Records: "Statements, Financial Controls and Records",

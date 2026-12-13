@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukif2: {
+    answer:
+      "General Insurance Business (IF2) is a Level 3 unit from the Chartered Insurance Institute. This practice covers sittings from 1 January to 31 December 2027. The CII exam has 100 multiple-choice questions in two hours. The standard pass mark is 70%, with marks adjusted for difficulty.",
+    rows: [
+      { label: "Questions", value: "100, with one correct answer from four options" },
+      { label: "Time", value: "2 hours" },
+      { label: "Standard pass mark", value: "70%" },
+      { label: "Credits", value: "15 CII credits" },
+    ],
+    basedOn: "the CII unit page, the IF2 syllabus and examination guide for 2027 and the CII guide to exam results, checked December 2026",
+    source: { name: "CII General Insurance Business (IF2)", url: "https://www.cii.co.uk/learning/qualifications/certificate-in-insurance-qualification/unit-general-insurance-business-if2/" },
+  },
   series99: {
     answer:
       "FINRA's Series 99 tests the work of entry-level operations professionals at broker-dealers. Candidates have 90 minutes for 55 multiple-choice questions. FINRA scores 50 of them and uses the other five to try out questions.",

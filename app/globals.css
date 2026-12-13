@@ -10057,6 +10057,20 @@
     --brand-gradient-to: 142 40% 96%;
   }
 
+  /* Deep violet for CII General Insurance Business */
+  [data-theme="ukif2"] {
+    --brand: 261 25% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 261 40% 96%;
+    --brand-hover: 261 25% 44%;
+    --brand-dark: 261 25% 42%;
+    --brand-darker: 261 20% 39%;
+    --brand-muted: 261 30% 68%;
+    --brand-border: 261 30% 80%;
+    --brand-border-light: 261 25% 90%;
+    --brand-gradient-to: 251 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10103,6 +10117,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ukif2"] {
+    --brand: 261 25% 50%;
+    --brand-hover: 261 25% 44%;
+    --brand-light: 261 40% 13%;
+    --brand-gradient-to: 251 40% 11%;
+    --brand-border-light: 261 25% 24%;
+    --brand-border: 261 30% 34%;
+    --brand-muted: 261 30% 45%;
+    --brand-dark: 261 25% 65%;
+    --brand-darker: 261 20% 78%;
   }
 
   .dark [data-theme="series99"] {

@@ -44,6 +44,41 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  arrtbdo: {
+    answer:
+      "ARRT administers the Bone Densitometry Equipment Operator (BDO) exam for state licensing agencies. You have 90 minutes for 85 questions. ARRT reports the number you answered correctly on the 60 scored items to your state, which decides whether you pass.",
+    rows: [
+      { label: "Questions", value: "60 scored and 25 unscored pilot questions" },
+      { label: "Test time", value: "90 minutes" },
+      { label: "Passing score", value: "Set by your state licensing agency" },
+    ],
+    basedOn: "the ARRT 2026 Handbook for State Candidates and the BDO content specifications effective January 1, 2027, checked December 2026",
+    source: { name: "ARRT Bone Densitometry Equipment Operator content specifications", url: "https://assets-us-01.kc-usercontent.com:443/406ac8c6-58e8-00b3-e3c1-0c312965deb2/6b63bad6-0c74-4921-b8c0-2c5900040ff1/Bone_Densitometry_Equipment_Operator_Content_Specifications_2027.pdf" },
+  },
+  faaamg: {
+    answer:
+      "The FAA General (AMG) written test covers 12 subjects common to the Airframe and Powerplant ratings. You have two hours to answer 60 multiple-choice questions. The passing score is 70%.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Aviation Mechanic ACS and its companion guide with Changes 1 and 2, checked December 2026",
+    source: { name: "FAA Aviation Mechanic ACS Companion Guide", url: "https://www.faa.gov/training_testing/testing/acs/amt_acs_companion_guide.pdf" },
+  },
+  fdnyf02: {
+    answer:
+      "The FDNY F-02 Certificate of Fitness covers fire guard duties in homeless and emergency shelters across New York City. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    rows: [
+      { label: "Exam owner", value: "New York City Fire Department (FDNY)" },
+      { label: "Format", value: "25 multiple-choice questions on a touchscreen" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Pass mark", value: "At least 70%" },
+      { label: "Scope", value: "Fire guard duties in shelters citywide" },
+    ],
+    basedOn: "the FDNY F-02 Notice of Exam and Study Material, revised July 2026, pages 3 and 4",
+    source: { name: "FDNY F-02 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf" },
+  },
   gcpace: {
     answer:
       "The Google Cloud Associate Cloud Engineer exam has 50 to 60 multiple choice and multiple select questions in 2 hours. Google reports pass or fail and does not publish a passing score. The certification is valid for 3 years, has no prerequisites, and Google recommends 6 months or more of hands-on Google Cloud experience. The exam guide weights setting up a cloud solution environment about 20%, planning and implementing about 30%, operating a cloud solution about 30%, and configuring access and security about 20%.",

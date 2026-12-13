@@ -16,7 +16,7 @@ the scaffolder reproduces its hand-wired commit).
 | `name`, `shortName`, `examLabel`, `fullName` | as on other ExamConfigs; `name` ends "Practice Test" |
 | `questionIdPrefix` | `"CATTM-"` |
 | `icon` | one already in the ExamConfig `icon` union (`truck`, `heart`, `hardhat`, `shield`, `book`, ...) |
-| `passPct` | the real exam's, from the owner |
+| `passPct` | the real exam's, from the owner. Use `null` for raw scores if there is no published numeric threshold. |
 | `testCount`, `questionsPerTest` | optional, default 4 and 50. Set both only when the real paper's length is the point (`dejagd`: 2 tests of 100). `perTest` then sums to `questionsPerTest`, each pool is `perTest` x `testCount` (or the category's own `pool`), and sets plus tests must still make 8 dashboard steps |
 | `blueprintComment` | which outline and revision, raw weights, how they scale to 50 |
 | `categories[]` | `{key, label, perTest, segment}`; keys camelCase with an exam prefix; `perTest` sums to 50, pool = 4 x perTest; `segment` 3 upper-case letters, also the q file name (`q_eng.py`) |

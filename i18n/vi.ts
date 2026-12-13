@@ -1,3 +1,4 @@
+import { PSI_LABELS } from "@/lib/psiTheory";
 import type { TranslationKeys } from './en';
 
 export const vi: TranslationKeys = {
@@ -240,6 +241,33 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    arrtbdoBone: "Bone Health and Risk",
+    arrtbdoPrep: "Patient Preparation",
+    arrtbdoProtection: "Radiation Protection",
+    arrtbdoDose: "Dose and Units",
+    arrtbdoPhysics: "DXA Equipment",
+    arrtbdoQuality: "Quality Control and Imaging Data",
+    arrtbdoMeasures: "DXA Measurements and Scores",
+    arrtbdoFollow: "Follow-up Scans",
+    arrtbdoLumbar: "Lumbar Spine",
+    arrtbdoHip: "Proximal Femur",
+    arrtbdoForearm: "Forearm",
+    faaamgEle: "Electricity and Electronics",
+    faaamgDrw: "Aircraft Drawings",
+    faaamgWgt: "Weight and Balance",
+    faaamgFld: "Fluid Lines and Fittings",
+    faaamgMat: "Materials and Hardware",
+    faaamgGnd: "Ground Operations and Servicing",
+    faaamgCor: "Cleaning and Corrosion Control",
+    faaamgMth: "Mathematics",
+    faaamgReg: "Regulations and Records",
+    faaamgPhy: "Physics for Aviation",
+    faaamgIns: "Inspection Techniques",
+    faaamgHum: "Human Factors",
+    fdnyf02Patrol: "Patrols & Records",
+    fdnyf02Exit: "Exits & Emergencies",
+    fdnyf02Systems: "Alarms & Water Systems",
+    fdnyf02Equipment: "Extinguishers & Batteries",
     gcpaceSetup: "Setup: Projects, Policies & Billing",
     gcpaceCompute: "Compute: VMs, GKE & Cloud Run",
     gcpaceStorage: "Storage & Data",
@@ -1418,6 +1446,7 @@ export const vi: TranslationKeys = {
     lgCare: "First Aid, CPR & AED",
     lgFacility: "Facility Safety & Legal",
     // Cosmetology categories
+    ...PSI_LABELS,
     cosInfection: "Infection Control & Safety",
     cosAnatomy: "Anatomy & Physiology",
     cosChemistry: "Chemistry & Electricity",

@@ -2177,6 +2177,54 @@
       "sourceLine": "Source-checked practice on the PSI Arkansas life and health producer outlines (Nov 2026). Not affiliated with the Arkansas Insurance Department or PSI; confirm rules in official Arkansas Insurance Department materials.",
       "passLine": "70% passes each exam.",
       "note": "Life and Health are separate Arkansas PSI exams (each 70 general + 30 Arkansas, 100 scored items, 150 minutes); both together (200) capped at 150 keeping the ratio: 105 general, 45 Arkansas. PSI bulletin 11/12/2026."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 90950,
+      "examLabel": "Kansas Life and Health",
+      "fullName": "Kansas life and health insurance producer exam",
+      "total": 140,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "insuranceRegulation": 19,
+        "generalInsurance": 10,
+        "lifeBasics": 13,
+        "lifePolicyTypes": 15,
+        "lifeProvisions": 20,
+        "annuitiesRetirement": 9,
+        "healthBasics": 12,
+        "healthProvisions": 18,
+        "healthPolicyTypes": 24
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pearson VUE Kansas producer outline effective March 1, 2025. Independent practice. Check current requirements with the state insurance department.",
+      "note": "12-KS-05, 140 scored (100 general, 40 state) plus 14 unscored in 150 minutes. Practice omits unscored items."
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "idBase": 91000,
+      "examLabel": "Mississippi Life and Health",
+      "fullName": "Mississippi life and health insurance producer exam",
+      "total": 115,
+      "general": 100,
+      "passPct": 65,
+      "blueprint": {
+        "insuranceRegulation": 12,
+        "generalInsurance": 10,
+        "lifeBasics": 12,
+        "lifePolicyTypes": 11,
+        "lifeProvisions": 15,
+        "annuitiesRetirement": 9,
+        "healthBasics": 12,
+        "healthProvisions": 14,
+        "healthPolicyTypes": 20
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pearson VUE Mississippi producer outline effective November 16, 2026. Independent practice. Check current requirements with the state insurance department.",
+      "note": "InsMS-LAH05, 115 scored (100 general, 15 state) plus 10 unscored in 150 minutes. Practice omits unscored items."
     }
   ],
   "pnc": [
@@ -2961,6 +3009,56 @@
       "vendor": "PSI",
       "sourceLine": "Source-checked practice on the PSI Arkansas property and casualty producer outline (Nov 2026). Not affiliated with the Arkansas Insurance Department or PSI; confirm rules in official Arkansas Insurance Department materials.",
       "note": "The PSI Arkansas Property/Casualty Producer exam at its own counts: 150 scored items (125 general + 25 Arkansas multi-line) in 210 minutes, 70% to pass. PSI bulletin 11/12/2026."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 93000,
+      "examLabel": "Kansas Property and Casualty",
+      "fullName": "Kansas property and casualty insurance producer exam",
+      "total": 140,
+      "general": 100,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 47,
+        "pcPolicy": 27,
+        "pcHomeowners": 17,
+        "pcAuto": 20,
+        "pcCommercial": 10,
+        "pcLiability": 12,
+        "pcOther": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pearson VUE Kansas producer outline effective March 1, 2025. Independent practice. Check current requirements with the state insurance department.",
+      "note": "12-KS-06, 140 scored (100 general, 40 state) plus 14 unscored in 150 minutes. Practice omits unscored items.",
+      "partNames": {
+        "1": [
+          "Risk, Contracts & Agency Basics",
+          "Kansas Law & Policy Provisions"
+        ]
+      }
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "idBase": 93050,
+      "examLabel": "Mississippi Property and Casualty",
+      "fullName": "Mississippi property and casualty insurance producer exam",
+      "total": 90,
+      "general": 70,
+      "passPct": 70,
+      "blueprint": {
+        "pcGeneral": 24,
+        "pcPolicy": 20,
+        "pcHomeowners": 12,
+        "pcAuto": 11,
+        "pcCommercial": 10,
+        "pcLiability": 8,
+        "pcOther": 5
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pearson VUE Mississippi producer outline effective November 16, 2026. Independent practice. Check current requirements with the state insurance department.",
+      "note": "InsMS-PC06, 90 scored (70 general, 20 state) plus 10 unscored in 150 minutes. Practice omits unscored items."
     }
   ],
   "notary": [
@@ -5958,5 +6056,117 @@
     "pnc-wa",
     "notary-ca",
     "notary-ny"
+  ],
+  "cosmetology": [
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 35250,
+      "examLabel": "California Cosmetologist Theory",
+      "fullName": "California cosmetologist theory exam",
+      "total": 100,
+      "general": 87,
+      "passPct": null,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the April 2026 PSI Cosmetologist outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
+      "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "California Cosmetologist, PSI Candidate Information Bulletin, April 2026, 100 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 87 shared items and 13 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    }
+  ],
+  "esthetician": [
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 35300,
+      "examLabel": "California Esthetician Theory",
+      "fullName": "California esthetician theory exam",
+      "total": 75,
+      "general": 59,
+      "passPct": null,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the April 2026 PSI Esthetician outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
+      "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "California Esthetician, PSI Candidate Information Bulletin, April 2026, 75 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 59 shared items and 16 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    }
+  ],
+  "barber": [
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 35350,
+      "examLabel": "California Barber Theory",
+      "fullName": "California barber theory exam",
+      "total": 85,
+      "general": 77,
+      "passPct": null,
+      "blueprint": {
+        "psiSafety": 26,
+        "psiConsult": 13,
+        "psiStyle": 4,
+        "psiCut": 7,
+        "psiColor": 6,
+        "psiTexture": 6,
+        "psiSkin": 4,
+        "psiShave": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the April 2026 PSI Barber outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
+      "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
+      "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "California Barber, PSI Candidate Information Bulletin, April 2026, 85 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 77 shared items and 8 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    }
+  ],
+  "nailtech": [
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 35400,
+      "examLabel": "California Manicurist Theory",
+      "fullName": "California manicurist theory exam",
+      "total": 60,
+      "general": 54,
+      "passPct": null,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the April 2026 PSI Manicurist outline and California Board of Barbering and Cosmetology guidance. Independent practice, unaffiliated with PSI or the Board.",
+      "passLine": "PSI uses a competency standard and does not publish a fixed passing percentage.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "California Manicurist, PSI Candidate Information Bulletin, April 2026, 60 scored plus 5 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 54 shared items and 6 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    }
   ]
 }

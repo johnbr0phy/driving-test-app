@@ -97,7 +97,7 @@ const jsonLd = {
           name: "Does this match the PSI cosmetology exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. This bank follows the NIC outline only. PSI lists national cosmetology and barber testing in Alabama, Colorado, Georgia, Kentucky, Maryland, Michigan and Tennessee, and theory testing in California, Massachusetts and Hawaii. The 2025 PSI outline, which the California Board of Barbering and Cosmetology set for April 1, 2026, is 110 questions (100 scored) in 120 minutes: infection control 30 percent, client consultation 19 percent, haircoloring 10 percent, chemical texture 12 percent, hair removal 8 percent, nail care 8 percent, skin care 4 percent, eyelash and eyebrow 4 percent, haircutting 3 percent and hairstyling 2 percent. A PSI-weighted set is not in this bank.",
+            text: "No. This bank follows the NIC outline only. PSI lists national cosmetology and barber testing in Alabama, Colorado, Georgia, Kentucky, Maryland, Michigan and Tennessee, and theory testing in California, Massachusetts and Hawaii. The 2025 PSI outline, which the California Board of Barbering and Cosmetology set for April 1, 2026, is 110 questions (100 scored) in 120 minutes: infection control 30 percent, client consultation 19 percent, haircoloring 10 percent, chemical texture 12 percent, hair removal 8 percent, nail care 8 percent, skin care 4 percent, eyelash and eyebrow 4 percent, haircutting 3 percent and hairstyling 2 percent. Use the California practice test for the PSI outline.",
           },
         },
         {
@@ -158,6 +158,12 @@ export default function CosmetologyLandingPage() {
         </div>
       </div>
 
+      <p className="max-w-4xl mx-auto px-6 pt-6 text-gray-700 dark:text-gray-300">
+        Taking the PSI exam in California?{" "}
+        <Link href="/cosmetology-practice-test/california" className="font-semibold underline underline-offset-2">
+          Try the California Cosmetology practice test
+        </Link>.
+      </p>
       <ExamFacts examId="cosmetology" />
 
       {/* How it works */}
@@ -308,7 +314,7 @@ export default function CosmetologyLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does this match the PSI cosmetology exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              No. This bank follows the NIC outline only. PSI lists national cosmetology and barber testing in Alabama, Colorado, Georgia, Kentucky, Maryland, Michigan and Tennessee, and theory testing in California, Massachusetts and Hawaii. The 2025 PSI outline, which the California Board of Barbering and Cosmetology set for April 1, 2026, is 110 questions (100 scored) in 120 minutes: infection control 30 percent, client consultation 19 percent, haircoloring 10 percent, chemical texture 12 percent, hair removal 8 percent, nail care 8 percent, skin care 4 percent, eyelash and eyebrow 4 percent, haircutting 3 percent and hairstyling 2 percent. A PSI-weighted set is not in this bank.
+              No. This bank follows the NIC outline only. PSI lists national cosmetology and barber testing in Alabama, Colorado, Georgia, Kentucky, Maryland, Michigan and Tennessee, and theory testing in California, Massachusetts and Hawaii. The 2025 PSI outline, which the California Board of Barbering and Cosmetology set for April 1, 2026, is 110 questions (100 scored) in 120 minutes: infection control 30 percent, client consultation 19 percent, haircoloring 10 percent, chemical texture 12 percent, hair removal 8 percent, nail care 8 percent, skin care 4 percent, eyelash and eyebrow 4 percent, haircutting 3 percent and hairstyling 2 percent. Use the California practice test for the PSI outline.
             </p>
           </div>
           <div>

@@ -35,3 +35,5 @@ import "./states/pnc-ut";
 import "./states/pnc-ia";
 import "./states/pnc-nv";
 import "./states/pnc-ar";
+import "./states/pnc-ks";
+import "./states/pnc-ms";

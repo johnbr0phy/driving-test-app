@@ -1,0 +1,228 @@
+{
+  "id": "fdnyf02",
+  "stateCode": "FDNYF02",
+  "idBase": "auto",
+  "slug": "/fdny-f02",
+  "landingPath": "/fdny-f02-practice-test",
+  "bankFile": "data/fdnyf02-questions.json",
+  "sourcesDir": "tools/next100/fdnyf02",
+  "name": "FDNY F-02 Fire Guard for Shelters Practice Test",
+  "shortName": "FDNY F-02",
+  "examLabel": "FDNY F-02 exam",
+  "fullName": "FDNY F-02 Certificate of Fitness for Fire Guard for Shelters (Citywide)",
+  "questionIdPrefix": "F02-",
+  "icon": "siren",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "blueprintComment": "FDNY F-02 study material, revised July 2026, pp. 2-4. 25 questions, 38 minutes, 70% pass mark. FDNY gives no topic counts. Tigertest uses 6/6/6/7 across the four sets.",
+  "categories": [
+    {
+      "key": "fdnyf02Patrol",
+      "label": "Patrols & Records",
+      "perTest": 6,
+      "segment": "PAT"
+    },
+    {
+      "key": "fdnyf02Exit",
+      "label": "Exits & Emergencies",
+      "perTest": 6,
+      "segment": "EXT"
+    },
+    {
+      "key": "fdnyf02Systems",
+      "label": "Alarms & Water Systems",
+      "perTest": 6,
+      "segment": "SYS"
+    },
+    {
+      "key": "fdnyf02Equipment",
+      "label": "Extinguishers & Batteries",
+      "perTest": 7,
+      "segment": "EQP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Patrols & Records",
+      "categories": [
+        "fdnyf02Patrol"
+      ]
+    },
+    {
+      "name": "Exits & Emergencies",
+      "categories": [
+        "fdnyf02Exit"
+      ]
+    },
+    {
+      "name": "Alarms & Water Systems",
+      "categories": [
+        "fdnyf02Systems"
+      ]
+    },
+    {
+      "name": "Extinguishers & Batteries",
+      "categories": [
+        "fdnyf02Equipment"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FDNY F-02 progress and revisit missed questions",
+    "trainingSub": "Work through a shelter shift, from taking a post to checking equipment and helping residents leave safely. Questions you miss come back for another try.",
+    "testsHeading": "Practice tests · 25 questions each, 70% to pass",
+    "heroSubs": [
+      "Start with Patrols & Records, then take a 25-question test.",
+      "Review the explanations for any rules you missed.",
+      "Mix a practice test into your topic drills.",
+      "Check the topics you missed before trying another test.",
+      "All four tests and four training sets complete. Review your missed questions."
+    ],
+    "sourceLine": "Original questions based on the July 2026 FDNY F-02 study material. Tigertest is independent of FDNY."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 343,
+    "saturation": 30,
+    "lightness": 51,
+    "comment": "FDNY F-02 theme: muted rose"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the FDNY F-02 shelter fire guard exam. Work through rounds, patrol logs, fire doors, evacuation priorities, alarm signals and extinguisher checks in New York City shelters.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny f02 f-02 f 02 fire guard for shelters citywide shelter fireguard nyc cof f02",
+    "searchCases": [
+      [
+        "fdny f02",
+        "US"
+      ],
+      [
+        "f-02 fire guard for shelters",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf03",
+      "fdnys12"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY F-02 Certificate of Fitness covers fire guard duties in homeless and emergency shelters across New York City. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    "rows": [
+      {
+        "label": "Exam owner",
+        "value": "New York City Fire Department (FDNY)"
+      },
+      {
+        "label": "Format",
+        "value": "25 multiple-choice questions on a touchscreen"
+      },
+      {
+        "label": "Time limit",
+        "value": "38 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "At least 70%"
+      },
+      {
+        "label": "Scope",
+        "value": "Fire guard duties in shelters citywide"
+      }
+    ],
+    "basedOn": "the FDNY F-02 Notice of Exam and Study Material, revised July 2026, pages 3 and 4",
+    "source": {
+      "name": "FDNY F-02 Notice of Exam and Study Material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY F-02 Practice Test 2026 - Fire Guard for Shelters",
+    "metaDescription": "Practice for the FDNY F-02 shelter fire guard exam with four 25-question tests, topic drills and explanations. Review patrols, emergencies and equipment.",
+    "description": "Practice for the FDNY F-02 Fire Guard for Shelters exam with 100 original questions. Each of the four practice tests has 25 questions and uses the FDNY pass mark of 70%. Review each answer with an explanation.",
+    "keywords": "FDNY F-02 practice test, F02 fire guard for shelters, NYC shelter fire guard practice questions, F-02 Certificate of Fitness exam",
+    "currency": "USD",
+    "subtitle": "Practice shelter rounds, emergency calls and equipment checks with four 25-question F-02 tests. Free to start, no account needed.",
+    "featureList": [
+      "100 original F-02 questions",
+      "Four tests of 25 questions",
+      "Four training sets",
+      "70% practice pass mark",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with the duties you will carry out on patrol. Then work on exits and emergencies, building systems, extinguishers and battery safety. Missed questions return during training.",
+    "howTest": "Each practice test mixes all four topics. Aim for 18 correct answers out of 25 to reach the 70% pass mark. To rehearse the pace of the FDNY exam, set a timer for 38 minutes.",
+    "blueprintHeading": "What to Study for the F-02",
+    "blueprintIntro": "The July 2026 FDNY booklet sets out the duties of a shelter fire guard. FDNY gives no question count by topic. These are the counts Tigertest uses for each practice test.",
+    "contentAreas": [
+      {
+        "name": "Patrols & Records",
+        "weight": "6 of 25 in practice"
+      },
+      {
+        "name": "Exits & Emergencies",
+        "weight": "6 of 25 in practice"
+      },
+      {
+        "name": "Alarms & Water Systems",
+        "weight": "6 of 25 in practice"
+      },
+      {
+        "name": "Extinguishers & Batteries",
+        "weight": "7 of 25 in practice"
+      }
+    ],
+    "studyHeading": "How to Study for a Shelter Shift",
+    "studyTips": [
+      {
+        "title": "Walk through your first round",
+        "body": "Picture taking over a floor during a sprinkler outage. Identify who assigns the route, what you need before starting and which details belong in the log."
+      },
+      {
+        "title": "Trace an exit route",
+        "body": "Start in a sleeping area and follow the route to a stairway. At each door, describe what you would check and what should happen when you let go of the door."
+      },
+      {
+        "title": "Compare the calls",
+        "body": "Practice reporting a fire and then a medical emergency. Name the location, who needs the information and what you would arrange for arriving responders."
+      },
+      {
+        "title": "Read the extinguisher tag",
+        "body": "Separate the monthly quick check from the annual inspection. For each, identify who can do it and where the check is recorded."
+      }
+    ],
+    "faqHeading": "FDNY F-02 Exam Questions",
+    "faqs": [
+      {
+        "q": "Who needs the F-02 Certificate of Fitness?",
+        "a": "FDNY requires this certificate for fire guards in homeless or emergency shelters across New York City. It covers routine rounds and fire watch when a protection system is out of service in a shelter."
+      },
+      {
+        "q": "Do I also need F-01 for a fire watch at a shelter?",
+        "a": "An F-02 holder can perform F-01 impairment watch duties within shelters without a separate F-01. This permission does not extend to other types of premises."
+      },
+      {
+        "q": "How many questions are on the F-02 exam?",
+        "a": "The FDNY exam has 25 multiple-choice questions on a touchscreen. You have 38 minutes. The practice tests here have the same number of questions and you can work at your own pace."
+      },
+      {
+        "q": "What is the F-02 passing score?",
+        "a": "FDNY requires at least 70%. On a Tigertest practice test, 17 correct answers give 68% and 18 give 72%."
+      },
+      {
+        "q": "What happens if I need to retake the F-02?",
+        "a": "FDNY requires a separate application and payment for each attempt. You cannot retest on the same calendar day."
+      },
+      {
+        "q": "Where do these questions come from?",
+        "a": "Tigertest wrote original practice questions from the FDNY F-02 study guide revised in July 2026. Read the current FDNY booklet before your exam. Tigertest is independent of FDNY."
+      }
+    ],
+    "ctaHeading": "Practice for the F-02",
+    "ctaText": "Start a shelter patrol drill or try a 25-question test. Free to start, no account needed."
+  }
+}

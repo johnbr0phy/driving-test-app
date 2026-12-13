@@ -280,6 +280,11 @@ then three wrong options of the same shape and length.
 - **No repeated cue word across a pair of items on one fact** (Dec 12 2026, auhr VEH-007 and
   VEH-008): when the rule is "half", put it in no option, ask for the figure, and give every
   option the same shape (verdict, the figure, a limit).
+- **Check the rebuilt item after a replacement** (Dec 13 2026, fdnyf02 and faaamg).
+  Read the rebuilt stem, key, three wrong answers and explanation together beside the cited
+  passage. A line copied from another item can pair the right rule with the wrong question.
+  Keep at least two options in the same plausible group when the others would all be dismissed
+  for the same reason, such as three immediate errors against one long-term policy.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time.
 - **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"

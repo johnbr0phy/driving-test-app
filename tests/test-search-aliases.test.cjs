@@ -7,6 +7,16 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["arrt", "US", "arrt"],
+  ["bone density", "US", "arrtbdo"],
+  ["arrt bdo", "US", "arrtbdo"],
+  ["bone densitometry equipment operator", "US", "arrtbdo"],
+  ["arrtbdo", "US", "arrtbdo"],
+  ["faa mechanic general", "US", "faaamg"],
+  ["amg knowledge test", "US", "faaamg"],
+  ["a&p general", "US", "faaamg"],
+  ["fdny f02", "US", "fdnyf02"],
+  ["f-02 fire guard for shelters", "US", "fdnyf02"],
   ["associate cloud engineer", "GLOBAL", "gcpace"],
   ["gcp associate cloud engineer", "GLOBAL", "gcpace"],
   ["google associate cloud engineer", "US", "gcpace"],
@@ -1126,4 +1136,17 @@ test("california dre opens the California real estate version", () => {
     assert.equal(searchAllTests(q, "US").hits[0]?.key, "realestate-ca", q);
   }
   assert.equal(searchAllTests("arizona dre", "US").hits[0]?.key, "realestate-az");
+});
+
+test("each new standalone paper and its siblings link to one another", () => {
+  const { relatedTests } = require("../lib/testCatalog.ts");
+  for (const group of [["faaamg", "faaama", "faaamp"], ["fdnyf02", "fdnyf03", "fdnys12"], ["arrtbdo", "lmrt", "arrt"]]) {
+    for (const id of group) {
+      const links = relatedTests(id).map((entry) => entry.id);
+      assert.deepEqual(links.slice(0, 2), group.filter((other) => other !== id));
+      assert.equal(links.length, new Set(links).size);
+      assert.ok(!links.includes(id));
+      assert.equal(relatedTests(id, 1).length, 1);
+    }
+  }
 });

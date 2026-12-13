@@ -1,0 +1,29 @@
+{
+  "_": "ARRT Bone Densitometry Equipment Operator, January 2027. Two 60-question forms. Patient care PAT + PRE = 26, safety SAF + DOS = 16, image production PHY + QUA + MSR = 28, procedures FLW + LUM + HIP + FOR = 50. Tigertest chose the distribution within these four domains.",
+  "caseShareMin": 0.6,
+  "topics": [
+    {"name":"Bone structure and remodeling","segment":"PAT","target":5,"min":4,"max":7},
+    {"name":"Osteoporosis, risks and indications","segment":"PAT","target":8,"min":6,"max":10},
+    {"name":"Prevention and bone therapies","segment":"PAT","target":7,"min":5,"max":9},
+    {"name":"Preparation, history and patient contact","segment":"PRE","target":6,"min":6,"max":6},
+    {"name":"Exposure control and personnel monitoring","segment":"SAF","target":6,"min":4,"max":7},
+    {"name":"Patient exposure and biological effects","segment":"SAF","target":4,"min":3,"max":6},
+    {"name":"Dose quantities and comparisons","segment":"DOS","target":6,"min":6,"max":6},
+    {"name":"Dual energy and beam geometry","segment":"PHY","target":4,"min":4,"max":4},
+    {"name":"Equipment checks and cross-calibration","segment":"QUA","target":4,"min":3,"max":6},
+    {"name":"Precision, statistics and least significant change","segment":"QUA","target":7,"min":5,"max":8},
+    {"name":"Image exchange and data integrity","segment":"QUA","target":3,"min":2,"max":4},
+    {"name":"Areal density and reference scores","segment":"MSR","target":4,"min":3,"max":6},
+    {"name":"Fracture assessment, risk and trabecular score","segment":"MSR","target":4,"min":3,"max":5},
+    {"name":"Whole body DXA in children and adults","segment":"MSR","target":2,"min":1,"max":3},
+    {"name":"Reproducing a baseline scan","segment":"FLW","target":5,"min":4,"max":6},
+    {"name":"Change in serial BMD","segment":"FLW","target":5,"min":4,"max":6},
+    {"name":"Lumbar positioning and anatomy","segment":"LUM","target":7,"min":5,"max":9},
+    {"name":"Vertebral exclusions and analysis","segment":"LUM","target":7,"min":5,"max":9},
+    {"name":"Spinal artifacts and pathology","segment":"LUM","target":6,"min":4,"max":8},
+    {"name":"Hip positioning and acquisition","segment":"HIP","target":6,"min":4,"max":8},
+    {"name":"Hip analysis and artifacts","segment":"HIP","target":6,"min":4,"max":8},
+    {"name":"Forearm selection and positioning","segment":"FOR","target":4,"min":3,"max":5},
+    {"name":"Forearm landmarks and analysis","segment":"FOR","target":4,"min":3,"max":5}
+  ]
+}

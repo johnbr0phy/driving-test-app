@@ -36,7 +36,8 @@ def load(path):
 
 def make(bank, out):
     qs = load(bank)
-    rng = random.Random(7)
+    # Banks can share the same answer rotation. Never reuse a shuffle across reviews.
+    rng = random.Random()
     items, key = [], {}
     for i, q in enumerate(qs):
         opts = [q["option" + k] for k in "ABCD"]

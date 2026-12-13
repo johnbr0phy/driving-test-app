@@ -87,6 +87,42 @@ export const STATE_FAMILY_REGISTRY = [
     terms: { exam: "security guard exam", title: "Security Guard Practice Test", licence: "security guard license" },
     searchPattern: /(?<!\barmed )\bsecurity (guard|officer)s?\b|\bguard cards?\b/,
   },
+  {
+    id: "cosmetology",
+    stateOnly: false,
+    bankStem: "cosmetology",
+    bankModule: "cosmetologyStates",
+    bankLabel: "cosmetology",
+    terms: { exam: "cosmetology exam", title: "Cosmetology Practice Test", licence: "cosmetology license" },
+    searchPattern: /\bcosmetolog(?:y|ist)s?\b|\bcosmo\b|\bbeauticians?\b/,
+  },
+  {
+    id: "esthetician",
+    stateOnly: false,
+    bankStem: "esthetician",
+    bankModule: "estheticianStates",
+    bankLabel: "esthetician",
+    terms: { exam: "esthetician exam", title: "Esthetician Practice Test", licence: "esthetician license" },
+    searchPattern: /\ba?esthetic(?:s|ian)s?\b/,
+  },
+  {
+    id: "barber",
+    stateOnly: false,
+    bankStem: "barber",
+    bankModule: "barberStates",
+    bankLabel: "barber",
+    terms: { exam: "barber exam", title: "Barber Practice Test", licence: "barber license" },
+    searchPattern: /\bbarber(?:ing|s)?\b/,
+  },
+  {
+    id: "nailtech",
+    stateOnly: false,
+    bankStem: "nail-technician",
+    bankModule: "nailtechStates",
+    bankLabel: "manicurist",
+    terms: { exam: "manicurist exam", title: "Manicurist Practice Test", licence: "manicurist license" },
+    searchPattern: /\bnail ?tech(?:nician|nology)?s?\b|\bmanicurists?\b|\bnails\b/,
+  },
 ] as const satisfies readonly StateFamilyEntry[];
 
 export type StateFamily = (typeof STATE_FAMILY_REGISTRY)[number]["id"];

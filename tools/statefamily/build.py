@@ -36,6 +36,10 @@ FAMILIES = {
     # (tools/next100/canotary, nynotary); every other notary state is built here.
     "notary": {"folder": "notary", "stem": "notary", "label": "notary"},
     "security": {"folder": "security", "stem": "security-guard", "label": "security guard"},
+    "cosmetology": {"folder": "cosmetology", "stem": "cosmetology", "label": "cosmetology"},
+    "esthetician": {"folder": "esthetician", "stem": "esthetician", "label": "esthetician"},
+    "barber": {"folder": "barber", "stem": "barber", "label": "barber"},
+    "nailtech": {"folder": "nailtech", "stem": "nail-technician", "label": "manicurist"},
 }
 
 

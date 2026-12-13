@@ -166,6 +166,8 @@ def sign_question_ids() -> set[str]:
 # Banks that differ from a new 200-question bank on purpose. Each entry says why;
 # anything not listed here is held to the full house style.
 KNOWN_BANKS = {
+    "fdnyf02-questions.json": dict(rows=100, why="four 25-question tests matching the FDNY F-02 paper"),
+    "arrt-bdo-questions.json": dict(rows=120, why="two 60-question tests matching the scored portion of the ARRT BDO exam"),
     "epa609-questions.json": dict(rows=100, why="four 25-question tests matching MACS online/home question count; provider-specific format, not a universal EPA format"),
     "htl-questions.json": dict(rows=214, interleaved=True,
         why="six staining categories share HTL-STN- ids, so they interleave in id order (Oct 2026 split)"),
@@ -190,9 +192,9 @@ KNOWN_BANKS = {
     "cdl-questions.json": dict(rows=600, max_avg=43,
         why="six tests from a 600-question bank; long-form options average 43 chars after the Nov 2026 key-length fix"),
 }
-# State versions (real estate, life & health, P&C, CNA, security guard): one full-length test per state, each row
+# State versions with a national pool: one full-length test per state, each row
 # carrying the state code and the national question it came from (sourceQuestionId).
-VARIANT_FILE = re.compile(r"^(real-estate|life-health|property-casualty|cna|security-guard)-([a-z]{2})-questions\.json$")
+VARIANT_FILE = re.compile(r"^(real-estate|life-health|property-casualty|cna|security-guard|cosmetology|barber|esthetician|nail-technician)-([a-z]{2})-questions\.json$")
 
 
 def main() -> int:

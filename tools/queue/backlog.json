@@ -2,6 +2,37 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "arrtbdo",
+      "name": "ARRT Bone Densitometry Equipment Operator",
+      "owner": "American Registry of Radiologic Technologists",
+      "region": "US",
+      "engine": "v1",
+      "siblings": ["lmrt", "arrt"],
+      "sells": 1.0,
+      "search": ["arrt bdo", "bdo exam", "bone densitometry equipment operator"]
+    },
+    {
+      "id": "fdnyf02",
+      "name": "FDNY F-02 Fire Guard for Shelters",
+      "owner": "New York City Fire Department",
+      "region": "US",
+      "engine": "v1",
+      "siblings": ["fdnyf03", "fdnys12"],
+      "sells": 1.0,
+      "search": ["fdny f02", "f-02", "fire guard for shelters"]
+    },
+    {
+      "id": "itil5",
+      "name": "ITIL Foundation (Version 5)",
+      "owner": "PeopleCert",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": ["itil"],
+      "sells": 1.0,
+      "search": ["itil 5", "itil v5", "ITIL Foundation Version 5"],
+      "notDuplicate": "PeopleCert offers a separate Version 5 Foundation exam with a new product and service lifecycle. The current itil bank covers only ITIL 4 Foundation."
+    },
+    {
       "id": "fllifeonly",
       "name": "Florida Life Agent (2-14)",
       "owner": "Florida Department of Financial Services / Pearson VUE",
@@ -2803,6 +2834,7 @@
     },
     {
       "id": "faaamg",
+      "notDuplicate": "The FAA tests General (AMG) separately from Airframe (faaama) and Powerplant (faaamp). FTCE General Knowledge, GROL and CUET General Test share a search term but cover different subjects.",
       "name": "FAA Aviation Mechanic General",
       "owner": "FAA",
       "region": "US",

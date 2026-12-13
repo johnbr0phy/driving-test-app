@@ -88,7 +88,7 @@ interface Spec {
   /** Optional: default 4 tests of 50. A real-length paper may differ (dejagd: 2 tests of 100). */
   testCount?: number;
   questionsPerTest?: number;
-  passPct: number;
+  passPct: number | null;
   /** Native-language exam: the bank and all copy below are in this language (never "en"). */
   language?: string;
   locale?: string;
@@ -789,7 +789,7 @@ function docsNote(idBase: number): string {
   const landingFrom = NATIVE ? ` from \`lib/landings/${id}.${NATIVE}.json\`` : "";
   const written = NATIVE ? ` written in ${langName}` : "";
   const tests = TESTS === 4 && PER_TEST === 50 ? "" : ` (${TESTS} of ${PER_TEST} questions)`;
-  return `- **${spec.name.replace(/ Practice Test$/, "")}** (\`${id}\`, ${native}${spec.region}, \`${spec.slug}/*\`, landing \`${spec.landingPath}\`${landingFrom}): \`${spec.bankFile}\` (${total} original questions${written}: ${pools}). Tests ${idBase + 1}-${idBase + TESTS}${tests}, sets ${idBase + 1}-${idBase + spec.trainingSets.length} (${spec.trainingSets.map((t) => t.name).join("; ")}). State code \`${spec.stateCode}\`, prefix \`${spec.questionIdPrefix}\`, pass ${spec.passPct}%. Per test: ${per}. Blueprint: ${spec.blueprintComment} Sources: \`${spec.sourcesDir}/sources.md\`. Build: \`${spec.buildCommand ?? `python3 -I tools/fastbuild/build_bank.py ${spec.sourcesDir}`}\`. Hub group "${spec.catalog.group}". Theme \`[data-theme="${id}"]\` hue ${spec.theme.hue}${spec.mascot ? `, mascot borrowed from \`${spec.mascot}\`` : ""}. Wired with tools/fastbuild/scaffold.ts on ${today}.\n`;
+  return `- **${spec.name.replace(/ Practice Test$/, "")}** (\`${id}\`, ${native}${spec.region}, \`${spec.slug}/*\`, landing \`${spec.landingPath}\`${landingFrom}): \`${spec.bankFile}\` (${total} original questions${written}: ${pools}). Tests ${idBase + 1}-${idBase + TESTS}${tests}, sets ${idBase + 1}-${idBase + spec.trainingSets.length} (${spec.trainingSets.map((t) => t.name).join("; ")}). State code \`${spec.stateCode}\`, prefix \`${spec.questionIdPrefix}\`, ${spec.passPct == null ? "raw scores only" : `pass ${spec.passPct}%`}. Per test: ${per}. Blueprint: ${spec.blueprintComment} Sources: \`${spec.sourcesDir}/sources.md\`. Build: \`${spec.buildCommand ?? `python3 -I tools/fastbuild/build_bank.py ${spec.sourcesDir}`}\`. Hub group "${spec.catalog.group}". Theme \`[data-theme="${id}"]\` hue ${spec.theme.hue}${spec.mascot ? `, mascot borrowed from \`${spec.mascot}\`` : ""}. Wired with tools/fastbuild/scaffold.ts on ${today}.\n`;
 }
 
 // ---------- run ----------

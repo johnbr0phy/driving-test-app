@@ -175,7 +175,7 @@ export default function Ukplab1LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests of short clinical cases with five options each, like the real paper, and an explanation of the right answer on every question.
+                Take four 50-question practice tests. Each question has four options and an explanation. The real PLAB 1 exam has five options per question.
               </p>
             </div>
           </div>

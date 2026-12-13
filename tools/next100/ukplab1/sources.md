@@ -51,7 +51,7 @@ The GMC publishes no weighting for PLAB 1 or the AKT. The eight categories group
 - NICE CKS topic pages (cks.nice.org.uk: chronic kidney disease, AKI, blackouts, hypokalaemia) refused automated reading (client error) on 2026-12-12. No fact rests on CKS; NICE guideline pages were used instead.
 - NICE NG196, "Atrial fibrillation: diagnosis and management", recommendations chapter (2021 recommendations), fetched 2026-12-12:
   https://www.nice.org.uk/guidance/ng196/chapter/Recommendations
-  CHA2DS2-VASc 2 or more offer a DOAC, men with 1 consider; no aspirin alone; ORBIT for bleeding risk; rate control first with a beta-blocker (not sotalol) or diltiazem or verapamil, digoxin only if sedentary; no amiodarone for long-term rate control; no flecainide with structural or ischaemic heart disease; over 48 hours: electrical cardioversion after 3 weeks of anticoagulation; life-threatening instability: emergency electrical cardioversion; pill-in-the-pocket criteria.
+  CHA2DS2-VASc 2 or more offer a DOAC, men with 1 consider; no aspirin alone; ORBIT for bleeding risk; rate control first with a beta-blocker (not sotalol) or diltiazem or verapamil, consider digoxin alone in non-paroxysmal AF with little or no exercise or when comorbidities or patient preferences rule out alternatives; no amiodarone for long-term rate control; no flecainide with structural or ischaemic heart disease; over 48 hours: at least 3 weeks of therapeutic anticoagulation before conventional elective cardioversion; life-threatening instability: emergency electrical cardioversion; pill-in-the-pocket criteria.
 - NICE NG51 (sepsis) and NG128 (stroke and TIA) PDF files refused automated reading (client error) on 2026-12-12. No fact rests on them.
 - NICE NG28, "Type 2 diabetes in adults: management", recommendations chapter (latest tags 2022), fetched 2026-12-12:
   https://www.nice.org.uk/guidance/ng28/chapter/Recommendations
@@ -87,10 +87,10 @@ nice.org.uk chapter pages still refused automated reading (NG245 recommendations
   https://sign.ac.uk/media/2278/ng245-asthma-guideline-final.pdf
   Same document on NICE (publication date and recommendation 1.1.1 checked), fetched 2026-12-12:
   https://www.nice.org.uk/guidance/ng245/resources/asthma-diagnosis-monitoring-and-chronic-asthma-management-bts-nice-sign-pdf-66143958279109
-  Diagnosis: adults FeNO 50 ppb or eosinophils above range; reversibility FEV1 12% and 200 mL; PEF variability 20% over 2 weeks twice daily; children 5 to 16 FeNO 35 ppb; under 5 no objective tests, 8 to 12 week ICS trial; preschool wheeze referral after an admission or two ED attendances in 12 months. Treatment: 12 and over as-needed low-dose ICS/formoterol (AIR), low-dose MART if highly symptomatic, then moderate-dose MART, then FeNO and eosinophils (raised: refer; not raised: LTRA or LAMA 8 to 12 weeks); 5 to 11 twice-daily paediatric low-dose ICS plus SABA; no SABA without ICS at any age; uncontrolled = oral steroids for an exacerbation, reliever 3 or more days a week, or waking 1 or more nights a week.
+  Diagnosis: adults FeNO 50 ppb or eosinophils above range; reversibility FEV1 12% and 200 mL; PEF variability 20% over 2 weeks twice daily; children 5 to 16 FeNO 35 ppb; under 5 consider an 8 to 12 week ICS trial for maintenance needs or severe episodes; preschool wheeze referral after an admission or two ED attendances in 12 months. Treatment: 12 and over as-needed low-dose ICS/formoterol (AIR), low-dose MART if highly symptomatic, then moderate-dose MART, then FeNO and eosinophils (raised: refer; not raised: LTRA or LAMA 8 to 12 weeks); 5 to 11 twice-daily paediatric low-dose ICS plus SABA; no SABA without ICS at any age; uncontrolled = oral steroids for an exacerbation, reliever 3 or more days a week, or waking 1 or more nights a week.
 - NICE NG115, "Chronic obstructive pulmonary disease in over 16s: diagnosis and management", PDF, last updated 26 July 2019, fetched 2026-12-12:
   https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245
-  Over 35 with risk factor, post-bronchodilator FEV1/FVC below 0.7; pulmonary rehab MRC 3 and above; LABA+LAMA without asthmatic features, LABA+ICS with them; prednisolone 30 mg for 5 days; antibiotics when sputum changes colour and increases; LTOT PaO2 below 7.3 kPa or 7.3 to 8 with polycythaemia, oedema or pulmonary hypertension, two ABGs 3 weeks apart, 15 hours a day; NIV for persistent hypercapnic failure; referral under 40 or alpha-1 antitrypsin family history; theophylline dose cut with macrolides or fluoroquinolones. The 88 to 92% target saturation is not in this document and is not used.
+  Over 35 with risk factor, post-bronchodilator FEV1/FVC below 0.7; pulmonary rehab MRC 3 and above; LABA+LAMA without asthmatic features, LABA+ICS with them; prednisolone 30 mg for 5 days; antibiotics when sputum changes colour and increases; LTOT PaO2 below 7.3 kPa or above 7.3 and below 8 with polycythaemia, oedema or pulmonary hypertension, two ABGs at least 3 weeks apart, 15 hours a day; NIV for persistent hypercapnic failure; referral under 40 or alpha-1 antitrypsin family history; theophylline dose cut with macrolides or fluoroquinolones. The 88 to 92% target saturation is not in this document and is not used.
 
 ### Cancer recognition and referral (also used for GI, urology, gynaecology, skin, head and neck, haematology and child health red flags)
 - NICE NG12, "Suspected cancer: recognition and referral", PDF, last updated 15 April 2026, fetched 2026-12-12:
@@ -163,3 +163,57 @@ Every page on nice.org.uk, cks.nice.org.uk and bnf.nice.org.uk returned a client
   https://certifico.com/component/attachments/download/45836
   Bradycardia with adverse signs: atropine 500 micrograms IV (IO), repeated every 3 to 5 minutes if necessary, to a total of 3 mg. Copy of the ERC's published text on a third-party site; it matches the RCUK algorithm.
   The two 2025 sources agree, so F005 (500 micrograms) and UKPLAB-ACU-007 stay unchanged. The reviewer's 1 mg is the AHA dose, not the RCUK or ERC dose.
+
+## Full bank review, 2026-12-13
+
+The initial commit contains only the shortened version. All 200 questions were
+checked, including the 148 edited after the original review. The following
+official documents were re-read on 2026-12-13 using the URLs above.
+
+- RCUK adult ALS and special circumstances (2025), anaphylaxis guidance and
+  algorithm. Checked adult doses, single versus stacked shocks, IV adrenaline
+  restrictions, severe hyperkalaemia and the hypothermia thresholds.
+- NICE NG136 and NG196 recommendations. Checked confirmation of hypertension,
+  resistant hypertension, the indication for aspirin and the distinction between
+  conventional elective and emergency cardioversion. NG196 1.7.3 allows initial
+  digoxin alone in non-paroxysmal AF if exercise is minimal or other rate-control
+  drugs are unsuitable because of comorbidities or patient preference.
+- NICE NG12 and NG28 PDFs. Checked symptomatic FIT and PSA criteria, the full
+  myeloma panel including serum free light chains, overlapping childhood cancer
+  presentations and initial diabetes treatment by comorbidity.
+- NICE NG133 and NG143 PDFs and NG121 recommendations. Checked indications and
+  timing for magnesium sulfate, fever in labour, and age and clinical setting
+  for the management of febrile infants and children.
+- GMC guidance on driving, serious communicable diseases, consent and public
+  interest disclosure. Paragraph 67 of the disclosures guidance distinguishes
+  deciding whether to disclose from informing a patient after the decision.
+
+Additional NICE recommendations chapters fetched 2026-12-13:
+
+- https://www.nice.org.uk/guidance/ng245/chapter/recommendations
+  Criteria for a preschool ICS trial, treatment after an acute presentation
+  and adherence before stepping up asthma treatment.
+- https://www.nice.org.uk/guidance/ng115/chapter/recommendations
+  COPD inhalers after optimised care, action plans and oxygen assessment with
+  two arterial blood gas measurements at least three weeks apart.
+- https://www.nice.org.uk/guidance/ng128/chapter/recommendations
+  Imaging for suspected TIA, eligibility for reperfusion and timing of aspirin.
+- https://www.nice.org.uk/guidance/ng222/chapter/recommendations
+  Choice, supply, follow-up and withdrawal of antidepressants.
+- https://www.nice.org.uk/guidance/ng225/chapter/recommendations
+  Limits on risk assessment scales and drug treatment for self-harm.
+
+### Findings and verification
+
+- The original PRO-012 could be read as asking whether to seek consent before
+  deciding to disclose. The revised case explicitly starts after the decision
+  and says the patient can safely be notified. GMC paragraph 67 supports the
+  existing answer. PRO-011 now tests what to share under paragraphs 68 to 69.
+- In RES-020 the two readings now specify timing and treatment status. In
+  ONC-014 the question includes serum free light chains so that the answer
+  covers the rest of the NG12 myeloma panel.
+- Reviewed distractors without the questions to find clues from wording.
+  Replaced giveaways such as a single combination among three single drugs.
+  A separate automated read with shuffled choices and hidden keys matched
+  all 200 final answers, including a fresh read of all 24 professional items
+  after the last edits. This measures agreement, not clinical accreditation.

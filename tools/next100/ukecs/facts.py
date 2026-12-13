@@ -1,5 +1,7 @@
 """Fact sheet for ukecs (ECS Health, Safety and Environmental assessment), written 2026-12-12,
 revised 2026-12-12 after the fact gate (cut facts removed; short segments and topics refilled).
+revised again 2026-12-12 (third run): no fact text changed; the REP facts carry segment GEN because spec.json now draws
+General Health and Safety and Reporting Accidents from one category (see DEFERRED.md history).
 
 Every fact traces to a source in sources.md. Source tags:
   RG    ECS HS&E revision guide (assessments from 6 May 2024), the owner's revision material
@@ -12,7 +14,7 @@ FACTS = [
     # ---------------- General Health & Safety (GEN) ----------------
     ("F003", "GEN", "sign", "Safety Signs Regulations: a mandatory sign is round, with a white pictogram on blue.", "SSSR 1996 Sch 1 Part II 3.3"),
     ("F010", "GEN", "rule", "Safety Signs Regulations: the acoustic signal for evacuation must be continuous.", "SSSR 1996 Sch 1 Part VII para 2"),
-    ("F015", "GEN", "rule", "HSE: a prohibition notice can take effect immediately, so the activity must stop at once.", "HSE enforcement guide types of notice"),
+    ("F015", "GEN", "rule", "HSE: a prohibition notice can take effect immediately or be deferred; one with immediate effect stops the activity at once.", "HSE enforcement guide types of notice"),
     ("F021", "GEN", "sign", "HSE: the CLP flame-over-circle pictogram marks an oxidising substance.", "HSE CLP hazard pictograms"),
     ("F023", "GEN", "sign", "HSE: the CLP exclamation mark pictogram marks a health hazard or a substance hazardous to the ozone layer.", "HSE CLP hazard pictograms"),
     ("F046", "GEN", "role", "HSWA 1974 s20: an inspector may require any person who can give relevant information, such as a worker who saw an accident, to answer questions.", "HSWA 1974 s20"),
@@ -28,18 +30,18 @@ FACTS = [
     ("F111", "MAN", "number", "HSE seated handling filter: 5 kg for men and 3 kg for women, lifted with two hands in the filter's green zone only.", "HSE manual handling risk filters"),
     ("F112", "MAN", "sequence", "Manual Handling Operations Regulations: the employer first avoids hazardous manual handling so far as reasonably practicable, then assesses what cannot be avoided, then reduces the risk.", "HSE manual handling topic page"),
     ("F113", "MAN", "rule", "HSE good handling: at the start of a lift, slight bending of the back, hips and knees is better than stooping or a full deep squat.", "HSE good handling technique"),
-    # ---------------- Reporting Accidents (REP) ----------------
-    ("F204", "REP", "rule", "RIDDOR: the over-seven-day count leaves out the day of the accident but includes weekends and rest days.", "HSE RIDDOR types of reportable incidents; RG"),
-    ("F205", "REP", "rule", "RIDDOR: an injury that keeps a worker off for more than three days but not more than seven is recorded, not reported to HSE.", "HSE RIDDOR types of reportable incidents"),
-    ("F206", "REP", "condition", "RIDDOR: a fracture confirmed by a doctor is a specified injury unless it is only to fingers, thumbs or toes.", "HSE RIDDOR specified injuries"),
-    ("F207", "REP", "number", "RIDDOR: a burn is a specified injury when it covers more than 10% of the body or damages the eyes, airways or vital organs.", "HSE RIDDOR specified injuries"),
-    ("F208", "REP", "condition", "RIDDOR: an injured member of the public is reportable when taken directly from the scene to hospital for treatment.", "HSE RIDDOR types of reportable incidents"),
-    ("F209", "REP", "condition", "RIDDOR: hand-arm vibration syndrome is a reportable occupational disease once a doctor diagnoses it in a worker exposed to vibration at work.", "HSE RIDDOR types; when do I report"),
-    ("F210", "REP", "condition", "RIDDOR: striking an underground electrical cable is a reportable dangerous occurrence if the repair takes more than 24 hours, or if someone struck a cable that could kill with a conducting object.", "HSE RIDDOR examples of reportable incidents"),
-    ("F211", "REP", "rule", "RIDDOR: striking a 110 V centre-tapped temporary site supply cable is not a reportable dangerous occurrence.", "HSE RIDDOR examples of reportable incidents"),
-    ("F212", "REP", "number", "RIDDOR: a scaffold collapse is a reportable dangerous occurrence only when the scaffold is over 5 m high.", "HSE RIDDOR examples of reportable incidents"),
-    ("F213", "REP", "role", "RIDDOR on a construction site: the person in control, usually the principal contractor, reports an injury to a self-employed subcontractor.", "HSE RIDDOR examples of reportable incidents"),
-    ("F214", "REP", "condition", "RIDDOR: a short circuit or overload that causes a fire or explosion and stops the plant for more than 24 hours is a dangerous occurrence.", "HSE RIDDOR examples of reportable incidents"),
+    # ---------------- Reporting Accidents (segment GEN since the 2026-12-12 merge) ----------------
+    ("F204", "GEN", "rule", "RIDDOR: the over-seven-day count leaves out the day of the accident but includes weekends and rest days.", "HSE RIDDOR types of reportable incidents; RG"),
+    ("F205", "GEN", "rule", "RIDDOR: an injury that keeps a worker off for more than three days but not more than seven is recorded, not reported to HSE.", "HSE RIDDOR types of reportable incidents"),
+    ("F206", "GEN", "condition", "RIDDOR: a fracture confirmed by a doctor is a specified injury unless it is only to fingers, thumbs or toes.", "HSE RIDDOR specified injuries"),
+    ("F207", "GEN", "number", "RIDDOR: a burn, scalding included, is a specified injury when it covers more than 10% of the body or causes significant damage to the eyes, respiratory system or other vital organs.", "HSE RIDDOR specified injuries"),
+    ("F208", "GEN", "condition", "RIDDOR: an injured member of the public is reportable when taken directly from the scene to hospital for treatment.", "HSE RIDDOR types of reportable incidents"),
+    ("F209", "GEN", "condition", "RIDDOR: hand-arm vibration syndrome is a reportable occupational disease once a doctor diagnoses it in a worker exposed to vibration at work.", "HSE RIDDOR types; when do I report"),
+    ("F210", "GEN", "condition", "RIDDOR: striking an underground electrical cable is a reportable dangerous occurrence if the repair takes more than 24 hours, or if someone struck a cable that could kill with a conducting object.", "HSE RIDDOR examples of reportable incidents"),
+    ("F211", "GEN", "rule", "RIDDOR: striking a 110 V centre-tapped temporary site supply cable is not a reportable dangerous occurrence.", "HSE RIDDOR examples of reportable incidents"),
+    ("F212", "GEN", "number", "RIDDOR: collapse of a substantial part of a scaffold over 5 m high is a dangerous occurrence; so is failure of a supporting part of a slung or suspended scaffold that drops a platform, or collapse of any scaffold with a drowning risk.", "RIDDOR 2013 Sch 2 para 18; HSE dangerous occurrences"),
+    ("F213", "GEN", "role", "RIDDOR on a construction site: the person in control, usually the principal contractor, reports an injury to a self-employed subcontractor.", "HSE RIDDOR examples of reportable incidents"),
+    ("F214", "GEN", "condition", "RIDDOR: a short circuit or overload that causes a fire or explosion and stops the plant for more than 24 hours is a dangerous occurrence.", "HSE RIDDOR examples of reportable incidents"),
     # ---------------- Personal Protective Equipment (PPE) ----------------
     ("F301", "PPE", "rule", "PPE at Work Regulations as amended in 2022: limb (b) workers, not only employees, must be given the PPE they need free of charge.", "HSE PPE regulations 2022"),
     ("F302", "PPE", "condition", "The 2022 extension of the PPE at Work Regulations to limb (b) workers does not cover the self-employed.", "HSE PPE regulations 2022"),
@@ -107,7 +109,7 @@ FACTS = [
     ("F709", "WEQ", "number", "HSE: on a construction site the user checks 230 V portable equipment visually for damage every shift.", "HSE construction electricity systems"),
     ("F710", "WEQ", "number", "HSE: on a construction site 230 V portable equipment gets a formal visual inspection weekly.", "HSE construction electricity systems"),
     ("F711", "WEQ", "number", "HSE: on a construction site 230 V portable equipment gets a combined inspection and test monthly.", "HSE construction electricity systems"),
-    ("F712", "WEQ", "number", "HSE: on a construction site an RCD is checked daily with its test button.", "HSE construction electricity systems"),
+    ("F712", "WEQ", "number", "HSE: on a construction site an RCD must be checked daily (construction page); HSE's electricity FAQ says its test button is pressed regularly.", "HSE construction electricity systems; HSE electricity FAQ"),
     # ---------------- Special Site Hazards (SSH) ----------------
     ("F1001", "SSH", "number", "HSE: any building built or refurbished before the year 2000 may contain asbestos.", "HSE asbestos workers guide; FAQ"),
     ("F1003", "SSH", "condition", "HSE: work that breaks into the building fabric may need a refurbishment asbestos survey first.", "HSE asbestos workers guide"),

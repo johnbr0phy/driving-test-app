@@ -243,6 +243,16 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ecsGeneral: "General Health & Safety and Reporting",
+    ecsManual: "Manual Handling",
+    ecsPpe: "Personal Protective Equipment",
+    ecsHealth: "Health & Hygiene",
+    ecsFire: "Fire & Emergency",
+    ecsHeight: "Work at Height",
+    ecsEquipment: "Work Equipment",
+    ecsSiteHazards: "Special Site Hazards",
+    ecsElectro: "Electrotechnical",
+    ecsEnvironment: "Environmental",
     arrtbdoBone: "Bone Health and Risk",
     arrtbdoPrep: "Patient Preparation",
     arrtbdoProtection: "Radiation Protection",

@@ -1,20 +1,20 @@
 {
- "_": "Topic plan for ukecs (2026-12-12). The SJIB topic split gives eleven topics; this plan splits the larger ones by subject so every subject the ECS revision guide covers gets questions. check_facts.py --used enforces min and max questions per topic. Revised 2026-12-12 after the fact gate: 'waste paperwork' merged into 'hazardous waste' (its paperwork facts were cut; the Environmental count still holds).",
+ "_": "Topic plan for ukecs (2026-12-12). The SJIB topic split gives eleven topics; this plan splits the larger ones by subject so every subject the ECS revision guide covers gets questions. check_facts.py --used enforces min and max questions per topic. Revised 2026-12-12 after the fact gate: 'waste paperwork' merged into 'hazardous waste' (its paperwork facts were cut; the Environmental count still holds). Revised again 2026-12-12 (third run): targets follow the new pools (General 28 with Reporting merged in, Fire 30, Electrotechnical 20) and the facts left after the gate, at most two questions per fact.",
  "caseShareMin": 0,
  "topics": [
   {
    "name": "duties, policy and enforcement",
    "group": 1,
-   "target": 12,
-   "min": 10,
-   "max": 14
+   "target": 4,
+   "min": 3,
+   "max": 4
   },
   {
    "name": "safety signs",
    "group": 1,
-   "target": 12,
-   "min": 10,
-   "max": 14
+   "target": 8,
+   "min": 7,
+   "max": 10
   },
   {
    "name": "manual handling",
@@ -26,121 +26,121 @@
   {
    "name": "RIDDOR reporting",
    "group": 1,
-   "target": 12,
-   "min": 12,
-   "max": 12
+   "target": 16,
+   "min": 14,
+   "max": 18
   },
   {
    "name": "PPE duties and harnesses",
    "group": 2,
-   "target": 7,
-   "min": 5,
-   "max": 9
+   "target": 5,
+   "min": 4,
+   "max": 6
   },
   {
    "name": "respiratory protection",
    "group": 2,
-   "target": 9,
-   "min": 7,
-   "max": 11
+   "target": 11,
+   "min": 10,
+   "max": 12
   },
   {
    "name": "noise",
    "group": 2,
-   "target": 6,
-   "min": 5,
-   "max": 7
+   "target": 7,
+   "min": 6,
+   "max": 8
   },
   {
    "name": "vibration and asbestos disease",
    "group": 2,
-   "target": 6,
-   "min": 5,
-   "max": 7
+   "target": 5,
+   "min": 4,
+   "max": 6
   },
   {
    "name": "fire extinguishers",
    "group": 3,
-   "target": 10,
-   "min": 8,
-   "max": 12
+   "target": 14,
+   "min": 12,
+   "max": 16
   },
   {
    "name": "site fire safety",
    "group": 3,
-   "target": 10,
-   "min": 8,
-   "max": 12
+   "target": 2,
+   "min": 1,
+   "max": 2
   },
   {
    "name": "first aid",
    "group": 3,
-   "target": 10,
+   "target": 9,
    "min": 8,
-   "max": 12
+   "max": 10
   },
   {
    "name": "overhead line emergencies",
    "group": 3,
-   "target": 6,
+   "target": 5,
    "min": 4,
-   "max": 8
+   "max": 6
   },
   {
    "name": "ladders",
    "group": 4,
-   "target": 8,
-   "min": 6,
-   "max": 10
+   "target": 10,
+   "min": 9,
+   "max": 11
   },
   {
    "name": "scaffolds, towers and roofs",
    "group": 4,
-   "target": 12,
-   "min": 10,
-   "max": 14
+   "target": 10,
+   "min": 9,
+   "max": 11
   },
   {
    "name": "guarding and isolation of machinery",
    "group": 4,
-   "target": 9,
+   "target": 8,
    "min": 7,
-   "max": 11
+   "max": 9
   },
   {
    "name": "portable equipment checks",
    "group": 4,
-   "target": 7,
-   "min": 5,
+   "target": 8,
+   "min": 7,
    "max": 9
   },
   {
    "name": "asbestos",
    "group": 5,
-   "target": 6,
-   "min": 5,
-   "max": 7
+   "target": 7,
+   "min": 6,
+   "max": 8
   },
   {
    "name": "confined spaces",
    "group": 5,
-   "target": 6,
-   "min": 5,
-   "max": 7
+   "target": 5,
+   "min": 4,
+   "max": 6
   },
   {
    "name": "shock, isolation, RCDs and site supplies",
    "group": 5,
    "target": 15,
-   "min": 12,
-   "max": 18
+   "min": 14,
+   "max": 16
   },
   {
    "name": "overhead lines",
    "group": 5,
-   "target": 9,
-   "min": 7,
-   "max": 11
+   "target": 5,
+   "min": 4,
+   "max": 6
   },
   {
    "name": "hazardous waste",

@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukecs: {
+    answer:
+      "The ECS Health, Safety and Environmental assessment is the health and safety test electricians and other electrotechnical workers take to get an ECS card from the JIB (England, Wales and Northern Ireland) or SJIB (Scotland). It has 50 multiple-choice questions in 30 minutes, and you need 43 correct to pass.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "30 minutes" },
+      { label: "Pass mark", value: "43 of 50" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the SJIB ECS HSE assessment FAQs and the ECS Health, Safety and Environmental Assessment revision guide, checked December 2026",
+    source: { name: "SJIB: ECS HSE assessment FAQs", url: "https://sjib.org.uk/ecs-hse-assessment/assessments-faqs/" },
+  },
   arrtbdo: {
     answer:
       "ARRT administers the Bone Densitometry Equipment Operator (BDO) exam for state licensing agencies. You have 90 minutes for 85 questions. ARRT reports the number you answered correctly on the 60 scored items to your state, which decides whether you pass.",

@@ -421,6 +421,47 @@ Round 2 cut F124, F414, F416, F417, F523, F524, F617 and F619. Replacements:
   representative must not advise unless a designated advising representative approved the advice
   before it is given.
 
+## Retry top-up, 2026-12-12 (ETF, INS and RET short by one fact each)
+
+Three searches. Added F421 to F423 (ETF), F528 to F530 (INS) and F623 to F626 (RET).
+
+- [AMF-ETFFACTS] Autorite des marches financiers (Quebec), Exchange-Traded Funds (ETFs) Facts, an
+  example, fetched 2026-12-12:
+  https://lautorite.qc.ca/en/general-public/investments/funds/fund-facts/exchange-traded-funds-etfs-facts
+  ETF Facts trading information (average daily volume, days traded) and pricing information
+  (market price range, NAV range, average bid-ask spread) cover the 12 months before the
+  document date; a smaller bid-ask spread generally means higher liquidity; NAV is calculated
+  after the close of each trading day; prices can be more volatile near the start and end of the
+  trading day, so a limit order or trading at another time is suggested; delivery no later than
+  midnight on the second business day after the purchase. (Its sample figures, and the 48-hour
+  cancellation right and delivery rule already on the sheet as F221 and F411, were not used.)
+- [FCNB-TCP] Financial and Consumer Services Commission (New Brunswick), Trusted contact person,
+  fetched 2026-12-12: https://finances50plus.fcnb.ca/en/adults-50/trusted-contact-person
+  the trusted contact person cannot authorize transactions or make decisions for the client and
+  gets no detailed account information; the adviser may contact them when the client cannot be
+  reached, when it suspects the client is vulnerable and financially exploited, to confirm the
+  client's well-being, or to confirm the legal representative; a firm may place a temporary hold
+  when it reasonably believes the client is vulnerable and being financially exploited, or has
+  concerns about the client's mental capacity to make financial decisions.
+- [NI 31-103 CFR] Alberta Securities Commission, Annex E, amendments to NI 31-103 (client focused
+  reforms, in force 2021-12-31), fetched 2026-12-12:
+  https://asc.ca/-/media/ASC-Documents-part-1/Regulatory-Instruments/2019/10/5789672--Amendments-to-NI-31-103-Ax-E.ashx
+  s 13.2(4.1) KYC information reviewed at least once every 12 months for managed accounts, within
+  12 months before a trade for an exempt market dealer, otherwise at least once every 36 months;
+  s 13.3(1) suitability is determined before a registrant opens an account for a client, buys,
+  sells, deposits, exchanges or transfers securities for it, recommends or makes an investment
+  action; s 13.3.1 a permitted client that is not an individual can request in writing that the
+  registrant not make suitability determinations, and then s 13.3 does not apply. (Read through
+  the fetch tool's summary; the order-execution-only exceptions were not used.)
+- [23-102CP] (above, on disk) re-used 2026-12-12 for F529 (custody, clearing and settlement
+  directly related to the executed order are order execution until settlement) and F530
+  (mixed-use items allocated by use, the adviser pays the rest). The ids and reasons of the facts
+  cut in earlier gate rounds were not on disk, so the gate should check these two against them.
+- Not reached: the OSC consolidation of NI 31-103
+  (https://www.osc.ca/sites/default/files/2023-12/ni_20230913_31-103_unofficial-consolidation.pdf)
+  and the CSA CFR FAQs (https://www.asc.ca/-/media/ASC-Documents-part-2/Market-Reg/CFR-FAQs.ashx)
+  were cut off by the fetch tool before Part 13; no fact was taken from them.
+
 ## Could not be confirmed (left out)
 - The portfolio management process (investment policy statement, objectives and constraints,
   strategic and tactical asset allocation, rebalancing methods, manager styles, time-weighted and
@@ -435,3 +476,63 @@ Round 2 cut F124, F414, F416, F417, F523, F524, F617 and F619. Replacements:
 - Sell side and buy side revenue, trading desks, institutional investment styles and algorithmic
   trading: no primary source read (trade matching and settlement now come from NI 24-101).
 - TFSA and RESP rules: no CRA page was returned by the searches.
+
+## Source check fixes, 2026-12-13
+
+- [NI 24-101] (above) re-read 2026-12-13 through the fetch tool (stored copy of the same OSC
+  consolidation): s 3.1(1) and s 3.3(1) bar a dealer from executing, and an adviser from
+  ordering, a DAP/RAP trade for an institutional investor unless the firm has established,
+  maintains and enforces policies and procedures designed to achieve matching as soon as practical
+  and no later than 3:59 a.m. Eastern Time on T+1; s 7.1(1) bars a dealer from executing a trade
+  unless it has policies and procedures designed to facilitate settlement no later than the
+  standard settlement date; s 7.1(2) says s 7.1(1) does not apply to a trade whose settlement
+  terms the counterparties expressly agreed at or before execution. Neither section requires each
+  trade to be matched or settled by the deadline, and s 7.1 does not ban later settlement agreed
+  after execution. F516 and F522 were restated as policies duties (F522 with its exception), and
+  CACSC2-INS-008, -009, -017 and -018 were reworded to match.
+- [CRA-T4037] (above) re-read 2026-12-13: the list of deemed dispositions includes the death of
+  the owner of capital property, and the glossary defines a deemed disposition as being
+  considered to have disposed of property without selling it. The fetched text did not include
+  the rules for transfers to a spouse, common-law partner or spousal trust (only the table of
+  contents names that section), so no rollover rule is used. F707 now states only the deemed
+  disposition; CACSC2-TAX-009 names an adult child as heir so the spousal case does not arise.
+- [GSAM-TCR] (above) re-read 2026-12-13: fund expenses and the fund expense ratio are annual
+  percentages; the costs report gives the total fund expenses paid in dollars (CACSC2-MUT-023).
+- [GSAM-MFBUY] (above) re-read 2026-12-13: NAV is generally calculated once every business day;
+  the page says nothing about order cut-off times (CACSC2-MUT-024).
+- [GSAM-OTHER] (above) re-read 2026-12-13: everyone can invest in alternative mutual funds; only
+  accredited investors can invest in hedge funds, which are prospectus-exempt (CACSC2-ALT-010).
+- [GSAM-ETFTYPES] (above) re-read 2026-12-13: covered call ETFs sell calls on stocks they own and
+  give up gains beyond the strike; the page does not say whether all holdings are covered, so
+  CACSC2-ETF-017 now states full coverage in the stem.
+
+## Blind-reader fixes, 2026-12-13
+
+- [23-102CP] (above) re-read 2026-12-13 through the fetch tool (same FCNB copy): s 3.3(2) says
+  trading advice, such as advice from a dealer as to how, when or where to trade an order, would
+  generally be considered research goods and services to the extent it is provided before an
+  order is transmitted; s 3.2(2) puts order execution goods and services between the investment
+  or trading decision and settlement. The key of CACSC2-INS-004 (research) stands; F505 now says
+  "generally" as the policy does, and the stem puts the advice before the order is sent.
+- [NI 81-102] (above) re-read 2026-12-13 (same FCNB consolidation): s 2.6.1(1)(c) limits a mutual
+  fund other than an alternative mutual fund to 5% of NAV in the securities of one issuer sold
+  short and 20% of NAV in all securities sold short; the government securities carve-out applies
+  only to alternative mutual funds and non-redeemable investment funds. CACSC2-MUT-010 unchanged.
+- [GSAM-OTHER] (above) re-read 2026-12-13: "Your money is locked in for 8 years"; an early sale
+  loses any tax credits claimed. The page does not say whether the credits are federal or
+  provincial, so F313 and CACSC2-ALT-017 now name the page instead of a credit.
+- [CRA-T4037] (above) re-read 2026-12-13: you usually do not pay tax on a gain on your home if it
+  was your principal residence for all years owned or all years except one, you report the sale
+  and designate it on Schedule 3, and no other property was designated while you owned it (a
+  flipped property is taxed). F708 and CACSC2-TAX-010 now carry the Schedule 3 designation and
+  the key no longer rests on "usually". Reserves: most reserves can be claimed over four years,
+  so the gain is included over five years; a nine-year reserve period, so 10 years in all,
+  applies to transfers to a child of family farm or fishing property or of qualified small
+  business corporation shares and to some other business transfers. F709 now names the 10-year
+  case and CACSC2-TAX-011 names a sale to an unrelated buyer of a rental property.
+- Wording only: CACSC2-INV-011 (stem in plain words), CACSC2-RET-006 (one plain stem for an
+  investment dealer and an account that is not a managed account), and options of CACSC2-ALT-010,
+  CACSC2-INS-017 and CACSC2-INS-018 rewritten so no option stands out by form.
+- Options-only fix, 2026-12-13 (second reader): CACSC2-INS-017 options rebuilt as a 2 by 2 grid
+  (the counterparties or the clearing agency; at or before execution or after execution), one
+  verb "agreed" in all four. Checked against NI 24-101 s 7.1(2) as recorded above.

@@ -146,6 +146,20 @@ that showed up in searches (practice question sites) were not opened.
   the client's written acknowledgement of the material fact disclosure and advice, with a copy;
   s. 22.2(2) best efforts to get each buyer's written acknowledgement of a seller's legally required
   disclosure, with a copy.
+  Fifth read of [S3] on 2026-12-12 (REP top-up after the deferral; consolidation current from
+  December 1, 2023): s. 13.1(1) lists five things a brokerage serving a client gives a self-represented
+  party before assisting them: that it provides services to a client in the trade, that it or its
+  designated representative represents a client, the risks of its assistance, a description of the kinds
+  of assistance it may give, and a recommendation to get independent professional advice; s. 13.1(3)(a)
+  the brokerage explains that information; s. 22(5) a brokerage representing more than one client in the
+  same trade treats the interests of those clients in an objective and impartial manner; s. 22.0.1 a
+  designated representative may represent more than one client in the same trade only after the
+  disclosure and each client's written consent, and s. 22.0.1(4) then treats their interests in an
+  objective and impartial manner; s. 22.0.5 a designated representative protects each client's
+  confidential information. Used for F194, F195, F196.
+  [S2] re-read the same day for s. 8: s. 8(1) a registrant that represents a client promotes and protects
+  the client's best interests; s. 8 says nothing about multiple representation, so F194 rests on
+  O. Reg. 567/05 s. 22(5) alone.
 - [S4] O. Reg. 579/05, Educational Requirements, Insurance, Records and Other Matters (under TRESA),
   current from December 1, 2023: https://www.ontario.ca/laws/regulation/050579
   Fetched 2026-12-12. Gave: s. 1(2) repeat all courses if more than 12 months pass after the last course

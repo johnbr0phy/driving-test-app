@@ -250,3 +250,45 @@ differs, stems say "under the federal RRP rule".
   (mirror of F147); compliance documentation to a child-occupied facility's representative (mirror
   of F189). The EPA FAQ search page for cleaning questions refused automated reading
   (robots), so no further sources were sought.
+
+## Second fact top-up, 2026-12-12 (third run; F205 to F213 appended)
+Cut so far and not brought back in new words: F010, F011, F027, F028, F032, F045, F047, F058,
+F081, F084, F086, F089, F090, F100, F101, F115, F123, F126, F129, F142, F144, F148, F151, F167,
+F183, F184, F186, F192, F194, F196 to F199, F202, F203.
+- EPA, 2026 Instructor Manual (EPA-740-B-26-001),
+  https://www.epa.gov/system/files/documents/2026-05/508-rrp_initial_instructor_2026.pdf
+  fetched 2026-12-12 (characters 100000 to 120000; the fetch tool reads no further). Module 2
+  slide 2-4: no firm working in target housing or child-occupied facilities may perform, offer or
+  claim to perform renovations without EPA firm certification (F205); one EPA firm certification
+  is all a firm needs to work in any nonauthorized state (F207); firm certification is not the
+  same as a renovator's personal certification. Slide 2-6: the course completion certificate
+  certifies the renovator, no application to EPA is required (F206). Slide 2-5: the firm keeps
+  all records. Slide 2-9: records kept 3 years. Slide 2-11: HUD does not recognize on-the-job
+  worker training alone (not used: same subject as cut F186).
+- EPA, Hands-on Exercises, Renovator Initial (2026),
+  https://www.epa.gov/system/files/documents/2026-05/handsonexercises_renovator_initial_2026.pdf
+  fetched 2026-12-12. Skill Set 6 steps 7 to 10: remove work gloves, then boot covers (pulled off
+  from the heel, rolled inside out toward the toes), then the suit (rolled dirty side in), then
+  the disposable non-latex gloves, one inside the other (F208, F209); step 11 wash hands, face and
+  shoes. Skill Sets 7 and 8 step 2: HEPA vacuuming the plastic sheeting "is not required, but it is
+  faster"; mist, fold dirty side in, tape the edges or bag it (F210). Skill Set 9: gooseneck tape
+  2 or 3 inches from the top of the fold; large debris taped in three spots (not used: restates
+  F125 and cut F126).
+- 40 CFR 745.86 via Cornell LII (word-for-word copy of the CFR; owner US EPA),
+  https://www.law.cornell.edu/cfr/text/40/745.86 fetched 2026-12-12 (stored copy 2026-12-09).
+  (b)(6): documentation includes a copy of the certified renovator's training certificate (F212)
+  and the renovator's certification that cleaning verification was done, "the results of which
+  must be briefly described, including the number of wet and dry cloths used" (F211). (c): by the
+  final invoice or within 30 days, whichever is earlier, compliance information to the owner and an
+  adult occupant or adult representative of the child-occupied facility; (c)(2) for common areas
+  of multi-unit target housing, post the information or instructions for getting a copy where
+  occupants of all affected units are likely to see it (F213).
+- 40 CFR 745.85 via customsmobile.com regulations copy (word-for-word eCFR text, Title 40 last
+  revised 2026-12-09),
+  https://www.customsmobile.com/regulations/title40_chapterI-i36_part745_subpartE_section745.85
+  fetched 2026-12-12. Confirmed (a)(1) signs, (a)(2)(ii)(D) vertical containment within 10 ft of
+  the property line, (a)(3)(i) to (iii) prohibited and restricted practices, (a)(4)(i) to (iii)
+  waste (covered chute, storage at the end of each work day and of the renovation, contained in
+  transport). No new fact taken: each repeats a fact on the sheet or a cut one.
+- Searches this top-up: 3 (student manual, 745.86, 745.85). The student manual's modules 5 to 8
+  lie past the fetch tool's 120000-character limit and stay unread.

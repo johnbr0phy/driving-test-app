@@ -1,5 +1,5 @@
 // The language a URL is written in, for pages whose URL says so: the DMV and
-// translated landings under /es, /vi, /ko, /zh and /pt, and the German /de pages.
+// translated landings under /es, /vi, /ko, /zh and /pt, and the German /de and /at pages.
 // The root layout serves <html lang="en"> for every page (one root layout),
 // so this fixes the language before anything renders: next.config.ts sends it
 // as a Content-Language header, and URL_LANG_INIT_SCRIPT sets <html lang>
@@ -29,6 +29,7 @@ export const URL_LANGUAGE_PREFIXES: { prefix: string; lang: string; includeRoot:
   { prefix: "/nl", lang: "nl", includeRoot: false },
   { prefix: "/fr", lang: "fr", includeRoot: true },
   { prefix: "/pl", lang: "pl", includeRoot: true },
+  { prefix: "/at", lang: "de", includeRoot: true },
 ];
 
 /** The language `pathname` is written in, or null for an ordinary page. */
@@ -76,6 +77,7 @@ export const COUNTRY_HOME_LANGUAGES: { path: string; lang: string }[] = [
   { path: "/fr", lang: "fr" },
   { path: "/pl", lang: "pl" },
   { path: "/nl", lang: "nl" },
+  { path: "/at", lang: "de" },
 ];
 
 // The pages under a prefix only: a country homepage (/de) can be shown in

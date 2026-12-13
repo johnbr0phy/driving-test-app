@@ -1,0 +1,161 @@
+{
+  "id": "pangfweng",
+  "stateCode": "PANGFW",
+  "idBase": "auto",
+  "slug": "/palo-alto-ngfw-engineer",
+  "landingPath": "/palo-alto-ngfw-engineer-practice-test",
+  "bankFile": "data/palo-alto-ngfw-engineer-questions.json",
+  "sourcesDir": "tools/next100/pangfweng",
+  "name": "Palo Alto NGFW Engineer Practice Test",
+  "shortName": "Palo Alto NGFW Engineer",
+  "examLabel": "Palo Alto Networks NGFW Engineer exam",
+  "fullName": "Palo Alto Networks Certified Next-Generation Firewall Engineer",
+  "questionIdPrefix": "NGFW-",
+  "icon": "shield",
+  "passPct": 86,
+  "blueprintComment": "Palo Alto Networks Certified Next-Generation Firewall Engineer datasheet, revision November 2025 (checked 2026-12-12). Three domains: 1 PAN-OS Networking Configuration 40%; 2 PAN-OS Device Setting Configuration 40%; 3 Integration and Automation 20%. Scaled to 50: 20, 20, 10. Domain 1 split into interfaces and zones 4, high availability 4, routing 4, GlobalProtect 5, IPSec and quantum-resistant tunnels 3; domain 2 into authentication and admin roles 3, virtual systems 3, logging and software updates 5, certificates and decryption 4, User-ID and web proxy 5; domain 3 into deployment and automation 5, Panorama 5. Pass point 860 on a 300 to 1000 scale (certification handbook), shown as 86%: the scaled cut divided by the top of the scale, the same convention as the other scaled-score IT exams (awsdea 720 of 1,000 shown as 72%, ai200 700 shown as 70%). The 86% is a practice target derived from the scaled cut, not an official percentage of questions: Palo Alto Networks publishes no raw-score percentage. The owner does not publish the number of questions or the time on the pages read.",
+  "categories": [
+    { "key": "pangfwInterfaces", "label": "Interfaces & Zones", "perTest": 4, "segment": "INT" },
+    { "key": "pangfwHa", "label": "High Availability", "perTest": 4, "segment": "HAV" },
+    { "key": "pangfwRouting", "label": "Routing", "perTest": 4, "segment": "RTG" },
+    { "key": "pangfwGlobalProtect", "label": "GlobalProtect", "perTest": 5, "segment": "GPT" },
+    { "key": "pangfwTunnels", "label": "IPSec & Quantum-Resistant Tunnels", "perTest": 3, "segment": "TUN" },
+    { "key": "pangfwAuth", "label": "Authentication & Admin Roles", "perTest": 3, "segment": "AUT" },
+    { "key": "pangfwVsys", "label": "Virtual Systems", "perTest": 3, "segment": "VSY" },
+    { "key": "pangfwLogging", "label": "Logging & Software Updates", "perTest": 5, "segment": "LOG" },
+    { "key": "pangfwCerts", "label": "Certificates & Decryption", "perTest": 4, "segment": "CRT" },
+    { "key": "pangfwUserId", "label": "User-ID & Web Proxy", "perTest": 5, "segment": "UIP" },
+    { "key": "pangfwDeploy", "label": "Deployment & Automation", "perTest": 5, "segment": "DEP" },
+    { "key": "pangfwPanorama", "label": "Panorama", "perTest": 5, "segment": "PAN" }
+  ],
+  "trainingSets": [
+    { "name": "Interfaces, HA & Routing", "categories": ["pangfwInterfaces", "pangfwHa", "pangfwRouting"] },
+    { "name": "GlobalProtect, Tunnels & Authentication", "categories": ["pangfwGlobalProtect", "pangfwTunnels", "pangfwAuth"] },
+    { "name": "Virtual Systems, Logging & Certificates", "categories": ["pangfwVsys", "pangfwLogging", "pangfwCerts"] },
+    { "name": "User-ID, Automation & Panorama", "categories": ["pangfwUserId", "pangfwDeploy", "pangfwPanorama"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NGFW Engineer progress and track every question you miss",
+    "trainingSub": "Four sets that follow the NGFW Engineer blueprint, from interfaces, HA and routing to GlobalProtect, decryption, User-ID, the PAN-OS APIs and Panorama. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the blueprint's domain weights, 86% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Interfaces, HA & Routing.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your NGFW Engineer exam."
+    ],
+    "sourceLine": "Based on the Palo Alto Networks NGFW Engineer exam blueprint and PAN-OS TechDocs. Original questions; PAN-OS defaults change between releases, so check the documentation for your version."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 30,
+    "saturation": 100,
+    "lightness": 10,
+    "comment": "Palo Alto NGFW Engineer theme (global): dark burnt orange"
+  },
+  "mascot": "secplus",
+  "catalog": {
+    "blurb": "Practice for the Palo Alto Networks Certified Next-Generation Firewall Engineer exam, the role-based exam that replaced PCNSE: interfaces and zones, high availability, routing, GlobalProtect, quantum-resistant IPSec, decryption certificates, User-ID, the PAN-OS APIs, bootstrapping and Panorama, weighted like the three blueprint domains.",
+    "org": "Palo Alto Networks · NGFW Engineer exam blueprint",
+    "group": "IT certifications",
+    "aliases": "palo alto ngfw engineer ngfw engineer next-generation firewall engineer next generation firewall engineer palo alto networks certified ngfw engineer pcnse pcnsa pcnse replacement palo alto firewall certification palo alto firewall exam pan-os panos panorama globalprotect strata firewall engineer",
+    "searchCases": [
+      ["palo alto ngfw engineer", "GLOBAL"],
+      ["pcnse", "GLOBAL"],
+      ["ngfw engineer", "US"]
+    ],
+    "related": ["fortigate", "fortinse", "ccna", "secplus"]
+  },
+  "facts": {
+    "answer": "The Palo Alto Networks Certified Next-Generation Firewall Engineer exam tests deploying and configuring PAN-OS firewalls and Panorama. It replaced the PCNSE, which retired on July 31, 2025. The pass point is 860 on a scale of 300 to 1000, and the certification is valid for two years.",
+    "rows": [
+      { "label": "Passing score", "value": "860 on a scale of 300 to 1000" },
+      { "label": "Domains", "value": "Networking 40%, Device Settings 40%, Integration and Automation 20%" },
+      { "label": "Language", "value": "English" },
+      { "label": "Delivery", "value": "Pearson VUE" },
+      { "label": "Retakes", "value": "Wait 15 days after a first fail, 30 after a second, 90 after a third" },
+      { "label": "Valid for", "value": "2 years" }
+    ],
+    "basedOn": "the Palo Alto Networks NGFW Engineer datasheet (November 2025) and certification handbook, checked December 2026",
+    "source": {
+      "name": "Palo Alto Networks: Certified Next-Generation Firewall Engineer",
+      "url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-ngfw-engineer"
+    }
+  },
+  "landing": {
+    "title": "Free Palo Alto NGFW Engineer Practice Test 2026 - PCNSE Successor Prep",
+    "metaDescription": "Palo Alto Networks NGFW Engineer practice: 200 original questions on HA, routing, GlobalProtect, decryption, User-ID, the PAN-OS APIs and Panorama. Start free.",
+    "description": "Practice for the Palo Alto Networks Certified Next-Generation Firewall Engineer exam, the role-based exam that replaced PCNSE: 200 original questions across the three blueprint domains, from virtual wire, aggregate interfaces, HA links and the Advanced Routing Engine to GlobalProtect, quantum-resistant IKEv2, certificates and decryption, User-ID redistribution, web proxy, the XML and REST APIs, bootstrapping and Panorama device groups and templates. Four 50-question tests in the blueprint's weights with an 86% pass line and an explanation on every question.",
+    "keywords": "Palo Alto NGFW Engineer practice test, NGFW Engineer practice exam, Palo Alto Networks Certified Next-Generation Firewall Engineer questions, PCNSE practice test, PCNSE replacement exam, PAN-OS practice questions, Panorama and GlobalProtect exam questions",
+    "currency": "USD",
+    "subtitle": "200 NGFW Engineer questions in the blueprint's three domain weights. Free to start, no account needed.",
+    "featureList": [
+      "200 Palo Alto NGFW Engineer practice questions",
+      "4 practice tests of 50 questions with an 86% pass line",
+      "Tests weighted like the three blueprint domains",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets in blueprint order, from Interfaces, HA & Routing to User-ID, Automation & Panorama. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the NGFW Engineer blueprint, with an 86% pass line to match the real 860 on the 300 to 1000 scale, and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NGFW Engineer Exam Blueprint",
+    "blueprintIntro": "Palo Alto Networks publishes how much of the exam comes from each of its three domains, and the practice tests here keep that split in 50 questions: 20 on PAN-OS networking, 20 on device settings and 10 on integration and automation.",
+    "contentAreas": [
+      { "name": "1. PAN-OS Networking Configuration", "weight": "40%" },
+      { "name": "2. PAN-OS Device Setting Configuration", "weight": "40%" },
+      { "name": "3. Integration and Automation", "weight": "20%" }
+    ],
+    "studyHeading": "How to Pass the Palo Alto NGFW Engineer Exam",
+    "studyTips": [
+      {
+        "title": "Learn what each default does",
+        "body": "Many questions turn on what PAN-OS does when a setting is left alone: an interface with no management profile, LACP in passive mode, BGP routes that are not installed, revocation checking that is off for decryption. For each feature, know the default and what changes when you switch it."
+      },
+      {
+        "title": "Keep the HA links and states straight",
+        "body": "Know what HA1, HA2 and HA3 each carry, which deployments active/active supports, and what triggers a failover. Work through who becomes active when priorities, preemption and link or path monitoring are combined."
+      },
+      {
+        "title": "Practise where a setting lives",
+        "body": "Panorama questions ask whether something belongs in a device group or a template, which value wins in a template stack, and the order in which pre-rules, local rules and post-rules are evaluated. The same goes for log forwarding: a profile on a rule for some log types, device log settings for others."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. The real pass point is high, so aim for 90% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest set."
+      }
+    ],
+    "faqHeading": "Palo Alto NGFW Engineer Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Did the NGFW Engineer exam replace the PCNSE?",
+        "a": "Yes. Palo Alto Networks moved to role-based certifications, and the PCNSE retired on July 31, 2025. The Certified Next-Generation Firewall Engineer exam is the Specialist-level exam for engineers who deploy and configure PAN-OS firewalls and Panorama."
+      },
+      {
+        "q": "What is the passing score for the NGFW Engineer exam?",
+        "a": "The certification handbook gives a pass point of 860 on a scaled score range of 300 to 1000. The practice tests here use 86% as the pass line to match. Some questions on the real exam are unscored trial items, and you cannot tell which, so answer every question."
+      },
+      {
+        "q": "What does the NGFW Engineer exam cover?",
+        "a": "The blueprint has three domains: PAN-OS networking configuration (40%), PAN-OS device setting configuration (40%), and integration and automation (20%). That covers interfaces, zones, HA, routing, GlobalProtect and IPSec tunnels, then authentication, virtual systems, logging, certificates, decryption and User-ID, then deployment options, the APIs and Panorama."
+      },
+      {
+        "q": "How long do I have to wait to retake the exam?",
+        "a": "The certification handbook sets a wait of 15 days after a first failed attempt, 30 days after a second and 90 days after a third. Once you pass, you cannot retake the same exam for 18 months, apart from recertifying in the six months before it expires."
+      },
+      {
+        "q": "How long does the certification last?",
+        "a": "The certification is valid for two years. You recertify by passing the current exam again, which you can do in the six months before it expires."
+      },
+      {
+        "q": "Are these the real Palo Alto Networks exam questions?",
+        "a": "No. Every question here is written by Tigertest from the public exam blueprint and the PAN-OS documentation on TechDocs, so it covers the same skills without copying the exam. Tigertest is not affiliated with Palo Alto Networks. PAN-OS defaults and limits change between releases, so check the documentation for the version you run."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your NGFW Engineer Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all three blueprint domains.",
+    "teachClass": "a Palo Alto Networks firewall class",
+    "teachWhat": "topics"
+  }
+}

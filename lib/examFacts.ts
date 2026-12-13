@@ -44,6 +44,67 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nccercore: {
+    answer:
+      "NCCER Core: Introduction to Basic Construction Skills is the entry-level curriculum that comes before NCCER's craft training. Trainees take a written test on each module, and NCCER's Core level test covers the whole curriculum in 89 questions: three hours, closed book, with a passing score of 70.",
+    rows: [
+      { label: "Level test questions", value: "89" },
+      { label: "Time", value: "3 hours, closed book" },
+      { label: "Passing score", value: "70" },
+      { label: "Calculator", value: "Basic, non-printing" },
+    ],
+    basedOn: "NCCER's Core Level Test specification sheet (6th edition, March 2024) and Core craft catalog page, checked December 2026",
+    source: { name: "NCCER: Core, Introduction to Basic Construction Skills", url: "https://www.nccer.org/craft-catalog/core/" },
+  },
+  fltlsae: {
+    answer:
+      "The Traffic Law and Substance Abuse Education (TLSAE) course is the drug and alcohol course Florida requires of first-time driver license applicants aged 18 or older who have never been licensed elsewhere and have not taken a school driver education course. Florida law sets at least 4 hours of content and the topics it covers. Each FLHSMV-approved provider sets its own end-of-course test; FLHSMV publishes no official question count or pass mark.",
+    rows: [
+      { label: "Who takes it", value: "First-time applicants 18 or older" },
+      { label: "Length", value: "At least 4 hours of content" },
+      { label: "Topics", value: "Alcohol and drugs, Florida driving and DUI law, sharing the road, phones and risky driving" },
+    ],
+    basedOn: "Florida Statutes 322.095 and FLHSMV Rule 15A-8.0061, checked December 2026",
+    source: { name: "Florida Statutes 322.095: Traffic law and substance abuse education program", url: "https://www.flsenate.gov/Laws/Statutes/2024/322.095" },
+  },
+  pangfweng: {
+    answer:
+      "The Palo Alto Networks Certified Next-Generation Firewall Engineer exam tests deploying and configuring PAN-OS firewalls and Panorama. It replaced the PCNSE, which retired on July 31, 2025. The pass point is 860 on a scale of 300 to 1000, and the certification is valid for two years.",
+    rows: [
+      { label: "Passing score", value: "860 on a scale of 300 to 1000" },
+      { label: "Domains", value: "Networking 40%, Device Settings 40%, Integration and Automation 20%" },
+      { label: "Language", value: "English" },
+      { label: "Delivery", value: "Pearson VUE" },
+      { label: "Retakes", value: "Wait 15 days after a first fail, 30 after a second, 90 after a third" },
+      { label: "Valid for", value: "2 years" },
+    ],
+    basedOn: "the Palo Alto Networks NGFW Engineer datasheet (November 2025) and certification handbook, checked December 2026",
+    source: { name: "Palo Alto Networks: Certified Next-Generation Firewall Engineer", url: "https://www.paloaltonetworks.com/services/education/palo-alto-networks-ngfw-engineer" },
+  },
+  ardmsabd: {
+    answer:
+      "The ARDMS Abdomen (AB) exam is the abdominal sonography specialty exam for the RDMS credential, taken along with the SPI physics exam. It has about 165 questions, three hours to finish, and is scored on a scale of 300 to 700 where 555 passes.",
+    rows: [
+      { label: "Questions", value: "About 165, multiple choice and hotspot" },
+      { label: "Time", value: "Three hours" },
+      { label: "Passing score", value: "555 on a 300 to 700 scale" },
+    ],
+    basedOn: "the Inteleos Abdomen (AB) exam page and Abdomen content outline version 24.1, checked December 2026",
+    source: { name: "Inteleos: Abdomen (AB) exam", url: "https://www.inteleos.org/exam/abdomen/" },
+  },
+  nasmcnc: {
+    answer:
+      "The NASM Certified Nutrition Coach (CNC) credential is earned by passing NASM's online course final exam: 100 multiple-choice questions in 90 minutes. The exam is open book, the passing score is 70%, and you get up to three attempts within one year of purchase. There are no prerequisites.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time limit", value: "90 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Format", value: "Online, open book" },
+      { label: "Attempts", value: "Up to 3, within one year of purchase" },
+    ],
+    basedOn: "NASM's Certified Nutrition Coach product and course pages and the NASM support site, checked December 2026",
+    source: { name: "NASM: Certified Nutrition Coach (CNC)", url: "https://www.nasm.org/products/certified-nutrition-coach" },
+  },
   cacire: {
     answer:
       "The Canadian Investment Regulatory Exam (CIRE) is a proctored CIRO exam with 110 multiple-choice questions in two hours. It covers nine elements, from regulation and client relationships to derivatives and ethics. CIRO reports a pass or fail result and does not publish a minimum passing grade.",

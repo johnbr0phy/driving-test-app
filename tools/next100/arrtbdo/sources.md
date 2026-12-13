@@ -53,3 +53,7 @@ Every question is original. No sample, past or commercial questions are sources.
 ## Limits
 
 These are text practice items. Omit proprietary console commands, patient images, equipment-specific fault codes, state-specific protection limits, fees and local licensing rules. Where guidance varies, identify the applicable guidance or scanner in the question.
+
+## Content review, 2026-12-13
+
+Rechecked both practice forms against the January 2027 ARRT outline and Attachment A. The December 2026 allocation remains distinct. Sources for the revised cases include the BHOF sections on aging and calcium supplements, IAEA sections 3.6.3 (pregnancy) and 4.5 (fan beam magnification), the DXA practice guideline on positioning, artifacts and repeat scans, and ISCD's adult positions on precision, spine exclusions, monitoring and TBS. Recomputed dose conversions, historical height loss, areal BMD and change against local precision.

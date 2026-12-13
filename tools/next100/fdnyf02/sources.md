@@ -24,3 +24,7 @@ The tag "F-02 p." refers to the printed page in the FDNY booklet above. These ar
 - Extinguishers, inspections, charging and lithium-ion battery hazards: pp. 36-47.
 
 Left out: incident anecdotes, fees, forms, dates of code changes, detailed installation and servicing, the guide's ambiguous 20 kWh separation range, and security incidents. The practice tests use the real exam length. There is no simulation of the FDNY test interface.
+
+## Content review, 2026-12-13
+
+Rechecked all four groups against the July 2026 FDNY booklet. The revised scenarios use its definition of building occupants (p. 10), the major spill instructions (p. 25), the limits on fire alarm voice messages and separate public address use (p. 34), and the distinction between sprinkler and standpipe service credentials (pp. 35-36). The battery items follow the shelter guidance on pp. 45-47.

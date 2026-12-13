@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  carshdet: {
+    answer:
+      "Canada's Red Seal Heavy Duty Equipment Technician exam has 135 multiple-choice questions. You have four hours to write it and need 70% to pass. Electrical and electronic systems and fluid power account for 50 questions together.",
+    rows: [
+      { label: "Questions", value: "135 multiple choice, four options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the Red Seal Heavy Duty Equipment Technician exam breakdown and Red Seal Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal Heavy Duty Equipment Technician exam information", url: "https://red-seal.ca/eng/trades/heavydutyequiptech/exam-information.shtml" },
+  },
   ukif2: {
     answer:
       "General Insurance Business (IF2) is a Level 3 unit from the Chartered Insurance Institute. This practice covers sittings from 1 January to 31 December 2027. The CII exam has 100 multiple-choice questions in two hours. The standard pass mark is 70%, with marks adjusted for difficulty.",

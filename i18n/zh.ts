@@ -243,6 +243,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    rshdetShop: "Common Occupational Skills",
+    rshdetEngine: "Engines and Supporting Systems",
+    rshdetChassis: "Steering, Suspension, Brakes, Tracks and Wheels",
+    rshdetElectrical: "Electrical and Electronic Systems",
+    rshdetDrivetrain: "Drivetrain Systems",
+    rshdetCab: "Environmental Control Systems",
+    rshdetFluid: "Hydraulics, Hydrostatics and Pneumatics",
+    rshdetStructure: "Structures, Operator Stations and Attachments",
+    rshdetElectricDrive: "Hybrid and All-Electric Equipment",
     ukif2Personal: "Motor, health, home and travel",
     ukif2Property: "Commercial property and interruption",
     ukif2Business: "Liability, other cover and services",

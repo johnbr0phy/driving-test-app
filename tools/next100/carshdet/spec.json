@@ -1,0 +1,121 @@
+{
+  "id": "carshdet",
+  "stateCode": "CAHDET",
+  "idBase": 70800,
+  "slug": "/red-seal-heavy-duty-equipment-technician",
+  "landingPath": "/red-seal-heavy-duty-equipment-technician-practice-test",
+  "bankFile": "data/carshdet-questions.json",
+  "sourcesDir": "tools/next100/carshdet",
+  "name": "Red Seal Heavy Duty Equipment Technician Practice Test",
+  "shortName": "Red Seal Heavy Duty Equipment",
+  "examLabel": "Red Seal Heavy Duty Equipment Technician exam",
+  "fullName": "Red Seal Heavy Duty Equipment Technician interprovincial exam",
+  "questionIdPrefix": "CAHDET-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Red Seal Heavy Duty Equipment Technician Exam Information, modified 2026-02-20, and the 2023 standard. Activities A through I have 10, 20, 16, 25, 17, 9, 25, 9 and 4 questions out of 135. Largest remainders give 4, 8, 6, 9, 6, 3, 9, 3 and 2 per 50. Practice uses shorter tests in English.",
+  "categories": [
+    {"key":"rshdetShop", "label":"Common Occupational Skills", "perTest":4, "segment":"COM"},
+    {"key":"rshdetEngine", "label":"Engines and Supporting Systems", "perTest":8, "segment":"ENG"},
+    {"key":"rshdetChassis", "label":"Steering, Suspension, Brakes, Tracks and Wheels", "perTest":6, "segment":"CHS"},
+    {"key":"rshdetElectrical", "label":"Electrical and Electronic Systems", "perTest":9, "segment":"ELE"},
+    {"key":"rshdetDrivetrain", "label":"Drivetrain Systems", "perTest":6, "segment":"DRV"},
+    {"key":"rshdetCab", "label":"Environmental Control Systems", "perTest":3, "segment":"ENV"},
+    {"key":"rshdetFluid", "label":"Hydraulics, Hydrostatics and Pneumatics", "perTest":9, "segment":"FLU"},
+    {"key":"rshdetStructure", "label":"Structures, Operator Stations and Attachments", "perTest":3, "segment":"STR"},
+    {"key":"rshdetElectricDrive", "label":"Hybrid and All-Electric Equipment", "perTest":2, "segment":"HEV"}
+  ],
+  "trainingSets": [
+    {"name":"Shop Skills and Engines", "categories":["rshdetShop","rshdetEngine"]},
+    {"name":"Chassis and Electrical Systems", "categories":["rshdetChassis","rshdetElectrical"]},
+    {"name":"Drivetrains and Cab Climate", "categories":["rshdetDrivetrain","rshdetCab"]},
+    {"name":"Fluid Power, Equipment and Electric Drives", "categories":["rshdetFluid","rshdetStructure","rshdetElectricDrive"]}
+  ],
+  "copy": {
+    "guestPrompt":"to save your Red Seal Heavy Duty Equipment Technician progress and revisit missed questions",
+    "trainingSub":"Follow the nine Red Seal work activities in four sets. Practise tracing faults from the engine and electrical circuits to the tracks and attachments.",
+    "testsHeading":"Four 50-question practice tests with a 70% pass mark",
+    "heroSubs":[
+      "Start with Shop Skills and Engines, then try a mixed practice test.",
+      "Review the test readings in each explanation before moving to the next system.",
+      "Check your scores by topic and revisit the systems you find hardest.",
+      "Finish the remaining sets and try the questions you missed again.",
+      "You've finished the sets and practice tests. You can still review missed questions."
+    ],
+    "sourceLine":"Based on the Red Seal Heavy Duty Equipment Technician exam breakdown and occupational standard. Use the service information for the machine you are working on."
+  },
+  "region":"CA",
+  "nonDriving":true,
+  "theme":{"hue":345,"saturation":18,"lightness":16,"comment":"Heavy Duty Equipment Technician in Canada, dark red iron"},
+  "mascot":"caauto",
+  "catalog":{
+    "blurb":"Diesel engines, electrical systems, hydrostatic drives and undercarriage service for the Red Seal Heavy Duty Equipment Technician exam.",
+    "org":"Red Seal Program",
+    "group":"Canada trades and workplace certificates",
+    "aliases":"red seal hdet red seal heavy duty equipment technician",
+    "searchCases":[["red seal heavy duty equipment technician","CA"],["red seal hdet","CA"]]
+  },
+  "teacherLed":"a heavy duty equipment technician apprenticeship program",
+  "facts":{
+    "answer":"Canada's Red Seal Heavy Duty Equipment Technician exam has 135 multiple-choice questions. You have four hours to write it and need 70% to pass. Electrical and electronic systems and fluid power account for 50 questions together.",
+    "rows":[
+      {"label":"Questions","value":"135 multiple choice, four options each"},
+      {"label":"Time","value":"4 hours"},
+      {"label":"Pass mark","value":"70%"}
+    ],
+    "basedOn":"the Red Seal Heavy Duty Equipment Technician exam breakdown and Red Seal Exam Preparation Guide, checked December 2026",
+    "source":{"name":"Red Seal Heavy Duty Equipment Technician exam information","url":"https://red-seal.ca/eng/trades/heavydutyequiptech/exam-information.shtml"}
+  },
+  "landing":{
+    "title":"Free Red Seal Heavy Duty Equipment Technician Practice Test 2026",
+    "metaDescription":"Practise with 200 original Red Seal Heavy Duty Equipment Technician questions on engines, hydraulics, electrical faults and more. Free to start.",
+    "description":"Work through 200 original practice questions for the Canadian Red Seal Heavy Duty Equipment Technician exam. Trace circuit faults, interpret pressure readings and choose service procedures. Four shorter tests cover the nine work activities in the published exam breakdown.",
+    "keywords":"Red Seal heavy duty equipment technician practice test, Red Seal HDET, heavy duty equipment technician questions Canada, off road equipment mechanic Red Seal",
+    "currency":"CAD",
+    "subtitle":"Practise with 200 original questions on heavy equipment service, fault finding and repair. Free to start, no account needed.",
+    "featureList":[
+      "200 original questions in English",
+      "Four training sets by topic",
+      "Four 50-question practice tests",
+      "All nine Red Seal work activities",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain":"Start with one system. When you miss a question, check which reading or symptom rules out your choice. Missed questions come back for another try.",
+    "howTest":"Each test mixes 50 questions across the nine work activities. You need 35 correct to reach 70%. Use your results to choose a system to review.",
+    "blueprintHeading":"How Red Seal divides the 135 questions",
+    "blueprintIntro":"Red Seal publishes a count for each major work activity. The practice tests scale these counts to 50 questions, with nine on electrical systems and nine on fluid power in each test.",
+    "contentAreas":[
+      {"name":"A. Common occupational skills","weight":"10 of 135"},
+      {"name":"B. Engines and supporting systems","weight":"20 of 135"},
+      {"name":"C. Steering, suspension, brakes, undercarriage and wheels","weight":"16 of 135"},
+      {"name":"D. Electrical and electronic systems","weight":"25 of 135"},
+      {"name":"E. Drivetrain systems","weight":"17 of 135"},
+      {"name":"F. Environmental control systems","weight":"9 of 135"},
+      {"name":"G. Hydraulics, hydrostatics and pneumatics","weight":"25 of 135"},
+      {"name":"H. Structures, operator stations, attachments and accessories","weight":"9 of 135"},
+      {"name":"I. Hybrid and all-electric equipment","weight":"4 of 135"}
+    ],
+    "studyHeading":"How to study for the Heavy Duty Equipment Technician exam",
+    "studyTips":[
+      {"title":"Trace the power path","body":"Sketch the route from the engine to a wheel or track. Mark where you would check for a loss of speed or torque."},
+      {"title":"Separate pressure from flow","body":"For a slow hydraulic cylinder, decide which test measures speed and which test checks the force available under load."},
+      {"title":"Read electrical measurements in context","body":"Note the meter connections and whether the circuit is under load. Decide which part of the circuit a voltage reading actually checks."},
+      {"title":"Review faults by system","body":"After a practice test, group your misses by system. Explain what evidence would make one of the other answers correct."}
+    ],
+    "faqHeading":"Red Seal Heavy Duty Equipment Technician exam questions",
+    "faqs":[
+      {"q":"How long is the exam and what mark do I need?","a":"You have four hours to answer 135 multiple-choice questions. Each has four options and one correct answer. The Red Seal pass mark is 70%."},
+      {"q":"Which topics carry the most questions?","a":"Electrical and electronic systems account for 25 questions. Hydraulics, hydrostatics and pneumatics account for another 25. Engines and supporting systems follow with 20 questions."},
+      {"q":"How much of the exam tests troubleshooting?","a":"Red Seal places 35% to 45% of questions in critical thinking, which includes diagnosing faults. Another 45% to 55% cover procedures and application. Knowledge and recall account for 5% to 15%."},
+      {"q":"Is this the Truck and Transport Mechanic exam?","a":"No. Heavy Duty Equipment Technician has its own Red Seal standard. Its work includes tracked equipment, hydrostatic drives, operator stations and attachments."},
+      {"q":"How do I register?","a":"Contact your provincial or territorial apprenticeship authority. It decides eligibility and can confirm the exam language and arrangements for your sitting."},
+      {"q":"Are these official exam questions?","a":"Tigertest writes original practice questions using the published Red Seal standard and exam breakdown. Each practice test has 50 questions, so you can study in shorter sessions. Tigertest is independent of the Red Seal Program."}
+    ],
+    "ctaHeading":"Try a Heavy Duty Equipment Technician practice set",
+    "ctaText":"Start for free with shop skills and engines. Review an explanation after each answer.",
+    "teachClass":"a heavy duty equipment technician class",
+    "teachWhat":"work activities"
+  }
+}

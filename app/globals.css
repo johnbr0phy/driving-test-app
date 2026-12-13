@@ -10071,6 +10071,20 @@
     --brand-gradient-to: 251 40% 96%;
   }
 
+  /* Heavy Duty Equipment Technician in Canada, dark red iron */
+  [data-theme="carshdet"] {
+    --brand: 345 18% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 18% 12%;
+    --brand-dark: 345 18% 10%;
+    --brand-darker: 345 13% 7%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10117,6 +10131,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="carshdet"] {
+    --brand: 345 18% 50%;
+    --brand-hover: 345 18% 42%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 18% 65%;
+    --brand-darker: 345 13% 78%;
   }
 
   .dark [data-theme="ukif2"] {

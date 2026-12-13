@@ -570,3 +570,4 @@ import "./attheorie";
 import "./cacsc2";
 import "./series99";
 import "./ukif2";
+import "./carshdet";

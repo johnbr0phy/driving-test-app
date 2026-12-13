@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faaamg: {
+    answer:
+      "The FAA General (AMG) written test covers 12 subjects common to the Airframe and Powerplant ratings. You have two hours to answer 60 multiple-choice questions. The passing score is 70%.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Aviation Mechanic ACS and its companion guide with Changes 1 and 2, checked December 2026",
+    source: { name: "FAA Aviation Mechanic ACS Companion Guide", url: "https://www.faa.gov/training_testing/testing/acs/amt_acs_companion_guide.pdf" },
+  },
   fdnyf02: {
     answer:
       "The FDNY F-02 Certificate of Fitness covers fire guard duties in homeless and emergency shelters across New York City. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",

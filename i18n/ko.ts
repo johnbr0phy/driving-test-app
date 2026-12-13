@@ -243,6 +243,18 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    faaamgEle: "Electricity and Electronics",
+    faaamgDrw: "Aircraft Drawings",
+    faaamgWgt: "Weight and Balance",
+    faaamgFld: "Fluid Lines and Fittings",
+    faaamgMat: "Materials and Hardware",
+    faaamgGnd: "Ground Operations and Servicing",
+    faaamgCor: "Cleaning and Corrosion Control",
+    faaamgMth: "Mathematics",
+    faaamgReg: "Regulations and Records",
+    faaamgPhy: "Physics for Aviation",
+    faaamgIns: "Inspection Techniques",
+    faaamgHum: "Human Factors",
     fdnyf02Patrol: "Patrols & Records",
     fdnyf02Exit: "Exits & Emergencies",
     fdnyf02Systems: "Alarms & Water Systems",

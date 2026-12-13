@@ -9931,6 +9931,20 @@
     --brand-gradient-to: 333 40% 96%;
   }
 
+  /* FAA Mechanic General, deep indigo */
+  [data-theme="faaamg"] {
+    --brand: 259 48% 9%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 259 40% 96%;
+    --brand-hover: 259 48% 5%;
+    --brand-dark: 259 48% 5%;
+    --brand-darker: 259 43% 4%;
+    --brand-muted: 259 30% 68%;
+    --brand-border: 259 30% 80%;
+    --brand-border-light: 259 25% 90%;
+    --brand-gradient-to: 249 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9977,6 +9991,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="faaamg"] {
+    --brand: 259 48% 50%;
+    --brand-hover: 259 48% 42%;
+    --brand-light: 259 40% 13%;
+    --brand-gradient-to: 249 40% 11%;
+    --brand-border-light: 259 25% 24%;
+    --brand-border: 259 30% 34%;
+    --brand-muted: 259 30% 45%;
+    --brand-dark: 259 48% 65%;
+    --brand-darker: 259 43% 78%;
   }
 
   .dark [data-theme="fdnyf02"] {

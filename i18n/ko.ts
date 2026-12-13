@@ -243,6 +243,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cslbbPlanning: "Planning and Estimating",
+    cslbbFraming: "Framing and Structural Components",
+    cslbbCore: "Core Trades",
+    cslbbFinish: "Finish Trades",
+    cslbbSafety: "Safety",
     msbcDiagnostics: "Fluids, Electrolytes and Tests",
     msbcAssessment: "Assessment and Diagnosis",
     msbcSafety: "Medicines and Patient Safety",

@@ -9987,6 +9987,20 @@
     --brand-gradient-to: 247 40% 96%;
   }
 
+  /* California General Building (B), dark blueprint indigo */
+  [data-theme="cslbb"] {
+    --brand: 241 62% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 241 40% 96%;
+    --brand-hover: 241 62% 6%;
+    --brand-dark: 241 62% 5%;
+    --brand-darker: 241 57% 4%;
+    --brand-muted: 241 30% 68%;
+    --brand-border: 241 30% 80%;
+    --brand-border-light: 241 25% 90%;
+    --brand-gradient-to: 231 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10033,6 +10047,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cslbb"] {
+    --brand: 241 62% 50%;
+    --brand-hover: 241 62% 42%;
+    --brand-light: 241 40% 13%;
+    --brand-gradient-to: 231 40% 11%;
+    --brand-border-light: 241 25% 24%;
+    --brand-border: 241 30% 34%;
+    --brand-muted: 241 30% 45%;
+    --brand-dark: 241 62% 67%;
+    --brand-darker: 241 57% 78%;
   }
 
   .dark [data-theme="medsurgbc"] {

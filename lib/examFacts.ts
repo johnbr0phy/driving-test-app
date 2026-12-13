@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cslbb: {
+    answer:
+      "The California CSLB General Building (B) trade exam covers estimating, framing, core trades, finish trades and safety. You have three and a half hours to choose one best answer from four options per question. The test center gives you the passing percentage.",
+    rows: [
+      { label: "Format", value: "Closed book, four choices per question" },
+      { label: "Time", value: "3 hours 30 minutes" },
+      { label: "Calculator", value: "Provided" },
+      { label: "Pass mark", value: "Given at the test site" },
+    ],
+    basedOn: "the CSLB General Building (B) study guide, Get Licensed to Build and CSLB exam instructions, checked December 2026",
+    source: { name: "CSLB General Building (B) study guide", url: "https://www.cslb.ca.gov/Resources/StudyGuides/BStudyGuide.pdf" },
+  },
   medsurgbc: {
     answer:
       "The American Nurses Credentialing Center awards the MEDSURG-BC credential. The computer-based exam allows three hours for 150 questions. ANCC scores 125 of them and uses the other 25 to evaluate future questions.",

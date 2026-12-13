@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  publicadjuster: {
+    answer:
+      "There is no national public adjuster exam. Each state that licenses public adjusters sets its own exam through a vendor such as Pearson VUE, Prometric or PSI, with a general part on property insurance and loss adjustment and a part on that state's law. Tennessee's exam, for example, has 50 scored questions in 1 hour with a scaled score of 70 to pass, and Massachusetts has 100 scored questions in 2 hours.",
+    rows: [
+      { label: "Questions", value: "Set by each state: 50 in Tennessee, 60 in Indiana, 100 in Massachusetts and California" },
+      { label: "Time", value: "Set by each state: 1 hour in Tennessee, 2 hours in Massachusetts, 2 hours 30 minutes in California" },
+      { label: "Pass mark", value: "Set by each state; a scaled 70 in Tennessee" },
+    ],
+    basedOn: "the public adjuster exam outlines of Indiana, Massachusetts, California, Tennessee and Mississippi and the NAIC Public Adjuster Licensing Model Act, checked December 2026",
+    source: { name: "NAIC Public Adjuster Licensing Model Act (Model 228)", url: "https://content.naic.org/sites/default/files/model-law-228.pdf" },
+  },
   nccercore: {
     answer:
       "NCCER Core: Introduction to Basic Construction Skills is the entry-level curriculum that comes before NCCER's craft training. Trainees take a written test on each module, and NCCER's Core level test covers the whole curriculum in 89 questions: three hours, closed book, with a passing score of 70.",

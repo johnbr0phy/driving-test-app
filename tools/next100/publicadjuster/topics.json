@@ -1,0 +1,188 @@
+{
+ "_": "Topic plan for the Public Adjuster national bank (2026-12-13). The state outlines (Indiana, California, Massachusetts, Tennessee, Mississippi) list these subjects; the spread inside each category is Tigertest's own. Group = category: 1 PRV, 2 HOM, 3 DWF, 4 CPR, 5 ADJ, 6 ROL. Targets total each category's pool (36, 36, 24, 32, 36, 36). tools/fastbuild/check_facts.py --used enforces min and max questions per topic. 2026-12-13, after the fact gate: the mold topic was removed (every EPA fact cut), construction terms keeps one fact (target 2), and group 5 gained 'loss settlement and valuation on a claim'; group 5 still totals 36.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "actual cash value, deductibles and sets",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "coinsurance and agreed value",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "appraisal and the insurer's options",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "mortgage clause and other interests",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "other insurance, subrogation, assignment and liberalization",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "concealment, vacancy, cancellation and loss payment",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "homeowners forms and who is insured",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "homeowners coverages A to D and special limits",
+   "group": 2,
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "homeowners additional coverages",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "homeowners perils and exclusions",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "homeowners loss settlement",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "dwelling policy forms",
+   "group": 3,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "standard fire policy",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "NFIP flood policy",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "commercial covered property and extensions",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "commercial additional coverages",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "commercial vacancy, valuation and conditions",
+   "group": 4,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "business income and extra expense",
+   "group": 4,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "duties after loss, proof of loss and loss conditions",
+   "group": 5,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "fair claims handling rules",
+   "group": 5,
+   "target": 16,
+   "min": 13,
+   "max": 19
+  },
+  {
+   "name": "loss settlement and valuation on a claim",
+   "group": 5,
+   "target": 9,
+   "min": 6,
+   "max": 11
+  },
+  {
+   "name": "building construction terms",
+   "group": 5,
+   "target": 2,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "public adjuster role and licensing",
+   "group": 6,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "public adjuster contract and disclosure",
+   "group": 6,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "public adjuster fees and money handling",
+   "group": 6,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "public adjuster standards of conduct",
+   "group": 6,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  }
+ ]
+}

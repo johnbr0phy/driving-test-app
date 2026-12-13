@@ -10085,34 +10085,6 @@
     --brand-gradient-to: 20 40% 96%;
   }
 
-  /* Florida TLSAE theme: dusk violet over the Florida roads */
-  [data-theme="fltlsae"] {
-    --brand: 277 85% 56%;
-    --brand-foreground: 0 0% 100%;
-    --brand-light: 277 40% 96%;
-    --brand-hover: 277 85% 52%;
-    --brand-dark: 277 85% 50%;
-    --brand-darker: 277 80% 47%;
-    --brand-muted: 277 30% 68%;
-    --brand-border: 277 30% 80%;
-    --brand-border-light: 277 25% 90%;
-    --brand-gradient-to: 267 40% 96%;
-  }
-
-  /* NCCER Core theme: dark timber brown */
-  [data-theme="nccercore"] {
-    --brand: 30 40% 10%;
-    --brand-foreground: 0 0% 100%;
-    --brand-light: 30 40% 96%;
-    --brand-hover: 30 40% 6%;
-    --brand-dark: 30 40% 5%;
-    --brand-darker: 30 35% 4%;
-    --brand-muted: 30 30% 68%;
-    --brand-border: 30 30% 80%;
-    --brand-border-light: 30 25% 90%;
-    --brand-gradient-to: 20 40% 96%;
-  }
-
   /* Series 99 Operations Professional in dark green */
   [data-theme="series99"] {
     --brand: 152 15% 14%;
@@ -10157,6 +10129,48 @@
 
   /* Singapore CMFAS M8A in deep indigo */
   [data-theme="sgm8a"] {
+    --brand: 266 100% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 100% 48%;
+    --brand-dark: 266 100% 46%;
+    --brand-darker: 266 95% 43%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
+  /* Florida TLSAE theme: dusk violet over the Florida roads */
+  [data-theme="fltlsae"] {
+    --brand: 277 85% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 277 40% 96%;
+    --brand-hover: 277 85% 52%;
+    --brand-dark: 277 85% 50%;
+    --brand-darker: 277 80% 47%;
+    --brand-muted: 277 30% 68%;
+    --brand-border: 277 30% 80%;
+    --brand-border-light: 277 25% 90%;
+    --brand-gradient-to: 267 40% 96%;
+  }
+
+  /* NCCER Core theme: dark timber brown */
+  [data-theme="nccercore"] {
+    --brand: 30 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 30 40% 96%;
+    --brand-hover: 30 40% 6%;
+    --brand-dark: 30 40% 5%;
+    --brand-darker: 30 35% 4%;
+    --brand-muted: 30 30% 68%;
+    --brand-border: 30 30% 80%;
+    --brand-border-light: 30 25% 90%;
+    --brand-gradient-to: 20 40% 96%;
+  }
+
+  /* Public Adjuster theme: deep restoration teal, apart from the adjuster family */
+  [data-theme="publicadjuster"] {
     --brand: 266 100% 52%;
     --brand-foreground: 0 0% 100%;
     --brand-light: 266 40% 96%;
@@ -10261,6 +10275,16 @@
     --brand-muted: 152 30% 45%;
     --brand-dark: 152 15% 65%;
     --brand-darker: 152 10% 78%;
+  }
+
+  .dark [data-theme="publicadjuster"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 100% 68%;
+    --brand-darker: 266 95% 78%;
   }
 
   .dark [data-theme="nccercore"] {

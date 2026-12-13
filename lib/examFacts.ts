@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  coa: {
+    answer:
+      "The Certified Ophthalmic Assistant (COA) exam is the entry-level certification exam of IJCAHPO, the International Joint Commission on Allied Health Personnel in Ophthalmology. It has 200 scored multiple-choice questions and a 3-hour time limit, and is taken on computer at a Pearson VUE test centre. IJCAHPO does not publish the passing score.",
+    rows: [
+      { label: "Questions", value: "200 scored multiple choice" },
+      { label: "Time", value: "3 hours" },
+      { label: "Passing score", value: "Set by IJCAHPO and not published" },
+      { label: "Content areas", value: "22, weighted from 2% to 9%" },
+    ],
+    basedOn: "the IJCAHPO COA certification page, the COA Examination Content Areas effective August 1, 2025 and the IJCAHPO Criteria for Certification and Recertification, checked December 2026",
+    source: { name: "IJCAHPO: Certified Ophthalmic Assistant (COA)", url: "https://www.jcahpo.org/certification/certifications/certified-ophthalmic-assistant/" },
+  },
   flcam: {
     answer:
       "The Florida Community Association Manager (CAM) exam is the state license exam for people paid to manage condominium, cooperative and homeowners' associations with more than 10 units or a budget over $100,000. DBPR's Regulatory Council of Community Association Managers approves it. It covers five areas: laws and governing documents 20%, meetings 25%, budgets and finances 25%, insurance 12%, and management and maintenance 18%. You need a scaled score of 75 to pass.",

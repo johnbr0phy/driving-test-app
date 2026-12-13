@@ -19,6 +19,7 @@ import { trackTeachNudge } from "@/lib/teachTracking";
 const TEACHER_LED = new Set([
   "coa",
   "flcam",
+  "carshdet",
   "nccercore",
   "ardmsabd",
   "nasmcnc",

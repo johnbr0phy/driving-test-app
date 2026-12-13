@@ -1,0 +1,7 @@
+Q = [
+    ("An insurer quotes £350 before tax for ordinary UK home cover. How much Insurance Premium Tax should it add?", "£42", ["£35", "£70", "£28"], "Home cover attracts the standard rate of 12%. Multiplying the tax-exclusive £350 by 0.12 gives £42.", "F137 tax Standard rate, notice 3.2 and 12.8"),
+    ("A UK travel policy costs £180 including Insurance Premium Tax. What is the premium before tax?", "£150", ["£144", "£160", "£162"], "Travel insurance attracts the higher rate of 20%. The total represents 120% of the premium, so divide £180 by 1.20 to obtain £150.", "F138 tax Higher rate, notice 2.4 and 12.8"),
+    ("A policy costs £540 upfront. Finance costs £70 down, 11 payments of £46 and a separate £14 fee. What extra cost must the comparison show?", "£50", ["£36", "£96", "£64"], "Add the deposit, instalments and finance fee to get £590. Paying upfront would save £590 less £540, which is £50.", "F139 fcapub ICOBS 6A.5.2(1)-(4), fcar Paying monthly"),
+    ("A consumer requests immediate cover at £730 for 365 days and cancels after nine days under FCA rules. With charges disclosed and risk even, what cover charge is normal?", "£18", ["£20", "£16", "£90"], "The risk is evenly spread, so use time on cover. At £730 divided by 365 the daily cost is £2. Nine days cost £18.", "F140 fcapub ICOBS 7.2.2-4"),
+]
+CHECKS = [(350 * 12 // 100, 42), (180 * 100 // 120, 150), (70 + 11 * 46 + 14 - 540, 50), (730 * 9 // 365, 18)]

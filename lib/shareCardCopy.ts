@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  arrtbdo: { title: "ARRT BDO Practice Test", description: "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer." },
   faaamg: { description: "Practice the 12 General subjects for the FAA aviation mechanic certificate with four mixed tests and explanations." },
   gcpace: { description: "Original Associate Cloud Engineer practice questions on projects and billing, Compute Engine, GKE, Cloud Storage, VPC firewall rules, IAM and service accounts, weighted like the four exam guide sections." },
   parapro: { description: "Practice for the ETS ParaPro Assessment: reading, math and writing questions with explanations." },

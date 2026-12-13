@@ -243,6 +243,17 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    arrtbdoBone: "Bone Health and Risk",
+    arrtbdoPrep: "Patient Preparation",
+    arrtbdoProtection: "Radiation Protection",
+    arrtbdoDose: "Dose and Units",
+    arrtbdoPhysics: "DXA Equipment",
+    arrtbdoQuality: "Quality Control and Imaging Data",
+    arrtbdoMeasures: "DXA Measurements and Scores",
+    arrtbdoFollow: "Follow-up Scans",
+    arrtbdoLumbar: "Lumbar Spine",
+    arrtbdoHip: "Proximal Femur",
+    arrtbdoForearm: "Forearm",
     faaamgEle: "Electricity and Electronics",
     faaamgDrw: "Aircraft Drawings",
     faaamgWgt: "Weight and Balance",

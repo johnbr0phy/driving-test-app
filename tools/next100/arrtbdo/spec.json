@@ -1,0 +1,125 @@
+{
+  "id": "arrtbdo",
+  "stateCode": "ARRTBDO",
+  "idBase": "auto",
+  "slug": "/arrt-bdo",
+  "landingPath": "/arrt-bone-densitometry-equipment-operator-practice-test",
+  "bankFile": "data/arrt-bdo-questions.json",
+  "sourcesDir": "tools/next100/arrtbdo",
+  "name": "ARRT Bone Densitometry Equipment Operator Practice Test",
+  "shortName": "ARRT BDO",
+  "examLabel": "ARRT BDO exam",
+  "fullName": "ARRT Bone Densitometry Equipment Operator state licensing exam",
+  "questionIdPrefix": "ARRTBDO-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 2,
+  "questionsPerTest": 60,
+  "blueprintComment": "ARRT Bone Densitometry Equipment Operator effective January 1, 2027. The 60 scored questions cover 13 patient care, 8 safety, 14 image production and 25 procedures. No pilot items. Each state sets its own pass mark. Tigertest displays raw scores.",
+  "categories": [
+    {"key":"arrtbdoBone","label":"Bone Health and Risk","perTest":10,"segment":"PAT"},
+    {"key":"arrtbdoPrep","label":"Patient Preparation","perTest":3,"segment":"PRE"},
+    {"key":"arrtbdoProtection","label":"Radiation Protection","perTest":5,"segment":"SAF"},
+    {"key":"arrtbdoDose","label":"Dose and Units","perTest":3,"segment":"DOS"},
+    {"key":"arrtbdoPhysics","label":"DXA Equipment","perTest":2,"segment":"PHY"},
+    {"key":"arrtbdoQuality","label":"Quality Control and Imaging Data","perTest":7,"segment":"QUA"},
+    {"key":"arrtbdoMeasures","label":"DXA Measurements and Scores","perTest":5,"segment":"MSR"},
+    {"key":"arrtbdoFollow","label":"Follow-up Scans","perTest":5,"segment":"FLW"},
+    {"key":"arrtbdoLumbar","label":"Lumbar Spine","perTest":10,"segment":"LUM"},
+    {"key":"arrtbdoHip","label":"Proximal Femur","perTest":6,"segment":"HIP"},
+    {"key":"arrtbdoForearm","label":"Forearm","perTest":4,"segment":"FOR"}
+  ],
+  "trainingSets": [
+    {"name":"Bone Health and Risks","categories":["arrtbdoBone"]},
+    {"name":"Patient Prep, Protection and Equipment","categories":["arrtbdoPrep","arrtbdoProtection","arrtbdoPhysics"]},
+    {"name":"Dose and Quality Control","categories":["arrtbdoDose","arrtbdoQuality"]},
+    {"name":"Measurements and Follow-up","categories":["arrtbdoMeasures","arrtbdoFollow"]},
+    {"name":"Lumbar Spine","categories":["arrtbdoLumbar"]},
+    {"name":"Hip and Forearm","categories":["arrtbdoHip","arrtbdoForearm"]}
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {"hue":285,"saturation":75,"lightness":10},
+  "mascot":"arrt",
+  "copy": {
+    "guestPrompt": "to save your BDO practice results and review missed DXA questions",
+    "trainingSub": "Work through six sets of 20 questions. Practice positioning the patient, checking image quality and comparing scans.",
+    "testsHeading": "BDO practice tests · 60 questions each · raw scores",
+    "heroSubs": [
+      "Start with Bone Health and Risks, then practice patient care and DXA technique.",
+      "Use the explanations to check why each scan position matters.",
+      "Try a 60-question test to find the areas you need to review.",
+      "Review your missed questions, then try the test again.",
+      "All six sets and both tests complete. Check your state's licensing requirements."
+    ],
+    "sourceLine": "Original questions based on ARRT's January 2027 BDO outline. Your state determines passing. Practice shows your raw score."
+  },
+  "catalog": {
+    "blurb": "ARRT Bone Densitometry Equipment Operator state licensing exam. Practice DXA positioning, patient preparation, radiation safety and image quality.",
+    "org": "American Registry of Radiologic Technologists · Bone Densitometry Equipment Operator",
+    "group": "Healthcare certification exams",
+    "aliases": "arrt bdo arrtbdo dxa dexa densitometry operator bone density",
+    "searchCases": [["arrt bdo","US"],["bone densitometry equipment operator","US"],["arrtbdo","US"],["bone density","US"]],
+    "related": ["lmrt","arrt","arrtct"]
+  },
+  "shareCard": {
+    "title": "ARRT BDO Practice Test",
+    "description": "Practice 120 DXA questions for the Bone Densitometry Equipment Operator exam, with explanations for each answer."
+  },
+  "facts": {
+    "answer": "ARRT administers the Bone Densitometry Equipment Operator (BDO) exam for state licensing agencies. You have 90 minutes for 85 questions. ARRT reports the number you answered correctly on the 60 scored items to your state, which decides whether you pass.",
+    "rows": [
+      {"label":"Questions","value":"60 scored and 25 unscored pilot questions"},
+      {"label":"Test time","value":"90 minutes"},
+      {"label":"Passing score","value":"Set by your state licensing agency"}
+    ],
+    "basedOn": "the ARRT 2026 Handbook for State Candidates and the BDO content specifications effective January 1, 2027, checked December 2026",
+    "source": {
+      "name": "ARRT Bone Densitometry Equipment Operator content specifications",
+      "url": "https://assets-us-01.kc-usercontent.com:443/406ac8c6-58e8-00b3-e3c1-0c312965deb2/6b63bad6-0c74-4921-b8c0-2c5900040ff1/Bone_Densitometry_Equipment_Operator_Content_Specifications_2027.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free ARRT BDO Practice Test 2026 - 2027 Bone Densitometry Prep",
+    "metaDescription": "Practice 120 original ARRT BDO questions on DXA patient care, radiation safety, image quality and scan positioning. Includes two 60-question tests with explanations.",
+    "description": "Prepare for the ARRT Bone Densitometry Equipment Operator state licensing exam with 120 original questions. Practice dual-energy X-ray absorptiometry (DXA) from the first patient history to the follow-up scan. Check whether the hip is rotated correctly, decide which lumbar levels to include and work out whether a change in bone mineral density is significant.",
+    "keywords": "ARRT BDO practice test, bone densitometry equipment operator exam, DXA practice questions, DEXA operator state licensing exam, ARRT bone density exam 2027",
+    "currency": "USD",
+    "subtitle": "120 questions for the ARRT Bone Densitometry Equipment Operator exam. Free to start, no account needed.",
+    "featureList": [
+      "120 original BDO practice questions",
+      "Two 60-question tests matching the January 2027 scored outline",
+      "Six training sets of 20 questions",
+      "Lumbar spine, hip and forearm cases",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Start with bone health, then work through patient preparation, radiation protection, quality control and scan technique. Each set has 20 questions. Revisit missed questions until you can explain each choice.",
+    "howTest": "Each test has 60 questions in the proportions ARRT uses for scored items from January 2027. Tigertest shows the number correct and your percentage. Your state sets the actual passing score.",
+    "blueprintHeading": "What the BDO exam covers",
+    "blueprintIntro": "The ARRT outline effective January 1, 2027 puts 25 of 60 scored questions in procedures. Practice the patient position, anatomy, region selection and follow-up steps for each site. The outline in force through December 2026 has 12 patient care and 15 image production questions. Safety and procedures keep the same counts.",
+    "contentAreas": [
+      {"name":"Patient Care","weight":"13 of 60"},
+      {"name":"Safety","weight":"8 of 60"},
+      {"name":"Image Production","weight":"14 of 60"},
+      {"name":"Procedures","weight":"25 of 60"}
+    ],
+    "studyHeading": "How to study for the BDO exam",
+    "studyTips": [
+      {"title":"Rehearse a patient intake","body":"Practice asking about recent contrast studies, supplements, prior fractures and hip surgery. For each answer, decide whether it affects timing, positioning or the site you can measure."},
+      {"title":"Check the landmarks","body":"Sketch the lumbar spine, hip and forearm. Mark the boundaries of each region you would analyze. Explain how to recognize inadequate hip rotation or an incorrectly placed forearm reference line."},
+      {"title":"Separate calibration from precision","body":"Describe what a phantom can tell you about the scanner. Then explain why a precision study requires repeated patient scans with repositioning."},
+      {"title":"Compare two visits","body":"Check that the site, scanner and analysis regions are comparable. Calculate the change in bone mineral density and compare it with the facility's least significant change for that site."}
+    ],
+    "faqHeading": "Common questions about the ARRT BDO exam",
+    "faqs": [
+      {"q":"Who takes the BDO exam?","a":"State licensing agencies approve candidates for this exam. ARRT administers it and sends results to the licensing agency. ARRT certification and registration in Bone Densitometry follow a separate pathway."},
+      {"q":"How many questions are on the ARRT BDO exam?","a":"There are 85 questions in 90 minutes. ARRT scores 60 and includes 25 unscored pilot questions. Each Tigertest practice test covers the 60 scored items and leaves out the pilots."},
+      {"q":"What score do I need to pass?","a":"Your state licensing agency decides whether you pass based on the number of correct answers ARRT reports. Check the requirements for your state. Tigertest shows your raw score."},
+      {"q":"What changes in January 2027?","a":"The new ARRT outline moves one scored question from image production to patient care. The total stays at 60 scored questions. These practice tests use the new distribution."},
+      {"q":"Which scan sites should I study?","a":"The procedures section covers the lumbar spine, proximal femur and forearm. Learn how to position each site, locate the region of interest, recognize artifacts and reproduce the scan on a later visit."},
+      {"q":"Does Tigertest use actual ARRT questions?","a":"Tigertest writes original questions from the public outline and published DXA guidance. These text exercises help you practice decisions about scans. They do not include patient images. Tigertest is independent of ARRT."}
+    ],
+    "ctaHeading": "Practice for the BDO exam",
+    "ctaText": "Start with a set of 20 questions or try a 60-question practice test."
+  }
+}

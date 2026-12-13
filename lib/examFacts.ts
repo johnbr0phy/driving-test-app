@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  arrtbdo: {
+    answer:
+      "ARRT administers the Bone Densitometry Equipment Operator (BDO) exam for state licensing agencies. You have 90 minutes for 85 questions. ARRT reports the number you answered correctly on the 60 scored items to your state, which decides whether you pass.",
+    rows: [
+      { label: "Questions", value: "60 scored and 25 unscored pilot questions" },
+      { label: "Test time", value: "90 minutes" },
+      { label: "Passing score", value: "Set by your state licensing agency" },
+    ],
+    basedOn: "the ARRT 2026 Handbook for State Candidates and the BDO content specifications effective January 1, 2027, checked December 2026",
+    source: { name: "ARRT Bone Densitometry Equipment Operator content specifications", url: "https://assets-us-01.kc-usercontent.com:443/406ac8c6-58e8-00b3-e3c1-0c312965deb2/6b63bad6-0c74-4921-b8c0-2c5900040ff1/Bone_Densitometry_Equipment_Operator_Content_Specifications_2027.pdf" },
+  },
   faaamg: {
     answer:
       "The FAA General (AMG) written test covers 12 subjects common to the Airframe and Powerplant ratings. You have two hours to answer 60 multiple-choice questions. The passing score is 70%.",

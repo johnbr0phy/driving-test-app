@@ -10,12 +10,20 @@ Every question is original. No FAA, school or commercial test items were used.
 
 ## Technical references
 
-- FAA-H-8083-30B, Aviation Maintenance Technician Handbook - General, 2023. https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf (fetched 2026-12-13). Each source tag uses the printed chapter and page. Chapters 1 and 2 cover ground operations and FAA maintenance records. Chapters 3 to 10 cover shop math, drawings, physics, weight and balance, hardware, corrosion, fluid lines and inspection. Chapters 12 and 14 cover circuits and human factors. Regulatory questions use the handbook's discussion of standard Part 43 and Part 91 cases. The eCFR XML endpoint was unavailable. Special operating programs, recent rule changes, dates and administrative fees are out of scope.
+- FAA-H-8083-30B, Aviation Maintenance Technician Handbook - General, 2023. https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf (fetched 2026-12-13). Each source tag uses the printed chapter and page. Chapters 1 and 2 cover ground operations and FAA maintenance records. Chapters 3 to 10 cover shop math, drawings, physics, weight and balance, hardware, corrosion, fluid lines and inspection. Chapter 11 covers micrometers. Chapters 12 and 14 cover circuits and human factors. Regulatory questions use the handbook's discussion of standard Part 43 and Part 91 cases. The eCFR XML endpoint was unavailable. Special operating programs, recent rule changes, dates and administrative fees are out of scope.
 - FAA handbook index. https://www.faa.gov/regulations_policies/handbooks_manuals/aviation (fetched 2026-12-13). Current General handbook link.
 
 Each of the four 50-question text practice tests has four options per question. The FAA companion guide confirms one correct response per question but does not specify the number of options. They do not reproduce the FAA figure supplement, the full 60-question length, practical tasks or oral assessments. Aircraft-specific servicing and actual repair work require current applicable maintenance data.
 
 ## Federal rules
 
-- 14 CFR Part 43, 2026 annual edition, US Government Publishing Office. https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf (fetched 2026-12-13). Sections 43.9(a), 43.10(d), 43.11(a) and (b), 43.13(a), and 43.15(c) and (d). Ordinary maintenance entries, life-limited parts transferred intact, inspections and equipment.
-- 14 CFR Part 91, 2026 annual edition, US Government Publishing Office. https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf (fetched 2026-12-13). Section 91.409(b) on the en route allowance and the next inspection interval.
+- 14 CFR Part 43, 2026 annual edition, US Government Publishing Office. https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf (fetched 2026-12-13). Sections 43.9(a), 43.10(a), (c)(2) and (d), 43.11(a) and (b), 43.13(a), and 43.15(c) and (d). Ordinary maintenance entries, life-limited parts transferred intact, inspections and equipment.
+- 14 CFR Part 91, 2026 annual edition, US Government Publishing Office. https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf (fetched 2026-12-13). Sections 91.403(d) and 91.409(b) on permission to alter an aircraft under a supplemental type certificate, the en route allowance and the next inspection interval.
+
+## Question review, 2026-12-13
+
+Rechecked the General subjects against FAA-S-ACS-1 Area I and the sources above. Each question maps to its supporting page or regulation through `keysources.json` and `facts.py`. Recalculated the numerical answers and added checks for drawing tolerance, negative moments on removal, percentages, buoyancy and micrometer readings.
+
+- Materials and ground operations use FAA-H-8083-30B pp. 7-19 to 7-20 for normalizing versus furnace cooling in full annealing, and p. 1-19 items 3 and 10 for monitoring brakes during a tow and applying them only on a tow team member's command in an emergency.
+- Checked maintenance records, inspections and test equipment against 14 CFR Part 43. Checked written permission to use another holder's supplemental type certificate against 14 CFR 91.403(d) and the 100-hour inspection allowance against 91.409(b).
+- Replaced repeated exercises with applications including drawing revisions and tolerances (pp. 4-8 to 4-9), tubing and hose limits (pp. 9-3 and 9-21), eddy current calibration (p. 10-21), micrometer readings (p. 11-22), job task analysis, shift turnover and interruption recovery (pp. 14-10 and 14-14 to 14-16).

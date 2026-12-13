@@ -4,7 +4,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-001",
-      "sourceQuestionId": "PC-GEN-001"
+      "sourceQuestionId": "PC-GEN-001",
+      "question": "Which exposure is a pure risk?",
+      "explanation": "Pure risk offers the possibility of loss or no loss. A change in resale price can also produce a gain, making that exposure speculative.",
+      "optionA": "Outcome of a wager",
+      "optionB": "Fire damage to a rental house",
+      "optionC": "Change in a home's resale price",
+      "optionD": "Return on a business investment"
     }
   },
   {
@@ -36,7 +42,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-005",
-      "sourceQuestionId": "PC-GEN-005"
+      "sourceQuestionId": "PC-GEN-005",
+      "question": "After buying theft insurance, which behavior illustrates morale hazard?",
+      "explanation": "Morale hazard is carelessness encouraged by insurance. Exaggerating a loss or staging a break-in involves dishonesty, a moral hazard. Installing locks reduces the risk.",
+      "optionA": "Overstating the value of stolen goods",
+      "optionB": "Installing locks to earn a discount",
+      "optionC": "Filing a claim for a staged break-in",
+      "optionD": "Getting careless about locking doors"
     }
   },
   {
@@ -44,7 +56,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-006",
-      "sourceQuestionId": "PC-GEN-006"
+      "sourceQuestionId": "PC-GEN-006",
+      "question": "What does the law of large numbers predict as a pool of similar independent risks grows?",
+      "explanation": "As the pool grows, the average loss per exposure tends toward the expected average. Adding similar risks improves prediction without reducing each policy's expected loss.",
+      "optionA": "Fewer claims in total",
+      "optionB": "Less damage per claim",
+      "optionC": "More stable average losses",
+      "optionD": "Lower expected loss per policy"
     }
   },
   {
@@ -52,7 +70,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-007",
-      "sourceQuestionId": "PC-GEN-007"
+      "sourceQuestionId": "PC-GEN-007",
+      "question": "One flood can damage every house in an insurer's portfolio. Which condition for insurability suffers?",
+      "explanation": "When one event affects many homes, the losses are correlated. Adding more similar homes in the same floodplain does little to spread that risk.",
+      "optionA": "Measurable losses",
+      "optionB": "Similar exposures",
+      "optionC": "Independent exposures",
+      "optionD": "Accidental losses"
     }
   },
   {
@@ -68,7 +92,10 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-009",
-      "sourceQuestionId": "PC-GEN-009"
+      "sourceQuestionId": "PC-GEN-009",
+      "question": "By raising a property deductible, which technique does the insured use for the extra amount?",
+      "explanation": "The insured keeps more of each covered loss. The insurer still takes the risk above the deductible, subject to the policy limit.",
+      "optionC": "Loss reduction"
     }
   },
   {
@@ -76,7 +103,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-010",
-      "sourceQuestionId": "PC-GEN-010"
+      "sourceQuestionId": "PC-GEN-010",
+      "question": "When does the HO-3 measure an owner's insurable interest for a property claim?",
+      "explanation": "The HO-3 limits payment to the insured's interest at the time of loss and the applicable limit. An owner who sold the property before the loss may no longer have a financial interest.",
+      "optionA": "When the application is signed",
+      "optionB": "When the policy takes effect",
+      "optionC": "When the loss occurs",
+      "optionD": "When the claim is paid"
     }
   },
   {
@@ -84,7 +117,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-011",
-      "sourceQuestionId": "PC-GEN-011"
+      "sourceQuestionId": "PC-GEN-011",
+      "question": "What is the goal of indemnity in property insurance?",
+      "explanation": "Indemnity aims to compensate the insured for the actual financial loss. The policy limit caps payment and may exceed the loss.",
+      "optionA": "Fund an upgrade to current standards",
+      "optionB": "Restore the prior financial position",
+      "optionC": "Pay the original purchase price",
+      "optionD": "Match the property's insured limit"
     }
   },
   {
@@ -92,7 +131,10 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-012",
-      "sourceQuestionId": "PC-GEN-012"
+      "sourceQuestionId": "PC-GEN-012",
+      "question": "An insurer offers its standard wording on a take-it-or-leave-it basis. What type of contract is this?",
+      "explanation": "Adhesion means one party supplies the terms and the other may accept or reject them. An aleatory contract ties performance to an uncertain event.",
+      "optionD": "Aleatory"
     }
   },
   {
@@ -100,7 +142,11 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-013",
-      "sourceQuestionId": "PC-GEN-013"
+      "sourceQuestionId": "PC-GEN-013",
+      "question": "An $800 premium might yield no claim or a $200,000 fire payment. Which contract feature does this illustrate?",
+      "explanation": "An aleatory contract depends on an uncertain event, so the values exchanged may differ greatly. Unilateral describes which party makes an enforceable promise.",
+      "optionB": "Adhesion",
+      "optionD": "Unilateral"
     }
   },
   {
@@ -108,7 +154,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-014",
-      "sourceQuestionId": "PC-GEN-014"
+      "sourceQuestionId": "PC-GEN-014",
+      "question": "What type of contract exchanges an act by the applicant for an enforceable promise from the insurer?",
+      "explanation": "In a unilateral contract, performance by one party secures the other's promise. A bilateral contract exchanges promises on both sides."
     }
   },
   {
@@ -116,7 +164,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-015",
-      "sourceQuestionId": "PC-GEN-015"
+      "sourceQuestionId": "PC-GEN-015",
+      "question": "What contract element consists of the premium exchanged for the insurer's promise to cover losses?",
+      "explanation": "Consideration is what the parties exchange. Offer and acceptance establish that the parties agree to the terms."
     }
   },
   {
@@ -124,7 +174,8 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-016",
-      "sourceQuestionId": "PC-GEN-016"
+      "sourceQuestionId": "PC-GEN-016",
+      "question": "An applicant gives an answer believed true without guaranteeing its accuracy. What is this statement?"
     }
   },
   {
@@ -132,7 +183,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-019",
-      "sourceQuestionId": "PC-GEN-019"
+      "sourceQuestionId": "PC-GEN-019",
+      "question": "A customer relies on an insurer's repeated assurances that late payments are acceptable. What doctrine may bar a lapse denial?",
+      "explanation": "Estoppel can prevent an insurer from taking a position inconsistent with assurances on which the insured reasonably relied to their detriment. Rescission would undo the contract."
     }
   },
   {
@@ -140,7 +193,11 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-020",
-      "sourceQuestionId": "PC-GEN-020"
+      "sourceQuestionId": "PC-GEN-020",
+      "question": "What is an underwriter's main job?",
+      "explanation": "An underwriter evaluates individual risks and decides whether to accept them and on what terms. Adjusters handle claims.",
+      "optionB": "Set portfolio reserves",
+      "optionD": "Develop rating tables"
     }
   },
   {
@@ -156,7 +213,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-022",
-      "sourceQuestionId": "PC-GEN-022"
+      "sourceQuestionId": "PC-GEN-022",
+      "question": "What is an insurance rate?",
+      "explanation": "A rate prices one unit of exposure. Multiplying the rate by the number of units gives the base premium.",
+      "optionA": "Maximum payment per loss",
+      "optionB": "Commission per policy sold",
+      "optionC": "Premium for the full term",
+      "optionD": "Price per exposure unit"
     }
   },
   {
@@ -164,7 +227,8 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-023",
-      "sourceQuestionId": "PC-GEN-023"
+      "sourceQuestionId": "PC-GEN-023",
+      "question": "An insurer pays another carrier to assume part of its exposure on a large account. What is this?"
     }
   },
   {
@@ -172,7 +236,10 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-025",
-      "sourceQuestionId": "PC-GEN-025"
+      "sourceQuestionId": "PC-GEN-025",
+      "question": "The agency contract specifically allows a producer to issue binders. What authority does this grant?",
+      "explanation": "Express authority comes directly from the insurer's instructions. Implied authority covers actions the agent reasonably understands those instructions to allow without a specific grant.",
+      "optionC": "Emergency authority"
     }
   },
   {
@@ -180,7 +247,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-026",
-      "sourceQuestionId": "PC-GEN-026"
+      "sourceQuestionId": "PC-GEN-026",
+      "question": "An insurer leads a customer to reasonably believe a producer can bind coverage despite a private restriction. What authority may arise?",
+      "explanation": "Apparent authority rests on a customer's reasonable belief caused by the insurer's conduct. Implied authority rests on the agent's understanding of the insurer's instructions."
     }
   },
   {
@@ -188,7 +257,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-027",
-      "sourceQuestionId": "PC-GEN-027"
+      "sourceQuestionId": "PC-GEN-027",
+      "question": "When a captive agent issues a binder within the agency agreement, whom does the agent represent?",
+      "explanation": "A captive agent acts for the insurer within the authority it grants. A broker placing coverage for a buyer has a different role.",
+      "optionA": "Applicant",
+      "optionB": "Insurer",
+      "optionC": "Mortgage lender",
+      "optionD": "Retail broker"
     }
   },
   {
@@ -196,7 +271,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-GEN-028",
-      "sourceQuestionId": "PC-GEN-028"
+      "sourceQuestionId": "PC-GEN-028",
+      "question": "What does an authorized producer provide by issuing a binder?",
+      "explanation": "A binder supplies short-term coverage while the policy is being prepared. It does not guarantee the final premium or issuance of a permanent policy.",
+      "optionA": "A firm renewal offer",
+      "optionB": "A permanent policy amendment",
+      "optionC": "A guaranteed final premium",
+      "optionD": "Temporary insurance coverage"
     }
   },
   {
@@ -222,11 +303,11 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-002",
       "category": "pcGeneral",
-      "question": "What must the Kansas commissioner serve before hearing an unfair trade case against an agent?",
-      "optionA": "Notice of revocation",
+      "question": "What must the Kansas commissioner serve on an agent before an unfair trade practices hearing?",
+      "optionA": "Order to cease and desist",
       "optionB": "Statement of charges",
-      "optionC": "Examiner's final report",
-      "optionD": "Restitution order",
+      "optionC": "Notice of license suspension",
+      "optionD": "Consumer restitution order",
       "correctAnswer": "B",
       "correctIndex": 1,
       "explanation": "The commissioner serves the charges before holding a hearing. A decision on restitution comes after the findings. (K.S.A. 40-2406)",
@@ -239,11 +320,11 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-003",
       "category": "pcGeneral",
-      "question": "After finding an unfair practice, what can Kansas order to repay the affected consumer?",
-      "optionA": "Surrender of the license",
-      "optionB": "Transfer of reserves",
+      "question": "After finding an unfair practice, which remedy may the Kansas commissioner order for affected consumers?",
+      "optionA": "Waiver of future deductibles",
+      "optionB": "Extension of policy terms",
       "optionC": "Refund of premiums",
-      "optionD": "Sale of the agency",
+      "optionD": "Increase in coverage limits",
       "correctAnswer": "C",
       "correctIndex": 2,
       "explanation": "The commissioner may require a premium refund or payment of money withheld. A license penalty does not return funds to a customer. (K.S.A. 40-2407)",
@@ -273,7 +354,7 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-005",
       "category": "pcGeneral",
-      "question": "A Kansas producer advises a buyer directly on a specific policy's exclusions. Which licensed activity fits?",
+      "question": "A Kansas agent advises a buyer about exclusions in a policy the agent sells. What activity is this?",
       "optionA": "Negotiation",
       "optionB": "Appointment",
       "optionC": "Underwriting",
@@ -307,14 +388,14 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-007",
       "category": "pcGeneral",
-      "question": "Who must a Kansas agency identify as responsible for its compliance with insurance law?",
+      "question": "Who must a Kansas insurance agency designate to oversee compliance with insurance laws?",
       "optionA": "Corporate attorney",
       "optionB": "Majority owner",
       "optionC": "Resident director",
-      "optionD": "Licensed agent",
+      "optionD": "Licensed producer",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "A business entity must name a licensed agent responsible for compliance and provide that agent's address. Ownership alone does not qualify someone. (K.S.A. 40-4905)",
+      "explanation": "A business entity must identify a licensed insurance agent by name and address. Ownership alone does not qualify someone. (K.S.A. 40-4905)",
       "sourceQuestionId": "PCKS-KSREG-007"
     }
   },
@@ -324,14 +405,14 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-008",
       "category": "pcGeneral",
-      "question": "Which database may Kansas use to check an incoming nonresident agent's licensing status?",
-      "optionA": "NAIC producer records",
-      "optionB": "Insurance guaranty roster",
-      "optionC": "Motor vehicle records",
-      "optionD": "State claims register",
+      "question": "Where may Kansas verify a nonresident applicant's insurance license under K.S.A. 40-4906?",
+      "optionA": "NAIC producer database",
+      "optionB": "Insurer appointment lists",
+      "optionC": "Agency personnel files",
+      "optionD": "Continuing education records",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Kansas allows verification through the producer database maintained by the NAIC or its affiliates. The guaranty association deals with insurer insolvency. (K.S.A. 40-4906)",
+      "explanation": "The commissioner may use the producer database maintained by the NAIC or its affiliates or subsidiaries. An appointment shows a relationship with a carrier and does not establish current license status.",
       "sourceQuestionId": "PCKS-KSREG-008"
     }
   },
@@ -341,14 +422,14 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-009",
       "category": "pcGeneral",
-      "question": "A Kansas nonresident agent moves between other states. What accompanies the address change filed in Kansas?",
-      "optionA": "Former employer's release",
+      "question": "A Kansas nonresident agent moves between other states. What must accompany the address change?",
+      "optionA": "Prior state's clearance letter",
       "optionB": "New home state's certification",
-      "optionC": "Updated bond application",
-      "optionD": "Copy of the agency lease",
+      "optionC": "Replacement appointment form",
+      "optionD": "Proof of continuing education",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The agent has 30 days to file the change and provide certification from the new resident state. A lease does not establish license status. (K.S.A. 40-4906)",
+      "explanation": "The agent must file the change and provide certification from the new resident state within 30 days. A clearance letter from the former state does not establish new residency status.",
       "sourceQuestionId": "PCKS-KSREG-009"
     }
   },
@@ -358,11 +439,11 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-010",
       "category": "pcGeneral",
-      "question": "Who can receive temporary Kansas authority when an individual agent enters active military service?",
-      "optionA": "County clerk",
-      "optionB": "Largest policyholder",
-      "optionC": "Agent's designee",
-      "optionD": "Company's auditor",
+      "question": "A Kansas agent enters active military service. Who is specifically eligible for a temporary license?",
+      "optionA": "Agent's senior employee",
+      "optionB": "Agency's claims adjuster",
+      "optionC": "Person the agent designates",
+      "optionD": "Insurer's branch manager",
       "correctAnswer": "C",
       "correctIndex": 2,
       "explanation": "An agent entering active military service can name someone to keep the business running. The commissioner decides whether to issue the license. (K.S.A. 40-4907)",
@@ -392,10 +473,10 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-012",
       "category": "pcGeneral",
-      "question": "Who may sponsor a temporary Kansas agent if the commissioner requires sponsorship?",
+      "question": "Who can sponsor a temporary Kansas licensee if the commissioner requires a sponsor?",
       "optionA": "Licensed agent or insurer",
-      "optionB": "Executor or beneficiary",
-      "optionC": "Bank or trust company",
+      "optionB": "Executor or estate trustee",
+      "optionC": "Agency owner or director",
       "optionD": "Attorney or accountant",
       "correctAnswer": "A",
       "correctIndex": 0,
@@ -409,14 +490,14 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-013",
       "category": "pcGeneral",
-      "question": "How many hours of ethics training must a Kansas resident P&C agent complete every two years?",
-      "optionA": "At least 1",
-      "optionB": "At least 6",
-      "optionC": "At least 3",
-      "optionD": "At least 4",
+      "question": "What is the usual minimum for ethics training per two-year term for Kansas resident P&C agents?",
+      "optionA": "1 hour",
+      "optionB": "6 hours",
+      "optionC": "3 hours",
+      "optionD": "4 hours",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "At least three of the required credits must cover insurance ethics. They count toward the total rather than adding to it. (K.S.A. 40-4903)",
+      "explanation": "At least three of the usual 18 continuing education credits must cover insurance ethics. They count toward the total. (K.S.A. 40-4903)",
       "sourceQuestionId": "PCKS-KSREG-013"
     }
   },
@@ -443,14 +524,14 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-015",
       "category": "pcGeneral",
-      "question": "How long after the current Kansas biennium must an agent keep course attendance records?",
-      "optionA": "One more biennium",
-      "optionB": "Two more biennia",
+      "question": "How long must a Kansas agent keep attendance certificates after the current continuing education period ends?",
+      "optionA": "Two more years",
+      "optionB": "Four more years",
       "optionC": "One more year",
       "optionD": "Six more months",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Keep the course record and attendance certificate through the rest of the current period and the entire following biennium. (K.S.A. 40-4903)",
+      "explanation": "Keep the course record and attendance certificate through the rest of the current period and the entire next two-year period. (K.S.A. 40-4903)",
       "sourceQuestionId": "PCKS-KSREG-015"
     }
   },
@@ -460,7 +541,7 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-016",
       "category": "pcGeneral",
-      "question": "A Kansas agent receives a department inquiry about a complaint. What reply deadline applies?",
+      "question": "The Kansas commissioner asks an agent about a written consumer complaint. What reply deadline applies?",
       "optionA": "30 business days",
       "optionB": "20 calendar days",
       "optionC": "14 calendar days",
@@ -511,11 +592,11 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-019",
       "category": "pcGeneral",
-      "question": "Who alerts the Kansas P&C guaranty association when a member insurer is declared insolvent?",
-      "optionA": "County treasurer",
+      "question": "Who must notify the Kansas P&C guaranty association of a member insurer's insolvency?",
+      "optionA": "Court-appointed receiver",
       "optionB": "Insurance commissioner",
-      "optionC": "Attorney general",
-      "optionD": "Producer of record",
+      "optionC": "Association chair",
+      "optionD": "Insurer's corporate secretary",
       "correctAnswer": "B",
       "correctIndex": 1,
       "explanation": "The commissioner must notify the association within three regular business days after receiving the insolvency determination. Producers do not give the statutory notice. (K.S.A. 40-2908)",
@@ -528,9 +609,9 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-020",
       "category": "pcGeneral",
-      "question": "Whose investment income must Kansas consider when evaluating a property insurer's rates?",
-      "optionA": "Insurance company",
-      "optionB": "Local producer",
+      "question": "Whose investment earnings must Kansas consider when reviewing a property rate filing?",
+      "optionA": "Insurer",
+      "optionB": "Producer",
       "optionC": "Policyholder",
       "optionD": "Mortgage lender",
       "correctAnswer": "A",
@@ -545,11 +626,11 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-021",
       "category": "pcGeneral",
-      "question": "An insurer files a Kansas homeowners rating plan. What timing detail belongs in the filing?",
+      "question": "Which date must a Kansas insurer include in a homeowners rate filing?",
       "optionA": "Proposed effective date",
-      "optionB": "First claim payment date",
-      "optionC": "Last producer renewal",
-      "optionD": "Next agency audit date",
+      "optionB": "Next rate review date",
+      "optionC": "Last audit completion date",
+      "optionD": "First renewal mailing date",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "A rate filing identifies when the plan is to take effect and the scope of coverage. Agent renewal dates are separate from the plan. (K.S.A. 40-955)",
@@ -562,10 +643,10 @@
       "state": "KS",
       "questionId": "PCKS-KSREG-022",
       "category": "pcGeneral",
-      "question": "A producer offers a secret premium discount outside a Kansas property policy to secure the sale. What is this?",
+      "question": "A Kansas producer offers a premium discount outside the policy and filed rates to secure a sale. What is this?",
       "optionA": "Coinsurance",
       "optionB": "Rebating",
-      "optionC": "Defamation",
+      "optionC": "Misrepresentation",
       "optionD": "Twisting",
       "correctAnswer": "B",
       "correctIndex": 1,
@@ -579,14 +660,14 @@
       "state": "KS",
       "questionId": "PCKS-KSPOL-001",
       "category": "pcPolicy",
-      "question": "What permission does Kansas normally require before an insurer switches legal notices to email?",
+      "question": "What does Kansas generally require before an insurer begins delivering policy notices by email?",
       "optionA": "Affirmative consent",
-      "optionB": "Silence after notice",
+      "optionB": "No objection to a mailed notice",
       "optionC": "Prior electronic payment",
-      "optionD": "Online quote request",
+      "optionD": "An online application",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The recipient must agree to electronic delivery and must not have withdrawn consent. A payment made online is not that agreement. (K.S.A. 40-5804)",
+      "explanation": "After the required disclosures, the recipient must consent or confirm consent electronically in a way that demonstrates access. Online payment alone does not suffice. (K.S.A. 40-5804)",
       "sourceQuestionId": "PCKS-KSPOL-001"
     }
   },
@@ -596,11 +677,11 @@
       "state": "KS",
       "questionId": "PCKS-KSPOL-002",
       "category": "pcPolicy",
-      "question": "Under Kansas claims rules, what must an insurer identify in a statement with a claim payment?",
-      "optionA": "Coverage paying the claim",
-      "optionB": "Date of the next premium",
-      "optionC": "Claimant's renewal rating",
-      "optionD": "Agent who sold the policy",
+      "question": "Under Kansas settlement rules, what must the statement accompanying a payment to an insured identify?",
+      "optionA": "Coverage used for payment",
+      "optionB": "Remaining annual limit",
+      "optionC": "Adjuster who approved payment",
+      "optionD": "Deadline to request appraisal",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "Payment statements identify the coverage used for the payment. Routinely omitting this information can be an unfair claims practice. (K.S.A. 40-2404)",
@@ -613,11 +694,11 @@
       "state": "KS",
       "questionId": "PCKS-KSPOL-003",
       "category": "pcPolicy",
-      "question": "A Kansas property insurer routinely denies claims without reviewing available facts. Which duty is at issue?",
-      "optionA": "Investigating losses reasonably",
-      "optionB": "Documenting premium receipts",
-      "optionC": "Disclosing producer compensation",
-      "optionD": "Explaining nonrenewal terms",
+      "question": "A Kansas insurer routinely denies claims without reviewing available facts. Which settlement duty does it breach?",
+      "optionA": "Investigate losses reasonably",
+      "optionB": "Acknowledge notices promptly",
+      "optionC": "Explain policy exclusions",
+      "optionD": "Provide claim forms promptly",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "An insurer must conduct a reasonable investigation based on available information before refusing payment. A routine failure can amount to an unfair settlement practice. (K.S.A. 40-2404)",
@@ -630,14 +711,14 @@
       "state": "KS",
       "questionId": "PCKS-KSPOL-004",
       "category": "pcPolicy",
-      "question": "A Kansas insurer routinely delays coverage decisions. Which step starts the reasonable period to accept or deny?",
-      "optionA": "Payment of a deductible",
+      "question": "Under Kansas claims rules, when does the reasonable period to affirm or deny coverage begin?",
+      "optionA": "Receipt of the first loss notice",
       "optionB": "Completion of proof of loss",
-      "optionC": "Initial application for coverage",
-      "optionD": "First premium installment",
+      "optionC": "Appointment of an adjuster",
+      "optionD": "Inspection of damaged property",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The settlement standard looks to a reasonable period after proof of loss is complete. It does not depend on a deductible payment. (K.S.A. 40-2404)",
+      "explanation": "The period runs from completion of proof of loss. Routinely failing to decide within a reasonable time after that point can be an unfair settlement practice. (K.S.A. 40-2404)",
       "sourceQuestionId": "PCKS-KSPOL-004"
     }
   },
@@ -654,7 +735,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-002",
-      "sourceQuestionId": "PC-POL-002"
+      "sourceQuestionId": "PC-POL-002",
+      "question": "Where does a property policy set out the insurer's basic promise to pay for losses?",
+      "explanation": "The insuring agreement describes the protection the insurer promises. The declarations identify the insured property and limits."
     }
   },
   {
@@ -662,7 +745,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-004",
-      "sourceQuestionId": "PC-POL-004"
+      "sourceQuestionId": "PC-POL-004",
+      "question": "What do exclusions do in a property policy?",
+      "explanation": "An exclusion takes specified risks or losses outside the coverage grant. A limit caps the payment for a covered loss.",
+      "optionA": "Set the price for optional coverage",
+      "optionB": "Identify duties after a loss",
+      "optionC": "Set limits for particular property",
+      "optionD": "Remove specified causes of loss"
     }
   },
   {
@@ -670,7 +759,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-006",
-      "sourceQuestionId": "PC-POL-006"
+      "sourceQuestionId": "PC-POL-006",
+      "question": "An insurer issues a written amendment that changes the base form. Which wording governs?",
+      "explanation": "A rider, also called an endorsement, modifies the policy. Its specific change controls over conflicting language in the original form.",
+      "optionA": "Application terms",
+      "optionB": "Original declarations",
+      "optionC": "Printed base form",
+      "optionD": "Policy endorsement"
     }
   },
   {
@@ -686,7 +781,10 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-009",
-      "sourceQuestionId": "PC-POL-009"
+      "sourceQuestionId": "PC-POL-009",
+      "question": "A fire closes a bakery for two months. How is the lost income classified?",
+      "optionC": "Physical hazard",
+      "optionD": "Liability loss"
     }
   },
   {
@@ -694,7 +792,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-010",
-      "sourceQuestionId": "PC-POL-010"
+      "sourceQuestionId": "PC-POL-010",
+      "question": "Wind tears off a roof, letting rain soak the interior immediately. What role did the wind play?",
+      "explanation": "Wind started the chain of events that led directly to the interior damage. Whether the policy pays depends on the coverage terms and exclusions.",
+      "optionA": "Physical hazard",
+      "optionB": "Intervening cause",
+      "optionC": "Proximate cause",
+      "optionD": "Indirect loss"
     }
   },
   {
@@ -702,7 +806,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-011",
-      "sourceQuestionId": "PC-POL-011"
+      "sourceQuestionId": "PC-POL-011",
+      "question": "A machine would cost $9,000 to replace and has $2,000 depreciation. What is its usual actual cash value?",
+      "explanation": "Subtract $2,000 of depreciation from the $9,000 cost of an equivalent new machine. The full $9,000 would be its replacement cost.",
+      "optionA": "$7,000",
+      "optionB": "$2,000",
+      "optionC": "$11,000",
+      "optionD": "$9,000"
     }
   },
   {
@@ -710,7 +820,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-012",
-      "sourceQuestionId": "PC-POL-012"
+      "sourceQuestionId": "PC-POL-012",
+      "question": "An 80% coinsurance clause applies to a building valued at $500,000 at loss. What minimum limit avoids a penalty?",
+      "explanation": "The required amount is 80% of the building's value at the time of loss, or $400,000. A higher limit is possible but unnecessary to meet the clause.",
+      "optionA": "$500,000",
+      "optionB": "$400,000",
+      "optionC": "$300,000",
+      "optionD": "$100,000"
     }
   },
   {
@@ -718,7 +834,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-013",
-      "sourceQuestionId": "PC-POL-013"
+      "sourceQuestionId": "PC-POL-013",
+      "question": "A building owner carries less insurance than the coinsurance clause requires. How can that affect a partial loss?",
+      "explanation": "The insurer compares the amount purchased with the amount required and may reduce payment proportionately. The deductible is a separate calculation.",
+      "optionA": "Increases the deductible",
+      "optionB": "Splits payment between insurers",
+      "optionC": "Reduces the claim payment",
+      "optionD": "Lowers the building valuation"
     }
   },
   {
@@ -726,7 +848,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-014",
-      "sourceQuestionId": "PC-POL-014"
+      "sourceQuestionId": "PC-POL-014",
+      "question": "Two policies with $200,000 and $300,000 limits split a $50,000 covered loss pro rata. What is the smaller policy's share?",
+      "explanation": "The smaller limit represents $200,000 of the combined $500,000, or 40%. Its share is 40% of $50,000, or $20,000. Equal shares would have produced $25,000 each."
     }
   },
   {
@@ -734,7 +858,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-015",
-      "sourceQuestionId": "PC-POL-015"
+      "sourceQuestionId": "PC-POL-015",
+      "question": "Two insurers with $100,000 and $300,000 limits share a $250,000 loss by equal shares. What does each pay, respectively?",
+      "explanation": "Each pays $100,000 until the lower limit runs out. The larger policy then pays the remaining $50,000, for a total of $150,000.",
+      "optionA": "$62,500 and $187,500",
+      "optionB": "$125,000 and $125,000",
+      "optionC": "$50,000 and $200,000",
+      "optionD": "$100,000 and $150,000"
     }
   },
   {
@@ -742,7 +872,12 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-016",
-      "sourceQuestionId": "PC-POL-016"
+      "sourceQuestionId": "PC-POL-016",
+      "question": "A primary and an excess policy cover the same liability loss. When does the excess layer pay?",
+      "explanation": "Excess coverage for the same loss begins above the primary limit. Paying the primary deductible does not exhaust that limit.",
+      "optionA": "When the primary deductible is met",
+      "optionC": "Once the primary insurer starts defense",
+      "optionD": "When the first settlement is offered"
     }
   },
   {
@@ -750,7 +885,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-017",
-      "sourceQuestionId": "PC-POL-017"
+      "sourceQuestionId": "PC-POL-017",
+      "question": "A covered loss is $4,800 with a $750 deductible and ample limits. How much does the insurer pay?",
+      "explanation": "Subtract the $750 deductible from $4,800. The insured bears $750 and the insurer pays $4,050.",
+      "optionA": "$4,800",
+      "optionB": "$4,050",
+      "optionC": "$750",
+      "optionD": "$5,550"
     }
   },
   {
@@ -758,7 +899,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-018",
-      "sourceQuestionId": "PC-POL-018"
+      "sourceQuestionId": "PC-POL-018",
+      "question": "A collision insurer pays its customer, then pursues the driver who caused the crash. What right is it exercising?",
+      "explanation": "Subrogation lets an insurer use the insured's right to recover from the responsible driver. Salvage concerns the value of damaged property."
     }
   },
   {
@@ -766,7 +909,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-019",
-      "sourceQuestionId": "PC-POL-019"
+      "sourceQuestionId": "PC-POL-019",
+      "question": "Which act after a collision could impair an insurer's subrogation rights?",
+      "explanation": "Signing a release after a loss can give up the claim the insurer would otherwise pursue against the other driver. Paying a deductible does not surrender that right.",
+      "optionA": "Taking photos before repairs",
+      "optionB": "Releasing the at-fault driver",
+      "optionC": "Paying the repair deductible",
+      "optionD": "Requesting a police report"
     }
   },
   {
@@ -774,7 +923,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-020",
-      "sourceQuestionId": "PC-POL-020"
+      "sourceQuestionId": "PC-POL-020",
+      "question": "The parties agree on coverage but dispute repair costs. Which HO-3 procedure lets each side select an expert?",
+      "explanation": "Each side selects an appraiser. If they disagree, they submit differences to an umpire, and agreement by any two sets the amount of loss. Coverage disputes remain separate."
     }
   },
   {
@@ -782,7 +933,11 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-021",
-      "sourceQuestionId": "PC-POL-021"
+      "sourceQuestionId": "PC-POL-021",
+      "question": "An owner wants to surrender damaged property and collect the full limit. Which condition lets the insurer refuse?",
+      "explanation": "The abandonment condition allows the insurer to refuse property the owner wants to surrender. The amount payable still depends on the covered damage.",
+      "optionC": "Other insurance",
+      "optionD": "Loss payable"
     }
   },
   {
@@ -790,7 +945,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-022",
-      "sourceQuestionId": "PC-POL-022"
+      "sourceQuestionId": "PC-POL-022",
+      "question": "A covered theft takes one earring. If the HO-3 insurer chooses a cash settlement, what does the pair or set clause measure?",
+      "explanation": "The cash option pays the difference in actual cash value before and after the loss. The insurer may instead repair or replace a part to restore the pair's value.",
+      "optionA": "Half the value of the pair",
+      "optionB": "Full value of the pair",
+      "optionC": "Cost of a matching pair",
+      "optionD": "Decrease in the pair's value"
     }
   },
   {
@@ -798,7 +959,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-023",
-      "sourceQuestionId": "PC-POL-023"
+      "sourceQuestionId": "PC-POL-023",
+      "question": "An HO-3 insurer denies the homeowner's claim. A named mortgagee has a valid claim and fulfills its duties. What can it recover?",
+      "explanation": "The mortgage clause protects a qualifying lender independently of the owner. The lender must report known changes in risk, pay overdue premiums on demand and supply sworn proof when required. Payment is limited to the lender's interest.",
+      "optionA": "Only its overdue installments",
+      "optionB": "The entire dwelling limit",
+      "optionC": "Its interest in the covered loss",
+      "optionD": "Nothing after the owner's denial"
     }
   },
   {
@@ -806,7 +973,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-026",
-      "sourceQuestionId": "PC-POL-026"
+      "sourceQuestionId": "PC-POL-026",
+      "question": "An insurer broadens the current HO-3 edition statewide at no extra premium midterm. Which clause can apply the improvement automatically?",
+      "explanation": "The liberalization clause applies a qualifying improvement to policies already in force. It excludes general revisions that combine broader coverage with restrictions."
     }
   },
   {
@@ -814,7 +983,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-027",
-      "sourceQuestionId": "PC-POL-027"
+      "sourceQuestionId": "PC-POL-027",
+      "question": "What does the HO-3 assignment condition require to transfer an existing policy to a buyer before a loss?",
+      "explanation": "Transferring ownership of the house does not transfer the policy. The insurer must consent in writing to an assignment of the policy.",
+      "optionA": "Insurer's written consent",
+      "optionB": "Seller's written notice",
+      "optionC": "New mortgage approval",
+      "optionD": "Recording of the deed"
     }
   },
   {
@@ -822,7 +997,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-POL-028",
-      "sourceQuestionId": "PC-POL-028"
+      "sourceQuestionId": "PC-POL-028",
+      "question": "What type of policy pays an agreed amount for a covered total loss regardless of actual cash value?",
+      "explanation": "A valued policy sets the amount in advance for a total loss. Blanket insurance puts multiple locations or classes of property under one limit."
     }
   },
   {
@@ -830,7 +1007,10 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-002",
-      "sourceQuestionId": "PC-HO-002"
+      "sourceQuestionId": "PC-HO-002",
+      "question": "Which dwelling form offers open-perils coverage on the building?",
+      "explanation": "DP-3 covers direct physical loss to the dwelling unless excluded. DP-1 and DP-2 use lists of named perils.",
+      "optionD": "DP-1 with extended coverage"
     }
   },
   {
@@ -838,7 +1018,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-003",
-      "sourceQuestionId": "PC-HO-003"
+      "sourceQuestionId": "PC-HO-003",
+      "question": "Which cause of damage does DP-2 add beyond basic and extended coverage?",
+      "explanation": "DP-2 extends named-perils coverage to causes such as falling objects and weight of snow. Fire and lightning are basic perils, and windstorm is an extended coverage peril.",
+      "optionA": "Lightning strike",
+      "optionB": "Falling objects",
+      "optionC": "Fire damage",
+      "optionD": "Windstorm"
     }
   },
   {
@@ -846,7 +1032,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-009",
-      "sourceQuestionId": "PC-HO-009"
+      "sourceQuestionId": "PC-HO-009",
+      "question": "Which detached building would the HO-3 exclude from Coverage B?",
+      "explanation": "The HO-3 excludes a structure rented to someone other than a tenant of the dwelling, except for use solely as a private garage. A fence alone does not make a gazebo part of the dwelling.",
+      "optionA": "Tool shed used by the homeowner",
+      "optionB": "Garage rented solely for private parking",
+      "optionC": "Workshop rented to a nonresident carpenter",
+      "optionD": "Gazebo connected by a garden fence"
     }
   },
   {
@@ -854,7 +1046,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-010",
-      "sourceQuestionId": "PC-HO-010"
+      "sourceQuestionId": "PC-HO-010",
+      "question": "Which HO-3 coverage applies to an owner's sofa destroyed in a house fire?",
+      "explanation": "Coverage C protects personal property such as furniture. Coverage A applies to the dwelling and attached structures.",
+      "optionA": "Coverage A",
+      "optionB": "Coverage C",
+      "optionC": "Coverage B",
+      "optionD": "Coverage D"
     }
   },
   {
@@ -862,7 +1060,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-015",
-      "sourceQuestionId": "PC-HO-015"
+      "sourceQuestionId": "PC-HO-015",
+      "question": "A covered fire makes a home uninhabitable. Under HO-3, how long can extra living expenses continue if the owner rebuilds?",
+      "explanation": "Subject to the Coverage D limit, the form allows the shortest time needed to repair or replace the damage. Policy expiration does not end the payment period.",
+      "optionA": "Until the current policy expires",
+      "optionB": "Until the insurer pays the building claim",
+      "optionC": "For the shortest time needed to rebuild",
+      "optionD": "For a fixed year after the fire"
     }
   },
   {
@@ -870,7 +1074,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-017",
-      "sourceQuestionId": "PC-HO-017"
+      "sourceQuestionId": "PC-HO-017",
+      "question": "A neighbor brings a groundless suit alleging covered bodily injury. What does HO-3 Coverage E provide?",
+      "explanation": "Coverage E provides a defense against a suit seeking covered damages even if the allegations are groundless. A judgment against the insured is unnecessary.",
+      "optionA": "Legal help after a finding of fault",
+      "optionB": "Reimbursement after a settlement",
+      "optionC": "Defense at the insurer's expense",
+      "optionD": "Advice from the claims adjuster only"
     }
   },
   {
@@ -878,7 +1088,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-019",
-      "sourceQuestionId": "PC-HO-019"
+      "sourceQuestionId": "PC-HO-019",
+      "question": "Under ISO HO-3 (05 11), how long can a finished dwelling remain vacant before Coverage A excludes vandalism?",
+      "explanation": "The exclusion applies after more than 60 consecutive days of vacancy immediately before the loss. The form does not treat a dwelling under construction as vacant."
     }
   },
   {
@@ -886,7 +1098,8 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-021",
-      "sourceQuestionId": "PC-HO-021"
+      "sourceQuestionId": "PC-HO-021",
+      "explanation": "HO-5 covers both the dwelling and personal property on an open-perils basis. HO-3 uses named perils for personal property."
     }
   },
   {
@@ -894,7 +1107,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-022",
-      "sourceQuestionId": "PC-HO-022"
+      "sourceQuestionId": "PC-HO-022",
+      "question": "Which homeowners form is designed for tenants who need coverage for their belongings and personal liability?",
+      "explanation": "HO-4 provides renters insurance without insuring the landlord's building. HO-6 is designed for condominium unit owners."
     }
   },
   {
@@ -902,7 +1117,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-024",
-      "sourceQuestionId": "PC-HO-024"
+      "sourceQuestionId": "PC-HO-024",
+      "question": "Which homeowners form was designed to offer modified coverage for older homes?",
+      "explanation": "HO-8 is the Modified Coverage Form for older or higher-risk homes. HO-5 is the Comprehensive Form.",
+      "optionA": "HO-4",
+      "optionB": "HO-3",
+      "optionC": "HO-5",
+      "optionD": "HO-8"
     }
   },
   {
@@ -910,7 +1131,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-030",
-      "sourceQuestionId": "PC-HO-030"
+      "sourceQuestionId": "PC-HO-030",
+      "question": "Under ISO HO-3 (05 11), what is the per-tree limit for fire damage to ornamental trees?",
+      "explanation": "This edition allows up to $500 per tree and 5% of the dwelling limit in total for covered plant losses. Tree removal has separate rules."
     }
   },
   {
@@ -918,7 +1141,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-035",
-      "sourceQuestionId": "PC-HO-035"
+      "sourceQuestionId": "PC-HO-035",
+      "question": "Which cause of water damage to an HO-3 dwelling generally requires extra coverage?",
+      "explanation": "The water exclusion applies to backup through sewers or drains. Resulting damage from sudden discharge from indoor plumbing or an appliance may be covered even when the failed part is excluded.",
+      "optionA": "Burst interior supply pipe",
+      "optionB": "Sewer backup into a basement",
+      "optionC": "Sudden dishwasher overflow",
+      "optionD": "Ruptured water heater tank"
     }
   },
   {
@@ -926,7 +1155,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-HO-036",
-      "sourceQuestionId": "PC-HO-036"
+      "sourceQuestionId": "PC-HO-036",
+      "question": "An owner wants to insure a valuable ring beyond the HO-3 theft limit. Which change targets that item?",
+      "explanation": "An individual schedule can provide a separate limit for the ring. Increasing the dwelling limit leaves the special theft limit for jewelry in place.",
+      "optionA": "Add inflation guard",
+      "optionB": "Raise the dwelling limit",
+      "optionC": "Schedule it separately",
+      "optionD": "Lower the jewelry deductible"
     }
   },
   {
@@ -936,9 +1171,9 @@
       "questionId": "PCKS-KSHOME-001",
       "category": "pcHomeowners",
       "question": "Which Kansas program helps eligible owners who cannot obtain basic property insurance in the voluntary market?",
-      "optionA": "Federal crop program",
+      "optionA": "Federal flood program",
       "optionB": "Guaranty association",
-      "optionC": "Automobile plan",
+      "optionC": "Assigned risk auto plan",
       "optionD": "FAIR plan",
       "correctAnswer": "D",
       "correctIndex": 3,
@@ -952,7 +1187,7 @@
       "state": "KS",
       "questionId": "PCKS-KSHOME-002",
       "category": "pcHomeowners",
-      "question": "A Kansas owner reports fire damage and requests proof forms in writing that day. When are they due?",
+      "question": "A Kansas fire insurer receives notice and a written request for proof-of-loss forms together. When must it send them?",
       "optionA": "Within 5 days",
       "optionB": "Within 30 days",
       "optionC": "Within 10 days",
@@ -969,11 +1204,11 @@
       "state": "KS",
       "questionId": "PCKS-KSHOME-003",
       "category": "pcHomeowners",
-      "question": "A Kansas insurer ignores a timely written request for tornado proof forms. Which defense does it lose?",
-      "optionA": "Missing proper proof before suit",
-      "optionB": "Loss below the deductible",
-      "optionC": "Property absent from the schedule",
-      "optionD": "Damage outside the policy term",
+      "question": "A Kansas tornado insurer ignores a timely written request for claim forms. Which defense does it lose?",
+      "optionA": "Inadequate proof of loss before suit",
+      "optionB": "Failure to protect undamaged property",
+      "optionC": "Loss outside the coverage period",
+      "optionD": "Damage below the deductible",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "Failure to supply the required forms and directions prevents the insurer from relying on missing proof before suit. Coverage exclusions remain separate issues. (K.S.A. 40-924)",
@@ -986,14 +1221,14 @@
       "state": "KS",
       "questionId": "PCKS-KSHOME-004",
       "category": "pcHomeowners",
-      "question": "In Kansas, what does sending a fire claimant proof forms establish about liability?",
-      "optionA": "It leaves liability undecided",
-      "optionB": "It admits partial liability",
-      "optionC": "It waives coverage defenses",
-      "optionD": "It accepts the loss amount",
+      "question": "What effect does sending proof-of-loss forms after a Kansas fire have on the insurer's liability?",
+      "optionA": "Leaves liability undecided",
+      "optionB": "Admits partial liability",
+      "optionC": "Waives coverage defenses",
+      "optionD": "Accepts the loss amount",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Kansas expressly says furnishing the forms and instructions is no admission of liability. The carrier can still investigate whether the loss is covered. (K.S.A. 40-924)",
+      "explanation": "Sending the requested forms and instructions does not admit liability. The insurer can still investigate the cause and amount of the loss. (K.S.A. 40-924)",
       "sourceQuestionId": "PCKS-KSHOME-004"
     }
   },
@@ -1002,7 +1237,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-002",
-      "sourceQuestionId": "PC-AUTO-002"
+      "sourceQuestionId": "PC-AUTO-002",
+      "question": "Which expense is a supplementary payment under Part A of the Personal Auto Policy?",
+      "explanation": "Part A pays a limited amount toward a qualifying accident-related bail bond in addition to the liability limit. Damages owed to other drivers and pedestrians count against that limit.",
+      "optionA": "Bail bond cost after a covered crash",
+      "optionB": "Repairs to the other driver's car",
+      "optionC": "Rental during repairs to the insured car",
+      "optionD": "Compensation for a pedestrian's injuries"
     }
   },
   {
@@ -1010,7 +1251,8 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-004",
-      "sourceQuestionId": "PC-AUTO-004"
+      "sourceQuestionId": "PC-AUTO-004",
+      "question": "A 100/300/50 policy covers injury claims of $120,000, $90,000 and $80,000 plus $60,000 property damage from one crash. What is the total liability payment?"
     }
   },
   {
@@ -1018,7 +1260,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-006",
-      "sourceQuestionId": "PC-AUTO-006"
+      "sourceQuestionId": "PC-AUTO-006",
+      "question": "A business auto policy shows a $300,000 combined single liability limit. How does it apply?",
+      "explanation": "Bodily injury and property damage share a single per-accident limit. Split limits would put separate ceilings on the two kinds of damage.",
+      "optionA": "One cap for all accidents in the year",
+      "optionB": "A separate cap for each injured person",
+      "optionC": "Separate injury and property caps",
+      "optionD": "One cap for injury and damage per crash"
     }
   },
   {
@@ -1026,7 +1274,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-010",
-      "sourceQuestionId": "PC-AUTO-010"
+      "sourceQuestionId": "PC-AUTO-010",
+      "question": "An insured borrows a friend's car while the listed car is being repaired. How does auto liability coverage classify it?",
+      "explanation": "Under Part A, a borrowed car temporarily replacing a covered car withdrawn from use for repair qualifies as a covered auto. Part D treats the substitute as a non-owned auto.",
+      "optionA": "Temporary substitute auto",
+      "optionB": "Newly acquired auto",
+      "optionC": "Auto available for regular use",
+      "optionD": "Excluded non-owned auto"
     }
   },
   {
@@ -1034,7 +1288,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-016",
-      "sourceQuestionId": "PC-AUTO-016"
+      "sourceQuestionId": "PC-AUTO-016",
+      "question": "Under the ISO Personal Auto Policy, which event can make an insured vehicle count as uninsured?",
+      "explanation": "Part C includes an otherwise qualifying vehicle whose liability insurer is or becomes insolvent. A disagreement over the amount of damage is different from a denial of coverage.",
+      "optionA": "Liability insurer becomes insolvent",
+      "optionB": "Insurer disputes the damage estimate",
+      "optionC": "Driver changes insurers after the crash",
+      "optionD": "Insurer raises the renewal premium"
     }
   },
   {
@@ -1042,7 +1302,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-017",
-      "sourceQuestionId": "PC-AUTO-017"
+      "sourceQuestionId": "PC-AUTO-017",
+      "question": "A driver has $100,000 of underinsured motorist coverage and $80,000 in injury damages. Which at-fault driver presents a potential UIM claim?",
+      "explanation": "The $25,000 liability limit falls below both the damages and the injured driver's UIM limit. Actual payment depends on the policy and applicable law. A driver without liability insurance presents an uninsured motorist claim.",
+      "optionA": "Driver with $100,000 liability coverage",
+      "optionB": "Driver without liability coverage",
+      "optionC": "Driver with $25,000 liability coverage",
+      "optionD": "Driver with $80,000 liability coverage"
     }
   },
   {
@@ -1050,7 +1316,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-019",
-      "sourceQuestionId": "PC-AUTO-019"
+      "sourceQuestionId": "PC-AUTO-019",
+      "question": "Which loss falls under collision on a Personal Auto Policy?",
+      "explanation": "Part D treats overturning as collision even without impact with another vehicle. Falling objects, contact with animals and hail are other-than-collision losses.",
+      "optionA": "Tree limb falling onto a parked car",
+      "optionB": "Deer striking a car in traffic",
+      "optionC": "Hail denting a car roof",
+      "optionD": "Car overturning in a ditch"
     }
   },
   {
@@ -1058,7 +1330,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-024",
-      "sourceQuestionId": "PC-AUTO-024"
+      "sourceQuestionId": "PC-AUTO-024",
+      "question": "A covered car has a $12,000 actual cash value, $14,000 repair cost and $16,000 loan balance. What is the Part D limit before the deductible?",
+      "explanation": "Part D limits payment to the lesser of actual cash value or the cost of repair or equivalent replacement. Repair costs exceed $12,000, and the loan balance does not raise that limit.",
+      "optionA": "$14,000",
+      "optionB": "$12,000",
+      "optionC": "$16,000",
+      "optionD": "$2,000"
     }
   },
   {
@@ -1066,7 +1344,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-035",
-      "sourceQuestionId": "PC-AUTO-035"
+      "sourceQuestionId": "PC-AUTO-035",
+      "question": "Which stage of a rideshare shift can first trigger a personal policy exclusion permitted in Kansas?",
+      "explanation": "Kansas allows personal auto insurers to exclude coverage during the waiting period as well as during rides. Qualifying primary coverage must apply while the driver is available through the app. (K.S.A. 8-2708 and 8-2710)",
+      "optionA": "Passenger boarding",
+      "optionB": "Trip acceptance",
+      "optionC": "App login for work",
+      "optionD": "Arrival at pickup"
     }
   },
   {
@@ -1074,7 +1358,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-AUTO-036",
-      "sourceQuestionId": "PC-AUTO-036"
+      "sourceQuestionId": "PC-AUTO-036",
+      "question": "When does Part A of the Personal Auto Policy end the duty to defend a covered suit?",
+      "explanation": "Payments of judgments or settlements must exhaust the liability limit. Defense costs the insurer incurs are additional and do not use up that limit.",
+      "optionA": "When the insured retains separate counsel",
+      "optionB": "When defense costs equal the liability limit",
+      "optionC": "When the current policy term expires",
+      "optionD": "When judgments or settlements use up the limit"
     }
   },
   {
@@ -1083,7 +1373,7 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-001",
       "category": "pcAuto",
-      "question": "When do Kansas cancellation limits generally start for a new personal auto liability policy?",
+      "question": "When do Kansas restrictions on cancellation grounds generally start for a new personal auto liability policy?",
       "optionA": "After 30 days",
       "optionB": "After 45 days",
       "optionC": "After 60 days",
@@ -1100,14 +1390,14 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-002",
       "category": "pcAuto",
-      "question": "An insurer renews a Kansas driver's liability policy. When do statutory cancellation limits apply?",
-      "optionA": "Immediately on renewal",
-      "optionB": "After the first payment clears",
-      "optionC": "After a 60-day review",
-      "optionD": "At the next anniversary",
+      "question": "Which reason by itself permits cancellation of a renewed Kansas auto liability policy?",
+      "optionA": "Overdue premium installment",
+      "optionB": "Increase in the driver's age",
+      "optionC": "Drop in the driver's credit score",
+      "optionD": "Higher claims costs statewide",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The protections apply immediately to a renewal. A new contract has an initial underwriting period instead. (K.S.A. 40-277)",
+      "explanation": "Cancellation restrictions apply immediately to renewals. Missing a premium payment when due is a permitted ground, but the driver's age alone is not. (K.S.A. 40-277)",
       "sourceQuestionId": "PCKS-KSAUTO-002"
     }
   },
@@ -1117,7 +1407,7 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-003",
       "category": "pcAuto",
-      "question": "When a Kansas car insurer declines renewal for driving history, what must its notice mention?",
+      "question": "When a Kansas auto insurer declines renewal for driving history, which program must its notice mention?",
       "optionA": "Kansas automobile insurance plan",
       "optionB": "State highway safety fund",
       "optionC": "Kansas FAIR plan",
@@ -1134,7 +1424,7 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-004",
       "category": "pcAuto",
-      "question": "Which split liability limits meet the Kansas minimum for a private car, in thousands of dollars?",
+      "question": "What are Kansas's minimum private auto liability limits in thousands of dollars?",
       "optionA": "20/40/25",
       "optionB": "25/50/10",
       "optionC": "30/60/15",
@@ -1168,14 +1458,14 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-006",
       "category": "pcAuto",
-      "question": "How long after injury may someone first claim Kansas personal injury protection benefits?",
+      "question": "What is the statutory deadline to claim Kansas personal injury protection benefits after an injury?",
       "optionA": "Two years",
       "optionB": "One year",
       "optionC": "Six months",
       "optionD": "Three years",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Kansas bars a PIP claim made more than two years after the injury. The time runs from injury rather than completion of treatment. (K.S.A. 40-3110)",
+      "explanation": "A PIP claim is barred more than two years after the injury. The policy can require written notice of the accident as soon as practicable. (K.S.A. 40-3110)",
       "sourceQuestionId": "PCKS-KSAUTO-006"
     }
   },
@@ -1202,11 +1492,11 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-008",
       "category": "pcAuto",
-      "question": "What does Kansas credit against personal injury protection when a covered crash happens at work?",
-      "optionA": "Driver's retirement contributions",
+      "question": "What does Kansas credit against personal injury protection benefits after a work-related crash?",
+      "optionA": "Employer's group health benefits",
       "optionB": "Employer's liability limits",
       "optionC": "Workers' compensation benefits payable",
-      "optionD": "Collision insurance proceeds",
+      "optionD": "Driver's sick leave balance",
       "correctAnswer": "C",
       "correctIndex": 2,
       "explanation": "PIP normally pays first, but benefits payable under workers' compensation law are credited against it. A liability limit is not a benefit paid for the injury. (K.S.A. 40-3110)",
@@ -1219,14 +1509,14 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-009",
       "category": "pcAuto",
-      "question": "How may a Kansas policyholder decline uninsured motorist limits above the statutory minimum?",
-      "optionA": "By missing a payment",
-      "optionB": "By oral request",
-      "optionC": "By selecting a deductible",
+      "question": "How may a Kansas named insured decline uninsured motorist limits above the statutory minimum?",
+      "optionA": "By verbally instructing a broker",
+      "optionB": "By calling the insurer",
+      "optionC": "By paying a reduced premium",
       "optionD": "By written rejection",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "A named insured can reject the excess in writing. That choice leaves the statutory minimum in place for everyone insured under the policy. (K.S.A. 40-284)",
+      "explanation": "A named insured can reject the excess in writing on behalf of everyone insured under the policy. The insured cannot use that rejection to drop below the statutory minimum. (K.S.A. 40-284)",
       "sourceQuestionId": "PCKS-KSAUTO-009"
     }
   },
@@ -1236,7 +1526,7 @@
       "state": "KS",
       "questionId": "PCKS-KSAUTO-010",
       "category": "pcAuto",
-      "question": "Two Kansas uninsured motorist policies apply with limits of $50,000 and $100,000. What is the combined ceiling?",
+      "question": "One Kansas claimant has applicable uninsured motorist limits of $50,000 and $100,000. What is the maximum combined recovery?",
       "optionA": "$75,000",
       "optionB": "$100,000",
       "optionC": "$150,000",
@@ -1252,7 +1542,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-001",
-      "sourceQuestionId": "PC-COM-001"
+      "sourceQuestionId": "PC-COM-001",
+      "question": "What is the minimum number of coverage parts in a Commercial Package Policy?",
+      "explanation": "A commercial package combines at least two coverages, such as commercial property and general liability. A policy with one coverage part is monoline.",
+      "optionA": "Four",
+      "optionB": "One",
+      "optionC": "Three",
+      "optionD": "Two"
     }
   },
   {
@@ -1260,7 +1556,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-004",
-      "sourceQuestionId": "PC-COM-004"
+      "sourceQuestionId": "PC-COM-004",
+      "question": "What does the Building and Personal Property Coverage Form classify as part of a store building?",
+      "explanation": "Building coverage includes permanently installed machinery and equipment. Movable office furniture and stock for sale are business personal property.",
+      "optionA": "Portable checkout scanners",
+      "optionB": "Inventory on display",
+      "optionC": "Permanently installed machinery",
+      "optionD": "Office desks and chairs"
     }
   },
   {
@@ -1268,7 +1570,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-006",
-      "sourceQuestionId": "PC-COM-006"
+      "sourceQuestionId": "PC-COM-006",
+      "question": "Which property does the Building and Personal Property Coverage Form exclude?",
+      "explanation": "The form lists money and securities as property not covered. Commercial crime insurance can cover these assets."
     }
   },
   {
@@ -1276,7 +1580,12 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-008",
-      "sourceQuestionId": "PC-COM-008"
+      "sourceQuestionId": "PC-COM-008",
+      "question": "Which set of perils does the commercial Causes of Loss Basic Form cover?",
+      "explanation": "The basic form lists fire, vandalism and sprinkler leakage. The broad form adds falling objects and weight of snow. Flood requires separate protection.",
+      "optionB": "Fire, hail and weight of snow",
+      "optionC": "Lightning, smoke and falling objects",
+      "optionD": "Windstorm, riot and flood"
     }
   },
   {
@@ -1284,7 +1593,12 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-011",
-      "sourceQuestionId": "PC-COM-011"
+      "sourceQuestionId": "PC-COM-011",
+      "question": "Which cause of loss does the unendorsed commercial Special Form generally exclude?",
+      "explanation": "The special form covers risks of direct physical loss unless excluded or limited. Its water exclusion includes flooding, even though the policy covers many other storm losses.",
+      "optionA": "River flooding",
+      "optionB": "Civil commotion",
+      "optionC": "Lightning"
     }
   },
   {
@@ -1292,7 +1606,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-012",
-      "sourceQuestionId": "PC-COM-012"
+      "sourceQuestionId": "PC-COM-012",
+      "question": "A $1,000,000 building carries $600,000 in coverage, 90% coinsurance and a $1,000 deductible. What does the insurer pay on a $90,000 covered fire loss?",
+      "explanation": "Required insurance is 90% of $1,000,000, or $900,000. The owner carried two-thirds of that, so multiply $90,000 by two-thirds to get $60,000. Subtract the $1,000 deductible to get $59,000."
     }
   },
   {
@@ -1300,7 +1616,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-013",
-      "sourceQuestionId": "PC-COM-013"
+      "sourceQuestionId": "PC-COM-013",
+      "question": "What does the Agreed Value option do on a commercial Building and Personal Property form?",
+      "explanation": "Coinsurance does not apply while the agreed value option is in force. Payment can still be reduced if the limit is lower than the agreed value.",
+      "optionA": "Guarantees full replacement cost",
+      "optionB": "Suspends the coinsurance condition",
+      "optionC": "Raises the limit with inflation",
+      "optionD": "Removes the loss deductible"
     }
   },
   {
@@ -1308,7 +1630,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-021",
-      "sourceQuestionId": "PC-COM-021"
+      "sourceQuestionId": "PC-COM-021",
+      "question": "Which business generally fits a small-business BOP best?",
+      "explanation": "A businessowners policy is designed for eligible small main-street operations, including retail shops. Industrial and transportation risks generally need more specialized coverage.",
+      "optionA": "Regional freight carrier",
+      "optionB": "Industrial foundry",
+      "optionC": "Airport ground handler",
+      "optionD": "Neighborhood hardware store"
     }
   },
   {
@@ -1316,7 +1644,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-024",
-      "sourceQuestionId": "PC-COM-024"
+      "sourceQuestionId": "PC-COM-024",
+      "question": "What protection does a typical businessowners policy include beyond the commercial Building and Personal Property form?",
+      "explanation": "A BOP combines commercial property and general liability, commonly with business interruption coverage. The building and personal property form by itself covers property losses.",
+      "optionA": "Employee injury benefits",
+      "optionB": "Commercial auto liability",
+      "optionC": "General liability",
+      "optionD": "Directors and officers liability"
     }
   },
   {
@@ -1324,7 +1658,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-COM-032",
-      "sourceQuestionId": "PC-COM-032"
+      "sourceQuestionId": "PC-COM-032",
+      "question": "A store cashier secretly pockets deposits. Which crime coverage addresses the store's loss?",
+      "explanation": "Employee dishonesty coverage addresses theft of the employer's money by a worker. Forgery coverage concerns false or altered instruments.",
+      "optionA": "Employee dishonesty",
+      "optionB": "Forgery or alteration",
+      "optionC": "Counterfeit money",
+      "optionD": "Funds transfer fraud"
     }
   },
   {
@@ -1332,7 +1672,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-002",
-      "sourceQuestionId": "PC-LIA-002"
+      "sourceQuestionId": "PC-LIA-002",
+      "question": "Which allegation falls within CGL Coverage B?",
+      "explanation": "Coverage B includes false arrest or detention among its personal and advertising injury offenses. Accidental bodily injury and property damage fall under Coverage A.",
+      "optionA": "Injury on a slippery floor",
+      "optionB": "Fire damage to leased premises",
+      "optionC": "Injury caused by a defective product",
+      "optionD": "False detention of a shopper"
     }
   },
   {
@@ -1340,7 +1686,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-003",
-      "sourceQuestionId": "PC-LIA-003"
+      "sourceQuestionId": "PC-LIA-003",
+      "question": "A shopper trips in a store. What must be established about negligence under CGL Coverage C?",
+      "explanation": "Coverage C can pay qualifying medical expenses without a finding of liability. The expenses must meet the policy's reporting and timing conditions.",
+      "optionA": "Store owner was at fault",
+      "optionB": "Shopper was free of fault",
+      "optionC": "Both parties shared fault",
+      "optionD": "No finding of fault needed"
     }
   },
   {
@@ -1348,7 +1700,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-005",
-      "sourceQuestionId": "PC-LIA-005"
+      "sourceQuestionId": "PC-LIA-005",
+      "question": "Which event can qualify as an occurrence under the CGL definition?",
+      "explanation": "An occurrence is an accident and includes continuous or repeated exposure to substantially the same harmful conditions. A demand for compensation is a claim.",
+      "optionA": "A demand for damages",
+      "optionB": "A notice of intent to sue",
+      "optionC": "Repeated accidental exposure",
+      "optionD": "A written settlement offer"
     }
   },
   {
@@ -1356,7 +1714,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-007",
-      "sourceQuestionId": "PC-LIA-007"
+      "sourceQuestionId": "PC-LIA-007",
+      "question": "A 2026 claims-made policy has a July 1, 2025 retroactive date. Which injury falls within the eligible period?",
+      "explanation": "The retroactive date sets the earliest qualifying injury date, even if it precedes this policy term. The claim must also meet the filing requirements.",
+      "optionA": "December 1, 2024",
+      "optionB": "April 1, 2025",
+      "optionC": "January 1, 2027",
+      "optionD": "September 1, 2025"
     }
   },
   {
@@ -1364,7 +1728,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-008",
-      "sourceQuestionId": "PC-LIA-008"
+      "sourceQuestionId": "PC-LIA-008",
+      "question": "What can an extended reporting period add to a claims-made liability policy?",
+      "explanation": "The extension allows claims involving qualifying past events to be made after the policy ends. It does not extend the period in which a new injury can occur.",
+      "optionA": "Coverage for injuries during the extension",
+      "optionB": "An increase in the claims limit",
+      "optionC": "An earlier retroactive date",
+      "optionD": "More time to submit qualifying claims"
     }
   },
   {
@@ -1372,7 +1742,12 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-011",
-      "sourceQuestionId": "PC-LIA-011"
+      "sourceQuestionId": "PC-LIA-011",
+      "question": "A tenant causes $140,000 in covered fire damage to one leased office. The CGL occurrence limit is $500,000 and the rented premises limit is $100,000. What is the damages cap here?",
+      "explanation": "The separate damage to premises rented to you limit caps payment at $100,000 for this location. The higher occurrence limit does not raise that cap.",
+      "optionA": "$40,000",
+      "optionB": "$140,000",
+      "optionD": "$500,000"
     }
   },
   {
@@ -1380,7 +1755,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-012",
-      "sourceQuestionId": "PC-LIA-012"
+      "sourceQuestionId": "PC-LIA-012",
+      "question": "Which direct injury claim against a store falls under the CGL employer's liability exclusion?",
+      "explanation": "The exclusion applies to bodily injury to the insured's employee arising out of and in the course of work. A visiting supplier's driver is not a store employee.",
+      "optionA": "Delivery driver visiting the store",
+      "optionB": "Cashier hurt stocking store shelves",
+      "optionC": "Shopper hurt in the parking lot",
+      "optionD": "Customer injured by a product"
     }
   },
   {
@@ -1388,7 +1769,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-014",
-      "sourceQuestionId": "PC-LIA-014"
+      "sourceQuestionId": "PC-LIA-014",
+      "question": "Which agreement does the CGL specifically list as an insured contract?",
+      "explanation": "The definition expressly includes sidetrack agreements. The contractual liability exclusion has an exception for qualifying liability assumed in an insured contract when injury or damage occurs after execution.",
+      "optionA": "Railroad sidetrack agreement",
+      "optionB": "Employee compensation agreement",
+      "optionC": "Product warranty agreement",
+      "optionD": "Business loan agreement"
     }
   },
   {
@@ -1396,7 +1783,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-015",
-      "sourceQuestionId": "PC-LIA-015"
+      "sourceQuestionId": "PC-LIA-015",
+      "question": "What determines the benefits payable under Part One of a workers compensation policy?",
+      "explanation": "Part One pays benefits required under the applicable workers compensation law. Part Two limits apply to employers liability damages.",
+      "optionA": "Employer's liability limits",
+      "optionB": "Employer's compensation schedule",
+      "optionC": "Applicable compensation law",
+      "optionD": "Employee's health plan"
     }
   },
   {
@@ -1404,7 +1797,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-019",
-      "sourceQuestionId": "PC-LIA-019"
+      "sourceQuestionId": "PC-LIA-019",
+      "question": "What does exclusive remedy generally mean for an employee with a compensable workplace injury?",
+      "explanation": "An employee generally receives statutory benefits without proving negligence and cannot also sue the employer for negligence over that injury. The rule does not automatically release an unrelated third party.",
+      "optionA": "Benefits depend on proving negligence",
+      "optionB": "Benefits replace a negligence suit against the employer",
+      "optionC": "Benefits bar claims against unrelated third parties",
+      "optionD": "Benefits replace the right to medical care"
     }
   },
   {
@@ -1412,7 +1811,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-021",
-      "sourceQuestionId": "PC-LIA-021"
+      "sourceQuestionId": "PC-LIA-021",
+      "question": "An umbrella covers a claim excluded by the underlying policy. What amount may the business have to absorb first?",
+      "explanation": "An umbrella may cover some gaps in underlying insurance after the insured pays a self-insured retention. The full underlying limit is not necessarily the amount retained.",
+      "optionA": "Underlying policy limit",
+      "optionB": "Self-insured retention",
+      "optionC": "Underlying annual aggregate",
+      "optionD": "Umbrella occurrence limit"
     }
   },
   {
@@ -1420,7 +1825,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-LIA-024",
-      "sourceQuestionId": "PC-LIA-024"
+      "sourceQuestionId": "PC-LIA-024",
+      "question": "Which claim is directors and officers liability insurance designed to address?",
+      "explanation": "D&O coverage addresses claims of wrongful acts by directors and officers in their management roles. Employee theft calls for crime coverage.",
+      "optionA": "Visitor injury during a board meeting",
+      "optionB": "Shareholder suit over mismanagement",
+      "optionC": "Customer injury from a defective product",
+      "optionD": "Theft of company funds by an employee"
     }
   },
   {
@@ -1436,7 +1847,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-OTH-005",
-      "sourceQuestionId": "PC-OTH-005"
+      "sourceQuestionId": "PC-OTH-005",
+      "question": "For rapid surface runoff, what minimum area or property count meets the NFIP flood definition?",
+      "explanation": "Unusual and rapid runoff must generally and temporarily inundate at least two acres of normally dry land or two or more properties, one of them yours. A small area on one lot alone falls short.",
+      "optionA": "One acre or two properties",
+      "optionB": "Two acres or two properties",
+      "optionC": "Two acres or three properties",
+      "optionD": "Three acres or one property"
     }
   },
   {
@@ -1444,7 +1861,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-OTH-006",
-      "sourceQuestionId": "PC-OTH-006"
+      "sourceQuestionId": "PC-OTH-006",
+      "question": "What do participating insurers do under the NFIP Write Your Own program?",
+      "explanation": "Participating insurers issue standard federal flood policies and arrange claim adjustment and payment. They must follow federal rates and rules.",
+      "optionA": "Set local flood premium rates",
+      "optionB": "Write new exclusions for each region",
+      "optionC": "Decide federal flood zone boundaries",
+      "optionD": "Issue policies and handle claims"
     }
   },
   {
@@ -1452,7 +1875,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-OTH-007",
-      "sourceQuestionId": "PC-OTH-007"
+      "sourceQuestionId": "PC-OTH-007",
+      "question": "On a construction bond, what is the contractor whose work is guaranteed called?",
+      "explanation": "The contractor is the principal. The surety backs the obligation, and the project owner is the obligee."
     }
   },
   {
@@ -1460,7 +1885,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-OTH-010",
-      "sourceQuestionId": "PC-OTH-010"
+      "sourceQuestionId": "PC-OTH-010",
+      "question": "Which bond guarantees that a contractor will finish construction according to the contract?",
+      "explanation": "A performance bond backs the contractor's obligation to complete the work. A payment bond protects suppliers and subcontractors against nonpayment."
     }
   },
   {
@@ -1468,7 +1895,13 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-OTH-015",
-      "sourceQuestionId": "PC-OTH-015"
+      "sourceQuestionId": "PC-OTH-015",
+      "question": "Under TRIA, which part of an offer for certified terrorism losses may differ materially from other covered risks?",
+      "explanation": "For covered lines, the insurer must offer substantially comparable terms, amounts and limitations, including deductibles. The federal rule excludes price from that comparison.",
+      "optionA": "Premium charged",
+      "optionB": "Coverage limits",
+      "optionC": "Deductible amount",
+      "optionD": "Policy conditions"
     }
   },
   {
@@ -1476,7 +1909,9 @@
     "overrides": {
       "state": "KS",
       "questionId": "PCKS-OTH-016",
-      "sourceQuestionId": "PC-OTH-016"
+      "sourceQuestionId": "PC-OTH-016",
+      "question": "A producer misrepresents current benefits to induce a policy replacement. What is this practice called?",
+      "explanation": "Twisting uses misleading comparisons or statements to induce a policyholder to give up existing coverage. Rebating involves an unauthorized inducement such as a premium discount."
     }
   }
 ]

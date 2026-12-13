@@ -4,7 +4,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-001",
-      "sourceQuestionId": "PC-GEN-001"
+      "sourceQuestionId": "PC-GEN-001",
+      "question": "Which exposure is a pure risk?",
+      "explanation": "Pure risk offers the possibility of loss or no loss. A change in resale price can also produce a gain, making that exposure speculative.",
+      "optionA": "Outcome of a wager",
+      "optionB": "Fire damage to a rental house",
+      "optionC": "Change in a home's resale price",
+      "optionD": "Return on a business investment"
     }
   },
   {
@@ -28,7 +34,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-005",
-      "sourceQuestionId": "PC-GEN-005"
+      "sourceQuestionId": "PC-GEN-005",
+      "question": "After buying theft insurance, which behavior illustrates morale hazard?",
+      "explanation": "Morale hazard is carelessness encouraged by insurance. Exaggerating a loss or staging a break-in involves dishonesty, a moral hazard. Installing locks reduces the risk.",
+      "optionA": "Overstating the value of stolen goods",
+      "optionB": "Installing locks to earn a discount",
+      "optionC": "Filing a claim for a staged break-in",
+      "optionD": "Getting careless about locking doors"
     }
   },
   {
@@ -36,7 +48,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-006",
-      "sourceQuestionId": "PC-GEN-006"
+      "sourceQuestionId": "PC-GEN-006",
+      "question": "What does the law of large numbers predict as a pool of similar independent risks grows?",
+      "explanation": "As the pool grows, the average loss per exposure tends toward the expected average. Adding similar risks improves prediction without reducing each policy's expected loss.",
+      "optionA": "Fewer claims in total",
+      "optionB": "Less damage per claim",
+      "optionC": "More stable average losses",
+      "optionD": "Lower expected loss per policy"
     }
   },
   {
@@ -44,7 +62,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-009",
-      "sourceQuestionId": "PC-GEN-009"
+      "sourceQuestionId": "PC-GEN-009",
+      "question": "By raising a property deductible, which technique does the insured use for the extra amount?",
+      "explanation": "The insured keeps more of each covered loss. The insurer still takes the risk above the deductible, subject to the policy limit.",
+      "optionC": "Loss reduction"
     }
   },
   {
@@ -52,7 +73,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-012",
-      "sourceQuestionId": "PC-GEN-012"
+      "sourceQuestionId": "PC-GEN-012",
+      "question": "An insurer offers its standard wording on a take-it-or-leave-it basis. What type of contract is this?",
+      "explanation": "Adhesion means one party supplies the terms and the other may accept or reject them. An aleatory contract ties performance to an uncertain event.",
+      "optionD": "Aleatory"
     }
   },
   {
@@ -60,7 +84,11 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-013",
-      "sourceQuestionId": "PC-GEN-013"
+      "sourceQuestionId": "PC-GEN-013",
+      "question": "An $800 premium might yield no claim or a $200,000 fire payment. Which contract feature does this illustrate?",
+      "explanation": "An aleatory contract depends on an uncertain event, so the values exchanged may differ greatly. Unilateral describes which party makes an enforceable promise.",
+      "optionB": "Adhesion",
+      "optionD": "Unilateral"
     }
   },
   {
@@ -68,7 +96,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-014",
-      "sourceQuestionId": "PC-GEN-014"
+      "sourceQuestionId": "PC-GEN-014",
+      "question": "What type of contract exchanges an act by the applicant for an enforceable promise from the insurer?",
+      "explanation": "In a unilateral contract, performance by one party secures the other's promise. A bilateral contract exchanges promises on both sides."
     }
   },
   {
@@ -76,7 +106,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-015",
-      "sourceQuestionId": "PC-GEN-015"
+      "sourceQuestionId": "PC-GEN-015",
+      "question": "What contract element consists of the premium exchanged for the insurer's promise to cover losses?",
+      "explanation": "Consideration is what the parties exchange. Offer and acceptance establish that the parties agree to the terms."
     }
   },
   {
@@ -84,7 +116,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-016",
-      "sourceQuestionId": "PC-GEN-016"
+      "sourceQuestionId": "PC-GEN-016",
+      "question": "An applicant gives an answer believed true without guaranteeing its accuracy. What is this statement?"
     }
   },
   {
@@ -92,7 +125,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-018",
-      "sourceQuestionId": "PC-GEN-018"
+      "sourceQuestionId": "PC-GEN-018",
+      "question": "An applicant deliberately withholds a material fact despite a duty to disclose it. What is this?",
+      "explanation": "Concealment involves withholding material information the applicant should disclose. Waiver is giving up a known right.",
+      "optionA": "Waiver"
     }
   },
   {
@@ -100,7 +136,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-019",
-      "sourceQuestionId": "PC-GEN-019"
+      "sourceQuestionId": "PC-GEN-019",
+      "question": "A customer relies on an insurer's repeated assurances that late payments are acceptable. What doctrine may bar a lapse denial?",
+      "explanation": "Estoppel can prevent an insurer from taking a position inconsistent with assurances on which the insured reasonably relied to their detriment. Rescission would undo the contract."
     }
   },
   {
@@ -108,7 +146,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-022",
-      "sourceQuestionId": "PC-GEN-022"
+      "sourceQuestionId": "PC-GEN-022",
+      "question": "What is an insurance rate?",
+      "explanation": "A rate prices one unit of exposure. Multiplying the rate by the number of units gives the base premium.",
+      "optionA": "Maximum payment per loss",
+      "optionB": "Commission per policy sold",
+      "optionC": "Premium for the full term",
+      "optionD": "Price per exposure unit"
     }
   },
   {
@@ -116,7 +160,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-023",
-      "sourceQuestionId": "PC-GEN-023"
+      "sourceQuestionId": "PC-GEN-023",
+      "question": "An insurer pays another carrier to assume part of its exposure on a large account. What is this?"
     }
   },
   {
@@ -124,7 +169,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-026",
-      "sourceQuestionId": "PC-GEN-026"
+      "sourceQuestionId": "PC-GEN-026",
+      "question": "An insurer leads a customer to reasonably believe a producer can bind coverage despite a private restriction. What authority may arise?",
+      "explanation": "Apparent authority rests on a customer's reasonable belief caused by the insurer's conduct. Implied authority rests on the agent's understanding of the insurer's instructions."
     }
   },
   {
@@ -132,7 +179,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-GEN-027",
-      "sourceQuestionId": "PC-GEN-027"
+      "sourceQuestionId": "PC-GEN-027",
+      "question": "When a captive agent issues a binder within the agency agreement, whom does the agent represent?",
+      "explanation": "A captive agent acts for the insurer within the authority it grants. A broker placing coverage for a buyer has a different role.",
+      "optionA": "Applicant",
+      "optionB": "Insurer",
+      "optionC": "Mortgage lender",
+      "optionD": "Retail broker"
     }
   },
   {
@@ -141,14 +194,14 @@
       "state": "MS",
       "questionId": "PCMS-MSREG-001",
       "category": "pcGeneral",
-      "question": "A Mississippi resident wants property authority alone. How much approved prelicensing study is normally required?",
+      "question": "A Mississippi resident applies for a property producer license only. Without an exemption, how many prelicensing hours are required?",
       "optionA": "40 hours",
       "optionB": "24 hours",
       "optionC": "12 hours",
       "optionD": "20 hours",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "Mississippi requires 20 hours for one line. The combined property and casualty program takes 40 hours.",
+      "explanation": "Mississippi requires 20 hours of classroom or self-study for each line of authority. Adding casualty brings the total to 40 hours.",
       "sourceQuestionId": "PCMS-MSREG-001"
     }
   },
@@ -159,10 +212,10 @@
       "questionId": "PCMS-MSREG-002",
       "category": "pcGeneral",
       "question": "When must a Mississippi agent hold the required license and appointment to earn a sales commission?",
-      "optionA": "At the transaction that earns it",
-      "optionB": "At the next license renewal",
-      "optionC": "At the next fiscal year-end",
-      "optionD": "On the commission payment date",
+      "optionA": "When making the sale",
+      "optionB": "When delivering the policy",
+      "optionC": "When the first premium clears",
+      "optionD": "When collecting the commission",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "Authority must exist when the transaction creates the right to the commission. Appointment before payment alone will not cure an earlier lapse.",
@@ -175,14 +228,14 @@
       "state": "MS",
       "questionId": "PCMS-MSREG-003",
       "category": "pcGeneral",
-      "question": "A Mississippi producer's initial license lasts 16 months. How many continuing education hours does that term require?",
+      "question": "How many continuing education hours does Mississippi require at first renewal for resident producers licensed for 13 to 18 months?",
       "optionA": "18 hours",
       "optionB": "12 hours",
       "optionC": "8 hours",
       "optionD": "24 hours",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The 13 to 18 month bracket requires twelve hours. Twenty-four applies to the longer bracket.",
+      "explanation": "The Mississippi Insurance Department sets a 12-hour requirement for licenses in effect for 13 to 18 months. The 24-hour requirement applies to licenses in effect for 19 to 24 months.",
       "sourceQuestionId": "PCMS-MSREG-003"
     }
   },
@@ -209,14 +262,14 @@
       "state": "MS",
       "questionId": "PCMS-MSREG-005",
       "category": "pcGeneral",
-      "question": "A lender insists a borrower cancel valid insurance and buy through the lender's agency. What does Mississippi Rule 1.01 call this?",
-      "optionA": "Rebating",
-      "optionB": "Redlining",
-      "optionC": "Twisting",
-      "optionD": "Defamation",
+      "question": "A borrower already has valid insurance. Which loan condition violates Mississippi's rule against twisting?",
+      "optionA": "Name the bank as mortgagee",
+      "optionB": "Show proof of paid premiums",
+      "optionC": "Switch to the bank's agency",
+      "optionD": "Maintain coverage through payoff",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "Mississippi calls this twisting under Part 1, Rule 1.01. A lender can require suitable coverage but cannot force the borrower to replace it through a connected agency.",
+      "explanation": "Part 1, Rule 1.01 prohibits a lender from requiring a borrower to replace existing insurance through an affiliated agency to obtain a loan. The lender may still require proof of coverage.",
       "sourceQuestionId": "PCMS-MSREG-005"
     }
   },
@@ -226,14 +279,14 @@
       "state": "MS",
       "questionId": "PCMS-MSREG-006",
       "category": "pcGeneral",
-      "question": "A Mississippi agent keeps a premium and the policy lapses for nonpayment. What proceeding follows under the rule?",
-      "optionA": "License revocation hearing",
-      "optionB": "Premium rate hearing",
-      "optionC": "Insurer liquidation hearing",
-      "optionD": "Guaranty fund review",
+      "question": "An agent fails to forward a premium, causing cancellation for nonpayment. What issue must the hearing under Mississippi Rule 5.01 address?",
+      "optionA": "Revoking the agent's license",
+      "optionB": "Reducing the agent's commission",
+      "optionC": "Reinstating the canceled policy",
+      "optionD": "Refunding the unearned premium",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The agent must show why the license should not be revoked when failure to remit causes cancellation. A hearing gives the agent a chance to respond.",
+      "explanation": "Part 1, Rule 5.01 requires a hearing where the agent must explain why the license should remain in force. The hearing comes before any decision on revocation.",
       "sourceQuestionId": "PCMS-MSREG-006"
     }
   },
@@ -245,9 +298,9 @@
       "category": "pcGeneral",
       "question": "When must a Mississippi producer give an authorized receipt for a customer's premium check?",
       "optionA": "Upon receiving the check",
-      "optionB": "At policy renewal",
+      "optionB": "When depositing the check",
       "optionC": "When the check clears",
-      "optionD": "After underwriting approval",
+      "optionD": "When issuing the policy",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "The receipt is due when the producer receives the check. Bank processing and underwriting are later steps.",
@@ -260,14 +313,14 @@
       "state": "MS",
       "questionId": "PCMS-MSPOL-001",
       "category": "pcPolicy",
-      "question": "How much notice does Mississippi require for ordinary nonrenewal of a homeowners policy?",
-      "optionA": "At least 60 days",
-      "optionB": "At least 45 days",
-      "optionC": "At least 30 days",
-      "optionD": "At least 10 days",
+      "question": "Under Mississippi's Homeowner Insurance Policyholder Bill of Rights, what is the minimum notice period for nonrenewal?",
+      "optionA": "60 days",
+      "optionB": "45 days",
+      "optionC": "30 days",
+      "optionD": "10 days",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The Homeowner Insurance Policyholder Bill of Rights specifies a minimum of 45 days for nonrenewal. Cancellation is a separate action.",
+      "explanation": "Part 1, Rule 34.04(P) gives homeowners at least 45 days' notice of nonrenewal. This applies when an insurer declines to renew at the end of the term.",
       "sourceQuestionId": "PCMS-MSPOL-001"
     }
   },
@@ -277,14 +330,14 @@
       "state": "MS",
       "questionId": "PCMS-MSPOL-002",
       "category": "pcPolicy",
-      "question": "A policyholder cancels financed Mississippi home coverage. Who receives the unearned premium toward the loan?",
-      "optionA": "Premium finance company",
-      "optionB": "Selling producer",
-      "optionC": "Mortgage lender",
-      "optionD": "County tax collector",
+      "question": "A Mississippi homeowner cancels coverage while owing money under a premium finance agreement. Who receives the unearned premium?",
+      "optionA": "Company that funded the policy",
+      "optionB": "Bank that holds the mortgage",
+      "optionC": "Agent who sold the coverage",
+      "optionD": "Owner who insured the home",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The refund goes to the company that financed the premium to pay down the loan. Financing the house does not by itself entitle a mortgage lender to this money.",
+      "explanation": "Part 1, Rule 34.04(J) directs the refund to the premium finance company to reduce the outstanding loan. The mortgage on the home is a separate debt.",
       "sourceQuestionId": "PCMS-MSPOL-002"
     }
   },
@@ -311,14 +364,14 @@
       "state": "MS",
       "questionId": "PCMS-MSPOL-004",
       "category": "pcPolicy",
-      "question": "A credit correction reveals an overcharge on a nine-month Mississippi auto policy. How far back does the refund reach?",
-      "optionA": "Twelve months",
+      "question": "After a credit report correction, what is the longest period of premium overpayments a Mississippi insurer must refund under Rule 31.05(G)?",
+      "optionA": "Eighteen months",
       "optionB": "Three months",
       "optionC": "Six months",
-      "optionD": "Nine months",
+      "optionD": "Twelve months",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "For a documented credit correction that changes the rate, use the shorter of twelve months and the actual policy period. Here that is nine months.",
+      "explanation": "The insurer must refund or credit any overpayment found by rerating the personal policy. The calculation goes back up to twelve months, or just the policy period if shorter.",
       "sourceQuestionId": "PCMS-MSPOL-004"
     }
   },
@@ -327,7 +380,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-002",
-      "sourceQuestionId": "PC-POL-002"
+      "sourceQuestionId": "PC-POL-002",
+      "question": "Where does a property policy set out the insurer's basic promise to pay for losses?",
+      "explanation": "The insuring agreement describes the protection the insurer promises. The declarations identify the insured property and limits."
     }
   },
   {
@@ -335,7 +390,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-004",
-      "sourceQuestionId": "PC-POL-004"
+      "sourceQuestionId": "PC-POL-004",
+      "question": "What do exclusions do in a property policy?",
+      "explanation": "An exclusion takes specified risks or losses outside the coverage grant. A limit caps the payment for a covered loss.",
+      "optionA": "Set the price for optional coverage",
+      "optionB": "Identify duties after a loss",
+      "optionC": "Set limits for particular property",
+      "optionD": "Remove specified causes of loss"
     }
   },
   {
@@ -343,7 +404,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-006",
-      "sourceQuestionId": "PC-POL-006"
+      "sourceQuestionId": "PC-POL-006",
+      "question": "An insurer issues a written amendment that changes the base form. Which wording governs?",
+      "explanation": "A rider, also called an endorsement, modifies the policy. Its specific change controls over conflicting language in the original form.",
+      "optionA": "Application terms",
+      "optionB": "Original declarations",
+      "optionC": "Printed base form",
+      "optionD": "Policy endorsement"
     }
   },
   {
@@ -351,7 +418,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-008",
-      "sourceQuestionId": "PC-POL-008"
+      "sourceQuestionId": "PC-POL-008",
+      "question": "A covered building suffers direct physical damage from an unlisted cause. What does an open-perils form require next?",
+      "explanation": "An open-perils form covers causes of direct physical loss unless an exclusion or limitation applies. A named-perils form requires a listed cause.",
+      "optionA": "Find the cause in the named perils list",
+      "optionB": "Check for applicable exclusions",
+      "optionC": "Obtain a new policy endorsement",
+      "optionD": "Apply a coinsurance penalty"
     }
   },
   {
@@ -359,7 +432,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-010",
-      "sourceQuestionId": "PC-POL-010"
+      "sourceQuestionId": "PC-POL-010",
+      "question": "Wind tears off a roof, letting rain soak the interior immediately. What role did the wind play?",
+      "explanation": "Wind started the chain of events that led directly to the interior damage. Whether the policy pays depends on the coverage terms and exclusions.",
+      "optionA": "Physical hazard",
+      "optionB": "Intervening cause",
+      "optionC": "Proximate cause",
+      "optionD": "Indirect loss"
     }
   },
   {
@@ -367,7 +446,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-012",
-      "sourceQuestionId": "PC-POL-012"
+      "sourceQuestionId": "PC-POL-012",
+      "question": "An 80% coinsurance clause applies to a building valued at $500,000 at loss. What minimum limit avoids a penalty?",
+      "explanation": "The required amount is 80% of the building's value at the time of loss, or $400,000. A higher limit is possible but unnecessary to meet the clause.",
+      "optionA": "$500,000",
+      "optionB": "$400,000",
+      "optionC": "$300,000",
+      "optionD": "$100,000"
     }
   },
   {
@@ -375,7 +460,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-014",
-      "sourceQuestionId": "PC-POL-014"
+      "sourceQuestionId": "PC-POL-014",
+      "question": "Two policies with $200,000 and $300,000 limits split a $50,000 covered loss pro rata. What is the smaller policy's share?",
+      "explanation": "The smaller limit represents $200,000 of the combined $500,000, or 40%. Its share is 40% of $50,000, or $20,000. Equal shares would have produced $25,000 each."
     }
   },
   {
@@ -383,7 +470,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-016",
-      "sourceQuestionId": "PC-POL-016"
+      "sourceQuestionId": "PC-POL-016",
+      "question": "A primary and an excess policy cover the same liability loss. When does the excess layer pay?",
+      "explanation": "Excess coverage for the same loss begins above the primary limit. Paying the primary deductible does not exhaust that limit.",
+      "optionA": "When the primary deductible is met",
+      "optionC": "Once the primary insurer starts defense",
+      "optionD": "When the first settlement is offered"
     }
   },
   {
@@ -391,7 +483,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-018",
-      "sourceQuestionId": "PC-POL-018"
+      "sourceQuestionId": "PC-POL-018",
+      "question": "A collision insurer pays its customer, then pursues the driver who caused the crash. What right is it exercising?",
+      "explanation": "Subrogation lets an insurer use the insured's right to recover from the responsible driver. Salvage concerns the value of damaged property."
     }
   },
   {
@@ -399,7 +493,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-019",
-      "sourceQuestionId": "PC-POL-019"
+      "sourceQuestionId": "PC-POL-019",
+      "question": "Which act after a collision could impair an insurer's subrogation rights?",
+      "explanation": "Signing a release after a loss can give up the claim the insurer would otherwise pursue against the other driver. Paying a deductible does not surrender that right.",
+      "optionA": "Taking photos before repairs",
+      "optionB": "Releasing the at-fault driver",
+      "optionC": "Paying the repair deductible",
+      "optionD": "Requesting a police report"
     }
   },
   {
@@ -407,7 +507,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-020",
-      "sourceQuestionId": "PC-POL-020"
+      "sourceQuestionId": "PC-POL-020",
+      "question": "The parties agree on coverage but dispute repair costs. Which HO-3 procedure lets each side select an expert?",
+      "explanation": "Each side selects an appraiser. If they disagree, they submit differences to an umpire, and agreement by any two sets the amount of loss. Coverage disputes remain separate."
     }
   },
   {
@@ -415,7 +517,11 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-021",
-      "sourceQuestionId": "PC-POL-021"
+      "sourceQuestionId": "PC-POL-021",
+      "question": "An owner wants to surrender damaged property and collect the full limit. Which condition lets the insurer refuse?",
+      "explanation": "The abandonment condition allows the insurer to refuse property the owner wants to surrender. The amount payable still depends on the covered damage.",
+      "optionC": "Other insurance",
+      "optionD": "Loss payable"
     }
   },
   {
@@ -423,7 +529,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-022",
-      "sourceQuestionId": "PC-POL-022"
+      "sourceQuestionId": "PC-POL-022",
+      "question": "A covered theft takes one earring. If the HO-3 insurer chooses a cash settlement, what does the pair or set clause measure?",
+      "explanation": "The cash option pays the difference in actual cash value before and after the loss. The insurer may instead repair or replace a part to restore the pair's value.",
+      "optionA": "Half the value of the pair",
+      "optionB": "Full value of the pair",
+      "optionC": "Cost of a matching pair",
+      "optionD": "Decrease in the pair's value"
     }
   },
   {
@@ -431,7 +543,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-023",
-      "sourceQuestionId": "PC-POL-023"
+      "sourceQuestionId": "PC-POL-023",
+      "question": "An HO-3 insurer denies the homeowner's claim. A named mortgagee has a valid claim and fulfills its duties. What can it recover?",
+      "explanation": "The mortgage clause protects a qualifying lender independently of the owner. The lender must report known changes in risk, pay overdue premiums on demand and supply sworn proof when required. Payment is limited to the lender's interest.",
+      "optionA": "Only its overdue installments",
+      "optionB": "The entire dwelling limit",
+      "optionC": "Its interest in the covered loss",
+      "optionD": "Nothing after the owner's denial"
     }
   },
   {
@@ -439,7 +557,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-026",
-      "sourceQuestionId": "PC-POL-026"
+      "sourceQuestionId": "PC-POL-026",
+      "question": "An insurer broadens the current HO-3 edition statewide at no extra premium midterm. Which clause can apply the improvement automatically?",
+      "explanation": "The liberalization clause applies a qualifying improvement to policies already in force. It excludes general revisions that combine broader coverage with restrictions."
     }
   },
   {
@@ -447,7 +567,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-POL-027",
-      "sourceQuestionId": "PC-POL-027"
+      "sourceQuestionId": "PC-POL-027",
+      "question": "What does the HO-3 assignment condition require to transfer an existing policy to a buyer before a loss?",
+      "explanation": "Transferring ownership of the house does not transfer the policy. The insurer must consent in writing to an assignment of the policy.",
+      "optionA": "Insurer's written consent",
+      "optionB": "Seller's written notice",
+      "optionC": "New mortgage approval",
+      "optionD": "Recording of the deed"
     }
   },
   {
@@ -455,7 +581,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-001",
-      "sourceQuestionId": "PC-HO-001"
+      "sourceQuestionId": "PC-HO-001",
+      "question": "Which pair of perils is covered by a basic DP-1 without added options?",
+      "explanation": "Fire and lightning are basic named perils. Windstorm and hail require extended coverage, and falling objects are associated with the broad form.",
+      "optionA": "Windstorm and hail",
+      "optionB": "Fire and lightning",
+      "optionC": "Vandalism and theft",
+      "optionD": "Falling objects and snow load"
     }
   },
   {
@@ -463,7 +595,10 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-002",
-      "sourceQuestionId": "PC-HO-002"
+      "sourceQuestionId": "PC-HO-002",
+      "question": "Which dwelling form offers open-perils coverage on the building?",
+      "explanation": "DP-3 covers direct physical loss to the dwelling unless excluded. DP-1 and DP-2 use lists of named perils.",
+      "optionD": "DP-1 with extended coverage"
     }
   },
   {
@@ -471,7 +606,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-010",
-      "sourceQuestionId": "PC-HO-010"
+      "sourceQuestionId": "PC-HO-010",
+      "question": "Which HO-3 coverage applies to an owner's sofa destroyed in a house fire?",
+      "explanation": "Coverage C protects personal property such as furniture. Coverage A applies to the dwelling and attached structures.",
+      "optionA": "Coverage A",
+      "optionB": "Coverage C",
+      "optionC": "Coverage B",
+      "optionD": "Coverage D"
     }
   },
   {
@@ -479,7 +620,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-014",
-      "sourceQuestionId": "PC-HO-014"
+      "sourceQuestionId": "PC-HO-014",
+      "question": "Under ISO HO-3 (05 11), what is the theft limit for silverware per loss?",
+      "explanation": "This edition limits theft of silverware and related items to $2,500 per loss. The $1,500 theft limit applies to jewelry."
     }
   },
   {
@@ -487,7 +630,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-015",
-      "sourceQuestionId": "PC-HO-015"
+      "sourceQuestionId": "PC-HO-015",
+      "question": "A covered fire makes a home uninhabitable. Under HO-3, how long can extra living expenses continue if the owner rebuilds?",
+      "explanation": "Subject to the Coverage D limit, the form allows the shortest time needed to repair or replace the damage. Policy expiration does not end the payment period.",
+      "optionA": "Until the current policy expires",
+      "optionB": "Until the insurer pays the building claim",
+      "optionC": "For the shortest time needed to rebuild",
+      "optionD": "For a fixed year after the fire"
     }
   },
   {
@@ -495,7 +644,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-019",
-      "sourceQuestionId": "PC-HO-019"
+      "sourceQuestionId": "PC-HO-019",
+      "question": "Under ISO HO-3 (05 11), how long can a finished dwelling remain vacant before Coverage A excludes vandalism?",
+      "explanation": "The exclusion applies after more than 60 consecutive days of vacancy immediately before the loss. The form does not treat a dwelling under construction as vacant."
     }
   },
   {
@@ -503,7 +654,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-032",
-      "sourceQuestionId": "PC-HO-032"
+      "sourceQuestionId": "PC-HO-032",
+      "question": "Under ISO HO-3 (05 11), what is the Section I loss assessment limit for one covered loss?",
+      "explanation": "The form allows up to $1,000 for the insured's share of a qualifying association assessment for damage to jointly owned property. Multiple assessments for that loss share the same limit."
     }
   },
   {
@@ -511,7 +664,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-034",
-      "sourceQuestionId": "PC-HO-034"
+      "sourceQuestionId": "PC-HO-034",
+      "question": "Which loss to a dwelling is excluded under the unendorsed HO-3?",
+      "explanation": "The water exclusion includes flooding from an overflowing river. Fire, lightning and hail are generally covered under the unendorsed form.",
+      "optionA": "Floodwater from a river",
+      "optionB": "Damage from a lightning strike",
+      "optionD": "Hail damage to the roof"
     }
   },
   {
@@ -519,7 +677,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-HO-035",
-      "sourceQuestionId": "PC-HO-035"
+      "sourceQuestionId": "PC-HO-035",
+      "question": "Which cause of water damage to an HO-3 dwelling generally requires extra coverage?",
+      "explanation": "The water exclusion applies to backup through sewers or drains. Resulting damage from sudden discharge from indoor plumbing or an appliance may be covered even when the failed part is excluded.",
+      "optionA": "Burst interior supply pipe",
+      "optionB": "Sewer backup into a basement",
+      "optionC": "Sudden dishwasher overflow",
+      "optionD": "Ruptured water heater tank"
     }
   },
   {
@@ -528,11 +692,11 @@
       "state": "MS",
       "questionId": "PCMS-MSHOME-001",
       "category": "pcHomeowners",
-      "question": "A Mississippi home insurer denies part of a claim. What does the homeowner have a right to receive?",
+      "question": "A Mississippi insurer denies part of a homeowners claim. What must it provide?",
       "optionA": "Written reasons for denial",
-      "optionB": "Independent appraisal award",
-      "optionC": "Automatic premium credit",
-      "optionD": "Replacement policy offer",
+      "optionB": "Independent appraisal report",
+      "optionC": "Notice of a hearing date",
+      "optionD": "Statement of revised limits",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "Mississippi requires a written explanation for a full or partial denial. The policyholder need not wait for rejection of the entire claim.",
@@ -545,14 +709,14 @@
       "state": "MS",
       "questionId": "PCMS-MSHOME-002",
       "category": "pcHomeowners",
-      "question": "Which record may a Mississippi home insurer keep confidential after a request for claim documents?",
-      "optionA": "Ordinary repair contractor's report",
-      "optionB": "Nonprivileged engineering report",
-      "optionC": "Routine adjuster's damage estimate",
-      "optionD": "Internal fraud investigation notes",
+      "question": "A Mississippi homeowner requests the records used to adjust a claim. Which pair may the insurer withhold?",
+      "optionA": "Fraud investigation notes and a routine estimate",
+      "optionB": "An inspection report and a privileged memo",
+      "optionC": "An inspection report and a routine estimate",
+      "optionD": "Fraud investigation notes and a privileged memo",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "The insurer may withhold documents prepared for a fraud investigation. Ordinary nonprivileged reports used to adjust the loss are available on request.",
+      "explanation": "The rule covers nonprivileged records used to adjust the loss, including routine estimates and inspection reports. It excludes legally privileged documents and lets the insurer keep its fraud investigation records confidential.",
       "sourceQuestionId": "PCMS-MSHOME-002"
     }
   },
@@ -562,7 +726,7 @@
       "state": "MS",
       "questionId": "PCMS-MSHOME-003",
       "category": "pcHomeowners",
-      "question": "Which factor cannot by itself justify a Mississippi homeowners rate adjustment under the policyholder bill of rights?",
+      "question": "Which factor alone cannot justify a Mississippi homeowners rate change under the policyholder bill of rights?",
       "optionA": "Credit history",
       "optionB": "Higher coverage limit",
       "optionC": "Lower deductible",
@@ -578,7 +742,8 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-004",
-      "sourceQuestionId": "PC-AUTO-004"
+      "sourceQuestionId": "PC-AUTO-004",
+      "question": "A 100/300/50 policy covers injury claims of $120,000, $90,000 and $80,000 plus $60,000 property damage from one crash. What is the total liability payment?"
     }
   },
   {
@@ -586,7 +751,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-006",
-      "sourceQuestionId": "PC-AUTO-006"
+      "sourceQuestionId": "PC-AUTO-006",
+      "question": "A business auto policy shows a $300,000 combined single liability limit. How does it apply?",
+      "explanation": "Bodily injury and property damage share a single per-accident limit. Split limits would put separate ceilings on the two kinds of damage.",
+      "optionA": "One cap for all accidents in the year",
+      "optionB": "A separate cap for each injured person",
+      "optionC": "Separate injury and property caps",
+      "optionD": "One cap for injury and damage per crash"
     }
   },
   {
@@ -594,7 +765,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-007",
-      "sourceQuestionId": "PC-AUTO-007"
+      "sourceQuestionId": "PC-AUTO-007",
+      "question": "A covered accident occurs while visiting a state requiring higher liability limits. What does the Personal Auto Policy provide?",
+      "explanation": "The out-of-state provision raises liability limits for the accident to meet the applicable law. It does not require advance notice of the trip.",
+      "optionA": "Higher limits for that accident",
+      "optionB": "Home state limits for that accident",
+      "optionC": "Higher limits after a premium adjustment",
+      "optionD": "Higher limits after advance notice"
     }
   },
   {
@@ -602,7 +779,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-011",
-      "sourceQuestionId": "PC-AUTO-011"
+      "sourceQuestionId": "PC-AUTO-011",
+      "question": "Which use triggers the Personal Auto Policy's public or livery conveyance exclusion?",
+      "explanation": "Carrying passengers for hire as a taxi falls within the exclusion. The policy expressly excepts a share-the-expense carpool.",
+      "optionA": "Driving coworkers at no charge",
+      "optionB": "Taking paying passengers as a taxi",
+      "optionC": "Sharing fuel costs in a carpool",
+      "optionD": "Giving a client a courtesy ride"
     }
   },
   {
@@ -610,7 +793,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-016",
-      "sourceQuestionId": "PC-AUTO-016"
+      "sourceQuestionId": "PC-AUTO-016",
+      "question": "Under the ISO Personal Auto Policy, which event can make an insured vehicle count as uninsured?",
+      "explanation": "Part C includes an otherwise qualifying vehicle whose liability insurer is or becomes insolvent. A disagreement over the amount of damage is different from a denial of coverage.",
+      "optionA": "Liability insurer becomes insolvent",
+      "optionB": "Insurer disputes the damage estimate",
+      "optionC": "Driver changes insurers after the crash",
+      "optionD": "Insurer raises the renewal premium"
     }
   },
   {
@@ -618,7 +807,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-017",
-      "sourceQuestionId": "PC-AUTO-017"
+      "sourceQuestionId": "PC-AUTO-017",
+      "question": "A driver has $100,000 of underinsured motorist coverage and $80,000 in injury damages. Which at-fault driver presents a potential UIM claim?",
+      "explanation": "The $25,000 liability limit falls below both the damages and the injured driver's UIM limit. Actual payment depends on the policy and applicable law. A driver without liability insurance presents an uninsured motorist claim.",
+      "optionA": "Driver with $100,000 liability coverage",
+      "optionB": "Driver without liability coverage",
+      "optionC": "Driver with $25,000 liability coverage",
+      "optionD": "Driver with $80,000 liability coverage"
     }
   },
   {
@@ -626,7 +821,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-033",
-      "sourceQuestionId": "PC-AUTO-033"
+      "sourceQuestionId": "PC-AUTO-033",
+      "question": "An employee regularly drives a company car. Which endorsement can add liability protection to the employee's own auto policy?",
+      "explanation": "The personal policy normally excludes a car furnished for regular use. Extended Non-Owned Coverage can remove that restriction for the individual shown on the endorsement.",
+      "optionA": "Extended Non-Owned Coverage",
+      "optionB": "Miscellaneous Type Vehicle",
+      "optionC": "Named Non-Owner Coverage",
+      "optionD": "Transportation Expenses"
     }
   },
   {
@@ -634,7 +835,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-AUTO-034",
-      "sourceQuestionId": "PC-AUTO-034"
+      "sourceQuestionId": "PC-AUTO-034",
+      "question": "A driver without a car occasionally rents vehicles. Which policy can provide personal liability protection for that driver?",
+      "explanation": "Named non-owner insurance offers liability coverage to a driver who does not own an auto. Rental reimbursement covers transportation costs, not liability to others.",
+      "optionA": "Commercial hired auto coverage",
+      "optionB": "Rental reimbursement coverage",
+      "optionC": "Named non-owner coverage",
+      "optionD": "Collision damage waiver"
     }
   },
   {
@@ -643,7 +850,7 @@
       "state": "MS",
       "questionId": "PCMS-MSAUTO-001",
       "category": "pcAuto",
-      "question": "Two crash victims each suffer $30,000 in bodily injuries. What can Mississippi's minimum auto liability insurance pay in total?",
+      "question": "Two people each have a $30,000 covered injury claim from one crash. What does Mississippi minimum auto liability coverage pay?",
       "optionA": "$30,000",
       "optionB": "$50,000",
       "optionC": "$60,000",
@@ -660,7 +867,7 @@
       "state": "MS",
       "questionId": "PCMS-MSAUTO-002",
       "category": "pcAuto",
-      "question": "A Mississippi driver has minimum auto liability coverage. How much is available for damage to another car?",
+      "question": "What is Mississippi's minimum auto liability limit for damage to other people's property per accident?",
       "optionA": "$25,000",
       "optionB": "$50,000",
       "optionC": "$15,000",
@@ -677,11 +884,11 @@
       "state": "MS",
       "questionId": "PCMS-MSAUTO-003",
       "category": "pcAuto",
-      "question": "Which alternative to an auto policy can meet Mississippi financial responsibility requirements?",
-      "optionA": "Valid vehicle inspection report",
-      "optionB": "Bond covering the required amounts",
-      "optionC": "Proof of current car registration",
-      "optionD": "Letter confirming loan approval",
+      "question": "Which alternative to auto insurance can satisfy Mississippi's financial responsibility law?",
+      "optionA": "Bank letter confirming assets",
+      "optionB": "Bond for the statutory limits",
+      "optionC": "Vehicle title free of liens",
+      "optionD": "Approved line of credit",
       "correctAnswer": "B",
       "correctIndex": 1,
       "explanation": "Mississippi accepts a bond for the required amounts or a qualifying deposit. A vehicle loan does not itself establish financial responsibility.",
@@ -693,7 +900,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-COM-004",
-      "sourceQuestionId": "PC-COM-004"
+      "sourceQuestionId": "PC-COM-004",
+      "question": "What does the Building and Personal Property Coverage Form classify as part of a store building?",
+      "explanation": "Building coverage includes permanently installed machinery and equipment. Movable office furniture and stock for sale are business personal property.",
+      "optionA": "Portable checkout scanners",
+      "optionB": "Inventory on display",
+      "optionC": "Permanently installed machinery",
+      "optionD": "Office desks and chairs"
     }
   },
   {
@@ -701,7 +914,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-COM-006",
-      "sourceQuestionId": "PC-COM-006"
+      "sourceQuestionId": "PC-COM-006",
+      "question": "Which property does the Building and Personal Property Coverage Form exclude?",
+      "explanation": "The form lists money and securities as property not covered. Commercial crime insurance can cover these assets."
     }
   },
   {
@@ -709,7 +924,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-COM-012",
-      "sourceQuestionId": "PC-COM-012"
+      "sourceQuestionId": "PC-COM-012",
+      "question": "A $1,000,000 building carries $600,000 in coverage, 90% coinsurance and a $1,000 deductible. What does the insurer pay on a $90,000 covered fire loss?",
+      "explanation": "Required insurance is 90% of $1,000,000, or $900,000. The owner carried two-thirds of that, so multiply $90,000 by two-thirds to get $60,000. Subtract the $1,000 deductible to get $59,000."
     }
   },
   {
@@ -717,7 +934,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-COM-014",
-      "sourceQuestionId": "PC-COM-014"
+      "sourceQuestionId": "PC-COM-014",
+      "question": "How does Inflation Guard affect a commercial building limit during the policy year?",
+      "explanation": "The percentage in the declarations applies in proportion to elapsed days. This helps the limit keep pace with costs but cannot guarantee adequate insurance.",
+      "optionA": "Recalculates it after each claim",
+      "optionB": "Resets it at the next appraisal",
+      "optionC": "Increases it at a stated annual rate",
+      "optionD": "Indexes it to quarterly sales"
     }
   },
   {
@@ -725,7 +948,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-COM-015",
-      "sourceQuestionId": "PC-COM-015"
+      "sourceQuestionId": "PC-COM-015",
+      "question": "Under the commercial Building and Personal Property form, what generally must happen before replacement cost is paid?",
+      "explanation": "The insurer requires actual repair or replacement as soon as reasonably possible. Getting an estimate or paying a deposit is insufficient.",
+      "optionA": "Actual repairs or rebuilding",
+      "optionB": "Approval of a contractor's bid",
+      "optionC": "Signing the proof of loss",
+      "optionD": "Payment of a construction deposit"
     }
   },
   {
@@ -733,7 +962,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-COM-024",
-      "sourceQuestionId": "PC-COM-024"
+      "sourceQuestionId": "PC-COM-024",
+      "question": "What protection does a typical businessowners policy include beyond the commercial Building and Personal Property form?",
+      "explanation": "A BOP combines commercial property and general liability, commonly with business interruption coverage. The building and personal property form by itself covers property losses.",
+      "optionA": "Employee injury benefits",
+      "optionB": "Commercial auto liability",
+      "optionC": "General liability",
+      "optionD": "Directors and officers liability"
     }
   },
   {
@@ -741,7 +976,12 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-COM-028",
-      "sourceQuestionId": "PC-COM-028"
+      "sourceQuestionId": "PC-COM-028",
+      "question": "Which inland marine coverage fits a hobby violinist who takes a valuable instrument on trips?",
+      "explanation": "A personal articles floater can insure a listed item that moves from place to place. A bailee's policy addresses property held for someone else.",
+      "optionB": "Installation floater",
+      "optionC": "Motor truck cargo insurance",
+      "optionD": "Bailee's customers insurance"
     }
   },
   {
@@ -750,11 +990,11 @@
       "state": "MS",
       "questionId": "PCMS-MSCOM-001",
       "category": "pcCommercial",
-      "question": "Which document can validly broaden a Mississippi commercial policy's coverage after issue?",
-      "optionA": "Duly issued endorsement",
-      "optionB": "Construction agreement",
+      "question": "Which document can broaden a Mississippi commercial policy's coverage after issue?",
+      "optionA": "Endorsement",
+      "optionB": "Indemnity agreement",
       "optionC": "Agent's opinion letter",
-      "optionD": "Certificate of insurance",
+      "optionD": "Insurance certificate",
       "correctAnswer": "A",
       "correctIndex": 0,
       "explanation": "The rule preserves an insurer's right to issue an endorsement. Neither a certificate nor a letter from an agent can create missing coverage.",
@@ -767,14 +1007,14 @@
       "state": "MS",
       "questionId": "PCMS-MSCOM-002",
       "category": "pcCommercial",
-      "question": "Before using a custom commercial insurance certificate in Mississippi, where must the producer file for approval?",
-      "optionA": "County recorder",
+      "question": "Who must approve a custom Mississippi commercial liability certificate before a producer uses it?",
+      "optionA": "State rating bureau",
       "optionB": "Insurance commissioner",
-      "optionC": "State rating bureau",
-      "optionD": "Secretary of state",
+      "optionC": "Secretary of state",
+      "optionD": "Insurer's appointed actuary",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "A producer using a form outside the approved standard ACORD or ISO forms must file with the commissioner before use. A customer signing the certificate is not approval.",
+      "explanation": "A producer using a form other than an approved standard ACORD or ISO certificate must file it with the commissioner for approval before use. An insurer's internal review is insufficient.",
       "sourceQuestionId": "PCMS-MSCOM-002"
     }
   },
@@ -784,14 +1024,14 @@
       "state": "MS",
       "questionId": "PCMS-MSCOM-003",
       "category": "pcCommercial",
-      "question": "Which two groups does Mississippi's commercial insurance binder rule directly regulate?",
+      "question": "Which parties fall under Mississippi's commercial property and casualty binder rule in Part 5, Rule 5.03?",
       "optionA": "Producers and contractors",
       "optionB": "Insurers and producers",
       "optionC": "Insurers and lenders",
       "optionD": "Lenders and contractors",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The rule applies to insurers writing and producers selling commercial property and casualty coverage. A customer requesting evidence of insurance does not issue the binder.",
+      "explanation": "Rule 5.03 covers insurers writing and producers selling commercial property and casualty insurance in Mississippi. Requesting proof of coverage as a contractor or lender does not by itself bring someone under this rule.",
       "sourceQuestionId": "PCMS-MSCOM-003"
     }
   },
@@ -800,7 +1040,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-003",
-      "sourceQuestionId": "PC-LIA-003"
+      "sourceQuestionId": "PC-LIA-003",
+      "question": "A shopper trips in a store. What must be established about negligence under CGL Coverage C?",
+      "explanation": "Coverage C can pay qualifying medical expenses without a finding of liability. The expenses must meet the policy's reporting and timing conditions.",
+      "optionA": "Store owner was at fault",
+      "optionB": "Shopper was free of fault",
+      "optionC": "Both parties shared fault",
+      "optionD": "No finding of fault needed"
     }
   },
   {
@@ -808,7 +1054,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-004",
-      "sourceQuestionId": "PC-LIA-004"
+      "sourceQuestionId": "PC-LIA-004",
+      "question": "An insured loses $500 in wages for one day helping defend a suit at the insurer's request. What does the July 1998 ISO CGL reimburse?",
+      "explanation": "ISO form CG 00 01 07 98, Supplementary Payments 1.d, covers actual lost earnings up to $250 a day. The insured lost more than the daily cap, so the insurer pays $250.",
+      "optionA": "$200",
+      "optionB": "$250",
+      "optionC": "$500",
+      "optionD": "$100"
     }
   },
   {
@@ -816,7 +1068,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-009",
-      "sourceQuestionId": "PC-LIA-009"
+      "sourceQuestionId": "PC-LIA-009",
+      "question": "A CGL policy has a $500,000 general aggregate. It pays $40,000 for a premises injury and $70,000 under products-completed operations. How much general aggregate remains?",
+      "explanation": "The premises claim reduces the general aggregate by $40,000, leaving $460,000. The $70,000 payment reduces the separate products-completed operations aggregate.",
+      "optionA": "$390,000",
+      "optionB": "$460,000",
+      "optionC": "$430,000",
+      "optionD": "$500,000"
     }
   },
   {
@@ -824,7 +1082,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-014",
-      "sourceQuestionId": "PC-LIA-014"
+      "sourceQuestionId": "PC-LIA-014",
+      "question": "Which agreement does the CGL specifically list as an insured contract?",
+      "explanation": "The definition expressly includes sidetrack agreements. The contractual liability exclusion has an exception for qualifying liability assumed in an insured contract when injury or damage occurs after execution.",
+      "optionA": "Railroad sidetrack agreement",
+      "optionB": "Employee compensation agreement",
+      "optionC": "Product warranty agreement",
+      "optionD": "Business loan agreement"
     }
   },
   {
@@ -832,7 +1096,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-016",
-      "sourceQuestionId": "PC-LIA-016"
+      "sourceQuestionId": "PC-LIA-016",
+      "question": "A supplier sued by an injured worker seeks damages from the worker's employer. Which coverage may respond where the law permits?",
+      "explanation": "Part Two may cover a third party's claim against the employer arising from a work injury. Part One pays statutory compensation benefits.",
+      "optionA": "Employment practices liability",
+      "optionB": "Workers compensation Part One",
+      "optionC": "Other states insurance",
+      "optionD": "Employers liability Part Two"
     }
   },
   {
@@ -840,7 +1110,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-017",
-      "sourceQuestionId": "PC-LIA-017"
+      "sourceQuestionId": "PC-LIA-017",
+      "question": "Under employers liability coverage, two workers are injured in one mishap. Which limit caps their combined injury damages?",
+      "explanation": "Part Two applies one accident limit to all covered damages from that accident. Separate employee and policy limits apply to disease.",
+      "optionA": "Bodily injury by accident, each accident",
+      "optionB": "Bodily injury by disease, each employee",
+      "optionC": "Bodily injury by disease, policy limit",
+      "optionD": "Bodily injury by accident, each employee"
     }
   },
   {
@@ -848,7 +1124,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-018",
-      "sourceQuestionId": "PC-LIA-018"
+      "sourceQuestionId": "PC-LIA-018",
+      "question": "An employer begins uninsured work in a state listed under Item 3.C after policy inception. What does Part Three provide?",
+      "explanation": "Other States Insurance can cover new work in a listed state when the employer has no other coverage or self-insurance for it. The employer must notify the insurer at once.",
+      "optionA": "Coverage for federal benefits",
+      "optionB": "Other states coverage",
+      "optionC": "Voluntary benefits for exempt workers",
+      "optionD": "Coverage for earlier operations"
     }
   },
   {
@@ -856,7 +1138,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-LIA-023",
-      "sourceQuestionId": "PC-LIA-023"
+      "sourceQuestionId": "PC-LIA-023",
+      "question": "A client sues an accountant for financial loss from a negligent tax filing. Which coverage fits?",
+      "explanation": "Professional liability, also called errors and omissions insurance, addresses financial harm caused by negligent professional services. A fidelity bond protects against dishonesty."
     }
   },
   {
@@ -864,7 +1148,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-OTH-006",
-      "sourceQuestionId": "PC-OTH-006"
+      "sourceQuestionId": "PC-OTH-006",
+      "question": "What do participating insurers do under the NFIP Write Your Own program?",
+      "explanation": "Participating insurers issue standard federal flood policies and arrange claim adjustment and payment. They must follow federal rates and rules.",
+      "optionA": "Set local flood premium rates",
+      "optionB": "Write new exclusions for each region",
+      "optionC": "Decide federal flood zone boundaries",
+      "optionD": "Issue policies and handle claims"
     }
   },
   {
@@ -872,7 +1162,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-OTH-008",
-      "sourceQuestionId": "PC-OTH-008"
+      "sourceQuestionId": "PC-OTH-008",
+      "question": "A contractor provides a performance bond to a project owner. What is the owner's role?",
+      "explanation": "The owner is the obligee protected by the bond. The contractor is the principal, and the surety guarantees the contractor's obligation."
     }
   },
   {
@@ -880,7 +1172,9 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-OTH-010",
-      "sourceQuestionId": "PC-OTH-010"
+      "sourceQuestionId": "PC-OTH-010",
+      "question": "Which bond guarantees that a contractor will finish construction according to the contract?",
+      "explanation": "A performance bond backs the contractor's obligation to complete the work. A payment bond protects suppliers and subcontractors against nonpayment."
     }
   },
   {
@@ -888,7 +1182,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-OTH-012",
-      "sourceQuestionId": "PC-OTH-012"
+      "sourceQuestionId": "PC-OTH-012",
+      "question": "Which watercraft coverage addresses physical damage to the insured boat itself?",
+      "explanation": "Hull insurance covers physical damage to the vessel. Liability coverage addresses damage or injury the owner causes to others.",
+      "optionA": "Passenger liability coverage",
+      "optionB": "Marine cargo coverage",
+      "optionC": "Medical payments coverage",
+      "optionD": "Hull coverage"
     }
   },
   {
@@ -896,7 +1196,13 @@
     "overrides": {
       "state": "MS",
       "questionId": "PCMS-OTH-013",
-      "sourceQuestionId": "PC-OTH-013"
+      "sourceQuestionId": "PC-OTH-013",
+      "question": "Which package can cover a rural home, barns, livestock and liability from agricultural operations?",
+      "explanation": "A farmowners package can combine household and agricultural property and liability coverage. A conventional dwelling form does not provide that combination.",
+      "optionA": "Homeowners special form",
+      "optionB": "Commercial general liability",
+      "optionC": "Farmowners insurance",
+      "optionD": "Dwelling broad form"
     }
   }
 ]

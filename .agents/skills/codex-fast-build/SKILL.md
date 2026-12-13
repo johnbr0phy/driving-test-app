@@ -1,0 +1,20 @@
+---
+name: codex-fast-build
+description: Build or repair Tigertest v1 practice exams in Codex. Use for fast-build requests, state variants and question bank quality passes. Includes source verification and independent choices-only and keyless reviews.
+---
+
+Follow [the Codex build guide](../../../docs/codex-build-tests.md) from the repository root.
+Read the project rules and exam-specific notes first. Leave the Claude command, its
+workflow and the shared builder unchanged.
+
+1. Identify new builds versus corrections and the source builder for each bank.
+   Save the base bank before a correction. Edit sources and regenerate the bank.
+2. Prepare a private review with `python3 -I tools/codex/review_bank.py prepare` as
+   documented in the guide. Include all inherited rows. Keep the keys and source
+   material away from the anonymous readers.
+3. Check choices alone, verify the sources and collect independent keyless answers.
+   Resolve every disagreement using the primary references. Repair flawed items at
+   source. Rebuild and review changed items again.
+4. Require a successful `verify` for every final bank, run the repository checks
+   and report the results and remaining limitations in the PR. If a reader or source
+   is unavailable, report the gap and leave the review incomplete.

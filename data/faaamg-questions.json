@@ -18,14 +18,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-ELE-002",
     "category": "faaamgEle",
-    "question": "A copper lead's cross section doubles at constant temperature and length. What happens to resistance?",
-    "optionA": "Rises to twice",
-    "optionB": "Falls to half",
-    "optionC": "Drops to a quarter",
-    "optionD": "Increases fourfold",
+    "question": "A copper wire doubles in cross-sectional area at constant length and temperature. How does resistance change?",
+    "optionA": "It doubles",
+    "optionB": "It halves",
+    "optionC": "It drops to a quarter",
+    "optionD": "It quadruples",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "At fixed length and temperature, doubling a uniform metal wire's cross section halves its resistance."
+    "explanation": "Resistance varies inversely with cross-sectional area. Doubling area halves resistance, while doubling diameter would reduce it to a quarter."
   },
   {
     "type": "FAAAMG",
@@ -46,10 +46,10 @@
     "state": "ALL",
     "questionId": "FAAAMG-ELE-004",
     "category": "faaamgEle",
-    "question": "What resistance replaces three series resistors of 5, 10 and 20 ohms?",
-    "optionA": "25 ohms",
-    "optionB": "30 ohms",
-    "optionC": "45 ohms",
+    "question": "What is the total resistance of 5, 10 and 20 ohms in series?",
+    "optionA": "2.86 ohms",
+    "optionB": "25 ohms",
+    "optionC": "30 ohms",
     "optionD": "35 ohms",
     "correctAnswer": "D",
     "correctIndex": 3,
@@ -60,28 +60,28 @@
     "state": "ALL",
     "questionId": "FAAAMG-ELE-005",
     "category": "faaamgEle",
-    "question": "A 28 V loop has three drops. Two measure 8 V and 6 V. What remains?",
+    "question": "Three voltage drops in a 28 V loop include 8 V and 6 V. What is the third?",
     "optionA": "14 V",
     "optionB": "20 V",
     "optionC": "22 V",
     "optionD": "26 V",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The signed sum of all voltage rises and drops around a closed loop is zero. Subtract both known drops from 28 V."
+    "explanation": "The drops around the loop must total the supply voltage. Subtract both known drops to get 28 - 8 - 6 = 14 V."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-ELE-006",
     "category": "faaamgEle",
-    "question": "What resistance do 6 ohms and 12 ohms in parallel present together?",
+    "question": "What is the equivalent resistance of 6 ohms and 12 ohms in parallel?",
     "optionA": "3 ohms",
     "optionB": "4 ohms",
     "optionC": "9 ohms",
     "optionD": "18 ohms",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Parallel resistors add by reciprocals, giving less resistance than the smallest branch. The reciprocal sum is 3/12, giving 4 ohms."
+    "explanation": "Add reciprocals for parallel branches. Here 1/6 + 1/12 = 1/4, so the equivalent resistance is 4 ohms."
   },
   {
     "type": "FAAAMG",
@@ -102,25 +102,25 @@
     "state": "ALL",
     "questionId": "FAAAMG-ELE-008",
     "category": "faaamgEle",
-    "question": "A sine wave peaks at 100 V. What effective voltage should the meter show?",
+    "question": "A sine wave peaks at 100 V. What effective voltage should an AC voltmeter show?",
     "optionA": "50.0 V",
     "optionB": "63.7 V",
     "optionC": "141.4 V",
     "optionD": "70.7 V",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The RMS voltage of a sine wave is about 0.707 times its peak voltage. Multiply 100 by 0.707."
+    "explanation": "The effective or RMS voltage of a sine wave is about 0.707 times the peak. Multiplying 100 by 0.707 gives 70.7 V."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-ELE-009",
     "category": "faaamgEle",
-    "question": "A 12 microfarad capacitor parallels a 6 microfarad unit. What capacitance results?",
+    "question": "What is the total capacitance of 12 and 6 microfarad capacitors in parallel?",
     "optionA": "18 microfarads",
     "optionB": "4 microfarads",
-    "optionC": "6 microfarads",
-    "optionD": "9 microfarads",
+    "optionC": "9 microfarads",
+    "optionD": "12 microfarads",
     "correctAnswer": "A",
     "correctIndex": 0,
     "explanation": "Parallel capacitors add directly because the effective plate area increases. Add 12 and 6 to get 18 microfarads."
@@ -130,42 +130,42 @@
     "state": "ALL",
     "questionId": "FAAAMG-ELE-010",
     "category": "faaamgEle",
-    "question": "In a purely capacitive AC circuit, when do current and voltage reach their positive peaks?",
-    "optionA": "Voltage before current",
-    "optionB": "Current before voltage",
-    "optionC": "Both at the same instant",
-    "optionD": "Both a half cycle apart",
+    "question": "How does current compare with voltage in a purely capacitive AC circuit?",
+    "optionA": "Lags by a quarter cycle",
+    "optionB": "Leads by a quarter cycle",
+    "optionC": "Peaks at the same time",
+    "optionD": "Lags by half a cycle",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Current leads voltage in a purely capacitive AC circuit."
+    "explanation": "Current leads voltage by 90 degrees, or one quarter cycle. Current lags in a purely inductive circuit."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-ELE-011",
     "category": "faaamgEle",
-    "question": "As AC frequency rises, which pair of changes occurs in ideal components?",
-    "optionA": "Coil reactance falls, capacitor reactance rises",
-    "optionB": "Both reactances rise",
-    "optionC": "Coil reactance rises, capacitor reactance falls",
-    "optionD": "Both reactances fall",
+    "question": "As frequency increases, how do the reactances of an ideal coil and capacitor change?",
+    "optionA": "Coil falls, capacitor rises",
+    "optionB": "Coil rises, capacitor rises",
+    "optionC": "Coil rises, capacitor falls",
+    "optionD": "Coil falls, capacitor falls",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Inductive reactance rises with frequency while capacitive reactance falls."
+    "explanation": "Inductive reactance is proportional to frequency. Capacitive reactance is inversely proportional to frequency."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-ELE-012",
     "category": "faaamgEle",
-    "question": "An ideal transformer has 600 primary turns and 150 secondary turns. What does 120 V AC produce?",
+    "question": "An ideal transformer has 120 V AC across 600 primary turns. What voltage appears across 150 secondary turns?",
     "optionA": "40 V",
     "optionB": "90 V",
     "optionC": "480 V",
     "optionD": "30 V",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "An ideal transformer changes voltage in proportion to the turns on each winding. The secondary has one quarter as many turns so it delivers one quarter the voltage."
+    "explanation": "The secondary has 150/600 as many turns as the primary. Multiply 120 V by that ratio to get 30 V."
   },
   {
     "type": "FAAAMG",
@@ -179,35 +179,35 @@
     "optionD": "10.001 A",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A shunt resistor carries the current in excess of the meter movement's rating. Subtract 0.001 A from 10 A."
+    "explanation": "The meter movement carries 1 mA, or 0.001 A. The parallel shunt carries the remaining 10 - 0.001 = 9.999 A."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-ELE-014",
     "category": "faaamgEle",
-    "question": "Where should a conventional inline meter go to measure a landing light's current?",
-    "optionA": "Across the lamp terminals",
-    "optionB": "In series with the lamp",
-    "optionC": "Across the closed switch",
-    "optionD": "In parallel with the fuse",
+    "question": "In a circuit with two parallel lamps, how should a mechanic connect an ammeter to measure one lamp's current?",
+    "optionA": "In series with the common feed",
+    "optionB": "In series with that lamp",
+    "optionC": "Across the selected lamp",
+    "optionD": "Across the supply terminals",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "An ammeter goes in series with the load so its current passes through the meter."
+    "explanation": "The meter must carry only the current in the selected branch. The common feed carries both lamps' currents, and connecting an ammeter across the supply can damage it."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-ELE-015",
     "category": "faaamgEle",
-    "question": "Which connection measures the voltage drop through a closed relay contact under load?",
-    "optionA": "Between the coil terminals",
-    "optionB": "In series with the load",
-    "optionC": "Across the contact terminals",
-    "optionD": "In series with the coil",
+    "question": "Where should voltmeter leads go to measure the drop across closed relay contacts under load?",
+    "optionA": "On the two coil terminals",
+    "optionB": "On the load and ground terminals",
+    "optionC": "On the two switched terminals",
+    "optionD": "On the supply and ground terminals",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Connect a voltmeter in parallel across the two points being compared."
+    "explanation": "Measure the potential difference between the two sides of the closed contacts. Probing the coil measures the voltage driving the relay."
   },
   {
     "type": "FAAAMG",
@@ -216,12 +216,12 @@
     "category": "faaamgEle",
     "question": "Which instrument tests a disconnected cable for leakage through its insulation at elevated voltage?",
     "optionA": "Wheatstone bridge",
-    "optionB": "Milliammeter",
-    "optionC": "Frequency meter",
+    "optionB": "Continuity tester",
+    "optionC": "Digital multimeter",
     "optionD": "Megohmmeter",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A megohmmeter supplies a test voltage to measure high insulation resistance."
+    "explanation": "A megohmmeter applies a high test voltage to check insulation resistance. Ordinary continuity tests use much lower voltage."
   },
   {
     "type": "FAAAMG",
@@ -232,10 +232,10 @@
     "optionA": "Rectifier",
     "optionB": "Transformer",
     "optionC": "Inverter",
-    "optionD": "Transducer",
+    "optionD": "Multiplier resistor",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The rectifier in an AC meter converts alternating current to direct current."
+    "explanation": "The rectifier converts alternating current to pulsating direct current for the movement. A transformer alone still produces an alternating output."
   },
   {
     "type": "FAAAMG",
@@ -249,21 +249,21 @@
     "optionD": "Load tester",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A hydrometer tests the specific gravity of a flooded battery's electrolyte."
+    "explanation": "A hydrometer floats at a depth set by the electrolyte's density. A voltmeter checks electrical potential across the terminals."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-ELE-019",
     "category": "faaamgEle",
-    "question": "Which connection forward biases a silicon junction diode with a suitable supply and current limiter?",
-    "optionA": "Negative to P, positive to N",
-    "optionB": "Both sides to positive",
-    "optionC": "Positive to P, negative to N",
-    "optionD": "Both sides to negative",
+    "question": "How does reverse bias affect the depletion region of a PN junction below breakdown?",
+    "optionA": "Narrows the region",
+    "optionB": "Eliminates the region",
+    "optionC": "Widens the region",
+    "optionD": "Leaves the width unchanged",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Applying positive voltage to the P side relative to the N side forward biases a diode."
+    "explanation": "Reverse bias pulls majority carriers away from the junction. This widens the depletion region and impedes current flow."
   },
   {
     "type": "FAAAMG",
@@ -284,28 +284,28 @@
     "state": "ALL",
     "questionId": "FAAAMG-DRW-001",
     "category": "faaamgDrw",
-    "question": "A spar cross section appears rotated into its side view. Which section is shown?",
+    "question": "A spar's cross section appears directly on its exterior view. Which section is shown?",
     "optionA": "Revolved section",
     "optionB": "Removed section",
     "optionC": "Half section",
     "optionD": "Full section",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A revolved section shows the cross section turned into the plane of the exterior view."
+    "explanation": "A revolved section turns the cross section into the plane of the exterior view. A removed section appears separately."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-DRW-002",
     "category": "faaamgDrw",
-    "question": "In a section view, what do the closely spaced diagonal hatch marks cover?",
-    "optionA": "Space beyond the part",
-    "optionB": "Material cut by the plane",
-    "optionC": "Edges hidden from view",
-    "optionD": "Travel of moving parts",
+    "question": "An approved print shows a new hole diameter. Where should you check the history of that change?",
+    "optionA": "Title block",
+    "optionB": "Revision block",
+    "optionC": "Bill of material",
+    "optionD": "Tolerance table",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Section lining marks material the cutting plane passes through."
+    "explanation": "The revision block records changes to dimensions, design or materials. The title block identifies the drawing."
   },
   {
     "type": "FAAAMG",
@@ -319,7 +319,7 @@
     "optionD": "Parts schedule",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The title block identifies the drawing by its assigned number."
+    "explanation": "The title block carries the drawing number used for filing. A zone border helps locate features on the drawing."
   },
   {
     "type": "FAAAMG",
@@ -333,21 +333,21 @@
     "optionD": "Bill of material",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The bill of material lists parts and quantities and can also specify the material for each part."
+    "explanation": "The bill of material gives the quantity required for each item. The number beside the spacer in the view identifies its row in the list."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-DRW-005",
     "category": "faaamgDrw",
-    "question": "A repair note points to D6 on a large print. What does this reference locate?",
+    "question": "A mechanic follows a zone reference of D6 on a large drawing. What does D6 identify?",
     "optionA": "Grid area on the sheet",
     "optionB": "Sixth change to part D",
-    "optionC": "Sheet size and scale",
-    "optionD": "Material and thickness",
+    "optionC": "Sixth sheet of set D",
+    "optionD": "Detail number on sheet D",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Zone letters and numbers locate drawing features like map coordinates."
+    "explanation": "Match the letter and number on the borders and find the area where they intersect. A zone identifies a location within a sheet."
   },
   {
     "type": "FAAAMG",
@@ -361,7 +361,7 @@
     "optionD": "Wing chord",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Buttock lines locate points laterally from the aircraft center plane."
+    "explanation": "Buttock lines locate points laterally from the aircraft center plane. Fuselage stations measure along the length of the aircraft."
   },
   {
     "type": "FAAAMG",
@@ -375,21 +375,21 @@
     "optionD": "Fuselage station",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Waterlines give vertical positions in the aircraft reference system."
+    "explanation": "Waterlines give vertical positions. Buttock lines locate features to either side of the center plane."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-DRW-008",
     "category": "faaamgDrw",
-    "question": "In the FAA handbook layout, where does the right side view go relative to the front view?",
-    "optionA": "To its left",
-    "optionB": "Directly below",
-    "optionC": "Directly above",
-    "optionD": "To its right",
+    "question": "Which drawing method shows a bracket in separate front, top and side views?",
+    "optionA": "Isometric projection",
+    "optionB": "Oblique projection",
+    "optionC": "Perspective drawing",
+    "optionD": "Orthographic projection",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "In the FAA handbook projection convention the right side view lies to the right of the front view."
+    "explanation": "Orthographic projection looks squarely at each face in turn. An isometric view shows three dimensions in one picture."
   },
   {
     "type": "FAAAMG",
@@ -398,12 +398,12 @@
     "category": "faaamgDrw",
     "question": "A heavy circle surrounds a small flange in the principal view. What should you look for elsewhere?",
     "optionA": "Enlarged detail",
-    "optionB": "Material legend",
-    "optionC": "Change of datum",
-    "optionD": "Limit of travel",
+    "optionB": "Alternate position",
+    "optionC": "Removed section",
+    "optionD": "Revised dimension",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A heavy circle on the main view can mark an area enlarged in a detail view."
+    "explanation": "The heavy circle marks an area shown at a larger scale elsewhere. Look for a detail view of the flange."
   },
   {
     "type": "FAAAMG",
@@ -417,7 +417,7 @@
     "optionD": "Exploded view",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A block diagram shows how major units relate without showing every connection."
+    "explanation": "A block diagram shows the units as rectangles and lines showing how they interact. A wiring diagram gives individual connections."
   },
   {
     "type": "FAAAMG",
@@ -431,7 +431,7 @@
     "optionD": "Section lines",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Phantom lines can show another position of a moving part."
+    "explanation": "Phantom lines can show the second position of a moving part. Hidden lines indicate edges blocked from view."
   },
   {
     "type": "FAAAMG",
@@ -445,7 +445,7 @@
     "optionD": "Extension lines",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Extension lines carry edges out to a dimension line."
+    "explanation": "Extension lines carry an object's edges out to a dimension line. A leader points from a note to a particular feature."
   },
   {
     "type": "FAAAMG",
@@ -459,7 +459,7 @@
     "optionD": "Freehand wavy stroke",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Short dashes mark hidden edges or contours."
+    "explanation": "Short evenly spaced dashes outline the hidden bore. A solid outline would indicate a visible edge."
   },
   {
     "type": "FAAAMG",
@@ -473,7 +473,7 @@
     "optionD": "Phantom lines",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A break line marks a portion of the object left out of the view."
+    "explanation": "Break lines mark a length deliberately omitted from the view. Hidden lines would show contours obscured by material."
   },
   {
     "type": "FAAAMG",
@@ -494,28 +494,28 @@
     "state": "ALL",
     "questionId": "FAAAMG-DRW-016",
     "category": "faaamgDrw",
-    "question": "A mechanic needs the material specification for a spacer. Where might it appear besides a drawing note?",
-    "optionA": "Drawing zone border",
-    "optionB": "Revision date column",
-    "optionC": "Projection symbol",
-    "optionD": "Assembly parts list",
+    "question": "A print specifies 0.500 inch with limits of +0.003 and -0.001 inch. What is the total tolerance?",
+    "optionA": "0.001 inch",
+    "optionB": "0.002 inch",
+    "optionC": "0.003 inch",
+    "optionD": "0.004 inch",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The bill of material lists parts and quantities and can also specify the material for each part. This list is often part of an assembly drawing."
+    "explanation": "The maximum is 0.503 inch and the minimum is 0.499 inch. The difference is 0.004 inch, the full allowable variation."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-001",
     "category": "faaamgWgt",
-    "question": "Who establishes the reference plane for measuring arms when weighing an aircraft?",
+    "question": "Who chooses the datum used to measure arms on a weight and balance report?",
     "optionA": "Aircraft manufacturer",
     "optionB": "Weighing technician",
-    "optionC": "Airport surveyor",
+    "optionC": "Operating company",
     "optionD": "Scale manufacturer",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The manufacturer chooses the vertical reference plane used to measure horizontal arms."
+    "explanation": "The aircraft manufacturer establishes the vertical plane from which horizontal arms are measured. The technician uses this datum consistently for every station."
   },
   {
     "type": "FAAAMG",
@@ -550,14 +550,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-WGT-004",
     "category": "faaamgWgt",
-    "question": "An airplane weighs 2,400 lb with a total moment of 96,000 lb-in. Where is its CG?",
+    "question": "An airplane weighs 2,400 lb with a moment of +96,000 lb-in. How far aft of the datum is its CG?",
     "optionA": "24 inches",
     "optionB": "60 inches",
     "optionC": "96 inches",
     "optionD": "40 inches",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Divide the sum of the signed moments by total weight to locate the center of gravity. Divide 96,000 by 2,400."
+    "explanation": "Divide total moment by total weight. A moment of +96,000 lb-in divided by 2,400 lb puts the center of gravity 40 inches aft of the datum."
   },
   {
     "type": "FAAAMG",
@@ -571,35 +571,35 @@
     "optionD": "666 lb",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Subtract tare, such as chocks resting on the scales, from the indicated weight. Subtract 9 from 684."
+    "explanation": "Chocks on the scale are tare, so subtract their weight from the reading. The wheel accounts for 684 - 9 = 675 lb."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-006",
     "category": "faaamgWgt",
-    "question": "Which item belongs in aircraft empty weight when weighing a normally equipped airplane?",
-    "optionA": "Pilot's flight bag",
+    "question": "Which item counts toward empty weight when weighing a normally equipped airplane?",
+    "optionA": "Removable flight kit",
     "optionB": "Fixed tail ballast",
-    "optionC": "Removable cargo ballast",
+    "optionC": "Temporary baggage ballast",
     "optionD": "Usable fuel load",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Fixed ballast stays in the empty weight of the aircraft."
+    "explanation": "Fixed ballast is part of the aircraft's empty weight. Remove temporary ballast before weighing."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-007",
     "category": "faaamgWgt",
-    "question": "Which FAA type document lists the leveling method for weighing a certificated airplane?",
+    "question": "Which FAA record lists the means of leveling an airplane for weighing?",
     "optionA": "Aircraft registration certificate",
-    "optionB": "Airworthiness certificate",
+    "optionB": "Standard airworthiness certificate",
     "optionC": "Type certificate data sheet",
-    "optionD": "Weight and balance log entry",
+    "optionD": "Supplemental inspection record",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The type certificate data sheet gives the means of leveling the aircraft for weighing."
+    "explanation": "The type certificate data sheet identifies the leveling reference and the datum. The registration certificate identifies ownership."
   },
   {
     "type": "FAAAMG",
@@ -613,28 +613,28 @@
     "optionD": "156 lb",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The FAA handbook uses 6 pounds per US gallon for avgas unless a specific value is known. Multiply 26 by 6."
+    "explanation": "The standard avgas weight is 6 lb per US gallon. Multiply 26 by 6 for 156 lb. The 6.7 lb figure applies to turbine fuel."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-009",
     "category": "faaamgWgt",
-    "question": "Using FAA handbook standard weights, what does 50 US gallons of turbine fuel weigh?",
+    "question": "A tank contains 50 US gallons of turbine fuel. What standard weight does the FAA handbook give?",
     "optionA": "335 lb",
     "optionB": "300 lb",
     "optionC": "375 lb",
-    "optionD": "418 lb",
+    "optionD": "417.5 lb",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The FAA handbook uses 6.7 pounds per US gallon for turbine fuel absent a specific weight. Multiply 50 by 6.7."
+    "explanation": "The standard turbine fuel weight is 6.7 lb per US gallon. Multiply 50 by 6.7 to get 335 lb. The standard avgas weight would give 300 lb."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-010",
     "category": "faaamgWgt",
-    "question": "Full tanks contain 180 lb including 8 lb unusable. Empty weight includes unusable fuel. What is the net deduction?",
+    "question": "An aircraft is weighed with 180 lb of fuel, including 8 lb unusable. Empty weight includes unusable fuel. What deduction applies?",
     "optionA": "180 lb",
     "optionB": "172 lb",
     "optionC": "188 lb",
@@ -648,56 +648,56 @@
     "state": "ALL",
     "questionId": "FAAAMG-WGT-011",
     "category": "faaamgWgt",
-    "question": "A gallon of avgas weighs 5.8 lb today. What weight should a mechanic use for 25 US gallons during weighing?",
+    "question": "Measured avgas weight is 5.8 lb per US gallon. What weight should you use for 25 gallons?",
     "optionA": "150 lb",
     "optionB": "167.5 lb",
     "optionC": "145 lb",
     "optionD": "187.5 lb",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A measured weight per gallon takes precedence over a standard fuel weight. Multiply 25 by 5.8 to get 145 lb."
+    "explanation": "Use the measured value when available. Multiplying 25 by 5.8 gives 145 lb, while the standard 6 lb per gallon would give 150 lb."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-012",
     "category": "faaamgWgt",
-    "question": "Which published range can spare a mechanic separate forward and aft adverse loading checks when its conditions hold?",
-    "optionA": "Takeoff speed range",
-    "optionB": "Operating weight range",
-    "optionC": "Landing gear travel range",
+    "question": "Which published limits can eliminate separate forward and aft adverse loading checks after weighing?",
+    "optionA": "Loaded CG envelope",
+    "optionB": "Maximum ramp weight",
+    "optionC": "Useful load limits",
     "optionD": "Empty weight CG range",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A published empty weight CG range can eliminate the need for adverse loading calculations when its conditions are met."
+    "explanation": "If the empty weight CG falls within its published range, a separate adverse loading check is unnecessary. If no range is listed, check the most forward and aft legal loading combinations."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-013",
     "category": "faaamgWgt",
-    "question": "The CG is at 110 inches, LEMAC at 95 and MAC length 60. Where is the CG?",
+    "question": "CG station is 110 inches, LEMAC is 95 inches and MAC is 60 inches. What is the CG as a percentage of MAC?",
     "optionA": "25% MAC",
     "optionB": "15% MAC",
     "optionC": "40% MAC",
     "optionD": "75% MAC",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Subtract the leading edge station from the CG station and divide by mean aerodynamic chord before converting to percent. The difference is 15 inches, or one quarter of 60."
+    "explanation": "Subtract the leading edge station to get 110 - 95 = 15 inches. Divide by the 60-inch mean aerodynamic chord and multiply by 100 for 25% MAC."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-014",
     "category": "faaamgWgt",
-    "question": "A bag moves to a forward compartment on the same airplane. What happens to weight and moment?",
+    "question": "Baggage moves to a forward compartment. How do total weight and signed moment change?",
     "optionA": "Weight unchanged, moment increases",
     "optionB": "Weight unchanged, moment decreases",
     "optionC": "Weight decreases, moment unchanged",
     "optionD": "Weight increases, moment unchanged",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Moving baggage forward reduces the total moment without changing aircraft weight."
+    "explanation": "The bag now has a smaller arm, so the total signed moment decreases. Its weight stays aboard."
   },
   {
     "type": "FAAAMG",
@@ -711,28 +711,28 @@
     "optionD": "Minimum fuel",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Residual fuel is the fuel that normally stays in the system after draining."
+    "explanation": "Residual fuel is trapped in the system after normal draining. Minimum fuel is a loading term used for CG checks."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-WGT-016",
     "category": "faaamgWgt",
-    "question": "An installed box contributes 720 lb-in at a positive 60-inch arm. How much does it weigh?",
-    "optionA": "18 lb",
-    "optionB": "24 lb",
-    "optionC": "36 lb",
-    "optionD": "12 lb",
+    "question": "A mechanic removes a 12 lb unit at an arm of -60 inches. What is the change in moment?",
+    "optionA": "-720 lb-in",
+    "optionB": "+48 lb-in",
+    "optionC": "-48 lb-in",
+    "optionD": "+720 lb-in",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Weight multiplied by arm gives moment in pound-inches when arms are in inches. Rearrange to divide 720 by 60."
+    "explanation": "Enter a removal as negative weight. Multiplying -12 lb by the -60 inch arm gives a positive change of 720 lb-in."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-001",
     "category": "faaamgFld",
-    "question": "What outside diameter does a dash eight rigid aircraft tube have?",
+    "question": "What outside diameter corresponds to size -8 rigid aircraft tubing?",
     "optionA": "1/2 inch",
     "optionB": "1/4 inch",
     "optionC": "3/8 inch",
@@ -746,14 +746,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-FLD-002",
     "category": "faaamgFld",
-    "question": "A tube measures 0.500 inch outside with 0.035 inch walls. What is its bore?",
+    "question": "Tubing measures 0.500 inch outside with a wall thickness of 0.035 inch. What is its bore?",
     "optionA": "0.465 inch",
     "optionB": "0.430 inch",
     "optionC": "0.535 inch",
     "optionD": "0.570 inch",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Inside diameter equals the outside diameter minus twice the tube wall thickness. Subtract 0.070 from 0.500."
+    "explanation": "Subtract both walls from the outside diameter. The bore is 0.500 - 2 x 0.035 = 0.430 inch."
   },
   {
     "type": "FAAAMG",
@@ -767,7 +767,7 @@
     "optionD": "Fitting thread diameter",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Select a hand tube bender to match the outside diameter of the tube."
+    "explanation": "The tube must fit the bender groove, so match the bender to its outside diameter. Tubes with different wall thicknesses may have the same outside diameter."
   },
   {
     "type": "FAAAMG",
@@ -781,21 +781,21 @@
     "optionD": "37 degrees",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The FAA handbook gives 35 to 37 degrees for aircraft flaring dies, unlike the automotive 45 degrees."
+    "explanation": "Aircraft flaring dies produce a 35 to 37 degree flare. An automotive tool makes a 45 degree flare that does not match the aircraft fitting."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-005",
     "category": "faaamgFld",
-    "question": "Per the FAA handbook, which soft aluminum tube is the largest size for double flaring?",
+    "question": "What is the largest soft aluminum tube size the FAA handbook specifies for double flaring?",
     "optionA": "3/8 inch OD",
     "optionB": "1/4 inch OD",
     "optionC": "1/2 inch OD",
     "optionD": "5/8 inch OD",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Use a double flare on soft aluminum tubing of 3/8 inch outside diameter or smaller per the FAA handbook."
+    "explanation": "The handbook calls for a double flare on soft aluminum tubing up to and including 3/8 inch outside diameter. This limit refers to the outside dimension."
   },
   {
     "type": "FAAAMG",
@@ -809,21 +809,21 @@
     "optionD": "Thread relief",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A bead on a rigid tube helps retain a clamped hose."
+    "explanation": "A raised bead helps retain the clamped hose on the tube. A flared seat is for a different style of connection."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-007",
     "category": "faaamgFld",
-    "question": "What operation seats the sleeve on a new flareless tube before final installation?",
-    "optionA": "Double flaring",
+    "question": "What operation makes the sleeve grip a new flareless tube before final assembly?",
+    "optionA": "Deburring",
     "optionB": "Beading",
     "optionC": "Presetting",
-    "optionD": "Swaging a hose",
+    "optionD": "Reaming",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A flareless sleeve must be preset on the tubing before final assembly."
+    "explanation": "Presetting seats the sleeve's cutting edge against the tube. Deburring prepares the tube end before the sleeve goes on."
   },
   {
     "type": "FAAAMG",
@@ -837,21 +837,21 @@
     "optionD": "Nut then sleeve",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Slide the nut on before the sleeve when preparing a flareless fitting."
+    "explanation": "Slide on the nut first, then the sleeve. That leaves the sleeve next to the tube end with the nut behind it."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-009",
     "category": "faaamgFld",
-    "question": "An AN fitting is blue under the standard color scheme. What metal does that indicate?",
+    "question": "What metal does blue indicate on a standard AN fitting?",
     "optionA": "Aluminum alloy",
     "optionB": "Carbon steel",
     "optionC": "Aluminum bronze",
     "optionD": "Stainless steel",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Standard AN fittings use black for steel and blue for aluminum alloy."
+    "explanation": "The standard color for an aluminum AN fitting is blue. Steel fittings are black."
   },
   {
     "type": "FAAAMG",
@@ -865,7 +865,7 @@
     "optionD": "Maintain drainage slope",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A slight bend in an otherwise straight run allows for temperature changes and vibration."
+    "explanation": "A slight bend allows the line to expand and contract with temperature changes. It also helps absorb vibration."
   },
   {
     "type": "FAAAMG",
@@ -879,21 +879,21 @@
     "optionD": "Axial compression",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A spiral in a straight hose's lay line reveals twist in installation."
+    "explanation": "A straight identification stripe spirals when the hose is twisted. Pressure can then cause failure or loosen an attaching nut."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-012",
     "category": "faaamgFld",
-    "question": "What rating is reduced when a flexible hose runs around too sharp a bend?",
-    "optionA": "Fluid temperature",
-    "optionB": "Proof test duration",
-    "optionC": "Fitting torque",
+    "question": "What can fall below its rated value if a hose bend is too tight?",
+    "optionA": "Fitting torque",
+    "optionB": "Fluid viscosity",
+    "optionC": "Proof test time",
     "optionD": "Burst pressure",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A bend tighter than the minimum radius reduces the hose's bursting pressure."
+    "explanation": "A sharp bend can reduce the pressure the hose withstands before bursting. An elbow fitting can help maintain the required bend radius."
   },
   {
     "type": "FAAAMG",
@@ -907,49 +907,49 @@
     "optionD": "30 inches",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The FAA handbook calls for supports at intervals of no more than 24 inches on flexible hose."
+    "explanation": "The FAA handbook sets 24 inches as the maximum spacing and favors closer support. Clamps must still allow the hose to flex."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-014",
     "category": "faaamgFld",
-    "question": "Which clamp best protects rigid tubing in a location subject to vibration?",
+    "question": "Which clamp does the FAA recommend for securing rigid tubing exposed to vibration?",
     "optionA": "Plain metal clamp",
     "optionB": "Cushioned loop clamp",
     "optionC": "Worm drive clamp",
     "optionD": "Spring band clamp",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Cushioned clamps prevent chafing where rigid tubing is exposed to vibration."
+    "explanation": "The cushion prevents chafing between the tube and its support. A plain metal clamp lacks that protection."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-015",
     "category": "faaamgFld",
-    "question": "Which rigid tubing dash number matches an outside diameter of three quarters of an inch?",
-    "optionA": "Dash 8",
-    "optionB": "Dash 16",
-    "optionC": "Dash 12",
-    "optionD": "Dash 24",
+    "question": "At a bend, what minimum percentage of a rigid tube's original outside diameter must remain across its narrowest point?",
+    "optionA": "65 percent",
+    "optionB": "80 percent",
+    "optionC": "75 percent",
+    "optionD": "90 percent",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Rigid tubing dash sizes state the outside diameter in sixteenths of an inch. Three quarters is twelve sixteenths."
+    "explanation": "The smaller diameter at the bend must be at least 75 percent of the original outside diameter. That permits a reduction of at most one quarter."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-FLD-016",
     "category": "faaamgFld",
-    "question": "A tube has a 0.420 inch bore and 0.500 inch outside diameter. How thick is each wall?",
-    "optionA": "0.080 inch",
-    "optionB": "0.160 inch",
-    "optionC": "0.210 inch",
-    "optionD": "0.040 inch",
+    "question": "What slack does the FAA handbook recommend for a flexible hose as a percentage of its length?",
+    "optionA": "1 to 3 percent",
+    "optionB": "3 to 5 percent",
+    "optionC": "8 to 12 percent",
+    "optionD": "5 to 8 percent",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Inside diameter equals the outside diameter minus twice the tube wall thickness. Divide the 0.080 inch difference by two."
+    "explanation": "Allow 5 to 8 percent slack for changes in length under pressure. A taut installation can strain the fittings when the hose contracts."
   },
   {
     "type": "FAAAMG",
@@ -963,21 +963,21 @@
     "optionD": "Manganese",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Copper is the principal alloying element in 2000 series aluminum."
+    "explanation": "The leading 2 puts 2024 in the copper alloy group. Zinc is the main addition in the 7000 series."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MAT-002",
     "category": "faaamgMat",
-    "question": "What is the main alloying addition to aluminum in a 3003 tube?",
-    "optionA": "Magnesium",
-    "optionB": "Manganese",
-    "optionC": "Silicon",
-    "optionD": "Copper",
+    "question": "Which aluminum series uses silicon to lower its melting point for welding and brazing?",
+    "optionA": "2000 series",
+    "optionB": "4000 series",
+    "optionC": "3000 series",
+    "optionD": "5000 series",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Manganese is the principal addition in 3000 series aluminum."
+    "explanation": "Silicon lowers the melting point of 4000 series aluminum. The main addition in the 3000 series is manganese."
   },
   {
     "type": "FAAAMG",
@@ -998,14 +998,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-MAT-004",
     "category": "faaamgMat",
-    "question": "A heated steel part cools in still air outside the furnace. Which treatment fits?",
-    "optionA": "Oil hardening",
+    "question": "Steel cools in still air directly from above its upper critical temperature. Which treatment is this?",
+    "optionA": "Tempering",
     "optionB": "Full annealing",
-    "optionC": "Water quenching",
+    "optionC": "Oil quenching",
     "optionD": "Normalizing",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Normalizing steel involves heating followed by cooling in still air."
+    "explanation": "Normalizing starts the air cooling above the upper critical temperature. In full annealing, the steel cools slowly in the furnace before it can finish cooling in air."
   },
   {
     "type": "FAAAMG",
@@ -1019,21 +1019,21 @@
     "optionD": "Stress stretching",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A T6 aluminum temper indicates solution heat treatment followed by artificial aging."
+    "explanation": "T6 calls for artificial aging after solution heat treatment. Heating the alloy above room temperature speeds the aging process."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MAT-006",
     "category": "faaamgMat",
-    "question": "What happens between solution heat treatment and natural aging in a T3 sheet?",
+    "question": "What step after solution heat treatment distinguishes T3 aluminum sheet from T4?",
     "optionA": "Hot forging",
     "optionB": "Cold working",
     "optionC": "Artificial aging",
     "optionD": "Full annealing",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The T3 sequence starts with solution heat treatment and cold work before natural aging."
+    "explanation": "Both tempers can age naturally. T3 also calls for cold work that changes the mechanical properties of the sheet."
   },
   {
     "type": "FAAAMG",
@@ -1047,35 +1047,35 @@
     "optionD": "Electrical insulation",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Cladding protects a high strength aluminum alloy core with a more corrosion resistant surface."
+    "explanation": "Cladding shields the alloy core from corrosive agents. The core provides most of the sheet's strength."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MAT-008",
     "category": "faaamgMat",
-    "question": "What nominal shank diameter does the 5 indicate in an AN5 standard aircraft bolt?",
+    "question": "What is the nominal shank diameter of an AN5 aircraft bolt?",
     "optionA": "5/32 inch",
     "optionB": "5/8 inch",
     "optionC": "5/64 inch",
     "optionD": "5/16 inch",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The basic AN bolt diameter number gives the shank diameter in sixteenths of an inch. Five sixteenths therefore describes an AN5 bolt."
+    "explanation": "The diameter code counts sixteenths of an inch, so AN5 means 5/16 inch. Eighths are used for length."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MAT-009",
     "category": "faaamgMat",
-    "question": "On a standard AN4-7 bolt, what length does the 7 indicate?",
+    "question": "What nominal length does the dash number specify on an AN4-7 bolt?",
     "optionA": "7/8 inch",
     "optionB": "7/16 inch",
     "optionC": "7/32 inch",
     "optionD": "7/64 inch",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The length number of a standard AN bolt gives its length in eighths of an inch. Length and diameter use different units in the code."
+    "explanation": "The 7 after the dash counts eighths of an inch, giving 7/8 inch. The 4 before the dash specifies diameter."
   },
   {
     "type": "FAAAMG",
@@ -1086,10 +1086,10 @@
     "optionA": "Drilled shank",
     "optionB": "Undrilled shank",
     "optionC": "Drilled head",
-    "optionD": "Aluminum body",
+    "optionD": "Aluminum alloy",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A final A on a standard AN hex bolt code indicates an undrilled shank."
+    "explanation": "The final A denotes a shank without a cotter pin hole. An H before the length number indicates a drilled head."
   },
   {
     "type": "FAAAMG",
@@ -1100,10 +1100,10 @@
     "optionA": "Tension",
     "optionB": "Torsion",
     "optionC": "Shear",
-    "optionD": "Axial preload",
+    "optionD": "Bending",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A clevis bolt is designed to carry a shear load through its shank."
+    "explanation": "The linkage pushes across the shank, loading it in shear. A clevis bolt is unsuitable for a tensile load along its axis."
   },
   {
     "type": "FAAAMG",
@@ -1111,13 +1111,13 @@
     "questionId": "FAAAMG-MAT-012",
     "category": "faaamgMat",
     "question": "Which material does DD specify in a standard AN aircraft bolt number?",
-    "optionA": "7075 aluminum",
+    "optionA": "2017 aluminum",
     "optionB": "Plated alloy steel",
     "optionC": "Stainless steel",
     "optionD": "2024 aluminum",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The material code DD on a standard AN bolt identifies 2024 aluminum alloy."
+    "explanation": "DD identifies 2024 aluminum. A C in this position indicates corrosion-resistant steel."
   },
   {
     "type": "FAAAMG",
@@ -1126,12 +1126,12 @@
     "category": "faaamgMat",
     "question": "Which condition rules out a self-locking nut on a moving linkage?",
     "optionA": "Bolt rotates in service",
-    "optionB": "Pulley rotates on a bearing",
-    "optionC": "Joint bears steady tension",
-    "optionD": "Inner bearing race is clamped",
+    "optionB": "Pulley turns on a bearing",
+    "optionC": "Bolt carries steady tension",
+    "optionD": "Bearing inner race is clamped",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A self-locking nut is unsuitable where the nut or bolt itself turns in service."
+    "explanation": "Do not use a self-locking nut where the nut or bolt turns. A pulley may turn on a bearing if the fasteners clamp the inner race to the structure."
   },
   {
     "type": "FAAAMG",
@@ -1145,7 +1145,7 @@
     "optionD": "Head height",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Bolt grip is the unthreaded part of the shank that spans the joined material."
+    "explanation": "The grip is the unthreaded shank that should span the material. Overall length also counts the threaded portion."
   },
   {
     "type": "FAAAMG",
@@ -1159,21 +1159,21 @@
     "optionD": "Copper alloy",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A softer aluminum washer can help prevent dissimilar metal corrosion on magnesium structures."
+    "explanation": "An aluminum alloy washer helps separate steel from magnesium at the bearing surface, reducing dissimilar metal corrosion."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MAT-016",
     "category": "faaamgMat",
-    "question": "Which torque wrench shows its reading through bending of its handle against a pointer?",
-    "optionA": "Rigid frame dial",
-    "optionB": "Preset click",
-    "optionC": "Torque limiting clutch",
-    "optionD": "Flexible beam",
+    "question": "Which torque wrench setup does the FAA handbook advise against?",
+    "optionA": "Rigid frame with a handle extension",
+    "optionB": "Ratchet type with a standard socket",
+    "optionC": "Rigid frame with a standard socket",
+    "optionD": "Flexible beam with a handle extension",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A flexible beam torque wrench indicates torque by deflection against a scale."
+    "explanation": "The FAA advises against extending the handle on a flexible beam torque wrench. Extending the handle alone on a rigid frame or ratchet wrench does not change the reading."
   },
   {
     "type": "FAAAMG",
@@ -1187,21 +1187,21 @@
     "optionD": "Class D",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Burning flammable liquids fall under Class B."
+    "explanation": "Gasoline is a flammable liquid, so a spill fire is Class B. Class A covers ordinary combustibles such as wood."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-002",
     "category": "faaamgGnd",
-    "question": "Which burning item on the ramp calls for Class C fire protection?",
-    "optionA": "Leaking gasoline on concrete",
+    "question": "Which fire calls for an extinguisher rated for Class C?",
+    "optionA": "Wooden shipping crates",
     "optionB": "Energized power cabinet",
-    "optionC": "Burning magnesium shavings",
-    "optionD": "Pile of wooden crates",
+    "optionC": "Spilled cleaning solvent",
+    "optionD": "Magnesium brake parts",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Electrical equipment still energized falls under Class C during a fire."
+    "explanation": "The cabinet still has live electrical equipment, so the agent must be safe around electrical current. Burning solvent falls under Class B."
   },
   {
     "type": "FAAAMG",
@@ -1209,167 +1209,167 @@
     "questionId": "FAAAMG-GND-003",
     "category": "faaamgGnd",
     "question": "Which material burning in the machine shop requires Class D fire protection?",
-    "optionA": "Hydraulic oil",
-    "optionB": "Oil-soaked cloth",
+    "optionA": "Hydraulic fluid",
+    "optionB": "Cotton shop rags",
     "optionC": "Magnesium turnings",
-    "optionD": "Rubber tires",
+    "optionD": "Insulated live wire",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Burning metals such as magnesium call for Class D fire protection."
+    "explanation": "Class D covers combustible metals such as magnesium. A live electrical fire calls for Class C protection."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-004",
     "category": "faaamgGnd",
-    "question": "Which instrument change confirms light off during a normal turbine start?",
+    "question": "Which indication confirms light-off during a turbine engine start?",
     "optionA": "Fuel pressure rises",
     "optionB": "Oil pressure rises",
     "optionC": "Starter current falls",
     "optionD": "Exhaust temperature rises",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A rise in exhaust gas temperature signals light off in a turbine engine."
+    "explanation": "Burning fuel raises exhaust gas temperature. Fuel pressure can rise before the fuel ignites."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-005",
     "category": "faaamgGnd",
-    "question": "After ignition, turbine speed levels off below idle with normal temperature. What occurred?",
+    "question": "After light-off, turbine speed stalls below idle with normal exhaust temperature. What occurred?",
     "optionA": "Hung start",
     "optionB": "Hot start",
     "optionC": "Flameout",
-    "optionD": "No light off",
+    "optionD": "Failure to ignite",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A turbine that lights but stops accelerating below normal idle has a hung start."
+    "explanation": "In a hung start, combustion begins but the engine stops accelerating below idle. A hot start involves excessive exhaust temperature."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-006",
     "category": "faaamgGnd",
-    "question": "Who joins the tow crew to watch clearance when backing an aircraft into a hangar?",
+    "question": "Which extra crew member does the FAA call for when backing an aircraft into position?",
     "optionA": "Brake rider",
     "optionB": "Tail walker",
-    "optionC": "Tug driver",
-    "optionD": "Fireguard",
+    "optionC": "Second tug driver",
+    "optionD": "Hydraulic system monitor",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Assign a tail walker for a sharp turn or when backing an aircraft into position."
+    "explanation": "A tail walker guards the rear of the aircraft during backing and sharp turns. An extra person in the cockpit may be needed to maintain hydraulic pressure."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-007",
     "category": "faaamgGnd",
-    "question": "During a conventional aircraft tow, what is the job of the qualified person in the pilot's seat?",
-    "optionA": "Control tow vehicle speed",
-    "optionB": "Steer through the pedals",
-    "optionC": "Operate aircraft brakes",
-    "optionD": "Direct the wing walkers",
+    "question": "During a tow, when may the qualified person in the pilot's seat apply the aircraft brakes?",
+    "optionA": "On a tow team member's routine stop signal",
+    "optionB": "At the start of a turn into a hangar",
+    "optionC": "On a tow team member's emergency command",
+    "optionD": "At each pause while backing into position",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A qualified person at the pilot's seat monitors and operates the brakes while towing."
+    "explanation": "The person in the pilot's seat monitors the brakes. Apply them only in an emergency and only on command from a tow team member."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-008",
     "category": "faaamgGnd",
-    "question": "In the FAA towing sequence, when is the nosewheel locking device reset?",
-    "optionA": "Before removing the tow bar",
-    "optionB": "Before starting the tow",
-    "optionC": "After the first taxi turn",
+    "question": "When should the tow crew reset the locking device on a steerable nosewheel?",
+    "optionA": "Before uncoupling the tow bar",
+    "optionB": "After connecting the tow bar",
+    "optionC": "Before making the final turn",
     "optionD": "After removing the tow bar",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "In the FAA towing procedure the steerable nosewheel locking device is reset after tow bar removal."
+    "explanation": "The nosewheel must swivel freely during the tow. Reset the locking device after removing the tow bar."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-009",
     "category": "faaamgGnd",
-    "question": "A taxiing aircraft receives a flashing green light from the tower. What does that authorize?",
-    "optionA": "Taxi movement",
-    "optionB": "Takeoff roll",
-    "optionC": "Runway entry for departure",
+    "question": "A stationary aircraft receives a flashing green tower signal. What is the clearance?",
+    "optionA": "Begin taxiing",
+    "optionB": "Begin takeoff",
+    "optionC": "Clear the runway",
     "optionD": "Return to parking",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "On the ground a flashing green tower light clears the aircraft to taxi."
+    "explanation": "Flashing green clears an aircraft on the ground to taxi. It gives no authority to take off."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-010",
     "category": "faaamgGnd",
-    "question": "A tower sends flashing red to an aircraft on the ground. What action is indicated?",
+    "question": "The tower flashes red at a taxiing aircraft. What should the crew do?",
     "optionA": "Stop at the present spot",
     "optionB": "Clear the runway in use",
     "optionC": "Return to the starting point",
     "optionD": "Proceed with caution",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A flashing red tower light tells a taxiing aircraft to clear the runway in use."
+    "explanation": "Flashing red directs the aircraft off the runway in use. Steady red means stop."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-011",
     "category": "faaamgGnd",
-    "question": "On the ground, what instruction does a flashing white tower signal give?",
-    "optionA": "Clear the runway in use",
-    "optionB": "Stop at the current position",
-    "optionC": "Return to the starting point",
-    "optionD": "Continue to the runway",
+    "question": "The tower signals a taxiing aircraft to return to its starting point. Which light does it use?",
+    "optionA": "Steady red",
+    "optionB": "Flashing red",
+    "optionC": "Flashing white",
+    "optionD": "Flashing green",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A flashing white tower light tells a taxiing aircraft to return to the starting point."
+    "explanation": "Flashing white sends an aircraft back to its starting point. Flashing red means to taxi clear of the runway in use."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-012",
     "category": "faaamgGnd",
-    "question": "Which tower signal tells a taxiing crew to exercise extreme caution?",
-    "optionA": "Flashing white",
-    "optionB": "Flashing green",
-    "optionC": "Steady red",
-    "optionD": "Alternating red and green",
+    "question": "Which output does a large ground power unit typically supply to start a reciprocating engine?",
+    "optionA": "Constant-current DC",
+    "optionB": "Constant-voltage AC",
+    "optionC": "Constant-current AC",
+    "optionD": "Constant-voltage DC",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Alternating red and green from the tower means exercise extreme caution."
+    "explanation": "Large ground power units typically supply constant-voltage DC for reciprocating engine starts. Turbine starts usually use constant-current DC with variable voltage."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-013",
     "category": "faaamgGnd",
-    "question": "On a fuel grade marked 100/130, which rating does the 100 represent?",
+    "question": "What does the 100 in an avgas grade of 100/130 represent?",
     "optionA": "Lean mixture rating",
     "optionB": "Rich mixture rating",
-    "optionC": "Vapor pressure limit",
-    "optionD": "Distillation midpoint",
+    "optionC": "Lead content limit",
+    "optionD": "Minimum fuel density",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The first number of a paired avgas rating refers to lean mixture performance."
+    "explanation": "The first number rates knock resistance with a lean mixture. The second, 130, is the rich mixture rating."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-014",
     "category": "faaamgGnd",
-    "question": "Which civilian turbine fuel grade uses a wide cut blend instead of straight kerosene?",
+    "question": "Which turbine fuel contains both kerosene and gasoline?",
     "optionA": "Jet A",
     "optionB": "Jet B",
     "optionC": "Jet A-1",
-    "optionD": "Jet A with icing inhibitor",
+    "optionD": "100LL",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Jet A and Jet A-1 are kerosene fuels, while Jet B is a wide cut blend."
+    "explanation": "Jet B blends kerosene and gasoline. Jet A and Jet A-1 are kerosene fuels, while 100LL is avgas."
   },
   {
     "type": "FAAAMG",
@@ -1390,28 +1390,28 @@
     "state": "ALL",
     "questionId": "FAAAMG-GND-016",
     "category": "faaamgGnd",
-    "question": "A fuel sample looks cloudy and clears as droplets settle. Which contamination fits?",
+    "question": "A cloudy fuel sample clears as tiny droplets settle. What caused the cloudiness?",
     "optionA": "Dissolved water",
-    "optionB": "Fine rust flakes",
-    "optionC": "Microbial sludge",
+    "optionB": "Fine rust particles",
+    "optionC": "Microbial growth",
     "optionD": "Entrained water",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Entrained water consists of suspended droplets that can give fuel a cloudy look."
+    "explanation": "Entrained water consists of suspended droplets that make fuel cloudy until they settle. Dissolved water stays in solution."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-017",
     "category": "faaamgGnd",
-    "question": "What can happen to water dissolved in aviation fuel as fuel temperature drops?",
-    "optionA": "Separate as free water",
-    "optionB": "Bind more tightly to fuel",
-    "optionC": "Become dissolved oxygen",
-    "optionD": "Raise fuel volatility",
+    "question": "Which change can cause dissolved water in aviation fuel to come out of solution?",
+    "optionA": "Decrease in fuel temperature",
+    "optionB": "Increase in fuel temperature",
+    "optionC": "Decrease in tank vent flow",
+    "optionD": "Increase in fuel circulation",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Cooling fuel can cause dissolved water to come out of solution."
+    "explanation": "Colder fuel can hold less dissolved water. The excess separates as free water, which may appear as tiny droplets."
   },
   {
     "type": "FAAAMG",
@@ -1419,13 +1419,13 @@
     "questionId": "FAAAMG-GND-018",
     "category": "faaamgGnd",
     "question": "A jet fuel filter collects slime after warm storage with standing water. What is the likely source?",
-    "optionA": "Oxidized rubber seals",
+    "optionA": "Rust from the tank",
     "optionB": "Microbial growth",
-    "optionC": "Suspended ice crystals",
-    "optionD": "Metallic wear debris",
+    "optionC": "Deteriorating gaskets",
+    "optionD": "Entrained moisture",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Microbes living in free water in jet fuel can produce sludge that blocks filters."
+    "explanation": "Microorganisms can grow in free water in jet fuel and produce slime that clogs filters. Entrained water alone can cause cloudiness."
   },
   {
     "type": "FAAAMG",
@@ -1433,27 +1433,27 @@
     "questionId": "FAAAMG-GND-019",
     "category": "faaamgGnd",
     "question": "What is the purpose of the bonding cable between an aircraft and a fuel truck?",
-    "optionA": "Provide a chassis earth path",
-    "optionB": "Supply pump return current",
+    "optionA": "Ground the truck to earth",
+    "optionB": "Carry pump motor current",
     "optionC": "Equalize electrical potential",
-    "optionD": "Measure tank resistance",
+    "optionD": "Test the fuel level circuit",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Bonding joins the fuel truck and aircraft electrically to equalize their potentials."
+    "explanation": "The cable reduces the voltage difference between the aircraft and truck, reducing the chance of a spark. A connection to earth serves a separate grounding function."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-GND-020",
     "category": "faaamgGnd",
-    "question": "A tow crew plans a forward move without backing. Which maneuver calls for extra tail coverage?",
-    "optionA": "Crossing a painted line",
-    "optionB": "Stopping on a slight grade",
-    "optionC": "Moving straight past a sign",
-    "optionD": "Turning sharply into a bay",
+    "question": "How should a crew chock a parked aircraft under the FAA towing procedure?",
+    "optionA": "Ahead of and behind the nosewheel",
+    "optionB": "Ahead of the main wheels and nosewheel",
+    "optionC": "Behind the main wheels and nosewheel",
+    "optionD": "Ahead of and behind the main wheels",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Assign a tail walker for a sharp turn or when backing an aircraft into position."
+    "explanation": "The main landing gear takes chocks both fore and aft to block rolling in either direction. Chocking just the nosewheel misses the prescribed location."
   },
   {
     "type": "FAAAMG",
@@ -1467,35 +1467,35 @@
     "optionD": "Black or purple film",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Aluminum corrosion can leave pits and a gray or white powdery deposit."
+    "explanation": "A gray or white powder often accompanies aluminum pitting. A greenish film points to copper or a copper alloy."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-002",
     "category": "faaamgCor",
-    "question": "Which member of a wet dissimilar metal joint loses metal during galvanic attack?",
+    "question": "Which side of a galvanic cell loses metal in a wet joint?",
     "optionA": "Cathodic member",
     "optionB": "Anodic member",
-    "optionC": "Member with greater mass",
-    "optionD": "Member with smaller area",
+    "optionC": "Heavier member",
+    "optionD": "Larger member",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "In galvanic corrosion the anodic metal is consumed while the cathode is protected."
+    "explanation": "The anode loses metal in a galvanic cell. The cathode has less tendency to corrode."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-003",
     "category": "faaamgCor",
-    "question": "A wet joint has two dissimilar plates held by a nonconductive clamp. Which change breaks their galvanic circuit?",
-    "optionA": "Insulate the outer faces",
-    "optionB": "Bond the mating faces",
-    "optionC": "Insulate the mating faces",
-    "optionD": "Bond the outer faces",
+    "question": "Dissimilar metals in a joint touch beneath a film of salt water. What role does the liquid play?",
+    "optionA": "Cathode",
+    "optionB": "Insulating barrier",
+    "optionC": "Electrolyte",
+    "optionD": "Anode",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Breaking the electrical connection between different metals interrupts their galvanic cell."
+    "explanation": "Salt water provides a conducting liquid path between the metals. The metals themselves act as the anode and cathode."
   },
   {
     "type": "FAAAMG",
@@ -1509,7 +1509,7 @@
     "optionD": "Filiform",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Filiform corrosion travels in fine threadlike tracks under a surface film."
+    "explanation": "Filiform corrosion leaves winding, threadlike tracks under a coating. Exfoliation lifts layers of metal."
   },
   {
     "type": "FAAAMG",
@@ -1517,41 +1517,41 @@
     "questionId": "FAAAMG-COR-005",
     "category": "faaamgCor",
     "question": "Why can polishing aluminum with carbon steel wool promote localized attack later?",
-    "optionA": "Embedded dissimilar particles",
-    "optionB": "Changes in core temper",
-    "optionC": "Trapped aluminum vapor",
-    "optionD": "Loss of residual stress",
+    "optionA": "Embedded metal fragments",
+    "optionB": "Changes in residual stress",
+    "optionC": "Damage to grain boundaries",
+    "optionD": "Loss of heat treatment",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Steel wool can embed steel particles in aluminum and set up dissimilar metal corrosion."
+    "explanation": "Steel wool can leave small steel particles embedded in aluminum. Moisture can then complete a galvanic cell between the dissimilar metals."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-006",
     "category": "faaamgCor",
-    "question": "Water lies under a gasket with more oxygen near its edge. Where does oxygen cell attack concentrate?",
-    "optionA": "Oxygen rich edge",
-    "optionB": "Oxygen poor interior",
-    "optionC": "Dry metal outside",
-    "optionD": "Equal attack throughout",
+    "question": "Water under a gasket contains more oxygen near its edges. Where does oxygen cell corrosion concentrate?",
+    "optionA": "Along the wet edges",
+    "optionB": "At the wet center",
+    "optionC": "Across the entire wet area",
+    "optionD": "Outside the wet area",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "In an oxygen concentration cell the area lower in dissolved oxygen becomes anodic."
+    "explanation": "The center has less dissolved oxygen and becomes the anode. The better oxygenated edges are cathodic."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-007",
     "category": "faaamgCor",
-    "question": "In a metal ion concentration cell, which wetted region loses metal?",
-    "optionA": "Higher ion concentration",
-    "optionB": "Region with larger area",
-    "optionC": "Lower ion concentration",
-    "optionD": "Region with smoother finish",
+    "question": "Under a lap joint, metal ions build up in stagnant water. Where does a metal ion cell attack?",
+    "optionA": "Deep in the concentrated liquid",
+    "optionB": "Uniformly across the joint",
+    "optionC": "At the dilute edge",
+    "optionD": "On the dry exterior",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "In a metal ion concentration cell the lower metal ion concentration marks the anodic region."
+    "explanation": "Water near the crevice opening contains fewer metal ions and makes that region anodic. The higher concentration deeper inside makes that area cathodic."
   },
   {
     "type": "FAAAMG",
@@ -1565,7 +1565,7 @@
     "optionD": "Intergranular",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Intergranular attack follows grain boundaries and can be hidden below an intact surface."
+    "explanation": "Intergranular corrosion follows the boundaries between grains. It can progress below the surface without the lifting seen in exfoliation."
   },
   {
     "type": "FAAAMG",
@@ -1576,24 +1576,24 @@
     "optionA": "Exfoliation",
     "optionB": "Filiform attack",
     "optionC": "Fretting",
-    "optionD": "Contact pitting",
+    "optionD": "Uniform attack",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Exfoliation lifts surface grains as corrosion products expand along subsurface grain boundaries."
+    "explanation": "Exfoliation is advanced intergranular corrosion. Expanding corrosion products push surface layers up and away from the part."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-010",
     "category": "faaamgCor",
-    "question": "An aluminum fitting cracks under sustained residual tension in salt spray. Which mechanism fits best?",
+    "question": "An aluminum fitting fractures under sustained residual tension in salt spray. Which mechanism best explains it?",
     "optionA": "Corrosion fatigue",
     "optionB": "Stress corrosion cracking",
     "optionC": "Fretting corrosion",
     "optionD": "Erosion corrosion",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Stress corrosion cracking can occur under sustained internal tensile stress in a corrosive environment."
+    "explanation": "Stress corrosion cracking occurs when sustained tensile stress acts in a corrosive environment. Corrosion fatigue requires repeated loading."
   },
   {
     "type": "FAAAMG",
@@ -1601,13 +1601,13 @@
     "questionId": "FAAAMG-COR-011",
     "category": "faaamgCor",
     "question": "A cyclically loaded fitting fails at lower stress in salt spray than in dry air. What explains this?",
-    "optionA": "Filiform attack",
-    "optionB": "Steady load creep",
+    "optionA": "Filiform corrosion",
+    "optionB": "Stress corrosion cracking",
     "optionC": "Corrosion fatigue",
-    "optionD": "Galvanic coupling",
+    "optionD": "Galvanic corrosion",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A corrosive environment can lower the cyclic stress needed to cause fatigue failure."
+    "explanation": "Repeated loading in a corrosive environment can reduce fatigue strength. Sustained tensile loading is typical of stress corrosion cracking."
   },
   {
     "type": "FAAAMG",
@@ -1621,7 +1621,7 @@
     "optionD": "Fretting",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Minute relative movement of loaded mating surfaces produces fretting debris and pitting."
+    "explanation": "Fretting results from small repeated movements between loaded surfaces. The movement generates debris and can leave fine pits."
   },
   {
     "type": "FAAAMG",
@@ -1635,56 +1635,56 @@
     "optionD": "General scaling",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A small break in a passive film can lead to rapid pitting beside a large protected area."
+    "explanation": "A small exposed area becomes the anode beside a much larger passive cathode. That concentrates attack in a pit."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-014",
     "category": "faaamgCor",
-    "question": "Which compound does the FAA handbook list to neutralize lead-acid battery deposits?",
+    "question": "What does the FAA handbook specify for neutralizing acidic deposits in a lead-acid battery compartment?",
     "optionA": "Boric acid",
     "optionB": "Sodium bicarbonate",
     "optionC": "Sodium chloride",
     "optionD": "Acetic acid",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Sodium bicarbonate neutralizes acid deposits from lead-acid batteries."
+    "explanation": "Baking soda, or sodium bicarbonate, neutralizes acidic residue in the compartment. This is a cleaning treatment for the compartment, not an additive for the battery."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-015",
     "category": "faaamgCor",
-    "question": "Per the FAA handbook, what should first remove salt deposits from an acrylic windshield?",
-    "optionA": "Dry microfiber wipe",
+    "question": "How should a mechanic first remove salt deposits from an acrylic windshield?",
+    "optionA": "Mild detergent wash",
     "optionB": "Plastic polish",
     "optionC": "Fresh water rinse",
     "optionD": "Emulsion cleaner",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Flush salt deposits off plastic with fresh water before using soap and water."
+    "explanation": "Fresh water dissolves salt and rinses away loose grit. Wash with soap and water after this initial rinse."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-COR-016",
     "category": "faaamgCor",
-    "question": "Why avoid abrasive polishing compounds on otherwise intact anodized aluminum surfaces?",
-    "optionA": "They harden the base alloy",
-    "optionB": "They promote natural aging",
-    "optionC": "They soften the alloy core",
-    "optionD": "They remove protective oxide",
+    "question": "Why avoid abrasive polish on an intact anodized aluminum surface?",
+    "optionA": "It can change the alloy temper",
+    "optionB": "It can drive moisture into the core",
+    "optionC": "It can soften the surface metal",
+    "optionD": "It can strip the oxide layer",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Abrasive polishing can strip the protective oxide from anodized aluminum."
+    "explanation": "Anodizing provides a protective film on the aluminum. A polish suitable for some clad surfaces can abrade that film away."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MTH-001",
     "category": "faaamgMth",
-    "question": "A tapered panel has parallel edges of 14 and 22 inches, 10 inches apart. What area is covered?",
+    "question": "A trapezoidal panel has parallel sides 14 and 22 inches long, 10 inches apart. What is its area?",
     "optionA": "180 square inches",
     "optionB": "160 square inches",
     "optionC": "220 square inches",
@@ -1712,14 +1712,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-MTH-003",
     "category": "faaamgMth",
-    "question": "A wing spans 32 feet with mean chord 4.5 feet. What is its planform area?",
+    "question": "A wing spans 32 feet and has a mean geometric chord of 4.5 feet. What is its planform area?",
     "optionA": "128 square feet",
     "optionB": "72 square feet",
     "optionC": "144 square feet",
     "optionD": "288 square feet",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Multiply span by mean chord to find wing area. Multiply 32 by 4.5."
+    "explanation": "For area, use the wing's average width from leading edge to trailing edge. Multiply the span by that width to get 32 x 4.5 = 144 square feet."
   },
   {
     "type": "FAAAMG",
@@ -1740,21 +1740,21 @@
     "state": "ALL",
     "questionId": "FAAAMG-MTH-005",
     "category": "faaamgMth",
-    "question": "A triangular doubler has a 16-inch base and 7-inch perpendicular height. What area does it cover?",
+    "question": "A triangular doubler has a base of 16 inches and a perpendicular height of 7 inches. What is its area?",
     "optionA": "56 square inches",
     "optionB": "112 square inches",
     "optionC": "49 square inches",
-    "optionD": "98 square inches",
+    "optionD": "28 square inches",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A triangular panel covers half the product of its base and perpendicular height. Half of 16 times 7 equals 56."
+    "explanation": "Multiply the base by the perpendicular height and divide by 2. The full product of 112 square inches would cover two such triangles."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MTH-006",
     "category": "faaamgMth",
-    "question": "What length of strip wraps once around a 9-inch diameter duct without overlap, to the nearest tenth?",
+    "question": "A round duct has a 9-inch outside diameter. How far around is it to the nearest tenth of an inch?",
     "optionA": "14.1 inches",
     "optionB": "28.3 inches",
     "optionC": "56.5 inches",
@@ -1768,21 +1768,21 @@
     "state": "ALL",
     "questionId": "FAAAMG-MTH-007",
     "category": "faaamgMth",
-    "question": "A reservoir has internal radius 3 inches and straight cylindrical length 8 inches. What is its approximate capacity?",
+    "question": "A cylindrical reservoir has an internal radius of 3 inches and depth of 8 inches. What is its approximate volume?",
     "optionA": "113 cubic inches",
     "optionB": "452 cubic inches",
     "optionC": "226 cubic inches",
     "optionD": "905 cubic inches",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The volume of a circular cylinder is its circular base area times its height. Multiply pi by 9 and then by 8."
+    "explanation": "Multiply the circular base area by the depth. The volume is pi x 3 x 3 x 8, about 226 cubic inches."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MTH-008",
     "category": "faaamgMth",
-    "question": "What volume does a 6-inch diameter spherical float displace when submerged, to the nearest cubic inch?",
+    "question": "A spherical float 6 inches in diameter is fully submerged. How much water does it displace to the nearest cubic inch?",
     "optionA": "57 cubic inches",
     "optionB": "226 cubic inches",
     "optionC": "905 cubic inches",
@@ -1803,7 +1803,7 @@
     "optionD": "40 inches",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Sine relates the opposite leg of a right triangle to its hypotenuse. Multiply 20 inches by the sine of 30 degrees, or 0.5."
+    "explanation": "Use sine to find the side opposite the angle. The rise is 20 x sin(30 degrees) = 20 x 0.5 = 10 inches."
   },
   {
     "type": "FAAAMG",
@@ -1817,21 +1817,21 @@
     "optionD": "48 inches",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Cosine relates the adjacent leg of a right triangle to its hypotenuse. Multiply 24 by the cosine of 60 degrees, or 0.5."
+    "explanation": "The horizontal distance is adjacent to the angle, so use cosine. The distance is 24 x cos(60 degrees) = 24 x 0.5 = 12 inches."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MTH-011",
     "category": "faaamgMth",
-    "question": "A ramp climbs 3 feet over a horizontal run of 12 feet. What is the slope angle's tangent?",
+    "question": "A ramp rises 3 feet over 12 horizontal feet. What is the tangent of its angle above horizontal?",
     "optionA": "0.20",
     "optionB": "0.75",
     "optionC": "0.25",
     "optionD": "4.00",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Tangent is the opposite leg divided by the adjacent leg of a right triangle. Divide the rise of 3 by the run of 12."
+    "explanation": "Divide the opposite leg by the adjacent leg. The tangent is 3/12 = 0.25, while reversing the ratio gives 4."
   },
   {
     "type": "FAAAMG",
@@ -1845,7 +1845,7 @@
     "optionD": "0.004 inch",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A negative exponent takes the reciprocal of the corresponding positive power. Divide four by one thousand."
+    "explanation": "A power of -3 means divide by 1,000. Moving the decimal three places left turns 4 into 0.004."
   },
   {
     "type": "FAAAMG",
@@ -1866,28 +1866,28 @@
     "state": "ALL",
     "questionId": "FAAAMG-MTH-014",
     "category": "faaamgMth",
-    "question": "What mean chord corresponds to a 36-foot span and a 162-square-foot wing area?",
-    "optionA": "5.4 feet",
-    "optionB": "4.5 feet",
-    "optionC": "9.0 feet",
-    "optionD": "2.25 feet",
+    "question": "A spool holds 240 feet of wire. If a job uses 15%, how much remains?",
+    "optionA": "36 feet",
+    "optionB": "204 feet",
+    "optionC": "225 feet",
+    "optionD": "276 feet",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Multiply span by mean chord to find wing area. Divide 162 by 36 to solve for mean chord."
+    "explanation": "The job uses 0.15 x 240 = 36 feet. Subtract that amount from 240 to get the 204 feet left."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-MTH-015",
     "category": "faaamgMth",
-    "question": "A parallelogram patch has a 12-inch base, 10-inch side and 8-inch altitude. What area does it cover?",
+    "question": "A parallelogram has a 12-inch base, 10-inch sloping side and 8-inch altitude. How much sheet does it require?",
     "optionA": "120 square inches",
     "optionB": "80 square inches",
     "optionC": "96 square inches",
     "optionD": "48 square inches",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The area of a parallelogram equals base times perpendicular height. Multiply the base of 12 by the altitude of 8."
+    "explanation": "Use the perpendicular height, not the sloping side. The area is 12 x 8 = 96 square inches."
   },
   {
     "type": "FAAAMG",
@@ -1908,56 +1908,56 @@
     "state": "ALL",
     "questionId": "FAAAMG-REG-001",
     "category": "faaamgReg",
-    "question": "Work starts Monday, finishes Wednesday and is billed Friday. Which date belongs in the routine Part 43 maintenance entry?",
-    "optionA": "Wednesday",
-    "optionB": "Monday",
-    "optionC": "Friday",
-    "optionD": "Next flight date",
+    "question": "Which date must a mechanic include in a routine Part 43 repair entry?",
+    "optionA": "Date work was completed",
+    "optionB": "Date work was authorized",
+    "optionC": "Date repair was started",
+    "optionD": "Date of the first flight",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A routine maintenance entry identifies the completion date of the work."
+    "explanation": "Part 43 requires the date the work was completed. The date the shop received authorization may be earlier."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-002",
     "category": "faaamgReg",
-    "question": "One technician does a routine repair and another approves it. Whose additional name does the Part 43 entry require?",
+    "question": "One technician repairs a pump and another approves it. Whose name must accompany the approver's entry?",
     "optionA": "Owner of the aircraft",
-    "optionB": "Person performing the repair",
+    "optionB": "Person who did the work",
     "optionC": "Chief inspector on duty",
-    "optionD": "Person assigning the work",
+    "optionD": "Supervisor assigning the job",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Name the person who did the work if someone else approves it for return to service."
+    "explanation": "Part 43 requires the name of the person who did the work when someone else approves it. The approver signs for the work performed."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-003",
     "category": "faaamgReg",
-    "question": "Besides a signature, what credentials accompany a mechanic's routine Part 43 return to service approval?",
+    "question": "Besides a signature, which credentials must a mechanic record when approving routine work under Part 43?",
     "optionA": "Certificate number and issue date",
     "optionB": "Certificate kind and issue date",
     "optionC": "Certificate number and kind",
-    "optionD": "License date and station code",
+    "optionD": "Certificate number and ratings",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A routine maintenance approval includes the signature, certificate number and certificate type of the approver."
+    "explanation": "Record the number and kind of certificate held by the approver. The issue date is not one of the required credentials."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-004",
     "category": "faaamgReg",
-    "question": "A mechanic removes and sells an intact life-limited part under Part 43. What must accompany it?",
-    "optionA": "Original purchase receipt",
-    "optionB": "Complete aircraft logbook",
-    "optionC": "Current owner registration",
-    "optionD": "Life status mark, tag or record",
+    "question": "A shop sells an intact life-limited part it removed. Besides part and serial numbers, what must its attached tag show?",
+    "optionA": "Airframe time in service",
+    "optionB": "Original installation date",
+    "optionC": "Date of last inspection",
+    "optionD": "Current accumulated use",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A person removing and transferring an intact life-limited part must pass on its life status mark, tag or record."
+    "explanation": "Under Part 43 the tag identifies the part by part number and serial number and gives its current life status, such as accumulated cycles or hours. The seller transfers the tag with the intact part."
   },
   {
     "type": "FAAAMG",
@@ -1971,7 +1971,7 @@
     "optionD": "Time since the last annual",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "An annual inspection record includes the aircraft's total time in service at inspection."
+    "explanation": "Use the aircraft's accumulated time in service at the inspection. The engine may have a different time since overhaul."
   },
   {
     "type": "FAAAMG",
@@ -1979,13 +1979,13 @@
     "questionId": "FAAAMG-REG-006",
     "category": "faaamgReg",
     "question": "Under Part 43, who receives the signed discrepancy list after a failed annual inspection?",
-    "optionA": "Local FAA field office",
+    "optionA": "Local FAA inspector",
     "optionB": "Aircraft owner or lessee",
-    "optionC": "Original type certificate holder",
-    "optionD": "Inspector who approved the last annual",
+    "optionC": "Type certificate holder",
+    "optionD": "Last approving inspector",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "After disapproving an aircraft at annual inspection, give the owner or lessee a signed, dated discrepancy list."
+    "explanation": "The inspector gives the owner or lessee a signed, dated list of discrepancies. The list identifies what kept the aircraft from returning to service."
   },
   {
     "type": "FAAAMG",
@@ -1993,139 +1993,139 @@
     "questionId": "FAAAMG-REG-007",
     "category": "faaamgReg",
     "question": "Under Part 43, what may replace a manufacturer's recommended special test set?",
-    "optionA": "Newest set offered by the vendor",
-    "optionB": "Set selected by the aircraft owner",
+    "optionA": "Newer model from the same vendor",
+    "optionB": "Substitute chosen by the owner",
     "optionC": "Equivalent acceptable to the FAA",
-    "optionD": "Unit accepted by a parts distributor",
+    "optionD": "Equivalent accepted by the shop",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An alternative to specified special test equipment must be equivalent and acceptable to the FAA."
+    "explanation": "An alternative must be equivalent to the recommended equipment and acceptable to the FAA. Shop acceptance alone does not meet that test."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-008",
     "category": "faaamgReg",
-    "question": "A mechanic designs a checklist for an airplane annual. What must its scope and detail include?",
-    "optionA": "Part 43 Appendix A items",
-    "optionB": "Part 43 Appendix B items",
-    "optionC": "Part 43 Appendix E items",
-    "optionD": "Part 43 Appendix D items",
+    "question": "A shop writes its own airplane annual inspection checklist. Which minimum scope must it cover?",
+    "optionA": "Part 43 Appendix A",
+    "optionB": "Part 43 Appendix B",
+    "optionC": "Part 43 Appendix E",
+    "optionD": "Part 43 Appendix D",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A mechanic's own annual checklist must cover the scope and detail of Part 43 Appendix D."
+    "explanation": "Part 43 allows a checklist of the inspector's own design. For an airplane it must cover the scope and detail of the annual inspection items in Appendix D."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-009",
     "category": "faaamgReg",
-    "question": "What inspection begins a progressive inspection system under Part 43 before its scheduled phases?",
-    "optionA": "Complete aircraft inspection",
-    "optionB": "First routine phase",
-    "optionC": "Detailed engine inspection",
-    "optionD": "First scheduled zone check",
+    "question": "In a progressive inspection program under Part 43, what does a pump overhaul count as?",
+    "optionA": "Detailed inspection",
+    "optionB": "Routine inspection",
+    "optionC": "Annual inspection",
+    "optionD": "100-hour inspection",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A progressive inspection program begins with a complete aircraft inspection."
+    "explanation": "Part 43 counts a component or system overhaul as a detailed inspection in a progressive program. A routine inspection is primarily a visual check without disassembly where practicable."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-010",
     "category": "faaamgReg",
-    "question": "Under Part 91, how long may a 100-hour interval be exceeded solely to reach an inspection facility?",
+    "question": "Under Part 91, what is the maximum extension of a 100-hour inspection interval en route to an inspection facility?",
     "optionA": "5 hours",
     "optionB": "10 hours",
     "optionC": "15 hours",
     "optionD": "20 hours",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The 100-hour interval may be exceeded by up to 10 hours en route to the inspection location."
+    "explanation": "The allowance is up to 10 hours to reach a place where the inspection can be done. It does not extend the interval for ordinary operations."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-011",
     "category": "faaamgReg",
-    "question": "A Part 91 inspection was due at 800 hours and done at 806 under the en route allowance. When is the next 100-hour limit?",
+    "question": "A 100-hour inspection due at 800 hours is completed at 806 under the en route allowance. When is the next one due?",
     "optionA": "906 hours",
     "optionB": "894 hours",
     "optionC": "900 hours",
     "optionD": "910 hours",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Count the excess en route time toward the next 100-hour interval. Only 94 hours remain after 806, giving 900 hours total."
+    "explanation": "The six excess hours count toward the next interval, leaving 94 hours. Add 94 to 806 to get 900 hours total."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-012",
     "category": "faaamgReg",
-    "question": "Which document lists the certified weight and airspeed limits for an aircraft type?",
+    "question": "Which FAA document lists a model's certified weight and airspeed limits?",
     "optionA": "Airworthiness certificate",
     "optionB": "Equipment installation list",
     "optionC": "Registration certificate",
     "optionD": "Type certificate data sheet",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The type certificate data sheet lists certified limitations such as airspeeds and weights."
+    "explanation": "The type certificate data sheet lists these operating limits. An airworthiness certificate identifies the aircraft's airworthiness status."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-013",
     "category": "faaamgReg",
-    "question": "A shop holds a copy of another firm's STC. Who grants permission to use the design?",
-    "optionA": "STC holder",
-    "optionB": "Airplane owner",
-    "optionC": "Local inspector",
-    "optionD": "Original aircraft builder",
+    "question": "An owner has a copy of another firm's supplemental type certificate. What authorizes use of the design?",
+    "optionA": "Written permission from the holder",
+    "optionB": "Signed work order from the owner",
+    "optionC": "Written clearance from the installer",
+    "optionD": "Signed copy of the aircraft log entry",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Possession of a supplemental type certificate copy alone does not confer permission to use the design."
+    "explanation": "Possessing a copy gives no installation rights. Unless the owner or operator holds the certificate, the holder must give written permission for the alteration."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-014",
     "category": "faaamgReg",
-    "question": "Which manual would a bench technician normally consult for detailed overhaul instructions on a removed hydraulic pump?",
-    "optionA": "Aircraft flight manual",
+    "question": "Where should a bench mechanic look for overhaul instructions for a removed hydraulic pump?",
+    "optionA": "Aircraft maintenance manual",
     "optionB": "Component maintenance manual",
     "optionC": "Structural repair manual",
     "optionD": "Illustrated parts catalog",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A component maintenance manual gives bench overhaul and test instructions for the particular unit."
+    "explanation": "The component maintenance manual typically covers bench disassembly, inspection, repair and testing. The aircraft manual focuses on the installed system."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-015",
     "category": "faaamgReg",
-    "question": "Which FAA document can mandate specific service bulletin steps on affected privately operated airplanes?",
+    "question": "Which FAA document can make specified service bulletin work mandatory for a privately operated airplane?",
     "optionA": "Advisory circular",
     "optionB": "Special airworthiness information bulletin",
     "optionC": "Airworthiness directive",
-    "optionD": "Airworthiness advisory notice",
+    "optionD": "Maintenance alert",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An applicable airworthiness directive can make specified service bulletin work mandatory."
+    "explanation": "An applicable airworthiness directive can require the specified actions. An advisory circular provides guidance."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-REG-016",
     "category": "faaamgReg",
-    "question": "A plane is safe to operate. Which other requirement completes the FAA airworthiness test?",
-    "optionA": "Conformity to original delivery equipment",
+    "question": "A standard category airplane is safe to operate. What else does airworthiness require?",
+    "optionA": "Original factory equipment list",
     "optionB": "Compliance with every service letter",
-    "optionC": "Current factory warranty status",
+    "optionC": "Current overhaul recommendations",
     "optionD": "Conformity to approved type design",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Airworthiness requires both conformity to approved type design and condition for safe operation."
+    "explanation": "The aircraft must conform to its approved type design and be in a condition for safe operation. Approved alterations can change the configuration from the one delivered."
   },
   {
     "type": "FAAAMG",
@@ -2134,12 +2134,12 @@
     "category": "faaamgPhy",
     "question": "A hoist does 1,650 foot-pounds of work each second. What mechanical horsepower is delivered?",
     "optionA": "3 hp",
-    "optionB": "5 hp",
-    "optionC": "30 hp",
-    "optionD": "50 hp",
+    "optionB": "0.05 hp",
+    "optionC": "5.5 hp",
+    "optionD": "30 hp",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "One mechanical horsepower represents 550 foot-pounds of work each second. Divide 1,650 by 550."
+    "explanation": "One horsepower equals 550 foot-pounds per second. Dividing 1,650 by 550 gives 3 hp. The factor 33,000 applies to work per minute."
   },
   {
     "type": "FAAAMG",
@@ -2167,7 +2167,7 @@
     "optionD": "2,880 ft-lb",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Gravitational potential energy gained equals weight times vertical rise. Multiply the 240 lb weight by 6 feet."
+    "explanation": "The increase in gravitational potential energy is weight times vertical rise. Multiply 240 lb by 6 feet to get 1,440 ft-lb."
   },
   {
     "type": "FAAAMG",
@@ -2181,7 +2181,7 @@
     "optionD": "24 ft-lb",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Torque equals applied force times the perpendicular distance from the pivot to its line of action. Convert 18 inches to 1.5 feet, then multiply by 16."
+    "explanation": "Torque equals the pull times its perpendicular arm. Convert 18 inches to 1.5 feet, then multiply by 16 to get 24 ft-lb. The product 288 is in inch-pounds."
   },
   {
     "type": "FAAAMG",
@@ -2237,21 +2237,21 @@
     "optionD": "6 liters",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "At constant pressure a fixed mass of gas occupies a volume proportional to its absolute temperature. Multiply 4 by 450/300."
+    "explanation": "At constant pressure, gas volume is proportional to absolute temperature. The volume becomes 4 x 450/300 = 6 liters."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-PHY-009",
     "category": "faaamgPhy",
-    "question": "An enclosed hydraulic fluid receives an extra 90 psi at rest. How much pressure increase reaches a larger piston?",
-    "optionA": "90 psi",
-    "optionB": "45 psi",
-    "optionC": "180 psi",
-    "optionD": "270 psi",
+    "question": "Two hydraulic pistons are level. The output piston has twice the input area. How do output pressure and force compare?",
+    "optionA": "Same pressure, twice the force",
+    "optionB": "Twice the pressure, same force",
+    "optionC": "Half the pressure, same force",
+    "optionD": "Same pressure, half the force",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A pressure change in a confined stationary liquid is transmitted undiminished in all directions. Piston size affects the force produced at that pressure."
+    "explanation": "At the same level, the fluid transmits the applied pressure equally to both pistons. Force equals pressure times area, so doubling area doubles the force."
   },
   {
     "type": "FAAAMG",
@@ -2272,42 +2272,42 @@
     "state": "ALL",
     "questionId": "FAAAMG-PHY-011",
     "category": "faaamgPhy",
-    "question": "Steady ideal flow speeds up at a level venturi throat. How does static pressure respond?",
-    "optionA": "Rises above inlet pressure",
-    "optionB": "Matches inlet pressure",
-    "optionC": "Falls below inlet pressure",
-    "optionD": "Falls to absolute zero",
+    "question": "Liquid flows steadily through a level venturi without energy loss. What changes from inlet to throat?",
+    "optionA": "Speed falls, static pressure rises",
+    "optionB": "Speed rises, static pressure rises",
+    "optionC": "Speed rises, static pressure falls",
+    "optionD": "Speed falls, static pressure falls",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "In steady ideal flow at constant height, higher speed through a restriction means lower static pressure."
+    "explanation": "The narrow throat makes the liquid speed up. By Bernoulli's principle, static pressure drops as speed increases in this level flow."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-PHY-012",
     "category": "faaamgPhy",
-    "question": "A submerged float displaces water weighing 18 lb. What upward buoyant force acts on it?",
-    "optionA": "9 lb",
-    "optionB": "36 lb",
-    "optionC": "81 lb",
-    "optionD": "18 lb",
+    "question": "A part weighs 48 lb in air and displaces 18 lb of water when submerged. What is its apparent weight underwater?",
+    "optionA": "18 lb",
+    "optionB": "48 lb",
+    "optionC": "66 lb",
+    "optionD": "30 lb",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The buoyant force on an immersed object equals the weight of the fluid it displaces."
+    "explanation": "The displaced water provides an upward force of 18 lb. Subtract it from 48 lb to get an apparent weight of 30 lb."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-PHY-013",
     "category": "faaamgPhy",
-    "question": "Heat travels along a solid aluminum spar from a hot fitting. Which process transfers it through the spar?",
+    "question": "Heat travels through a solid spar from a hot fitting. Which process transfers it along the metal?",
     "optionA": "Conduction",
     "optionB": "Convection",
     "optionC": "Radiation",
     "optionD": "Evaporation",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Heat moving through the body of a solid by direct molecular contact is conduction."
+    "explanation": "Conduction transfers heat through the solid by direct contact. Convection requires fluid motion."
   },
   {
     "type": "FAAAMG",
@@ -2318,63 +2318,63 @@
     "optionA": "Conduction",
     "optionB": "Convection",
     "optionC": "Radiation",
-    "optionD": "Sublimation",
+    "optionD": "Condensation",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Convection carries heat by the motion of a fluid."
+    "explanation": "The bulk motion of the air carries heat by convection. Heat traveling through the solid panel is conduction."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-PHY-015",
     "category": "faaamgPhy",
-    "question": "On a dry hard floor, why does a loaded dolly generally take less force to move than a sliding skid?",
-    "optionA": "Normal force is lower",
-    "optionB": "Load inertia is lower",
-    "optionC": "Rolling resistance is lower",
-    "optionD": "Gravity acts at an angle",
+    "question": "Why is rolling a load across a level floor generally easier than sliding the same load?",
+    "optionA": "Less downward force on the floor",
+    "optionB": "Less inertia at the same speed",
+    "optionC": "Less resistance from friction",
+    "optionD": "Lower gravitational acceleration",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Rolling friction generally offers less resistance than sliding friction under comparable loads."
+    "explanation": "Rolling friction is generally lower than sliding friction. The load still has the same weight and inertia."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-PHY-016",
     "category": "faaamgPhy",
-    "question": "A liquid weighs 8 lb per gallon while water weighs 8.35 under the same conditions. What is its approximate specific gravity?",
+    "question": "A gallon of liquid weighs 8 lb. A gallon of water weighs 8.35 lb. What is the liquid's approximate specific gravity?",
     "optionA": "1.04",
     "optionB": "0.35",
     "optionC": "1.35",
     "optionD": "0.96",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Specific gravity compares the density of a substance with that of a reference such as water for liquids. Divide 8 by 8.35, giving about 0.96."
+    "explanation": "Compare the weights of equal volumes under the same conditions. The ratio is 8/8.35, about 0.96. Inverting the ratio gives 1.04."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-001",
     "category": "faaamgIns",
-    "question": "Which instrument lets a mechanic look inside a turbine through a small access port?",
+    "question": "Which instrument gives a direct view of turbine blades through a small inspection port?",
     "optionA": "Borescope",
     "optionB": "Optical comparator",
-    "optionC": "Micrometer",
-    "optionD": "Surface plate",
+    "optionC": "Magnifying loupe",
+    "optionD": "Surface projector",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A borescope gives visual access to internal surfaces through small openings."
+    "explanation": "A borescope passes through the port to view internal surfaces. A loupe magnifies an area already in sight."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-002",
     "category": "faaamgIns",
-    "question": "Which condition must a crack in a clean aluminum fitting meet for a dye penetrant test to reveal it?",
+    "question": "What must be true of a crack for dye penetrant to reveal it?",
     "optionA": "Cross the entire thickness",
     "optionB": "Reach the exposed face",
     "optionC": "Follow the grain direction",
-    "optionD": "Run along the stressed edge",
+    "optionD": "Run along a stressed edge",
     "correctAnswer": "B",
     "correctIndex": 1,
     "explanation": "Liquid penetrant requires a discontinuity open to the surface. Dye must be able to enter from the treated face."
@@ -2385,13 +2385,13 @@
     "questionId": "FAAAMG-INS-003",
     "category": "faaamgIns",
     "question": "Why is an unsealed porous casting difficult to inspect using liquid penetrant?",
-    "optionA": "Pores repel the developer",
-    "optionB": "Pores block magnetic flux",
+    "optionA": "Pores scatter the developer",
+    "optionB": "Pores shorten the dwell time",
     "optionC": "Pores retain excess dye",
-    "optionD": "Pores reduce conductivity",
+    "optionD": "Pores seal narrow cracks",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A porous surface can retain dye and obscure penetrant indications."
+    "explanation": "Open pores trap penetrant across the casting and can obscure a crack indication. The method works best on nonporous surfaces."
   },
   {
     "type": "FAAAMG",
@@ -2405,21 +2405,21 @@
     "optionD": "Incomplete surface washing",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Broad background dye after penetrant dwell and washing can indicate incomplete removal of excess penetrant."
+    "explanation": "Poor rinsing leaves broad areas of background dye. A real discontinuity usually produces a more sharply defined pattern."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-005",
     "category": "faaamgIns",
-    "question": "What light source reveals indications when using fluorescent penetrant on an aircraft part?",
-    "optionA": "Ultraviolet lamp",
-    "optionB": "White floodlight",
-    "optionC": "Infrared lamp",
-    "optionD": "Red inspection light",
+    "question": "Under black light, what color normally marks a defect in a fluorescent penetrant test?",
+    "optionA": "Yellow-green",
+    "optionB": "Bright red",
+    "optionC": "Deep violet",
+    "optionD": "Chalk white",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Fluorescent penetrant inspection uses a black light to reveal indications."
+    "explanation": "Fluorescent dye produces a brilliant yellow-green indication under black light. Red against a white developer is typical of visible dye."
   },
   {
     "type": "FAAAMG",
@@ -2427,69 +2427,69 @@
     "questionId": "FAAAMG-INS-006",
     "category": "faaamgIns",
     "question": "Which material property is essential for a conventional eddy current test?",
-    "optionA": "Optical transparency",
+    "optionA": "High magnetic permeability",
     "optionB": "Electrical conductivity",
-    "optionC": "Permanent magnetism",
+    "optionC": "Low thermal conductivity",
     "optionD": "High surface hardness",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Eddy current inspection depends on currents induced in electrically conductive material."
+    "explanation": "The probe must induce circulating currents in the part, so the material must conduct electricity. Ferromagnetism is required for magnetic particle testing."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-007",
     "category": "faaamgIns",
-    "question": "What excites the probe coil during conventional eddy current inspection of a wing skin?",
-    "optionA": "Steady direct current",
-    "optionB": "Ultrasonic vibration",
-    "optionC": "Alternating current",
-    "optionD": "Static magnetic field",
+    "question": "What reference standard should a mechanic use to calibrate an eddy current instrument?",
+    "optionA": "Same material with no flaws",
+    "optionB": "Different alloy with known flaws",
+    "optionC": "Same material with known flaws",
+    "optionD": "Different alloy with no flaws",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An alternating current in the eddy current probe creates the changing magnetic field."
+    "explanation": "Use the same material as the test part and include known flaws. Their signals provide a reference for interpreting the part's response."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-008",
     "category": "faaamgIns",
-    "question": "In straight beam ultrasound, what does the time between entry and first back wall echoes indicate?",
+    "question": "In calibrated straight-beam ultrasound, what does the interval from entry to the first back-wall echo indicate?",
     "optionA": "Crack width",
     "optionB": "Flaw length",
     "optionC": "Surface hardness",
     "optionD": "Part thickness",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "In straight beam pulse echo inspection, time to the first back wall return represents part thickness."
+    "explanation": "The sound travels through the part and back. With known sound speed, half the round-trip distance gives the thickness."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-009",
     "category": "faaamgIns",
-    "question": "Which ultrasonic technique can reach a weld flaw lying to one side of the probe?",
+    "question": "A weld is accessible from one side. Which ultrasonic method can check for a flaw offset from directly below the probe?",
     "optionA": "Angle beam testing",
-    "optionB": "Normal beam testing",
-    "optionC": "Axial thickness gauging",
-    "optionD": "Normal incidence resonance",
+    "optionB": "Through-transmission",
+    "optionC": "Thickness resonance",
+    "optionD": "Straight-beam pulse echo",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Angle beam ultrasound can find defects offset from the point directly below the probe."
+    "explanation": "An angle beam reaches to one side of the probe. A straight beam checks directly below it, while through-transmission requires access to the opposite surface."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-010",
     "category": "faaamgIns",
-    "question": "Which ultrasonic arrangement puts a separate receiver on the far side of a panel?",
-    "optionA": "Single probe pulse echo",
-    "optionB": "Through-transmission",
-    "optionC": "Single probe resonance",
-    "optionD": "Contact pulse reflection",
+    "question": "An inch micrometer barrel shows 0.325 inch. Thimble line 18 aligns with the index. What is the reading?",
+    "optionA": "0.307 inch",
+    "optionB": "0.343 inch",
+    "optionC": "0.318 inch",
+    "optionD": "0.505 inch",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Through-transmission places a separate ultrasonic receiver on the opposite side of the part."
+    "explanation": "Each thimble division adds 0.001 inch. Add 0.018 to the barrel reading of 0.325 for a total of 0.343 inch."
   },
   {
     "type": "FAAAMG",
@@ -2503,21 +2503,21 @@
     "optionD": "Timing circuit",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A pulse echo transducer converts an electrical pulse into a train of sound waves."
+    "explanation": "The pulser supplies the electrical signal. The transducer changes that signal into a short train of ultrasonic waves."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-012",
     "category": "faaamgIns",
-    "question": "Which part is suitable for magnetic particle inspection for near-surface cracking?",
+    "question": "Which part can a mechanic check for near-surface cracks by magnetic particle inspection?",
     "optionA": "Aluminum fitting",
     "optionB": "Titanium bracket",
     "optionC": "Brass bushing",
     "optionD": "Carbon steel pin",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Magnetic particle testing finds surface and near-surface defects in ferromagnetic materials."
+    "explanation": "Carbon steel is ferromagnetic and can carry the required magnetic field. Electrical conductivity alone, as in aluminum, is insufficient."
   },
   {
     "type": "FAAAMG",
@@ -2531,119 +2531,119 @@
     "optionD": "Near zero degrees",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Magnetic flux should cross a suspected crack approximately at right angles for best detection."
+    "explanation": "A field crossing the crack at approximately a right angle produces the clearest indication. A parallel field may miss the crack."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-014",
     "category": "faaamgIns",
-    "question": "A magnetic powder pattern follows an oily fingerprint. What probably produced the indication?",
-    "optionA": "Deep forging seam",
-    "optionB": "Particles held by grease",
-    "optionC": "Local loss of hardness",
-    "optionD": "Subsurface shrinkage cavity",
+    "question": "A magnetic particle indication disappears after degreasing and retesting the same way. What likely caused it?",
+    "optionA": "Particles at a forging seam",
+    "optionB": "Particles trapped by oil",
+    "optionC": "Flux leakage at a crack",
+    "optionD": "Flux leakage at a lap",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Grease that traps magnetic particles can create a nonrelevant pattern."
+    "explanation": "Grease or dirt can hold particles even without a defect. Cleaning removes that source of nonrelevant indications."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-015",
     "category": "faaamgIns",
-    "question": "What treatment removes the field remaining in a steel part after magnetic particle inspection?",
-    "optionA": "Normalization",
-    "optionB": "Stress relief",
-    "optionC": "Demagnetization",
-    "optionD": "Passivation",
+    "question": "What should follow magnetic particle inspection before a steel part returns to service?",
+    "optionA": "Normalize and cool it",
+    "optionB": "Polish and etch it",
+    "optionC": "Demagnetize and clean it",
+    "optionD": "Heat and temper it",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Demagnetize the part after magnetic particle testing and clean it of the inspection medium."
+    "explanation": "Demagnetization removes the residual field. Cleaning removes the inspection medium without changing the part's heat treatment."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-INS-016",
     "category": "faaamgIns",
-    "question": "Which method produces a permanent film image of internal features through an intact casting?",
-    "optionA": "Magnetic particle testing",
-    "optionB": "Liquid penetrant testing",
-    "optionC": "Visual borescope inspection",
-    "optionD": "X-ray radiography",
+    "question": "A void lets more X-rays reach conventional radiographic film. How does it appear after processing?",
+    "optionA": "Lighter than the sound metal",
+    "optionB": "Same shade as the sound metal",
+    "optionC": "Clear spot with a light rim",
+    "optionD": "Darker than the sound metal",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Film radiography records internal features permanently without opening the structure."
+    "explanation": "Less metal in the X-ray path means more exposure at the void. Greater exposure darkens that area of conventional film."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-001",
     "category": "faaamgHum",
-    "question": "Which finding belongs under People when using PEAR to assess a mechanic's task?",
-    "optionA": "Limited near vision",
-    "optionB": "Dim hangar lighting",
-    "optionC": "Missing work platform",
-    "optionD": "Shift overlap policy",
+    "question": "A mechanic has limited near vision and lacks a magnifier. Which PEAR categories apply, in that order?",
+    "optionA": "People, Resources",
+    "optionB": "People, Environment",
+    "optionC": "Environment, Actions",
+    "optionD": "Resources, People",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "In PEAR, eyesight and physical reach fall under People."
+    "explanation": "Near vision is a sensory characteristic of the person. A magnifier is a tool, so its availability falls under Resources."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-002",
     "category": "faaamgHum",
-    "question": "Which PEAR example concerns the organizational environment of a maintenance crew?",
-    "optionA": "Technician hearing loss",
-    "optionB": "Supervisory structure",
-    "optionC": "Test equipment supply",
-    "optionD": "Inspection step sequence",
+    "question": "In PEAR, where do crew structure and the sequence of inspection steps belong, respectively?",
+    "optionA": "Actions, Environment",
+    "optionB": "Environment, Actions",
+    "optionC": "People, Actions",
+    "optionD": "Environment, Resources",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "In PEAR, crew structure and supervisory pressures form part of the organizational Environment."
+    "explanation": "Crew structure belongs to the organizational environment. The order in which technicians perform a task belongs under Actions."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-003",
     "category": "faaamgHum",
-    "question": "Which finding falls under Actions in a PEAR analysis of a landing gear task?",
-    "optionA": "Reach of the mechanic",
-    "optionB": "Availability of lifting gear",
-    "optionC": "Order of inspection steps",
-    "optionD": "Lighting in the bay",
+    "question": "A supervisor needs to identify the skills and tools for each step of a repair. Which assessment fits?",
+    "optionA": "Error investigation",
+    "optionB": "Equipment inventory",
+    "optionC": "Job task analysis",
+    "optionD": "Workload survey",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "In PEAR, the order of the task steps belongs under Actions."
+    "explanation": "A job task analysis identifies the knowledge, skills and resources needed for each task. An inventory can list available tools without showing what each step requires."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-004",
     "category": "faaamgHum",
-    "question": "Which PEAR finding points to a shortfall in Resources during an engine change?",
-    "optionA": "Excessive background noise",
-    "optionB": "Limited physical reach",
-    "optionC": "Unclear sequence of tasks",
-    "optionD": "No suitable work stand",
+    "question": "After a distraction interrupts a procedure, how far back does the FAA handbook suggest reviewing the work?",
+    "optionA": "One step",
+    "optionB": "Two steps",
+    "optionC": "Five steps",
+    "optionD": "Three steps",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "In PEAR, test gear, work stands and tools belong under Resources."
+    "explanation": "The handbook recommends going back three steps from the interruption to check where work stopped. A written procedure with completed steps signed off also helps prevent omissions."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-005",
     "category": "faaamgHum",
-    "question": "In the SHEL model, where does confusing symbology on a paper checklist belong?",
+    "question": "In the SHEL model, where do confusing symbols on a paper checklist belong?",
     "optionA": "Software",
     "optionB": "Hardware",
     "optionC": "Liveware",
     "optionD": "Environment",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "In SHEL, checklist layout and symbols are Software even on paper."
+    "explanation": "Software includes checklist layout, symbols and language even on paper. Hardware concerns physical features such as component accessibility."
   },
   {
     "type": "FAAAMG",
@@ -2657,7 +2657,7 @@
     "optionD": "Unclear handover between crews",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "In SHEL, difficulty reaching a component because of its physical position is a Hardware issue."
+    "explanation": "Hardware includes the physical location and accessibility of components. A poorly written instruction falls under Software."
   },
   {
     "type": "FAAAMG",
@@ -2671,21 +2671,21 @@
     "optionD": "Mechanic working in glare",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "In SHEL, interaction between a technician and a colleague is a Liveware to Liveware interface."
+    "explanation": "Liveware covers people, so a briefing involves two people interacting. Reading a work card involves the technician and Software."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-008",
     "category": "faaamgHum",
-    "question": "A mechanic selects the correct torque but accidentally enters its digits backward. What error occurred?",
+    "question": "A mechanic plans the correct setting but accidentally turns the wrong dial. What kind of error occurred?",
     "optionA": "Mistake",
     "optionB": "Violation",
     "optionC": "Latent failure",
     "optionD": "Slip",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A slip is an unintended error while executing an intended action."
+    "explanation": "The plan was correct, but the physical action went wrong. A mistake would involve faulty judgment in choosing the setting."
   },
   {
     "type": "FAAAMG",
@@ -2699,104 +2699,104 @@
     "optionD": "Memory lapse",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A mistake can arise from faulty judgment about which procedure to choose."
+    "explanation": "The error arose in choosing the repair, so it was a mistake in judgment. A slip would occur while carrying out the intended action."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-010",
     "category": "faaamgHum",
-    "question": "A technician knowingly skips a required inspection to meet a deadline. How does the FAA handbook classify that choice?",
+    "question": "A technician knowingly skips a required inspection to meet a deadline. How does the FAA classify this?",
     "optionA": "Slip",
     "optionB": "Violation",
     "optionC": "Mistake",
     "optionD": "Lapse",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A deliberate departure from a required procedure is a violation even without intent to cause harm."
+    "explanation": "Deliberately departing from a required procedure is a violation even without intent to cause harm. A lapse would be unintentional."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-011",
     "category": "faaamgHum",
-    "question": "An outdated work card led to a missed check. Which entry describes the latent failure in that chain?",
-    "optionA": "Use of a superseded card",
-    "optionB": "Poor control of tool loans",
-    "optionC": "Poor control of revisions",
-    "optionD": "Use of an overdue gauge",
+    "question": "A shop policy leaves obsolete work cards in circulation. A mechanic misses a check. How are the errors classified?",
+    "optionA": "Policy active, omission latent",
+    "optionB": "Both errors active",
+    "optionC": "Policy latent, omission active",
+    "optionD": "Both errors latent",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A latent error is a pre-existing organizational condition that helps set up a later event."
+    "explanation": "The flawed policy is a latent condition that existed before the job. The mechanic's omission during the job is the active error."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-012",
     "category": "faaamgHum",
-    "question": "After many faultless checks a technician expects another good result and barely scans the part. What risk fits?",
+    "question": "After many faultless checks, a technician expects another good result and barely scans the part. Which risk is present?",
     "optionA": "Time pressure",
-    "optionB": "Lack of resources",
+    "optionB": "Lack of knowledge",
     "optionC": "Distraction",
     "optionD": "Complacency",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Repeated trouble-free inspections can lead to complacency and reduced vigilance."
+    "explanation": "Repeated success can create false confidence and reduce vigilance. Here the expectation of a good result leads to the cursory check."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-013",
     "category": "faaamgHum",
-    "question": "A mechanic focuses on a valve and overlooks how closing it affects a second crew. Which Dirty Dozen factor fits?",
+    "question": "A mechanic closes a valve without considering the effect on another crew. Which Dirty Dozen factor applies?",
     "optionA": "Lack of awareness",
     "optionB": "Lack of resources",
     "optionC": "Lack of assertiveness",
     "optionD": "Fatigue",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Failing to anticipate how a maintenance action affects other work is lack of awareness."
+    "explanation": "The mechanic failed to anticipate the consequences of the action. Lack of assertiveness would involve noticing a concern but failing to speak up."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-014",
     "category": "faaamgHum",
-    "question": "A crew informally expects each new technician to follow the same undocumented shortcut. Which factor best explains it?",
-    "optionA": "Physical stress",
+    "question": "New technicians learn an unwritten shortcut that everyone in the shop expects them to use. Which factor applies?",
+    "optionA": "Time pressure",
     "optionB": "Group norms",
-    "optionC": "Poor handover",
-    "optionD": "Task distraction",
+    "optionC": "Poor communication",
+    "optionD": "Lack of knowledge",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "An unwritten shortcut adopted by a work group is an example of an unsafe norm."
+    "explanation": "Norms are unwritten rules that a group follows or tolerates. A shortcut can become an unsafe norm when newcomers are expected to adopt it."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-015",
     "category": "faaamgHum",
-    "question": "Which investigation approach starts with positive intent and looks for multiple manageable contributors to maintenance errors?",
+    "question": "Investigators assume positive intent and look for several manageable causes of a maintenance error. Which approach are they using?",
     "optionA": "PEAR",
     "optionB": "SHEL",
     "optionC": "MEDA",
     "optionD": "Dirty Dozen",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "MEDA investigates multiple manageable contributors to a maintenance error, assuming positive employee intent."
+    "explanation": "The Maintenance Error Decision Aid (MEDA) starts with positive employee intent and looks for multiple contributing factors the organization can manage. PEAR organizes the analysis of a task and its setting."
   },
   {
     "type": "FAAAMG",
     "state": "ALL",
     "questionId": "FAAAMG-HUM-016",
     "category": "faaamgHum",
-    "question": "A staffing policy left too few mechanics for a check. One missed a step. How do these failures fit the FAA error model?",
-    "optionA": "Policy active, omission latent",
-    "optionB": "Both failures active",
-    "optionC": "Both failures latent",
-    "optionD": "Policy latent, omission active",
+    "question": "The incoming shift has written progress notes on an unfinished job. What else does the FAA recommend before continuing?",
+    "optionA": "Briefing by the incoming supervisor",
+    "optionB": "Written estimate of remaining hours",
+    "optionC": "Second copy of the signed work card",
+    "optionD": "Briefing by the outgoing technician",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A latent error is a pre-existing organizational condition that helps set up a later event."
+    "explanation": "A proper turnover combines written records with direct discussion of completed and outstanding work. Some completed steps may already be hidden by later assembly."
   }
 ]

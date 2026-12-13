@@ -6,6 +6,10 @@ const { checkDuplicate } = require("../lib/duplicateCheck.ts");
 // John, 2026-12-03: these were built although the site already had them.
 // The duplicate check must block each one before any work starts.
 const ALREADY_ON_SITE = [
+  { name: "Texas cosmetology written exam", search: ["texas cosmetology"] },
+  { name: "Texas Class A Barber", search: ["texas barber"] },
+  { name: "Texas Esthetician written exam", search: ["texas esthetician"] },
+  { name: "Texas Manicurist written exam", search: ["texas manicurist"] },
   { name: "California Cosmetology exam", search: ["california cosmetology"] },
   { name: "California Esthetician exam", search: ["california esthetician"] },
   { name: "California Barber exam", search: ["california barber"] },
@@ -75,7 +79,7 @@ for (const c of STATE_OF_NATIONAL) {
 
 // A state of a family that has no row for it yet is a new row, never a standalone exam.
 const STATE_OF_FAMILY = [
-  { name: "Texas cosmetology written exam", search: [], family: "cosmetology", state: "Texas" },
+  { name: "Arizona cosmetology written exam", search: [], family: "cosmetology", state: "Arizona" },
   { name: "New York security guard exam", search: ["new york security guard test"], family: "security", state: "New York" },
 ];
 

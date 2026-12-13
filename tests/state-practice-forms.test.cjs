@@ -47,3 +47,19 @@ test('short state tests cover the approved full-length form exactly once, with a
     }
   }
 });
+
+test('Texas PSI written exams keep the same answer when options are shuffled', () => {
+  const { hasPositionDependentAnswers, shuffleQuestionOptions } = require('../lib/shuffleOptions.ts');
+  const { getExamVariant } = require('../lib/exams.ts');
+  for (const family of ['cosmetology', 'barber', 'nailtech', 'esthetician']) {
+    const tx = getExamVariant(family, 'TX');
+    const questions = getExamQuestions(tx.id);
+    assert.equal(questions.length, tx.questionsPerTest, tx.id);
+    for (const q of questions) {
+      assert.equal(hasPositionDependentAnswers(q), false, q.questionId);
+      const shuffled = shuffleQuestionOptions(q);
+      assert.equal(shuffled.optionOrder[shuffled.correctIndex], q.correctAnswer, q.questionId);
+      assert.equal(shuffled['option' + shuffled.correctAnswer], q['option' + q.correctAnswer], q.questionId);
+    }
+  }
+});

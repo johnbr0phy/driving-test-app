@@ -42,6 +42,9 @@ function pageCopy(variant: ExamConfig) {
   const mixed = stateOnly && variant.stateQuestionCount !== undefined;
   const lawPhrase = mixed ? `on general notary practice and ${state} notary law` : `written from ${state} notary law`;
   const provider = variant.theoryProvider;
+  const stateFocus = variant.blueprint.txLaw
+    ? `The ${state} test includes ${variant.blueprint.txLaw} questions on licensing and regulation and ${variant.blueprint.txInfection} on infection control.`
+    : `The ${state} test has ${variant.blueprint.psiSafety} questions on safety and infection control.`;
   const coverage = provider
     ? `based on the ${provider} written exam outline for ${state}`
     : `checked against ${state} law and weighted like the state exam`;
@@ -88,7 +91,7 @@ function pageCopy(variant: ExamConfig) {
     provider
       ? {
           q: `How does the ${state} test differ from the national practice?`,
-          a: `The national practice follows the NIC theory outline. The ${state} test has ${variant.blueprint.psiSafety} questions on safety and infection control. ${variant.copy.sourceLine}`,
+          a: `The national practice follows the NIC theory outline. ${stateFocus} ${variant.copy.sourceLine}`,
         }
       : {
           q: `Does this cover ${state} law?`,

@@ -6086,6 +6086,50 @@
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "California Cosmetologist, PSI Candidate Information Bulletin, April 2026, 100 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 87 shared items and 13 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 35450,
+      "examLabel": "Texas Cosmetology Operator Written Exam",
+      "fullName": "Texas Cosmetology Operator written exam",
+      "total": 100,
+      "general": 68,
+      "passPct": 70,
+      "blueprint": {
+        "txLaw": 20,
+        "txInfection": 28,
+        "txHair": 40,
+        "txNails": 6,
+        "txSkin": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Cosmetology Operator written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
+      "trainingCovers": "licensing, infection control, hair, nails and skin",
+      "setNames": {
+        "1": "Texas Licensing & Regulation",
+        "2": "Infection Control",
+        "3": "Hair & Scalp Care",
+        "4": "Nail & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "txLaw"
+        ],
+        "2": [
+          "txInfection"
+        ],
+        "3": [
+          "txHair"
+        ],
+        "4": [
+          "txNails",
+          "txSkin"
+        ]
+      },
+      "heroLead": "The Texas written exam allows 120 minutes for 100 scored questions and 10 more minutes for 10 unscored questions. Practice covers the scored topics.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Texas Cosmetology Operator, PSI bulletin 703, November 30, 2026. 68 adapted national items and 32 new items. Written practice only, excluding the 10 unscored items."
     }
   ],
   "esthetician": [
@@ -6113,6 +6157,50 @@
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
       "note": "California Esthetician, PSI Candidate Information Bulletin, April 2026, 75 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 59 shared items and 16 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 35600,
+      "examLabel": "Texas Esthetician Written Exam",
+      "fullName": "Texas Esthetician written exam",
+      "total": 75,
+      "general": 33,
+      "passPct": 70,
+      "blueprint": {
+        "txLaw": 15,
+        "txInfection": 19,
+        "txSkin": 12,
+        "txFacials": 21,
+        "txHairRemoval": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Esthetician written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
+      "trainingCovers": "licensing, infection control, skin care, facials and hair removal",
+      "setNames": {
+        "1": "Licensing and Regulation",
+        "2": "Infection Control",
+        "3": "Skin Care and Hair Removal",
+        "4": "Facial Treatments"
+      },
+      "setCategories": {
+        "1": [
+          "txLaw"
+        ],
+        "2": [
+          "txInfection"
+        ],
+        "3": [
+          "txSkin",
+          "txHairRemoval"
+        ],
+        "4": [
+          "txFacials"
+        ]
+      },
+      "heroLead": "The Texas written exam allows 105 minutes for 75 scored questions and 10 more minutes for 7 unscored questions. Practice covers the scored topics.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Texas Esthetician, PSI bulletin 715, November 30, 2026. 33 adapted national items and 42 new items. Written practice only, excluding the 7 unscored items."
     }
   ],
   "barber": [
@@ -6142,6 +6230,56 @@
       "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 85 questions",
       "note": "California Barber, PSI Candidate Information Bulletin, April 2026, 85 scored plus 10 unscored in 120 minutes. Practice matches the scored topic counts and omits pretest items. 77 shared items and 8 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 35500,
+      "examLabel": "Texas Class A Barber Written Exam",
+      "fullName": "Texas Class A Barber written exam",
+      "total": 85,
+      "general": 59,
+      "passPct": 70,
+      "blueprint": {
+        "txLaw": 13,
+        "txInfection": 25,
+        "txHair": 4,
+        "txCut": 12,
+        "txColor": 6,
+        "txTexture": 6,
+        "txNailSkin": 4,
+        "txShave": 15
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Class A Barber written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
+      "trainingCovers": "licensing, infection control, hair, nails, skin and shaving",
+      "setNames": {
+        "1": "Texas rules, skin and nails",
+        "2": "Infection control",
+        "3": "Hair care and chemical services",
+        "4": "Cutting, styling and shaving"
+      },
+      "setCategories": {
+        "1": [
+          "txLaw",
+          "txNailSkin"
+        ],
+        "2": [
+          "txInfection"
+        ],
+        "3": [
+          "txHair",
+          "txColor",
+          "txTexture"
+        ],
+        "4": [
+          "txCut",
+          "txShave"
+        ]
+      },
+      "heroLead": "The Texas written exam allows 90 minutes for 85 scored questions and 10 more minutes for 8 unscored questions. Practice covers the scored topics.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Texas Class A Barber, PSI bulletin 701, November 30, 2026. 59 adapted national items and 26 new items. Written practice only, excluding the 8 unscored items."
     }
   ],
   "nailtech": [
@@ -6167,6 +6305,50 @@
       "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
       "testsHeading": "Full practice exam with 60 questions",
       "note": "California Manicurist, PSI Candidate Information Bulletin, April 2026, 60 scored plus 5 unscored in 90 minutes. Practice matches the scored topic counts and omits pretest items. 54 shared items and 6 items written for this form. Practice reports raw scores because PSI publishes no fixed passing percentage."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 35550,
+      "examLabel": "Texas Manicurist Written Exam",
+      "fullName": "Texas Manicurist written exam",
+      "total": 60,
+      "general": 35,
+      "passPct": 70,
+      "blueprint": {
+        "txLaw": 12,
+        "txInfection": 20,
+        "txStructure": 3,
+        "txManicures": 12,
+        "txNailEnhancements": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the Texas Department of Licensing and Regulation rules and the PSI Manicurist written exam outline dated November 30, 2026. Independent practice, unaffiliated with TDLR or PSI.",
+      "trainingCovers": "licensing, infection control, nail structure and nail care",
+      "setNames": {
+        "1": "Licensing and Regulation",
+        "2": "Infection Control",
+        "3": "Anatomy, Manicures and Pedicures",
+        "4": "Enhancements and Products"
+      },
+      "setCategories": {
+        "1": [
+          "txLaw"
+        ],
+        "2": [
+          "txInfection"
+        ],
+        "3": [
+          "txStructure",
+          "txManicures"
+        ],
+        "4": [
+          "txNailEnhancements"
+        ]
+      },
+      "heroLead": "The Texas written exam allows 90 minutes for 60 scored questions and 10 more minutes for 6 unscored questions. Practice covers the scored topics.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Texas Manicurist, PSI bulletin 713, November 30, 2026. 35 adapted national items and 25 new items. Written practice only, excluding the 6 unscored items."
     }
   ]
 }

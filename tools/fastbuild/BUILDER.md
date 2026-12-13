@@ -36,6 +36,13 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
   has, return `failed: duplicate: <existing id>`.
 - **Copies of official documents** (on a training provider's site) count only when word for word
   the owner's; record owner, issue and date beside the URL.
+- **A new outline already announced** (Dec 13 2026, ardmsabd: v26.1 takes effect May 13 2027).
+  Build to the outline in force today, and write the new outline's date and what would change
+  (categories, weights) in `sources.md`, so the next run can re-weight on time.
+- **A recent amendment you cannot read** (Dec 13 2026, fltlsae: flsenate.gov refused, and a 2025
+  law may have added a prior-conviction route to a higher DUI degree). Keep the key true under
+  both texts by putting the condition in the stem ("with no prior conviction"), and say in
+  `sources.md` what was not verified.
 - **One jurisdiction at a time.** A national course with state rules tests the national content.
   A state figure goes in only with the state named in the stem, and only when that state's
   course teaches it.
@@ -135,7 +142,9 @@ only a category under its count or an empty topic defers the exam.
 ## 3. Spec
 Categories from the official outline, per-test counts scaled to 50 (largest remainder), pool 4x.
 Format facts (count, time, pass mark, booking, retakes) go in `facts`, `landing` and FAQs, never
-in questions. Landing copy: say what Tigertest adds; never claim everything is free, never
+in questions. A scaled cut score (Dec 13 2026, pangfweng: 860 on a 300 to 1000 scale) is
+stated as the owner states it, scale included; `passPct` follows the awsdea convention (cut over
+the top of the scale), and `sources.md` records the conversion. Landing copy: say what Tigertest adds; never claim everything is free, never
 guarantee a pass, never state a fee or figure not from the owner.
 
 - **Theme colour** (Dec 12 2026: the scaffolder moved 4 of 5 themes 50 to 60 degrees off the

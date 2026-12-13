@@ -12,10 +12,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Secretary of State, or an approved vendor or course provider | SOS Notary FAQ A7, A9; C.R.S. 24-21-522; Rule 2.1.5 |
-| Format | Online exam; open book; covers C.R.S. 24-21 Part 5, 38-30, 1-40 and the Official Notary Handbook | SOS Notary FAQ A7; Rule 2.1.7 |
-| Required course | Approved training before the exam, for new and renewing notaries; completed no more than 90 days before filing | SOS Notary FAQ A7; Rules 2.1.3, 2.1.4, 3.3.2 |
-| Study source | Colorado Notary Handbook and the statutes listed in Rule 2.1.7 | Rule 2.1.7 |
+| Exam provider | Secretary of State, or an approved vendor or course provider | SOS Notary FAQ A7, A9; C.R.S. 24-21-522; Rule 2.1.5, https://www.sos.state.co.us/pubs/notary/FAQ/apply.html |
+| Format | Online exam; open book; covers C.R.S. 24-21 Part 5, 38-30, 1-40 and the Official Notary Handbook | SOS Notary FAQ A7; Rule 2.1.7, https://www.sos.state.co.us/pubs/notary/FAQ/apply.html |
+| Required course | Approved training before the exam, for new and renewing notaries; completed no more than 90 days before filing | SOS Notary FAQ A7; Rules 2.1.3, 2.1.4, 3.3.2, https://www.sos.state.co.us/pubs/notary/FAQ/apply.html |
+| Study source | Colorado Notary Handbook and the statutes listed in Rule 2.1.7 | Rule 2.1.7, https://www.coloradosos.gov/pubs/rule_making/CurrentRules/8CCR1505-11Notary.pdf |
 
 ## Sources
 

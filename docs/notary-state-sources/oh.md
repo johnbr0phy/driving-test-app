@@ -10,10 +10,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Secretary of State-authorized education providers (county bar associations, law libraries, others listed by the SOS) | Ohio SOS Education and Testing page |
-| Format | Test taken after the education program; offered online or in person depending on provider | Ohio SOS Education and Testing page; Ohio Adm. Code 111:6-1-03 |
-| Required course | 3-hour education program for initial non-attorney and attorney applicants; 1 hour for non-attorney renewal; 2 hours plus test for online (RON) authorization | Ohio Adm. Code 111:6-1-03; Ohio SOS Education and Testing page |
-| Study source | Ohio Revised Code Chapter 147 (curriculum topics set in R.C. 147.021(B)) | Ohio Rev. Code 147.021 |
+| Exam provider | Secretary of State-authorized education providers (county bar associations, law libraries, others listed by the SOS) | Ohio SOS Education and Testing page, https://www.ohiosos.gov/notary/education-and-testing/ |
+| Format | Test taken after the education program; offered online or in person depending on provider | Ohio SOS Education and Testing page; Ohio Adm. Code 111:6-1-03, https://www.ohiosos.gov/notary/education-and-testing/ |
+| Required course | 3-hour education program for initial non-attorney and attorney applicants; 1 hour for non-attorney renewal; 2 hours plus test for online (RON) authorization | Ohio Adm. Code 111:6-1-03; Ohio SOS Education and Testing page, https://codes.ohio.gov/ohio-administrative-code/rule-111:6-1-03 |
+| Study source | Ohio Revised Code Chapter 147 (curriculum topics set in R.C. 147.021(B)) | Ohio Rev. Code 147.021, https://codes.ohio.gov/ohio-revised-code/chapter-147 |
 
 ## Sources
 

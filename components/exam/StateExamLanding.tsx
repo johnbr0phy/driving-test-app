@@ -42,6 +42,24 @@ function pageCopy(variant: ExamConfig) {
   const mixed = stateOnly && variant.stateQuestionCount !== undefined;
   const lawPhrase = mixed ? `on general notary practice and ${state} notary law` : `written from ${state} notary law`;
   const provider = variant.theoryProvider;
+  const papers = variant.statePapers;
+  const paperSummary = papers?.map((paper, i) => {
+    const length = examTestLength(variant, variant.testCount + lengths.length + i + 1);
+    return `${paper.label} has ${length} questions in ${paper.minutes} minutes.`;
+  }).join(" ");
+  // Blueprint keys are per state (txLaw, paLaw, flBarLaw, psiSafety...). Read them by suffix
+  // so every state row gets a real answer, not just the ones named here.
+  const blueprintCount = (pattern: RegExp) =>
+    Object.entries(variant.blueprint).find(([key]) => pattern.test(key))?.[1];
+  const lawCount = blueprintCount(/Law$/);
+  const safetyCount = blueprintCount(/(Infection|Safety)$/);
+  const stateFocus = lawCount && safetyCount
+    ? `The ${state} test includes ${lawCount} questions on ${state} laws and rules and ${safetyCount} on safety and infection control.`
+    : safetyCount
+      ? `The ${state} test has ${safetyCount} questions on safety and infection control.`
+      : lawCount
+        ? `The ${state} test includes ${lawCount} questions on ${state} laws and rules.`
+        : `Use the ${state} version to practice its own rules and written exam topics.`;
   const coverage = provider
     ? `based on the ${provider} written exam outline for ${state}`
     : `checked against ${state} law and weighted like the state exam`;
@@ -77,7 +95,9 @@ function pageCopy(variant: ExamConfig) {
     : [
     {
       q: `How many questions are in the ${state} practice exam?`,
-      a: `The full-length exam has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. ${provider ? `The full test matches the scored topic counts on the ${provider} outline.` : `Each mixes national topics with ${state} law.`}`,
+      a: papers
+        ? `${paperSummary} Each paper has its own score. The shorter tests and combined practice use the same ${variant.questionsPerTest} questions.`
+        : `The full-length exam has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. ${provider ? `The practice questions follow the subject areas on the ${provider} outline.` : `Each mixes national topics with ${state} law.`}`,
     },
     {
       q: `What score do I need on the ${state} practice exam?`,
@@ -88,7 +108,7 @@ function pageCopy(variant: ExamConfig) {
     provider
       ? {
           q: `How does the ${state} test differ from the national practice?`,
-          a: `The national practice follows the NIC theory outline. The ${state} test has ${variant.blueprint.psiSafety} questions on safety and infection control. ${variant.copy.sourceLine}`,
+          a: `The national practice follows the NIC theory outline. ${stateFocus} ${variant.copy.sourceLine}`,
         }
       : {
           q: `Does this cover ${state} law?`,
@@ -96,7 +116,7 @@ function pageCopy(variant: ExamConfig) {
         },
     {
       q: `Is the ${state} ${terms.exam} practice free?`,
-      a: `It is free to start with no account. The first short practice test and the full-length exam are free. Tigertest Premium opens the remaining locked tests and training steps with one payment.`,
+      a: `It is free to start with no account. The first short practice test and the ${papers ? "combined practice" : "full-length exam"} are free. Tigertest Premium opens the remaining locked tests and training steps with one payment.`,
     },
     {
       q: `I am testing in another state. What should I use?`,
@@ -258,8 +278,10 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
           <p className="text-lg text-gray-700 dark:text-gray-200 mb-6">
             {stateOnly
               ? `Study ${mixed ? `general notary practice and ${state} notary law` : `${state} notary law`} in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`
-              : variant.theoryProvider
-                ? `Study the ${variant.theoryProvider} written exam topics in ${variant.trainingSets.length} sets, then practice with three short tests and one full test.`
+              : variant.statePapers
+                ? "Study by topic, then take each timed paper separately. The combined practice lets you review all the questions without a timer."
+                : variant.theoryProvider
+                  ? `Study the ${variant.theoryProvider} written exam topics in ${variant.trainingSets.length} sets, then practice with three short tests and one full test.`
                 : `Study national topics and ${state} law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`}
           </p>
           {facts && (
@@ -308,7 +330,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
         </div>
         <div className="mt-6 bg-gray-50 dark:bg-gray-950 rounded-2xl p-6 border border-gray-200 dark:border-gray-800">
           <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">
-            {stateOnly ? `Each of the ${variant.testCount} practice tests` : "Full-length practice exam"}: {variant.questionsPerTest} questions, {variant.passPct === null ? "raw scores only" : `${variant.passPct}% to pass`}
+            {stateOnly ? `Each of the ${variant.testCount} practice tests` : variant.statePapers ? "Combined practice" : "Full-length practice exam"}: {variant.questionsPerTest} questions, {variant.passPct === null ? "raw scores only" : `${variant.passPct}% to pass`}
           </h3>
           <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-1 text-gray-600 dark:text-gray-300">
             {blueprint.map((b) => (

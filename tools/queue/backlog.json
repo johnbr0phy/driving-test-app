@@ -2,6 +2,74 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "medsurgbc",
+      "name": "ANCC Medical-Surgical Nursing (MEDSURG-BC)",
+      "owner": "American Nurses Credentialing Center",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "cmsrn"
+      ],
+      "sells": 1.0,
+      "search": [
+        "medsurg-bc",
+        "ancc med surg",
+        "ancc medical surgical nursing"
+      ],
+      "notDuplicate": "ANCC credential with its own outline. CMSRN is the MSNCB exam."
+    },
+    {
+      "id": "cslbb",
+      "name": "CSLB B General Building",
+      "owner": "California Contractors State License Board",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "cslblaw"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cslb class b",
+        "general building contractor",
+        "cslb b"
+      ],
+      "notDuplicate": "Trade paper for the B classification. The Law and Business paper is separate."
+    },
+    {
+      "id": "fdnys13",
+      "name": "FDNY S-13 Supervision of Standpipe System (Citywide)",
+      "owner": "New York City Fire Department",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fdnys12"
+      ],
+      "sells": 1.0,
+      "search": [
+        "fdny s13",
+        "s-13",
+        "standpipe system"
+      ],
+      "notDuplicate": "Citywide supervision of standpipes. S-12 covers sprinklers and S-14 is a different credential."
+    },
+    {
+      "id": "cacire",
+      "name": "CIRO Canadian Investment Regulatory Exam (CIRE)",
+      "owner": "Canadian Investment Regulatory Organization",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "cacsc1"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ciro cire",
+        "canadian investment regulatory exam",
+        "cire"
+      ],
+      "notDuplicate": "CIRO regulatory examination under the new proficiency model, separate from the Canadian Securities Course."
+    },
+    {
       "id": "arrtbdo",
       "name": "ARRT Bone Densitometry Equipment Operator",
       "owner": "American Registry of Radiologic Technologists",

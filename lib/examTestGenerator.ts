@@ -1,6 +1,6 @@
 import { Question } from "@/types";
 import { shuffleQuestionOptions } from "./shuffleOptions";
-import { ExamConfig, examTestTotal, isMockTest, trainingPartOf } from "./exams";
+import { ExamConfig, examTestTotal, isMockTest, statePaperAt, trainingPartOf } from "./exams";
 import { getExamQuestions } from "./examData";
 import type { Language } from "@/i18n";
 import { mixTrainingOrder } from "./trainingOrder";
@@ -53,6 +53,8 @@ export function examTestQuestions(exam: ExamConfig, testNumber: number, language
   if (testNumber < 1 || testNumber > examTestTotal(exam)) {
     throw new Error(`Test number must be between 1 and ${examTestTotal(exam)}`);
   }
+  const paper = statePaperAt(exam, testNumber);
+  if (paper) return paper.categories.flatMap(category => getCategoryQuestions(exam, category, language));
   if (exam.statePracticeCount && testNumber > exam.testCount) {
     return statePracticeQuestions(exam, testNumber - exam.testCount - 1, exam.statePracticeCount, language);
   }

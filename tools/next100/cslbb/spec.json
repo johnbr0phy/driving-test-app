@@ -1,0 +1,245 @@
+{
+  "id": "cslbb",
+  "stateCode": "CSLBB",
+  "idBase": 70300,
+  "slug": "/california-general-building",
+  "landingPath": "/california-general-building-practice-test",
+  "bankFile": "data/cslbb-questions.json",
+  "sourcesDir": "tools/next100/cslbb",
+  "name": "California CSLB General Building (B) Practice Test",
+  "shortName": "CSLB General Building (B)",
+  "examLabel": "California CSLB General Building (B) trade exam",
+  "fullName": "California Contractors State License Board General Building (B) trade examination",
+  "questionIdPrefix": "CSLBB-",
+  "icon": "hardhat",
+  "passPct": null,
+  "blueprintComment": "CSLB General Building (B) study guide 13E-B, March 2026. The five sections weigh about 15%, 20%, 30%, 20% and 15%. Scaling to 50 by largest remainder gives 8, 10, 15, 10 and 7 with the tie going to planning. The testing site provides the passing percentage.",
+  "categories": [
+    {
+      "key": "cslbbPlanning",
+      "label": "Planning and Estimating",
+      "perTest": 8,
+      "segment": "PLN"
+    },
+    {
+      "key": "cslbbFraming",
+      "label": "Framing and Structural Components",
+      "perTest": 10,
+      "segment": "FRM"
+    },
+    {
+      "key": "cslbbCore",
+      "label": "Core Trades",
+      "perTest": 15,
+      "segment": "COR"
+    },
+    {
+      "key": "cslbbFinish",
+      "label": "Finish Trades",
+      "perTest": 10,
+      "segment": "FIN"
+    },
+    {
+      "key": "cslbbSafety",
+      "label": "Safety",
+      "perTest": 7,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Planning and Safety",
+      "categories": [
+        "cslbbPlanning",
+        "cslbbSafety"
+      ]
+    },
+    {
+      "name": "Framing and Structural Components",
+      "categories": [
+        "cslbbFraming"
+      ]
+    },
+    {
+      "name": "Core Trades",
+      "categories": [
+        "cslbbCore"
+      ]
+    },
+    {
+      "name": "Finish Trades",
+      "categories": [
+        "cslbbFinish"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CSLB General Building progress and review missed questions",
+    "trainingSub": "Practice the five sections of the B trade exam in four sets. Planning and safety share a set. Missed questions come back for another try.",
+    "testsHeading": "General Building practice tests · 50 questions each, scored out of 50",
+    "heroSubs": [
+      "Begin with Planning and Safety, then try framing and the trades.",
+      "Review the explanations as you work through each set.",
+      "Check which trade topics still need practice.",
+      "Revisit missed questions before your next test.",
+      "Review your results and practice reading a full set of plans."
+    ],
+    "sourceLine": "Original practice based on the CSLB General Building (B) study guide and California construction standards. Drawing details appear in words."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 241,
+    "saturation": 62,
+    "lightness": 10,
+    "comment": "California General Building (B), dark blueprint indigo"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "California General Building B trade exam practice with framing, core trades, finish work, estimates and safety.",
+    "org": "California Contractors State License Board · General Building (B)",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "cslbb cslb b",
+    "searchCases": [
+      [
+        "cslb b general building",
+        "US"
+      ],
+      [
+        "cslb general building",
+        "US"
+      ],
+      [
+        "cslbb",
+        "US"
+      ]
+    ],
+    "related": [
+      "cslblaw",
+      "contractorlaw",
+      "osha"
+    ]
+  },
+  "teacherLed": "a California general building contractor training program",
+  "facts": {
+    "answer": "The California CSLB General Building (B) trade exam covers estimating, framing, core trades, finish trades and safety. You have three and a half hours to choose one best answer from four options per question. The test center gives you the passing percentage.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "Closed book, four choices per question"
+      },
+      {
+        "label": "Time",
+        "value": "3 hours 30 minutes"
+      },
+      {
+        "label": "Calculator",
+        "value": "Provided"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Given at the test site"
+      }
+    ],
+    "basedOn": "the CSLB General Building (B) study guide, Get Licensed to Build and CSLB exam instructions, checked December 2026",
+    "source": {
+      "name": "CSLB General Building (B) study guide",
+      "url": "https://www.cslb.ca.gov/Resources/StudyGuides/BStudyGuide.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free California CSLB General Building (B) Practice Test 2026",
+    "metaDescription": "Prepare for the California CSLB B trade exam with 200 original questions on estimating, framing, core trades, finishes and safety. Free to start.",
+    "description": "Practice for the California General Building (B) trade exam. Work through construction decisions, check calculations and review the reason behind each answer.",
+    "keywords": "California CSLB B practice test, CSLB general building exam, California class B contractor trade test",
+    "currency": "USD",
+    "subtitle": "Practice estimates, inspections and jobsite decisions with 200 original questions for the B trade exam. Free to start, no account needed.",
+    "featureList": [
+      "200 original General Building questions",
+      "Four 50-question practice tests",
+      "Four training sets covering five CSLB sections",
+      "Explanations for each answer",
+      "Raw scores to track progress"
+    ],
+    "howTrain": "Start with Planning and Safety. Work through framing, core trades and finish trades, then review missed items.",
+    "howTest": "Try a mixed set of 50 questions without references. Compare your raw score across four tests and revisit weak areas.",
+    "blueprintHeading": "How the CSLB weights the B trade exam",
+    "blueprintIntro": "Core trades account for about three questions in ten. Each 50-question practice test has 15 on core trades, 10 on framing, 10 on finishes, eight on planning and seven on safety. The percentages below are approximate.",
+    "contentAreas": [
+      {
+        "name": "Planning and Estimating",
+        "weight": "15%"
+      },
+      {
+        "name": "Framing and Structural Components",
+        "weight": "20%"
+      },
+      {
+        "name": "Core Trades",
+        "weight": "30%"
+      },
+      {
+        "name": "Finish Trades",
+        "weight": "20%"
+      },
+      {
+        "name": "Safety",
+        "weight": "15%"
+      }
+    ],
+    "studyHeading": "How to prepare for the General Building exam",
+    "studyTips": [
+      {
+        "title": "Trace a job from bid to inspection",
+        "body": "Read the scope, identify the subcontractors and list the inspections that have to happen before each part of the job gets covered."
+      },
+      {
+        "title": "Keep units beside each number",
+        "body": "In a concrete takeoff, mark which dimensions are in inches and which are in feet. Check the unit in the requested answer before rounding."
+      },
+      {
+        "title": "Practice with drawings",
+        "body": "These questions describe plan details in words. Set aside a separate session with actual blueprints. Find a detail on a floor plan and trace its reference to the corresponding section."
+      },
+      {
+        "title": "Identify the rule that changes the answer",
+        "body": "After a miss, write down the condition that mattered. A different occupancy, a new installation or work in a confined space can change which requirement applies."
+      }
+    ],
+    "faqHeading": "California General Building exam questions",
+    "faqs": [
+      {
+        "q": "Does the B trade exam cover Law and Business?",
+        "a": "CSLB treats General Building and Law and Business as separate exams. This bank focuses on the B trade exam. Use the California CSLB Law and Business bank for the other paper."
+      },
+      {
+        "q": "How long do I have for the B exam?",
+        "a": "CSLB allows three hours and 30 minutes for each exam. These shorter practice tests contain 50 questions each."
+      },
+      {
+        "q": "Can I use a code book or a calculator?",
+        "a": "CSLB describes the exam as closed book. It provides a calculator for questions that involve math."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "CSLB gives candidates the required percentage at the test site. Tigertest reports the number of correct answers out of 50."
+      },
+      {
+        "q": "Should I answer every question?",
+        "a": "Yes. CSLB states that there is no penalty for guessing. Read all four options and choose the best one."
+      },
+      {
+        "q": "Do these tests include blueprint sheets?",
+        "a": "CSLB says most trade exams use blueprints or drawing booklets. Tigertest gives details and dimensions in words. Practice with full drawing sets as well."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "No. Tigertest writes original practice questions based on the public study guide and construction references. Tigertest is independent of CSLB."
+      }
+    ],
+    "ctaHeading": "Ready to practice General Building?",
+    "ctaText": "Start for free with Planning and Safety. No account needed.",
+    "teachClass": "a California general building class",
+    "teachWhat": "construction topics"
+  }
+}

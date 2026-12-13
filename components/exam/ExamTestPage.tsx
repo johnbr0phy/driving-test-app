@@ -16,7 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { FocusBar } from "@/components/FocusBar";
 import { generateExamTest, shuffleQuestionOptions } from "@/lib/examTestGenerator";
-import { ExamConfig, examTestLength, isMockTest } from "@/lib/exams";
+import { ExamConfig, examTestLength, isMockTest, statePaperAt } from "@/lib/exams";
 import { Question } from "@/types";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
@@ -46,8 +46,9 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [answers, setAnswers] = useState<{ [key: number]: string }>({});
   const [loading, setLoading] = useState(true);
-  const mock = isMockTest(exam, testNumber);
-  const mockMinutes = exam.mockExams?.minutes ?? 0;
+  const paper = statePaperAt(exam, testNumber);
+  const mock = !!paper || isMockTest(exam, testNumber);
+  const mockMinutes = paper?.minutes ?? exam.mockExams?.minutes ?? 0;
   const [started, setStarted] = useState(false);
   const [startedAt, setStartedAt] = useState<number | null>(null);
   const [now, setNow] = useState(() => Date.now());
@@ -187,12 +188,12 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
     const len = examTestLength(exam, testNumber);
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950">
-        <FocusBar exitHref={routes.dashboard} title={ui.mockN(testNumber - exam.testCount)} />
+        <FocusBar exitHref={routes.dashboard} title={paper?.label ?? ui.mockN(testNumber - exam.testCount)} />
         <div className="container mx-auto px-4 py-10 max-w-lg">
           <Card>
             <CardContent className="p-8 text-center">
               <div className="text-4xl mb-3" aria-hidden="true">⏱️</div>
-              <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-3">{ui.mockStartTitle(exam.shortName, testNumber - exam.testCount)}</h1>
+              <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-3">{paper?.label ?? ui.mockStartTitle(exam.shortName, testNumber - exam.testCount)}</h1>
               <p className="text-gray-600 dark:text-gray-300 mb-6">{ui.mockStartBody(len, mockMinutes)}</p>
               <Button
                 className="w-full h-12 bg-brand hover:bg-brand-dark text-white font-semibold"
@@ -235,7 +236,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
       <FocusBar
         exitHref={routes.dashboard}
-        title={mock ? ui.mockN(testNumber - exam.testCount) : title}
+        title={mock && !paper ? ui.mockN(testNumber - exam.testCount) : title}
         subtitle={`${t("questionCard.questionOf")} ${currentQuestionIndex + 1} ${t("questionCard.of")} ${questions.length}`}
         progress={Object.keys(answers).length / questions.length}
         confirmExit

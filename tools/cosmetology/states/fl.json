@@ -1,0 +1,2209 @@
+[
+  {
+    "nationalId": "COSMO-INF-001",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-001",
+      "category": "flSafety",
+      "question": "Which process removes visible debris from a comb with soap and water?",
+      "optionB": "Disinfection",
+      "optionC": "Sterilization",
+      "optionD": "Antisepsis",
+      "explanation": "Cleaning lifts away dirt and hair products. Florida also requires disinfection before another client uses the comb.",
+      "sourceQuestionId": "COSMO-INF-001"
+    }
+  },
+  {
+    "nationalId": "COSMO-INF-002",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-002",
+      "category": "flSafety",
+      "question": "Which process destroys all microbial life on an instrument, including bacterial spores?",
+      "optionC": "Sanitizing",
+      "optionD": "Antisepsis",
+      "explanation": "Sterilization destroys even resistant spores. Routine disinfection kills many pathogens but can leave spores behind.",
+      "sourceQuestionId": "COSMO-INF-002"
+    }
+  },
+  {
+    "nationalId": "COSMO-INF-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-003",
+      "category": "flSafety",
+      "question": "A Florida salon stands 18 cm combs upright on a 2 cm rack. Which fill line first meets the immersion rule?",
+      "optionA": "16 cm",
+      "optionB": "19 cm",
+      "optionC": "21 cm",
+      "optionD": "23 cm",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The combs reach 18 + 2 = 20 cm above the bottom. Florida requires full immersion, so 21 cm is the lowest listed level that covers them.",
+      "sourceQuestionId": "COSMO-INF-008"
+    }
+  },
+  {
+    "nationalId": "COSMO-INF-005",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-004",
+      "category": "flSafety",
+      "question": "Which label claims must a hospital-grade EPA disinfectant carry for combs free of blood and body fluids?",
+      "optionA": "Bactericidal, sporicidal and fungicidal",
+      "optionB": "Virucidal, sporicidal and tuberculocidal",
+      "optionC": "Bactericidal, virucidal and sporicidal",
+      "optionD": "Bactericidal, virucidal and fungicidal",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The label must cover bacteria, viruses and fungi. A claim about spores cannot replace a missing claim about fungi.",
+      "sourceQuestionId": "COSMO-INF-005"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-005",
+      "category": "flSafety",
+      "question": "Which cleaned tool may a Florida stylist disinfect by wiping when there is no blood or body fluid exposure?",
+      "optionA": "Steel cutting shears",
+      "optionB": "Metal tail comb",
+      "optionC": "Steel sectioning clip",
+      "optionD": "Metal cuticle pusher",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Florida allows an approved hospital disinfectant wipe on a cleaned cutting edge. Combs and ordinary metal implements require immersion.",
+      "sourceQuestionId": "COSMOFL-SAFE-005"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-006",
+      "category": "flSafety",
+      "question": "How often must a Florida salon clean and disinfect a shampoo bowl during routine use?",
+      "optionA": "After each shift",
+      "optionB": "Between clients",
+      "optionC": "Before opening",
+      "optionD": "After chemical services",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Florida requires both steps between uses, even after a plain shampoo. The same rule applies to facial beds and neck rests.",
+      "sourceQuestionId": "COSMOFL-SAFE-006"
+    }
+  },
+  {
+    "nationalId": "COSMO-INF-010",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-007",
+      "category": "flSafety",
+      "question": "A disinfectant calls for 2 ounces per gallon of water. How much concentrate treats 3 quarts?",
+      "optionA": "0.5 ounce",
+      "optionB": "2.5 ounces",
+      "optionC": "1.5 ounces",
+      "optionD": "6 ounces",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Three quarts make three quarters of a gallon. Multiply 2 ounces by 3/4 to get 1.5 ounces of concentrate.",
+      "sourceQuestionId": "COSMO-INF-010"
+    }
+  },
+  {
+    "nationalId": "COSMO-INF-007",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-008",
+      "category": "flSafety",
+      "question": "Combs enter disinfectant at 2:47. The label requires at least 15 minutes. When is the earliest removal time?",
+      "optionA": "2:57",
+      "optionB": "3:00",
+      "optionC": "3:12",
+      "optionD": "3:02",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Count 13 minutes from 2:47 to 3:00 and two more to 3:02. A later time also meets the minimum, but 3:02 is the earliest listed time that does.",
+      "sourceQuestionId": "COSMO-INF-007"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-009",
+      "category": "flSafety",
+      "question": "Which disinfected tool may stay outside closed storage in a clean area while recharging under Florida rules?",
+      "optionA": "Cordless clippers",
+      "optionB": "Cordless flat iron",
+      "optionC": "Electric nail drill",
+      "optionD": "Portable facial brush",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Florida allows rechargeable clippers to stay out for charging if the area is clean and the cutting edges have been disinfected. The exception specifically covers clippers.",
+      "sourceQuestionId": "COSMOFL-SAFE-009"
+    }
+  },
+  {
+    "nationalId": "COSMO-INF-029",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-010",
+      "category": "flSafety",
+      "question": "What use does Florida allow for a UV cabinet in a salon?",
+      "optionA": "Disinfecting dry combs",
+      "optionB": "Holding disinfected tools",
+      "optionC": "Sterilizing cleaned shears",
+      "optionD": "Pretreating used brushes",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Florida permits UV cabinets for storage after cleaning and disinfection. The light cannot replace those steps.",
+      "sourceQuestionId": "COSMO-INF-029"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-011",
+      "category": "flSafety",
+      "question": "Which open bin meets Florida salon rules for storing linens?",
+      "optionA": "Clean towels in a separate laundry room",
+      "optionB": "Used capes at a shampoo station",
+      "optionC": "Used towels in a separate laundry room",
+      "optionD": "Clean capes at a shampoo station",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Open bins can hold soiled linens in a room completely separate from the service area. Clean linens belong in a closed, dustproof cabinet.",
+      "sourceQuestionId": "COSMOFL-SAFE-011"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-012",
+      "category": "flSafety",
+      "question": "What must a Florida cosmetologist use to remove cream from a shared jar?",
+      "optionA": "Cotton pad",
+      "optionB": "Facial brush",
+      "optionC": "Gloved finger",
+      "optionD": "Spatula",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Florida specifies a spatula for removing cream. Dispense the portion before using a brush or pad on the client.",
+      "sourceQuestionId": "COSMOFL-SAFE-012"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-013",
+      "category": "flSafety",
+      "question": "Which service requires a separate ventilated area under Florida's salon rule?",
+      "optionA": "Sculpting nail extensions",
+      "optionB": "Applying strip lashes",
+      "optionC": "Bleaching hair in foils",
+      "optionD": "Giving a permanent wave",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Florida requires a separate, adequately ventilated area for extending or sculpting nails to disperse fumes. The entire salon also needs ventilation.",
+      "sourceQuestionId": "COSMOFL-SAFE-013"
+    }
+  },
+  {
+    "nationalId": "COSMO-NAL-010",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-014",
+      "category": "flSafety",
+      "question": "A basin disinfectant label specifies at least five minutes. What minimum does Florida require between pedicure clients?",
+      "optionA": "5 minutes",
+      "optionB": "10 minutes",
+      "optionC": "15 minutes",
+      "optionD": "20 minutes",
+      "explanation": "After cleaning the unit with low-foaming soap or detergent and water, use the required hospital disinfectant for at least ten minutes. Follow any longer time on the label.",
+      "sourceQuestionId": "COSMO-NAL-010"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-015",
+      "category": "flSafety",
+      "question": "Which two details must Florida salons log for every pedicure basin cleaning?",
+      "optionA": "Time and basin number",
+      "optionB": "Date and technician",
+      "optionC": "Date and time",
+      "optionD": "Basin number and technician",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Record the dates and times of all pedicure cleaning and disinfection. Keep the log in the pedicure area for review on request by a consumer or state inspector.",
+      "sourceQuestionId": "COSMOFL-SAFE-015"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-016",
+      "category": "flSafety",
+      "question": "What minimum scrubbing time does CDC recommend for lathered hands?",
+      "optionA": "10 seconds",
+      "optionB": "30 seconds",
+      "optionC": "45 seconds",
+      "optionD": "20 seconds",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The CDC calls for at least 20 seconds of scrubbing after lathering. Time spent wetting or rinsing hands falls outside that interval.",
+      "sourceQuestionId": "COSMOFL-SAFE-016"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-017",
+      "category": "flSafety",
+      "question": "A worker removes intact gloves beside a sink after blood cleanup. What does OSHA require next?",
+      "optionA": "Wash both hands",
+      "optionB": "Store reusable supplies",
+      "optionC": "Log the cleanup",
+      "optionD": "Replace the spill kit",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Wash hands immediately or as soon as feasible after removing gloves, even when they are intact. With a sink available, recording the cleanup can wait.",
+      "sourceQuestionId": "COSMOFL-SAFE-017"
+    }
+  },
+  {
+    "nationalId": "COSMO-INF-026",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-018",
+      "category": "flSafety",
+      "question": "Which Safety Data Sheet section gives first aid instructions for a chemical splash?",
+      "optionA": "Section 2",
+      "optionB": "Section 4",
+      "optionC": "Section 6",
+      "optionD": "Section 8",
+      "explanation": "Section 4 lists first aid by route of exposure. Section 6 covers accidental release and cleanup.",
+      "sourceQuestionId": "COSMO-INF-026"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-019",
+      "category": "flSafety",
+      "question": "Cleaner splashes into one eye. How should the client hold their head during immediate rinsing?",
+      "optionA": "Injured eye up and to the side",
+      "optionB": "Face forward with eyes level",
+      "optionC": "Injured eye down and to the side",
+      "optionD": "Chin raised with eyes level",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Tilt the injured eye down and to the side so runoff stays away from the other eye. Hold the lid open and flush gently with clean water for at least 15 minutes. Get medical help right away.",
+      "sourceQuestionId": "COSMOFL-SAFE-019"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-020",
+      "category": "flSafety",
+      "question": "Which first aid measure suits a small superficial iron burn with intact skin?",
+      "optionA": "Wrapped ice pack",
+      "optionB": "Warm damp towel",
+      "optionC": "Dry pressure pad",
+      "optionD": "Cool wet compress",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Cool the burn with cool water or a wet compress for about ten minutes or until pain eases. Ice can injure the skin further.",
+      "sourceQuestionId": "COSMOFL-SAFE-020"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-021",
+      "category": "flSafety",
+      "question": "An adult collapses and is unresponsive with only gasps. A coworker calls 911 and gets an AED. What do you do?",
+      "optionA": "Start chest compressions",
+      "optionB": "Turn them onto one side",
+      "optionC": "Raise both legs on a chair",
+      "optionD": "Check for signs of choking",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Gasping is abnormal breathing. Begin CPR promptly and use the AED as soon as it arrives.",
+      "sourceQuestionId": "COSMOFL-SAFE-021"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-SAFE-022",
+      "category": "flSafety",
+      "question": "Which entry records both the route and circumstances of a worker's blood exposure?",
+      "optionA": "Hand cut treated at 10 a.m.",
+      "optionB": "Eye splash while rinsing shears",
+      "optionC": "Broken glove at the wash sink",
+      "optionD": "Blood spots on a client's cape",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "OSHA requires the route into the body and how the incident happened. The eye splash records both, while a cut and a treatment time leave out how exposure occurred.",
+      "sourceQuestionId": "COSMOFL-SAFE-022"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-001",
+      "category": "flClients",
+      "question": "A photo looks gold in one spot and copper in another. What helps confirm the tone the client wants?",
+      "optionA": "Salon shade swatches",
+      "optionB": "Skin undertone cards",
+      "optionC": "Neutral level chart",
+      "optionD": "Gray percentage guide",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Agree on the exact part of the photo and compare it with hair color swatches. A neutral level chart helps judge lightness but cannot show which warm tone the client prefers.",
+      "sourceQuestionId": "COSMOFL-CLI-001"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-002",
+      "category": "flClients",
+      "question": "A client visits twice a year and wants platinum hair from dark roots. Which recurring cost deserves special attention?",
+      "optionA": "Seasonal color glosses",
+      "optionB": "Frequent root touch-ups",
+      "optionC": "Yearly color correction",
+      "optionD": "Extra conditioning masks",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Dark new growth will contrast with pale lengths well before six months. Discuss the likely return visits and their cost before choosing the service.",
+      "sourceQuestionId": "COSMOFL-CLI-002"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-006",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-003",
+      "category": "flClients",
+      "question": "What contact must the neck strip prevent during shampooing under Florida rules?",
+      "optionA": "Cape against clothing",
+      "optionB": "Skin against the bowl",
+      "optionC": "Cape against skin",
+      "optionD": "Hair against clothing",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The strip or a sanitary towel keeps the shampoo cape off the skin. Protecting clothing alone would leave the neck exposed.",
+      "sourceQuestionId": "COSMO-CUT-006"
+    }
+  },
+  {
+    "nationalId": "COSMO-ANA-018",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-004",
+      "category": "flClients",
+      "question": "Which facial muscle closes the eyelids as a client blinks?",
+      "optionB": "Occipitofrontalis",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Orbicularis oculi surrounds the eye and closes the lids. The levator palpebrae raises the upper lid.",
+      "sourceQuestionId": "COSMO-ANA-018"
+    },
+    "optionMap": {
+      "optionD": "optionB"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-005",
+      "category": "flClients",
+      "question": "Which bones lie under the palm between the wrist and the fingers?",
+      "optionA": "Metacarpals",
+      "optionB": "Carpals",
+      "optionC": "Phalanges",
+      "optionD": "Metatarsals",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The metacarpals form the palm. Carpals form the wrist and phalanges form the fingers.",
+      "sourceQuestionId": "COSMOFL-CLI-005"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-006",
+      "category": "flClients",
+      "question": "Which bone supports the heel against the footrest during a pedicure?",
+      "optionA": "Talus",
+      "optionB": "Calcaneus",
+      "optionC": "Navicular",
+      "optionD": "Cuboid",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The calcaneus forms the heel. The talus sits above it and passes weight down from the leg.",
+      "sourceQuestionId": "COSMOFL-CLI-006"
+    }
+  },
+  {
+    "nationalId": "COSMO-CON-005",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-007",
+      "category": "flClients",
+      "question": "The hair is dense. What should a stylist check to tell whether it is coarse?",
+      "optionA": "Cuticle porosity",
+      "optionB": "Follicle spacing",
+      "optionC": "Diameter of a strand",
+      "optionD": "Stretch recovery",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Texture describes the diameter of a strand. The number of strands in a given area tells you density.",
+      "sourceQuestionId": "COSMO-CON-005"
+    }
+  },
+  {
+    "nationalId": "COSMO-CON-006",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-008",
+      "category": "flClients",
+      "question": "A stylist slides two fingers along a strand from tip to root. What does roughness suggest?",
+      "optionA": "Low elasticity",
+      "optionB": "Fine texture",
+      "optionC": "High density",
+      "optionD": "High porosity",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Raised cuticle scales feel rough when you move toward the scalp and suggest higher porosity. Elasticity calls for a stretch and recovery check.",
+      "sourceQuestionId": "COSMO-CON-006"
+    }
+  },
+  {
+    "nationalId": "COSMO-ANA-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-009",
+      "category": "flClients",
+      "question": "Which layer gives hair most of its strength and ability to stretch back into shape?",
+      "optionD": "Root sheath",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The cortex provides most of the strand's strength and elasticity. The cuticle forms its outer protective layer.",
+      "sourceQuestionId": "COSMO-ANA-008"
+    },
+    "optionMap": {
+      "optionA": "optionD",
+      "optionB": "optionA",
+      "optionC": "optionB"
+    }
+  },
+  {
+    "nationalId": "COSMO-SKN-017",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-010",
+      "category": "flClients",
+      "question": "Tiny white facial cysts contain trapped dead skin cells. What are they called?",
+      "optionD": "Wheals",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Milia form when dead skin gets trapped in small pockets near the surface. A pustule contains pus.",
+      "sourceQuestionId": "COSMO-SKN-017"
+    },
+    "optionMap": {
+      "optionA": "optionD",
+      "optionB": "optionA"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-011",
+      "category": "flClients",
+      "question": "Which condition commonly leaves oily yellowish scales on the scalp and around the eyebrows?",
+      "optionA": "Allergic contact dermatitis",
+      "optionB": "Plaque psoriasis",
+      "optionC": "Seborrheic dermatitis",
+      "optionD": "Alopecia areata",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Seborrheic dermatitis often affects oily areas and produces white to yellow scales. Alopecia areata typically causes patches of hair loss.",
+      "sourceQuestionId": "COSMOFL-CLI-011"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-012",
+      "category": "flClients",
+      "question": "Thinning follows the hairline where tight braids pull repeatedly. Which condition fits this pattern?",
+      "optionA": "Androgenetic alopecia",
+      "optionB": "Telogen effluvium",
+      "optionC": "Alopecia areata",
+      "optionD": "Traction alopecia",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Repeated tension can damage follicles along the edges. Looser styles reduce the pull, and a dermatologist can assess the hair loss.",
+      "sourceQuestionId": "COSMOFL-CLI-012"
+    }
+  },
+  {
+    "nationalId": "COSMO-NAL-004",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-013",
+      "category": "flClients",
+      "question": "Which condition commonly causes painful redness and swelling of the skin around a nail fold?",
+      "optionB": "Onycholysis",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Paronychia affects the tissue around the nail. Onycholysis means the nail plate separates from the bed.",
+      "sourceQuestionId": "COSMO-NAL-004"
+    },
+    "optionMap": {
+      "optionA": "optionD",
+      "optionC": "optionB",
+      "optionD": "optionC"
+    }
+  },
+  {
+    "nationalId": "COSMO-NAL-003",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-014",
+      "category": "flClients",
+      "question": "A client has thick, yellow, crumbling toenails. Which condition should a stylist suspect?",
+      "optionA": "Ingrown toenails",
+      "optionB": "Fungal nail infection",
+      "optionC": "Nail fold infection",
+      "optionD": "Nail plate bruising",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Thickening, discoloration and crumbling suggest a fungal nail infection. A painful swollen fold points toward paronychia. Refer the client to a dermatologist to confirm the cause.",
+      "sourceQuestionId": "COSMO-NAL-003"
+    }
+  },
+  {
+    "nationalId": "COSMO-CON-009",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-015",
+      "category": "flClients",
+      "question": "Which record entry best helps another stylist mix the same root color at the next visit?",
+      "optionA": "Starting level and gray pattern",
+      "optionB": "Finish photo and appointment date",
+      "optionC": "Shade and developer quantities",
+      "optionD": "Porosity notes and processing time",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Record the shades and amounts mixed with the developer and where you applied the formula. A photo shows the outcome but cannot tell a stylist what was mixed.",
+      "sourceQuestionId": "COSMO-CON-009"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CLI-016",
+      "category": "flClients",
+      "question": "Which part of a long curl is oldest and deserves special attention during conditioning?",
+      "optionA": "Roots",
+      "optionB": "Mid-lengths",
+      "optionC": "Whole strand equally",
+      "optionD": "Ends",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The ends have been through the most washing and styling and are especially fragile. Apply conditioner along the hair as needed at each wash, taking care to coat the ends.",
+      "sourceQuestionId": "COSMOFL-CLI-016"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-001",
+      "category": "flFacials",
+      "question": "A client uses depilatory cream on the legs and will try it on the arms. Where should you test it?",
+      "optionA": "On a small area of the arm",
+      "optionB": "On a small area of the leg",
+      "optionC": "On the skin behind an ear",
+      "optionD": "On the upper back",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Test a small patch of the intended area and rinse after the time on the label. If it burns or stings, rinse immediately and avoid the product. Check for a skin reaction over the next 24 hours before treating the area.",
+      "sourceQuestionId": "COSMOFL-FAC-001"
+    }
+  },
+  {
+    "nationalId": "COSMO-SKN-004",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-002",
+      "category": "flFacials",
+      "question": "After oral isotretinoin, how long does the American Academy of Dermatology advise avoiding waxing?",
+      "optionA": "1 month",
+      "optionB": "6 months",
+      "optionC": "3 months",
+      "optionD": "12 months",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The Academy advises against waxing if you took isotretinoin within the past six months. Wax can lift fragile skin along with the hair.",
+      "sourceQuestionId": "COSMO-SKN-004"
+    }
+  },
+  {
+    "nationalId": "COSMO-SKN-010",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-003",
+      "category": "flFacials",
+      "question": "Where does the American Academy of Dermatology suggest testing warm wax before use?",
+      "optionA": "Back of hand",
+      "optionB": "Outer forearm",
+      "optionC": "Inner wrist",
+      "optionD": "Upper cheek",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Try a small amount inside the wrist. It should feel warm without causing pain or burning.",
+      "sourceQuestionId": "COSMO-SKN-010"
+    }
+  },
+  {
+    "nationalId": "COSMO-SKN-011",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-004",
+      "category": "flFacials",
+      "question": "Brow hair grows toward the temple. Which way should the stylist remove a soft wax strip?",
+      "optionA": "Toward the temple",
+      "optionB": "Toward the forehead",
+      "optionC": "Toward the cheek",
+      "optionD": "Toward the nose",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Spread soft wax in the direction of growth, then hold skin taut and remove the strip quickly in the opposite direction.",
+      "sourceQuestionId": "COSMO-SKN-011"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-005",
+      "category": "flFacials",
+      "question": "A facial massage uses kneading and gentle squeezing. What is this movement called?",
+      "optionA": "Petrissage",
+      "optionB": "Effleurage",
+      "optionC": "Tapotement",
+      "optionD": "Friction",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Petrissage lifts and kneads tissue. Effleurage uses long gliding strokes, while tapotement uses rhythmic taps.",
+      "sourceQuestionId": "COSMOFL-FAC-005"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-006",
+      "category": "flFacials",
+      "question": "Which product provides slip for facial massage after cleansing?",
+      "optionA": "Astringent toner",
+      "optionB": "Emollient cream",
+      "optionC": "Setting powder",
+      "optionD": "Clay mask",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Emollient cream lets the fingers glide over the skin. Astringent toner leaves little lubrication for massage.",
+      "sourceQuestionId": "COSMOFL-FAC-006"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-007",
+      "category": "flFacials",
+      "question": "Which product would a makeup artist dust on with a puff to set foundation?",
+      "optionA": "Powder blush",
+      "optionB": "Mineral bronzer",
+      "optionC": "Loose face powder",
+      "optionD": "Powder highlighter",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A light layer of loose powder helps set foundation. Blush and bronzer add color in selected areas.",
+      "sourceQuestionId": "COSMOFL-FAC-007"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-008",
+      "category": "flFacials",
+      "question": "A client used mascara and eyeliner during an eye infection. Which should be discarded under FDA guidance?",
+      "optionA": "Mascara alone",
+      "optionB": "Eyeliner alone",
+      "optionC": "Neither product",
+      "optionD": "Both products",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Discard eye cosmetics used when an infection developed. Both products can carry contamination, even after symptoms resolve.",
+      "sourceQuestionId": "COSMOFL-FAC-008"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-009",
+      "category": "flFacials",
+      "question": "What problem can residual eye makeup cause when attaching artificial lashes?",
+      "optionA": "Weak adhesive bond",
+      "optionB": "Uneven lash curvature",
+      "optionC": "Excess strip length",
+      "optionD": "Faster adhesive cure",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Residue can keep adhesive from gripping a clean surface. Strip length is a fitting issue.",
+      "sourceQuestionId": "COSMOFL-FAC-009"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-FAC-010",
+      "category": "flFacials",
+      "question": "A client reacts only when wearing false lashes. Which ingredient list does FDA specifically recommend checking?",
+      "optionA": "Eye makeup remover",
+      "optionB": "Lash adhesive",
+      "optionC": "Lid cleanser",
+      "optionD": "Mascara primer",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Adhesives can irritate delicate eyelid skin or cause an allergic reaction. Check the actual adhesive ingredients for known triggers before considering application.",
+      "sourceQuestionId": "COSMOFL-FAC-010"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-001",
+      "category": "flNails",
+      "question": "Where should you fold the ends of mending tissue when patching a split at the free edge?",
+      "optionA": "Under the nail",
+      "optionB": "Toward the cuticle",
+      "optionC": "Onto the patch center",
+      "optionD": "Along the sidewalls",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Use a patch slightly larger than the damaged area. Position the saturated tissue over the split and fold its ends under the free edge with an orangewood stick.",
+      "sourceQuestionId": "COSMOFL-NAL-001"
+    }
+  },
+  {
+    "nationalId": "COSMO-NAL-009",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-002",
+      "category": "flNails",
+      "question": "How should you move a file to smooth a natural nail without weakening its edge?",
+      "optionA": "Saw with short strokes",
+      "optionB": "Stroke in one direction",
+      "optionC": "Alternate every few passes",
+      "optionD": "Rub in small circles",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "File the natural edge in one direction. A back-and-forth motion can weaken it and encourage splitting.",
+      "sourceQuestionId": "COSMO-NAL-009"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-003",
+      "category": "flNails",
+      "question": "How does the American Academy of Dermatology advise finishing nail corners on the hands and feet?",
+      "optionA": "Keep fingernails straight, round toenails",
+      "optionB": "Round fingernails and toenails",
+      "optionC": "Round fingernails, keep toenails straight",
+      "optionD": "Keep fingernails and toenails straight",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "After cutting fingernails almost straight across, soften their corners slightly with a file. Cut toenails straight across to reduce the risk of ingrown edges.",
+      "sourceQuestionId": "COSMOFL-NAL-003"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-004",
+      "category": "flNails",
+      "question": "When should the stylist shape natural nails in a basic water manicure?",
+      "optionA": "After softening the cuticles",
+      "optionB": "During the hand massage",
+      "optionC": "After buffing the surface",
+      "optionD": "Before soaking the fingers",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Shape the nails before the soak. Softening the cuticles and buffing come later in this service.",
+      "sourceQuestionId": "COSMOFL-NAL-004"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-005",
+      "category": "flNails",
+      "question": "Where should the first polish stroke start and finish on the nail plate?",
+      "optionA": "Center near cuticle to tip",
+      "optionB": "Center at tip to cuticle",
+      "optionC": "Left sidewall to right sidewall",
+      "optionD": "Right sidewall to center",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Start down the middle near the cuticle and stroke toward the free edge. Apply thin, even coats without touching the surrounding skin.",
+      "sourceQuestionId": "COSMOFL-NAL-005"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-006",
+      "category": "flNails",
+      "question": "Which measurement determines the width of an artificial tip before it is attached?",
+      "optionA": "Width of the white half-moon",
+      "optionB": "Distance between nail sidewalls",
+      "optionC": "Span across the fingertip pad",
+      "optionD": "Width across the outer skin folds",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Choose a tip that spans the natural nail from sidewall to sidewall. A tip as wide as the entire fingertip can extend onto skin.",
+      "sourceQuestionId": "COSMOFL-NAL-006"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-007",
+      "category": "flNails",
+      "question": "When filing only the artificial tip at the seam, how should you angle the file relative to the nail plate?",
+      "optionA": "Perpendicular to the plate",
+      "optionB": "Tilted toward the cuticle",
+      "optionC": "Parallel to the plate",
+      "optionD": "Tilted toward the free edge",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Keep the broad face of the file parallel to the nail plate while blending the artificial material. Keep the abrasive off the natural nail to avoid thinning it.",
+      "sourceQuestionId": "COSMOFL-NAL-007"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-008",
+      "category": "flNails",
+      "question": "Where should a sculpting form sit when extending a natural nail with acrylic?",
+      "optionA": "Over the free edge",
+      "optionB": "Flush with the cuticle",
+      "optionC": "Across the stress area",
+      "optionD": "Under the free edge",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Fit the form snugly beneath the free edge and level with the natural nail. It supports the new extension without cutting into skin.",
+      "sourceQuestionId": "COSMOFL-NAL-008"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-009",
+      "category": "flNails",
+      "question": "What sound indicates set acrylic when you tap a sculpted nail with a brush handle?",
+      "optionA": "Hollow click",
+      "optionB": "Muffled thud",
+      "optionC": "Soft squeak",
+      "optionD": "Dull knock",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A hardened sculpted nail makes a distinct clicking sound. Check the set before removing the form so the extension keeps its shape.",
+      "sourceQuestionId": "COSMOFL-NAL-009"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-NAL-010",
+      "category": "flNails",
+      "question": "What determines which activator to use with a fiberglass nail wrap?",
+      "optionA": "Fabric weight",
+      "optionB": "Resin system",
+      "optionC": "Tip material",
+      "optionD": "Nail thickness",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Choose the activator designed for the resin or adhesive system. The fabric alone does not tell you which products work together.",
+      "sourceQuestionId": "COSMOFL-NAL-010"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-LAW-001",
+      "category": "flLaw",
+      "question": "Which service fits Florida's license exemption for someone who offers only makeup application?",
+      "optionA": "Applying strip lashes",
+      "optionB": "Tinting natural brows",
+      "optionC": "Waxing the upper lip",
+      "optionD": "Applying a chemical peel",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The makeup exemption includes strip lashes. It excludes brow tinting, hair removal and chemical exfoliation.",
+      "sourceQuestionId": "COSMOFL-LAW-001"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-LAW-002",
+      "category": "flLaw",
+      "question": "What may Florida approve as a transfer of an existing salon license?",
+      "optionA": "A change of licensee only",
+      "optionB": "A change of location only",
+      "optionC": "A new licensee and location",
+      "optionD": "A transfer to a business partner",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Florida allows the original licensee to move the salon to another location with department approval. The license cannot transfer to a new licensee, even within a family.",
+      "sourceQuestionId": "COSMOFL-LAW-002"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-LAW-003",
+      "category": "flLaw",
+      "question": "By when must a Florida mobile salon file its written April itinerary with the Board?",
+      "optionA": "By the end of April",
+      "optionB": "Within 30 days of the first stop",
+      "optionC": "Before April starts",
+      "optionD": "By the seventh day of April",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Florida requires the itinerary before the start of each month. It lists the locations, dates and operating hours even if the first stop comes later.",
+      "sourceQuestionId": "COSMOFL-LAW-003"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-LAW-004",
+      "category": "flLaw",
+      "question": "Which routine home service may a Florida cosmetologist offer a healthy client outside a special event?",
+      "optionA": "Trimming toenails",
+      "optionB": "Fitting nail tips",
+      "optionC": "Sculpting acrylic nails",
+      "optionD": "Removing nail polish",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Florida's off-site list for properly licensed practitioners includes removing polish, filing, buffing and cleansing nails. Adding enhancements falls outside that list.",
+      "sourceQuestionId": "COSMOFL-LAW-004"
+    }
+  },
+  {
+    "nationalId": "COSMO-NAL-015",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-LAW-005",
+      "category": "flLaw",
+      "question": "Which substance is forbidden even in trace amounts in liquid nail monomer kept for Florida salon use?",
+      "optionA": "Methyl methacrylate",
+      "optionB": "Ethyl methacrylate",
+      "optionC": "Ethyl cyanoacrylate",
+      "optionD": "Hydroxyethyl methacrylate",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Florida prohibits using or possessing a cosmetic product with any methyl methacrylate in its liquid nail monomer. Ethyl methacrylate is a different compound.",
+      "sourceQuestionId": "COSMO-NAL-015"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-LAW-006",
+      "category": "flLaw",
+      "question": "Each worker offers just one service without a license. Which assignment could expose the supervising cosmetologist to discipline?",
+      "optionA": "Polishing fingernails",
+      "optionB": "Touching up hair dye",
+      "optionC": "Braiding natural hair",
+      "optionD": "Applying foundation",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Helping an unlicensed person practice cosmetology can lead to suspension. Florida exempts workers whose entire practice is limited to applying polish, qualifying hair braiding or makeup application. Each example assumes the worker offers just that service.",
+      "sourceQuestionId": "COSMOFL-LAW-006"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-LAW-007",
+      "category": "flLaw",
+      "question": "A Florida licensee meets every term of a final order allowing installments on a fine. What happens at renewal?",
+      "optionA": "A separate waiver is required",
+      "optionB": "Renewal waits for full payment",
+      "optionC": "The balance alone cannot block it",
+      "optionD": "Only inactive renewal is allowed",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Florida lifts this restriction upon full payment or compliance with all terms and conditions of the final order. Here no payment is overdue and the licensee meets every other term. Ordinary renewal requirements still apply.",
+      "sourceQuestionId": "COSMOFL-LAW-007"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-001",
+      "category": "flColor",
+      "question": "A client wants to move from natural level 4 to level 8. How much lift is needed?",
+      "optionA": "4 levels",
+      "optionB": "3 levels",
+      "optionC": "5 levels",
+      "optionD": "6 levels",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Subtract the starting level from the target level. Moving from 4 to 8 takes four steps toward a lighter color.",
+      "sourceQuestionId": "COSMOFL-COL-001"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-002",
+      "category": "flColor",
+      "question": "Which natural pigment contributes red and yellow tones to hair?",
+      "optionA": "Eumelanin",
+      "optionB": "Pheomelanin",
+      "optionC": "Carotene",
+      "optionD": "Hemoglobin",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Pheomelanin supplies red and yellow tones. Eumelanin contributes brown and black.",
+      "sourceQuestionId": "COSMOFL-COL-002"
+    }
+  },
+  {
+    "nationalId": "COSMO-CHM-004",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-003",
+      "category": "flColor",
+      "question": "How does the alkalinity of permanent color help dye reach the cortex?",
+      "optionA": "Tightens cuticle scales",
+      "optionB": "Coats the hair surface",
+      "optionC": "Swells the hair strand",
+      "optionD": "Hardens the outer layer",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An alkaline mixture swells the strand and helps dye penetrate the cuticle. Surface coating alone gives a different result.",
+      "sourceQuestionId": "COSMO-CHM-004"
+    }
+  },
+  {
+    "nationalId": "COSMO-CHM-005",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-004",
+      "category": "flColor",
+      "question": "What process develops color when peroxide acts on dye precursors in permanent hair color?",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The developer oxidizes small precursors to form colored molecules. Emulsification helps mix ingredients but does not develop the dye.",
+      "sourceQuestionId": "COSMO-CHM-005"
+    },
+    "optionMap": {
+      "optionA": "optionB",
+      "optionB": "optionD",
+      "optionD": "optionA"
+    }
+  },
+  {
+    "nationalId": "COSMO-COL-013",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-005",
+      "category": "flColor",
+      "question": "A client books two retouches with the same dye and two haircut-only visits. How many skin tests does FDA advise?",
+      "optionA": "2",
+      "optionB": "1",
+      "optionC": "3",
+      "optionD": "4",
+      "explanation": "Test before each dye application because sensitivity can develop after earlier use. Two retouches require two tests. The haircuts add no dye exposure.",
+      "sourceQuestionId": "COSMO-COL-013"
+    }
+  },
+  {
+    "nationalId": "COSMO-COL-014",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-006",
+      "category": "flColor",
+      "question": "A hair dye patch test causes itching and swelling. How should the stylist interpret it and respond?",
+      "optionA": "Negative, omit that dye",
+      "optionB": "Positive, omit that dye",
+      "optionC": "Positive, use that dye",
+      "optionD": "Negative, use that dye",
+      "explanation": "Itching and swelling indicate a positive skin reaction. Do not proceed with the tested color. A reaction may need medical attention.",
+      "sourceQuestionId": "COSMO-COL-014"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-007",
+      "category": "flColor",
+      "question": "Which test predicts how evenly previously dyed lengths will lighten and what warmth will appear?",
+      "optionA": "Patch test",
+      "optionB": "Elasticity test",
+      "optionC": "Strand test",
+      "optionD": "Porosity test",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Try the proposed lightener on a small representative lock. Porosity helps predict absorption but cannot show the exact underlying tone after lifting.",
+      "sourceQuestionId": "COSMOFL-COL-007"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-008",
+      "category": "flColor",
+      "question": "A color line recommends adding base for gray coverage. Which shade family supplies balanced pigment?",
+      "optionA": "Intense ash series",
+      "optionB": "Gold series",
+      "optionC": "Copper series",
+      "optionD": "Natural series",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A natural shade helps replace pigment missing in gray hair. The manufacturer specifies how much to combine with the fashion shade.",
+      "sourceQuestionId": "COSMOFL-COL-008"
+    }
+  },
+  {
+    "nationalId": "COSMO-COL-010",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-009",
+      "category": "flColor",
+      "question": "Which product is designed to give vivid streaks that wash out at the next shampoo?",
+      "optionA": "Temporary color rinse",
+      "optionB": "Direct semi-permanent dye",
+      "optionC": "Oxidative demi-permanent",
+      "optionD": "Permanent tint",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Temporary rinses are designed for one wash of wear. Semi-permanent colors usually last through several shampoos. Porous hair may retain some stain.",
+      "sourceQuestionId": "COSMO-COL-010"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-010",
+      "category": "flColor",
+      "question": "A high-lift formula calls for two parts developer to one part color. How much developer goes with 35 mL of color?",
+      "optionA": "17.5 mL",
+      "optionB": "70 mL",
+      "optionC": "35 mL",
+      "optionD": "105 mL",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The mixing ratio calls for twice the color volume in developer. Twice 35 mL gives 70 mL of developer and 105 mL of finished mixture.",
+      "sourceQuestionId": "COSMOFL-COL-010"
+    }
+  },
+  {
+    "nationalId": "COSMO-COL-012",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-011",
+      "category": "flColor",
+      "question": "Which product can lighten virgin hair and deposit a new shade in one step?",
+      "optionA": "Temporary color mousse",
+      "optionB": "Direct semi-permanent dye",
+      "optionC": "Oxidative permanent color",
+      "optionD": "Color-depositing conditioner",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Oxidative permanent color can lift natural pigment while developing new color. Direct dyes mainly add pigment without lightening the base.",
+      "sourceQuestionId": "COSMO-COL-012"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-012",
+      "category": "flColor",
+      "question": "Which product can refresh faded ends without lifting while permanent root color processes?",
+      "optionA": "Fresh high-lift color",
+      "optionB": "Clear porosity equalizer",
+      "optionC": "Color-removing shampoo",
+      "optionD": "Matching semi-permanent dye",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A compatible semi-permanent formula can replace lost tone without more lift. A porosity equalizer prepares hair for color but cannot restore pigment by itself.",
+      "sourceQuestionId": "COSMOFL-COL-012"
+    }
+  },
+  {
+    "nationalId": "COSMO-COL-019",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-013",
+      "category": "flColor",
+      "question": "When bleaching long virgin hair with porous tips, which zone usually receives product first?",
+      "optionA": "Through the mid-lengths",
+      "optionB": "Close to the scalp",
+      "optionC": "Just the tips",
+      "optionD": "Roots and tips together",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Scalp heat speeds processing at the roots, and porous ends can respond quickly. Start through the mid-lengths and adjust other areas separately.",
+      "sourceQuestionId": "COSMO-COL-019"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-014",
+      "category": "flColor",
+      "question": "A client with bleached hair needs a routine lightener retouch. Where should the fresh mixture go?",
+      "optionA": "Across the old color line",
+      "optionB": "On virgin regrowth",
+      "optionC": "Along the faded ends",
+      "optionD": "Over the entire strand",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Confine fresh lightener to new growth. Overlapping onto previously lightened lengths raises the risk of breakage.",
+      "sourceQuestionId": "COSMOFL-COL-014"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-015",
+      "category": "flColor",
+      "question": "Dry brown spots appear inside a section during bleaching. Which application error most likely caused them?",
+      "optionA": "Excessive overlap",
+      "optionB": "Starting at the nape",
+      "optionC": "Uneven saturation",
+      "optionD": "Mixing a larger batch",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Bleach needs to stay moist to keep lifting. Thin or missed areas can dry out while surrounding strands continue to lighten.",
+      "sourceQuestionId": "COSMOFL-COL-015"
+    }
+  },
+  {
+    "nationalId": "COSMO-COL-005",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-016",
+      "category": "flColor",
+      "question": "Which tone neutralizes a strong orange cast at the correct level?",
+      "optionC": "Gold",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Blue sits opposite orange on the color wheel. Violet mainly counters yellow, so it can leave orange visible.",
+      "sourceQuestionId": "COSMO-COL-005"
+    },
+    "optionMap": {
+      "optionA": "optionC",
+      "optionD": "optionA"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-017",
+      "category": "flColor",
+      "question": "Which toner counters yellow-orange after lightening when the client wants to keep that level?",
+      "optionA": "Blue-violet",
+      "optionB": "Red-violet",
+      "optionC": "Blue-green",
+      "optionD": "Yellow-green",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Blue counters orange and violet counters yellow. A violet toner alone can leave the orange showing.",
+      "sourceQuestionId": "COSMOFL-COL-017"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-018",
+      "category": "flColor",
+      "question": "When does a porosity equalizer fit into a toning service on unevenly porous hair?",
+      "optionA": "While rinsing out toner",
+      "optionB": "Before applying toner",
+      "optionC": "During the final shampoo",
+      "optionD": "After the final conditioner",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An equalizer prepares the hair for more even color uptake before toner is applied. Follow the product directions for how dry or damp the hair should be.",
+      "sourceQuestionId": "COSMOFL-COL-018"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-019",
+      "category": "flColor",
+      "question": "Which foiling method gives the most distinct streaks against a dark base?",
+      "optionA": "Fine weaves",
+      "optionB": "Medium weaves",
+      "optionC": "Slices",
+      "optionD": "Babylights",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A slice takes a continuous ribbon of hair. Weaving leaves intervening strands out of the foil, softening the contrast.",
+      "sourceQuestionId": "COSMOFL-COL-019"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-020",
+      "category": "flColor",
+      "question": "Which growth feature may call for placing foils in a circle to avoid overdirecting the hair?",
+      "optionA": "Straight center part",
+      "optionB": "Peaked front hairline",
+      "optionC": "Low nape hairline",
+      "optionD": "Pronounced crown whorl",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A whorl sends hair in different directions around a center. Following it with the foils keeps sections closer to their natural fall and reduces the chance of bleeding.",
+      "sourceQuestionId": "COSMOFL-COL-020"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-021",
+      "category": "flColor",
+      "question": "A colorist sweeps lightener freehand over the surface of selected strands. Which technique is this?",
+      "optionA": "Balayage",
+      "optionB": "Foil slicing",
+      "optionC": "Root smudging",
+      "optionD": "Cap frosting",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Balayage uses light sweeping strokes on the surface for a soft transition. A foil slice colors a continuous section laid on foil.",
+      "sourceQuestionId": "COSMOFL-COL-021"
+    }
+  },
+  {
+    "nationalId": "COSMO-COL-017",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-COL-022",
+      "category": "flColor",
+      "question": "Why use a warm filler before taking pale blonde hair several levels darker?",
+      "optionA": "Remove residual artificial color",
+      "optionB": "Replace missing underlying pigment",
+      "optionC": "Lift the remaining natural pigment",
+      "optionD": "Reduce the target shade's depth",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Prelightening removes warmth that a darker level needs. Replacing it first helps prevent a flat or greenish result under a cool final shade.",
+      "sourceQuestionId": "COSMO-COL-017"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-023",
+      "category": "flColor",
+      "question": "After a reducing remover, developer brings back the old oxidative color. Which step was likely incomplete?",
+      "optionA": "Applying a warm filler",
+      "optionB": "Neutralizing yellow tones",
+      "optionC": "Rinsing out reduced dye",
+      "optionD": "Leveling the porosity",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "If some reduced dye stays in the hair, developer can oxidize it again and the previous color can return. Rinsing thoroughly helps remove those molecules.",
+      "sourceQuestionId": "COSMOFL-COL-023"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-024",
+      "category": "flColor",
+      "question": "Which two sites does the FDA caution on coal-tar scalp hair dye specifically name?",
+      "optionA": "Eyebrows and temples",
+      "optionB": "Eyelashes and bangs",
+      "optionC": "Bangs and temples",
+      "optionD": "Eyebrows and eyelashes",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The caution warns against using these dyes on brows or lashes because of possible serious eye injury. A negative skin test does not change that warning.",
+      "sourceQuestionId": "COSMOFL-COL-024"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-COL-025",
+      "category": "flColor",
+      "question": "A cool tint looks dull on very porous ends but balanced at the roots. What most likely happened?",
+      "optionA": "The ends took up excess cool pigment",
+      "optionB": "The roots absorbed excess cool pigment",
+      "optionC": "The ends resisted most of the tint",
+      "optionD": "The roots lost most of their pigment",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Very porous ends can take up too much cool pigment and look dull. Check the ends separately when deciding whether to adjust the formula.",
+      "sourceQuestionId": "COSMOFL-COL-025"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-012",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-001",
+      "category": "flTexture",
+      "question": "With uneven porosity, what does a preliminary test curl help the stylist predict?",
+      "optionA": "Response to the waving lotion",
+      "optionB": "Sensitivity of the scalp",
+      "optionC": "Number of rods needed",
+      "optionD": "Direction of natural growth",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A small trial shows how the hair takes the proposed wave and holds up to processing. A skin sensitivity check addresses a different risk.",
+      "sourceQuestionId": "COSMO-TEX-012"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-002",
+      "category": "flTexture",
+      "question": "Which rod feature most directly controls the size of a permanent curl?",
+      "optionA": "Rod length",
+      "optionB": "Rod diameter",
+      "optionC": "Band tension",
+      "optionD": "Fastener width",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Hair takes the shape of the rod it wraps around. A narrower rod generally produces a smaller curl.",
+      "sourceQuestionId": "COSMO-TEX-008"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-003",
+      "category": "flTexture",
+      "question": "What guides the length and width of a subsection for a standard perm wrap?",
+      "optionA": "Size of the end paper",
+      "optionB": "Width of the comb",
+      "optionC": "Dimensions of the rod",
+      "optionD": "Length of cotton strip",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Match each parting to the rod so the hair spreads across it smoothly. The end paper holds the tips in place.",
+      "sourceQuestionId": "COSMOFL-TEX-003"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-004",
+      "category": "flTexture",
+      "question": "How should the end paper sit to help prevent hooked tips in a perm wrap?",
+      "optionA": "Just below the mid-lengths",
+      "optionB": "A little short of the ends",
+      "optionC": "Folded against the roots",
+      "optionD": "Slightly beyond the hair ends",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Spread the tips evenly in the paper and extend it past them. Exposed ends can bend back into fishhooks.",
+      "sourceQuestionId": "COSMOFL-TEX-004"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-005",
+      "category": "flTexture",
+      "question": "Where should the elastic fastener sit on a standard horizontal perm rod?",
+      "optionA": "Along the top of the rod",
+      "optionB": "Beneath the rod at the scalp",
+      "optionC": "Around one end of the rod",
+      "optionD": "Diagonally across the base",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Position the fastener along the top of the rod. Keep the band straight and untwisted so it does not press into the hair.",
+      "sourceQuestionId": "COSMOFL-TEX-005"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-006",
+      "category": "flTexture",
+      "question": "Where should the protective cotton strip sit before waving lotion is applied?",
+      "optionA": "Between rod rows",
+      "optionB": "Along the hairline",
+      "optionC": "Around the rod ends",
+      "optionD": "Under the neck strip",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Cotton around the hairline helps catch runoff before it reaches the face. Replace wet cotton with a fresh strip before neutralizing.",
+      "sourceQuestionId": "COSMOFL-TEX-006"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-007",
+      "category": "flTexture",
+      "question": "Where should a stylist apply perm lotion to saturate a wrapped rod from end to end?",
+      "optionA": "Both end caps",
+      "optionB": "Base and parting",
+      "optionC": "Top and underside",
+      "optionD": "Band and fastener",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Apply with control across both surfaces from end to end. A line down the center can leave areas without enough lotion.",
+      "sourceQuestionId": "COSMOFL-TEX-007"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-008",
+      "category": "flTexture",
+      "question": "What sign helps a stylist judge wave formation when gently unwinding a rod?",
+      "optionA": "A straight ribbon",
+      "optionB": "A loop at the tips",
+      "optionC": "A sharp root crease",
+      "optionD": "An emerging S curve",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Relax the test curl to judge the emerging S shape and rewind it carefully. Follow the waving system's directions for timing and further checks.",
+      "sourceQuestionId": "COSMOFL-TEX-008"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-009",
+      "category": "flTexture",
+      "question": "After rinsing a standard rod perm, how should a stylist remove excess water before neutralizing?",
+      "optionA": "Blot with rods in place",
+      "optionB": "Blot after unwinding",
+      "optionC": "Air-dry with rods in place",
+      "optionD": "Air-dry after unwinding",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Blot excess water from the wrapped rods before applying neutralizer. Keep the rods in place to hold the shape during neutralizing.",
+      "sourceQuestionId": "COSMOFL-TEX-009"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-010",
+      "category": "flTexture",
+      "question": "Which chemical is traditionally associated with acid permanent wave lotions?",
+      "optionA": "Ammonium persulfate",
+      "optionB": "Glyceryl thioglycolate",
+      "optionC": "Guanidine carbonate",
+      "optionD": "Sodium hydroxide",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Glyceryl thioglycolate is a waving ingredient used in acid perms. Ammonium persulfate is associated with lightening products.",
+      "sourceQuestionId": "COSMOFL-TEX-010"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-011",
+      "category": "flTexture",
+      "question": "A perm mixture releases heat as its ingredients react. Which term describes the reaction?",
+      "optionA": "Endothermic",
+      "optionB": "Isothermal",
+      "optionC": "Exothermic",
+      "optionD": "Thermoneutral",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An exothermic reaction gives off heat. An endothermic reaction takes heat in from its surroundings.",
+      "sourceQuestionId": "COSMOFL-TEX-011"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-003",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-012",
+      "category": "flTexture",
+      "question": "What chemical action lets ammonium thioglycolate weaken cystine links during straightening?",
+      "optionC": "Polymerization",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Thioglycolate acts as a reducing agent on cystine bonds. Oxidation belongs to the later neutralizing stage.",
+      "sourceQuestionId": "COSMO-TEX-003"
+    },
+    "optionMap": {
+      "optionB": "optionD",
+      "optionD": "optionC"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-004",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-013",
+      "category": "flTexture",
+      "question": "Which ingredient acts as an oxidizing neutralizer in a conventional thio straightening system?",
+      "optionB": "Guanidine carbonate",
+      "optionC": "Ammonium thioglycolate",
+      "optionD": "Calcium hydroxide",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Peroxide provides oxidation after thio processing. Ammonium thioglycolate supplies the reducing action earlier in the service.",
+      "sourceQuestionId": "COSMO-TEX-004"
+    },
+    "optionMap": {
+      "optionA": "optionD"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-020",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-014",
+      "category": "flTexture",
+      "question": "Which tool reshapes the lengths during Japanese thermal reconditioning with thioglycolate?",
+      "optionA": "Hot roller",
+      "optionB": "Flat iron",
+      "optionC": "Marcel iron",
+      "optionD": "Pressing comb",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Thermal reconditioning combines controlled ironing with chemical straightening. A heated cap supplies warmth without pressing the lengths straight.",
+      "sourceQuestionId": "COSMO-TEX-020"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-013",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-015",
+      "category": "flTexture",
+      "question": "Which active ingredient identifies a lye hair relaxer?",
+      "optionA": "Lithium hydroxide",
+      "optionB": "Calcium hydroxide",
+      "optionC": "Sodium hydroxide",
+      "optionD": "Guanidine hydroxide",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Lye relaxers use sodium hydroxide. Guanidine hydroxide belongs to the no-lye group even though it is strongly alkaline.",
+      "sourceQuestionId": "COSMO-TEX-013"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-014",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-016",
+      "category": "flTexture",
+      "question": "Which ingredient reacts with guanidine carbonate in a two-part no-lye relaxer?",
+      "optionA": "Sodium carbonate",
+      "optionB": "Ammonium hydroxide",
+      "optionD": "Calcium hydroxide",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Calcium hydroxide and guanidine carbonate form the active guanidine hydroxide. Peroxide serves a different role in thio systems.",
+      "sourceQuestionId": "COSMO-TEX-014"
+    },
+    "optionMap": {
+      "optionC": "optionA"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-016",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-017",
+      "category": "flTexture",
+      "question": "What is the name of the permanent bond change caused by a hydroxide relaxer?",
+      "optionB": "Oxidation",
+      "optionC": "Polymerization",
+      "optionD": "Hydrogenation",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Hydroxide changes some cystine links into lanthionine links. This process is called lanthionization.",
+      "sourceQuestionId": "COSMO-TEX-016"
+    },
+    "optionMap": {
+      "optionA": "optionD"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-017",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-018",
+      "category": "flTexture",
+      "question": "Which prior service on the same lengths rules out a thio-based soft curl because the chemicals are incompatible?",
+      "optionA": "Direct temporary coloring",
+      "optionB": "Hydroxide straightening",
+      "optionC": "Protein conditioning",
+      "optionD": "Acidic gloss treatment",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Hydroxides and thioglycolate are incompatible on the same lengths. Applying thio to hydroxide-relaxed hair can cause severe breakage.",
+      "sourceQuestionId": "COSMO-TEX-017"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-018",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-019",
+      "category": "flTexture",
+      "question": "Along with the hairline and ears, where does a traditional base relaxer require protective cream?",
+      "optionA": "Over the mid-lengths",
+      "optionB": "On the unprocessed roots",
+      "optionC": "Across the scalp",
+      "optionD": "Along the hair ends",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The protective base shields scalp skin from strong alkali. Coating new hair instead can interfere with the treatment.",
+      "sourceQuestionId": "COSMO-TEX-018"
+    }
+  },
+  {
+    "nationalId": "COSMO-TEX-019",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-020",
+      "category": "flTexture",
+      "question": "What can a preliminary relaxer strand test help determine?",
+      "optionA": "Hairline barrier placement",
+      "optionB": "Number of partings",
+      "optionC": "Sectioning pattern",
+      "optionD": "Suitable processing time",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The test shows how quickly the hair relaxes and how it tolerates the product. Stay within the manufacturer's time limits.",
+      "sourceQuestionId": "COSMO-TEX-019"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-021",
+      "category": "flTexture",
+      "question": "Which hair should receive relaxer during a routine straightening touch-up?",
+      "optionA": "Unprocessed new growth",
+      "optionB": "Previously relaxed lengths",
+      "optionC": "Last inch of the ends",
+      "optionD": "Full strand from the scalp",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Treat the new growth while keeping product off scalp skin. Reapplying relaxer to processed hair increases damage and breakage.",
+      "sourceQuestionId": "COSMOFL-TEX-021"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-TEX-022",
+      "category": "flTexture",
+      "question": "A smoothing product lists methylene glycol. What gas can heated styling release?",
+      "optionA": "Ammonia",
+      "optionB": "Formaldehyde",
+      "optionC": "Hydrogen sulfide",
+      "optionD": "Chlorine",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "FDA warns that heating products containing methylene glycol can release formaldehyde into salon air. This exposes the client and stylist to irritating fumes.",
+      "sourceQuestionId": "COSMOFL-TEX-022"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-001",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CAR-001",
+      "category": "flCare",
+      "question": "Where should shampoo be concentrated during routine cleansing to limit tangling?",
+      "optionA": "At the scalp",
+      "optionB": "Across the ends",
+      "optionC": "On the mid-lengths",
+      "optionD": "On hair piled at the crown",
+      "explanation": "Work the shampoo over the scalp and rinse thoroughly. Rubbing a pile of lengths together creates friction and tangles.",
+      "sourceQuestionId": "COSMO-CUT-001"
+    }
+  },
+  {
+    "nationalId": "COSMO-CHM-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CAR-002",
+      "category": "flCare",
+      "question": "In a shampoo micelle, what part of each surfactant molecule faces the rinse water?",
+      "optionA": "Hydrophobic tail",
+      "optionB": "Hydrophilic head",
+      "optionC": "Hydrophobic head",
+      "optionD": "Hydrophilic tail",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The hydrophilic head interacts with water. The oil-loving tail points inward toward the trapped oil so the mixture can rinse away.",
+      "sourceQuestionId": "COSMO-CHM-008"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CAR-003",
+      "category": "flCare",
+      "question": "How do cationic conditioners affect static on damaged hair?",
+      "optionA": "They build negative charge",
+      "optionB": "They strip positive charges",
+      "optionC": "They offset negative charge",
+      "optionD": "They keep the charge unchanged",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Positively charged conditioning agents bind to negatively charged sites. This reduces static and helps strands slide past one another.",
+      "sourceQuestionId": "COSMOFL-CAR-003"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-027",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-STY-001",
+      "category": "flStyling",
+      "question": "Which pattern marks a well-formed finger wave between smooth parallel ridges?",
+      "optionA": "Continuous S curves",
+      "optionB": "Separate C curves",
+      "optionC": "Overlapping circles",
+      "optionD": "Alternating V shapes",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A finger wave flows smoothly through an S pattern. Keep ridges evenly spaced and the hair between them free of breaks.",
+      "sourceQuestionId": "COSMO-CUT-027"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-STY-002",
+      "category": "flStyling",
+      "question": "Where should you start carving flat pin curls from a C shaping?",
+      "optionA": "At the middle arc",
+      "optionB": "At the open end",
+      "optionC": "At the closed end",
+      "optionD": "Across the full ridge",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Carve from the open end so each curl follows the shaping. Keep the stem smooth and untwisted.",
+      "sourceQuestionId": "COSMOFL-STY-002"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-STY-003",
+      "category": "flStyling",
+      "question": "How wide should a standard wet-set roller section be if its length matches the roller?",
+      "optionA": "Half a roller diameter",
+      "optionB": "Two roller diameters",
+      "optionC": "One roller diameter",
+      "optionD": "One roller circumference",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Use a parting about as long as the roller and as wide as its diameter. The circumference measures the distance around it.",
+      "sourceQuestionId": "COSMOFL-STY-003"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-STY-004",
+      "category": "flStyling",
+      "question": "How should a stylist hold each curl in place as a standard hot roller set cools?",
+      "optionA": "Switch to flat pin curls",
+      "optionB": "Wrap each curl around a finger",
+      "optionC": "Wind each curl on a brush",
+      "optionD": "Leave the clamps in place",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Let the roller cool while it holds the section in shape. Then remove the clamp and roller before brushing out the set.",
+      "sourceQuestionId": "COSMOFL-STY-004"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-STY-005",
+      "category": "flStyling",
+      "question": "Which heat-resistant tool should a stylist hold between a Marcel iron and the scalp?",
+      "optionA": "Styling comb",
+      "optionB": "Sectioning clamp",
+      "optionC": "Round brush",
+      "optionD": "Roller clip",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Hold a heat-resistant comb between the iron and the scalp. A sectioning clamp holds other hair out of the way.",
+      "sourceQuestionId": "COSMOFL-STY-005"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-028",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-STY-006",
+      "category": "flStyling",
+      "question": "Which direction should the dryer nozzle point during a smooth round-brush blowout?",
+      "optionA": "From tips toward roots",
+      "optionB": "From roots toward tips",
+      "optionC": "Across the section sideways",
+      "optionD": "Straight into the parting",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Direct air along the strands toward the ends while controlling brush tension. Aiming into the parting directs heat at the scalp.",
+      "sourceQuestionId": "COSMO-CUT-028"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-STY-007",
+      "category": "flStyling",
+      "question": "A stylist cups natural curls in a pronged diffuser that spreads airflow. What effect can this create?",
+      "optionA": "Stretch through the ends",
+      "optionB": "A sleek, straight finish",
+      "optionC": "Lift at the roots",
+      "optionD": "A smooth, flat crown",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The diffuser supports the curls and spreads the air as they dry. This can add root volume while preserving the natural curl pattern. A comb attachment can help lengthen coils.",
+      "sourceQuestionId": "COSMOFL-STY-007"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-STY-008",
+      "category": "flStyling",
+      "question": "Which fastener secures an individual flat pin curl while preserving the shaping?",
+      "optionA": "Hooked elastic band",
+      "optionB": "Long sectioning clamp",
+      "optionC": "Flexible roller pin",
+      "optionD": "Single-prong clip",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Place a single- or double-prong clip to hold the curl without distorting its shape. A long clamp can disturb the surrounding curls.",
+      "sourceQuestionId": "COSMOFL-STY-008"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CUT-001",
+      "category": "flCutting",
+      "question": "Which elevation establishes a blunt perimeter at the nape with hair in natural fall?",
+      "optionB": "30 degrees",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Zero elevation leaves the hair at its natural drop. Lifting it changes how the lengths stack.",
+      "sourceQuestionId": "COSMO-CUT-008"
+    },
+    "optionMap": {
+      "optionA": "optionD",
+      "optionC": "optionA",
+      "optionD": "optionB"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-009",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CUT-002",
+      "category": "flCutting",
+      "question": "For uniform layers, how should the stylist hold each section relative to the head?",
+      "optionA": "At 45 degrees",
+      "optionB": "At 90 degrees",
+      "optionC": "At 135 degrees",
+      "optionD": "At 180 degrees",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Hold each section straight out at a right angle to the head. Maintain that angle as the head curves for even layers.",
+      "sourceQuestionId": "COSMO-CUT-009"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-019",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CUT-003",
+      "category": "flCutting",
+      "question": "A stylist cut layers using vertical partings. Which sections should they use to cross-check the lengths?",
+      "optionA": "Narrower vertical sections",
+      "optionB": "Forward diagonal sections",
+      "optionC": "Horizontal sections",
+      "optionD": "Backward diagonal sections",
+      "explanation": "Horizontal sections cross the original vertical partings at right angles. That brings adjacent cut lengths together to reveal uneven spots.",
+      "sourceQuestionId": "COSMO-CUT-019"
+    }
+  },
+  {
+    "nationalId": "COSMO-CUT-023",
+    "overrides": {
+      "state": "FL",
+      "questionId": "COSMOFL-CUT-004",
+      "category": "flCutting",
+      "question": "Which tool removes bulk by leaving some strands uncut when its blades close across a section?",
+      "optionA": "Straight shears",
+      "optionB": "Detail trimmer",
+      "optionC": "Curved shears",
+      "optionD": "Thinning shears",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Teeth on thinning shears let some strands pass through the gaps and stay at full length. Solid cutting edges cut across the entire section between the blades.",
+      "sourceQuestionId": "COSMO-CUT-023"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CUT-005",
+      "category": "flCutting",
+      "question": "How should the stylist hold haircutting shears while combing out the next section?",
+      "optionA": "Closed in the palm",
+      "optionB": "Closed over the wrist",
+      "optionC": "Open along the fingers",
+      "optionD": "Open against the comb",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Close the blades and palm the shears to keep control while combing. This keeps the points away from the client.",
+      "sourceQuestionId": "COSMOFL-CUT-005"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CUT-006",
+      "category": "flCutting",
+      "question": "Which Wahl Colour Coded Attachment Comb leaves about 9 mm of hair?",
+      "optionA": "No. 2",
+      "optionB": "No. 3",
+      "optionC": "No. 4",
+      "optionD": "No. 5",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Wahl lists No. 3 at 9 mm in this set. The neighboring No. 2 and No. 4 guards leave 6 and 13 mm.",
+      "sourceQuestionId": "COSMOFL-CUT-006"
+    }
+  },
+  {
+    "item": {
+      "type": "COSMO",
+      "state": "FL",
+      "questionId": "COSMOFL-CUT-007",
+      "category": "flCutting",
+      "question": "Where should a stylist place a wig for final shaping after the initial balance check?",
+      "optionA": "On a sizing block",
+      "optionB": "On a drying stand",
+      "optionC": "On the wearer's head",
+      "optionD": "On a canvas head",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Fit the wig on the client to see how it falls and check the balance before final shaping. A block cannot show the exact fit on that person.",
+      "sourceQuestionId": "COSMOFL-CUT-007"
+    }
+  }
+]

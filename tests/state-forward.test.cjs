@@ -135,6 +135,40 @@ for (const [family, base, term, counts] of CA_THEORY) {
     const work = { ...none, completedTests: [{ state: national.stateCode, testNumber: base + 1 }] };
     assert.equal(mayForwardToVariant(national, ca, 'en', work), false);
     assert.equal(searchAllTests(`california ${term}`, 'US').hits[0]?.href, `${ca.slug}/dashboard`);
-    assert.equal(searchAllTests(`texas ${term}`, 'US').hits[0]?.href, `${national.slug}/dashboard`);
+    assert.equal(searchAllTests(`arizona ${term}`, 'US').hits[0]?.href, `${national.slug}/dashboard`);
+  });
+}
+
+// PSI Texas bulletins 703, 701, 713 and 715, November 30, 2026.
+// For manicurists, add the two Nail Care subtopics to check the official total.
+const TX_WRITTEN = [
+  ['cosmetology', 'cosmetology operator', [20, 28, 40, 6, 6]],
+  ['barber', 'class a barber', [13, 25, 4, 12, 6, 6, 4, 15]],
+  ['nailtech', 'manicurist', [12, 20, 3, 25]],
+  ['esthetician', 'esthetician', [15, 19, 12, 21, 8]],
+];
+for (const [family, term, counts] of TX_WRITTEN) {
+  test(`${family}: Texas written practice follows the Texas outline and keeps existing progress isolated`, () => {
+    const national = getExamById(family);
+    const ca = getExamVariant(family, 'CA');
+    const tx = getExamVariant(family, 'TX');
+    assert.equal(tx.theoryProvider, 'PSI');
+    assert.equal(tx.passPct, 70);
+    assert.equal(tx.questionsPerTest, counts.reduce((a, b) => a + b));
+    assert.equal(tx.slug, `${national.slug}/tx`);
+    const { txManicures, txNailEnhancements, ...subjects } = tx.blueprint;
+    const actual = Object.values(subjects);
+    if (family === 'nailtech') actual.push(txManicures + txNailEnhancements);
+    assert.deepEqual(actual, counts);
+    assert.equal(tx.trainingSets.length, 4);
+    assert.deepEqual(tx.trainingSets.flatMap((set) => set.categories).sort(), Object.keys(tx.blueprint).sort());
+    assert.ok(Object.keys(tx.blueprint).every((key) => tx.categoryLabels[key]));
+    assert.equal(tx.testCount + tx.statePracticeCount + tx.trainingSets.length, 8);
+    assert.equal(searchAllTests(`texas ${term}`, 'US').hits[0]?.href, `${tx.slug}/dashboard`);
+    assert.equal(mayForwardToVariant(national, tx, 'en', none), true);
+    const work = { ...none, completedTests: [{ state: national.stateCode, testNumber: national.idBase + 1 }] };
+    assert.equal(mayForwardToVariant(national, tx, 'en', work), false);
+    assert.notEqual(ca.stateCode, tx.stateCode);
+    assert.notEqual(ca.questionIdPrefix, tx.questionIdPrefix);
   });
 }

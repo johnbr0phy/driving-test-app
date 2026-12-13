@@ -1,0 +1,233 @@
+{
+  "id": "medsurgbc",
+  "stateCode": "MEDSURGBC",
+  "idBase": 70200,
+  "slug": "/ancc-medsurg-bc",
+  "landingPath": "/ancc-medsurg-bc-practice-test",
+  "bankFile": "data/medsurgbc-questions.json",
+  "sourcesDir": "tools/next100/medsurgbc",
+  "name": "ANCC MEDSURG-BC Practice Test",
+  "shortName": "ANCC MEDSURG-BC",
+  "examLabel": "ANCC MEDSURG-BC exam",
+  "fullName": "ANCC Medical-Surgical Nursing board certification exam",
+  "questionIdPrefix": "MSBC-",
+  "icon": "stethoscope",
+  "passPct": null,
+  "blueprintComment": "ANCC Medical-Surgical Nursing outline, effective September 10, 2024, updated October 14, 2026. The 49, 50 and 26 scored questions scale by largest remainder to 20, 20 and 10. The first two domains each have two practice topics. No raw cut score.",
+  "categories": [
+    {
+      "key": "msbcDiagnostics",
+      "label": "Fluids, Electrolytes and Tests",
+      "perTest": 10,
+      "segment": "DIA"
+    },
+    {
+      "key": "msbcAssessment",
+      "label": "Assessment and Diagnosis",
+      "perTest": 10,
+      "segment": "EXA"
+    },
+    {
+      "key": "msbcSafety",
+      "label": "Medicines and Patient Safety",
+      "perTest": 10,
+      "segment": "SAF"
+    },
+    {
+      "key": "msbcCare",
+      "label": "Care Planning and Teaching",
+      "perTest": 10,
+      "segment": "CAR"
+    },
+    {
+      "key": "msbcPractice",
+      "label": "Professional Role",
+      "perTest": 10,
+      "segment": "ROL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Fluids, Electrolytes and Tests",
+      "categories": [
+        "msbcDiagnostics"
+      ]
+    },
+    {
+      "name": "Assessment and Diagnosis",
+      "categories": [
+        "msbcAssessment"
+      ]
+    },
+    {
+      "name": "Medicines and Patient Safety",
+      "categories": [
+        "msbcSafety"
+      ]
+    },
+    {
+      "name": "Care Planning and Teaching",
+      "categories": [
+        "msbcCare"
+      ]
+    },
+    {
+      "name": "Professional Role",
+      "categories": [
+        "msbcPractice"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ANCC MEDSURG-BC progress and review missed questions",
+    "trainingSub": "Five sets cover the three ANCC domains. Work through bedside findings, care choices and decisions about delegation. Missed questions return for review.",
+    "testsHeading": "Four practice tests with 50 questions each and a raw score",
+    "heroSubs": [
+      "Start with Fluids, Electrolytes and Tests, then work through the other four sets.",
+      "Review the findings that changed your care decision in each case.",
+      "Use a mixed practice test to check how you apply what you know.",
+      "Revisit missed questions and finish the remaining practice tests.",
+      "You finished all five sets and four tests. Review any questions you missed."
+    ],
+    "sourceLine": "Based on the ANCC Medical-Surgical Nursing test content outline updated October 14, 2026. Independent practice, unaffiliated with ANCC."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 257,
+    "saturation": 30,
+    "lightness": 12,
+    "comment": "ANCC MEDSURG-BC deep violet"
+  },
+  "catalog": {
+    "blurb": "Prepare for ANCC MEDSURG-BC with adult assessment, clinical care decisions and professional practice.",
+    "org": "American Nurses Credentialing Center · Medical-Surgical Nursing",
+    "group": "Healthcare certification exams",
+    "aliases": "ancc medsurg-bc medsurgbc ancc med surg ancc medical surgical nursing ancc medical surgical nurse exam",
+    "searchCases": [
+      [
+        "ancc medsurg-bc",
+        "US"
+      ],
+      [
+        "medsurgbc",
+        "US"
+      ],
+      [
+        "ancc med surg",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "an ANCC medical-surgical nursing review course",
+  "facts": {
+    "answer": "The American Nurses Credentialing Center awards the MEDSURG-BC credential. The computer-based exam allows three hours for 150 questions. ANCC scores 125 of them and uses the other 25 to evaluate future questions.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "150 total, 125 scored and 25 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "3 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "350 on the ANCC scale, which has a maximum of 500"
+      }
+    ],
+    "basedOn": "the ANCC Medical-Surgical Nursing exam page, content outline and certification handbook, checked December 2026",
+    "source": {
+      "name": "ANCC Medical-Surgical Nursing certification",
+      "url": "https://www.nursingworld.org/our-certifications/medical-surgical-nurse/"
+    }
+  },
+  "landing": {
+    "title": "Free ANCC MEDSURG-BC Practice Test 2026 - 200 Questions",
+    "metaDescription": "Practice for ANCC MEDSURG-BC with 200 original questions on assessment, patient care and professional practice. Get an explanation for every answer.",
+    "description": "Five topic sets and four mixed practice tests cover all three domains of the ANCC Medical-Surgical Nursing outline.",
+    "keywords": "ANCC MEDSURG-BC practice test, ANCC medical surgical nursing questions, ANCC med surg exam",
+    "currency": "USD",
+    "subtitle": "Work through 200 original nursing questions with explanations, from fluid balance to delegation. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions",
+      "Five nursing topic sets",
+      "Four 50-question practice tests",
+      "Explanations for every answer",
+      "Review of missed questions"
+    ],
+    "howTrain": "Pick a topic and work through short patient cases. Questions you miss return so you can practice the decision again.",
+    "howTest": "Each test mixes 20 questions on assessment and diagnosis, 20 on planning and care, and 10 on the professional role. Check your raw score and review missed questions.",
+    "blueprintHeading": "What the ANCC MEDSURG-BC exam covers",
+    "blueprintIntro": "ANCC divides the 125 scored questions into three domains. Each shorter practice test follows those proportions as closely as whole questions allow.",
+    "contentAreas": [
+      {
+        "name": "Assessment and Diagnosis",
+        "weight": "49 of 125"
+      },
+      {
+        "name": "Planning, Implementation, and Evaluation",
+        "weight": "50 of 125"
+      },
+      {
+        "name": "Professional Role",
+        "weight": "26 of 125"
+      }
+    ],
+    "studyHeading": "How to study for ANCC MEDSURG-BC",
+    "studyTips": [
+      {
+        "title": "Compare related findings",
+        "body": "Read the weight trend, pulse and lung findings together before deciding whether a patient has lost or retained fluid."
+      },
+      {
+        "title": "Trace changes after surgery",
+        "body": "Compare new findings with the patient's baseline. Decide what could explain the change and what needs immediate attention."
+      },
+      {
+        "title": "Check the goal of each action",
+        "body": "Name the outcome you expect before choosing a nursing intervention. Decide what you would measure to check progress."
+      },
+      {
+        "title": "Separate collection from judgment",
+        "body": "In delegation cases, identify who can gather information and who must evaluate it. Consider the patient's stability and the team member's competence."
+      }
+    ],
+    "faqHeading": "ANCC MEDSURG-BC questions",
+    "faqs": [
+      {
+        "q": "How long is the MEDSURG-BC exam?",
+        "a": "ANCC allows three hours for 150 questions, including 25 unscored pretest questions. The four practice tests here each have 50 questions."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "ANCC requires a scaled score of 350 or higher on a scale with a maximum of 500. A raw percentage cannot be converted directly to this scale. Tigertest shows how many questions you answered correctly."
+      },
+      {
+        "q": "Does this cover the CMSRN exam?",
+        "a": "These questions follow the ANCC outline. The Medical-Surgical Nursing Certification Board offers the separate CMSRN exam with its own blueprint."
+      },
+      {
+        "q": "How many different questions are there?",
+        "a": "The five topic sets and four mixed tests use the same bank of 200 original questions. Each set covers 40 and each mixed test covers 50."
+      },
+      {
+        "q": "Is this practice free?",
+        "a": "You can start free without an account. The first practice test is free. A one-time Premium purchase unlocks the remaining locked steps."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "Tigertest wrote independent practice questions from published references. ANCC does not sponsor or endorse this material."
+      }
+    ],
+    "ctaHeading": "Practice ANCC MEDSURG-BC questions",
+    "ctaText": "Choose a topic set or start a 50-question practice test.",
+    "teachClass": "a medical-surgical nursing review class",
+    "teachWhat": "nursing topics"
+  },
+  "mascot": "nclex",
+  "shareCard": {
+    "title": "ANCC MEDSURG-BC practice",
+    "description": "Practice clinical decisions in 200 original questions, from assessment and care planning to delegation."
+  }
+}

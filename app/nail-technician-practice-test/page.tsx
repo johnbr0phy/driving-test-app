@@ -5,7 +5,7 @@ import Image from "next/image";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { Smartphone, Monitor } from "lucide-react";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
-import Link from "next/link";
+import { StateTheoryLinks } from "@/components/exam/StateTheoryLinks";
 import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
@@ -137,12 +137,7 @@ export default function NailTechLandingPage() {
         </div>
       </div>
 
-      <p className="max-w-4xl mx-auto px-6 pt-6 text-gray-700 dark:text-gray-300">
-        Taking the PSI exam in California?{" "}
-        <Link href="/nail-technician-practice-test/california" className="font-semibold underline underline-offset-2">
-          Try the California Manicurist practice test
-        </Link>.
-      </p>
+      <StateTheoryLinks family="nailtech" />
       <ExamFacts examId="nailtech" />
 
       {/* How it works */}

@@ -1,0 +1,150 @@
+{
+  "total": 135,
+  "include": [
+    "LH-REG-002",
+    "LH-REG-003",
+    "LH-REG-006",
+    "LH-REG-008",
+    "LH-REG-014",
+    "LH-REG-015",
+    "LH-REG-016",
+    "LH-GEN-010",
+    "LH-GEN-011",
+    "LH-GEN-012",
+    "LH-GEN-013",
+    "LH-GEN-015",
+    "LH-GEN-016",
+    "LH-GEN-017",
+    "LH-GEN-018",
+    "LH-GEN-020",
+    "LH-LIFE-001",
+    "LH-LIFE-004",
+    "LH-LIFE-008",
+    "LH-LIFE-014",
+    "LH-LIFE-016",
+    "LH-LIFE-018",
+    "LH-LIFE-020",
+    "LH-TYPE-001",
+    "LH-TYPE-002",
+    "LH-TYPE-003",
+    "LH-TYPE-004",
+    "LH-TYPE-005",
+    "LH-TYPE-007",
+    "LH-TYPE-008",
+    "LH-TYPE-012",
+    "LH-TYPE-013",
+    "LH-TYPE-019",
+    "LH-PROV-001",
+    "LH-PROV-003",
+    "LH-PROV-004",
+    "LH-PROV-005",
+    "LH-PROV-006",
+    "LH-PROV-007",
+    "LH-PROV-008",
+    "LH-PROV-009",
+    "LH-PROV-010",
+    "LH-PROV-013",
+    "LH-PROV-019",
+    "LH-PROV-020",
+    "LH-PROV-029",
+    "LH-PROV-030",
+    "LH-ANN-002",
+    "LH-ANN-003",
+    "LH-ANN-005",
+    "LH-ANN-006",
+    "LH-ANN-007",
+    "LH-ANN-014",
+    "LH-ANN-016",
+    "LH-HLTH-002",
+    "LH-HLTH-003",
+    "LH-HLTH-005",
+    "LH-HLTH-006",
+    "LH-HLTH-009",
+    "LH-HLTH-010",
+    "LH-HLTH-011",
+    "LH-HLTH-012",
+    "LH-HLTH-017",
+    "LH-HLTH-018",
+    "LH-HLTH-019",
+    "LH-HLTH-020",
+    "LH-HPRV-001",
+    "LH-HPRV-002",
+    "LH-HPRV-004",
+    "LH-HPRV-005",
+    "LH-HPRV-006",
+    "LH-HPRV-007",
+    "LH-HPRV-008",
+    "LH-HPRV-009",
+    "LH-HPRV-010",
+    "LH-HPRV-013",
+    "LH-HPRV-015",
+    "LH-HPRV-016",
+    "LH-HPRV-017",
+    "LH-HPRV-019",
+    "LH-HPRV-020",
+    "LH-HTYP-001",
+    "LH-HTYP-003",
+    "LH-HTYP-004",
+    "LH-HTYP-005",
+    "LH-HTYP-006",
+    "LH-HTYP-009",
+    "LH-HTYP-010",
+    "LH-HTYP-012",
+    "LH-HTYP-013",
+    "LH-HTYP-017",
+    "LH-HTYP-018",
+    "LH-HTYP-019",
+    "LH-HTYP-021",
+    "LH-HTYP-022",
+    "LH-HTYP-023",
+    "LH-HTYP-024",
+    "LH-HTYP-025",
+    "LH-HTYP-026",
+    "LH-HTYP-027"
+  ],
+  "overrides": {
+    "LH-REG-002": {
+      "question": "An insurer incorporated in Bermuda wants to sell life policies in Wyoming. There, it is classified as:",
+      "explanation": "W.S. 26-1-102 defines an alien insurer as one formed under the laws of a country other than the United States. A foreign insurer is formed in another U.S. state, which is the tempting choice but applies only to companies formed within the United States."
+    },
+    "LH-REG-003": {
+      "question": "An insurer incorporated in Ohio holds a Wyoming certificate of authority and sells there. In Wyoming, it is:",
+      "explanation": "Under W.S. 26-1-102 an insurer formed under another state's laws is foreign, and one holding a Wyoming certificate of authority (W.S. 26-3-101) is admitted to transact business there. Non-admitted would apply only without a certificate, and it is domestic only in Ohio."
+    },
+    "LH-GEN-017": {
+      "optionA": "Indemnity",
+      "explanation": "Estoppel prevents a party from reasserting a right after its own conduct led the other party to rely on it giving that right up. By accepting late premiums for two years, the insurer led the owner to rely on that practice, so a court bars the lapse. Indemnity is the principle of restoring an insured to the pre-loss condition and has nothing to do with this dispute."
+    },
+    "LH-LIFE-016": {
+      "explanation": "Wyoming requires the group life insurer to offer an individual policy without evidence of insurability if the person applies and pays within 31 days after coverage ends (W.S. 26-17-118). COBRA continuation applies to group health plans, not group life."
+    },
+    "LH-PROV-004": {
+      "explanation": "Wyoming requires a life grace period of 30 days, or one month of at least 30 days, and the policy stays in force during it (W.S. 26-16-103). Because death occurred within the grace period, the insurer pays the face amount minus the overdue premium: $100,000 - $1,200 = $98,800."
+    },
+    "LH-PROV-005": {
+      "explanation": "Wyoming life policies may be reinstated within 3 years after premium default on evidence of insurability and payment of overdue premiums and any policy debt with interest (W.S. 26-16-110). Paying only the missed premium is not enough, and a policy surrendered for its cash value need not be reinstated."
+    },
+    "LH-PROV-008": {
+      "explanation": "A Wyoming life policy becomes incontestable after it has been in force for 2 years during the insured's lifetime, except for nonpayment of premium (W.S. 26-16-104). Three years after issue, concealment of the heart condition can no longer be used to deny the death claim."
+    },
+    "LH-HPRV-001": {
+      "explanation": "Wyoming's grace period provision gives 10 days for monthly premiums, so coverage continues through June 11 and any unpaid premium can be deducted from a claim (W.S. 26-18-107). The 7-day period applies only to weekly premiums, and 31 days applies to other modes."
+    },
+    "LH-HPRV-002": {
+      "explanation": "In Wyoming a policy is automatically reinstated 45 days after the conditional receipt unless the insurer disapproves it, and covers only sickness beginning more than 10 days after reinstatement (W.S. 26-18-108). Accidents are covered from the reinstatement date, so the 10-day wait applies only to sickness."
+    },
+    "LH-HPRV-005": {
+      "explanation": "Wyoming bars a suit until 60 days after written proof of loss and after 3 years from the time proof of loss was required (W.S. 26-18-115). Suing immediately is not allowed under this provision."
+    },
+    "LH-HPRV-006": {
+      "question": "Four years after issue, an insurer finds an innocent misstatement. Under the time limit on certain defenses, it:",
+      "explanation": "In Wyoming, after 3 years from the date of issue, misstatements other than fraudulent ones cannot be used to void the policy or deny a claim (W.S. 26-18-106). Wyoming uses 3 years here, not the 2 years of the life incontestable clause."
+    }
+  },
+  "excluded": {
+    "LH-TYPE-016": "Keys a life license plus FINRA registration for variable life; W.S. 26-9-207(a) lists variable life and variable annuity products as a separate Wyoming line of authority, so the key is incomplete.",
+    "LH-ANN-004": "Same variable products issue as LH-TYPE-016: Wyoming requires its own variable life and variable annuity line (W.S. 26-9-207(a)), so the key is incomplete.",
+    "LH-HTYP-028": "Not picked: the Georgia and Nevada based pick set uses LH-HTYP-027 instead. Its key agrees with Wyoming Insurance Department Rules ch. 37, sec. 6, which state item LHWY-WYLTC-001 tests.",
+    "LH-HPRV-003": "Not picked: claim forms within 15 days agrees with W.S. 26-18-110 and is tested by state item LHWY-WYAH-006, so it would duplicate."
+  }
+}

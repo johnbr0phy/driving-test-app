@@ -84,6 +84,7 @@ try {
       return { ...oldLoad.call(this, request, parent, main), after: task => afterResponse.push(task) };
     }
     if (request === '@/lib/stripe') return { getStripe: () => stripe, getPremiumProductId: async () => 'prod', PREMIUM_PRICE_ID: 'price_usd', PREMIUM_PRODUCT: { name: 'Premium' } };
+    if (request === '@/lib/resend') return { sendEmail: async o => { receipts.push(o); return { ok: true }; } };
     if (request === '@/lib/server/durableEmail') return { sendDurableEmail: async o => { receipts.push(o); return 'sent'; } };
     if (request === '@/lib/server/visitorCountry') return { visitorCountry: () => 'US' };
     return oldLoad.call(this, request, parent, main);
@@ -784,24 +785,58 @@ test('settlement before the background checkout write still attributes the paid 
   assert.equal(rows.get('paywallApplePayExposures/' + previewId).arm, 'john');
 });
 
+const fireRefund = async (intent, amount) => {
+  event = { type: 'charge.refunded', created: Math.floor(Date.now() / 1000),
+    data: { object: { payment_intent: intent, amount: 999, amount_refunded: amount } } };
+  const req = new NextRequest('https://www.tigertest.io/api/stripe/webhook', { method: 'POST', headers: {'stripe-signature': 's'}, body: '{}' });
+  assert.equal((await webhook(req)).status, 200);
+};
+
+for (const amount of [400, 999]) {
+  test(`a ${amount}-cent gift refund before payment is counted once, including after a retry`, async () => {
+    const { summarizeGifts } = require('../lib/giftAdmin.ts');
+    const id = 'cs_gift', intent = 'pi_gift', giftId = 'example';
+    const now = new Date().toISOString();
+    rows.set('gifts/' + giftId, {
+      status: 'pending', stripeSessionId: id, buyerUid: 'buyer', code: 'K7QM9XPDRT3W',
+      fromName: 'A', recipientEmail: 'recipient@example.com', recipientName: 'B', message: '',
+      sendNow: true, sendAt: now, createdAt: now,
+    });
+    sessions.set(id, { id, metadata: { gift: '1', giftId }, payment_intent: intent, currency: 'usd', amount_total: 999 });
+    pay(id, 'buyer@example.com');
+    await fireRefund(intent, amount);
+    const pending = rows.get('pendingStripeRefunds/' + intent);
+    assert.equal((await fireWebhook(id)).status, 200);
+    assert.equal(rows.has('pendingStripeRefunds/' + intent), false);
+    await fireRefund(intent, 100); // An older partial amount must never reduce the refund.
+    assert.equal((await fireWebhook(id)).status, 200);
+
+    const payment = rows.get('payments/' + intent);
+    assert.equal(payment.status, amount === 999 ? 'refunded' : 'partially_refunded');
+    assert.equal(payment.refundedCents, amount);
+    assert.equal(payment.refundedAt, pending.refundedAt);
+    const gift = rows.get('gifts/' + giftId);
+    assert.equal(gift.status, 'paid');
+    assert.equal(receipts.length, 2); // One buyer receipt and one delivery, even on replay.
+    const assignments = new Map([['buyer', { arm: 'welcome', startedAt: now }]]);
+    const report = summarizeGifts([{ id: giftId, ...gift }], [payment], new Set(), Date.now() + 8 * 86400_000, {}, assignments);
+    assert.equal(report.revenueCents, 999 - amount);
+    assert.equal(report.placements.find(row => row.arm === 'welcome').revenueCents, 999 - amount);
+  });
+}
+
 test('full refund before purchase confirmation remains fully refunded after older partial events and purchase retries', async () => {
   await post(checkout, '/api/stripe/checkout', { paywallPreviewId: previewId, paywallTest: activeTest }, undefined, 'tt-cc=US', previewHeaders);
   const id = [...sessions.keys()].pop();
   const intent = 'pi_' + id;
   const payment = 'payments/' + intent;
-  const refunded = async amount => {
-    event = { type: 'charge.refunded', created: Math.floor(Date.now() / 1000),
-      data: { object: { payment_intent: intent, amount: 999, amount_refunded: amount } } };
-    const req = new NextRequest('https://www.tigertest.io/api/stripe/webhook', { method: 'POST', headers: {'stripe-signature': 's'}, body: '{}' });
-    assert.equal((await webhook(req)).status, 200);
-  };
-  await refunded(999);
-  await refunded(500);
+  await fireRefund(intent, 999);
+  await fireRefund(intent, 500);
   assert.equal(rows.has(payment), false);
   pay(id, 'refunded@example.com');
   assert.equal((await fireWebhook(id)).status, 200);
   await flushAfterResponse();
-  await refunded(500);
+  await fireRefund(intent, 500);
   assert.equal((await fireWebhook(id)).status, 200);
   assert.equal(rows.get(payment).paywallPreviewId, previewId);
   assert.equal(rows.get(payment).status, 'refunded');

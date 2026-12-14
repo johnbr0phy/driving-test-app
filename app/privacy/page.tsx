@@ -183,7 +183,8 @@ export default function PrivacyPage() {
               <li>
                 <strong>Needed to work:</strong> sign-in, your progress and settings (kept in your browser&apos;s storage),
                 your country, language and theme, and your cookie choice. If you open a guest checkout, a secure cookie
-                helps us match a completed payment to the browser that started it.
+                helps us match a completed payment to the browser that started it. If you leave checkout, the tab
+                remembers the practice step you chose so you can try again for up to a day.
               </li>
               <li>
                 <strong>Google Analytics</strong> (cookies named _ga): how people use the site. In the EU, EEA, UK and

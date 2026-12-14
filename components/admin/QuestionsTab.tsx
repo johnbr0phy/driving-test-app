@@ -14,7 +14,7 @@ import type { HeldChoice, HeldReportCard } from "@/lib/heldReportCard";
 // it ended. One thing waits for John (Dec 12 2026): a report the audit could
 // not settle ("Not confirmed") is held with no student email until he makes
 // the call here ("Reports waiting for you", POST /api/admin/questions) or on the
-// review dashboard (app/api/review/held-reports). Data from
+// review dashboard (posted there by /api/cron/review-dash). Data from
 // /api/admin/questions (lib/server/questionHealth.ts).
 
 const REASON_LABEL: Record<string, string> = Object.fromEntries(REPORT_REASONS.map((r) => [r.value, r.label]));

@@ -243,9 +243,11 @@ export interface HeldReportLine {
  * could not settle (John, Dec 12 2026: "flag to me before emailing the user
  * back"). Null when there are none.
  */
-export function heldReportsEmail(items: HeldReportLine[], siteUrl: string): { subject: string; html: string } | null {
+/** dashUrl: John's review dashboard, when held reports are sent there (lib/server/reviewDash.ts). */
+export function heldReportsEmail(items: HeldReportLine[], siteUrl: string, dashUrl?: string): { subject: string; html: string } | null {
   if (items.length === 0) return null;
-  const href = `${siteUrl}${QUESTIONS_TAB_PATH}`;
+  const href = dashUrl || `${siteUrl}${QUESTIONS_TAB_PATH}`;
+  const where = dashUrl ? "your review dashboard" : "the Questions tab in /admin";
   const subject = `Tigertest: ${plural(items.length, "question report needs", "question reports need")} you`;
   const rows = items
     .map((i) => {
@@ -257,6 +259,6 @@ export function heldReportsEmail(items: HeldReportLine[], siteUrl: string): { su
   const html =
     `<p><strong>The audit could not settle ${items.length === 1 ? "this student report" : "these student reports"} after 3 fix runs, so the question was kept as it is.</strong></p>` +
     `<ul>${rows}</ul>` +
-    `<p>No student has been emailed. Pick a reply, or close it with no email, on the <a href="${esc(href)}">Questions tab in /admin</a>.</p>`;
+    `<p>No student has been emailed. Pick a reply, or close it with no email, on <a href="${esc(href)}">${where}</a>.</p>`;
   return { subject, html };
 }

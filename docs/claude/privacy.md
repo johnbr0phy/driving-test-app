@@ -14,6 +14,8 @@ Checkout measurement uses the site analytics consent and school exclusions. The 
 
 Guest Stats link visibility and clicks use the checkout analytics checks for both the current and destination paths. The events include an entry point. They omit personal IDs, questions and scores. The signup event follows the existing once-per-browser funnel.
 
+The canceled checkout prompt uses tab storage for the selected practice step, return path, guest status and timestamp. It ignores entries older than 24 hours and consumes the entry on a matching return. It keeps no email, account ID, payment link or payment credentials. Only analytics-eligible browsers report retry actions.
+
 The John vs Classic paywall comparison ended on Dec 12 2026. While it ran, it used the checkout measurement consent rules and the same school and child exclusions, a random identifier kept each browser in one group across visits, and Tigertest recorded first exposure, checkout, an explicit free exit and settled purchases within seven days. Since it ended nothing is sent: the browser only remembers recent paywall visits, locally, to select Classic's return-visit copy. The admin report keeps the aggregated outcomes by design.
 
 The optional US Premium price test uses the same checkout consent, host, class, child, bot and internal-account exclusions. It derives a test-specific hash of the existing first-party browser ID. The first visible offer and the Stripe session link stay in Firestore (`premiumPriceExposures` and `premiumPriceCheckouts`). Stripe receives the test version only, alongside existing payment fields. See [US Premium price test](../us-premium-price.md) for the seven-day measurement window.

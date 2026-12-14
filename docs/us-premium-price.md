@@ -25,7 +25,7 @@ The history dates are inclusive UTC. The country series began on November 12, 20
 ## How the test works
 
 1. The standard price endpoint announces the enabled version. Eligible browsers request an offer using their existing browser ID. The server hashes the version and browser ID. Half the hash space selects the higher price during the split. New tabs and return visits keep the same assignment while browser storage persists. Different devices may see different prices.
-2. The client hides experimental prices from inline prompts until an offer opens. It records the first visible price in an active purchase modal. Firestore creates one `premiumPriceExposures` document per hash. Prefetching a wallet never counts as a purchase.
+2. The client hides experimental prices from inline prompts until an offer opens. It records the first visible price in an active purchase modal or a cancellation retry card. Firestore creates one `premiumPriceExposures` document per hash. Prefetching a wallet never counts as a purchase.
 3. Hosted and wallet checkout send the displayed amount and currency. The server computes the assignment again. A stale or inconsistent offer gets a refresh message before Stripe can charge it. Experimental checkout uses explicit amounts on the existing Stripe product with adaptive pricing disabled. A browser that never received a test quote uses standard checkout.
 4. `premiumPriceCheckouts` links a Stripe session to its test-specific browser hash locally. Only the test version goes to Stripe. The webhook records the payment timestamp and original session ID, including for recovered sessions. The report joins these records after settlement. Full and partial refunds reduce revenue whenever reported.
 

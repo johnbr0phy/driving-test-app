@@ -177,7 +177,6 @@ function DashboardContent() {
   useEffect(() => {
     const sessionId = searchParams.get("session_id");
     const success = searchParams.get("success");
-    const canceled = searchParams.get("canceled");
 
     // Only once this account has loaded: loading it afterwards would replace
     // the Premium flag set here with the account's copy, which the webhook
@@ -211,10 +210,6 @@ function DashboardContent() {
           }
         })
         .catch((err) => console.error("Failed to verify purchase:", err));
-    }
-
-    if (canceled === "true") {
-      router.replace("/dmv/dashboard");
     }
   }, [searchParams, user?.uid, loadedUid, setPremiumStatus, router]);
 

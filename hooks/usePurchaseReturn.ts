@@ -25,10 +25,6 @@ export function usePurchaseReturn(): { justPurchased: boolean; dismiss: () => vo
     const sessionId = params.get("session_id");
     const success = params.get("success");
 
-    if (params.get("canceled") === "true") {
-      router.replace(pathname);
-      return;
-    }
     // Only once this account has loaded, or the load would undo the flag.
     if (!sessionId || success !== "true" || !user?.uid || loadedUid !== user.uid) return;
 

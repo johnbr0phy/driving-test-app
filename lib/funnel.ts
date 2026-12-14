@@ -1,5 +1,6 @@
 import { auth } from "@/lib/firebase";
 import { isInternalBrowser } from "@/lib/internal";
+import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 import { isCrawlerBrowser } from "@/lib/botUserAgent";
 
 // ─── Visitor funnel ──────────────────────────────────────────────────────────
@@ -178,6 +179,10 @@ export function trackFunnelStep(step: Exclude<FunnelStep, "signup">) {
 export function trackFunnelSignup() {
   if (typeof window === "undefined" || hasFlag("signup") || isInternalBrowser(auth.currentUser?.email)) return;
   setFlag("signup");
+  // GA user sequences can follow a guest_stats_click through to signup or purchase.
+  try {
+    if (checkoutMeasurementAllowed(window.location.pathname, auth.currentUser?.email)) window.gtag?.("event", "sign_up");
+  } catch { /* Keep the first-party funnel independent of GA. */ }
   const firstVisit = readFirstVisit();
   void post({ step: "signup", triedFirst: hasFlag("answered"), source: firstVisit?.source, landing: firstVisit?.landing });
 }

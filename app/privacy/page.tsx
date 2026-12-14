@@ -189,7 +189,9 @@ export default function PrivacyPage() {
                 <strong>Google Analytics</strong> (cookies named _ga): how people use the site. In the EU, EEA, UK and
                 Switzerland it is off until you allow it. Elsewhere it is on until you turn it off. It is always off on
                 our children&apos;s tests and for anyone who has joined a teacher&apos;s class or a named quiz on that
-                device. For Premium checkout, we measure taps on the buy button, whether checkout opens, and the
+                device. We count when guests see or select a personal stats link and whether they go on to
+                create an account or buy Premium. We do not send your answers or scores with these events.
+                For Premium checkout, we measure taps on the buy button, whether checkout opens, and the
                 type of error if it fails. We match a completed purchase to our payment record by transaction ID and
                 record its amount and currency. These events can include the exam, locked item, device type and
                 whether you checked out as a guest.

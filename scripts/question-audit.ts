@@ -52,6 +52,7 @@ import { SIGN_BY_QUESTION_ID, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 import { reviewFresh, type FlagReview } from "@/lib/questionQuality";
 import { NOT_IN_BANK_REASON } from "@/lib/reportOutcome";
 import { HAIKU_PRICES, PRICES } from "@/lib/apiBudget";
+import { gaveUpNote, parseResolutions, toFixNote, withFixNote } from "@/lib/auditFixNotes";
 
 const MODEL = "claude-opus-5-5";
 // The blind first pass: most questions just agree with the key, so the small model does it.
@@ -78,6 +79,8 @@ const SIGNALS = args.includes("--signals");
 // Writes the findings still open in Firestore to the report files and the log, without calling Claude.
 const EXPORT_OPEN = args.includes("--export-open");
 const RESOLVE = arg("resolve");
+// Records what a fix run found on each finding it worked on (resolutions file), merged or not.
+const NOTES = arg("notes");
 
 // ── The question index (tools/check_banks.py --export) ──────────────────────
 interface IndexQuestion {
@@ -96,7 +99,7 @@ interface IndexQuestion {
   explanation: string;
 }
 
-const index: IndexQuestion[] = RESOLVE ? [] : JSON.parse(readFileSync(INDEX, "utf-8"));
+const index: IndexQuestion[] = RESOLVE || NOTES ? [] : JSON.parse(readFileSync(INDEX, "utf-8"));
 const prefixes = ALL_EXAMS.filter((e) => e.questionIdPrefix)
   .map((e) => ({ id: e.id, prefix: e.questionIdPrefix }))
   .sort((a, b) => b.prefix.length - a.prefix.length);
@@ -172,19 +175,43 @@ function enqueue(q: (IndexQuestion & { examId: string }) | undefined, trigger: s
 
 const today = new Date().toISOString().slice(0, 10);
 
-// Closes findings from a reviewed file ([{ id, status: "fixed" | "dismissed", note }]), the same
-// write as the Fixed and Not a problem buttons on /admin. Run when the fixes reach main.
+// Keeps what the fix run found on each finding in the resolutions file
+// (lib/auditFixNotes.ts), whether or not its PR merges, so a finding the
+// audit later gives up on reaches John with what was checked.
+if (NOTES) {
+  if (!db) throw new Error("--notes needs FIREBASE_SERVICE_ACCOUNT_KEY");
+  const rows = parseResolutions(JSON.parse(readFileSync(NOTES, "utf-8")));
+  const at = new Date().toISOString();
+  let n = 0;
+  for (const r of rows) {
+    const ref = db.collection("questionAuditFindings").doc(r.id);
+    const snap = await ref.get();
+    if (!snap.exists) continue;
+    await ref.update({ fixNotes: withFixNote(snap.data()!.fixNotes, toFixNote(r, at, process.env.GITHUB_RUN_ID)) });
+    n++;
+  }
+  console.log(`[audit] recorded ${n} fix notes from ${NOTES}`);
+  return;
+}
+
+// Closes findings from a reviewed file ([{ id, status: "fixed" | "dismissed" | "unsettled", note }]), the same
+// write as the Fixed and Not a problem buttons on /admin. Run when the fixes reach main. unsettled entries stay open.
 if (RESOLVE) {
   if (!db) throw new Error("--resolve needs FIREBASE_SERVICE_ACCOUNT_KEY");
-  const rows = JSON.parse(readFileSync(RESOLVE, "utf-8")) as { id: string; status: string; note?: string }[];
+  const rows = parseResolutions(JSON.parse(readFileSync(RESOLVE, "utf-8")));
   const closedAt = new Date().toISOString();
   let n = 0;
   for (const r of rows) {
-    if (r.status !== "fixed" && r.status !== "dismissed") throw new Error(`${r.id}: status must be fixed or dismissed`);
+    if (r.status === "unsettled") continue;
     const ref = db.collection("questionAuditFindings").doc(r.id);
     const snap = await ref.get();
     if (!snap.exists) {
       console.log(`[audit] ${r.id}: no such finding, skipped`);
+      continue;
+    }
+    // John decided this question should change (lib/server/heldReportDecision.ts): only a fix settles it.
+    if (r.status === "dismissed" && snap.data()!.ownerAsk) {
+      console.log(`[audit] ${r.id}: John asked for a change, so a dismissal leaves it open`);
       continue;
     }
     await ref.update({ status: r.status, closedAt, closedNote: r.note ?? "" });
@@ -245,7 +272,7 @@ if (EXPORT_OPEN) {
 
 const recentCutoff = new Date(Date.now() - RECENT_DAYS * 86_400_000).toISOString();
 const auditedAt = new Map<string, string>();
-const openFindings = new Map<string, { status: string; verdict: string }>();
+const openFindings = new Map<string, { status: string; verdict: string; ownerAsk?: boolean }>();
 const reviews = new Map<string, FlagReview>();
 /** Findings an earlier run raised and no fix settled: handed to the fix step again. */
 const carried: Record<string, unknown>[] = [];
@@ -263,7 +290,7 @@ if (db) {
   // A question whose finding is still open is waiting for its fix, not for another opinion.
   const awaitingFix = (q: { examId: string; id: string } | undefined) => !!q && openFindings.get(`${q.examId}__${q.id}`)?.status === "open";
   for (const d of log.docs) for (const [id, at] of Object.entries(d.data())) auditedAt.set(`${d.id}|${id}`, at as string);
-  for (const d of findings.docs) openFindings.set(d.id, { status: d.data().status, verdict: d.data().verdict });
+  for (const d of findings.docs) openFindings.set(d.id, { status: d.data().status, verdict: d.data().verdict, ownerAsk: !!d.data().ownerAsk });
   const { closeQuestionReports } = await import("@/lib/server/reportClose");
   // Open findings no fix settled: retried by the next fix run, then closed with the question kept.
   for (const d of findings.docs) {
@@ -272,7 +299,7 @@ if (db) {
     const attempts = (f.attempts as number | undefined) ?? 1;
     if (attempts >= MAX_ATTEMPTS) {
       if (DRY) continue;
-      const note = `Not settled after ${attempts} fix runs: no official source confirmed a change, so the question is kept as it is.`;
+      const note = gaveUpNote(attempts, f.fixNotes);
       await d.ref.update({ status: "dismissed", closedAt: new Date().toISOString(), closedNote: note, gaveUp: true });
       const { clearQuestionReview } = await import("@/lib/server/questionFlagReviews");
       await clearQuestionReview(db, f.signalExamId || f.examId, f.questionId, note);
@@ -292,6 +319,8 @@ if (db) {
       if (!DRY) await d.ref.update({ status: "dismissed", closedAt: new Date().toISOString(), closedReason: NOT_IN_BANK_REASON, replyOutcome: "removed" });
       continue;
     }
+    // John decided it should change: it waits for that fix to merge, not for another verdict.
+    if (r.ownerAsk) continue;
     if (awaitingFix(q)) continue;
     // Judged since it was made (a report filed before this change, or one the
     // judge saw with another report): close it on that verdict now.
@@ -600,6 +629,8 @@ const summary = {
   signalsCleared: results.filter((r) => r.signalExamId && r.verdict?.verdict === "ok").length,
 };
 // Earlier findings no fix settled go to the fix step again, beside today's.
+const ownerAskLine = (a: { kind: string; detail: string; at: string } | undefined) =>
+  a ? [`- John decided (${a.at.slice(0, 10)}, the owner's call): ${a.kind === "change" ? "change the answer" : "reword the question"}. ${a.detail}`] : [];
 const carriedFindings = carried.filter((c) => !confirmed.some((r) => `${r.examId}__${r.questionId}` === c.id));
 writeFileSync(
   `${OUT}/${today}.json`,
@@ -632,8 +663,12 @@ const md = [
           `## ${String(c.verdict).replace("_", " ")}: ${c.examId} ${c.questionId} (${c.confidence}, attempt ${Number(c.attempts) + 1} of ${MAX_ATTEMPTS})`,
           "",
           `- File: \`${c.file}\``,
+          ...ownerAskLine(c.ownerAsk as { kind: string; detail: string; at: string } | undefined),
           `- Finding: ${c.reason}`,
           `- Fix: ${c.fix || "(none given)"}`,
+          ...((c.fixNotes as { at: string; status: string; found?: string; note: string; unclear?: string }[] | undefined) ?? []).map(
+            (n) => `- Earlier fix run ${n.at.slice(0, 10)} (${n.status}): ${n.found || n.note}${n.unclear ? `; still unclear: ${n.unclear}` : ""}`,
+          ),
           "",
           "```",
           String(c.question),
@@ -654,6 +689,8 @@ if (db) {
     const prev = openFindings.get(id);
     // A finding someone closed as not a problem stays closed for the same verdict.
     if (prev && prev.status === "dismissed" && prev.verdict === r.verdict!.verdict) continue;
+    // John's call on it is still open: keep it and its attempts.
+    if (prev && prev.status === "open" && prev.ownerAsk) continue;
     batch.set(db.collection("questionAuditFindings").doc(id), {
       examId: r.examId,
       questionId: r.questionId,
@@ -661,6 +698,7 @@ if (db) {
       confidence: r.verdict!.confidence,
       reason: r.verdict!.reason,
       fix: r.verdict!.fix,
+      correctAnswer: r.verdict!.correctAnswer ?? [],
       modelAnswer: r.blind?.answer.join(", ") ?? "",
       trigger: r.trigger,
       ...(r.signalExamId ? { signalExamId: r.signalExamId } : {}),

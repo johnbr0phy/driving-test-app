@@ -18,8 +18,9 @@ name: Question audit
 # PR gets (scripts/automerge-checks.sh) pass. Otherwise the PR is closed with a
 # comment saying which of them failed, and its findings stay open: the next run
 # carries them into its report and tries again. After 3 runs a finding is closed
-# with the question kept as it is (scripts/question-audit.ts). No person is in
-# this loop. A PR merged by hand still closes its findings through the resolve job.
+# with the question kept as it is (scripts/question-audit.ts), and a student
+# report on it waits for John with what each run found (fixNotes). Nothing
+# else waits for a person. A PR merged by hand still closes its findings through the resolve job.
 #
 # Student reports close themselves too: a question found right closes its
 # reports with a "the key is right" reply, a merged fix with a "fixed" reply
@@ -208,9 +209,10 @@ jobs:
             - fixed: the official source says the question is wrong or unclear. Fix it.
             - dismissed: the official source supports the question as it stands, or the
               finding is a matter of wording that does not mislead. Keep it.
-            Leave a finding out of the resolutions file only when you could not read any
-            official source for it today; it is then retried on the next run, and closed
-            with the question kept after three runs. Your fix is merged without a person
+            When you cannot settle a finding (no official source you could read today
+            settles it either way), it stays open: it is retried on the next run, and after
+            three runs the question is kept as it is and the student's report goes to John,
+            who decides from what the runs recorded. Your fix is merged without a person
             reading it once the checks pass, so change a key only when the official rule
             says so plainly. A finding about wording (unclear, typo, two defensible
             answers) may be fixed by rewording the stem or a distractor so only the key
@@ -234,16 +236,29 @@ jobs:
             and the exam's own validator (.claude/skills/exam-bank/scripts/validate_bank.py
             for v1 banks, tools/validate_v2_bank.py for v2), and fix anything they report.
 
+            A finding marked "John decided" is the owner's call on a student report: make
+            exactly that change (the key, or the wording so only the key fits), keep the
+            explanation and every translated bank consistent with it, and mark it fixed.
+            It needs no official source, and you may not dismiss it. If the change cannot
+            be made as asked (the options do not allow it, or it would break the bank),
+            leave it unsettled and say why.
+
             Finally append to ${{ steps.findings.outputs.report }} a section "## What was
-            changed" listing each finding as Fixed (one line on the change) or Not changed
-            (one line on why).
+            changed" listing each finding as Fixed (one line on the change), Not changed
+            (one line on why) or Not settled (one line on what is still unclear).
 
             Then write ${{ steps.findings.outputs.resolutions }}: a JSON array with one
-            entry per finding you decided, { "id": "<examId>__<questionId>" (the two ids
-            from the finding's heading), "status": "fixed" or "dismissed", "note": the
-            same one line }. Use "dismissed" only when you checked the official rule and
-            the finding is wrong; leave out any finding you could not settle, so it stays
-            open. When the PR merges, this file closes those findings.
+            entry for every finding in the report, { "id": "<examId>__<questionId>" (the
+            two ids from the finding's heading), "status": "fixed", "dismissed" or
+            "unsettled", "note": the same one line, "found": one or two plain sentences on
+            what you read and what it says about this question, "unclear": for unsettled,
+            the one thing still not known that would settle it, "sources": the official
+            URLs you read }. Use "dismissed" only when you checked the official rule and
+            the finding is wrong; use "unsettled" when you could not settle it, so it stays
+            open. When the PR merges, this file closes the fixed and dismissed findings.
+            Every entry is kept on the finding either way: if the question ends up with
+            John, "found" and "unclear" are what he reads, so write them for him (no ids,
+            no jargon).
 
             Your fixes are checked by a second reviewer and then merged without a
             person reading them, so change a key or a fact only when its official
@@ -309,6 +324,11 @@ jobs:
             Also read ${{ steps.findings.outputs.resolutions }}: object to any
             "dismissed" entry whose finding you believe is right.
 
+            A finding marked "John decided" in the report is the owner's call: do not
+            object that no official source backs it. Object only when the change is not
+            what he decided, the explanation or a translated bank contradicts it, or the
+            change goes beyond it.
+
             Write ${{ runner.temp }}/verify.json:
             { "ok": true or false, "checked": <number of changed questions you checked>,
               "objections": [ { "id": "<examId>__<questionId>", "why": "one sentence" } ] }
@@ -345,8 +365,22 @@ jobs:
           f="${{ steps.findings.outputs.resolutions }}"
           if [ -f "$f" ]; then
             cp "$f" "$RUNNER_TEMP/resolutions.json"
-            echo "settled=true" >> "$GITHUB_OUTPUT"
+            echo "notes=true" >> "$GITHUB_OUTPUT"
+            # Only fixed or dismissed entries settle anything; unsettled ones stay open.
+            if python3 -c 'import json,sys; sys.exit(0 if any(r.get("status") in ("fixed","dismissed") for r in json.load(open(sys.argv[1]))) else 1)' "$f"; then
+              echo "settled=true" >> "$GITHUB_OUTPUT"
+            fi
           fi
+
+      # What the fix run found on every finding, kept on the finding whether or
+      # not the PR merges (lib/auditFixNotes.ts). A finding the audit later gives
+      # up on reaches John with these notes, never "No note recorded".
+      - name: Record what the fix run found
+        if: ${{ steps.keep.outputs.notes == 'true' }}
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
+        run: npx tsx scripts/question-audit.ts --notes "$RUNNER_TEMP/resolutions.json"
 
       - name: Open PR
         id: pr

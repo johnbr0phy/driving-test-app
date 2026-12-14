@@ -5,15 +5,16 @@ import { useAuth } from "@/contexts/AuthContext";
 import { CARD, ShowAllButton, TabError, TabHeader, TabLoading, fmtUpdated, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
 import type { ClosedReport, QuestionHealthPayload } from "@/lib/server/questionHealth";
 import { REPORT_REASONS } from "@/lib/questionQuality";
-import type { OwnerReplyDecision } from "@/lib/reportOutcome";
+import type { HeldChoice, HeldReportCard } from "@/lib/heldReportCard";
 
 // Question quality. The daily audit settles flags and student reports and
 // fixes findings in PRs that merge themselves, the source triage settles
 // changed pages, the weekly exam upkeep applies dated exam changes and yearly
 // reviews, and every student who reported a question with an email is told how
 // it ended. One thing waits for John (Dec 12 2026): a report the audit could
-// not settle ("Not confirmed") is held with no student email until he picks a
-// reply here ("Reports waiting for you", POST /api/admin/questions). Data from
+// not settle ("Not confirmed") is held with no student email until he makes
+// the call here ("Reports waiting for you", POST /api/admin/questions) or on the
+// review dashboard (app/api/review/held-reports). Data from
 // /api/admin/questions (lib/server/questionHealth.ts).
 
 const REASON_LABEL: Record<string, string> = Object.fromEntries(REPORT_REASONS.map((r) => [r.value, r.label]));
@@ -48,35 +49,42 @@ function Row({ label, children }: { label: string; children: ReactNode }) {
   );
 }
 
-// John's choices for a held report. Each reply is the email the student gets
-// (lib/reportReplyCopy.ts), in the language they reported in.
-const DECISIONS: { decision: OwnerReplyDecision; label: string; confirm: string }[] = [
-  { decision: "kept", label: "Reply: kept as is", confirm: "Email the student that the question was checked and kept as it is?" },
-  { decision: "right", label: "Reply: the answer stands", confirm: "Email the student that the answer matches the official source?" },
-  { decision: "fixed", label: "Reply: fixed", confirm: "Email the student that the question was fixed? Do this only after the fix is merged." },
-  { decision: "none", label: "Close, no email", confirm: "Close this report without emailing the student?" },
-];
+const isMarked = (c: HeldReportCard, option: string) => !!c.markedAnswer && c.markedAnswer.split("; ").includes(option);
 
-function HeldReports({ held, onDone }: { held: ClosedReport[]; onDone: () => void }) {
+// A held report as John's decision card (lib/heldReportCard.ts): the question,
+// the marked answer, the student's words, what the audit found, what is still
+// unclear, and his choices, each saying what the student gets and what happens
+// to the question. The review dashboard shows the same card.
+function HeldReports({ held, onDone }: { held: HeldReportCard[]; onDone: () => void }) {
   const { user } = useAuth();
   const [busy, setBusy] = useState<string | null>(null);
   const [done, setDone] = useState<Record<string, string>>({});
+  const [editing, setEditing] = useState<{ id: string; choice: HeldChoice; detail: string } | null>(null);
   const list = useTopN(held);
 
-  const decide = async (r: ClosedReport, d: (typeof DECISIONS)[number]) => {
-    if (!window.confirm(r.hasEmail || d.decision === "none" ? d.confirm : "Mark this report done? The student left no address, so no email goes out.")) return;
-    setBusy(r.id);
+  const decide = async (c: HeldReportCard, choice: HeldChoice, detail = "") => {
+    if (choice.needsDetail && !detail.trim()) return;
+    if (!window.confirm(`${choice.label}?\n\n${choice.email}\n${choice.question}`)) return;
+    setBusy(c.id);
     try {
       const token = await user?.getIdToken();
       const res = await fetch("/api/admin/questions", {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
-        body: JSON.stringify({ id: r.id, decision: d.decision }),
+        body: JSON.stringify({ id: c.id, decision: choice.decision, detail }),
       });
       const body = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(body.error || `Error ${res.status}`);
-      const text = d.decision === "none" || !r.hasEmail ? "Closed, no email sent." : body.reply === "sent" || body.reply === "already" ? "Reply emailed." : "Saved. The email failed and goes out at the next daily reply run.";
-      setDone((m) => ({ ...m, [r.id]: text }));
+      const text =
+        body.reply === "after_fix"
+          ? "Sent to the next audit run. The student is emailed once the change merges."
+          : body.reply === "none"
+            ? "Closed, no email sent."
+            : body.reply === "sent" || body.reply === "already"
+              ? "Reply emailed."
+              : "Saved. The email failed and goes out at the next daily reply run.";
+      setDone((m) => ({ ...m, [c.id]: text }));
+      setEditing(null);
       onDone();
     } catch (e) {
       window.alert(`Could not save: ${e instanceof Error ? e.message : "try again"}`);
@@ -89,41 +97,87 @@ function HeldReports({ held, onDone }: { held: ClosedReport[]; onDone: () => voi
     <section className={`${CARD} border-amber-300 dark:border-amber-700`}>
       <h2 className="font-semibold">Reports waiting for you ({held.length})</h2>
       <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
-        The audit could not settle these after 3 fix runs, so the question was kept as it is. No student has been emailed. Pick the reply they get, or close it with no email.
-        Pick &ldquo;fixed&rdquo; only once the fix is merged.
+        The audit could not settle these after 3 fix runs, so each question was kept as it is. No student has been emailed until you decide.
       </p>
       <ul className="mt-3 divide-y divide-gray-100 dark:divide-gray-800">
-        {list.shown.map((r) => (
-          <li key={r.id} className="py-3 text-sm">
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-              <span className={`inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold ${REPORT_OUTCOME.kept.style}`}>{REPORT_OUTCOME.kept.verdict}</span>
-              <span className="text-gray-500 dark:text-gray-400">
-                {r.examId} · {r.questionId} · {fmtUpdated(r.at)}
-              </span>
-            </div>
-            <dl className="mt-2 space-y-1">
-              <Row label="Student said">
-                {REASON_LABEL[r.reason] ?? r.reason}
-                {r.note && <span className="block italic text-gray-600 dark:text-gray-300">&ldquo;{r.note}&rdquo;</span>}
+        {list.shown.map((c) => (
+          <li key={c.id} className="py-4 text-sm">
+            <p className="text-gray-500 dark:text-gray-400">
+              {c.examName} · {c.questionId} · reported {fmtUpdated(c.reportedAt)}
+              {c.lang !== "en" ? ` · in ${c.lang}` : ""}
+            </p>
+            <dl className="mt-2 space-y-1.5">
+              <Row label="Question">
+                {c.question ?? "No longer in the bank."}
+                {c.options.length > 0 && (
+                  <ul className="mt-1 space-y-0.5">
+                    {c.options.map((o, i) => (
+                      <li key={i} className={isMarked(c, o) ? "font-semibold text-gray-900 dark:text-gray-50" : "text-gray-600 dark:text-gray-300"}>
+                        {"ABCDEF"[i]}) {o}
+                        {isMarked(c, o) ? " (marked right)" : ""}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </Row>
-              <Row label="We checked">{r.checked || "No note recorded."}</Row>
-              <Row label="Reply">{r.hasEmail ? `Held${r.lang !== "en" ? ` (${r.lang})` : ""}` : "Guest left no address: nothing to send"}</Row>
+              {c.markedAnswer && <Row label="Marked answer">{c.markedAnswer}</Row>}
+              <Row label="Student said">
+                {c.studentSaid.reason}
+                {c.studentSaid.words && <span className="block italic text-gray-600 dark:text-gray-300">&ldquo;{c.studentSaid.words}&rdquo;</span>}
+              </Row>
+              <Row label="We found">
+                <ul className="list-disc pl-4 space-y-0.5">
+                  {c.found.map((f, i) => (
+                    <li key={i}>{f}</li>
+                  ))}
+                </ul>
+              </Row>
+              <Row label="Still unclear">{c.unclear}</Row>
             </dl>
-            {done[r.id] ? (
-              <p className="mt-2 text-green-700 dark:text-green-400">{done[r.id]}</p>
+            {done[c.id] ? (
+              <p className="mt-2 text-green-700 dark:text-green-400">{done[c.id]}</p>
             ) : (
-              <div className="mt-2 flex flex-wrap gap-2">
-                {(r.hasEmail ? DECISIONS : DECISIONS.filter((d) => d.decision === "none")).map((d) => (
-                  <button
-                    key={d.decision}
-                    type="button"
-                    disabled={busy !== null}
-                    onClick={() => decide(r, d)}
-                    className="rounded-md border border-gray-300 dark:border-gray-700 px-2.5 py-1 text-xs font-medium text-gray-800 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800 disabled:opacity-50"
-                  >
-                    {r.hasEmail ? d.label : "Mark done"}
-                  </button>
-                ))}
+              <div className="mt-3">
+                <p className="font-medium text-gray-900 dark:text-gray-50">What should we do?</p>
+                <ul className="mt-1 space-y-1.5">
+                  {c.choices.map((ch) => (
+                    <li key={ch.decision} className="flex flex-wrap items-start gap-2">
+                      <button
+                        type="button"
+                        disabled={busy !== null}
+                        onClick={() => (ch.needsDetail ? setEditing({ id: c.id, choice: ch, detail: ch.detail ?? "" }) : decide(c, ch))}
+                        className="rounded-md border border-gray-300 dark:border-gray-700 px-2.5 py-1 text-xs font-medium text-gray-800 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800 disabled:opacity-50"
+                      >
+                        {ch.label}
+                      </button>
+                      <span className="text-xs text-gray-500 dark:text-gray-400 pt-1">
+                        {ch.email} Question: {ch.question}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                {editing?.id === c.id && (
+                  <div className="mt-2 space-y-1">
+                    <label className="block text-xs text-gray-600 dark:text-gray-300">
+                      {editing.choice.decision === "change" ? "What should the answer be?" : "How should it read?"}
+                      <textarea
+                        value={editing.detail}
+                        onChange={(e) => setEditing({ ...editing, detail: e.target.value })}
+                        rows={2}
+                        maxLength={500}
+                        className="mt-1 block w-full rounded-md border border-gray-300 dark:border-gray-700 bg-transparent p-1.5 text-sm"
+                      />
+                    </label>
+                    <button
+                      type="button"
+                      disabled={busy !== null || !editing.detail.trim()}
+                      onClick={() => decide(c, editing.choice, editing.detail)}
+                      className="rounded-md bg-gray-900 dark:bg-gray-100 px-2.5 py-1 text-xs font-medium text-white dark:text-gray-900 disabled:opacity-50"
+                    >
+                      Send to the audit
+                    </button>
+                  </div>
+                )}
               </div>
             )}
           </li>

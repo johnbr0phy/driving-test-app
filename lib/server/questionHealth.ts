@@ -7,6 +7,8 @@ import { loadFlagReviews } from "@/lib/server/questionFlagReviews";
 import { readHandledWeek } from "@/lib/server/ownerWatch";
 import { isHeldForOwner, replyOutcomeOf, type ReplyOutcome } from "@/lib/reportOutcome";
 import { HELD_REPORT_DAYS } from "@/lib/server/ownerWatch";
+import type { HeldReportCard } from "@/lib/heldReportCard";
+import { buildHeldReportCards } from "@/lib/server/heldReportCards";
 
 // The /admin Questions tab (components/admin/QuestionsTab.tsx): a log of what
 // the question automation did. The daily audit settles flags and student
@@ -15,7 +17,8 @@ import { HELD_REPORT_DAYS } from "@/lib/server/ownerWatch";
 // changes and yearly reviews, and every student who left an email is told how
 // their report ended. One thing waits for John (Dec 12 2026): a report the
 // audit could not settle ("Not confirmed") is held, with no student email,
-// until he picks a reply (`held`, acted on by POST /api/admin/questions).
+// until he decides it (`held`, decision cards from lib/heldReportCard.ts,
+// acted on by POST /api/admin/questions or the review dashboard's feed).
 
 export interface ClosedFinding {
   examId: string;
@@ -50,6 +53,8 @@ export interface ClosedReport {
   replyAt: string | null;
   lang: string;
   at: string;
+  /** When the student filed it. */
+  createdAt?: string;
 }
 
 export interface QuestionHealthPayload {
@@ -59,14 +64,56 @@ export interface QuestionHealthPayload {
   inProgress: { findings: number; reports: number; flags: number; sources: number };
   findings: ClosedFinding[];
   reports: ClosedReport[];
-  /** Reports the audit could not settle, waiting for John to pick a reply. Oldest first. */
-  held: ClosedReport[];
+  /** Reports the audit could not settle, waiting for John to decide, as decision cards. Oldest first. */
+  held: HeldReportCard[];
   /** Dated exam changes not done yet: the weekly upkeep takes each when it is due. */
   upcoming: { exam: string; date: string; what: string; recheck?: string }[];
   generatedAt: string;
 }
 
 const DAY = 86_400_000;
+
+type ReportDoc = FirebaseFirestore.QueryDocumentSnapshot;
+
+function toReport(d: ReportDoc): ClosedReport {
+  const r = d.data();
+  const held = isHeldForOwner(r);
+  const closed = Boolean(r.ownerDecidedAt) && r.ownerDecision === "none";
+  return {
+    id: d.id,
+    examId: r.examId,
+    questionId: r.questionId,
+    reason: r.reason,
+    note: r.note ?? "",
+    checked: r.closedReason ?? "",
+    outcome: replyOutcomeOf(r) ?? "kept",
+    reply: r.emailedAt ? "sent" : held ? "held" : closed ? "closed" : r.email ? "queued" : "no_email",
+    replyAt: r.emailedAt ?? null,
+    hasEmail: Boolean(r.email),
+    ownerDecided: Boolean(r.ownerDecidedAt),
+    lang: r.lang ?? "en",
+    at: r.closedAt,
+    ...(r.createdAt ? { createdAt: r.createdAt } : {}),
+  };
+}
+
+const heldCards = (db: FirebaseFirestore.Firestore, docs: ReportDoc[], reviews: Awaited<ReturnType<typeof loadFlagReviews>>) =>
+  buildHeldReportCards(
+    db,
+    docs
+      .filter((d) => isHeldForOwner(d.data()))
+      .map(toReport)
+      .sort((a, b) => a.at.localeCompare(b.at)),
+    reviews,
+  );
+
+/** Only the held reports, as decision cards: the review dashboard's feed (app/api/review/held-reports). */
+export async function buildHeldReportFeed(): Promise<{ cards: HeldReportCard[]; generatedAt: string }> {
+  const db = getAdminDb();
+  const heldSince = new Date(Date.now() - HELD_REPORT_DAYS * DAY).toISOString();
+  const [snap, reviews] = await Promise.all([db.collection("questionReports").where("closedAt", ">=", heldSince).get(), loadFlagReviews(db)]);
+  return { cards: await heldCards(db, snap.docs, reviews), generatedAt: new Date().toISOString() };
+}
 
 export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
   const db = getAdminDb();
@@ -108,35 +155,12 @@ export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
     .sort((a, b) => b.at.localeCompare(a.at))
     .slice(0, 100);
 
-  const toReport = (d: (typeof closedReports.docs)[number]): ClosedReport => {
-    const r = d.data();
-    const held = isHeldForOwner(r);
-    const closed = Boolean(r.ownerDecidedAt) && r.ownerDecision === "none";
-    return {
-      id: d.id,
-      examId: r.examId,
-      questionId: r.questionId,
-      reason: r.reason,
-      note: r.note ?? "",
-      checked: r.closedReason ?? "",
-      outcome: replyOutcomeOf(r) ?? "kept",
-      reply: r.emailedAt ? "sent" : held ? "held" : closed ? "closed" : r.email ? "queued" : "no_email",
-      replyAt: r.emailedAt ?? null,
-      hasEmail: Boolean(r.email),
-      ownerDecided: Boolean(r.ownerDecidedAt),
-      lang: r.lang ?? "en",
-      at: r.closedAt,
-    };
-  };
   const reports: ClosedReport[] = closedReports.docs
     .filter((d) => (d.data().closedAt ?? "") >= since)
     .map(toReport)
     .sort((a, b) => b.at.localeCompare(a.at))
     .slice(0, 100);
-  const held: ClosedReport[] = closedReports.docs
-    .filter((d) => isHeldForOwner(d.data()))
-    .map(toReport)
-    .sort((a, b) => a.at.localeCompare(b.at));
+  const held = await heldCards(db, closedReports.docs, reviews);
 
   const audit = auditSnap.docs[0]?.data();
   const upcoming = (FRESHNESS.events as { exam: string; date: string; what: string; done?: string; recheck?: string }[])

@@ -112,10 +112,8 @@ export default function PrivacyPage() {
                 went to. If you received a gift and don&apos;t want it, ignore the email or ask us to delete it. If you agreed to emails from Tigertest, we may tell you before a gift season in your country (Christmas, Diwali, Eid and others) that you can send Premium as a gift; we use the country you picked on Tigertest, or the country of the test you study, to choose which.
               </li>
               <li>
-                <strong>Gift links.</strong> When analytics is allowed, we may test where to show a gift link
-                after a Premium purchase. We keep the test group and start date on your account and compare
-                signed-in gift purchases over the following seven days. Deleting your account removes the group
-                and start date. We also count visits and gift sales by the link used.
+                <strong>Gift links.</strong> We count visits and gift sales by the link used. If you took part
+                in our past gift link test, deleting your account removes the group and start date we recorded.
               </li>
               <li>
                 <strong>AI assistants:</strong> if you connect Claude, ChatGPT or another assistant, the sign-in link

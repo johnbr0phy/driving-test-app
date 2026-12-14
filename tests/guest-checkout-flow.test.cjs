@@ -807,7 +807,7 @@ for (const amount of [400, 999]) {
     const id = 'cs_gift', intent = 'pi_gift', giftId = 'example';
     const now = new Date().toISOString();
     rows.set('gifts/' + giftId, {
-      status: 'pending', stripeSessionId: id, buyerUid: 'buyer', code: 'K7QM9XPDRT3W',
+      status: 'pending', stripeSessionId: id, buyerUid: 'buyer', source: 'welcome', code: 'K7QM9XPDRT3W',
       fromName: 'A', recipientEmail: 'recipient@example.com', recipientName: 'B', message: '',
       sendNow: true, sendAt: now, createdAt: now,
     });
@@ -827,10 +827,9 @@ for (const amount of [400, 999]) {
     const gift = rows.get('gifts/' + giftId);
     assert.equal(gift.status, 'paid');
     assert.equal(receipts.length, 2); // One buyer receipt and one delivery, even on replay.
-    const assignments = new Map([['buyer', { arm: 'welcome', startedAt: now }]]);
-    const report = summarizeGifts([{ id: giftId, ...gift }], [payment], new Set(), Date.now() + 8 * 86400_000, {}, assignments);
+    const report = summarizeGifts([{ id: giftId, ...gift }], [payment], new Set());
     assert.equal(report.revenueCents, 999 - amount);
-    assert.equal(report.placements.find(row => row.arm === 'welcome').revenueCents, 999 - amount);
+    assert.equal(report.bySource.find(row => row.source === 'welcome').revenueCents, 999 - amount);
   });
 }
 

@@ -427,7 +427,7 @@ function PurchaseBanner({ exam }: { exam: ExamV2Config }) {
         <p className="mt-0.5 text-xs text-green-700 dark:text-green-300">
           {ui.premiumUnlocked(exam.shortName, ui.otherPremiumExams)}
         </p>
-        {exam.premium && <GiftPlacement position="welcome" examId={exam.id} />}
+        {exam.premium && <GiftPlacement examId={exam.id} />}
       </div>
       <button type="button" onClick={dismiss} className="text-green-600 dark:text-green-400 hover:text-green-800 dark:hover:text-green-300" aria-label={ui.dismiss}>
         &times;

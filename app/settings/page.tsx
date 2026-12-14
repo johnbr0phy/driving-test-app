@@ -31,7 +31,6 @@ import { hasTigerSet } from "@/lib/tigerAssets";
 import { ThemeSegmentedControl } from "@/components/ThemeToggle";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { DeleteAccountSection } from "@/components/DeleteAccountSection";
-import { GiftPlacement } from "@/components/gift/GiftPlacement";
 
 export default function SettingsPage() {
   const router = useRouter();
@@ -157,7 +156,6 @@ export default function SettingsPage() {
                 <div className="min-w-0">
                   <div className="text-sm text-gray-600 dark:text-gray-300">{t("settings.signedInAs")}</div>
                   <div className="font-medium text-gray-900 dark:text-gray-50 truncate">{user.email}</div>
-                  <GiftPlacement position="settings" />
                   {canUseGooglePhoto ? (
                     <button
                       type="button"

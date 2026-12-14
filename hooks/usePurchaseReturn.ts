@@ -51,7 +51,8 @@ export function usePurchaseReturn(): { justPurchased: boolean; dismiss: () => vo
           stripePaymentId: sessionId,
         });
         setJustPurchased(true);
-        router.replace(pathname);
+        // Keep Common Mistakes selected after checkout, including on refresh.
+        router.replace(params.get("tab") === "community" ? `${pathname}?tab=community` : pathname);
       } catch (err) {
         console.error("Failed to verify purchase:", err);
       }

@@ -1,5 +1,7 @@
 "use client";
 
+import { observeGuestStats } from "@/lib/guestStatsEntry";
+
 // v2 dashboard in the Tigertest style: goal first, then a numbered step list
 // (one mastery drill per skill area, then the full timed test) with stamps
 // that turn green, and the tiger calming down as steps complete. Built on the
@@ -371,7 +373,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             })}
           </div>
 
-          <Link href={routes.stats} className="block mt-6">
+          <Link href={routes.stats} data-guest-stats="dashboard" ref={observeGuestStats} className="block mt-6">
             <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex items-center gap-3 hover:shadow-md transition-shadow">
               <div className="w-8 h-8 rounded-full bg-brand-light flex items-center justify-center flex-shrink-0">
                 <BarChart3 className="h-4 w-4 text-brand-dark" />

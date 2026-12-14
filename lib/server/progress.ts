@@ -861,17 +861,26 @@ export async function resetTrainingSet(
   const db = getAdminDb();
   const userRef = db.collection('users').doc(userId);
 
-  const snap = await userRef.get();
-  if (!snap.exists) return { ok: false, code: 'USER_NOT_FOUND', message: 'User not found.' };
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(userRef);
+    if (!snap.exists) return { ok: false as const, code: 'USER_NOT_FOUND', message: 'User not found.' };
 
-  const now = new Date().toISOString();
-  await userRef.update({
-    'mcpProgressRevisions.catalog': ProgressFieldValue.increment(1),
-    [`trainingSets.${setId}`]: { masteredIds: [], wrongQueue: [] },
-    lastUpdated: now,
+    // Check access without the saved work this reset would erase.
+    const data = snap.data() as FirestoreUserDoc;
+    if (!dmvSetUnlocked(setId, !!data.subscription?.isPremium)) {
+      return {
+        ok: false as const,
+        code: 'PREMIUM_REQUIRED',
+        message: `Restarting training set ${setId} requires Tigertest Premium. Your progress is unchanged.`,
+      };
+    }
+    tx.update(userRef, {
+      'mcpProgressRevisions.catalog': ProgressFieldValue.increment(1),
+      [`trainingSets.${setId}`]: { masteredIds: [], wrongQueue: [] },
+      lastUpdated: new Date().toISOString(),
+    });
+    return { ok: true as const, data: { setId } };
   });
-
-  return { ok: true, data: { setId } };
 }
 
 export async function getTrainingSetData(

@@ -17,6 +17,7 @@ import { useSound } from "@/hooks/useSound";
 import { Fireworks } from "@/components/Fireworks";
 import { AchievementCelebration } from "@/components/AchievementCelebration";
 import { AccessibleOverlay } from "@/components/AccessibleOverlay";
+import { dmvSetUnlocked } from "@/lib/dmvAccess";
 import { DMV_ROUTES } from "@/lib/examRoutes";
 import { FocusBar } from "@/components/FocusBar";
 import Link from "next/link";
@@ -47,7 +48,7 @@ function TrainingPageContent() {
   const selectedState = useStore((state) => state.selectedState);
   const isGuest = useStore((state) => state.isGuest);
   const inClass = inClassFor(useClassMemberships(), DMV_EXAM_ID);
-  const [paywallOpen, setPaywallOpen] = useState(false);
+  const [paywallItem, setPaywallItem] = useState<string | null>(null);
   // Picked after mount so the server HTML and first client render match.
   const [ctaIndex, setCtaIndex] = useState(0);
   useEffect(() => setCtaIndex(Math.floor(Math.random() * en.testCtas.length)), []);
@@ -59,7 +60,9 @@ function TrainingPageContent() {
   const dmvAnswered = v1GuestCounts(selectedState, completedTests, trainingAnswerHistory).answered;
   const sharePrompt = useSharePrompt(hydrated && premiumReady && !isPremium && language === "en", dmvAnswered, "dmv_training");
 
-  const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: "training_set_4", itemId: "training_header_stats" });
+  // Class access covers Stats. Starting a new training set follows the dashboard rules.
+  const paywallOpen = paywallItem !== null && !isPremium && (paywallItem !== "training_header_stats" || !inClass);
+  const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: "training_set_4", itemId: paywallItem ?? undefined });
   const training = useStore((state) => state.training);
   const trainingSets = useStore((state) => state.trainingSets);
   const answerTrainingQuestion = useStore((state) => state.answerTrainingQuestion);
@@ -117,16 +120,8 @@ function TrainingPageContent() {
 
   // Redirect to onboarding if no state selected, or gate locked sets
   useEffect(() => {
-    if (hydrated && !selectedState) {
-      router.push("/dmv/dashboard");
-      return;
-    }
-    if (!hydrated || setNumber === null) return;
-    if (!isTrainingSetUnlocked(setNumber)) {
-      router.push("/dmv/dashboard");
-      return;
-    }
-  }, [hydrated, selectedState, setNumber, isTrainingSetUnlocked, router]);
+    if (hydrated && (!selectedState || accessLocked)) router.push(DMV_ROUTES.dashboard);
+  }, [hydrated, selectedState, accessLocked, router]);
 
   const handleFireworksComplete = useCallback(() => setShowFireworks(false), []);
 
@@ -244,8 +239,22 @@ function TrainingPageContent() {
     loadNextQuestion();
   };
 
-  const handlePracticeAgain = () => {
+  const handlePracticeAgain = (confirmed: boolean) => {
     if (setNumber) {
+      // A reset discards the progress that allowed this learner to resume.
+      // Check fresh access on both taps, before offering or applying the reset.
+      if (!dmvSetUnlocked(setNumber, useStore.getState().hasPremiumAccess())) {
+        const item = `set_${setNumber}`;
+        setShowResetConfirm(false);
+        trackPaywallHit(item, `Training Set ${setNumber}`, "training_set_4");
+        trackViewItem("training_set_4");
+        setPaywallItem(item);
+        return;
+      }
+      if (!confirmed) {
+        setShowResetConfirm(true);
+        return;
+      }
       resetTrainingSet(setNumber);
       setShowSetComplete(false);
       setShowResetConfirm(false);
@@ -303,7 +312,7 @@ function TrainingPageContent() {
         </AccessibleOverlay>
       )}
 
-      {showSetComplete && isSetMode && (
+      {showSetComplete && isSetMode && !paywallOpen && (
         <AccessibleOverlay
           aria-label={celebrationCopy.set}
           onClose={() => router.push(dashboardHref)}
@@ -334,13 +343,13 @@ function TrainingPageContent() {
                   />
                 )}
                 {!isGuest && <Button asChild variant="ghost"><Link href={DMV_ROUTES.stats} onClick={() => noteStatsSource("done_link")}>{t("results.viewStats")}</Link></Button>}
-                <Button ref={retryButtonRef} variant="ghost" onClick={() => setShowResetConfirm(true)}>{t("results.tryAgain")}</Button>
+                <Button ref={retryButtonRef} variant="ghost" onClick={() => handlePracticeAgain(false)}>{t("results.tryAgain")}</Button>
               </div>
               {showResetConfirm && (
                 <div ref={resetConfirmRef} role="group" aria-label={t("trainingPage.resetConfirm")} className="mt-2 rounded-xl border border-gray-200 bg-white p-4 text-left dark:border-gray-700 dark:bg-gray-900">
                   <p className="mb-3 text-sm text-gray-600 dark:text-gray-300">{t("trainingPage.resetConfirm")}</p>
                   <div className="flex gap-2">
-                    <Button variant="outline" className="flex-1" onClick={handlePracticeAgain}>{t("trainingPage.resetYes")}</Button>
+                    <Button variant="outline" className="flex-1" onClick={() => handlePracticeAgain(true)}>{t("trainingPage.resetYes")}</Button>
                     <Button variant="ghost" className="flex-1" onClick={() => { setShowResetConfirm(false); retryButtonRef.current?.focus(); }}>{t("common.cancel")}</Button>
                   </div>
                 </div>
@@ -379,7 +388,7 @@ function TrainingPageContent() {
                 // the Today tab's per-paywall rate lines up.
                 trackPaywallHit("training_header_stats", "Training Header Stats", "training_set_4");
                 trackViewItem("training_set_4");
-                setPaywallOpen(true);
+                setPaywallItem("training_header_stats");
               }}
               className="max-w-[9.5rem] text-right text-sm font-medium leading-tight text-brand-dark transition-colors hover:text-brand-darker sm:max-w-none sm:leading-normal"
             >
@@ -463,10 +472,12 @@ function TrainingPageContent() {
 
       <PaywallModal
         examId="dmv"
-        open={paywallOpen && !isPremium && !inClass}
+        open={paywallOpen}
         onOpenChange={(open) => {
-          if (!open && paywallOpen) trackPaywallDismissed("training_set_4", "training_header_stats");
-          setPaywallOpen(open);
+          if (!open && paywallItem) {
+            trackPaywallDismissed("training_set_4", paywallItem);
+            setPaywallItem(null);
+          }
         }}
         feature="training_set_4"
         onUpgrade={handleUpgrade}

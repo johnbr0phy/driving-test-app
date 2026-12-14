@@ -23,7 +23,7 @@ import { useHydration } from "@/hooks/useHydration";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
-import { computeMissSummary } from "@/lib/missedQuestions";
+import { computeMissSummary, testMissNote } from "@/lib/missedQuestions";
 import { ExamConfig, TrainingPart, examFamilyId, examLandingPath, examTestLength, getExamById, examTrainingParts, getExamVariant, isMockTest, statePaperAt, trainingPartName, trainingPartOf } from "@/lib/exams";
 import { useTestSetMigration } from "@/hooks/useTestSetMigration";
 import { ExamStateLine, ExamStatePrompt } from "@/components/exam/ExamStatePicker";
@@ -287,7 +287,9 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
       : [];
     const attemptPoints = sessionsToAttemptPoints(testSessions, ui.dateLocale, exam.passPct);
     const isExpanded = expandedTest === testId;
-    const stillMissed = testMisses?.stillMissed ?? 0;
+    // Drillable misses: the CTA count must match what the drill can show.
+    const stillMissed = testMisses?.drillable ?? 0;
+    const missNote = testMissNote(testMisses);
     // Never true once the test has an attempt or is in progress.
     const locked = locks.testLocked(testId);
 
@@ -336,10 +338,10 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
         >
           {hasAttempts && testMisses && (
             <p className="text-xs mt-1 flex items-center gap-1.5">
-              {stillMissed === 0 && (
+              {missNote && (
                 <>
                   <span className="text-green-600 dark:text-green-400 font-semibold">
-                    {testMisses.everMissed > 0
+                    {missNote === "fixed"
                       ? t("dashboard.allMissesFixed")
                       : t("dashboard.perfectRecord")}
                   </span>

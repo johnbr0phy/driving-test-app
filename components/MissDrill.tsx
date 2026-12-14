@@ -71,9 +71,12 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
 
   const isPremium = hydrated ? hasPremiumAccess() : true;
 
-  const scoped = testFilter
-    ? summary.stillMissed.filter((e) => e.testNumber === testFilter)
-    : summary.stillMissed;
+  // One test's drill lists that test's own misses (a mock shares questions with
+  // the practice tests), the same list its dashboard card counts.
+  const scoped = useMemo(
+    () => (testFilter ? summary.stillMissedByTest.get(testFilter) ?? [] : summary.stillMissed),
+    [summary, testFilter]
+  );
 
   // Free misses (tests 1-2) float to the front so the locked ones stay a
   // contiguous tail — the upsell banner renders once, at the boundary.

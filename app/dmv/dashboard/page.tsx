@@ -18,7 +18,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { auth } from "@/lib/firebase";
 import { states } from "@/data/states";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
-import { computeMissSummary, isDrillFree } from "@/lib/missedQuestions";
+import { computeMissSummary, isDrillFree, testMissNote } from "@/lib/missedQuestions";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { DmvStatePrompt, DmvStateLine, useSuggestedState } from "@/components/dashboard/DmvStatePicker";
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
@@ -505,7 +505,9 @@ function DashboardContent() {
                       : "en-US"
             );
             const isExpanded = expandedTest === id;
-            const stillMissed = testMisses?.stillMissed ?? 0;
+            // Drillable misses: the CTA count must match what the drill can show.
+            const stillMissed = testMisses?.drillable ?? 0;
+            const missNote = testMissNote(testMisses);
 
             let testSubtitle = t("testCard.fiftyQuestions");
             if (activelyInProgress) {
@@ -587,10 +589,10 @@ function DashboardContent() {
                   >
                     {hasAttempts && !testLocked && testMisses && (
                       <p className="text-xs mt-1 flex items-center gap-1.5">
-                        {stillMissed === 0 && (
+                        {missNote && (
                           <>
                             <span className="text-green-600 dark:text-green-400 font-semibold">
-                              {testMisses.everMissed > 0
+                              {missNote === "fixed"
                                 ? t("dashboard.allMissesFixed")
                                 : t("dashboard.perfectRecord")}
                             </span>

@@ -127,3 +127,117 @@ test("historical opens count repeats and exclude non-US, gifts, unpaid, internal
     grossCents: 1998, refundsCents: 198, netCents: 1800, netCentsPer1000Opens: 180000,
   });
 });
+
+// Exercise the real client cache and API together. Each test gets one page load.
+function firstVisit(t) {
+  process.env.US_PREMIUM_PRICE_TEST = "baseline";
+  const calls = [];
+  for (const [name, value] of Object.entries({
+    window: { location: new URL("https://www.tigertest.io/rbt/dashboard") },
+    document: { cookie: "" },
+    navigator: { userAgent: req().headers.get("user-agent") },
+    localStorage: { getItem: () => null },
+    fetch: async (_url, options) => {
+      const body = options.body && JSON.parse(options.body);
+      calls.push(body ? (body.exposed ? "exposure" : "quote") : "base");
+      return (body ? POST : GET)(req({ cookie: document.cookie }, body));
+    },
+  })) {
+    const old = Object.getOwnPropertyDescriptor(globalThis, name);
+    Object.defineProperty(globalThis, name, { configurable: true, writable: true, value });
+    t.after(() => old ? Object.defineProperty(globalThis, name, old) : delete globalThis[name]);
+  }
+  for (const [name, exports] of Object.entries({
+    firebase: { auth: { currentUser: null, authStateReady: async () => {} } },
+    enrollment: { getBrowserId: () => "example-browser-42" },
+  })) {
+    const id = require.resolve("../lib/" + name + ".ts");
+    const old = require.cache[id];
+    require.cache[id] = { id, filename: id, loaded: true, exports };
+    t.after(() => old ? require.cache[id] = old : delete require.cache[id]);
+  }
+  const local = require.resolve("../lib/localPrice.ts");
+  delete require.cache[local];
+  t.after(() => delete require.cache[local]);
+  return { ...require("../lib/localPrice.ts"), calls };
+}
+
+test("a first US visit gets a baseline quote once the country cookie arrives", async t => {
+  const p = firstVisit(t);
+  assert.equal((await p.loadPremiumPrice()).amount, 9.99);
+  assert.equal(p.knownPremiumPrice().experiment, undefined);
+  document.cookie = "tt-cc=US";
+  const [a, b] = await Promise.all([p.loadPremiumPrice(), p.loadPremiumPrice()]);
+  assert.strictEqual(a, b);
+  assert.equal(a.experiment.test, PRICE_TESTS.baseline);
+  assert.equal(a.amount, 9.99);
+  assert.equal(store.size, 0);
+  await p.recordVisiblePrice();
+  await p.recordVisiblePrice();
+  assert.equal(p.priceCheckoutFields().priceOffer.test, PRICE_TESTS.baseline);
+  assert.deepEqual(p.calls, ["base", "base", "quote", "exposure"]);
+  assert.equal(store.size, 1);
+});
+
+test("a slow initial lookup cannot overwrite the measured offer", async t => {
+  const p = firstVisit(t);
+  const fetchPrice = global.fetch;
+  let release;
+  const delayed = new Promise(resolve => { release = resolve; });
+  global.fetch = async (...args) => {
+    const response = fetchPrice(...args);
+    if (p.calls.length === 1) await delayed;
+    return response;
+  };
+  const early = p.loadPremiumPrice();
+  document.cookie = "tt-cc=US";
+  const updated = p.loadPremiumPrice();
+  await new Promise(resolve => setImmediate(resolve));
+  release();
+  const ready = await updated;
+  assert.strictEqual(await early, ready);
+  assert.strictEqual(p.knownPremiumPrice(), ready);
+  assert.equal(ready.experiment.test, PRICE_TESTS.baseline);
+  assert.deepEqual(p.calls, ["base", "base", "quote"]);
+});
+
+test("permission changes never reprice a visible offer", async t => {
+  const p = firstVisit(t);
+  const shown = await p.loadPremiumPrice();
+  await p.recordVisiblePrice();
+  document.cookie = "tt-cc=US";
+  assert.strictEqual(await p.loadPremiumPrice(), shown);
+  assert.equal(p.priceCheckoutFields().priceOffer, undefined);
+  assert.deepEqual(p.calls, ["base"]);
+});
+
+test("a checkout started during the retry keeps its original quote", async t => {
+  const p = firstVisit(t);
+  const original = await p.loadPremiumPrice();
+  document.cookie = "tt-cc=US";
+  const retry = p.loadPremiumPrice();
+  const sent = p.priceCheckoutFields();
+  assert.strictEqual(await retry, original);
+  assert.deepEqual(p.priceCheckoutFields(), sent);
+  assert.equal(sent.priceOffer, undefined);
+  assert.equal(store.size, 0);
+});
+
+test("a failed retry keeps the original server price eligible for checkout", async t => {
+  const p = firstVisit(t);
+  const original = await p.loadPremiumPrice();
+  document.cookie = "tt-cc=US";
+  global.fetch = async () => new Response(null, { status: 503 });
+  assert.strictEqual(await p.loadPremiumPrice(), original);
+  assert.deepEqual(p.priceCheckoutFields(), { displayedPrice: { currency: "usd", amount: 9.99 } });
+});
+
+test("declining analytics keeps a first visit outside the baseline", async t => {
+  const p = firstVisit(t);
+  await p.loadPremiumPrice();
+  document.cookie = "tt-cc=US; tt-consent=denied";
+  await p.loadPremiumPrice();
+  await p.recordVisiblePrice();
+  assert.equal(p.priceCheckoutFields().priceOffer, undefined);
+  assert.deepEqual(p.calls, ["base"]);
+});

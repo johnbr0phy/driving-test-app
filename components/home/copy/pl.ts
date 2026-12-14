@@ -65,7 +65,7 @@ export const pl: HomeCopy = {
     },
     {
       q: "Czy Tigertest jest darmowy?",
-      a: "Każdy test można zacząć za darmo, bez konta, a większość egzaminów ma 100 lub więcej darmowych pytań. Opcjonalny jednorazowy zakup Premium (to nie subskrypcja) odblokowuje pozostałe pytania i testy próbne (w DMV po dwa ostatnie) oraz pełne statystyki każdego egzaminu.",
+      a: "Każdy test można zacząć za darmo, bez konta, a większość egzaminów ma 100 lub więcej darmowych pytań. Opcjonalny jednorazowy zakup Premium za 9,99 $ (to nie subskrypcja) odblokowuje pozostałe pytania i testy próbne (w DMV po dwa ostatnie) oraz pełne statystyki każdego egzaminu.",
     },
     {
       q: "Czy potrzebuję konta?",

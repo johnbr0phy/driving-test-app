@@ -82,7 +82,7 @@ export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<Ap
   const token = user ? await user.getIdToken() : null;
   const response = await requestSession(opts, token, user?.email, true);
   if (!response.ok) throw new Error("Apple Pay unavailable");
-  const { clientSecret, sessionId, returnUrl } = await response.json();
+  const { clientSecret, sessionId, returnUrl, checkoutPrice } = await response.json();
   if (!isCurrentBuyer() || !isCurrentOffer() || typeof clientSecret !== "string" || !clientSecret || typeof sessionId !== "string" ||
       typeof returnUrl !== "string" || new URL(returnUrl).origin !== window.location.origin) {
     throw new Error("Invalid wallet session");
@@ -97,7 +97,7 @@ export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<Ap
     },
     onConfirm() {
       if (!isCurrentBuyer()) return;
-      trackCheckoutStep("begin_checkout", context(), feature);
+      trackCheckoutStep("begin_checkout", context(), feature, checkoutPrice);
     },
     onError() {
       trackCheckoutStep("checkout_error", context(), feature, "rejected");
@@ -140,7 +140,7 @@ export async function startCheckout(opts: CheckoutOptions): Promise<void> {
       return;
     }
     if (typeof data?.checkoutUrl === "string" && data.checkoutUrl) {
-      trackCheckoutStep("begin_checkout", context(), feature);
+      trackCheckoutStep("begin_checkout", context(), feature, data.checkoutPrice);
       failure = "redirect";
       window.location.href = data.checkoutUrl;
     } else {

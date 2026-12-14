@@ -53,7 +53,7 @@ export const fr: HomeCopy = {
     },
     {
       q: "Tigertest est-il gratuit ?",
-      a: "Tous les tests se commencent gratuitement, sans compte, et la plupart des examens ont 100 questions gratuites ou plus. Un achat Premium facultatif et unique (pas un abonnement) débloque le reste des questions et des tests d'entraînement (les deux derniers de chaque pour le DMV) et les statistiques complètes de chaque examen.",
+      a: "Tous les tests se commencent gratuitement, sans compte, et la plupart des examens ont 100 questions gratuites ou plus. Un achat Premium facultatif et unique de 9,99 $ (pas un abonnement) débloque le reste des questions et des tests d'entraînement (les deux derniers de chaque pour le DMV) et les statistiques complètes de chaque examen.",
     },
     {
       q: "Faut-il un compte ?",

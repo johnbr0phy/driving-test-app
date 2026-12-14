@@ -154,7 +154,7 @@ async function quizMeResult(uid: string, quiz: QuizDoc) {
   return { quiz: quiz.code, title: quiz.title, by: quiz.ownerName, complete: false, question: next.question, progress: next.progress, answerWith: { tool: 'answer', quiz: quiz.code }, url: links.url };
 }
 
-/** The DMV side of quiz_me: the first training set that is not yet mastered, on the person's state. */
+/** The DMV side of quiz_me: the first accessible, unmastered set in the person's state. */
 async function dmvQuizMe(uid: string) {
   const user = await getUser(uid);
   if (!user) return fail('USER_NOT_FOUND', 'User not found.');
@@ -162,9 +162,15 @@ async function dmvQuizMe(uid: string) {
     return fail('STATE_REQUIRED', 'Ask which US state the person is taking the DMV test in, call set_user_state with its two-letter code, then call quiz_me with "dmv" again.');
   }
   const issuerUrl = process.env.MCP_OAUTH_ISSUER_URL ?? '';
+  let firstLockedSet: number | undefined;
   for (const setId of [1, 2, 3, 4] as const) {
     const [progress, setData] = await Promise.all([getTrainingSetProgress(uid, setId), getTrainingSetData(uid, setId)]);
     if (!progress || !setData) return fail('USER_NOT_FOUND', 'User not found.');
+    // A later set may already be in progress, even if this one is locked.
+    if (!dmvSetUnlocked(setId, !!user.subscription?.isPremium, setData)) {
+      firstLockedSet ??= setId;
+      continue;
+    }
     const raw = getNextTrainingSetQuestion(setId, user.selectedState, setData.masteredIds, setData.wrongQueue, null, user.language as 'en' | 'es');
     if (!raw) continue;
     return ok({
@@ -174,6 +180,15 @@ async function dmvQuizMe(uid: string) {
       question: formatQuestion(raw, issuerUrl),
       progress: { set: setId, mastered: progress.masteredCount, total: progress.total, wrongQueueSize: progress.wrongQueueLength },
       answerWith: { tool: 'answer', quiz: 'dmv' },
+    });
+  }
+  if (firstLockedSet !== undefined) {
+    return ok({
+      quiz: 'dmv',
+      complete: false,
+      locked: true,
+      message: `The free DMV training sets are mastered. Training set ${firstLockedSet} needs Tigertest Premium. Suggest a free practice test (start_practice_test 1 or 2) or upgrading.`,
+      premium: { url: `${siteUrl()}/upgrade` },
     });
   }
   return ok({ quiz: 'dmv', complete: true, message: 'All four DMV training sets are mastered. Suggest a full practice test (start_practice_test) or reset_training_set.' });
@@ -191,8 +206,10 @@ async function dmvAnswer(uid: string, questionId: string, letter: string) {
     const result = await answerTrainingSetQuestion(uid, setId, questionId, isCorrect);
     if (!result.ok) return fail(result.code, result.message);
     const after = await dmvQuizMe(uid);
-    const nextQuestion = 'isError' in after ? null : (JSON.parse(after.content[0].text) as { question?: unknown; complete?: boolean });
+    const nextQuestion = 'isError' in after ? null : (JSON.parse(after.content[0].text) as { question?: unknown; locked?: boolean });
     return ok({
+      // Keep the lock details when the last accessible set is mastered.
+      ...(nextQuestion?.locked ? nextQuestion : {}),
       quiz: 'dmv',
       isCorrect,
       correctAnswer: question.correctAnswer,
@@ -1247,7 +1264,7 @@ const tools: ToolEntry[] = [
   {
     name: 'quiz_me',
     description:
-      'Start (or continue) quizzing the person and get the first question. `quiz` is a 6-character quiz code from a tigertest.io/q/<CODE> link, the word "dmv" for their DMV permit test, or a few words to search their own quizzes and the public library (e.g. "British phrases"). If the words match several quizzes, the result lists candidates and asks you to pick one by code. Then show the question with all four options on separate lines ("A. ...", "B. ...") and wait for the person to answer; send their letter to `answer`, which grades it and returns the next question, so you only need these two tools for a whole session. Missed questions come back until they are answered right; progress is saved to their Tigertest account and, for someone else\'s quiz, shows up on the creator\'s report.',
+      'Start (or continue) quizzing the person and get the first question. `quiz` is a 6-character quiz code from a tigertest.io/q/<CODE> link, the word "dmv" for their DMV permit test, or a few words to search their own quizzes and the public library (e.g. "British phrases"). If the words match several quizzes, the result lists candidates and asks you to pick one by code. For DMV, if `locked` is true, share the message and Premium link. Otherwise show the question with all four options on separate lines ("A. ...", "B. ...") and wait for the person to answer; send their letter to `answer`, which grades it and returns the next question, so you only need these two tools for a whole session. Missed questions come back until they are answered right; progress is saved to their Tigertest account and, for someone else\'s quiz, shows up on the creator\'s report.',
     register(server, ctx) {
       server.registerTool(
         'quiz_me',
@@ -1286,7 +1303,7 @@ const tools: ToolEntry[] = [
   {
     name: 'answer',
     description:
-      'Submit the person\'s answer (A, B, C or D) to the question quiz_me or a previous answer returned, for the same `quiz` (the code, or "dmv"). Returns isCorrect, the correct letter, a short explanation to read to them, their progress, and `next` (the next question, or null when every question is mastered). Show the result, then the next question with all four options.',
+      'Submit the person\'s answer (A, B, C or D) to the question quiz_me or a previous answer returned, for the same `quiz` (the code, or "dmv"). Returns isCorrect, the correct letter, a short explanation to read to them, their progress, and `next` (the next question, or null when every question is mastered or the remaining DMV sets are locked). Show the result, then the next question with all four options if present. If `locked` is true, share the message and Premium link instead of reporting full mastery.',
     register(server, ctx) {
       server.registerTool(
         'answer',

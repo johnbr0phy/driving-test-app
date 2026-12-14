@@ -54,7 +54,7 @@ export const it: HomeCopy = {
     },
     {
       q: "Tigertest è gratis?",
-      a: "Ogni test si inizia gratis, senza account, e la maggior parte degli esami ha 100 o più domande gratuite. Un acquisto Premium facoltativo e una tantum (non un abbonamento) sblocca il resto delle domande e dei test (gli ultimi due di ciascuno per il DMV) e le statistiche complete di ogni esame.",
+      a: "Ogni test si inizia gratis, senza account, e la maggior parte degli esami ha 100 o più domande gratuite. Un acquisto Premium facoltativo e una tantum da 9,99 $ (non un abbonamento) sblocca il resto delle domande e dei test (gli ultimi due di ciascuno per il DMV) e le statistiche complete di ogni esame.",
     },
     {
       q: "Mi serve un account?",

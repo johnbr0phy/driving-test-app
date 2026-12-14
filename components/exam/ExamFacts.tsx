@@ -72,7 +72,7 @@ export function ExamFacts({ examId }: { examId: string }) {
         </h2>
         <p className="text-lg text-gray-700 dark:text-gray-200 mb-3">{facts.answer}</p>
         <p className="text-gray-600 dark:text-gray-300 mb-6">{tigertest}
-          {test.pricing && !isChildPath(test.href) && " Try five Last-Minute Prep questions for free. Premium opens rounds of 10, 20 or 30."}
+          {test.pricing && !isChildPath(test.href) && " Premium includes Last-Minute Prep with 10, 20 or 30 questions based on your mistakes."}
         </p>
         <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 border-t border-gray-200 dark:border-gray-800">
           {facts.rows.map((row) => (

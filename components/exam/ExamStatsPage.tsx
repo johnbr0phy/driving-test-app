@@ -223,12 +223,12 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
               ready={showPersonal && !loadFailed && !communityLoading}
               unlocked={isPremium}
               mistakes={communityData?.questions ?? []}
-              onUnlock={(item, label) => openStatsPaywall(`exam_${source.variantOf ?? source.id}_${item}`, label)}
             >
-              {!communityLoading && !communityData?.questions.length ? (
-                <CommonMistakesSoon text={t("stats.commonMistakesSoon")} />
+              {review => !communityLoading && !communityData?.questions.length ? (
+                review?.action ?? <CommonMistakesSoon text={t("stats.commonMistakesSoon")} />
               ) : (
                 <CommunityWrongQuestionsList
+                  review={review}
                   isPremium={isPremium}
                   data={communityData}
                   loading={communityLoading}

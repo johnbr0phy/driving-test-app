@@ -32,11 +32,11 @@ To reconcile purchases privately, run `node --env-file=.env.local --import tsx s
 
 ## Last-Minute Prep
 
-Last-Minute Prep lives inside Stats → Common Mistakes on the DMV, v1 and paid v2 pages. The existing dashboard link opens `?tab=community`. Opening a round hides the list and keeps its answers in place. Closing it restores the same list. The 15-minute, tomorrow and this-week choices target 10, 20 and 30 questions without a timer. Free v2 and children's pages have no offer.
+The dashboard links to Stats → Common Mistakes (`?tab=community`). Free learners use the existing list, with two playable rows on phones, five on wider screens and one Stats paywall. The list owns the checkout and the return path. There is no separate free round.
 
-`components/prep/LastMinutePrep.tsx` uses the same report the tab already loaded. `lib/lastMinutePrep.ts` takes eligible rows in report order and shows their miss percentages. A free preview uses only visible rows (two on phones or five on wider screens) from free training steps. It fills the rest of the five places from free practice outside the report. With no report, the round uses personal misses, weak topics and fresh questions. `lib/prepPool.ts` matches the DMV state and selected language, v1 training parts or v2 drills. Held-out forms stay out. Premium and eligible v1 or v2 classes get full rounds. DMV class access alone includes Stats and the free practice round without an upsell.
+Premium learners and eligible v1 or v2 classes can start Last-Minute Prep from the report header. DMV class access covers Stats alone. Free v2 and children's pages have no Prep. The choices target 10, 20 or 30 questions. Without a report, eligible learners can still practice personal misses and weak topics.
 
-Answers stay in the round, including retries. They never change scores, progress, rank or study plans. Upgrades use the Stats paywall, the Stats location and the item `last_minute_prep` with the usual exam prefix for v1 and v2. Both checkout outcomes return to Common Mistakes.
+`components/prep/LastMinutePrep.tsx` remembers first answers while the list is mounted. `lib/lastMinutePrep.ts` starts with current misses, followed by earlier mistakes and unseen Common Mistakes. Questions just answered correctly are used last. The practice pool respects the exam, state, language and held-out forms. Answers and retries leave saved scores, progress and rank alone. Returning to the list restores expanded rows and their answers.
 
 ## Upsell artwork
 

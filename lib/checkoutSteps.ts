@@ -26,7 +26,7 @@ export function checkoutLocation(family: string, where: "results" | "drill"): st
   if (family === "dmv") return where === "results" ? "results_page" : "drill";
   return `${family}_${where}`;
 }
-const FIXED_ITEMS = new Set(["last_minute_prep", "email_unlock", "full_stats", "stats_question_list", "community_wrong_questions", "drill_locked", "drill_locked_row", "results_drill_rates", "test_header_stats", "training_header_stats", "quizzes_premium"]);
+const FIXED_ITEMS = new Set(["email_unlock", "full_stats", "stats_question_list", "community_wrong_questions", "drill_locked", "drill_locked_row", "results_drill_rates", "test_header_stats", "training_header_stats", "quizzes_premium"]);
 const NUMBERED_ITEM = /^(?:set|test|drill_test)_[1-9][0-9]{0,2}$/;
 
 export function checkoutExamId(location: string): string | undefined {

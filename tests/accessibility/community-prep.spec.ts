@@ -1,26 +1,15 @@
 import { expect, test } from "@playwright/test";
 import cnaQuestions from "../../data/cna-questions.json";
-import { checkoutItemId } from "../../lib/checkoutSteps";
 import { COMMUNITY_MIN_QUESTIONS } from "../../lib/communityStats";
-import { lockedTrainingParts } from "../../lib/examLocks";
-import { getExamById, trainingPartOf } from "../../lib/exams";
 
-test("a CNA guest practices Common Mistakes from the dashboard and returns to the Stats tab after checkout", async ({ page, baseURL }) => {
-  test.setTimeout(360_000);
-  const exam = getExamById("cna")!;
-  const locked = lockedTrainingParts(exam);
-  const free = cnaQuestions.filter(q => exam.trainingSets.some(set =>
-    set.categories.includes(q.category) &&
-    !locked.some(p => p.set.id === set.id && p.part === trainingPartOf(set.id, q.questionId))
-  ));
-  // A synthetic ranking in reverse bank order. The first question must come
-  // from this report, even for a new guest with no personal misses.
-  const ranked = free.slice(0, COMMUNITY_MIN_QUESTIONS).reverse();
-  expect(ranked).toHaveLength(COMMUNITY_MIN_QUESTIONS);
+const ranked = cnaQuestions.slice(0, COMMUNITY_MIN_QUESTIONS);
+const stats = "/cna/stats?tab=community";
+test.setTimeout(360_000);
+
+test.beforeEach(async ({ page, baseURL }) => {
   const questions = ranked.map(({ questionId }, i) => ({
     questionId, wrong: 85 - i, total: 100, errorRate: 85 - i,
   }));
-  const stats = "/cna/stats?tab=community";
   await page.setViewportSize({ width: 390, height: 844 });
   await page.addInitScript(() => {
     document.cookie = "tt-cc=US; path=/";
@@ -45,36 +34,26 @@ test("a CNA guest practices Common Mistakes from the dashboard and returns to th
     return route.fulfill({ json: {} });
   });
 
+});
+
+test("a guest uses one Common Mistakes list and its Stats checkout from the existing dashboard link", async ({ page }) => {
   await page.goto("/cna/dashboard");
   const entry = page.getByRole("link", { name: /Common Mistakes/i });
   await expect(entry).toHaveAttribute("href", stats, { timeout: 90_000 });
   await expect(page.getByRole("button", { name: /Last-Minute Prep/i })).toHaveCount(0);
   await entry.click();
   await expect(page.getByRole("button", { name: "Common Mistakes", exact: true })).toHaveAttribute("aria-pressed", "true", { timeout: 120_000 });
-  const prep = page.getByRole("button", { name: /Last-Minute Prep.*5 questions free/i });
-  await expect(prep).toHaveAttribute("aria-expanded", "false", { timeout: 90_000 });
   const row = page.getByRole("button").filter({ hasText: ranked[0].question });
+  await expect(row).toBeVisible({ timeout: 90_000 });
+  await expect(page.getByRole("button", { name: /Last-Minute Prep/i })).toHaveCount(0);
   await row.click();
   await expect(row).toHaveAttribute("aria-expanded", "true");
-  await prep.click();
-  await expect(row).toBeHidden();
-  await prep.click();
-  await expect(row).toHaveAttribute("aria-expanded", "true");
-  await prep.click();
-  const tomorrow = page.getByRole("button", { name: /My exam is tomorrow/i });
-  await expect(tomorrow).toBeVisible({ timeout: 90_000 });
-  await tomorrow.click();
-  await expect(page.getByRole("heading", { name: ranked[0].question, exact: true })).toBeVisible();
-  await expect(page.getByText("85% get this wrong", { exact: true }).filter({ visible: true })).toBeVisible();
-  for (let i = 1; i <= 5; i++) {
-    await expect(page.getByText(i + " / 5", { exact: true })).toBeVisible();
-    const choice = page.locator('[role="group"][aria-labelledby] button[aria-pressed][aria-disabled]').first();
-    await expect(choice).toHaveAttribute("aria-disabled", "false");
-    await choice.click();
-    await page.getByRole("button", { name: "Next Question", exact: true }).click();
-  }
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-  await page.getByRole("button", { name: /Unlock with Premium.*20 questions/i }).click();
+  const answer = page.getByRole("button").filter({ hasText: ranked[0].optionA });
+  await answer.click();
+  await expect(answer).toHaveAttribute("aria-pressed", "true");
+  const upgrade = page.getByRole("button", { name: "Unlock with Premium", exact: true });
+  await expect(upgrade).toHaveCount(1);
+  await upgrade.click();
   const dialog = page.getByRole("dialog");
   await expect(dialog).toBeVisible();
   const [checkout] = await Promise.all([
@@ -84,9 +63,46 @@ test("a CNA guest practices Common Mistakes from the dashboard and returns to th
   ]);
   const body = checkout.postDataJSON();
   expect(body).toMatchObject({ location: "cna_stats", returnPath: stats });
-  // The prefixed item is valid for this checkout location. A local automated
-  // browser never sends analytics, even when the buyer opens the real modal.
-  expect(checkoutItemId("exam_cna_last_minute_prep", body.location)).toBe("exam_cna_last_minute_prep");
-  expect(body.checkoutItem).toBeUndefined();
   await expect(page.getByRole("button", { name: "Common Mistakes", exact: true })).toHaveAttribute("aria-pressed", "true", { timeout: 90_000 });
+});
+
+test("full practice starts with the current miss and preserves the report when you go back", async ({ page }) => {
+  // A CNA class grants full practice with no Firebase account or live payment.
+  await page.addInitScript(() => {
+    localStorage.setItem("tigertest-classes", JSON.stringify([{
+      code: "TEST01", memberId: "local-fixture", examId: "cna",
+      name: "Learner", className: "Local class", teacherName: "Teacher",
+    }]));
+  });
+  await page.goto(stats);
+  const start = page.getByRole("button", { name: "Last-Minute Prep", exact: true });
+  await expect(start).toBeVisible({ timeout: 90_000 });
+  const q = ranked[1];
+  const row = page.getByRole("button").filter({ hasText: q.question });
+  await row.click();
+  const wrong = q.correctAnswer === "A" ? q.optionB : q.optionA;
+  const answer = page.getByRole("button").filter({ hasText: wrong });
+  await answer.click();
+  await expect(answer).toHaveAttribute("aria-pressed", "true");
+  await start.click();
+  const round = page.getByRole("region", { name: "Last-Minute Prep" });
+  await round.getByRole("button", { name: /I have 15 minutes.*10 questions/ }).click();
+  await expect(round.getByRole("heading", { name: q.question, exact: true })).toBeVisible();
+  await expect(round.getByText("84% get this wrong", { exact: true })).toBeVisible();
+  const choices = round.locator("button[aria-pressed]");
+  for (let i = 1; i <= 10; i++) {
+    await expect(round.getByText(i + " / 10", { exact: true })).toBeVisible();
+    await expect(choices.first()).toHaveAttribute("aria-disabled", "false");
+    if (i === 1) await choices.filter({ hasText: wrong }).click();
+    else await choices.first().click();
+    await round.getByRole("button", { name: "Next Question" }).click();
+  }
+  await round.getByRole("button", { name: /Retry my mistakes/ }).click();
+  await expect(round.getByRole("heading", { name: q.question, exact: true })).toBeVisible();
+  await round.getByRole("button", { name: "Common Mistakes" }).click();
+  await expect(start).toBeFocused();
+  await expect(row).toHaveAttribute("aria-expanded", "true");
+  await expect(answer).toHaveAttribute("aria-pressed", "true");
+  const state = await page.evaluate(() => JSON.parse(localStorage.getItem("driving-test-storage")!).state);
+  expect(state.trainingAnswerHistory).toEqual([]);
 });

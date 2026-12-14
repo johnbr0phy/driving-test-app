@@ -26,7 +26,7 @@ import { useHydration } from "@/hooks/useHydration";
 import { useIsPremium } from "@/hooks/useIsPremium";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
-import { LastMinutePrep } from "@/components/prep/LastMinutePrep";
+import { LastMinutePrep, type PrepControls } from "@/components/prep/LastMinutePrep";
 import { useExamCommunityStats } from "@/hooks/useCommunityStats";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { useTranslation } from "@/contexts/LanguageContext";
@@ -190,12 +190,12 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
           ready={ownProgress && statsAccessReady && !communityLoading}
           unlocked={unlocked}
           mistakes={communityRows}
-          onUnlock={openPaywall}
         >
-          {!communityLoading && !communityRows.length ? (
-            <CommonMistakesSoon text={tr("stats.commonMistakesSoon")} />
+          {review => !communityLoading && !communityRows.length ? (
+            review?.action ?? <CommonMistakesSoon text={tr("stats.commonMistakesSoon")} />
           ) : (
             <CommunityList
+              review={review}
               exam={exam}
               loading={communityLoading || !statsAccessReady}
               rows={communityRows}
@@ -259,7 +259,8 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   );
 }
 
-function CommunityList({ exam, loading, rows, totalUsers, unlocked, subtitle, onUnlock }: {
+function CommunityList({ exam, loading, rows, totalUsers, unlocked, subtitle, onUnlock, review }: {
+  review?: PrepControls;
   exam: ExamV2Config;
   loading: boolean;
   rows: { questionId: string; question: QuestionV2; wrong: number; total: number; errorRate: number }[];
@@ -280,15 +281,18 @@ function CommunityList({ exam, loading, rows, totalUsers, unlocked, subtitle, on
   const chip = (r: { errorRate: number }) => ({ value: `${r.errorRate}%`, label: t.getThisWrong, color: "text-red-500 dark:text-red-400" });
   return (
     <div className="space-y-4">
-      <p className="text-sm text-gray-500 dark:text-gray-400">
-        {t.communityIntro(exam.shortName)}
-        {showsTestTakerCount(totalUsers) && (
-          <>
-            {t.basedOnAnswersFrom}{" "}
-            <span className="font-medium text-gray-700 dark:text-gray-200">{t.realTestTakers(totalUsers.toLocaleString())}</span>
-          </>
-        )}
-      </p>
+      <div className="flex flex-wrap items-center justify-between gap-x-3">
+        <p className="text-sm text-gray-500 dark:text-gray-400">
+          {t.communityIntro(exam.shortName)}
+          {showsTestTakerCount(totalUsers) && (
+            <>
+              {t.basedOnAnswersFrom}{" "}
+              <span className="font-medium text-gray-700 dark:text-gray-200">{t.realTestTakers(totalUsers.toLocaleString())}</span>
+            </>
+          )}
+        </p>
+        {review?.action}
+      </div>
       <GatedStatsList
         items={rows}
         isPremium={unlocked}
@@ -300,7 +304,10 @@ function CommunityList({ exam, loading, rows, totalUsers, unlocked, subtitle, on
             chip={chip(r)}
             subtitle={subtitle(r.question)}
             footer={<p className="text-xs text-gray-500 dark:text-gray-400">{t.peopleGotWrong(r.wrong, r.total)}</p>}
-            onAnswer={(ok) => trackDailyQuizAnswer(ok, `stats_community_${exam.id}`)}
+            onAnswer={(ok) => {
+              review?.recordAnswer(r.questionId, ok);
+              trackDailyQuizAnswer(ok, `stats_community_${exam.id}`);
+            }}
           />
         )}
         previewOf={(r) => ({ chip: chip(r), text: plainStem(r.question) })}

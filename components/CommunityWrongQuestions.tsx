@@ -1,7 +1,7 @@
 "use client";
 
 import { GatedStatsList } from "@/components/stats/StatsParts";
-import { LastMinutePrep, type PrepProps } from "@/components/prep/LastMinutePrep";
+import { LastMinutePrep, type PrepControls, type PrepProps } from "@/components/prep/LastMinutePrep";
 import { QuizRow } from "@/components/QuizRow";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useCommunityStats, type CommunityStatsData } from "@/hooks/useCommunityStats";
@@ -17,7 +17,7 @@ export function CommunityWrongQuestions({ prep, ...props }: Props & { prep: Prep
   const { data, loading } = useCommunityStats(prep.lang);
   return (
     <LastMinutePrep {...prep} ready={!loading} mistakes={data?.questions ?? []}>
-      <CommunityWrongQuestionsList {...props} data={data} loading={loading} />
+      {review => <CommunityWrongQuestionsList {...props} data={data} loading={loading} review={review} />}
     </LastMinutePrep>
   );
 }
@@ -29,8 +29,9 @@ export function CommunityWrongQuestionsList({
   onUpgradeClick,
   data,
   loading,
+  review,
   analyticsKey = "stats_community",
-}: Props & { data: CommunityStatsData | null; loading: boolean; analyticsKey?: string }) {
+}: Props & { data: CommunityStatsData | null; loading: boolean; review?: PrepControls; analyticsKey?: string }) {
   const { t } = useTranslation();
 
   if (loading) {
@@ -44,7 +45,7 @@ export function CommunityWrongQuestionsList({
   }
 
   if (!data || data.questions.length === 0) {
-    return (
+    return review?.action ?? (
       <p className="text-gray-500 dark:text-gray-400 text-sm text-center py-8">
         {t("stats.notEnoughData")}
       </p>
@@ -53,13 +54,18 @@ export function CommunityWrongQuestionsList({
 
   return (
     <div className="space-y-4">
-      {showsTestTakerCount(data.totalUsers) && (
-        <p className="text-sm text-gray-500 dark:text-gray-400">
-          {t("stats.basedOnAnswers")}{" "}
-          <span className="font-medium text-gray-700 dark:text-gray-200">
-            {data.totalUsers.toLocaleString()} {t("stats.realTestTakers")}
-          </span>
-        </p>
+      {(review || showsTestTakerCount(data.totalUsers)) && (
+        <div className="flex flex-wrap items-center justify-between gap-x-3">
+          {showsTestTakerCount(data.totalUsers) && (
+            <p className="text-sm text-gray-500 dark:text-gray-400">
+              {t("stats.basedOnAnswers")}{" "}
+              <span className="font-medium text-gray-700 dark:text-gray-200">
+                {data.totalUsers.toLocaleString()} {t("stats.realTestTakers")}
+              </span>
+            </p>
+          )}
+          {review?.action}
+        </div>
       )}
 
       <GatedStatsList
@@ -73,7 +79,10 @@ export function CommunityWrongQuestionsList({
             question={q.question}
             options={q.options ?? []}
             correctAnswer={q.correctAnswer}
-            onAnswer={(correct) => trackDailyQuizAnswer(correct, analyticsKey)}
+            onAnswer={(correct) => {
+              review?.recordAnswer(q.questionId, correct);
+              trackDailyQuizAnswer(correct, analyticsKey);
+            }}
             renderFooter={({ answered }) => (
               <div className="pt-1 px-1">
                 <p className="text-xs text-gray-500 dark:text-gray-400">

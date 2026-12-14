@@ -380,12 +380,3 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
   assert.equal(requests[2].priceOffer, undefined);
   assert.deepEqual(requests[2].displayedPrice, { currency: 'usd', amount: 9.99 });
 });
-
-test('Last-Minute Prep checkout carries the Stats location, item and Common Mistakes return path', async () => {
-  const itemId = 'exam_cna_last_minute_prep';
-  await startCheckout({ location: 'cna_stats', itemId, returnPath: '/cna/stats?tab=community' });
-  assert.equal(requests[0].checkoutItem, itemId);
-  assert.equal(requests[0].returnPath, '/cna/stats?tab=community');
-  assert.equal(events[0].params.paywall_location, 'cna_stats');
-  assert.equal(events[0].params.checkout_item, itemId);
-});

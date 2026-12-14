@@ -7,15 +7,12 @@ import { prepHistory, prepPool, type PrepItem, type PrepSource } from "@/lib/pre
 import { prepRound, PREP_LENGTH, type PrepHistory, type CommonMistake } from "@/lib/lastMinutePrep";
 import { prepCopy } from "@/lib/prepCopy";
 import PrepRound from "./PrepRound";
-import { STATS_FREE_ROWS, STATS_FREE_ROWS_MOBILE } from "@/components/stats/StatsParts";
 
-export default function PrepChoices({ source, lang, mistakes, preview, unlock, exit }: {
+export default function PrepChoices({ source, lang, mistakes, attempts }: {
   source: PrepSource;
   lang: Language;
   mistakes: readonly CommonMistake[];
-  preview: boolean;
-  unlock?: () => void;
-  exit: () => void;
+  attempts: ReadonlyMap<string, boolean>;
 }) {
   const [pool, setPool] = useState<{ items: PrepItem[]; history: PrepHistory }>();
   const [error, setError] = useState(false);
@@ -29,8 +26,7 @@ export default function PrepChoices({ source, lang, mistakes, preview, unlock, e
   const t = createT(lang);
   const start = (mode: keyof typeof PREP_LENGTH) => {
     if (!pool) return;
-    const limit = window.matchMedia("(min-width: 768px)").matches ? STATS_FREE_ROWS : STATS_FREE_ROWS_MOBILE;
-    const next = prepRound(pool.items, mode, !preview, pool.history, mistakes, limit);
+    const next = prepRound(pool.items, mode, pool.history, mistakes, attempts);
     if (next.questions.length) setRound(next);
     else setError(true);
   };
@@ -39,16 +35,16 @@ export default function PrepChoices({ source, lang, mistakes, preview, unlock, e
     Promise.all([prepPool(exam, lang), prepHistory(exam)])
       .then(([items, history]) => {
         if (!live) return;
-        if (!items.some(item => !preview || item.free)) setError(true);
+        if (!items.length) setError(true);
         else setPool({ items, history });
       })
       .catch(() => { if (live) setError(true); });
     return () => { live = false; };
-  }, [attempt, exam, lang, preview]);
+  }, [attempt, exam, lang]);
 
   return (
-    <div className="px-3 pb-4 sm:px-4">
-      {round ? <PrepRound examId={examId} lang={lang} round={round} unlock={unlock} exit={exit} />
+    <div className="pb-4">
+      {round ? <PrepRound examId={examId} lang={lang} round={round} />
         : error ? (
           <div role="alert" className="text-sm">
             {t("testPage.unableToLoad")}{" "}
@@ -64,17 +60,14 @@ export default function PrepChoices({ source, lang, mistakes, preview, unlock, e
             <div className="space-y-2">
               {(["quick", "tomorrow", "week"] as const).map(mode => (
                 <button key={mode} type="button"
-                  className="flex w-full items-center gap-2 rounded-xl bg-brand-light p-3 text-left text-sm font-semibold text-brand-dark hover:underline"
+                  className="flex w-full items-center gap-2 rounded-xl border border-gray-100 bg-white p-4 text-left text-sm font-semibold hover:shadow-md dark:border-gray-800 dark:bg-gray-900"
                   onClick={() => start(mode)}>
                   <span className="flex-1">{copy[mode]}</span>
-                  {!preview && <span className="text-xs">{Math.min(PREP_LENGTH[mode], pool.items.length)} {copy.questions}</span>}
+                  <span className="text-xs text-brand-dark">{Math.min(PREP_LENGTH[mode], pool.items.length)} {copy.questions}</span>
                   <ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </button>
               ))}
             </div>
-            {unlock && <button type="button" className="mt-3 w-full p-2 text-sm font-bold text-brand-dark hover:underline" onClick={unlock}>
-              {t("common.unlockWithPremium")} · {copy.title}
-            </button>}
           </>
         )}
     </div>

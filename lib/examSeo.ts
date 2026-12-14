@@ -147,8 +147,8 @@ export function examOffers(examId: string, currency = "USD") {
   };
   if (!paid) return free;
   const premium = premiumPriceInCurrency(currency);
-  // Children's courses have no Last-Minute Prep card (components/prep/LastMinutePrep.tsx).
-  const prep = isChildPath(variant?.slug ?? getCatalogEntry(examId)?.href ?? "") ? "" : " Includes longer Last-Minute Prep rounds.";
+  // Children's courses have no Last-Minute Prep (components/prep/LastMinutePrep.tsx).
+  const prep = isChildPath(variant?.slug ?? getCatalogEntry(examId)?.href ?? "") ? "" : " Includes personalized Last-Minute Prep rounds.";
   const adds = counts
     ? `the other ${counts.questions - counts.freeQuestions} questions, ${counts.tests - counts.freeTests} more ${counts.tests - counts.freeTests === 1 ? "practice test" : "practice tests"}`
     : "the remaining training sets and practice tests";

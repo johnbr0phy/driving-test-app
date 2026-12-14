@@ -22,12 +22,10 @@ function StandardQuestion({ examId, question, onNext }: {
     onAnswerSelect={setAnswer} onNext={() => onNext(answer === shown.correctAnswer)} />;
 }
 
-export default function PrepRound({ examId, lang, round, unlock, exit }: {
+export default function PrepRound({ examId, lang, round }: {
   examId: string;
   lang: Language;
-  round: { questions: PrepItem[]; total: number; rates: ReadonlyMap<string, number> };
-  unlock?: () => void;
-  exit: () => void;
+  round: { questions: PrepItem[]; rates: ReadonlyMap<string, number> };
 }) {
   const t = createT(lang);
   const copy = prepCopy[lang];
@@ -61,20 +59,12 @@ export default function PrepRound({ examId, lang, round, unlock, exit }: {
           : <PrepQuestionV2 key={current.id} examId={examId} question={current.question} onNext={next} />
       ) : (
         <div className="space-y-2">
-          {unlock && round.total > round.questions.length && (
-            <button type="button" onClick={unlock} className="w-full rounded-xl bg-brand p-3 text-sm font-bold text-brand-foreground hover:bg-brand-hover">
-              {t("common.unlockWithPremium")} · {round.total} {copy.questions}
-            </button>
-          )}
           {missed.length > 0 && (
-            <button type="button" className="w-full rounded-xl border p-3 text-sm font-bold"
+            <button type="button" className="w-full rounded-xl bg-brand p-3 text-sm font-bold text-brand-foreground hover:bg-brand-hover"
               onClick={() => { setQuestions(missed); setResults([]); }}>
               {copy.retry} ({missed.length})
             </button>
           )}
-          <button type="button" onClick={exit} className="w-full rounded-xl p-3 text-sm font-semibold hover:underline">
-            {t("common.back")} · {t("stats.commonMistakes")}
-          </button>
         </div>
       )}
     </div>

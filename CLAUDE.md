@@ -18,6 +18,7 @@ Keep this file short (under about 40 KB). Add a rule here only if it applies acr
 | `classes-quizzes-mcp.md` | Instructor classes, quizzes, the MCP server and its study tools |
 | `admin.md` | `/admin` pages (Home, Money, Growth, Ops) and sections, Home snapshot, profit and fixed bills, caching, funnel, conversion, enrollments, internal-account and bot filtering |
 | `question-quality.md` | CI bank checks, reports, pick statistics, flags, freshness, source watch, Claude audit, search gaps, build tests, exam upkeep, exam change scan (`/scan-changes`), watchdog, owner digest |
+| `review-dashboard.md` | John's review dashboard (Cloudflare Worker) and the held student report feed it reads |
 | `seo.md` | Landings, topic/state/most-missed/teacher pages, JSON-LD, sitemaps, IndexNow, GEO, try-one-now, the weekly SEO/GEO audit (`npm run seo:audit`) |
 | `ui.md` | Site header, focus bar, footer, logo, themes, Stageshow demos, interface vs test language, dark mode |
 | `privacy.md` | Consent, GA and Vercel Analytics rules, children's tests, account deletion |
@@ -73,7 +74,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 - Edit an exam's sources under `tools/` and rebuild; never hand-edit only the built JSON. Fix a key in every translated bank too.
 - After changing a v1 bank or a set's categories run `npx tsx scripts/build-training-parts.ts` (CI runs `--check`). After a v2 bank change run `tools/validate_v2_bank.py` (it writes `lib/v2/bankSizes.ts`).
 - Bank style checks are blocking and their baselines only shrink: answer patterns, option reuse, stem length, option references by position, house-style validators (see `question-quality.md`).
-- No person reviews questions. Every finding, report, flag, source change and exam update is settled by an automated run that fixes, double-checks and merges, or keeps the question. Never add a step that waits for John to judge a question. The one exception (John, Dec 12 2026): a student report the audit could not settle ("Not confirmed") waits for John before the student is emailed (`docs/claude/question-quality.md`, Reports). Changes to a question need an official source read and recorded, dated, in that exam's `sources.md`.
+- No person reviews questions. Every finding, report, flag, source change and exam update is settled by an automated run that fixes, double-checks and merges, or keeps the question. Never add a step that waits for John to judge a question. The one exception (John, Dec 12 2026): a student report the audit could not settle ("Not confirmed") waits for John before the student is emailed, shown as a decision card on the review dashboard and the Questions tab; if he decides the question should change, the next fix run makes his change (`docs/claude/question-quality.md`, Reports). Changes to a question need an official source read and recorded, dated, in that exam's `sources.md`.
 - Every exam dashboard, including each state version, needs at least eight completable steps. Count the training, Basics and test rows that contribute to the dashboard progress counter.
 - Every dashboard must stay completable: every training set needs at least its `size` unique questions.
 

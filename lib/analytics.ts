@@ -7,7 +7,7 @@ import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 import { checkoutDeviceFor, checkoutExamId, checkoutItemId, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
 import { guestPaidEmail } from "@/lib/guestPaidHint";
 import { knownPremiumPrice } from "@/lib/localPrice";
-import { USD_PRICE } from "@/lib/pricing";
+import type { PremiumPrice } from "@/lib/pricing";
 
 declare global {
   interface Window {
@@ -15,21 +15,25 @@ declare global {
   }
 }
 
-// GA4 value and currency: the visitor's local price once known (lib/localPrice.ts).
-function premiumValue() {
-  const p = knownPremiumPrice() ?? USD_PRICE;
+// Keep the funnel event when the price is unknown, without guessing its value.
+function premiumValue(p?: PremiumPrice | null) {
+  const item = { item_id: "tigertest_premium", item_name: "Tigertest Premium", quantity: 1 };
+  if (!p || !Number.isFinite(p.amount) || p.amount <= 0 || !/^[a-z]{3}$/i.test(p.currency)) {
+    return { items: [item] };
+  }
   const currency = p.currency.toUpperCase();
   return {
     currency,
     value: p.amount,
-    items: [{ item_id: "tigertest_premium", item_name: "Tigertest Premium", price: p.amount, currency, quantity: 1 }],
+    items: [{ ...item, price: p.amount, currency }],
   };
 }
 
 export function trackViewItem(location?: string) {
   try {
+    const offer = knownPremiumPrice();
     window.gtag?.("event", "view_item", {
-      ...premiumValue(),
+      ...premiumValue(offer?.fallback ? null : offer),
       ...(location && { location }),
     });
   } catch {
@@ -61,15 +65,15 @@ export function trackCheckoutStep(
   event: "checkout_click" | "begin_checkout" | "checkout_error",
   context: ReturnType<typeof checkoutContext>,
   feature: string,
-  reason?: CheckoutFailure,
+  detail?: CheckoutFailure | PremiumPrice,
 ) {
   if (!context) return;
   try {
     window.gtag?.("event", event, {
       ...context,
       location: feature,
-      ...(event === "begin_checkout" && premiumValue()),
-      ...(reason && { error_reason: reason }),
+      ...(event === "begin_checkout" && premiumValue(typeof detail === "object" ? detail : null)),
+      ...(event === "checkout_error" && typeof detail === "string" && { error_reason: detail }),
     });
   } catch {
     // Checkout and its error handling work even with a broken analytics script.

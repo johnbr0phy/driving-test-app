@@ -10,8 +10,9 @@
  * so it is not a campaign and does not count in CAMPAIGN_CRON_COUNT.
  *
  * Except "kept" ("Not confirmed": not settled after 3 fix runs). Since John,
- * Dec 12 2026, those are held: no student email until John picks a reply on
- * the /admin Questions tab (POST /api/admin/questions). This run emails John
+ * Dec 12 2026, those are held: no student email until John picks a reply, on
+ * his review dashboard (/api/cron/review-dash posts each one there) or the
+ * /admin Questions tab (POST /api/admin/questions). This run emails John
  * once about each newly held report (heldReportsEmail in lib/ownerWatch.ts,
  * ownerNotifiedAt on the report), and the Monday digest counts what still waits.
  * `?dry=1` lists what it would send.
@@ -25,6 +26,8 @@ import { heldReportsEmail } from "@/lib/ownerWatch";
 import { REPORT_REASONS } from "@/lib/questionQuality";
 import { sendEmail } from "@/lib/resend";
 import { SITE_URL } from "@/lib/siteUrl";
+import { REVIEW_DASHBOARD_URL } from "@/lib/adminTabs";
+import { dashConfigured } from "@/lib/server/reviewDash";
 
 export const maxDuration = 120;
 
@@ -70,6 +73,7 @@ export async function GET(req: NextRequest) {
       return { examId: r.examId ?? "", questionId: r.questionId ?? "", reason: REASON_LABEL[r.reason] ?? r.reason ?? "", note: r.note ?? "", hasEmail: Boolean(r.email) };
     }),
     SITE_URL,
+    dashConfigured() ? REVIEW_DASHBOARD_URL : undefined,
   );
   if (notice) {
     const now = new Date().toISOString();

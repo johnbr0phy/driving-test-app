@@ -4,7 +4,7 @@ import { REPORT_REASONS } from "@/lib/questionQuality";
 // to decide (John, Dec 14 2026: "Question said this. Answer is this, student
 // said "xxxxx". I've researched and found this out but I still don't know.
 // Should we do this, this or this?"). The same card shows on the review
-// dashboard (GET /api/review/held-reports, docs/claude/review-dashboard.md)
+// dashboard (as a question there, lib/reviewDashQuestion.ts, docs/claude/review-dashboard.md)
 // and on the /admin Questions tab. Built on the server by
 // lib/server/heldReportCards.ts; pure here so tests and the client share it.
 

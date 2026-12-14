@@ -107,7 +107,7 @@ const heldCards = (db: FirebaseFirestore.Firestore, docs: ReportDoc[], reviews: 
     reviews,
   );
 
-/** Only the held reports, as decision cards: the review dashboard's feed (app/api/review/held-reports). */
+/** Only the held reports, as decision cards: what /api/cron/review-dash posts to the review dashboard. */
 export async function buildHeldReportFeed(): Promise<{ cards: HeldReportCard[]; generatedAt: string }> {
   const db = getAdminDb();
   const heldSince = new Date(Date.now() - HELD_REPORT_DAYS * DAY).toISOString();

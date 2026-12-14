@@ -9,7 +9,7 @@ import type { ClosedReport } from "@/lib/server/questionHealth";
 // each held report joined with its question as it stands, the audit's
 // finding on that question (what it checked, what every fix run found) and
 // the judge's review. Used by the /admin Questions tab and the review
-// dashboard's feed (app/api/review/held-reports).
+// dashboard sync (lib/server/reviewDash.ts).
 
 interface FindingDoc {
   status?: string;

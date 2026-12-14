@@ -109,12 +109,9 @@ test('the audit keeps fix notes, leaves unsettled findings open and never dismis
   assert.match(wf, /John decided/);
 });
 
-test('the review dashboard feed is off without a long secret', async () => {
+test('a decision from the Ops tab is checked before it is used', async () => {
   const { parseDecision } = require('../lib/server/heldReportDecision.ts');
   assert.equal(parseDecision({ id: 'abc', decision: 'maybe' }), null);
   assert.equal(parseDecision({ id: 'a/b', decision: 'kept' }), null);
   assert.deepEqual(parseDecision({ id: 'abc', decision: 'change', detail: '  B  ' }), { id: 'abc', decision: 'change', detail: 'B' });
-  const route = readFileSync('app/api/review/held-reports/route.ts', 'utf8');
-  assert.match(route, /secret\.length < 32\) return false/);
-  assert.match(route, /timingSafeEqual/);
 });

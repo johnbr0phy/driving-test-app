@@ -89,7 +89,9 @@ export function CheckoutRetry() {
     handled.current = true;
     const remaining = new URLSearchParams(params.toString());
     remaining.delete("canceled");
-    const destination = remaining.size ? path + "?" + remaining.toString() : path;
+    // URLSearchParams.size is undefined on Safari before 17.
+    const query = remaining.toString();
+    const destination = query ? path + "?" + query : path;
     const options = takeCheckoutRetry(destination, !uid);
     const course = options && upgradeCourse(destination);
     const examId = options && checkoutExamId(options.location);

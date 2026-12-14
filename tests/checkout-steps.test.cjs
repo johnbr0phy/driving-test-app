@@ -12,7 +12,7 @@ try {
   Module._load = function(request, parent, main) {
     if (request === '@/lib/firebase') return { auth };
     if (request === '@/lib/funnel') return { checkoutAttribution: () => ({}) };
-    if (request === '@/lib/enrollment') return {};
+    if (request === '@/lib/enrollment') return { getBrowserId: () => 'example-browser-42' };
     return originalLoad.call(this, request, parent, main);
   };
   ({ startCheckout, prepareApplePayCheckout } = require('../lib/startCheckout.ts'));
@@ -49,9 +49,30 @@ test('preserves the tapped RBT step and feature on dismissal, click and successf
     assert.equal(params.checkout_device, 'mobile');
   }
   assert.equal(events[2].params.location, opts.feature);
+  assert.equal(events[2].params.value, undefined, 'a missing session total must not become a $9.99 checkout');
   assert.equal(requests[0].checkoutItem, opts.itemId);
   assert.equal(requests[0].checkoutDevice, 'mobile');
   assert.equal(window.location.href, 'https://checkout.stripe.test/');
+});
+
+test('an unresolved paywall quote has no guessed value and checkout uses the Stripe session currency', async () => {
+  const { trackViewItem } = require('../lib/analytics.ts');
+  trackViewItem(opts.feature);
+  assert.equal(events[0].name, 'view_item');
+  assert.equal(events[0].params.value, undefined);
+  assert.equal(events[0].params.currency, undefined);
+  assert.equal(events[0].params.items[0].price, undefined);
+  response = () => Response.json({
+    checkoutUrl: 'https://checkout.stripe.test/',
+    checkoutPrice: { amount: 12.99, currency: 'cad' },
+  });
+  await startCheckout(opts);
+  const { name, params } = events.at(-1);
+  assert.equal(name, 'begin_checkout');
+  assert.equal(params.currency, 'CAD');
+  assert.equal(params.value, 12.99);
+  assert.equal(params.items[0].price, 12.99);
+  assert.equal(params.items[0].currency, 'CAD');
 });
 
 test('reports bounded failure reasons and only one click per attempt', async t => {
@@ -310,4 +331,52 @@ test('unavailable wallet and invalid wallet returns do not redirect, alert or re
   await assert.rejects(prepareApplePayCheckout(opts));
   assert.deepEqual(events, []);
   assert.equal(window.location.href, undefined);
+});
+
+test('wallet and hosted checkout use the same quoted US offer, and a stale wallet cannot confirm after consent changes', async () => {
+  const { loadPremiumPrice, recordVisiblePrice } = require('../lib/localPrice.ts');
+  const testId = 'usPriceSplit1';
+  const offer = { currency: 'usd', amount: 11.99 };
+  const exposures = [];
+  global.fetch = async (url, options) => {
+    const data = options.body && JSON.parse(options.body);
+    if (url === '/api/price') {
+      if (!data) return Response.json({ country: 'US', currency: 'usd', amount: 9.99, test: testId });
+      if (data.exposed) exposures.push(data);
+      return Response.json({ test: testId, ...offer });
+    }
+    requests.push(data);
+    return Response.json(data.checkoutMode === 'apple_pay' ? {
+      sessionId: 'cs_s', clientSecret: 'secret', returnUrl: 'https://www.tigertest.io/rbt/dashboard?success=true', checkoutPrice: offer,
+    } : { checkoutUrl: 'https://checkout.stripe.test/', checkoutPrice: offer });
+  };
+  await loadPremiumPrice();
+  assert.equal((await loadPremiumPrice(true)).amount, 9.99, 'gift price is independent');
+  const wallet = await prepareApplePayCheckout(opts);
+  assert.equal(exposures.length, 0, 'wallet preparation alone is not a visible offer');
+  assert.equal(wallet.isCurrentBuyer(), true);
+  assert.deepEqual(wallet.quote, { currency: 'usd', minorUnitsAmount: 1199 });
+  await recordVisiblePrice('rbt');
+  require('../lib/analytics.ts').trackViewItem(opts.feature);
+  wallet.onConfirm();
+  await startCheckout(opts);
+  const priced = events.filter(e => e.name === 'view_item' || e.name === 'begin_checkout');
+  assert.deepEqual(priced.map(e => e.name), ['view_item', 'begin_checkout', 'begin_checkout']);
+  for (const { params } of priced) {
+    assert.equal(params.value, 11.99);
+    assert.equal(params.currency, 'USD');
+    assert.equal(params.items[0].price, 11.99);
+  }
+  assert.equal(exposures.length, 1);
+  assert.equal(requests.length, 2);
+  for (const body of requests) {
+    assert.deepEqual(body.displayedPrice, offer);
+    assert.deepEqual(body.priceOffer, { test: testId, browserId: 'example-browser-42' });
+  }
+  document.cookie = 'tt-cc=US; tt-consent=denied';
+  assert.equal(wallet.isCurrentOffer(), false);
+  const replacement = await prepareApplePayCheckout(opts);
+  assert.deepEqual(replacement.quote, { currency: 'usd', minorUnitsAmount: 999 });
+  assert.equal(requests[2].priceOffer, undefined);
+  assert.deepEqual(requests[2].displayedPrice, { currency: 'usd', amount: 9.99 });
 });

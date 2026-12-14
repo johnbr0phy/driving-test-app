@@ -1,5 +1,8 @@
 "use client";
 
+import { knownPremiumPrice, priceCheckoutFields } from "@/lib/localPrice";
+import { stripeUnitAmount } from "@/lib/pricing";
+import { rememberCheckout } from "@/lib/checkoutRetry";
 import { auth } from "@/lib/firebase";
 import { getAccountDoc } from "@/lib/accountLoad";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
@@ -25,6 +28,7 @@ function requestSession(opts: CheckoutOptions, token: string | null, email: stri
       email: email ?? undefined,
       returnUrl: window.location.origin,
       ...checkoutAttribution(),
+      ...priceCheckoutFields(opts.originExamId),
       ...(opts.returnPath ? { returnPath: opts.returnPath } : {}),
       location: opts.location,
       ...(wallet && { checkoutMode: "apple_pay" }),
@@ -37,8 +41,10 @@ export interface ApplePayCheckout {
   clientSecret: string;
   sessionId: string;
   returnUrl: string;
+  quote: { currency: string; minorUnitsAmount: number } | null;
   isGuest: boolean;
   isCurrentBuyer: () => boolean;
+  isCurrentOffer: () => boolean;
   /** The buyer used the wallet (cancel or confirm): one `checkout_click`. */
   onClick: () => void;
   /** The buyer approved the payment: `begin_checkout`. */
@@ -66,28 +72,33 @@ async function accountHasPremium(uid: string): Promise<boolean> {
 
 /** Prepare the wallet without counting a checkout until the buyer uses it. */
 export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<ApplePayCheckout> {
+  const price = knownPremiumPrice(opts.originExamId);
+  const quote = price && { currency: price.currency, minorUnitsAmount: stripeUnitAmount(price) };
   await auth.authStateReady();
   const user = auth.currentUser;
+  // A second tab can change the account, consent or class membership while the
+  // wallet sheet is open. Only the buyer and offer that prepared it can confirm.
   const isCurrentBuyer = () => (auth.currentUser?.uid ?? null) === (user?.uid ?? null);
+  const isCurrentOffer = () => knownPremiumPrice(opts.originExamId) === price;
   const token = user ? await user.getIdToken() : null;
   const response = await requestSession(opts, token, user?.email, true);
   if (!response.ok) throw new Error("Apple Pay unavailable");
-  const { clientSecret, sessionId, returnUrl } = await response.json();
-  if (!isCurrentBuyer() || typeof clientSecret !== "string" || !clientSecret || typeof sessionId !== "string" ||
+  const { clientSecret, sessionId, returnUrl, checkoutPrice } = await response.json();
+  if (!isCurrentBuyer() || !isCurrentOffer() || typeof clientSecret !== "string" || !clientSecret || typeof sessionId !== "string" ||
       typeof returnUrl !== "string" || new URL(returnUrl).origin !== window.location.origin) {
     throw new Error("Invalid wallet session");
   }
   const context = () => checkoutContext(opts.location, opts.itemId, user ? "signed_in" : "guest");
   const feature = opts.feature ?? opts.location;
   return {
-    clientSecret, sessionId, returnUrl, isCurrentBuyer, isGuest: !user,
+    clientSecret, sessionId, returnUrl, quote, isCurrentBuyer, isCurrentOffer, isGuest: !user,
     onClick() {
       if (!isCurrentBuyer()) return;
       trackCheckoutStep("checkout_click", context(), feature);
     },
     onConfirm() {
       if (!isCurrentBuyer()) return;
-      trackCheckoutStep("begin_checkout", context(), feature);
+      trackCheckoutStep("begin_checkout", context(), feature, checkoutPrice);
     },
     onError() {
       trackCheckoutStep("checkout_error", context(), feature, "rejected");
@@ -130,8 +141,9 @@ export async function startCheckout(opts: CheckoutOptions): Promise<void> {
       return;
     }
     if (typeof data?.checkoutUrl === "string" && data.checkoutUrl) {
-      trackCheckoutStep("begin_checkout", context(), feature);
+      trackCheckoutStep("begin_checkout", context(), feature, data.checkoutPrice);
       failure = "redirect";
+      rememberCheckout(opts, !current);
       window.location.href = data.checkoutUrl;
     } else {
       trackCheckoutStep("checkout_error", context(), feature, "invalid_response");

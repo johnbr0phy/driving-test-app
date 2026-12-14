@@ -26,6 +26,10 @@ test('receipt stats destination and UTM survive signup/login switch unchanged', 
     assert.equal(safeAuthDestination(login.searchParams.get('redirect')), `${path}?${query}`);
   }
 });
+test('verified checkout strips payment details while keeping the community tab', () => {
+  const source = readFileSync('hooks/usePurchaseReturn.ts', 'utf8');
+  assert.match(source, /router\.replace\(params\.get\("tab"\) === "community" \? `\$\{pathname\}\?tab=community` : pathname\)/);
+});
 test('unsafe auth redirects cannot leave origin or recurse through auth screens', () => {
   for (const raw of ['https://evil.example', '//evil.example', '/\\evil.example', '/%5cevil.example', '/%2fevil.example', '/%0aevil', 'javascript:alert(1)', '/login', '/signup?redirect=//evil', '/%6cogin', '/%73ignup', '/safe/../login', '/safe/%2e%2e/signup', '/safe/./stats', '/%']) {
     assert.equal(safeAuthDestination(raw), '/dmv/dashboard', raw);
@@ -61,9 +65,15 @@ test('actual stats/auth components use exact destination and wait for current ac
   const login = readFileSync('app/login/page.tsx', 'utf8');
   const signup = readFileSync('app/signup/page.tsx', 'utf8');
   assert.match(dmv, /signupForDestination\("\/stats", searchParams.toString\(\)\)/);
-  assert.match(dmv, /if \(!accountReady\) return;[\s\S]*if \(!user \|\| isGuest\)/);
+  const access = readFileSync('hooks/usePersonalStats.ts', 'utf8');
+  assert.match(access, /if \(accountReady && needsAccount && !purchaseReturn\) router.replace\(signupDestination\)/);
+  assert.match(access, /guest && !guestSession && !inClass && !community/);
+  for (const screen of [dmv, exam]) {
+    assert.match(screen, /usePersonalStats\(.*wantsCommunity, signupDestination\)/);
+    assert.match(screen, /onSignUp=\{\(\) => router.push\(signupDestination\)\}/);
+  }
   assert.match(exam, /signupForDestination\(pathname \?\? routes.stats, searchParams.toString\(\)\)/);
-  assert.match(exam, /accountReady && \(!user \|\| isGuest\) && !wantsCommunity/);
+  assert.match(exam, /!wantsCommunity && !showPersonal/);
   assert.doesNotMatch(exam, /router.push\(routes.signup\)/);
   assert.match(login, /if \(!accountReady \|\| !user\) return;\s*router.replace\(redirectTo \?\? "\/dmv\/dashboard"\)/);
   assert.match(signup, /pendingDestination && accountReady && user/);

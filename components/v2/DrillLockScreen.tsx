@@ -51,7 +51,7 @@ export function DrillLockScreen({ exam, drill, detail, backHref }: { exam: ExamV
             onClick={() => paywall.open(itemKey, label)}
             className="v2-tap mt-6 w-full rounded-xl bg-brand text-base font-bold text-brand-foreground hover:bg-brand-hover focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
           >
-            {ui.unlockWithPremium(isNative ? null : price)}
+            {ui.unlockWithPremium(isNative || !price ? null : price)}
           </button>
           <Link href={routes.dashboard} className="mt-3 block text-sm font-semibold text-gray-500 dark:text-gray-400">{ui.backToDashboardLink}</Link>
         </div>

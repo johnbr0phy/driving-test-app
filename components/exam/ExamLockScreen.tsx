@@ -93,7 +93,7 @@ export function ExamLockScreen({
           onClick={() => paywall.open(itemKey, title)}
           className="mt-6 w-full rounded-xl bg-brand py-3.5 text-base font-bold text-brand-foreground hover:bg-brand-hover focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 transition-colors"
         >
-          {ui.unlockPremium}{isNative ? "" : ` · ${price}`}
+          {ui.unlockPremium}{isNative || !price ? "" : ` · ${price}`}
         </button>
         <Link href={routes.dashboard} className="mt-3 block text-sm font-semibold text-gray-500 dark:text-gray-400">
           {ui.backToDashboard}

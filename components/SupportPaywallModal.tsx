@@ -15,7 +15,6 @@ import { CheckCircle } from "lucide-react";
 import { en } from "@/i18n";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { JohnFace } from "@/components/JohnFace";
-import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { PaywallApplePay } from "@/components/PaywallApplePay";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
@@ -23,6 +22,7 @@ import type { PaywallHit } from "@/lib/paywallTestIds";
 
 interface SupportPaywallBaseProps {
   open: boolean;
+  localPrice: string;
   onOpenChange: (open: boolean) => void;
   feature: string;
   onUpgrade: () => Promise<void>;
@@ -70,6 +70,7 @@ const MESSAGES: Record<PaywallHit, { title: string; body: (price: string) => str
 
 export function SupportPaywallModal({
   open,
+  localPrice,
   onOpenChange,
   onDecline,
   onUpgrade,
@@ -81,7 +82,6 @@ export function SupportPaywallModal({
   prepareApplePay,
   walletPreview,
 }: SupportPaywallModalProps) {
-  const localPrice = usePremiumPrice();
   const [walletPrice, setWalletPrice] = useState<string | null>(null);
   const price = walletPrice ?? localPrice;
   const walletVisible = Boolean(walletPrice || walletPreview);
@@ -141,7 +141,7 @@ export function SupportPaywallModal({
         ) : (
           <div className="flex flex-col items-center gap-1">
             {open && !isNative && (prepareApplePay
-              ? <PaywallApplePay prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />
+              ? <PaywallApplePay key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />
               : walletPreview)}
             <Button
               onClick={isGuest && isNative ? onSignUp : handleUpgrade}

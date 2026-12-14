@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { PRICE_COUNTRY_COOKIE } from "@/lib/localPrice";
+import { PRICE_COUNTRY_COOKIE } from "@/lib/pricing";
 
 /**
  * The visitor's country from Vercel's IP geolocation (null locally). Off

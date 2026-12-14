@@ -36,7 +36,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
   headlineFor: string | null;
 }) {
   const params = useSearchParams();
-  const price = usePremiumPrice();
+  const price = usePremiumPrice({ gift: true });
   const now = useMemo(() => new Date(), []);
   const minDay = isoDay(now);
   const maxDay = isoDay(new Date(now.getTime() + GIFT_MAX_DAYS_AHEAD * 86400000));
@@ -218,9 +218,9 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
 
         {error && <p role="alert" className="rounded-lg bg-red-50 dark:bg-red-950/40 px-3 py-2 text-sm text-red-700 dark:text-red-300">{error}</p>}
 
-        <button type="submit" disabled={busy}
+        <button type="submit" disabled={busy || !price}
           className="w-full rounded-full bg-orange-500 hover:bg-orange-600 disabled:opacity-60 px-6 py-3.5 text-lg font-bold text-white shadow-sm transition-colors">
-          {busy ? "Opening checkout…" : `Buy the gift · ${price}`}
+          {busy ? "Opening checkout…" : price ? `Buy the gift · ${price}` : "Buy the gift"}
         </button>
         <p className="text-center text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
           Secure checkout with Stripe. You don&apos;t need an account. We email you a receipt with the gift code.

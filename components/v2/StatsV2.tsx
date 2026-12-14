@@ -21,7 +21,7 @@ import { V2_PAYWALL_PREFIX } from "@/lib/v2/premium";
 import { heldOutTests } from "@/lib/v2/training";
 import { v2QuestionPerformance } from "@/lib/v2/questionStats";
 import { useV2Store } from "@/store/useV2Store";
-import { useStore } from "@/store/useStore";
+import { useAuth } from "@/contexts/AuthContext";
 import { useHydration } from "@/hooks/useHydration";
 import { useIsPremium } from "@/hooks/useIsPremium";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
@@ -33,7 +33,7 @@ import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { showsTestTakerCount } from "@/lib/communityStats";
 import { examPaywallCopy } from "@/lib/examPaywallCopy";
 import { PaywallModal } from "@/components/PaywallModal";
-import { CommonMistakesSoon, GatedStatsList, STATS_FREE_ROWS, StatsPageShell, StatsSortBar, StatsTab, StatsTabs, accuracyChipColor } from "@/components/stats/StatsParts";
+import { CommonMistakesSoon, GatedStatsList, StatsPageShell, StatsSortBar, StatsTab, StatsTabs, accuracyChipColor } from "@/components/stats/StatsParts";
 import { V2StatsRow, plainStem } from "./V2StatsRow";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { useV2Language, useV2Ui } from "@/lib/v2/ui";
@@ -72,19 +72,22 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   const results = useV2Store((s) => s.results);
   const drills = useV2Store((s) => s.drills);
   const questionStats = useV2Store((s) => s.questionStats);
-  const isGuest = useStore((s) => s.isGuest || !s.userId);
+  const syncedUid = useV2Store((s) => s.syncedUid);
+  const { user } = useAuth();
+  // V2Sync replaces a different account's copy asynchronously.
+  const ownProgress = !syncedUid || syncedUid === user?.uid;
 
   const { isPremium: paid, ready: premiumReady } = useIsPremium();
   const inClass = inClassFor(useClassMemberships(), exam.id);
   const unlocked = !exam.premium || paid || inClass;
   const statsAccessReady = !exam.premium || premiumReady;
-  const upgrade = useUpgradeFlow(`${exam.id}_stats`, routes.stats);
-  const openPaywall = (item: string, label: string) =>
-    upgrade.openPaywall("full_stats", `${V2_PAYWALL_PREFIX}${exam.id}_${item}`, `${exam.shortName} ${label}`);
-
   const searchParams = useSearchParams();
   const communityOn = useCommunityAvailable(exam.id);
   const [tab, setTab] = useState<StatsTab>(searchParams.get("tab") === "community" ? "community" : "yours");
+  const returnPath = tab === "community" ? `${routes.stats}?tab=community` : routes.stats;
+  const upgrade = useUpgradeFlow(`${exam.id}_stats`, returnPath);
+  const openPaywall = (item: string, label: string) =>
+    upgrade.openPaywall("full_stats", `${V2_PAYWALL_PREFIX}${exam.id}_${item}`, `${exam.shortName} ${label}`);
   const showCommunity = communityOn && tab === "community";
   const { data: communityRaw, loading: communityLoading } = useExamCommunityStats(exam.id, communityOn);
 
@@ -93,7 +96,10 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
 
   const bank = useMemo(() => getBank(exam.id).questions, [exam.id]);
   const byId = useMemo(() => new Map(bank.map((q) => [q.id, q])), [bank]);
-  const perf = useMemo(() => v2QuestionPerformance({ results, drills, questionStats }, exam.id), [results, drills, questionStats, exam.id]);
+  const perf = useMemo(
+    () => v2QuestionPerformance(ownProgress ? { results, drills, questionStats } : {}, exam.id),
+    [ownProgress, results, drills, questionStats, exam.id],
+  );
 
   const rows = useMemo((): Row[] => {
     const heldOut = new Set(heldOutTests(exam));
@@ -158,14 +164,14 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
     <StatsPageShell backHref={returnHref} backLabel={ui.common.back}>
       <PaywallModal
         examId={exam.id}
-        open={upgrade.paywallOpen}
+        open={statsAccessReady && !unlocked && upgrade.paywallOpen}
         onOpenChange={upgrade.onOpenChange}
         feature="full_stats"
         onUpgrade={upgrade.handleUpgrade}
         prepareApplePay={upgrade.prepareApplePay}
         benefits={examPaywallCopy(lang).stats(rows.length, exam.shortName)}
-        isGuest={isGuest}
-        onSignUp={() => router.push(`/signup?redirect=${encodeURIComponent(routes.stats)}`)}
+        isGuest={!user}
+        onSignUp={() => router.push(`/signup?redirect=${encodeURIComponent(returnPath)}`)}
         headline={exam.composite.max === 100 ? undefined : t.paywallHeadline}
         badge={exam.composite.max === 100 ? undefined : null}
         hideSocialProof
@@ -228,9 +234,9 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
                 );
               }}
               previewOf={(item) => ({ chip: chipFor(item), text: plainStem(item.question) })}
-              lockTitle={`${sorted.length - STATS_FREE_ROWS} ${tr("stats.moreQuestions")}`}
+              lockTitle={count => `${count} ${tr(count === 1 ? "stats.question" : "stats.moreQuestions")}`}
               lockSubtitle={tr("stats.unlockPremiumStats")}
-              lockCta={t.unlockPremiumFor(price)}
+              lockCta={price ? t.unlockPremiumFor(price) : tr("paywall.getPremium")}
               onUnlock={() => openPaywall("stats_question_list", "Stats Question List")}
             />
           ) : (
@@ -287,7 +293,7 @@ function CommunityList({ exam, loading, rows, totalUsers, unlocked, subtitle, on
           />
         )}
         previewOf={(r) => ({ chip: chip(r), text: plainStem(r.question) })}
-        lockTitle={t.moreLocked(rows.length - STATS_FREE_ROWS)}
+        lockTitle={t.moreLocked}
         lockSubtitle={t.upgradeFullList}
         lockCta={t.unlockWithPremium}
         onUnlock={onUnlock}

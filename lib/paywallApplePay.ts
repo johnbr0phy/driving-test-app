@@ -1,6 +1,6 @@
 import type {
   Appearance, Stripe, StripeCheckout, StripeCheckoutExpressCheckoutElement,
-  StripeCheckoutLoadActionsResult,
+  StripeCheckoutLoadActionsResult, StripeCheckoutSession,
 } from "@stripe/stripe-js";
 import type { ResolvedTheme } from "@/contexts/ThemeContext";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
@@ -17,6 +17,14 @@ export function canOfferApplePay(): boolean {
     // Some embedded browsers expose the API but disallow payments.
     return false;
   }
+}
+
+// Never replace a shown price with a different wallet amount, even across tabs,
+// changed offers or a late Stripe update. Hosted checkout remains available.
+function matchesQuote(payment: ApplePayCheckout, session: StripeCheckoutSession): boolean {
+  return payment.isCurrentOffer() && session.id === payment.sessionId && session.status.type === "open" &&
+    !!payment.quote && session.currency.toLowerCase() === payment.quote.currency &&
+    session.total.total.minorUnitsAmount === payment.quote.minorUnitsAmount;
 }
 
 interface WalletView {
@@ -69,7 +77,7 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
     if (!active) return;
     const payment = await view.prepare();
     if (!active) return;
-    if (!payment.isCurrentBuyer()) {
+    if (!payment.quote || !payment.isCurrentBuyer() || !payment.isCurrentOffer()) {
       view.show(null);
       return;
     }
@@ -80,7 +88,9 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
     let actions: Extract<StripeCheckoutLoadActionsResult, { type: "success" }>["actions"] | undefined;
     let available = false;
     function showIfReady() {
-      if (active && available && actions && payment.isCurrentBuyer()) view.show(actions.getSession().total.total.amount);
+      if (!active || !available || !actions) return;
+      const session = actions.getSession();
+      view.show(payment.isCurrentBuyer() && matchesQuote(payment, session) ? session.total.total.amount : null);
     }
     element = checkout.createExpressCheckoutElement({
       buttonHeight: 48,
@@ -138,13 +148,14 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
           if (active) view.premium();
           return;
         }
-        if (!active || !payment.isCurrentBuyer()) {
+        const session = actions.getSession();
+        if (!active || !payment.isCurrentBuyer() || !matchesQuote(payment, session)) {
           event.paymentFailed({ reason: "fail" });
           if (active) view.show(null);
           return;
         }
         noteStart();
-        const email = event.billingDetails?.email?.trim() || actions.getSession().email;
+        const email = event.billingDetails?.email?.trim() || session.email;
         if (payment.isGuest && !email) {
           event.paymentFailed({ reason: "invalid_payment_data" });
           payment.onError?.();

@@ -126,7 +126,7 @@ export function GatedStatsList<T>({ items, isPremium, keyOf, renderRow, previewO
   keyOf: (item: T) => string;
   renderRow: (item: T) => ReactNode;
   previewOf: (item: T) => { chip: StatsChip; text: string };
-  lockTitle: string;
+  lockTitle: (remaining: number) => string;
   lockSubtitle: string;
   lockCta: string;
   onUnlock: () => void;
@@ -141,9 +141,10 @@ export function GatedStatsList<T>({ items, isPremium, keyOf, renderRow, previewO
             </div>
           ))}
 
-      {!isPremium && items.length > STATS_FREE_ROWS && (
+      {!isPremium && items.length > STATS_FREE_ROWS_MOBILE && (
         <LockedPreview
-          rows={items.slice(STATS_FREE_ROWS, STATS_FREE_ROWS + 4).map((item) => ({ key: keyOf(item), ...previewOf(item) }))}
+          rows={items.slice(STATS_FREE_ROWS_MOBILE, STATS_FREE_ROWS + 4).map((item) => ({ key: keyOf(item), ...previewOf(item) }))}
+          total={items.length}
           title={lockTitle}
           subtitle={lockSubtitle}
           cta={lockCta}
@@ -155,23 +156,25 @@ export function GatedStatsList<T>({ items, isPremium, keyOf, renderRow, previewO
 }
 
 /** Faded, blurred copies of the next rows with the unlock card on top. */
-export function LockedPreview({ rows, title, subtitle, cta, onUnlock }: {
+function LockedPreview({ rows, total, title, subtitle, cta, onUnlock }: {
   rows: { key: string; chip: StatsChip; text: string }[];
-  title: string;
+  total: number;
+  title: (remaining: number) => string;
   subtitle: string;
   cta: string;
   onUnlock: () => void;
 }) {
   return (
-    <div className="relative">
+    <div className={total <= STATS_FREE_ROWS ? "relative md:hidden" : "relative"}>
       <div
         className="space-y-2 overflow-hidden h-60 blur-[2px] opacity-40 pointer-events-none select-none [mask-image:linear-gradient(to_bottom,black,transparent)]"
         aria-hidden="true"
       >
-        {rows.map(({ key, chip, text }) => (
+        {/* The first few blurred rows on phones are visible in full on desktop. */}
+        {rows.map(({ key, chip, text }, index) => (
           <div
             key={key}
-            className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 px-4 py-3 flex items-center gap-4"
+            className={`rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 px-4 py-3 flex items-center gap-4 ${index < STATS_FREE_ROWS - STATS_FREE_ROWS_MOBILE ? "md:hidden" : ""}`}
           >
             <div className="shrink-0 text-center min-w-[3rem]">
               <div className={`text-base font-bold tabular-nums leading-none ${chip.color}`}>{chip.value}</div>
@@ -187,7 +190,10 @@ export function LockedPreview({ rows, title, subtitle, cta, onUnlock }: {
           <div className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-brand-light mb-2">
             <Lock className="h-4 w-4 text-brand-dark" />
           </div>
-          <p className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-1">{title}</p>
+          <p className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-1">
+            <span className="md:hidden">{title(total - STATS_FREE_ROWS_MOBILE)}</span>
+            {total > STATS_FREE_ROWS && <span className="hidden md:inline">{title(total - STATS_FREE_ROWS)}</span>}
+          </p>
           <p className="text-xs text-gray-500 dark:text-gray-400 mb-2.5">{subtitle}</p>
           <button
             onClick={onUnlock}

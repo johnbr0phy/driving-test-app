@@ -9,7 +9,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 
 const SITE = SITE_URL;
 const CONTACT = "john@johnbrophy.net";
-const UPDATED = "November 2, 2026";
+const UPDATED = "December 14, 2026";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
@@ -48,7 +48,7 @@ export default function TermsPage() {
 
         <h2 className={h2}>4. Premium</h2>
         <p className={p}>
-          Premium is a one-time purchase that unlocks the paid parts of the site, as described on the page where you buy it. The price is shown before you pay ($9.99 in the US, a local price elsewhere) and includes any tax we are required to charge. Payment is handled by Stripe. If you change your mind, email us within 14 days of buying and we will refund you in full, no questions asked. After that, if something you paid for does not work, email us and we will fix it or refund you. This does not affect any rights you have under consumer law.
+          Premium is a one-time purchase that unlocks the paid parts of the site, as described on the page where you buy it. Prices may vary by offer and country. The price shown before you pay includes any tax we are required to charge. Payment is handled by Stripe. If you change your mind, email us within 14 days of buying and we will refund you in full, no questions asked. After that, if something you paid for does not work, email us and we will fix it or refund you. This does not affect any rights you have under consumer law.
         </p>
 
         <h2 className={h2}>5. Teachers and classes</h2>

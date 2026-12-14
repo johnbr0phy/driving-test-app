@@ -35,7 +35,7 @@ test('every way into a stats page notes its source', () => {
 
 test('every stats page counts one view once it really shows', () => {
   assert.match(read('components/exam/ExamStatsPage.tsx'), /useStatsView\(exam\.id, hydrated && /);
-  assert.match(read('app/stats/page.tsx'), /useStatsView\("dmv", hydrated && accountReady && !!user && !isGuest/);
+  assert.match(read('app/stats/page.tsx'), /useStatsView\("dmv", hydrated && showPersonal && !!selectedState/);
   assert.match(read('components/v2/StatsV2.tsx'), /useStatsView\(exam\.id, hydrated\)/);
   // Test, internal and analytics-declined browsers never send; bots are refused.
   assert.match(read('lib/statsViews.ts'), /isTestBrowser\(\) \|\| isInternalBrowser\(auth\.currentUser\?\.email\)/);

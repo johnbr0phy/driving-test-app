@@ -22,7 +22,7 @@ const question = (examId: string) => `How much does Tigertest ${PRICE_FAQ_EXAMS[
 
 function answer(examId: string): string {
   const name = PRICE_FAQ_EXAMS[examId];
-  return `Tigertest is free to start, with no account needed: most of the ${name} practice is free. Tigertest Premium, which unlocks the last steps, full stats and longer Last-Minute Prep rounds, is a one-time purchase starting at ${formatPrice(USD_PRICE)} in the US. Local prices vary. Paid ${name} question banks and prep courses often cost $100 or more, many of them as a monthly subscription.`;
+  return `Tigertest is free to start, with no account needed: most of the ${name} practice is free. Tigertest Premium, which unlocks the last steps, full stats and longer Last-Minute Prep rounds on every exam, is one payment of ${formatPrice(USD_PRICE)} in the US (a local price in other countries), not a subscription. Paid ${name} question banks and prep courses often cost $100 or more, many of them as a monthly subscription.`;
 }
 
 export function priceFaqJsonLd(examId: string) {

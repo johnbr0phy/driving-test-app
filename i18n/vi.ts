@@ -110,7 +110,7 @@ export const vi: TranslationKeys = {
     faq1Q: "Bài thi viết DMV có bao nhiêu câu hỏi?",
     faq1A: "Tùy theo tiểu bang của bạn: từ 18 câu ở Pennsylvania đến 50 câu ở các tiểu bang như Florida và Michigan, và hầu hết các tiểu bang có từ 25 đến 40 câu. Tigertest cung cấp 200 câu hỏi luyện tập mỗi tiểu bang để bạn được chuẩn bị đầy đủ cho mọi chủ đề câu hỏi có thể gặp.",
     faq2Q: "Tôi có thể dùng Tigertest miễn phí không?",
-    faq2A: "Có. Tigertest miễn phí để bắt đầu ở cả 50 tiểu bang, không cần thẻ tín dụng hay tài khoản. Người dùng miễn phí được dùng Bộ luyện tập 1 và 2 và Bài thi thử 1 và 2. Premium (trả một lần, không phải gói thuê bao) mở khóa Bộ luyện tập 3 và 4, Bài thi thử 3 và 4 và phân tích câu hỏi đầy đủ.",
+    faq2A: "Có. Tigertest miễn phí để bắt đầu ở cả 50 tiểu bang, không cần thẻ tín dụng hay tài khoản. Người dùng miễn phí được dùng Bộ luyện tập 1 và 2 và Bài thi thử 1 và 2. Premium ($9.99 trả một lần, không phải gói thuê bao) mở khóa Bộ luyện tập 3 và 4, Bài thi thử 3 và 4 và phân tích câu hỏi đầy đủ.",
     faq3Q: "Tôi cần bao nhiêu điểm để thi đậu DMV?",
     faq3A: "Hầu hết các tiểu bang yêu cầu điểm 80% trở lên để đậu. Một số bang như New York chỉ yêu cầu 70%, trong khi Idaho yêu cầu 85% và Maryland 88% (22 trên 25 câu). Tigertest theo dõi tiến độ của bạn và hiển thị xác suất thi đậu khi bạn luyện tập.",
     faq4Q: "Tôi nên học thế nào cho bài thi bằng lái tạm DMV?",

@@ -1795,7 +1795,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     },
     {
       "label": "Access",
-      "value": "Free to start; a one-time Premium purchase unlocks locked steps and full statistics"
+      "value": "Free to start; one-time US $9.99 Premium unlocks locked steps and full statistics"
     }
   ],
   "basedOn": "CSLB Law and Business study guide 13E-LAW (03-2026), current outline effective December 1, 2021; primary sources checked November 29, 2026.",
@@ -1803,7 +1803,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     "name": "CSLB Law and Business Study Guide",
     "url": "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf"
   },
-  "tigertest": "Tigertest has four topic training sets and four nonoverlapping 50-question practice blocks. These are representative practice, not an official-length or timed simulation. Start free; Premium is a one-time purchase."
+  "tigertest": "Tigertest has four topic training sets and four nonoverlapping 50-question practice blocks. These are representative practice, not an official-length or timed simulation. Start free; Premium is a one-time US $9.99 purchase."
 },
   fmgadmin: {
     answer: "The Fortinet NSE 6 FortiManager 7.6 Administrator exam assesses centralized administration of FortiGate devices using FortiManager. It has 30 to 40 questions in 70 minutes and reports pass or fail; Fortinet does not publish a numeric passing cutoff. The current product versions are FortiManager 7.6.1 and FortiOS 7.6.",

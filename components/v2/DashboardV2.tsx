@@ -31,6 +31,7 @@ import { useV2Paywall, V2Paywall } from "./V2Paywall";
 import { V1ProgressCarryOver } from "./V1ProgressCarryOver";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
 import { ClassBanner } from "@/components/exam/ClassBanner";
+import { GiftPlacement } from "@/components/gift/GiftPlacement";
 import { TeachNudge } from "@/components/TeachNudge";
 import { heroLine } from "@/lib/heroCopy";
 import { useHeroVariant } from "@/hooks/useHeroVariant";
@@ -424,6 +425,7 @@ function PurchaseBanner({ exam }: { exam: ExamV2Config }) {
         <p className="mt-0.5 text-xs text-green-700 dark:text-green-300">
           {ui.premiumUnlocked(exam.shortName, ui.otherPremiumExams)}
         </p>
+        {exam.premium && <GiftPlacement position="welcome" examId={exam.id} />}
       </div>
       <button type="button" onClick={dismiss} className="text-green-600 dark:text-green-400 hover:text-green-800 dark:hover:text-green-300" aria-label={ui.dismiss}>
         &times;

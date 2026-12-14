@@ -80,6 +80,7 @@ export async function POST(request: NextRequest) {
     await deleteWhere(db, "classInvites", "invitedBy", uid);
     await deleteWhere(db, "classInvites", "acceptedBy", uid);
     await deleteWhere(db, "enrollments", "uid", uid);
+    await db.collection("giftPlacements").doc(uid).delete();
     // Progress load and save error tally (app/api/sync-error).
     await db.collection("syncErrors").doc(uid).delete().catch(() => {});
     await deleteWhere(db, "tigerTimeWinners", "uid", uid);

@@ -3,6 +3,7 @@
 import { CARD, ROW, STICKY_COL, ShowAllButton, TableScroll, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
 import { formatPrice, priceFromStripe } from "@/lib/pricing";
 import { GIFT_STAGE_LABELS, type GiftAdminPayload, type GiftStage } from "@/lib/giftAdmin";
+import { GIFT_SOURCE_LABELS } from "@/lib/giftSource";
 
 // Gift Premium sales (/api/admin/gifts, lib/giftAdmin.ts), on the Conversion
 // tab: totals, where paid gifts are now, sales by occasion and every gift,
@@ -42,6 +43,21 @@ export function GiftsCard() {
         Premium bought as a gift at /gift. Revenue is net of refunds, in US dollars, and is already in the revenue tiles above. Internal accounts are
         left out{data.internal > 0 ? ` (${data.internal} gifts)` : ""}.
       </p>
+      {data.placements?.some(p => p.enrolled > 0) && (
+        <>
+          <h3 className="mt-5 text-sm font-semibold text-gray-900 dark:text-gray-50">Gift link test</h3>
+          <p className={SUB}>Compare net gift revenue per enrolled buyer after seven full days. Includes signed-in gifts bought through any link. Buyers assigned to Settings count even if they never visit that page.</p>
+          <div className="mt-3 grid gap-2 sm:grid-cols-3">
+            {data.placements.map(p => (
+              <div key={p.arm} className="rounded-lg border border-gray-200 dark:border-gray-800 p-3 text-sm text-gray-900 dark:text-gray-50">
+                <p>{p.arm === "control" ? "Usual links only" : GIFT_SOURCE_LABELS[p.arm]}</p>
+                <p className="mt-1 font-semibold tabular-nums">{p.complete ? fmtUsd(p.revenueCents / p.complete) + " per buyer" : "Waiting for 7 days"}</p>
+                <p className={NOTE}>{fmtInt(p.complete)} of {fmtInt(p.enrolled)} buyers observed for 7 days · {fmtInt(p.sold)} gifts · {fmtUsd(p.revenueCents)} net</p>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
       {data.sold === 0 && data.abandoned === 0 && !data.visitsSince ? (
         <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">No gift visits or sales yet.</p>
       ) : (

@@ -75,7 +75,7 @@ test("visits, checkouts and sales are split by where the buyer came from", () =>
   const visits = { bySource: { footer: 40, home: 10, email: 5 }, daily: { [iso(2).slice(0, 10)]: { total: 7, footer: 4, home: 3 }, "2026-01-01": { footer: 36 } } };
   const r = summarizeGifts(gifts, payments, new Set(), NOW, visits);
   const by = Object.fromEntries(r.bySource.map((s) => [s.source, s]));
-  assert.deepStrictEqual(Object.keys(by), ["footer", "home", "email", "other", "unknown"]);
+  assert.deepStrictEqual(Object.keys(by), ["footer", "home", "email", "welcome", "settings", "other", "unknown"]);
   assert.deepStrictEqual([by.footer.visits, by.footer.visits30d, by.footer.checkouts, by.footer.sold, by.footer.revenueCents], [40, 4, 2, 1, 999]);
   assert.deepStrictEqual([by.home.visits, by.home.visits30d, by.home.sold], [10, 3, 0]);
   assert.deepStrictEqual([by.email.visits, by.email.sold], [5, 1]);

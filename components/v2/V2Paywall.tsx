@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { PaywallModal } from "@/components/PaywallModal";
 import { useStore } from "@/store/useStore";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
-import type { ApplePayCheckout } from "@/lib/startCheckout";
+import type { WalletCheckout } from "@/lib/startCheckout";
 import { ExamV2Config } from "@/lib/v2/types";
 import { v2Routes } from "@/lib/v2/registry";
 import { V2_PAYWALL_PREFIX } from "@/lib/v2/premium";
@@ -44,7 +44,7 @@ export function V2Paywall({
   open: boolean;
   onOpenChange: (open: boolean) => void;
   onUpgrade: () => Promise<void>;
-  prepareApplePay: () => Promise<ApplePayCheckout>;
+  prepareApplePay: () => Promise<WalletCheckout>;
 }) {
   const router = useRouter();
   const isGuest = useStore((s) => s.isGuest || !s.userId);

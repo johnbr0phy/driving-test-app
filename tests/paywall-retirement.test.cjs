@@ -12,7 +12,7 @@ function stub(id, exports) {
   require.cache[filename] = { id: filename, filename, loaded: true, exports };
 }
 
-let visit, lastDialog, paidEmail, isNative, language = 'en';
+let visit, lastDialog, paidEmail, isNative, language = 'en', quote = '$9.99';
 const reads = [], freeExits = [];
 stub('../hooks/usePaywallExperiment.ts', { usePaywallExperiment(active, examId) {
   reads.push([active, examId]);
@@ -22,8 +22,8 @@ stub('../lib/paywallExperiment.ts', { recordPaywallFreeExit: examId => freeExits
 stub('../contexts/LanguageContext.tsx', { useTranslation: () => ({ language, t: createT(language) }) });
 stub('../lib/guestPaidHint.ts', { guestPaidEmail: () => paidEmail });
 stub('../hooks/useIsNativeApp.ts', { useIsNativeApp: () => isNative });
-stub('../hooks/usePremiumPrice.ts', { usePremiumPrice: () => '$9.99' });
-stub('../components/PaywallApplePay.tsx', { PaywallApplePay: () => 'Stripe Apple Pay' });
+stub('../hooks/usePremiumPrice.ts', { usePremiumPrice: () => quote });
+stub('../components/PaywallWallet.tsx', { PaywallWallet: () => 'Stripe Apple Pay' });
 stub('../components/ui/dialog.tsx', {
   Dialog(props) { lastDialog = props; return props.open ? props.children : null; },
   DialogContent: 'section', DialogTitle: 'h2', DialogHeader: 'header', DialogDescription: 'p',
@@ -53,6 +53,22 @@ test('the live paywall is Classic with wallet, site palette, card checkout and r
       assert.doesNotMatch(html, /data-theme=|--brand:|v2-shell/);
       assert.deepEqual(reads.at(-1), [true, 'rbt']);
     });
+  }
+});
+
+test('no checkout renders until the offer is ready, then both payment methods use its price', () => {
+  try {
+    visit = { arm: 'classic', hit: 1 };
+    quote = '';
+    assert.doesNotMatch(render(live), /Stripe Apple Pay|Get Premium|Pay by card|\$9\.99/);
+    quote = '$11.99';
+    const html = render(live);
+    assert.match(html, /Stripe Apple Pay/);
+    assert.match(html, /Get Premium/);
+    assert.match(html, /\$11\.99/);
+    assert.doesNotMatch(html, /\$9\.99/);
+  } finally {
+    quote = '$9.99';
   }
 });
 

@@ -15,8 +15,8 @@ import { CheckCircle } from "lucide-react";
 import { en } from "@/i18n";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { JohnFace } from "@/components/JohnFace";
-import { PaywallApplePay } from "@/components/PaywallApplePay";
-import type { ApplePayCheckout } from "@/lib/startCheckout";
+import { PaywallWallet } from "@/components/PaywallWallet";
+import type { WalletCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import type { PaywallHit } from "@/lib/paywallTestIds";
 
@@ -38,7 +38,7 @@ interface SupportPaywallBaseProps {
 }
 
 type SupportPaywallModalProps = SupportPaywallBaseProps & (
-  | { prepareApplePay: () => Promise<ApplePayCheckout>; walletPreview?: never }
+  | { prepareApplePay: () => Promise<WalletCheckout>; walletPreview?: never }
   | { walletPreview: React.ReactNode; prepareApplePay?: never }
 );
 
@@ -141,7 +141,7 @@ export function SupportPaywallModal({
         ) : (
           <div className="flex flex-col items-center gap-1">
             {open && !isNative && (prepareApplePay
-              ? <PaywallApplePay key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />
+              ? <PaywallWallet key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />
               : walletPreview)}
             <Button
               onClick={isGuest && isNative ? onSignUp : handleUpgrade}

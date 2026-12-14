@@ -37,7 +37,8 @@ export async function POST(request: NextRequest) {
     }
     const isGuest = decodedToken === null;
     const body = await request.json();
-    const wallet = body.checkoutMode === 'apple_pay';
+    // Tabs opened before Google Pay support still request the original Apple Pay mode.
+    const wallet = body.checkoutMode === 'wallet' || body.checkoutMode === 'apple_pay';
     if (isGuest && !(await allowGuestCheckout(requestIp(request), wallet ? 'wallet' : 'hosted'))) {
       return NextResponse.json({ error: 'Too many checkouts from this network today. Please sign in to buy, or try again tomorrow.' }, { status: 429 });
     }
@@ -220,7 +221,7 @@ export async function POST(request: NextRequest) {
     });
 
     if (wallet && !session.client_secret) {
-      return NextResponse.json({ error: 'Apple Pay is unavailable' }, { status: 503 });
+      return NextResponse.json({ error: 'Wallet checkout is unavailable' }, { status: 503 });
     }
     if (assigned && session.livemode !== false) {
       after(async () => {

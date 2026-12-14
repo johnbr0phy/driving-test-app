@@ -1,7 +1,7 @@
 import { ExamLandingHeroClient } from "@/components/exam/ExamLandingHeroClient";
 import { RichTextStatic } from "@/components/v2/richTextNodes";
-import type { TryRichNodes } from "@/components/exam/LandingTryQuestion";
-import { pickLandingTryQuestion } from "@/lib/landingTryQuestion";
+import { TopicTryCard, type TryRichNodes } from "@/components/exam/LandingTryQuestion";
+import { pickLandingTryQuestion, type LandingTryQuestion, type TryTopic } from "@/lib/landingTryQuestion";
 import type { Language } from "@/i18n";
 
 export { ExamLandingCTA } from "@/components/exam/ExamLandingHeroClient";
@@ -28,7 +28,17 @@ export function ExamLandingHero({
   tryFrom?: { examId: string; mention: string };
 }) {
   const q = tryQuestion ? pickLandingTryQuestion(props.dashboardHref, props.lang, tryFrom) : null;
-  const rich: TryRichNodes | undefined = q?.rich
+  return <ExamLandingHeroClient key={props.dashboardHref} {...props} tryQuestion={q} tryRich={tryRichNodes(q)} />;
+}
+
+/** Topic pages keep their printed samples even when there is no matching free step. */
+export function TopicTryQuestion({ dashboardHref, topic }: { dashboardHref: string; topic: TryTopic }) {
+  const q = pickLandingTryQuestion(dashboardHref, "en", { topic });
+  return q ? <TopicTryCard key={q.questionId} q={q} rich={tryRichNodes(q)} /> : null;
+}
+
+function tryRichNodes(q: LandingTryQuestion | null): TryRichNodes | undefined {
+  return q?.rich
     ? {
         stem: <RichTextStatic text={q.stem} />,
         options: q.options.map((o, i) => <RichTextStatic key={i} text={o} />),
@@ -41,5 +51,4 @@ export function ExamLandingHero({
         ) : undefined,
       }
     : undefined;
-  return <ExamLandingHeroClient key={props.dashboardHref} {...props} tryQuestion={q} tryRich={rich} />;
 }

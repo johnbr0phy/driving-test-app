@@ -9,6 +9,7 @@ import { useStore } from "@/store/useStore";
 import { useV2Store } from "@/store/useV2Store";
 import { inheritedDrillState } from "@/lib/v2/training";
 import { useSound } from "@/hooks/useSound";
+import { useStartedTests } from "@/hooks/useStartedTests";
 import { recordClassAnswer, recordClassAnswerById } from "@/lib/classProgress";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
 import type { Language } from "@/i18n";
@@ -46,7 +47,22 @@ const COPY: Partial<Record<Language, { label: string; hint: string; right: strin
   el: { label: "Δοκίμασε μία ερώτηση", hint: "Διάλεξε μια απάντηση", right: "Σωστά!", wrong: "Όχι ακριβώς.", next: "Συνέχισε", saved: "Μετράει στο πρώτο σου σετ εξάσκησης.", more: "Κύλησε για όλο το κείμενο" },
 };
 
-export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer }: {
+/** Hide on return, but keep the explanation visible after the first answer. */
+export function TopicTryCard({ q, rich }: { q: TryQuestion; rich?: TryRichNodes }) {
+  const started = useStartedTests();
+  const [answered, setAnswered] = useState(false);
+  if (!answered && started(q.examId)) return null;
+  return (
+    <div className="mb-10 print:hidden">
+      <LandingTryQuestion q={q} rich={rich} lang="en" savedLabel="Counted in your practice." onAnswer={() => {
+        setAnswered(true);
+        useStore.getState().markExamStarted(q.examId);
+      }} />
+    </div>
+  );
+}
+
+export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel }: {
   q: TryQuestion;
   rich?: TryRichNodes;
   lang?: Language;
@@ -54,6 +70,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   switchLanguage?: boolean;
   /** Runs before the answer is recorded; returning false shows the result without recording it. */
   onAnswer?: () => boolean | void;
+  savedLabel?: string;
 }) {
   const { user, loading } = useAuth();
   const { setLanguage } = useTranslation();
@@ -236,7 +253,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
             >
               {copy.next}
             </Link>
-            {recorded && <span className="text-xs text-gray-500 dark:text-gray-400">{copy.saved}</span>}
+            {recorded && <span className="text-xs text-gray-500 dark:text-gray-400">{savedLabel ?? copy.saved}</span>}
           </div>
         </div>
       )}

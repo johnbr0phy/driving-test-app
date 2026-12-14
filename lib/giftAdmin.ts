@@ -1,6 +1,7 @@
 import { giftOccasion } from "@/lib/giftOccasions";
 import { paymentNetUsdCents } from "@/lib/pricing";
 import { GIFT_SOURCES, GIFT_SOURCE_LABELS, isGiftSource, type GiftSource } from "@/lib/giftSource";
+import { GIFT_ARMS, GIFT_WINDOW_MS, isGiftAssignment, type GiftArm } from "@/lib/giftPlacement";
 
 // The Gifts card on /admin (Conversion tab): gift sales, where each gift is
 // in its life (scheduled, delivered, claimed, refunded) and which occasions
@@ -82,6 +83,8 @@ export interface GiftAdminRow {
 }
 
 export interface GiftAdminPayload {
+  /** Seven-day results for eligible buyers, independent of the gift link used. */
+  placements: { arm: GiftArm; enrolled: number; complete: number; sold: number; revenueCents: number }[];
   sold: number;
   sold30d: number;
   revenueCents: number;
@@ -116,7 +119,21 @@ export function summarizeGifts(
   internalUids: Set<string>,
   now = Date.now(),
   visits: GiftVisitsDoc = {},
+  assignments: Map<string, unknown> = new Map(),
 ): GiftAdminPayload {
+  const placements = GIFT_ARMS.map(arm => ({ arm, enrolled: 0, complete: 0, sold: 0, revenueCents: 0 }));
+  const cohort = new Map<string, { row: typeof placements[number]; since: number }>();
+  for (const [uid, assignment] of assignments) {
+    if (internalUids.has(uid) || !isGiftAssignment(assignment)) continue;
+    const row = placements.find(p => p.arm === assignment.arm)!;
+    const since = Date.parse(assignment.startedAt);
+    if (since > now) continue;
+    row.enrolled++;
+    if (since + GIFT_WINDOW_MS <= now) {
+      row.complete++;
+      cohort.set(uid, { row, since });
+    }
+  }
   const paymentByGift = new Map(payments.filter((p) => p.giftId).map((p) => [p.giftId as string, p]));
   const since30 = now - 30 * 86_400_000;
   const stages: Record<GiftStage, number> = { scheduled: 0, unclaimed: 0, claimed: 0, refunded: 0 };
@@ -156,6 +173,13 @@ export function summarizeGifts(
     const p = paymentByGift.get(g.id);
     const net = p ? paymentNetUsdCents(p, typeof p.refundedCents === "number" ? p.refundedCents : 0) : 0;
     const paidAt = g.paidAt ?? g.createdAt ?? "";
+    // Count all signed-in gift purchases, even from other sources, to
+    // distinguish incremental sales from clicks displaced from the footer.
+    const participant = g.buyerUid && cohort.get(g.buyerUid);
+    if (participant && Date.parse(g.createdAt ?? paidAt) >= participant.since && Date.parse(paidAt) < participant.since + GIFT_WINDOW_MS) {
+      participant.row.sold++;
+      participant.row.revenueCents += net;
+    }
     const recentSale = Date.parse(paidAt) >= since30;
     sold++;
     revenueCents += net;
@@ -191,6 +215,6 @@ export function summarizeGifts(
   const bySource = [...sources.values()].filter((r) => r.source !== "unknown" || r.checkouts > 0);
   return {
     sold, sold30d, revenueCents, revenue30dCents, stages, abandoned, byOccasion, recent,
-    bySource, visitsSince: visitDays[0] ?? null, internal,
+    bySource, visitsSince: visitDays[0] ?? null, internal, placements,
   };
 }

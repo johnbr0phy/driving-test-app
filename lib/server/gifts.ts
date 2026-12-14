@@ -97,6 +97,10 @@ export async function fulfillGift(session: Stripe.Checkout.Session, amountUsdCen
     if (!snap.exists) throw new Error(`Gift ${giftId} not found for session ${session.id}`);
     const g = snap.data() as GiftRecord;
     if (g.stripeSessionId && g.stripeSessionId !== session.id) throw new Error(`Gift ${giftId} belongs to another session`);
+    // Stripe can deliver charge.refunded first. Read before any writes, then
+    // apply and consume the pending refund in the payment transaction.
+    const pendingRef = paymentIntentId && !payment.exists ? db.collection('pendingStripeRefunds').doc(paymentIntentId) : null;
+    const pendingRefund = pendingRef ? (await tx.get(pendingRef)).data() : undefined;
     if (g.status === 'pending') {
       tx.set(ref, { status: 'paid', paidAt: new Date().toISOString(), buyerEmail, paymentIntentId, stripeSessionId: session.id }, { merge: true });
     }
@@ -115,11 +119,13 @@ export async function fulfillGift(session: Stripe.Checkout.Session, amountUsdCen
         amountUsdCents,
         country: session.metadata?.country || null,
         status: 'succeeded',
+        ...pendingRefund,
         email: buyerEmail,
         location: 'gift',
         exam: null,
         createdAt: new Date().toISOString(),
       });
+      if (pendingRef && pendingRefund) tx.delete(pendingRef);
     }
   });
 

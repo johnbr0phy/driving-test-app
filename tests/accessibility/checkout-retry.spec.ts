@@ -54,3 +54,28 @@ test("a guest cancels from CNA Stats, retries the same offer and can dismiss it"
   await expect(retry).toBeHidden();
   await expect(main.getByText("57%")).toBeVisible();
 });
+
+test("a cancellation keeps the Community tab and resume card without URLSearchParams.size", async ({ page, baseURL }) => {
+  test.setTimeout(180_000);
+  const path = "/cna/stats?tab=community";
+  await page.route("**/*", route => {
+    const url = new URL(route.request().url());
+    if (url.origin !== baseURL) return route.abort();
+    if (!url.pathname.startsWith("/api/")) return route.continue();
+    if (url.pathname === "/api/price") return route.fulfill({ json: { amount: 9.99, currency: "usd", country: "US" } });
+    if (url.pathname === "/api/community-stats/exams") return route.fulfill({ json: { available: [] } });
+    return route.fulfill({ json: {} });
+  });
+  await page.addInitScript(returnPath => {
+    // Safari before 17 supported serialization but had no size getter.
+    Reflect.deleteProperty(URLSearchParams.prototype, "size");
+    if (!location.search.includes("canceled=true")) return;
+    sessionStorage.setItem("tigertest-checkout-retry", JSON.stringify({
+      at: Date.now(), guest: true, location: "cna_stats", itemId: "community_wrong_questions", returnPath,
+    }));
+  }, path);
+  await page.goto(path + "&canceled=true", { waitUntil: "domcontentloaded" });
+  await expect(page).toHaveURL(baseURL + path, { timeout: 45_000 });
+  await expect(page.getByRole("complementary", { name: "Resume checkout" })).toContainText("CNA", { timeout: 45_000 });
+  expect(await page.evaluate(() => sessionStorage.getItem("tigertest-checkout-retry"))).toBeNull();
+});

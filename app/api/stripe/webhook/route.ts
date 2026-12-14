@@ -116,7 +116,7 @@ export async function POST(request: NextRequest) {
       // purchaseExam historically defaults unknown locations to DMV. Accept DMV
       // only for explicit legacy DMV paywalls; never guess from a missing field.
       const attributed = purchaseExam(location);
-      const knownDmv = !!location && ['last_minute_prep', 'training_set_4', 'practice_test_4', 'stats_page', 'full_stats', 'results_page', 'test_hub', 'drill'].includes(location);
+      const knownDmv = !!location && ['training_set_4', 'practice_test_4', 'stats_page', 'full_stats', 'results_page', 'test_hub', 'drill'].includes(location);
       const checkoutExam = attributed !== 'dmv' || knownDmv ? attributed : null;
       const grant = adminDb.runTransaction(async tx => {
         const [fulfilled, user, payment] = await Promise.all([tx.get(checkoutRef), tx.get(userRef), tx.get(paymentRef)]);

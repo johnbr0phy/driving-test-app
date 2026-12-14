@@ -32,7 +32,6 @@ import { hasDrillProgress, isDrillLocked, isTestLocked } from "@/lib/v2/premium"
 import { useV2Paywall, V2Paywall } from "./V2Paywall";
 import { V1ProgressCarryOver } from "./V1ProgressCarryOver";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
-import { LastMinutePrep } from "@/components/prep/LastMinutePrep";
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { TeachNudge } from "@/components/TeachNudge";
 import { heroLine } from "@/lib/heroCopy";
@@ -233,17 +232,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
               {exam.copy.progressNote && <p className="mt-3 text-xs text-gray-600 dark:text-gray-300">{exam.copy.progressNote}</p>}
               <TeachNudge dashboardKey={`v2:${exam.id}`} examId={exam.id} done={doneSteps} />
             </div>
-          )}
-
-          {hydrated && premiumReady && exam.premium && (
-            <LastMinutePrep
-              key={`${exam.id}:${user?.uid}:${isPremium}`}
-              source={{ kind: "v2", exam }}
-              lang={exam.language ?? "en"}
-              unlocked={isPremium}
-              communityOn={communityOn}
-              onUnlock={paywall.open}
-            />
           )}
 
           {/* Drills: one per skill area, built for the phone */}

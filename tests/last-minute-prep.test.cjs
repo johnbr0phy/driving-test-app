@@ -20,29 +20,50 @@ const history = new Map([
   ["1", { answered: 1, wrong: 0 }],
   ["38", { answered: 6, wrong: 6 }],
 ]);
-const rates = new Map([["18", 75], ["0", 10], ["1", 30]]);
+const common = ["18", "0", "1", "38", "13", "14"].map((questionId, i) => ({ questionId, errorRate: 80 - i }));
 
-test("preview selects five unique free questions, even with misses in paid sets", () => {
-  const round = prepRound([...items, items[13]], "tomorrow", false, history, rates, fixed);
-  assert.equal(round.total, 20);
-  assert.deepEqual(round.questions.map(q => q.id), ["13", "18", "10", "11", "12"]);
-  assert.ok(round.questions.every(q => q.free));
-  assert.equal(prepRound([], "tomorrow", false, history, rates).questions.length, 0);
-  const small = prepRound(items.slice(0, 2), "tomorrow", false, history, rates);
+test("phone and desktop start from visible Common Mistakes without leaking locked rows or training sets", () => {
+  const pool = [...items, items[13]];
+  const phone = prepRound(pool, "tomorrow", false, history, common, 2, fixed);
+  assert.equal(phone.total, 20);
+  assert.equal(phone.questions.length, 5);
+  assert.deepEqual(phone.questions.slice(0, 2).map(q => q.id), ["18", "0"]);
+  assert.deepEqual([...phone.rates], [["18", 80], ["0", 79]]);
+  assert.ok(phone.questions.every(q => q.free && !["1", "13", "14"].includes(q.id)));
+  const desktop = prepRound(pool, "tomorrow", false, history, common, 5, fixed);
+  assert.deepEqual(desktop.questions.slice(0, 4).map(q => q.id), ["18", "0", "1", "13"]);
+  assert.ok(desktop.questions.every(q => q.free && q.id !== "14"));
+  assert.equal(new Set(desktop.questions.map(q => q.id)).size, 5);
+});
+
+test("a hidden row does not move into the preview when a visible row is held out or paid", () => {
+  const report = ["held", "38", "13"].map(questionId => ({ questionId, errorRate: 72 }));
+  const round = prepRound(items, "quick", false, history, report, 2, fixed);
+  assert.equal(round.rates.size, 0);
+  assert.ok(round.questions.every(q => q.free && q.id !== "13"));
+  assert.equal(round.questions.length, 5);
+  assert.equal(prepRound([], "tomorrow", false, history, report, 2).questions.length, 0);
+  const small = prepRound(items.slice(0, 2), "tomorrow", false, history, [], 2);
   assert.equal(small.total, 2);
   assert.equal(small.questions.length, 2);
 });
 
-test("paid rounds prioritize misses and common mistakes, weekly coverage alternates topics", () => {
+test("Premium follows the whole report in order and fills from personal review", () => {
   for (const [mode, n] of [["quick", 10], ["tomorrow", 20], ["week", 30]]) {
-    const round = prepRound(items, mode, true, history, rates, fixed);
+    const round = prepRound(items, mode, true, history, [...common, common[0]], 2, fixed);
     assert.equal(round.questions.length, n);
     assert.equal(new Set(round.questions.map(q => q.id)).size, n);
-    assert.deepEqual(round.questions.slice(0, 2).map(q => q.id), ["38", "13"]);
-    if (mode === "week") assert.deepEqual(round.questions.slice(0, 3).map(q => q.topic), ["c", "b", "a"]);
-    const coldStart = prepRound(items, mode, true, new Map(), rates, fixed);
-    assert.equal(coldStart.questions[0].id, "18");
+    assert.deepEqual(round.questions.slice(0, common.length).map(q => q.id), common.map(r => r.questionId));
+    assert.equal(round.rates.size, common.length);
   }
+});
+
+test("without a report, personal misses lead and weekly practice covers several topics", () => {
+  const preview = prepRound(items, "quick", false, history, [], 2, fixed);
+  assert.equal(preview.questions[0].id, "13");
+  const week = prepRound(items, "week", true, history, [], 2, fixed);
+  assert.deepEqual(week.questions.slice(0, 3).map(q => q.topic), ["c", "b", "a"]);
+  assert.deepEqual(week.questions.slice(0, 2).map(q => q.id), ["38", "13"]);
 });
 
 test("DMV respects the chosen state, translated bank and free set boundary", async () => {
@@ -78,13 +99,12 @@ test("v2 excludes held-out forms, uses its own free drills and skips free exams"
   assert.deepEqual(await prepPool({ kind: "v2", exam: getExamV2("sat") }, "en"), []);
 });
 
-test("all three dashboards can attribute this specific checkout and have translated offers", () => {
-  const dmv = paywallHitFeature("dashboard:last_minute_prep");
-  assert.equal(dmv, "last_minute_prep");
-  assert.equal(checkoutExamId(dmv), "dmv");
-  for (const [location, prefix] of [[dmv, ""], ["cdl_dashboard", "exam_cdl_"], ["secplus_dashboard", "v2_secplus_"]]) {
+test("prep uses the existing Stats checkout and keeps the exam prefix", () => {
+  for (const [location, prefix, exam] of [["stats_page", "", "dmv"], ["cdl_stats", "exam_cdl_", "cdl"], ["secplus_stats", "v2_secplus_", "secplus"]]) {
     const id = prefix + "last_minute_prep";
     assert.equal(checkoutItemId(id, location), id);
+    assert.equal(paywallHitFeature(location + ":" + id), location);
+    assert.equal(checkoutExamId(location), exam);
   }
   for (const { code } of LANGUAGES) {
     assert.ok(prepCopy[code].preview.includes("5"));

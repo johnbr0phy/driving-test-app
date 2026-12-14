@@ -1,23 +1,25 @@
 "use client";
 
-import { Lock } from "lucide-react";
+import { GatedStatsList } from "@/components/stats/StatsParts";
+import { LastMinutePrep, type PrepProps } from "@/components/prep/LastMinutePrep";
 import { QuizRow } from "@/components/QuizRow";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useCommunityStats, type CommunityStatsData } from "@/hooks/useCommunityStats";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { showsTestTakerCount } from "@/lib/communityStats";
 
-const FREE_LIMIT = 5;
-const FREE_LIMIT_MOBILE = 2;
-
 interface Props {
   isPremium: boolean;
   onUpgradeClick: () => void;
 }
 
-export function CommunityWrongQuestions(props: Props) {
-  const { data, loading } = useCommunityStats();
-  return <CommunityWrongQuestionsList {...props} data={data} loading={loading} />;
+export function CommunityWrongQuestions({ prep, ...props }: Props & { prep: PrepProps }) {
+  const { data, loading } = useCommunityStats(prep.lang);
+  return (
+    <LastMinutePrep {...prep} ready={!loading} mistakes={data?.questions ?? []}>
+      <CommunityWrongQuestionsList {...props} data={data} loading={loading} />
+    </LastMinutePrep>
+  );
 }
 
 /** The list itself, for any test's most-missed questions (registry exams pass
@@ -49,11 +51,6 @@ export function CommunityWrongQuestionsList({
     );
   }
 
-  const visibleQuestions = isPremium
-    ? data.questions
-    : data.questions.slice(0, FREE_LIMIT);
-  const lockedCount = data.questions.length - FREE_LIMIT;
-
   return (
     <div className="space-y-4">
       {showsTestTakerCount(data.totalUsers) && (
@@ -65,84 +62,41 @@ export function CommunityWrongQuestionsList({
         </p>
       )}
 
-      <div className="space-y-2">
-        {visibleQuestions.map((q, idx) => (
-          <div key={q.questionId} className={!isPremium && idx >= FREE_LIMIT_MOBILE ? "hidden md:block" : undefined}>
-            <QuizRow
-              chipValue={`${q.errorRate}%`}
-              chipLabel={t("dashboard.dailyMissedGetWrong")}
-              question={q.question}
-              options={q.options ?? []}
-              correctAnswer={q.correctAnswer}
-              onAnswer={(correct) => trackDailyQuizAnswer(correct, analyticsKey)}
-              renderFooter={({ answered }) => (
-                <div className="pt-1 px-1">
-                  <p className="text-xs text-gray-500 dark:text-gray-400">
-                    {q.wrong} {t("stats.outOf")} {q.total} {t("stats.peopleGotWrong")}
-                  </p>
-                  {answered && q.explanation && (
-                    <p className="text-xs text-gray-500 dark:text-gray-400 mt-1.5 leading-relaxed animate-in fade-in duration-300">
-                      {q.explanation}
-                    </p>
-                  )}
-                </div>
-              )}
-            />
-          </div>
-        ))}
-      </div>
-
-      {/* Paywall for free users */}
-      {!isPremium && lockedCount > 0 && (
-        <div className="relative">
-          {/* Blurred preview */}
-          {/* Gradually-fading stack tall enough for the overlaid unlock CTA to
-              breathe — on mobile this pushes the footer below the fold, which is
-              fine. The CTA is overlaid on top of it rather than stacked below, so
-              there's no dead space. */}
-          <div
-            className="space-y-2 overflow-hidden h-60 blur-[2px] opacity-40 pointer-events-none select-none [mask-image:linear-gradient(to_bottom,black,transparent)]"
-            aria-hidden="true"
-          >
-            {data.questions.slice(FREE_LIMIT, FREE_LIMIT + 4).map((q) => (
-              <div key={q.questionId} className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 px-4 py-3 flex items-center gap-4">
-                <div className="shrink-0 text-center min-w-[3rem]">
-                  <div className="text-base font-bold text-red-500 dark:text-red-400 tabular-nums leading-none">
-                    {q.errorRate}%
-                  </div>
-                  <div className="text-[9px] uppercase tracking-wide text-gray-500 dark:text-gray-400 mt-0.5">
-                    {t("dashboard.dailyMissedGetWrong")}
-                  </div>
-                </div>
-                <p className="flex-1 min-w-0 text-sm leading-snug font-medium text-gray-900 dark:text-gray-50 line-clamp-2">
-                  {q.question}
+      <GatedStatsList
+        items={data.questions}
+        isPremium={isPremium}
+        keyOf={q => q.questionId}
+        renderRow={q => (
+          <QuizRow
+            chipValue={`${q.errorRate}%`}
+            chipLabel={t("dashboard.dailyMissedGetWrong")}
+            question={q.question}
+            options={q.options ?? []}
+            correctAnswer={q.correctAnswer}
+            onAnswer={(correct) => trackDailyQuizAnswer(correct, analyticsKey)}
+            renderFooter={({ answered }) => (
+              <div className="pt-1 px-1">
+                <p className="text-xs text-gray-500 dark:text-gray-400">
+                  {q.wrong} {t("stats.outOf")} {q.total} {t("stats.peopleGotWrong")}
                 </p>
+                {answered && q.explanation && (
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-1.5 leading-relaxed animate-in fade-in duration-300">
+                    {q.explanation}
+                  </p>
+                )}
               </div>
-            ))}
-          </div>
-
-          {/* Lock UI, overlaid on top of the faded cards */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
-            <div className="rounded-2xl bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm px-6 py-4 flex flex-col items-center shadow-sm border border-gray-200 dark:border-gray-800">
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-brand-light mb-2">
-                <Lock className="h-4 w-4 text-brand-dark" />
-              </div>
-              <p className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-1">
-                {lockedCount} {t("stats.questionsLocked")}
-              </p>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mb-2.5">
-                {t("stats.upgradeToSeeFullList")}
-              </p>
-              <button
-                onClick={onUpgradeClick}
-                className="inline-flex items-center px-4 py-2 bg-brand text-white text-sm font-medium rounded-full hover:bg-brand-hover transition-colors shadow-lg"
-              >
-                {t("common.unlockWithPremium")}
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
+            )}
+          />
+        )}
+        previewOf={q => ({
+          chip: { value: `${q.errorRate}%`, label: t("dashboard.dailyMissedGetWrong"), color: "text-red-500 dark:text-red-400" },
+          text: q.question,
+        })}
+        lockTitle={count => `${count} ${t("stats.questionsLocked")}`}
+        lockSubtitle={t("stats.upgradeToSeeFullList")}
+        lockCta={t("common.unlockWithPremium")}
+        onUnlock={onUpgradeClick}
+      />
     </div>
   );
 }

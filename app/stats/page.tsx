@@ -53,6 +53,7 @@ function StatsContent() {
   usePurchaseReturn();
 
   // Students in a teacher's DMV class see every stat without Premium.
+  const paid = useStore(s => s.subscription?.isPremium === true);
   const inClass = inClassFor(useClassMemberships(), DMV_EXAM_ID);
 
   const searchParams = useSearchParams();
@@ -262,6 +263,14 @@ function StatsContent() {
         {/* Community Tab */}
         {activeTab === "community" && (
           <CommunityWrongQuestions
+            key={`${selectedState}:${language}:${user?.uid}:${paid}:${inClass}`}
+            prep={{
+              source: { kind: "dmv", state: selectedState },
+              lang: language,
+              // Class access covers Stats but does not unlock DMV training sets.
+              unlocked: !guest && paid,
+              onUnlock: inClass ? undefined : openStatsPaywall,
+            }}
             isPremium={isPremium}
             onUpgradeClick={() => openStatsPaywall("community_wrong_questions", "Community Wrong Questions")}
           />

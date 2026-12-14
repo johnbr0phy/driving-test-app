@@ -11,20 +11,18 @@ export interface PrepCandidate {
 }
 
 export type PrepHistory = ReadonlyMap<string, { answered: number; wrong: number }>;
-export type PrepRates = ReadonlyMap<string, number>;
+export type CommonMistake = { questionId: string; errorRate: number };
 
-/**
- * Use the learner's mistakes first. A topic with several missed items
- * deserves more practice than one with a single unlucky guess. Smooth the
- * rate with two correct answers, then favor fresh items and Common Mistakes.
- * For a longer study horizon, cover more topics before repeating one.
- */
+/** Start with eligible Common Mistakes in the order shown on Stats. Fill
+ * remaining places from personal misses, weak topics and fresh practice.
+ * The full list is never a source of extra free questions behind the lock. */
 export function prepRound<T extends PrepCandidate>(
   items: T[],
   mode: PrepMode,
   unlocked: boolean,
   history: PrepHistory,
-  community: PrepRates,
+  mistakes: readonly CommonMistake[],
+  visibleRows: number,
   random: () => number = Math.random,
 ) {
   const unique = new Map<string, T>();
@@ -33,6 +31,21 @@ export function prepRound<T extends PrepCandidate>(
     if (!unique.has(item.id) || item.free) unique.set(item.id, item);
   }
   const total = Math.min(PREP_LENGTH[mode], unique.size);
+  const count = unlocked ? total : Math.min(total, PREP_PREVIEW);
+  const first: T[] = [];
+  const rates = new Map<string, number>();
+  for (const [i, row] of mistakes.entries()) {
+    const item = unique.get(row.questionId);
+    if (!item) continue; // A Stats row may come from a test-only question.
+    unique.delete(item.id); // Never put a hidden row back in the personal pool.
+    if (!unlocked && (i >= visibleRows || !item.free)) continue;
+    if (first.length < count) {
+      first.push(item);
+      rates.set(item.id, row.errorRate);
+    }
+  }
+  const finish = (rest: T[]) => ({ total, questions: [...first, ...rest].slice(0, count), rates });
+  if (first.length === count) return finish([]);
   const pool = Array.from(unique.values()).filter(item => unlocked || item.free);
   const topics = new Map<string, { wrong: number; answered: number }>();
   for (const item of pool) {
@@ -49,13 +62,11 @@ export function prepRound<T extends PrepCandidate>(
     const p = history.get(item.id);
     const personal = p?.wrong ? 4 + p.wrong / (2 + p.answered) : 0;
     const weakTopic = t ? t.wrong / (2 + t.answered) : 0;
-    const common = (community.get(item.id) ?? 0) / 100;
     const fresh = p?.answered ? 0 : 1;
-    const priority = personal + weakTopic * (mode === "quick" ? 1 : 2) + common + fresh;
+    const priority = personal + weakTopic * (mode === "quick" ? 1 : 2) + fresh;
     return { item, priority, tie: random() };
   }).sort((a, b) => b.priority - a.priority || a.tie - b.tie);
 
-  const count = unlocked ? total : Math.min(total, PREP_PREVIEW);
   if (mode === "week") {
     // The best-ranked question from each topic first, then round-robin.
     const next = new Map<string, number>();
@@ -65,7 +76,7 @@ export function prepRound<T extends PrepCandidate>(
       return { item: row.item, position };
     });
     positions.sort((a, b) => a.position - b.position);
-    return { total, questions: positions.slice(0, count).map(row => row.item) };
+    return finish(positions.map(row => row.item));
   }
-  return { total, questions: ranked.slice(0, count).map(row => row.item) };
+  return finish(ranked.map(row => row.item));
 }

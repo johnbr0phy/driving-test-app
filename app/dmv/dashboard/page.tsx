@@ -26,14 +26,12 @@ import { DmvStatePrompt, DmvStateLine, useSuggestedState } from "@/components/da
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { trackPaywallDismissed, trackPaywallHit, trackStateSelected, trackViewItem } from "@/lib/analytics";
-import { LastMinutePrep } from "@/components/prep/LastMinutePrep";
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { ClassMissRecovery } from "@/components/exam/ClassMissRecovery";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
 import { useCommunityAvailable } from "@/hooks/useCommunityStats";
 import { examUi } from "@/lib/examUi";
 import { DMV_ROUTES } from "@/lib/examRoutes";
-import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { isDmvPremiumStep } from "@/lib/dmvAccess";
 
 function DashboardContent() {
@@ -99,7 +97,7 @@ function DashboardContent() {
   // Paywall state
   const [paywallOpen, setPaywallOpen] = useState(false);
   const [paywallItem, setPaywallItem] = useState<string>();
-  const [paywallFeature, setPaywallFeature] = useState<"training_set_4" | "practice_test_4" | "full_stats" | "last_minute_prep">("training_set_4");
+  const [paywallFeature, setPaywallFeature] = useState<"training_set_4" | "practice_test_4" | "full_stats">("training_set_4");
   const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: paywallFeature, itemId: paywallItem });
   const [showPurchaseSuccess, setShowPurchaseSuccess] = useState(false);
   const schoolJoinedSlug = searchParams.get("school_joined");
@@ -108,7 +106,6 @@ function DashboardContent() {
   const onboardingComplete = hydrated ? isOnboardingComplete() : true;
   const onboardingProgress = training.totalCorrectAllTime;
   const isPremium = hydrated && premiumAccess;
-  const inDmvClass = inClassFor(useClassMemberships(), "dmv");
 
   // Get state name from code
   const stateName = states.find((s) => s.code === selectedState)?.name || selectedState;
@@ -223,7 +220,7 @@ function DashboardContent() {
 
   // Handle paywall click
   const handlePremiumClick = (
-    feature: "training_set_4" | "practice_test_4" | "full_stats" | "last_minute_prep",
+    feature: "training_set_4" | "practice_test_4" | "full_stats",
     cardId: string,
     cardLabel: string,
   ) => {
@@ -453,17 +450,6 @@ function DashboardContent() {
             }}
           />
         </div>
-
-        {hydrated && selectedState && !authLoading && (!user || loadedUid === user.uid) && (
-          <LastMinutePrep
-            key={`${selectedState}:${dmvLanguages.lang}:${user?.uid}:${isPremium}:${inDmvClass}`}
-            source={{ kind: "dmv", state: selectedState }}
-            lang={dmvLanguages.lang}
-            unlocked={isPremium}
-            communityOn={communityOn}
-            onUnlock={inDmvClass ? undefined : (item, label) => handlePremiumClick("last_minute_prep", item, label)}
-          />
-        )}
 
         {/* Interleaved Training + Tests */}
         <div

@@ -25,7 +25,7 @@ function StandardQuestion({ examId, question, onNext }: {
 export default function PrepRound({ examId, lang, round, unlock, exit }: {
   examId: string;
   lang: Language;
-  round: { questions: PrepItem[]; total: number };
+  round: { questions: PrepItem[]; total: number; rates: ReadonlyMap<string, number> };
   unlock?: () => void;
   exit: () => void;
 }) {
@@ -35,6 +35,7 @@ export default function PrepRound({ examId, lang, round, unlock, exit }: {
   const [results, setResults] = useState<boolean[]>([]);
   const headline = useRef<HTMLParagraphElement>(null);
   const current = questions[results.length];
+  const errorRate = current && round.rates.get(current.id);
   const missed = questions.filter((_, i) => results[i] === false);
   const next = (correct: boolean) => setResults([...results, correct]);
   useEffect(() => {
@@ -49,6 +50,11 @@ export default function PrepRound({ examId, lang, round, unlock, exit }: {
           ? (results.length + 1) + " / " + questions.length
           : (questions.length - missed.length) + " / " + questions.length + " " + t("results.correctLabel")}
       </p>
+      {errorRate !== undefined && (
+        <p className="mb-3 text-xs font-semibold text-red-600 dark:text-red-400">
+          {errorRate}% {t("dashboard.dailyMissedGetWrong")}
+        </p>
+      )}
       {current ? (
         current.kind === "standard"
           ? <StandardQuestion key={current.id} examId={examId} question={current.question} onNext={next} />
@@ -67,7 +73,7 @@ export default function PrepRound({ examId, lang, round, unlock, exit }: {
             </button>
           )}
           <button type="button" onClick={exit} className="w-full rounded-xl p-3 text-sm font-semibold hover:underline">
-            {t("common.goToDashboard")}
+            {t("common.back")} · {t("stats.commonMistakes")}
           </button>
         </div>
       )}

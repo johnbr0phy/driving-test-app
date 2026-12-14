@@ -21,8 +21,9 @@ export interface CommunityStatsData {
   updatedAt: string | null;
 }
 
-export function useCommunityStats() {
-  const { language } = useTranslation();
+export function useCommunityStats(testLanguage?: string) {
+  const { language: uiLanguage } = useTranslation();
+  const language = testLanguage ?? uiLanguage;
   const [data, setData] = useState<CommunityStatsData | null>(null);
   const [loading, setLoading] = useState(true);
 
@@ -30,7 +31,7 @@ export function useCommunityStats() {
     let cancelled = false;
     async function load() {
       try {
-        const url = language === "es" ? "/api/community-stats?lang=es" : "/api/community-stats";
+        const url = language === "es" || language === "vi" ? `/api/community-stats?lang=${language}` : "/api/community-stats";
         const res = await fetch(url);
         const json = await res.json();
         if (!cancelled && Array.isArray(json.questions) && json.questions.length > 0) {

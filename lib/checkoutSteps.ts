@@ -18,7 +18,7 @@ export function checkoutDeviceFor(userAgent: string, touchPoints: number): Check
 // Bare names are the DMV's own paywalls. Every v1 and v2 exam sends
 // "<family>_<where>" (checkoutLocation), including its results page and miss
 // drill, so a shared component never reports another exam as the DMV.
-const DMV_LOCATIONS = new Set(["dashboard", "last_minute_prep", "training_set_4", "practice_test_4", "stats_page", "full_stats", "results_page", "test_hub", "drill"]);
+const DMV_LOCATIONS = new Set(["dashboard", "training_set_4", "practice_test_4", "stats_page", "full_stats", "results_page", "test_hub", "drill"]);
 const EXAM_LOCATION = /^([a-z][a-z0-9-]{0,31})_(?:dashboard|set|test|stats|drill|results)$/;
 
 /** The checkout location for a page shared by the DMV and v1 exams. */

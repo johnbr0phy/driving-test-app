@@ -1027,11 +1027,11 @@ test('card and wallet both use the US server quote, report one confirmed GA purc
 test('DMV Last-Minute Prep records the DMV on the payment and receipt even after signup for another exam', async () => {
   const buyer = addUser('prep@example.com');
   rows.set(`users/${buyer.uid}`, { firstSignupExamId: 'rbt' });
-  const id = await startSignedIn(buyer, { location: 'last_minute_prep', returnPath: '/dmv/dashboard' });
+  const id = await startSignedIn(buyer, { location: 'stats_page', returnPath: '/stats?tab=community', checkoutItem: 'last_minute_prep' });
   pay(id, buyer.email);
   assert.equal((await fireWebhook(id)).status, 200);
   const payment = rows.get(`payments/pi_${id}`);
-  assert.equal(payment.location, 'last_minute_prep');
+  assert.equal(payment.location, 'stats_page');
   assert.equal(payment.exam, 'dmv');
   const fulfillment = rows.get(`fulfilledCheckouts/${id}`);
   assert.equal(fulfillment.checkoutExamId, 'dmv');

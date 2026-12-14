@@ -32,7 +32,8 @@ import { QuestionImage } from "@/components/QuestionImage";
 import { getSignIdForQuestion } from "@/lib/signImages";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
 import { examPaywallCopy } from "@/lib/examPaywallCopy";
-import { useCommunityAvailable, useExamCommunityStats } from "@/hooks/useCommunityStats";
+import { LastMinutePrep } from "@/components/prep/LastMinutePrep";
+import { useExamCommunityStats } from "@/hooks/useCommunityStats";
 import { CommunityWrongQuestionsList } from "@/components/CommunityWrongQuestions";
 import { CommonMistakesSoon, StatsPageShell, StatsSortBar, StatsTabs, accuracyChipColor } from "@/components/stats/StatsParts";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
@@ -68,11 +69,10 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   const signupDestination = signupForDestination(pathname ?? routes.stats, searchParams.toString());
   // From the trophy chip mid-test: back to that question, not the dashboard.
   const returnHref = useRankReturnHref(routes.dashboard);
-  const communityOn = useCommunityAvailable(source.id);
   const [activeTab, setActiveTab] = useState<"yours" | "community">(
     searchParams.get("tab") === "community" ? "community" : "yours"
   );
-  const showCommunity = communityOn && activeTab === "community";
+
   const inClass = inClassFor(useClassMemberships(), source.id, source.variantOf);
 
   // Paywall hits and checkouts are keyed "<examId>_stats" (the family id for a
@@ -87,7 +87,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   const { user, guest, loadFailed, showPersonal, isPremium, preview, rows: questionsWithPerformance } =
     usePersonalStats(examQuestions, exam.stateCode, inClass, wantsCommunity, signupDestination);
 
-  const { data: communityRaw, loading: communityLoading } = useExamCommunityStats(source.id, communityOn);
+  const { data: communityRaw, loading: communityLoading } = useExamCommunityStats(source.id, wantsCommunity);
   const communityData = useMemo(() => {
     if (!communityRaw) return null;
     const byId = new Map(examQuestions.map((q) => [q.questionId, q]));
@@ -215,17 +215,28 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
             communityLabel={t("stats.commonMistakes")}
           />
 
-          {/* No Common Mistakes data for this exam yet: say it is coming. */}
-          {!communityOn && activeTab === "community" && <CommonMistakesSoon text={t("stats.commonMistakesSoon")} />}
-
-          {showCommunity && (
-            <CommunityWrongQuestionsList
-              isPremium={isPremium}
-              data={communityData}
-              loading={communityLoading}
-              analyticsKey={`stats_community_${exam.copy.analyticsKey}`}
-              onUpgradeClick={() => openStatsPaywall("community_wrong_questions", "Community Wrong Questions")}
-            />
+          {wantsCommunity && (
+            <LastMinutePrep
+              key={`${source.id}:${lang}:${user?.uid}:${isPremium}`}
+              source={{ kind: "v1", exam: source }}
+              lang={lang}
+              ready={showPersonal && !loadFailed && !communityLoading}
+              unlocked={isPremium}
+              mistakes={communityData?.questions ?? []}
+              onUnlock={(item, label) => openStatsPaywall(`exam_${source.variantOf ?? source.id}_${item}`, label)}
+            >
+              {!communityLoading && !communityData?.questions.length ? (
+                <CommonMistakesSoon text={t("stats.commonMistakesSoon")} />
+              ) : (
+                <CommunityWrongQuestionsList
+                  isPremium={isPremium}
+                  data={communityData}
+                  loading={communityLoading}
+                  analyticsKey={`stats_community_${exam.copy.analyticsKey}`}
+                  onUpgradeClick={() => openStatsPaywall("community_wrong_questions", "Community Wrong Questions")}
+                />
+              )}
+            </LastMinutePrep>
           )}
 
           {activeTab === "yours" && (

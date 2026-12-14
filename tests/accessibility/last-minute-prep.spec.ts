@@ -1,10 +1,10 @@
 import { test, expect } from "@playwright/test";
 import { getTrainingSetQuestions } from "../../lib/testGenerator";
 
-test.beforeEach(async ({ page }) => {
+test.beforeEach(async ({ page, baseURL }) => {
   await page.route("**/*", route => {
     const url = new URL(route.request().url());
-    if (url.origin !== "http://127.0.0.1:3100") return route.abort();
+    if (url.origin !== baseURL) return route.abort();
     if (url.pathname.startsWith("/api/")) return route.fulfill({ json: {} });
     return route.continue();
   });
@@ -16,14 +16,16 @@ test("DMV guest gets five questions, can retry mistakes and open Premium without
   const options = [firstMiss.optionA, firstMiss.optionB, firstMiss.optionC, firstMiss.optionD];
   const correct = options["ABCD".indexOf(firstMiss.correctAnswer)];
   await page.addInitScript(id => {
+    document.cookie = "tt-consent=denied; path=/";
     localStorage.setItem("driving-test-storage", JSON.stringify({ version: 2, state: {
       isGuest: true, selectedState: "CA", language: "en", trainingSets: {},
       trainingAnswerHistory: [{ questionId: id, isCorrect: false, answeredAt: new Date().toISOString() }],
     } }));
   }, firstMiss.questionId);
-  await page.goto("/dmv/dashboard");
+  await page.goto("/stats?tab=community");
   const opener = page.getByRole("button", { name: /Last-Minute Prep.*5 questions free/ });
   await opener.click();
+  await expect(page.getByText("Your scores stay the same.", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "My exam is tomorrow" }).click();
   const card = page.locator("section").filter({ has: opener });
   await expect(card.getByRole("heading")).toHaveText(firstMiss.question);

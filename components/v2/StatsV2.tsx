@@ -26,7 +26,8 @@ import { useHydration } from "@/hooks/useHydration";
 import { useIsPremium } from "@/hooks/useIsPremium";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
-import { useCommunityAvailable, useExamCommunityStats } from "@/hooks/useCommunityStats";
+import { LastMinutePrep } from "@/components/prep/LastMinutePrep";
+import { useExamCommunityStats } from "@/hooks/useCommunityStats";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
@@ -82,14 +83,13 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   const unlocked = !exam.premium || paid || inClass;
   const statsAccessReady = !exam.premium || premiumReady;
   const searchParams = useSearchParams();
-  const communityOn = useCommunityAvailable(exam.id);
   const [tab, setTab] = useState<StatsTab>(searchParams.get("tab") === "community" ? "community" : "yours");
   const returnPath = tab === "community" ? `${routes.stats}?tab=community` : routes.stats;
   const upgrade = useUpgradeFlow(`${exam.id}_stats`, returnPath);
   const openPaywall = (item: string, label: string) =>
     upgrade.openPaywall("full_stats", `${V2_PAYWALL_PREFIX}${exam.id}_${item}`, `${exam.shortName} ${label}`);
-  const showCommunity = communityOn && tab === "community";
-  const { data: communityRaw, loading: communityLoading } = useExamCommunityStats(exam.id, communityOn);
+
+  const { data: communityRaw, loading: communityLoading } = useExamCommunityStats(exam.id, tab === "community");
 
   const [sortField, setSortField] = useState<SortField>("wrong");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
@@ -182,19 +182,30 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
 
       <StatsTabs active={tab} onChange={setTab} yoursLabel={t.tabYours} communityLabel={t.tabCommunity} />
 
-      {tab === "community" && !communityOn ? (
-        /* No Common Mistakes data for this exam yet: say it is coming. */
-        <CommonMistakesSoon text={tr("stats.commonMistakesSoon")} />
-      ) : showCommunity ? (
-        <CommunityList
-          exam={exam}
-          loading={communityLoading || !statsAccessReady}
-          rows={communityRows}
-          totalUsers={communityRaw?.totalUsers ?? 0}
+      {tab === "community" ? (
+        <LastMinutePrep
+          key={`${exam.id}:${lang}:${user?.uid}:${unlocked}`}
+          source={{ kind: "v2", exam }}
+          lang={lang}
+          ready={ownProgress && statsAccessReady && !communityLoading}
           unlocked={unlocked}
-          subtitle={subtitle}
-          onUnlock={() => openPaywall("community_wrong_questions", "Common Mistakes")}
-        />
+          mistakes={communityRows}
+          onUnlock={openPaywall}
+        >
+          {!communityLoading && !communityRows.length ? (
+            <CommonMistakesSoon text={tr("stats.commonMistakesSoon")} />
+          ) : (
+            <CommunityList
+              exam={exam}
+              loading={communityLoading || !statsAccessReady}
+              rows={communityRows}
+              totalUsers={communityRaw?.totalUsers ?? 0}
+              unlocked={unlocked}
+              subtitle={subtitle}
+              onUnlock={() => openPaywall("community_wrong_questions", "Common Mistakes")}
+            />
+          )}
+        </LastMinutePrep>
       ) : (
         <>
           <StatsSortBar

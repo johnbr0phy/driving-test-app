@@ -19,9 +19,9 @@ const path = "/ftce-general-knowledge-practice-test";
 
 const title = "Free FTCE General Knowledge Practice Test 2026 - GK Math, Reading & ELS";
 const metaDescription =
-  "FTCE General Knowledge practice: 200 original questions for the English Language Skills, Reading and Math subtests, weighted like the real GK. Start free.";
+  "FTCE General Knowledge practice: 200 original questions for the English Language Skills, Reading and Math subtests, with an explanation for each answer. Start free.";
 const description =
-  "Practice for the FTCE General Knowledge Test (082) for Florida teacher certification: 200 original questions across the competencies of the three multiple-choice subtests, from modifiers, parallel structure, word usage, agreement and punctuation to central ideas, author's purpose and evaluating arguments, and from percents and simple interest to geometry, slope, functions and probability. Four 50-question tests weighted like the subtests with an explanation on every question.";
+  "Practice for the FTCE General Knowledge Test (082) for Florida teacher certification: 200 original questions across the competencies of the three multiple-choice subtests, from modifiers, parallel structure, word usage, agreement and punctuation to central ideas, author's purpose and evaluating arguments, and from percents and simple interest to geometry, slope, functions and probability. Four 50-question tests cover all three multiple-choice subtests and explain every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -61,7 +61,7 @@ const jsonLd = {
       featureList: [
         "200 FTCE General Knowledge practice questions",
         "4 practice tests of 50 questions with a 70% readiness line",
-        "Tests weighted like the ELS, Reading and Math competencies",
+        "16 ELS, 14 Reading and 20 Math questions per practice test",
         "5 training sets by subtest and topic",
         "Instant feedback with explanations",
       ],
@@ -194,7 +194,7 @@ export default function FtcegkLandingPage() {
                 Built on the FTCE General Knowledge Competencies
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The FTCE guide gives the approximate share of each subtest&apos;s questions for every competency. In the guide, algebra carries the most weight in Mathematics and key ideas and details the most in Reading. The practice tests follow those shares across the English Language Skills, Reading and Mathematics subtests, scaled to 50 questions, with a few questions moved between competencies where the question pool is thin. Instructors running an FTCE General Knowledge prep class can assign Tigertest at{" "}
+                The FTCE guide gives the approximate share of each subtest&apos;s questions for every competency. In the guide, algebra carries the most weight in Mathematics and key ideas and details the most in Reading. Each 50-question practice test has 16 English Language Skills questions, 14 Reading questions and 20 Mathematics questions. The proportions differ slightly from the official guide. Instructors running an FTCE General Knowledge prep class can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which competencies the class misses most.
               </p>

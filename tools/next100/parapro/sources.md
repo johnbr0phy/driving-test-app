@@ -204,3 +204,7 @@ stated content of a reading selection". F217 (a problem with causes and no fix i
 F218 (an opposing view the author rebuts is not the author's position) and F219 (in- in inflammable
 is not the negative prefix; context decides) are settled conventions of reading instruction and
 standard dictionary usage.
+
+## Review on 2026-12-14
+
+- ETS ParaPro Study Companion, https://www.ets.org/pdfs/parapro/1755.pdf, fetched 2026-12-14. Mathematics objective 23 covers computing the mean and median. PARAPRO-DAT-005 now gives the scores explicitly so both changes can be computed.

@@ -126,6 +126,12 @@ test('a state bank module registers that state and the loader points at the stat
   assert.match(readFileSync(join(root, 'lib/stateBankLoader.ts'), 'utf8'), /import\(`\.\/banks\/states\/\$\{variantId\}`\)/);
 });
 
+test('notary practice targets are labelled consistently on the dashboard and landing', () => {
+  for (const row of specFile.notary) {
+    assert.equal(Boolean(row.passIsTarget), /\btarget\b/i.test(row.testsHeading), row.code);
+  }
+});
+
 test('a practice-target pass line is a number and the state has official facts saying why', () => {
   const facts = JSON.parse(readFileSync(join(root, 'lib/stateExamFacts.json'), 'utf8'));
   for (const { row, id } of rows.filter((r) => r.row.passIsTarget !== undefined)) {

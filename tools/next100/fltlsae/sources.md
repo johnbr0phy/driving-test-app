@@ -13,6 +13,15 @@ sample questions, course-provider final exams, prep banks or commercial question
 
 ## Law
 
+- Rechecked the [2026 eligibility rule](https://www.flsenate.gov/Laws/Statutes/2026/322.095)
+  and the following sections on 2026-12-14.
+  [316.1934(2)(b)](https://www.flsenate.gov/Laws/Statutes/2026/316.1934) allows a BAC above
+  0.05 and below 0.08 to be considered with other competent evidence.
+  [316.193(6)(a)](https://www.flsenate.gov/Laws/Statutes/2026/316.193) covers hardship fines
+  and the lease, rental and dismissal exceptions to impoundment.
+  [316.126(1)(b)](https://www.flsenate.gov/Laws/Statutes/2026/316.126) requires a driver to
+  move over as soon as it is safe unless an officer directs otherwise. Slow down if unsafe.
+
 - Florida Statutes 2026, 322.095 (in the Chapter 322 entire-chapter page listed below), fetched
   2026-12-10, amended by ch. 2025-104: every licence applicant aged 18 or older must complete a TLSAE
   course unless already licensed in another jurisdiction or the holder of a Department of Education
@@ -46,8 +55,9 @@ sample questions, course-provider final exams, prep banks or commercial question
   10-day impoundment, probation up to 1 year; interlock: at least 6 months for a first offence at 0.15+
   or with a minor, 1 year for a second conviction, 2 years for a third within 10 years; DUI with
   serious bodily injury third-degree felony; DUI manslaughter second-degree felony, 4-year minimum,
-  first-degree if the driver failed to stop and render aid; substance abuse course with psychosocial
-  evaluation from a licensed DUI program required; release after arrest only when no longer impaired,
+  first-degree if the driver knew or should have known of the crash and failed to give required
+  information and render aid under (3)(c)3.b. A substance abuse course with psychosocial
+  evaluation from a licensed DUI program is required. Release after arrest only when no longer impaired,
   BAC below 0.05, or 8 hours elapsed. Fine amounts left out (change over time).
 
 - Florida Statutes 2025, Chapter 316 entire chapter. https://flsenate.gov/Laws/Statutes/2025/Chapter316/All

@@ -13,7 +13,7 @@ const siteUrl = SITE_URL;
 const LETTERS = ["A", "B", "C", "D"] as const;
 
 /**
- * A few real questions from the bank, one per topic, with the answer and the
+ * A few real questions from the bank, prioritizing different topics, with the answer and the
  * explanation in plain text. Searches like "LTO exam questions and answers"
  * and assistants asked for example questions both want this text on the page,
  * not behind a tap. Picks the last question of each category in ID order, so
@@ -27,7 +27,7 @@ const LETTERS = ["A", "B", "C", "D"] as const;
  * Server component: the page must import its bank module ("@/lib/banks/<id>")
  * first, which keeps the bank out of every other page.
  */
-export function pickSampleQuestions(bank: Question[], count: number): Question[] {
+export function pickSampleQuestions(bank: Question[], count: number, statePage = false): Question[] {
   const byCategory = new Map<string, Question[]>();
   for (const q of [...bank].sort((a, b) => a.questionId.localeCompare(b.questionId))) {
     if (getSignIdForQuestion(q.questionId) || hasPositionDependentAnswers(q)) continue;
@@ -43,6 +43,16 @@ export function pickSampleQuestions(bank: Question[], count: number): Question[]
   const own = (q: Question) => !q.sourceQuestionId || q.sourceQuestionId === q.questionId;
   const picks = [...byCategory.values()].map((list) => [...list].reverse().find(own) ?? list[list.length - 1]);
   const mixed = picks.some(own) && picks.some((q) => !own(q));
+  // Some state banks (notably CNA) concentrate local material in two
+  // categories. Prefer another local example over a generic national one.
+  if (mixed && statePage) {
+    const local = picks.filter(own);
+    const chosen = new Set(local.map(q => q.questionId));
+    const more = [...byCategory.values()].flat().filter(q => own(q) && !chosen.has(q.questionId));
+    return [...local, ...more, ...picks.filter(q => !own(q))]
+      .slice(0, count)
+      .map((q, n) => rotateKeyTo(q, KEY_SPREAD[n % KEY_SPREAD.length]));
+  }
   return (mixed ? [...picks.filter(own), ...picks.filter((q) => !own(q))] : picks)
     .slice(0, count)
     .map((q, n) => rotateKeyTo(q, KEY_SPREAD[n % KEY_SPREAD.length]));
@@ -71,55 +81,55 @@ function rotateKeyTo(q: Question, target: number): Question {
 export const SAMPLE_COPY: Partial<Record<Language, { title: (name: string) => string; sub: (n: number, total: string) => string; answer: string; quiz: (name: string) => string }>> = {
   en: {
     title: (name) => `${name} sample questions and answers`,
-    sub: (n, total) => `${n} of the ${total} practice questions, one from each topic, with the answer explained.`,
+    sub: (n, total) => `${n} of the ${total} practice questions, with the answer explained.`,
     answer: "Answer",
     quiz: (name) => `${name} sample questions`,
   },
   es: {
     title: (name) => `Preguntas de ejemplo del ${name} con respuestas`,
-    sub: (n, total) => `${n} de las ${total} preguntas de práctica, una de cada tema, con la respuesta explicada.`,
+    sub: (n, total) => `${n} de las ${total} preguntas de práctica, con la respuesta explicada.`,
     answer: "Respuesta",
     quiz: (name) => `Preguntas de ejemplo: ${name}`,
   },
   de: {
     title: (name) => `${name}: Beispielfragen mit Antworten`,
-    sub: (n, total) => `${n} der ${total} Übungsfragen, eine aus jedem Thema, mit erklärter Antwort.`,
+    sub: (n, total) => `${n} der ${total} Übungsfragen, mit erklärter Antwort.`,
     answer: "Antwort",
     quiz: (name) => `${name}: Beispielfragen`,
   },
   fr: {
     title: (name) => `${name}\u00a0: exemples de questions et réponses`,
-    sub: (n, total) => `${n} des ${total} questions d'entraînement, une par thème, avec la réponse expliquée.`,
+    sub: (n, total) => `${n} des ${total} questions d'entraînement, avec la réponse expliquée.`,
     answer: "Réponse",
     quiz: (name) => `${name}\u00a0: exemples de questions`,
   },
   it: {
     title: (name) => `${name}: domande di esempio con risposte`,
-    sub: (n, total) => `${n} delle ${total} domande di esercitazione, una per argomento, con la risposta spiegata.`,
+    sub: (n, total) => `${n} delle ${total} domande di esercitazione, con la risposta spiegata.`,
     answer: "Risposta",
     quiz: (name) => `${name}: domande di esempio`,
   },
   pl: {
     title: (name) => `${name}: przykładowe pytania z odpowiedziami`,
-    sub: (n, total) => `${n} z ${total} pytań treningowych, po jednym z każdego tematu, z wyjaśnioną odpowiedzią.`,
+    sub: (n, total) => `${n} z ${total} pytań treningowych, z wyjaśnioną odpowiedzią.`,
     answer: "Odpowiedź",
     quiz: (name) => `${name}: przykładowe pytania`,
   },
   nl: {
     title: (name) => `${name}: voorbeeldvragen met antwoorden`,
-    sub: (n, total) => `${n} van de ${total} oefenvragen, één per onderwerp, met uitleg bij het antwoord.`,
+    sub: (n, total) => `${n} van de ${total} oefenvragen, met uitleg bij het antwoord.`,
     answer: "Antwoord",
     quiz: (name) => `${name}: voorbeeldvragen`,
   },
   pt: {
     title: (name) => `${name}: perguntas de exemplo com respostas`,
-    sub: (n, total) => `${n} das ${total} perguntas de treino, uma de cada tema, com a resposta explicada.`,
+    sub: (n, total) => `${n} das ${total} perguntas de treino, com a resposta explicada.`,
     answer: "Resposta",
     quiz: (name) => `${name}: perguntas de exemplo`,
   },
   sv: {
     title: (name) => `${name}: exempelfrågor med svar`,
-    sub: (n, total) => `${n} av de ${total} övningsfrågorna, en från varje ämne, med förklarat svar.`,
+    sub: (n, total) => `${n} av de ${total} övningsfrågorna, med förklarat svar.`,
     answer: "Svar",
     quiz: (name) => `${name}: exempelfrågor`,
   },
@@ -131,31 +141,31 @@ export const SAMPLE_COPY: Partial<Record<Language, { title: (name: string) => st
   },
   da: {
     title: (name) => `${name}: eksempler på spørgsmål med svar`,
-    sub: (n, total) => `${n} af de ${total} øvelsesspørgsmål, ét fra hvert emne, med svaret forklaret.`,
+    sub: (n, total) => `${n} af de ${total} øvelsesspørgsmål, med svaret forklaret.`,
     answer: "Svar",
     quiz: (name) => `${name}: eksempler på spørgsmål`,
   },
   fi: {
     title: (name) => `${name}: esimerkkikysymykset vastauksineen`,
-    sub: (n, total) => `${n}/${total} harjoituskysymyksestä, yksi kustakin aiheesta, vastaus selitettynä.`,
+    sub: (n, total) => `${n}/${total} harjoituskysymyksestä, vastaus selitettynä.`,
     answer: "Vastaus",
     quiz: (name) => `${name}: esimerkkikysymykset`,
   },
   hu: {
     title: (name) => `${name}: mintakérdések válaszokkal`,
-    sub: (n, total) => `${n} a(z) ${total} gyakorlókérdésből, minden témából egy, elmagyarázott válasszal.`,
+    sub: (n, total) => `${n} a(z) ${total} gyakorlókérdésből, elmagyarázott válasszal.`,
     answer: "Válasz",
     quiz: (name) => `${name}: mintakérdések`,
   },
   ro: {
     title: (name) => `${name}: exemple de întrebări cu răspunsuri`,
-    sub: (n, total) => `${n} din cele ${Number(total.replace(/\D/g, "")) % 100 >= 20 || (Number(total.replace(/\D/g, "")) % 100 === 0 && total !== "0") ? `${total} de` : total} întrebări de exersare, câte una din fiecare temă, cu răspunsul explicat.`,
+    sub: (n, total) => `${n} din cele ${Number(total.replace(/\D/g, "")) % 100 >= 20 || (Number(total.replace(/\D/g, "")) % 100 === 0 && total !== "0") ? `${total} de` : total} întrebări de exersare, cu răspunsul explicat.`,
     answer: "Răspuns",
     quiz: (name) => `${name}: exemple de întrebări`,
   },
   el: {
     title: (name) => `${name}: δείγμα ερωτήσεων με απαντήσεις`,
-    sub: (n, total) => `${n} από τις ${total} ερωτήσεις εξάσκησης, μία από κάθε θέμα, με εξήγηση της απάντησης.`,
+    sub: (n, total) => `${n} από τις ${total} ερωτήσεις εξάσκησης, με εξήγηση της απάντησης.`,
     answer: "Απάντηση",
     quiz: (name) => `${name}: δείγμα ερωτήσεων`,
   },
@@ -176,7 +186,7 @@ export function ExamSampleQuestions({
   count?: number;
   lang?: Language;
   /** A page that is not the exam's catalog landing (a state version): its own name, question total and URL path. */
-  page?: { shortName: string; name: string; questions: number; path: string };
+  page?: { shortName: string; name: string; questions: number; path: string; tryId?: string };
 }) {
   const exam = getExamById(examId);
   const entry = getCatalogEntry(examId);
@@ -185,7 +195,9 @@ export function ExamSampleQuestions({
     : entry;
   if (!exam || !test) return null;
   const language = lang ?? examBaseLanguage(exam);
-  const sample = pickSampleQuestions(getExamQuestions(examId, language), count);
+  const bank = getExamQuestions(examId, language);
+  const eligible = page?.tryId ? bank.filter(q => q.questionId !== page.tryId) : bank;
+  const sample = pickSampleQuestions(eligible, count, !!page);
   if (sample.length === 0) return null;
   const copy = SAMPLE_COPY[language] ?? SAMPLE_COPY.en!;
   // English pages keep the catalog's English name; other languages use the exam's own.
@@ -204,7 +216,6 @@ export function ExamSampleQuestions({
     name: copy.quiz(shortName),
     about: language === "en" ? test.name : localizeExam(exam, language).name,
     inLanguage: locale,
-    educationalLevel: "beginner",
     isAccessibleForFree: true,
     isPartOf: { "@id": `${url}#webpage` },
     hasPart: sample.map((q) => {

@@ -110,7 +110,7 @@ FACTS = [
     # ---- DAT: data analysis ----
     ("F111", "DAT", "rule", "The median is the middle value once the values are in order; with an even count it is the mean of the two middle values.", "ETS 1755 II.A.23"),
     ("F112", "DAT", "rule", "The mode is the value that occurs most often, and a data set can have more than one mode or none.", "ETS 1755 II.A.23"),
-    ("F113", "DAT", "rule", "One very large or very small value pulls the mean toward it much more than it moves the median.", "ETS 1755 II.A.23"),
+    ("F113", "DAT", "rule", "An extreme value can move the mean more than the median. Compare both measures before and after including the value.", "ETS 1755 II.A.23"),
     ("F118", "DAT", "rule", "The value axis of a bar graph must be marked in equal intervals.", "ETS 1755 II.A.22"),
     ("F122", "DAT", "rule", "A line plot marks each data value with an X above a number line, so the tallest stack of Xs shows the mode.", "ETS 1755 II.A.22"),
     ('F124', 'DAT', 'rule', 'The mean of two groups combined is weighted by group size, so 10 scores averaging 80 and 30 averaging 60 average 65, not 70.', 'ETS 1755 II.A.23'),

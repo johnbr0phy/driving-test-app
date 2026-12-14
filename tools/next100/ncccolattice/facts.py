@@ -86,7 +86,7 @@ _ROWS = [
     ("F079", "TEC", "rule", "Boom pendant angle affects capacity: when the gantry is lowered, the pendant angle decreases and the stress increases.", "NEO 12-31 load capacity", "operational aids"),
 
     # ---- CHT: Manufacturers' Load Charts (about 35%) ----
-    ("F090", "CHT", "number", "Under 1910.180, a crawler crane's rated loads may not exceed 75 percent of the tipping load.", "OSHA 1910.180(c)(1)(i)", "capacity basis and chart limits"),
+    ("F090", "CHT", "number", "Under 1910.180, a crawler crane without outriggers has a rated load limit of 75 percent of the tipping load.", "OSHA 1910.180(c)(1)(i)", "capacity basis and chart limits"),
     ("F091", "CHT", "number", "Under 1910.180, a crawler crane working with outriggers extended may be rated up to 85 percent of the tipping load.", "OSHA 1910.180(c)(1)(i)", "capacity basis and chart limits"),
     ("F092", "CHT", "rule", "Rated capacities of mobile cranes rest on both strength and stability, and charts mark the change between them with a shaded area or bold line.", "NEO 12-31 load capacity", "capacity basis and chart limits"),
     ("F093", "CHT", "rule", "Capacities in the structural part of the chart are set by strength, so a structural failure can come before any sign of tipping.", "TM chart notes; NEO 12-31", "capacity basis and chart limits"),

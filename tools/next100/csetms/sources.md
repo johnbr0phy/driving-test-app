@@ -189,3 +189,7 @@ Sources re-read for this fix (searches used: 4 of 4):
 ## Review fix of 2026-12-12, second round (two defensible answers, form giveaway)
 - CDE, Resource Guide to the Foundational Skills of the California Common Core State Standards for ELA/Literacy, https://www.cde.ca.gov/CI/rl/cf/documents/foundskillswhitepaper.pdf, re-read 2026-12-12 (stored copy 2026-11-28), p. 7 Figure 2: "Sequences of letter-sound instruction usually start with consonants and short vowels and reading and spelling ... consonant-vowel-consonant (CVC) words." Long vowels spelled with an ending e, consonant blends, diphthongs and other letter combinations follow. F010 and CSETMS-RLL-009 now name the guide and its starting step, so consonant blends are wrong by the named source.
 - F410 not re-opened: CSETMS-PED-011 still rests on F410 but now asks which kind of skill using a spoon is, with four skill types as options (no odd-one-out activity).
+
+## Review on 2026-12-14
+
+- US National Archives, 15th Amendment to the U.S. Constitution, https://www.archives.gov/milestone-documents/15th-amendment, fetched 2026-12-13. Section 1 identifies race, color and previous condition of servitude. CSETMS-HSS-022 pairs that text with the OpenStax account of disagreement among suffragists.

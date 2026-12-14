@@ -21,7 +21,7 @@ const title = "Free PMHNP-BC Practice Test 2026 - ANCC Psychiatric NP Exam Prep"
 const metaDescription =
   "PMHNP-BC practice: 200 original questions on psychopharmacology, clozapine, screening, emergencies, psychotherapy and HIPAA, weighted like ANCC's outline. Start free.";
 const description =
-  "Practice for the ANCC Psychiatric-Mental Health Nurse Practitioner (Across the Lifespan) board certification exam: 200 original questions across the five domains of ANCC's test content outline, from neurobiology, psychopharmacology and psychogenomics to screening tools, psychiatric emergencies, bipolar and psychotic disorders, substance use treatment, motivational interviewing and confidentiality law. Four 50-question tests in the real exam's domain proportions with an explanation on every question.";
+  "Practice for the ANCC Psychiatric-Mental Health Nurse Practitioner (Across the Lifespan) board certification exam: 200 original questions across the five domains of ANCC's test content outline, from neurobiology, psychopharmacology and psychogenomics to screening tools, psychiatric emergencies, bipolar and psychotic disorders, substance use treatment, motivational interviewing and confidentiality law. Four 50-question tests cover all five domains and explain every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -91,7 +91,7 @@ const jsonLd = {
           name: "What does the PMHNP-BC exam cover?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "ANCC's test content outline has five domains: Scientific Foundation 33 questions, Advanced Practice Skills 41, Diagnosis and Treatment 33, Psychotherapy and Related Theories 17, and Ethics, Legal Principles, and Cultural Care 26. The practice tests here keep those proportions in 50 questions.",
+            text: "ANCC's test content outline has five domains: Scientific Foundation 33 questions, Advanced Practice Skills 41, Diagnosis and Treatment 33, Psychotherapy and Related Theories 17, and Ethics, Legal Principles, and Cultural Care 26. In that order, the practice tests have 11, 14, 11, 5 and 9 questions per domain.",
           },
         },
         {
@@ -142,7 +142,7 @@ export default function PmhnpLandingPage() {
           <ExamLandingHero
             dashboardHref="/pmhnp/dashboard"
             shortName="PMHNP-BC"
-            subtitle="200 PMHNP-BC questions in ANCC's domain proportions. Free to start, no account needed."
+            subtitle="200 PMHNP-BC questions across the five ANCC domains. Free to start, no account needed."
             shots={{ mobile: "/landing/pmhnp-mobile.png", desktop: "/landing/pmhnp-desktop.png" }}
           />
         </div>
@@ -189,7 +189,7 @@ export default function PmhnpLandingPage() {
                 Built on ANCC&apos;s PMHNP Test Content Outline
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                ANCC publishes how many of the 150 scored questions come from each of its five domains, and the practice tests here keep that split in 50 questions. Advanced practice skills such as screening, risk assessment and emergency management carry the most questions, followed by scientific foundations and diagnosis and treatment. Instructors running a PMHNP program cohort can assign Tigertest at{" "}
+                ANCC publishes the number of scored questions in each domain. Each practice test rounds those weights to fit 50 questions. Advanced practice skills such as screening, risk assessment and emergency management carry the most questions, followed by scientific foundations and diagnosis and treatment. Instructors running a PMHNP program cohort can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which exam domains the class misses most.
               </p>
@@ -289,7 +289,7 @@ export default function PmhnpLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What does the PMHNP-BC exam cover?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              ANCC&apos;s test content outline has five domains: Scientific Foundation 33 questions, Advanced Practice Skills 41, Diagnosis and Treatment 33, Psychotherapy and Related Theories 17, and Ethics, Legal Principles, and Cultural Care 26. The practice tests here keep those proportions in 50 questions.
+              ANCC&apos;s test content outline has five domains: Scientific Foundation 33 questions, Advanced Practice Skills 41, Diagnosis and Treatment 33, Psychotherapy and Related Theories 17, and Ethics, Legal Principles, and Cultural Care 26. In that order, the practice tests have 11, 14, 11, 5 and 9 questions per domain.
             </p>
           </div>
           <div>

@@ -99,3 +99,107 @@ test('both senders skip pages already sent', () => {
   assert.match(fs.readFileSync('scripts/indexnow-recent.mjs', 'utf8'), /unsentUrls\(/);
   assert.match(fs.readFileSync('app/api/indexnow/ping/route.ts', 'utf8'), /unsentUrls\(/);
 });
+
+test('timestamps allow a later change on the same UTC day, date-only entries keep day precision', async () => {
+  const { unsentUrls } = await import('../lib/indexNowSent.mjs');
+  const sent = { '|a': { last: '2026-11-08T09:00:00.000Z' } };
+  const a = 'https://www.tigertest.io/a';
+  const entries = (...times) => times.map(lastmod => ({ url: a, lastmod }));
+  assert.deepEqual(unsentUrls(entries('2026-11-08', '2026-11-08T10:00:00+01:00'), sent), []);
+  assert.deepEqual(unsentUrls(entries('2026-11-08', '2026-11-08T09:00:00.001Z', '2026-11-08T11:00:00Z'), sent), [a]);
+  assert.deepEqual(unsentUrls(entries('bad-date'), {}), []);
+  assert.throws(() => unsentUrls(entries('2026-11-08'), null), /send log/);
+  assert.throws(() => unsentUrls(entries('2026-11-08'), { '|a': {} }), /send time/);
+  assert.deepEqual(recentUrls([
+    { url: a, lastModified: '2026-11-05T23:30:00-01:00' },
+    { url: 'https://www.tigertest.io/b', lastModified: '2026-11-06T00:30:00+01:00' },
+  ], 2, now), [a]);
+});
+
+test('cron fails safely on a log read error and only an intentional POST can resubmit everything', async (t) => {
+  const { NextRequest } = require('next/server');
+  const Module = require('node:module');
+  const originalLoad = Module._load;
+  const env = { CRON_SECRET: process.env.CRON_SECRET, INDEXNOW_KEY: process.env.INDEXNOW_KEY };
+  const path = require.resolve('../app/api/indexnow/ping/route.ts');
+  const today = new Date().toISOString().slice(0, 10);
+  const url = 'https://www.tigertest.io/a';
+  const oldUrl = 'https://www.tigertest.io/old';
+  let fail = true, reads = 0;
+  const posted = [];
+  t.after(() => {
+    delete require.cache[path];
+    for (const [name, value] of Object.entries(env)) {
+      if (value === undefined) delete process.env[name];
+      else process.env[name] = value;
+    }
+  });
+  process.env.CRON_SECRET = 'test-credentials';
+  process.env.INDEXNOW_KEY = '12345678';
+  t.mock.method(global, 'fetch', async (_url, init) => {
+    posted.push(JSON.parse(init.body).urlList);
+    return new Response('', { status: 202 });
+  });
+  t.mock.method(console, 'log', () => {});
+  const errors = t.mock.method(console, 'error', () => {});
+  const request = (method, query, token = 'test-credentials') => new NextRequest('https://example.test/api/indexnow/ping' + query, {
+    method, headers: { authorization: 'Bearer ' + token },
+  });
+  let route;
+  try {
+    Module._load = function (name, ...args) {
+      if (name === '@/lib/firebase-admin') return { getAdminDb: () => ({}) };
+      if (name === '@/lib/server/indexNowLog') return {
+        async readSentMap() {
+          reads++;
+          if (fail) throw new Error('read failed');
+          return { '|a': { last: today + 'T01:00:00Z' } };
+        },
+        async recordIndexNowRun() {},
+      };
+      if (name === '@/lib/sitemaps') return {
+        SITEMAP_SEGMENTS: ['exams'],
+        buildSegment: async () => [{ url, lastModified: today + 'T02:00:00Z' }, { url: oldUrl, lastModified: '2000-01-01' }],
+      };
+      return originalLoad.call(this, name, ...args);
+    };
+    route = require(path);
+  } finally { Module._load = originalLoad; }
+
+  assert.equal((await route.POST(request('POST', '', 'wrong-secret'))).status, 401);
+  assert.equal((await route.GET(request('GET', ''))).status, 400);
+  for (const query of ['?days=', '?days=bad', '?days=-1', '?days=1.5']) {
+    assert.equal((await route.POST(request('POST', query))).status, 400);
+  }
+  const denied = await route.GET(request('GET', '?days=2'));
+  assert.equal(denied.status, 503);
+  assert.equal((await denied.json()).submitted, 0);
+  assert.equal(errors.mock.callCount(), 1);
+  assert.deepEqual(posted, []);
+  assert.equal((await route.POST(request('POST', ''))).status, 200);
+  assert.equal(reads, 1);
+  fail = false;
+  assert.equal((await route.GET(request('GET', '?days=2'))).status, 200);
+  assert.deepEqual(posted, [[url, oldUrl], [url]]);
+});
+
+test('deploy script without a send log stops before key lookup or submission, dry run remains usable', () => {
+  const { spawnSync } = require('node:child_process');
+  const run = (dry) => spawnSync(process.execPath, ['--input-type=module', '-e', `
+    if (${dry}) process.argv.push('indexnow-recent.mjs', '--dry-run');
+    globalThis.fetch = async url => {
+      if (url === 'https://example.test/sitemap.xml') return new Response('<loc>https://example.test/exams.xml</loc>');
+      if (url === 'https://example.test/exams.xml') return new Response(
+        '<url><loc>https://example.test/a</loc><lastmod>' + new Date().toISOString() + '</lastmod></url>'
+      );
+      throw new Error('Unexpected fetch: ' + url);
+    };
+    await import('./scripts/indexnow-recent.mjs');
+  `], { env: { SITE_URL: 'https://example.test' }, encoding: 'utf8' });
+  const blocked = run(false);
+  assert.equal(blocked.status, 1);
+  assert.match(blocked.stderr + blocked.stdout, /No URLs submitted/);
+  const preview = run(true);
+  assert.equal(preview.status, 0);
+  assert.match(preview.stdout, /dry-run candidates: 1 .*unfiltered/);
+});

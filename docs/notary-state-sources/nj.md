@@ -29,6 +29,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 9. NJ Treasury press release, June 13, 2022. https://www.nj.gov/njbonds/treasury/news/2022/06132022.shtml - fetched 2026-12-12. Six-hour and three-hour course lengths.
 10. DORES Notary Public Law page. https://www.nj.gov/njbonds/treasury/revenue/notary-public-law.shtml - fetched 2026-12-12. Program summary and links.
 
+## Source check on 2026-12-14
+
+NJNOT-ID-024 and NJNOT-REC-020 follow the [New Jersey Notary Public Manual](https://nj.gov/treasury/revenue/pdf/notarypublicmanual.pdf), pp. 15-17. One credible witness may establish identity. The journal must record the identifying witness's name and signature, plus applicable ID details.
+
 ## Not confirmed
 
 - Current exam length, time and pass mark after the Sept 2026 update (only the 2022 figures are published).

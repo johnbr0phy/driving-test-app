@@ -13,10 +13,10 @@ export function cutoffDate(days: number, now: Date = new Date()): string {
 
 /** Entries whose lastmod is on or after the cutoff, URLs de-duplicated. */
 export function recentUrls(entries: DatedUrl[], days: number, now: Date = new Date()): string[] {
-  const cutoff = cutoffDate(days, now);
+  const cutoff = Date.parse(cutoffDate(days, now));
   const urls = new Set<string>();
   for (const e of entries) {
-    if (e.lastModified.slice(0, 10) >= cutoff) urls.add(e.url);
+    if (Date.parse(e.lastModified) >= cutoff) urls.add(e.url);
   }
   return Array.from(urls);
 }

@@ -2,7 +2,7 @@ CAT = "flcamLaws"; SEG = "LAW"
 Q = [
 # CAM licence and practice
 ("Under Florida law, a paid manager needs a CAM licence for an association of what size?",
- "Over 10 units or a $100,000 budget", ["Over 25 units or a $250,000 budget", "Over 50 units or a $500,000 budget", "Over 20 units or a $200,000 budget"],
+ "Over 10 units or a budget over $100,000", ["Over 25 units or a budget over $250,000", "Over 50 units or a budget over $500,000", "Over 20 units or a budget over $200,000"],
  "Section 468.431(2) requires a CAM licence to manage, for pay, an association with more than 10 units or an annual budget over $100,000.",
  "F001 468 s. 468.431(2)"),
 ("A Florida HOA has 8 parcels and a $140,000 yearly budget. Does its paid manager need a CAM licence?",

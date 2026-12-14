@@ -21,7 +21,7 @@ const title = "Free AMC MCQ Practice Test 2026 - AMC CAT Exam Prep";
 const metaDescription =
   "AMC CAT MCQ practice: 200 original questions on adult medicine and surgery, women's and child health, mental health and ethics. Start free.";
 const description =
-  "Practice for the Australian Medical Council (AMC) CAT MCQ Examination on the standard pathway: 200 original questions across the six patient groups of the AMC specifications, from chest pain, sepsis and diabetes to the acute abdomen, pregnancy, sick children, mental health, immunisation, screening and consent. Four 50-question tests in the AMC blueprint's proportions, written as short clinical cases at the level of an Australian intern, with an explanation on every question.";
+  "Practice for the Australian Medical Council (AMC) CAT MCQ Examination on the standard pathway: 200 original questions across the six patient groups of the AMC specifications, from chest pain, sepsis and diabetes to the acute abdomen, pregnancy, sick children, mental health, immunisation, screening and consent. Each of the four 50-question tests covers all six patient groups and explains every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -61,7 +61,7 @@ const jsonLd = {
       featureList: [
         "200 original AMC CAT MCQ practice questions",
         "4 practice tests of 50 questions",
-        "Tests weighted like the AMC blueprint by patient group",
+        "Tests covering the six AMC patient groups",
         "4 training sets by patient group",
         "Instant feedback with explanations",
       ],
@@ -99,7 +99,7 @@ const jsonLd = {
           name: "Is the AMC MCQ exam adaptive?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The AMC CAT MCQ is computer adaptive: a correct answer leads to a harder question and an incorrect answer to an easier one. Tigertest's practice tests are fixed 50-question forms in the same proportions, so they cannot reproduce the adaptive scoring; use them to find and fix weak areas.",
+            text: "Yes. The AMC adjusts question difficulty based on how you answer. Tigertest uses fixed 50-question tests to help you find weak areas. Your practice score does not reproduce the adaptive AMC score.",
           },
         },
         {
@@ -174,7 +174,7 @@ export default function AmccatLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the AMC blueprint, mostly short clinical cases, with an explanation of the right answer on every question. The real exam is adaptive and scaled; these tests are fixed forms, so use them to find weak areas.
+                Each of the four fixed practice tests has 50 questions with four options and an explanation. The real AMC exam is adaptive and uses five options per question.
               </p>
             </div>
           </div>
@@ -190,7 +190,7 @@ export default function AmccatLandingPage() {
                 Built on the AMC MCQ Specifications
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AMC&apos;s MCQ specifications weight the 150 questions by patient group, and the practice tests here keep that split in 50 questions. Adult medicine carries the most, then adult surgery, with women&apos;s health, child health, mental health, and population health and ethics sharing the rest equally. Every group tests data gathering, data interpretation and management. Instructors running an AMC MCQ preparation class can assign Tigertest at{" "}
+                The percentages below are the AMC weights for the 150-question exam. Each practice test has 15 adult medicine questions, 10 adult surgery questions, 7 on women&apos;s health and 6 each on child health, mental health, and population health and ethics. Instructors running an AMC MCQ preparation class can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which patient groups the class misses most.
               </p>
@@ -296,7 +296,7 @@ export default function AmccatLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the AMC MCQ exam adaptive?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. The AMC CAT MCQ is computer adaptive: a correct answer leads to a harder question and an incorrect answer to an easier one. Tigertest&apos;s practice tests are fixed 50-question forms in the same proportions, so they cannot reproduce the adaptive scoring; use them to find and fix weak areas.
+              Yes. The AMC adjusts question difficulty based on how you answer. Tigertest uses fixed 50-question tests to help you find weak areas. Your practice score does not reproduce the adaptive AMC score.
             </p>
           </div>
           <div>

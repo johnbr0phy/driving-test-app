@@ -21,7 +21,7 @@ const title = "Free PL-300 Practice Test 2026 - Power BI Data Analyst Exam Prep"
 const metaDescription =
   "PL-300 Power BI Data Analyst practice: 200 original questions on Power Query, data modeling, DAX, reports, AI visuals, workspaces and RLS. Start free.";
 const description =
-  "Practice for Microsoft Exam PL-300, Microsoft Power BI Data Analyst, for the Power BI Data Analyst Associate certification: 200 original questions across the four skill areas of the study guide, from storage modes, privacy levels, data profiling, merges, appends, unpivoting and query folding to relationships, role-playing dimensions, date tables, Performance Analyzer, CALCULATE, time intelligence, calculation groups and visual calculations, then themes, conditional formatting, bookmarks, drillthrough, sync slicers, accessibility, key influencers and anomaly detection, and workspace roles, apps, scheduled refresh, gateways and row-level security. Four 50-question tests in the exam's skill weights with a 70% pass line and an explanation on every question.";
+  "Practice for Microsoft Exam PL-300, Microsoft Power BI Data Analyst, for the Power BI Data Analyst Associate certification: 200 original questions across the four skill areas of the study guide, from storage modes, privacy levels, data profiling, merges, appends, unpivoting and query folding to relationships, role-playing dimensions, date tables, Performance Analyzer, CALCULATE, time intelligence, calculation groups and visual calculations, then themes, conditional formatting, bookmarks, drillthrough, sync slicers, accessibility, key influencers and anomaly detection, and workspace roles, apps, scheduled refresh, gateways and row-level security. Four 50-question tests in the exam's skill weights with a 70% practice target and an explanation on every question.";
 
 export const metadata: Metadata = {
   title,
@@ -60,7 +60,7 @@ const jsonLd = {
       offers: examOffers("pl300", "USD"),
       featureList: [
         "200 PL-300 Power BI Data Analyst practice questions",
-        "4 practice tests of 50 questions with a 70% pass line",
+        "4 practice tests of 50 questions with a 70% practice target",
         "Tests weighted like the four PL-300 skill areas",
         "4 training sets by skill area",
         "Instant feedback with explanations",
@@ -75,7 +75,7 @@ const jsonLd = {
           name: "What is the passing score for the PL-300 exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Microsoft's study guide says a score of 700 or greater is required to pass. The certification page gives 100 minutes for the exam, and you can ask for 30 more minutes if the exam is not offered in your preferred language. The practice tests here use 70% as the pass line to match. Microsoft does not publish the number of questions.",
+            text: "Microsoft's study guide says a score of 700 or greater is required to pass. The certification page gives 100 minutes for the exam, and you can ask for 30 more minutes if the exam is not offered in your preferred language. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 70% as a practice target. Microsoft does not publish the number of questions.",
           },
         },
         {
@@ -172,7 +172,7 @@ export default function Pl300LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the PL-300 study guide, with a 70% pass line to match the real 700 out of 1,000, and an explanation of the right answer on every question.
+                Four 50-question tests weighted like the PL-300 study guide, with a 70% practice target, and an explanation of the right answer on every question.
               </p>
             </div>
           </div>
@@ -260,7 +260,7 @@ export default function Pl300LandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
               <p>
-                Tigertest tracks your accuracy by skill area. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest area.
+                Tigertest tracks your accuracy by skill area. After each test, drill the questions you missed and retrain your weakest area.
               </p>
             </div>
           </div>
@@ -276,7 +276,7 @@ export default function Pl300LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the passing score for the PL-300 exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Microsoft&apos;s study guide says a score of 700 or greater is required to pass. The certification page gives 100 minutes for the exam, and you can ask for 30 more minutes if the exam is not offered in your preferred language. The practice tests here use 70% as the pass line to match. Microsoft does not publish the number of questions.
+              Microsoft&apos;s study guide says a score of 700 or greater is required to pass. The certification page gives 100 minutes for the exam, and you can ask for 30 more minutes if the exam is not offered in your preferred language. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 70% as a practice target. Microsoft does not publish the number of questions.
             </p>
           </div>
           <div>

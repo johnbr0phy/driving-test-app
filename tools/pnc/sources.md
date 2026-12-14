@@ -1,0 +1,9 @@
+# Property and casualty insurance corrections
+
+These five original national questions and their inherited versions were checked 2026-12-14. State selections and exceptions are documented in [the state records](../../docs/insurance-state-sources/).
+
+| Questions | Source and scope |
+| --- | --- |
+| PC-POL-022, PC-POL-023, PC-HO-036 | [ISO HO 00 03 05 11](https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf), Section I, Conditions E and L and Coverage C, Property Not Covered. The pair or set item specifies a cash settlement. The mortgagee must have a valid claim and meet the policy conditions. Separately described and specifically insured articles fall outside ordinary Coverage C. |
+| PC-AUTO-008 | [ISO PP 00 01 01 05](https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf), Part A, Insuring Agreement B.2 and Exclusions. A friend borrowing the covered vehicle with permission fits the definition of an insured. |
+| PC-LIA-009 | [ISO CG 00 01 07 98](https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf), Section III, paragraphs 2 and 3, and Supplementary Payments. Coverage C medical expenses reduce the general aggregate. Products and completed operations have a separate aggregate. |

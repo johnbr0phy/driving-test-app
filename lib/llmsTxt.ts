@@ -159,11 +159,11 @@ function stateExamSection(): string {
     const lines = stateVariants(family).map((v) => {
       const state = v.jurisdiction!.name;
       const link = `- [${state} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)})`;
-      const scoring = v.passPct === null ? "with raw scores" : v.passIsTarget ? `with a ${v.passPct}% practice target (no published pass mark)` : `at ${v.passPct}% to pass`;
+      const scoring = v.passPct === null ? "with raw scores" : v.passIsTarget ? `with a ${v.passPct}% practice target` : `with a ${v.passPct}% practice pass line`;
       if (v.statePapers) return `${link}: ${v.questionsPerTest} questions, ${v.statePapers.length} separate papers, ${v.statePracticeCount} short tests and combined practice ${scoring}.`;
       if (v.theoryProvider) return `${link}: ${v.questionsPerTest} questions on the ${v.theoryProvider} written exam outline, ${v.statePracticeCount} shorter tests and a full practice exam ${scoring}.`;
       if (!v.statePracticeCount) return `${link}: ${v.testCount} practice tests of ${v.questionsPerTest} questions each, including ${state} law.`;
-      return `${link}: ${v.questionsPerTest} questions checked against ${state} law, ${v.statePracticeCount} shorter mixed tests and a full-length practice exam ${scoring}.`;
+      return `${link}: ${v.questionsPerTest} questions checked against ${state} law, ${v.statePracticeCount} shorter mixed tests and a main practice test ${scoring}.`;
     });
     return `### ${FAMILY_TERMS[family].title} by state\n\n${lines.join("\n")}`;
   });

@@ -600,3 +600,7 @@ Cloud limits, tiers and SLAs change; each fact below is dated by the fetch date 
 - Prices, fees and Azure Hybrid Benefit savings figures.
 - Product history beyond retirement dates that change a design today.
 - Official practice assessment and sample questions (not used, not reworded).
+
+## Score interpretation checked 2026-12-14
+
+[Microsoft exam scoring](https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.

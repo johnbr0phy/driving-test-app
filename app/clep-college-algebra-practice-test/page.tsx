@@ -20,7 +20,7 @@ const title = "Free CLEP College Algebra Practice Test 2026 - Exam Prep";
 const metaDescription =
   "CLEP College Algebra practice: 200 original questions on exponents, factoring, logs, equations, functions, complex numbers and the binomial theorem. Start free.";
 const description =
-  "Practice for the CLEP College Algebra exam from the College Board: 200 original questions across the four areas of the official outline, from exponents, radicals, factoring and logarithm rules to linear, quadratic, absolute value and exponential equations, systems, functions and their graphs, transformations, inverses, complex numbers, factorials and the binomial theorem. Four 50-question tests in the outline's proportions with an explanation on every question.";
+  "Practice for the CLEP College Algebra exam from the College Board: 200 original questions across the four areas of the official outline, from exponents, radicals, factoring and logarithm rules to linear, quadratic, absolute value and exponential equations, systems, functions and their graphs, transformations, inverses, complex numbers, factorials and the binomial theorem. Four 50-question tests cover all four areas and explain every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -90,7 +90,7 @@ const jsonLd = {
           name: "What does CLEP College Algebra cover?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The College Board outline has four areas: algebraic operations 25%, equations and inequalities 25%, functions and their properties 30%, and number systems and operations 20%. Functions can be linear, polynomial up to degree 5, rational, absolute value, power, exponential, logarithmic or piecewise. The practice tests here keep those proportions in 50 questions.",
+            text: "The College Board outline has four areas: algebraic operations 25%, equations and inequalities 25%, functions and their properties 30%, and number systems and operations 20%. Functions can be linear, polynomial up to degree 5, rational, absolute value, power, exponential, logarithmic or piecewise. Each practice test rounds these weights to fit 50 questions.",
           },
         },
         {
@@ -187,7 +187,7 @@ export default function ClepalgLandingPage() {
                 Built on the CLEP College Algebra Outline
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The College Board splits CLEP College Algebra into four areas, and the practice tests here keep that split in 50 questions. Functions and their properties carry the most weight, and about half of the real exam&apos;s questions are routine problems while the other half ask you to apply the ideas in less familiar ways.
+                Each practice test has 13 questions on algebraic operations, 12 on equations and inequalities, 15 on functions and 10 on number systems. Functions and their properties carry the most weight, and about half of the real exam&apos;s questions are routine problems while the other half ask you to apply the ideas in less familiar ways.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -285,7 +285,7 @@ export default function ClepalgLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What does CLEP College Algebra cover?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The College Board outline has four areas: algebraic operations 25%, equations and inequalities 25%, functions and their properties 30%, and number systems and operations 20%. Functions can be linear, polynomial up to degree 5, rational, absolute value, power, exponential, logarithmic or piecewise. The practice tests here keep those proportions in 50 questions.
+              The College Board outline has four areas: algebraic operations 25%, equations and inequalities 25%, functions and their properties 30%, and number systems and operations 20%. Functions can be linear, polynomial up to degree 5, rational, absolute value, power, exponential, logarithmic or piecewise. Each practice test rounds these weights to fit 50 questions.
             </p>
           </div>
           <div>

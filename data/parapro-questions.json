@@ -1796,14 +1796,14 @@
     "state": "ALL",
     "questionId": "PARAPRO-DAT-005",
     "category": "paraproData",
-    "question": "A student adds one score of 10 to a set of scores that are all near 80. What happens?",
+    "question": "A student adds a score of 10 to the scores 78, 80, 80 and 82. What happens?",
     "optionA": "The mean drops more than the median",
     "optionB": "The median drops more than the mean",
     "optionC": "Both drop by the same amount",
     "optionD": "Neither of them changes",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "One very small value pulls the mean toward it much more than it moves the median."
+    "explanation": "The four scores total 320, so their mean is 80. Adding 10 makes the mean 330 divided by 5, or 66. The median stays at 80."
   },
   {
     "type": "PARAPRO",

@@ -612,3 +612,7 @@ Three web searches; every page below was returned by a search in this session.
 - CFA Institute refresher reading 2026, Valuation and Analysis of Bonds with Embedded Options (https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuation-analysis-bonds-embedded-options), read 2026-12-13: "The higher the volatility, the lower the value of the callable bond and the higher the value of the putable bond." and "The higher the volatility, the lower the OAS for a callable bond." Supports F200, F203.
 - Wikipedia, Option-adjusted spread (https://en.wikipedia.org/wiki/Option-adjusted_spread), read 2026-12-13: "The embedded option cost can be quantified by subtracting the OAS from the Z-spread". Supports F202 (standard Level II relation; secondary source).
 - FIX-004 explanation corrected (101.70 discounts the year-1 coupon for two years); FIX-014 explanation's putable comparison cut.
+
+## Correction check, 2026-12-14
+
+[MIT 15.433, lecture 23, pp. 11-12](https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf) explains why a strengthening basis helps the short hedger selling a crop and hurts the long hedger buying it. ALT-006 and ALT-007 now specify the futures position.

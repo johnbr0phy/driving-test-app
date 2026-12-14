@@ -20,7 +20,7 @@ const title = "Free ParaPro Practice Test 2026 - Paraprofessional Assessment Pre
 const metaDescription =
   "ParaPro practice test: 200 original reading, math and writing questions for the ETS ParaPro Assessment (1755), with explanations. Start free.";
 const description =
-  "Practice for the ETS ParaPro Assessment (1755), the test many states and school districts use to qualify teacher aides and paraprofessionals: 200 original questions on reading comprehension, phonics and word skills, number sense and basic algebra, geometry, measurement and data, grammar, usage and mechanics, and the writing process. Four 50-question tests in the real test's balance of reading, math and writing, with an explanation on every question.";
+  "Practice for the ETS ParaPro Assessment (1755), the test many states and school districts use to qualify teacher aides and paraprofessionals: 200 original questions on reading comprehension, phonics and word skills, number sense and basic algebra, geometry, measurement and data, grammar, usage and mechanics, and the writing process. Four 50-question tests include 17 reading, 17 math and 16 writing questions each, with an explanation on every question.";
 
 export const metadata: Metadata = {
   title,
@@ -60,7 +60,7 @@ const jsonLd = {
       featureList: [
         "200 ParaPro Assessment practice questions",
         "4 practice tests of 50 questions",
-        "Tests balanced like the real reading, math and writing split",
+        "17 reading, 17 math and 16 writing questions per practice test",
         "6 training sets by topic",
         "Instant feedback with explanations",
       ],
@@ -186,7 +186,7 @@ export default function ParaproLandingPage() {
                 Built on the ETS ParaPro Content Topics
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                ETS splits the 90 ParaPro questions evenly across reading, mathematics and writing. In each subject about two-thirds of the questions test basic skills and knowledge, and about one-third ask you to use them to support classroom instruction, such as helping a student sound out a word or check a math answer.
+                Each Tigertest practice test has 17 reading, 17 math and 16 writing questions. Each Tigertest practice test has 17 reading, 17 math and 16 writing questions. ETS splits the 90 ParaPro questions evenly across reading, mathematics and writing. In each subject about two-thirds of the questions test basic skills and knowledge, and about one-third ask you to use them to support classroom instruction, such as helping a student sound out a word or check a math answer.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

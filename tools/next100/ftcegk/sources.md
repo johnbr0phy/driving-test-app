@@ -263,3 +263,9 @@ mean and median, probability). Numeric examples in the facts were worked and che
 - Passage-length reading items: v1 shows one stem at a time, so Reading questions carry a short
   excerpt (one to four sentences) in the stem instead of five long passages.
 - Fees, score validity periods and waiver details beyond one FAQ line (they change by rule).
+
+## Review on 2026-12-14
+
+- FTCE General Knowledge competencies, https://fl.nesinc.com/StudyGuide/FL_SG_obj_GK_redev.htm, fetched 2026-12-14. The language skills section calls for modifier placement and subject-verb agreement. LST-006, CNV-001 and CNV-003 now identify the words being explained regardless of option order.
+- Purdue OWL, https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html, fetched 2026-12-14. With or and nor the verb agrees with the nearer subject. Each takes a singular verb.
+- Towson University, https://webapps.towson.edu/ows/implyinfer.htm, fetched 2026-12-14. VOC-015 tests the distinction between suggesting and drawing a conclusion. The revised alternatives avoid an ambiguous use of inferring.

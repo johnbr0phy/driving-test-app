@@ -62,6 +62,16 @@ export function examTestQuestions(exam: ExamConfig, testNumber: number, language
   const questions: Question[] = [];
   for (const [category, perTest] of Object.entries(exam.blueprint)) {
     const pool = getCategoryQuestions(exam, category, language);
+    const groups = exam.cyclicTestPools?.[category];
+    if (groups) {
+      let offset = 0;
+      for (const [size, count] of groups) {
+        const start = (testNumber - 1) * count;
+        for (let i = 0; i < count; i++) questions.push(pool[offset + (start + i) % size]);
+        offset += size;
+      }
+      continue;
+    }
     const start = (testNumber - 1) * perTest;
     questions.push(...pool.slice(start, start + perTest));
   }

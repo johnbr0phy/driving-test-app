@@ -197,9 +197,9 @@ Q = [
      "Levetiracetam 40 to 60 mg/kg", ["Levetiracetam 4 to 6 mg/kg", "Phenytoin 2 mg/kg", "Valproate 3 mg/kg"],
      "StatPearls gives levetiracetam 40 to 60 mg/kg, phenytoin 20 mg/kg or valproate 30 mg/kg after a benzodiazepine.",
      S("F156")),
-    ("A malnourished 50-year-old man with alcohol use is in status epilepticus and needs IV dextrose. Per StatPearls, what is given before it?",
+    ("A malnourished man with alcohol dependence and seizures needs urgent IV dextrose for hypoglycaemia. What else helps prevent Wernicke encephalopathy?",
      "IV thiamine", ["IM glucagon", "IV naloxone", "IV phenytoin"],
-     "StatPearls gives thiamine before dextrose in status epilepticus when thiamine deficiency is possible.",
+     "Malnutrition and alcohol dependence raise the risk of thiamine deficiency. Give IV thiamine promptly to prevent Wernicke encephalopathy. Do not delay correction of hypoglycaemia while waiting for thiamine.",
      S("F157")),
     # gastrointestinal and liver
     ("A 45-year-old man has upper GI bleeding with a Glasgow-Blatchford score of 0. Per StatPearls, what is appropriate?",

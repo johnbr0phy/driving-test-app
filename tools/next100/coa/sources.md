@@ -314,3 +314,8 @@ Fact wording checked against the source pages on 2026-12-13 after a review of th
 - F256: the Moran acuity handout places the near card at 14 to 16 inches and says the add may be too strong.
 - F263 and F264: wording brought in line with 29 CFR 1910.1030(d)(2)(vii) and (d)(2)(ix).
 - F279: the FDA page says extended wear lenses are "available for" overnight or continuous wear of one to six nights or up to 30 days.
+
+## Review on 2026-12-14
+
+- COA-PUP-007. CEHJ's RAPD guide covers optic neuritis and simple refractive error. The options now use myopia. Firth, Pupillary responses in amblyopia, https://bjo.bmj.com/content/74/11/676, abstract fetched 2026-12-13, reports relative afferent pupillary defects in some patients with amblyopia, so an absolute exclusion would be misleading.
+- COA-TON-013 and COA-TON-014. CDC, Preventing Epidemic Keratoconjunctivitis, https://www.cdc.gov/conjunctivitis/hcp/infection-control-ekc/index.html, fetched 2026-12-13. Check compatibility and manufacturer approval, clean before the 5 to 10 minute soak, then rinse thoroughly in water and air dry before use.

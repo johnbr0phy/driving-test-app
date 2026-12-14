@@ -446,3 +446,7 @@ questions tagged with it.
 
 - Fees, Copilot features marked retiring or preview, the Q&A visual (deprecation scheduled
   December 2026), capacity SKU sizes beyond F64, and any limit Microsoft marks preview.
+
+## Score interpretation checked 2026-12-14
+
+[Microsoft exam scoring](https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.

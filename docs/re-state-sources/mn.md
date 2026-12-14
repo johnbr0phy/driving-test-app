@@ -5,7 +5,7 @@ The Minnesota Department of Commerce licenses real estate salespersons; PSI Serv
 ## Official exam facts
 | Fact | Value | Source |
 |---|---|---|
-| Regulator | Minnesota Department of Commerce (commissioner of commerce), Minn. Stat. chapter 82 | https://mn.gov/commerce-stat/pdfs/re-license-guide.pdf |
+| Regulator | Minnesota Department of Commerce (commissioner of commerce), Minn. Stat. chapter 82 | https://mn.gov/commerce/licensing/list/real-estate/real-estate.jsp |
 | Vendor and bulletin | PSI Services LLC, "Real Estate Salesperson, Broker and Abstracter Examination" Candidate Information Bulletin, (c) 2023, dated 10/1/2023 | https://test-takers.psiexams.com/api/content/bulletin/10958 (also /10954, same file) |
 | Outline | General portion: PSI salesperson outline by percent; Minnesota state portion with item counts by section | Bulletin, content outlines |
 | Format (salesperson) | General 80 items, 2.5 hours; State 50 items, 1.5 hours; both 130 items, 4 hours | Bulletin, Examination Summary Table |
@@ -135,7 +135,8 @@ Training sets: set 1 (property + ownership) 30, set 2 (contracts and agency) 30,
 ## Pages read (2026-12-12)
 - https://test-takers.psiexams.com/api/content/bulletin/10958 : PSI Minnesota Real Estate Salesperson, Broker and Abstracter CIB, 10/1/2023 (format, outlines, 75% pass, retakes, experimental items).
 - https://test-takers.psiexams.com/api/content/bulletin/10954 : same bulletin.
-- https://mn.gov/commerce-stat/pdfs/re-license-guide.pdf : Commerce licensing guide (August 2025): PSI vendor, Course I before the exam, apply within one year, CE, broker renews.
+- https://mn.gov/commerce/licensing/list/real-estate/real-estate.jsp (checked 2026-12-14) lists the regulator and Minnesota Statutes chapter 82.
+- Archived Commerce licensing guide (August 2025): PSI vendor, Course I before the exam, apply within one year, CE, broker renews.
 - https://mn.gov/commerce/licensing/education/scheduling-exams.jsp : PSI schedules real estate exams.
 - revisor.mn.gov Minnesota Statutes sections listed under Law sources.
 

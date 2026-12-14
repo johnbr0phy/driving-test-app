@@ -58,10 +58,10 @@ Q = [
  "F096 OSHA 1926.1417(o)(1) and (2)"),
 
 # on rubber and outrigger charts
-("At 30 ft a chart lists 14,800 lb on outriggers and 6,200 lb on rubber, 360 degrees. One outrigger cannot be fully extended and no partial chart exists. What is the limit?",
+("At 30 ft a chart lists 14,800 lb on outriggers and 6,200 lb on rubber, 360 degrees. The crane is set up for an approved lift on its tires. What is the limit?",
  "6,200 lb",
  ["14,800 lb", "10,500 lb", "12,400 lb"],
- "A chart lists separate ratings with and without outriggers; if outriggers are not fully set, the on-rubber figure applies.",
+ "At 30 ft, the on-rubber chart allows 6,200 lb. The 14,800 lb rating requires the outrigger setup shown on the chart.",
  "F097 NEO 12-32 load rating chart"),
 ("Why does a chart give two sets of numbers for one boom length and radius?",
  "Outriggers set or not",
@@ -174,7 +174,7 @@ Q = [
  ["12,400 lb", "10,800 lb", "11,950 lb"],
  "Net capacity is 12,400 - 450 - 1,150 - 200 = 10,600 lb.",
  "F110 NIOSH 2006-142; OSHA 1926.1401 Load"),
-("Gross capacity is 9,800 lb. Deductions: block 350 lb, erected jib 900 lb, rigging 150 lb. Is a 8,600 lb load within capacity?",
+("Gross capacity is 9,800 lb. Deductions: block 350 lb, erected jib 900 lb, rigging 150 lb. Is an 8,600 lb load within capacity?",
  "No, net is 8,400 lb",
  ["Yes, net is 9,800 lb", "Yes, net is 8,650 lb", "Yes, net is 9,450 lb"],
  "Net capacity is 9,800 - 350 - 900 - 150 = 8,400 lb, less than the 8,600 lb load.",

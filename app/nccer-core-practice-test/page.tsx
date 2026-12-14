@@ -21,7 +21,7 @@ const title = "Free NCCER Core Practice Test 2026 - Core Curriculum Module Prep"
 const metaDescription =
   "NCCER Core practice: 200 original questions on basic safety, construction math, hand and power tools, drawings and materials handling. Start free.";
 const description =
-  "Practice for the NCCER Core module tests and level test: 200 original questions across eight Core modules, from basic safety and construction math to hand tools, power tools, construction drawings, communication, employability and materials handling. Four 50-question tests in the Core level test's proportions with the passing score of 70 and an explanation on every question.";
+  "Practice for the NCCER Core module tests and level test: 200 original questions across eight Core modules, from basic safety and construction math to hand tools, power tools, construction drawings, communication, employability and materials handling. Four 50-question tests with a 70% practice target and explanations.";
 
 export const metadata: Metadata = {
   title,
@@ -61,7 +61,7 @@ const jsonLd = {
       featureList: [
         "200 NCCER Core practice questions",
         "4 practice tests of 50 questions with a 70% pass mark",
-        "Tests weighted like the Core level test by module",
+        "Questions from all eight Core modules",
         "4 training sets by module",
         "Instant feedback with explanations",
       ],
@@ -83,7 +83,7 @@ const jsonLd = {
           name: "What does the NCCER Core test cover?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The Core level test draws on eight modules: Basic Safety 13 questions, Introduction to Construction Math 19, Hand Tools 13, Power Tools 10, Construction Drawings 11, Basic Communication Skills 9, Basic Employability Skills 8 and Materials Handling 6. The practice tests here keep those proportions in 50 questions.",
+            text: "The Core level test draws on eight modules: Basic Safety 13 questions, Introduction to Construction Math 19, Hand Tools 13, Power Tools 10, Construction Drawings 11, Basic Communication Skills 9, Basic Employability Skills 8 and Materials Handling 6. Each shorter practice test covers all eight modules with a different mix of 50 questions.",
           },
         },
         {
@@ -176,7 +176,7 @@ export default function NccercoreLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like NCCER&apos;s Core level test, with the same passing score of 70 and an explanation of the right answer on every question.
+                Each of the four practice tests has 50 questions. Aim for 35 correct and review the explanation for each answer.
               </p>
             </div>
           </div>
@@ -192,7 +192,7 @@ export default function NccercoreLandingPage() {
                 Built on the NCCER Core Level Test Specification
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                NCCER publishes how many of the 89 level test items come from each Core module, and the practice tests here keep that split in 50 questions. Construction math carries the most items, followed by basic safety and hand tools. Instructors running an NCCER Core class can assign Tigertest at{" "}
+                The counts below describe the 89-question level test. Each practice test has 12 math, 7 safety, 7 hand tools, 6 power tools, 7 drawings, 4 communication, 4 employability and 3 materials handling questions. Instructors running an NCCER Core class can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which module reviews the class misses most.
               </p>
@@ -286,7 +286,7 @@ export default function NccercoreLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What does the NCCER Core test cover?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The Core level test draws on eight modules: Basic Safety 13 questions, Introduction to Construction Math 19, Hand Tools 13, Power Tools 10, Construction Drawings 11, Basic Communication Skills 9, Basic Employability Skills 8 and Materials Handling 6. The practice tests here keep those proportions in 50 questions.
+              The Core level test draws on eight modules: Basic Safety 13 questions, Introduction to Construction Math 19, Hand Tools 13, Power Tools 10, Construction Drawings 11, Basic Communication Skills 9, Basic Employability Skills 8 and Materials Handling 6. Each shorter practice test covers all eight modules with a different mix of 50 questions.
             </p>
           </div>
           <div>

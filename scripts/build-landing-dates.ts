@@ -59,19 +59,9 @@ function translationFiles(id: string): string[] {
   return out;
 }
 
-/** The state variant's own bank in its family module (lib/banks/<family>States.ts). */
+/** State banks now live in individual modules. The family index only imports them. */
 function variantBank(id: string): string[] {
-  for (const f of readdirSync(join(ROOT, "lib/banks"))) {
-    if (!f.endsWith("States.ts")) continue;
-    const rel = `lib/banks/${f}`;
-    const src = readFileSync(join(ROOT, rel), "utf8");
-    const key = src.match(new RegExp(`["']${id}["']\\s*:\\s*(\\w+)`));
-    if (key) {
-      const path = dataImports(rel).get(key[1]);
-      return path ? [path] : [];
-    }
-  }
-  return [];
+  return [...dataImports(`lib/banks/states/${id}.ts`).values()];
 }
 
 function lastCommitDate(paths: string[]): string | null {
@@ -94,7 +84,7 @@ sources.dmv = ["app/dmv-practice-test/page.tsx", "data/questions.json"];
 
 for (const exam of ALL_EXAMS) {
   const files = [
-    ...landingFile(examLandingPath(exam)),
+    ...(exam.variantOf ? [] : landingFile(examLandingPath(exam))),
     ...Object.values(exam.translations ?? {}).flatMap((tr) => landingFile(tr?.landingPath)),
     ...translationFiles(exam.id),
     ...(exam.variantOf ? variantBank(exam.id) : [...dataImports(`lib/banks/${exam.id}.ts`).values()]),

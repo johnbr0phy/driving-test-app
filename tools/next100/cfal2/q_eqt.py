@@ -50,7 +50,7 @@ Q = [
      "6.0%", ["9.0%", "15.0%", "2.4%"],
      "Growth in operating income = reinvestment rate x return on capital = 0.40 x 15% = 6.0%. Using the 60% not reinvested gives 9.0%.",
      "F067 Damodaran valpacket 2024 growth"),
-    ("A student's year-5 FCFF is $100m, growing 3% thereafter, with an 8% WACC. What is the year-5 terminal value?",
+    ("A firm's year-5 FCFF is $100m, growing 3% thereafter, with an 8% WACC. What is the year-5 terminal value?",
      "$2,060m", ["$2,000m", "$2,122m", "$1,288m"],
      "Terminal value at year 5 = FCFF in year 6 / (WACC - g) = 103 / 0.05 = $2,060m. Using the year-5 cash flow gives $2,000m.",
      "F068 Damodaran valpacket 2024 terminal value"),

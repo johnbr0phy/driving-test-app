@@ -5,7 +5,7 @@ The Wisconsin Department of Safety and Professional Services (DSPS), with the Re
 ## Official exam facts
 | Fact | Value | Source |
 |---|---|---|
-| Regulator | Wisconsin Department of Safety and Professional Services (DSPS); Real Estate Examining Board writes the REEB rules | https://dsps.wi.gov/Pages/Professions/RESalesperson/Exams.aspx |
+| Regulator | Wisconsin Department of Safety and Professional Services (DSPS); Real Estate Examining Board writes the REEB rules | https://dsps.wi.gov/a-z-professions-list/real-estate-salesperson-res/ |
 | Vendor and bulletin | Pearson VUE, "Wisconsin Real Estate Candidate Handbook", publication 095000, rev06/2026 (June 2026) | https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/095000.pdf |
 | Outline | Pearson VUE Wisconsin content outlines, publication 095006, rev 11/2026: Outline A (effective 7/1/2016) with item counts; Outline B (effective 1/1/2027) same ten sections, no counts | https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/095006.pdf |
 | Format (salesperson) | One Wisconsin exam: 140 scored items plus 5 to 10 unscored pretest items, 4 hours | Handbook 095000 |
@@ -168,7 +168,7 @@ Training sets: set 1 (property and ownership) 20, set 2 (contracts and agency) 5
 - https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/095000.pdf : Pearson VUE Wisconsin Real Estate Candidate Handbook, rev06/2026 (format, pretest items, passing score, retakes, score validity, education window).
 - https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/095006.pdf : Wisconsin content outlines A and B, rev 11/2026.
 - https://www.pearsonvue.com/us/en/wi/realestate.html : Pearson VUE Wisconsin real estate page.
-- https://dsps.wi.gov/Pages/Professions/RESalesperson/Exams.aspx : DSPS salesperson exam page naming Pearson VUE.
+- https://dsps.wi.gov/a-z-professions-list/real-estate-salesperson-res/ (checked 2026-12-14) links to Pearson VUE for the salesperson exam.
 - docs.legis.wisconsin.gov statute text for ch. 452, 709, 703.33, 106.50, 766.60, 766.605, 77.22, 77.25.
 - docs.legis.wisconsin.gov REEB 15, 16, 18, 24, 25 and ATCP 134.
 - dsps.wi.gov approved forms WB-1, WB-11 (2026), WB-44, WB-46.

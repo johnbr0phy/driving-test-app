@@ -3,29 +3,23 @@
 All questions are original, written for Tigertest from the IFSE course page and exam structure
 and from the public laws, rules and government pages listed below. None is copied, adapted or
 reworded from the CIFC textbook, IFSE practice exams, the IFSE case study, chapter quizzes, any
-commercial prep product or any study-guide website. The CIFC textbook is sold only to enrolled
-students and was not used.
+commercial prep product or any study-guide website. The bank did not use the CIFC textbook.
 
-## Outline (what the exam covers and how it is weighted)
+## Provider status checked 2026-12-14
 
-- IFSE Institute, Canadian Investment Funds Course (CIFC) course page, fetched 2026-12-12:
-  https://ifse.ca/courselist/canadian-investment-funds-course-cifc
-  Status: current (enrolment open, no retirement or replacement notice). Completing the CIFC
-  exam meets the provincial securities commissions' proficiency requirement for mutual fund
-  licensing. Exam structure weightings: Regulatory environment 4%, Registrant responsibilities
+The IFSE Institute has closed. Its [notice](https://ifse.sima-amvi.ca/) directs
+investment funds students to the Canadian Securities Institute. The
+[CSI course](https://www.csi.ca/en/learning/courses/ifc) is Investment Funds
+in Canada (IFC). This bank retains the former IFSE outline for review only.
+The old IFSE course URL returned HTTP 404. Do not use its booking details.
+
+## Historical outline recorded 2026-12-12
+
+Regulatory environment 4%, Registrant responsibilities
   12%, Know your client, know your product and suitability 16%, Economic factors and financial
   markets 3%, Types of investments 8%, Types of investment funds 14%, Portfolio management 6%,
   Mutual funds administration 12%, Retirement 12%, Taxation 6%, Making recommendations 7%
   (sum 100%). Suggested study 60 to 90 hours; 100-question practice exam and a case study.
-
-## Format (landing, FAQ and examFacts only; never asked in the bank)
-
-- IFSE CIFC course page (above): multiple choice, 180 minutes, 60% to pass, 3 attempts,
-  paper-based at a Pearson VUE test centre or online proctored by Pearson VUE; non-printing
-  calculator allowed. The page does not give the number of questions on the real exam.
-- IFSE Resources page, fetched 2026-12-12: https://ifse.ca/Resources
-  CIFC is online self-study with a formal proctored exam; one year from enrolment to pass; after
-  passing, a mutual fund dealer must sponsor the registration application.
 
 ## Law, rules and regulator documents
 
@@ -372,7 +366,7 @@ facts their exam-weighted pools need from primary sources that could be read (NI
 to 20 and CIRO Rule 5 stay out of reach). One question per test moved from each of these to
 Taxation (3) and Retirement (1), which have enough approved facts. Per test now: REG 1, RRS 6,
 KYC 8, ECO 2, INV 3, FND 7, PTF 2, ADM 5, RET 7, TAX 6, REC 3 (sum 50, pool 4x). The landing
-copy says the tests follow the IFSE split closely rather than exactly.
+copy explains the differences from the historical IFSE split.
 
 ## Added after the second fact gate (2026-12-12, facts F268 to F270)
 

@@ -21,7 +21,7 @@ const title = "Free AZ-305 Practice Test 2026 - Azure Solutions Architect Expert
 const metaDescription =
   "AZ-305 Azure Solutions Architect practice: 200 original design questions on identity, governance, storage, backup, high availability, compute and networks. Start free.";
 const description =
-  "Practice for Microsoft Exam AZ-305, Designing Microsoft Azure Infrastructure Solutions, for the Azure Solutions Architect Expert certification: 200 original design questions across the four skill areas of the study guide, from hybrid sign-in methods, managed identities, Key Vault and Conditional Access to management groups, Azure Policy and Log Analytics workspace design, Azure SQL Database tiers, elastic pools and SQL Managed Instance, blob tiers, disks and Cosmos DB consistency, Azure Backup, Site Recovery, failover groups and zone redundancy, Functions and container hosting, Service Bus, Event Hubs and Event Grid, migration tools, Front Door, Application Gateway, ExpressRoute and hub-spoke networks. Four 50-question tests in the exam's skill weights with a 70% pass line and an explanation on every question.";
+  "Practice for Microsoft Exam AZ-305, Designing Microsoft Azure Infrastructure Solutions, for the Azure Solutions Architect Expert certification: 200 original design questions across the four skill areas of the study guide, from hybrid sign-in methods, managed identities, Key Vault and Conditional Access to management groups, Azure Policy and Log Analytics workspace design, Azure SQL Database tiers, elastic pools and SQL Managed Instance, blob tiers, disks and Cosmos DB consistency, Azure Backup, Site Recovery, failover groups and zone redundancy, Functions and container hosting, Service Bus, Event Hubs and Event Grid, migration tools, Front Door, Application Gateway, ExpressRoute and hub-spoke networks. Four 50-question tests in the exam's skill weights with a 70% practice target and an explanation on every question.";
 
 export const metadata: Metadata = {
   title,
@@ -60,7 +60,7 @@ const jsonLd = {
       offers: examOffers("az305", "USD"),
       featureList: [
         "200 AZ-305 Azure Solutions Architect practice questions",
-        "4 practice tests of 50 questions with a 70% pass line",
+        "4 practice tests of 50 questions with a 70% practice target",
         "Tests weighted like the four AZ-305 skill areas",
         "5 training sets by skill area",
         "Instant feedback with explanations",
@@ -75,7 +75,7 @@ const jsonLd = {
           name: "What is the passing score for the AZ-305 exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Microsoft's study guide says a score of 700 or greater is required to pass. The practice tests here use 70% as the pass line to match. Microsoft does not publish the number of questions for AZ-305 in its study guide, so check the exam page before you book.",
+            text: "Microsoft's study guide says a score of 700 or greater is required to pass. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 70% as a practice target. Microsoft does not publish the number of questions for AZ-305 in its study guide, so check the exam page before you book.",
           },
         },
         {
@@ -180,7 +180,7 @@ export default function Az305LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the AZ-305 study guide, with a 70% pass line to match the real 700 out of 1,000, and an explanation of the right answer on every question.
+                Four 50-question tests weighted like the AZ-305 study guide, with a 70% practice target, and an explanation of the right answer on every question.
               </p>
             </div>
           </div>
@@ -268,7 +268,7 @@ export default function Az305LandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
               <p>
-                Tigertest tracks your accuracy by skill area. Aim for 80% or better on all four practice tests before you book, so you have room above the 700 line. After each test, drill the questions you missed and retrain your weakest area.
+                Tigertest tracks your accuracy by skill area. After each test, drill the questions you missed and retrain your weakest area.
               </p>
             </div>
           </div>
@@ -284,7 +284,7 @@ export default function Az305LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the passing score for the AZ-305 exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Microsoft&apos;s study guide says a score of 700 or greater is required to pass. The practice tests here use 70% as the pass line to match. Microsoft does not publish the number of questions for AZ-305 in its study guide, so check the exam page before you book.
+              Microsoft&apos;s study guide says a score of 700 or greater is required to pass. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 70% as a practice target. Microsoft does not publish the number of questions for AZ-305 in its study guide, so check the exam page before you book.
             </p>
           </div>
           <div>

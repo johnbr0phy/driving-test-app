@@ -210,18 +210,18 @@ GROUPS = [
         ("condition", "A management contract may indemnify a CAM for ordinary negligence on the board's instructions, but never for gross negligence.", "468 s. 468.4334(2)"),
     ]),
     ("MGT", "milestone inspections", [
-        ("number", "A condominium building three habitable stories or higher needs a milestone inspection by December 31 of the year it turns 30.", "553 s. 553.899(3)(a)"),
+        ("number", "By default a condominium building three habitable stories or higher needs a milestone inspection by December 31 of the year it turns 30. Local circumstances can require one at age 25.", "553 s. 553.899(3)(a)-(b)"),
         ("number", "After the first milestone inspection, a condominium building needs another every 10 years.", "553 s. 553.899(3)(a)"),
         ("number", "Phase one of a milestone inspection must be done within 180 days after the owners get the local agency's notice.", "553 s. 553.899(6)"),
         ("condition", "Phase two of a milestone inspection is needed only if phase one finds substantial structural deterioration.", "553 s. 553.899(7)"),
-        ("number", "Repairs for substantial structural deterioration must begin within 365 days after the phase two report.", "553 s. 553.899(11)"),
+        ("number", "Repairs for substantial structural deterioration must begin within 365 days after the local agency receives the phase two report, subject to earlier local deadlines.", "553 s. 553.899(11)"),
         ("number", "A condominium must tell owners within 14 days after the local agency's written notice that a milestone inspection is required.", "718 s. 718.112(2)(h)"),
     ]),
     ("MGT", "emergency powers", [
         ("rule", "In a declared emergency, a condominium board may levy special assessments without an owner vote.", "718 s. 718.1265(1)(l)"),
         ("rule", "In a declared emergency, a condominium board may borrow and pledge association assets without owner approval to fund emergency repairs.", "718 s. 718.1265(1)(m)"),
         ("rule", "In a declared emergency, a condominium board may hire work an owner is responsible for and collect the cost through its lien.", "718 s. 718.1265(1)(k)"),
-        ("rule", "The association is immune from liability for injury to an owner who refuses a board-required evacuation.", "718 s. 718.1265(1)(h)"),
+        ("rule", "During a declared emergency with a local evacuation order, the association is immune from liability for injuries arising from refusal to comply with a board-required evacuation.", "718 s. 718.1265(1)(h)"),
     ]),
     ("MGT", "fines and suspensions", [
         ("number", "A condominium fine may not exceed $100 per violation or $1,000 in total for a continuing violation.", "718 s. 718.303(3)"),

@@ -13,7 +13,7 @@
   "questionIdPrefix": "DEA-",
   "icon": "cloud",
   "passPct": 72,
-  "blueprintComment": "AWS Certified Data Engineer - Associate (DEA-C01) exam guide, version 1.2 of 2026-11-26 (checked 2026-12-12): 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass (shown as 72%). Domains: 1 Data Ingestion and Transformation 34%; 2 Data Store Management 26%; 3 Data Operations and Support 22%; 4 Data Security and Governance 18%. Scaled to 50: 17, 13, 11, 9. Domain 1 split by task statement (1.1 ingestion 7, 1.2 transformation 6, 1.3 and 1.4 orchestration and programming 4) so training sets stay 35 to 60 questions; orchestration trains with domain 3.",
+  "blueprintComment": "AWS Certified Data Engineer - Associate (DEA-C01) exam guide, version 1.2 of 2026-11-26 (checked 2026-12-12): 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass. Domains: 1 Data Ingestion and Transformation 34%; 2 Data Store Management 26%; 3 Data Operations and Support 22%; 4 Data Security and Governance 18%. Scaled to 50: 17, 13, 11, 9. Domain 1 split by task statement (1.1 ingestion 7, 1.2 transformation 6, 1.3 and 1.4 orchestration and programming 4) so training sets stay 35 to 60 questions; orchestration trains with domain 3.",
   "categories": [
     {
       "key": "awsdeaIngest",
@@ -83,7 +83,7 @@
   "copy": {
     "guestPrompt": "to save your AWS Data Engineer progress and track every question you miss",
     "trainingSub": "Four sets that follow the four domains of the DEA-C01 exam guide, from Kinesis, Firehose and AWS Glue to Redshift, Athena, Step Functions, Lake Formation and KMS. Missed questions come back until you master them.",
-    "testsHeading": "Practice tests · 50 questions in the DEA-C01 domain weights, 72% to pass",
+    "testsHeading": "Practice tests · 50 questions in the DEA-C01 domain weights, 72% practice target",
     "heroSubs": [
       "Four training sets, four practice tests. Start with Ingestion & Transformation.",
       "Master each domain, then test yourself.",
@@ -161,19 +161,19 @@
   "landing": {
     "title": "Free AWS Data Engineer Associate Practice Test 2026 - DEA-C01 Prep",
     "metaDescription": "AWS Data Engineer Associate (DEA-C01) practice: 200 original questions on Kinesis, Glue, Redshift, Athena, Step Functions, Lake Formation and KMS. Start free.",
-    "description": "Practice for the AWS Certified Data Engineer - Associate exam (DEA-C01): 200 original questions across the four domains of the exam guide, from Kinesis Data Streams, Firehose and Lambda stream consumers to AWS Glue jobs, crawlers and the Data Catalog, Redshift distribution, sort keys and loading, Athena partitions, Step Functions, Lake Formation, KMS and CloudTrail. Four 50-question tests in the exam's domain weights with a 72% pass line and an explanation on every question.",
+    "description": "Practice for the AWS Certified Data Engineer - Associate exam (DEA-C01): 200 original questions across the four domains of the exam guide, from Kinesis Data Streams, Firehose and Lambda stream consumers to AWS Glue jobs, crawlers and the Data Catalog, Redshift distribution, sort keys and loading, Athena partitions, Step Functions, Lake Formation, KMS and CloudTrail. Four 50-question tests in the exam's domain weights with a 72% practice target and an explanation on every question.",
     "keywords": "AWS Data Engineer practice test, DEA-C01 practice exam, AWS Certified Data Engineer Associate questions, AWS data engineering certification practice, DEA-C01 2026, AWS Glue and Redshift exam questions, Kinesis and Athena practice questions",
     "currency": "USD",
     "subtitle": "200 DEA-C01 questions in the exam's four domain weights. Free to start, no account needed.",
     "featureList": [
       "200 AWS Data Engineer Associate practice questions",
-      "4 practice tests of 50 questions with a 72% pass line",
+      "4 practice tests of 50 questions with a 72% practice target",
       "Tests weighted like the four DEA-C01 domains",
       "4 training sets by domain",
       "Instant feedback with explanations"
     ],
     "howTrain": "Four training sets by domain, from Ingestion & Transformation to Security & Governance. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
-    "howTest": "Four 50-question tests weighted like the DEA-C01 exam guide, with a 72% pass line to match the real 720 out of 1,000, and an explanation of the right answer on every question.",
+    "howTest": "Four 50-question tests weighted like the DEA-C01 exam guide, with a 72% practice target, and an explanation of the right answer on every question.",
     "blueprintHeading": "Built on the DEA-C01 Exam Guide",
     "blueprintIntro": "AWS publishes how much of the scored exam comes from each of the four domains, and the practice tests here keep that split in 50 questions. Ingestion and transformation carry the most at 34%, then data store management at 26%, operations at 22% and security and governance at 18%.",
     "contentAreas": [
@@ -210,14 +210,14 @@
       },
       {
         "title": "Fix your misses, then retest",
-        "body": "Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest domain."
+        "body": "Tigertest tracks your accuracy by domain. After each test, drill the questions you missed and retrain your weakest domain."
       }
     ],
     "faqHeading": "AWS Data Engineer Associate Exam Frequently Asked Questions",
     "faqs": [
       {
         "q": "What is the passing score for the AWS Data Engineer Associate exam?",
-        "a": "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. The practice tests here use 72% as the pass line to match. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question."
+        "a": "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 72% as a practice target. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question."
       },
       {
         "q": "What does the DEA-C01 exam cover?",

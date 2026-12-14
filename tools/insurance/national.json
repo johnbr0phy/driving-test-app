@@ -900,14 +900,14 @@
     "state": "ALL",
     "questionId": "LH-HPRV-005",
     "category": "healthProvisions",
-    "question": "Under the legal actions provision, an insured whose claim was denied may sue the insurer:",
-    "optionA": "Immediately, but within 1 year of the loss",
-    "optionB": "Only after 90 days and within 2 years",
-    "optionC": "Only after arbitration, with no time limit",
-    "optionD": "From 60 days to 3 years after proof of loss",
+    "question": "Under the uniform legal actions clause, when can an insured sue over a denied health claim?",
+    "optionA": "60 days after denial to 3 years after denial",
+    "optionB": "90 days after filing proof to 2 years after loss",
+    "optionC": "90 days after loss to 2 years after proof was due",
+    "optionD": "60 days after filing proof to 3 years after it was due",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The insured must wait 60 days after filing proof of loss, giving the insurer time to investigate, and must sue within 3 years after proof of loss was required. Suing immediately is not allowed under this provision."
+    "explanation": "The 60-day wait starts when the insured submits written proof of loss. The three-year deadline runs from the date that proof was due. Filing early can put those dates weeks apart."
   },
   {
     "type": "LIFEHEALTH",
@@ -1362,14 +1362,14 @@
     "state": "ALL",
     "questionId": "LH-HTYP-018",
     "category": "healthPolicyTypes",
-    "question": "Under Medicare Part A, hospital days 91 to 95 in one benefit period are paid using:",
-    "optionA": "His lifetime reserve days",
-    "optionB": "The days 61 to 90 coinsurance rate",
-    "optionC": "Part B at 80% of the approved amount",
-    "optionD": "Nothing, since Part A stops at day 60",
+    "question": "A first-time Original Medicare inpatient stays 95 days. What can cover hospital days 91 through 95?",
+    "optionA": "Part A lifetime reserve days",
+    "optionB": "Part A at the days 61 to 90 rate",
+    "optionC": "Part B at 80% of inpatient costs",
+    "optionD": "Part A under a new benefit period",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Part A, premium-free with 40 quarters of coverage, pays days 1 to 60 after a deductible and days 61 to 90 with daily coinsurance in each benefit period, which ends after 60 days out of the hospital. Beyond day 90 the patient draws on 60 lifetime reserve days, which can be used only once."
+    "explanation": "Beyond 90 inpatient days in one benefit period, a patient can use remaining lifetime reserve days and pay daily coinsurance. Using five of the 60 days leaves 55 for future stays."
   },
   {
     "type": "LIFEHEALTH",
@@ -1474,14 +1474,14 @@
     "state": "ALL",
     "questionId": "LH-HTYP-026",
     "category": "healthPolicyTypes",
-    "question": "Grace needs ongoing help bathing and dressing, but not eating or toileting. Under a tax-qualified LTC policy, she:",
-    "optionA": "Needs to lose 3 ADLs to qualify",
-    "optionB": "Must first be hospitalized for 3 days",
-    "optionC": "Qualifies only with cognitive impairment",
-    "optionD": "Meets the benefit trigger",
+    "question": "Grace's doctor certifies today that a stroke left her needing substantial help bathing and dressing for 120 days. Which tax-qualified LTC test does she meet?",
+    "optionA": "Severe cognitive impairment",
+    "optionB": "Prior inpatient hospitalization",
+    "optionC": "Need for skilled nursing care",
+    "optionD": "Inability to perform two ADLs",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Tax-qualified LTC benefits begin when the insured cannot perform 2 of the 6 ADLs (bathing, dressing, eating, toileting, transferring, continence) for an expected 90 days or more, or has a severe cognitive impairment. Prior hospitalization cannot be required."
+    "explanation": "Bathing and dressing are activities of daily living. The functional test requires a licensed practitioner to certify within the past 12 months that lost function requires substantial help with at least two activities for at least 90 days. Payment also depends on the care plan and policy terms."
   },
   {
     "type": "LIFEHEALTH",
@@ -1516,14 +1516,14 @@
     "state": "ALL",
     "questionId": "LH-LIFE-001",
     "category": "lifeBasics",
-    "question": "Maria owns a policy bought on her husband's life before their divorce. At his death, the insurer will:",
-    "optionA": "Pay Maria, since insurable interest existed at application",
-    "optionB": "Deny the claim because insurable interest ended at the divorce",
-    "optionC": "Refund premiums only, since the marriage had ended",
-    "optionD": "Pay his estate instead of the named beneficiary",
+    "question": "Maria insured her husband while married and remains the valid beneficiary after divorce. He dies while covered. The insurer will:",
+    "optionA": "Pay Maria based on insurable interest at issue",
+    "optionB": "Pay his estate because the marriage ended before death",
+    "optionC": "Pay Maria only if she depended on him financially",
+    "optionD": "Refund the premiums Maria paid during the marriage",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "For life insurance, insurable interest must exist only when the policy is applied for, not at the time of death. The divorce does not void the policy, so denying the claim for lack of insurable interest at death is wrong."
+    "explanation": "Maria had an insurable interest when she took out the policy. It need not continue until death. The policy remains in force and Maria is still the beneficiary, so she receives the death benefit."
   },
   {
     "type": "LIFEHEALTH",

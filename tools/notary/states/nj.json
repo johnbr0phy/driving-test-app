@@ -895,7 +895,8 @@
    "type": "NOTARY_NJ",
    "questionId": "NJNOT-ID-024",
    "sourceQuestionId": "NP-ID-023",
-   "explanation": "One credible witness who is personally known to the notary is enough. In New Jersey a single credible witness may also qualify by showing a passport, license or non-driver ID that meets the three-year rule."
+   "explanation": "One credible witness may verify identity under oath or affirmation. New Jersey allows the notary to know the witness personally or to identify the witness using one of the credentials listed in the Notary Public Manual, chapter 7.",
+   "question": "What is the minimum number of credible witnesses a New Jersey notary can use to identify an unfamiliar signer under oath?"
   }
  },
  {
@@ -1302,7 +1303,13 @@
    "state": "ALL",
    "type": "NOTARY_NJ",
    "questionId": "NJNOT-REC-020",
-   "sourceQuestionId": "NP-REC-017"
+   "sourceQuestionId": "NP-REC-017",
+   "question": "A credible witness identifies the signer of a deed in New Jersey. What must the notary record about the witness in the journal?",
+   "optionA": "Name and signature",
+   "optionB": "Address and occupation",
+   "optionC": "Right thumbprint",
+   "optionD": "Relationship to the signer",
+   "explanation": "The New Jersey Notary Public Manual requires the identifying witness's name and signature. If the witness presents ID, the notary also records its type and issue and expiration dates."
   }
  },
  {

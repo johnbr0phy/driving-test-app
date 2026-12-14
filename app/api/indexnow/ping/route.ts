@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { INDEXNOW_MAX_URLS, recentUrls, type DatedUrl } from "@/lib/indexNow";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { readSentMap, recordIndexNowRun } from "@/lib/server/indexNowLog";
-import { unsentUrls } from "@/lib/indexNowSent.mjs";
+import { parseDays, unsentUrls } from "@/lib/indexNowSent.mjs";
 
 // IndexNow submission endpoint. POSTs the canonical URL list to
 // api.indexnow.org so Bing (and downstream consumers like ChatGPT search
@@ -17,7 +17,7 @@ import { unsentUrls } from "@/lib/indexNowSent.mjs";
 //
 // ?days=N sends only URLs whose sitemap lastmod is within the last N days
 // and that were not already sent since that lastmod (the nightly cron uses
-// this). Without it every sitemap URL is sent.
+// this). Only a manual POST without days requests a full resubmission.
 // After each production deploy, .github/workflows/indexnow.yml does the same
 // from the live sitemap, so a launch reaches Bing within minutes.
 
@@ -31,7 +31,7 @@ function verifyAuth(req: NextRequest): boolean {
 
 // The same URLs as the sitemaps, so a page added there (the vi/ko/zh DMV
 // pages, translated exam landings, /teach) is submitted here too.
-async function buildUrlList(days: number | null): Promise<string[]> {
+async function buildUrlList(days: number | null): Promise<string[] | null> {
   const entries: DatedUrl[] = [];
   for (const segment of SITEMAP_SEGMENTS) {
     for (const entry of await buildSegment(segment)) entries.push(entry);
@@ -40,23 +40,16 @@ async function buildUrlList(days: number | null): Promise<string[]> {
   const recent = new Set(recentUrls(entries, days));
   const dated = entries
     .filter((e) => recent.has(e.url))
-    .map((e) => ({ url: e.url, lastmod: e.lastModified.slice(0, 10) }));
-  // Skip pages the deploy hook (or an earlier run) already sent since their
-  // lastmod. If the log cannot be read, send them all rather than none.
-  let sent: Awaited<ReturnType<typeof readSentMap>> = {};
+    .map((e) => ({ url: e.url, lastmod: e.lastModified }));
+  // An empty log on a first run is valid. On a failed read, leave this
+  // window for the next run rather than resending every recent page.
   try {
-    sent = await readSentMap(getAdminDb());
+    const sent = await readSentMap(getAdminDb());
+    return unsentUrls(dated, sent);
   } catch (e) {
-    console.error("[indexnow] could not read the send log, sending all recent pages", e);
+    console.error("[indexnow] could not read the send log. No URLs submitted.", e);
+    return null;
   }
-  return unsentUrls(dated, sent);
-}
-
-function daysParam(req: NextRequest): number | null {
-  const raw = req.nextUrl.searchParams.get("days");
-  if (raw === null) return null;
-  const n = Number(raw);
-  return Number.isFinite(n) && n >= 0 ? Math.floor(n) : null;
 }
 
 // Kept for the /admin New tests tab (lib/indexNowSent.mjs). A failed write
@@ -83,8 +76,16 @@ async function submit(req: NextRequest) {
   }
 
   const host = new URL(SITE_URL).host;
-  const days = daysParam(req);
-  const urls = (await buildUrlList(days)).slice(0, INDEXNOW_MAX_URLS);
+  const raw = req.nextUrl.searchParams.get("days");
+  const days = raw === null && req.method === "POST" ? null : parseDays(raw ?? "");
+  if (days !== null && !Number.isFinite(days)) {
+    return NextResponse.json({ error: "Expected a nonnegative number of days" }, { status: 400 });
+  }
+  const list = await buildUrlList(days);
+  if (list === null) {
+    return NextResponse.json({ submitted: 0, days, error: "IndexNow send log unavailable" }, { status: 503 });
+  }
+  const urls = list.slice(0, INDEXNOW_MAX_URLS);
   if (urls.length === 0) {
     console.log(`[indexnow] no pages changed in ${days} days`);
     await logRun({ urls, status: 0, ok: true, days });

@@ -10,7 +10,8 @@ for Life are paid and were not used).
   Gave: on computer; 7 case studies, short stories based on situations drivers are likely to meet at
   work; 5 to 10 multiple-choice questions each; 1 hour 15 minutes; pass mark 40 out of 50; questions
   based on the Highway Code, Know your traffic signs and the DVSA guide for the vehicle type; pass
-  letter valid 2 years; rebook after 3 clear working days. Not retired; no change announced.
+  letter valid 2 years. After a failed test, candidates can rebook immediately but must wait
+  3 clear working days to retake it (checked 2026-12-14).
   Not a duplicate: uklgv and ukpcv are the Part 1 theory tests (multiple choice plus hazard
   perception), a separate test.
 

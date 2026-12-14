@@ -2,7 +2,7 @@ import { after, NextRequest, NextResponse } from 'next/server';
 import { getStripe, getPremiumProductId, PREMIUM_PRICE_ID, PREMIUM_PRODUCT } from '@/lib/stripe';
 import { getAdminDb, getAdminAuth } from '@/lib/firebase-admin';
 import { isLockArm } from '@/lib/lockTestIds';
-import { premiumPriceFor, stripeUnitAmount } from '@/lib/pricing';
+import { premiumPriceFor, priceFromStripe, stripeUnitAmount } from '@/lib/pricing';
 import { checkoutDimensions, checkoutMeasurementAllowed } from '@/lib/server/checkoutDimensions';
 import { activePriceTest, linkPriceCheckout, priceAssignment } from '@/lib/server/usPremiumPrice';
 import { visitorCountry } from '@/lib/server/visitorCountry';
@@ -250,11 +250,15 @@ export async function POST(request: NextRequest) {
         }
       });
     }
+    // The browser's quote can be missing or stale. A checkout is still unpaid.
+    const checkoutPrice = session.currency && session.amount_total != null
+      ? priceFromStripe(session.currency, session.amount_total) : undefined;
     const res = NextResponse.json(wallet ? {
+      checkoutPrice,
       clientSecret: session.client_secret,
       returnUrl: successUrl.replace('{CHECKOUT_SESSION_ID}', session.id),
       sessionId: session.id,
-    } : { checkoutUrl: session.url }, { headers: { 'Cache-Control': 'no-store' } });
+    } : { checkoutUrl: session.url, checkoutPrice }, { headers: { 'Cache-Control': 'no-store' } });
     if (guestKey) {
       res.cookies.set(walletKey?.cookieName ?? guestKeyCookie(session.id), guestKey.key, {
         httpOnly: true,

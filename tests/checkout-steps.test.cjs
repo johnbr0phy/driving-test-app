@@ -49,9 +49,30 @@ test('preserves the tapped RBT step and feature on dismissal, click and successf
     assert.equal(params.checkout_device, 'mobile');
   }
   assert.equal(events[2].params.location, opts.feature);
+  assert.equal(events[2].params.value, undefined, 'a missing session total must not become a $9.99 checkout');
   assert.equal(requests[0].checkoutItem, opts.itemId);
   assert.equal(requests[0].checkoutDevice, 'mobile');
   assert.equal(window.location.href, 'https://checkout.stripe.test/');
+});
+
+test('an unresolved paywall quote has no guessed value and checkout uses the Stripe session currency', async () => {
+  const { trackViewItem } = require('../lib/analytics.ts');
+  trackViewItem(opts.feature);
+  assert.equal(events[0].name, 'view_item');
+  assert.equal(events[0].params.value, undefined);
+  assert.equal(events[0].params.currency, undefined);
+  assert.equal(events[0].params.items[0].price, undefined);
+  response = () => Response.json({
+    checkoutUrl: 'https://checkout.stripe.test/',
+    checkoutPrice: { amount: 12.99, currency: 'cad' },
+  });
+  await startCheckout(opts);
+  const { name, params } = events.at(-1);
+  assert.equal(name, 'begin_checkout');
+  assert.equal(params.currency, 'CAD');
+  assert.equal(params.value, 12.99);
+  assert.equal(params.items[0].price, 12.99);
+  assert.equal(params.items[0].currency, 'CAD');
 });
 
 test('reports bounded failure reasons and only one click per attempt', async t => {
@@ -342,8 +363,8 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
     }
     requests.push(data);
     return Response.json(data.checkoutMode === 'wallet' ? {
-      sessionId: 'cs_s', clientSecret: 'secret', returnUrl: 'https://www.tigertest.io/rbt/dashboard?success=true',
-    } : { checkoutUrl: 'https://checkout.stripe.test/' });
+      sessionId: 'cs_s', clientSecret: 'secret', returnUrl: 'https://www.tigertest.io/rbt/dashboard?success=true', checkoutPrice: offer,
+    } : { checkoutUrl: 'https://checkout.stripe.test/', checkoutPrice: offer });
   };
   await loadPremiumPrice();
   assert.equal((await loadPremiumPrice(true)).amount, 9.99, 'gift price is independent');
@@ -352,7 +373,16 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
   assert.equal(wallet.isCurrentBuyer(), true);
   assert.deepEqual(wallet.quote, { currency: 'usd', minorUnitsAmount: 1199 });
   await recordVisiblePrice('rbt');
+  require('../lib/analytics.ts').trackViewItem(opts.feature);
+  wallet.onConfirm('google_pay');
   await startCheckout(opts);
+  const priced = events.filter(e => e.name === 'view_item' || e.name === 'begin_checkout');
+  assert.deepEqual(priced.map(e => e.name), ['view_item', 'begin_checkout', 'begin_checkout']);
+  for (const { params } of priced) {
+    assert.equal(params.value, 11.99);
+    assert.equal(params.currency, 'USD');
+    assert.equal(params.items[0].price, 11.99);
+  }
   assert.equal(exposures.length, 1);
   assert.equal(requests.length, 2);
   for (const body of requests) {

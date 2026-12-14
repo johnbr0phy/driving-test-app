@@ -60,8 +60,10 @@ const stripe = {
     create: async params => {
       created.push(params);
       const id = `cs_test_${created.length}`;
-      sessions.set(id, { id, created: Math.floor(Date.now() / 1000), metadata: params.metadata, payment_status: 'unpaid', currency: 'usd', amount_total: 999, payment_intent: `pi_${id}` });
-      return params.ui_mode === 'custom' ? { id, client_secret: `${id}_secret_test`, url: null } : { id, url: `https://checkout.stripe.test/${id}` };
+      const price = params.line_items[0].price_data;
+      const total = { currency: price?.currency ?? 'usd', amount_total: price?.unit_amount ?? 999 };
+      sessions.set(id, { id, created: Math.floor(Date.now() / 1000), metadata: params.metadata, payment_status: 'unpaid', ...total, payment_intent: `pi_${id}` });
+      return params.ui_mode === 'custom' ? { id, ...total, client_secret: `${id}_secret_test`, url: null } : { id, ...total, url: `https://checkout.stripe.test/${id}` };
     },
     retrieve: async id => { const s = sessions.get(id); if (!s) throw new Error('No such checkout.session'); return s; },
   } },
@@ -76,10 +78,16 @@ const jarHeader = () => [...jar].map(([k, v]) => `${k}=${v}`).join('; ');
 let afterResponse = [];
 const flushAfterResponse = () => Promise.all(afterResponse.splice(0).map(task => task()));
 const oldLoad = Module._load;
-let checkout, webhook, guestSession, verify, purchaseReceipt, previewExposure;
+const browserAuth = { currentUser: null };
+let checkout, webhook, guestSession, verify, purchaseReceipt, previewExposure, reportConfirmedPurchase;
 try {
   Module._load = function (request, parent, main) {
     if (request === '@/lib/firebase-admin') return { getAdminDb: () => db, getAdminAuth: () => auth };
+    if (parent?.filename.endsWith('/lib/confirmedPurchase.ts')) {
+      if (request === '@/lib/firebase') return { auth: browserAuth };
+      if (request === '@/lib/funnel') return { checkoutAttribution: () => ({}) };
+      if (request === '@/lib/checkoutEligibility') return { checkoutMeasurementAllowed: () => true };
+    }
     if (request === 'next/server' && parent?.filename.endsWith('/stripe/checkout/route.ts')) {
       return { ...oldLoad.call(this, request, parent, main), after: task => afterResponse.push(task) };
     }
@@ -95,6 +103,7 @@ try {
   guestSession = require('../app/api/stripe/guest-session/route.ts').POST;
   verify = require('../app/api/stripe/verify-purchase/route.ts').POST;
   purchaseReceipt = require('../app/api/stripe/purchase-receipt/route.ts').POST;
+  ({ reportConfirmedPurchase } = require('../lib/confirmedPurchase.ts'));
 } finally { Module._load = oldLoad; }
 
 const { NextRequest } = require('next/server');
@@ -906,7 +915,46 @@ test('guest wallet claim reuses a browser key across mounts, salts every session
   assert.equal((await back(latest, jar)).body.status, 'sign_in');
 });
 
-test('card and wallet both use the US server quote, preserve local attribution and reject a stale or modified quote', async () => {
+// Route the real browser reporter's request through the receipt API, including
+// the original guest browser's cookie or the signed-in buyer's bearer token.
+function purchaseBrowser(t) {
+  const events = [], reads = [];
+  const storage = new Map();
+  let claimCookie;
+  const globals = {
+    window: { location: { pathname: '/rbt/dashboard' }, setTimeout: fn => fn(), gtag: (...args) => events.push(args) },
+    localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) },
+    fetch: async (path, init) => {
+      const headers = new Headers(init.headers);
+      if (claimCookie) headers.set('cookie', claimCookie);
+      const response = await purchaseReceipt(new NextRequest('https://www.tigertest.io' + path, { ...init, headers }));
+      reads.push([path, response.status]);
+      return response;
+    },
+  };
+  for (const [name, value] of Object.entries(globals)) {
+    const original = Object.getOwnPropertyDescriptor(globalThis, name);
+    Object.defineProperty(globalThis, name, { configurable: true, value });
+    t.after(() => original ? Object.defineProperty(globalThis, name, original) : delete globalThis[name]);
+  }
+  t.after(() => { browserAuth.currentUser = null; });
+  return async (sessionId, token, cookies, value) => {
+    claimCookie = cookies;
+    browserAuth.currentUser = token ? { getIdToken: async () => token } : null;
+    await Promise.all([reportConfirmedPurchase(sessionId), reportConfirmedPurchase(sessionId)]);
+    await reportConfirmedPurchase(sessionId);
+    assert.deepEqual(reads.splice(0), [['/api/stripe/purchase-receipt', 200]]);
+    assert.deepEqual(events.splice(0), [['event', 'purchase', {
+      transaction_id: sessionId, value, currency: 'USD',
+      items: [{ item_id: 'tigertest_premium', item_name: 'Tigertest Premium', price: value, currency: 'USD', quantity: 1 }],
+      exam_id: 'rbt', paywall_location: 'rbt_dashboard', checkout_item: 'exam_rbt_set_4',
+      checkout_device: 'mobile', buyer_state: token ? 'signed_in' : 'guest',
+    }]]);
+  };
+}
+
+test('card and wallet both use the US server quote, report one confirmed GA purchase per guest or signed-in buyer and reject stale quotes', async t => {
+  const assertPurchase = purchaseBrowser(t);
   const { priceAssignment, PRICE_TESTS } = require('../lib/server/usPremiumPrice.ts');
   const old = process.env.US_PREMIUM_PRICE_TEST;
   try {
@@ -918,29 +966,43 @@ test('card and wallet both use the US server quote, preserve local attribution a
       const assigned = priceAssignment(test, browserId);
       if (saw.has(assigned.arm)) continue;
       saw.add(assigned.arm);
-      const body = { location: 'rbt_dashboard', priceOffer: { test, browserId }, displayedPrice: assigned.price };
-      const launch = (params, cookies = 'tt-cc=US') => post(checkout, '/api/stripe/checkout', params, undefined, cookies, previewHeaders);
+      const body = {
+        location: 'rbt_dashboard', returnPath: '/rbt/dashboard', checkoutDevice: 'mobile', checkoutItem: 'exam_rbt_set_4',
+        priceOffer: { test, browserId }, displayedPrice: assigned.price,
+      };
+      const launch = (params, cookies = 'tt-cc=US', token) => post(checkout, '/api/stripe/checkout', params, token, cookies, previewHeaders);
       for (const checkoutMode of [undefined, 'wallet']) {
-        const response = await launch({ ...body, checkoutMode });
-        assert.equal(response.status, 200);
-        const params = created.at(-1);
-        assert.equal(params.line_items[0].price_data.unit_amount, assigned.arm === 'higher' ? 1199 : 999);
-        assert.equal(params.line_items[0].price_data.currency, 'usd');
-        assert.equal(params.line_items[0].price_data.product, 'prod');
-        assert.equal(params.adaptive_pricing.enabled, false);
-        assert.equal(params.metadata.priceTest, test);
-        assert.ok(!JSON.stringify(params).includes(browserId));
-        assert.ok(!JSON.stringify(params).includes(assigned.id));
-        const sessionId = [...sessions.keys()].at(-1);
-        sessions.get(sessionId).amount_total = params.line_items[0].price_data.unit_amount;
-        pay(sessionId, 'price' + sessionId + '@example.com');
-        assert.equal((await fireWebhook(sessionId)).status, 200);
-        await flushAfterResponse();
-        assert.deepEqual(rows.get('premiumPriceCheckouts/' + sessionId), { id: assigned.id, test });
-        const payment = rows.get('payments/pi_' + sessionId);
-        assert.equal(payment.priceCheckoutId, sessionId);
-        assert.equal(payment.priceTest, test);
-        assert.ok(Number.isFinite(Date.parse(payment.pricePaidAt)));
+        for (const signedIn of [false, true]) {
+          const email = 'price' + created.length + '@example.com';
+          const token = signedIn ? 'tok-' + addUser(email).uid : undefined;
+          const response = await launch({ ...body, checkoutMode }, 'tt-cc=US', token);
+          assert.equal(response.status, 200);
+          assert.deepEqual((await response.json()).checkoutPrice, assigned.price);
+          const params = created.at(-1);
+          const cents = assigned.arm === 'higher' ? 1199 : 999;
+          assert.equal(params.line_items[0].price_data.unit_amount, cents);
+          assert.equal(params.line_items[0].price_data.currency, 'usd');
+          assert.equal(params.line_items[0].price_data.product, 'prod');
+          assert.equal(params.adaptive_pricing.enabled, false);
+          assert.equal(params.metadata.priceTest, test);
+          assert.equal(params.metadata.checkoutDevice, 'mobile');
+          assert.ok(!JSON.stringify(params).includes(browserId));
+          assert.ok(!JSON.stringify(params).includes(assigned.id));
+          const sessionId = [...sessions.keys()].at(-1);
+          const cookies = response.headers.get('set-cookie')?.split(';')[0];
+          pay(sessionId, email);
+          assert.equal((await readReceipt(sessionId, token, cookies)).status, 202);
+          assert.equal((await fireWebhook(sessionId)).status, 200);
+          await flushAfterResponse();
+          assert.deepEqual(rows.get('premiumPriceCheckouts/' + sessionId), { id: assigned.id, test });
+          const payment = rows.get('payments/pi_' + sessionId);
+          assert.equal(payment.priceCheckoutId, sessionId);
+          assert.equal(payment.priceTest, test);
+          assert.ok(Number.isFinite(Date.parse(payment.pricePaidAt)));
+          assert.equal(payment.amount, cents);
+          assert.equal(payment.currency, 'usd');
+          await assertPurchase(sessionId, token, cookies, cents / 100);
+        }
       }
       const before = created.length;
       assert.equal((await launch({ ...body, displayedPrice: { currency: 'usd', amount: 0.99 } })).status, 409);

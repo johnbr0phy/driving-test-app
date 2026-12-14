@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     "q": "Is FortiManager Administrator practice free?",
-    "a": `It is free to start, with no account needed. Administration, Device manager, Policy management and Practice Test 1 are free. Premium adds Objects and imports, Advanced configuration, Troubleshooting, Practice Test 2 and full stats for one payment with no subscription. US Premium prices start at ${formatPrice(USD_PRICE)}. Local pricing may differ.`
+    "a": `It is free to start, with no account needed. Administration, Device manager, Policy management and Practice Test 1 are free. Premium adds Objects and imports, Advanced configuration, Troubleshooting, Practice Test 2 and full stats for one payment with no subscription. US Premium costs ${formatPrice(USD_PRICE)}; local pricing may differ.`
   }
 ];
 

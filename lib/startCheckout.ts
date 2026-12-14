@@ -84,7 +84,7 @@ export async function prepareWalletCheckout(opts: CheckoutOptions): Promise<Wall
   const token = user ? await user.getIdToken() : null;
   const response = await requestSession(opts, token, user?.email, true);
   if (!response.ok) throw new Error("Wallet unavailable");
-  const { clientSecret, sessionId, returnUrl } = await response.json();
+  const { clientSecret, sessionId, returnUrl, checkoutPrice } = await response.json();
   if (!isCurrentBuyer() || !isCurrentOffer() || typeof clientSecret !== "string" || !clientSecret || typeof sessionId !== "string" ||
       typeof returnUrl !== "string" || new URL(returnUrl).origin !== window.location.origin) {
     throw new Error("Invalid wallet session");
@@ -102,7 +102,7 @@ export async function prepareWalletCheckout(opts: CheckoutOptions): Promise<Wall
     },
     onConfirm(method) {
       if (!isCurrentBuyer()) return;
-      trackCheckoutStep("begin_checkout", context(method), feature);
+      trackCheckoutStep("begin_checkout", context(method), feature, checkoutPrice);
     },
     onError(method) {
       if (!isCurrentBuyer()) return;
@@ -146,7 +146,7 @@ export async function startCheckout(opts: CheckoutOptions): Promise<void> {
       return;
     }
     if (typeof data?.checkoutUrl === "string" && data.checkoutUrl) {
-      trackCheckoutStep("begin_checkout", context(), feature);
+      trackCheckoutStep("begin_checkout", context(), feature, data.checkoutPrice);
       failure = "redirect";
       window.location.href = data.checkoutUrl;
     } else {

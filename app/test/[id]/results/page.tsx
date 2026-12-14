@@ -5,6 +5,7 @@ import { useTestResults } from "@/hooks/useTestResults";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { ResultsHeroDebrief } from "@/components/results/ResultsHeroDebrief";
 import { ResultsDebriefBody } from "@/components/results/ResultsDebriefBody";
+import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 
 // Test results — "The Debrief". No PASSED/FAILED stamp anywhere: a coach
 // line + readiness meter replaces the verdict, first-attempt fails get a
@@ -14,10 +15,11 @@ import { ResultsDebriefBody } from "@/components/results/ResultsDebriefBody";
 export default function ResultsPage() {
   const params = useParams();
   const testId = parseInt(params.id as string);
-  const results = useTestResults(testId);
   const upgrade = useUpgradeFlow("results_page");
+  const results = useTestResults(testId, upgrade.openPaywall);
 
   if (!results.ready) {
+    if (results.retryUid) return <AccountLoadRetry uid={results.retryUid} />;
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-center justify-center">
         <div className="text-xl font-semibold mb-2">{results.t("results.loadingResults")}</div>
@@ -39,7 +41,6 @@ export default function ResultsPage() {
       <ResultsHeroDebrief
         results={results}
         onDrill={scrollToDrill}
-        onNextLocked={() => upgrade.openPaywall("practice_test_4", "test_4", "Practice Test 4")}
       />
       <ResultsDebriefBody results={results} upgrade={upgrade} />
     </div>

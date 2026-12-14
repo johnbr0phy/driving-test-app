@@ -16,6 +16,8 @@ import { Question } from "@/types";
 import type { ReadyTestResults } from "@/hooks/useTestResults";
 import type { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { useIsNativeApp } from "@/hooks/useIsNativeApp";
+import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 
 function optionText(q: Question, letter: string): string {
   const map: Record<string, string> = { A: q.optionA, B: q.optionB, C: q.optionC, D: q.optionD };
@@ -29,7 +31,7 @@ interface Props {
 
 // The Debrief's below-the-fold structure:
 //   1. "Your plan" — three steps generated from this attempt; for free users
-//      facing Test 4 the paywall lives inside step 3, not beside the score.
+//      the next locked test is offered inside the plan.
 //   2. The miss drill — missed questions as re-answerable QuizRows (no
 //      initialAnswer) with a running fixed-counter. Competence repair.
 //   3. A momentum/upgrade card that only appears AFTER the user has actually
@@ -38,6 +40,7 @@ interface Props {
 //   5. Guest save banner, after they've seen what there is to lose.
 export function ResultsDebriefBody({ results, upgrade }: Props) {
   const price = usePremiumPrice();
+  const isNative = useIsNativeApp();
   const router = useRouter();
   const {
     t,
@@ -50,7 +53,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
     isPremium,
     hasNextTest,
     nextTestId,
-    nextTestIsLocked,
+    nextTestOffer,
     communityMap,
     routes,
     displayTestNumber,
@@ -79,11 +82,9 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
   // first few are free and the rest blur behind an upsell. Drilling tests 1
   // and 2 is free end to end, so nothing locks there.
   const FREE_RATE_LIMIT = 3;
-  const ratesLockable = !isPremium && !routes.isDrillFree(testId);
+  const classStats = inClassFor(useClassMemberships(), routes.id);
+  const ratesLockable = !isPremium && !classStats && !routes.isDrillFree(testId);
   const hasCommunityRates = missIndices.some((i) => communityMap.has(questions[i].questionId));
-
-  const openTest4Paywall = () =>
-    upgrade.openPaywall("practice_test_4", "test_4", "Practice Test 4");
 
   const scrollToDrill = () =>
     document.getElementById("miss-drill")?.scrollIntoView({ behavior: "smooth" });
@@ -116,8 +117,8 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
   });
   planSteps.push(
     hasNextTest
-      ? nextTestIsLocked
-        ? { key: "next", label: t("results.planStep3Locked"), locked: true, onClick: openTest4Paywall }
+      ? nextTestOffer
+        ? { key: "next", label: nextTestOffer.label, locked: true, onClick: nextTestOffer.open }
         : {
             key: "next",
             label: startNextLabel ?? t("results.planStep3").replace("{{n}}", String(displayTestNumber(nextTestId))),
@@ -130,7 +131,9 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
     <div className="relative container mx-auto px-4 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl space-y-6">
       <PaywallModal
         examId={routes.id}
-        open={upgrade.paywallOpen}
+        benefits={nextTestOffer?.benefits}
+        hideSocialProof={routes.id !== "dmv"}
+        open={upgrade.paywallOpen && (upgrade.paywallFeature === "full_stats" ? ratesLockable : !!nextTestOffer)}
         onOpenChange={upgrade.onOpenChange}
         feature={upgrade.paywallFeature}
         onUpgrade={upgrade.handleUpgrade}
@@ -165,9 +168,9 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
               </span>
               {step.locked ? (
                 <span className="flex items-center gap-1.5 shrink-0">
-                  <span className="text-[11px] font-bold text-brand-dark bg-brand-light border border-brand-border-light rounded-full px-2 py-0.5">
+                  {!isNative && price && <span className="text-[11px] font-bold text-brand-dark bg-brand-light border border-brand-border-light rounded-full px-2 py-0.5">
                     {price}
-                  </span>
+                  </span>}
                   <Lock className="h-3.5 w-3.5 text-gray-500 dark:text-gray-400" />
                 </span>
               ) : (
@@ -288,19 +291,19 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                 .replace("{{total}}", String(missCount))}
             </h3>
             <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">
-              {nextTestIsLocked
-                ? t("results.postDrillUpgradeSub")
+              {nextTestOffer
+                ? nextTestOffer.benefits?.[0] ?? t("paywall.oneTimePayment")
                 : nextStateLabel ? "Keep practicing the topics on your state's exam."
                 : t("results.postDrillNextSub").replace("{{n}}", String(displayTestNumber(nextTestId)))}
             </p>
             <Button
-              className="font-bold bg-brand text-white hover:bg-brand-hover px-6"
+              className="h-auto min-h-10 whitespace-normal font-bold bg-brand text-white hover:bg-brand-hover px-6"
               onClick={() =>
-                nextTestIsLocked ? openTest4Paywall() : router.push(routes.test(nextTestId))
+                nextTestOffer ? nextTestOffer.open() : router.push(routes.test(nextTestId))
               }
             >
-              {nextTestIsLocked
-                ? t("results.nextTestUnlockButton")
+              {nextTestOffer
+                ? nextTestOffer.label
                 : startNextLabel ?? t("results.nextTestButton").replace("{{n}}", String(displayTestNumber(nextTestId)))}
             </Button>
           </CardContent>

@@ -12,7 +12,8 @@ import { FocusBar } from "@/components/FocusBar";
 import { generateTest, shuffleQuestionOptions } from "@/lib/testGenerator";
 import { Question } from "@/types";
 import { useStore } from "@/store/useStore";
-import { useHydration } from "@/hooks/useHydration";
+import { useAccountNavigation } from "@/hooks/useAccountNavigation";
+import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 import { useIsPremium } from "@/hooks/useIsPremium";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
@@ -28,7 +29,7 @@ export default function TestPage() {
   const params = useParams();
   const router = useRouter();
   const testId = parseInt(params.id as string);
-  const hydrated = useHydration();
+  const { user, ready: accountReady, loadFailed } = useAccountNavigation();
   const initialized = useRef(false);
   const { t, language } = useTranslation();
   const { lang: questionLanguage } = useDmvTestLanguage();
@@ -68,8 +69,8 @@ export default function TestPage() {
 
   // Load questions on mount (wait for hydration)
   useEffect(() => {
-    if (!hydrated || initialized.current) {
-      return; // Wait for hydration or already initialized
+    if (!accountReady || initialized.current) {
+      return; // Wait for the current account's entitlement and saved work.
     }
 
     // /test/7 or /test/abc is no test: back to the dashboard before anything
@@ -120,7 +121,7 @@ export default function TestPage() {
       console.error("Error loading questions:", error);
       setLoading(false);
     }
-  }, [hydrated, testId, selectedState, getCurrentTest, startTest, isTestUnlocked, router]);
+  }, [accountReady, testId, selectedState, questionLanguage, getCurrentTest, startTest, isTestUnlocked, router]);
 
   const currentQuestion = questions[currentQuestionIndex];
   const totalQuestions = questions.length;
@@ -173,7 +174,8 @@ export default function TestPage() {
     router.push(`/test/${testId}/results`);
   };
 
-  if (loading) {
+  if (loadFailed && user) return <AccountLoadRetry uid={user.uid} />;
+  if (loading || !accountReady) {
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-center justify-center">
         <div className="text-center">

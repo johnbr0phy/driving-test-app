@@ -137,11 +137,25 @@ test('RBT: Sets 1 to 3 and Tests 1 to 3 are free; Premium is the last four steps
   }
 });
 
-test('v2 Premium exams lock about half of their drills and tests from the end, keep Test 1 and a drill free', () => {
+test('professional exams match their published free drills and lock Practice Test 2', () => {
+  for (const [id, free, locked] of [
+    ['servicenowcsa', 5, ['migration']],
+    ['sscp', 6, ['systems']],
+    ['securityx', 3, ['operations', 'identity', 'cryptography']],
+  ]) {
+    const exam = EXAMS_V2.find(e => e.id === id);
+    assert.deepEqual(exam.premium?.lockedTests, [2], id);
+    assert.deepEqual(exam.premium?.lockedDrills, locked, id);
+    assert.equal(exam.drills.length - locked.length, free, id);
+  }
+});
+
+test('v2 Premium exams lock half by default and keep Test 1 and a drill free', () => {
   for (const exam of EXAMS_V2) {
     if (!exam.premium) continue;
     const { lockedDrills, lockedTests } = exam.premium;
-    assert.equal(lockedDrills.length + lockedTests.length, lockedStepCount(exam.drills.length + exam.tests.length, 0.5), exam.id);
+    const count = ['servicenowcsa', 'sscp'].includes(exam.id) ? 2 : lockedStepCount(exam.drills.length + exam.tests.length, 0.5);
+    assert.equal(lockedDrills.length + lockedTests.length, count, exam.id);
     if (exam.tests.length > 1) assert.ok(!lockedTests.includes(exam.tests[0].number), `${exam.id}: Test 1 stays free`);
     assert.deepEqual(lockedTests, exam.tests.slice(exam.tests.length - lockedTests.length).map((t) => t.number), exam.id);
     assert.ok(lockedDrills.length < exam.drills.length, exam.id);

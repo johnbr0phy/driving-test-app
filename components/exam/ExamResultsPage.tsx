@@ -1,8 +1,6 @@
 "use client";
 
-// Shared results page for registry exams: the DMV "Debrief" (coach line,
-// readiness meter, plan, re-answerable miss drill) routed through the
-// exam's ExamRoutes. Nothing is premium-gated, so the paywall never opens.
+// Results use the same personal access check as the dashboard and test page.
 
 import { useExamTestParam } from "@/hooks/useExamTestParam";
 import { useTestResults } from "@/hooks/useTestResults";
@@ -12,15 +10,19 @@ import { ResultsDebriefBody } from "@/components/results/ResultsDebriefBody";
 import { ExamConfig, examFamilyId, isMockTest } from "@/lib/exams";
 import { checkoutLocation } from "@/lib/checkoutSteps";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
+import { useExamLocks } from "@/hooks/useExamLocks";
+import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 
 export function ExamResultsPage({ exam }: { exam: ExamConfig }) {
   const { exam: localized, routes, ui } = useLocalizedExam(exam);
   const testId = useExamTestParam(routes, "results");
-  const results = useTestResults(testId, routes);
+  const locks = useExamLocks(exam);
   // This exam's own paywall location and dashboard, never the DMV's defaults.
   const upgrade = useUpgradeFlow(checkoutLocation(examFamilyId(exam), "results"), routes.dashboard, exam.id);
+  const results = useTestResults(testId, upgrade.openPaywall, { routes, locks, exam: localized, ui });
 
   if (!results.ready) {
+    if (results.retryUid) return <AccountLoadRetry uid={results.retryUid} />;
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-center justify-center">
         <div className="text-xl font-semibold mb-2">{results.t("results.loadingResults")}</div>
@@ -43,7 +45,7 @@ export function ExamResultsPage({ exam }: { exam: ExamConfig }) {
         {stateName} · {testLabel} ·{" "}
         {attemptNumber === 1 ? t("results.firstAttempt") : `${t("results.attempt")} ${attemptNumber}`}
       </p>
-      <ResultsHeroDebrief results={results} onDrill={scrollToDrill} onNextLocked={() => {}} categoryLabels={localized.categoryLabels} />
+      <ResultsHeroDebrief results={results} onDrill={scrollToDrill} categoryLabels={localized.categoryLabels} />
       <ResultsDebriefBody results={results} upgrade={upgrade} />
     </div>
   );

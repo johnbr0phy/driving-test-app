@@ -46,6 +46,17 @@ test('purchase confirmation never sells the free SAT plan and invents no Common 
   }
 });
 
+test('v2 Premium receipts name the actual unlocks and link to that exam', () => {
+  for (const id of ['servicenowcsa', 'securityx', 'sscp', 'gre', 'nclex']) {
+    const voice = voiceFor(id);
+    const html = EMAIL_TEMPLATES.purchaseWelcome(voice);
+    assert.doesNotMatch(html, /were already free/);
+    assert.ok(voice.premiumBenefits.length > 0, id);
+    for (const benefit of voice.premiumBenefits) assert.ok(html.includes(benefit), benefit);
+    assert.ok(html.includes(voice.dashboardPath + '?'), id);
+  }
+});
+
 test('every contextual template uses event branding; milestone uses celebration, not Premium crown', () => {
   for (const id of ['ccma', 'dmv', 'sat', 'realestate-ca', undefined]) {
     const v = voiceFor(id);

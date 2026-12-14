@@ -27,6 +27,7 @@ export function paywallExam(hit: Pick<PaywallHit, "location" | "itemId">): strin
   if (hit.location === "stats_page") return STATS_ITEMS.includes(hit.itemId) ? "dmv" : null;
   const examId = purchaseExam(hit.location);
   if (examId === "dmv") return null; // not an exam location
+  if (hit.location === `${examId}_results`) return null;
   const v2 = hit.itemId.startsWith(V2_PAYWALL_PREFIX);
   const v1 = hit.itemId.startsWith(EXAM_PAYWALL_PREFIX) || (hit.location === `${examId}_stats` && STATS_ITEMS.includes(hit.itemId));
   if (!v1 && !v2) return null;

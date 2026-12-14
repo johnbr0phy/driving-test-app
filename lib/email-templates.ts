@@ -180,11 +180,14 @@ export function purchaseWelcomeHtml(
         : []),
       p("Premium includes the DMV's extra training sets and practice tests, and full stats on exams where those require paid access."),
       ...(knownPaidStats ? [p(`Start with your full ${v.shortName} stats.`)] : []),
-      ...(isV2 ? [p(`Your ${v.shortName} tests, drills, study plan and mistake notebook were already free. This purchase adds the account-wide Premium features above.`)] : []),
+      ...(isV2 && v.hasPremium
+        ? [p(`You can now use these ${esc(v.shortName)} practice activities.`), ul(v.premiumBenefits)]
+        : []),
+      ...(isV2 && !v.hasPremium ? [p(`Your ${esc(v.shortName)} tests, drills, study plan and mistake notebook were already free. This purchase adds the account-wide Premium features above.`)] : []),
       // A guest may open this on a device they never signed in on.
       opts?.guest
         ? cta(opts.guest.signInLink || `${SITE}/login`, "Sign In to Tigertest")
-        : cta(knownPaidStats ? STATS(v, campaign) : DASH(v, campaign), knownPaidStats ? `Open My ${v.shortName} Stats` : "Open Tigertest"),
+        : cta(knownPaidStats ? STATS(v, campaign) : DASH(v, campaign), knownPaidStats ? `Open My ${esc(v.shortName)} Stats` : isV2 && v.hasPremium ? `Open ${esc(v.shortName)} Practice` : "Open Tigertest"),
       p("Reply if anything looks wrong and a human will read it."),
       signoff("Thanks,"),
     ].join("\n"),

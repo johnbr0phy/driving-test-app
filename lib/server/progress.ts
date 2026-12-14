@@ -1,5 +1,6 @@
 import { FieldValue as ProgressFieldValue } from 'firebase-admin/firestore';
 import { expandCompletedTests } from '@/lib/testHistoryCompact';
+import { dmvSetUnlocked, dmvTestUnlocked } from '@/lib/dmvAccess';
 /*
  * Firestore user document shape — users/{uid}
  * Source of truth: store/useStore.ts → saveToFirestore() + loadUserData()
@@ -617,11 +618,11 @@ export async function startTest(
 
   const data = snap.data() as FirestoreUserDoc;
 
-  if (testId === 4 && !data.subscription?.isPremium) {
+  if (!dmvTestUnlocked(testId, !!data.subscription?.isPremium, data)) {
     return {
       ok: false,
       code: 'PREMIUM_REQUIRED',
-      message: 'Practice test 4 requires a premium subscription.',
+      message: `Practice test ${testId} requires Tigertest Premium.`,
     };
   }
 
@@ -710,11 +711,11 @@ export async function completeTest(
 
     const data = snap.data() as FirestoreUserDoc;
 
-    if (testId === 4 && !data.subscription?.isPremium) {
+    if (!dmvTestUnlocked(testId, !!data.subscription?.isPremium, data)) {
       return {
         ok: false as const,
         code: 'PREMIUM_REQUIRED',
-        message: 'Practice test 4 requires a premium subscription.',
+        message: `Practice test ${testId} requires Tigertest Premium.`,
       };
     }
 
@@ -806,11 +807,11 @@ export async function answerTrainingSetQuestion(
 
     const data = snap.data() as FirestoreUserDoc;
 
-    if (setId === 4 && !data.subscription?.isPremium) {
+    if (!dmvSetUnlocked(setId, !!data.subscription?.isPremium, data.trainingSets?.[setId])) {
       return {
         ok: false as const,
         code: 'PREMIUM_REQUIRED',
-        message: 'Training set 4 requires a premium subscription.',
+        message: `Training set ${setId} requires Tigertest Premium.`,
       };
     }
 

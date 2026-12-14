@@ -191,13 +191,11 @@ export const EXAMS_V2: ExamV2Config[] = [FMGADMIN, NCCPTCPT, UKCABSERU, GED, HIS
  * the last half of the drills and practice tests (lockedStepCount) needs
  * the one-time purchase, everything before it is free. Only career, licensing, government-job and
  * graduate-admission exams are listed. School, college-entrance and
-  "servicenowcsa",
-  "sscp",
-  "securityx",
  * children's tests (SAT, ACT, AP, GED, GCSE, KS2, 11+, NAPLAN, JAMB, JEE,
  * NEET and the rest) are never sold: leave a new one off this list.
  */
 export const PREMIUM_V2_IDS: string[] = [
+  "servicenowcsa", "sscp", "securityx",
   "awssap",
   "fmgadmin",
   "nccptcpt",
@@ -217,6 +215,9 @@ export const PREMIUM_V2_IDS: string[] = [
   "itcils", "itceli", "ita2", "itcilsb2",
 ];
 
+// These two course FAQs promise all but the final drill for free.
+const FINAL_DRILL_ONLY = new Set(["servicenowcsa", "sscp"]);
+
 for (const exam of EXAMS_V2) {
   if (exam.premium || !PREMIUM_V2_IDS.includes(exam.id)) continue;
   // Half the dashboard's drills and tests, from the end: the last half of
@@ -225,7 +226,8 @@ for (const exam of EXAMS_V2) {
   const count = lockedStepCount(exam.drills.length + exam.tests.length, V2_LOCKED_SHARE);
   const testCount = exam.tests.length > 1 ? Math.min(exam.tests.length - 1, lockedStepCount(exam.tests.length, V2_LOCKED_SHARE)) : 0;
   const lastTests = testCount > 0 ? exam.tests.slice(-testCount) : [];
-  const drillCount = Math.min(Math.max(0, exam.drills.length - 1), Math.max(testCount ? 0 : 1, count - testCount));
+  const drillCount = Math.min(Math.max(0, exam.drills.length - 1),
+    FINAL_DRILL_ONLY.has(exam.id) ? 1 : Math.max(testCount ? 0 : 1, count - testCount));
   const lastDrills = drillCount > 0 ? exam.drills.slice(-drillCount) : [];
   exam.premium = {
     lockedTests: lastTests.map((t) => t.number),

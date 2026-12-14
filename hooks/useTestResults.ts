@@ -3,25 +3,41 @@
 import { useEffect, useMemo } from "react";
 import { useRouter } from "next/navigation";
 import { useStore } from "@/store/useStore";
-import { useHydration } from "@/hooks/useHydration";
+import { useAccountNavigation } from "@/hooks/useAccountNavigation";
+import type { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
+import type { useExamLocks } from "@/hooks/useExamLocks";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { states } from "@/data/states";
 import { useCommunityStats } from "@/hooks/useCommunityStats";
 import { minimumPassingScore, practicePassResult } from "@/lib/examScoring";
 import { DMV_ROUTES, ExamRoutes } from "@/lib/examRoutes";
+import { EXAM_PAYWALL_PREFIX } from "@/lib/examLocks";
+import { examFamilyId, isMockTest, type ExamConfig } from "@/lib/exams";
+import type { ExamUiFull } from "@/lib/examUi";
+import { examPremiumBullets } from "@/lib/examPaywallCopy";
+
+interface RegistryResults {
+  routes: ExamRoutes;
+  exam: ExamConfig;
+  ui: ExamUiFull;
+  locks: ReturnType<typeof useExamLocks>;
+}
 
 // Shared data/derived-state for the test results page: the session, score,
 // attempt history, weak categories, and premium/guest flags the results UI
 // is built from.
-export function useTestResults(testId: number, routes: ExamRoutes = DMV_ROUTES) {
+export function useTestResults(testId: number, openPaywall: ReturnType<typeof useUpgradeFlow>["openPaywall"], registry?: RegistryResults) {
   const router = useRouter();
-  const hydrated = useHydration();
+  const routes = registry?.routes ?? DMV_ROUTES;
+  const { user, ready, loadFailed } = useAccountNavigation();
+  const hydrated = ready && (!registry || registry.locks.settled);
   const { t, language } = useTranslation();
 
   const getTestSession = useStore((state) => state.getTestSession);
   const getTestAttemptStats = useStore((state) => state.getTestAttemptStats);
-  const isGuest = useStore((state) => state.isGuest);
-  const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
+  const isGuest = useStore((state) => state.isGuest || !state.userId);
+  const isTestUnlocked = useStore((state) => state.isTestUnlocked);
+  const isPremium = useStore((state) => state.hasPremiumAccess());
 
   const testSession = hydrated ? getTestSession(testId) : null;
   const attemptStats = hydrated ? getTestAttemptStats(testId) : null;
@@ -60,7 +76,7 @@ export function useTestResults(testId: number, routes: ExamRoutes = DMV_ROUTES) 
   }, [testSession]);
 
   if (!hydrated || !testSession) {
-    return { ready: false as const, hydrated, t, language };
+    return { ready: false as const, hydrated, t, language, retryUid: loadFailed ? user?.uid : undefined };
   }
 
   const questions = testSession.questions;
@@ -91,8 +107,29 @@ export function useTestResults(testId: number, routes: ExamRoutes = DMV_ROUTES) 
   const testIndex = routes.dashboardTestIds.indexOf(testId);
   const hasNextTest = testIndex !== -1 && testIndex < routes.dashboardTestIds.length - 1;
   const nextTestId = hasNextTest ? routes.dashboardTestIds[testIndex + 1] : testId + 1;
-  const isPremium = hasPremiumAccess();
-  const nextTestIsLocked = hasNextTest && routes.isTestLocked(nextTestId, isPremium);
+  const nextTestIsLocked = hasNextTest && (registry ? registry.locks.testLocked(nextTestId) : !isTestUnlocked(nextTestId));
+  // All three buttons open the same item. The URL number need not be the
+  // visible number (state papers, full-length forms and timed mocks).
+  const nextTestOffer = (() => {
+    if (!nextTestIsLocked) return null;
+    const n = routes.displayTestNumber(nextTestId);
+    const unlock = t("common.unlockWithPremium");
+    if (!registry) {
+      return {
+        label: `${unlock} · ${t(`practiceTests.${n}`)}`,
+        open: () => openPaywall("practice_test_4", `test_${n}`, `Practice Test ${n}`),
+      };
+    }
+    const { exam, ui } = registry;
+    const family = examFamilyId(exam);
+    const name = routes.stateTestLabel?.(nextTestId) ??
+      (isMockTest(exam, n) ? ui.mockN(n - exam.testCount) : ui.testN(n)).replace(/^(🎯|⏱️) /u, "");
+    return {
+      label: `${unlock} · ${name}`,
+      open: () => openPaywall(`${family}_premium`, `${EXAM_PAYWALL_PREFIX}${family}_test_${n}`, `${exam.shortName} ${name}`),
+      benefits: examPremiumBullets(exam, language),
+    };
+  })();
 
   // How many of the tests have at least one attempt — a simple "journey"
   // progress signal for the milestone hero.
@@ -131,7 +168,7 @@ export function useTestResults(testId: number, routes: ExamRoutes = DMV_ROUTES) 
     isPremium,
     nextTestId,
     hasNextTest,
-    nextTestIsLocked,
+    nextTestOffer,
     testsCompletedCount,
     testId,
     routes,

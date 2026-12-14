@@ -19,10 +19,13 @@ function fixture() {
   const busy = [];
   const payment = {
     sessionId: "cs_wallet", clientSecret: "secret", returnUrl: "/dmv/dashboard?session_id=cs_wallet&success=true",
+    quote: { currency: "cad", minorUnitsAmount: 1399 },
+    isCurrentOffer: () => true,
     isGuest: true, isCurrentBuyer: () => true, onClick: test.mock.fn(), onConfirm: test.mock.fn(), onError: test.mock.fn(),
     alreadyPremium: test.mock.fn(async () => false),
   };
-  const session = { id: "cs_wallet", status: {type: "open"}, email: null, total: { total: { amount: "CA$13.99" } } };
+  const session = { id: "cs_wallet", status: {type: "open"}, currency: "cad", email: null,
+    total: { total: { amount: "CA$13.99", minorUnitsAmount: 1399 } } };
   const actions = {
     getSession: () => session,
     confirm: async input => {
@@ -97,6 +100,45 @@ test("ready only shows an available Apple Pay wallet and presents Stripe's exact
   assert.equal(f.payment.onClick.mock.callCount(), 0);
   unmount();
   assert.equal(f.element.destroy.mock.callCount(), 1);
+});
+
+test("a missing quote or a different Stripe currency or amount can never be paid through a wallet", async () => {
+  for (const reason of ["unknown", "currency", "amount", "late change", "offer withdrawn"]) {
+    const f = fixture();
+    if (reason === "unknown") f.payment.quote = null;
+    if (reason === "currency") f.session.currency = "usd";
+    if (reason === "amount") f.session.total.total.minorUnitsAmount = 1199;
+    const close = mountPaywallApplePay({}, f.view, "light").destroy;
+    await nextTurn();
+    f.events.ready?.({ availablePaymentMethods: { applePay: true } });
+    if (reason === "late change" || reason === "offer withdrawn") {
+      assert.equal(f.totals.at(-1), "CA$13.99");
+      f.event.expressPaymentType = "apple_pay";
+      if (reason === "late change") f.session.total.total.minorUnitsAmount = 1499;
+      else f.payment.isCurrentOffer = () => false;
+      await f.events.confirm(f.event);
+      assert.equal(f.event.paymentFailed.mock.callCount(), 1);
+    }
+    assert.equal(f.totals.at(-1), null, reason);
+    assert.equal(f.payment.onConfirm.mock.callCount(), 0, reason);
+    assert.equal(f.confirms.length, 0, reason);
+    close();
+  }
+});
+
+test("a successful payment still claims Premium if the offer changes after authorization", async () => {
+  const f = fixture();
+  const close = mountPaywallApplePay({}, f.view, "light").destroy;
+  await nextTurn();
+  f.events.ready({ availablePaymentMethods: { applePay: true } });
+  f.event.expressPaymentType = "apple_pay";
+  f.actions.confirm = async () => {
+    f.payment.isCurrentOffer = () => false;
+    return { type: "success", session: f.session };
+  };
+  await f.events.confirm(f.event);
+  assert.deepEqual(f.completed, [f.payment.returnUrl]);
+  close();
 });
 
 test("an unmounted paywall cannot start preparing or mount its stale wallet", async () => {

@@ -905,3 +905,59 @@ test('guest wallet claim reuses a browser key across mounts, salts every session
   pay(latest, 'second@example.com');
   assert.equal((await back(latest, jar)).body.status, 'sign_in');
 });
+
+test('card and wallet both use the US server quote, preserve local attribution and reject a stale or modified quote', async () => {
+  const { priceAssignment, PRICE_TESTS } = require('../lib/server/usPremiumPrice.ts');
+  const old = process.env.US_PREMIUM_PRICE_TEST;
+  try {
+    process.env.US_PREMIUM_PRICE_TEST = 'split';
+    const test = PRICE_TESTS.split;
+    const saw = new Set();
+    for (let i = 0; i < 100 && saw.size < 2; i++) {
+      const browserId = 'price-test-browser-' + i;
+      const assigned = priceAssignment(test, browserId);
+      if (saw.has(assigned.arm)) continue;
+      saw.add(assigned.arm);
+      const body = { location: 'rbt_dashboard', priceOffer: { test, browserId }, displayedPrice: assigned.price };
+      const launch = (params, cookies = 'tt-cc=US') => post(checkout, '/api/stripe/checkout', params, undefined, cookies, previewHeaders);
+      for (const checkoutMode of [undefined, 'apple_pay']) {
+        const response = await launch({ ...body, checkoutMode });
+        assert.equal(response.status, 200);
+        const params = created.at(-1);
+        assert.equal(params.line_items[0].price_data.unit_amount, assigned.arm === 'higher' ? 1199 : 999);
+        assert.equal(params.line_items[0].price_data.currency, 'usd');
+        assert.equal(params.line_items[0].price_data.product, 'prod');
+        assert.equal(params.adaptive_pricing.enabled, false);
+        assert.equal(params.metadata.priceTest, test);
+        assert.ok(!JSON.stringify(params).includes(browserId));
+        assert.ok(!JSON.stringify(params).includes(assigned.id));
+        const sessionId = [...sessions.keys()].at(-1);
+        sessions.get(sessionId).amount_total = params.line_items[0].price_data.unit_amount;
+        pay(sessionId, 'price' + sessionId + '@example.com');
+        assert.equal((await fireWebhook(sessionId)).status, 200);
+        await flushAfterResponse();
+        assert.deepEqual(rows.get('premiumPriceCheckouts/' + sessionId), { id: assigned.id, test });
+        const payment = rows.get('payments/pi_' + sessionId);
+        assert.equal(payment.priceCheckoutId, sessionId);
+        assert.equal(payment.priceTest, test);
+        assert.ok(Number.isFinite(Date.parse(payment.pricePaidAt)));
+      }
+      const before = created.length;
+      assert.equal((await launch({ ...body, displayedPrice: { currency: 'usd', amount: 0.99 } })).status, 409);
+      assert.equal((await launch(body, 'tt-cc=US; tt-consent=denied')).status, 409);
+      assert.equal((await launch({ ...body, displayedPrice: undefined })).status, 409);
+      assert.equal((await launch({ displayedPrice: { currency: 'cad', amount: 9.99 } })).status, 409);
+      process.env.US_PREMIUM_PRICE_TEST = 'off';
+      assert.equal((await launch(body)).status, 409);
+      assert.equal(created.length, before);
+      process.env.US_PREMIUM_PRICE_TEST = 'split';
+    }
+    assert.equal(saw.size, 2);
+    await startGuest();
+    assert.equal(created.at(-1).line_items[0].price, 'price_usd', 'an old browser that saw no experimental quote keeps the original price');
+    assert.equal(created.at(-1).metadata.priceTest, undefined);
+  } finally {
+    if (old === undefined) delete process.env.US_PREMIUM_PRICE_TEST;
+    else process.env.US_PREMIUM_PRICE_TEST = old;
+  }
+});

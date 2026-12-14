@@ -263,7 +263,7 @@ function quizFail(error: unknown, owner?: QuizOwner) {
         ? {
             plan: owner.isPremium ? 'premium' : 'free',
             limits: quizLimits(owner.isPremium),
-            ...(owner.isPremium ? {} : { premium: { ...QUIZ_LIMITS.premium, price: '$9.99 one time', url: `${siteUrl()}/upgrade` } }),
+            ...(owner.isPremium ? {} : { premium: { ...QUIZ_LIMITS.premium, price: 'One-time price shown before checkout', url: `${siteUrl()}/upgrade` } }),
           }
         : {}),
     });
@@ -300,7 +300,7 @@ const quizClassCodeSchema = z
 const QUIZ_WRITING_HINT =
   `${QUIZ_CONTEXT_GUIDANCE} ` +
   `Write every question from the person's material: ${QUIZ_OPTION_COUNT} options, exactly one correct, three plausible distractors in the same style and length as the right answer, a one-sentence explanation of why the answer is right, and a short topic label (one to three words, reused across questions). Vary the position of the correct answer. ` +
-  `At least ${QUIZ_MIN_QUESTIONS} questions; a free account can save ${QUIZ_LIMITS.free.questions} questions per quiz and keep ${QUIZ_LIMITS.free.quizzes} quizzes, Premium ($9.99 one time) ${QUIZ_LIMITS.premium.questions} and ${QUIZ_LIMITS.premium.quizzes}. ` +
+  `At least ${QUIZ_MIN_QUESTIONS} questions; a free account can save ${QUIZ_LIMITS.free.questions} questions per quiz and keep ${QUIZ_LIMITS.free.quizzes} quizzes, Premium (one-time purchase) ${QUIZ_LIMITS.premium.questions} and ${QUIZ_LIMITS.premium.quizzes}. ` +
   `Use the material's own title (a chapter name, a course and unit, a set name) and only ask the person for a title when the material has no obvious one.`;
 
 const tools: ToolEntry[] = [

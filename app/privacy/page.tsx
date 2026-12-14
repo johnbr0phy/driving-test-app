@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "December 5, 2026";
+const UPDATED = "December 14, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -97,7 +97,10 @@ export default function PrivacyPage() {
                 Stripe to add Premium to your Tigertest account, or to make one for you if you don&apos;t have one;
                 a new account&apos;s receipt carries a sign-in link that works for 7 days. When analytics is allowed,
                 we also record the type of device and which locked practice item you selected, if available.
-                When comparing Premium offers, we use a random code in your browser to remember the version
+                When analytics is allowed, we may compare one-time US prices for Premium. We use a code derived
+                from your existing browser ID to keep the price consistent, record the first offer you see,
+                and measure purchases within seven days and any refunds. Stripe does not receive this code.
+                When comparing Premium designs, we use a random code in your browser to remember the version
                 you saw, show a returning visitor the next message, and count whether you continued free practice, opened checkout or bought Premium
                 within seven days. We keep this code at Tigertest.
               </li>

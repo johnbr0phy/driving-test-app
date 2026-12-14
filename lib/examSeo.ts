@@ -7,7 +7,7 @@ import { isRegion, regionInfo, regionOfTest } from "./region";
 import type { ExamV2Config } from "./v2/types";
 import { SITE_URL } from "@/lib/siteUrl";
 import { getCatalogEntry } from "./testCatalog";
-import { premiumPriceInCurrency } from "./pricing";
+import { premiumPriceInCurrency, US_TEST_PRICE } from "./pricing";
 import { DMV_FREE_COUNTS, examFreeCounts, testsLabel } from "./examFreeCounts";
 
 const siteUrl = SITE_URL;
@@ -152,10 +152,11 @@ export function examOffers(examId: string, currency = "USD") {
   return [
     free,
     {
-      "@type": "Offer",
+      ...(currency === "USD" && process.env.US_PREMIUM_PRICE_TEST === "split"
+        ? { "@type": "AggregateOffer", lowPrice: String(premium.amount), highPrice: String(US_TEST_PRICE.amount) }
+        : { "@type": "Offer", price: String(premium.amount) }),
       name: "Tigertest Premium",
       description: `One-time purchase, no subscription. Unlocks ${adds} and full stats on every exam.`,
-      price: String(premium.amount),
       priceCurrency: premium.currency.toUpperCase(),
     },
   ];

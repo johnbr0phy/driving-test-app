@@ -1,0 +1,129 @@
+require("tsx/cjs");
+const { test, beforeEach, afterEach } = require("node:test");
+const assert = require("node:assert/strict");
+const { NextRequest } = require("next/server");
+const { activePriceTest, priceAssignment, PRICE_TESTS } = require("../lib/server/usPremiumPrice.ts");
+const { priceReport, historicalPriceSummary } = require("../lib/server/usPremiumPriceReport.ts");
+const store = new Map();
+const db = { collection: name => ({ doc: id => ({
+  create: async value => {
+    const key = name + "/" + id;
+    if (store.has(key)) throw Object.assign(Error("ALREADY_EXISTS"), { code: 6 });
+    store.set(key, value);
+  },
+  get: async () => ({ data: () => store.get(name + "/" + id) }),
+}) }) };
+const filename = require.resolve('../lib/firebase-admin.ts');
+require.cache[filename] = { id: filename, filename, loaded: true, exports: {
+  getAdminDb: () => db, getAdminAuth: () => ({ verifyIdToken: async () => ({ uid: "abc", email: "learner@example.org" }) }),
+} };
+const { GET, POST } = require("../app/api/price/route.ts");
+const original = process.env.US_PREMIUM_PRICE_TEST;
+beforeEach(() => { delete process.env.US_PREMIUM_PRICE_TEST; store.clear(); });
+afterEach(() => {
+  if (original === undefined) delete process.env.US_PREMIUM_PRICE_TEST;
+  else process.env.US_PREMIUM_PRICE_TEST = original;
+});
+
+function req(headers = {}, body) {
+  return new NextRequest('https://www.tigertest.io/api/price', {
+    headers: {
+      referer: "https://www.tigertest.io/rbt/dashboard", cookie: "tt-cc=US",
+      "x-vercel-ip-country": "US", "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15", ...headers,
+    },
+    ...(body && { method: "POST", body: JSON.stringify(body) }),
+  });
+}
+
+test("inactive by default, fail closed and keep gifts, native, non-US and unmeasured requests outside the test", async () => {
+  assert.deepEqual(await GET(req()).json(), { country: "US", currency: "usd", amount: 9.99 });
+  process.env.US_PREMIUM_PRICE_TEST = "unknown";
+  assert.equal(activePriceTest(req()), null);
+  process.env.US_PREMIUM_PRICE_TEST = "split";
+  assert.equal(activePriceTest(req()), PRICE_TESTS.split);
+  assert.equal(activePriceTest(req(), "dev@johnbrophy.net"), null);
+  assert.equal(activePriceTest(req(), null, true), null);
+  for (const headers of [
+    { "x-vercel-ip-country": "KW" }, { "x-vercel-ip-country": "CA" }, { "x-vercel-ip-country": "" },
+    { referer: "https://www.tigertest.io/gift?occasion=goodluck" },
+    { referer: "https://www.tigertest.io/ks2-sats/dashboard" },
+    { referer: "https://example.org/rbt/test" }, { referer: "" }, { cookie: "tt-cc=US; tt-consent=denied" },
+    { "user-agent": "Mozilla/5.0 Chrome TigerTestApp/1 (ios)" }, { "user-agent": "Googlebot/3" },
+  ]) assert.equal(activePriceTest(req(headers)), null);
+  assert.deepEqual(await GET(req({ "x-vercel-ip-country": "KW" })).json(), { country: "KW", currency: "usd", amount: 9.99 });
+  assert.equal((await GET(req({ "x-vercel-ip-country": "CA" })).json()).currency, "cad");
+});
+
+test("assignment is stable and independent of the baseline, and only an explicit exposure writes a record", async () => {
+  const browserId = "example-browser-42";
+  const id = priceAssignment(PRICE_TESTS.split, browserId);
+  assert.equal(id.id.length, 64);
+  assert.deepEqual(priceAssignment(PRICE_TESTS.split, browserId), id);
+  assert.equal(priceAssignment(PRICE_TESTS.split, "../bad/path"), null);
+  assert.notEqual(priceAssignment(PRICE_TESTS.baseline, browserId).id, id.id);
+  const arms = new Set();
+  for (let i = 0; i < 50; i++) {
+    const browser = browserId + i;
+    assert.equal(priceAssignment(PRICE_TESTS.baseline, browser).price.amount, 9.99);
+    arms.add(priceAssignment(PRICE_TESTS.split, browser).price.amount);
+  }
+  assert.deepEqual(arms, new Set([9.99, 11.99]));
+  const body = { browserId, test: PRICE_TESTS.split };
+  assert.equal((await POST(req({}, body))).status, 403);
+  process.env.US_PREMIUM_PRICE_TEST = "split";
+  assert.deepEqual(await (await POST(req({}, body))).json(), { test: PRICE_TESTS.split, ...id.price });
+  assert.equal(store.size, 0);
+  const expose = () => POST(req({}, { ...body, exposed: true }));
+  assert.equal((await expose()).status, 204);
+  const first = store.get("premiumPriceExposures/" + id.id);
+  assert.equal(first.arm, id.arm);
+  assert.equal((await expose()).status, 204);
+  assert.equal(store.size, 1);
+  assert.strictEqual(store.get("premiumPriceExposures/" + id.id), first);
+  store.set("users/abc", { classMemberships: ["a"] });
+  assert.equal((await POST(req({ authorization: "Bearer test" }, body))).status, 403);
+});
+
+test("revenue is net of full and partial refunds for unique browsers with a full seven days, even on webhook retries", () => {
+  const t = PRICE_TESTS.split;
+  const at = "2026-12-01T00:00:00.800Z";
+  const exp = (key, arm = "control", exposedAt = at) => ({ key, arm, test: t, exposedAt });
+  const exposures = [exp("a"), exp("a"), exp("b"), exp("c", "higher"), exp("new", "higher", "2026-12-08")];
+  const checkouts = exposures.map(e => ({ key: "session-" + e.key, id: e.key, test: t }));
+  const payment = (key, other) => ({ key, country: "US", currency: "usd", status: "succeeded", priceTest: t,
+    priceCheckoutId: "session-" + key, pricePaidAt: "2026-12-01T00:00:00Z", amount: 999, ...other });
+  const payments = [
+    payment("a", { status: "partially_refunded", refundedCents: 199 }), payment("a"),
+    payment("b", { status: "refunded" }), payment("c", { amount: 1199 }),
+    payment("new", { amount: 1199, pricePaidAt: "2026-12-08T01:00:00Z" }),
+    payment("late", { priceCheckoutId: "session-b", pricePaidAt: "2026-12-08T00:00:01Z" }),
+    payment("internal", { userId: "staff" }), payment("missing"), payment("badprice", { priceCheckoutId: "session-c" }),
+  ];
+  const report = priceReport(t, exposures, checkouts, payments, new Set(["staff"]), Date.parse("2026-12-09"));
+  assert.equal(report.control.exposedBrowsers, 2);
+  assert.equal(report.control.matureBrowsers, 2);
+  assert.equal(report.control.payingBrowsers, 1);
+  assert.equal(report.control.conversion, 0.5);
+  assert.equal(report.control.settledPurchases, 2);
+  assert.equal(report.control.fullyRefunded, 1);
+  assert.equal(report.control.netCents, 800);
+  assert.equal(report.control.refundsCents, 1198);
+  assert.equal(report.control.netCentsPer1000Exposed, 400000);
+  assert.equal(report.higher.exposedBrowsers, 2);
+  assert.equal(report.higher.matureBrowsers, 1);
+  assert.equal(report.higher.netCents, 1199);
+  assert.equal(report.unmatchedPurchases, 1);
+  assert.equal(report.priceMismatches, 1);
+  assert.equal(priceReport(t, [], [], [], new Set()).control.conversion, null);
+});
+
+test("historical opens count repeats and exclude non-US, gifts, unpaid, internal and out-of-window purchases", () => {
+  const base = { country: "US", currency: "usd", amount: 999, status: "succeeded", createdAt: "2026-12-04T12:00:00Z" };
+  const rows = [base, { ...base, gift: true }, { ...base, country: "MX" }, { ...base, userId: "staff" },
+    { ...base, createdAt: "2026-12-30" }, { ...base, status: "pending" },
+    { ...base, status: "partially_refunded", refundedCents: 198 }];
+  assert.deepEqual(historicalPriceSummary("2026-12-01", "2026-12-04", { "2026-12-01": 4, "2026-12-04": 6, "2026-12-05": 9 }, rows, new Set(["staff"])), {
+    start: "2026-12-01", end: "2026-12-04", usPaywallOpens: 10, settledPurchases: 2, fullyRefunded: 0,
+    grossCents: 1998, refundsCents: 198, netCents: 1800, netCentsPer1000Opens: 180000,
+  });
+});

@@ -62,7 +62,7 @@ const faq = [
   },
   {
     "q": "How much practice is free?",
-    "a": `Start with a free topic set or the first practice test. Premium is a one-time US ${formatPrice(USD_PRICE)} purchase that unlocks the remaining locked steps and full statistics.`
+    "a": `Start with a free topic set or the first practice test. In the US, Premium starts at ${formatPrice(USD_PRICE)}. One payment unlocks the remaining locked steps and full statistics.`
   }
 ];
 

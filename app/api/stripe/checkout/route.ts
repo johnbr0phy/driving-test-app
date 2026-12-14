@@ -4,6 +4,7 @@ import { getAdminDb, getAdminAuth } from '@/lib/firebase-admin';
 import { isLockArm } from '@/lib/lockTestIds';
 import { premiumPriceFor, stripeUnitAmount } from '@/lib/pricing';
 import { checkoutDimensions, checkoutMeasurementAllowed } from '@/lib/server/checkoutDimensions';
+import { activePriceTest, linkPriceCheckout, priceAssignment } from '@/lib/server/usPremiumPrice';
 import { visitorCountry } from '@/lib/server/visitorCountry';
 import { SITE_URL } from '@/lib/siteUrl';
 import { allowGuestCheckout, guestKeyCookie, GUEST_SIGN_IN_WINDOW_MS, newGuestKey, walletGuestKey } from '@/lib/server/guestCheckout';
@@ -150,9 +151,18 @@ export async function POST(request: NextRequest) {
     const experimentId = sourceAllowed && body.paywallTest === APPLE_PAY_PAYWALL_TEST_ID &&
       isPaywallPreviewId(body.paywallPreviewId) && paywallMeasurementAllowed(request, returnPath, email, classMember)
       ? body.paywallPreviewId : null;
-    const price = premiumPriceFor(country);
-
-    const productId = price.currency === 'usd' ? null : await getPremiumProductId();
+    const offer = body.priceOffer;
+    const test = offer && paywallMeasurementAllowed(request, returnPath, email, classMember)
+      ? activePriceTest(request, email, classMember) : null;
+    const assigned = test && test === offer.test ? priceAssignment(test, offer.browserId) : null;
+    const price = assigned?.price ?? premiumPriceFor(country);
+    const displayed = body.displayedPrice;
+    if ((offer && (!assigned || !displayed)) ||
+        (displayed && (displayed.currency !== price.currency || displayed.amount !== price.amount))) {
+      return NextResponse.json({ error: 'The offer has changed. Refresh the page to see the current price.' }, { status: 409 });
+    }
+    const useListPrice = !assigned && price.currency === 'usd';
+    const productId = useListPrice ? null : await getPremiumProductId();
 
     const successUrl = `${baseUrl}${returnPath}${returnJoin}session_id={CHECKOUT_SESSION_ID}&success=true`;
     const session = await stripe.checkout.sessions.create({
@@ -163,10 +173,10 @@ export async function POST(request: NextRequest) {
         ...(email && { customer_email: email }),
       }),
       mode: 'payment',
-      // Dollars use the Stripe price; other currencies the same Stripe product,
-      // so the description and image are set once, in the Stripe dashboard.
+      // Both experimental arms use the same product and an explicit server-set
+      // amount. The configured USD Stripe price is only for standard checkout.
       line_items: [
-        PREMIUM_PRICE_ID && price.currency === 'usd'
+        PREMIUM_PRICE_ID && useListPrice
           ? { price: PREMIUM_PRICE_ID, quantity: 1 }
           : {
               price_data: {
@@ -188,6 +198,7 @@ export async function POST(request: NextRequest) {
         // The public price shown on the paywall already uses the visitor's currency.
         adaptive_pricing: { enabled: false },
       } : {
+        ...(assigned && { adaptive_pricing: { enabled: false } }),
         // Only an intentional hosted checkout gets an abandoned checkout email.
         ...(isGuest ? {} : { after_expiration: { recovery: { enabled: true } } }),
         success_url: successUrl,
@@ -198,6 +209,7 @@ export async function POST(request: NextRequest) {
         ...(walletKey && { walletGuestSalt: walletKey.salt }),
         ...(location && { location }),
         ...dimensions,
+        ...(assigned && { priceTest: assigned.test }),
         ...(experimentId && { paywallPreviewTest: APPLE_PAY_PAYWALL_TEST_ID }),
         ...(country && { country }),
         ...(source && { source }),
@@ -209,6 +221,15 @@ export async function POST(request: NextRequest) {
 
     if (wallet && !session.client_secret) {
       return NextResponse.json({ error: 'Apple Pay is unavailable' }, { status: 503 });
+    }
+    if (assigned && session.livemode !== false) {
+      after(async () => {
+        try {
+          await linkPriceCheckout(adminDb, session.id, assigned);
+        } catch (error) {
+          console.error('Could not link US price checkout', error);
+        }
+      });
     }
     if (wallet && experimentId && session.livemode !== false) {
       // Finish linking before the wallet can be clicked. A passive mount is not a checkout start.

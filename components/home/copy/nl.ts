@@ -54,7 +54,7 @@ export const nl: HomeCopy = {
     },
     {
       q: "Is Tigertest gratis?",
-      a: "Elke toets kun je gratis beginnen, zonder account, en de meeste examens hebben 100 of meer gratis vragen. Een optionele eenmalige Premium-aankoop van $ 9,99 (geen abonnement) ontgrendelt de rest van de vragen en oefentoetsen (bij de DMV de laatste twee van elk) en volledige statistieken voor elk examen.",
+      a: "Elke toets kun je gratis beginnen, zonder account, en de meeste examens hebben 100 of meer gratis vragen. Een optionele eenmalige Premium-aankoop (geen abonnement) ontgrendelt de rest van de vragen en oefentoetsen (bij de DMV de laatste twee van elk) en volledige statistieken voor elk examen.",
     },
     {
       q: "Heb ik een account nodig?",

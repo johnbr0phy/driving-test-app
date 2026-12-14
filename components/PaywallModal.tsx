@@ -78,9 +78,7 @@ export function PaywallModal({
   walletPreview,
   prepareApplePay,
 }: PaywallModalProps) {
-  const localPrice = usePremiumPrice();
   const [walletPrice, setWalletPrice] = useState<string | null>(null);
-  const price = walletPrice ?? localPrice;
   const walletVisible = Boolean(walletPrice || walletPreview);
   const { t, language } = useTranslation();
   const dict = dicts[language] ?? dicts.en;
@@ -98,6 +96,11 @@ export function PaywallModal({
   const paidEmail = paidRef.current;
 
   const assignment = usePaywallExperiment(open && !passive && !isNative && !paidEmail && !designPreview, examId);
+  const localPrice = usePremiumPrice({
+    examId,
+    exposed: open && !passive && !designPreview && !isNative && !paidEmail && assignment !== undefined,
+  });
+  const price = walletPrice ?? localPrice;
   const lastAssignment = useRef(assignment);
   if (open) lastAssignment.current = assignment;
   const shown = open ? assignment : lastAssignment.current;
@@ -110,7 +113,7 @@ export function PaywallModal({
   }, [open, passive, designPreview, isNative, paidEmail]);
 
   // Do not show a different sales pitch or prepare a wallet while identity and assignment settle.
-  if (open && !passive && !designPreview && !isNative && !paidEmail && assignment === undefined) {
+  if (open && !designPreview && !isNative && !paidEmail && (!localPrice || (!passive && assignment === undefined))) {
     return (
       <Dialog open={open} onOpenChange={onOpenChange}>
         <DialogContent aria-describedby={undefined} className="sm:max-w-sm">
@@ -124,7 +127,7 @@ export function PaywallModal({
     return <SupportPaywallModal
       open={open} onOpenChange={onOpenChange} onDecline={dismiss}
       feature={feature} onUpgrade={onUpgrade} isGuest={isGuest} onSignUp={onSignUp}
-      benefits={benefits} hit={hit} paidEmail={paidEmail}
+      benefits={benefits} hit={hit} paidEmail={paidEmail} localPrice={localPrice}
       {...(prepareApplePay ? { prepareApplePay } : { walletPreview })}
     />;
   }
@@ -231,7 +234,7 @@ export function PaywallModal({
         ) : (
           <div className="flex flex-col items-center gap-2">
             {open && !passive && (prepareApplePay ?
-              <PaywallApplePay key={assignment ? "enrolled" : "standard"} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} /> : walletPreview)}
+              <PaywallApplePay key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} /> : walletPreview)}
             <Button
               onClick={handleUpgrade}
               disabled={loading || walletBusy}

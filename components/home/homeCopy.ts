@@ -131,7 +131,7 @@ const en: HomeCopy = {
     },
     {
       q: "Is Tigertest free?",
-      a: "Every test is free to start, with no account, and most exams have 100 or more free questions. An optional one-time $9.99 Premium purchase (not a subscription) unlocks the rest of the questions and practice tests (the last two of each on the DMV) and full stats on every exam.",
+      a: "Every test is free to start, with no account, and most exams have 100 or more free questions. An optional one-time Premium purchase unlocks the rest of the questions and practice tests (the last two of each on the DMV) and full stats on every exam.",
     },
     {
       q: "Do I need an account?",

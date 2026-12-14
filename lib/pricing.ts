@@ -18,7 +18,9 @@ export interface PremiumPrice {
   amount: number;
 }
 
+export const PRICE_COUNTRY_COOKIE = "tt-price-country";
 export const USD_PRICE: PremiumPrice = { currency: "usd", amount: 9.99 };
+export const US_TEST_PRICE: PremiumPrice = { currency: "usd", amount: 11.99 };
 
 /** Price by currency. */
 const PRICES: Record<string, number> = {

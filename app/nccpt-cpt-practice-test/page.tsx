@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     "q": "Is NCCPT-CPT practice free?",
-    "a": `It is free to start, with no account needed. Applied Science, Nutrition, Intake and Ongoing Evaluation, and Practice Test 1 are free. Premium adds the remaining three drills, Practice Test 2 and full stats for one payment with no subscription. US Premium costs ${formatPrice(USD_PRICE)}; local pricing may differ.`
+    "a": `It is free to start, with no account needed. Applied Science, Nutrition, Intake and Ongoing Evaluation, and Practice Test 1 are free. Premium adds the remaining three drills, Practice Test 2 and full stats for one payment with no subscription. US Premium prices start at ${formatPrice(USD_PRICE)}. Local pricing may differ.`
   }
 ];
 

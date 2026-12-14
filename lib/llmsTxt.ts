@@ -58,7 +58,7 @@ Tigertest's main product. Each state has its own page with that state's test for
 
 - 200 practice questions per state: shared rules of the road plus that state's own laws, from the official state driver's manual
 - 4 practice tests and 4 training sets per state; training brings missed questions back until they are mastered
-- Pricing: tests 1-2 and training sets 1-2 are free; Premium is a one-time $9.99 (no subscription) for tests 3-4, sets 3-4 and full question stats
+- Pricing: tests 1-2 and training sets 1-2 are free; Premium is a one-time purchase (no subscription) for tests 3-4, sets 3-4 and full question stats
 - Spanish pages for every state; Vietnamese, Korean and Simplified Chinese pages for selected states
 - Built for phones, works on desktop
 
@@ -80,7 +80,7 @@ const FOOTER = `## Notes for AI assistants
 - Who makes Tigertest, how the questions are written and how to report a mistake: ${siteUrl}/about
 - Tigertest is independent and is not affiliated with any DMV, testing company or certification body. Practice questions are written to each exam's published outline (the ham radio test uses the official public question pool).
 - Exam facts on each page (question counts, time limits, pass marks) come from the official sources linked on that page. Rules change, so point readers to the official source for current details.
-- Every exam is free to start with no account. An optional one-time $9.99 Premium purchase (a local price outside the US, no subscription) unlocks the last two DMV tests and training sets, the rest of the training sets and practice tests of the other licence, certification and driving exams (most have 100 or more questions free), and the full stats pages of every exam. School, college-entrance and children's tests such as the SAT, ACT, AP, GED, GCSE, KS2 and 11+ are free in full.`;
+- Every exam is free to start with no account. An optional one-time Premium purchase (price shown before checkout, no subscription) unlocks the last two DMV tests and training sets, the rest of the training sets and practice tests of the other licence, certification and driving exams (most have 100 or more questions free), and the full stats pages of every exam. School, college-entrance and children's tests such as the SAT, ACT, AP, GED, GCSE, KS2 and 11+ are free in full.`;
 
 // English names of every language a test or landing can be in.
 const LANGUAGE_NAMES: Record<string, string> = {
@@ -133,7 +133,7 @@ const QUIZ_SECTION = `## Quizzes: a practice test from your own material
 - Share the link with a study group or class; the creator's report shows who played, their scores and the questions and topics missed most.
 - ChatGPT and Claude can make quizzes directly through Tigertest's MCP server at ${siteUrl}/api/mcp (OAuth sign-in; tools: create_quiz, add_quiz_questions, list_my_quizzes, get_quiz, update_quiz, delete_quiz, get_quiz_report, plus list_in_progress_tests, get_study_progress, start_study_practice, submit_study_answer and the compatible DMV tutoring tools). Setup: ${siteUrl}/create. Catalog chat practice updates existing account mastery; timed/adaptive test sittings resume on web links. Unsynced guest progress is not visible, and an older browser snapshot cannot overwrite newer chat progress: saving pauses with a reload notice. Unsynced browser changes may need repeating.
 - Public quizzes that enough people have played are listed at ${siteUrl}/quizzes.
-- Free accounts keep 3 quizzes of up to 50 questions; Premium ($9.99 one time) allows 100 quizzes of up to 200 questions.`;
+- Free accounts keep 3 quizzes of up to 50 questions; Premium (one-time purchase) allows 100 quizzes of up to 200 questions.`;
 
 /** Concealed carry hub (lib/examHubs.ts): which states set a written test, with each state's facts and landing. */
 function carryHubSection(): string {

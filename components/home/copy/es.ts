@@ -53,7 +53,7 @@ export const es: HomeCopy = {
     },
     {
       q: "¿Tigertest es gratis?",
-      a: "Todos los tests se pueden empezar gratis, sin cuenta, y la mayoría de los exámenes tienen 100 o más preguntas gratis. Una compra Premium opcional de un solo pago de 9,99 $ (no es una suscripción) desbloquea el resto de las preguntas y de los tests de práctica (los dos últimos de cada uno en el DMV) y las estadísticas completas de todos los exámenes.",
+      a: "Todos los tests se pueden empezar gratis, sin cuenta, y la mayoría de los exámenes tienen 100 o más preguntas gratis. Una compra Premium opcional de un solo pago (no es una suscripción) desbloquea el resto de las preguntas y de los tests de práctica (los dos últimos de cada uno en el DMV) y las estadísticas completas de todos los exámenes.",
     },
     {
       q: "¿Necesito una cuenta?",

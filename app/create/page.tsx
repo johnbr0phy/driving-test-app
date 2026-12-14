@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "Is it free?",
-    a: "Yes. A free account keeps 3 quizzes of up to 50 questions. Premium ($9.99 once) raises that to 100 quizzes of up to 200.",
+    a: "Yes. A free account keeps 3 quizzes of up to 50 questions. A one-time Premium purchase raises that to 100 quizzes of up to 200.",
   },
   {
     q: "Which plans can add it?",

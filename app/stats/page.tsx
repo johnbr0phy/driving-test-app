@@ -398,7 +398,7 @@ function StatsContent() {
                           onClick={() => openStatsPaywall("stats_question_list", "Stats Question List")}
                           className="inline-flex items-center px-4 py-2 bg-brand text-white text-sm font-medium rounded-full hover:bg-brand-hover transition-colors shadow-lg"
                         >
-                          Unlock Premium — {price}
+                          {t("paywall.getPremium")}{price && ` · ${price}`}
                         </button>
                       </div>
                     </div>

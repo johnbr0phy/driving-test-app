@@ -230,7 +230,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
               previewOf={(item) => ({ chip: chipFor(item), text: plainStem(item.question) })}
               lockTitle={`${sorted.length - STATS_FREE_ROWS} ${tr("stats.moreQuestions")}`}
               lockSubtitle={tr("stats.unlockPremiumStats")}
-              lockCta={t.unlockPremiumFor(price)}
+              lockCta={price ? t.unlockPremiumFor(price) : tr("paywall.getPremium")}
               onUnlock={() => openPaywall("stats_question_list", "Stats Question List")}
             />
           ) : (

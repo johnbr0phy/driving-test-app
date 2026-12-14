@@ -2,6 +2,7 @@
 
 import { knownPremiumPrice, priceCheckoutFields } from "@/lib/localPrice";
 import { stripeUnitAmount } from "@/lib/pricing";
+import { rememberCheckout } from "@/lib/checkoutRetry";
 import { auth } from "@/lib/firebase";
 import { getAccountDoc } from "@/lib/accountLoad";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
@@ -142,6 +143,7 @@ export async function startCheckout(opts: CheckoutOptions): Promise<void> {
     if (typeof data?.checkoutUrl === "string" && data.checkoutUrl) {
       trackCheckoutStep("begin_checkout", context(), feature, data.checkoutPrice);
       failure = "redirect";
+      rememberCheckout(opts, !current);
       window.location.href = data.checkoutUrl;
     } else {
       trackCheckoutStep("checkout_error", context(), feature, "invalid_response");

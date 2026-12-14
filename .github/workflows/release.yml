@@ -8,12 +8,21 @@ name: Release to production
 # job moves `production` it calls deploy-production.yml, which builds on a free
 # runner and uploads the result, and skips when nothing the site uses changed.
 #
-# GitHub runs scheduled jobs late or drops them when it is busy (Dec 1 2026:
-# two slots never ran and a sign-in fix sat on main overnight). The hourly
-# catch-up slot releases only when the oldest commit waiting on main was merged
-# more than 6 hours ago, so a dropped slot costs hours, not a day, and on a
-# normal day it does nothing (no extra builds).
+# GitHub runs scheduled jobs late or drops them, and for this repo it is the
+# norm, not the exception: since Dec 2 it fired 4 to 6 of this workflow's 27
+# daily slots, at random times, often hours late (Dec 13: nothing from 14:22 to
+# 02:10 UTC; the Monday SEO audit due 08:17 UTC ran at 21:54 UTC on Dec 7). So
+# the slots below are best effort, and releases also hang off an event GitHub
+# does deliver: every finished Checks run on main. That run ships only when the
+# oldest commit waiting on main was merged 3 or more hours ago, so a busy day
+# still releases about every 3 hours, never once per merge (each deploy can
+# fall back to a paid Vercel build). Commits merged after the last release of a
+# day wait for the next merge, a slot or the hourly catch-up (6 hours).
 on:
+  workflow_run:
+    workflows: [Checks]
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: "7 13 * * *"   # 8:07 ET
     - cron: "7 19 * * *"   # 14:07 ET
@@ -43,7 +52,11 @@ jobs:
         id: move
         env:
           GH_TOKEN: ${{ github.token }}
-          CATCH_UP: ${{ github.event.schedule == '37 * * * *' }}
+          # Seconds the oldest waiting commit must have waited: 6 h for the
+          # hourly catch-up, 3 h after a Checks run, none for a slot or by hand.
+          # Any finished Checks run starts this (failed or cancelled too): the
+          # step ships the newest green commit, whatever the run's own result.
+          MIN_WAIT: ${{ github.event.schedule == '37 * * * *' && '21600' || github.event_name == 'workflow_run' && '10800' || '0' }}
         run: |
           set -euo pipefail
           SHA=$(gh run list --workflow checks.yml --branch main --event push --status success --limit 1 --json headSha --jq '.[0].headSha // ""')
@@ -54,11 +67,13 @@ jobs:
             if [ "$CUR" = "$SHA" ]; then echo "production is already at $SHA."; exit 0; fi
             if git merge-base --is-ancestor "$SHA" "$CUR"; then echo "production ($CUR) is already past $SHA."; exit 0; fi
             if ! git merge-base --is-ancestor "$CUR" "$SHA"; then echo "production ($CUR) is not behind main; fix it by hand."; exit 1; fi
-            if [ "$CATCH_UP" = "true" ]; then
-              OLDEST=$(git log --reverse --format=%ct "$CUR..$SHA" | head -1)
+            if [ "$MIN_WAIT" -gt 0 ]; then
+              # --first-parent: a merge commit carries the merge time; the PR branch
+              # commits under it can be days old.
+              OLDEST=$(git log --first-parent --reverse --format=%ct "$CUR..$SHA" | head -1)
               WAITED=$(( $(date +%s) - OLDEST ))
-              if [ "$WAITED" -lt 21600 ]; then echo "Catch-up: oldest waiting commit is $((WAITED / 60)) min old; the regular slots will ship it."; exit 0; fi
-              echo "Catch-up: a commit has waited $((WAITED / 3600)) h; releasing."
+              if [ "$WAITED" -lt "$MIN_WAIT" ]; then echo "Waiting: oldest waiting commit is $((WAITED / 60)) min old, under $((MIN_WAIT / 3600)) h."; exit 0; fi
+              echo "A commit has waited $((WAITED / 60)) min; releasing."
             fi
           fi
           git push origin "$SHA:refs/heads/production"

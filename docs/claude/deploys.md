@@ -5,7 +5,7 @@ How a merge to main reaches www.tigertest.io, and how to undo the Dec 2026 move 
 ## The path
 
 1. **Merge to main.** `.github/workflows/checks.yml` runs on the push.
-2. **Release** (`.github/workflows/release.yml`). At 8:07, 14:07 and 20:07 ET, and in an hourly catch-up that ships only when a commit has waited over 6 hours, it moves the `production` branch to the newest main commit whose checks passed. Run it by hand ("Run workflow") to ship now.
+2. **Release** (`.github/workflows/release.yml`). After every Checks run on main once the oldest waiting commit has waited 3 hours, at 8:07, 14:07 and 20:07 ET, and in an hourly catch-up that ships only when a commit has waited over 6 hours, it moves the `production` branch to the newest main commit whose checks passed. Run it by hand ("Run workflow") to ship now. GitHub fires only a few of the scheduled slots, often hours late, which is why the Checks trigger exists.
 3. **Deploy** (`.github/workflows/deploy-production.yml`). When the release moved `production` it calls this workflow (a push made with the workflow token starts no other workflow, so `on: push` would never see it). It also runs on a hand push to `production` and by hand. It:
    - checks out `production`;
    - asks the Vercel API for the commit of the newest ready production deploy (`meta.deployedSha`, which this workflow sets, or `meta.githubCommitSha` on older Git deploys) and skips when `scripts/site-files-changed.sh` lists nothing between the two (docs, tests, tools, bots, `.github`, mobile and `*.md` don't count). The same script backs `scripts/vercel-ignore-build.sh`;

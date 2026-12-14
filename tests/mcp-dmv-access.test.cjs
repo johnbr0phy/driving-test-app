@@ -71,3 +71,24 @@ test('Premium users start Set 3 after mastering Sets 1 and 2', async () => {
   assert.equal(result.progress.set, 3);
   assert.ok(questions(3).some(q => q.questionId === result.question.questionId));
 });
+
+test('a reset needs fresh access before it can clear DMV progress', async () => {
+  const { resetTrainingSet } = require('../lib/server/progress.ts');
+  for (const id of [1, 2, 3, 4]) {
+    for (const paid of [false, true]) {
+      const uid = `reset-${id}-${paid}`;
+      const progress = mastered(id);
+      learner(uid, { [id]: progress }, paid);
+      const result = await resetTrainingSet(uid, id);
+      const sets = users.get(uid).trainingSets;
+      if (id >= 3 && !paid) {
+        assert.equal(result.ok, false);
+        assert.equal(result.code, 'PREMIUM_REQUIRED');
+        assert.deepEqual(sets[id], mastered(id));
+      } else {
+        assert.deepEqual(result, { ok: true, data: { setId: id } });
+        assert.deepEqual(sets[id], { masteredIds: [], wrongQueue: [] });
+      }
+    }
+  }
+});

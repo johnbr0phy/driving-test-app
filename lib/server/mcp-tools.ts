@@ -634,7 +634,7 @@ const tools: ToolEntry[] = [
   {
     name: 'reset_training_set',
     description:
-      'Resets a training set — clears all mastery and wrong queue data for that set. DESTRUCTIVE. You MUST confirm with the user before calling. The `confirm: true` argument is required.',
+      'Clears all mastery and queued mistakes for a training set. Restarting sets 3 and 4 requires Premium. DESTRUCTIVE. You MUST confirm with the user before calling. The `confirm: true` argument is required.',
     register(server, ctx) {
       server.registerTool(
         'reset_training_set',

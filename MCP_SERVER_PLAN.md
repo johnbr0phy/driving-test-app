@@ -154,7 +154,7 @@ Tools:
 
 17. **`reset_training_set`**
     - Args: `setId`, `confirm: true` (required)
-    - Behavior: Clears `masteredIds` and `wrongQueue` for that set. Required `confirm: true` param prevents accidents.
+    - Behavior: Requires `confirm: true`. Clears `masteredIds` and `wrongQueue` only if a fresh start is available. For free accounts, sets 3 and 4 return `PREMIUM_REQUIRED` and retain progress.
 
 ### Phase 7: State and language tools
 

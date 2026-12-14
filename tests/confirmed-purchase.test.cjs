@@ -6,7 +6,7 @@ const Module = require('node:module');
 const user = { getIdToken: async () => 'test-token' };
 let eligible = true;
 const load = Module._load;
-let reportConfirmedPurchase;
+let reportConfirmedPurchase, trackViewItem, localPrice;
 try {
   Module._load = function (id, ...args) {
     if (id === '@/lib/firebase') return { auth: { currentUser: user } };
@@ -15,6 +15,8 @@ try {
     return load.call(this, id, ...args);
   };
   ({ reportConfirmedPurchase } = require('../lib/confirmedPurchase.ts'));
+  ({ trackViewItem } = require('../lib/analytics.ts'));
+  localPrice = require('../lib/localPrice.ts');
 } finally {
   Module._load = load;
 }
@@ -60,6 +62,26 @@ test('pending webhook and network errors retry, then concurrent handlers and rep
   assert.deepEqual([payload.exam_id, payload.checkout_item, payload.checkout_device, payload.buyer_state, payload.first_source],
     ['rbt', 'set_4', 'desktop', 'guest', 'search']);
   assert.equal(JSON.parse(localStorage.getItem('tigertest-reported-purchases'))[0], id);
+});
+
+test('a failed price lookup after returning cannot replace the paid amount with the default US price', async t => {
+  const id = 'cs_test_price_return';
+  const events = browser(t, async url => {
+    if (url === '/api/price') return new Response(null, { status: 503 });
+    assert.equal(url, '/api/stripe/purchase-receipt');
+    return Response.json({ transactionId: id, currency: 'USD', value: 11.99, checkoutDevice: 'mobile', buyerState: 'signed_in' });
+  });
+  await localPrice.loadPremiumPrice();
+  assert.equal(localPrice.knownPremiumPrice().amount, 9.99);
+  assert.deepEqual(localPrice.priceCheckoutFields(), {}, 'a fallback must not override country pricing');
+  trackViewItem('rbt_dashboard');
+  await reportConfirmedPurchase(id);
+  assert.deepEqual(events.map(e => e[1]), ['view_item', 'purchase']);
+  const view = events[0][2], purchase = events[1][2];
+  assert.equal(view.value, undefined);
+  assert.equal(view.items[0].price, undefined);
+  assert.deepEqual([purchase.transaction_id, purchase.value, purchase.currency], [id, 11.99, 'USD']);
+  assert.equal(purchase.items[0].price, 11.99);
 });
 
 test('ineligible browsers make no receipt request and do not report a purchase', async t => {

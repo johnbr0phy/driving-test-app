@@ -1,6 +1,6 @@
 # US Premium price test
 
-Premium remains a single purchase. There is no change to access. This test is **off by default**. Set the server variable `US_PREMIUM_PRICE_TEST` on the deployment being tested and rebuild so public structured data matches the checkout mode.
+Premium remains a single purchase. There is no change to access. This test is **off by default**. **Before enabling the split**, update the public $9.99 copy listed below. Set the server variable `US_PREMIUM_PRICE_TEST` on the deployment being tested and rebuild so public structured data matches the checkout mode.
 
 | Setting | US web offer | Report |
 |---|---|---|
@@ -45,4 +45,4 @@ node --test tests/us-premium-price.test.cjs tests/guest-checkout-flow.test.cjs t
 
 Unset the flag and redeploy to end enrollment. Existing Stripe sessions can still settle at the price already accepted. The webhook continues recording them. Start a fresh experiment version before rerunning a finished comparison.
 
-Price wording in the terms, About, developer and quiz pages, homepage and DMV FAQs, exam facts, connector responses and llms.txt no longer promises one fixed US price. The healthcare and selected professional landing FAQs use the US starting price. US structured offers show the range during a split. The terms retain the tax and refund provisions. The privacy page explains how first exposure and purchase outcomes are linked.
+The homepage, About, developer and quiz pages, DMV and exam FAQs, exam facts, translations and llms.txt still advertise a single $9.99 US price. Keep that copy for the baseline. Before enabling the split, update those prices to reflect both offers and check them against the paywall. The structured US offer already shows the range in split mode.

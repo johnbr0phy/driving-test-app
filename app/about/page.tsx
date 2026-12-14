@@ -120,8 +120,8 @@ export default function AboutPage() {
           <section>
             <h2 className={h2}>What it costs</h2>
             <p className={p}>
-              Every exam is free to start, with no account and no card. Premium is an optional one-time purchase
-              that covers the whole site. You see the price before you pay. There is no subscription.
+              Every exam is free to start, with no account and no card. Premium is an optional one-time purchase, $9.99
+              in the US and a local price elsewhere, and it covers the whole site. There is no subscription.
             </p>
             <ul className={`${p} mt-4 list-disc pl-6 space-y-2`}>
               <li>

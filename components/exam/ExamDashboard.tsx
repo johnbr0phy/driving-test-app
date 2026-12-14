@@ -28,6 +28,7 @@ import { ExamConfig, TrainingPart, examFamilyId, examLandingPath, examTestLength
 import { useTestSetMigration } from "@/hooks/useTestSetMigration";
 import { ExamStateLine, ExamStatePrompt } from "@/components/exam/ExamStatePicker";
 import { LanguageLabel, TestLanguageChoice, TestSettingsLine } from "@/components/TestLanguageChoice";
+import { LastMinutePrep } from "@/components/prep/LastMinutePrep";
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { ClassMissRecovery } from "@/components/exam/ClassMissRecovery";
 import { TeachNudge } from "@/components/TeachNudge";
@@ -482,6 +483,17 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             ))}
           <TeachNudge dashboardKey={exam.id} examId={exam.variantOf ?? exam.id} done={completedSteps} />
         </div>
+
+        {locks.settled && (
+          <LastMinutePrep
+            key={`${exam.id}:${lang}:${user?.uid}:${locks.paid}`}
+            source={{ kind: "v1", exam: source }}
+            lang={lang}
+            unlocked={locks.paid}
+            communityOn={communityOn}
+            onUnlock={paywall.open}
+          />
+        )}
 
         <div className="mb-6 space-y-2">
           {(() => {

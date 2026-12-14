@@ -17,6 +17,7 @@ import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { SupportPaywallModal } from "@/components/SupportPaywallModal";
 import type { PaywallHit } from "@/lib/paywallTestIds";
 import { usePaywallExperiment } from "@/hooks/usePaywallExperiment";
+import { prepCopy } from "@/lib/prepCopy";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { PaywallApplePay } from "@/components/PaywallApplePay";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
@@ -133,6 +134,9 @@ export function PaywallModal({
   }
 
   const tigerId = getExamById(examId)?.variantOf ?? examId;
+  const prep = prepCopy[language];
+  const bullets = benefits ?? dict.paywall.benefits;
+  const offer = feature === "quizzes" ? bullets : [...bullets, `${prep.title} · 10 / 20 / 30 ${prep.questions}`];
   const handleUpgrade = async () => {
     if (loading || walletBusy) return;
     setLoading(true);
@@ -173,7 +177,7 @@ export function PaywallModal({
               {t("paywall.whatYouGet")}
             </div>
             <ul className="space-y-2.5">
-              {(benefits ?? dict.paywall.benefits).map((benefit, index) => (
+              {offer.map((benefit, index) => (
                 <li key={index} className="flex items-center gap-2.5 text-sm text-gray-800 dark:text-gray-100">
                   <CheckCircle className="h-5 w-5 text-green-600 dark:text-green-400 fill-green-100 dark:fill-green-900 flex-shrink-0" />
                   <span>{benefit}</span>

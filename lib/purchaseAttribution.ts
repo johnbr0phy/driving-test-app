@@ -23,6 +23,7 @@ const FEATURE_LABELS: Record<string, string> = {
   // sends it for the third too (both are locked).
   training_set_4: "DMV training sets 3 and 4",
   practice_test_4: "DMV practice tests 3 and 4",
+  last_minute_prep: "DMV Last-Minute Prep",
   stats_page: "DMV stats page",
   full_stats: "DMV stats page",
   results_page: "Results page",
@@ -50,6 +51,7 @@ export function paywallHitFeature(key: string): string {
   const [location, item = ""] = key.split(":");
   if (location === "results_page") return location;
   if (purchaseExam(location) !== "dmv") return location; // v2: "sat_dashboard" is both
+  if (item === "last_minute_prep") return item;
   if (/^set_\d+$/.test(item)) return "training_set_4";
   if (/^test_\d+$/.test(item)) return "practice_test_4";
   if (/drill/.test(item) && item !== "results_drill_rates") return "drill";

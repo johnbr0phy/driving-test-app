@@ -156,7 +156,7 @@ export function examOffers(examId: string, currency = "USD") {
         ? { "@type": "AggregateOffer", lowPrice: String(premium.amount), highPrice: String(US_TEST_PRICE.amount) }
         : { "@type": "Offer", price: String(premium.amount) }),
       name: "Tigertest Premium",
-      description: `One-time purchase, no subscription. Unlocks ${adds} and full stats on every exam.`,
+      description: `One-time purchase, no subscription. Unlocks ${adds} and full stats on every exam. Includes longer Last-Minute Prep rounds.`,
       priceCurrency: premium.currency.toUpperCase(),
     },
   ];

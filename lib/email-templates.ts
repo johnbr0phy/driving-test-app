@@ -179,6 +179,7 @@ export function purchaseWelcomeHtml(
           : [p(`Premium is on the Tigertest account you already had with <strong style="font-weight: 600;">${esc(opts.guest.email)}</strong>. Sign in with that address to use it.`)]
         : []),
       p("Premium includes the DMV's extra training sets and practice tests, and full stats on exams where those require paid access."),
+      ...(v.hasPremium ? [p("Choose Last-Minute Prep on your dashboard to review mistakes and weak topics without changing your scores.")] : []),
       ...(knownPaidStats ? [p(`Start with your full ${v.shortName} stats.`)] : []),
       ...(isV2 && v.hasPremium
         ? [p(`You can now use these ${esc(v.shortName)} practice activities.`), ul(v.premiumBenefits)]

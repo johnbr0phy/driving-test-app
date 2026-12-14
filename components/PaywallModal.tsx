@@ -18,13 +18,13 @@ import { SupportPaywallModal } from "@/components/SupportPaywallModal";
 import type { PaywallHit } from "@/lib/paywallTestIds";
 import { usePaywallExperiment } from "@/hooks/usePaywallExperiment";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
-import { PaywallApplePay } from "@/components/PaywallApplePay";
-import type { ApplePayCheckout } from "@/lib/startCheckout";
+import { PaywallWallet } from "@/components/PaywallWallet";
+import type { WalletCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import { guestPaidEmail } from "@/lib/guestPaidHint";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { getExamById } from "@/lib/exams";
-import { warmPaywallApplePay } from "@/lib/paywallStripe";
+import { warmPaywallWallet } from "@/lib/paywallStripe";
 
 interface PaywallModalBaseProps {
   open: boolean;
@@ -51,7 +51,7 @@ interface PaywallModalBaseProps {
   passive?: boolean;
 }
 type PaywallModalProps = PaywallModalBaseProps & (
-  | { prepareApplePay: () => Promise<ApplePayCheckout>; designPreview?: undefined; previewHit?: never; walletPreview?: never }
+  | { prepareApplePay: () => Promise<WalletCheckout>; designPreview?: undefined; previewHit?: never; walletPreview?: never }
   | { designPreview: "classic" | "john"; previewHit?: PaywallHit; prepareApplePay?: never; walletPreview?: React.ReactNode }
 );
 
@@ -109,7 +109,7 @@ export function PaywallModal({
   const shownHeadline = RETURN_HEADLINES[hit] ?? headline;
   const dismiss = () => onOpenChange(false);
   useEffect(() => {
-    if (open && !passive && !designPreview && !isNative && !paidEmail) warmPaywallApplePay();
+    if (open && !passive && !designPreview && !isNative && !paidEmail) warmPaywallWallet();
   }, [open, passive, designPreview, isNative, paidEmail]);
 
   // Do not show a different sales pitch or prepare a wallet while identity and assignment settle.
@@ -234,7 +234,7 @@ export function PaywallModal({
         ) : (
           <div className="flex flex-col items-center gap-2">
             {open && !passive && (prepareApplePay ?
-              <PaywallApplePay key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} /> : walletPreview)}
+              <PaywallWallet key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} /> : walletPreview)}
             <Button
               onClick={handleUpgrade}
               disabled={loading || walletBusy}

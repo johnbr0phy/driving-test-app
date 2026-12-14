@@ -3,15 +3,21 @@ import type {
   StripeCheckoutLoadActionsResult, StripeCheckoutSession,
 } from "@stripe/stripe-js";
 import type { ResolvedTheme } from "@/contexts/ThemeContext";
-import type { ApplePayCheckout } from "@/lib/startCheckout";
+import type { WalletCheckout, WalletMethod } from "@/lib/startCheckout";
 import { isNativeApp } from "@/lib/native-app";
 
-export function canOfferApplePay(): boolean {
+function googlePayEnabled() {
+  return process.env.NEXT_PUBLIC_PAYWALL_GOOGLE_PAY !== "off";
+}
+
+// Quick browser capability check only. Stripe decides whether a usable wallet exists.
+export function canOfferWallet(): boolean {
   if (typeof window === "undefined" || !window.isSecureContext || isNativeApp()) return false;
-  const applePay = (window as Window & {
-    ApplePaySession?: { canMakePayments(): boolean };
-  }).ApplePaySession;
   try {
+    if (googlePayEnabled() && typeof window.PaymentRequest === "function") return true;
+    const applePay = (window as Window & {
+      ApplePaySession?: { canMakePayments(): boolean };
+    }).ApplePaySession;
     return applePay?.canMakePayments() === true;
   } catch {
     // Some embedded browsers expose the API but disallow payments.
@@ -19,9 +25,27 @@ export function canOfferApplePay(): boolean {
   }
 }
 
+/** Both the session-free probe and live element must ask for the same wallets. */
+export function walletOptions() {
+  return {
+    paymentMethodOrder: ["apple_pay", "google_pay"],
+    paymentMethods: {
+      applePay: "auto", googlePay: googlePayEnabled() ? "auto" : "never",
+      link: "never", paypal: "never", amazonPay: "never", klarna: "never",
+    } as const,
+  };
+}
+
+export function availableWallets(methods?: { applePay?: boolean; googlePay?: boolean } | null): WalletMethod[] {
+  const wallets: WalletMethod[] = [];
+  if (methods?.applePay) wallets.push("apple_pay");
+  if (googlePayEnabled() && methods?.googlePay) wallets.push("google_pay");
+  return wallets;
+}
+
 // Never replace a shown price with a different wallet amount, even across tabs,
 // changed offers or a late Stripe update. Hosted checkout remains available.
-function matchesQuote(payment: ApplePayCheckout, session: StripeCheckoutSession): boolean {
+function matchesQuote(payment: WalletCheckout, session: StripeCheckoutSession): boolean {
   return payment.isCurrentOffer() && session.id === payment.sessionId && session.status.type === "open" &&
     !!payment.quote && session.currency.toLowerCase() === payment.quote.currency &&
     session.total.total.minorUnitsAmount === payment.quote.minorUnitsAmount;
@@ -29,9 +53,9 @@ function matchesQuote(payment: ApplePayCheckout, session: StripeCheckoutSession)
 
 interface WalletView {
   load: () => Promise<Stripe | null>;
-  /** Whether Stripe would show Apple Pay here, asked without a Checkout Session. */
+  /** Whether Stripe would show a supported wallet here, without a Checkout Session. */
   available: (stripe: Stripe) => Promise<boolean>;
-  prepare: () => Promise<ApplePayCheckout>;
+  prepare: () => Promise<WalletCheckout>;
   /** The account's Premium as this tab knows it. */
   alreadyPremium: () => boolean;
   /** Stop a wallet payment for an account that already has Premium. */
@@ -49,7 +73,7 @@ function appearance(theme: ResolvedTheme): Appearance {
 }
 
 /** The Stripe-owned iframe renders the button and presents the system wallet. */
-export function mountPaywallApplePay(container: HTMLElement, view: WalletView, theme: ResolvedTheme) {
+export function mountPaywallWallet(container: HTMLElement, view: WalletView, theme: ResolvedTheme) {
   let active = true;
   let confirming = false;
   let completed = false;
@@ -68,8 +92,7 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
       view.show(null);
       return;
     }
-    // ApplePaySession.canMakePayments() is true on Apple devices with no card.
-    // Ask Stripe first so those browsers never create a Checkout Session.
+    // A browser wallet API alone doesn't establish that the buyer has a card.
     if (!(await view.available(stripe))) {
       if (active) view.show(null);
       return;
@@ -86,53 +109,53 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
       elementsOptions: { loader: "never", appearance: appearance(theme) },
     });
     let actions: Extract<StripeCheckoutLoadActionsResult, { type: "success" }>["actions"] | undefined;
-    let available = false;
+    let wallets: WalletMethod[] = [];
     function showIfReady() {
-      if (!active || !available || !actions) return;
+      if (!active || !wallets.length || !actions) return;
       const session = actions.getSession();
       view.show(payment.isCurrentBuyer() && matchesQuote(payment, session) ? session.total.total.amount : null);
     }
     element = checkout.createExpressCheckoutElement({
       buttonHeight: 48,
       buttonTheme: undefined, // Inherit the live Checkout appearance.
-      buttonType: { applePay: "plain" },
-      layout: { maxColumns: 1, maxRows: 1 },
-      paymentMethodOrder: ["apple_pay"],
-      paymentMethods: {
-        applePay: "auto", googlePay: "never", link: "never",
-        paypal: "never", amazonPay: "never", klarna: "never",
-      },
+      buttonType: { applePay: "plain", googlePay: "plain" },
+      layout: { maxColumns: 1, maxRows: 2 },
+      ...walletOptions(),
     });
     element.on("ready", ({ availablePaymentMethods }) => {
-      available = availablePaymentMethods?.applePay === true;
-      if (available) showIfReady();
+      wallets = availableWallets(availablePaymentMethods);
+      if (wallets.length) showIfReady();
       else if (active) view.show(null);
     });
     element.on("loaderror", () => {
-      available = false;
+      wallets = [];
       if (active) view.show(null);
     });
 
     // Checkout-bound Elements first expose customer intent on cancel or confirm.
     // Session preparation and a ready button never count as a click; a
     // cancelled sheet is a click only, and only an approved payment starts checkout.
-    function noteClick() {
+    function noteClick(method?: WalletMethod) {
       if (clicked) return;
       clicked = true;
-      payment.onClick();
+      payment.onClick(method);
     }
-    function noteStart() {
-      noteClick();
+    function noteStart(method: WalletMethod) {
+      noteClick(method);
       if (started) return;
       started = true;
-      payment.onConfirm();
+      payment.onConfirm(method);
     }
     element.on("cancel", () => {
-      if (active && available && actions && !confirming && !completed && payment.isCurrentBuyer()) noteClick();
+      if (active && wallets.length && actions && !confirming && !completed && payment.isCurrentBuyer()) {
+        // Stripe's cancel event doesn't identify which wallet was opened.
+        noteClick(wallets.length === 1 ? wallets[0] : undefined);
+      }
     });
     element.on("confirm", async event => {
       if (confirming || completed) return;
-      if (!active || !available || !actions || view.disabled() || !payment.isCurrentBuyer()) {
+      const method = wallets.find(wallet => wallet === event.expressPaymentType);
+      if (!active || !method || !actions || view.disabled() || !payment.isCurrentBuyer()) {
         event.paymentFailed({ reason: "fail" });
         if (active) view.show(null);
         return;
@@ -140,7 +163,7 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
       confirming = true;
       view.busy(true);
       try {
-        noteClick();
+        noteClick(method);
         // The session was checked when it was made. Premium bought since, in
         // another tab or on another device, must not be charged again.
         if (view.alreadyPremium() || await payment.alreadyPremium()) {
@@ -154,11 +177,11 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
           if (active) view.show(null);
           return;
         }
-        noteStart();
+        noteStart(method);
         const email = event.billingDetails?.email?.trim() || session.email;
         if (payment.isGuest && !email) {
           event.paymentFailed({ reason: "invalid_payment_data" });
-          payment.onError?.();
+          payment.onError(method);
           if (active) view.show(null);
           return;
         }
@@ -168,17 +191,18 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
         });
         if (result.type === "error") {
           event.paymentFailed({ reason: "fail" });
-          payment.onError?.();
+          payment.onError(method);
           if (active) view.error(result.error.message);
         } else {
           completed = true;
-          // The existing return page verifies the session and claims guest access.
+          // Once charged, a later offer change must not interrupt this buyer's
+          // return page, which verifies the session and claims guest access.
           if (payment.isCurrentBuyer()) view.complete(payment.returnUrl);
           else if (active) view.show(null);
         }
       } catch {
         event.paymentFailed({ reason: "fail" });
-        payment.onError?.();
+        payment.onError(method);
         if (active) view.show(null);
       } finally {
         confirming = false;
@@ -194,7 +218,7 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
       return;
     }
     const session = loaded.actions.getSession();
-    if (session.id !== payment.sessionId || session.status.type !== "open" || !payment.isCurrentBuyer()) {
+    if (!matchesQuote(payment, session) || !payment.isCurrentBuyer()) {
       view.show(null);
       return;
     }
@@ -202,7 +226,7 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
     showIfReady();
   }
 
-  // Failure to initialise Apple Pay leaves the existing checkout available.
+  // A failed wallet setup leaves the hosted checkout available.
   void mount().catch(() => { if (active) view.show(null); });
   return {
     setTheme(next: ResolvedTheme) {

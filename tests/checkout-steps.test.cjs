@@ -7,7 +7,7 @@ const { checkoutDeviceFor, checkoutItemId, checkoutExamId } = require('../lib/ch
 
 const auth = {};
 const originalLoad = Module._load;
-let startCheckout, prepareApplePayCheckout, trackPaywallDismissed, paywall;
+let startCheckout, prepareWalletCheckout, trackPaywallDismissed, paywall;
 try {
   Module._load = function(request, parent, main) {
     if (request === '@/lib/firebase') return { auth };
@@ -15,7 +15,7 @@ try {
     if (request === '@/lib/enrollment') return { getBrowserId: () => 'example-browser-42' };
     return originalLoad.call(this, request, parent, main);
   };
-  ({ startCheckout, prepareApplePayCheckout } = require('../lib/startCheckout.ts'));
+  ({ startCheckout, prepareWalletCheckout } = require('../lib/startCheckout.ts'));
   paywall = require('../lib/paywallExperiment.ts');
   ({ trackPaywallDismissed } = require('../lib/analytics.ts'));
 } finally { Module._load = originalLoad; }
@@ -253,8 +253,8 @@ test('wallet preparation stays out of the funnel until the buyer opens the sheet
   storage.set('tigertest-' + paywallTest, JSON.stringify({id, hit: 1, hitAt: Date.now()}));
   response = () => Response.json({ sessionId: 'cs_wallet', clientSecret: 'cs_wallet_secret_example',
     returnUrl: 'https://www.tigertest.io/rbt/dashboard?session_id=cs_wallet&success=true' });
-  const checkout = await prepareApplePayCheckout({ ...opts, returnPath: '/rbt/dashboard' });
-  assert.equal(requests[0].checkoutMode, 'apple_pay');
+  const checkout = await prepareWalletCheckout({ ...opts, returnPath: '/rbt/dashboard' });
+  assert.equal(requests[0].checkoutMode, 'wallet');
   // The John test has ended: a browser enrolled before the end prepares its wallet outside it.
   assert.equal(requests[0].paywallTest, undefined);
   assert.equal(requests[0].paywallPreviewId, undefined);
@@ -262,14 +262,16 @@ test('wallet preparation stays out of the funnel until the buyer opens the sheet
   assert.equal(checkout.isGuest, true);
   assert.equal(window.location.href, undefined);
   assert.deepEqual(events, []);
-  // A cancelled Apple Pay sheet is a click only: no begin_checkout.
-  checkout.onClick();
+  // A cancelled wallet sheet is a click only: no begin_checkout.
+  checkout.onClick('google_pay');
   assert.deepEqual(events.map(e => e.name), ['checkout_click']);
   assert.equal(events[0].params.checkout_item, opts.itemId);
+  assert.equal(events[0].params.payment_type, 'google_pay');
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(requests.length, 1, 'cancel records no wallet_started');
-  checkout.onConfirm();
+  checkout.onConfirm('google_pay');
   assert.deepEqual(events.map(e => e.name), ['checkout_click', 'begin_checkout']);
+  assert.equal(events[1].params.payment_type, 'google_pay');
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(requests.length, 1, 'confirm records no wallet_started either');
   assert.equal(await checkout.alreadyPremium(), false, 'a guest has no account to check');
@@ -278,6 +280,20 @@ test('wallet preparation stays out of the funnel until the buyer opens the sheet
   checkout.onClick();
   checkout.onConfirm();
   assert.equal(events.length, 2);
+});
+
+test('a declined analytics choice still lets a guest check out with Google Pay without tracking the wallet', async () => {
+  document.cookie = 'tt-cc=US; tt-consent=denied';
+  response = () => Response.json({ sessionId: 'cs_wallet', clientSecret: 'cs_wallet_secret_example',
+    returnUrl: 'https://www.tigertest.io/rbt/dashboard?session_id=cs_wallet&success=true' });
+  const checkout = await prepareWalletCheckout(opts);
+  checkout.onClick('google_pay');
+  checkout.onConfirm('google_pay');
+  checkout.onError('google_pay');
+  assert.deepEqual(events, []);
+  assert.equal(requests[0].checkoutMode, 'wallet');
+  assert.equal(requests[0].checkoutDevice, undefined);
+  assert.equal(requests[0].checkoutItem, undefined);
 });
 
 test('v1 results and drill paywalls report their own exam, the DMV keeps its bare names', () => {
@@ -305,9 +321,9 @@ test('v1 results and drill paywalls report their own exam, the DMV keeps its bar
 test('unavailable wallet and invalid wallet returns do not redirect, alert or report a checkout', async () => {
   global.alert = () => assert.fail('wallet setup must leave the normal checkout available');
   response = () => new Response(null, { status: 503 });
-  await assert.rejects(prepareApplePayCheckout(opts));
+  await assert.rejects(prepareWalletCheckout(opts));
   response = () => Response.json({ sessionId: 'cs_bad', clientSecret: 'example', returnUrl: 'https://example.org/' });
-  await assert.rejects(prepareApplePayCheckout(opts));
+  await assert.rejects(prepareWalletCheckout(opts));
   assert.deepEqual(events, []);
   assert.equal(window.location.href, undefined);
 });
@@ -325,13 +341,13 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
       return Response.json({ test: testId, ...offer });
     }
     requests.push(data);
-    return Response.json(data.checkoutMode === 'apple_pay' ? {
+    return Response.json(data.checkoutMode === 'wallet' ? {
       sessionId: 'cs_s', clientSecret: 'secret', returnUrl: 'https://www.tigertest.io/rbt/dashboard?success=true',
     } : { checkoutUrl: 'https://checkout.stripe.test/' });
   };
   await loadPremiumPrice();
   assert.equal((await loadPremiumPrice(true)).amount, 9.99, 'gift price is independent');
-  const wallet = await prepareApplePayCheckout(opts);
+  const wallet = await prepareWalletCheckout(opts);
   assert.equal(exposures.length, 0, 'wallet preparation alone is not a visible offer');
   assert.equal(wallet.isCurrentBuyer(), true);
   assert.deepEqual(wallet.quote, { currency: 'usd', minorUnitsAmount: 1199 });
@@ -345,7 +361,7 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
   }
   document.cookie = 'tt-cc=US; tt-consent=denied';
   assert.equal(wallet.isCurrentOffer(), false);
-  const replacement = await prepareApplePayCheckout(opts);
+  const replacement = await prepareWalletCheckout(opts);
   assert.deepEqual(replacement.quote, { currency: 'usd', minorUnitsAmount: 999 });
   assert.equal(requests[2].priceOffer, undefined);
   assert.deepEqual(requests[2].displayedPrice, { currency: 'usd', amount: 9.99 });

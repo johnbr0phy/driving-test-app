@@ -3,26 +3,26 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import { useTheme } from "@/contexts/ThemeContext";
 import { useTranslation } from "@/contexts/LanguageContext";
-import { loadPaywallStripe, probePaywallApplePay } from "@/lib/paywallStripe";
+import { loadPaywallStripe, probePaywallWallet } from "@/lib/paywallStripe";
 import { useStore } from "@/store/useStore";
-import type { ApplePayCheckout } from "@/lib/startCheckout";
-import { canOfferApplePay, mountPaywallApplePay } from "@/lib/paywallApplePay";
+import type { WalletCheckout } from "@/lib/startCheckout";
+import { canOfferWallet, mountPaywallWallet } from "@/lib/paywallWallet";
 
 interface Props {
-  prepare: () => Promise<ApplePayCheckout>;
+  prepare: () => Promise<WalletCheckout>;
   disabled?: boolean;
   onBusyChange?: (busy: boolean) => void;
   onTotalChange?: (price: string | null) => void;
 }
 
-export function PaywallApplePay({ prepare, disabled = false, onBusyChange, onTotalChange }: Props) {
+export function PaywallWallet({ prepare, disabled = false, onBusyChange, onTotalChange }: Props) {
   const { resolvedTheme } = useTheme();
   const { t } = useTranslation();
   // Shown in place of a second charge; the page shows Premium once reloaded.
   const alreadyPremiumText = useRef("");
   alreadyPremiumText.current = t("paywall.alreadyPremium");
   const theme = useRef(resolvedTheme);
-  const controller = useRef<ReturnType<typeof mountPaywallApplePay> | null>(null);
+  const controller = useRef<ReturnType<typeof mountPaywallWallet> | null>(null);
   const container = useRef<HTMLDivElement>(null);
   const disabledRef = useRef(disabled);
   const [total, setTotal] = useState<string | null>(null);
@@ -40,14 +40,14 @@ export function PaywallApplePay({ prepare, disabled = false, onBusyChange, onTot
     setError("");
     setChecking(false);
     const key = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY;
-    if (!key || !container.current || !canOfferApplePay()) return;
+    if (!key || !container.current || !canOfferWallet()) return;
     setChecking(true);
     // Keep the hosted button in place while Stripe checks the wallet. Release
     // the space if a browser extension or a stalled connection silences Stripe.
     const timeout = window.setTimeout(() => setChecking(false), 8000);
-    controller.current = mountPaywallApplePay(container.current, {
+    controller.current = mountPaywallWallet(container.current, {
       load: loadPaywallStripe,
-      available: probePaywallApplePay,
+      available: probePaywallWallet,
       prepare,
       alreadyPremium: () => {
         const state = useStore.getState();

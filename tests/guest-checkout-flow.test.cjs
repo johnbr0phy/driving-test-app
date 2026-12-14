@@ -809,7 +809,7 @@ test('full refund before purchase confirmation remains fully refunded after olde
   assert.equal(rows.has('pendingStripeRefunds/' + intent), false);
 });
 
-const walletBody = { checkoutMode: 'apple_pay', returnPath: '/ccat/stats?tab=community', checkoutDevice: 'mobile', checkoutItem: 'ccat_stats', paywallPreviewId: previewId, paywallTest: activeTest };
+const walletBody = { checkoutMode: 'wallet', returnPath: '/ccat/stats?tab=community', checkoutDevice: 'mobile', checkoutItem: 'ccat_stats', paywallPreviewId: previewId, paywallTest: activeTest };
 const startWallet = (token, cookies = 'tt-cc=US', fields = {}) =>
   post(checkout, '/api/stripe/checkout', { ...walletBody, ...fields }, token, cookies, previewHeaders);
 const walletClick = (id, sessionId, cookies = 'tt-cc=US') =>
@@ -920,7 +920,7 @@ test('card and wallet both use the US server quote, preserve local attribution a
       saw.add(assigned.arm);
       const body = { location: 'rbt_dashboard', priceOffer: { test, browserId }, displayedPrice: assigned.price };
       const launch = (params, cookies = 'tt-cc=US') => post(checkout, '/api/stripe/checkout', params, undefined, cookies, previewHeaders);
-      for (const checkoutMode of [undefined, 'apple_pay']) {
+      for (const checkoutMode of [undefined, 'wallet']) {
         const response = await launch({ ...body, checkoutMode });
         assert.equal(response.status, 200);
         const params = created.at(-1);

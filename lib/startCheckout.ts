@@ -30,13 +30,15 @@ function requestSession(opts: CheckoutOptions, token: string | null, email: stri
       ...priceCheckoutFields(opts.originExamId),
       ...(opts.returnPath ? { returnPath: opts.returnPath } : {}),
       location: opts.location,
-      ...(wallet && { checkoutMode: "apple_pay" }),
+      ...(wallet && { checkoutMode: "wallet" }),
       ...(measurement && { checkoutDevice: measurement.checkout_device, checkoutItem: measurement.checkout_item }),
     }),
   });
 }
 
-export interface ApplePayCheckout {
+export type WalletMethod = "apple_pay" | "google_pay";
+
+export interface WalletCheckout {
   clientSecret: string;
   sessionId: string;
   returnUrl: string;
@@ -45,10 +47,10 @@ export interface ApplePayCheckout {
   isCurrentBuyer: () => boolean;
   isCurrentOffer: () => boolean;
   /** The buyer used the wallet (cancel or confirm): one `checkout_click`. */
-  onClick: () => void;
+  onClick: (method?: WalletMethod) => void;
   /** The buyer approved the payment: `begin_checkout`. */
-  onConfirm: () => void;
-  onError: () => void;
+  onConfirm: (method: WalletMethod) => void;
+  onError: (method: WalletMethod) => void;
   /** Whether the signed-in account already holds Premium (bought in another tab or device). */
   alreadyPremium: () => Promise<boolean>;
 }
@@ -70,7 +72,7 @@ async function accountHasPremium(uid: string): Promise<boolean> {
 }
 
 /** Prepare the wallet without counting a checkout until the buyer uses it. */
-export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<ApplePayCheckout> {
+export async function prepareWalletCheckout(opts: CheckoutOptions): Promise<WalletCheckout> {
   const price = knownPremiumPrice(opts.originExamId);
   const quote = price && { currency: price.currency, minorUnitsAmount: stripeUnitAmount(price) };
   await auth.authStateReady();
@@ -81,26 +83,30 @@ export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<Ap
   const isCurrentOffer = () => knownPremiumPrice(opts.originExamId) === price;
   const token = user ? await user.getIdToken() : null;
   const response = await requestSession(opts, token, user?.email, true);
-  if (!response.ok) throw new Error("Apple Pay unavailable");
+  if (!response.ok) throw new Error("Wallet unavailable");
   const { clientSecret, sessionId, returnUrl } = await response.json();
   if (!isCurrentBuyer() || !isCurrentOffer() || typeof clientSecret !== "string" || !clientSecret || typeof sessionId !== "string" ||
       typeof returnUrl !== "string" || new URL(returnUrl).origin !== window.location.origin) {
     throw new Error("Invalid wallet session");
   }
-  const context = () => checkoutContext(opts.location, opts.itemId, user ? "signed_in" : "guest");
+  const context = (method?: WalletMethod) => {
+    const base = checkoutContext(opts.location, opts.itemId, user ? "signed_in" : "guest");
+    return base && method ? { ...base, payment_type: method } : base;
+  };
   const feature = opts.feature ?? opts.location;
   return {
     clientSecret, sessionId, returnUrl, quote, isCurrentBuyer, isCurrentOffer, isGuest: !user,
-    onClick() {
+    onClick(method) {
       if (!isCurrentBuyer()) return;
-      trackCheckoutStep("checkout_click", context(), feature);
+      trackCheckoutStep("checkout_click", context(method), feature);
     },
-    onConfirm() {
+    onConfirm(method) {
       if (!isCurrentBuyer()) return;
-      trackCheckoutStep("begin_checkout", context(), feature);
+      trackCheckoutStep("begin_checkout", context(method), feature);
     },
-    onError() {
-      trackCheckoutStep("checkout_error", context(), feature, "rejected");
+    onError(method) {
+      if (!isCurrentBuyer()) return;
+      trackCheckoutStep("checkout_error", context(method), feature, "rejected");
     },
     alreadyPremium: () => (user && isCurrentBuyer() ? accountHasPremium(user.uid) : Promise.resolve(false)),
   };

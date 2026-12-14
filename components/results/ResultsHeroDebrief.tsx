@@ -27,12 +27,10 @@ import { getExamById, isMockTest } from "@/lib/exams";
 export function ResultsHeroDebrief({
   results,
   onDrill,
-  onNextLocked,
   categoryLabels,
 }: {
   results: ReadyTestResults;
   onDrill: () => void;
-  onNextLocked: () => void;
   /** A registry exam's own (localized) category labels; the DMV's come from i18n. */
   categoryLabels?: Record<string, string>;
 }) {
@@ -57,7 +55,7 @@ export function ResultsHeroDebrief({
     weakCategories,
     hasNextTest,
     nextTestId,
-    nextTestIsLocked,
+    nextTestOffer,
     routes,
     displayTestNumber,
     t,
@@ -162,13 +160,13 @@ export function ResultsHeroDebrief({
 
   const startNext = () => {
     if (!hasNextTest) router.push(routes.stats);
-    else if (nextTestIsLocked) onNextLocked();
+    else if (nextTestOffer) nextTestOffer.open();
     else router.push(routes.test(nextTestId));
   };
   const passCtaLabel = !hasNextTest
     ? t("results.viewFullStats")
-    : nextTestIsLocked
-      ? t("results.nextTestUnlockButton")
+    : nextTestOffer
+      ? nextTestOffer.label
       : routes.stateTestLabel ? `Next: ${routes.stateTestLabel(nextTestId)}`
       : t("results.passCta").replace("{{n}}", String(displayTestNumber(nextTestId)));
 
@@ -192,7 +190,7 @@ export function ResultsHeroDebrief({
             <Button asChild className="h-12 w-full bg-brand text-base font-bold text-white hover:bg-brand-hover">
               <Link href={`${routes.dashboard}?completed=${encodeURIComponent(`test:${displayTestNumber(testId)}`)}`}>{progressLabel}</Link>
             </Button>
-            <Button variant="outline" onClick={startNext} className="h-12 w-full bg-white font-semibold dark:bg-gray-900">{passCtaLabel}</Button>
+            <Button variant="outline" onClick={startNext} className="h-auto min-h-12 w-full whitespace-normal bg-white font-semibold dark:bg-gray-900">{passCtaLabel}</Button>
             <div className="flex flex-wrap gap-2">
               {missCount > 0 && <Button variant="ghost" onClick={onDrill} className="h-11 flex-1 whitespace-normal">{passGhostLabel}</Button>}
               <ShareButton score={score} totalQuestions={totalQuestions} percentage={percentage} passed={passed === true} testId={testId} stateCode={testSession.state} className="h-11 flex-1 border border-gray-200 bg-white font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800" />

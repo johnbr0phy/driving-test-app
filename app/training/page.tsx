@@ -11,7 +11,8 @@ import { ShareButton } from "@/components/ShareButton";
 import { useStore } from "@/store/useStore";
 import { getTrainingQuestion, getNextTrainingSetQuestion, shuffleQuestionOptions } from "@/lib/testGenerator";
 import { Question } from "@/types";
-import { useHydration } from "@/hooks/useHydration";
+import { useAccountNavigation } from "@/hooks/useAccountNavigation";
+import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 import { useSound } from "@/hooks/useSound";
 import { Fireworks } from "@/components/Fireworks";
 import { AchievementCelebration } from "@/components/AchievementCelebration";
@@ -37,7 +38,7 @@ import { v1GuestCounts } from "@/components/GuestSaveCard";
 function TrainingPageContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const hydrated = useHydration();
+  const { user, ready: hydrated, loadFailed } = useAccountNavigation();
   useClassMissRecovery(DMV_EXAM_ID);
   const { playCorrectSound, playIncorrectSound } = useSound();
   const { t, language } = useTranslation();
@@ -256,6 +257,7 @@ function TrainingPageContent() {
     }
   };
 
+  if (loadFailed && user) return <AccountLoadRetry uid={user.uid} />;
   if (!hydrated || !selectedState) {
     return null;
   }

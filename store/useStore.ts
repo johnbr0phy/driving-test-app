@@ -15,6 +15,7 @@ import { trackQuestionsAnswered } from '@/lib/analytics';
 import { splitLegacySets } from '@/lib/legacySetSplits';
 import { applyLegacyIdMoves } from '@/lib/legacyIdMoves';
 import { queueAchievementCelebration } from '@/lib/achievementCelebration';
+import { dmvSetUnlocked, dmvTestUnlocked } from '@/lib/dmvAccess';
 import { isLanguage, type Language } from '@/i18n';
 import { languageIsChosen, writeLanguageCookie } from '@/lib/language';
 import { examAnalyticsKey, examFamilyId, examTestIds, examTestLength, getExamById, getExamByStateCode, getExamForQuestionId, getExamForSetId, getExamForTestId, getExamTrainingSetSize, isExamQuestionId } from '@/lib/exams';
@@ -774,13 +775,7 @@ export const useStore = create<AppState>()(
         return Math.round(totalScore / testSessions.length);
       },
 
-      isTestUnlocked: (testId: number) => {
-        // Registry exams (101+) are all free - no premium gate
-        if (testId >= 101) return true;
-        // DMV Test 4 requires premium
-        if (testId === 4 && !get().hasPremiumAccess()) return false;
-        return true;
-      },
+      isTestUnlocked: (testId: number) => dmvTestUnlocked(testId, get().hasPremiumAccess(), get()),
 
       // Training mode functions
       answerTrainingQuestion: (questionId: string, isCorrect: boolean) => {
@@ -1615,14 +1610,7 @@ export const useStore = create<AppState>()(
       },
 
       // Check if a training set is unlocked
-      isTrainingSetUnlocked: (setId: number) => {
-        // Registry exam sets (101+) are all free
-        if (setId >= 101) return true;
-        // Sets 1 and 2 are always free
-        if (setId <= 2) return true;
-        // Sets 3+ require premium
-        return get().hasPremiumAccess();
-      },
+      isTrainingSetUnlocked: (setId: number) => dmvSetUnlocked(setId, get().hasPremiumAccess(), get().trainingSets[setId]),
     }),
     {
       name: 'driving-test-storage',

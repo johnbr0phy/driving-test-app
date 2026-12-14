@@ -22,7 +22,7 @@ const faqs = [
   { q: "What does the practice bank cover?", a: "Governance, Risk and Compliance, Security Architecture, Security Engineering and Security Operations. Each test uses 18, 24, 28 and 20 questions respectively, rounding the official 20%, 27%, 31% and 22% weights. There are 60 additional drill-only questions. Selected concepts span all numbered objectives, but not every technology example in the outline." },
   { q: "What score do I need to pass SecurityX?", a: "CompTIA reports pass/fail only, with no scaled score or published percentage cutoff. Tigertest reports percentage correct. Its default 80% study goal is editorial, not an official threshold or a prediction that you will pass." },
   { q: "How should I prepare for performance-based questions?", a: "Combine conceptual study with authorized hands-on practice and the current CompTIA objectives. These questions exercise interpretation and design decisions, but do not assess your ability to operate an interactive lab or configure a live system." },
-  { q: "Is this SecurityX practice free?", a: "It is free to start with no account required. Practice Test 1 and the first three drills are free. The Security Operations drill and Practice Test 2 require Tigertest Premium, one payment with no subscription. CompTIA does not endorse or sponsor Tigertest." },
+  { q: "Is this SecurityX practice free?", a: "It is free to start with no account required. Practice Test 1 and the first three drills are free. The last three drills and Practice Test 2 require Tigertest Premium, one payment with no subscription. CompTIA does not endorse or sponsor Tigertest." },
 ];
 export const metadata: Metadata = {
   title,

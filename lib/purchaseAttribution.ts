@@ -48,6 +48,7 @@ export function purchaseLocationLabel(location: string | null | undefined): stri
  */
 export function paywallHitFeature(key: string): string {
   const [location, item = ""] = key.split(":");
+  if (location === "results_page") return location;
   if (purchaseExam(location) !== "dmv") return location; // v2: "sat_dashboard" is both
   if (/^set_\d+$/.test(item)) return "training_set_4";
   if (/^test_\d+$/.test(item)) return "practice_test_4";

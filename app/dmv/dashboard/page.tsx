@@ -30,6 +30,7 @@ import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
 import { useCommunityAvailable } from "@/hooks/useCommunityStats";
 import { examUi } from "@/lib/examUi";
 import { DMV_ROUTES } from "@/lib/examRoutes";
+import { isDmvPremiumStep } from "@/lib/dmvAccess";
 
 function DashboardContent() {
   useTrackDashboardView();
@@ -47,7 +48,9 @@ function DashboardContent() {
   const getTestSession = useStore((state) => state.getTestSession);
   const getTestAttemptStats = useStore((state) => state.getTestAttemptStats);
   const getCurrentTest = useStore((state) => state.getCurrentTest);
-  const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
+  const isTestUnlocked = useStore((state) => state.isTestUnlocked);
+  const isTrainingSetUnlocked = useStore((state) => state.isTrainingSetUnlocked);
+  const premiumAccess = useStore((state) => state.hasPremiumAccess());
   const setPremiumStatus = useStore((state) => state.setPremiumStatus);
   const training = useStore((state) => state.training);
   const getTrainingSetProgress = useStore((state) => state.getTrainingSetProgress);
@@ -99,7 +102,7 @@ function DashboardContent() {
 
   const onboardingComplete = hydrated ? isOnboardingComplete() : true;
   const onboardingProgress = training.totalCorrectAllTime;
-  const isPremium = hydrated ? hasPremiumAccess() : false;
+  const isPremium = hydrated && premiumAccess;
 
   // Get state name from code
   const stateName = states.find((s) => s.code === selectedState)?.name || selectedState;
@@ -466,7 +469,7 @@ function DashboardContent() {
           {[1, 2, 3, 4].map((id) => {
             const trainingProgress = hydrated ? getTrainingSetProgress(id) : { correct: 0, total: 50, complete: false };
             const trainingComplete = trainingProgress.complete;
-            const trainingLocked = id >= 3 && !isPremium;
+            const trainingLocked = hydrated ? !isTrainingSetUnlocked(id) : isDmvPremiumStep(id);
             const isStartHere = id === 1 && !trainingComplete && trainingProgress.correct === 0;
 
             const testCompleted = testComplete(id);
@@ -479,7 +482,7 @@ function DashboardContent() {
             // A session with zero answers (opened the test and backed out)
             // shouldn't present as "in progress"
             const activelyInProgress = inProgress && answeredCount > 0;
-            const testLocked = id >= 3 && !isPremium;
+            const testLocked = hydrated ? !isTestUnlocked(id) : isDmvPremiumStep(id);
             // Drilling tests 1 and 2 is free — only the premium-only tests
             // put their miss drill behind the paywall.
             const drillLocked = !isPremium && !isDrillFree(id);

@@ -43,6 +43,7 @@ test('every exam that sells Premium gets the follow-up, about the exam of the pa
  assert.equal(paywallExam({location:'dashboard',itemId:'set_3'}),'dmv');
  assert.equal(paywallExam({location:'stats_page',itemId:'full_stats'}),'dmv');
  assert.equal(paywallExam({location:'results_page',itemId:'test_4'}),null);
+ assert.equal(paywallExam({location:'cdl_results',itemId:'exam_cdl_test_6'}),null);
  // v1 locked steps and stats, v2 locked drills.
  assert.equal(paywallExam({location:'cdl_dashboard',itemId:'exam_cdl_test_6'}),'cdl');
  assert.equal(paywallExam({location:'ccma_stats',itemId:'full_stats'}),'ccma');

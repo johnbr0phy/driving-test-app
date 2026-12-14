@@ -2,6 +2,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { ok, fail, formatStateRequiredError } from '@/lib/server/mcp-tool-helpers';
 import { states } from '@/data/states';
+import { dmvSetUnlocked } from '@/lib/dmvAccess';
 import { getUser, getProgress, getTestAttemptStats, getTrainingSetProgress, getTrainingSetData, getQuestionPerformance, setSelectedState, setLanguage, answerTrainingSetQuestion, resetTrainingSet, startTest, setTestAnswer, clearCurrentTest, completeTest, getCurrentTest, getRecentTestSession } from '@/lib/server/progress';
 import { generateTest, getNextTrainingSetQuestion, getTrainingSetQuestions, shuffleQuestionOptions } from '@/lib/testGenerator';
 import { SIGN_BY_QUESTION_ID, signCreditText, signImagePath } from '@/lib/signImages';
@@ -499,7 +500,7 @@ const tools: ToolEntry[] = [
   {
     name: 'start_training_set',
     description:
-      'Begins a training set session (setId 1-4). Validates the user has a state selected and, for set 4, a premium subscription. Returns the first question without the correct answer. ALWAYS display all 4 answer options (A, B, C, D) with every question — never omit them. Display without bullet points, just letter and text on each line (e.g. "A. Option text"). If the question has an imageUrl field, fetch and display the image inline before showing the options. After the user answers, call submit_training_answer. Keep looping with get_next_training_question until complete:true.',
+      'Begins a training set session (setId 1-4). Requires a state. Starting a new set 3 or 4 requires Tigertest Premium. Returns the first question without the correct answer. ALWAYS display all 4 answer options (A, B, C, D) with every question — never omit them. Display without bullet points, just letter and text on each line (e.g. "A. Option text"). If the question has an imageUrl field, fetch and display the image inline before showing the options. After the user answers, call submit_training_answer. Keep looping with get_next_training_question until complete:true.',
     register(server, ctx) {
       server.registerTool(
         'start_training_set',
@@ -509,14 +510,14 @@ const tools: ToolEntry[] = [
           const user = await getUser(ctx.userId);
           if (!user) return fail('USER_NOT_FOUND', 'User not found.');
           if (!user.selectedState) return formatStateRequiredError();
-          if (setId === 4 && !user.subscription?.isPremium) {
-            return fail('PREMIUM_REQUIRED', 'Training set 4 requires a premium subscription.');
-          }
           const [progress, setData] = await Promise.all([
             getTrainingSetProgress(ctx.userId, setId),
             getTrainingSetData(ctx.userId, setId),
           ]);
           if (!progress || !setData) return fail('USER_NOT_FOUND', 'User not found.');
+          if (!dmvSetUnlocked(setId, !!user.subscription?.isPremium, setData)) {
+            return fail('PREMIUM_REQUIRED', `Training set ${setId} requires Tigertest Premium.`);
+          }
 
           const raw = getNextTrainingSetQuestion(setId, user.selectedState, setData.masteredIds, setData.wrongQueue, null, user.language as 'en' | 'es');
           if (!raw) {
@@ -551,6 +552,9 @@ const tools: ToolEntry[] = [
             getTrainingSetData(ctx.userId, setId),
           ]);
           if (!progress || !setData) return fail('USER_NOT_FOUND', 'User not found.');
+          if (!dmvSetUnlocked(setId, !!user.subscription?.isPremium, setData)) {
+            return fail('PREMIUM_REQUIRED', `Training set ${setId} requires Tigertest Premium.`);
+          }
 
           const raw = getNextTrainingSetQuestion(setId, user.selectedState, setData.masteredIds, setData.wrongQueue, null, user.language as 'en' | 'es');
           if (!raw) {
@@ -636,7 +640,7 @@ const tools: ToolEntry[] = [
   {
     name: 'start_practice_test',
     description:
-      'Begins one of the 4 DMV practice tests. Idempotent — if a session already exists for this testId it is left intact. Generates and stores 50 questions on first call. Returns the first question WITHOUT the correct answer or explanation (those are withheld until submit_practice_test). Test 4 requires premium. ALWAYS display all 4 answer options (A, B, C, D) with every question — never omit them. Display without bullet points, just letter and text on each line (e.g. "A. Option text").',
+      'Begins one of the 4 DMV practice tests. Idempotent — if a session already exists for this testId it is left intact. Generates and stores 50 questions on first call. Returns the first question WITHOUT the correct answer or explanation (those are withheld until submit_practice_test). Starting a new test 3 or 4 requires Tigertest Premium. ALWAYS display all 4 answer options (A, B, C, D) with every question — never omit them. Display without bullet points, just letter and text on each line (e.g. "A. Option text").',
     register(server, ctx) {
       server.registerTool(
         'start_practice_test',

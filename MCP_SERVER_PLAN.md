@@ -70,7 +70,7 @@ Important rules:
 - Match the exact Firestore document shape that `saveToFirestore()` writes today (so web client reads it cleanly).
 - Use Firestore transactions for read-modify-write (mastery updates, wrongQueue updates) to avoid race conditions when MCP and web are both active.
 - Convert all Date fields to ISO strings (matches existing convention).
-- Honor `subscription.isPremium` for Test 4 / Set 4 access. Return a typed error if locked.
+- Honor `subscription.isPremium` for new attempts at DMV tests and sets 3 and 4, keeping started work open. Return a typed error if locked.
 
 Verify by writing a small Node script that calls these functions against a test Firestore user and confirming the web app shows the updates after refresh.
 
@@ -118,7 +118,7 @@ One-question-at-a-time. The 50 questions are generated and persisted up front, t
 
 Tools:
 
-7. **`start_practice_test`** - Args: `testId` (1-4). Validates state and unlock (Test 4 = premium). If `currentTests[testId]` exists, leaves it alone. Otherwise calls `generateTest`, applies `shuffleQuestionOptions`, persists 50 questions. Returns first question (no correctAnswer/explanation), with `imageUrl` if applicable.
+7. **`start_practice_test`** - Args: `testId` (1-4). Validates state and unlock (Tests 3 and 4 require Premium for a fresh start). If `currentTests[testId]` exists, leaves it alone. Otherwise calls `generateTest`, applies `shuffleQuestionOptions`, persists 50 questions. Returns first question (no correctAnswer/explanation), with `imageUrl` if applicable.
 
 8. **`get_next_test_question`** - Args: `testId`. Returns next unanswered question, or `complete: true` when all 50 are answered (signals the AI to call `submit_practice_test`).
 
@@ -170,7 +170,7 @@ Tools:
 
 All tools prefixed with nothing (MCP servers are namespaced by server name in the client). Descriptions should be written for the AI, not the user, e.g.:
 
-> `start_practice_test`: Begins one of the 4 TigerTest DMV practice tests for the user's selected state. Returns all 50 questions at once. After the user has answered all of them, call `submit_practice_test` with their answers. Test 4 requires a premium subscription.
+> `start_practice_test`: Begins one of the 4 TigerTest DMV practice tests for the user's selected state. Returns all 50 questions at once. After the user has answered all of them, call `submit_practice_test` with their answers. Starting Test 3 or 4 for the first time requires Tigertest Premium.
 
 Each tool's input schema should use Zod (or equivalent) with tight types so the client validates before sending.
 

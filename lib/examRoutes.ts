@@ -35,7 +35,6 @@ export interface ExamRoutes {
   displayTestNumber: (testId: number) => number;
   /** State forms keep legacy URL numbers and have separate learner-facing titles. */
   stateTestLabel?: (testId: number) => string;
-  isTestLocked: (testId: number, isPremium: boolean) => boolean;
   isDrillFree: (testId: number) => boolean;
   /** Pseudo state code sessions are stored under. */
   stateFilter: (selectedState: string | null) => string;
@@ -60,7 +59,6 @@ export const DMV_ROUTES: ExamRoutes = {
   testIds: [1, 2, 3, 4],
   dashboardTestIds: [1, 2, 3, 4],
   displayTestNumber: (id) => id,
-  isTestLocked: (id, isPremium) => id === 4 && !isPremium,
   isDrillFree: isDmvDrillFree,
   stateFilter: (selectedState) => selectedState || "CA",
   chartPassPct: 80,
@@ -68,7 +66,7 @@ export const DMV_ROUTES: ExamRoutes = {
   planTrainingSet: (testId) => ({ setNumber: testId }),
 };
 
-/** Routes for a registry exam (HTL, CST, CRCST): all free, namespaced IDs. */
+/** Routes for a registry exam. Personal access is decided by useExamLocks. */
 export function routesForExam(exam: ExamConfig, lang: Language = "en"): ExamRoutes {
   const base = exam.slug;
   return {
@@ -93,7 +91,6 @@ export function routesForExam(exam: ExamConfig, lang: Language = "en"): ExamRout
           return statePaperAt(exam, n)?.label ?? `Practice test ${n - 1}`;
         }
       : undefined,
-    isTestLocked: () => false,
     isDrillFree: () => true,
     stateFilter: () => exam.stateCode,
     examLabel: exam.examLabel,

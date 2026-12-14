@@ -165,6 +165,16 @@ async function dmvQuizMe(uid: string) {
   for (const setId of [1, 2, 3, 4] as const) {
     const [progress, setData] = await Promise.all([getTrainingSetProgress(uid, setId), getTrainingSetData(uid, setId)]);
     if (!progress || !setData) return fail('USER_NOT_FOUND', 'User not found.');
+    // Stop at a locked set rather than serve a question dmvAnswer will refuse.
+    if (!dmvSetUnlocked(setId, !!user.subscription?.isPremium, setData)) {
+      return ok({
+        quiz: 'dmv',
+        complete: false,
+        locked: true,
+        message: `The free DMV training sets are mastered. Training set ${setId} needs Tigertest Premium. Suggest a free practice test (start_practice_test 1 or 2) or upgrading.`,
+        premium: { url: `${siteUrl()}/upgrade` },
+      });
+    }
     const raw = getNextTrainingSetQuestion(setId, user.selectedState, setData.masteredIds, setData.wrongQueue, null, user.language as 'en' | 'es');
     if (!raw) continue;
     return ok({

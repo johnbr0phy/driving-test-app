@@ -435,7 +435,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             <CheckCircle className="h-7 w-7 flex-shrink-0 text-green-500 dark:text-green-400" aria-hidden="true" />
             <div className="flex-1 min-w-0">
               <p className="text-sm font-bold text-green-900 dark:text-green-200">{t("dashboard.welcomePremium")}</p>
-              <GiftPlacement position="welcome" examId={examFamilyId(exam)} />
+              <GiftPlacement examId={examFamilyId(exam)} />
             </div>
             <button onClick={purchase.dismiss} aria-label="Close" className="text-green-700 dark:text-green-300 text-lg leading-none px-1">×</button>
           </div>

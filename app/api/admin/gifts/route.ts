@@ -15,23 +15,21 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: 'gifts-3',
+      key: 'gifts-4',
       ttlMs: 2 * 60_000,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),
       build: async () => {
         const db = getAdminDb();
-        const [giftSnap, paymentSnap, internal, visitsSnap, enrolled] = await Promise.all([
+        const [giftSnap, paymentSnap, internal, visitsSnap] = await Promise.all([
           db.collection(GIFTS).get(),
           db.collection('payments').where('gift', '==', true).get(),
           getInternalUids(),
           db.doc(GIFT_VISITS_DOC).get(),
-          db.collection('giftPlacements').select('arm', 'startedAt').get(),
         ]);
         const gifts = giftSnap.docs.map((d) => ({ id: d.id, ...d.data() }) as GiftAdminRecord);
         const payments = paymentSnap.docs.map((d) => d.data() as GiftAdminPayment);
-        const assignments = new Map(enrolled.docs.map(d => [d.id, d.data()]));
-        return summarizeGifts(gifts, payments, internal, Date.now(), (visitsSnap.data() ?? {}) as GiftVisitsDoc, assignments);
+        return summarizeGifts(gifts, payments, internal, Date.now(), (visitsSnap.data() ?? {}) as GiftVisitsDoc);
       },
     });
     return cachedJson(payload, cache, at);

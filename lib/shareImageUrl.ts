@@ -1,5 +1,7 @@
 import { getRealEstateTigerSet } from "./tigerAssets";
 
+const COVERAGE_MASCOT_IDS = new Set(["coa", "sgm8a", "nccercore", "isaarborist", "nbefuneral", "flcam", "fltlsae", "cacire", "hkiiqe2", "ukcpc2", "auhr", "sgbcp", "ukaat3"]);
+
 // Refresh only the exams whose role or family mascot changed.
 const OPERATOR_AND_REMAP_MASCOT_IDS = new Set(["waterop", "wastewaterop", "pesticide", "ccst", "acecpt", "rhia", "series66", "cnor"]);
 
@@ -60,6 +62,7 @@ export function shareImageUrl(id: string, language = "en"): string {
   if (id === "otr" || id === "cota") query.set("v", "occupational-therapy-mascot-1");
   if (getRealEstateTigerSet(id)) query.set("v", "realestate-lean-1");
   if (OPERATOR_AND_REMAP_MASCOT_IDS.has(id)) query.set("v", "operator-and-remap-mascots-1");
+  if (COVERAGE_MASCOT_IDS.has(id)) query.set("v", "catalog-mascot-coverage-1");
   if (language !== "en") query.set("lang", language);
   return `/og/${encodeURIComponent(id)}?${query.toString()}`;
 }

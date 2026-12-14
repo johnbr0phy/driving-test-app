@@ -1,5 +1,6 @@
 /** Add an exam only after all eight expressions have passed visual review. */
 export const TIGER_EXAM_IDS = [
+  "isaarborist", "nbefuneral", // Tree care and funeral service.
   // Four reviewed exam mascots, eight expressions each.
   "afoqt", "shsat", "wonderlic", "mblex",
   // Reviewed medical-office administrator and medication-aide sets.
@@ -71,19 +72,23 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  * Site branding and generic quizzes keep the original root artwork.
  * Remove an entry once that exam has its own eight expressions.
  */
-const BORROWED_SETS: Record<string, string> = {
+const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
+  // Borrow directly from a completed set, never from another exam alias.
+  coa: "ccma",
+  sgm8a: "series7",
+  nccercore: "cscs",
   cfal2: "series7",
   ukecs: "uk18ed",
-  flcam: "realestate",
+  flcam: "realestate-lean",
   carshdet: "caauto",
   ukif2: "insurance",
   series99: "series7",
   publicadjuster: "pnc",
-  fltlsae: "dmv",
+  fltlsae: "driving",
   pangfweng: "secplus",
   ardmsabd: "arrt",
   nasmcnc: "nasm",
-  cacire: "cacsc1",
+  cacire: "sie",
   cslbb: "osha",
   medsurgbc: "nclex",
   fdnys13: "ffi",
@@ -98,14 +103,14 @@ const BORROWED_SETS: Record<string, string> = {
   awsdea: "aws",
   amccat: "pance",
   usmle1: "pance",
-  hkiiqe2: "hkiiqe1",
+  hkiiqe2: "insurance",
   cam1: "moto",
-  ukcpc2: "uklgv",
+  ukcpc2: "cdl",
   issacpt: "nasm",
   terraform: "aws",
   databricksde: "aws",
   awsmla: "aws",
-  auhr: "nzheavy",
+  auhr: "cdl",
   caific: "sie",
   imacma1: "cpafar",
   ukplab1: "pance",
@@ -137,7 +142,7 @@ const BORROWED_SETS: Record<string, string> = {
   hazwoper: "osha",
   ncccorigger: "osha",
   ihsile: "phleb",
-  sgbcp: "sgpgi",
+  sgbcp: "insurance",
   nabnha: "cna",
   arrtmammo: "arrt",
   ncle: "phleb",
@@ -146,7 +151,7 @@ const BORROWED_SETS: Record<string, string> = {
   accama: "cpafar",
   uk2391: "uk18ed",
   faaamp: "faapvt",
-  ukaat3: "aatl2",
+  ukaat3: "cpafar",
   fnp: "nclex",
   ai200: "aws",
   acsmcpt: "nasm",

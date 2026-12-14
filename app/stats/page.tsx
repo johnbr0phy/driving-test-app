@@ -2,14 +2,17 @@
 
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { useStatsView } from "@/lib/statsViews";
-import { DailyRankPanel } from "@/components/DailyRank";
+import { DailyRankPanel, useRankReturnHref } from "@/components/DailyRank";
+import { DMV_ROUTES } from "@/lib/examRoutes";
+import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { useEffect, useState, useMemo, useRef, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { BarChart3, Lock, Users } from "lucide-react";
+import { BarChart3, Users } from "lucide-react";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
-import { useAccountNavigation } from "@/hooks/useAccountNavigation";
+import { usePersonalStats, type QuestionWithPerformance } from "@/hooks/usePersonalStats";
+import { PersonalStatsList } from "@/components/stats/PersonalStatsList";
 import { signupForDestination } from "@/lib/authDestination";
 import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 import { DmvStatePrompt } from "@/components/dashboard/DmvStatePicker";
@@ -27,14 +30,6 @@ import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 
 type SortField = "timesAnswered" | "correct" | "wrong" | "accuracy";
 type SortDirection = "asc" | "desc";
-
-interface QuestionWithPerformance {
-  question: Question;
-  timesAnswered: number;
-  correct: number;
-  wrong: number;
-  accuracy: number;
-}
 
 function optionText(q: Question, letter: string): string {
   const map: Record<string, string> = {
@@ -54,46 +49,17 @@ function StatsContent() {
   const { lang: language } = useDmvTestLanguage();
 
   const selectedState = useStore((state) => state.selectedState);
-  const isGuest = useStore((state) => state.isGuest);
-  const getQuestionPerformance = useStore((state) => state.getQuestionPerformance);
-  const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
+  const returnHref = useRankReturnHref(DMV_ROUTES.dashboard);
+  usePurchaseReturn();
 
-  const { user, ready: accountReady, loadFailed } = useAccountNavigation();
   // Students in a teacher's DMV class see every stat without Premium.
   const inClass = inClassFor(useClassMemberships(), DMV_EXAM_ID);
-  const isPremium = hydrated ? hasPremiumAccess() || inClass : false;
-  const FREE_QUESTION_LIMIT = 5;
-  const FREE_QUESTION_LIMIT_MOBILE = 2;
 
   const searchParams = useSearchParams();
   const signupDestination = signupForDestination("/stats", searchParams.toString());
   const [activeTab, setActiveTab] = useState<"yours" | "community">(
     searchParams.get("tab") === "community" ? "community" : "yours"
   );
-
-  // Users with no answers recorded see an empty "Your Stats" grid — default
-  // them to the community tab instead (unless a tab was explicitly requested).
-  const autoTabbed = useRef(false);
-  useEffect(() => {
-    if (!hydrated || !accountReady || !user || autoTabbed.current) return;
-    autoTabbed.current = true;
-    if (searchParams.get("tab")) return;
-    const totalAnswered = getQuestionPerformance().reduce((sum, p) => sum + p.timesAnswered, 0);
-    if (totalAnswered === 0) setActiveTab("community");
-  }, [hydrated, accountReady, user, searchParams, getQuestionPerformance]);
-
-  const [sortField, setSortField] = useState<SortField>("wrong");
-  const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
-
-  const upgrade = useUpgradeFlow("stats_page");
-  const openStatsPaywall = (item: string, label: string) => upgrade.openPaywall("stats_page", item, label);
-
-  // Auth and the current account's cloud read must settle before either gate.
-  // A fresh browser can have isGuest=false while no user is signed in.
-  useEffect(() => {
-    if (!accountReady) return;
-    if (!user || isGuest) { router.replace(signupDestination); return; }
-  }, [accountReady, user, isGuest, signupDestination, router]);
 
   // Get all questions for the current state
   const stateQuestions = useMemo(() => {
@@ -104,26 +70,25 @@ function StatsContent() {
     );
   }, [selectedState, language]);
 
-  // Get performance data and merge with questions
-  const questionsWithPerformance = useMemo((): QuestionWithPerformance[] => {
-    if (!hydrated || !accountReady) return [];
+  const wantsCommunity = activeTab === "community";
+  const { user, guest, loadFailed, showPersonal, isPremium, preview, rows: questionsWithPerformance } =
+    usePersonalStats(stateQuestions, selectedState ?? undefined, inClass, wantsCommunity, signupDestination);
 
-    const performance = getQuestionPerformance();
-    const performanceMap = new Map(
-      performance.map((p) => [p.questionId, p])
-    );
+  // Signed-in learners with no answers still default to the community tab.
+  const autoTabbed = useRef(false);
+  useEffect(() => {
+    if (!showPersonal || !user || !selectedState || autoTabbed.current) return;
+    autoTabbed.current = true;
+    if (!searchParams.get("tab") && !questionsWithPerformance.some(row => row.timesAnswered)) {
+      setActiveTab("community");
+    }
+  }, [showPersonal, user, selectedState, searchParams, questionsWithPerformance]);
 
-    return stateQuestions.map((question) => {
-      const perf = performanceMap.get(question.questionId);
-      return {
-        question,
-        timesAnswered: perf?.timesAnswered || 0,
-        correct: perf?.timesCorrect || 0,
-        wrong: perf?.timesWrong || 0,
-        accuracy: perf?.accuracy || 0,
-      };
-    });
-  }, [stateQuestions, getQuestionPerformance, hydrated, accountReady]);
+  const [sortField, setSortField] = useState<SortField>("wrong");
+  const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
+
+  const upgrade = useUpgradeFlow("stats_page", wantsCommunity ? `${DMV_ROUTES.stats}?tab=community` : DMV_ROUTES.stats);
+  const openStatsPaywall = (item: string, label: string) => upgrade.openPaywall("stats_page", item, label);
 
   // Sort questions
   const sortedQuestions = useMemo(() => {
@@ -233,16 +198,16 @@ function StatsContent() {
   };
 
   // Stats page traffic (lib/statsViews.ts): one view once the page really shows.
-  useStatsView("dmv", hydrated && accountReady && !!user && !isGuest && !loadFailed);
+  useStatsView("dmv", hydrated && showPersonal && !!selectedState);
   if (loadFailed && user) return <AccountLoadRetry uid={user.uid} />;
-  if (!hydrated || !accountReady || !user || isGuest) {
+  if (!hydrated || !showPersonal) {
     return null;
   }
 
   // Keep the requested stats URL (including its email tracking query) while
   // collecting the prerequisite. A state choice reveals these stats in place.
   if (!selectedState) return <div className="container mx-auto max-w-3xl px-4 py-6">
-    <h1 className="mb-4 text-xl font-semibold">Choose your state to view your DMV stats</h1>
+    <h1 className="mb-4 text-xl font-semibold">{t("settings.chooseState")}</h1>
     <DmvStatePrompt />
   </div>;
 
@@ -254,12 +219,12 @@ function StatsContent() {
         {/* Paywall Modal */}
         <PaywallModal
           examId="dmv"
-          open={upgrade.paywallOpen}
+          open={!isPremium && upgrade.paywallOpen}
           onOpenChange={(open) => open ? openStatsPaywall("full_stats", "Full Stats") : upgrade.onOpenChange(false)}
           feature="full_stats"
           onUpgrade={upgrade.handleUpgrade}
           prepareApplePay={upgrade.prepareApplePay}
-          isGuest={isGuest}
+          isGuest={guest}
           onSignUp={() => router.push(signupDestination)}
         />
 
@@ -305,106 +270,50 @@ function StatsContent() {
         {/* Your Stats Tab */}
         {activeTab === "yours" && (
           <div>
-            {/* Sort controls */}
-            <div className="flex items-center gap-2 mb-4 overflow-x-auto pb-2 -mx-4 px-4">
-              {[
-                { field: "wrong" as SortField, label: t("stats.wrongLabel") },
-                { field: "correct" as SortField, label: t("stats.correctLabel") },
-                { field: "timesAnswered" as SortField, label: t("stats.answered") },
-                { field: "accuracy" as SortField, label: t("stats.accuracy") },
-              ].map(({ field, label }) => (
-                <button
-                  key={field}
-                  onClick={() => handleSort(field)}
-                  className={`whitespace-nowrap text-sm px-3 py-1.5 rounded-full border transition-colors ${
-                    sortField === field
-                      ? "bg-brand-light border-brand-border text-brand-dark font-medium"
-                      : "bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300"
-                  }`}
-                >
-                  {label}
-                  {sortField === field && (
-                    <span className="ml-1">{sortDirection === "asc" ? "↑" : "↓"}</span>
-                  )}
-                </button>
-              ))}
-              <span className="ml-auto text-xs text-gray-500 dark:text-gray-400 whitespace-nowrap">
-                {sortedQuestions.length} {t("stats.questions")}
-              </span>
-            </div>
-
-            {sortedQuestions.length === 0 ? (
+            {!preview && (
+              <div className="flex items-center gap-2 mb-4 overflow-x-auto pb-2 -mx-4 px-4">
+                {[
+                  { field: "wrong" as SortField, label: t("stats.wrongLabel") },
+                  { field: "correct" as SortField, label: t("stats.correctLabel") },
+                  { field: "timesAnswered" as SortField, label: t("stats.answered") },
+                  { field: "accuracy" as SortField, label: t("stats.accuracy") },
+                ].map(({ field, label }) => (
+                  <button
+                    key={field}
+                    onClick={() => handleSort(field)}
+                    className={`whitespace-nowrap text-sm px-3 py-1.5 rounded-full border transition-colors ${
+                      sortField === field
+                        ? "bg-brand-light border-brand-border text-brand-dark font-medium"
+                        : "bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300"
+                    }`}
+                  >
+                    {label}
+                    {sortField === field && (
+                      <span className="ml-1">{sortDirection === "asc" ? "↑" : "↓"}</span>
+                    )}
+                  </button>
+                ))}
+                <span className="ml-auto text-xs text-gray-500 dark:text-gray-400 whitespace-nowrap">
+                  {sortedQuestions.length} {t("stats.questions")}
+                </span>
+              </div>
+            )}
+            {!preview && sortedQuestions.length === 0 ? (
               <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-6 text-center text-gray-500 dark:text-gray-400">
                 {t("stats.noQuestionsAvailable")}
               </div>
             ) : (
-              <div className="space-y-2">
-                {isPremium
-                  ? sortedQuestions.map(statsRow)
-                  : sortedQuestions.slice(0, FREE_QUESTION_LIMIT).map((item, idx) => (
-                      <div key={item.question.questionId} className={idx >= FREE_QUESTION_LIMIT_MOBILE ? "hidden md:block" : undefined}>
-                        {statsRow(item)}
-                      </div>
-                    ))}
-
-                {/* Paywall for free users */}
-                {!isPremium && sortedQuestions.length > FREE_QUESTION_LIMIT && (
-                  <div className="relative">
-                    {/* Faint preview */}
-                    {/* Gradually-fading stack tall enough for the overlaid unlock CTA
-                        to breathe — on mobile this pushes the footer below the fold,
-                        which is fine. The CTA is overlaid on top of it rather than
-                        stacked below, so there's no dead space. */}
-                    <div
-                      className="space-y-2 overflow-hidden h-60 blur-[2px] opacity-40 pointer-events-none select-none [mask-image:linear-gradient(to_bottom,black,transparent)]"
-                      aria-hidden="true"
-                    >
-                      {sortedQuestions.slice(FREE_QUESTION_LIMIT, FREE_QUESTION_LIMIT + 4).map((item) => {
-                        const chip = chipFor(item);
-                        return (
-                          <div
-                            key={item.question.questionId}
-                            className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 px-4 py-3 flex items-center gap-4"
-                          >
-                            <div className="shrink-0 text-center min-w-[3rem]">
-                              <div className={`text-base font-bold tabular-nums leading-none ${chip.color}`}>
-                                {chip.value}
-                              </div>
-                              <div className="text-[9px] uppercase tracking-wide text-gray-500 dark:text-gray-400 mt-0.5">
-                                {chip.label}
-                              </div>
-                            </div>
-                            <p className="flex-1 min-w-0 text-sm leading-snug font-medium text-gray-900 dark:text-gray-50 line-clamp-2">
-                              {item.question.question}
-                            </p>
-                          </div>
-                        );
-                      })}
-                    </div>
-
-                    {/* Lock UI, overlaid on top of the faded cards */}
-                    <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
-                      <div className="rounded-2xl bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm px-6 py-4 flex flex-col items-center shadow-sm border border-gray-200 dark:border-gray-800">
-                        <div className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-brand-light mb-2">
-                          <Lock className="h-4 w-4 text-brand-dark" />
-                        </div>
-                        <p className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-1">
-                          {sortedQuestions.length - FREE_QUESTION_LIMIT} {t("stats.moreQuestions")}
-                        </p>
-                        <p className="text-xs text-gray-500 dark:text-gray-400 mb-2.5">
-                          {t("stats.unlockPremiumStats")}
-                        </p>
-                        <button
-                          onClick={() => openStatsPaywall("stats_question_list", "Stats Question List")}
-                          className="inline-flex items-center px-4 py-2 bg-brand text-white text-sm font-medium rounded-full hover:bg-brand-hover transition-colors shadow-lg"
-                        >
-                          {t("paywall.getPremium")}{price && ` · ${price}`}
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                )}
-              </div>
+              <PersonalStatsList
+                rows={sortedQuestions}
+                renderRow={statsRow}
+                chipFor={chipFor}
+                isPremium={isPremium}
+                preview={preview}
+                price={price}
+                practiceHref={returnHref}
+                signupHref={signupDestination}
+                onUnlock={() => openStatsPaywall("stats_question_list", "Stats Question List")}
+              />
             )}
           </div>
         )}

@@ -25,10 +25,6 @@ export function usePurchaseReturn(): { justPurchased: boolean; dismiss: () => vo
     const sessionId = params.get("session_id");
     const success = params.get("success");
 
-    if (params.get("canceled") === "true") {
-      router.replace(pathname);
-      return;
-    }
     // Only once this account has loaded, or the load would undo the flag.
     if (!sessionId || success !== "true" || !user?.uid || loadedUid !== user.uid) return;
 
@@ -51,7 +47,8 @@ export function usePurchaseReturn(): { justPurchased: boolean; dismiss: () => vo
           stripePaymentId: sessionId,
         });
         setJustPurchased(true);
-        router.replace(pathname);
+        // Keep Common Mistakes selected after checkout, including on refresh.
+        router.replace(params.get("tab") === "community" ? `${pathname}?tab=community` : pathname);
       } catch (err) {
         console.error("Failed to verify purchase:", err);
       }

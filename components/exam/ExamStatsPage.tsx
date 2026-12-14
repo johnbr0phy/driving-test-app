@@ -12,12 +12,12 @@
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { useStatsView } from "@/lib/statsViews";
 import { DailyRankPanel, useRankReturnHref } from "@/components/DailyRank";
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { Suspense, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useTranslation } from "@/contexts/LanguageContext";
-import { useAccountNavigation } from "@/hooks/useAccountNavigation";
+import { usePersonalStats, type QuestionWithPerformance } from "@/hooks/usePersonalStats";
+import { PersonalStatsList } from "@/components/stats/PersonalStatsList";
 import { signupForDestination } from "@/lib/authDestination";
 import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
@@ -34,19 +34,11 @@ import { useLocalizedExam } from "@/hooks/useLocalizedExam";
 import { examPaywallCopy } from "@/lib/examPaywallCopy";
 import { useCommunityAvailable, useExamCommunityStats } from "@/hooks/useCommunityStats";
 import { CommunityWrongQuestionsList } from "@/components/CommunityWrongQuestions";
-import { CommonMistakesSoon, GatedStatsList, STATS_FREE_ROWS, StatsPageShell, StatsSortBar, StatsTabs, accuracyChipColor } from "@/components/stats/StatsParts";
+import { CommonMistakesSoon, StatsPageShell, StatsSortBar, StatsTabs, accuracyChipColor } from "@/components/stats/StatsParts";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 
 type SortField = "timesAnswered" | "correct" | "wrong" | "accuracy";
 type SortDirection = "asc" | "desc";
-
-interface QuestionWithPerformance {
-  question: Question;
-  timesAnswered: number;
-  correct: number;
-  wrong: number;
-  accuracy: number;
-}
 
 function optionText(q: Question, letter: string): string {
   const map: Record<string, string> = { A: q.optionA, B: q.optionB, C: q.optionC, D: q.optionD };
@@ -68,12 +60,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   const pathname = usePathname();
   const hydrated = useHydration();
   const { t } = useTranslation();
-  const { user, ready: accountReady, loadFailed } = useAccountNavigation();
   usePurchaseReturn();
-
-  const isGuest = useStore((state) => state.isGuest);
-  const getQuestionPerformance = useStore((state) => state.getQuestionPerformance);
-  const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
 
   const [sortField, setSortField] = useState<SortField>("wrong");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
@@ -87,7 +74,6 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   );
   const showCommunity = communityOn && activeTab === "community";
   const inClass = inClassFor(useClassMemberships(), source.id, source.variantOf);
-  const isPremium = hydrated && (hasPremiumAccess() || inClass);
 
   // Paywall hits and checkouts are keyed "<examId>_stats" (the family id for a
   // state version, since the analytics keys allow no hyphens).
@@ -96,15 +82,10 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   const upgrade = useUpgradeFlow(paywallLocation, activeTab === "community" ? `${pathname}?tab=community` : pathname ?? routes.stats);
   const openStatsPaywall = (item: string, label: string) => upgrade.openPaywall(paywallLocation, item, label);
 
-  // Redirect guests to signup (Common Mistakes is open to them)
   const wantsCommunity = activeTab === "community";
-  // Back from a guest checkout: GuestPurchaseReturn is signing them in.
-  const purchaseReturn = searchParams.get("success") === "true" && !!searchParams.get("session_id");
-  useEffect(() => {
-    if (accountReady && (!user || isGuest) && !wantsCommunity && !purchaseReturn) router.replace(signupDestination);
-  }, [accountReady, user, isGuest, wantsCommunity, purchaseReturn, signupDestination, router]);
-
   const examQuestions = useMemo(() => getExamQuestions(exam.id, lang), [exam.id, lang]);
+  const { user, guest, loadFailed, showPersonal, isPremium, preview, rows: questionsWithPerformance } =
+    usePersonalStats(examQuestions, exam.stateCode, inClass, wantsCommunity, signupDestination);
 
   const { data: communityRaw, loading: communityLoading } = useExamCommunityStats(source.id, communityOn);
   const communityData = useMemo(() => {
@@ -123,23 +104,6 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
     });
     return { questions, totalUsers: communityRaw.totalUsers, updatedAt: null };
   }, [communityRaw, examQuestions]);
-
-  const questionsWithPerformance = useMemo((): QuestionWithPerformance[] => {
-    if (!hydrated || !accountReady) return [];
-    const performanceMap = new Map(
-      getQuestionPerformance(exam.stateCode).map((p) => [p.questionId, p])
-    );
-    return examQuestions.map((question) => {
-      const perf = performanceMap.get(question.questionId);
-      return {
-        question,
-        timesAnswered: perf?.timesAnswered || 0,
-        correct: perf?.timesCorrect || 0,
-        wrong: perf?.timesWrong || 0,
-        accuracy: perf?.accuracy || 0,
-      };
-    });
-  }, [examQuestions, exam.stateCode, getQuestionPerformance, hydrated, accountReady]);
 
   const sortedQuestions = useMemo(() => {
     return [...questionsWithPerformance].sort((a, b) => {
@@ -222,22 +186,21 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   };
 
   // Stats page traffic (lib/statsViews.ts): one view once the page really shows.
-  useStatsView(exam.id, hydrated && (wantsCommunity || (accountReady && !!user && !isGuest)) && !(loadFailed && user && !wantsCommunity));
+  useStatsView(exam.id, hydrated && (wantsCommunity || showPersonal));
   if (loadFailed && user && !wantsCommunity) return <AccountLoadRetry uid={user.uid} />;
-  if (!hydrated || (!wantsCommunity && (!accountReady || !user || isGuest))) return null;
-
+  if (!hydrated || (!wantsCommunity && !showPersonal)) return null;
 
   return (
     <StatsPageShell backHref={returnHref} backLabel={t("common.back")}>
           <PaywallModal
             examId={exam.id}
-            open={upgrade.paywallOpen}
+            open={showPersonal && !isPremium && upgrade.paywallOpen}
             onOpenChange={(open) => open ? openStatsPaywall("full_stats", "Full Stats") : upgrade.onOpenChange(false)}
             feature="full_stats"
             onUpgrade={upgrade.handleUpgrade}
             prepareApplePay={upgrade.prepareApplePay}
             benefits={examPaywallCopy(lang).stats(examQuestions.length, exam.shortName)}
-            isGuest={isGuest}
+            isGuest={guest}
             onSignUp={() => router.push(signupDestination)}
             hideSocialProof
           />
@@ -265,33 +228,35 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
             />
           )}
 
-          {activeTab === "yours" && (<>
-
-          <StatsSortBar
-            fields={[
-              { field: "wrong" as SortField, label: t("stats.wrongLabel") },
-              { field: "correct" as SortField, label: t("stats.correctLabel") },
-              { field: "timesAnswered" as SortField, label: t("stats.answered") },
-              { field: "accuracy" as SortField, label: t("stats.accuracy") },
-            ]}
-            sortField={sortField}
-            sortDirection={sortDirection}
-            onSort={handleSort}
-            count={<>{sortedQuestions.length} {t("stats.questions")}</>}
-          />
-
-          <GatedStatsList
-            items={sortedQuestions}
-            isPremium={isPremium}
-            keyOf={(item) => item.question.questionId}
-            renderRow={statsRow}
-            previewOf={(item) => ({ chip: chipFor(item), text: item.question.question })}
-            lockTitle={`${sortedQuestions.length - STATS_FREE_ROWS} ${t("stats.moreQuestions")}`}
-            lockSubtitle={t("stats.unlockPremiumStats")}
-            lockCta={price ? `${t("paywall.getPremium")} · ${price}` : t("paywall.getPremium")}
-            onUnlock={() => openStatsPaywall("stats_question_list", "Stats Question List")}
-          />
-          </>)}
+          {activeTab === "yours" && (
+            <>
+              {!preview && (
+                <StatsSortBar
+                  fields={[
+                    { field: "wrong" as SortField, label: t("stats.wrongLabel") },
+                    { field: "correct" as SortField, label: t("stats.correctLabel") },
+                    { field: "timesAnswered" as SortField, label: t("stats.answered") },
+                    { field: "accuracy" as SortField, label: t("stats.accuracy") },
+                  ]}
+                  sortField={sortField}
+                  sortDirection={sortDirection}
+                  onSort={handleSort}
+                  count={<>{sortedQuestions.length} {t("stats.questions")}</>}
+                />
+              )}
+              <PersonalStatsList
+                rows={sortedQuestions}
+                renderRow={statsRow}
+                chipFor={chipFor}
+                isPremium={isPremium}
+                preview={preview}
+                price={price}
+                practiceHref={returnHref}
+                signupHref={signupDestination}
+                onUnlock={() => openStatsPaywall("stats_question_list", "Stats Question List")}
+              />
+            </>
+          )}
     </StatsPageShell>
   );
 }

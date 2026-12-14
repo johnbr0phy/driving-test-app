@@ -5,13 +5,15 @@ import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 import { getBrowserId } from "@/lib/enrollment";
 import { isNativeApp } from "@/lib/native-app";
 import { childPreviewContext } from "@/lib/paywallPreviewContext";
+import { visitorCountryCookie } from "@/lib/privacyRegion";
 import { PRICE_COUNTRY_COOKIE, USD_PRICE, type PremiumPrice } from "@/lib/pricing";
 
 // fallback: no server quote arrived, so the amount may not be the visitor's
 // local price. Checkout then lets the server price by country, as before.
 type BasePrice = PremiumPrice & { test?: string; fallback?: boolean };
 type Offer = PremiumPrice & { experiment?: { test: string; browserId: string }; fallback?: boolean };
-let base: Promise<BasePrice> | undefined;
+let requestedWhenEligible = false;
+let priceCommitted = false;
 let pending: Promise<Offer> | undefined;
 let cached: Offer | null = null;
 let exposureSent = false;
@@ -88,26 +90,38 @@ async function quote(standard: BasePrice): Promise<Offer> {
 
 export function loadPremiumPrice(gift = false): Promise<PremiumPrice> {
   if (gift) return localPrice();
-  base ??= localPrice();
-  pending ??= base.then(async standard => {
+  // A first page can request a price before /api/geo has set the country
+  // cookie. The permission event may then arrive before or after that GET.
+  // Retry once for a newly eligible US visitor, sharing the new request.
+  const ready = eligible() && visitorCountryCookie() === "US";
+  if (pending && (!ready || requestedWhenEligible || priceCommitted || cached?.experiment)) return pending;
+  requestedWhenEligible = ready;
+  const request: Promise<Offer> = localPrice().then(async standard => {
+    if (pending && pending !== request) return pending;
     // Firebase identity restoration and token refresh can stall independently of fetch.
     let timer: ReturnType<typeof setTimeout> | undefined;
     try {
       const fallback = new Promise<Offer>(resolve => {
         timer = setTimeout(() => resolve({ currency: standard.currency, amount: standard.amount, ...(standard.fallback && { fallback: true }) }), 5000);
       });
-      cached = await Promise.race([quote(standard), fallback]);
+      const offer = await Promise.race([quote(standard), fallback]);
+      if (pending && pending !== request) return pending;
+      // A buyer may have seen or accepted the original price during the retry.
+      if (cached && (priceCommitted || offer.fallback)) return cached;
+      cached = offer;
       return cached;
     } finally {
       clearTimeout(timer);
     }
   });
-  return pending;
+  pending = request;
+  return request;
 }
 
 // Called after the visible modal has rendered the actual price, never for a
 // hidden mount, a preloaded wallet, a design preview or the passive upgrade page.
 export async function recordVisiblePrice(examId?: string): Promise<void> {
+  if (cached) priceCommitted = true;
   if (!cached?.experiment || exposureSent || !eligible(examId)) return;
   exposureSent = true;
   try {
@@ -122,6 +136,7 @@ export function priceCheckoutFields(examId?: string) {
   const price = knownPremiumPrice(examId);
   // A fallback amount is a guess, so it must not block a checkout priced by country.
   if (!price || price.fallback) return {};
+  priceCommitted = true;
   return {
     displayedPrice: { currency: price.currency, amount: price.amount },
     ...(price.experiment && { priceOffer: price.experiment }),

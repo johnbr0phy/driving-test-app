@@ -1,5 +1,7 @@
 "use client";
 
+import { observeGuestStats } from "@/lib/guestStatsEntry";
+
 // React in scope: tests render this file with the classic JSX transform.
 import React, { useEffect, useState } from "react";
 import { noteStatsSource } from "@/lib/statsViews";
@@ -111,7 +113,7 @@ const CHIP_CLASS =
 /**
  * The small chip in the in-test bar (components/FocusBar.tsx). Updates after
  * every answer and links to the stats page, where the rank is explained.
- * Guests land on sign-up from there (stats pages need an account), and their
+ * Guests can preview their stats on this browser and their
  * count carries over when they sign in.
  */
 export function DailyRankChip({ href: hrefOverride, compact = false }: {
@@ -173,6 +175,7 @@ export function DailyRankChip({ href: hrefOverride, compact = false }: {
   return (
     <Link
       data-daily-rank-chip
+      data-guest-stats={hrefOverride === undefined ? "bar_chip" : "header_chip"} ref={observeGuestStats}
       // From a runner, the stats page's Back returns to this question (rankReturnHref).
       // No #today-rank: the panel is first on every stats page, and the hash
       // scrolled the site header out of view. The page opens at the very top

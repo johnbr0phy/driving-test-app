@@ -26,6 +26,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 6. DFI, Notary Public General Information. https://dfi.wi.gov/Pages/ConsumerServices/NotaryPublic/GeneralInformation.aspx, fetched 2026-12-12. Gave: commission types and four-year eligibility list; permanent commission revoked with law license.
 7. Wisconsin Legislature, Wis. Stat. ch. 140 (cached page). https://docs.legis.wisconsin.gov/statutes/statutes/140/08, fetched 2026-12-12 (stored copy). Gave: 140.02(9)(e) $5 per document; 140.04 conflicts and voidability, paper copy of electronic record; 140.05 act requirements; 140.07 identification (3-year expired ID, credible witness, extra credentials); 140.08 refusal; 140.09 signature by another person; 140.10 other notarial officers.
 
+## Source check on 2026-12-14
+
+WINOT-ID-026 follows [Wis. Stat. 140.07(2)(b)](https://docs.legis.wisconsin.gov/statutes/statutes/140/07). The credible witness must appear and verify identity under oath or affirmation. WINOT-ID-031 follows the [Wisconsin Notary Public Handbook](https://dfi.wi.gov/Documents/ConsumerServices/NotaryPublic/NotaryHandbook.pdf), IV.B.7. Remote identification requires two types of identity proofing when the notary lacks personal knowledge and has no credible witness.
+
 ## Not confirmed
 
 - Exam time limit, number of attempts and whether it is open-book: not stated on DFI pages read.

@@ -27,6 +27,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 7. Nebraska Revised Statutes chapter 64 (full chapter). https://nebraskalegislature.gov/laws/laws-index/chap64-full.html, fetched 2026-12-12. Gave: overview of 64-101 to 64-420 (commission, seal, recognition of acknowledgments, Electronic Notary Public Act, Online Notary Public Act).
 8. Individual statute pages on nebraskalegislature.gov (statutes.php?statute=...), fetched 2026-12-12: 64-101 (age 19, exam, residency, 4-year term), 64-102 ($15,000 bond, incorporated surety, oath), 64-104 (30-day renewal, late renewal), 64-105 (satisfactory evidence, credible witnesses, personal knowledge), 64-105.01 (relatives and interest), 64-105.02 (signature by mark, notary signing for disabled), 64-105.03 (unauthorized practice, disclaimer, notario publico), 64-112 (moving out of state), 64-113 (removal, 15 days, $1,000), 64-203 (acknowledgment certificate), 64-210 (ink stamp seal), 64-409 (online record, 10 years), 64-411 (online identity, signer location, certificate notation), 64-418 (online presence exceptions), 33-133 (notary fees). Each URL has the form https://nebraskalegislature.gov/laws/statutes.php?statute=64-101.
 
+## Source check on 2026-12-14
+
+NENOT-ID-024 follows [Neb. Rev. Stat. 64-105](https://nebraskalegislature.gov/laws/statutes.php?statute=64-105). The two witnesses each know the signer, have no interest in the transaction, present qualifying ID and swear to identity.
+
 ## Not confirmed
 
 - How long a passing exam score stays valid: 90 days (current Steps PDF) vs 2 years (2021 rule). Not used.

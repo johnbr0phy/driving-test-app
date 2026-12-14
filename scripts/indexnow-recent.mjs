@@ -4,8 +4,8 @@
 // production deploy, so new exam landings reach Bing within minutes instead
 // of waiting for the nightly cron.
 //
-// Needs no secrets: it reads the public sitemap and the public IndexNow key
-// (/api/indexnow/key, the same value Bing verifies at /<key>.txt).
+// Sending requires the Firestore send log. A dry run can preview candidates
+// without credentials, but cannot tell which ones Bing has already received.
 //
 //   node scripts/indexnow-recent.mjs            # lastmod within 2 days
 //   node scripts/indexnow-recent.mjs --days 7
@@ -13,12 +13,12 @@
 
 import { createRequire } from "node:module";
 import { join } from "node:path";
-import { lastRunFields, mergeSent, runRecord, RUNS_COLLECTION, SENT_COLLECTION, SENT_DOC, unsentUrls } from "../lib/indexNowSent.mjs";
+import { lastRunFields, mergeSent, parseDays, runRecord, RUNS_COLLECTION, SENT_COLLECTION, SENT_DOC, unsentUrls } from "../lib/indexNowSent.mjs";
 
 const SITE = process.env.SITE_URL || "https://www.tigertest.io";
 const args = process.argv.slice(2);
 const daysArg = args.indexOf("--days");
-const days = daysArg >= 0 ? Number(args[daysArg + 1]) : Number(process.env.INDEXNOW_DAYS || 2);
+const days = parseDays(daysArg >= 0 ? args[daysArg + 1] : process.env.INDEXNOW_DAYS ?? "2");
 const dryRun = args.includes("--dry-run");
 const MAX_URLS = 10_000;
 
@@ -35,28 +35,34 @@ function tags(xml, tag) {
 function entries(xml) {
   return [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => ({
     url: tags(m[1], "loc")[0],
-    lastmod: (tags(m[1], "lastmod")[0] || "").slice(0, 10),
+    lastmod: tags(m[1], "lastmod")[0] || "",
   }));
 }
 
+if (!Number.isFinite(days)) throw new Error("Expected a nonnegative number of days");
 const cutoff = new Date(Date.now() - days * 86_400_000).toISOString().slice(0, 10);
+const cutoffTime = Date.parse(cutoff);
 
 const index = await text(`${SITE}/sitemap.xml`);
 const segments = tags(index, "loc");
 const recent = [];
 for (const segment of segments) {
   for (const e of entries(await text(segment))) {
-    if (e.url && e.lastmod >= cutoff) recent.push(e);
+    if (e.url && Date.parse(e.lastmod) >= cutoffTime) recent.push(e);
   }
 }
 // Skip pages already sent since their lastmod, so the many deploys a day do
 // not resend the same pages (lib/indexNowSent.mjs unsentUrls).
 const db = firestore();
 const sent = db ? await readSent(db) : null;
-const list = unsentUrls(recent, sent || {}).slice(0, MAX_URLS);
+if (!sent && !dryRun) {
+  console.error("IndexNow send log unavailable. No URLs submitted.");
+  process.exit(1);
+}
+const list = (sent ? unsentUrls(recent, sent) : [...new Set(recent.map((e) => e.url))]).slice(0, MAX_URLS);
 console.log(
   `${new Set(recent.map((e) => e.url)).size} URLs with lastmod on or after ${cutoff} across ${segments.length} sitemaps; ` +
-    `${list.length} not yet sent since their lastmod${sent ? "" : " (send log unavailable, sending all)"}`,
+    (sent ? `${list.length} not yet sent since their lastmod` : `dry-run candidates: ${list.length} (send log unavailable, unfiltered)`),
 );
 for (const u of list.slice(0, 50)) console.log(`  ${u}`);
 if (list.length > 50) console.log(`  ...and ${list.length - 50} more`);
@@ -85,8 +91,8 @@ if (!res.ok) {
 
 // Keeps the run for the /admin New tests tab (lib/indexNowSent.mjs). Needs
 // FIREBASE_SERVICE_ACCOUNT_KEY and firebase-admin installed in
-// FIREBASE_ADMIN_DIR (the workflow installs it); without them it is skipped,
-// and a failed write never fails the run, since the pages have gone to Bing.
+// FIREBASE_ADMIN_DIR (the workflow installs it). A failed write after sending
+// does not fail the run, since the pages have already gone to Bing.
 function firestore() {
   const key = process.env.FIREBASE_SERVICE_ACCOUNT_KEY;
   const dir = process.env.FIREBASE_ADMIN_DIR;
@@ -100,8 +106,9 @@ function firestore() {
     const { getFirestore } = req("firebase-admin/firestore");
     const creds = JSON.parse(key);
     return getFirestore(initializeApp({ credential: cert(creds), projectId: creds.project_id }));
-  } catch (e) {
-    console.log(`No send log: ${e instanceof Error ? e.message : e}`);
+  } catch {
+    // JSON parse errors may quote part of the service account secret.
+    console.error("Could not initialize Firestore for the IndexNow send log");
     return null;
   }
 }
@@ -109,7 +116,7 @@ function firestore() {
 async function readSent(db) {
   try {
     const snap = await db.collection(SENT_COLLECTION).doc(SENT_DOC).get();
-    return snap.get("urls") || {};
+    return snap.get("urls") ?? {};
   } catch (e) {
     console.log(`Could not read the send log: ${e instanceof Error ? e.message : e}`);
     return null;

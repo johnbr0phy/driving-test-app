@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
+import { pickLandingTryQuestion } from "@/lib/landingTryQuestion";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { ExamConfig, examTestLength, getExamById } from "@/lib/exams";
 import { examOffers } from "@/lib/examSeo";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
-import { STATE_EXAM_LANDINGS_UPDATED_AT } from "@/lib/seoDates";
+import { stateLandingUpdatedAt } from "@/lib/landingDates";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { SITE_URL } from "@/lib/siteUrl";
 import {
@@ -63,22 +64,22 @@ function pageCopy(variant: ExamConfig) {
         : `Use the ${state} version to practice its own rules and written exam topics.`;
   const coverage = provider
     ? `based on the ${provider} written exam outline for ${state}`
-    : `checked against ${state} law and weighted like the state exam`;
+    : `covering general topics and ${state} rules`;
   const description = stateOnly
-    ? `${bankSize} ${state} ${terms.exam} practice questions with explanations, ${mixed ? `on general notary practice and ${state}'s own notary law` : `written from ${state}'s own notary law`} and weighted like the state exam. Free to start, no account needed.`
+    ? `${bankSize} ${state} ${terms.exam} practice questions with explanations, ${mixed ? `on general notary practice and ${state}'s own notary law` : `written from ${state}'s own notary law`}. Free to start, no account needed.`
     : `${variant.questionsPerTest} ${state} ${terms.exam} practice questions with explanations, ${coverage}. Free to start, no account needed.`;
   const familyName = getExamById(family)!.name;
   const faqs = stateOnly
     ? [
         {
           q: `How many questions are in the ${state} ${terms.exam} practice?`,
-          a: `${bankSize} original questions in ${variant.trainingSets.length} topic sets and ${variant.testCount} practice tests of ${variant.questionsPerTest} questions, each weighted like the ${state} exam's content areas.`,
+          a: `${bankSize} original questions in ${variant.trainingSets.length} topic sets and ${variant.testCount} practice tests of ${variant.questionsPerTest} questions.`,
         },
         {
           q: `What score do I need on the ${state} practice test?`,
           a: variant.passIsTarget
-            ? `${state} does not publish a single numeric pass mark for this exam, so ${variant.passPct} percent on each practice test is a Tigertest practice target. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`
-            : `Each practice test passes at ${variant.passPct} percent, the line Tigertest uses for ${state}. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`,
+            ? `Tigertest uses ${variant.passPct} percent as a practice target. Check with the exam provider for current scoring rules. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`
+            : `The passing score for each practice test is ${variant.passPct} percent. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`,
         },
         {
           q: `Does this cover ${state} notary law?`,
@@ -92,7 +93,7 @@ function pageCopy(variant: ExamConfig) {
         },
         {
           q: `I am applying in another state. What should I use?`,
-          a: `Tigertest has ${stateVariants(family).length} state versions of the notary exam. For any other state, use the general ${familyName}, which covers the notary duties every state tests, then read your state's official handbook for its own figures.`,
+          a: `Tigertest has ${stateVariants(family).length} state versions of the notary exam. For any other state, use the general ${familyName}, which covers general notary duties, then read your state's official handbook for its own figures.`,
         },
       ]
     : [
@@ -100,15 +101,15 @@ function pageCopy(variant: ExamConfig) {
       q: `How many questions are in the ${state} practice exam?`,
       a: papers
         ? `${paperSummary} Each paper has its own score. The shorter tests and combined practice use the same ${variant.questionsPerTest} questions.`
-        : `The full-length exam has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. ${provider ? `The practice questions follow the subject areas on the ${provider} outline.` : `Each mixes national topics with ${state} law.`}`,
+        : `The main practice test has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. ${provider ? `The practice questions follow the subject areas on the ${provider} outline.` : `The bank covers general topics and ${state} rules.`}`,
     },
     {
       q: `What score do I need on the ${state} practice exam?`,
       a: variant.passPct === null
         ? "The practice exam shows how many questions you got right, with no pass mark. Use your results by topic to choose what to study next."
         : variant.passIsTarget
-          ? `${state} does not publish a single numeric pass mark for this exam, so ${variant.passPct} percent on the practice exam is a Tigertest practice target. A practice score does not predict your result on the real exam, so use it to find the content areas to drill.`
-          : `The practice exam passes at ${variant.passPct} percent, the line Tigertest uses for ${state}. A practice score does not predict your result on the real exam, so use it to find the content areas to drill.`,
+          ? `Tigertest uses ${variant.passPct} percent as a practice target. Check with the exam provider for current scoring rules. A practice score does not predict your result on the real exam, so use it to find the content areas to drill.`
+          : `The passing score for this practice test is ${variant.passPct} percent. A practice score does not predict your result on the real exam, so use it to find the content areas to drill.`,
     },
     provider
       ? {
@@ -121,13 +122,13 @@ function pageCopy(variant: ExamConfig) {
         },
     {
       q: `Is the ${state} ${terms.exam} practice free?`,
-      a: `It is free to start with no account. The first short practice test and the ${papers ? "combined practice" : "full-length exam"} are free. Tigertest Premium opens the remaining locked tests and training steps with one payment.`,
+      a: `It is free to start with no account. The first short practice test and the ${papers ? "combined practice" : "main practice test"} are free. Tigertest Premium opens the remaining locked tests and training steps with one payment.`,
     },
     {
       q: `I am testing in another state. What should I use?`,
       a: provider
         ? `Check your board's candidate bulletin. If your state uses NIC, choose the national ${familyName}. Other providers may test different topics.`
-        : `Tigertest has ${stateVariants(family).length} state versions of this exam. For any other state, use the national practice, which covers the general portion that is the same wherever you test.`,
+        : `Tigertest has ${stateVariants(family).length} state versions of this exam. For any other state, use the national practice, which covers general topics. Check your board's outline for local requirements.`,
     },
   ];
   // Questions about the real exam come first, answered from the state's own
@@ -146,12 +147,6 @@ function factValue(rows: { label: string; value: string }[], labels: string[]): 
   return undefined;
 }
 
-/** Two rows that together answer one question, as "<label>: <value>." each; undefined unless both exist. */
-function factPair(rows: { label: string; value: string }[], labels: [string, string]): string | undefined {
-  const found = labels.map((label) => rows.find((r) => r.label.toLowerCase() === label.toLowerCase()));
-  return found.every(Boolean) ? found.map((r) => sentence(`${r!.label}: ${r!.value}`)).join(" ") : undefined;
-}
-
 const sentence = (value: string) => (/[.!?]"?$/.test(value) ? value : `${value}.`);
 
 /** FAQ entries on the real exam, one per official fact the state's sources file records. */
@@ -162,15 +157,21 @@ function officialFaqs(variant: ExamConfig, state: string, exam: string): { q: st
   const answer = (value: string | undefined) => (value ? `${sentence(value)}${checked}` : undefined);
   const vendor = variant.theoryProvider ?? factValue(facts.rows, ["Vendor", "Exam vendor", "Administered by", "Who gives the exam", "Exam provider", "Exam owner", "Vendor and handbook"]);
   const regulator = factValue(facts.rows, ["Regulator", "Licensing board"]);
+  // A row labelled "Exam" often contains only a code or time. Prefer actual
+  // counts and show both papers in states licensing the two lines separately.
+  const lineCounts = facts.rows.filter(({ label }) =>
+    /^(Life|Health|A&H|Disability \(A&H\)|Accident & Health|Property|Casualty)( Producer)? exam( \(.*\))?$/i.test(label)
+  );
   const count =
-    factValue(facts.rows, ["Questions", "Exam", "Items and time", "Format", "Format (salesperson)", "Exam structure", "Scored items", "Split", "Length", "Sections", "Salesperson exam", "Number of questions", "National item count, time, pass mark", "Scored questions", "Exams offered", "Exams", "Exams and times"]) ??
-    // A state that licenses each line with its own exam records one row per exam.
-    factPair(facts.rows, ["Life Producer exam", "Accident & Health Producer exam"]) ??
-    factPair(facts.rows, ["Property Producer exam", "Casualty Producer exam"]);
+    (lineCounts.length >= 2 ? lineCounts.map(r => sentence(`${r.label}: ${r.value}`)).join(" ") : undefined) ??
+    factValue(facts.rows, ["Questions", "Scored items", "Items and time", "Items and time (combined)", "Exam and items", "Length and time", "Iowa items", "Scored questions", "Number of questions", "National item count, time, pass mark", "Format (salesperson)"]) ??
+    facts.rows.find(r => /^Scored items \(Series /i.test(r.label))?.value;
   // Where the sources file records the two portions instead of one total.
   const national = factValue(facts.rows, ["National portion", "National section", "General (national) portion"]);
   const local = factValue(facts.rows, ["State portion", "State section", `${state} portion`, `${state} state portion`]);
   const portions = national && local ? `National portion: ${sentence(national)} State portion: ${sentence(local)}` : undefined;
+  const format = factValue(facts.rows, ["Format", "Exam structure", "Split", "Length", "Sections", "Salesperson exam", "Exam", "Exams offered", "Exams", "Exams and times"]);
+  const questionCount = count ?? portions ?? (format && /\b\d+ (?:scored|questions|items|general)\b/i.test(format) ? format : undefined);
   const entries: [string, string | undefined][] = [
     [
       `Who gives the ${state} ${exam}?`,
@@ -178,7 +179,7 @@ function officialFaqs(variant: ExamConfig, state: string, exam: string): { q: st
         ? `${[vendor && `Test vendor: ${sentence(vendor)}`, regulator && `Regulator: ${sentence(regulator)}`].filter(Boolean).join(" ")}${checked}`
         : undefined,
     ],
-    [`How many questions are on the real ${state} ${exam}?`, answer(count ?? portions)],
+    [`How many questions are on the real ${state} ${exam}?`, answer(questionCount)],
     [`What is the pass mark on the real ${state} ${exam}?`, answer(factValue(facts.rows, ["Pass mark", "Pass score", "Passing score", "Pass", "National item count, time, pass mark", "Scoring", "Results"]))],
     [`Can I retake the ${state} ${exam} if I fail?`, answer(factValue(facts.rows, ["Retakes", "Retake", "Retaking", "Pass and retakes", "Score validity / attempts", "Parts scored separately"]))],
   ];
@@ -206,8 +207,9 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
   const path = stateLandingPath(variant);
   const url = `${SITE_URL}${path}`;
   const dashboardHref = `${variant.slug}/dashboard`;
+  const tryId = pickLandingTryQuestion(dashboardHref, undefined, { examId: variant.id, mention: state })?.questionId;
   const facts = stateExamFacts(variant.id);
-  const updated = STATE_EXAM_LANDINGS_UPDATED_AT;
+  const updated = stateLandingUpdatedAt(variant.id);
   const source = facts?.rows.find((r) => r.url)?.url;
   const blueprint = Object.entries(variant.blueprint)
     .map(([key, n]) => ({ label: variant.categoryLabels[key] ?? key, n }))
@@ -264,7 +266,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             shortName={variant.shortName}
             subtitle={
               stateOnly
-                ? `${bankSize} questions ${lawPhrase} and weighted like the state exam. Free to start, no account needed.`
+                ? `${bankSize} questions ${lawPhrase}. Free to start, no account needed.`
                 : `${variant.questionsPerTest} questions ${coverage}. Free to start, no account needed.`
             }
             shots={shots}
@@ -286,7 +288,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
               : variant.statePapers
                 ? "Study by topic, then take each paper separately. The combined practice lets you review all the questions without a timer."
                 : variant.theoryProvider
-                  ? `Study the ${variant.theoryProvider} written exam topics in ${variant.trainingSets.length} sets, then practice with three short tests and one full test.`
+                  ? `Study the ${variant.theoryProvider} written exam topics in ${variant.trainingSets.length} sets, then practice with three short tests and one main practice test.`
                 : `Study national topics and ${state} law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`}
           </p>
           {facts && (
@@ -335,7 +337,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
         </div>
         <div className="mt-6 bg-gray-50 dark:bg-gray-950 rounded-2xl p-6 border border-gray-200 dark:border-gray-800">
           <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">
-            {stateOnly ? `Each of the ${variant.testCount} practice tests` : variant.statePapers ? "Combined practice" : "Full-length practice exam"}: {variant.questionsPerTest} questions, {variant.passPct === null ? "raw scores only" : variant.passIsTarget ? `${variant.passPct}% practice target` : `${variant.passPct}% to pass`}
+            {stateOnly ? `Each of the ${variant.testCount} practice tests` : variant.statePapers ? "Combined practice" : "Main practice test"}: {variant.questionsPerTest} questions, {variant.passPct === null ? "raw scores only" : variant.passIsTarget ? `${variant.passPct}% practice target` : `${variant.passPct}% to pass`}
           </h3>
           <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-1 text-gray-600 dark:text-gray-300">
             {blueprint.map((b) => (
@@ -350,7 +352,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
 
       <ExamSampleQuestions
         examId={variant.id}
-        page={{ shortName: `${state} ${terms.exam}`, name: title, questions: variant.questionsPerTest, path }}
+        page={{ shortName: `${state} ${terms.exam}`, name: title, questions: bankSize, path, tryId }}
       />
 
       {/* FAQ */}

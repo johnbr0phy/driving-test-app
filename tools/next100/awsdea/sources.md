@@ -122,3 +122,7 @@ Every question in this bank is original, written by Tigertest from the public AW
 
 ## Topic plan
 - tools/next100/awsdea/topics.json (28 topics over the six categories; caseShareMin 0, as for other associate-level AWS exams).
+
+## Score interpretation checked 2026-12-14
+
+[AWS exam scoring](https://aws.amazon.com/blogs/training-and-certification/demystifying-your-aws-certification-exam-score/) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.

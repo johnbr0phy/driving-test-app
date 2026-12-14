@@ -37,6 +37,7 @@
  * and the report itself (`md`), the only copy kept, because the repo is public
  * and the report holds traffic data. scripts/gsc-latest.ts prints it. Run weekly by .github/workflows/gsc-report.yml.
  */
+import { isHeld } from "@/lib/indexHold";
 import { createSign } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -388,6 +389,8 @@ async function main() {
 
   // Indexing of the landings (the pages meant to rank), from the live sitemap.
   const notIndexed: { page: string; verdict: string; coverage: string; googleCanonical?: string; lastCrawl?: string }[] = [];
+  const inspectionErrors: string[] = [];
+  let quotaReached = false;
   let inspected = 0;
   if (INSPECT > 0) {
     const urls: string[] = [];
@@ -399,6 +402,7 @@ async function main() {
     for (const seg of [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])) {
       const xml = await (await fetch(seg)).text();
       for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+        if (isHeld(m[1])) continue;
         if (/^https:\/\/www\.tigertest\.io\/[^/]+-practice-test$/.test(m[1])) urls.push(m[1]);
         else if (statePaths.has(m[1])) states.push(m[1]);
       }
@@ -409,27 +413,31 @@ async function main() {
     let i = 0;
     await Promise.all(
       Array.from({ length: 4 }, async () => {
-        while (i < todo.length) {
+        while (!quotaReached && i < todo.length) {
           const url = todo[i++];
           try {
             const r = await call<{ inspectionResult?: { indexStatusResult?: { verdict?: string; coverageState?: string; googleCanonical?: string; lastCrawlTime?: string } } }>("/v1/urlInspection/index:inspect", {
               inspectionUrl: url,
               siteUrl: site,
             });
-            if (++inspected % 50 === 0) console.error(`[gsc-report] inspected ${inspected}/${todo.length}`);
             const s = r.inspectionResult?.indexStatusResult;
-            if (s?.verdict !== "PASS") {
+            if (!s?.verdict || s.verdict === "VERDICT_UNSPECIFIED") {
+              inspectionErrors.push(short(url));
+              continue;
+            }
+            if (++inspected % 50 === 0) console.error(`[gsc-report] inspected ${inspected}/${todo.length}`);
+            if (s.verdict !== "PASS") {
               notIndexed.push({
                 page: short(url),
-                verdict: s?.verdict ?? "unknown",
+                verdict: s.verdict,
                 coverage: s?.coverageState ?? "",
                 googleCanonical: s?.googleCanonical && s.googleCanonical !== url ? shortHost(s.googleCanonical) : undefined,
                 lastCrawl: s?.lastCrawlTime?.slice(0, 10),
               });
             }
           } catch (e) {
-            if (/429|quota/i.test(String(e))) break;
-            notIndexed.push({ page: short(url), verdict: "error", coverage: String(e).slice(0, 120) });
+            inspectionErrors.push(short(url));
+            if (/429|quota/i.test(String(e))) quotaReached = true;
           }
         }
       })
@@ -453,7 +461,7 @@ async function main() {
     falling,
     sitemaps,
     generativeAi: ai,
-    indexing: { inspected, sample: `first ${INSPECT} single-segment practice landings, then up to ${INSPECT_STATES} state landings, in sitemap order`, notIndexed },
+    indexing: { inspected, inspectionErrors, quotaReached, sample: `first ${INSPECT} single-segment practice landings, then up to ${INSPECT_STATES} state landings, in sitemap order`, notIndexed },
     coreUpdate: updateCheck,
   };
 
@@ -497,17 +505,14 @@ async function main() {
   for (const r of falling) L.push(`| ${r.page} | ${r.clicks} | ${r.before} |`);
   L.push("", "## Sitemaps", "", "| Sitemap | Errors | Warnings | Last read |", "| --- | --- | --- | --- |");
   for (const s of sitemaps) L.push(`| ${shortHost(s.path)} | ${s.errors} | ${s.warnings} | ${s.lastDownloaded?.slice(0, 10) ?? "never"} |`);
-  // Search Console's "Request indexing" button allows about 10 a day: pages Google
-  // filed under another URL first, then DMV state pages (the biggest searches),
-  // then pages Google has never crawled.
-  const rank = (r: (typeof notIndexed)[number]) =>
-    (r.googleCanonical ? 0 : 3) + (/-dmv-practice-test$/.test(r.page) ? 0 : 1) + (r.lastCrawl ? 1 : 0);
-  const requestNext = [...notIndexed].sort((a, b) => rank(a) - rank(b) || a.page.localeCompare(b.page)).slice(0, 10);
-  if (requestNext.length) {
-    L.push("", "## Request indexing next", "", "Search Console allows about 10 a day: URL Inspection, paste the URL, Request indexing.", "");
-    for (const r of requestNext) L.push(`- ${SITE}${r.page}`);
+  // The live sitemap handles bulk discovery. Inspection results are for
+  // diagnosis only, never a queue of URLs for automated resubmission.
+  if (inspectionErrors.length) {
+    L.push("", `## Inconclusive URL inspections (${inspectionErrors.length})`, "");
+    if (quotaReached) L.push("Inspection quota reached. Some URLs were skipped.", "");
+    for (const page of inspectionErrors.sort()) L.push(`- ${page}`);
   }
-  L.push("", `## Landings not indexed (${notIndexed.length} of ${inspected} inspected)`, "");
+  L.push("", `## Landing pages to investigate (${notIndexed.length} of ${inspected} inspected)`, "");
   if (inspected)
     L.push(
       `A sample, not a site-wide rate: the first ${INSPECT} single-segment practice landings (/<name>-practice-test), then up to ${INSPECT_STATES} state landings (/<name>-practice-test/<state>, /notary/<state>), in sitemap order. ` +
@@ -515,7 +520,7 @@ async function main() {
       ""
     );
   if (notIndexed.length) {
-    L.push("Find the cause (thin, duplicate, orphaned, canonical elsewhere) and fix that, not the page alone.", "", "| Page | Google's reason | Google's canonical | Last crawl |", "| --- | --- | --- | --- |");
+    L.push("Check the selected canonical, crawlability, internal links and page content. Use the sitemap for discovery. Do not automate indexing requests from this report.", "", "| Page | Google's reason | Google's canonical | Last crawl |", "| --- | --- | --- | --- |");
     for (const r of notIndexed) L.push(`| ${r.page} | ${r.coverage || r.verdict} | ${r.googleCanonical ?? ""} | ${r.lastCrawl ?? "never"} |`);
   }
   const md = L.join("\n") + "\n";

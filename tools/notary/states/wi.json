@@ -916,7 +916,12 @@
    "type": "NOTARY_WI",
    "questionId": "WINOT-ID-026",
    "sourceQuestionId": "NP-ID-023",
-   "explanation": "Wisconsin allows identification by one credible witness who is known to the notary or identified by qualifying ID (Wis. Stat. 140.07(2)(b))."
+   "explanation": "Wis. Stat. 140.07(2)(b) requires the witness to appear personally and verify identity by oath or affirmation. Knowing the witness does not remove those steps.",
+   "question": "A Wisconsin notary personally knows a credible witness. How may that witness verify a signer's identity?",
+   "optionA": "Mail a sworn statement",
+   "optionB": "Send a notarized letter",
+   "optionC": "Submit a recorded video",
+   "optionD": "Give sworn testimony in person"
   }
  },
  {
@@ -969,14 +974,14 @@
    "state": "ALL",
    "questionId": "WINOT-ID-031",
    "category": "signerIdentification",
-   "question": "For a Wisconsin remote online act with a signer the notary does not know, which identity proofing is required?",
+   "question": "A Wisconsin remote notary lacks personal knowledge of a signer's identity and has no credible witness. What must the notary use?",
    "optionA": "Two or more types of proofing",
    "optionB": "A typed statement of identity",
    "optionC": "One type plus a selfie photo",
    "optionD": "Showing an ID to the camera only",
    "correctAnswer": "A",
    "correctIndex": 0,
-   "explanation": "Government ID alone is not enough for remote online acts; the notary must use at least two types of identity proofing, such as credential analysis and dynamic knowledge-based authentication."
+   "explanation": "Without personal knowledge or a credible witness, the notary must use at least two different types of identity proofing. Showing a government ID to the camera alone does not meet that requirement."
   },
   "source": "Wisconsin Notary Public Handbook (DFI, NOT70P) Part IV.B"
  },

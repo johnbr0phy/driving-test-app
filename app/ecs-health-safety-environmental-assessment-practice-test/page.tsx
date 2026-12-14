@@ -21,7 +21,7 @@ const title = "Free ECS Health and Safety Practice Test 2026 - ECS HS&E Assessme
 const metaDescription =
   "ECS Health, Safety and Environmental assessment practice: 182 original questions on RIDDOR, PPE, fire, work at height, electrical safety and waste. Start free.";
 const description =
-  "Practice for the ECS Health, Safety and Environmental assessment, the health and safety test for an ECS card: 182 original questions across all 11 topics of the assessment, from general duties, manual handling and RIDDOR reporting to PPE, noise and vibration, fire and first aid, work at height, work equipment, asbestos and confined spaces, electrical safety and waste. Four 50-question tests in the real assessment's proportions with the 43 of 50 pass mark and an explanation on every question.";
+  "Practice for the ECS Health, Safety and Environmental assessment, the health and safety test for an ECS card: 182 original questions across all 11 topics of the assessment, from general duties, manual handling and RIDDOR reporting to PPE, noise and vibration, fire and first aid, work at height, work equipment, asbestos and confined spaces, electrical safety and waste. Four 50-question tests draw from this bank, with some overlap. Each follows the assessment topic split and requires 43 correct answers.";
 
 export const metadata: Metadata = {
   title,
@@ -83,7 +83,7 @@ const jsonLd = {
           name: "What topics does the ECS HS&E assessment cover?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "SJIB lists 11 topics: General Health and Safety 6 questions, Manual Handling Operations 4, Reporting Accidents 3, Personal Protective Equipment at Work 4, Health and Hygiene 3, Fire and Emergency 9, Work at Height 5, Work Equipment 4, Special Site Hazards 3, Electrotechnical 6 and Environmental 3. The practice tests here keep that split, with General Health and Safety and Reporting Accidents drawn together as 9 of 50.",
+            text: "SJIB lists 11 topics: General Health and Safety 6 questions, Manual Handling Operations 4, Reporting Accidents 3, Personal Protective Equipment at Work 4, Health and Hygiene 3, Fire and Emergency 9, Work at Height 5, Work Equipment 4, Special Site Hazards 3, Electrotechnical 6 and Environmental 3. Each practice test has six general safety questions and three reporting questions. Some questions repeat across tests.",
           },
         },
         {
@@ -179,7 +179,7 @@ export default function UkecsLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the ECS assessment&apos;s topic split, with the same 43 of 50 pass mark and an explanation of the right answer on every question.
+                You need 43 correct answers out of 50 to pass each practice test. The four tests use 178 different questions, with some repeats across tests. Training includes all 182 questions.
               </p>
             </div>
           </div>
@@ -289,7 +289,7 @@ export default function UkecsLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What topics does the ECS HS&amp;E assessment cover?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              SJIB lists 11 topics: General Health and Safety 6 questions, Manual Handling Operations 4, Reporting Accidents 3, Personal Protective Equipment at Work 4, Health and Hygiene 3, Fire and Emergency 9, Work at Height 5, Work Equipment 4, Special Site Hazards 3, Electrotechnical 6 and Environmental 3. The practice tests here keep that split, with General Health and Safety and Reporting Accidents drawn together as 9 of 50.
+              SJIB lists 11 topics: General Health and Safety 6 questions, Manual Handling Operations 4, Reporting Accidents 3, Personal Protective Equipment at Work 4, Health and Hygiene 3, Fire and Emergency 9, Work at Height 5, Work Equipment 4, Special Site Hazards 3, Electrotechnical 6 and Environmental 3. Each practice test has six general safety questions and three reporting questions. Some questions repeat across tests.
             </p>
           </div>
           <div>

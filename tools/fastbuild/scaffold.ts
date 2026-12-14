@@ -98,6 +98,7 @@ interface Spec {
   review?: "machine" | "model" | "native";
   blueprintComment: string;
   categories: Category[];
+  cyclicTestPools?: Record<string, [number, number][]>;
   trainingSets: TrainingSet[];
   copy: {
     guestPrompt: string;
@@ -450,7 +451,7 @@ function examConfig(idBase: number): string {
   questionsPerTest: ${PER_TEST},
   passPct: ${spec.passPct},
 ${native}${comment}
-  blueprint: {
+${spec.cyclicTestPools ? `  cyclicTestPools: ${JSON.stringify(spec.cyclicTestPools)},\n` : ""}  blueprint: {
 ${spec.categories.map((c) => `    ${c.key}: ${c.perTest},`).join("\n")}
   },
   trainingSets: [

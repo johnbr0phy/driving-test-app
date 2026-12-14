@@ -36,7 +36,7 @@ Q = [
      ["Dr. Ruiz treated a dog in her clinic with a broken leg.",
       "With a broken leg, Dr. Ruiz treated a dog in her clinic.",
       "Dr. Ruiz, with a broken leg, treated a dog."],
-     "A modifying phrase goes next to the word it describes. Only the first sentence puts with a broken leg right after dog. The others attach it to the clinic or to Dr. Ruiz.",
+     "A modifying phrase goes next to the word it describes. In 'a dog with a broken leg', the phrase follows dog directly. Placing it beside the clinic or Dr. Ruiz makes the meaning unclear or changes it.",
      "F004 GK ELS C1 S1 modifier placement"),
     ("Which sentence contains a misplaced modifier?",
      "Mia bought a bike from a neighbor with a flat tire.",

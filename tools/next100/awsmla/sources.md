@@ -430,3 +430,7 @@ fetch date; recheck the page before editing a fact or a question that rests on i
   as what the metrics and monitor types measure, not as console steps.
 - Topics the MLA-C01 to C02 comparison removed (Neo, pruning, bring your own container, EFS and
   FSx training input) are left out.
+
+## Score interpretation checked 2026-12-14
+
+[AWS exam scoring](https://aws.amazon.com/blogs/training-and-certification/demystifying-your-aws-certification-exam-score/) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.

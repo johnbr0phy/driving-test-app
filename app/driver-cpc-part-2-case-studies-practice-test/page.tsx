@@ -99,7 +99,7 @@ const jsonLd = {
           name: "How long is my pass letter valid?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "GOV.UK says your case studies pass letter is valid for 2 years. If you fail, you can book the test again after 3 clear working days.",
+            text: "GOV.UK says your case studies pass letter is valid for 2 years. If you fail, you can rebook immediately. You must wait 3 clear working days before taking the test again.",
           },
         },
         {
@@ -295,7 +295,7 @@ export default function Ukcpc2LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long is my pass letter valid?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              GOV.UK says your case studies pass letter is valid for 2 years. If you fail, you can book the test again after 3 clear working days.
+              GOV.UK says your case studies pass letter is valid for 2 years. If you fail, you can rebook immediately. You must wait 3 clear working days before taking the test again.
             </p>
           </div>
           <div>

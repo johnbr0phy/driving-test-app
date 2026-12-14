@@ -12,7 +12,7 @@ export const HUB_PAGES_UPDATED_AT = "2026-12-13"; // Public Adjuster (publicadju
 export const QUIZZES_PAGES_UPDATED_AT = "2026-10-22"; // /quizzes library and /create
 
 // State landings of real estate and insurance (lib/stateLandings.ts).
-export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-13"; // Added California PSI theory exams and insurance exams for Kansas and Mississippi.
+export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-14"; // Shared sample selection, scoring and format descriptions. For individual banks use landingDates.json.
 // Topic and most-missed question pages (lib/topicPages.ts).
 export const TOPIC_PAGES_UPDATED_AT = "2026-11-14"; // CCRN (Adult) added; v2 exams (ASVAB subtests and AFQT, TEAS, HESI, GED, SAT, ACT, NCLEX, EMT) added; CDL endorsement titles; first published 2026-11-10
 

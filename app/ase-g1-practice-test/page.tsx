@@ -16,9 +16,9 @@ const siteUrl = SITE_URL;
 
 const title = "Free ASE G1 Practice Test 2026 - Auto Maintenance and Light Repair";
 const metaDescription =
-  "ASE G1 practice for the Auto Maintenance and Light Repair test: 220 original questions written from ASE's 2026 G1 task list, five training sets and four 50-question practice tests at the official content mix, every answer explained. Start for free.";
+  "ASE G1 practice for the Auto Maintenance and Light Repair test: 220 original questions written from ASE's 2026 G1 task list, five training sets and four 55-question practice tests at the official content mix, every answer explained. Start for free.";
 const description =
-  "Practice for the ASE G1 Auto Maintenance and Light Repair certification test: 220 original questions written from the task list in the 2026 Official ASE Study Guide for G1. Five training sets (engine systems; transmissions, drive train and axles; suspension and steering; brakes; electrical and HVAC) and four practice tests of 50 questions, each with the official content-area mix. Start for free.";
+  "Practice for the ASE G1 Auto Maintenance and Light Repair certification test: 220 original questions written from the task list in the 2026 Official ASE Study Guide for G1. Five training sets (engine systems; transmissions, drive train and axles; suspension and steering; brakes; electrical and HVAC) and four practice tests of 55 questions, each with the official content-area mix. Start for free.";
 
 export const metadata: Metadata = {
   title,
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: "How is this practice organized?",
-    a: "The study guide's test specification weights the content areas as engine 9, automatic transmission 4, manual drive train 6, suspension and steering 13, brakes 11, electrical 8 and HVAC 4, which adds up to 50 (the test page now lists 55 scored questions, so read these as proportions). Each Tigertest practice test has exactly that mix, and the five training sets follow the same areas.",
+    a: "The study guide's test specification weights the content areas as engine 9, automatic transmission 4, manual drive train 6, suspension and steering 13, brakes 11, electrical 8 and HVAC 4, which adds up to 55. Each Tigertest practice test has exactly that mix, and the five training sets follow the same areas.",
   },
   {
     q: "Can I take the ASE G1 test at home?",
@@ -81,7 +81,7 @@ const jsonLd = {
       featureList: [
         "220 ASE G1 practice questions",
         "5 training sets by content area",
-        "4 practice tests of 50 questions at the official mix",
+        "4 practice tests of 55 questions at the official mix",
         "Instant feedback with explanations",
         "Auto-save progress",
       ],
@@ -161,7 +161,7 @@ export default function AseG1LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests at the Real Mix</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four practice tests of 50 questions with G1&apos;s official content-area mix and a 70% readiness line. No question appears in more than one test, and every answer is explained.
+                Four practice tests of 55 questions with G1&apos;s official content-area mix and a 70% readiness line. No question appears in more than one test, and every answer is explained.
               </p>
             </div>
           </div>

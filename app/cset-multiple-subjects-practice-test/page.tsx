@@ -20,7 +20,7 @@ const title = "Free CSET Multiple Subjects Practice Test 2026 - Subtests I, II a
 const metaDescription =
   "CSET Multiple Subjects practice: 200 original questions on reading, history, science, math, PE, human development and the arts. Start free.";
 const description =
-  "Practice for the CSET: Multiple Subjects, the California exam for the elementary Multiple Subject Teaching Credential: 200 original multiple-choice questions across all three subtests, from phonological awareness and phonics, California history and the US Constitution, to physical science, biology and earth science, geometry and measurement, physical education, human development and the visual and performing arts. Four 50-question tests in the real subtests' balance, with an explanation on every question.";
+  "Practice for the CSET: Multiple Subjects, the California exam for the elementary Multiple Subject Teaching Credential: 200 original multiple-choice questions across all three subtests, from phonological awareness and phonics, California history and the US Constitution, to physical science, biology and earth science, geometry and measurement, physical education, human development and the visual and performing arts. Four 50-question tests cover all three subtests and explain every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -174,7 +174,7 @@ export default function CsetmsLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests that keep the real exam&apos;s split across all seven subjects, scored against a 70% readiness line, with an explanation of the right answer on every question.
+                Four 50-question tests covering all seven subjects, scored against a 70% readiness line, with an explanation of the right answer on every question.
               </p>
             </div>
           </div>
@@ -190,7 +190,7 @@ export default function CsetmsLandingPage() {
                 Built on the CTC Subject Matter Requirements
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The CTC publishes how many multiple-choice items each subject carries. Subtests I and II each give 26 items to each of their two subjects, and Subtest III gives 13 each to physical education, human development and the visual and performing arts. The practice tests here keep that split in 50 questions. The written responses on each subtest are not modelled.
+                The CTC publishes how many multiple-choice items each subject carries. Subtests I and II each give 26 items to each of their two subjects, and Subtest III gives 13 each to physical education, human development and the visual and performing arts. Each practice test includes 18 questions from Subtest I, 18 from Subtest II and 14 from Subtest III. The written responses on each subtest are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

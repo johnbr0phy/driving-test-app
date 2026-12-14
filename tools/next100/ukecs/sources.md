@@ -179,10 +179,11 @@ Research started: 2026-12-12.
   resuscitation or admission for more than 24 hours.
 - HSE, "Types of reportable incidents", https://www.hse.gov.uk/riddor/types-of-reportable-incidents.htm
   (fetched 2026-12-12). Gave: over-7-day period excludes the day of the accident but includes
-  weekends and rest days; over-3-day injuries recorded, not reported; members of the public
-  reported when taken directly from the scene to hospital for treatment; listed diseases (carpal
-  tunnel syndrome, hand or forearm cramp, occupational dermatitis, HAVS, occupational asthma,
-  tendonitis or tenosynovitis), occupational cancers such as mesothelioma from asbestos.
+  weekends and rest days. More than 3 days requires a record. More than 7 days or a specified
+  injury requires a report. Report injuries to members of the public taken directly from
+  the scene to hospital for treatment. Listed diseases include carpal tunnel syndrome, hand or
+  forearm cramp, occupational dermatitis, HAVS, occupational asthma, tendonitis or tenosynovitis
+  and occupational cancers such as mesothelioma from asbestos.
 - HSE, "Examples of reportable incidents", https://www.hse.gov.uk/riddor/examples-reportable-incidents.htm
   (fetched 2026-12-12). Gave: an electrical short circuit or overload causing fire or explosion that
   stops plant for more than 24 hours or could cause death is a dangerous occurrence; struck live

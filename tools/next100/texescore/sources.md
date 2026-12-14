@@ -442,3 +442,7 @@ all grade 4 to 6 conventions and research rules.
 - Earth's tilt (23.45 degrees NOAA, 23.5 degrees CK-12) is not used as a figure.
 - Left out as changing or disputed: fees, current office-holders, the count of Texas
   constitutional amendments.
+
+## Review on 2026-12-14
+
+- TEA / Pearson Core Subjects EC-6 (391) framework, https://tx.nesinc.com/Content/StudyGuide/TX_SG_obj_391.htm, fetched 2026-12-14. The mathematics framework includes linear functions represented by graphs and tables. TXCORE-MTH-019 now specifies a line through the given points.

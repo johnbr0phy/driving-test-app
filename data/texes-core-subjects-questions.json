@@ -872,14 +872,14 @@
     "state": "ALL",
     "questionId": "TXCORE-MTH-019",
     "category": "texescoreMath",
-    "question": "A table shows x = 2, 4, 6 with y = 5, 10, 15. The graph of this relationship passes through which point?",
+    "question": "A line passes through (2, 5), (4, 10) and (6, 15). Which other point lies on it?",
     "optionA": "(0, 5)",
     "optionB": "(1, 5)",
     "optionC": "(0, 0)",
     "optionD": "(5, 0)",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "y = 2.5x for every pair, so the relationship is proportional and its graph is a straight line through the origin."
+    "explanation": "The line rises 5 units for every 2 units to the right. From (2, 5), go left 2 and down 5 to reach (0, 0)."
   },
   {
     "type": "TEXESCORE",

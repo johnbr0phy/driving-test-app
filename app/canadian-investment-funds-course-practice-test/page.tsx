@@ -17,17 +17,17 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/canadian-investment-funds-course-practice-test";
 
-const title = "Free Canadian Investment Funds Course Practice Test 2026 - CIFC Exam Prep";
+const title = "Free Canadian Investment Funds Course Practice Test - Legacy CIFC";
 const metaDescription =
-  "CIFC practice exam: 200 original questions on dealer rules, know your client, fund types, RRSPs, RRIFs, TFSAs and fund taxes, weighted close to the IFSE exam. Start free.";
+  "Review the former IFSE Canadian Investment Funds Course (CIFC) with 200 practice questions on mutual funds, client suitability, retirement and tax. Start free.";
 const description =
-  "Practice for the Canadian Investment Funds Course (CIFC) exam from the IFSE Institute, the exam that qualifies you to register as a mutual fund dealing representative in Canada: 200 original questions across all 11 parts of the IFSE exam structure, from the regulators and the CIRO mutual fund dealer rules to know your client and suitability, the investment limits on mutual funds, Fund Facts, fees and sales charges, RRSPs, RRIFs, TFSAs, RESPs and the tax on fund distributions. Four 50-question tests close to the exam's weightings with the 60% pass mark and an explanation on every question.";
+  "The IFSE Institute has closed. These 200 original questions follow its former Canadian Investment Funds Course (CIFC) outline. Review client suitability, mutual funds, registered plans and tax with four 50-question tests and explanations.";
 
 export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Canadian Investment Funds Course practice test, CIFC practice exam, IFSE exam questions, IFIC exam practice, mutual fund licence exam Canada, mutual fund dealing representative exam, CIFC 2026, IFSE CIFC mock exam",
+    "Canadian Investment Funds Course, CIFC practice test, IFSE legacy course, Canadian mutual funds review",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -52,7 +52,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Canadian Investment Funds Course Practice Test",
+      name: "Tigertest - Legacy Canadian Investment Funds Course Practice Test",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -60,8 +60,8 @@ const jsonLd = {
       offers: examOffers("caific", "CAD"),
       featureList: [
         "200 Canadian Investment Funds Course practice questions",
-        "4 practice tests of 50 questions with the 60% pass mark",
-        "Tests weighted close to the IFSE exam structure",
+        "4 practice tests of 50 questions with a 60% practice target",
+        "Practice based on the former IFSE outline",
         "4 training sets by topic",
         "Instant feedback with explanations",
       ],
@@ -72,42 +72,42 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "What is the pass mark for the CIFC exam?",
+          name: "Can I still enrol in the CIFC through IFSE?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You need 60 percent. IFSE gives you 180 minutes to write the multiple-choice exam, either at a Pearson VUE test centre or online with a Pearson VUE proctor, and you can use a non-printing calculator. You have 3 attempts to pass, and one year from enrolment to do it. IFSE's course page does not state the number of questions, so check your exam booking for it.",
+            text: "No. The IFSE Institute has closed. It directs new investment funds students to the Canadian Securities Institute (CSI). Check the current course and registration requirements before enrolling.",
           },
         },
         {
           "@type": "Question",
-          name: "What does the CIFC exam cover?",
+          name: "What do these practice tests cover?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "IFSE weights the exam across 11 parts: know your client, know your product and suitability 16%, types of investment funds 14%, registrant responsibilities 12%, mutual funds administration 12%, retirement 12%, types of investments 8%, making recommendations 7%, portfolio management 6%, taxation 6%, regulatory environment 4% and economic factors and financial markets 3%. The practice tests here follow that split closely in 50 questions, with a few more taxation and retirement questions and fewer on regulation, investment types, portfolio management and fund administration.",
+            text: "The 11 topics come from the former CIFC outline. They include dealer rules, client suitability, fund types and administration, investment limits, retirement accounts and tax.",
           },
         },
         {
           "@type": "Question",
-          name: "Is the CIFC the same as the IFIC exam?",
+          name: "Is this the Investment Funds in Canada (IFC) course?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Many people still search for the CIFC as the IFIC exam. The course and its exam are run by the IFSE Institute. Under national registration rules, passing the CIFC exam, the Canadian Securities Course exam or the Investment Funds in Canada course exam meets the proficiency requirement for a mutual fund dealing representative.",
+            text: "No. CSI offers Investment Funds in Canada (IFC). These practice questions follow the older IFSE Canadian Investment Funds Course (CIFC) outline. Use the current CSI materials for the IFC course.",
           },
         },
         {
           "@type": "Question",
-          name: "What happens after I pass?",
+          name: "What does my practice score mean?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "A mutual fund dealer must sponsor your registration application with the securities regulator in your province or territory. Registration rules say a proficiency exam counts only if you passed it within the 36 months before you apply, unless you gained relevant experience or were registered in that time.",
+            text: "Tigertest uses a study target of 60%, or 30 correct answers out of 50. Completing a practice test does not give you a qualification or meet a registration requirement.",
           },
         },
         {
           "@type": "Question",
-          name: "Are these the real CIFC exam questions?",
+          name: "Are these original CIFC exam questions?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Every question here is written by Tigertest from the IFSE exam structure and the public rules the course rests on: the national instruments on investment funds and registration, the CIRO mutual fund dealer rules and guidance, and Canada Revenue Agency guides. Tigertest is not affiliated with IFSE, and the questions do not copy the CIFC textbook or IFSE's practice exams.",
+            text: "No. Tigertest wrote these practice questions using the former topic outline and public sources, including investment fund rules, CIRO guidance and Canada Revenue Agency guides.",
           },
         },
         classFaqJsonLd("caific"),
@@ -143,12 +143,12 @@ export default function CaificLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Canadian Investment Funds Course Practice Test 2026
+            Free Canadian Investment Funds Course Practice Test (Legacy CIFC)
           </h1>
           <ExamLandingHero
             dashboardHref="/canadian-investment-funds-course/dashboard"
-            shortName="CIFC Exam"
-            subtitle="200 Canadian Investment Funds Course questions with the real 60% pass mark. Free to start, no account needed."
+            shortName="Legacy CIFC"
+            subtitle="IFSE has closed. Review 200 questions based on its former CIFC outline. Free to start, no account needed."
             shots={{ mobile: "/landing/caific-mobile.png", desktop: "/landing/caific-desktop.png" }}
           />
         </div>
@@ -179,7 +179,7 @@ export default function CaificLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted close to the IFSE exam structure, with the same 60% pass mark and an explanation of the right answer on every question.
+                Each of the four tests has 50 questions with explanations. Use 60% as a practice target and review any topics you missed.
               </p>
             </div>
           </div>
@@ -192,10 +192,10 @@ export default function CaificLandingPage() {
           <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
             <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-                Built on the IFSE Exam Structure
+                Former CIFC Topic Weights
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                IFSE publishes how the CIFC exam is weighted across 11 parts of the course, and the practice tests here follow that split closely in 50 questions. Know your client and suitability carries the most weight, followed by types of investment funds, then registrant responsibilities, fund administration and retirement. Instructors running a mutual fund licensing class can assign Tigertest at{" "}
+                These weights describe the former IFSE outline. Each practice test gives more space to tax and retirement and fewer questions to regulation, investment types, portfolio management and fund administration. Instructors running a mutual fund licensing class can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which course topics the class misses most.
               </p>
@@ -243,13 +243,13 @@ export default function CaificLandingPage() {
       <div className="bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 text-center mb-12">
-            How to Pass the CIFC Exam
+            How to Review Canadian Mutual Funds
           </h2>
           <div className="space-y-8 text-gray-600 dark:text-gray-300">
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Start with know your client</h3>
               <p>
-                Know your client and suitability is the largest part of the exam. Learn when a suitability review is triggered, how risk tolerance and risk capacity combine into a risk profile, and what to do when a client insists on an order you would not recommend.
+                Client suitability has the most questions on each practice test. Learn when a suitability review is triggered, how risk tolerance and risk capacity combine into a risk profile, and what to do when a client insists on an order you would not recommend.
               </p>
             </div>
             <div>
@@ -261,13 +261,13 @@ export default function CaificLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Get the registered plans straight</h3>
               <p>
-                RRSPs, spousal RRSPs, RRIFs, TFSAs, RESPs and FHSAs each have their own rules on age, room, overcontributions and withdrawals. Compare them side by side, because the exam often asks which plan fits a client.
+                RRSPs, spousal RRSPs, RRIFs, TFSAs, RESPs and FHSAs each have their own rules on age, room, overcontributions and withdrawals. Compare them side by side and decide which plan fits each client.
               </p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
               <p>
-                Tigertest tracks your accuracy by topic. Aim for 75% or better on all four practice tests before you book, so you have room above the 60% line. After each test, drill the questions you missed and retrain your weakest topic.
+                Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest topic.
               </p>
             </div>
           </div>
@@ -277,37 +277,37 @@ export default function CaificLandingPage() {
       {/* FAQ */}
       <div className="max-w-3xl mx-auto px-6 py-16 md:py-24">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 text-center mb-12">
-          Canadian Investment Funds Course Exam Frequently Asked Questions
+          Questions About the Former CIFC Course
         </h2>
         <div className="space-y-8">
           <div>
-            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the pass mark for the CIFC exam?</h3>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Can I still enrol in the CIFC through IFSE?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              You need 60 percent. IFSE gives you 180 minutes to write the multiple-choice exam, either at a Pearson VUE test centre or online with a Pearson VUE proctor, and you can use a non-printing calculator. You have 3 attempts to pass, and one year from enrolment to do it. IFSE&apos;s course page does not state the number of questions, so check your exam booking for it.
+              No. The IFSE Institute has closed. It directs new investment funds students to the Canadian Securities Institute (CSI). Check the current course and registration requirements before enrolling.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What does the CIFC exam cover?</h3>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What do these practice tests cover?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              IFSE weights the exam across 11 parts: know your client, know your product and suitability 16%, types of investment funds 14%, registrant responsibilities 12%, mutual funds administration 12%, retirement 12%, types of investments 8%, making recommendations 7%, portfolio management 6%, taxation 6%, regulatory environment 4% and economic factors and financial markets 3%. The practice tests here follow that split closely in 50 questions, with a few more taxation and retirement questions and fewer on regulation, investment types, portfolio management and fund administration.
+              The 11 topics come from the former CIFC outline. They include dealer rules, client suitability, fund types and administration, investment limits, retirement accounts and tax.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the CIFC the same as the IFIC exam?</h3>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is this the Investment Funds in Canada (IFC) course?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Many people still search for the CIFC as the IFIC exam. The course and its exam are run by the IFSE Institute. Under national registration rules, passing the CIFC exam, the Canadian Securities Course exam or the Investment Funds in Canada course exam meets the proficiency requirement for a mutual fund dealing representative.
+              No. CSI offers Investment Funds in Canada (IFC). These practice questions follow the older IFSE Canadian Investment Funds Course (CIFC) outline. Use the current CSI materials for the IFC course.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What happens after I pass?</h3>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What does my practice score mean?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              A mutual fund dealer must sponsor your registration application with the securities regulator in your province or territory. Registration rules say a proficiency exam counts only if you passed it within the 36 months before you apply, unless you gained relevant experience or were registered in that time.
+              Tigertest uses a study target of 60%, or 30 correct answers out of 50. Completing a practice test does not give you a qualification or meet a registration requirement.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Are these the real CIFC exam questions?</h3>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Are these original CIFC exam questions?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              No. Every question here is written by Tigertest from the IFSE exam structure and the public rules the course rests on: the national instruments on investment funds and registration, the CIRO mutual fund dealer rules and guidance, and Canada Revenue Agency guides. Tigertest is not affiliated with IFSE, and the questions do not copy the CIFC textbook or IFSE&apos;s practice exams.
+              No. Tigertest wrote these practice questions using the former topic outline and public sources, including investment fund rules, CIRO guidance and Canada Revenue Agency guides.
             </p>
           </div>
           <ExamClassFaq examId="caific" />
@@ -322,8 +322,8 @@ export default function CaificLandingPage() {
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-t from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Get Your Mutual Fund Licence?</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across all 11 parts of the CIFC exam.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Review Mutual Funds?</h2>
+          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. Study 200 questions across the 11 topics of the former CIFC outline.</p>
           <ExamLandingCTA dashboardHref="/canadian-investment-funds-course/dashboard" />
         </div>
       </div>

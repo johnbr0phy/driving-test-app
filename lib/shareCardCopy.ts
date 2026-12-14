@@ -1,6 +1,6 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
   cfal2: { title: "CFA Level II", description: "Practice equity valuation, fixed income, FSA, derivatives and the Standards with worked cases." },
-  ukecs: { description: "Practice for the ECS Health, Safety and Environmental assessment: 182 original questions in the real assessment's topic split, with the 43 of 50 pass mark." },
+  ukecs: { description: "Practice for the ECS Health, Safety and Environmental assessment: 182 original questions across the 11 topics, with the 43 of 50 pass mark." },
   sgm8a: { title: "CMFAS M8A Practice Test", description: "Practise Collective Investment Schemes II with 200 questions on structured products, derivatives, fund payoffs and client cases." },
   publicadjuster: { description: "Free public adjuster license exam practice: policy provisions, homeowners and commercial property forms, flood, loss adjustment and the public adjuster contract." },
   nccercore: { description: "Practice for the NCCER Core tests: safety, construction math, hand and power tools, drawings and materials handling." },
@@ -25,7 +25,7 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   databricksde: { description: "Original Databricks Data Engineer Associate questions on Auto Loader, pipelines and expectations, Lakeflow Jobs, bundles, Spark tuning and Unity Catalog, weighted like the seven exam sections." },
   awsmla: { description: "Original MLA-C02 practice questions on Feature Store, SageMaker AI training and endpoints, Bedrock evaluation and Guardrails, and ML security, weighted like the four exam domains." },
   auhr: { title: "NSW HR Licence Practice Test", description: "Practice for the NSW Heavy Vehicle Knowledge Test: fatigue hours, loads, air brakes, the 60 metre gap and heavy vehicle signs." },
-  caific: { description: "Original practice questions on every part of the Canadian Investment Funds Course exam, with explanations." },
+  caific: { description: "Review 200 questions based on the former IFSE Canadian Investment Funds Course outline, with explanations." },
   imacma1: { description: "Original CMA Part 1 multiple-choice practice on reporting, budgeting, variances, costing, controls and analytics." },
   ukplab1: { description: "PLAB 1 practice: single best answer clinical cases at Foundation Year 2 level, answered from NICE, the Resuscitation Council UK and GMC guidance." },
   az305: { description: "Original AZ-305 design questions on identity, governance, monitoring, data storage, backup and high availability, compute, messaging, migrations and networks, weighted like the four skill areas." },

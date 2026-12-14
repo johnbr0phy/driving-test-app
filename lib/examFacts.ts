@@ -173,7 +173,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Topics", value: "Alcohol and drugs, Florida driving and DUI law, sharing the road, phones and risky driving" },
     ],
     basedOn: "Florida Statutes 322.095 and FLHSMV Rule 15A-8.0061, checked December 2026",
-    source: { name: "Florida Statutes 322.095: Traffic law and substance abuse education program", url: "https://www.flsenate.gov/Laws/Statutes/2024/322.095" },
+    source: { name: "Florida Statutes 322.095: Traffic law and substance abuse education program", url: "https://www.flsenate.gov/Laws/Statutes/2026/322.095" },
   },
   pangfweng: {
     answer:
@@ -309,13 +309,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   attheorie: {
     answer:
-      "Austria's class B theory test is a computer test taken at an authorised driving school. It has two modules, the Basismodul (GW) and the class B module, each with at least 20 main questions and follow-up questions, 30 minutes, and a pass mark of 80% of the points. A question counts only when every right answer is marked. The test is offered in German, English, Croatian and Slovenian.",
+      "Austria's class B theory test is a computer test taken at an authorised driving school. It has two modules, the Basismodul (GW) and the class B module, each with at least 20 main questions and follow-up questions, 30 minutes, and a pass mark of 80% of the points. A question counts only when every right answer is marked. The test is offered in German, English, Croatian, Slovenian and sign language.",
     rows: [
       { label: "Modules", value: "Basismodul GW and module B, each its own exam" },
       { label: "Questions", value: "At least 20 main questions per module, plus follow-ups" },
       { label: "Time", value: "30 minutes per module" },
       { label: "Pass mark", value: "80% of the points in each module" },
-      { label: "Languages", value: "German, English, Croatian, Slovenian" },
+      { label: "Languages", value: "German, English, Croatian, Slovenian, sign language" },
       { label: "Tigertest practice", value: "Four 50-question practice tests in German, 40 to pass. Start for free." },
     ],
     basedOn: "The FSG-Fahrprüfungsverordnung, oesterreich.gv.at (updated 1 September 2026) and ÖAMTC, checked December 2026",
@@ -501,15 +501,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   caific: {
     answer:
-      "The Canadian Investment Funds Course (CIFC) exam from the IFSE Institute is a proctored multiple-choice exam that meets the proficiency requirement to register as a mutual fund dealing representative in Canada. You have 180 minutes, you need 60% to pass, and you get 3 attempts.",
+      "The IFSE Institute has closed and directs investment funds students to the Canadian Securities Institute (CSI). This practice covers the former Canadian Investment Funds Course (CIFC). Check the current CSI course requirements before you enrol.",
     rows: [
-      { label: "Format", value: "Multiple choice, proctored by Pearson VUE" },
-      { label: "Time", value: "180 minutes" },
-      { label: "Pass mark", value: "60%" },
-      { label: "Attempts", value: "3" },
+      { label: "Course status", value: "Former IFSE course" },
+      { label: "Practice tests", value: "4 tests of 50 questions" },
+      { label: "Practice target", value: "60% on each test" },
     ],
-    basedOn: "the IFSE Institute CIFC course page, checked December 2026",
-    source: { name: "IFSE Institute: Canadian Investment Funds Course (CIFC)", url: "https://ifse.ca/courselist/canadian-investment-funds-course-cifc" },
+    basedOn: "the former CIFC outline, with provider status checked in December 2026",
+    source: { name: "IFSE Institute closure notice and course referrals", url: "https://ifse.sima-amvi.ca/" },
   },
   imacma1: {
     answer:

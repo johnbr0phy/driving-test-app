@@ -33,6 +33,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 14. MCA 1-5-632. https://mca.legmt.gov/bills/mca/title_0010/chapter_0050/part_0060/section_0320/0010-0050-0060-0320.html . Fetched 2026-12-12. Gave: unlawful acts, $2,500 fine and one-year penalty.
 15. Montana Secretary of State Notary Public Handbook (HTML, undated). https://sosmt.gov/Portals/142/Notary/misc/Handbook.html . Fetched 2026-12-12 (first 100,000 characters). Gave: practice guidance on certified copies, signature witnessing, foreign-language certificates, specialized acts, stamp changes, relatives, venue.
 
+## Source check on 2026-12-14
+
+MTNOT-ID-026 follows [MCA 1-5-603](https://mca.legmt.gov/bills/mca/title_0010/chapter_0050/part_0060/section_0030/0010-0050-0060-0030.html). One credible witness known to the notary can identify the signer under oath or affirmation in person.
+
 ## Not confirmed
 
 - Exam length, time limit and format: not stated on the official pages read.

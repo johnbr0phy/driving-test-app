@@ -21,7 +21,7 @@ const title = "Free COA Ophthalmic Assistant Practice Test 2026 - IJCAHPO Exam P
 const metaDescription =
   "COA exam practice: 200 original questions on history taking, visual acuity, pupils, tonometry, refraction, pharmacology and patient services. Start free.";
 const description =
-  "Practice for the IJCAHPO Certified Ophthalmic Assistant (COA) exam: 200 original questions across the 22 content areas in force since August 1, 2025, from history and documentation, visual assessment, visual fields, pupils and tonometry to lensometry, refraction, pharmacology, imaging, patient services and ethics. Four 50-question tests in the real exam's proportions with an explanation on every question.";
+  "Practice for the IJCAHPO Certified Ophthalmic Assistant (COA) exam: 200 original questions across the 22 content areas in force since August 1, 2025, from history and documentation, visual assessment, visual fields, pupils and tonometry to lensometry, refraction, pharmacology, imaging, patient services and ethics. Four 50-question tests cover all 22 areas and explain every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -61,7 +61,7 @@ const jsonLd = {
       featureList: [
         "200 COA ophthalmic assistant practice questions",
         "4 practice tests of 50 questions",
-        "Tests weighted like the 22 IJCAHPO content areas",
+        "Tests covering all 22 IJCAHPO content areas",
         "5 training sets by topic",
         "Instant feedback with explanations",
       ],
@@ -159,7 +159,7 @@ export default function CoaLandingPage() {
           <ExamLandingHero
             dashboardHref="/coa/dashboard"
             shortName="COA Ophthalmic Assistant"
-            subtitle="200 Certified Ophthalmic Assistant questions in the proportions of the IJCAHPO exam. Free to start, no account needed."
+            subtitle="200 Certified Ophthalmic Assistant questions across all 22 IJCAHPO content areas. Free to start, no account needed."
             shots={{ mobile: "/landing/coa-mobile.png", desktop: "/landing/coa-desktop.png" }}
           />
         </div>
@@ -190,7 +190,7 @@ export default function CoaLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the IJCAHPO content areas, with a 70% practice mark and an explanation of the right answer on every question.
+                Four 50-question tests based on the IJCAHPO outline, with a 70% practice mark and an explanation of the right answer on every question.
               </p>
             </div>
           </div>
@@ -206,7 +206,7 @@ export default function CoaLandingPage() {
                 Built on the IJCAHPO COA Content Areas
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                IJCAHPO publishes the share of the COA exam that comes from each of its 22 content areas, and the practice tests here keep that split in 50 questions. History and documentation carries the most weight, followed by patient services and education and general medical knowledge, then visual assessment, pupil assessment and tonometry. Instructors running an ophthalmic assistant class can assign Tigertest at{" "}
+                The figures below are the official IJCAHPO weights. Each 50-question practice test rounds those weights to whole questions so all 22 areas appear. For example, history and documentation accounts for 9% of the official exam and 5 of the 50 practice questions. Instructors running an ophthalmic assistant class can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which clinical skills the class misses most.
               </p>

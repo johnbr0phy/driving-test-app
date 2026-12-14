@@ -34,7 +34,7 @@ export interface SitemapEntry {
 export { SITE_URL } from "@/lib/siteUrl";
 import { SITE_URL } from "@/lib/siteUrl";
 import { REGIONS, regionHomePath } from "@/lib/region";
-import { landingUpdatedAt, latestLandingUpdate } from "@/lib/landingDates";
+import { stateLandingUpdatedAt, landingUpdatedAt, latestLandingUpdate } from "@/lib/landingDates";
 import { allStateLandings } from "./stateLandings";
 import { withoutHeld } from "./indexHold";
 import { EXAM_HUBS } from "./examHubs";
@@ -152,9 +152,9 @@ export async function buildSegmentAll(segment: SitemapSegment): Promise<SitemapE
           priority: 0.8,
         })),
         // State versions of real estate and insurance (/real-estate-practice-test/california).
-        ...allStateLandings().map(({ path }) => ({
+        ...allStateLandings().map(({ variant, path }) => ({
           url: `${SITE_URL}${path}`,
-          lastModified: STATE_EXAM_LANDINGS_UPDATED_AT,
+          lastModified: stateLandingUpdatedAt(variant.id),
           changeFrequency: "monthly" as const,
           priority: 0.7,
         })),
@@ -263,6 +263,7 @@ export function renderIndex(): string {
     STATE_PAGES_UPDATED_AT,
     DMV_LANGUAGE_PAGES_UPDATED_AT,
     latestLandingUpdate(),
+    STATE_EXAM_LANDINGS_UPDATED_AT,
     HUB_PAGES_UPDATED_AT,
     QUIZZES_PAGES_UPDATED_AT,
     ...EXAM_HUBS.map((hub) => hub.updatedAt),

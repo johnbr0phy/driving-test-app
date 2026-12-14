@@ -20,7 +20,7 @@ const title = "Free TExES Core Subjects EC-6 Practice Test 2026 - 391 Exam Prep"
 const metaDescription =
   "TExES Core Subjects EC-6 (391) practice: 200 original questions on ELAR, math, social studies, science, and fine arts, health and PE. Start free.";
 const description =
-  "Practice for the TExES Core Subjects EC-6 (391) exam, the Texas certification test for early childhood to grade 6 teachers: 200 original questions across the five subject exams of the TEA framework, from English language arts and reading for grades 4 to 6, mathematics and social studies to science and fine arts, health and physical education. Four 50-question tests in the real exam's proportions with an explanation on every question.";
+  "Practice for the TExES Core Subjects EC-6 (391) exam, the Texas certification test for early childhood to grade 6 teachers: 200 original questions across the five subject exams of the TEA framework, from English language arts and reading for grades 4 to 6, mathematics and social studies to science and fine arts, health and physical education. Four 50-question tests cover all five subjects and explain every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -188,7 +188,7 @@ export default function TexescoreLandingPage() {
                 Built on the TExES Core Subjects EC-6 Framework
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                TEA&apos;s framework for the 391 exam splits its 210 questions across five subject exams, and the practice tests here keep that split in 50 questions. English language arts and reading and science carry the most questions, with mathematics, social studies, and fine arts, health and PE close behind.
+                The TEA framework divides 210 questions across five subjects. Each practice test includes 11 questions on English language arts and reading, 10 on mathematics, 9 on social studies, 11 on science and 9 on fine arts, health and PE.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

@@ -20,7 +20,7 @@ const title = "Free Palo Alto NGFW Engineer Practice Test 2026 - PCNSE Successor
 const metaDescription =
   "Palo Alto Networks NGFW Engineer practice: 200 original questions on HA, routing, GlobalProtect, decryption, User-ID, the PAN-OS APIs and Panorama. Start free.";
 const description =
-  "Practice for the Palo Alto Networks Certified Next-Generation Firewall Engineer exam, the role-based exam that replaced PCNSE: 200 original questions across the three blueprint domains, from virtual wire, aggregate interfaces, HA links and the Advanced Routing Engine to GlobalProtect, quantum-resistant IKEv2, certificates and decryption, User-ID redistribution, web proxy, the XML and REST APIs, bootstrapping and Panorama device groups and templates. Four 50-question tests in the blueprint's weights with an 86% pass line and an explanation on every question.";
+  "Practice for the Palo Alto Networks Certified Next-Generation Firewall Engineer exam, the role-based exam that replaced PCNSE: 200 original questions across the three blueprint domains, from virtual wire, aggregate interfaces, HA links and the Advanced Routing Engine to GlobalProtect, quantum-resistant IKEv2, certificates and decryption, User-ID redistribution, web proxy, the XML and REST APIs, bootstrapping and Panorama device groups and templates. Four 50-question tests in the blueprint's weights with an 86% practice target and an explanation on every question.";
 
 export const metadata: Metadata = {
   title,
@@ -59,7 +59,7 @@ const jsonLd = {
       offers: examOffers("pangfweng", "USD"),
       featureList: [
         "200 Palo Alto NGFW Engineer practice questions",
-        "4 practice tests of 50 questions with an 86% pass line",
+        "4 practice tests of 50 questions with an 86% practice target",
         "Tests weighted like the three blueprint domains",
         "4 training sets by topic",
         "Instant feedback with explanations",
@@ -82,7 +82,7 @@ const jsonLd = {
           name: "What is the passing score for the NGFW Engineer exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The certification handbook gives a pass point of 860 on a scaled score range of 300 to 1000. The practice tests here use 86% as the pass line to match. Some questions on the real exam are unscored trial items, and you cannot tell which, so answer every question.",
+            text: "The certification handbook gives a pass point of 860 on a scaled score range of 300 to 1000. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 86% as a practice target. Some questions on the real exam are unscored trial items, and you cannot tell which, so answer every question.",
           },
         },
         {
@@ -178,7 +178,7 @@ export default function PangfwengLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the NGFW Engineer blueprint, with an 86% pass line to match the real 860 on the 300 to 1000 scale, and an explanation of the right answer on every question.
+                Four 50-question tests weighted like the NGFW Engineer blueprint, with an 86% practice target, and an explanation of the right answer on every question.
               </p>
             </div>
           </div>
@@ -264,7 +264,7 @@ export default function PangfwengLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
               <p>
-                Tigertest tracks your accuracy by topic. The real pass point is high, so aim for 90% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest set.
+                Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest set.
               </p>
             </div>
           </div>
@@ -286,7 +286,7 @@ export default function PangfwengLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the passing score for the NGFW Engineer exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The certification handbook gives a pass point of 860 on a scaled score range of 300 to 1000. The practice tests here use 86% as the pass line to match. Some questions on the real exam are unscored trial items, and you cannot tell which, so answer every question.
+              The certification handbook gives a pass point of 860 on a scaled score range of 300 to 1000. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 86% as a practice target. Some questions on the real exam are unscored trial items, and you cannot tell which, so answer every question.
             </p>
           </div>
           <div>

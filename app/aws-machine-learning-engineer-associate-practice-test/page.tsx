@@ -20,7 +20,7 @@ const title = "Free AWS Machine Learning Engineer Associate Practice Test 2026 -
 const metaDescription =
   "AWS Machine Learning Engineer Associate (MLA-C02) practice: 200 original questions on SageMaker AI, Feature Store, Bedrock, endpoints, Model Monitor and ML security. Start free.";
 const description =
-  "Practice for the AWS Certified Machine Learning Engineer - Associate exam (MLA-C02): 200 original questions across the four domains of the exam guide, from Feature Store, data transforms, class imbalance and Bedrock Knowledge Bases chunking to SageMaker AI built-in algorithms, hyperparameter tuning, Bedrock fine-tuning and evaluation, serverless and asynchronous endpoints, blue/green and rolling deployments, Model Monitor, Bedrock Guardrails, API keys and VPC security. Four 50-question tests in the exam's domain weights with a 72% pass line and an explanation on every question.";
+  "Practice for the AWS Certified Machine Learning Engineer - Associate exam (MLA-C02): 200 original questions across the four domains of the exam guide, from Feature Store, data transforms, class imbalance and Bedrock Knowledge Bases chunking to SageMaker AI built-in algorithms, hyperparameter tuning, Bedrock fine-tuning and evaluation, serverless and asynchronous endpoints, blue/green and rolling deployments, Model Monitor, Bedrock Guardrails, API keys and VPC security. Four 50-question tests in the exam's domain weights with a 72% practice target and an explanation on every question.";
 
 export const metadata: Metadata = {
   title,
@@ -59,7 +59,7 @@ const jsonLd = {
       offers: examOffers("awsmla", "USD"),
       featureList: [
         "200 AWS Machine Learning Engineer Associate practice questions",
-        "4 practice tests of 50 questions with a 72% pass line",
+        "4 practice tests of 50 questions with a 72% practice target",
         "Tests weighted like the four MLA-C02 domains",
         "4 training sets by domain",
         "Instant feedback with explanations",
@@ -74,7 +74,7 @@ const jsonLd = {
           name: "What is the passing score for the AWS Machine Learning Engineer Associate exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. The practice tests here use 72% as the pass line to match. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.",
+            text: "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 72% as a practice target. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.",
           },
         },
         {
@@ -171,7 +171,7 @@ export default function AwsmlaLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the MLA-C02 exam guide, with a 72% pass line to match the real 720 out of 1,000, and an explanation of the right answer on every question.
+                Four 50-question tests weighted like the MLA-C02 exam guide, with a 72% practice target, and an explanation of the right answer on every question.
               </p>
             </div>
           </div>
@@ -257,7 +257,7 @@ export default function AwsmlaLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
               <p>
-                Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest domain.
+                Tigertest tracks your accuracy by domain. After each test, drill the questions you missed and retrain your weakest domain.
               </p>
             </div>
           </div>
@@ -273,7 +273,7 @@ export default function AwsmlaLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the passing score for the AWS Machine Learning Engineer Associate exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. The practice tests here use 72% as the pass line to match. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.
+              You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 72% as a practice target. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.
             </p>
           </div>
           <div>

@@ -172,28 +172,28 @@
     "state": "ALL",
     "questionId": "NCTEL-SIT-013",
     "category": "ncteleSite",
-    "question": "A wall blocks one outrigger from full extension, and the manufacturer gives no partial-extension chart. Which ratings apply?",
+    "question": "A wall blocks full extension. The crew retracts all outriggers and meets the manufacturer's requirements for lifting on tires. Which ratings apply?",
     "optionA": "On-rubber ratings",
     "optionB": "Full outrigger ratings",
     "optionC": "Ratings cut by 10 percent",
     "optionD": "Ratings for the next radius",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "If the outriggers cannot be fully extended, the without-outriggers (on-rubber) ratings are used unless the manufacturer provides partial-extension charts."
+    "explanation": "The crane is set up on its tires, so its on-rubber ratings apply. A blocked outrigger does not by itself authorize a lift on tires or with partially extended outriggers."
   },
   {
     "type": "NCCCOTEL",
     "state": "ALL",
     "questionId": "NCTEL-SIT-014",
     "category": "ncteleSite",
-    "question": "What would let a crane with one short-set outrigger use something better than its on-rubber chart?",
-    "optionA": "A second spotter on the side",
-    "optionB": "Manufacturer's mid-span ratings",
-    "optionC": "Extra cribbing under the tires",
-    "optionD": "A slower swing speed",
+    "question": "A manufacturer permits partial outrigger extension. What sets the load limit at that extension?",
+    "optionA": "Chart for full extension",
+    "optionB": "Chart for that outrigger position",
+    "optionC": "Average of full and retracted ratings",
+    "optionD": "Percentage of outrigger travel",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "NIOSH notes that on-rubber charts apply when outriggers are not fully extended unless the manufacturer provides charts for partial extension."
+    "explanation": "OSHA 1926.1404(q)(1) requires full extension unless the manufacturer permits another position shown on the load chart. Use the rating for the approved setup."
   },
   {
     "type": "NCCCOTEL",
@@ -1166,14 +1166,14 @@
     "state": "ALL",
     "questionId": "NCTEL-CHT-012",
     "category": "ncteleCharts",
-    "question": "At 30 ft a chart lists 14,800 lb on outriggers and 6,200 lb on rubber, 360 degrees. One outrigger cannot be fully extended and no partial chart exists. What is the limit?",
+    "question": "At 30 ft a chart lists 14,800 lb on outriggers and 6,200 lb on rubber, 360 degrees. The crane is set up for an approved lift on its tires. What is the limit?",
     "optionA": "14,800 lb",
     "optionB": "10,500 lb",
     "optionC": "12,400 lb",
     "optionD": "6,200 lb",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A chart lists separate ratings with and without outriggers; if outriggers are not fully set, the on-rubber figure applies."
+    "explanation": "At 30 ft, the on-rubber chart allows 6,200 lb. The 14,800 lb rating requires the outrigger setup shown on the chart."
   },
   {
     "type": "NCCCOTEL",
@@ -1474,7 +1474,7 @@
     "state": "ALL",
     "questionId": "NCTEL-CHT-034",
     "category": "ncteleCharts",
-    "question": "Gross capacity is 9,800 lb. Deductions: block 350 lb, erected jib 900 lb, rigging 150 lb. Is a 8,600 lb load within capacity?",
+    "question": "Gross capacity is 9,800 lb. Deductions: block 350 lb, erected jib 900 lb, rigging 150 lb. Is an 8,600 lb load within capacity?",
     "optionA": "Yes, net is 9,800 lb",
     "optionB": "No, net is 8,400 lb",
     "optionC": "Yes, net is 8,650 lb",

@@ -29,7 +29,7 @@ _ROWS = [
     ("F008", "SIT", "rule", "When outrigger floats are used, they must be attached to the outriggers.", "OSHA 1926.1404(q)(3)", "outrigger setup"),
     ("F009", "SIT", "rule", "Each outrigger must be visible to the operator or a signal person while it is being extended and set.", "OSHA 1926.1404(q)(4)", "outrigger setup"),
     ("F010", "SIT", "definition", "On a load chart, outriggers set means fully extended with the crane's weight off its suspension or its tires off the ground.", "NEO 12-32 load rating chart", "outrigger setup"),
-    ("F011", "SIT", "rule", "If the outriggers cannot be fully extended, the on-rubber ratings are used unless the manufacturer provides partial-extension charts.", "NEO 12-32; NIOSH 2006-142", "outrigger setup"),
+    ("F011", "SIT", "rule", "Outriggers must be fully extended unless the manufacturer permits another charted position. On-rubber ratings apply to a crane set up for a permitted lift on tires.", "OSHA 1926.1404(q)(1) and NEO 12-32", "outrigger setup"),
     ("F012", "SIT", "rule", "Cranes made after November 8, 2011 with outriggers need an outrigger position sensor; while it is out of order, the operator verifies outrigger positions per the manufacturer before lifting.", "OSHA 1926.1416(e)(5)(i)", "outrigger setup"),
     ("F013", "SIT", "rule", "Hydraulic outrigger and stabilizer jacks must have an integral holding device or check valve.", "OSHA 1926.1415(a)(5)", "outrigger setup"),
     ("F014", "SIT", "role", "Assembly and disassembly, including fitting boom extensions and jibs, is directed by an A/D director who is both competent and qualified, or who is competent and assisted by one or more qualified persons.", "OSHA 1926.1404(a)", "extensions and jibs"),

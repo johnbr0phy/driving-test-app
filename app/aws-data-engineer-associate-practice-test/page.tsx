@@ -20,7 +20,7 @@ const title = "Free AWS Data Engineer Associate Practice Test 2026 - DEA-C01 Pre
 const metaDescription =
   "AWS Data Engineer Associate (DEA-C01) practice: 200 original questions on Kinesis, Glue, Redshift, Athena, Step Functions, Lake Formation and KMS. Start free.";
 const description =
-  "Practice for the AWS Certified Data Engineer - Associate exam (DEA-C01): 200 original questions across the four domains of the exam guide, from Kinesis Data Streams, Firehose and Lambda stream consumers to AWS Glue jobs, crawlers and the Data Catalog, Redshift distribution, sort keys and loading, Athena partitions, Step Functions, Lake Formation, KMS and CloudTrail. Four 50-question tests in the exam's domain weights with a 72% pass line and an explanation on every question.";
+  "Practice for the AWS Certified Data Engineer - Associate exam (DEA-C01): 200 original questions across the four domains of the exam guide, from Kinesis Data Streams, Firehose and Lambda stream consumers to AWS Glue jobs, crawlers and the Data Catalog, Redshift distribution, sort keys and loading, Athena partitions, Step Functions, Lake Formation, KMS and CloudTrail. Four 50-question tests in the exam's domain weights with a 72% practice target and an explanation on every question.";
 
 export const metadata: Metadata = {
   title,
@@ -59,7 +59,7 @@ const jsonLd = {
       offers: examOffers("awsdea", "USD"),
       featureList: [
         "200 AWS Data Engineer Associate practice questions",
-        "4 practice tests of 50 questions with a 72% pass line",
+        "4 practice tests of 50 questions with a 72% practice target",
         "Tests weighted like the four DEA-C01 domains",
         "4 training sets by domain",
         "Instant feedback with explanations",
@@ -74,7 +74,7 @@ const jsonLd = {
           name: "What is the passing score for the AWS Data Engineer Associate exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. The practice tests here use 72% as the pass line to match. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.",
+            text: "You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 72% as a practice target. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.",
           },
         },
         {
@@ -171,7 +171,7 @@ export default function AwsdeaLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the DEA-C01 exam guide, with a 72% pass line to match the real 720 out of 1,000, and an explanation of the right answer on every question.
+                Four 50-question tests weighted like the DEA-C01 exam guide, with a 72% practice target, and an explanation of the right answer on every question.
               </p>
             </div>
           </div>
@@ -257,7 +257,7 @@ export default function AwsdeaLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
               <p>
-                Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest domain.
+                Tigertest tracks your accuracy by domain. After each test, drill the questions you missed and retrain your weakest domain.
               </p>
             </div>
           </div>
@@ -273,7 +273,7 @@ export default function AwsdeaLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the passing score for the AWS Data Engineer Associate exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. The practice tests here use 72% as the pass line to match. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.
+              You need a scaled score of 720 on a scale of 100 to 1,000. The scoring is compensatory, so you pass on your overall score and do not need to pass each domain. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 72% as a practice target. Unanswered questions count as wrong and there is no penalty for guessing, so answer every question.
             </p>
           </div>
           <div>

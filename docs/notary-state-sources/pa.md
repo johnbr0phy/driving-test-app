@@ -32,6 +32,10 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 12. PA Department of State, Electronic or Remote Notarization. https://www.pa.gov/agencies/dos/resources/notaries-resources-and-information/electronic-or-remote-notarization - fetched 2026-12-12. Notify Department before first electronic or remote act; approved technology.
 13. PA Department of State, Laws and Regulations. https://www.pa.gov/agencies/dos/resources/notaries-resources-and-information/rulona-regulations - fetched 2026-12-12. Links to statute and 4 Pa. Code ch. 167; fee-schedule rulemaking #16-66 open for comment.
 
+## Source check on 2026-12-14
+
+PANOT-ID-025 follows [57 Pa.C.S. 307(b)(2)](https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/notary/electronic-notarization/RULONA-Act-73-of-2013-as-amended-11-2022.pdf). One credible witness personally known to the notary must appear and verify identity under oath or affirmation.
+
 ## Not confirmed
 
 - Journal retention period in years: not stated in the sources read (statute sends the journal to the recorder of deeds). No item written.

@@ -136,12 +136,15 @@ export interface ExamConfig {
   questionsPerTest: number;
   /** Null when the owner publishes no numeric threshold; show raw scores only. */
   passPct: number | null;
-  /** True when the owner publishes no single numeric pass mark, so passPct is
+  /** True when the official scoring rules do not map to this percentage. passPct is
    *  only Tigertest's practice target. State landings and llms.txt then call it
    *  a practice target, not the score needed to pass. */
   passIsTarget?: boolean;
   /** Questions per content area in each practice test (sums to questionsPerTest). */
   blueprint: Record<string, number>;
+  /** Optional consecutive groups in question ID order. Each [pool size, per test]
+   * cycles independently across forms when a topic has fewer than four full draws. */
+  cyclicTestPools?: Record<string, [number, number][]>;
   trainingSets: ExamTrainingSetDef[];
   categoryLabels: Record<string, string>;
   /** Dashboard copy. */
@@ -7386,12 +7389,12 @@ const aseg1: ExamConfig = {
   questionIdPrefix: "ASEG1-",
   icon: "car",
   testCount: 4,
-  questionsPerTest: 50,
+  questionsPerTest: 55,
   passPct: 70,
   // The Official ASE Study Guide, Automobile Maintenance and Light Repair (G1) Test ("(c) ASE
   // 2026", read 2026-11-23): test specification A Engine Systems 9, B Automatic
   // Transmission/Transaxle 4, C Manual Drive Train and Axles 6, D Suspension and Steering 13,
-  // E Brakes 11, F Electrical 8, G Heating, Ventilation, and Air Conditioning 4 (50). Each
+  // E Brakes 11, F Electrical 8, G Heating, Ventilation, and Air Conditioning 4 (55). Each
   // practice test uses exactly those counts; each pool is four times its count (220 in all), split
   // by the task list and interleaved in id order. The real test has 55 scored plus 10 unscored
   // questions in 90 minutes (ase.com/tests/g1). ASE publishes no passing score, so 70% is
@@ -7406,11 +7409,11 @@ const aseg1: ExamConfig = {
     g1Hvac: 4,
   },
   trainingSets: [
-    { setNumber: 1, id: 51601, name: "Engine Systems", categories: ["g1Engine"], size: 36, weightLabel: "9 of 50 test questions" },
-    { setNumber: 2, id: 51602, name: "Transmissions, Drive Train & Axles", categories: ["g1Automatic", "g1Manual"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 3, id: 51603, name: "Suspension & Steering", categories: ["g1Steering"], size: 52, weightLabel: "13 of 50 test questions" },
-    { setNumber: 4, id: 51604, name: "Brakes", categories: ["g1Brakes"], size: 44, weightLabel: "11 of 50 test questions" },
-    { setNumber: 5, id: 51605, name: "Electrical & HVAC", categories: ["g1Electrical", "g1Hvac"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 1, id: 51601, name: "Engine Systems", categories: ["g1Engine"], size: 36, weightLabel: "9 of 55 test questions" },
+    { setNumber: 2, id: 51602, name: "Transmissions, Drive Train & Axles", categories: ["g1Automatic", "g1Manual"], size: 40, weightLabel: "10 of 55 test questions" },
+    { setNumber: 3, id: 51603, name: "Suspension & Steering", categories: ["g1Steering"], size: 52, weightLabel: "13 of 55 test questions" },
+    { setNumber: 4, id: 51604, name: "Brakes", categories: ["g1Brakes"], size: 44, weightLabel: "11 of 55 test questions" },
+    { setNumber: 5, id: 51605, name: "Electrical & HVAC", categories: ["g1Electrical", "g1Hvac"], size: 48, weightLabel: "12 of 55 test questions" },
   ],
   categoryLabels: {
     g1Engine: "Engine Systems",
@@ -7425,7 +7428,7 @@ const aseg1: ExamConfig = {
     guestPrompt: "to save your ASE G1 progress and track every question you miss",
     trainingHeading: "Train by content area",
     trainingSub: "Five sets that follow the G1 task list: engine, drivetrain, suspension and steering, brakes, and electrical with HVAC. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions at G1's content-area mix",
+    testsHeading: "Practice tests · 55 questions at G1's content-area mix",
     heroSubs: [
       "Five training sets, four practice tests. Start with Engine Systems.",
       "Master each set, then take a practice test.",
@@ -7433,7 +7436,7 @@ const aseg1: ExamConfig = {
       "Review your mistakes, then retake any practice test you haven't passed.",
       "All done. Book your ASE G1 test.",
     ],
-    sourceLine: "Based on the task list in the Official ASE Study Guide for the G1 Auto Maintenance and Light Repair test. Original questions; 50 per practice test at the official content-area mix. Not affiliated with ASE.",
+    sourceLine: "Based on the task list in the Official ASE Study Guide for the G1 Auto Maintenance and Light Repair test. Original questions; 55 per practice test at the official content-area mix. Not affiliated with ASE.",
     analyticsKey: "aseg1",
   },
 };
@@ -18261,7 +18264,7 @@ const pl300: ExamConfig = {
   passPct: 70,
   // Microsoft study guide for Exam PL-300 (learn.microsoft.com, skills measured as of April 20,
   // 2026, page last updated 2026-10-30, no retirement or beta notice; checked 2026-12-12): 100
-  // minutes, 700 or greater to pass (shown as 70%). Domains: Prepare the data 25-30%; Model the data
+  // minutes, 700 or greater to pass. Domains: Prepare the data 25-30%; Model the data
   // 25-30%; Visualize and analyze the data 25-30%; Manage and secure Power BI 15-20%. Midpoints
   // 27.5, 27.5, 27.5, 17.5 scaled to 50 give 13.75, 13.75, 13.75, 8.75; floors 13, 13, 13, 8 and the
   // three spare seats (equal remainders) go to the first three domains in outline order: 14, 14, 14,
@@ -18297,7 +18300,7 @@ const pl300: ExamConfig = {
     guestPrompt: "to save your PL-300 progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the four skill areas of the PL-300 study guide, from Power Query, storage modes and query folding to relationships, DAX, report design, AI visuals, workspaces, refresh and row-level security. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the PL-300 skill weights, 70% to pass",
+    testsHeading: "Practice tests · 50 questions in the PL-300 skill weights, 70% practice target",
     heroSubs: [
       "Four training sets, four practice tests. Start with Prepare the Data.",
       "Master each skill area, then test yourself.",
@@ -18367,7 +18370,7 @@ const pmhnp: ExamConfig = {
     guestPrompt: "to save your PMHNP-BC progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the five domains of ANCC's PMHNP test content outline, from neuroscience and psychopharmacology to psychotherapy, ethics and confidentiality. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the PMHNP-BC exam's domain proportions",
+    testsHeading: "Practice tests · 50 questions across the five PMHNP-BC domains",
     heroSubs: [
       "Four training sets, four practice tests. Start with Neuroscience & Pharmacology.",
       "Master each domain, then test yourself.",
@@ -18430,7 +18433,7 @@ const texescore: ExamConfig = {
     guestPrompt: "to save your TExES Core Subjects progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Five sets that follow the five subject exams of the TExES Core Subjects EC-6 framework, from English language arts and reading to fine arts, health and PE. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the 391 exam's proportions, 80% readiness line",
+    testsHeading: "Practice tests · 50 questions across five subjects, 80% readiness line",
     heroSubs: [
       "Five training sets, four practice tests. Start with English Language Arts & Reading.",
       "Master each subject, then test yourself.",
@@ -18513,7 +18516,7 @@ const ftcegk: ExamConfig = {
     guestPrompt: "to save your FTCE General Knowledge progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Five sets that follow the competencies of the three multiple-choice subtests: English Language Skills, Reading and Mathematics. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions weighted like the GK subtests, 70% readiness line",
+    testsHeading: "Practice tests · 50 questions across three GK subtests, 70% readiness line",
     heroSubs: [
       "Five training sets, four practice tests. Start with Language Structure & Vocabulary.",
       "Master each subtest's topics, then test yourself.",
@@ -18751,7 +18754,7 @@ const awsmla: ExamConfig = {
   // AWS Certified Machine Learning Engineer - Associate (MLA-C02) exam guide (no version or date on
   // the page; fetched 2026-12-12). MLA-C01 was last offered in English on 2026-09-28 and MLA-C02 has
   // been delivered in English (beta) since 2026-09-29, so this bank follows MLA-C02. 50 scored and
-  // 15 unscored questions, scaled 100 to 1,000, 720 to pass (shown as 72%). Domains: 1 Data
+  // 15 unscored questions, scaled 100 to 1,000, 720 to pass. Domains: 1 Data
   // Preparation for ML and AI 28%; 2 ML Model and Foundation Model (FM) Development 24%; 3
   // Deployment and Orchestration of ML and AI Workflows 24%; 4 Operating, Monitoring, and Securing
   // ML and AI Solutions 24%. Scaled to 50: 14, 12, 12, 12. The real exam uses multiple-choice and
@@ -18779,7 +18782,7 @@ const awsmla: ExamConfig = {
     guestPrompt: "to save your AWS ML Engineer progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the four domains of the MLA-C02 exam guide, from Feature Store, data transforms and RAG chunking to SageMaker AI training, tuning, deployment, Bedrock evaluation, Guardrails and VPC security. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the MLA-C02 domain weights, 72% to pass",
+    testsHeading: "Practice tests · 50 questions in the MLA-C02 domain weights, 72% practice target",
     heroSubs: [
       "Four training sets, four practice tests. Start with Data Preparation.",
       "Master each domain, then test yourself.",
@@ -19035,7 +19038,7 @@ const clepalg: ExamConfig = {
     guestPrompt: "to save your CLEP College Algebra progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the College Board outline for CLEP College Algebra: algebraic operations, equations and inequalities, functions, and number systems. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the CLEP outline's proportions, 70% readiness line",
+    testsHeading: "Practice tests · 50 questions across four CLEP topics, 70% readiness line",
     heroSubs: [
       "Four training sets, four practice tests. Start with Algebraic Operations.",
       "Master each topic, then test yourself.",
@@ -19067,7 +19070,7 @@ const az305: ExamConfig = {
   passPct: 70,
   // Microsoft study guide for Exam AZ-305 (learn.microsoft.com, skills measured as of April 17,
   // 2026, page last updated 2026-10-30, no retirement notice; checked 2026-12-12): 700 or greater to
-  // pass (shown as 70%); Microsoft gives no exam length or question count. Domains: Design identity,
+  // pass; Microsoft gives no exam length or question count. Domains: Design identity,
   // governance, and monitoring solutions 25-30%; Design data storage solutions 20-25%; Design
   // business continuity solutions 15-20%; Design infrastructure solutions 30-35%. Midpoints 27.5,
   // 22.5, 17.5, 32.5 scaled to 50 by largest remainder: 14, 11, 9, 16. Microsoft gives no sub-skill
@@ -19115,7 +19118,7 @@ const az305: ExamConfig = {
     guestPrompt: "to save your AZ-305 progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Five sets that follow the four skill areas of the AZ-305 study guide, from hybrid sign-in, management groups and Log Analytics to Azure SQL tiers, Cosmos DB consistency, backup, failover groups, Functions plans, messaging, Front Door and ExpressRoute. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 design questions in the AZ-305 skill weights, 70% to pass",
+    testsHeading: "Practice tests · 50 design questions in the AZ-305 skill weights, 70% practice target",
     heroSubs: [
       "Five training sets, four practice tests. Start with Identity, Governance & Monitoring.",
       "Master each skill area, then test yourself.",
@@ -19582,7 +19585,7 @@ const amccat: ExamConfig = {
     guestPrompt: "to save your AMC MCQ progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the patient groups of the AMC MCQ specifications, from adult medicine to women's and child health, mental health, population health and ethics, and surgery. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the AMC blueprint's proportions",
+    testsHeading: "Practice tests · 50 questions across the six AMC patient groups",
     heroSubs: [
       "Four training sets, four practice tests. Start with Adult Medicine.",
       "Master each patient group, then test yourself.",
@@ -19603,17 +19606,16 @@ const caific: ExamConfig = {
   idBase: 68400,
   slug: "/canadian-investment-funds-course",
   landingPath: "/canadian-investment-funds-course-practice-test",
-  name: "Canadian Investment Funds Course Practice Test",
-  shortName: "CIFC Exam",
-  examLabel: "Canadian Investment Funds Course exam",
-  fullName: "Canadian Investment Funds Course (CIFC) exam, IFSE Institute",
+  name: "Canadian Investment Funds Course Practice Test (Legacy)",
+  shortName: "Legacy CIFC",
+  examLabel: "former Canadian Investment Funds Course exam",
+  fullName: "Former Canadian Investment Funds Course (CIFC) from IFSE",
   questionIdPrefix: "CAIFIC-",
   icon: "book",
   testCount: 4,
   questionsPerTest: 50,
   passPct: 60,
-  // IFSE Institute CIFC course page (ifse.ca, checked 2026-12-12): multiple-choice exam, 180
-  // minutes, 60% to pass, 3 attempts; the page gives no question count. Exam structure weightings:
+  // Former IFSE outline, recorded 2026-12-12. Provider closure verified 2026-12-14. Historical weights:
   // Regulatory environment 4%, Registrant responsibilities 12%, Know your client, know your product
   // and suitability 16%, Economic factors and financial markets 3%, Types of investments 8%, Types
   // of investment funds 14%, Portfolio management 6%, Mutual funds administration 12%, Retirement
@@ -19658,16 +19660,16 @@ const caific: ExamConfig = {
   copy: {
     guestPrompt: "to save your CIFC progress and track every question you miss",
     trainingHeading: "Train by topic",
-    trainingSub: "Four sets that follow the CIFC exam structure, from dealer rules and know your client to fund types, RRSPs, RRIFs and TFSAs. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions close to the CIFC exam weightings, 60% to pass",
+    trainingSub: "Review the former IFSE outline in four sets covering dealer rules, client suitability, fund types, registered plans and taxation.",
+    testsHeading: "Practice tests · 50 questions each, 60% practice target",
     heroSubs: [
       "Four training sets, four practice tests. Start with Regulation, Registrants & Administration.",
       "Master each topic, then test yourself.",
       "Keep going. Every topic you master shows up on the tests.",
       "Review your mistakes, then retake any test you haven't passed.",
-      "All done. Book your CIFC exam.",
+      "All done. Revisit any topics you want to practise again.",
     ],
-    sourceLine: "Based on the IFSE CIFC exam weightings, national investment fund rules, CIRO mutual fund dealer rules and CRA guides. Original questions; not affiliated with IFSE.",
+    sourceLine: "IFSE has closed. These questions follow the former CIFC outline. Check current course options with the Canadian Securities Institute.",
     analyticsKey: "caific",
   },
 };
@@ -19756,8 +19758,8 @@ const awsdea: ExamConfig = {
   questionsPerTest: 50,
   passPct: 72,
   // AWS Certified Data Engineer - Associate (DEA-C01) exam guide, version 1.2 of 2026-11-26 (checked
-  // 2026-12-12): 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass (shown as
-  // 72%). Domains: 1 Data Ingestion and Transformation 34%; 2 Data Store Management 26%; 3 Data
+  // 2026-12-12): 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass.
+  // Domains: 1 Data Ingestion and Transformation 34%; 2 Data Store Management 26%; 3 Data
   // Operations and Support 22%; 4 Data Security and Governance 18%. Scaled to 50: 17, 13, 11, 9.
   // Domain 1 split by task statement (1.1 ingestion 7, 1.2 transformation 6, 1.3 and 1.4
   // orchestration and programming 4) so training sets stay 35 to 60 questions; orchestration trains
@@ -19788,7 +19790,7 @@ const awsdea: ExamConfig = {
     guestPrompt: "to save your AWS Data Engineer progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the four domains of the DEA-C01 exam guide, from Kinesis, Firehose and AWS Glue to Redshift, Athena, Step Functions, Lake Formation and KMS. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the DEA-C01 domain weights, 72% to pass",
+    testsHeading: "Practice tests · 50 questions in the DEA-C01 domain weights, 72% practice target",
     heroSubs: [
       "Four training sets, four practice tests. Start with Ingestion & Transformation.",
       "Master each domain, then test yourself.",
@@ -19855,7 +19857,7 @@ const csetms: ExamConfig = {
     guestPrompt: "to save your CSET Multiple Subjects progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Five sets that follow the three CSET Multiple Subjects subtests, from reading and California history to science, math, physical education, child development and the arts. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the CSET's subtest balance",
+    testsHeading: "Practice tests · 50 questions across all three CSET subtests",
     heroSubs: [
       "Five training sets, four practice tests. Start with Reading, Language & Literature.",
       "Master each topic, then test yourself.",
@@ -19921,7 +19923,7 @@ const parapro: ExamConfig = {
     guestPrompt: "to save your ParaPro progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Six sets that follow the ETS ParaPro content topics in reading, math and writing, from reading comprehension and phonics to fractions, data and grammar. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the ParaPro's reading, math and writing balance",
+    testsHeading: "Practice tests · 17 reading, 17 math and 16 writing questions",
     heroSubs: [
       "Six training sets, four practice tests. Start with Reading Comprehension.",
       "Master each topic, then test yourself.",
@@ -20367,14 +20369,14 @@ const ukecs: ExamConfig = {
   // 30 minutes, 43 of 50 to pass. Topic counts: General Health and Safety 6, Manual Handling
   // Operations 4, Reporting Accidents 3, Personal Protective Equipment at Work 4, Health and Hygiene
   // 3, Fire and Emergency 9, Work at Height 5, Work Equipment 4, Special Site Hazards 3,
-  // Electrotechnical 6, Environmental 3. The counts already sum to 50, so perTest equals the
-  // official count; pool 4x. The ECS revision guide (assessments from 6 May 2024) gives the same
-  // counts for the sections it lists. Restructured 2026-12-12 (third run): the free operative-level
-  // material could not carry a 4x pool in three topics (DEFERRED.md), so General Health and Safety
-  // (6) and Reporting Accidents (3) are drawn from one category of 9 per test with a pool of 28,
-  // Fire and Emergency keeps 9 per test with a pool of 30, and Electrotechnical keeps 6 per test
-  // with a pool of 20. Every other topic keeps its official count and a 4x pool. Each test still has
-  // 50 questions in the official proportions.
+  // Electrotechnical 6, Environmental 3.
+  // UKECS-GEN-001 to 012 cover general safety, 013 to 028 cover reporting.
+  // Cycle these groups separately to preserve the six and three question split.
+  cyclicTestPools: {
+    ecsGeneral: [[12, 6], [16, 3]],
+    ecsFire: [[30, 9]],
+    ecsElectro: [[20, 6]],
+  },
   blueprint: {
     ecsGeneral: 9,
     ecsManual: 4,
@@ -20411,7 +20413,7 @@ const ukecs: ExamConfig = {
     guestPrompt: "to save your ECS HS&E assessment progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Six sets that follow the topics of the ECS Health, Safety and Environmental assessment, from general duties and manual handling to fire, work at height, electrical safety and waste. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the ECS assessment's proportions, 43 of 50 to pass",
+    testsHeading: "Practice tests · 50 questions, 43 to pass. Some questions repeat across tests.",
     heroSubs: [
       "Six training sets, four practice tests. Start with General Safety, Reporting & Manual Handling.",
       "Master each topic, then test yourself.",
@@ -20662,10 +20664,7 @@ const pangfweng: ExamConfig = {
   // quantum-resistant tunnels 3; domain 2 into authentication and admin roles 3, virtual systems 3,
   // logging and software updates 5, certificates and decryption 4, User-ID and web proxy 5; domain 3
   // into deployment and automation 5, Panorama 5. Pass point 860 on a 300 to 1000 scale
-  // (certification handbook), shown as 86%: the scaled cut divided by the top of the scale, the same
-  // convention as the other scaled-score IT exams (awsdea 720 of 1,000 shown as 72%, ai200 700 shown
-  // as 70%). The 86% is a practice target derived from the scaled cut, not an official percentage of
-  // questions: Palo Alto Networks publishes no raw-score percentage. The owner does not publish the
+  // (certification handbook). The 86% target is for practice only. The owner does not publish the
   // number of questions or the time on the pages read.
   blueprint: {
     pangfwInterfaces: 4,
@@ -20705,7 +20704,7 @@ const pangfweng: ExamConfig = {
     guestPrompt: "to save your NGFW Engineer progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the NGFW Engineer blueprint, from interfaces, HA and routing to GlobalProtect, decryption, User-ID, the PAN-OS APIs and Panorama. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the blueprint's domain weights, 86% to pass",
+    testsHeading: "Practice tests · 50 questions in the blueprint's domain weights, 86% practice target",
     heroSubs: [
       "Four training sets, four practice tests. Start with Interfaces, HA & Routing.",
       "Master each topic, then test yourself.",
@@ -20800,21 +20799,21 @@ const nccercore: ExamConfig = {
   // 2026-12-12): 89 items, three hours, closed book, passing score 70. Items per module: 00101 Basic
   // Safety 13, 00102 Construction Math 19, 00103 Hand Tools 13, 00104 Power Tools 10, 00105
   // Construction Drawings 11, 00107 Communication 9, 00108 Employability 8, 00109 Materials Handling
-  // 6. Scaled to 50 by largest remainder: 7, 11, 7, 6, 6, 5, 5, 3. Electives 00100 and 00106 carry
+  // 6. Practice allocation follows the available pools (7, 12, 7, 6, 7, 4, 4, 3). Electives 00100 and 00106 carry
   // no items.
   blueprint: {
     nccercoreSafety: 7,
-    nccercoreMath: 11,
+    nccercoreMath: 12,
     nccercoreHandTools: 7,
     nccercorePowerTools: 6,
-    nccercoreDrawings: 6,
-    nccercoreCommunication: 5,
-    nccercoreEmployability: 5,
+    nccercoreDrawings: 7,
+    nccercoreCommunication: 4,
+    nccercoreEmployability: 4,
     nccercoreMaterials: 3,
   },
   trainingSets: [
-    { setNumber: 1, id: 71601, name: "Basic Safety & Communication", categories: ["nccercoreSafety", "nccercoreCommunication"], size: 44, weightLabel: "12 of 50 test questions" },
-    { setNumber: 2, id: 71602, name: "Construction Math", categories: ["nccercoreMath"], size: 48, weightLabel: "11 of 50 test questions" },
+    { setNumber: 1, id: 71601, name: "Basic Safety & Communication", categories: ["nccercoreSafety", "nccercoreCommunication"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 71602, name: "Construction Math", categories: ["nccercoreMath"], size: 48, weightLabel: "12 of 50 test questions" },
     { setNumber: 3, id: 71603, name: "Hand & Power Tools", categories: ["nccercoreHandTools", "nccercorePowerTools"], size: 52, weightLabel: "13 of 50 test questions" },
     { setNumber: 4, id: 71604, name: "Drawings, Employability & Materials Handling", categories: ["nccercoreDrawings", "nccercoreEmployability", "nccercoreMaterials"], size: 56, weightLabel: "14 of 50 test questions" },
   ],
@@ -20832,7 +20831,7 @@ const nccercore: ExamConfig = {
     guestPrompt: "to save your NCCER Core progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Four sets that follow the modules of NCCER Core, from basic safety and construction math to hand and power tools, drawings and materials handling. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the Core level test's proportions, 70% to pass",
+    testsHeading: "Practice tests · 50 questions across eight modules, 70% practice target",
     heroSubs: [
       "Four training sets, four practice tests. Start with Basic Safety & Communication.",
       "Master each module, then test yourself.",
@@ -21230,7 +21229,7 @@ const coa: ExamConfig = {
     guestPrompt: "to save your COA progress and track every question you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Five sets that follow the 22 content areas of the IJCAHPO COA exam, from history taking and visual acuity to tonometry, refraction and patient services. Missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions in the COA exam's proportions, 70% practice mark",
+    testsHeading: "Practice tests · 50 questions across 22 COA areas, 70% practice mark",
     heroSubs: [
       "Five training sets, four practice tests. Start with History, Visual Acuity & Visual Fields.",
       "Master each topic, then test yourself.",

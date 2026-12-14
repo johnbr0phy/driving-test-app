@@ -868,7 +868,9 @@
    "state": "ALL",
    "type": "NOTARY_UT",
    "questionId": "UTNOT-ID-022",
-   "sourceQuestionId": "NP-ID-023"
+   "sourceQuestionId": "NP-ID-023",
+   "question": "For an in-person Utah notarization, how many sworn witnesses are needed if they know the signer and the notary knows them?",
+   "explanation": "One credible individual can identify the signer under oath or affirmation. Utah Code 46-1-2 also allows a witness who knows the signer but is unknown to the notary to present qualifying ID."
   }
  },
  {
@@ -1053,7 +1055,7 @@
    "state": "ALL",
    "questionId": "UTNOT-ID-039",
    "category": "signerIdentification",
-   "question": "A Utah notary commissioned in 2026 relies on a credible individual. The journal records that person's:",
+   "question": "An independent Utah notary commissioned in June 2026 uses a credible individual. The journal records that person's:",
    "optionA": "Relationship to the notary",
    "optionB": "Occupation and employer",
    "optionC": "Signature, printed name and address",
@@ -1273,7 +1275,9 @@
    "type": "NOTARY_UT",
    "questionId": "UTNOT-REC-018",
    "sourceQuestionId": "NP-REC-020",
-   "explanation": "Utah bars an employer from requiring a notary to surrender the journal when employment ends (46-1-15); the exception is a notary employed by an attorney, law firm or title agency, whose job journal belongs to the employer. Tearing out pages destroys the record."
+   "explanation": "Utah Code 46-1-15 bars the store from requiring her to surrender the journal. Section 46-1-13 has a separate rule for records of acts performed as part of work for an attorney, law firm or title agency.",
+   "question": "A Utah notary leaves a grocery store job. Her manager demands her paper journal. What should she do?",
+   "optionD": "Keep it intact under her control"
   }
  },
  {
@@ -1318,7 +1322,7 @@
    "state": "ALL",
    "questionId": "UTNOT-REC-022",
    "category": "journalSealRecords",
-   "question": "A Utah notary commissioned in 2026 keeps a journal. How long must she keep it?",
+   "question": "An independent Utah notary commissioned in June 2026 must keep her journal for how long?",
    "optionA": "10 years after the last recorded act",
    "optionB": "7 years after the last recorded act",
    "optionC": "5 years after the last recorded act",
@@ -1362,7 +1366,7 @@
    "state": "ALL",
    "questionId": "UTNOT-REC-026",
    "category": "journalSealRecords",
-   "question": "A Utah notary commissioned in 2026 records a driver's license in the journal. The entry includes:",
+   "question": "An independent Utah notary commissioned in June 2026 records a driver's license. What goes in the journal?",
    "optionA": "No part of the license number",
    "optionB": "First four digits of the number",
    "optionC": "Full license number",
@@ -1511,7 +1515,7 @@
    "state": "ALL",
    "questionId": "UTNOT-REC-039",
    "category": "journalSealRecords",
-   "question": "A Utah notary commissioned in 2026 refuses to complete a notarial act. What must the journal show?",
+   "question": "An independent Utah notary commissioned in June 2026 refuses a notarization. What must the journal show?",
    "optionA": "Nothing, since no notarial act occurred",
    "optionB": "What she obtained and the reason",
    "optionC": "The signer's full ID number",

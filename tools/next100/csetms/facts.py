@@ -78,7 +78,7 @@ FACTS = [
     ('F149', 'HSS', 'role', 'John Steinbeck and Dorothea Lange portrayed the Dust Bowl migration to California during the 1930s.', 'CDE HSS Framework ch 7, Great Depression'),
     ('F150', 'HSS', 'sequence', 'South Carolina was the first state to secede, on December 20, 1860, and the Confederacy formed in March 1861.', 'CDE HSS Framework ch 12, secession'),
     ('F152', 'HSS', 'rule', 'The Fourteenth Amendment made citizens of all persons born or naturalized in the US and subject to its jurisdiction, guaranteed equal protection of the laws and overturned Dred Scott.', 'OpenStax US History ch 16.2'),
-    ('F153', 'HSS', 'rule', 'The Fifteenth Amendment gave Black men the right to vote, which disappointed women suffragists who had sought the vote too.', 'OpenStax US History ch 16 summary 16.3'),
+    ('F153', 'HSS', 'rule', 'The Fifteenth Amendment barred denial of voting rights on grounds of race, color or previous condition of servitude. Some suffragists objected that it did not cover sex.', 'National Archives Amendment XV and OpenStax US History 16.3'),
     ('F154', 'HSS', 'role', "The Freedmen's Bureau, created in March 1865, gave freed people food, helped them get labor contracts and reunite families, and built schools.", 'OpenStax US History ch 16.2; key terms'),
     ('F155', 'HSS', 'rule', "Southern black codes of 1865 and 1866 limited freed people's voting and jury service and tied them to employers through contracts, debt and vagrancy arrests.", 'OpenStax US History ch 16.2; key terms'),
     ('F156', 'HSS', 'number', "Lincoln's ten percent plan let a Confederate state rejoin once 10 percent of its 1860 voters swore allegiance to the Union.", 'OpenStax US History ch 16 key terms'),

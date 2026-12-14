@@ -578,14 +578,14 @@
     "state": "ALL",
     "questionId": "FLTLS-DUI-006",
     "category": "fltlsaeDui",
-    "question": "A Florida driver's BAC is 0.06, and the officer saw weaving and slurred speech. How is impairment decided in the case?",
-    "optionA": "From the BAC, which presumes impairment",
-    "optionB": "From the other evidence, such as the weaving",
-    "optionC": "From the BAC, which presumes no impairment",
-    "optionD": "From a second breath test taken at trial",
+    "question": "A Florida driver was weaving and slurring words. How may a court use a BAC of 0.06?",
+    "optionA": "Presume the driver was impaired",
+    "optionB": "Weigh it with other evidence",
+    "optionC": "Presume the driver was unimpaired",
+    "optionD": "Exclude it as below the legal limit",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Between 0.05 and 0.08 the BAC gives no presumption, so other evidence decides whether the driver was impaired."
+    "explanation": "Section 316.1934(2)(b) allows the court to weigh the 0.06 reading alongside other evidence, including the weaving and slurred speech. A BAC above 0.05 but below 0.08 creates no presumption either way."
   },
   {
     "type": "FLTLSAE",
@@ -746,28 +746,28 @@
     "state": "ALL",
     "questionId": "FLTLS-DUI-018",
     "category": "fltlsaeDui",
-    "question": "How many hours of community service does a first Florida DUI conviction require at the least?",
+    "question": "Without a hardship exception, what is the minimum community service for a first Florida DUI conviction?",
     "optionA": "20 hours",
     "optionB": "50 hours",
     "optionC": "100 hours",
     "optionD": "150 hours",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A first Florida DUI conviction requires at least 50 hours of community service."
+    "explanation": "Section 316.193(6)(a) sets a minimum of 50 hours. For qualifying hardship, the court may allow a fine of $10 per hour instead."
   },
   {
     "type": "FLTLSAE",
     "state": "ALL",
     "questionId": "FLTLS-DUI-019",
     "category": "fltlsaeDui",
-    "question": "For how long must the vehicle be impounded or immobilized after a first Florida DUI conviction?",
+    "question": "What is the standard impoundment period for an owned vehicle after a first Florida DUI conviction?",
     "optionA": "3 days",
     "optionB": "30 days",
     "optionC": "10 days",
     "optionD": "90 days",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A first Florida DUI conviction requires the vehicle to be impounded or immobilized for 10 days."
+    "explanation": "Section 316.193(6)(a) sets 10 days for impoundment or immobilization. A shorter remaining lease or rental term can reduce that period, and the court may dismiss the order in specific cases."
   },
   {
     "type": "FLTLSAE",
@@ -886,14 +886,14 @@
     "state": "ALL",
     "questionId": "FLTLS-DUI-028",
     "category": "fltlsaeDui",
-    "question": "A Florida driver with no prior conviction commits DUI manslaughter and stays at the scene to give aid. What degree of felony is it?",
+    "question": "A Florida driver with no prior convictions gave all required information and aid. What felony degree applies to DUI manslaughter here?",
     "optionA": "Third degree",
     "optionB": "First degree",
     "optionC": "Life felony",
     "optionD": "Second degree",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Florida DUI manslaughter is a second-degree felony. It becomes first-degree if the driver failed to stop and render aid."
+    "explanation": "The driver fulfilled the duties at the scene and has no prior convictions, so the offense is a second-degree felony under section 316.193(3)(c)3.a."
   },
   {
     "type": "FLTLSAE",
@@ -914,14 +914,14 @@
     "state": "ALL",
     "questionId": "FLTLS-DUI-030",
     "category": "fltlsaeDui",
-    "question": "What makes Florida DUI manslaughter a first-degree felony?",
+    "question": "A driver knew a crash occurred. Which act makes Florida DUI manslaughter a first-degree felony?",
     "optionA": "Having a BAC of 0.15 or higher",
-    "optionB": "Failing to stop and render aid",
+    "optionB": "Failing to give information and aid",
     "optionC": "Refusing a breath test afterward",
     "optionD": "Carrying a minor in the vehicle",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "DUI manslaughter becomes a first-degree felony when the driver failed to stop and render aid."
+    "explanation": "Section 316.193(3)(c)3.b applies if the driver knew or should have known of the crash and failed to give the required information and render aid."
   },
   {
     "type": "FLTLSAE",
@@ -1628,14 +1628,14 @@
     "state": "ALL",
     "questionId": "FLTLS-TRF-025",
     "category": "fltlsaeTraffic",
-    "question": "A police car is stopped with lights flashing beside a Florida road that has two lanes your way. You are in the lane next to it. What does the Move Over law require first?",
+    "question": "On a Florida highway, a stopped police car has flashing lights beside your lane. Another lane in your direction is clear. What must you do?",
     "optionA": "Vacate the lane next to it",
     "optionB": "Slow to 5 mph in your lane",
     "optionC": "Stop behind the police car",
     "optionD": "Turn on your hazard lights",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "On a road with two or more lanes your way, you vacate the lane closest to the stopped emergency vehicle."
+    "explanation": "Move out of the nearest lane as soon as it is safe unless an officer directs otherwise. If you cannot move safely, slow to 20 mph below the posted limit for limits of 25 mph or more, or to 5 mph for limits of 20 mph or less."
   },
   {
     "type": "FLTLSAE",

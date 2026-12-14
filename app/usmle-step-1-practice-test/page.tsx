@@ -19,9 +19,9 @@ const path = "/usmle-step-1-practice-test";
 
 const title = "Free USMLE Step 1 Practice Test 2026 - Step 1 Questions";
 const metaDescription =
-  "USMLE Step 1 practice: 200 original clinical vignettes on mechanisms in every organ system, biostatistics and ethics, weighted like the content outline. Start free.";
+  "USMLE Step 1 practice: 200 questions on disease mechanisms, clinical cases, biostatistics and ethics, with explanations for every answer. Start free.";
 const description =
-  "Practice for USMLE Step 1: 200 original clinical vignette questions across the eleven systems of the Step 1 content outline, from blood, immune and nervous systems to cardiovascular, respiratory, renal, gastrointestinal, reproductive and endocrine disease, multisystem processes, biostatistics and medical ethics. Each question tests a mechanism in pathology, physiology, pharmacology or microbiology. Four 50-question tests in the outline's system weights with an explanation on every question.";
+  "Practice for USMLE Step 1: 200 original practice questions across the eleven systems of the Step 1 content outline, from blood, immune and nervous systems to cardiovascular, respiratory, renal, gastrointestinal, reproductive and endocrine disease, multisystem processes, biostatistics and medical ethics. Each 50-question test includes three questions on biostatistics and epidemiology and four on communication and ethics. Every answer has an explanation.";
 
 export const metadata: Metadata = {
   title,
@@ -148,7 +148,7 @@ export default function Usmle1LandingPage() {
           <ExamLandingHero
             dashboardHref="/usmle-step-1/dashboard"
             shortName="USMLE Step 1"
-            subtitle="200 original Step 1 vignettes across every organ system, with a 60% readiness line. Free to start, no account needed."
+            subtitle="200 original Step 1 questions on basic science, statistics and ethics, with a 60% readiness line. Free to start, no account needed."
             shots={{ mobile: "/landing/usmle1-mobile.png", desktop: "/landing/usmle1-desktop.png" }}
           />
         </div>

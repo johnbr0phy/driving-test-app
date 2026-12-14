@@ -88,7 +88,11 @@ on /admin or `analytics/questions.byExam`), 1 translated landing, 1 topic page,
 Read the newest report with `npx tsx scripts/gsc-latest.ts` (from
 `.github/workflows/gsc-report.yml`, saved in Firestore, needs
 `FIREBASE_SERVICE_ACCOUNT_KEY`; run the workflow by hand for a fresh one).
-Never commit or paste the report into the repo: it is public. Then:
+Keep report data out of this public repository. Treat the report as diagnostic.
+Do not turn inspection results into a browser queue for Request indexing.
+Use the sitemap for bulk discovery. Check alternate canonicals, holds and
+inspection errors separately. Repeated submissions do not accelerate crawling.
+
 - **Page 2**: take the top 5 queries by impressions. On the page shown, answer
   the query in the first block, put its words in the title and h1 where they
   read naturally, and add links to it from 3 related pages.

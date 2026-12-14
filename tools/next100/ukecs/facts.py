@@ -32,7 +32,7 @@ FACTS = [
     ("F113", "MAN", "rule", "HSE good handling: at the start of a lift, slight bending of the back, hips and knees is better than stooping or a full deep squat.", "HSE good handling technique"),
     # ---------------- Reporting Accidents (segment GEN since the 2026-12-12 merge) ----------------
     ("F204", "GEN", "rule", "RIDDOR: the over-seven-day count leaves out the day of the accident but includes weekends and rest days.", "HSE RIDDOR types of reportable incidents; RG"),
-    ("F205", "GEN", "rule", "RIDDOR: an injury that keeps a worker off for more than three days but not more than seven is recorded, not reported to HSE.", "HSE RIDDOR types of reportable incidents"),
+    ("F205", "GEN", "rule", "RIDDOR requires a record when a work injury prevents normal duties for more than three consecutive days after the accident. A report is required after more than seven consecutive days or if another reporting rule applies, such as a specified injury.", "HSE RIDDOR types of reportable incidents"),
     ("F206", "GEN", "condition", "RIDDOR: a fracture confirmed by a doctor is a specified injury unless it is only to fingers, thumbs or toes.", "HSE RIDDOR specified injuries"),
     ("F207", "GEN", "number", "RIDDOR: a burn, scalding included, is a specified injury when it covers more than 10% of the body or causes significant damage to the eyes, respiratory system or other vital organs.", "HSE RIDDOR specified injuries"),
     ("F208", "GEN", "condition", "RIDDOR: an injured member of the public is reportable when taken directly from the scene to hospital for treatment.", "HSE RIDDOR types of reportable incidents"),

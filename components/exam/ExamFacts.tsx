@@ -7,6 +7,7 @@ import { examFreeCounts, freeCountsSentence } from "@/lib/examFreeCounts";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
 import { isRegion, regionInfo, regionOfTest } from "@/lib/region";
 import { SITE_URL } from "@/lib/siteUrl";
+import { isChildPath } from "@/lib/privacyRegion";
 
 // EXAM_FACTS are English, written in the exam's country's English: en-GB for
 // the UK, en-IN for India, and "en-<country>" where the country's homepage is
@@ -71,7 +72,7 @@ export function ExamFacts({ examId }: { examId: string }) {
         </h2>
         <p className="text-lg text-gray-700 dark:text-gray-200 mb-3">{facts.answer}</p>
         <p className="text-gray-600 dark:text-gray-300 mb-6">{tigertest}
-          {test.pricing && " Try five Last-Minute Prep questions for free. Premium opens rounds of 10, 20 or 30."}
+          {test.pricing && !isChildPath(test.href) && " Try five Last-Minute Prep questions for free. Premium opens rounds of 10, 20 or 30."}
         </p>
         <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 border-t border-gray-200 dark:border-gray-800">
           {facts.rows.map((row) => (

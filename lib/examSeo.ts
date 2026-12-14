@@ -7,6 +7,7 @@ import { isRegion, regionInfo, regionOfTest } from "./region";
 import type { ExamV2Config } from "./v2/types";
 import { SITE_URL } from "@/lib/siteUrl";
 import { getCatalogEntry } from "./testCatalog";
+import { isChildPath } from "./privacyRegion";
 import { premiumPriceInCurrency, US_TEST_PRICE } from "./pricing";
 import { DMV_FREE_COUNTS, examFreeCounts, testsLabel } from "./examFreeCounts";
 
@@ -146,6 +147,8 @@ export function examOffers(examId: string, currency = "USD") {
   };
   if (!paid) return free;
   const premium = premiumPriceInCurrency(currency);
+  // Children's courses have no Last-Minute Prep card (components/prep/LastMinutePrep.tsx).
+  const prep = isChildPath(variant?.slug ?? getCatalogEntry(examId)?.href ?? "") ? "" : " Includes longer Last-Minute Prep rounds.";
   const adds = counts
     ? `the other ${counts.questions - counts.freeQuestions} questions, ${counts.tests - counts.freeTests} more ${counts.tests - counts.freeTests === 1 ? "practice test" : "practice tests"}`
     : "the remaining training sets and practice tests";
@@ -156,7 +159,7 @@ export function examOffers(examId: string, currency = "USD") {
         ? { "@type": "AggregateOffer", lowPrice: String(premium.amount), highPrice: String(US_TEST_PRICE.amount) }
         : { "@type": "Offer", price: String(premium.amount) }),
       name: "Tigertest Premium",
-      description: `One-time purchase, no subscription. Unlocks ${adds} and full stats on every exam. Includes longer Last-Minute Prep rounds.`,
+      description: `One-time purchase, no subscription. Unlocks ${adds} and full stats on every exam.${prep}`,
       priceCurrency: premium.currency.toUpperCase(),
     },
   ];

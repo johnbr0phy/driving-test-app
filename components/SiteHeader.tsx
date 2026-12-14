@@ -1,5 +1,7 @@
 "use client";
 
+import { observeGuestStats } from "@/lib/guestStatsEntry";
+
 import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -157,7 +159,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   // Your Stats for the test on screen.
   let statsPath: string | null = null;
   if (dmv && (user || (guest && dmvStarted))) statsPath = "/stats";
-  if (exam && user) {
+  if (exam && (user || (guest && examStarted))) {
     const variant = getExamVariants(exam.id).find((v) => path === v.slug || path.startsWith(`${v.slug}/`));
     statsPath = `${variant?.slug ?? exam.slug}/stats`;
   }
@@ -250,6 +252,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
           ) : statsPath && (
             <Link
               href={statsPath}
+              data-guest-stats="header_icon" ref={observeGuestStats}
               onClick={() => noteStatsSource("header_icon")}
               aria-current={path === statsPath ? "page" : undefined}
               className={`${iconLink} ${path === statsPath ? "bg-gray-100 text-gray-900 dark:bg-gray-800 dark:text-gray-50" : "text-gray-600 dark:text-gray-300"}`}

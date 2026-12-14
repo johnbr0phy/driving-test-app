@@ -1,5 +1,7 @@
 "use client";
 
+import { observeGuestStats } from "@/lib/guestStatsEntry";
+
 import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { getTigerAsset } from "@/lib/tigerAssets";
 
@@ -60,6 +62,7 @@ function DashboardContent() {
   const completeTest = useStore((state) => state.completeTest);
   const completedTests = useStore((state) => state.completedTests);
   const trainingAnswerHistory = useStore((state) => state.trainingAnswerHistory);
+  const guestProgress = isGuest ? v1GuestCounts(selectedState, completedTests, trainingAnswerHistory) : undefined;
 
   // Per-question miss aggregation across all attempts (for the test drop-downs)
   const missSummary = computeMissSummary(hydrated ? completedTests : [], selectedState);
@@ -412,7 +415,7 @@ function DashboardContent() {
           <GuestSaveCard
             className="mb-4"
             signupHref="/signup"
-            {...v1GuestCounts(selectedState, completedTests, trainingAnswerHistory)}
+            {...guestProgress}
           />
         )}
 
@@ -696,10 +699,10 @@ function DashboardContent() {
           </div>
         </div>
 
-        {/* Stats entry: same cards as every v1 and v2 dashboard. /stats is signed-in only. */}
-        {hydrated && user && !isGuest && (
+        {/* Personal stats include a preview once a guest has answers. */}
+        {hydrated && !authLoading && (user || !!guestProgress?.answered) && (
           <div className="mb-6">
-            <Link href={DMV_ROUTES.stats} className="block">
+            <Link href={DMV_ROUTES.stats} data-guest-stats="dashboard" ref={observeGuestStats} className="block">
               <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex items-center gap-3 hover:shadow-md transition-shadow">
                 <div className="w-8 h-8 rounded-full bg-brand-light flex items-center justify-center flex-shrink-0">
                   <BarChart3 className="h-4 w-4 text-brand-dark" />

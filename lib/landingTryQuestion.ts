@@ -71,8 +71,11 @@ export function mostlyLatin(text: string): boolean {
   return latin * 2 >= letters;
 }
 
+/** A topic can narrow the free pool. Never fall back to an unrelated question. */
+export type TryTopic = { ids: ReadonlySet<string>; drillKey?: string };
+
 /** An easy plain-text question from a v2 exam's first free drill that has one, or null. */
-function pickV2(dashboardHref: string, lang?: Language): LandingTryQuestion | null {
+function pickV2(dashboardHref: string, lang?: Language, topic?: TryTopic): LandingTryQuestion | null {
   const exam = getExamV2ByPath(dashboardHref);
   if (!exam) return null;
   const pageLang = lang ?? exam.language ?? "en";
@@ -110,8 +113,10 @@ function pickV2(dashboardHref: string, lang?: Language): LandingTryQuestion | nu
   let tier = 0;
   for (; tier < tiers.length && !q; tier++) {
     for (const d of exam.drills) {
+      if (topic?.drillKey && d.key !== topic.drillKey) continue;
       if (isDrillLocked(exam, d.key, false)) continue;
       for (const x of drillQuestions(bank, d, exam)) {
+        if (topic && !topic.ids.has(x.id)) continue;
         if (!tiers[tier](x) || (q && size(x) >= size(q))) continue;
         q = x;
         drill = d;
@@ -186,10 +191,11 @@ const TRICKY_PENALTY = 150;
  * landing passes the state, so the card asks about that state's own law);
  * falls back to any question when none in the free sets does.
  */
-export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, opts: { examId?: string; mention?: string } = {}): LandingTryQuestion | null {
-  const { mention } = opts;
+export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, opts: { examId?: string; mention?: string; topic?: TryTopic } = {}): LandingTryQuestion | null {
+  const { mention, topic } = opts;
+  if (topic && !topic.ids.size) return null;
   const base = (opts.examId ? getExamById(opts.examId) : undefined) ?? getExamByPath(dashboardHref);
-  if (!base) return pickV2(dashboardHref, lang);
+  if (!base) return pickV2(dashboardHref, lang, topic);
   const language = lang ?? examBaseLanguage(base);
   const exam = localizeExam(base, language);
   // The shortest suitable question, so the card fits a phone: set 1 when it
@@ -215,6 +221,7 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, o
       // An empty first set means the page did not import its bank: no card.
       if (!pool.length && def === sets[0] && part.part === 1) return null;
       for (const x of pool) {
+        if (topic && !topic.ids.has(x.questionId)) continue;
         if (getSignIdForQuestion(x.questionId) || hasPositionDependentAnswers(x) || !x.explanation || !x.optionD) continue;
         if (mention && !x.question.includes(mention)) continue;
         const len = x.question.length + x.optionA.length + x.optionB.length + x.optionC.length + x.optionD.length;
@@ -224,7 +231,7 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, o
     }
     if (best && best.score <= TRY_FITS_CHARS) break;
   }
-  if (!best) return mention ? pickLandingTryQuestion(dashboardHref, lang, { examId: opts.examId }) : null;
+  if (!best) return mention ? pickLandingTryQuestion(dashboardHref, lang, { examId: opts.examId, topic }) : null;
   const { q, setNumber, part } = best;
   const bank = [q.optionA, q.optionB, q.optionC, q.optionD];
   const key = Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));

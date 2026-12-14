@@ -3,7 +3,9 @@ import { shareImageUrl } from "@/lib/shareImageUrl";
 import { practiceLabel } from "@/lib/practiceLabel";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExamLandingCTA } from "@/components/exam/ExamLandingHero";
+import { ExamLandingCTA, TopicTryQuestion } from "@/components/exam/ExamLandingHero";
+import { pickTeachSamples } from "@/components/teach/teachSamples";
+import { pickTeachSamplesV2 } from "@/components/teach/teachSamplesV2";
 import { SampleQuestionCards, quizJsonLd, spreadSampleKeys } from "@/components/exam/ExamSampleQuestions";
 import { loadExamBank } from "@/lib/examBankLoader";
 import { getExamQuestions } from "@/lib/examData";
@@ -140,6 +142,7 @@ export default async function TopicQuestionsPage({ params }: Params) {
   let title: string;
   let lead: string;
   let sample: Question[];
+  let tryIds: Set<string> | undefined;
   let path: string;
   let note: ((q: Question) => string | undefined) | undefined;
   let more: string;
@@ -149,10 +152,14 @@ export default async function TopicQuestionsPage({ params }: Params) {
     const pool = all.filter((q) => q.category === topic.key && !getSignIdForQuestion(q.questionId));
     if (pool.length === 0) notFound();
     sample = spreadSampleKeys(pool.slice(0, TOPIC_PAGE_SIZE));
+    // The playable question is extra. Preserve the printed examples and Quiz
+    // markup and keep the teacher page's own examples distinct.
+    tryIds = new Set(pool.slice(TOPIC_PAGE_SIZE).map((q) => q.questionId));
+    for (const q of pickTeachSamples(exam.id, all)) tryIds.delete(q.questionId);
     title = topicCopy(exam, topic).title;
     path = topicPath(exam, topic);
     lead = `${topic.label} makes up ${topic.perTest} of every ${exam.questionsPerTest} questions on a Tigertest ${practiceLabel(exam.shortName)} practice test. Here are ${sample.length} of the ${pool.length} questions on it, each with the answer and the reason.`;
-    more = `Practice all ${pool.length} ${topic.label.toLowerCase()} questions, and the rest of the ${all.length}-question bank, in the free ${exam.shortName} training sets. Questions you miss come back until you have mastered them.`;
+    more = `Practice ${topic.label.toLowerCase()} and other topics in the ${exam.shortName} training sets. Questions you miss come back until you have mastered them.`;
   } else {
     const stats = await examMostMissed(exam.id);
     const byId = new Map(all.map((q) => [q.questionId, q]));
@@ -206,6 +213,7 @@ export default async function TopicQuestionsPage({ params }: Params) {
           Updated <time dateTime={updated}>{updated}</time> by the Tigertest team. {exam.copy.sourceLine}
         </p>
 
+        {tryIds && <TopicTryQuestion dashboardHref={dashboardHref} topic={{ ids: tryIds }} />}
         <SampleQuestionCards sample={sample} note={note} />
 
         <div className="mt-12 rounded-2xl bg-brand-light p-8 text-center">
@@ -253,6 +261,8 @@ async function TopicQuestionsPageV2({ exam, topic }: { exam: ExamV2Config; topic
   const sample = topicQuestionsV2(exam.id, topic);
   if (sample.length === 0) notFound();
   const pool = topicPoolV2(exam.id, topic);
+  const tryIds = new Set(pool.map((q) => q.id));
+  for (const q of [...sample, ...pickTeachSamplesV2(exam)]) tryIds.delete(q.id);
   const topics = examTopicsV2(exam);
   const routes = v2Routes(exam);
   const startHref = topic.drillKey ? routes.drill(topic.drillKey) : routes.dashboard;
@@ -302,6 +312,7 @@ async function TopicQuestionsPageV2({ exam, topic }: { exam: ExamV2Config; topic
           Updated <time dateTime={TOPIC_PAGES_UPDATED_AT}>{TOPIC_PAGES_UPDATED_AT}</time> by the Tigertest team. {exam.copy.sourceLine}
         </p>
 
+        <TopicTryQuestion dashboardHref={routes.dashboard} topic={{ ids: tryIds, drillKey: topic.drillKey }} />
         <SampleCardsV2 examId={exam.id} sample={sample} headingLevel={2} />
 
         <div className="mt-12 rounded-2xl bg-brand-light p-8 text-center">

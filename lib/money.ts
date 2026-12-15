@@ -208,6 +208,20 @@ export interface ProfitRow extends Period {
   missing: CostSource[];
 }
 
+/** Parse an optional, manually chosen reserve rate into whole basis points. */
+export function parseTaxReserveRate(value: string): number | null {
+  const text = value.trim();
+  if (!/^\d{1,3}(\.\d{1,2})?$/.test(text)) return null;
+  const rate = Number(text);
+  return rate <= 100 ? Math.round(rate * 100) : null;
+}
+
+/** Cash planning only. Never reserve against negative or incomplete tracked profit. */
+export function estimatedTaxReserve(row: Pick<ProfitRow, "profit" | "missing">, rateBps: number | null): number | null {
+  if (rateBps === null || row.missing.length > 0) return null;
+  return Math.round(Math.max(0, row.profit) * rateBps / 10_000);
+}
+
 /** Revenue, costs and profit for one period. Days after `data.today` do not count yet. */
 export function profitRow(p: Period, data: MoneyData, fixedCosts: FixedCost[]): ProfitRow {
   const to = p.to < data.today ? p.to : data.today;

@@ -1,13 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import { AlertTriangle, Pencil, Plus, Trash2 } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import {
   CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN,
 } from "@/components/admin/AdminTabParts";
 import { API_DAILY_SINCE, COST_SOURCES, COST_SOURCE_LABELS } from "@/lib/costs";
-import { isCovered, missingLabel, monthPeriods, profitRow, weekPeriods, type FixedCost, type MoneyResponse, type ProfitRow } from "@/lib/money";
+import { estimatedTaxReserve, parseTaxReserveRate, isCovered, missingLabel, monthPeriods, profitRow, weekPeriods, type FixedCost, type MoneyResponse, type ProfitRow } from "@/lib/money";
 
 // The top of the /admin Money page: profit by week (12) and by month (6), and
 // the fixed monthly bills John enters by hand. The Conversion and Costs
@@ -18,6 +18,17 @@ import { isCovered, missingLabel, monthPeriods, profitRow, weekPeriods, type Fix
 const fmtDollars = (cents: number) => `${cents < 0 ? "-" : ""}$${Math.round(Math.abs(cents) / 100).toLocaleString("en-US")}`;
 const fmtUsd = (cents: number) => (cents / 100).toLocaleString("en-US", { style: "currency", currency: "USD" });
 
+// Keep only a planning percentage in this browser; no tax records or API writes.
+const TAX_RATE_KEY = "tigertest.admin.tax-reserve-rate";
+function readTaxRate() {
+  try { return window.localStorage.getItem(TAX_RATE_KEY) ?? ""; } catch { return ""; }
+}
+function subscribeToTaxRate(notify: () => void) {
+  window.addEventListener("storage", notify);
+  return () => window.removeEventListener("storage", notify);
+}
+const blankTaxRate = () => "";
+
 function Th({ children, right, sticky, title }: { children: React.ReactNode; right?: boolean; sticky?: boolean; title?: string }) {
   return (
     <th title={title} className={`font-medium pb-2 px-2 whitespace-nowrap ${right ? "text-right" : "text-left"} ${sticky ? STICKY_COL : ""}`}>
@@ -26,7 +37,7 @@ function Th({ children, right, sticky, title }: { children: React.ReactNode; rig
   );
 }
 
-function ProfitTable({ rows, hasFixed }: { rows: ProfitRow[]; hasFixed: boolean }) {
+function ProfitTable({ rows, hasFixed, rateBps }: { rows: ProfitRow[]; hasFixed: boolean; rateBps: number | null }) {
   const top = useTopN(rows);
   return (
     <>
@@ -46,43 +57,54 @@ function ProfitTable({ rows, hasFixed }: { rows: ProfitRow[]; hasFixed: boolean 
               <Th right title={hasFixed ? "Revenue minus every cost" : "Revenue minus variable costs; no fixed bills entered"}>
                 {hasFixed ? "Profit" : "Profit before fixed"}
               </Th>
+              {rateBps !== null && <Th right title="Planning estimate, not tax owed">Tax reserve (est.)</Th>}
+              {rateBps !== null && <Th right title="Tracked profit less the estimated reserve">After reserve</Th>}
             </tr>
           </thead>
           <tbody>
-            {top.shown.map((r) => (
-              <tr key={r.key} className={`${ROW} border-t border-gray-100 dark:border-gray-800`}>
-                <td className={`py-2 px-2 ${STICKY_COL}`}>
-                  <p className="font-medium text-gray-900 dark:text-gray-50 whitespace-nowrap">{r.label}</p>
-                  {(r.inProgress || r.missing.length > 0) && (
-                    <p className="text-[11px] whitespace-nowrap">
-                      {r.inProgress && <span className="text-gray-500 dark:text-gray-400">so far</span>}
-                      {r.inProgress && r.missing.length > 0 && <span className="text-gray-400"> · </span>}
-                      {r.missing.length > 0 && (
-                        <span className="text-amber-700 dark:text-amber-400" title={`No ${missingLabel(r.missing)} figures for some of these days`}>
-                          incomplete: {missingLabel(r.missing)}
-                        </span>
-                      )}
-                    </p>
+            {top.shown.map((r) => {
+              const reserve = estimatedTaxReserve(r, rateBps);
+              return (
+                <tr key={r.key} className={`${ROW} border-t border-gray-100 dark:border-gray-800`}>
+                  <td className={`py-2 px-2 ${STICKY_COL}`}>
+                    <p className="font-medium text-gray-900 dark:text-gray-50 whitespace-nowrap">{r.label}</p>
+                    {(r.inProgress || r.missing.length > 0) && (
+                      <p className="text-[11px] whitespace-nowrap">
+                        {r.inProgress && <span className="text-gray-500 dark:text-gray-400">so far</span>}
+                        {r.inProgress && r.missing.length > 0 && <span className="text-gray-400"> · </span>}
+                        {r.missing.length > 0 && (
+                          <span className="text-amber-700 dark:text-amber-400" title={`No ${missingLabel(r.missing)} figures for some of these days`}>
+                            incomplete: {missingLabel(r.missing)}
+                          </span>
+                        )}
+                      </p>
+                    )}
+                  </td>
+                  <td className="py-2 px-2 text-right tabular-nums">{fmtDollars(r.revenue)}</td>
+                  {COST_SOURCES.map((s) =>
+                    isCovered(s) ? (
+                      <td key={s} className="py-2 px-2 text-right tabular-nums text-gray-400 dark:text-gray-500" title="Covered by plan credits, not counted in profit">
+                        {fmtDollars(r.costs[s])}
+                      </td>
+                    ) : (
+                      <td key={s} className={`py-2 px-2 text-right tabular-nums ${r.missing.includes(s) ? "text-amber-700 dark:text-amber-400" : "text-gray-600 dark:text-gray-300"}`}>
+                        {r.missing.includes(s) && r.costs[s] === 0 ? "?" : fmtDollars(r.costs[s])}
+                      </td>
+                    ),
                   )}
-                </td>
-                <td className="py-2 px-2 text-right tabular-nums">{fmtDollars(r.revenue)}</td>
-                {COST_SOURCES.map((s) =>
-                  isCovered(s) ? (
-                    <td key={s} className="py-2 px-2 text-right tabular-nums text-gray-400 dark:text-gray-500" title="Covered by plan credits, not counted in profit">
-                      {fmtDollars(r.costs[s])}
-                    </td>
-                  ) : (
-                    <td key={s} className={`py-2 px-2 text-right tabular-nums ${r.missing.includes(s) ? "text-amber-700 dark:text-amber-400" : "text-gray-600 dark:text-gray-300"}`}>
-                      {r.missing.includes(s) && r.costs[s] === 0 ? "?" : fmtDollars(r.costs[s])}
-                    </td>
-                  ),
-                )}
-                <td className="py-2 px-2 text-right tabular-nums text-gray-600 dark:text-gray-300">{hasFixed ? fmtDollars(r.fixed) : <span className="text-gray-400">·</span>}</td>
-                <td className={`py-2 px-2 text-right tabular-nums font-semibold ${r.profit < 0 ? "text-red-600 dark:text-red-400" : "text-gray-900 dark:text-gray-50"}`}>
-                  {fmtDollars(r.profit)}
-                </td>
-              </tr>
-            ))}
+                  <td className="py-2 px-2 text-right tabular-nums text-gray-600 dark:text-gray-300">{hasFixed ? fmtDollars(r.fixed) : <span className="text-gray-400">·</span>}</td>
+                  <td className={`py-2 px-2 text-right tabular-nums font-semibold ${r.profit < 0 ? "text-red-600 dark:text-red-400" : "text-gray-900 dark:text-gray-50"}`}>
+                    {fmtDollars(r.profit)}
+                  </td>
+                  {rateBps !== null && (
+                    <>
+                      <td className="py-2 px-2 text-right tabular-nums">{reserve === null ? "Incomplete" : fmtUsd(reserve)}</td>
+                      <td className="py-2 px-2 text-right tabular-nums">{reserve === null ? "Incomplete" : fmtUsd(r.profit - reserve)}</td>
+                    </>
+                  )}
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </TableScroll>
@@ -215,6 +237,10 @@ function FixedCostsCard({ costs, updatedAt, onSaved }: { costs: FixedCost[]; upd
 
 export function MoneyPage() {
   const { data, setData, error, loading, refreshing, updating, reload } = useAdminFetch<MoneyResponse>("/api/admin/money");
+  const storedRate = useSyncExternalStore(subscribeToTaxRate, readTaxRate, blankTaxRate);
+  const [editedRate, setEditedRate] = useState<string | null>(null);
+  const taxRate = editedRate ?? storedRate;
+  const rateBps = parseTaxReserveRate(taxRate);
   const [by, setBy] = useState<"week" | "month">("week");
   const fixed = useMemo(() => data?.fixedCosts ?? [], [data]);
   const rows = useMemo(() => {
@@ -253,7 +279,37 @@ export function MoneyPage() {
             ))}
           </div>
         </div>
-        <ProfitTable rows={rows} hasFixed={hasFixed} />
+        <div className="mb-3 rounded-lg border border-gray-200 p-3 dark:border-gray-800">
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="text-sm font-medium" htmlFor="tax-reserve-rate">Tax reserve rate (%)</label>
+            <input
+              id="tax-reserve-rate"
+              type="text"
+              inputMode="decimal"
+              maxLength={6}
+              placeholder="Not set"
+              value={taxRate}
+              aria-describedby="tax-reserve-note"
+              aria-invalid={taxRate.trim() !== "" && rateBps === null}
+              onChange={(event) => {
+                const value = event.target.value;
+                setEditedRate(value);
+                try {
+                  if (!value.trim()) window.localStorage.removeItem(TAX_RATE_KEY);
+                  else if (parseTaxReserveRate(value) !== null) window.localStorage.setItem(TAX_RATE_KEY, value);
+                } catch { /* The input still works if storage is unavailable. */ }
+              }}
+              className="w-24 rounded border border-gray-300 bg-transparent px-2 py-1 text-sm dark:border-gray-700"
+            />
+          </div>
+          <p id="tax-reserve-note" className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+            Use a rate agreed with your tax preparer. This is a cash reserve from tracked profit, not tax owed or paid.
+            It skips periods with missing cost data and does not include expenses outside this dashboard.
+            The rate is saved only in this browser.
+          </p>
+          {taxRate.trim() !== "" && rateBps === null && <p className="mt-1 text-xs text-red-600 dark:text-red-400">Enter 0 to 100 with up to two decimal places.</p>}
+        </div>
+        <ProfitTable rows={rows} hasFixed={hasFixed} rateBps={rateBps} />
         {problems.length > 0 && (
           <ul className="mt-3 space-y-1">
             {problems.map((s) => (

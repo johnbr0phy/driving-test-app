@@ -46,8 +46,19 @@ for (const exam of ["praxis-core", "cdl", "sc-900"]) {
     await expect(page.locator(".landing-tiger")).toHaveCSS("background-image", /tiger_face_03\.png/);
     const options = page.locator(".try-options button");
     expect(await options.count()).toBeGreaterThanOrEqual(4);
-    for (const [width, height] of [[320, 640], [360, 740], [1366, 768]]) {
+    for (const [width, height] of [[320, 640], [360, 740], [841, 768], [1366, 768], [1440, 750]]) {
       await page.setViewportSize({ width, height });
+      if (width > 840) {
+        const tiger = page.locator(".landing-tiger");
+        await expect(tiger).toHaveCSS("transform", "none");
+        const art = (await tiger.boundingBox())!;
+        const card = (await page.locator(".try-card").boundingBox())!;
+        const title = (await page.locator("h1").boundingBox())!;
+        // Allow for the transparent top and left edges of the portrait.
+        expect(Math.abs(art.y - card.y)).toBeLessThanOrEqual(10);
+        expect(Math.abs(art.x - title.x)).toBeLessThanOrEqual(18);
+        expect(art.y + art.height).toBeLessThanOrEqual(title.y);
+      }
       if (width === 1366 && long) {
         expect(await page.locator("h1").evaluate(h => parseFloat(getComputedStyle(h).fontSize))).toBeLessThan(52);
       }

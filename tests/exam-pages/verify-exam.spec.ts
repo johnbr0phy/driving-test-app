@@ -55,6 +55,23 @@ for (const id of ids) {
     const landing = exam!.variantOf ? stateLandingPath(exam!) : examLandingPath(exam!);
     const dir = `${SHOTS}/${id}`;
     mkdirSync(dir, { recursive: true });
+    const testId = routes.testIds[0];
+    const testUrl = routes.test(testId);
+    const results = routes.results(testId);
+    const practice = routes.training(1);
+
+    // The dev server compiles each route on its first visit, and in CI that first load can throw
+    // a hydration mismatch in the root layout's streamed metadata (seen Dec 15 2026 on PR #1308:
+    // only on a route's first compile, never on a second load). So open every page once to
+    // compile it, ignore what that visit logs, then check a fresh load of each. A real error on
+    // the page shows on the checked load too.
+    for (const url of [landing, routes.dashboard, practice, testUrl, results]) {
+      await page.goto(url, { waitUntil: "load", timeout: 180_000 }).catch(() => undefined);
+    }
+    // Start the checked run with no progress from the warm-up visits.
+    await page.evaluate(() => localStorage.clear()).catch(() => undefined);
+    await page.goto("about:blank");
+
     const errors = watch(page);
     const clean = (where: string) => expect(errors, `${where}: errors on the page`).toEqual([]);
 
@@ -76,7 +93,6 @@ for (const id of ids) {
       clean(routes.dashboard);
     });
 
-    const practice = routes.training(1);
     await test.step(`practice ${practice}`, async () => {
       const res = await page.goto(practice, { waitUntil: "domcontentloaded" });
       expect(res?.status(), `${practice} status`).toBe(200);
@@ -87,9 +103,6 @@ for (const id of ids) {
       clean(practice);
     });
 
-    const testId = routes.testIds[0];
-    const testUrl = routes.test(testId);
-    const results = routes.results(testId);
     await test.step(`test ${testUrl} to ${results}`, async () => {
       const res = await page.goto(testUrl, { waitUntil: "domcontentloaded" });
       expect(res?.status(), `${testUrl} status`).toBe(200);

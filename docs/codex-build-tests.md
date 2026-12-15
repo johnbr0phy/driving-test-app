@@ -34,6 +34,8 @@ If no IDs were given, ask for them. Do not run
    hash of the id, so parallel builds do not pick the same one). Right before opening the PR, run
    `npx tsx scripts/check-open-pr-ids.ts`: it fails if an open PR already took your block or
    question id prefix. Then move and rebuild.
+   Also run `EXAMS=<id>,<id> npm run verify:exams`: it opens each new exam's pages and answers
+   test 1 through to results. The `Exam pages` PR job runs the same check.
 6. **Sources:** only the exam owner's official outline, handbook or primary law, fetched in this
    run and recorded in the bank's `sources.md`. If it cannot be read, mark the pick failed with the
    reason and go to the next. Never write from prep sites, sample questions or memory.

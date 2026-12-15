@@ -1,0 +1,105 @@
+{
+ "runId": "2026-12-15-9e7082",
+ "at": "2026-12-15T01:58:43.748Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 85
+ },
+ "checked": 43,
+ "blindChecked": 42,
+ "disagreements": 20,
+ "adjudicated": 43,
+ "findings": [
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-RUL-009",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "B"
+    ],
+    "confidence": "medium",
+    "defensibleOthers": [],
+    "problem": "The question is terse and does not state the exact Ontario rule it references. Ontario's hunter orange requirement (under the Fish and Wildlife Conservation Act regulations) requires at least 400 square inches of solid fluorescent orange visible from the front and back, worn on the outermost layer. Option B (silver stripes) is the most plausible failure because stripes are not solid orange. Option A (front and back panels only) could be read as compliant if the panels total enough area, and the question omits the area requirement, so the answer depends on an unstated fact. Option C is ambiguous since a pack covering the vest may obscure orange, and D is ambiguous because a solid jacket with a logo might still be solid orange. The question should state the square-inch rule and specify which items are compliant."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "medium",
+    "correctAnswer": [
+     "A"
+    ],
+    "reason": "O. Reg. 665/98 s. 26 requires a solid hunter orange garment covering at least 400 square inches above the waist and visible from all sides, plus a hunter orange head cover. The stem gives no area or visibility details, so more than one option can be argued. A front-and-back panel vest may or may not be visible from all sides; silver stripes can be read as breaking 'solid' orange; and a pack can hide the orange. The explanation's own 'may not qualify' shows the key depends on facts the stem does not supply.",
+    "fix": "Rewrite the stem as: \"Under Ontario's hunting regulation, a gun hunter's hunter orange garment must be solid hunter orange, cover at least 400 square inches above the waist, and be visible from all sides. Which garment fails this rule?\" Replace the options with: A) Two orange panels, front and back only, totalling 300 square inches. B) A solid orange vest of 500 square inches, visible from all sides, with a small crest. C) A solid orange jacket, visible from all sides, with a logo. D) A solid orange vest of 450 square inches, visible from all sides, worn over a camouflage jacket. Keep the key as A. Change the explanation to: \"The garment must be solid hunter orange, cover at least 400 square inches above the waist and be visible from all sides (O. Reg. 665/98, s. 26). Two panels totalling 300 square inches fail on area, and front-and-back-only panels are not visible from all sides. A crest or logo on an otherwise compliant garment is allowed, and the orange may be worn over other clothing.\""
+   }
+  },
+  {
+   "examId": "ugcnet",
+   "questionId": "UGCNET-T1-032",
+   "file": "data/v2/ugcnet/questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 42 answers, 17% correct, 0% among strong students; option A (bank order) is the most picked wrong answer at 31%. Flags: splitAnswer. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "C"
+   ],
+   "blind": {
+    "answer": [
+     "C"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": ""
+   },
+   "disagreed": false,
+   "verdict": {
+    "verdict": "unclear",
+    "confidence": "medium",
+    "correctAnswer": [
+     "C"
+    ],
+    "reason": "The key is correct. History grew 15→23 (8/15 = 53.3%), ahead of Botany 24→36 (50%), Physics 33→42 (27.3%) and Chemistry 42→51 (21.4%); Economics, at 16.7%, is not an option. However, the explanation's last sentence is false: Chemistry rose by 9, the same as Physics, while Botany rose by 12, the largest absolute increase. This misstatement would mislead candidates about the very distinction the question tests, so the explanation needs correcting even though the key stands.",
+    "fix": "Replace the explanation with: \"History rose from 15 to 23, an increase of 8/15 = 53.3%. Botany rose 12/24 = 50%, Physics 9/33 = 27.3% and Chemistry 9/42 = 21.4%. Chemistry had the most admissions and Botany had the largest rise in numbers (12), but History had the largest percentage rise because it started from the smallest base.\""
+   },
+   "signalExamId": "ugcnet",
+   "n": 42
+  },
+  {
+   "examId": "hukresz",
+   "questionId": "HUKRZ-WRN-009",
+   "verdict": "ambiguous",
+   "confidence": "medium",
+   "reason": "The single-bump triangle is the KRESZ 'Bukkanó' (bump/hump) warning sign under s16 and Appendix 1. It warns of a raised section of the carriageway. In practice it is the sign posted before speed humps, and it is distinct from the two-bump 'Egyenetlen úttest' (uneven road) sign, so B is at least as defensible as the keyed crest reading in A. The options and explanation (which wrongly calls it a 'crest sign') do not let a well-prepared candidate pick a single answer, and the near-even A/B split supports this.",
+   "fix": "Rewrite the options so that only the official meaning is correct. A) There is a bump (hump) in the road surface ahead [key]; B) The road surface is generally poor and uneven for a long stretch; C) The road climbs steeply; D) A level crossing without barriers is ahead. Explanation: 'This is the Bukkanó (bump) warning sign. It warns of a raised section of the road, often a speed hump, that can jolt the vehicle and may hide the road beyond. Slow down before it. It differs from the two-bump uneven-road sign.'",
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "hukresz",
+   "runId": "2026-12-12-c394b9",
+   "status": "open",
+   "createdAt": "2026-12-12T20:11:49.088Z",
+   "attempts": 2,
+   "id": "hukresz__HUKRZ-WRN-009",
+   "file": "data/hungary-kresz-questions.json",
+   "question": "The question shows a picture of a road sign: Red-bordered triangle with one black bump.\n\nQuestion: In Hungary, this warning sign tells you that:\nA) A rise ahead limits your view\nB) Speed humps are built in ahead\nC) The road surface is very poor\nD) The road climbs steeply\n\nAnswer key: A\nExplanation: The crest sign means the shape of the land hides the road beyond the top. Do not overtake and be ready for something hidden over the brow.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 33
+}

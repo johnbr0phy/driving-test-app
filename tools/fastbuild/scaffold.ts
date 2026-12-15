@@ -904,7 +904,7 @@ if (spec.nonDriving)
 
 // mascot, facts, teacher-led
 if (spec.mascot)
-  insertAfter("lib/tigerAssets.ts", /^const BORROWED_SETS: Record<string, string> = \{\n/m, `  ${id}: ${q(spec.mascot)},\n`, new RegExp(`^  ${id}: `, "m"), "mascot");
+  insertAfter("lib/tigerAssets.ts", /^const BORROWED_SETS: Record<string, [^\n]*> = \{\n/m, `  ${id}: ${q(spec.mascot)},\n`, new RegExp(`^  ${id}: `, "m"), "mascot");
 insertAfter("lib/examFacts.ts", /^export const EXAM_FACTS: Record<string, ExamFacts> = \{\n/m, factsEntry(), new RegExp(`^  ${id}: \\{`, "m"), "facts");
 if (spec.teacherLed) {
   insertAfter("components/TeachNudge.tsx", /^const TEACHER_LED = new Set\(\[\n/m, `  "${id}",\n`, new RegExp(`"${id}"`), "teacher-led");

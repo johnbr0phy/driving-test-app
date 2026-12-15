@@ -28,7 +28,7 @@ test("exams without assigned artwork can still render the original site tiger", 
 
 test("the new exam and real estate mascot sets contain eight distinct sprites each", () => {
   const hashes = new Set();
-  for (const id of ["cams", "hkiiqe3", "sghi", "realestate-lean", "broker-lean"]) {
+  for (const id of ["cams", "hkiiqe3", "sghi", "realestate-lean", "broker-lean", "isaarborist", "nbefuneral"]) {
     assert.equal(hasTigerSet(id), true, id);
     assert.equal(getTigerAsset(id), `/tigers/${id}/tiger_face_03.png`);
     for (let expression = 1; expression <= 8; expression++) {
@@ -73,5 +73,34 @@ test("perfect scores use the Premium crown and lower scores use their own faces"
     assert.equal(getTigerFace(100, id), getTigerAsset(id, 1), id);
     assert.equal(getTigerAsset(id), getTigerAsset(id, 3), id);
     for (const [score, face] of scores) assert.equal(getTigerFace(score, id), getTigerAsset(id, face), `${id} at ${score}%`);
+  }
+});
+
+test("each published catalog exam resolves directly to eight existing mascot sprites", () => {
+  const { existsSync } = require("node:fs");
+  const { TEST_CATALOG } = require("../lib/testCatalog.ts");
+  const misses = [];
+  for (const { id } of TEST_CATALOG) {
+    if (!hasTigerSet(id)) misses.push(`${id}: no set assigned`);
+    for (let face = 1; face <= 8; face++) {
+      const asset = getTigerAsset(id, face);
+      if (!asset.startsWith("/tigers/") || !existsSync(join(__dirname, "..", "public", asset))) {
+        misses.push(`${id}: ${asset}`);
+      }
+    }
+  }
+  assert.deepEqual(misses, []);
+});
+
+test("recent test cards select the intended specialist or shared tiger", () => {
+  const { shareImageUrl } = require("../lib/shareImageUrl.ts");
+  const sets = {
+    fdnys12: "ffi", sgbcp: "insurance", coa: "ccma", sgm8a: "series7", nccercore: "cscs",
+    flcam: "realestate-lean", fltlsae: "driving", cacire: "sie", hkiiqe2: "insurance",
+    ukcpc2: "cdl", auhr: "cdl", ukaat3: "cpafar", isaarborist: "isaarborist", nbefuneral: "nbefuneral",
+  };
+  for (const [id, set] of Object.entries(sets)) {
+    assert.equal(getTigerAsset(id), `/tigers/${set}/tiger_face_03.png`, id);
+    if (id !== "fdnys12") assert.match(shareImageUrl(id), /v=catalog-mascot-coverage-1/, id);
   }
 });

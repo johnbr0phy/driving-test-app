@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  accalw: {
+    answer:
+      "ACCA Corporate and Business Law (LW) is a two-hour computer-based exam at the Applied Skills level of the ACCA Qualification, and the Global variant (LW-GLO) is available on demand. Section A has 25 two-mark and 20 one-mark objective test questions, Section B has five multi-task questions worth six marks each, and the pass mark is 50%.",
+    rows: [
+      { label: "Section A", value: "25 two-mark and 20 one-mark objective test questions" },
+      { label: "Section B", value: "5 multi-task questions, 6 marks each" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50%" },
+    ],
+    basedOn: "ACCA's LW Global syllabus and study guide and its 2026/27 syllabus changes summary, checked December 2026",
+    source: { name: "ACCA: Corporate and Business Law (LW) syllabus and study guide", url: "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f4/acca-f4-syllabus-study-guide.html" },
+  },
   cfal2: {
     answer:
       "CFA Level II is the second of three exams in the CFA Program run by CFA Institute. It is built of 22 item sets, each a vignette followed by four multiple-choice questions, 88 questions in all, of which 20 sets are scored and 2 are unscored trial sets. The exam runs in two sessions of 132 minutes with an optional break. The topic weights are Quantitative Methods 5 to 10%, Economics 5 to 10%, Financial Statement Analysis 10 to 15%, Corporate Finance 5 to 10%, Equities 10 to 15%, Fixed Income 10 to 15%, Derivatives and Risk Management 5 to 10%, Alternative Investments 5 to 10%, Portfolio Construction 10 to 15% and Ethical and Professional Standards 10 to 15%.",

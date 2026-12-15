@@ -1,0 +1,272 @@
+{
+  "id": "accalw",
+  "stateCode": "ACCALW",
+  "idBase": 4284800,
+  "slug": "/acca-lw",
+  "landingPath": "/acca-lw-practice-test",
+  "bankFile": "data/acca-lw-questions.json",
+  "sourcesDir": "tools/next100/accalw",
+  "name": "ACCA LW Practice Test",
+  "shortName": "ACCA LW",
+  "examLabel": "ACCA Corporate and Business Law (LW) exam",
+  "fullName": "ACCA Applied Skills Corporate and Business Law (LW) exam, Global variant",
+  "questionIdPrefix": "ACCALW-",
+  "icon": "stamp",
+  "passPct": 50,
+  "blueprintComment": "ACCA Corporate and Business Law, Global variant (LW-GLO), syllabus year September 2026 to August 2027 (checked 2026-12-15): ACCA's syllabus changes summary lists no changes for LW-GLO, and the outcomes are read from the September 2024 to August 2025 syllabus and study guide. Two-hour computer-based exam, Section A 25 two-mark and 20 one-mark objective test questions, Section B five six-mark multi-task questions, pass mark 50%. ACCA publishes no weighting by syllabus section, so the split is Tigertest's: A legal systems and arbitration 6, B CISG and Incoterms 9, C transport documents and payment 4, D agency, partnerships and company formation 9, E capital and financing 7, F management, administration and regulation 7, G insolvency 4, H fraudulent and criminal behaviour 4, summing to 50. ACCA's Business Law (K3 GLO) replaces this outline from July 2027.",
+  "categories": [
+    {
+      "key": "accalwLegal",
+      "label": "Legal Systems & Arbitration",
+      "perTest": 6,
+      "segment": "LEG"
+    },
+    {
+      "key": "accalwSales",
+      "label": "International Sales: CISG & Incoterms",
+      "perTest": 9,
+      "segment": "SAL"
+    },
+    {
+      "key": "accalwPayment",
+      "label": "Transport Documents & Payment",
+      "perTest": 4,
+      "segment": "PAY"
+    },
+    {
+      "key": "accalwOrganisations",
+      "label": "Agency, Partnerships & Company Formation",
+      "perTest": 9,
+      "segment": "ORG"
+    },
+    {
+      "key": "accalwCapital",
+      "label": "Share Capital, Loan Capital & Dividends",
+      "perTest": 7,
+      "segment": "CAP"
+    },
+    {
+      "key": "accalwManagement",
+      "label": "Directors, Officers & Meetings",
+      "perTest": 7,
+      "segment": "MGT"
+    },
+    {
+      "key": "accalwInsolvency",
+      "label": "Insolvency & Administration",
+      "perTest": 4,
+      "segment": "INS"
+    },
+    {
+      "key": "accalwCrime",
+      "label": "Corporate Fraud & Criminal Behaviour",
+      "perTest": 4,
+      "segment": "CRI"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Legal Systems, Arbitration & International Sales",
+      "categories": [
+        "accalwLegal",
+        "accalwSales"
+      ]
+    },
+    {
+      "name": "Payment, Agency, Partnerships & Formation",
+      "categories": [
+        "accalwPayment",
+        "accalwOrganisations"
+      ]
+    },
+    {
+      "name": "Capital, Directors & Meetings",
+      "categories": [
+        "accalwCapital",
+        "accalwManagement"
+      ]
+    },
+    {
+      "name": "Insolvency & Corporate Crime",
+      "categories": [
+        "accalwInsolvency",
+        "accalwCrime"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ACCA LW progress and track every question you miss",
+    "trainingSub": "Four sets that follow the ACCA LW Global study guide, from arbitration and the CISG to company formation, capital, directors, insolvency and corporate crime. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the whole LW Global syllabus, 50% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Legal Systems, Arbitration & International Sales.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ACCA LW exam."
+    ],
+    "sourceLine": "Based on ACCA's LW Global syllabus and study guide for September 2026 to August 2027, the CISG, UNCITRAL texts and UK company legislation. Original questions; not affiliated with ACCA."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 285,
+    "saturation": 30,
+    "lightness": 12,
+    "comment": "ACCA Corporate and Business Law theme (global): deep court-robe aubergine"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "ACCA Corporate and Business Law (LW) Global variant practice on the 2026-27 syllabus: arbitration under the UNCITRAL Model Law, the CISG and Incoterms, bills of lading and letters of credit, agency, partnerships, company formation, share and loan capital, directors, meetings, insolvency and corporate crime.",
+    "org": "ACCA · LW Global syllabus and study guide 2026-27",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "acca lw acca lw glo acca lw global acca f4 acca corporate and business law acca applied skills lw acca f4 global acca f4 mock chartered certified accountant law paper",
+    "searchCases": [
+      [
+        "acca lw",
+        "GLOBAL"
+      ],
+      [
+        "acca corporate and business law",
+        "GLOBAL"
+      ],
+      [
+        "acca f4",
+        "GLOBAL"
+      ]
+    ]
+  },
+  "shareCard": {
+    "description": "200 original ACCA Corporate and Business Law (Global) questions on the CISG, arbitration, company law, insolvency and corporate crime."
+  },
+  "teacherLed": "an ACCA Corporate and Business Law course",
+  "facts": {
+    "answer": "ACCA Corporate and Business Law (LW) is a two-hour computer-based exam at the Applied Skills level of the ACCA Qualification, and the Global variant (LW-GLO) is available on demand. Section A has 25 two-mark and 20 one-mark objective test questions, Section B has five multi-task questions worth six marks each, and the pass mark is 50%.",
+    "rows": [
+      {
+        "label": "Section A",
+        "value": "25 two-mark and 20 one-mark objective test questions"
+      },
+      {
+        "label": "Section B",
+        "value": "5 multi-task questions, 6 marks each"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "50%"
+      }
+    ],
+    "basedOn": "ACCA's LW Global syllabus and study guide and its 2026/27 syllabus changes summary, checked December 2026",
+    "source": {
+      "name": "ACCA: Corporate and Business Law (LW) syllabus and study guide",
+      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f4/acca-f4-syllabus-study-guide.html"
+    }
+  },
+  "landing": {
+    "title": "Free ACCA LW Practice Test 2026 - Corporate and Business Law (Global) Questions",
+    "metaDescription": "ACCA LW Global practice: 200 original Corporate and Business Law questions on the CISG, arbitration, company law, insolvency and corporate crime. Start free.",
+    "description": "Practice for the ACCA Corporate and Business Law (LW) exam, Global variant: 200 original questions across all eight sections of the 2026-27 syllabus, from legal systems, arbitration, the CISG and Incoterms to transport and payment documents, agency, partnerships, company formation, share and loan capital, directors, meetings, insolvency and corporate crime. Four 50-question tests with the real 50% pass mark and an explanation on every question.",
+    "keywords": "ACCA LW practice test, ACCA corporate and business law questions, ACCA LW Global practice exam, ACCA F4 mock exam, ACCA LW 2026, CISG questions, company law multiple choice, ACCA Applied Skills practice",
+    "currency": "USD",
+    "subtitle": "200 Corporate and Business Law questions with the real 50% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 ACCA Corporate and Business Law (Global) practice questions",
+      "4 practice tests of 50 questions with the 50% pass mark",
+      "All eight sections of the 2026-27 LW Global syllabus",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Legal Systems, Arbitration & International Sales to Insolvency & Corporate Crime. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across the whole LW Global syllabus, with the same 50% pass mark as the real exam and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the ACCA LW Global Study Guide",
+    "blueprintIntro": "ACCA examines all eight sections of the LW Global syllabus and all questions are compulsory. ACCA does not publish a percentage for each section, so the split below is the one Tigertest uses in its 50-question practice tests.",
+    "contentAreas": [
+      {
+        "name": "A. Essential elements of legal systems",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "B. International business transactions",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "C. Transportation and payment of international business transactions",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "D. Formation and constitution of business organisations",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "E. Capital and the financing of companies",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "F. Management, administration and regulation of companies",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "G. Insolvency law",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "H. Corporate fraudulent and criminal behaviour",
+        "weight": "4 of 50"
+      }
+    ],
+    "studyHeading": "How to Pass the ACCA LW Exam",
+    "studyTips": [
+      {
+        "title": "Learn the rule, then the exception",
+        "body": "Most LW questions turn on one condition: who may act, by what majority, within how many days, and what happens if the step is missed. For each rule, learn the default, the exception and the consequence together."
+      },
+      {
+        "title": "Keep the international texts apart",
+        "body": "The Global variant tests the CISG, Incoterms and three UNCITRAL texts side by side. Know which text a rule comes from, because offer and acceptance under the CISG do not work like the rules for payment orders or bills of exchange."
+      },
+      {
+        "title": "Sort company rules by private and public",
+        "body": "Many company law answers differ for a private and a public company: minimum capital, payment for shares, reducing capital, the company secretary, meetings and notice. Make one table and fill both columns."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim well above the 50% line on all four practice tests, drill the questions you missed, and go back to your weakest topic before you book."
+      }
+    ],
+    "faqHeading": "ACCA LW Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the format of the ACCA LW exam?",
+        "a": "It is a two-hour computer-based exam and every question is compulsory. Section A has 25 objective test questions worth two marks each and 20 worth one mark each. Section B has five multi-task questions worth six marks each."
+      },
+      {
+        "q": "What is the pass mark for ACCA LW?",
+        "a": "The pass mark is 50%, the same as for all ACCA exams."
+      },
+      {
+        "q": "Which variant of LW do these questions follow?",
+        "a": "They follow the Global variant, LW-GLO. It covers legal systems and arbitration, the UN Convention on Contracts for the International Sale of Goods, Incoterms, transport and payment documents, and company, insolvency and corporate crime law. The English and other national variants examine different law, such as contract, tort and employment law, so check which variant you are entered for."
+      },
+      {
+        "q": "Which syllabus year do these questions follow?",
+        "a": "They follow ACCA's LW Global syllabus for September 2026 to August 2027. ACCA's summary of syllabus changes lists no changes to LW-GLO for that year. ACCA has published a new Business Law exam for its redesigned qualification, examined from July 2027, so if you plan to sit later, check ACCA's website for the exam that applies to your date."
+      },
+      {
+        "q": "Do the practice tests include Section B questions?",
+        "a": "No. The practice tests use single-answer questions with four options, the style closest to Section A. The real exam also has other objective test formats and the Section B multi-task questions, so use ACCA's own practice resources for those formats as well."
+      },
+      {
+        "q": "Are these real ACCA exam questions?",
+        "a": "No. Every question is written by Tigertest from ACCA's published study guide and from the conventions, model laws and legislation it covers. None is copied from an ACCA exam, specimen or practice paper. Tigertest is not affiliated with ACCA."
+      }
+    ],
+    "ctaHeading": "Ready for ACCA Corporate and Business Law?",
+    "ctaText": "Start for free. No account required. 200 questions across all eight syllabus sections.",
+    "teachClass": "an ACCA Corporate and Business Law class",
+    "teachWhat": "syllabus sections"
+  }
+}

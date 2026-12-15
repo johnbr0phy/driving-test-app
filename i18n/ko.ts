@@ -243,6 +243,14 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    accalwLegal: "Legal Systems & Arbitration",
+    accalwSales: "International Sales: CISG & Incoterms",
+    accalwPayment: "Transport Documents & Payment",
+    accalwOrganisations: "Agency, Partnerships & Company Formation",
+    accalwCapital: "Share Capital, Loan Capital & Dividends",
+    accalwManagement: "Directors, Officers & Meetings",
+    accalwInsolvency: "Insolvency & Administration",
+    accalwCrime: "Corporate Fraud & Criminal Behaviour",
     cfal2Quant: "Quantitative Methods",
     cfal2Econ: "Economics",
     cfal2Fsa: "Financial Statement Analysis",

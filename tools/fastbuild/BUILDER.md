@@ -294,6 +294,14 @@ then three wrong options of the same shape and length.
   passage. A line copied from another item can pair the right rule with the wrong question.
   Keep at least two options in the same plausible group when the others would all be dismissed
   for the same reason, such as three immediate errors against one long-term policy.
+- **Check that a cited section is in force** (Dec 15 2026, accalw): ORG-031 was keyed on Companies
+  Act 2006 s 22(2), which was never commenced. Before a law fact goes on the sheet, read the
+  section's commencement note on the official text, not only its wording.
+- **Rule out the other option the rule also fits** (Dec 15 2026, accalw SAL-036): when a second
+  option shares the keyed feature (EXW and FOB buyers both contract carriage), name the exception in
+  the stem or pick a feature only the key has.
+- **One `Q = [` list per q file** (Dec 15 2026, accalw): fixers left earlier copies of the list
+  above the live one. Edit the list in place, never paste a new one above it.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time.
 - **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"

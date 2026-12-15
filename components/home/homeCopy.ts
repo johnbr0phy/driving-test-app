@@ -256,7 +256,7 @@ const de: HomeCopy = {
     },
     {
       q: "Ist Tigertest kostenlos?",
-      a: "Jeder Test lässt sich kostenlos starten, ohne Konto, und die meisten Prüfungen haben 100 oder mehr kostenlose Fragen. Ein optionaler einmaliger Premium-Kauf für 8,99 € (kein Abo) schaltet die restlichen Fragen und Übungstests frei (beim DMV die letzten zwei von jedem) und volle Statistiken für jede Prüfung.",
+      a: "Jeder Test lässt sich kostenlos starten, ohne Konto, und die meisten Prüfungen haben 100 oder mehr kostenlose Fragen. Ein optionaler einmaliger Premium-Kauf für " + usPremiumPriceText("de") + " (kein Abo) schaltet die restlichen Fragen und Übungstests frei (beim DMV die letzten zwei von jedem) und volle Statistiken für jede Prüfung.",
     },
     {
       q: "Brauche ich ein Konto?",

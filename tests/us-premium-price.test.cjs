@@ -242,23 +242,38 @@ test("declining analytics keeps a first visit outside the baseline", async t => 
   assert.deepEqual(p.calls, ["base"]);
 });
 
-test("public US price copy names both prices only in split mode", () => {
+test("public US price copy and homepage FAQs follow the configured mode", () => {
   const { usPremiumPriceText } = require("../lib/pricing.ts");
-  const config = require("../next.config.ts");
-  const nextConfig = config.default ?? config;
+  const { homeCopy } = require("../components/home/homeCopy.ts");
+  const { HOME_LANGUAGES } = require("../lib/homeLanguages.ts");
+  const words = {
+    en: "or", de: "oder", es: "o", pt: "ou", fr: "ou", it: "o",
+    nl: "of", pl: "lub", vi: "hoặc", ko: "또는", zh: "或",
+  };
+  const configPath = require.resolve("../next.config.ts");
   const before = process.env.NEXT_PUBLIC_US_PRICE_SPLIT;
   try {
-    delete process.env.NEXT_PUBLIC_US_PRICE_SPLIT;
-    assert.equal(usPremiumPriceText(), "$9.99");
-    assert.equal(usPremiumPriceText("ko"), "$9.99");
-    process.env.NEXT_PUBLIC_US_PRICE_SPLIT = "1";
-    assert.equal(usPremiumPriceText(), "$9.99 or $16.99");
-    assert.equal(usPremiumPriceText("es"), "$9.99 o $16.99");
-    assert.equal(usPremiumPriceText("zh"), "$9.99 或 $16.99");
+    for (const mode of ["off", "baseline", "split", "unknown"]) {
+      process.env.US_PREMIUM_PRICE_TEST = mode;
+      delete require.cache[configPath];
+      const config = require(configPath);
+      process.env.NEXT_PUBLIC_US_PRICE_SPLIT = (config.default ?? config).env.NEXT_PUBLIC_US_PRICE_SPLIT;
+      for (const lang of HOME_LANGUAGES) {
+        const faq = homeCopy(lang).usFaqs(100).map(item => item.a).join(" ");
+        if (!words[lang]) {
+          // The remaining translations describe Premium without quoting a price.
+          assert.doesNotMatch(faq, /[$€]|\d+[.,]\d{2}/, lang);
+          continue;
+        }
+        const expected = mode === "split" ? `$9.99 ${words[lang]} $16.99` : "$9.99";
+        assert.equal(usPremiumPriceText(lang), expected, `${mode} ${lang}`);
+        assert.ok(faq.includes(expected), `${mode} ${lang} FAQ should include ${expected}`);
+        if (mode !== "split") assert.doesNotMatch(faq, /16[.,]99/, lang);
+      }
+    }
   } finally {
+    delete require.cache[configPath];
     if (before === undefined) delete process.env.NEXT_PUBLIC_US_PRICE_SPLIT;
     else process.env.NEXT_PUBLIC_US_PRICE_SPLIT = before;
   }
-  // Read when next.config loads; only the split mode turns the copy on.
-  assert.equal(typeof nextConfig.env.NEXT_PUBLIC_US_PRICE_SPLIT, "string");
 });

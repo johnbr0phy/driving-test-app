@@ -190,7 +190,7 @@ export default function VidyagyanLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("vidyagyan", 1)}
+                src={getTigerAsset("vidyagyan", 3)}
                 alt="Tigertest school study tiger"
                 width={180}
                 height={180}

@@ -161,7 +161,7 @@ export default function KcsaLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("kcsa", 1)}
+                src={getTigerAsset("kcsa", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

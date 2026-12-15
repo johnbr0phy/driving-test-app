@@ -1,4 +1,5 @@
 require("tsx/cjs");
+require.extensions[".css"] = () => {}; // The browser loads the landing stylesheet.
 const test = require("node:test");
 const assert = require("node:assert/strict");
 global.React = require("react");

@@ -179,7 +179,7 @@ export default function FloridaHealthAgentLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("flhealth", 1)}
+                src={getTigerAsset("flhealth", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

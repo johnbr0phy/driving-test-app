@@ -196,7 +196,7 @@ export default function NycTlcLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("nyctlc", 1)}
+                src={getTigerAsset("nyctlc", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

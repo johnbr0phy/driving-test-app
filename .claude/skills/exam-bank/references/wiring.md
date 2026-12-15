@@ -124,7 +124,7 @@ year, description, keywords, canonical, OG image `/og/<id>`), `WebApplication` +
 + `FAQPage` JSON-LD, `<ExamLandingHero>` with `shots` at
 `/landing/<id>-mobile.png` and `/landing/<id>-desktop.png` (it shows the dark twins and turns the
 button into Go to Dashboard once the test is started), `<ExamFacts examId>` right under it, How It
-Works, blueprint list with weights (per-test count x 2), `getTigerAsset("<id>", 1)`, We Just
+Works, blueprint list with weights (per-test count x 2), `getTigerAsset("<id>", 3) (plain happy tiger, no crown or confetti)`, We Just
 Launched, four study tips, five FAQs whose JSX text matches the JSON-LD text exactly,
 `<ExamClassFaq examId>` (and `classFaqJsonLd`) for a teacher-led exam, `<ExamRelatedTests examId>`,
 `<ExamLandingCTA>`.

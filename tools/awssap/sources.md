@@ -588,3 +588,43 @@ Five reviewers who did not write the bank compared every key and the main explan
 - Step Functions workflow types, https://docs.aws.amazon.com/step-functions/latest/dg/choosing-workflow-type.html, fetched 2026-12-06: asynchronous Express returns only a start confirmation; synchronous waits.
 - OU Region deny control, https://docs.aws.amazon.com/controltower/latest/controlreference/ou-region-deny.html, fetched 2026-12-06: allowed Regions (any governed subset with the home Region) and optional exempted principals, per OU.
 - Landing zone Region deny control, https://docs.aws.amazon.com/controltower/latest/userguide/region-deny.html, fetched 2026-12-06: applies to the landing zone as a whole and cannot be configured for individual OUs.
+
+### Shorter scenarios (checked 2026-12-15)
+
+The wording edits retain the choices in their published order. The AWS pages below confirm the constraints that distinguish the answers.
+
+- SAP-D-007, Centralized access to VPC private endpoints, https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/centralized-access-to-vpc-private-endpoints.html, checked 2026-12-15. Shared interface endpoints require DNS that works in the other VPCs.
+- SAP-D-010, Running a canary on a VPC, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries_VPC.html, checked 2026-12-15. VPC endpoints allow the canary to reach CloudWatch and S3 privately.
+- SAP-D-016, Installing the Agent on a secured network, https://docs.aws.amazon.com/mgn/latest/ug/installing-agent-blocked.html, checked 2026-12-15. The replication agent installer must reach both MGN and S3.
+- SAP-D-023, Splitting charges within cost categories, https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/splitcharge-cost-categories.html, checked 2026-12-15. The fixed method splits costs by specified percentages.
+- SAP-D-025, What is AWS Cloud WAN?, https://docs.aws.amazon.com/network-manager/latest/cloudwan/what-is-cloudwan.html, checked 2026-12-15. Segments isolate traffic and attachment policies use tags.
+- SAP-D-026, Stack refactoring, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stack-refactoring.html, checked 2026-12-15. Refactoring moves resources while preserving data and management.
+- SAP-D-031, Amazon EFS pricing, https://aws.amazon.com/efs/pricing/, checked 2026-12-15. Archive suits infrequently read files that tolerate millisecond access.
+- SAP-D-040, Continuous backups and point-in-time recovery, https://docs.aws.amazon.com/aws-backup/latest/devguide/point-in-time-recovery.html, checked 2026-12-15. Continuous backups support second-level recovery for up to 35 days.
+- SAP-D-042, ECS task scale-in protection, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-scale-in-protection.html, checked 2026-12-15. Busy tasks can enable protection during scale-in and deployment.
+- SAP-D-044, Scale an endpoint to zero instances, https://docs.aws.amazon.com/sagemaker/latest/dg/endpoint-auto-scaling-zero-instances.html, checked 2026-12-15. Real-time endpoints need inference components and a zero minimum to scale to zero.
+- SAP-D-050, ECS blue/green workflow, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/blue-green-deployment-how-it-works.html, checked 2026-12-15. Blue/green test traffic and bake time keep the old tasks available for rollback.
+- SAP-T1-024, Step Functions workflow types, https://docs.aws.amazon.com/step-functions/latest/dg/choosing-workflow-type.html, checked 2026-12-15. Asynchronous Express acknowledges the start without waiting for completion.
+- SAP-T1-055, What are Amazon Route 53 Profiles?, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/profiles.html, checked 2026-12-15. A single Profile can apply both private zones and Resolver rules to each VPC.
+- SAP-T1-067, aws:approve, https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-action-approve.html, checked 2026-12-15. Approval belongs in the central runbook because multi-account automation does not support the approval action.
+- SAP-T1-070, Decide to use signed URLs or signed cookies, https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-choosing-signed-urls-cookies.html, checked 2026-12-15. Signed cookies cover multiple files without changing the URLs.
+- SAP-T2-003, Migrating to FSx for ONTAP using NetApp SnapMirror, https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/migrating-fsx-ontap-snapmirror.html, checked 2026-12-15. ONTAP SnapMirror preserves snapshots during migration.
+- SAP-T2-008, How health checks work in complex configurations, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-complex-configs.html, checked 2026-12-15. Route 53 alias records can nest routing policies.
+- SAP-T2-010, Reserved Instances and Savings Plans discount sharing, https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ri-turn-off.html, checked 2026-12-15. Only restricted group sharing keeps unused discounts within the group.
+- SAP-T2-011, Using Babelfish for Aurora PostgreSQL, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/babelfish.html, checked 2026-12-15. Babelfish accepts SQL Server client connections and supported T-SQL.
+- SAP-T2-014, TargetLocation, https://docs.aws.amazon.com/systems-manager/latest/APIReference/API_TargetLocation.html, checked 2026-12-15. Location concurrency limits and error thresholds apply across accounts.
+- SAP-T2-015, Route application and HTTP traffic with Application Load Balancers, https://docs.aws.amazon.com/eks/latest/userguide/alb-ingress.html, checked 2026-12-15. Sharing an IngressGroup across teams allows conflicting rules.
+- SAP-T2-025, Creating a headless Aurora DB cluster in a secondary Region, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-attach.console.headless.html, checked 2026-12-15. The secondary volume stays in sync without paying for an idle DB instance.
+- SAP-T2-028, CloudWatchAlarm rule, https://docs.aws.amazon.com/codepipeline/latest/userguide/rule-reference-CloudWatchAlarm.html, checked 2026-12-15. An alarm rule can wait for a state change before CodePipeline acts.
+- SAP-T2-031, Using switchover or failover in Aurora Global Database, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html, checked 2026-12-15. Failover can retain the database topology after an outage with some data loss.
+- SAP-T2-034, Model Registry approval status, https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry-approve.html, checked 2026-12-15. An approved model version can trigger deployment.
+- SAP-T2-048, ADOT advanced sampling, https://aws.amazon.com/about-aws/whats-new/2023/05/aws-distro-opentelemetry-advanced-sampling/, checked 2026-12-15. Tail sampling can select completed traces based on errors.
+- SAP-T2-053, Service Quotas Automatic Management, https://docs.aws.amazon.com/servicequotas/latest/userguide/automatic-management.html, checked 2026-12-15. Notify and Auto-Adjust requests increases for supported quotas.
+- SAP-T2-058, Instance maintenance policy, https://docs.aws.amazon.com/autoscaling/ec2/userguide/instance-maintenance-policy-overview-and-considerations.html, checked 2026-12-15. Launch before termination and account for warmup across replacement types.
+- SAP-T2-059, Savings Plans types, https://docs.aws.amazon.com/savingsplans/latest/userguide/plan-types.html, checked 2026-12-15. An EC2 Instance Savings Plan commits to a family and Region.
+- SAP-T2-069, Data sharing in Amazon Redshift, https://docs.aws.amazon.com/redshift/latest/dg/datashare-overview.html, checked 2026-12-15. A datashare exposes live warehouse data across accounts without copying it.
+- SAP-T2-075, SQS event source scaling, https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-scaling.html, checked 2026-12-15. Maximum concurrency on the SQS event source caps concurrent invocations.
+
+- SAP-T1-055, Amazon Route 53 pricing, https://aws.amazon.com/route53/pricing/, fetched 2026-12-15. Multiple accounts can share the outbound endpoint. An unnecessary inbound endpoint adds billable network interfaces.
+- SAP-T2-059, Savings Plans FAQs, https://aws.amazon.com/savingsplans/faqs/, fetched 2026-12-15. The commitment is hourly spend for one or three years.
+- SAP-D-031, EFS LifecyclePolicy, https://docs.aws.amazon.com/efs/latest/ug/API_LifecyclePolicy.html, fetched 2026-12-15. Both Archive and IA allow a 60-day transition since the last Standard access.

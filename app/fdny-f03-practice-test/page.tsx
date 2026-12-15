@@ -178,7 +178,7 @@ export default function FdnyF03LandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("fdnyf03", 1)}
+                src={getTigerAsset("fdnyf03", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

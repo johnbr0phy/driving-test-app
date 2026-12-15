@@ -179,7 +179,7 @@ export default function CchtLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("ccht", 1)}
+                src={getTigerAsset("ccht", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

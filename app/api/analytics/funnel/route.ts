@@ -5,6 +5,8 @@ import { isInternalEmail } from '@/lib/internal';
 import { regionFromCountry } from '@/lib/region';
 import { isBotRequest } from '@/lib/botUserAgent';
 import { landingKey, normalizeLanding } from '@/lib/funnelLanding';
+import { isLayoutGroup, LANDING_LAYOUT_DOC } from '@/lib/landingLayoutTest';
+import { CONSENT_COOKIE } from '@/lib/privacyRegion';
 
 // Visitor funnel aggregate (see lib/funnel.ts). One counter per step, total
 // and per UTC day; signups are also split by whether the browser practiced
@@ -19,7 +21,8 @@ export async function POST(request: NextRequest) {
   try {
     const body = await request.json().catch(() => ({}));
     const step = typeof body.step === 'string' ? body.step : '';
-    if (!STEPS.has(step)) {
+    const layoutOnly = step === 'layout_shown';
+    if (layoutOnly ? !isLayoutGroup(body.layout) : !STEPS.has(step)) {
       return NextResponse.json({ ok: false, error: 'invalid' }, { status: 400 });
     }
     const triedFirst = body.triedFirst === true;
@@ -45,6 +48,20 @@ export async function POST(request: NextRequest) {
         }
       }
     }
+
+    // Layout events never become funnel steps. Subsequent steps carry the
+    // original arm and screen bucket on their normal once-per-browser post.
+    if (isLayoutGroup(body.layout) && request.cookies.get(CONSENT_COOKIE)?.value !== 'denied' &&
+        (layoutOnly || step === 'answered' || step === 'dashboard' || step === 'signup')) {
+      const inc = FieldValue.increment(1);
+      const counts: Record<string, FieldValue> = { [layoutOnly ? 'shown' : step]: inc };
+      if ((layoutOnly || step === 'answered') && body.card === true) counts.card = inc;
+      if (layoutOnly && (body.answered === true || body.card === true)) counts.answered = inc;
+      if (layoutOnly && body.dashboard === true) counts.dashboard = inc;
+      await db.doc(LANDING_LAYOUT_DOC).set({ groups: { [body.layout]: counts } }, { merge: true })
+        .catch((error) => console.error('Error tracking landing comparison:', error));
+    }
+    if (layoutOnly) return NextResponse.json({ ok: true });
 
     const bump = { total: FieldValue.increment(1), daily: { [today]: FieldValue.increment(1) } };
     const steps: Record<string, unknown> = { [step]: bump };

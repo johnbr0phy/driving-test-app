@@ -178,7 +178,7 @@ export default function AppraiserLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("appraiser", 1)}
+                src={getTigerAsset("appraiser", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

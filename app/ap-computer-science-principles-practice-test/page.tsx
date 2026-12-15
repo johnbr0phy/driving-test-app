@@ -193,7 +193,7 @@ export default function ApCspLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("apcsp", 1)}
+                src={getTigerAsset("apcsp", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

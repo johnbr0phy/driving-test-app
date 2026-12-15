@@ -230,7 +230,7 @@ export default function RealEstateBrokerLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("realestatebroker", 1)}
+                src={getTigerAsset("realestatebroker", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

@@ -60,3 +60,19 @@ Facts taken from the ECO PDF (read 2026-10-30):
   Rating names (Above Target, Target, Below Target, Needs Improvement) are from PMI score reports as described
   by prep providers; pmi.org pages returned 403 to automated fetches.
 - Exam fees were not checked for 2026 and are not stated anywhere in the bank, config or landing.
+
+## Wording review, 2026-12-15
+
+Re-read PMI's July 2026 **Project Management Professional Examination Content Outline**,
+https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf
+(fetched 2026-12-15), pages 7 to 12. The People, Process and Business Environment tasks cover
+team ground rules, stakeholder engagement, delivery approaches, schedule and cost, procurement,
+quality, governance, risk and change. Shortened scenarios and choices across all seven drills
+while retaining the decision being tested, including whether a first step or two actions are
+requested. The shared cases, calculations, matching items, learning objectives and answer
+positions stay the same. No new project management rules or exam questions were introduced.
+
+Also checked the **PMI Code of Ethics and Professional Conduct**, sections 2, 4 and 5,
+https://www.pmi.org/-/media/pmi/documents/public/pdf/ethics/pmi-code-of-ethics.pdf
+(fetched 2026-12-15). These support preserving the duties of care, impartiality in supplier
+selection and accurate reporting, including disclosing delays to stakeholders.

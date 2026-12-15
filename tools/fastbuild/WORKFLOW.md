@@ -88,7 +88,10 @@ deferral names each failing fact and the test it failed.
 The builder writes every question from an approved fact. Each source tag starts with its fact
 id (`"F012 HSE L74 para 81"`). Wrong options come from the same sheet: the neighbouring number,
 the step before or after, the rule for the other case. The builder covers the stems and rereads
-the options before handing off.
+the options before handing off. Run `python3 -I tools/audit_question_lengths.py <bank>`
+on the built question file to catch wordy outliers. Cut repeated wording where the tested decision
+and all plausible mistakes survive. Preserve material conditions, units and authentic scenarios.
+Recheck that length no longer gives the key away.
 
 ### 5. Options-only gate
 A reader sees only the options and picks the answer a test-wise guesser would pick. Each round

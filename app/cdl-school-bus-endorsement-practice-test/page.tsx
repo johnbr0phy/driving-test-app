@@ -180,7 +180,7 @@ export default function SchoolbusLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("schoolbus", 1)}
+                src={getTigerAsset("schoolbus", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

@@ -412,7 +412,7 @@ export default function {pascal(eid)}LandingPage() {{
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={{getTigerAsset("{eid}", 1)}}
+                src={{getTigerAsset("{eid}", 3)}}
                 alt="Tigertest mascot"
                 width={{180}}
                 height={{180}}

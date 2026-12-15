@@ -33,6 +33,32 @@ test("every v2 landing has a try question", () => {
   assert.deepEqual(missing, []);
 });
 
+test("the opener prefers fewer buttons and wrapped lines without cutting any options", () => {
+  const { getBank, registerBank } = require("../lib/v2/bank.ts");
+  const href = "/praxis-core/dashboard";
+  const exam = getExamV2ByPath(href);
+  const original = getBank(exam.id);
+  const drill = exam.drills[0];
+  const item = {
+    section: drill.section, domain: drill.domains[0], test: 0, module: 1, format: "single", difficulty: 1,
+    correct: [0], explanation: "The records directly document the event.",
+  };
+  const five = { ...item, id: "five", stem: "Which is a primary source?", options: ["Diary", "Novel", "Essay", "Guide", "Review"] };
+  const four = { ...item, id: "four", stem: "Which source gives a firsthand account?", options: ["Diary", "Novel", "Essay", "Review"] };
+  const long = { ...item, id: "long", stem: "Which is a primary source?", options: ["Original records in the city archive", "Novel", "Essay", "Review"] };
+  try {
+    registerBank(exam.id, { questions: [five, long, four], stimuli: {} });
+    const q = pickLandingTryQuestion(href);
+    assert.equal(q.questionId, four.id);
+    assert.deepEqual(q.options, q.v2.order.map(i => four.options[i]));
+    assert.equal(q.options[q.correctIndex], "Diary");
+    const onlyFive = pickLandingTryQuestion(href, "en", { topic: { ids: new Set(["five"]) } });
+    assert.equal(onlyFive.options.length, 5);
+  } finally {
+    registerBank(exam.id, original);
+  }
+});
+
 test("plain questions stay plain; rich ones are flagged", () => {
   const cogat = pickLandingTryQuestion("/cogat/dashboard");
   assert.equal(cogat.rich, true, "CogAT stems carry bold and line breaks");

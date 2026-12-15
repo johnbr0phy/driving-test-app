@@ -188,7 +188,7 @@ export default function AwsSapLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("awssap", 1)}
+                src={getTigerAsset("awssap", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

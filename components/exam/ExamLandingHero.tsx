@@ -2,6 +2,9 @@ import { ExamLandingHeroClient } from "@/components/exam/ExamLandingHeroClient";
 import { RichTextStatic } from "@/components/v2/richTextNodes";
 import { TopicTryCard, type TryRichNodes } from "@/components/exam/LandingTryQuestion";
 import { pickLandingTryQuestion, type LandingTryQuestion, type TryTopic } from "@/lib/landingTryQuestion";
+import { getExamById, localizeExam } from "@/lib/exams";
+import { getExamV2 } from "@/lib/v2/registry";
+import { getTigerAsset } from "@/lib/tigerAssets";
 import type { Language } from "@/i18n";
 
 export { ExamLandingCTA } from "@/components/exam/ExamLandingHeroClient";
@@ -28,7 +31,28 @@ export function ExamLandingHero({
   tryFrom?: { examId: string; mention: string };
 }) {
   const q = tryQuestion ? pickLandingTryQuestion(props.dashboardHref, props.lang, tryFrom) : null;
-  return <ExamLandingHeroClient key={props.dashboardHref} {...props} tryQuestion={q} tryRich={tryRichNodes(q)} />;
+  return (
+    <ExamLandingHeroClient
+      key={props.dashboardHref}
+      {...props}
+      tryQuestion={q}
+      tryRich={tryRichNodes(q)}
+      first={q ? {
+        mascot: getTigerAsset(q.examId, 3),
+        topic: questionTopic(q, props.lang),
+        facts: tryFrom ? "#state-facts" : "#exam-facts",
+      } : undefined}
+    />
+  );
+}
+
+// Keep the badge to one short, localized topic. Never use an internal key.
+function questionTopic(q: LandingTryQuestion, lang: Language = "en") {
+  const exam = getExamById(q.examId);
+  const label = q.v2 ? getExamV2(q.examId).domainLabels[q.category]
+    : exam && localizeExam(exam, lang).categoryLabels[q.category];
+  if (!label || label.length > 26 || q.options.some(o => o.toLowerCase() === label.toLowerCase())) return;
+  return label;
 }
 
 /** Topic pages keep their printed samples even when there is no matching free step. */

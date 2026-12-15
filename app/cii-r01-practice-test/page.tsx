@@ -184,7 +184,7 @@ export default function Ukr01LandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("ukr01", 1)}
+                src={getTigerAsset("ukr01", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

@@ -10,7 +10,7 @@
   "explanation": "El paso 3 de la metodología de CompTIA es probar la teoría antes de planificar o implementar una solución. La documentación y la verificación se realizan solo después de que se ha implementado una solución."
  },
  "APLUS-T1-002": {
-  "stem": "Un técnico debe conectar un gabinete NVMe externo a una laptop con un puerto Thunderbolt 4. ¿Qué velocidad máxima de transferencia de datos ofrece Thunderbolt 4?",
+  "stem": "¿Qué velocidad máxima de transferencia de datos ofrece un puerto Thunderbolt 4?",
   "options": [
    "10 Gbps",
    "40 Gbps",
@@ -30,7 +30,7 @@
   "explanation": "SSH usa TCP 22 y cifra la sesión. Telnet en el puerto 23 también proporciona un shell remoto, pero envía todo, incluidas las contraseñas, en texto sin cifrar."
  },
  "APLUS-T1-004": {
-  "stem": "Un técnico debe agregar memoria a una laptop cuyo módulo existente es DDR5. ¿Cuál de los siguientes debe pedir el técnico?",
+  "stem": "Una laptop tiene un módulo de memoria DDR5. ¿Qué módulo debes agregar?",
   "options": [
    "DIMM DDR5 de tamaño completo",
    "SODIMM DDR5",
@@ -188,7 +188,7 @@
   "explanation": "Las placas codifican las ranuras por colores para que, al usar colores iguales, quede un módulo en cada canal, lo que habilita el funcionamiento de doble canal. Las ranuras adyacentes normalmente comparten un canal, lo que deja el par en modo de un solo canal."
  },
  "APLUS-T1-019": {
-  "stem": "Un técnico está actualizando una laptop que tiene un SSD SATA de 2.5 pulgadas y una ranura M.2 vacía que admite PCIe. ¿Cuál de las siguientes unidades ofrecería el MEJOR rendimiento?",
+  "stem": "Una laptop tiene un SSD SATA de 2.5 pulgadas y una ranura M.2 PCIe libre. ¿Qué mejora ofrece el MEJOR rendimiento?",
   "options": [
    "SSD M.2 NVMe",
    "SSD M.2 SATA",
@@ -265,12 +265,12 @@
   "explanation": "LDAP en TCP/UDP 389 es el protocolo de acceso a directorios que usa Active Directory. SMB en 445 también es un protocolo de Windows, pero se encarga del uso compartido de archivos e impresoras."
  },
  "APLUS-T1-026": {
-  "stem": "Un usuario quiere un solo cable desde una laptop para cargarla y conectar dos monitores, Ethernet por cable y un teclado en el escritorio. ¿Cuál de las siguientes opciones debe recomendar el técnico?",
+  "stem": "¿Qué dispositivo puede cargar una laptop y conectar dos monitores, Ethernet y un teclado con un solo cable?",
   "options": [
-   "Concentrador (hub) USB 2.0 con cuatro puertos",
-   "Divisor HDMI con dos salidas",
+   "Hub USB 2.0 de cuatro puertos",
+   "Divisor HDMI de dos salidas",
    "Adaptador Bluetooth para teclado y mouse",
-   "Estación de acoplamiento (docking station) Thunderbolt 4"
+   "Estación de acoplamiento Thunderbolt 4"
   ],
   "explanation": "Una estación de acoplamiento Thunderbolt o USB-C transporta suministro de energía, video, red y USB a través de un solo cable. Un hub USB 2.0 no puede manejar dos pantallas ni cargar la laptop, y un divisor HDMI solo duplica una señal de video."
  },
@@ -351,12 +351,12 @@
   "explanation": "802.3at (PoE+) proporciona hasta 30 W por puerto, lo suficiente para 25 W. 802.3af es el PoE original de 15.4 W que el switch actual ya ofrece, y 802.3ab es Gigabit Ethernet sobre cobre, no un estándar de alimentación."
  },
  "APLUS-T1-034": {
-  "stem": "Una laptop conectada a una estación de acoplamiento USB-C muestra correctamente ambos monitores externos, pero su batería se descarga lentamente mientras está acoplada. ¿Cuál de las siguientes es la causa MÁS probable?",
+  "stem": "Ambos monitores funcionan con la base USB-C, pero la batería de la laptop se descarga lentamente. ¿Cuál es la causa MÁS probable?",
   "options": [
-   "La potencia nominal de la estación de acoplamiento es demasiado baja",
-   "El controlador de pantalla de la laptop está desactualizado",
-   "El cable Ethernet está desconectado",
-   "Los monitores tienen seleccionada la entrada incorrecta"
+   "Potencia insuficiente de la base",
+   "Controlador de pantalla desactualizado",
+   "Cable Ethernet desconectado",
+   "Entradas incorrectas en los monitores"
   ],
   "explanation": "Cuando la potencia nominal de suministro de energía USB-C de una estación de acoplamiento es inferior a lo que consume la laptop, la laptop funciona pero no puede cargarse. Los monitores ya funcionan, por lo que un problema del controlador de pantalla o de la entrada no es la causa."
  },
@@ -401,7 +401,7 @@
   "explanation": "Las advertencias S.M.A.R.T. y los clics indican una falla mecánica inminente, por lo que preservar los datos es lo primero. Desfragmentar somete a esfuerzo a una unidad que está fallando y podría causar la pérdida total de los datos."
  },
  "APLUS-T1-039": {
-  "stem": "Un técnico instala un SSD M.2 en una computadora de escritorio, pero UEFI no lo detecta. El manual de la placa base dice que la ranura solo admite SATA. ¿Cuál es la causa MÁS probable?",
+  "stem": "UEFI no detecta un SSD nuevo en una ranura M.2 que solo admite SATA. ¿Cuál es la causa MÁS probable?",
   "options": [
    "El SSD necesita un cable de alimentación Molex",
    "El SSD es una unidad NVMe",
@@ -431,12 +431,12 @@
   "explanation": "En Norteamérica, los canales 1, 6 y 11 son los únicos canales de 20 MHz que no se superponen en la banda de 2.4 GHz. Los canales separados por cuatro o cinco números aún se superponen parcialmente."
  },
  "APLUS-T1-042": {
-  "stem": "Un representante de ventas necesita acceso a Internet en una laptop mientras viaja a lugares donde no hay Wi-Fi disponible. El teléfono del representante tiene datos celulares ilimitados. ¿Cuál de los siguientes debe configurar el técnico?",
+  "stem": "Sin Wi-Fi cerca, ¿cómo puede un viajero conectar su laptop a Internet con los datos móviles ilimitados de su teléfono?",
   "options": [
-   "Emparejamiento NFC entre los dispositivos",
-   "Un hotspot móvil en el teléfono",
+   "Emparejamiento NFC",
+   "Hotspot del teléfono",
    "Modo avión en la laptop",
-   "Un perfil de audio Bluetooth"
+   "Perfil de audio Bluetooth"
   ],
   "explanation": "Un hotspot (anclaje a red o tethering) comparte la conexión celular del teléfono con la laptop a través de Wi-Fi, USB o Bluetooth. NFC solo funciona a unos pocos centímetros y se usa para emparejamiento y pagos, no para compartir Internet."
  },
@@ -501,7 +501,7 @@
   "explanation": "No Signal con una laptop que funciona casi siempre significa que el proyector tiene seleccionada la entrada incorrecta, que es lo obvio que se debe revisar primero. Una lámpara dañada no mostraría ninguna imagen, en lugar de un mensaje No Signal."
  },
  "APLUS-T1-049": {
-  "stem": "¿Cuál de las siguientes tecnologías inalámbricas se usa para pagar con solo acercar el dispositivo (tap-to-pay) en una terminal de punto de venta y funciona solo a unos pocos centímetros?",
+  "stem": "¿Qué tecnología inalámbrica permite pagar a pocos centímetros de una terminal?",
   "options": [
    "Bluetooth Low Energy",
    "Wi-Fi Direct",
@@ -581,12 +581,12 @@
   "explanation": "El burn-in es una imagen fantasma persistente causada por mostrar el mismo contenido estático durante largos periodos, especialmente en paneles OLED y de plasma. Los píxeles muertos son puntos individuales que permanecen negros y no forman una imagen."
  },
  "APLUS-T1-057": {
-  "stem": "Los nuevos audífonos Bluetooth de un usuario no aparecen en la lista de dispositivos disponibles en el teléfono del usuario. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "stem": "Un teléfono no muestra los nuevos audífonos Bluetooth en su lista de dispositivos. ¿Qué debes hacer PRIMERO?",
   "options": [
-   "Restablecer el teléfono a los valores de fábrica para borrar los emparejamientos antiguos",
-   "Habilitar NFC en el teléfono",
-   "Reemplazar la batería de los audífonos",
-   "Poner los audífonos en modo de emparejamiento"
+   "Restablecer el teléfono de fábrica",
+   "Activar NFC en el teléfono",
+   "Cambiar la batería de los audífonos",
+   "Activar el modo de emparejamiento de los audífonos"
   ],
   "explanation": "Un dispositivo Bluetooth solo es detectable mientras está en modo de emparejamiento, por lo que este es el primer paso más sencillo. Un restablecimiento de fábrica es drástico y nunca debe hacerse antes de la solución obvia."
  },
@@ -903,12 +903,12 @@
   "explanation": "Las extensiones de virtualización por hardware deben habilitarse en el firmware antes de que un hipervisor pueda ejecutar máquinas virtuales. Windows 11 Pro ya admite Hyper-V, por lo que actualizar la edición es innecesario."
  },
  "APLUS-T1-087": {
-  "stem": "Un usuario se cambió a un teléfono nuevo y el correo electrónico funciona, pero los contactos y los eventos del calendario de la cuenta corporativa no aparecieron. ¿Cuál de los siguientes debe revisar el técnico PRIMERO?",
+  "stem": "En un teléfono nuevo llega el correo del trabajo, pero la libreta de direcciones y el calendario están vacíos. ¿Qué debes revisar PRIMERO?",
   "options": [
-   "El número de puerto del servidor SMTP saliente",
-   "Si Bluetooth está habilitado en el teléfono",
-   "Los permisos de servicios de ubicación de la aplicación de correo",
-   "La sincronización de contactos y calendario de la cuenta"
+   "Puerto SMTP de salida",
+   "Ajuste de Bluetooth del teléfono",
+   "Permisos de ubicación de la app de correo",
+   "Sincronización de contactos y calendario"
   ],
   "explanation": "El correo, los contactos y los calendarios se sincronizan por separado, y cada uno se puede activar o desactivar por cuenta. El puerto SMTP solo afecta el envío de correo, que no es el problema reportado."
  },
@@ -1013,12 +1013,12 @@
   "explanation": "Deshabilitar los elementos de inicio innecesarios elimina la presión sobre la memoria sin costo y es la solución más rápida para probar primero. Agregar RAM es un paso válido más adelante, pero cuesta dinero y deja intacta la lista de inicio sobrecargada."
  },
  "APLUS-T1-098": {
-  "stem": "Una empresa necesita llevar un registro del número de serie, el usuario asignado, la fecha de compra y el vencimiento de la garantía de cada laptop. ¿Cuál de los siguientes debe usar el departamento de TI?",
+  "stem": "¿Dónde debe registrar TI el número de serie, el usuario asignado, la fecha de compra y el vencimiento de la garantía de cada laptop?",
   "options": [
-   "Un artículo de la base de conocimientos",
-   "Una política de uso aceptable",
-   "Una base de datos de administración de activos",
-   "Un diagrama de topología de red de todos los dispositivos"
+   "Artículo de la base de conocimientos",
+   "Política de uso aceptable",
+   "Base de datos de gestión de activos",
+   "Diagrama de topología de red"
   ],
   "explanation": "Una base de datos de administración de activos vinculada a etiquetas de activos registra el inventario, los usuarios asignados, las fechas de adquisición y los detalles de garantía y licencias. Un diagrama de topología de red muestra cómo se conectan los dispositivos, no quién los tiene ni el estado de su garantía."
  },
@@ -1354,12 +1354,12 @@
   "explanation": "Un rootkit se oculta del sistema operativo en ejecución, por lo que analizar desde un medio de arranque o un entorno de recuperación examina el disco mientras el rootkit no está cargado. Repetir un análisis dentro del sistema operativo infectado permite que el rootkit siga ocultándose."
  },
  "APLUS-T1-130": {
-  "stem": "El dueño de una pequeña empresa pregunta qué exige la regla de copias de seguridad 3-2-1. ¿Cuál de las siguientes es la descripción correcta?",
+  "stem": "¿Qué exige la regla de copias de seguridad 3-2-1?",
   "options": [
-   "Se guardan tres copias diarias, dos copias semanales y una copia mensual",
-   "Tres servidores, dos arreglos RAID, una nube",
-   "Tres copias, dos tipos de medios, una copia fuera del sitio",
-   "Tres copias diarias guardadas durante veintiún días"
+   "Tres copias diarias, dos semanales y una mensual",
+   "Tres servidores, dos arreglos RAID y una nube",
+   "Tres copias, dos tipos de medios y una copia fuera del sitio",
+   "Tres copias diarias guardadas durante 21 días"
   ],
   "explanation": "La regla 3-2-1 exige tres copias de los datos en dos tipos diferentes de medios, con una copia almacenada fuera del sitio. Los niveles de retención diario, semanal y mensual describen la rotación abuelo-padre-hijo, no la regla 3-2-1."
  },
@@ -1549,12 +1549,12 @@
   "explanation": "La cuarentena aísla la PC de la red, por lo que se quitan tanto la conexión cableada como la inalámbrica. Deshabilitar System Restore es el paso que sigue inmediatamente a la cuarentena, no parte de ella."
  },
  "APLUS-T1-149": {
-  "stem": "Un técnico necesita saber cómo manipular y desechar de forma segura un cartucho de tóner de impresora láser que tiene una fuga. ¿Cuál de los siguientes debe consultar el técnico?",
+  "stem": "¿Qué documento explica cómo manipular y desechar de forma segura un cartucho de tóner con fugas de una impresora láser?",
   "options": [
-   "La política de uso aceptable de la empresa",
-   "La página de configuración de red de la impresora",
-   "El EULA de la impresora",
-   "La hoja de datos de seguridad (SDS) del tóner"
+   "Política de uso aceptable de la empresa",
+   "Página de configuración de red de la impresora",
+   "Acuerdo de licencia de la impresora",
+   "Hoja de datos de seguridad (SDS) del tóner"
   ],
   "explanation": "Una hoja de datos de seguridad describe los peligros de un producto, las precauciones de manipulación, la limpieza de derrames y los requisitos de eliminación. Una política de uso aceptable rige el comportamiento de los usuarios y no dice nada sobre la manipulación de químicos."
  },
@@ -1609,7 +1609,7 @@
   "explanation": "EFS cifra archivos y carpetas individuales en NTFS y los vincula al certificado del usuario, por lo que otras cuentas no pueden leerlos. BitLocker cifra todo el volumen y no protege los archivos de otros usuarios que inician sesión en el sistema desbloqueado."
  },
  "APLUS-T1-155": {
-  "stem": "Cortes de energía breves varias veces al mes hacen que las estaciones de trabajo de la oficina se apaguen inesperadamente y pierdan el trabajo no guardado. ¿Cuál de los siguientes debe recomendar el técnico?",
+  "stem": "Las computadoras de la oficina pierden trabajo sin guardar durante cortes breves de energía. ¿Qué debes recomendar?",
   "options": [
    "Regleta de enchufes con disyuntor",
    "Sistema de alimentación ininterrumpida",
@@ -1629,12 +1629,12 @@
   "explanation": "Safe Mode o un entorno de preinstalación cargan solo los controladores y servicios mínimos, por lo que el malware no puede ejecutarse ni proteger sus archivos durante el análisis. Volver a conectar la red antes de que el sistema esté limpio arriesga propagar la infección."
  },
  "APLUS-T1-157": {
-  "stem": "Un usuario no puede copiar un video de 12 GB a una unidad flash FAT32 que debe funcionar tanto en computadoras con Windows como con macOS. ¿Qué debe hacer el técnico?",
+  "stem": "Una unidad flash FAT32 no admite un video de 12 GB. ¿Qué formato permite leer y escribir el archivo tanto en Windows como en macOS?",
   "options": [
-   "Volver a formatear la unidad como NTFS",
-   "Volver a formatear la unidad como ext4",
-   "Volver a formatear la unidad como APFS",
-   "Volver a formatear la unidad como exFAT"
+   "NTFS",
+   "ext4",
+   "APFS",
+   "exFAT"
   ],
   "explanation": "FAT32 limita los archivos a 4 GB, mientras que exFAT admite archivos grandes y permite lectura y escritura tanto en Windows como en macOS. NTFS maneja archivos grandes, pero macOS lo monta como solo lectura de forma predeterminada."
  },
@@ -1853,7 +1853,7 @@
   "explanation": "Las actualizaciones del sistema operativo necesitan varios gigabytes de espacio libre para descargarse e instalarse, por lo que liberar almacenamiento es la solución. Restablecer la configuración de red atiende problemas de conectividad, no la falta de espacio."
  },
  "APLUS-T1-179": {
-  "stem": "Un usuario de Mac quiere copias de seguridad automáticas cada hora en una unidad externa y la posibilidad de restaurar versiones anteriores de documentos eliminados. ¿Qué característica integrada debe configurar el técnico?",
+  "stem": "¿Qué función integrada de Mac guarda copias cada hora en una unidad externa y permite restaurar versiones anteriores?",
   "options": [
    "Time Machine",
    "Disk Utility",
@@ -1976,12 +1976,12 @@
   "explanation": "El audio entrecortado durante la congestión apunta a jitter y latencia, y QoS prioriza los paquetes de voz en tiempo real sobre los datos masivos. Las reservas de DHCP dan a los teléfonos direcciones constantes, pero no hacen nada por la sincronización de los paquetes."
  },
  "APLUS-D-011": {
-  "stem": "Una aplicación de Mac está congelada con un cursor de espera giratorio y no se cierra desde su menú. ¿Cuál de las siguientes acciones debe realizar el técnico PRIMERO?",
+  "stem": "Una app de Mac se congela y no se cierra desde su menú. ¿Qué debes probar PRIMERO?",
   "options": [
-   "Ejecutar First Aid en el disco en Disk Utility",
-   "Presionar Command+Option+Esc y usar Force Quit",
-   "Presionar Control+Alt+Delete para abrir Task Manager",
-   "Abrir Mission Control y cerrar la ventana"
+   "Ejecutar First Aid en Disk Utility",
+   "Usar Command+Option+Esc para forzar la salida",
+   "Abrir Task Manager con Control+Alt+Delete",
+   "Cerrar la ventana en Mission Control"
   ],
   "explanation": "Command+Option+Esc abre la ventana Force Quit Applications, la forma de macOS de terminar una aplicación que no responde. Control+Alt+Delete y Task Manager son herramientas de Windows, y First Aid de Disk Utility repara discos en lugar de terminar procesos."
  },

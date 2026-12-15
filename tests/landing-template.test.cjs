@@ -25,6 +25,9 @@ test("every exam landing follows the landing template", () => {
     if (!fs.existsSync(file)) continue;
     const src = fs.readFileSync(file, "utf8");
     if (!src.includes("ExamLandingHero")) continue;
+    if (/getTigerAsset\([^,]+,\s*[12]\)|tiger_face_0[12]\.png/.test(src)) {
+      bad.push(`app/${dir}/page.tsx: use the happy tiger (3) without crown or confetti`);
+    }
     for (const [needle, what] of REQUIRED) {
       if (!src.includes(needle)) bad.push(`app/${dir}/page.tsx: missing ${what}`);
     }

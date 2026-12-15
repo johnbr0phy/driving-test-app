@@ -189,7 +189,7 @@ export default function FaaamaLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("faaama", 1)}
+                src={getTigerAsset("faaama", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

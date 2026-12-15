@@ -51,6 +51,28 @@ test('Google billing export rows sum by day, in cents, USD only', () => {
   assert.equal(out.skipped, 2);
 });
 
+test('Firebase breakdown separates services, preserves credits and rounds after summing', () => {
+  const day = '2026-12-08';
+  const next = '2026-12-09';
+  const base = { service: 'Firestore', sku: 'Reads', currency: 'USD', day };
+  const out = C.sumBillingExport([
+    { ...base, usd: '0.104' },
+    { ...base, usd: '0.104', day: next },
+    { ...base, usd: '-0.02', day: next, sku: 'Adjustment' },
+    { ...base, usd: '0.024', service: 'Storage' },
+    { ...base, usd: '5', currency: 'EUR' },
+  ]);
+  assert.deepStrictEqual(out.byDay, { [day]: 13, [next]: 8 });
+  assert.deepStrictEqual(C.firebaseCharges(out.skus), [
+    { service: 'Firestore', sku: 'Reads', cents: 21 },
+    { service: 'Storage', sku: 'Reads', cents: 2 },
+    { service: 'Firestore', sku: 'Adjustment', cents: -2 },
+  ]);
+  assert.deepStrictEqual(C.firebaseCharges(out.skus, next).map(r => r.cents), [10, -2]);
+  assert.deepStrictEqual(C.firebaseCharges(out.skus, '2026-12-07'), []);
+  assert.equal(out.skipped, 1);
+});
+
 test('Firebase costs come from the billing export with the service account, never a key in the code', () => {
   const server = read('lib/server/costsAdmin.ts');
   assert.match(server, /gcp_billing_export_v1_/);
@@ -87,4 +109,44 @@ test('the costs route is admin-only and cached, and the tab is wired', () => {
   // The Vercel key is read from the environment, never written in the code.
   const server = read('lib/server/costsAdmin.ts');
   assert.match(server, /process\.env\.VERCEL_BILLING_TOKEN/);
+});
+
+test('Costs uses one project-scoped billing query for the chart and SKU detail, Money keeps daily totals only', async (t) => {
+  const { initializeApp, deleteApp } = require('firebase-admin/app');
+  const app = initializeApp({
+    projectId: 'example',
+    credential: { getAccessToken: async () => ({ access_token: 'mock', expires_in: 3600 }) },
+  }, 'billing-test');
+  t.after(() => deleteApp(app));
+  const { buildCostsAdmin, readCostSources } = require('../lib/server/costsAdmin.ts');
+  const db = {
+    doc: () => ({ get: async () => ({ exists: false }) }),
+    collection: () => ({ get: async () => ({ docs: [] }) }),
+  };
+  for (const key of ['STRIPE_SECRET_KEY', 'VERCEL_BILLING_TOKEN']) {
+    const previous = process.env[key];
+    delete process.env[key];
+    if (previous !== undefined) t.after(() => { process.env[key] = previous; });
+  }
+  const requests = [];
+  t.mock.method(global, 'fetch', async (url, options) => {
+    if (url.endsWith('/datasets')) return Response.json({ datasets: [{ datasetReference: { datasetId: 'billing' } }] });
+    if (url.includes('/tables?')) return Response.json({ tables: [{ tableReference: { tableId: 'gcp_billing_export_v1_example' } }] });
+    assert.ok(url.endsWith('/queries'));
+    const body = JSON.parse(options.body);
+    requests.push(body);
+    const row = ['2026-12-01', 'USD', '0.15'];
+    if (body.query.includes('sku.description')) row.push('Firestore', 'Document reads');
+    return Response.json({ jobComplete: true, rows: [{ f: row.map(v => ({ v })) }] });
+  });
+  const report = await buildCostsAdmin(db, new Date('2026-12-01T12:00:00Z'));
+  assert.equal(requests.length, 1);
+  assert.match(requests[0].query, /GROUP BY day, currency, service_name, sku_name/);
+  assert.match(requests[0].query, /UNNEST\(credits\)/);
+  assert.deepEqual(requests[0].queryParameters.map(p => p.parameterValue.value), ['2026-11-01', '2026-12-01', 'example']);
+  assert.equal(report.days.at(-1).firebase, 15);
+  assert.deepEqual(C.firebaseCharges(report.firebaseSkus), [{ service: 'Firestore', sku: 'Document reads', cents: 15 }]);
+  const money = await readCostSources(db, ['2026-12-01']);
+  assert.doesNotMatch(requests[1].query, /sku.description/);
+  assert.equal(money.bySource.firebase['2026-12-01'], 15);
 });

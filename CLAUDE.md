@@ -140,7 +140,7 @@ CRON_SECRET                     # Bearer token for /api/cron/* and /api/indexnow
 INDEXNOW_KEY                    # 8-128 char hex key for IndexNow (Bing)
 EMAIL_REPLY_TO                  # Reply-To on campaign mail (default john@tigertest.io)
 CRON_MAX_BATCH                  # Per-run campaign cap (default: daily budget / cron count)
-NEW_TESTS_CAMPAIGN              # "send" turns on the SAT/ACT launch email; otherwise paused (dry-run count)
+NEW_TESTS_CAMPAIGN              # "send" turns on the SAT/ACT launch email. Use ?dry=1 to preview counts.
 EXIT_QUESTION_CAMPAIGN          # "send" turns on /api/cron/exit-question; otherwise paused
 TOP_PREPPER_CAMPAIGN            # "send" turns on /api/cron/top-prepper; otherwise paused
 NEW_TESTS_WINNER                # Optional launch-email variant id (v4 or v5)

@@ -87,7 +87,7 @@ async function findBillingTable(token: string, projectId: string): Promise<strin
   return null;
 }
 
-async function firebaseCosts(from: string) {
+async function firebaseCosts(from: string, through: string, includeSkus: boolean) {
   const { token, projectId } = await googleToken();
   const table = await findBillingTable(token, projectId);
   if (!table) {
@@ -96,10 +96,11 @@ async function firebaseCosts(from: string) {
   // Cost after credits (credits are negative), by the UTC day the usage happened.
   const query = `SELECT FORMAT_DATE('%F', DATE(usage_start_time)) AS day, currency,
       SUM(cost) + SUM(IFNULL((SELECT SUM(c.amount) FROM UNNEST(credits) c), 0)) AS usd
+      ${includeSkus ? ', service.description AS service_name, sku.description AS sku_name' : ''}
     FROM \`${table}\`
-    WHERE DATE(usage_start_time) >= @from AND project.id = @project
-    GROUP BY day, currency`;
-  const out = await bq<{ jobComplete?: boolean; rows?: { f: { v: unknown }[] }[] }>(token, `${BQ}/${projectId}/queries`, {
+    WHERE DATE(usage_start_time) BETWEEN @from AND @through AND project.id = @project
+    GROUP BY day, currency${includeSkus ? ', service_name, sku_name' : ''}`;
+  const out = await bq<{ jobComplete?: boolean; pageToken?: string; rows?: { f: { v: unknown }[] }[] }>(token, `${BQ}/${projectId}/queries`, {
     method: 'POST',
     body: JSON.stringify({
       query,
@@ -108,18 +109,23 @@ async function firebaseCosts(from: string) {
       parameterMode: 'NAMED',
       queryParameters: [
         { name: 'from', parameterType: { type: 'DATE' }, parameterValue: { value: from } },
+        { name: 'through', parameterType: { type: 'DATE' }, parameterValue: { value: through } },
         { name: 'project', parameterType: { type: 'STRING' }, parameterValue: { value: projectId } },
       ],
     }),
   });
   if (!out.jobComplete) throw new Error('The billing query did not finish in time.');
-  const sums = sumBillingExport((out.rows ?? []).map((r) => ({ day: r.f[0]?.v, currency: r.f[1]?.v, usd: r.f[2]?.v })));
+  if (out.pageToken) throw new Error('Incomplete billing report. The result exceeded one BigQuery page.');
+  const sums = sumBillingExport((out.rows ?? []).map(({ f }) => ({
+    day: f[0]?.v, currency: f[1]?.v, usd: f[2]?.v, service: f[3]?.v, sku: f[4]?.v,
+  })));
   return {
     status: {
       state: 'ok',
       note: `Google adds usage to the export several times a day, so the last day or two fill in late.${sums.skipped ? ` ${sums.skipped} rows skipped (not USD).` : ''}`,
     } as SourceStatus,
     byDay: sums.byDay,
+    skus: sums.skus,
   };
 }
 
@@ -219,11 +225,13 @@ const nextDay = (day: string) => new Date(Date.parse(`${day}T00:00:00.000Z`) + 8
  * (which cover days before daily recording began) and OpenAI spend that has
  * no day.
  */
-export async function readCostSources(db: Firestore, days: string[]) {
+export async function readCostSources(db: Firestore, days: string[], { includeSkus = false } = {}) {
   const from = days[0];
   const months = [...new Set(days.map((d) => d.slice(0, 7)))];
 
-  const [v, f, s, a] = await Promise.allSettled([vercelCostsChunked(days), firebaseCosts(from), stripeFees(from), apiCosts(db, months)]);
+  const [v, f, s, a] = await Promise.allSettled([
+    vercelCostsChunked(days), firebaseCosts(from, days[days.length - 1], includeSkus), stripeFees(from), apiCosts(db, months),
+  ]);
   const vercel = settled(v, 'vercel');
   const firebase = settled(f, 'firebase');
   const stripe = settled(s, 'stripe');
@@ -242,6 +250,7 @@ export async function readCostSources(db: Firestore, days: string[]) {
     : { state: 'error', note: 'Could not read the API spend ledger.' };
   return {
     bySource,
+    firebaseSkus: ('skus' in firebase && firebase.skus) || [],
     sources: { vercel: vercel.status, firebase: firebase.status, claude: apiStatus, openai: apiStatus, stripe: stripe.status } as Record<CostSource, SourceStatus>,
     vercelServices: Object.entries(('byService' in vercel && vercel.byService) || {})
       .map(([name, cents]) => ({ name, cents }))
@@ -257,7 +266,7 @@ export async function readCostSources(db: Firestore, days: string[]) {
 
 export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<CostsPayload> {
   const days = lastDays(undefined, now);
-  const read = await readCostSources(db, days);
+  const read = await readCostSources(db, days, { includeSkus: true });
   const rows = costDays(days, read.bySource);
 
   const month = monthKey(now);
@@ -272,6 +281,7 @@ export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<
     days: rows,
     sources: read.sources,
     vercelServices: read.vercelServices,
+    firebaseSkus: read.firebaseSkus,
     monthToDate,
     apiDailySince: API_DAILY_SINCE,
     builtAt: now.toISOString(),

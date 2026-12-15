@@ -167,12 +167,12 @@ export function maxInactiveMs(voice: EmailVoice): number {
  * Cross-references with authMap to get email + creationTime.
  * Returns only users present in both (consented + have an email).
  *
- * The historical includeMissingConsent flag changes only the query shape.
- * Missing or false consent never authorizes a marketing send.
+ * The legacy argument is kept for callers using positional filters. It no
+ * longer widens the query to accounts that cannot receive marketing mail.
  */
 export async function getEligibleUsers(
   authMap: Map<string, AuthRecord>,
-  includeMissingConsent = false,
+  _includeMissingConsent = false,
   /**
    * Skip the broad candidate activity window. Win-back and announcement
    * campaigns impose their own explicit staleness ceilings.
@@ -183,7 +183,11 @@ export async function getEligibleUsers(
    * recently, language...). Only accounts that pass it have their full record
    * downloaded, so it must never reject someone the route would keep.
    */
-  prefilter?: (u: LightUser) => boolean,
+  prefilter?: ((u: LightUser) => boolean) | {
+    /** Extra fields required only by this campaign, never the answer history. */
+    fields: string[];
+    matches: (u: LightUser, data: FirebaseFirestore.DocumentData) => boolean;
+  },
   /**
    * For a large audience: gets everyone who passed the prefilter and returns
    * the ones to download, usually today's batch. Downloading thousands of
@@ -199,15 +203,15 @@ export async function getEligibleUsers(
   // from the client save. Every user created after that date was silently
   // excluded from every campaign. The opt-out is enforced in code below
   // instead, which treats a missing field as "not unsubscribed".
-  const query = includeMissingConsent
-    ? (db.collection("users") as FirebaseFirestore.Query)
-    : db.collection("users").where("emailConsent", "==", true);
+  const query = db.collection("users").where("emailConsent", "==", true);
 
   // Two steps, to keep Firestore egress down (Nov 2026: about ten daily
   // campaigns each downloaded every consented account's whole record, answer
   // history included). First only the small fields, then the full record for
   // the accounts that can still qualify.
-  const lightSnap = await query.select(...LIGHT_FIELDS).get();
+  const extra = typeof prefilter === "object" ? prefilter.fields : [];
+  const matches = typeof prefilter === "object" ? prefilter.matches : prefilter;
+  const lightSnap = await query.select(...LIGHT_FIELDS, ...extra).get();
   const light: LightUser[] = [];
   for (const doc of lightSnap.docs) {
     const authRecord = authMap.get(doc.id);
@@ -240,7 +244,7 @@ export async function getEligibleUsers(
       region: d.region,
       examId: resolveUserExamId(d),
     };
-    if (prefilter && !prefilter(u)) continue;
+    if (matches && !matches(u, d)) continue;
     light.push(u);
   }
   const refs = new Map(lightSnap.docs.map((doc) => [doc.id, doc.ref]));
@@ -261,7 +265,7 @@ export async function getEligibleUsers(
 
     const d = doc.data() ?? {};
 
-    // Skip explicit opt-outs even in permissive mode
+    // Recheck opt-outs and consent in case they changed after the light scan.
     if (d.unsubscribed === true) continue;
     if (d.emailConsent !== true) continue; // Missing consent never authorizes marketing.
 

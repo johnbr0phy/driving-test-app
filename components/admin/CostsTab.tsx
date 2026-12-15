@@ -1,10 +1,11 @@
 "use client";
 
+import { useState } from "react";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from "recharts";
 import {
   CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN,
 } from "@/components/admin/AdminTabParts";
-import { COST_SOURCES, COST_SOURCE_LABELS, fmtUsd, sumRows, type CostSource, type CostsPayload } from "@/lib/costs";
+import { COST_SOURCES, COST_SOURCE_LABELS, firebaseCharges, fmtUsd, sumRows, type CostSource, type CostsPayload } from "@/lib/costs";
 
 // What running the site costs a day (lib/server/costsAdmin.ts, /api/admin/costs).
 
@@ -30,6 +31,44 @@ function Tile({ label, cents, sub }: { label: string; cents: number; sub?: strin
       <p className="text-xs text-gray-500 dark:text-gray-400">{label}</p>
       <p className="mt-1 text-xl font-semibold tabular-nums text-gray-900 dark:text-gray-50">{fmtUsd(cents)}</p>
       {sub && <p className="mt-0.5 text-xs text-gray-500 dark:text-gray-400">{sub}</p>}
+    </div>
+  );
+}
+
+function FirebaseBreakdown({ data }: { data: CostsPayload }) {
+  const [selected, setSelected] = useState("");
+  const days = data.days.map((row) => row.day).reverse();
+  const day = days.includes(selected) ? selected : "";
+  const charges = useTopN(firebaseCharges(data.firebaseSkus ?? [], day));
+  if (!data.firebaseSkus?.length) return null;
+  return (
+    <div className={`${CARD} mb-3 sm:mb-4`}>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h2 className={H2}>Firebase by service and SKU</h2>
+        <select
+          aria-label="Firebase billing period"
+          className="rounded-md border border-gray-300 bg-white p-2 text-sm text-gray-900 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-50"
+          value={day}
+          onChange={(event) => setSelected(event.target.value)}
+        >
+          <option value="">Last {days.length} days</option>
+          {days.map((d) => <option key={d} value={d}>{fmtDay(d)}</option>)}
+        </select>
+      </div>
+      <p className={SUB}>Google Cloud charges after credits. The latest two days can change. Rounding can cause small differences in totals.</p>
+      {charges.shown.length === 0 && <p className={SUB}>No charges of one cent or more reported for this period.</p>}
+      <ul className="mt-3 divide-y divide-gray-100 text-sm dark:divide-gray-800">
+        {charges.shown.map((r) => (
+          <li key={JSON.stringify([r.service, r.sku])} className="flex justify-between gap-3 py-2 text-gray-900 dark:text-gray-50">
+            <div className="min-w-0 break-words">
+              <p>{r.sku}</p>
+              <p className="text-xs text-gray-500 dark:text-gray-400">{r.service}</p>
+            </div>
+            <span className="shrink-0 font-medium tabular-nums">{fmtUsd(r.cents)}</span>
+          </li>
+        ))}
+      </ul>
+      <ShowAllButton hidden={charges.hidden} all={charges.all} onToggle={charges.toggle} noun="more charges" />
     </div>
   );
 }
@@ -130,6 +169,8 @@ function CostsView({ data, onRefresh, refreshing, updating }: {
         </TableScroll>
         <ShowAllButton hidden={dayRows.hidden} all={dayRows.all} onToggle={dayRows.toggle} noun="more days" />
       </div>
+
+      <FirebaseBreakdown data={data} />
 
       {services.length > 0 && (
         <div className={CARD}>

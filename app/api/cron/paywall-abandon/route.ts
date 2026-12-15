@@ -85,7 +85,16 @@ export async function GET(req: NextRequest) {
   try {
     const now = Date.now();
     const authMap = await buildAuthMap();
-    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, false, notSentAndNotRecent(EMAIL_KEY, GAP_MS));
+    const canEmail = notSentAndNotRecent(EMAIL_KEY, GAP_MS);
+    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, false, {
+      fields: ["paywallHits"],
+      matches: (u, data) => {
+        const hit = latestPaywallHit(data.paywallHits);
+        if (!hit || !canEmail(u)) return false;
+        const age = now - hit.at.getTime();
+        return age >= MIN_AGE_MS && age <= MAX_AGE_MS;
+      },
+    });
 
     const eligible = users.flatMap((u) => {
       const hit = u.lastPaywallHit;

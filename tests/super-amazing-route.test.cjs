@@ -17,8 +17,10 @@ require.cache[cronPath].exports = {
     audienceCalls++;
     assert.equal(includeLegacy, false);
     assert.equal(includeInactive, false, 'shared consent/activity/internal-account filtering stays enabled');
-    assert.equal(typeof prefilter, 'function', 'only accounts not yet sent this email are fetched in full');
-    return users;
+    assert.deepEqual(prefilter.fields, ['superAmazingUnlocks', 'superAmazingUnlockedAt', 'superAmazing.firstEnabledAt']);
+    const candidates = users.filter(u => prefilter.matches(u, u.raw));
+    assert.ok(!candidates.some(u => ['sent', 'stale', 'unscoped'].includes(u.uid)));
+    return candidates;
   },
   processBatch: async (options) => {
     batch = options;

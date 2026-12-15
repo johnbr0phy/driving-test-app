@@ -20,6 +20,10 @@ import { getAdminDb } from '@/lib/firebase-admin';
 
 export type CacheState = 'HIT' | 'STALE' | 'MISS';
 
+// Reopening a report should not repeatedly read every account. Refresh still
+// bypasses the cache when the admin needs up-to-date numbers.
+export const ACCOUNT_REPORT_TTL_MS = 15 * 60_000;
+
 interface Entry<T> {
   payload: T;
   at: number;

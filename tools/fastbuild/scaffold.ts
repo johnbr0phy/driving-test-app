@@ -27,6 +27,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { execSync } from "node:child_process";
+import { examIdBaseFor, rangesFromIdBases } from "../../lib/idBlocks";
 
 // ---------- spec ----------
 interface Category { key: string; label: string; perTest: number; pool?: number; english?: string }
@@ -797,9 +798,11 @@ function docsNote(idBase: number): string {
 validate();
 let idBase: number;
 if (spec.idBase === "auto") {
-  const max = Math.max(...[...read("lib/exams.ts").matchAll(/"?idBase"?: (\d+),/g)].map((m) => +m[1]));
+  // A block from a hash of the exam id (lib/idBlocks.ts), so a parallel build on another
+  // branch gets a different one. Every idBase and setIdBase here counts as a taken block.
+  const bases = [...read("lib/exams.ts").matchAll(/"?(?:idBase|setIdBase)"?: (\d+),/g)].map((m) => +m[1]);
   const existing = new RegExp(`const ${id}: ExamConfig = \\{[\\s\\S]*?idBase: (\\d+),`).exec(read("lib/exams.ts"));
-  idBase = existing ? +existing[1] : Math.floor(max / 100) * 100 + 100;
+  idBase = existing ? +existing[1] : examIdBaseFor(id, rangesFromIdBases(bases));
 } else idBase = spec.idBase;
 const theme = themeBlock();
 const landingSrc = NATIVE ? nativeLanding() : landing();

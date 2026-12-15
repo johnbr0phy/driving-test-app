@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
 
 concurrency:
   group: checks-${{ github.ref }}
@@ -38,6 +39,14 @@ jobs:
 
       - name: Tests
         run: npm test
+
+      # tests/exam-id-unique.test.cjs sees this tree only. This catches two open PRs that
+      # each pass alone and take the same ID block or question id prefix (Dec 15 2026).
+      - name: ID blocks do not clash with older open PRs
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npx tsx scripts/check-open-pr-ids.ts
 
       - name: Training parts and bank sizes are current
         run: npx tsx scripts/build-training-parts.ts --check

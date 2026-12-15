@@ -10,6 +10,9 @@
 /** Size of one state version's ID block. */
 export const STATE_ID_BLOCK = 50;
 
+/** The band where new state versions get a block from a hash of their id (lib/idBlocks.ts). */
+export const STATE_HASH_BAND = { from: 10_000_000, to: 19_999_999 } as const;
+
 /**
  * Free bands for new state versions (rows in lib/stateVariantSpecs.json). Each band is
  * inclusive and holds whole blocks of 50: block bases run from `from` to `to + 1 - 50`.
@@ -22,6 +25,10 @@ export const STATE_ID_BANDS: readonly { from: number; to: number }[] = [
   // Life & health and P&C state versions (Dec 2026): life & health blocks from 90000,
   // P&C blocks from 92000, so parallel builds of other families never meet them.
   { from: 90000, to: 93999 },
+  // Hashed band (Dec 15 2026): stateIdBaseFor() in lib/idBlocks.ts places each new state
+  // version here from a hash of its id, so two branches built at the same time do not pick
+  // the same block. 200,000 blocks of 50.
+  STATE_HASH_BAND,
 ];
 
 /**
@@ -46,7 +53,11 @@ export function isStateBlockBase(idBase: number): boolean {
   return STATE_ID_BANDS.some((b) => idBase >= b.from && idBase + STATE_ID_BLOCK - 1 <= b.to && (idBase - b.from) % STATE_ID_BLOCK === 0);
 }
 
-/** The lowest free block base in the bands, given the idBases already taken. */
+/**
+ * The lowest free block base in the bands, given the idBases already taken. Two branches
+ * that call this at the same time get the same block, so new state versions use
+ * stateIdBaseFor() in lib/idBlocks.ts (or `npx tsx scripts/next-id.ts --state <id>`).
+ */
 export function nextStateIdBase(taken: Iterable<number>): number {
   const used = new Set(taken);
   for (const b of STATE_ID_BANDS) {

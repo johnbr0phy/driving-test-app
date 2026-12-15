@@ -56,8 +56,8 @@ guides is worse than no bank.
 
 ## 1. Spec the exam before writing a single question
 
-Write a short spec (a scratchpad file is fine) with: exam id, state code, idBase (next free block of
-100 after the highest in `lib/exams.ts`), question-ID prefix, slug, landing path, pass percentage
+Write a short spec (a scratchpad file is fine) with: exam id, state code, idBase (`npx tsx scripts/next-id.ts
+<examId>`, a block of 100 from a hash of the id), question-ID prefix, slug, landing path, pass percentage
 from the real exam, and the categories. For each category: key (camelCase, prefixed so it cannot
 collide, e.g. `forkStability`), label, per-test count and ID segment. Per-test counts sum to 50 and
 each category pool is exactly four times its per-test count, so the pool is 200. Group categories

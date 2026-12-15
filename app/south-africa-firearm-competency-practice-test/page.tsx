@@ -176,7 +176,7 @@ export default function ZaFirearmLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("zafirearm", 1)}
+                src={getTigerAsset("zafirearm", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

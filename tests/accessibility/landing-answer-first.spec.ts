@@ -20,7 +20,7 @@ async function landingContent(page: Page) {
   };
 }
 
-for (const exam of ["praxis-core", "cdl"]) {
+for (const exam of ["praxis-core", "cdl", "sc-900"]) {
   test(`${exam} keeps its searchable content and offers a complete playable question`, async ({ page, baseURL }) => {
     test.setTimeout(240_000);
     await page.route("**/*", route => {
@@ -36,14 +36,21 @@ for (const exam of ["praxis-core", "cdl"]) {
     const start = page.locator(".landing-try-start");
     await expect(start).toBeVisible();
     const a = await landingContent(page);
+    const long = exam === "sc-900";
+    await expect(page.locator("h1")).toHaveCSS("font-size", long ? "32px" : "36px");
     await page.goto(path + "?layoutTest=b", { waitUntil: "domcontentloaded" });
     await expect(page.locator(".try-card")).toHaveClass(/try-seen/, { timeout: 60_000 });
     await expect(start).toBeHidden();
     expect(await landingContent(page)).toEqual(a);
+    await expect(page.locator("h1")).toHaveCSS("font-size", long ? "20px" : "22px");
+    await expect(page.locator(".landing-tiger")).toHaveCSS("background-image", /tiger_face_03\.png/);
     const options = page.locator(".try-options button");
     expect(await options.count()).toBeGreaterThanOrEqual(4);
     for (const [width, height] of [[320, 640], [360, 740], [1366, 768]]) {
       await page.setViewportSize({ width, height });
+      if (width === 1366 && long) {
+        expect(await page.locator("h1").evaluate(h => parseFloat(getComputedStyle(h).fontSize))).toBeLessThan(52);
+      }
       await expect(options.last()).toBeInViewport({ ratio: 1 });
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     }

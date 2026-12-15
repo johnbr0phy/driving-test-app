@@ -25,7 +25,7 @@ import { states } from "@/data/states";
 import { createT, DMV_LANGUAGES, type Language } from "@/i18n";
 import { examBaseLanguage, examLandingPath, examLanguages, getExamByPath, getExamVariants } from "@/lib/exams";
 import { useTestLanguage } from "@/hooks/useTestLanguage";
-import { isDmvPath } from "@/lib/pageLanguage";
+import { isDmvLandingPath, isDmvPath } from "@/lib/pageLanguage";
 import { classExamHome } from "@/lib/classes";
 import { REGIONS, regionHomePath } from "@/lib/region";
 import { getCatalogEntry, type TestCatalogEntry } from "@/lib/testCatalog";
@@ -201,11 +201,14 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
     }
   }
 
+  const onLanding = !!exam && (path === examLandingPath(exam) || !!landingLang);
+  const landing = onLanding || (!!exam?.landingPath && path.startsWith(`${exam.landingPath}/`)) ||
+    path === examV2?.landingPath || isDmvLandingPath(path) || HOME_PATHS.has(path);
+
   // Languages: the DMV landing and a translated exam's landings switch by URL here.
   let languages: ReactNode = null;
   if (path === "/dmv-practice-test") languages = <LanguageSwitcher languages={DMV_LANGUAGES} />;
   if (exam) {
-    const onLanding = path === examLandingPath(exam) || !!landingLang;
     const langs = examLanguages(exam);
     if (onLanding && langs.length > 1) {
       const pageLang: Language = landingLang ?? examBaseLanguage(exam);
@@ -222,7 +225,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   return (
     <header className={searchHome ? "bg-white dark:bg-gray-950" : "border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"}>
       <div className="flex h-14 items-center gap-1.5 px-3 sm:gap-3 sm:px-6">
-        <BrandLockup />
+        <BrandLockup landing={landing} />
 
         {!chipTest && !classPill && (
           <nav aria-label="Site" className={`ml-1 flex self-stretch items-stretch ${rankChip ? "gap-3" : "gap-5"} sm:gap-6 text-sm font-semibold tracking-wide`}>

@@ -172,7 +172,7 @@ export default function OssscLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("osssc", 1)}
+                src={getTigerAsset("osssc", 3)}
                 alt="Tigertest government exam study tiger"
                 width={180}
                 height={180}

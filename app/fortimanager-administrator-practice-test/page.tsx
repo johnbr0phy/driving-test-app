@@ -206,7 +206,7 @@ export default function FortiManagerLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("fmgadmin", 1)}
+                src={getTigerAsset("fmgadmin", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

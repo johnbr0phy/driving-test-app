@@ -38,7 +38,7 @@ export function ExamLandingHero({
       tryQuestion={q}
       tryRich={tryRichNodes(q)}
       first={q ? {
-        mascot: getTigerAsset(q.examId, 1),
+        mascot: getTigerAsset(q.examId, 3),
         topic: questionTopic(q, props.lang),
         facts: tryFrom ? "#state-facts" : "#exam-facts",
       } : undefined}

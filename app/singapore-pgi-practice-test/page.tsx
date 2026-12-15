@@ -190,7 +190,7 @@ export default function SingaporePgiLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("sgpgi", 1)}
+                src={getTigerAsset("sgpgi", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

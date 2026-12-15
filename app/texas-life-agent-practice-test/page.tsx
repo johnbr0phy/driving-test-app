@@ -180,7 +180,7 @@ export default function TxlifeonlyLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("txlifeonly", 1)}
+                src={getTigerAsset("txlifeonly", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

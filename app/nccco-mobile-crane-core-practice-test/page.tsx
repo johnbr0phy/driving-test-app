@@ -177,7 +177,7 @@ export default function NcccoLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("nccco", 1)}
+                src={getTigerAsset("nccco", 3)}
                 alt="Tigertest construction safety tiger"
                 width={180}
                 height={180}

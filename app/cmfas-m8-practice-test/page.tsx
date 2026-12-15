@@ -163,7 +163,7 @@ export default function CmfasM8LandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("sgm8", 1)}
+                src={getTigerAsset("sgm8", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

@@ -181,7 +181,7 @@ export default function Hklesfi7LandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("hklesfi7", 1)}
+                src={getTigerAsset("hklesfi7", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

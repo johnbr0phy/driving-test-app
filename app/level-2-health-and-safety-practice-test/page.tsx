@@ -190,7 +190,7 @@ export default function Level2HealthSafetyLandingPage() {
             </div>
             <div className="flex-shrink-0">
               <Image
-                src={getTigerAsset("ukhs2", 1)}
+                src={getTigerAsset("ukhs2", 3)}
                 alt="Tigertest mascot"
                 width={180}
                 height={180}

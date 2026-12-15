@@ -2,6 +2,9 @@
 // The marker script runs while the static HTML is being parsed. Next.js client
 // navigation skips inline scripts, so applyLandingLayout also runs before paint.
 const ARM_KEY = "tigertest-answer-first-1";
+// Measure the actual heading, including the translated name and year.
+// The short name passed to the CTA can be just an exam code.
+const LONG_HEADING = 52;
 const PREVIEW_PARAM = "layoutTest";
 export const LANDING_LAYOUT_DOC = "analytics/answerFirst1";
 export const LAYOUT_SCREENS = ["mobile", "desktop"] as const;
@@ -20,6 +23,8 @@ export const LANDING_LAYOUT_SCRIPT = `(function () {
     if (!CSS.supports("selector(:has(*))")) return;
     var preview = new URLSearchParams(location.search).get("${PREVIEW_PARAM}");
     var marker = document.currentScript;
+    var heading = marker.parentElement && marker.parentElement.querySelector(":scope > h1");
+    if (heading && heading.textContent.trim().length >= ${LONG_HEADING}) marker.dataset.longHeading = "";
     if (preview === "a" || preview === "b") {
       marker.dataset.landingLayout = preview;
       return;
@@ -42,6 +47,8 @@ export function layoutPreview() {
 export function applyLandingLayout(marker: HTMLScriptElement): LayoutArm | null {
   try {
     if (!CSS.supports("selector(:has(*))")) return null;
+    const heading = marker.parentElement?.querySelector(":scope > h1");
+    if (heading) marker.toggleAttribute("data-long-heading", (heading.textContent?.trim().length ?? 0) >= LONG_HEADING);
     const preview = layoutPreview();
     if (preview) {
       marker.dataset.landingLayout = preview;

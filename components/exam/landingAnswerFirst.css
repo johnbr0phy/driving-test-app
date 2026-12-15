@@ -199,3 +199,25 @@
   [data-landing-layout="b"] ~ .try-card .try-options { gap: 8px; margin-top: 12px; }
   [data-landing-layout="b"] ~ .try-card .try-options button { min-height: 49px; padding: 8px 10px; gap: 8px; }
 }
+
+/* Long exam names take one smaller type size. Keep every word and the year. */
+.text-center:has(> [data-landing-layout="a"][data-long-heading]) > h1 {
+  font-size: 2rem;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+@media (min-width: 768px) {
+  .text-center:has(> [data-landing-layout="a"][data-long-heading]) > h1 { font-size: 2.625rem; }
+}
+@media (min-width: 1024px) {
+  .text-center:has(> [data-landing-layout="a"][data-long-heading]) > h1 { font-size: 3.25rem; }
+}
+.text-center:has(> [data-landing-layout="b"][data-long-heading]):not(:has(> [data-resume])) > h1 {
+  font-size: clamp(34px, 3.7vw, 52px);
+}
+@media (max-width: 840px) {
+  .text-center:has(> [data-landing-layout="b"][data-long-heading]):not(:has(> [data-resume])) > h1 {
+    font-size: clamp(20px, 5.55vw, 28px);
+  }
+}

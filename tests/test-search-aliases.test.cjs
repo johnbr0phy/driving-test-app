@@ -1178,6 +1178,9 @@ const CASES = [
   ["lattice boom crane", "US", "ncccolattice"],
   ["telescopic boom crane", "US", "ncccotelescopic"],
   ["crane certification", "US", "nccco"],
+  ["american civics", "US", "civics"],
+  ["psira edc", "ZA", "zapsira"],
+  ["psira edc", "US", "zapsira"],
 ];
 
 for (const [q, region, id] of CASES) {

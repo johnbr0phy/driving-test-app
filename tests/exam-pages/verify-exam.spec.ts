@@ -27,6 +27,7 @@ const BLOCKED = /Failed to load resource|net::ERR_FAILED|ERR_BLOCKED_BY_CLIENT/;
  * It is logged as a GitHub warning, not counted. Any other hydration mismatch still fails.
  */
 function knownLayoutMismatch(message: string): boolean {
+  if (process.env.BASE_URL) return false; // scratch live run: count every error
   return /^Hydration failed/.test(message) && message.includes("<RootLayout>") && /<SyncNotice>\s*\n\s*\+\s*<Suspense fallback=\{null\}>/.test(message);
 }
 
@@ -46,8 +47,10 @@ test.beforeEach(async ({ page }) => {
   // The local dev server only. Accounts, payments, analytics and every other site are cut off.
   await page.route("**/*", (route) => {
     const url = new URL(route.request().url());
-    if (url.hostname !== "127.0.0.1") return route.abort();
-    if (url.pathname.startsWith("/api/")) return route.fulfill({ json: {} });
+    const host = new URL(process.env.BASE_URL ?? "http://127.0.0.1").hostname;
+    if (url.hostname !== host) return route.abort();
+    // No writes to the live site: API calls and Vercel analytics get an empty answer.
+    if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/_vercel/")) return route.fulfill({ json: {} });
     return route.continue();
   });
   await page.addInitScript(() => {

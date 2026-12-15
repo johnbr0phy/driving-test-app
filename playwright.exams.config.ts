@@ -12,11 +12,11 @@ export default defineConfig({
   outputDir: "test-results/exam-pages",
   reporter: [["list"]],
   use: {
-    baseURL: "http://127.0.0.1:3101",
+    baseURL: process.env.BASE_URL ?? "http://127.0.0.1:3101",
     headless: true,
     viewport: { width: 390, height: 844 },
     launchOptions: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE } : {},
     trace: "retain-on-failure",
   },
-  webServer: { command: "npm run dev -- --hostname 127.0.0.1 --port 3101", url: "http://127.0.0.1:3101", reuseExistingServer: !process.env.CI, timeout: 180_000 },
+  webServer: process.env.BASE_URL ? undefined : { command: "npm run dev -- --hostname 127.0.0.1 --port 3101", url: "http://127.0.0.1:3101", reuseExistingServer: !process.env.CI, timeout: 180_000 },
 });

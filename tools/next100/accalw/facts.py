@@ -50,7 +50,7 @@ _ROWS = [
     ("LEG", "condition", T_TRI, "Under the UNCITRAL Model Law, a court must refer the parties to arbitration if a party asks no later than when it submits its first statement on the substance of the dispute.", ML + " art 8"),
     ("LEG", "number", T_TRI, "Under the UNCITRAL Model Law, the tribunal has three arbitrators if the parties have not agreed the number.", ML + " art 10"),
     ("LEG", "sequence", T_TRI, "Under the UNCITRAL Model Law default for a three-member tribunal, each party appoints one arbitrator and those two appoint the third.", ML + " art 11"),
-    ("LEG", "number", T_TRI, "Under the UNCITRAL Model Law, if a party does not appoint its arbitrator within 30 days of the other party's request, the court or other named authority appoints on request.", ML + " art 11"),
+    ("LEG", "number", T_TRI, "Under the UNCITRAL Model Law, under the default for a three-member tribunal, if a party does not appoint its arbitrator within 30 days of receiving the other party's request, the court or other named authority appoints on request.", ML + " art 11"),
     ("LEG", "condition", T_TRI, "Under the UNCITRAL Model Law, a party may challenge an arbitrator it appointed itself only for reasons it learns of after the appointment.", ML + " art 12"),
     ("LEG", "number", T_TRI, "Under the UNCITRAL Model Law default, a party sends its written reasons for challenging an arbitrator to the tribunal within 15 days of learning of the tribunal's constitution or of the grounds.", ML + " art 13"),
     ("LEG", "rule", T_TRI, "Under the UNCITRAL Model Law, the tribunal may rule on its own jurisdiction, and a decision that the main contract is void does not by itself make the arbitration clause invalid.", ML + " art 16"),
@@ -82,7 +82,7 @@ _ROWS = [
     ("SAL", "rule", T_FRM, "Under the CISG, an acceptance takes effect when the indication of assent reaches the offeror, not when it is sent, and silence alone is not acceptance.", CISG + " art 18"),
     ("SAL", "condition", T_FRM, "Under the CISG, a reply that changes the price, payment, quality, quantity, delivery, liability or dispute settlement terms is a rejection and a counter-offer.", CISG + " art 19"),
     ("SAL", "condition", T_FRM, "Under the CISG, a reply with additions that do not materially alter the offer is an acceptance unless the offeror objects without undue delay.", CISG + " art 19(2)"),
-    ("SAL", "condition", T_FRM, "Under the CISG, a late acceptance is still effective if the offeror tells the offeree so without delay.", CISG + " art 21"),
+    ("SAL", "condition", T_FRM, "Under the CISG, a late acceptance is still effective if the offeror tells the offeree so without delay; where a letter shows it was sent in time and only a delay in transmission made it late, it is effective unless the offeror objects without delay.", CISG + " art 21"),
     ("SAL", "definition", T_RSK, "Under the CISG, a breach is fundamental if it substantially deprives the other party of what it was entitled to expect under the contract, unless that result was not foreseeable.", CISG + " art 25"),
     ("SAL", "rule", T_RSK, "Under the CISG, a declaration that the contract is avoided is effective only if it is made by notice to the other party.", CISG + " art 26"),
     ("SAL", "rule", T_FRM, "Under the CISG, a contract may be modified or ended by the mere agreement of the parties.", CISG + " art 29"),
@@ -97,7 +97,7 @@ _ROWS = [
     ("SAL", "rule", T_SEL, "Under the CISG, the buyer may reduce the price in proportion to the lower value of non-conforming goods, whether or not the price has already been paid.", CISG + " art 50"),
     ("SAL", "rule", T_SEL, "Under the CISG, a buyer that takes delivery of a quantity greater than the contract provides must pay for the excess at the contract rate.", CISG + " art 52"),
     ("SAL", "rule", T_BUY, "Under the CISG, if a valid contract does not fix the price, the price is the one generally charged for such goods when the contract was concluded.", CISG + " art 55"),
-    ("SAL", "rule", T_BUY, "Under the CISG, if no place of payment is agreed, the buyer pays at the seller's place of business.", CISG + " art 57"),
+    ("SAL", "rule", T_BUY, "Under the CISG, if no other place of payment is agreed and payment is not to be made against the handing over of the goods or of documents, the buyer pays at the seller's place of business.", CISG + " art 57"),
     ("SAL", "condition", T_BUY, "Under the CISG, the buyer is not bound to pay the price until it has had an opportunity to examine the goods, unless the agreed delivery or payment procedure is inconsistent with that.", CISG + " art 58"),
     ("SAL", "rule", T_BUY, "Under the CISG, the buyer must pay the price on the due date without any request or formality from the seller.", CISG + " art 59"),
     ("SAL", "condition", T_BUY, "Under the CISG, a seller may avoid the contract if the buyer does not pay or take delivery within the additional period the seller fixed.", CISG + " art 64"),
@@ -106,7 +106,7 @@ _ROWS = [
     ("SAL", "rule", T_RSK, "Under the CISG, risk in goods sold while in transit generally passes to the buyer when the contract is concluded.", CISG + " art 68"),
     ("SAL", "rule", T_RSK, "Under the CISG, loss of or damage to the goods after risk has passed does not release the buyer from paying the price, unless it is due to an act or omission of the seller.", CISG + " art 66"),
     ("SAL", "condition", T_RSK, "Under the CISG, a party may suspend performance if, after the contract is made, it becomes apparent the other party will not perform a substantial part of its obligations; it must give notice at once and continue if adequate assurance is given.", CISG + " art 71"),
-    ("SAL", "condition", T_RSK, "Under the CISG, a fundamental breach in respect of one instalment allows the other party to avoid the contract for that instalment only.", CISG + " art 73"),
+    ("SAL", "condition", T_RSK, "Under the CISG, a fundamental breach in respect of one instalment allows the other party to avoid the contract for that instalment; it may avoid for future instalments only with good grounds to expect a fundamental breach of them, and a buyer may also avoid for other deliveries only where they are interdependent.", CISG + " art 73"),
     ("SAL", "rule", T_RSK, "Under the CISG, damages equal the loss caused by the breach, including loss of profit, but cannot exceed the loss the party in breach foresaw or ought to have foreseen when the contract was made.", CISG + " art 74"),
     ("SAL", "rule", T_RSK, "Under the CISG, a party that fails to take reasonable steps to mitigate its loss has its damages reduced by the amount that should have been mitigated.", CISG + " art 77"),
     ("SAL", "condition", T_RSK, "Under the CISG, an impediment beyond a party's control protects it only from a claim for damages; the other party keeps its other rights.", CISG + " art 79"),
@@ -153,7 +153,7 @@ _ROWS = [
     # ---------- ORG: agency, partnerships, companies, formation ----------
     ("ORG", "condition", T_AGY, "Apparent authority arises from the principal's own words or conduct that lead a third party reasonably to believe the agent has authority, such as failing to tell customers that the agent's authority has ended.", "Fundamentals of Business Law ch 15"),
     ("ORG", "rule", T_AGY, "A principal that ratifies an unauthorised contract must adopt the whole contract and cannot ratify only part of it.", "Fundamentals of Business Law ch 15"),
-    ("ORG", "condition", T_AGY, "An agent who contracts for a disclosed principal within its authority is not personally liable on the contract, but an agent who exceeds its authority is personally liable unless the principal ratifies.", "Fundamentals of Business Law ch 15"),
+    ("ORG", "condition", T_AGY, "An agent who contracts for a disclosed principal within its authority is not personally liable on the contract, but an agent who contracts with neither actual nor apparent authority is personally liable unless the principal ratifies.", "Fundamentals of Business Law ch 15"),
     ("ORG", "rule", T_AGY, "Where an agent acts with actual authority for an undisclosed principal, the third party may recover from either the agent or the principal.", "Fundamentals of Business Law ch 15"),
     ("ORG", "rule", T_AGY, "The death of the principal or the agent ends the agency automatically, even if the other party does not know of it.", "eCampusOntario business law, agency"),
     ("ORG", "condition", T_AGY, "Under the UK Partnership Act 1890, a partner's act in the usual course of the firm's business binds the firm unless the partner has no authority and the third party knows this or does not believe the person is a partner.", PA + " s 5"),
@@ -191,7 +191,7 @@ _ROWS = [
     ("ORG", "rule", T_CON, "Under the UK Companies Act 2006, a company's objects are unrestricted unless its articles specifically restrict them.", CA + " s 31"),
     ("ORG", "rule", T_CON, "Under the UK Companies Act 2006, the constitution binds the company and its members as if each had covenanted to observe it.", CA + " s 33"),
     ("ORG", "number", T_CON, "Under the UK Companies Act 2006, the Secretary of State may direct a company to change a name that is too like an existing registered name within twelve months of its registration.", CA + " ss 67-68"),
-    ("ORG", "rule", T_CON, "Under the UK Companies Act 2006, a company may change its name by special resolution or by any other means provided for in its articles.", CA + " s 77"),
+    ("ORG", "rule", T_CON, "Under the UK Companies Act 2006, a company may choose to change its name by special resolution or by any other means provided for in its articles; the Act lists other routes, such as a court order, that are not the company's own choice.", CA + " s 77"),
     ("ORG", "rule", T_CON, "Under the UK Companies Act 2006, a change of company name takes effect from the date the new certificate of incorporation is issued and does not affect the company's rights, obligations or legal proceedings.", CA + " s 81"),
 
     # ---------- CAP: capital and financing ----------
@@ -265,7 +265,7 @@ _ROWS = [
     ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, members holding at least 5% of the paid-up voting capital can require the directors to call a general meeting.", CA + " s 303"),
     ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, directors required by members to call a general meeting must call it within 21 days, to be held not more than 28 days after the notice.", CA + " s 304"),
     ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, a general meeting needs at least 14 days' notice, except a public company's annual general meeting, which needs at least 21 days.", CA + " s 307"),
-    ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, a general meeting of a private company may be held on short notice if members holding 90% of the voting shares agree, and a public company's general meeting (other than its AGM) needs 95%.", CA + " s 307"),
+    ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, a general meeting of a private company may be held on short notice if a majority in number of the members, together holding at least 90% of the voting shares (or a higher figure up to 95% set by the articles), agree, and a public company's general meeting (other than its AGM) needs 95%.", CA + " s 307"),
     ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, two qualifying persons are a quorum at a general meeting, or one if the company has only one member, subject to the articles.", CA + " s 318"),
     ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, the articles cannot stop a poll being demanded by at least five members with the right to vote or by members holding 10% of the voting rights.", CA + " s 321"),
     ("MGT", "number", T_MTG, "Under the UK Companies Act 2006, a public company must hold its annual general meeting within six months of its accounting reference date; a private company that is not traded need not hold one.", CA + " s 336"),
@@ -290,7 +290,7 @@ _ROWS = [
     ("INS", "sequence", T_LIQ, "Under the UK Insolvency Act 1986, the expenses of the winding up are paid before preferential debts, and ordinary preferential debts are paid before secondary preferential debts.", IA + " s 175"),
     ("INS", "sequence", T_ADM, "Under the UK Insolvency Act 1986, an administrator must first aim to rescue the company as a going concern, then to get a better result for creditors as a whole than a winding up, and only last to realise property to pay secured or preferential creditors.", IA + " Sch B1 para 3"),
     ("INS", "role", T_ADM, "Under the UK Insolvency Act 1986, an administrator can be appointed by the court, by the holder of a qualifying floating charge, or by the company or its directors.", IA + " Sch B1 paras 10-22"),
-    ("INS", "condition", T_ADM, "Under the UK Insolvency Act 1986, the court may make an administration order only if the company is or is likely to become unable to pay its debts and the order is reasonably likely to achieve the purpose of administration.", IA + " Sch B1 para 11"),
+    ("INS", "condition", T_ADM, "Under the UK Insolvency Act 1986, on an application by the company or its directors the court may make an administration order only if the company is or is likely to become unable to pay its debts and the order is reasonably likely to achieve the purpose of administration; on a qualifying floating charge holder's application it need not find inability to pay.", IA + " Sch B1 para 11"),
     ("INS", "number", T_ADM, "Under the UK Insolvency Act 1986, a company or its directors must give at least five business days' written notice of their intention to appoint an administrator to any holder of a qualifying floating charge.", IA + " Sch B1 para 26"),
     ("INS", "rule", T_ADM, "Under the UK Insolvency Act 1986, while a company is in administration no resolution or order may be made to wind it up, and a creditor needs the administrator's consent or the court's permission to enforce security.", IA + " Sch B1 paras 42-43"),
     ("INS", "role", T_ADM, "Under the UK Insolvency Act 1986, an administrator is an officer of the court and must be a qualified insolvency practitioner.", IA + " Sch B1 paras 5-6"),
@@ -305,7 +305,7 @@ _ROWS = [
     ("CRI", "rule", T_INS, "Under the UK Financial Services Act 2012, it is an offence intentionally to create a false or misleading impression of the market in, or the price or value of, investments in order to induce another person to deal.", "FS Act 2012 s 90"),
     ("CRI", "rule", T_MLD, "Under the UK Proceeds of Crime Act 2002, the three principal money laundering offences are concealing criminal property, becoming concerned in an arrangement that helps another keep or use it, and acquiring, using or possessing it.", "POCA 2002 ss 327-329"),
     ("CRI", "condition", T_MLD, "Under the UK Proceeds of Crime Act 2002, a person working in the regulated sector commits an offence by not reporting as soon as practicable when they have reasonable grounds to suspect money laundering, even without actual suspicion.", "POCA 2002 s 330"),
-    ("CRI", "role", T_MLD, "Under the UK Proceeds of Crime Act 2002, staff in the regulated sector report suspicions to the firm's nominated officer, who decides whether to report to the National Crime Agency.", "POCA 2002 ss 330-331; ACCA MLR article"),
+    ("CRI", "role", T_MLD, "Under the UK Proceeds of Crime Act 2002, staff in the regulated sector report suspicions inside the firm to its nominated officer (the Act also allows disclosure to a person authorised by the National Crime Agency), who decides whether to report to the National Crime Agency.", "POCA 2002 ss 330-331; ACCA MLR article"),
     ("CRI", "condition", T_MLD, "Under the UK Proceeds of Crime Act 2002, it is a defence to acquiring, using or possessing criminal property that the person gave adequate consideration for it.", "POCA 2002 s 329"),
     ("CRI", "number", T_MLD, "Under the UK Money Laundering Regulations 2017, a firm must keep its customer due diligence records for five years.", "ACCA MLR 2017 article (reg 40)"),
     ("CRI", "condition", T_MLD, "Under the UK Money Laundering Regulations 2017, enhanced due diligence is required for politically exposed persons, clients in high-risk third countries, and complex or unusually large transactions with no apparent purpose.", "ACCA MLR 2017 article (reg 33)"),
@@ -325,7 +325,9 @@ _ROWS = [
 
 # Cut by the fact gate on 2026-12-15 (outside the LW-GLO outcomes, common sense or a repeat).
 # Ids stay positional, so cut rows keep their place and are skipped here.
-CUT = {"F003", "F045", "F060", "F100", "F102", "F146", "F169", "F268"}
+# F141 cut by the source check on 2026-12-15: it rests on Companies Act 2006 s 22(2), and s 22 is
+# only partly in force (s 22(2) is understood never to have been commenced).
+CUT = {"F003", "F045", "F060", "F100", "F102", "F141", "F146", "F169", "F268"}
 
 FACTS = []
 TOPICS = {}

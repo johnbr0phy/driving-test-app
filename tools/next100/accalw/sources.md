@@ -39,6 +39,7 @@ ACCA's redesigned qualification brings Business Law (K3 GLO), examined from July
   - Part 5 chapter 5 change of name https://www.legislation.gov.uk/ukpga/2006/46/part/5/chapter/5 (ss 77 to 81)
   - Part 13 chapter 4 AGMs https://www.legislation.gov.uk/ukpga/2006/46/part/13/chapter/4 (ss 336 to 340)
   - Part 18 chapter 6 treasury shares https://www.legislation.gov.uk/ukpga/2006/46/part/18/chapter/6 (ss 724 to 730)
+  - Section 22 entrenched provisions https://www.legislation.gov.uk/ukpga/2006/46/section/22 re-read 2026-12-15 for the source check. Its commencement note reads "S. 22 partly in force": in force for specified purposes from 1 October 2009 (S.I. 2008/2860 art 3(c)). Section 22(2) (entrenchment only on formation or with all members' agreement) is understood never to have been commenced, so fact F141 is cut and question ORG-031 now rests on F145 (s 33).
 - Insolvency Act 1986 (UK), revised text on legislation.gov.uk, fetched 2026-12-15:
   - Part IV chapter II voluntary winding up https://www.legislation.gov.uk/ukpga/1986/45/part/IV/chapter/II (ss 84 to 90)
   - Part IV chapter IV creditors' voluntary winding up https://www.legislation.gov.uk/ukpga/1986/45/part/IV/chapter/IV (ss 97 to 103)
@@ -93,4 +94,4 @@ ACCA's redesigned qualification brings Business Law (K3 GLO), examined from July
 - Pass mark 50% as ACCA states it; passPct 50.
 
 ## Fact sheet
-facts.py holds 268 facts (LEG 27, SAL 52, PAY 27, ORG 42, CAP 34, MGT 41, INS 20, CRI 25) and topics.json holds 27 topics. Company, insolvency and crime facts name the UK Act they come from.
+facts.py holds 268 facts (LEG 27, SAL 52, PAY 27, ORG 42, CAP 34, MGT 41, INS 20, CRI 25) and topics.json holds 27 topics. Company, insolvency and crime facts name the UK Act they come from. Of those rows, 9 are cut (F141 by the source check on 2026-12-15), so 259 are in use (LEG 26, SAL 50, PAY 25, ORG 40, CAP 33, MGT 41, INS 20, CRI 24).

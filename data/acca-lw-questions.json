@@ -130,14 +130,14 @@
     "state": "ALL",
     "questionId": "ACCALW-LEG-010",
     "category": "accalwLegal",
-    "question": "Under the UNCITRAL Model Law, how long has a party to appoint its arbitrator before the court may be asked to?",
+    "question": "Under the UNCITRAL Model Law default for a three-member tribunal, how long after receiving the other party's request has a party to appoint its arbitrator before the court may be asked to?",
     "optionA": "15 days",
     "optionB": "30 days",
     "optionC": "20 days",
     "optionD": "60 days",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "If a party does not appoint its arbitrator within 30 days of the other party's request, the court or other named authority appoints on request."
+    "explanation": "By default, for a three-member tribunal, if a party does not appoint its arbitrator within 30 days of receiving the other party's request, the court or other named authority appoints on request."
   },
   {
     "type": "ACCALW",
@@ -361,7 +361,7 @@
     "optionD": "Wheat sold to a flour miller",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The CISG does not apply to sales of electricity. Its other exclusions are goods bought for personal, family or household use, auction sales, and sales of ships, aircraft or securities."
+    "explanation": "The CISG does not apply to sales of electricity. Its other exclusions include goods bought for personal, family or household use, auction sales, and sales of ships, aircraft or securities."
   },
   {
     "type": "ACCALW",
@@ -480,14 +480,14 @@
     "state": "ALL",
     "questionId": "ACCALW-SAL-011",
     "category": "accalwSales",
-    "question": "Under the CISG, an acceptance arrives late. What makes it effective all the same?",
+    "question": "Under the CISG, an offeree sends its acceptance after the time fixed, so it arrives late. What makes it effective all the same?",
     "optionA": "The offeree sends a second acceptance",
     "optionB": "The offeror stays silent for a reasonable time",
     "optionC": "The offeror tells the offeree so without delay",
     "optionD": "The offeree pays the price at once",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A late acceptance is still effective if the offeror tells the offeree so without delay."
+    "explanation": "A late acceptance is still effective if the offeror tells the offeree so without delay. Where a letter shows it was sent in time and only a delay in transmission made it late, it is effective unless the offeror objects without delay."
   },
   {
     "type": "ACCALW",
@@ -536,14 +536,14 @@
     "state": "ALL",
     "questionId": "ACCALW-SAL-015",
     "category": "accalwSales",
-    "question": "Under the CISG, the third of ten deliveries is a fundamental breach that does not affect the other deliveries. What may the buyer avoid?",
+    "question": "Under the CISG, the third of ten deliveries is a fundamental breach. It gives no grounds to expect a breach of later deliveries, and the deliveries are not interdependent. What may the buyer avoid?",
     "optionA": "The whole contract",
     "optionB": "The third and all later deliveries",
     "optionC": "The third delivery",
     "optionD": "No delivery, though it may claim damages",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A fundamental breach in respect of one instalment allows the other party to avoid the contract for that instalment only."
+    "explanation": "A fundamental breach in respect of one instalment allows the other party to avoid the contract for that instalment. It may avoid for future instalments only with good grounds to expect a fundamental breach of them, and a buyer may also avoid for other deliveries only where they are interdependent."
   },
   {
     "type": "ACCALW",
@@ -739,7 +739,7 @@
     "optionD": "Port of shipment",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "If no place of payment is agreed, the buyer pays at the seller's place of business."
+    "explanation": "If no other place of payment is agreed and payment is not to be made against the handing over of the goods or of documents, the buyer pays at the seller's place of business. Payment against handing over is made where the handing over takes place."
   },
   {
     "type": "ACCALW",
@@ -1096,14 +1096,14 @@
     "state": "ALL",
     "questionId": "ACCALW-ORG-003",
     "category": "accalwOrganisations",
-    "question": "An agent exceeds its authority when contracting for a disclosed principal, and the principal does not ratify. Who is personally liable?",
+    "question": "An agent with neither actual nor apparent authority contracts for a disclosed principal, and the principal does not ratify. Who is personally liable?",
     "optionA": "The principal",
     "optionB": "Agent and principal jointly",
     "optionC": "The agent",
     "optionD": "Nobody, as the contract is void",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An agent who exceeds its authority is personally liable unless the principal ratifies. An agent acting within its authority for a disclosed principal is not personally liable."
+    "explanation": "An agent who contracts with neither actual nor apparent authority is personally liable unless the principal ratifies. An agent acting within its authority for a disclosed principal is not personally liable."
   },
   {
     "type": "ACCALW",
@@ -1488,14 +1488,14 @@
     "state": "ALL",
     "questionId": "ACCALW-ORG-031",
     "category": "accalwOrganisations",
-    "question": "Under the UK Companies Act 2006, after formation, how can a provision for entrenchment be put in the articles?",
-    "optionA": "Special resolution",
-    "optionB": "A 90% majority of the members",
-    "optionC": "Agreement of all the members",
-    "optionD": "Resolution of the directors",
+    "question": "Under the UK Companies Act 2006, whom does a company's constitution bind as if each had covenanted to observe it?",
+    "optionA": "The company and its directors",
+    "optionB": "The company and its creditors",
+    "optionC": "The company and its members",
+    "optionD": "The members and the directors",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Provision for entrenchment can be put in the articles only on formation or by an amendment agreed to by all the members."
+    "explanation": "The constitution binds the company and its members as if each had covenanted to observe it. It does not bind directors as such, or outsiders such as creditors."
   },
   {
     "type": "ACCALW",
@@ -1544,14 +1544,14 @@
     "state": "ALL",
     "questionId": "ACCALW-ORG-035",
     "category": "accalwOrganisations",
-    "question": "Under the UK Companies Act 2006, apart from a special resolution, how may a company change its name?",
+    "question": "Under the UK Companies Act 2006, apart from a special resolution, by what means of its own choosing may a company change its name?",
     "optionA": "By ordinary resolution in every case",
     "optionB": "By the directors' notice to the registrar",
     "optionC": "By any other means its articles provide",
     "optionD": "By an order of the court",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A company may change its name by special resolution or by any other means provided for in its articles."
+    "explanation": "A company may choose to change its name by special resolution or by any other means provided for in its articles. The Act also lists routes that are not its own choice, such as a court order."
   },
   {
     "type": "ACCALW",
@@ -2286,14 +2286,14 @@
     "state": "ALL",
     "questionId": "ACCALW-MGT-024",
     "category": "accalwManagement",
-    "question": "Under the UK Companies Act 2006, members holding what share of the voting shares must agree to a private company's general meeting on short notice?",
+    "question": "Under the UK Companies Act 2006, where the articles set no higher percentage, a majority in number of members holding what share of the voting shares must agree to a private company's general meeting on short notice?",
     "optionA": "75%",
     "optionB": "95%",
     "optionC": "100%",
     "optionD": "90%",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A general meeting of a private company may be held on short notice if members holding 90% of the voting shares agree. A public company's general meeting, other than its AGM, needs 95%."
+    "explanation": "A general meeting of a private company may be held on short notice if a majority in number of the members, together holding at least 90% of the voting shares, agree. Its articles may raise that figure up to 95%. A public company's general meeting, other than its AGM, needs 95%."
   },
   {
     "type": "ACCALW",
@@ -2538,14 +2538,14 @@
     "state": "ALL",
     "questionId": "ACCALW-INS-014",
     "category": "accalwInsolvency",
-    "question": "Under the UK Insolvency Act 1986, what must the court find about the company's finances before it makes an administration order?",
+    "question": "Under the UK Insolvency Act 1986, a company or its directors apply for an administration order. What must the court find about the company's finances before it makes the order?",
     "optionA": "It has already stopped trading and dismissed its staff",
     "optionB": "It is or is likely to become unable to pay its debts",
     "optionC": "It has a court judgment debt that is still unpaid",
     "optionD": "It faces a winding-up petition from a creditor",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The court may make an administration order only if the company is or is likely to become unable to pay its debts and the order is reasonably likely to achieve the purpose of administration."
+    "explanation": "On an application by the company or its directors, the court may make an administration order only if the company is or is likely to become unable to pay its debts and the order is reasonably likely to achieve the purpose of administration. On a qualifying floating charge holder's application the court need not find inability to pay."
   },
   {
     "type": "ACCALW",
@@ -2664,14 +2664,14 @@
     "state": "ALL",
     "questionId": "ACCALW-CRI-007",
     "category": "accalwCrime",
-    "question": "Under the UK Proceeds of Crime Act 2002, to whom do staff of a regulated firm report suspected money laundering?",
-    "optionA": "National Crime Agency directly",
-    "optionB": "Firm's external auditor",
+    "question": "Under the UK Proceeds of Crime Act 2002, who inside a regulated firm receives staff reports of suspected money laundering?",
+    "optionA": "Firm's managing director",
+    "optionB": "Firm's internal auditor",
     "optionC": "Firm's nominated officer",
-    "optionD": "Client's bank",
+    "optionD": "Firm's company secretary",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Staff in the regulated sector report suspicions to the firm's nominated officer, who decides whether to report to the National Crime Agency."
+    "explanation": "Inside a regulated firm, staff report suspicions to the firm's nominated officer, who decides whether to report to the National Crime Agency."
   },
   {
     "type": "ACCALW",

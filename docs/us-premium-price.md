@@ -10,6 +10,12 @@ Premium remains a single purchase. There is no change to access. This test is **
 
 Only visitors on eligible US web pages with analytics permitted can join. The price API uses the IP country. Other countries, even those that use USD, gifts, native shells, passive upgrade pages, children's pages, class or quiz members, test browsers, bots and internal accounts remain outside the experiment. Existing entitlements, including free school access, are unchanged.
 
+## Results in Admin
+
+Open [Admin > Ops > A/B tests](https://www.tigertest.io/admin?tab=ops&view=ab) and look under Running. The US Premium price card uses the same report as the command below. The $16.99 comparison has its own version (`usPriceSplit2`) so it cannot pick up offers from earlier versions or the $9.99 baseline. The page gets aggregate numbers only. Refresh requests a fresh report.
+
+The first rows show browsers, purchases, refunds and net revenue so far. They include purchases during windows that are still open. The comparison below them counts only complete seven-day windows. A pending rate means there are no complete windows yet. Check any warnings about unmatched payments or different prices before comparing groups. After enrollment stops, the report moves to Ended A/B tests if anyone saw a price. Refunds and open windows can still change the results.
+
 ## How to check the baseline
 
 Use a private terminal with existing Firebase Admin read access to Firestore and Firebase Auth. These commands print aggregates only. Keep all output private and out of git.
@@ -47,4 +53,4 @@ Unset the flag and redeploy to end enrollment. Existing Stripe sessions can stil
 
 ## Public price copy
 
-The homepage, About, developer and quiz pages, DMV and exam FAQs, exam facts, translations and llms.txt name the US price through `usPremiumPriceText()` in `lib/pricing.ts`. It returns "$9.99" in every mode except `split`, where it returns "$9.99 or $16.99" in the copy's language. `next.config.ts` passes the mode to server and client bundles as `NEXT_PUBLIC_US_PRICE_SPLIT`, so the switch is still one variable and a rebuild. The structured US offer shows the same range as an AggregateOffer. Emails and admin text keep $9.99. New public copy that states the US price uses `usPremiumPriceText()`, not a literal.
+The homepage, About, developer and quiz pages, DMV and exam FAQs, exam facts, translations and llms.txt name the US price through `usPremiumPriceText()` in `lib/pricing.ts`. It returns "$9.99" in every mode except `split`, where it returns "$9.99 or $16.99" in the copy's language. `next.config.ts` passes the mode to server and client bundles as `NEXT_PUBLIC_US_PRICE_SPLIT`, so the switch is still one variable and a rebuild. The structured US offer shows the same range as an AggregateOffer. Emails keep $9.99. The admin price report shows both prices. New public copy that states the US price uses `usPremiumPriceText()`, not a literal.

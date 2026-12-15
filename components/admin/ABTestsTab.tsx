@@ -5,20 +5,21 @@ import { GuestPromptTestCard } from "@/components/admin/GuestPromptTestCard";
 import { PaywallExperimentCard } from "@/components/admin/PaywallExperimentCard";
 import { PaywallTestCard } from "@/components/admin/PaywallTestCard";
 import { TopPrepperTestCard } from "@/components/admin/TopPrepperTestCard";
+import { UsPremiumPriceCard } from "@/components/admin/UsPremiumPriceCard";
+import type { UsPremiumPriceReport } from "@/lib/server/usPremiumPriceReport";
 import type { ConversionPayload } from "@/lib/server/conversion";
 import type { PaywallExperimentReport } from "@/lib/server/paywallExperimentReport";
 import type { OpportunitiesPayload } from "@/lib/server/opportunities";
 
-// On the Ops page (?tab=ops&view=ab). The top prepper email holdout is the
-// one test still running; every paywall and sign-up test has ended and keeps
-// its final report in the folded archive below it.
+// Ops (?tab=ops&view=ab) keeps ended tests available below the running ones.
 export function ABTestsTab() {
+  const price = useAdminFetch<UsPremiumPriceReport>("/api/admin/us-premium-price");
   const opp = useAdminFetch<OpportunitiesPayload>("/api/admin/opportunities");
   const conv = useAdminFetch<ConversionPayload>("/api/admin/conversion");
   const applePay = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview?run=apple-pay");
   const preview = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview");
-  const refreshing = opp.refreshing || conv.refreshing || applePay.refreshing || preview.refreshing;
-  const updating = opp.updating || conv.updating || applePay.updating || preview.updating;
+  const refreshing = price.refreshing || opp.refreshing || conv.refreshing || applePay.refreshing || preview.refreshing;
+  const updating = price.updating || opp.updating || conv.updating || applePay.updating || preview.updating;
   const t = conv.data?.topPrepper;
 
   return (
@@ -26,6 +27,7 @@ export function ABTestsTab() {
       <TabHeader
         subtitle={`Every A/B test on the site: the running ones, then the ended ones folded away.${opp.data ? ` Updated ${fmtUpdated(opp.data.generatedAt)}.` : ""}`}
         onRefresh={() => {
+          void price.reload(true);
           void opp.reload(true);
           void conv.reload(true);
           void applePay.reload(true);
@@ -36,16 +38,27 @@ export function ABTestsTab() {
       />
       {/* Running: shown open. */}
       <h2 className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-2">Running</h2>
+      {price.loading && <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the US Premium price test...</div>}
+      {price.error && <p role="alert" className="mb-3 text-sm text-red-600 dark:text-red-400">Could not update US Premium prices. {price.error}</p>}
+      {price.data?.running && <UsPremiumPriceCard report={price.data} />}
       {conv.loading ? (
         <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the top prepper email test...</div>
       ) : t && (t.sent > 0 || t.holdout > 0) ? (
         <TopPrepperTestCard t={t} />
-      ) : (
+      ) : !price.loading && !price.error && !price.data?.running && !conv.error ? (
         <p className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>No test is running.</p>
-      )}
+      ) : null}
 
       {/* Ended: each one folded away, kept for its final numbers. */}
       <h2 className="text-sm font-semibold text-gray-900 dark:text-gray-50 mt-6 mb-2">Ended A/B tests</h2>
+      {price.data && !price.data.running && price.data.firstExposureAt && (
+        <details className="mb-3 sm:mb-4">
+          <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
+            US Premium price (ended)
+          </summary>
+          <div className="mt-2"><UsPremiumPriceCard report={price.data} /></div>
+        </details>
+      )}
       <details className="mb-3 sm:mb-4">
         <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
           Classic vs John with Apple Pay (ended)

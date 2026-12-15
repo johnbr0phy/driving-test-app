@@ -10,9 +10,12 @@ function sales() {
   return { settledPurchases: 0, fullyRefunded: 0, grossCents: 0, refundsCents: 0, netCents: 0 };
 }
 
+function internalBuyer(p: Row, internal: Set<string>) {
+  return isInternalEmail(typeof p.email === "string" ? p.email : null) || internal.has(String(p.userId));
+}
+
 function proceeds(p: Row, internal: Set<string>) {
-  if (p.gift || p.country !== "US" || p.currency !== "usd" ||
-      isInternalEmail(typeof p.email === "string" ? p.email : null) || internal.has(String(p.userId)) ||
+  if (p.gift || p.country !== "US" || p.currency !== "usd" || internalBuyer(p, internal) ||
       !["succeeded", "partially_refunded", "refunded"].includes(String(p.status)) ||
       typeof p.amount !== "number" || !Number.isSafeInteger(p.amount) || p.amount <= 0) return null;
   const refunded = p.status === "refunded" ? p.amount : typeof p.refundedCents === "number" ? p.refundedCents : 0;
@@ -52,20 +55,30 @@ export function priceReport(
 ) {
   const cohort = (priceCents: number) => ({
     priceCents, exposedBrowsers: 0, matureBrowsers: 0, buyers: new Set<string>(), ...sales(),
+    pendingPurchases: 0, pendingNetCents: 0, pendingRefundsCents: 0,
   });
   const control = cohort(stripeUnitAmount(USD_PRICE));
   const higher = cohort(stripeUnitAmount(US_TEST_PRICE));
+  const links = new Map(checkouts.filter(c => c.test === test).map(c => [c.key, String(c.id)]));
+  // An anonymous exposure can become identifiable as internal at checkout.
+  const internalBrowsers = new Set<string>();
+  for (const p of payments) {
+    if (p.priceTest !== test || !internalBuyer(p, internal)) continue;
+    const id = links.get(String(p.priceCheckoutId));
+    if (id) internalBrowsers.add(id);
+  }
   const exposed = new Map<string, { group: typeof control; at: number }>();
+  let firstExposure: number | undefined;
   for (const row of exposures) {
-    if (row.test !== test || exposed.has(row.key)) continue;
+    if (row.test !== test || exposed.has(row.key) || internalBrowsers.has(row.key)) continue;
     const group = row.arm === "control" ? control : row.arm === "higher" && test === PRICE_TESTS.split ? higher : null;
     const at = Date.parse(String(row.exposedAt));
     if (!group || !Number.isFinite(at) || at > now) continue;
+    firstExposure = Math.min(firstExposure ?? at, at);
     exposed.set(row.key, { group, at });
     group.exposedBrowsers++;
     if (at + WINDOW <= now) group.matureBrowsers++;
   }
-  const links = new Map(checkouts.filter(c => c.test === test).map(c => [c.key, String(c.id)]));
   const seen = new Set<string>();
   let unmatchedPurchases = 0;
   let priceMismatches = 0;
@@ -74,13 +87,21 @@ export function priceReport(
     if (!paid || p.priceTest !== test || seen.has(p.key)) continue;
     seen.add(p.key);
     const id = links.get(String(p.priceCheckoutId));
+    if (id && internalBrowsers.has(id)) continue;
     const exposure = id && exposed.get(id);
     if (!id || !exposure) { unmatchedPurchases++; continue; }
     const { group, at } = exposure;
     if (paid.gross !== group.priceCents) { priceMismatches++; continue; }
     // Stripe timestamps are rounded down to seconds. Measure from the first visible offer.
     const time = Date.parse(String(p.pricePaidAt));
-    if (at + WINDOW > now || !(time >= Math.floor(at / 1000) * 1000 && time < at + WINDOW)) continue;
+    if (!(time >= Math.floor(at / 1000) * 1000 && time < at + WINDOW && time <= now)) continue;
+    // Show early activity separately until the browser has had a full seven days.
+    if (at + WINDOW > now) {
+      group.pendingPurchases++;
+      group.pendingNetCents += paid.net;
+      group.pendingRefundsCents += paid.gross - paid.net;
+      continue;
+    }
     add(group, paid);
     if (paid.net > 0) group.buyers.add(id);
   }
@@ -93,6 +114,10 @@ export function priceReport(
   }
   return {
     test, asOf: new Date(now).toISOString(), unmatchedPurchases, priceMismatches,
+    firstExposureAt: firstExposure === undefined ? null : new Date(firstExposure).toISOString(),
     control: summary(control), ...(test === PRICE_TESTS.split && { higher: summary(higher) }),
   };
 }
+
+// The admin view always reads the two concurrent arms, even after enrollment stops.
+export type UsPremiumPriceReport = Required<ReturnType<typeof priceReport>> & { running: boolean };

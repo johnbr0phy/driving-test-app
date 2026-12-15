@@ -18,9 +18,8 @@ import type { Question } from "@/types";
 
 // The playable question in a landing hero (lib/landingTryQuestion.ts). The
 // answer is a real training answer: it starts a guest session like the
-// Start button, is recorded in set 1 (which also counts the funnel's first
-// answer), and "Keep going" carries on in that set. On a v2 exam the answer
-// goes to its first drill instead, and "Keep going" opens that drill.
+// Start button. Record the first answer in its actual free set or drill,
+// then open that same step on "Keep going".
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
 
@@ -28,24 +27,24 @@ const LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
 export type TryRichNodes = { stem: ReactNode; options: ReactNode[]; explanation: ReactNode; passage?: ReactNode };
 
 const COPY: Partial<Record<Language, { label: string; hint: string; right: string; wrong: string; next: string; saved: string; more: string }>> = {
-  nb: { label: "Prøv en oppgave", hint: "Velg et svar", right: "Riktig!", wrong: "Ikke helt.", next: "Fortsett", saved: "Teller i det første øvingssettet", more: "Rull ned for å lese hele teksten" },
-  en: { label: "Try one now", hint: "Pick an answer", right: "Correct!", wrong: "Not quite.", next: "Keep going", saved: "Counted in your first practice set.", more: "Scroll for the full passage" },
-  es: { label: "Prueba una ahora", hint: "Elige una respuesta", right: "¡Correcto!", wrong: "No exactamente.", next: "Seguir", saved: "Cuenta en tu primer set de práctica.", more: "Desliza para ver todo el texto" },
-  vi: { label: "Thử một câu ngay", hint: "Chọn một đáp án", right: "Chính xác!", wrong: "Chưa đúng.", next: "Tiếp tục", saved: "Đã tính vào bộ luyện tập đầu tiên của bạn.", more: "Cuộn để đọc hết đoạn văn" },
-  ko: { label: "지금 한 문제 풀어 보기", hint: "답을 하나 고르세요", right: "정답입니다!", wrong: "아쉽네요.", next: "계속하기", saved: "첫 번째 연습 세트에 기록됐어요.", more: "스크롤해서 지문 전체를 읽으세요" },
-  zh: { label: "现在试一题", hint: "选一个答案", right: "答对了！", wrong: "不太对。", next: "继续", saved: "已计入你的第一组练习。", more: "滚动阅读全文" },
-  de: { label: "Probier eine Frage", hint: "Wähle eine Antwort", right: "Richtig!", wrong: "Nicht ganz.", next: "Weiter üben", saved: "Zählt in deinem ersten Übungsset.", more: "Scrollen für den ganzen Text" },
-  fr: { label: "Essayez une question", hint: "Choisissez une réponse", right: "Correct !", wrong: "Pas tout à fait.", next: "Continuer", saved: "Comptée dans votre première série.", more: "Faites défiler pour lire tout le texte" },
-  it: { label: "Prova una domanda", hint: "Scegli una risposta", right: "Corretto!", wrong: "Non proprio.", next: "Continua", saved: "Conta nella tua prima serie di esercizi.", more: "Scorri per leggere tutto il testo" },
-  pl: { label: "Spróbuj jednego pytania", hint: "Wybierz odpowiedź", right: "Dobrze!", wrong: "Nie do końca.", next: "Dalej", saved: "Liczy się w twoim pierwszym zestawie.", more: "Przewiń, aby przeczytać cały tekst" },
-  nl: { label: "Probeer er een", hint: "Kies een antwoord", right: "Goed!", wrong: "Niet helemaal.", next: "Verder oefenen", saved: "Telt mee in je eerste oefenset.", more: "Scroll voor de hele tekst" },
-  pt: { label: "Experimente uma", hint: "Escolha uma resposta", right: "Correto!", wrong: "Não exatamente.", next: "Continuar", saved: "Conta no seu primeiro conjunto de treino.", more: "Role para ler o texto completo" },
-  sv: { label: "Testa en fråga", hint: "Välj ett svar", right: "Rätt!", wrong: "Inte riktigt.", next: "Fortsätt", saved: "Räknas i ditt första övningsset.", more: "Scrolla för hela texten" },
-  da: { label: "Prøv et spørgsmål", hint: "Vælg et svar", right: "Rigtigt!", wrong: "Ikke helt.", next: "Fortsæt", saved: "Tæller med i dit første øvesæt.", more: "Rul for at læse hele teksten" },
-  fi: { label: "Kokeile yhtä kysymystä", hint: "Valitse vastaus", right: "Oikein!", wrong: "Ei aivan.", next: "Jatka", saved: "Lasketaan ensimmäiseen harjoitussarjaasi.", more: "Vieritä lukeaksesi koko tekstin" },
-  hu: { label: "Próbálj ki egyet", hint: "Válassz egy választ", right: "Helyes!", wrong: "Nem egészen.", next: "Tovább", saved: "Beszámít az első gyakorlósoroddba.", more: "Görgess a teljes szövegért" },
-  ro: { label: "Încearcă o întrebare", hint: "Alege un răspuns", right: "Corect!", wrong: "Nu chiar.", next: "Continuă", saved: "Se numără în primul tău set de exersare.", more: "Derulează pentru tot textul" },
-  el: { label: "Δοκίμασε μία ερώτηση", hint: "Διάλεξε μια απάντηση", right: "Σωστά!", wrong: "Όχι ακριβώς.", next: "Συνέχισε", saved: "Μετράει στο πρώτο σου σετ εξάσκησης.", more: "Κύλησε για όλο το κείμενο" },
+  nb: { label: "Prøv en oppgave", hint: "Velg et svar", right: "Riktig!", wrong: "Ikke helt.", next: "Fortsett", saved: "Teller med i øvingen din.", more: "Rull ned for å lese hele teksten" },
+  en: { label: "Try one now", hint: "Pick an answer", right: "Correct!", wrong: "Not quite.", next: "Keep going", saved: "Counted in your practice.", more: "Scroll for the full passage" },
+  es: { label: "Prueba una ahora", hint: "Elige una respuesta", right: "¡Correcto!", wrong: "No exactamente.", next: "Seguir", saved: "Cuenta para tu práctica.", more: "Desliza para ver todo el texto" },
+  vi: { label: "Thử một câu ngay", hint: "Chọn một đáp án", right: "Chính xác!", wrong: "Chưa đúng.", next: "Tiếp tục", saved: "Đã tính vào phần luyện tập của bạn.", more: "Cuộn để đọc hết đoạn văn" },
+  ko: { label: "지금 한 문제 풀어 보기", hint: "답을 하나 고르세요", right: "정답입니다!", wrong: "아쉽네요.", next: "계속하기", saved: "연습 기록에 반영됐어요.", more: "스크롤해서 지문 전체를 읽으세요" },
+  zh: { label: "现在试一题", hint: "选一个答案", right: "答对了！", wrong: "不太对。", next: "继续", saved: "已计入你的练习记录。", more: "滚动阅读全文" },
+  de: { label: "Probier eine Frage", hint: "Wähle eine Antwort", right: "Richtig!", wrong: "Nicht ganz.", next: "Weiter üben", saved: "Zählt für dein Training.", more: "Scrollen für den ganzen Text" },
+  fr: { label: "Essayez une question", hint: "Choisissez une réponse", right: "Correct !", wrong: "Pas tout à fait.", next: "Continuer", saved: "Réponse prise en compte dans votre entraînement.", more: "Faites défiler pour lire tout le texte" },
+  it: { label: "Prova una domanda", hint: "Scegli una risposta", right: "Corretto!", wrong: "Non proprio.", next: "Continua", saved: "Conta per la tua pratica.", more: "Scorri per leggere tutto il testo" },
+  pl: { label: "Spróbuj jednego pytania", hint: "Wybierz odpowiedź", right: "Dobrze!", wrong: "Nie do końca.", next: "Dalej", saved: "Odpowiedź wliczona do ćwiczeń.", more: "Przewiń, aby przeczytać cały tekst" },
+  nl: { label: "Probeer er een", hint: "Kies een antwoord", right: "Goed!", wrong: "Niet helemaal.", next: "Verder oefenen", saved: "Telt mee voor je oefening.", more: "Scroll voor de hele tekst" },
+  pt: { label: "Experimente uma", hint: "Escolha uma resposta", right: "Correto!", wrong: "Não exatamente.", next: "Continuar", saved: "Conta para o seu treino.", more: "Role para ler o texto completo" },
+  sv: { label: "Testa en fråga", hint: "Välj ett svar", right: "Rätt!", wrong: "Inte riktigt.", next: "Fortsätt", saved: "Räknas med i din träning.", more: "Scrolla för hela texten" },
+  da: { label: "Prøv et spørgsmål", hint: "Vælg et svar", right: "Rigtigt!", wrong: "Ikke helt.", next: "Fortsæt", saved: "Tæller med i din træning.", more: "Rul for at læse hele teksten" },
+  fi: { label: "Kokeile yhtä kysymystä", hint: "Valitse vastaus", right: "Oikein!", wrong: "Ei aivan.", next: "Jatka", saved: "Vastaus lasketaan mukaan harjoitteluun.", more: "Vieritä lukeaksesi koko tekstin" },
+  hu: { label: "Próbálj ki egyet", hint: "Válassz egy választ", right: "Helyes!", wrong: "Nem egészen.", next: "Tovább", saved: "A válaszod beleszámít a gyakorlásba.", more: "Görgess a teljes szövegért" },
+  ro: { label: "Încearcă o întrebare", hint: "Alege un răspuns", right: "Corect!", wrong: "Nu chiar.", next: "Continuă", saved: "Răspunsul contează la antrenament.", more: "Derulează pentru tot textul" },
+  el: { label: "Δοκίμασε μία ερώτηση", hint: "Διάλεξε μια απάντηση", right: "Σωστά!", wrong: "Όχι ακριβώς.", next: "Συνέχισε", saved: "Η απάντησή σου μετράει στην εξάσκηση.", more: "Κύλησε για όλο το κείμενο" },
 };
 
 /** Hide on return, but keep the explanation visible after the first answer. */

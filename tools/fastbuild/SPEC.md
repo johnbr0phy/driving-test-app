@@ -9,7 +9,7 @@ the scaffolder reproduces its hand-wired commit).
 |---|---|
 | `id` | lowercase, 3 to 16 chars, unused in `lib/exams.ts` |
 | `stateCode` | upper case, unused in `QuestionType` (`types/index.ts`) |
-| `idBase` | `"auto"` (next free hundred) or a number the coordinator assigned |
+| `idBase` | `"auto"` (a block of 100 from a hash of `id`, `lib/idBlocks.ts`) or a number from `npx tsx scripts/next-id.ts <id>` |
 | `slug`, `landingPath` | `"/red-seal-truck-transport"`, `"/...-practice-test"` |
 | `bankFile` | `data/<name>-questions.json` |
 | `sourcesDir` | `tools/next100/<id>` (holds `sources.md`, `spec.json`, `q_*.py`) |

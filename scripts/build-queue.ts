@@ -32,7 +32,8 @@
 import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { getAdminDb } from "@/lib/firebase-admin";
-import { ALL_EXAMS } from "@/lib/exams";
+import { ALL_EXAMS, examSetBase, examTestTotal } from "@/lib/exams";
+import { EXAM_ID_BLOCK, examIdBaseFor, rangesFromIdBases, type IdRange } from "@/lib/idBlocks";
 import { TEST_CATALOG, TEST_GROUPS } from "@/lib/testCatalog";
 import { regionOfTest } from "@/lib/region";
 import { checkDuplicate } from "@/lib/duplicateCheck";
@@ -207,13 +208,17 @@ async function main() {
   });
   const chosen = (only.length ? ranked.filter((c) => only.includes(c.id)) : spread).slice(0, count);
 
-  // A free 100-wide store ID block per v1 pick, above every live exam and every block held by an open PR.
-  let next = Math.max(...ALL_EXAMS.map((e) => e.idBase), ...[...state.values()].map((s) => s.idBase ?? 0));
-  next = Math.ceil((next + 1) / 100) * 100;
+  // A 100-wide store ID block per v1 pick from a hash of its id (lib/idBlocks.ts), free of
+  // every live exam, every block held by an open PR and every earlier pick in this run.
+  const taken: IdRange[] = [
+    ...ALL_EXAMS.flatMap((e) => [[e.idBase + 1, e.idBase + examTestTotal(e)] as const, [examSetBase(e) + 1, examSetBase(e) + e.trainingSets.length] as const]),
+    ...rangesFromIdBases([...state.values()].map((s) => s.idBase ?? 0).filter((b) => b > 0)),
+  ];
   const picks = chosen.map((c) => {
     if (c.engine !== "v1") return { ...c, idBase: 0 };
-    next += 100;
-    return { ...c, idBase: next };
+    const idBase = examIdBaseFor(c.id, taken);
+    taken.push([idBase + 1, idBase + EXAM_ID_BLOCK]);
+    return { ...c, idBase };
   });
 
   const date = new Date().toISOString().slice(0, 10);

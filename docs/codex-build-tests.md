@@ -30,9 +30,10 @@ If no IDs were given, ask for them. Do not run
    never push to main. A PR with new tests always waits for John.
 4. **Skip an id** that is already in `lib/testCatalog.ts`, is not in the backlog, or already has an
    open PR (`gh pr list --search "<id>"`): a Claude session may be building it. Say so and move on.
-5. **`idBase`:** the next unused hundred above the highest `idBase` in `lib/exams.ts` on
-   `origin/main`, one block per v1 pick. Right before opening the PR, `git fetch` and check again:
-   if main now uses your block, move to the next free one and rebuild.
+5. **`idBase`:** `npx tsx scripts/next-id.ts <examId>` for each v1 pick (a block of 100 from a
+   hash of the id, so parallel builds do not pick the same one). Right before opening the PR, run
+   `npx tsx scripts/check-open-pr-ids.ts`: it fails if an open PR already took your block or
+   question id prefix. Then move and rebuild.
 6. **Sources:** only the exam owner's official outline, handbook or primary law, fetched in this
    run and recorded in the bank's `sources.md`. If it cannot be read, mark the pick failed with the
    reason and go to the next. Never write from prep sites, sample questions or memory.

@@ -54,8 +54,8 @@ reads outside websites should not hold a key to the live database). So there are
   in `tools/queue/backlog.json` (name, owner, region, engine, siblings). An id that is not in the
   backlog, is already in `lib/testCatalog.ts`, or does not pass `scripts/check-duplicates.ts`, is
   skipped with a line saying why. For each v1
-  pick choose a free 100-wide `idBase`: the next unused hundred above the highest `idBase` in
-  `lib/exams.ts`, one block per pick.
+  pick get its 100-wide `idBase` from `npx tsx scripts/next-id.ts <examId>` (a block from a hash
+  of the id, so parallel builds do not pick the same one).
 - **A number or nothing** (`/build-tests 6`): this needs the ranking, which needs
   `FIREBASE_SERVICE_ACCOUNT_KEY`. Where the key is present (John's desktop):
 

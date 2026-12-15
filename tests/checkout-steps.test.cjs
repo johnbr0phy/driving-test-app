@@ -351,7 +351,7 @@ test('unavailable wallet and invalid wallet returns do not redirect, alert or re
 
 test('wallet and hosted checkout use the same quoted US offer, and a stale wallet cannot confirm after consent changes', async () => {
   const { loadPremiumPrice, recordVisiblePrice } = require('../lib/localPrice.ts');
-  const testId = 'usPriceSplit1';
+  const testId = 'usPriceSplit2';
   const offer = { currency: 'usd', amount: 16.99 };
   const exposures = [];
   global.fetch = async (url, options) => {

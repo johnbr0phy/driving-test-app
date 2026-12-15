@@ -7,7 +7,7 @@ import { paywallMeasurementAllowed } from "@/lib/server/paywallExperiment";
 import { visitorCountry } from "@/lib/server/visitorCountry";
 
 // Distinct cohorts prevent a $9.99-only measurement period from diluting the control.
-export const PRICE_TESTS = { baseline: "usPriceBaseline1", split: "usPriceSplit1" } as const;
+export const PRICE_TESTS = { baseline: "usPriceBaseline1", split: "usPriceSplit2" } as const;
 export type PriceTest = (typeof PRICE_TESTS)[keyof typeof PRICE_TESTS];
 export const PRICE_EXPOSURES = "premiumPriceExposures";
 export const PRICE_CHECKOUTS = "premiumPriceCheckouts";

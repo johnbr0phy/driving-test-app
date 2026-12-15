@@ -50,3 +50,19 @@ test("an all-passage set 1 falls through to a short question in a free set", () 
   const exam = getExamByPath("/police-exam/dashboard");
   assert.ok(!lockedTrainingParts(exam).some((p) => p.set.setNumber === set), `set ${set} is free`);
 });
+
+test("a long first set can yield to a compact card from a later free part", () => {
+  const { getExamTrainingSetQuestions } = require("../lib/examTestGenerator.ts");
+  const { examSetId } = require("../lib/exams.ts");
+  const href = "/cdl/dashboard";
+  const exam = getExamByPath(href);
+  const q = pickLandingTryQuestion(href);
+  assert.ok(size(q) <= 120);
+  const [, set, part] = q.practiceHref.match(/practice\/(\d+)(?:\?part=(\d+))?/);
+  assert.equal(q.setId, examSetId(exam, Number(set)));
+  assert.ok(!lockedTrainingParts(exam).some(p => p.set.setNumber === Number(set) && p.part === Number(part || 1)));
+  const pool = getExamTrainingSetQuestions(exam, Number(set), part ? Number(part) : undefined, "en");
+  const original = pool.find(x => x.questionId === q.questionId);
+  assert.equal(q.stem, original.question);
+  assert.equal(q.options[q.correctIndex], original["option" + original.correctAnswer]);
+});

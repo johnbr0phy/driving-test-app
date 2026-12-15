@@ -1,7 +1,9 @@
 import { auth } from "@/lib/firebase";
 import { isInternalBrowser } from "@/lib/internal";
 import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
-import { isCrawlerBrowser } from "@/lib/botUserAgent";
+import { isBotUserAgent, isCrawlerBrowser } from "@/lib/botUserAgent";
+import { inClassOnThisBrowser, isChildPath } from "@/lib/privacyRegion";
+import { isLayoutGroup, layoutPreview, type LayoutArm, type LayoutGroup } from "@/lib/landingLayoutTest";
 
 // ─── Visitor funnel ──────────────────────────────────────────────────────────
 // The account funnel on the /admin Growth tab starts at "Created an account", so it can't
@@ -161,12 +163,12 @@ function setFlag(step: FunnelStep) {
 }
 
 /** Steps before signup: counted only while nobody is signed in. */
-export function trackFunnelStep(step: Exclude<FunnelStep, "signup">) {
+export function trackFunnelStep(step: Exclude<FunnelStep, "signup">, firstCard = false) {
   if (typeof window === "undefined" || auth.currentUser || hasFlag(step) || isInternalBrowser() || isCrawlerBrowser()) return;
   setFlag(step);
   // A first answer carries the first visit's landing page, for the funnel by
   // landing page on /admin (lib/funnelLanding.ts).
-  if (step === "answered") return void post({ step, landing: readFirstVisit()?.landing });
+  if (step === "answered") return void post({ step, landing: readFirstVisit()?.landing, card: firstCard || undefined });
   if (step === "dashboard") return void post({ step, visitDay: firstVisitDay() });
   if (step !== "visit") return void post({ step });
   const source = visitSource();
@@ -187,8 +189,62 @@ export function trackFunnelSignup() {
   void post({ step: "signup", triedFirst: hasFlag("answered"), source: firstVisit?.source, landing: firstVisit?.landing });
 }
 
-async function post(body: { step: FunnelStep; visitDay?: string; triedFirst?: boolean; source?: VisitSource; deep?: boolean; landing?: string }) {
+// Anonymous layout comparison. No identifier, question, path or grade is
+// attached to its counters. Like the rest of this funnel, opt-outs never count.
+const LAYOUT_SEEN = "tigertest-answer-first-1:seen";
+const DAY = 24 * 60 * 60 * 1000;
+
+function layoutEligible() {
+  return !isInternalBrowser(auth.currentUser?.email) && !isBotUserAgent(navigator.userAgent) &&
+    !layoutPreview() && !isChildPath(location.pathname) && !inClassOnThisBrowser(true);
+}
+
+function layoutOutcome(): LayoutGroup | undefined {
   try {
+    const seen = JSON.parse(localStorage.getItem(LAYOUT_SEEN) || "null");
+    const age = Date.now() - seen?.at;
+    if (isLayoutGroup(seen?.group) && age >= 0 && age < DAY && layoutEligible()) return seen.group;
+  } catch { /* No assignment or storage blocked. */ }
+}
+
+// Count the first eligible landing whether or not the visitor scrolls far
+// enough to see the choices. Waiting for the card to enter the viewport
+// would throw away the very difference the experiment is trying to measure.
+export function beginLandingComparison(arm: LayoutArm, loading: boolean) {
+  try {
+    if (!layoutEligible() || auth.currentUser || localStorage.getItem(LAYOUT_SEEN) ||
+        hasFlag("answered") || hasFlag("dashboard") || hasFlag("signup")) return;
+    const group: LayoutGroup = `${arm}_${window.matchMedia("(max-width: 840px)").matches ? "mobile" : "desktop"}`;
+    const at = Date.now();
+    let enrolled = false;
+    let answeredHere = false;
+    const enroll = () => {
+      // A tap may precede Firebase readiness. Fold those early steps into
+      // this impression only after confirming it belongs to a signed-out guest.
+      if (auth.currentUser || !layoutEligible() || localStorage.getItem(LAYOUT_SEEN)) return;
+      localStorage.setItem(LAYOUT_SEEN, JSON.stringify({ group, at }));
+      enrolled = true;
+      void post({ step: "layout_shown", layout: group, card: answeredHere,
+        answered: hasFlag("answered"), dashboard: hasFlag("dashboard") });
+    };
+    if (loading) void auth.authStateReady().then(enroll).catch(() => {});
+    else enroll();
+    return () => {
+      if (answeredHere || auth.currentUser || hasFlag("answered")) return;
+      answeredHere = true;
+      // Send card and first-answer credit together. The normal store call
+      // to trackFunnelStep immediately afterwards sees the same dedupe flag.
+      if (enrolled && layoutOutcome() === group) trackFunnelStep("answered", true);
+    };
+  } catch { /* Unavailable storage must never stop practice. */ }
+}
+
+type PostBody = { step: FunnelStep; card?: boolean; visitDay?: string; triedFirst?: boolean; source?: VisitSource; deep?: boolean; landing?: string }
+  | { step: "layout_shown"; layout: LayoutGroup; card?: boolean; answered?: boolean; dashboard?: boolean };
+
+async function post(body: PostBody) {
+  try {
+    const layout = body.step === "answered" || body.step === "dashboard" || body.step === "signup" ? layoutOutcome() : undefined;
     const headers: Record<string, string> = { "Content-Type": "application/json" };
     const user = auth.currentUser;
     if (body.step === "signup" && user) {
@@ -201,7 +257,7 @@ async function post(body: { step: FunnelStep; visitDay?: string; triedFirst?: bo
     await fetch("/api/analytics/funnel", {
       method: "POST",
       headers,
-      body: JSON.stringify(body),
+      body: JSON.stringify(layout ? { ...body, layout } : body),
       keepalive: true,
     });
   } catch {

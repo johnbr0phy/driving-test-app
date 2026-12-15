@@ -1,7 +1,12 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
+import { ChevronDown } from "lucide-react";
+import { useLandingLayoutTest } from "@/hooks/useLandingLayoutTest";
+import { LANDING_LAYOUT_SCRIPT } from "@/lib/landingLayoutTest";
+import { answerFirstCopy } from "@/lib/landingAnswerFirstCopy";
+import "./landingAnswerFirst.css";
 import { LandingIntro } from "@/components/exam/LandingIntro";
 import { ThemedScreenshot } from "@/components/ThemedScreenshot";
 import { Button } from "@/components/ui/button";
@@ -202,6 +207,7 @@ export function ExamLandingHeroClient({
   lang,
   tryQuestion,
   tryRich,
+  first,
 }: {
   dashboardHref: string;
   subtitle: string;
@@ -212,6 +218,7 @@ export function ExamLandingHeroClient({
   tryQuestion?: TryQuestion | null;
   /** Server-drawn rich text for a v2 question with markup or KaTeX. */
   tryRich?: TryRichNodes;
+  first?: { mascot: string; topic?: string; facts: string };
 }) {
   const { hasSession, user, loading, onStart, copy } = useStartCta(dashboardHref, lang, tryQuestion?.examId);
   // Answering the try card starts a guest session, which would turn
@@ -223,7 +230,11 @@ export function ExamLandingHeroClient({
   // Answering the card counts as starting the exam, so next visit gets "Go to
   // Dashboard" rather than the same question again.
   const markExamStarted = useStore((state) => state.markExamStarted);
+  const returning = hasSession && !heldLabel;
+  const layoutMarker = useRef<HTMLScriptElement>(null);
+  const recordAnswer = useLandingLayoutTest(layoutMarker, !!tryQuestion && !returning, loading);
   const hold = () => {
+    recordAnswer();
     setHeldLabel((h) => h ?? label);
     const id = tryQuestion?.examId ?? getExamByPath(dashboardHref)?.id;
     if (id) markExamStarted(id);
@@ -238,9 +249,6 @@ export function ExamLandingHeroClient({
       </Link>
     </Button>
   );
-  // Someone who already started this exam (signed in or guest) gets only
-  // "Go to Dashboard": the question is for new visitors.
-  const returning = hasSession && !heldLabel;
   // Restore the returning visitor's dashboard link before paint, including
   // after hydration or a client-side move to another landing.
   const tryExam = tryQuestion?.examId;
@@ -255,6 +263,7 @@ export function ExamLandingHeroClient({
     }
   });
   if (tryQuestion && !returning) {
+    const prompt = answerFirstCopy(lang);
     return (
       <>
         {!tryQuestion.v2 && <script
@@ -264,9 +273,26 @@ export function ExamLandingHeroClient({
           data-exam={tryExam}
           dangerouslySetInnerHTML={{ __html: LANDING_RESUME_SCRIPT }}
         />}
-        <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-10 max-w-2xl mx-auto">{subtitle}</p>
+        {/* Both layouts use the original server-rendered heading, description,
+            question and answer handler. CSS changes the order before paint. */}
+        <script
+          ref={layoutMarker}
+          suppressHydrationWarning
+          data-landing-layout="a"
+          dangerouslySetInnerHTML={{ __html: LANDING_LAYOUT_SCRIPT }}
+        />
+        <p className="landing-summary text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-10 max-w-2xl mx-auto">{subtitle}</p>
+        <span
+          className="answer-first landing-tiger"
+          aria-hidden
+          style={{ "--portrait": `url("${first?.mascot}")` } as CSSProperties}
+        />
+        <p className="answer-first landing-invite">{heldLabel ? prompt.explanation : prompt.instruction}</p>
         <div className="landing-try-start flex flex-col items-center gap-3">{startPill(!tryQuestion.v2)}</div>
-        <LandingTryQuestion q={tryQuestion} rich={tryRich} lang={lang} onAnswer={hold} />
+        <LandingTryQuestion q={tryQuestion} rich={tryRich} lang={lang} onAnswer={hold} first={first} />
+        <a href={first?.facts} className="answer-first landing-explore">
+          {prompt.explore} <ChevronDown size={17} aria-hidden />
+        </a>
       </>
     );
   }

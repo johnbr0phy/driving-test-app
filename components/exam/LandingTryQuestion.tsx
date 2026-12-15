@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
-import { Check, ChevronDown, MousePointerClick, X } from "lucide-react";
+import { Check, ChevronDown, ChevronRight, MousePointerClick, X, Zap } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useStore } from "@/store/useStore";
@@ -12,6 +12,7 @@ import { useSound } from "@/hooks/useSound";
 import { useStartedTests } from "@/hooks/useStartedTests";
 import { recordClassAnswer, recordClassAnswerById } from "@/lib/classProgress";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
+import { answerFirstCopy } from "@/lib/landingAnswerFirstCopy";
 import type { Language } from "@/i18n";
 import type { Question } from "@/types";
 
@@ -62,7 +63,7 @@ export function TopicTryCard({ q, rich }: { q: TryQuestion; rich?: TryRichNodes 
   );
 }
 
-export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel }: {
+export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first }: {
   q: TryQuestion;
   rich?: TryRichNodes;
   lang?: Language;
@@ -71,6 +72,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   /** Runs before the answer is recorded; returning false shows the result without recording it. */
   onAnswer?: () => boolean | void;
   savedLabel?: string;
+  /** Only the exam landing participates in the layout test. */
+  first?: { topic?: string };
 }) {
   const { user, loading } = useAuth();
   const { setLanguage } = useTranslation();
@@ -83,6 +86,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   // False when onAnswer declined to record it: then the card does not say it was counted.
   const [recorded, setRecorded] = useState(true);
   const copy = COPY[lang ?? "en"] ?? COPY.en!;
+  const prompt = first && answerFirstCopy(lang);
   const answered = picked !== null;
   const correct = picked === q.correctIndex;
   const feedbackRef = useRef<HTMLDivElement>(null);
@@ -164,7 +168,13 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
 
   return (
     <div ref={cardRef} className={`${inView && !answered ? "try-seen " : ""}try-card mx-auto mt-10 w-full max-w-xl text-left rounded-2xl border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 shadow-lg dark:shadow-black/40 dark:ring-1 dark:ring-white/5 p-5 sm:p-6`}>
-      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+      {prompt && (
+        <div className="answer-first landing-topic">
+          <span>{prompt.question}</span>
+          {first?.topic}
+        </div>
+      )}
+      <div className="try-caption flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
         <p className="-mx-1.5 rounded-md px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-brand">{copy.label}</p>
         {!answered && (
           <p className="inline-flex items-center gap-1 rounded-full bg-gray-100 dark:bg-gray-700 px-2.5 py-1 text-xs font-semibold text-gray-700 dark:text-gray-100">
@@ -193,11 +203,11 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
         </div>
       )}
       {rich ? (
-        <div className="mt-2 text-base sm:text-lg font-medium text-gray-900 dark:text-gray-50">{rich.stem}</div>
+        <div className="try-stem mt-2 text-base sm:text-lg font-medium text-gray-900 dark:text-gray-50">{rich.stem}</div>
       ) : (
-        <p className="mt-2 text-base sm:text-lg font-medium text-gray-900 dark:text-gray-50">{q.stem}</p>
+        <p className="try-stem mt-2 text-base sm:text-lg font-medium text-gray-900 dark:text-gray-50">{q.stem}</p>
       )}
-      <div className="mt-4 grid gap-2">
+      <div className="try-options mt-4 grid gap-2">
         {q.options.map((text, i) => {
           const isKey = i === q.correctIndex;
           const state = !answered ? "idle" : isKey ? "right" : i === picked ? "wrong" : "dim";
@@ -225,15 +235,19 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
                   state === "idle" ? "text-brand dark:text-brand-dark" : ""
                 }`}
               >
-                {LETTERS[i]})
+                {LETTERS[i]}<span className="try-suffix">)</span>
               </span>
               <span className="flex-1 min-w-0">{rich?.options[i] ?? text}</span>
+              {prompt && state === "idle" && <ChevronRight className="answer-first shrink-0" size={17} aria-hidden />}
               {state === "right" && <Check className="h-5 w-5 shrink-0 text-green-600 dark:text-green-400" aria-hidden />}
               {state === "wrong" && <X className="h-5 w-5 shrink-0 text-red-600 dark:text-red-400" aria-hidden />}
             </button>
           );
         })}
       </div>
+      {prompt && !answered && (
+        <p className="answer-first landing-promise"><Zap size={16} aria-hidden />{prompt.explanation}</p>
+      )}
       {answered && (
         <div ref={feedbackRef} className="mt-4 scroll-mb-6" aria-live="polite">
           <p className={`font-semibold ${correct ? "text-green-700 dark:text-green-300" : "text-red-700 dark:text-red-300"}`}>

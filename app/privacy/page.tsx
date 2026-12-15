@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "December 14, 2026";
+const UPDATED = "December 15, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -208,6 +208,12 @@ export default function PrivacyPage() {
                 (which page, the site you came from, your country and device type; no cookies and no ID that follows you
                 between days or sites; links to classes and quizzes are recorded without their code). Turning off
                 analytics stops these too.
+              </li>
+              <li>
+                <strong>Practice page layouts.</strong> Your browser remembers which layout to show. When we compare
+                layouts, it also remembers the first showing time and screen size group so we can count first answers,
+                dashboard visits and signups within 24 hours. We keep anonymous totals by layout and screen size.
+                Turning off analytics stops these counts.
               </li>
             </ul>
             <p className={`${p} mt-3`}>

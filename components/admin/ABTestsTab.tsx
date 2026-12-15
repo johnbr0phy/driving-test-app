@@ -5,6 +5,8 @@ import { GuestPromptTestCard } from "@/components/admin/GuestPromptTestCard";
 import { PaywallExperimentCard } from "@/components/admin/PaywallExperimentCard";
 import { PaywallTestCard } from "@/components/admin/PaywallTestCard";
 import { TopPrepperTestCard } from "@/components/admin/TopPrepperTestCard";
+import { LandingLayoutCard } from "@/components/admin/LandingLayoutCard";
+import type { LayoutReport } from "@/lib/landingLayoutTest";
 import { UsPremiumPriceCard } from "@/components/admin/UsPremiumPriceCard";
 import type { UsPremiumPriceReport } from "@/lib/server/usPremiumPriceReport";
 import type { ConversionPayload } from "@/lib/server/conversion";
@@ -13,13 +15,14 @@ import type { OpportunitiesPayload } from "@/lib/server/opportunities";
 
 // Ops (?tab=ops&view=ab) keeps ended tests available below the running ones.
 export function ABTestsTab() {
+  const layout = useAdminFetch<LayoutReport>("/api/admin/landing-layout");
   const price = useAdminFetch<UsPremiumPriceReport>("/api/admin/us-premium-price");
   const opp = useAdminFetch<OpportunitiesPayload>("/api/admin/opportunities");
   const conv = useAdminFetch<ConversionPayload>("/api/admin/conversion");
   const applePay = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview?run=apple-pay");
   const preview = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview");
-  const refreshing = price.refreshing || opp.refreshing || conv.refreshing || applePay.refreshing || preview.refreshing;
-  const updating = price.updating || opp.updating || conv.updating || applePay.updating || preview.updating;
+  const refreshing = layout.refreshing || price.refreshing || opp.refreshing || conv.refreshing || applePay.refreshing || preview.refreshing;
+  const updating = layout.updating || price.updating || opp.updating || conv.updating || applePay.updating || preview.updating;
   const t = conv.data?.topPrepper;
 
   return (
@@ -28,6 +31,7 @@ export function ABTestsTab() {
         subtitle={`Every A/B test on the site: the running ones, then the ended ones folded away.${opp.data ? ` Updated ${fmtUpdated(opp.data.generatedAt)}.` : ""}`}
         onRefresh={() => {
           void price.reload(true);
+          void layout.reload(true);
           void opp.reload(true);
           void conv.reload(true);
           void applePay.reload(true);
@@ -41,12 +45,13 @@ export function ABTestsTab() {
       {price.loading && <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the US Premium price test...</div>}
       {price.error && <p role="alert" className="mb-3 text-sm text-red-600 dark:text-red-400">Could not update US Premium prices. {price.error}</p>}
       {price.data?.running && <UsPremiumPriceCard report={price.data} />}
+      {layout.loading && <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the landing page comparison...</div>}
+      {layout.error && <p role="alert" className="mb-3 text-sm text-red-600 dark:text-red-400">Could not update the landing comparison. {layout.error}</p>}
+      {layout.data && <LandingLayoutCard report={layout.data} />}
       {conv.loading ? (
         <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the top prepper email test...</div>
       ) : t && (t.sent > 0 || t.holdout > 0) ? (
         <TopPrepperTestCard t={t} />
-      ) : !price.loading && !price.error && !price.data?.running && !conv.error ? (
-        <p className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>No test is running.</p>
       ) : null}
 
       {/* Ended: each one folded away, kept for its final numbers. */}

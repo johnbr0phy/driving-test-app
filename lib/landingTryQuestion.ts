@@ -15,15 +15,10 @@ import type { DrillDef, QuestionV2 } from "@/lib/v2/types";
 import type { Language } from "@/i18n";
 
 // ─── "Try one now" on a landing ──────────────────────────────────────────────
-// One real question from training set 1, shown playable in the landing hero
-// so a visitor can answer before choosing anything. Its answer is recorded
-// in set 1 like any training answer, and "Keep going" opens that set.
+// One real question from a free training set or drill. Record the answer
+// in its original step and open that same step on "Keep going".
 // Picked on the server from the bank the page already imports for its sample
 // questions; a page that does not import its bank shows no card.
-// v2 landings (SAT, NCLEX...) take an easy plain-text question from their
-// first drill instead; the answer is recorded in that drill. Exams with no
-// plain-text question (SAT math, CogAT, AP reading...) fall back to one with
-// markup or KaTeX, then to one on a short passage, drawn as rich text.
 
 export type LandingTryQuestion = {
   examId: string;
@@ -74,7 +69,27 @@ export function mostlyLatin(text: string): boolean {
 /** A topic can narrow the free pool. Never fall back to an unrelated question. */
 export type TryTopic = { ids: ReadonlySet<string>; drillKey?: string };
 
-/** An easy plain-text question from a v2 exam's first free drill that has one, or null. */
+/** Soft budget with wrapping included. Exam titles, scripts and device widths vary. */
+export const TRY_FITS_CHARS = 220;
+// Aim for a short first read (about 20 words). If set 1 needs more room,
+// look across every free set before settling on the most compact item.
+const FIRST_SET_TARGET = 120;
+
+/**
+ * Rank the whole card. On a narrow phone the stem gets about 26 characters
+ * per line and a choice gets 19 after the badge and arrow. Weight a full
+ * extra button more than another line of the stem. Wrapped choices can
+ * use some existing padding. Never trim the question or drop a choice.
+ */
+function cardCost(stem: string, options: string[]): number {
+  const wraps = (text: string, width: number) =>
+    text.split(/\n+/).reduce((lines, s) => lines + Math.max(1, Math.ceil(s.length / width)), 0) - 1;
+  let cost = stem.length + wraps(stem, 26) * 18 + Math.max(0, options.length - 4) * 45;
+  for (const option of options) cost += option.length + wraps(option, 19) * 10;
+  return cost;
+}
+
+/** Prefer a compact plain question, then a standalone question, then a passage. */
 function pickV2(dashboardHref: string, lang?: Language, topic?: TryTopic): LandingTryQuestion | null {
   const exam = getExamV2ByPath(dashboardHref);
   if (!exam) return null;
@@ -88,45 +103,30 @@ function pickV2(dashboardHref: string, lang?: Language, topic?: TryTopic): Landi
   } catch {
     return null;
   }
-  const plain = (x: QuestionV2) =>
-    isPrintable(exam.id, x, "alone") &&
-    x.options!.length <= 6 &&
-    x.stem.length <= 300 &&
-    !!x.explanation &&
-    ![x.stem, x.explanation, ...x.options!].some((t) => RICH.test(t));
-  // Rich fallback: what the landing samples can print (bold, line breaks,
-  // KaTeX, a short text passage), but no tables or markup in the options.
-  const richOk = (x: QuestionV2, passage: "alone" | "passage") =>
-    isPrintable(exam.id, x, passage) &&
-    x.options!.length <= 6 &&
-    !!x.explanation &&
-    !/\||\{\{|\[\[/.test(x.explanation) &&
-    !x.options!.some((o) => /\||\{\{|\[\[|\n/.test(o));
-  const byShape: ((x: QuestionV2) => boolean)[] = [plain, (x) => richOk(x, "alone"), (x) => richOk(x, "passage")];
-  const tiers = [...byShape.map((f) => (x: QuestionV2) => f(x) && scriptOk(x)), ...byShape];
-  // Within the first tier that has any, the shortest question across the
-  // free drills (passage included), so the card stays compact on a phone.
-  const size = (x: QuestionV2) =>
-    x.stem.length + x.options!.join("").length + (samplePassage(exam.id, x)?.text.length ?? 0);
-  let drill: DrillDef | undefined;
-  let q: QuestionV2 | undefined;
-  let tier = 0;
-  for (; tier < tiers.length && !q; tier++) {
-    for (const d of exam.drills) {
-      if (topic?.drillKey && d.key !== topic.drillKey) continue;
-      if (isDrillLocked(exam, d.key, false)) continue;
-      for (const x of drillQuestions(bank, d, exam)) {
-        if (topic && !topic.ids.has(x.id)) continue;
-        if (!tiers[tier](x) || (q && size(x) >= size(q))) continue;
-        q = x;
-        drill = d;
+  let best: { q: QuestionV2; drill: DrillDef; rich: boolean; tier: number; score: number } | undefined;
+  for (const drill of exam.drills) {
+    if (topic?.drillKey && drill.key !== topic.drillKey) continue;
+    if (isDrillLocked(exam, drill.key, false)) continue;
+    for (const q of drillQuestions(bank, drill, exam)) {
+      if (topic && !topic.ids.has(q.id)) continue;
+      if (!isPrintable(exam.id, q, "any") || !q.options || q.options.length > 6 || !q.explanation) continue;
+      if (/\||\{\{|\[\[/.test(q.explanation) || q.options.some((o) => /\||\{\{|\[\[|\n/.test(o))) continue;
+      const passage = samplePassage(exam.id, q);
+      const rich = !!passage || [q.stem, q.explanation, ...q.options].some((t) => RICH.test(t));
+      const cost = cardCost(q.stem, q.options);
+      // A short, printable rich item can beat an oversized plain one.
+      // Keep the page's script first and a whole passage last.
+      const shape = passage ? 2 : rich || cost > TRY_FITS_CHARS ? 1 : 0;
+      const tier = (scriptOk(q) ? 0 : 3) + shape;
+      const score = cost + (passage?.text.length ?? 0) + (rich ? 24 : 0);
+      if (!best || tier < best.tier || (tier === best.tier && score < best.score)) {
+        best = { q, drill, rich, tier, score };
       }
     }
   }
-  tier--;
-  if (!q || !drill) return null;
-  const shape = tier % byShape.length;
-  const passage = shape === 2 ? samplePassage(exam.id, q) : null;
+  if (!best) return null;
+  const { q, drill, rich } = best;
+  const passage = samplePassage(exam.id, q);
   const n = q.options!.length;
   // A KaTeX option counts as a number only when it is one ("$-4$", not "$2x$").
   const nums = q.options!.map((o) => {
@@ -161,7 +161,7 @@ function pickV2(dashboardHref: string, lang?: Language, topic?: TryTopic): Landi
         questionIds: drillQuestions(bank, drill, exam).map(item => item.id),
       } } : {}),
     },
-    ...(shape > 0 ? { rich: true } : {}),
+    ...(rich ? { rich: true } : {}),
     ...(passage ? { passage: { ...(passage.title ? { title: passage.title } : {}), text: passage.text } } : {}),
   };
 }
@@ -172,8 +172,6 @@ function hash(s: string): number {
   return Math.abs(h);
 }
 
-/** A question plus its options at or under this many characters fits a phone's first screen in the card. */
-export const TRY_FITS_CHARS = 220;
 /** Reading-comprehension items: a whole passage never fits a hero. */
 const PASSAGE_STEM = /^\s*(read the passage|passage:)/i;
 /**
@@ -198,13 +196,10 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, o
   if (!base) return pickV2(dashboardHref, lang, topic);
   const language = lang ?? examBaseLanguage(base);
   const exam = localizeExam(base, language);
-  // The shortest suitable question, so the card fits a phone: set 1 when it
-  // has one that fits, else the shortest across the free (unlocked) sets.
-  // Passages lose to anything else, and trick wording (NOT, EXCEPT...) counts
-  // as extra length, so a first question stays direct. The answer is recorded in the set it
-  // came from and "Keep going" opens that set.
+  // Prefer set 1 if it has a short, direct question. Otherwise compare
+  // every free set, keeping passages last and penalizing trick wording.
   const locked = new Set(lockedTrainingParts(base).map((p) => `${p.set.setNumber}:${p.part}`));
-  type Pick = { q: Question; setNumber: number; part?: number; score: number; len: number };
+  type Pick = { q: Question; setNumber: number; part?: number; score: number };
   let best = null as Pick | null;
   const sets = [...exam.trainingSets].sort((a, b) => a.setNumber - b.setNumber);
   for (const def of sets) {
@@ -224,12 +219,15 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, o
         if (topic && !topic.ids.has(x.questionId)) continue;
         if (getSignIdForQuestion(x.questionId) || hasPositionDependentAnswers(x) || !x.explanation || !x.optionD) continue;
         if (mention && !x.question.includes(mention)) continue;
-        const len = x.question.length + x.optionA.length + x.optionB.length + x.optionC.length + x.optionD.length;
-        const score = len + (PASSAGE_STEM.test(x.question) ? 100_000 : 0) + (TRICKY_STEM.test(x.question) ? TRICKY_PENALTY : 0);
-        if (!best || score < best.score) best = { q: x, setNumber: def.setNumber, part: partNo, score, len };
+        const cost = cardCost(x.question, [x.optionA, x.optionB, x.optionC, x.optionD]);
+        const score = cost + (PASSAGE_STEM.test(x.question) ? 100_000 : 0) + (TRICKY_STEM.test(x.question) ? TRICKY_PENALTY : 0);
+        if (!best || score < best.score) best = { q: x, setNumber: def.setNumber, part: partNo, score };
       }
     }
-    if (best && best.score <= TRY_FITS_CHARS) break;
+    if (def === sets[0] && best && best.score <= TRY_FITS_CHARS) {
+      const { question, optionA, optionB, optionC, optionD } = best.q;
+      if (question.length + optionA.length + optionB.length + optionC.length + optionD.length <= FIRST_SET_TARGET) break;
+    }
   }
   if (!best) return mention ? pickLandingTryQuestion(dashboardHref, lang, { examId: opts.examId, topic }) : null;
   const { q, setNumber, part } = best;

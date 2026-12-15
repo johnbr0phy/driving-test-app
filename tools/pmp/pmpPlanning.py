@@ -3,11 +3,11 @@
 ITEMS = [
     # ---------- Practice Test 1 ----------
     S(1, 1, "Integrated plan and delivery approach", "A",
-      "A client expects app features to change and can review early versions weekly. Which approach fits?",
-      ["Short iterations with client input",
-       "Design after full requirements signoff",
-       "Fixed scope with phase-gate reviews",
-       "One final delivery after feature completion"],
+      "A client expects app features to change and can review early versions weekly. Which delivery approach fits?",
+      ["Short cycles with client reviews",
+       "Short cycles with final client review",
+       "Fixed scope with interim reviews",
+       "Fixed scope with final acceptance"],
       "Unclear and changing requirements plus an available customer are the classic conditions for an adaptive approach. Predictive and single-delivery approaches assume requirements can be fixed early, which this client cannot do.", seed=0xe852b16de842),
     S(1, 1, "Integrated plan and delivery approach", "P",
       "A bridge has city approval, code-defined requirements and costly mid-build changes. Which approach fits best?",

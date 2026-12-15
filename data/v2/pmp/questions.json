@@ -215,12 +215,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "A client expects app features to change and can review early versions weekly. Which approach fits?",
+      "stem": "A client expects app features to change and can review early versions weekly. Which delivery approach fits?",
       "options": [
-        "Short iterations with client input",
-        "Fixed scope with phase-gate reviews",
-        "Design after full requirements signoff",
-        "One final delivery after feature completion"
+        "Short cycles with client reviews",
+        "Fixed scope with interim reviews",
+        "Short cycles with final client review",
+        "Fixed scope with final acceptance"
       ],
       "correct": [
         0
@@ -389,12 +389,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage procurement",
-      "stem": "You need a specialist to start next week to help diagnose an unknown performance problem. Nobody knows yet how much work it will take. Which contract type fits best?",
+      "stem": "A specialist must start next week. The diagnostic work has no defined scope. Which contract fits?",
       "options": [
-        "Fixed price with incentive fee",
+        "Lump sum with a performance incentive",
         "Firm fixed price",
-        "Time and materials",
-        "Fixed price with economic price adjustment"
+        "Time and materials at fixed rates",
+        "Lump sum with economic adjustment"
       ],
       "correct": [
         2
@@ -603,12 +603,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage schedule",
-      "stem": "An activity on the critical path will finish 3 days late. If nothing else changes, what is the effect on the project?",
+      "stem": "A critical path activity slips three days. With no other changes, how much does project completion slip?",
       "options": [
-        "The non-critical activities absorb the delay",
-        "The project finish date does not change",
-        "The project finish date moves 3 days later",
-        "Only the activity's own float is used up"
+        "Two days",
+        "Zero days",
+        "Three days",
+        "One day"
       ],
       "correct": [
         2
@@ -735,12 +735,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage schedule",
-      "stem": "An activity with five days of total float slips three days. What happens?",
+      "stem": "An activity with five days of total float slips three days. What happens to project finish and float?",
       "options": [
-        "Finish three days late despite the float",
-        "Finish delayed by the two remaining days",
-        "Activity turns critical, finish five days late",
-        "Finish unchanged, two days of float left"
+        "Three days late, two days left",
+        "On time, no float left",
+        "Three days late, no float left",
+        "On time, two days left"
       ],
       "correct": [
         3
@@ -756,12 +756,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "How should a new hybrid project use PMO policies, templates and historical records?",
+      "stem": "How should you use existing PMO resources for a new hybrid project?",
       "options": [
-        "Apply them only at the sponsor's request",
-        "Tailor process assets to the project",
-        "Design new processes from scratch",
-        "Use every template without changes"
+        "Adopt the templates the sponsor requests",
+        "Adapt templates to the delivery approach",
+        "Develop a fresh set of hybrid templates",
+        "Apply the standard set as published"
       ],
       "correct": [
         1
@@ -945,12 +945,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and optimize quality",
-      "stem": "Which of these is a cost of conformance?",
+      "stem": "Which expense counts toward the cost of conformance?",
       "options": [
-        "Warranty claims from customers after release",
-        "Rework on components that failed inspection",
-        "Scrapped parts that did not meet specification",
-        "Training team members on the coding standard"
+        "Warranty repairs after release",
+        "Rework after code inspection",
+        "Scrap from rejected components",
+        "Staff training on coding standards"
       ],
       "correct": [
         3
@@ -1185,12 +1185,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Evaluate project status",
-      "stem": "Mid-sprint, remaining work is well above the ideal burndown line. What does this indicate?",
+      "stem": "Mid-sprint, remaining work is above the ideal burndown line. Scope is unchanged. What does this show?",
       "options": [
-        "Planned scope has been reduced",
-        "Velocity exceeds previous sprints",
-        "The team can take on more work",
-        "Work is behind pace"
+        "Higher velocity than last sprint",
+        "Lower velocity than last sprint",
+        "More work completed than planned",
+        "Less work completed than planned"
       ],
       "correct": [
         3
@@ -1954,12 +1954,12 @@
       "format": "single",
       "skill": "Manage conflicts",
       "stimulusId": "PMP-CS2",
-      "stem": "Read the case study. The installer and app leads disagree on meter data format. How should you resolve it?",
+      "stem": "Read the case study. The installer and app leads disagree on meter data format. What comes first?",
       "options": [
-        "Put the two formats to a steering vote",
-        "Use the format the app team requests",
-        "Adopt the installer's preferred format",
-        "Hold a joint interface design session"
+        "A joint hearing before the steering committee",
+        "A change to match the app's format",
+        "A change to match the installer's format",
+        "A design workshop with both leads"
       ],
       "correct": [
         3
@@ -2186,12 +2186,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Remove impediments and manage issues",
-      "stem": "Which of four impediments should you tackle first?",
+      "stem": "Four independent blockers delay sprint work. Which should you address first?",
       "options": [
-        "One you can resolve fastest on your own",
-        "One raised by the most senior developer",
-        "One the team raised before the others",
-        "One blocking the sprint's most valuable work"
+        "One offering the quickest turnaround",
+        "One affecting the most senior developer",
+        "One delaying the oldest open task",
+        "One holding up the highest-value story"
       ],
       "correct": [
         3
@@ -2207,12 +2207,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage conflicts",
-      "stem": "Hardware and software teams blame each other for integration failures. What would help most?",
+      "stem": "Hardware and software teams blame each other for integration failures. What should you arrange first?",
       "options": [
-        "Parallel reviews within each team",
-        "Joint analysis of the interface failures",
-        "One team's ownership of integration defects",
-        "Separate findings for sponsor review"
+        "Separate reviews of each component",
+        "Joint review of interface failures",
+        "Joint review to assign accountability",
+        "Sponsor review of each team's findings"
       ],
       "correct": [
         1
@@ -2310,12 +2310,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage procurement",
-      "stem": "What should you define before receiving proposals?",
+      "stem": "What should you define before bids arrive to ensure fair scoring?",
       "options": [
-        "Procurement closure lessons",
-        "Winning seller's name",
-        "Final contract price",
-        "Source selection criteria"
+        "Lessons from this contract's closeout",
+        "Ranking of preferred suppliers",
+        "Prices in the final agreement",
+        "Criteria for rating proposals"
       ],
       "correct": [
         3
@@ -2893,12 +2893,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "A defect delays release two weeks. The sponsor plans to announce the date tomorrow. What should you do?",
+      "stem": "A defect delays release two weeks. The sponsor plans to announce the date tomorrow. What should you recommend?",
       "options": [
-        "Report a schedule risk at the next monthly review",
-        "Share the impact and recovery options today",
-        "Try weekend overtime before disclosing it",
-        "Proceed and try to recover the time afterward"
+        "Raise the risk at the monthly schedule review",
+        "Brief the sponsor today on recovery options",
+        "Test weekend overtime before a sponsor briefing",
+        "Keep the date and launch a recovery effort"
       ],
       "correct": [
         1
@@ -3526,12 +3526,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage finance",
-      "stem": "CPI has stayed near 0.85 for three months. What should you do?",
+      "stem": "CPI has stayed near 0.85 for three months. What should you do first?",
       "options": [
-        "Request a higher baseline to restore 1.0",
-        "Allow another month for the index to recover",
-        "Report 1.0 pending a variance review",
-        "Find the cause and propose corrective action"
+        "Seek a cost baseline adjustment",
+        "Gather another month of cost data",
+        "Report the target CPI pending review",
+        "Analyze the cause of the overrun"
       ],
       "correct": [
         3
@@ -4231,12 +4231,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "At sprint planning, the team wants you to assign tasks as its last manager did. What should you do?",
+      "stem": "At sprint planning, team members expect you to assign tasks as their last manager did. How should you respond?",
       "options": [
-        "Let the senior developer assign by skill",
-        "Have the product owner assign by priority",
-        "Coach the team as members choose tasks",
-        "Assign tasks now and delegate with experience"
+        "Have the lead developer allocate by skill",
+        "Have the product owner allocate by priority",
+        "Coach members to choose their tasks",
+        "Assign this sprint and coach them later"
       ],
       "correct": [
         2

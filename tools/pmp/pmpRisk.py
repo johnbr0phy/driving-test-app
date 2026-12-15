@@ -69,11 +69,11 @@ ITEMS = [
 
     # ---------- Practice Test 2 ----------
     S(2, 2, "Remove impediments and manage issues", "A",
-      "Which of four impediments should you tackle first?",
-      ["One blocking the sprint's most valuable work",
-       "One you can resolve fastest on your own",
-       "One the team raised before the others",
-       "One raised by the most senior developer"],
+      "Four independent blockers delay sprint work. Which should you address first?",
+      ["One holding up the highest-value story",
+       "One offering the quickest turnaround",
+       "One delaying the oldest open task",
+       "One affecting the most senior developer"],
       "Impediments are prioritized by their impact on delivering value, so the one blocking the most important sprint work comes first. Ease, order of arrival or the seniority of the person raising it do not reflect impact.", seed=0x371e3214e2f1),
     S(2, 2, "Remove impediments and manage issues", "H",
       "A data ownership dispute blocks work. You lack authority to settle it. What should you do?",

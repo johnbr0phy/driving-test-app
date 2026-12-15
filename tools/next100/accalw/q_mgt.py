@@ -39,7 +39,7 @@ Q = [
 ("Under the UK Companies Act 2006, a director's service contract needs the members' approval if its guaranteed term is longer than what?",
  'Two years', ['One year', 'Three years', 'Five years'],
  "A director's service contract with a guaranteed term of more than two years needs approval by a resolution of the members.", T('F197')),
-("Under the UK Companies Act 2006, a company's asset value is GBP 400,000. A director wants to buy its van worth GBP 30,000. Is members' approval needed?",
+("Under the UK Companies Act 2006, a company's net assets are GBP 400,000. A director buys a van from it for GBP 30,000. Do the members have to approve the sale?",
  'No, it is under 10% of asset value', ['No, it is under GBP 50,000', 'Yes, it is over GBP 5,000', 'Yes, as for any sale to a director'],
  "Approval is needed for a non-cash asset worth more than GBP 100,000, or more than 10% of the company's asset value and over GBP 5,000. Here 10% is GBP 40,000.", T('F198')),
 ("Under the UK Companies Act 2006, a private company with no public company associate plans a loan and a quasi-loan to a director. Which needs members' approval?",

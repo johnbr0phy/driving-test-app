@@ -111,7 +111,7 @@ Q = [
 ('Under Incoterms 2020, which rule makes the seller unload the goods at the destination?',
  'DPU', ['DAP', 'CPT', 'FCA'],
  'Under Incoterms 2020 the seller unloads the goods at the destination under DPU but not under DAP.', T('F077')),
-('Under Incoterms 2020, under which rules does the buyer contract for carriage?',
+('Under Incoterms 2020, leaving EXW aside, under which rules does the buyer contract for the main carriage?',
  'FCA, FAS and FOB', ['CFR, CIF, CPT and CIP', 'DAP, DPU and DDP', 'CPT, CIP and DAP'],
  'The buyer contracts for carriage under the F rules (FCA, FAS and FOB). The seller does so under the C and D rules.', T('F078')),
 ]

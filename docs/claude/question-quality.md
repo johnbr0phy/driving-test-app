@@ -17,6 +17,19 @@ Answer keys are what the product is judged on, so the banks are watched after th
 - **The Questions tab** on `/admin` (`components/admin/QuestionsTab.tsx`, `/api/admin/questions`, GET plus the held-report POST, built by `lib/server/questionHealth.ts`) is a log: what was settled this week (`readHandledWeek()`), findings closed in 14 days with their outcome, student reports closed in 14 days laid out as Student said (reason and note), We checked (the audit's reason), We did, and Reply (emailed when, queued for the next 14:20 UTC run, held for John, closed by John, or no address), items still with the runs, and the dated exam changes the upkeep will take. Its only buttons are on "Reports waiting for you" (held "Not confirmed" reports from the last 60 days, above the log), the same decision cards as the review dashboard: keep it as is, the marked answer is right, change the answer, reword the question, tell the student it's fixed (only once a fix has merged), or close with no email; each choice says what the student gets. The daily brief leaves question quality out.
 - `/privacy` covers the reports, the per-question pick totals and Anthropic checking questions.
 
+### Question and answer length review
+
+Run `python3 -I tools/audit_question_lengths.py data/v2/pmp data/cdl-questions.json` after installing the app dependencies. It reads the exam registry with the local tsx package. Supply any v1 or DMV files and v2 exam directories to print individual findings, or omit the paths to scan all banks. The full report keeps base exams, translated banks, study translations and supplements (Basics and quizzes) separate. State variants count as their own banks. The unused DMV proofreading copy is excluded.
+
+```bash
+mkdir -p ~/tt-work
+python3 -I tools/audit_question_lengths.py --banks ~/tt-work/banks.csv --items ~/tt-work/items.csv
+```
+
+The bank CSV gives medians and 90th percentiles for the stem, each choice and their combined word count. The item CSV gives ids and reasons for the flagged rows. A stem over 30 words or any choice over 12 puts a question in the `either` count once. Counts use whitespace, so compare like languages and formats. Separate passages and stimuli stay out of the counts. A passage embedded in a stem counts toward its length and gets a context label. Matrix choices are the column labels. `plain_single` excludes stimuli, detected inline passages, images, markup and fixed order.
+
+Start with `long_with_hint`. It counts long questions with a generic lead-in, wordy phrase or three repeated words at the same end of every choice. Wording hints apply to plain, single-choice items in English base banks and skip explicit definitions and the three official radio pools. These are editing leads. The report never rewrites an item or fails a bank for length. Keep all facts, conditions, task-specific wording and plausible alternatives needed to answer the question. Preserve official wording and test difficulty. Any edits still follow the source, rebuild and quality checks above.
+
 ### Running without John (Nov 13 2026)
 
 The aim is that John hears from the site only when a decision is his. Rules in `lib/ownerWatch.ts` (pure, pinned by `tests/owner-watch.test.cjs`), reads in `lib/server/ownerWatch.ts`.

@@ -13,6 +13,8 @@ only used to report the mix against PMI's stated 40/60 split.
 Authoring convention (as in tools/rexpn): a single or multi item lists its
 correct option(s) first. The build shuffles options with a seed taken from the
 stem, so key positions spread out and stay stable from build to build.
+When shortening a published stem, pass its original seed so saved answers
+still refer to the same options. Seeds are not part of the public bank.
 
 Ids follow tools/build_v2_bank.py: PMP-T1-001.., PMP-T2-001.., PMP-D-001...
 Each test opens with its case study (the real exam starts with the case-study
@@ -33,9 +35,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 
 
-def _base(fmt, t, d, skill, ap, stem, expl, passage=None, stim=None, step=0):
+def _base(fmt, t, d, skill, ap, stem, expl, passage=None, stim=None, step=0, seed=None):
     assert ap in ("P", "A", "H"), ap
     q = {"test": t, "difficulty": d, "skill": skill, "approach": ap, "format": fmt, "stem": stem, "explanation": expl}
+    if seed is not None:
+        q["seed"] = seed
     if passage:
         q["passage"] = passage
     if stim:
@@ -75,7 +79,9 @@ def esc(s):
 def shuffled(q):
     if q["format"] not in ("single", "multi"):
         return q
-    seed = int(hashlib.sha256(q["stem"].encode()).hexdigest()[:12], 16)
+    seed = q.get("seed")
+    if seed is None:
+        seed = int(hashlib.sha256(q["stem"].encode()).hexdigest()[:12], 16)
     order = list(range(len(q["options"])))
     random.Random(seed).shuffle(order)
     out = dict(q)

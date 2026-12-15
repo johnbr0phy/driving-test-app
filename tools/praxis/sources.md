@@ -45,3 +45,43 @@ written for Tigertest to the ETS content topics. No ETS sample question was copi
 ## Format modelled
 Half-length sections at the real pace: Reading 28 in 43 min, Writing selected response 20 in 20 min,
 Math 28 in 45 min. Essays not modelled. Five options throughout, as on the real tests.
+
+## Writing copy review (sources read 2026-12-15)
+
+Shortened the shared usage and sentence-correction directions and the ten research questions.
+Kept five choices and every answer key in its original position. Clarified the plural
+in D-014 and the owners in D-018. Added a second singular verb to T2-035 and explained
+why it fails in context, so the correct option no longer stands out by number alone.
+
+- ETS, *Core Academic Skills for Educators: Writing (5723)*, pp. 4 and 8,
+  https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5723.pdf
+  (fetched 2026-12-15). Usage includes error-free sentences. Sentence correction may keep
+  the original. Research skills include credibility, relevance, citations and search strategy.
+- National Library of Medicine, *Evaluating Internet Health Information*,
+  https://medlineplus.gov/webeval/EvaluatingInternetHealthInformationTutorial.pdf
+  (fetched 2026-12-15). A seller's financial interest can bias a site's claims. The date,
+  authorship and contact information help readers assess a site.
+- Cornell University Library, *Library Research at Cornell*,
+  https://guides.library.cornell.edu/sevensteps/topic,
+  https://guides.library.cornell.edu/sevensteps/evaluate and
+  https://guides.library.cornell.edu/sevensteps/articles
+  (fetched 2026-12-15). Narrowing a topic, checking authority and peer review.
+- National Library of Medicine, *PubMed User Guide*, https://pubmed.ncbi.nlm.nih.gov/help/
+  (fetched 2026-12-15). AND requires all terms, OR accepts at least one.
+- MLA, *Citations by Format*, https://style.mla.org/works-cited/citations-by-format/
+  (fetched 2026-12-15). Book publishers and periodical titles in citations.
+- Erie Canalway National Heritage Corridor, *History and Culture*,
+  https://eriecanalway.org/learn/history-culture (fetched 2026-12-15).
+  The canal's completion in 1825 and its effect on shipping through New York City.
+- Library of Congress, *Getting Started with Primary Sources*,
+  https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/
+  (fetched 2026-12-15). Documents from the time under study and later interpretations.
+- Office of Research Integrity, *Inappropriate Paraphrasing*, https://ori.hhs.gov/plagiarism-7
+  (fetched 2026-12-15). Changing one or two words does not make a paraphrase.
+- Purdue OWL, *Making Subjects and Verbs Agree* and *The Apostrophe*,
+  https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html and
+  https://owl.purdue.edu/owl/general_writing/punctuation/apostrophe_introduction.html
+  (fetched 2026-12-15). Agreement after "there", intervening phrases and plural possessives.
+- British Council, *Passives*,
+  https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/passives
+  (fetched 2026-12-15). The patient of the action takes a passive verb.

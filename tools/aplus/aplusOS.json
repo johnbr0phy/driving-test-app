@@ -342,12 +342,12 @@
     "skill": "File systems",
     "difficulty": 2,
     "format": "single",
-    "stem": "A user cannot copy a 12 GB video onto a FAT32 flash drive that must work on both Windows and macOS computers. What should the technician do?",
+    "stem": "A FAT32 flash drive rejects a 12 GB video. Which format lets Windows and macOS both read and write the file?",
     "options": [
-      "Reformat the drive as NTFS",
-      "Reformat the drive as ext4",
-      "Reformat the drive as APFS",
-      "Reformat the drive as exFAT"
+      "NTFS",
+      "ext4",
+      "APFS",
+      "exFAT"
     ],
     "correct": [
       3
@@ -450,7 +450,7 @@
     "skill": "macOS backups",
     "difficulty": 1,
     "format": "single",
-    "stem": "A Mac user wants automatic hourly backups to an external drive and the ability to restore earlier versions of deleted documents. Which built-in feature should the technician configure?",
+    "stem": "Which built-in Mac feature backs up files hourly to an external drive and restores earlier versions?",
     "options": [
       "Time Machine",
       "Disk Utility",
@@ -468,12 +468,12 @@
     "skill": "macOS Force Quit",
     "difficulty": 1,
     "format": "single",
-    "stem": "A Mac application is frozen with a spinning wait cursor and will not quit from its menu. Which of the following should the technician do FIRST?",
+    "stem": "A Mac app freezes and won't close from its menu. What should you try FIRST?",
     "options": [
-      "Run First Aid on the disk in Disk Utility",
-      "Press Command+Option+Esc and use Force Quit",
-      "Press Control+Alt+Delete to open Task Manager",
-      "Open Mission Control and close the window"
+      "Run First Aid in Disk Utility",
+      "Press Command+Option+Esc for Force Quit",
+      "Open Task Manager with Control+Alt+Delete",
+      "Close the window in Mission Control"
     ],
     "correct": [
       1

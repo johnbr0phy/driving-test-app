@@ -120,6 +120,13 @@ nearest existing banks before you finish (`python3 -I tools/check_stem_length.py
 Nov 2026 batch ran 20 to 26 words, 40% over its peers, and read as wordy. CI fails a new bank
 whose median is over 20 words (`--all --baseline tools/stem_length_baseline.json`).
 
+**Read the longest items too.** Run `python3 -I tools/audit_question_lengths.py <bank>` on the
+built v1 file or v2 bank directory. Check the flagged items in context. Remove repeated directions
+and move a shared phrase from all options into the stem when it reads naturally. Keep facts,
+exceptions, units, exam terms and realistic scenarios that change the decision. Keep official
+verbatim items intact. Recheck all choices against the explanation. If the builder shuffles from
+the stem, preserve its original seed so a saved answer still points to the same choice.
+
 **Plain words.** A learner understands every stem and option on the first read. Ask directly
 ("What does loss measure?"), not by category label ("Which landscape component is that
 algorithm?", "What distinguishes X?", "Which pairing best matches?"). Options name a thing or an

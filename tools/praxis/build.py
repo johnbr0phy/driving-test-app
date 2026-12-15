@@ -10,6 +10,8 @@ carries test (1, 2 or 0 = drill only), difficulty (1 to 3) and a skill label.
 Helpers:
   S(...)   single answer, key written FIRST; the build shuffles the options
            with a seed taken from the stem, so key positions spread out.
+           Pass the original seed when rewording a published question to
+           keep every option in its saved position.
   SF(...)  single answer in a fixed order (usage "No error" items and sentence
            correction, where choice A repeats the original); key index given.
   M(...)   select all that apply, keys written first, shuffled like S.
@@ -51,9 +53,11 @@ def _base(fmt, t, d, skill, stem, expl, passage=None, stim=None, step=0, basics=
     return q
 
 
-def S(t, d, skill, stem, opts, expl, **kw):
+def S(t, d, skill, stem, opts, expl, *, seed=None, **kw):
     q = _base("single", t, d, skill, stem, expl, **kw)
     q["options"], q["correct"] = opts, [0]
+    if seed is not None:
+        q["seed"] = seed
     return q
 
 
@@ -78,7 +82,7 @@ def N(t, d, skill, stem, answers, expl, **kw):
 def shuffled(q):
     if q["format"] not in ("single", "multi") or q.get("lockedOrder"):
         return q
-    seed = int(hashlib.sha256(q["stem"].encode()).hexdigest()[:12], 16)
+    seed = q.get("seed", int(hashlib.sha256(q["stem"].encode()).hexdigest()[:12], 16))
     order = list(range(len(q["options"])))
     random.Random(seed).shuffle(order)
     out = dict(q)

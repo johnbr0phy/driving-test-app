@@ -502,12 +502,12 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Workflow billing",
-    "stem": "IoT events start 50,000 short, idempotent workflows a second, each under a minute. The sender must get only a confirmation that a workflow started, not wait for it to finish. Which Step Functions type fits at the lowest cost?",
+    "stem": "IoT events trigger 50,000 idempotent workflows per second, each under a minute. Senders only need confirmation of startup. Which Step Functions type suits this workload?",
     "options": [
-      "Asynchronous Express workflows",
-      "Standard workflows with a Map state",
-      "Synchronous Express workflows",
-      "Standard workflows"
+      "Asynchronous Express",
+      "Standard with a Map state",
+      "Synchronous Express",
+      "Standard"
     ],
     "correct": [
       0
@@ -1153,12 +1153,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Hybrid DNS across accounts",
-    "stem": "Eighty VPCs in 30 accounts connect to a data center over Direct Connect. Workloads in AWS must resolve data center names, and no one on premises looks up AWS names. New VPCs must get every private zone and forwarding rule through one association, at the lowest cost. Which design fits?",
+    "stem": "VPCs in 30 accounts query on-premises DNS, never the reverse. Each VPC needs all private zones and forwarding rules in one association. Which DNS setup costs least?",
     "options": [
-      "Shared Route 53 Profile, central outbound endpoints only",
-      "RAM-shared Resolver rules, central inbound and outbound endpoints",
-      "Shared Route 53 Profile, central inbound and outbound endpoints",
-      "RAM-shared Resolver rules, central outbound endpoints only"
+      "Shared Route 53 Profile, outbound only",
+      "RAM-shared Resolver rules, inbound and outbound",
+      "Shared Route 53 Profile, inbound and outbound",
+      "RAM-shared Resolver rules, outbound only"
     ],
     "correct": [
       0
@@ -1406,14 +1406,14 @@
     "format": "multi",
     "skill": "Central response to alarms",
     "select": 3,
-    "stem": "Existing CloudWatch alarms in 90 member accounts must trigger one central response. On-call staff must authorize each fix before it runs in the affected account. Accounts added later must join with no manual step. Which three steps form the solution? (Choose three.)",
+    "stem": "Existing CloudWatch alarms in 90 accounts need one central response. How can new accounts join automatically and staff approve each fix before it runs in the affected account? (Choose three.)",
     "options": [
-      "Operations rule that starts a runbook with approval before the cross-account fix",
-      "Multi-account automation whose approval step runs inside each target account",
-      "Service-managed StackSet that deploys alarm forwarding rules and the needed roles",
-      "Observability links that share each account's metrics with the operations account",
-      "Self-managed StackSet that deploys alarm forwarding rules and the needed roles",
-      "Operations event bus whose policy admits the whole organization"
+      "Central rule starting a runbook that seeks approval before repairs",
+      "Multi-account runbook with approval in each target account",
+      "Service-managed StackSet for forwarding rules and roles",
+      "Observability links to share metrics centrally",
+      "Self-managed StackSet for forwarding rules and roles",
+      "Central event bus accepting events from the organization"
     ],
     "correct": [
       0,
@@ -1480,13 +1480,13 @@
     "format": "multi",
     "skill": "Private origins and paid video",
     "select": 2,
-    "stem": "Only paying subscribers may stream films split into hundreds of files. The load balancers must have no public addresses, files must be cached near viewers, and existing file URLs cannot change. Which two choices fit? (Choose two.)",
+    "stem": "A streaming service needs private load balancers and edge caching. Only subscribers may access a film's many files. How can it keep the URLs unchanged? (Choose two.)",
     "options": [
-      "Global Accelerator endpoint pointing to an internal load balancer",
-      "CloudFront signed URLs generated for every file in a film",
-      "CloudFront signed cookies issued after the subscriber signs in",
-      "Internet-facing load balancer limited to the CloudFront managed prefix list",
-      "CloudFront VPC origin pointing to an internal load balancer"
+      "Global Accelerator with an internal ALB",
+      "CloudFront signed URLs per file",
+      "CloudFront signed cookies at sign-in",
+      "Public ALB limited to the CloudFront prefix list",
+      "CloudFront VPC origin with an internal ALB"
     ],
     "correct": [
       2,
@@ -1662,12 +1662,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Storage array migration",
-    "stem": "An on-premises NetApp ONTAP array serves 200 TB over NFS and SMB. A 1 Gbps link connects it to AWS. Users need the array's existing snapshots after the move, and writes may stop for only one hour. Which approach fits?",
+    "stem": "Move 200 TB from on-premises ONTAP over a 1 Gbps link. NFS, SMB and existing snapshots must survive. Writes can pause for one hour. Which migration works?",
     "options": [
-      "FSx for OpenZFS, scheduled DataSync runs before a short final sync",
-      "FSx for ONTAP, scheduled DataSync runs before a short final sync",
-      "FSx for ONTAP, SnapMirror updates before a short final sync",
-      "FSx for ONTAP, one full SnapMirror transfer during the write freeze"
+      "FSx for OpenZFS, scheduled DataSync then final sync",
+      "FSx for ONTAP, scheduled DataSync then final sync",
+      "FSx for ONTAP, SnapMirror updates then final sync",
+      "FSx for ONTAP, full SnapMirror copy during the pause"
     ],
     "correct": [
       2
@@ -1770,12 +1770,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Layered global DNS routing",
-    "stem": "One hostname serves two European and three other Regions. Queries from Europe must get only European endpoints, whichever has lower latency. All other users must get the lowest latency among all five Regions. Which Route 53 design fits?",
+    "stem": "One hostname spans five Regions, two in Europe. Route 53 must minimize latency, limiting European queries to European Regions. Which design works?",
     "options": [
-      "Geolocation records for Europe and default, each aliasing its own latency records",
-      "Latency records for all five Regions, each aliasing its own geolocation records",
-      "Latency records for all five Regions, with a health check on each",
-      "Geoproximity records for all five Regions, with a positive bias on Europe"
+      "Geolocation first, then latency per group",
+      "Latency across all Regions, then geolocation",
+      "Latency across all Regions with health checks",
+      "Geoproximity with a positive bias for Europe"
     ],
     "correct": [
       0
@@ -1813,13 +1813,13 @@
     "format": "multi",
     "skill": "Sharing commitment discounts",
     "select": 2,
-    "stem": "Each business unit buys Savings Plans with client money, and its accounts share one organization. A unit's discount must be shared among its own accounts. Contracts forbid it from ever lowering another unit's bill, even if some commitment is wasted. Which two steps fit? (Choose two.)",
+    "stem": "How can an organization share Savings Plans discounts across accounts within each business unit and prevent sharing between units? (Choose two.)",
     "options": [
-      "Build a cost category that groups resources by a unit tag",
-      "Choose restricted group sharing in billing preferences",
-      "Deactivate discount sharing for every business unit account",
-      "Build a cost category that groups accounts by business unit",
-      "Choose prioritized group sharing in billing preferences"
+      "Group resources by unit tag in a cost category",
+      "Use restricted group sharing",
+      "Disable sharing on every member account",
+      "Group accounts by unit in a cost category",
+      "Use prioritized group sharing"
     ],
     "correct": [
       1,
@@ -1836,12 +1836,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Leaving a commercial database",
-    "stem": "A company must stop paying for SQL Server licenses. Its .NET app has thousands of T-SQL calls that passed a Babelfish compatibility check, with no budget to rewrite them. Administrators refuse any replication setup on the source, and a weekend outage is approved. Which migration fits?",
+    "stem": "A .NET app moving to Aurora PostgreSQL must keep its SQL Server driver and tested T-SQL calls. A weekend outage is fine but source replication is forbidden. Which DMS migration works?",
     "options": [
-      "Babelfish for Aurora PostgreSQL, DMS full load at cutover",
-      "Aurora PostgreSQL with a converted schema, DMS full load at cutover",
-      "Aurora PostgreSQL with a converted schema, DMS full load plus CDC",
-      "Babelfish for Aurora PostgreSQL, DMS full load plus CDC"
+      "Babelfish, full load at cutover",
+      "Schema conversion alone, full load at cutover",
+      "Schema conversion alone, full load plus CDC",
+      "Babelfish, full load plus CDC"
     ],
     "correct": [
       0
@@ -1899,12 +1899,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Limits on a cross-account fix",
-    "stem": "An operations account must run one repair runbook on EC2 instances in 60 accounts. Only a few accounts may change at once, and no new account may start once the repair has failed in two. The servers have no health metrics. What fits?",
+    "stem": "EC2 instances in 60 accounts have no health metrics. How can a repair runbook limit concurrent accounts and start no further accounts after two fail?",
     "options": [
-      "State Manager association in each account with concurrency and a CloudWatch alarm",
-      "Multi-account automation with location concurrency and a CloudWatch alarm",
-      "Multi-account automation with location concurrency and an error threshold",
-      "State Manager association in each account with concurrency and an error threshold"
+      "State Manager per account, concurrency and CloudWatch alarm",
+      "Multi-account Automation, location concurrency and CloudWatch alarm",
+      "Multi-account Automation, location concurrency and error threshold",
+      "State Manager per account, concurrency and error threshold"
     ],
     "correct": [
       2
@@ -1920,12 +1920,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Shared ingress for EKS teams",
-    "stem": "Twenty teams that do not trust each other run web services on EKS with Fargate. No team may be able to overwrite another team's routing rules, and each team may create Ingress resources. What should the platform team standardize?",
+    "stem": "On EKS with Fargate, teams create their own Ingresses. How can the platform team prevent one team from overwriting another's routes?",
     "options": [
-      "Team-owned Ingresses in one ingress group, using instance targets",
-      "Team-owned Ingresses without an ingress group, using IP targets",
-      "Team-owned Ingresses without an ingress group, using instance targets",
-      "Team-owned Ingresses in one ingress group, using IP targets"
+      "Shared IngressGroup, instance targets",
+      "No shared IngressGroup, IP targets",
+      "No shared IngressGroup, instance targets",
+      "Shared IngressGroup, IP targets"
     ],
     "correct": [
       1
@@ -2130,12 +2130,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Low-cost Regional recovery",
-    "stem": "An app on stateless EC2 servers and Aurora MySQL must survive the loss of its Region. It may lose one minute of data and be down for two hours. Idle recovery cost must be as low as possible. Which second-Region design fits?",
+    "stem": "Stateless EC2 and Aurora MySQL must recover from a Regional outage within two hours, losing at most a minute of data. Which standby in a second Region costs least?",
     "options": [
-      "Aurora global database with one DB instance there, EC2 at zero",
-      "Aurora global database with one DB instance there, small EC2 fleet",
-      "Aurora snapshots copied there every hour, EC2 at zero",
-      "Aurora global database with no DB instance there, EC2 at zero"
+      "Aurora global database, one DB instance, no EC2",
+      "Aurora global database, one DB instance, small EC2 fleet",
+      "Hourly Aurora snapshot copies, no EC2",
+      "Aurora global database, no DB instance or EC2"
     ],
     "correct": [
       3
@@ -2193,12 +2193,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Late faults in a Region rollout",
-    "stem": "One CodePipeline pipeline releases to four Regions in turn. Faults often appear 20 minutes after a deploy stage succeeds. The next Region must then be blocked and the faulty one restored, with nobody on duty. What fits?",
+    "stem": "CodePipeline deploys to four Regions in sequence. An alarm may trip 20 minutes after deployment. How can the pipeline stop and roll back that Region automatically?",
     "options": [
-      "Manual approval before the next stage that someone gives after checking alarms",
-      "On-success condition on each stage that watches the alarm and rolls back",
-      "Failure rollback on each stage that restores the last good version",
-      "Entry condition on the next stage that checks the alarm and fails it"
+      "Manual approval after checking alarms",
+      "On-success alarm check with a wait and rollback",
+      "Automatic rollback on stage failure",
+      "Alarm check that fails entry to the next stage"
     ],
     "correct": [
       1
@@ -2256,12 +2256,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Planned Region change",
-    "stem": "The primary Region of an Aurora global database is unavailable. Writes must resume in minutes in the secondary Region, the global topology should be kept, and losing a few seconds of data is accepted. Which action fits?",
+    "stem": "An Aurora global database's primary Region fails. How can the secondary resume writes in minutes and keep the topology if a few seconds of data loss are acceptable?",
     "options": [
-      "Switchover to the secondary cluster",
+      "Switchover to the secondary",
       "Detach and promote the secondary",
-      "Restore of the latest snapshot there",
-      "Managed failover, allowing data loss"
+      "Restore the latest snapshot",
+      "Managed failover allowing data loss"
     ],
     "correct": [
       3
@@ -2319,12 +2319,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Model promotion across accounts",
-    "stem": "Data scientists train models in one account. Staging and production accounts must deploy from a single catalog, only after a version is signed off, with its training lineage visible. Versions may not be registered again elsewhere. What fits?",
+    "stem": "Staging and production accounts must deploy only approved models from one training account and retain lineage without re-registering models. Which Model Registry setup fits?",
     "options": [
-      "Model Registry group shared across accounts, with deployment on approval",
-      "Model Registry group in each account, with deployment on registration",
-      "Model Registry group shared across accounts, with deployment on registration",
-      "Model Registry group in each account, with deployment on approval"
+      "Shared model group, deploy on approval",
+      "Separate groups, deploy on registration",
+      "Shared model group, deploy on registration",
+      "Separate groups, deploy on approval"
     ],
     "correct": [
       0
@@ -2613,12 +2613,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Trace sampling for two back ends",
-    "stem": "Services must be instrumented once and send traces to both X-Ray and OpenSearch Service. Auditors want the trace of every failed request, but the budget covers only a small share of successful ones. What fits?",
+    "stem": "Services send traces to X-Ray and OpenSearch Service. How can a team instrument each service once and capture all failures but only a sample of successes?",
     "options": [
-      "OpenTelemetry SDKs, with every trace sent to both stores",
-      "OpenTelemetry SDKs, with tail sampling in a collector tier",
-      "OpenTelemetry SDKs, with X-Ray sampling rules that boost on errors",
-      "X-Ray SDKs, with a second instrumentation library for OpenSearch Service"
+      "OpenTelemetry forwarding all traces to both",
+      "OpenTelemetry with collector tail sampling",
+      "OpenTelemetry with X-Ray sampling boost",
+      "X-Ray SDK plus a separate OpenSearch library"
     ],
     "correct": [
       1
@@ -2718,12 +2718,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Quotas for new accounts",
-    "stem": "Existing accounts grow at very different speeds and sometimes hit Service Quotas limits. An increase must be requested without staff only when usage in that account nears the limit, and the platform team will not maintain code. What fits?",
+    "stem": "As each account nears a supported limit in Service Quotas, how can it request an increase automatically without custom code?",
     "options": [
-      "EventBridge rule on usage events that invokes a quota script",
-      "Automatic Management in Notify and Auto-Adjust mode",
-      "CloudWatch alarms on quota usage, deployed by StackSets",
-      "Quota request template associated with the organization"
+      "EventBridge rule invoking a quota script",
+      "Automatic Management, Notify and Auto-Adjust",
+      "CloudWatch usage alarms deployed via StackSets",
+      "Organization-wide quota request template"
     ],
     "correct": [
       1
@@ -2823,12 +2823,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Capacity during replacement",
-    "stem": "An Auto Scaling group drops below its desired size when it replaces servers for failed health checks, maximum lifetime or image refreshes. New servers need 12 minutes to warm up. Capacity must hold without permanent extra servers. What fits?",
+    "stem": "EC2 Auto Scaling replacements need 12 minutes to warm up. How can the group keep capacity during health check failures, lifetime limits and image refreshes without permanent spares?",
     "options": [
-      "Launch lifecycle hook that keeps every new server waiting until it has warmed up",
-      "Maintenance policy that launches before terminating, with an instance warmup",
-      "Higher desired capacity that always covers the servers being replaced",
-      "Instance refresh preferences with minimum healthy at 100 percent and a warmup"
+      "Launch lifecycle hook that waits for warmup",
+      "Maintenance policy to launch first with warmup",
+      "Higher desired capacity to cover replacements",
+      "Instance refresh with 100% minimum healthy and warmup"
     ],
     "correct": [
       1
@@ -2844,12 +2844,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Commitment against peak load",
-    "stem": "A settlement system runs 10 EC2 servers around the clock. Scheduled scaling adds 200 more for four fixed hours each weekday. Vendor rules fix the instance family and Region for the three-year plan. Which commitment gives the lowest total cost?",
+    "stem": "Ten EC2 instances run nonstop, with 200 more for four hours each weekday. The family and Region are fixed for three years. Which hourly commitment minimizes total cost?",
     "options": [
-      "Compute Savings Plan sized for 210 servers",
-      "EC2 Instance Savings Plan sized for 10 servers",
-      "EC2 Instance Savings Plan sized for 210 servers",
-      "Compute Savings Plan sized for 10 servers"
+      "Compute Savings Plan for 210 instances",
+      "EC2 Instance Savings Plan for 10 instances",
+      "EC2 Instance Savings Plan for 210 instances",
+      "Compute Savings Plan for 10 instances"
     ],
     "correct": [
       1
@@ -3061,14 +3061,14 @@
     "format": "multi",
     "skill": "Cross-account analytics platform",
     "select": 3,
-    "stem": "Aurora order data must reach analysts in three accounts in near real time, with no pipelines to maintain. Each account must pay for its own occasional queries and must not store another copy. Which three steps fit? (Choose three.)",
+    "stem": "Analysts in three accounts need near real-time Aurora data without managing pipelines. Each account must pay for its occasional queries and keep no local copy. What should they use? (Choose three.)",
     "options": [
-      "Concurrency scaling on the central warehouse for all analyst queries",
-      "Redshift datashares from the central warehouse to each analyst account",
-      "Scheduled Glue jobs that load Aurora changes into a central Redshift warehouse",
-      "Nightly warehouse snapshots restored to a cluster in each analyst account",
-      "Redshift Serverless workgroup in each analyst account",
-      "Zero-ETL integration from Aurora to a central Redshift warehouse"
+      "Concurrency scaling on the central warehouse",
+      "Redshift datashares to each account",
+      "Scheduled Glue loads into central Redshift",
+      "Nightly snapshot restores in each account",
+      "One Redshift Serverless workgroup per account",
+      "Aurora zero-ETL into central Redshift"
     ],
     "correct": [
       1,
@@ -3201,14 +3201,14 @@
     "format": "multi",
     "skill": "Resilient partner calls",
     "select": 3,
-    "stem": "Order events asynchronously invoke a Lambda function that calls a partner API. The partner allows 20 parallel calls and can be down for a day. No order may be lost or charged twice, and malformed orders need review. Which three changes fit? (Choose three.)",
+    "stem": "Orders invoke Lambda asynchronously to call an API capped at 20 parallel calls. How can Lambda avoid lost orders or double charges during a 24-hour partner outage and flag bad orders for review? (Choose three.)",
     "options": [
-      "Reserved concurrency of 20 on the function, with asynchronous invocation kept",
-      "Idempotency record for each order that the function checks first",
-      "Dead-letter queue on the source queue, with redrive when ready",
-      "Asynchronous retry attempts and event age both raised to their maximum",
-      "SQS queue as the event source, with maximum concurrency of 20",
-      "FIFO queue deduplication in place of any duplicate check in the function"
+      "Keep async invocation with reserved concurrency of 20",
+      "Check each order's idempotency record first",
+      "Add a dead-letter queue and redrive failed orders",
+      "Maximize async retries and event age",
+      "Use SQS with maximum concurrency of 20",
+      "Rely solely on FIFO queue deduplication"
     ],
     "correct": [
       1,
@@ -3356,13 +3356,13 @@
     "format": "multi",
     "skill": "Centralized interface endpoints",
     "select": 2,
-    "stem": "Sixty VPCs on one transit gateway each run interface endpoints for the same eight AWS services. Traffic is light. It must use private addresses only, and apps must keep calling the default service names. Which two steps cut cost? (Choose two.)",
+    "stem": "Sixty VPCs on one transit gateway each use interface endpoints for the same eight services. Traffic is light. How can they cut costs while keeping private IPs and default service names? (Choose two.)",
     "options": [
-      "Host one shared set of interface endpoints in a central VPC",
-      "Associate a private hosted zone per service with every VPC",
-      "Rely only on the private DNS option of the central endpoints",
-      "Replace the interface endpoints with gateway endpoints in each VPC",
-      "Route service calls through a NAT gateway in a central VPC"
+      "Share one set of interface endpoints centrally",
+      "Link each service's private zone to all VPCs",
+      "Use only the central endpoints' private DNS",
+      "Use gateway endpoints in each VPC instead",
+      "Route calls through a central NAT gateway"
     ],
     "correct": [
       0,
@@ -3421,12 +3421,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Journey tests in a private network",
-    "stem": "A claims portal is reachable only inside a VPC, and policy forbids any internet path from that VPC. Its five-step journey must be tested every few minutes, even overnight when nobody uses it. What fits?",
+    "stem": "A claims portal runs in a VPC with no internet access. How can staff check its five-step workflow every few minutes even without users?",
     "options": [
-      "CloudWatch RUM in the portal, with CloudWatch and S3 endpoints",
-      "Synthetics canary in the VPC, with CloudWatch and S3 endpoints",
-      "Synthetics canary in the VPC, with a NAT gateway for uploads",
-      "CloudWatch RUM in the portal, with a NAT gateway for uploads"
+      "CloudWatch RUM via CloudWatch and S3 endpoints",
+      "VPC Synthetics canary via CloudWatch and S3 endpoints",
+      "VPC Synthetics canary via a NAT gateway",
+      "CloudWatch RUM via a NAT gateway"
     ],
     "correct": [
       1
@@ -3547,12 +3547,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Replicating a wave privately",
-    "stem": "Eighty servers will be rehosted with AWS Transform MGN. The data center has no internet access, only a Direct Connect private link to the staging VPC. That link was bought for this move, and initial replication must finish as soon as possible. How should the replication agents reach AWS?",
+    "stem": "A data center's only AWS link is Direct Connect, dedicated to moving 80 servers with AWS Transform MGN. Which setup gives the fastest initial sync?",
     "options": [
-      "Interface endpoint for MGN, gateway endpoint for S3, bandwidth unthrottled",
-      "Interface endpoints for MGN and S3, bandwidth unthrottled",
-      "Interface endpoints for MGN and S3, bandwidth throttled",
-      "Interface endpoint for MGN, gateway endpoint for S3, bandwidth throttled"
+      "MGN interface and S3 gateway endpoints, no throttle",
+      "MGN and S3 interface endpoints, no throttle",
+      "MGN and S3 interface endpoints, throttled",
+      "MGN interface and S3 gateway endpoints, throttled"
     ],
     "correct": [
       1
@@ -3694,12 +3694,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Allocating shared costs",
-    "stem": "Three business units own separate accounts. A contract sets each unit's share of a shared security account's bill at 50, 30 and 20 percent for the year, whatever each unit spends. Finance wants no custom queries. What fits?",
+    "stem": "Finance must split one account's costs among three business units at 50%, 30% and 20% regardless of usage. How can it do this without custom queries?",
     "options": [
-      "Cost category with a fixed split charge rule",
-      "Split cost allocation data in a billing data export",
-      "Cost category with an even split charge rule",
-      "Cost category with a proportional split charge rule"
+      "Cost category with a fixed split",
+      "Billing export with split cost allocation data",
+      "Cost category with an even split",
+      "Cost category with a proportional split"
     ],
     "correct": [
       0
@@ -3736,12 +3736,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Global network segmentation",
-    "stem": "Production and development VPCs span 40 accounts and six Regions. They must stay isolated from each other, yet both need common services. New VPCs must join by tag, with no static routes to maintain. What fits?",
+    "stem": "Across six Regions, production and development VPCs need isolation but use shared services. New VPCs must join by tag without static routes. Which design works?",
     "options": [
       "Cloud WAN with production, development and shared segments",
-      "Peered transit gateways with one route table per Region for all VPCs",
-      "Cloud WAN with one segment per Region for all VPCs",
-      "Peered transit gateways with a route table for each environment"
+      "Peered transit gateways with one route table per Region",
+      "Cloud WAN with one segment per Region",
+      "Peered transit gateways with a route table per environment"
     ],
     "correct": [
       0
@@ -3757,12 +3757,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Splitting a live stack",
-    "stem": "Three teams share one CloudFormation stack and block each other's releases. Each team must update its own resources independently. Live databases cannot be recreated, and no resource may leave CloudFormation management, even briefly. What fits?",
+    "stem": "Three teams sharing a CloudFormation stack need independent releases. How can they split it without recreating databases or leaving resources unmanaged, even briefly?",
     "options": [
-      "New stack for each team, with retained resources removed and then imported",
-      "Stack refactor that moves resources into team-owned stacks",
-      "New stack for each team, with data copied from the old stack",
-      "Nested stack for each team, under the existing root stack"
+      "Retain, remove and import resources into new stacks",
+      "Refactor the stack into team stacks",
+      "Copy data into new stacks for each team",
+      "Nest team stacks under the existing root"
     ],
     "correct": [
       1
@@ -3862,12 +3862,12 @@
     "difficulty": 2,
     "format": "single",
     "skill": "File storage tiers",
-    "stem": "EFS files are busy for 60 days. After that, each one is read about once a year, and millisecond latency is fine. Which automatic setup has the lowest storage cost for those old files?",
+    "stem": "EFS files get one read per year. Millisecond latency is fine. After 60 idle days, which policy minimizes storage costs?",
     "options": [
-      "Archive at 60 days, stays there on read",
-      "Backups moved to cold tier at 60 days",
-      "IA at 60 days, file stays in IA on read",
-      "IA at 60 days, Standard on first access"
+      "Archive and stay there on access",
+      "Move backups to cold storage",
+      "IA and stay there on access",
+      "IA, return to Standard on access"
     ],
     "correct": [
       0
@@ -4051,12 +4051,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Mixed backup retention",
-    "stem": "Eighty accounts run RDS DB instances. Staff must be able to rewind any database to a chosen second in the last 30 days, and to restore any month end for seven years. One Organizations backup policy must control everything. Which rules fit?",
+    "stem": "One AWS Organizations policy covers RDS in 80 accounts. Staff must restore to any second in the past 30 days and any month end in the past seven years. Which backup rules work?",
     "options": [
-      "Hourly snapshot kept 35 days, monthly snapshot kept seven years",
-      "Hourly snapshot kept seven years, monthly snapshot kept 35 days",
-      "Continuous backup kept 35 days, monthly snapshot kept seven years",
-      "Continuous backup kept seven years, monthly snapshot kept 35 days"
+      "Hourly for 35 days, monthly snapshots for seven years",
+      "Hourly for seven years, monthly snapshots for 35 days",
+      "Continuous for 35 days, monthly snapshots for seven years",
+      "Continuous for seven years, monthly snapshots for 35 days"
     ],
     "correct": [
       2
@@ -4093,12 +4093,12 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Long jobs on ECS",
-    "stem": "An ECS service on Fargate runs queue jobs that last up to three hours. Falling demand and new releases stop tasks midway, and rerunning jobs is costly. Idle tasks must still be removed automatically. What fits?",
+    "stem": "Fargate tasks run three-hour jobs. How can an ECS service let busy tasks finish during scale-in and deployments while removing idle tasks automatically?",
     "options": [
-      "Scale-in protection that each task turns on while it works",
-      "Minimum healthy percent of 100 for all deployments",
-      "Target tracking policy with scale-in turned off for the service",
-      "Stop timeout raised to its maximum in each container definition"
+      "Enable scale-in protection on busy tasks",
+      "Set minimum healthy percent to 100",
+      "Disable scale-in on the target tracking policy",
+      "Set each container's stop timeout to the maximum"
     ],
     "correct": [
       0
@@ -4139,13 +4139,13 @@
     "format": "multi",
     "skill": "GPU model hosting trade-offs",
     "select": 2,
-    "stem": "Five language models need GPUs, and callers wait for each reply. Models must share instances but scale separately. No instance may run overnight, and failed calls during morning startup can be retried. Which two SageMaker AI choices fit? (Choose two.)",
+    "stem": "Five real-time models must share GPU instances, scale independently and scale to zero overnight. Clients can retry at startup. How should SageMaker AI host them? (Choose two.)",
     "options": [
-      "Set managed instance scaling to a minimum of zero",
-      "Send requests to one Asynchronous Inference endpoint for all models",
-      "Host each model as an inference component on one endpoint",
-      "Put each model behind its own Serverless Inference endpoint",
-      "Load all five models through one multi-model endpoint"
+      "Set managed scaling's minimum to zero",
+      "Use one Asynchronous Inference endpoint",
+      "Use an inference component per model on one endpoint",
+      "Use Serverless Inference per model",
+      "Deploy one multi-model endpoint"
     ],
     "correct": [
       0,
@@ -4277,13 +4277,13 @@
     "format": "multi",
     "skill": "ECS release with fast return",
     "select": 2,
-    "stem": "Engineers must try each ECS release on production infrastructure before customers reach it. Customers must then all switch together. If alarms fire within an hour of cutover, customers must return to the old version without waiting for tasks to start. Which two settings fit? (Choose two.)",
+    "stem": "Engineers must test an ECS release in production before switching all users at once. For an hour afterward, alarms must restore the old version without starting tasks. How? (Choose two.)",
     "options": [
-      "One-hour bake time after the traffic shift, with rollback alarms",
-      "Alarm-based rollback that redeploys the previous task definition on demand",
-      "Rolling strategy with a circuit breaker and automatic rollback",
-      "Blue/green strategy with test traffic routing and a pause hook",
-      "Canary strategy that sends a small customer share to the release first"
+      "One-hour bake time with rollback alarms",
+      "Alarms that redeploy the old task definition",
+      "Rolling updates with circuit breaker rollback",
+      "Blue/green with test traffic and a pause hook",
+      "Canary rollout to a small share of users"
     ],
     "correct": [
       0,

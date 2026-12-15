@@ -5,7 +5,7 @@
     "skill": "Laptop memory",
     "difficulty": 1,
     "format": "single",
-    "stem": "A technician must add memory to a laptop whose existing module is DDR5. Which of the following should the technician order?",
+    "stem": "A laptop has one DDR5 memory module. Which module should you add?",
     "options": [
       "DDR5 full-size DIMM",
       "DDR5 SODIMM",
@@ -45,7 +45,7 @@
     "skill": "Laptop storage upgrade",
     "difficulty": 2,
     "format": "single",
-    "stem": "A technician is upgrading a laptop that has a 2.5-inch SATA SSD and an empty M.2 slot that supports PCIe. Which of the following drives would give the BEST performance?",
+    "stem": "A laptop has a 2.5-inch SATA SSD and a free M.2 PCIe slot. Which upgrade offers the BEST performance?",
     "options": [
       "M.2 NVMe SSD",
       "M.2 SATA SSD",
@@ -63,10 +63,10 @@
     "skill": "Docking stations",
     "difficulty": 2,
     "format": "single",
-    "stem": "A user wants one cable from a laptop to charge it and connect two monitors, wired Ethernet, and a keyboard at the desk. Which of the following should the technician recommend?",
+    "stem": "Which device can charge a laptop and connect two monitors, Ethernet and a keyboard over one cable?",
     "options": [
-      "USB 2.0 hub with four ports",
-      "HDMI splitter with two outputs",
+      "Four-port USB 2.0 hub",
+      "Two-output HDMI splitter",
       "Bluetooth keyboard and mouse adapter",
       "Thunderbolt 4 docking station"
     ],
@@ -81,12 +81,12 @@
     "skill": "USB-C power delivery",
     "difficulty": 3,
     "format": "single",
-    "stem": "A laptop connected to a USB-C docking station shows both external monitors correctly, but its battery slowly drains while docked. Which of the following is the MOST likely cause?",
+    "stem": "A USB-C dock drives both monitors, but the laptop battery slowly drains. What's the MOST likely cause?",
     "options": [
-      "The dock's power rating is too low",
-      "The laptop's display driver is outdated",
-      "The Ethernet cable is unplugged",
-      "The monitors are set to the wrong input"
+      "Insufficient dock wattage",
+      "Outdated display driver",
+      "Unplugged Ethernet cable",
+      "Wrong monitor inputs"
     ],
     "correct": [
       0
@@ -99,12 +99,12 @@
     "skill": "Mobile hotspot",
     "difficulty": 1,
     "format": "single",
-    "stem": "A sales representative needs internet access on a laptop while traveling where no Wi-Fi is available. The representative's phone has unlimited cellular data. Which of the following should the technician configure?",
+    "stem": "Without Wi-Fi nearby, how can a traveler get a laptop online using a phone's unlimited cellular data?",
     "options": [
-      "NFC pairing between the devices",
-      "A mobile hotspot on the phone",
-      "Airplane mode on the laptop",
-      "A Bluetooth audio profile"
+      "NFC pairing",
+      "Phone hotspot",
+      "Laptop airplane mode",
+      "Bluetooth audio profile"
     ],
     "correct": [
       1
@@ -117,7 +117,7 @@
     "skill": "NFC",
     "difficulty": 1,
     "format": "single",
-    "stem": "Which of the following wireless technologies is used for tap-to-pay at a point-of-sale terminal and works only within a few centimeters?",
+    "stem": "Which wireless technology enables tap-to-pay within a few centimeters of a terminal?",
     "options": [
       "Bluetooth Low Energy",
       "Wi-Fi Direct",
@@ -135,12 +135,12 @@
     "skill": "Bluetooth pairing",
     "difficulty": 1,
     "format": "single",
-    "stem": "A user's new Bluetooth headset does not appear in the list of available devices on the user's phone. Which of the following should the technician do FIRST?",
+    "stem": "A phone doesn't list a new Bluetooth headset. What should you do FIRST?",
     "options": [
-      "Factory reset the phone to clear old pairings",
+      "Factory reset the phone",
       "Enable NFC on the phone",
       "Replace the headset battery",
-      "Put the headset into pairing mode"
+      "Put the headset in pairing mode"
     ],
     "correct": [
       3
@@ -214,12 +214,12 @@
     "skill": "Mobile account sync",
     "difficulty": 2,
     "format": "single",
-    "stem": "A user moved to a new phone and email works, but contacts and calendar events from the corporate account did not appear. Which of the following should the technician check FIRST?",
+    "stem": "Work email arrives on a new phone, but the address book and calendar are empty. What should you check FIRST?",
     "options": [
-      "The outgoing SMTP server port number",
-      "Whether Bluetooth is enabled on the phone",
-      "Location services permissions for the mail app",
-      "Contacts and calendar sync for the account"
+      "Outgoing SMTP port",
+      "Phone's Bluetooth setting",
+      "Mail app's location permissions",
+      "Contact and calendar sync"
     ],
     "correct": [
       3

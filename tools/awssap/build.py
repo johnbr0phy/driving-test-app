@@ -4,14 +4,15 @@
 Usage: python3 -I tools/awssap/build.py
 
 Sources are Python data files, one per domain, in tools/awssap/<domain>.py.
-Each holds ITEMS, a list built with two helpers this script provides:
+Each holds ITEMS, a list built with three helpers this script provides:
   Q(test, difficulty, skill, stem, options, explanation)   single answer
   M(test, difficulty, skill, stem, options, explanation)   "Choose two"
   M3(test, difficulty, skill, stem, options, explanation)  "Choose three" (6 options, three keys first)
 test is 1, 2 or 0 (drill only). Authoring convention: the correct option(s)
 come first (one for Q, two for M). The build shuffles options with a seed
 taken from the stem, so key positions are spread out and stable between
-builds; the app shuffles again at runtime.
+builds. For an edit, pass the original 12-digit hex seed as seed=... so
+saved answer indexes keep their meaning. The app shuffles again at runtime.
 
 Ids follow tools/build_v2_bank.py (which this exam does not edit), so each
 practice test interleaves its domains: SAP-T1-001.., SAP-T2-.., SAP-D-...
@@ -31,23 +32,25 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 
 
-def Q(test, difficulty, skill, stem, options, explanation):
+def Q(test, difficulty, skill, stem, options, explanation, *, seed=None):
     return {"test": test, "difficulty": difficulty, "skill": skill, "format": "single",
-            "stem": stem, "options": options, "correct": [0], "explanation": explanation}
+            "stem": stem, "options": options, "seed": seed, "correct": [0], "explanation": explanation}
 
 
-def M(test, difficulty, skill, stem, options, explanation):
+def M(test, difficulty, skill, stem, options, explanation, *, seed=None):
     return {"test": test, "difficulty": difficulty, "skill": skill, "format": "multi", "select": 2,
-            "stem": stem, "options": options, "correct": [0, 1], "explanation": explanation}
+            "stem": stem, "options": options, "seed": seed, "correct": [0, 1], "explanation": explanation}
 
 
-def M3(test, difficulty, skill, stem, options, explanation):
+def M3(test, difficulty, skill, stem, options, explanation, *, seed=None):
     return {"test": test, "difficulty": difficulty, "skill": skill, "format": "multi", "select": 3,
-            "stem": stem, "options": options, "correct": [0, 1, 2], "explanation": explanation}
+            "stem": stem, "options": options, "seed": seed, "correct": [0, 1, 2], "explanation": explanation}
 
 
 def shuffled(q):
-    seed = int(hashlib.sha256(q["stem"].encode()).hexdigest()[:12], 16)
+    seed = q["seed"]
+    if seed is None:
+        seed = int(hashlib.sha256(q["stem"].encode()).hexdigest()[:12], 16)
     order = list(range(len(q["options"])))
     random.Random(seed).shuffle(order)
     out = dict(q)

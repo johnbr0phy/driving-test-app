@@ -22,12 +22,12 @@
       "format": "single",
       "skill": "Engage stakeholders",
       "stimulusId": "PMP-CS1",
-      "stem": "Read the case study. What is the best way to deal with the shift supervisors at the largest site?",
+      "stem": "Read the case study. How should you engage supervisors at the largest site?",
       "options": [
-        "Delay go-live at the largest site until the supervisors stop telling their teams that picking will slow",
-        "Send the supervisors the business case so that they can see the productivity gains the system will bring",
-        "Sit with the supervisors to hear their concerns and involve them in testing the new picking workflows",
-        "Ask the VP of Operations to tell the supervisors that the decision is final and they must support it"
+        "Postpone rollout until supervisors endorse it",
+        "Share projected gains from the business case",
+        "Test their picking concerns with them in a pilot",
+        "Arrange a VP briefing on rollout expectations"
       ],
       "correct": [
         2
@@ -44,12 +44,12 @@
       "format": "single",
       "skill": "Integrated plan and delivery approach",
       "stimulusId": "PMP-CS1",
-      "stem": "Read the case study. Which reason best supports using a predictive approach for the facilities track and an agile approach for the software track?",
+      "stem": "Read the case study. Why use predictive delivery for facilities and agile delivery for software?",
       "options": [
-        "Predictive approaches are always cheaper for hardware, while agile approaches always deliver software faster than predictive ones",
-        "The installer's fixed-price contract forbids agile methods, while the software teams have no contract and can work as they like",
-        "Using two approaches lets the project report earned value for the facilities track and avoid reporting on the software at all",
-        "The facilities work has stable, well-defined requirements, while the warehouse software needs will be refined as users give feedback"
+        "Hardware costs less with predictive work and software ships faster with agile",
+        "The installation contract bans agile methods and software has no such contract",
+        "Only facilities will need earned value reports if software uses agile methods",
+        "Facilities requirements are stable and user input will refine software needs"
       ],
       "correct": [
         3
@@ -88,12 +88,12 @@
       "format": "single",
       "skill": "Manage and control changes",
       "stimulusId": "PMP-CS1",
-      "stem": "Read the case study. The VP of Operations asks you to add a fourth distribution center, which is still under construction, to the facilities track now. What should you do?",
+      "stem": "Read the case study. The sponsor wants to add an unfinished fourth site to facilities. What should you do?",
       "options": [
-        "Decline the request, since the facilities track is predictive and its baselined scope cannot change",
-        "Analyze the request's effect on the facilities baseline and contract, then submit it to change control",
-        "Ask the installer to include the fourth site within the existing fixed price, since the scope is similar",
-        "Add the fourth site to the schedule, since the VP of Operations is the sponsor and can authorize the work"
+        "Reject it because predictive scope has been baselined",
+        "Check contract and baseline impacts and seek formal approval",
+        "Request installation under the existing fixed price",
+        "Add it to the schedule based on sponsor authorization"
       ],
       "correct": [
         1
@@ -110,12 +110,12 @@
       "format": "single",
       "skill": "Plan and manage risk",
       "stimulusId": "PMP-CS1",
-      "stem": "Read the case study. What is the best way to handle the news that one of the installer's two certified technicians is leaving?",
+      "stem": "Read the case study. How should you handle the installer's departing technician?",
       "options": [
-        "Record it as a risk, estimate its effect on the installation schedule and plan a response with the installer",
-        "Have your own warehouse staff take over the network cabling work so that the technician is not needed",
-        "Do nothing, since staffing the work is entirely the installer's problem under a fixed-price contract",
-        "Ask the installer to pay a penalty now, because the technician's departure will delay the installation"
+        "Log the risk and work out a response with the installer",
+        "Assign the network cabling to your warehouse team",
+        "Leave staffing entirely to the fixed-price contractor",
+        "Demand a penalty now for the expected installation delay"
       ],
       "correct": [
         0
@@ -131,12 +131,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage conflicts",
-      "stem": "During a daily stand-up, two senior developers start arguing about which database design to use. The argument is getting personal and the rest of the team is uncomfortable. What should you do first?",
+      "stem": "Two senior developers argue over database design at stand-up. It gets personal. What should you do first?",
       "options": [
-        "Report the behavior to both developers' functional managers so they can address it as a conduct issue",
-        "Ask the solution architect to choose one design so the argument ends before it affects the sprint",
-        "Postpone the topic until the next retrospective so that the current sprint is not disrupted by the argument",
-        "Move the debate out of the stand-up, then meet both developers to understand and resolve it together"
+        "Brief their managers on the conduct issue",
+        "Have the architect choose between designs",
+        "Add the issue to the next retrospective",
+        "Pause the debate and meet both privately"
       ],
       "correct": [
         3
@@ -152,12 +152,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "The project charter has just been approved and you have been assigned as project manager. Which should you do next?",
+      "stem": "The charter is approved and you're the new project manager. What comes next?",
       "options": [
-        "Ask the sponsor to approve the detailed cost estimates for all work packages",
-        "Identify the stakeholders and record them in a stakeholder register",
-        "Baseline the schedule and send it to the functional managers for resources",
-        "Hold a lessons learned session with the managers of earlier projects"
+        "Seek sponsor approval of cost estimates",
+        "Create a stakeholder register",
+        "Baseline the schedule and request resources",
+        "Gather lessons from past project managers"
       ],
       "correct": [
         1
@@ -173,12 +173,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage finance",
-      "stem": "How does a contingency reserve differ from a management reserve?",
+      "stem": "Which risks do contingency reserves and management reserves cover, respectively?",
       "options": [
-        "Contingency covers unknown risks and needs sponsor approval; management reserve covers identified risks and sits inside the cost baseline",
-        "Contingency is used only for schedule delays, while management reserve is used only for cost overruns on procurement contracts",
-        "Contingency covers identified risks inside the cost baseline; management reserve covers unknown risks and needs management approval to use",
-        "There is no real difference, because both are added to the cost baseline and the project manager can spend either one freely"
+        "Unknown risks and identified risks",
+        "Schedule delays and procurement overruns",
+        "Identified risks and unknown risks",
+        "The same set of risks in both cases"
       ],
       "correct": [
         2
@@ -194,12 +194,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Manage and control changes",
-      "stem": "On a predictive project, a stakeholder asks for a change to a design that has already been approved and baselined. What should you do first?",
+      "stem": "A stakeholder requests a change to a baselined design. What comes first on a predictive project?",
       "options": [
-        "Ask the sponsor to approve the change before anyone analyzes it",
-        "Make the change, since the stakeholder is entitled to request it",
-        "Evaluate how the change would affect scope, schedule, cost and risk",
-        "Refuse the change, because the approved design has now been baselined"
+        "Seek the sponsor's approval to proceed",
+        "Issue the requested design revision",
+        "Analyze the effects of the change",
+        "Close the request to preserve scope"
       ],
       "correct": [
         2
@@ -215,12 +215,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "A client wants a new mobile app but cannot describe all its features yet, expects its needs to change as it sees early versions, and has a product manager available every week. Which development approach fits best?",
+      "stem": "A client expects app features to change and can review early versions weekly. Which approach fits?",
       "options": [
-        "An adaptive approach with short iterations and frequent customer feedback",
-        "A predictive approach with a fixed scope baseline and phase-gate reviews",
-        "A predictive approach with all requirements signed off before any design begins",
-        "A waterfall approach with a single delivery once all of the features are built"
+        "Short iterations with client input",
+        "Fixed scope with phase-gate reviews",
+        "Design after full requirements signoff",
+        "One final delivery after feature completion"
       ],
       "correct": [
         0
@@ -257,12 +257,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Remove impediments and manage issues",
-      "stem": "Your agile team has been waiting a week for another department to set up a test environment, and stories are piling up as not done. What should you do?",
+      "stem": "Another department's test environment is a week late. Unfinished stories are piling up. What should you do?",
       "options": [
-        "Ask the team to start new stories so that their time is not wasted during the wait",
-        "Wait for the other department, since setting up environments is not the team's job",
-        "Work with the other department to remove the blocker, and keep it visible to the team",
-        "Mark the stories as done, since the code is finished and only testing is outstanding"
+        "Start new stories to keep the team busy",
+        "Await setup by the responsible department",
+        "Track the blocker and resolve it jointly",
+        "Mark stories done once coding ends"
       ],
       "correct": [
         2
@@ -278,12 +278,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "You are forming a hybrid team with members in three countries. In the first two weeks, meetings start late, people talk over each other and some members never speak. What is the best action?",
+      "stem": "Your new hybrid team spans three countries. Meetings start late, voices overlap and some stay silent. What should you do?",
       "options": [
-        "Keep a log of who arrives late or interrupts others and share it with each member's manager at month end",
-        "Facilitate a session where the team agrees its own ground rules and records them in a team charter",
-        "Publish a list of meeting rules yourself and remind members of them at the start of every meeting",
-        "Ask human resources to schedule cultural awareness training for the team before the next phase"
+        "Send managers a monthly log of attendance and conduct",
+        "Help the team write ground rules for its charter",
+        "Open each meeting by restating your own rules",
+        "Ask HR to provide cultural awareness training"
       ],
       "correct": [
         1
@@ -347,12 +347,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage and control changes",
-      "stem": "The change control board has approved a change that adds a reporting module. What should you do next?",
+      "stem": "The change control board approves a new reporting module. What should you do next?",
       "options": [
-        "Update the affected plans and baselines, then implement and communicate the change",
-        "Send the change back to the stakeholder who requested it, for a second approval",
-        "Add the change to the issue log and wait for the sponsor to say when to begin",
-        "Implement the change at once and update the plans at the end of the current phase"
+        "Update baselines and plans, implement and notify",
+        "Seek a second approval from the requester",
+        "Log an issue and await sponsor instructions",
+        "Implement now and revise plans at phase end"
       ],
       "correct": [
         0
@@ -368,12 +368,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "Your project is to build a pedestrian bridge. The design has been approved by the city, the requirements are set by building codes and changes after construction starts are very expensive. Which approach fits best?",
+      "stem": "A bridge has city approval, code-defined requirements and costly mid-build changes. Which approach fits best?",
       "options": [
-        "A predictive approach with a detailed plan and baselines",
-        "An adaptive approach with two-week sprints and a backlog",
-        "A kanban approach with no plan beyond the current work items",
-        "An iterative approach that rebuilds the bridge in versions"
+        "Predictive work with detailed baselines",
+        "Agile delivery in two-week sprints",
+        "Kanban focused on current work",
+        "Iterative construction of successive versions"
       ],
       "correct": [
         0
@@ -410,12 +410,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage conflicts",
-      "stem": "Your team agreed that every code change needs a peer review before merging. One developer has merged changes without review three times this sprint. What should you do?",
+      "stem": "A developer bypassed the team's required peer review three times this sprint. How should you respond?",
       "options": [
-        "Ask the developer's functional manager to add a note about the unreviewed merges to the next performance review",
-        "Speak privately with the developer about the agreed rule and the harm the skipped reviews are doing",
-        "Raise it at the next retrospective and ask the developer to explain the merges in front of the team",
-        "Ask the tools administrator to remove the developer's permission to merge into the main branch"
+        "Add it to the next performance review",
+        "Discuss the agreement and impact privately",
+        "Ask for an explanation at the retrospective",
+        "Ask the administrator to revoke merge rights"
       ],
       "correct": [
         1
@@ -431,12 +431,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "A department head is openly resisting your agile project and has told her staff not to attend the story-writing workshops. What should you do first?",
+      "stem": "A department head opposes your agile project and bars staff from story workshops. What comes first?",
       "options": [
-        "Hold the workshops without her department and record the decision in the issue log",
-        "Talk with the department head to understand the concerns behind her resistance",
-        "Escalate the resistance to the steering committee as a risk that the project cannot control",
-        "Ask the sponsor to instruct the department head to send her staff to the workshops"
+        "Proceed without her group and log the issue",
+        "Ask about the reasons for her resistance",
+        "Escalate the risk to the steering committee",
+        "Have the sponsor direct her to send staff"
       ],
       "correct": [
         1
@@ -452,12 +452,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage risk",
-      "stem": "Who should take part in identifying project risks?",
+      "stem": "Who should participate in risk identification, and when?",
       "options": [
-        "The project manager alone, during the initial planning phase",
-        "The sponsor alone, during each of the phase gate reviews",
-        "The team and key stakeholders, at every stage of the project",
-        "The risk manager alone, once the project charter is approved"
+        "Project manager and team during initial planning",
+        "Sponsors and key stakeholders at phase reviews",
+        "Team and key stakeholders throughout delivery",
+        "Risk specialists and leads after charter approval"
       ],
       "correct": [
         2
@@ -491,12 +491,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Manage and control changes",
-      "stem": "On a hybrid project, the agile team wants to add a feature that would push the date of a contractual milestone on the predictive track. What should you do?",
+      "stem": "An agile feature would delay a contractual milestone on the predictive track. What should you do?",
       "options": [
-        "Work out the effect on the milestone and submit the request to integrated change control",
-        "Reject the feature outright, since contractual milestones on the predictive track cannot move",
-        "Let the product owner add the feature to the backlog, since backlog changes skip the change process",
-        "Have the team build the feature quietly and try to recover the lost time in later sprints"
+        "Assess the impact and use integrated change control",
+        "Reject changes to the contractual milestone",
+        "Leave the backlog decision to the product owner",
+        "Start development and recover time in later sprints"
       ],
       "correct": [
         0
@@ -533,12 +533,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "Your agile team is made up of experienced specialists who are used to organizing their own work. Which leadership approach best fits this team?",
+      "stem": "Which leadership style suits experienced agile specialists who organize their own work?",
       "options": [
-        "Laissez-faire leadership: stay out of the team's work entirely, including its impediments and any stakeholder requests",
-        "Servant leadership: remove impediments, shield the team from distractions and let members decide how to do the work",
-        "Directive leadership: assign daily tasks to each specialist and check progress at the end of every day",
-        "Transactional leadership: set individual targets and tie rewards closely to each person's output"
+        "Laissez-faire leadership",
+        "Servant leadership",
+        "Directive leadership",
+        "Transactional leadership"
       ],
       "correct": [
         1
@@ -554,11 +554,11 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "You want a simple tool that compares each stakeholder's current level of engagement with the level the project needs. Which tool should you use?",
+      "stem": "Which tool compares each stakeholder's current and desired engagement levels?",
       "options": [
         "Stakeholder engagement assessment matrix",
         "Probability and impact matrix",
-        "Responsibility assignment matrix for the project team",
+        "Responsibility assignment matrix",
         "Requirements traceability matrix"
       ],
       "correct": [
@@ -624,12 +624,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "A requested change would add 12 percent to the project budget. The governance plan allows you to approve changes of up to 5 percent. What should you do?",
+      "stem": "You can approve budget changes up to 5%. A request would add 12%. What should you do?",
       "options": [
-        "Approve the change, since you are accountable for delivering the project within its budget",
-        "Reject the change, since it is above your limit and therefore cannot be approved by anyone",
-        "Split the change into three smaller changes so that each one falls within your approval limit",
-        "Analyze the change and escalate it via the governance path set for changes of this size"
+        "Approve it as the project budget owner",
+        "Reject it because it exceeds your authority",
+        "Split it into three smaller requests",
+        "Analyze and escalate it"
       ],
       "correct": [
         3
@@ -645,12 +645,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Develop and manage scope",
-      "stem": "Your team has finished a deliverable, and quality control has verified that it meets the specifications. What is the next step?",
+      "stem": "Quality control confirms a deliverable meets specifications. What comes next?",
       "options": [
-        "Have the customer or sponsor inspect and formally accept the deliverable",
-        "Archive the deliverable and close the work package in the WBS dictionary",
-        "Run a lessons learned session on the deliverable before anyone reviews it",
-        "Hand the deliverable to operations, since quality control has passed it"
+        "Seek formal customer or sponsor acceptance",
+        "Archive the work and close the package",
+        "Gather lessons before customer inspection",
+        "Transfer it directly to operations"
       ],
       "correct": [
         0
@@ -666,12 +666,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Develop a common vision",
-      "stem": "Halfway through a project, you notice that team members describe the project's goal in noticeably different ways, and some are building features that no stakeholder asked for. What should you do first?",
+      "stem": "Your team cites conflicting goals and builds unrequested features. What comes first?",
       "options": [
-        "Find out where the understanding diverged, then revisit the vision with the team and key stakeholders",
-        "Ask each team member to reread the project charter and confirm by email that they understand it",
-        "Ask the sponsor to send the whole team a message restating the project's goals and its expected business benefits",
-        "Rewrite the scope statement in more detail and send it to every team member with a read receipt"
+        "Trace where interpretations of the vision diverged",
+        "Request individual confirmation of the charter",
+        "Ask the sponsor to restate the intended benefits",
+        "Circulate a revised scope statement for acknowledgment"
       ],
       "correct": [
         0
@@ -735,12 +735,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage schedule",
-      "stem": "A non-critical activity has 5 days of total float. It is delayed by 3 days. What is the effect?",
+      "stem": "An activity with five days of total float slips three days. What happens?",
       "options": [
-        "The finish date moves 3 days later, because every delay affects the end date",
-        "The finish date moves 2 days later, because float covers only part of the delay",
-        "The activity becomes critical, and the finish date moves 5 days later",
-        "The finish date does not change, and the activity has 2 days of float left"
+        "Finish three days late despite the float",
+        "Finish delayed by the two remaining days",
+        "Activity turns critical, finish five days late",
+        "Finish unchanged, two days of float left"
       ],
       "correct": [
         3
@@ -756,12 +756,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "You are starting a hybrid project in an organization that has a PMO with policies, templates and historical records. How should you use them?",
+      "stem": "How should a new hybrid project use PMO policies, templates and historical records?",
       "options": [
-        "Use them only if the sponsor asks you to follow the PMO's standards",
-        "Use the organization's process assets and tailor them to the project",
-        "Ignore them and design new processes that fit this project's needs",
-        "Use every template exactly as it is written, whatever the project's size"
+        "Apply them only at the sponsor's request",
+        "Tailor process assets to the project",
+        "Design new processes from scratch",
+        "Use every template without changes"
       ],
       "correct": [
         1
@@ -777,12 +777,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage procurement",
-      "stem": "A supplier of hardware for your hybrid project has delivered three shipments late, and the contract includes delivery performance terms. What should you do first?",
+      "stem": "A hardware supplier delivers three shipments late under a contract with delivery targets. What should you do first?",
       "options": [
-        "Increase the order quantities so the late deliveries have less impact on the project schedule",
-        "Compare the supplier's performance with the contract terms and work out corrective action",
-        "Terminate the contract for default and start a new procurement process with a different supplier",
-        "Withhold all payments to the supplier until it has delivered three shipments on time in a row"
+        "Order larger quantities to buffer the schedule",
+        "Compare deliveries to terms and seek a remedy",
+        "Terminate for default and procure another supplier",
+        "Hold all payments until three shipments arrive on time"
       ],
       "correct": [
         1
@@ -798,12 +798,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "During backlog refinement, the team asks you how to split a large user story into smaller ones. What is the best response?",
+      "stem": "At backlog refinement the team asks how to split a large story. How should you respond?",
       "options": [
-        "Split the story yourself after the meeting and add the smaller stories to the backlog for the team",
-        "Ask the agile coach to take over backlog refinement until the team has more experience splitting stories",
-        "Encourage the team to decide how to split it, and offer a few splitting techniques if they want them",
-        "Ask the product owner to split the story on their own and assign the smaller stories to members"
+        "Split it yourself and update the backlog",
+        "Let the agile coach take over refinement",
+        "Offer techniques and let the team decide",
+        "Have the product owner split and assign it"
       ],
       "correct": [
         2
@@ -819,12 +819,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Develop and manage scope",
-      "stem": "During a review of the work, you find that a developer added a reporting feature that the customer mentioned informally in a hallway conversation. It is not in the scope baseline. What should you do?",
+      "stem": "A developer built an out-of-scope report after an informal customer request. What should you do?",
       "options": [
-        "Remind the developer that scope changes go to change control, and evaluate the feature's effects",
-        "Keep the feature, since the customer asked for it and the developer has already finished the work",
-        "Add the feature to the scope baseline yourself, since the work has already been completed and tested",
-        "Remove the feature immediately and say nothing to the customer, so as to avoid raising expectations"
+        "Explain change control and evaluate effects",
+        "Keep the report because the customer asked",
+        "Add it to the scope baseline yourself",
+        "Remove it without consulting the customer"
       ],
       "correct": [
         0
@@ -840,12 +840,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "Executives say your status reports are too long, while the delivery teams say the same reports leave out details they need. What should you do?",
+      "stem": "Executives find status reports too long. Delivery teams need more detail. What should you do?",
       "options": [
-        "Shorten the report for everyone and ask team members to find missing details on their own",
-        "Replace the written reports with one weekly meeting that every stakeholder group must attend",
-        "Keep a single report for everyone, so that no stakeholder group ever misses any information",
-        "Tailor the reporting: a one-page summary for executives and detailed reports for the teams"
+        "Shorten the report and refer teams to source data",
+        "Replace written reports with a joint status call",
+        "Use one comprehensive report across groups",
+        "Send executive summaries and detailed team reports"
       ],
       "correct": [
         3
@@ -861,12 +861,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage schedule",
-      "stem": "You must shorten the schedule by two weeks. The sponsor has approved extra budget, but the activities are tightly dependent, and overlapping them would cause rework. Which technique should you use?",
+      "stem": "You need to save two weeks. Extra funds are approved, but overlapping tasks would cause rework. Which technique fits?",
       "options": [
-        "Resource leveling across all activities on the schedule",
-        "Crashing critical path activities by adding resources",
-        "Adding lag between each pair of dependent activities",
-        "Fast tracking critical activities so they run in parallel"
+        "Level resources across the schedule",
+        "Crash critical activities with added resources",
+        "Add lag between dependent activities",
+        "Fast track critical activities in parallel"
       ],
       "correct": [
         1
@@ -882,12 +882,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "At the start of a project to launch a customer self-service portal, what should you do about success measures?",
+      "stem": "How should you set success criteria for a new portal project?",
       "options": [
-        "Let each stakeholder decide at closure whether the project succeeded",
-        "Use on-time and on-budget delivery as the only criteria for success",
-        "Define success criteria after the first release, once data is available",
-        "Set measurable success criteria with the sponsor and key stakeholders"
+        "Collect individual stakeholder ratings at closure",
+        "Adopt the approved schedule and budget targets",
+        "Use first-release results to choose success metrics",
+        "Define targets with the sponsor and stakeholders"
       ],
       "correct": [
         3
@@ -903,14 +903,14 @@
       "difficulty": 2,
       "format": "multi",
       "skill": "Lead the project team",
-      "stem": "A new team member works eight hours ahead of the rest of the team and says they feel left out of decisions. Which TWO actions should you take? (Choose two.)",
+      "stem": "A new teammate eight hours ahead feels left out of decisions. What should you do? (Choose two.)",
       "select": 2,
       "options": [
-        "Rotate recurring meeting times so the inconvenience of early or late calls is shared",
-        "Ask the member to work the main office's hours so they can join every discussion",
-        "Excuse the member from team meetings and send them the meeting notes instead",
-        "Pair the new member with an experienced teammate who can act as a buddy",
-        "Assign the member only independent tasks that need little collaboration"
+        "Rotate recurring meeting times",
+        "Align their hours with the main office",
+        "Share minutes in place of live participation",
+        "Pair them with an experienced teammate",
+        "Prioritize independent work for them"
       ],
       "correct": [
         0,
@@ -966,12 +966,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Help ensure value-based delivery",
-      "stem": "Which statement best describes a minimum viable product (MVP)?",
+      "stem": "What is a minimum viable product (MVP)?",
       "options": [
-        "The smallest release that delivers value and lets the team learn from real users",
-        "A prototype for internal testing only, which is thrown away before any real release",
-        "A version of the product with the lowest possible quality to save time and cost",
-        "The first release, which must contain every feature the customer has asked for"
+        "Smallest useful release for learning from users",
+        "Disposable prototype for internal tests only",
+        "Lowest-quality release that saves time and money",
+        "Initial release with every requested feature"
       ],
       "correct": [
         0
@@ -987,12 +987,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "Stakeholders keep interrupting your agile team to ask about progress. What is the best way to reduce these interruptions?",
+      "stem": "Stakeholders keep interrupting your agile team for updates. What would help most?",
       "options": [
-        "Ask stakeholders to send all questions to the product owner in a weekly email",
-        "Keep a visible task board and burndown chart that anyone can check at any time",
-        "Send the stakeholders a detailed written report of every task at the end of each day",
-        "Tell the team to decline every question from stakeholders until the sprint ends"
+        "Route weekly questions to the product owner",
+        "Display a task board and burndown chart",
+        "Send daily reports covering every task",
+        "Reserve progress questions for sprint review"
       ],
       "correct": [
         1
@@ -1008,12 +1008,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "On your hybrid project, a vendor test data set was not delivered because two team members each believed the other was responsible for it. What is the best way to prevent this from happening again?",
+      "stem": "Two people each thought the other would deliver vendor test data. How can your hybrid team prevent a repeat?",
       "options": [
-        "Add a weekly status meeting where each team member reads out everything they worked on during that week",
-        "Work with the team to build a responsibility assignment matrix for the remaining deliverables",
-        "Assign every remaining deliverable to yourself so that there is one point of accountability",
-        "Ask both team members to write an explanation of the missed deliverable for the project file"
+        "Hold weekly meetings for individual work reports",
+        "Create a responsibility matrix with the team",
+        "Centralize ownership of deliverables under you",
+        "Have both document the causes of the delay"
       ],
       "correct": [
         1
@@ -1050,12 +1050,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage project compliance",
-      "stem": "During requirements work, you learn that the new system will store customers' personal data, which is subject to data protection law. What should you do?",
+      "stem": "Your system will store personal data subject to privacy law. How should you address compliance?",
       "options": [
-        "Leave it to the IT security team to handle after the system goes live in production",
-        "Confirm the requirements with the data protection officer and build them into the plan",
-        "Record it as a low risk, since the company has never been fined for a data breach",
-        "Ask the developers to research the data protection law in their own spare time this month"
+        "Schedule a security review after launch",
+        "Plan requirements with the data protection officer",
+        "Set the risk rating from past penalties",
+        "Rely on informal research by developers"
       ],
       "correct": [
         1
@@ -1071,12 +1071,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Help ensure knowledge transfer",
-      "stem": "The only engineer who understands the legacy billing interface will leave the company in three weeks. The interface must be changed in the next release. What should you do?",
+      "stem": "Only one engineer knows a billing interface due for changes next release. They leave in three weeks. What should you do?",
       "options": [
-        "Plan to hire an external specialist after the engineer leaves to rebuild the missing knowledge",
-        "Ask human resources to delay the engineer's departure date until the next release has gone live",
-        "Have the engineer pair with team members and document the critical knowledge before leaving",
-        "Capture the engineer's knowledge in the lessons learned session planned for project closure"
+        "Hire an outside specialist after they leave",
+        "Ask HR to delay their departure until release",
+        "Pair them with teammates and document essentials",
+        "Gather their knowledge at project closure"
       ],
       "correct": [
         2
@@ -1092,12 +1092,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Help ensure value-based delivery",
-      "stem": "What should a product owner mainly use to order the product backlog?",
+      "stem": "Which factors should guide backlog ordering after stakeholder feedback?",
       "options": [
-        "The seniority of the stakeholder who asked for each item, highest first",
-        "The order in which stakeholders submitted the requests to the team",
-        "Which items the developers find most interesting to work on next",
-        "Business value, risk and dependencies, informed by stakeholder feedback"
+        "Requester rank, role and reporting line",
+        "Request dates, deadlines and queue order",
+        "Team preferences, interests and seniority",
+        "Business value, risk and dependencies"
       ],
       "correct": [
         3
@@ -1134,12 +1134,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Remove impediments and manage issues",
-      "stem": "A risk in your register has now occurred. What should you do?",
+      "stem": "A risk with an agreed response occurs. What should you do?",
       "options": [
-        "Carry out the planned risk response and record the issue in the issue log",
-        "Wait for the next risk review meeting before deciding what action to take",
-        "Add the event to the risk register as a new risk and analyze its probability",
-        "Escalate the event to the sponsor, since every occurred risk needs a sponsor"
+        "Carry out the response and log the issue",
+        "Defer action to the next risk review",
+        "Add a risk and estimate its probability",
+        "Escalate to the sponsor for instructions"
       ],
       "correct": [
         0
@@ -1185,12 +1185,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Evaluate project status",
-      "stem": "Halfway through a sprint, the burndown chart shows the remaining work line well above the ideal line. What does this indicate?",
+      "stem": "Mid-sprint, remaining work is well above the ideal burndown line. What does this indicate?",
       "options": [
-        "The sprint has had work removed from it since sprint planning",
-        "The team's velocity is higher than it was in previous sprints",
-        "The team is ahead of plan and can take on more work this sprint",
-        "The team is behind the pace needed to finish the planned work"
+        "Planned scope has been reduced",
+        "Velocity exceeds previous sprints",
+        "The team can take on more work",
+        "Work is behind pace"
       ],
       "correct": [
         3
@@ -1206,12 +1206,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage project compliance",
-      "stem": "To save four days, a team lead suggests skipping a mandatory electrical safety inspection before the equipment is energized. What should you do?",
+      "stem": "A lead wants to save four days by skipping a mandatory electrical safety inspection before equipment is energized. What should you do?",
       "options": [
-        "Keep the inspection in the plan and look for time savings elsewhere",
-        "Skip the inspection this once and carry it out after the equipment runs",
-        "Skip the inspection if the equipment vendor confirms it is safe to do so",
-        "Let the team lead decide, since the team lead is closest to the work"
+        "Keep the inspection and recover time elsewhere",
+        "Schedule the inspection after trial operation",
+        "Use the vendor's assurance in place of inspection",
+        "Let the team lead approve a revised sequence"
       ],
       "correct": [
         0
@@ -1251,12 +1251,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Help ensure value-based delivery",
-      "stem": "A project is expected to cut customer onboarding time by 30 percent. The product will be released next month. What should you verify now?",
+      "stem": "Next month's release aims to cut onboarding time by 30%. What must you verify about tracking this benefit?",
       "options": [
-        "That a way to measure the benefit is in place, with a baseline and an owner",
-        "That the project team will stay together to measure the benefit for a year",
-        "That the sponsor will sign the acceptance form on the day of the release",
-        "That the onboarding staff have been told the 30 percent target is now fixed"
+        "A business owner can measure it against a baseline",
+        "The delivery team can monitor results for a year",
+        "The sponsor can sign off the target at release",
+        "Onboarding staff can confirm the agreed target"
       ],
       "correct": [
         0
@@ -1272,12 +1272,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "In retrospectives your team rarely raises problems, even though you can see several issues slowing them down. What should you do?",
+      "stem": "Problems slow delivery but rarely surface at retrospectives. How can you encourage candor?",
       "options": [
-        "Require each team member to bring at least two problems to every retrospective from now on",
-        "Invite the sponsor to the next retrospective so that the team can see how much senior leadership values the event",
-        "Build psychological safety, for example by changing the retrospective format and being open about your own mistakes",
-        "Cancel retrospectives for a while because they are not producing improvement actions"
+        "Request two examples per person",
+        "Invite the sponsor to listen",
+        "Open with a mistake of your own",
+        "Replace the next session with a status review"
       ],
       "correct": [
         2
@@ -1293,12 +1293,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Plan and optimize quality",
-      "stem": "On a control chart, seven measurements in a row fall above the mean, although all are within the control limits. What should you do?",
+      "stem": "Seven consecutive points lie above the control chart mean but within limits. What should you do?",
       "options": [
-        "Investigate the process for a special cause",
-        "Take no action, since no point in the process is out of limits",
-        "Stop production until every point is at the mean",
-        "Widen the control limits to fit the new data"
+        "Look for a special cause",
+        "Take no action within control limits",
+        "Stop production until all points hit the mean",
+        "Widen limits to fit the latest data"
       ],
       "correct": [
         0
@@ -1332,12 +1332,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Continuous improvement",
-      "stem": "You are planning a hybrid project that is similar to several the organization has run before. What should you do early in planning?",
+      "stem": "Several similar hybrid projects have finished. What should you do early in planning?",
       "options": [
-        "Ask the team to avoid the people who ran the old projects",
-        "Study the lessons learned from the similar past projects",
-        "Copy the schedule of the last project without any change",
-        "Wait for lessons to emerge as this project goes forward"
+        "Avoid consulting past project teams",
+        "Review their lessons learned",
+        "Copy the most recent schedule",
+        "Wait for this project's lessons"
       ],
       "correct": [
         1
@@ -1353,12 +1353,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage stakeholder expectations",
-      "stem": "After a product demonstration, the customer's satisfaction score dropped sharply, although the team delivered every item in the sprint goal. What should you do first?",
+      "stem": "Customer satisfaction fell after a demo despite meeting the sprint goal. What should you do first?",
       "options": [
-        "Ask the team to add more features to the next sprint so that the score recovers",
-        "Sit down with the customer to learn which expectations the increment fell short of",
-        "Point out to the customer that every item in the agreed sprint goal was delivered",
-        "Report the low score to the sponsor and ask for help in managing the customer's views"
+        "Add more features to the next sprint",
+        "Ask which expectations the increment missed",
+        "Remind the customer you met the sprint goal",
+        "Seek sponsor help with customer expectations"
       ],
       "correct": [
         1
@@ -1374,12 +1374,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage risk",
-      "stem": "On a hybrid project, who should own a risk in the risk register?",
+      "stem": "Who should own a risk on a hybrid project?",
       "options": [
-        "The project manager, who should own every risk in the register",
-        "The sponsor, because the sponsor is accountable for the project",
-        "The person best placed to monitor the risk and carry out its response",
-        "The team member who first raised the risk during identification"
+        "The project manager for every risk",
+        "The sponsor as project authority",
+        "Whoever can best monitor and respond",
+        "Whoever first identified the risk"
       ],
       "correct": [
         2
@@ -1395,12 +1395,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "Your team's velocity has fallen for three sprints. A team member tells you that production support tickets are taking up a growing share of their day. What should you do?",
+      "stem": "Velocity fell for three sprints as support tickets took more time. What should you do?",
       "options": [
-        "Raise the velocity target for the next sprint so the team has a clear goal to work toward",
-        "Make the support work visible and decide with the team and product owner how much capacity it should get",
-        "Report the velocity decline to the sponsor and ask for an additional developer for the team",
-        "Ask the team to work extra hours for the next two sprints so that the velocity returns to its earlier level"
+        "Raise the next sprint's target to motivate the team",
+        "Budget support time with the team and product owner",
+        "Seek sponsor funding for an additional developer",
+        "Ask the team for two sprints of overtime to restore velocity"
       ],
       "correct": [
         1
@@ -1416,12 +1416,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Develop and manage scope",
-      "stem": "What is the main purpose of a requirements traceability matrix?",
+      "stem": "Why use a requirements traceability matrix?",
       "options": [
-        "To show which team member is responsible, accountable, consulted or informed for each deliverable",
-        "To link each requirement to its business objective and to the deliverables and tests that satisfy it",
-        "To rank each requirement by its probability of changing and by its impact on the project's schedule",
-        "To record the cost and duration estimates for each requirement in the project's scope baseline"
+        "Assign responsibility for each deliverable",
+        "Trace requirements from goals to deliverables and tests",
+        "Rank potential changes by schedule risk",
+        "Estimate the cost and time for each requirement"
       ],
       "correct": [
         1
@@ -1437,12 +1437,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage finance",
-      "stem": "Your organization releases project funds quarterly. The cost baseline shows second-quarter spending above that quarter's funding limit. What should you do?",
+      "stem": "The cost baseline exceeds next quarter's funding limit. Which proposal should you take to the sponsor?",
       "options": [
-        "Cancel the work planned for the second quarter that exceeds the limit and remove it from the scope",
-        "Reschedule work to keep spending within the funding limit, and show the sponsor the schedule impact",
-        "Ask the team to delay invoices from suppliers until the third quarter so that the limit is not exceeded",
-        "Spend as planned in the second quarter and ask finance to absorb the impact from later quarters"
+        "Drop work packages exceeding the limit",
+        "Revise the schedule to match available funds",
+        "Move supplier billing into the next quarter",
+        "Offset the excess against a later quarter"
       ],
       "correct": [
         1
@@ -1458,12 +1458,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Continuous improvement",
-      "stem": "Your team has developed a test approach that halved defect rates, and other projects in the company could benefit from it. What should you do?",
+      "stem": "A new testing method halved defects. How can you help other projects benefit?",
       "options": [
-        "Share it with the PMO so the organizational process assets can be updated",
-        "Keep the process within the team, since it gives the project an advantage",
-        "Send the approach directly to every project manager in the company by email",
-        "Wait until project closure and mention it in the final lessons learned report"
+        "Give the PMO the method to update process assets",
+        "Keep the method as a team practice",
+        "Email the method to company project managers",
+        "Save it for the final lessons learned report"
       ],
       "correct": [
         0
@@ -1479,12 +1479,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "On your hybrid project, the sponsor tells you that your monthly reports are accurate but do not help him. What should you do?",
+      "stem": "Your hybrid project's sponsor finds monthly reports accurate but unhelpful. How should you respond?",
       "options": [
-        "Ask the sponsor which decisions he needs to make and adjust the report to support them",
-        "Add more detail to the monthly reports so that the sponsor has every piece of information",
-        "Keep the reports as they are, because they are accurate and meet the governance standard",
-        "Ask the PMO for its standard report template and use it for the sponsor from next month"
+        "Tailor the report to the sponsor's decisions",
+        "Expand each report with supporting detail",
+        "Keep the current governance-compliant format",
+        "Adopt the PMO's standard template next month"
       ],
       "correct": [
         0
@@ -1500,12 +1500,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage resources",
-      "stem": "In a matrix organization, a functional manager tells you she is moving your database administrator to another project next week, in the middle of your current release. What should you do?",
+      "stem": "A functional manager plans to reassign your database administrator mid-release. In a matrix organization, what comes first?",
       "options": [
-        "Meet the functional manager, explain the effect on the release and negotiate options",
-        "Tell the database administrator to keep working on your project regardless of her decision",
-        "Ask the sponsor to overrule the functional manager before speaking with her",
-        "Accept the decision and delay all database work until a new person is found"
+        "Negotiate coverage with the functional manager",
+        "Direct the administrator to stay through release",
+        "Seek a sponsor decision on the reassignment",
+        "Defer database tasks until a replacement starts"
       ],
       "correct": [
         0
@@ -1521,7 +1521,7 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "A newly formed team is arguing about how the work should be done, and members are testing your authority and each other's. Which stage of team development is the team in?",
+      "stem": "A new team argues over work methods and tests each other's authority. Which development stage is this?",
       "options": [
         "Storming",
         "Forming",
@@ -1542,14 +1542,14 @@
       "difficulty": 2,
       "format": "multi",
       "skill": "Help ensure value-based delivery",
-      "stem": "Which TWO are benefits of delivering value incrementally? (Choose two.)",
+      "stem": "What benefits come from incremental delivery? (Choose two.)",
       "select": 2,
       "options": [
-        "Testing is no longer needed because each increment is small",
-        "Stakeholder engagement is not needed until the final release",
-        "Early feedback lowers the risk of building the wrong product",
-        "Users start to receive benefits before the whole project ends",
-        "The scope is guaranteed to stay fixed from the start to the end"
+        "Smaller increments replace testing",
+        "Stakeholder input can wait until release",
+        "Early input reduces product mismatch",
+        "Users receive value sooner",
+        "Initial scope stays fixed"
       ],
       "correct": [
         2,
@@ -1566,12 +1566,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage finance",
-      "stem": "Your monthly report shows a cost variance that has gone beyond the threshold set in the cost management plan. What should you do?",
+      "stem": "Cost variance exceeds the threshold in your cost management plan. What should you do?",
       "options": [
-        "Move money from the management reserve to the cost baseline to bring the variance back within limits",
-        "Ask the team to record their time under other projects until the variance is back within its limit",
-        "Keep reporting the variance in monthly reports and act only if it doubles over the next two months",
-        "Analyze the cause and follow the governance steps set for variances beyond the threshold"
+        "Move management reserves into the baseline",
+        "Reallocate time charges to other projects",
+        "Continue reporting and act if it doubles",
+        "Investigate and follow the governance process"
       ],
       "correct": [
         3
@@ -1587,12 +1587,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Support organizational change",
-      "stem": "Your project's new system will change the daily tasks of 300 claims staff, and many are anxious about their jobs. What should you do?",
+      "stem": "A new system changes 300 employees' duties. They fear job losses. How should you respond?",
       "options": [
-        "Delay go-live until no staff member has any remaining concern about the change",
-        "Gauge staff readiness and plan change management with HR and business leaders",
-        "Tell staff that their jobs are safe, without first checking with the business",
-        "Focus on delivering the system and leave the staff reaction to line managers"
+        "Tie deployment to unanimous staff support",
+        "Evaluate readiness with HR and business leaders",
+        "Assure staff their jobs will remain unchanged",
+        "Assign staff concerns to frontline managers"
       ],
       "correct": [
         1
@@ -1608,14 +1608,14 @@
       "difficulty": 2,
       "format": "multi",
       "skill": "Plan and manage risk",
-      "stem": "Which TWO practices help agile teams manage risk? (Choose two.)",
+      "stem": "How can agile teams manage risk? (Choose two.)",
       "select": 2,
       "options": [
-        "Freezing scope at the start so that it never changes",
-        "A risk register that is reviewed only at phase gates",
-        "Spikes to explore uncertain technical questions",
-        "Short iterations that bring problems to light early",
-        "Making the product owner the owner of every risk"
+        "Lock scope at project start",
+        "Review risks only at phase gates",
+        "Use spikes to investigate technical unknowns",
+        "Expose problems through short iterations",
+        "Assign all risks to the product owner"
       ],
       "correct": [
         2,
@@ -1632,12 +1632,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "Midway through your hybrid project, a contact at a government regulator asks to be kept informed because the project affects a licence the company holds. What should you do?",
+      "stem": "Midway through a hybrid project, a regulator asks for updates about an affected licence. What should you do?",
       "options": [
-        "Send the contact the latest status report and add them to the existing distribution list",
-        "Tell the contact that the stakeholder list was finalized during planning and cannot be changed",
-        "Forward the request to the legal department, since dealing with regulators is outside the project",
-        "Add the contact to the stakeholder register, work out their needs and update the engagement plan"
+        "Add the contact to the status report mailing list",
+        "Revisit the list at the next project kickoff",
+        "Have legal handle the regulator's request",
+        "Register the contact and tailor engagement"
       ],
       "correct": [
         3
@@ -1653,12 +1653,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "The sponsor has started going directly to developers in the middle of a sprint to ask for small new features. The developers feel they cannot refuse. What should you do?",
+      "stem": "The sponsor asks developers for new features mid-sprint. They feel unable to refuse. What should you do?",
       "options": [
-        "Explain to the sponsor how new requests reach the team via the product owner and the backlog",
-        "Ask the developers to log the hours spent on these requests so the cost can be reported later",
-        "Ask the product owner to cancel the sprint and start a new one that includes the sponsor's requests",
-        "Tell the developers to accept the sponsor's requests, since the sponsor is funding the project"
+        "Route new requests through the product owner and backlog",
+        "Log extra hours for later cost reporting",
+        "Ask the product owner to restart the sprint with the additions",
+        "Ask developers to accept the sponsor's requests as funder"
       ],
       "correct": [
         0
@@ -1674,14 +1674,14 @@
       "difficulty": 2,
       "format": "multi",
       "skill": "Manage project closure",
-      "stem": "The customer has formally accepted the final deliverable. Which TWO activities should you now complete? (Choose two.)",
+      "stem": "The customer has accepted the final deliverable. What comes next? (Choose two.)",
       "select": 2,
       "options": [
-        "Close out procurements and confirm all contracts are settled",
-        "Finalize lessons learned and archive the project records",
-        "Begin collecting requirements for the next product release",
-        "Rebaseline the schedule to match the actual finish date",
-        "Hold sprint planning for the work after the final release"
+        "Settle contracts and close procurements",
+        "Record lessons and archive files",
+        "Gather requirements for the next release",
+        "Rebaseline to the actual finish date",
+        "Plan the next sprint's work"
       ],
       "correct": [
         0,
@@ -1698,12 +1698,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "You are planning a project to build a new data center. The company has public targets for cutting energy use and emissions. When should sustainability requirements be addressed?",
+      "stem": "Your company has energy and emissions targets. When should they shape a new data center project?",
       "options": [
-        "After go-live, once the data center's actual energy consumption has been measured",
-        "During planning, as requirements and targets that shape the design",
-        "Only if the sponsor raises them, because they are not part of the project objectives",
-        "During closure, as part of the lessons learned for future data center projects"
+        "After measuring actual energy use",
+        "During planning, to guide design",
+        "When the sponsor first mentions them",
+        "At closure, as lessons for future projects"
       ],
       "correct": [
         1
@@ -1743,12 +1743,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Evaluate external business environment changes",
-      "stem": "A new consumer protection regulation will take effect in four months, partway through your agile project. It affects how the app must display prices. What should you do?",
+      "stem": "New rules on displayed prices take effect in four months during agile app development. What should you do?",
       "options": [
-        "Continue with the current backlog and deal with the regulation after release",
-        "Ask the team to add the changes quietly without updating the backlog or plan",
-        "Stop all development until the legal team publishes a full interpretation of it",
-        "Work out with the product owner how it affects the backlog and reorder it"
+        "Continue the backlog and address the rule after release",
+        "Have developers revise prices outside the backlog process",
+        "Pause development pending a full legal interpretation",
+        "Reprioritize with the product owner after reviewing the rule"
       ],
       "correct": [
         3
@@ -1764,12 +1764,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Align stakeholder expectations",
-      "stem": "The sales director expects the new portal to launch with full ordering features, while the support director expects a smaller launch with fewer support calls. Both are key stakeholders. What should you do?",
+      "stem": "Sales wants full ordering at launch. Support wants a smaller rollout to reduce calls. What should you do first?",
       "options": [
-        "Follow the sales director's priorities, since sales brings in the revenue that pays for the project",
-        "Ask the sponsor to decide between the two directors without first discussing it with either of them",
-        "Bring both directors together to test their expectations against the project objectives and settle the order of work",
-        "Plan the scope to satisfy both directors fully, adding whatever time and budget to the baseline is needed"
+        "Prioritize sales based on revenue contribution",
+        "Refer the competing priorities to the sponsor",
+        "Weigh both requests against goals with the directors",
+        "Expand the budget and schedule for both requests"
       ],
       "correct": [
         2
@@ -1785,12 +1785,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "In design sessions, a senior engineer quickly dismisses ideas from junior team members, and the juniors have stopped contributing. What should you do?",
+      "stem": "A senior engineer dismisses junior colleagues' ideas. They stop contributing to design sessions. What should you do?",
       "options": [
-        "Let the team sort it out, since self-organizing teams are expected to resolve their own dynamics",
-        "Have the junior members focus on building the designs and leave design decisions to the senior engineer",
-        "Ask the senior engineer to stop attending design sessions so that junior members feel free to speak",
-        "Use a facilitation technique such as silent brainstorming so every idea is captured before discussion"
+        "Leave facilitation to the self-organizing team",
+        "Give senior engineers final design authority",
+        "Arrange separate sessions for junior contributors",
+        "Collect ideas silently before discussion"
       ],
       "correct": [
         3
@@ -1806,12 +1806,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage risk",
-      "stem": "You find that your team shares a single administrator password for the production database. What should you do?",
+      "stem": "Your team shares one production database administrator password. What should you do?",
       "options": [
-        "Ask the team to stop using the database until the end of the project to remove the risk",
-        "Change the password yourself and send the new one to every team member in a group message",
-        "Record it in the risk register and work out a mitigation with IT security, such as individual accounts",
-        "Leave the setup as it is, since no security incident has happened on the project so far"
+        "Suspend database use for the rest of the project",
+        "Rotate the password and distribute it to the whole team",
+        "Log the risk and work with IT security",
+        "Keep the arrangement until an incident occurs"
       ],
       "correct": [
         2
@@ -1827,12 +1827,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and optimize quality",
-      "stem": "Several defects that an automated regression test would have caught reached users in the last two releases. What should the agile team do?",
+      "stem": "Regression defects reached users in two releases. Automated checks would have caught them. What should change?",
       "options": [
-        "Add automated regression tests to its definition of done",
-        "Add a separate testing phase after each sprint is complete",
-        "Ask users to test each release before it goes to everyone",
-        "Slow the release cadence from every sprint to every quarter"
+        "Add automated regression tests to the definition of done",
+        "Run a separate testing phase after each sprint",
+        "Arrange user testing before wider release",
+        "Change release frequency from each sprint to quarterly"
       ],
       "correct": [
         0
@@ -1848,12 +1848,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "While integrating the subsidiary plans, you see that the resource plan has the lead tester on another project during the test phase in the schedule. What should you do?",
+      "stem": "Your resource and schedule plans put the lead tester on another project during testing. What should you do?",
       "options": [
-        "Baseline the plan as it is and raise a change request once the test phase is about to begin",
-        "Ask the lead tester to work on both projects at the same time during the test phase",
-        "Resolve the conflict between the plans before the project management plan is baselined",
-        "Remove the test phase from the schedule, since no lead tester will be available for it"
+        "Baseline now and request changes before testing",
+        "Share the tester between concurrent projects",
+        "Resolve the conflict before baselining",
+        "Move testing outside the delivery schedule"
       ],
       "correct": [
         2
@@ -1869,12 +1869,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Evaluate project status",
-      "stem": "Team members keep project documents in their personal drives, and stakeholders often work from old versions. What should you do?",
+      "stem": "Personal drives leave stakeholders using outdated documents. What should you do?",
       "options": [
-        "Set up a shared, version-controlled repository that the right stakeholders can access",
-        "Ask each team member to keep a list of their documents and send it to you each week",
-        "Email the latest version of every document to all stakeholders whenever it changes",
-        "Print the key documents and keep them in a binder in the project office for reference"
+        "Use a central repository with version control",
+        "Request weekly file lists from each author",
+        "Email every revision to all stakeholders",
+        "Keep printed copies in a project binder"
       ],
       "correct": [
         0
@@ -1890,12 +1890,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "During a bid evaluation, one of the competing vendors offers you expensive tickets to a sports final. What should you do?",
+      "stem": "A bidder offers you expensive tickets during evaluation. What should you do?",
       "options": [
-        "Decline the tickets and follow the organization's policy on gifts",
-        "Ask the vendor to give the tickets to a team member who is not involved",
-        "Accept the tickets, since they will not affect your bid evaluation",
-        "Accept the tickets and disclose them after the contract is awarded"
+        "Decline and follow the gift policy",
+        "Redirect the gift to a nonvoting colleague",
+        "Accept and remain impartial",
+        "Disclose acceptance after contract award"
       ],
       "correct": [
         0
@@ -1911,12 +1911,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "A key stakeholder complains that she was never told about an approved change that affects her department. What should you do first?",
+      "stem": "A stakeholder missed notice of an approved change affecting her department. What should you do first?",
       "options": [
-        "Apologize and send her the change log so she can review all approved changes herself",
-        "Add her to every project distribution list so that she never misses information again",
-        "Look at the communication management plan to see how her information needs were captured",
-        "Ask the change control board to explain to her why the change was approved without her input"
+        "Send her the change log for review",
+        "Subscribe her to all project mailing lists",
+        "Check her needs in the communications plan",
+        "Request an explanation from the change board"
       ],
       "correct": [
         2
@@ -1932,12 +1932,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "Some team members have started using a generative AI tool to draft test cases. Others worry about accuracy and about company data being entered into the tool. What is the best action?",
+      "stem": "Your team uses generative AI for test cases. Some worry about errors and company data. What should you do?",
       "options": [
-        "Let each team member decide individually whether and how to use the tool for their own work",
-        "Allow unrestricted use of the tool, since it shortens test preparation and the team can review and fix any errors it finds later",
-        "Facilitate the team in agreeing ground rules for AI use, including human review and data handling, within company policy",
-        "Ban the tool on the project until the organization has finished evaluating generative AI products"
+        "Leave data and review decisions to each test author",
+        "Allow general use and fix errors during final review",
+        "Set review and data rules together under company policy",
+        "Ban the tool pending the company's evaluation"
       ],
       "correct": [
         2
@@ -1954,12 +1954,12 @@
       "format": "single",
       "skill": "Manage conflicts",
       "stimulusId": "PMP-CS2",
-      "stem": "Read the case study. The installation contractor's field lead and the app team lead disagree about the data format the new meters will send. Each says the other side must change. What should you do?",
+      "stem": "Read the case study. The installer and app leads disagree on meter data format. How should you resolve it?",
       "options": [
-        "Raise the disagreement with the steering committee and ask it to choose one of the two formats",
-        "Tell the contractor to adapt to the app team's format, because the app delivers the business case",
-        "Tell the app team to adapt to the contractor's format, because the fixed-price contract is already signed",
-        "Bring both leads together to compare what each side needs and design an interface both can support"
+        "Put the two formats to a steering vote",
+        "Use the format the app team requests",
+        "Adopt the installer's preferred format",
+        "Hold a joint interface design session"
       ],
       "correct": [
         3
@@ -1976,12 +1976,12 @@
       "format": "single",
       "skill": "Plan and manage communication",
       "stimulusId": "PMP-CS2",
-      "stem": "Read the case study. Steering committee members say the monthly report is too long, and the city council will soon need its first quarterly update. How should you plan reporting for these two groups?",
+      "stem": "Read the case study. The steering committee finds monthly reports too long. The city council needs quarterly updates. What should each receive?",
       "options": [
-        "Decision-focused monthly reports for the committee and a plain quarterly summary of progress and benefits for the council",
-        "One detailed report that goes to both groups, so that the council and the committee always see the same information",
-        "Monthly reports only for the steering committee, with the general manager briefing the council from them as needed",
-        "A full technical report for the council each quarter, since councillors may face detailed questions from residents about it"
+        "Monthly decision briefs and quarterly progress summaries",
+        "Identical detailed reports for both groups",
+        "Monthly reports for the manager to summarize as needed",
+        "Monthly committee briefs and quarterly technical reports"
       ],
       "correct": [
         0
@@ -2020,12 +2020,12 @@
       "format": "single",
       "skill": "Plan and manage procurement",
       "stimulusId": "PMP-CS2",
-      "stem": "Read the case study. The installation contractor is behind schedule and asks for extra payment to add crews and catch up. What should you do?",
+      "stem": "Read the case study. The late installer wants extra payment for catch-up crews. How should you respond?",
       "options": [
-        "Accept the delay and move the start of phase 3 later without discussing it with the contractor",
-        "Pay the extra amount from the contingency reserve so that phase 3 can still start on its originally planned date",
-        "Terminate the contract for default and find a new contractor to install the remaining meters",
-        "Go over the contract terms with procurement and ask the contractor for a recovery plan within the agreed price"
+        "Move phase 3 back before discussing alternatives with the installer",
+        "Pay from contingency reserves to protect the start date for phase 3",
+        "Terminate for default and hire a replacement installer",
+        "Review terms with procurement and seek recovery at the agreed price"
       ],
       "correct": [
         3
@@ -2042,12 +2042,12 @@
       "format": "single",
       "skill": "Evaluate external business environment changes",
       "stimulusId": "PMP-CS2",
-      "stem": "Read the case study. How should you respond to the privacy regulator's draft guidance on storing hourly usage data?",
+      "stem": "Read the case study. How should you handle draft privacy guidance on hourly usage data?",
       "options": [
-        "Leave the matter to the meter contractor, since the meters are what collect and send the hourly usage data",
-        "Stop collecting hourly data immediately and remove the leak alerts from the app until the guidance is final",
-        "Wait until the guidance is final before discussing it, since draft guidance has no legal force on the utility",
-        "With the privacy officer, work out how the guidance affects the app backlog and data design, and plan for it"
+        "Refer storage decisions to the meter installer",
+        "Suspend hourly collection and leak alerts",
+        "Await final guidance before reviewing the design",
+        "Study design implications with the privacy officer"
       ],
       "correct": [
         3
@@ -2063,12 +2063,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Manage conflicts",
-      "stem": "During a sprint review, a developer and a quality assurance analyst begin openly criticizing each other's work in front of stakeholders. What should you do first?",
+      "stem": "At sprint review a developer and a QA analyst criticize each other in front of stakeholders. What comes first?",
       "options": [
-        "Continue the meeting and let them finish the argument, since the stakeholders may want to hear both sides",
-        "Pause the discussion and meet with both of them privately afterward to understand the disagreement",
-        "Report the incident to the quality manager and ask for the analyst to be replaced on the project",
-        "Tell the two of them in the meeting that the quality analyst's view is final on quality matters"
+        "Hear both accounts during the review",
+        "Move their discussion to a private meeting",
+        "Request a different analyst for the next review",
+        "Refer quality decisions to the analyst"
       ],
       "correct": [
         1
@@ -2084,12 +2084,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "A group of field technicians has just been identified as stakeholders. What should you do before choosing how to communicate with them?",
+      "stem": "Newly identified field technicians need project updates. What should you do first?",
       "options": [
-        "Add them to the existing weekly status email distribution",
-        "Ask the sponsor which communication method to use with them",
-        "Wait until they ask for information so that effort is not wasted",
-        "Map their interests, influence and information needs"
+        "Subscribe them to the weekly status email",
+        "Have the sponsor choose a channel for them",
+        "Wait for the technicians to request information",
+        "Map their interests, influence and needs"
       ],
       "correct": [
         3
@@ -2105,12 +2105,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "You are leading development of a medical device with embedded software. Regulators require full design documentation and formal verification, and the user interface needs to be refined with clinicians. Which approach fits best?",
+      "stem": "A medical device requires documented design and formal verification. Clinicians will help refine the interface. Which approach fits?",
       "options": [
-        "Purely predictive: all user interface details are frozen before design starts, and clinicians see only the finished device",
-        "Hybrid: predictive control of the regulated documents and verification, with iterative work on the interface",
-        "Purely adaptive: the team releases every two weeks and writes the regulatory documentation at the end",
-        "Kanban only: work items flow continuously and the regulatory documentation is left out of the project scope"
+        "Predictive delivery with a fixed interface and final clinician review",
+        "Hybrid delivery with controlled verification and interface iterations",
+        "Adaptive releases with documentation at the end",
+        "Kanban delivery with documentation outside project scope"
       ],
       "correct": [
         1
@@ -2144,12 +2144,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage and control changes",
-      "stem": "You learn that a developer changed an interface specification without approval. The change made integration faster, and the customer is pleased. What should you do?",
+      "stem": "An unauthorized interface change speeds integration and pleases the customer. What comes first?",
       "options": [
-        "Leave the change as it is, since the customer is pleased and integration went faster as a result",
-        "Reverse the change at once, whatever it costs, because it never went through the change control process",
-        "Document the change and its effects, submit it to change control, and remind the team of the process",
-        "Report the developer to human resources for a breach of the project's change control procedures"
+        "Retain it based on customer acceptance",
+        "Restore the approved interface version",
+        "Submit the change for formal review",
+        "Refer the process violation to HR"
       ],
       "correct": [
         2
@@ -2186,12 +2186,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Remove impediments and manage issues",
-      "stem": "Your team has raised four impediments at once. Which should you work on first?",
+      "stem": "Which of four impediments should you tackle first?",
       "options": [
-        "The one that will be quickest for you to resolve on your own",
-        "The one raised by the most senior developer on the team",
-        "The one that was raised first by the team, a few days ago",
-        "The one blocking the most valuable work in the current sprint"
+        "One you can resolve fastest on your own",
+        "One raised by the most senior developer",
+        "One the team raised before the others",
+        "One blocking the sprint's most valuable work"
       ],
       "correct": [
         3
@@ -2207,12 +2207,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage conflicts",
-      "stem": "Integration testing keeps failing, and the hardware team and the software team blame each other in every meeting. What is the best approach?",
+      "stem": "Hardware and software teams blame each other for integration failures. What would help most?",
       "options": [
-        "Hold separate meetings for each team so that they no longer meet until the integration phase is finished",
-        "Bring both teams together to analyze the failures and settle on a shared way of working at the interface",
-        "Assign one team the responsibility for all integration defects so accountability is clear from now on",
-        "Ask each team to document its own view of the failures and send the documents to the sponsor"
+        "Parallel reviews within each team",
+        "Joint analysis of the interface failures",
+        "One team's ownership of integration defects",
+        "Separate findings for sponsor review"
       ],
       "correct": [
         1
@@ -2228,12 +2228,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Align stakeholder expectations",
-      "stem": "A client manager who is new to agile attends sprint reviews but says very little and later sends long lists of complaints by email. What should you do?",
+      "stem": "A client manager new to agile stays silent at sprint reviews, then emails complaints. What should you do?",
       "options": [
-        "Coach the client manager on the purpose of sprint reviews and the kind of input that helps most",
-        "Ask the product owner to stop inviting the client manager to sprint reviews and to send summaries instead",
-        "Ask the team to answer each piece of emailed feedback in writing before starting the next sprint",
-        "Escalate the emails to the client's sponsor as evidence that the client manager is not engaged"
+        "Coach the manager on giving feedback at reviews",
+        "Have the product owner replace invitations with recaps",
+        "Require written replies before the next sprint",
+        "Escalate the emails to the client's sponsor"
       ],
       "correct": [
         0
@@ -2289,12 +2289,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Manage and control changes",
-      "stem": "In the middle of a sprint, a stakeholder asks to change a story the team is already working on. The change is not urgent. What should happen?",
+      "stem": "A stakeholder requests a nonurgent change to a story underway mid-sprint. What should happen?",
       "options": [
-        "The project manager submits the change to the change control board",
-        "The team changes the story at once to keep the stakeholder satisfied",
-        "The team stops the sprint and replans with the stakeholder's change",
-        "The product owner adds the change to the backlog for a future sprint"
+        "The manager refers it to the change control board",
+        "The team updates the story immediately",
+        "The team stops and replans the current sprint",
+        "The product owner adds it to the backlog for later"
       ],
       "correct": [
         3
@@ -2310,12 +2310,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage procurement",
-      "stem": "You are about to issue a request for proposal. What should be defined before the proposals arrive?",
+      "stem": "What should you define before receiving proposals?",
       "options": [
-        "The lessons learned from closing out the procurement",
-        "The name of the seller that is expected to win the work",
-        "The final contract price that the buyer is willing to pay",
-        "The source selection criteria for evaluating proposals"
+        "Procurement closure lessons",
+        "Winning seller's name",
+        "Final contract price",
+        "Source selection criteria"
       ],
       "correct": [
         3
@@ -2331,12 +2331,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Remove impediments and manage issues",
-      "stem": "Your project is blocked by a dispute between two departments over who owns some customer data. Resolving it is outside your authority. What should you do?",
+      "stem": "A data ownership dispute blocks work. You lack authority to settle it. What should you do?",
       "options": [
-        "Decide which department owns the data, since the project needs an answer",
-        "Wait for the two departments to resolve the dispute between themselves",
-        "Work around the dispute by copying the data into a new project database",
-        "Escalate it to the sponsor with what the delay costs the project and the options"
+        "Name a temporary owner from one department",
+        "Leave resolution to the two departments",
+        "Create a project copy of the disputed data",
+        "Escalate delay costs and options to the sponsor"
       ],
       "correct": [
         3
@@ -2352,12 +2352,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "Your new team is made up mostly of junior staff who have not used the project's tools before. Which leadership approach is most appropriate at the start?",
+      "stem": "Most of your new team are junior staff unfamiliar with the tools. How should you lead initially?",
       "options": [
-        "Delegate all decisions to the team from day one so that members learn by solving problems",
-        "Keep a hands-off role and step in only when a deadline is about to be missed",
-        "Focus on rewards and penalties tied to each person's weekly output to keep productivity high",
-        "Give clear direction and hands-on coaching, then delegate more as the team builds skill"
+        "Delegate from day one for hands-on learning",
+        "Reserve coaching for deadlines at risk",
+        "Tie rewards and penalties to weekly output",
+        "Coach directly and delegate as skills grow"
       ],
       "correct": [
         3
@@ -2373,12 +2373,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "At the last steering meeting, a key stakeholder was surprised by a schedule delay that you announced, and she has been cool toward the project since. What should you do differently?",
+      "stem": "A key stakeholder first heard of a delay at a steering meeting and lost trust. What should change?",
       "options": [
-        "Brief her early and privately about significant bad news before it reaches formal meetings",
-        "Ask the sponsor to deliver all bad news to her in future, since the sponsor has more authority",
-        "Leave bad news out of the steering meetings and report it in the written monthly report only",
-        "Present only recovery plans in future meetings and leave the delays themselves out of them"
+        "Give her advance notice of significant delays",
+        "Designate the sponsor to announce delays",
+        "Consolidate bad news in monthly reports",
+        "Replace delay notices with recovery updates"
       ],
       "correct": [
         0
@@ -2394,12 +2394,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Develop and manage scope",
-      "stem": "Stakeholders cannot explain what they want from a new customer portal, but they say they will know it when they see it. Which technique is most useful for gathering requirements?",
+      "stem": "Portal users struggle to describe their needs but say they'll recognize a good design. How should you gather requirements?",
       "options": [
-        "Ask the team to write the requirements based on their experience",
-        "Send them a detailed questionnaire to complete individually",
-        "Build a simple prototype and gather their feedback on it",
-        "Wait until the stakeholders can describe their needs in writing"
+        "Use the team's experience to infer needs",
+        "Send detailed individual questionnaires",
+        "Ask them to try a simple prototype",
+        "Wait for written user requirements"
       ],
       "correct": [
         2
@@ -2434,12 +2434,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "What is the main role of a project steering committee?",
+      "stem": "What does a project steering committee do?",
       "options": [
-        "To test the deliverables before they are handed over to the customer",
-        "To manage the team's daily work and assign tasks to individual members",
-        "To write the detailed requirements for each deliverable in the project",
-        "To give direction, approve major changes and resolve escalated issues"
+        "Test completed work before customer handoff",
+        "Assign and supervise the team's daily tasks",
+        "Draft detailed requirements for each deliverable",
+        "Direct major decisions and resolve escalations"
       ],
       "correct": [
         3
@@ -2476,12 +2476,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage stakeholder expectations",
-      "stem": "How should an agile team best keep track of whether its customer remains satisfied as the product evolves?",
+      "stem": "How can an agile team track customer satisfaction as a product evolves?",
       "options": [
-        "Ask the team members to rate how happy they believe the customer is",
-        "Assume satisfaction for as long as the customer raises no formal complaints",
-        "Gather the customer's views at each sprint review and track them over time",
-        "Run one detailed satisfaction review when the final release is done"
+        "Have team members estimate satisfaction",
+        "Use the absence of complaints as evidence",
+        "Track feedback at each sprint review",
+        "Run one detailed survey after the last release"
       ],
       "correct": [
         2
@@ -2497,12 +2497,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Develop and manage scope",
-      "stem": "A colleague reviewing your WBS asks why project management work appears in it. Which principle explains this?",
+      "stem": "Why does project management work belong in the WBS?",
       "options": [
-        "The WBS includes all of the work in the project and nothing outside its scope",
-        "The WBS only shows the product deliverables that the customer will accept",
-        "The WBS lists the work in the order it will be done, starting with management",
-        "The WBS includes the work that the project team finds hardest to estimate"
+        "It covers all work within project scope",
+        "It lists only customer-facing deliverables",
+        "It shows work in order of execution",
+        "It captures work that's hard to estimate"
       ],
       "correct": [
         0
@@ -2539,12 +2539,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Manage and control changes",
-      "stem": "Stakeholders are confused about which change requests have been approved, rejected or are still pending. What should you do?",
+      "stem": "Stakeholders lose track of pending, approved and rejected requests. What should you do?",
       "options": [
-        "Keep a change log that stakeholders can see and report on its status",
-        "Hold a meeting to repeat every change decision made since the kickoff",
-        "Ask the change control board to email each requester its decision",
-        "Stop accepting new change requests until the confusion is resolved"
+        "Share a change log and report status",
+        "Meet to recap all changes since kickoff",
+        "Ask the board to email each requester",
+        "Pause new requests until confusion clears"
       ],
       "correct": [
         0
@@ -2560,12 +2560,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage procurement",
-      "stem": "You are preparing to negotiate a support contract with a vendor. What should you do before the negotiation begins?",
+      "stem": "How should you prepare to negotiate a support contract?",
       "options": [
-        "Agree to the vendor's standard terms so the meeting goes smoothly",
-        "Decide your priorities, acceptable trade-offs and walk-away position",
-        "Ask the vendor to share its internal costs so you can set the price",
-        "Invite the whole project team so that everyone can speak for the buyer"
+        "Accept standard terms to simplify the meeting",
+        "Set priorities, trade-offs and a walk-away point",
+        "Request internal vendor costs to set the price",
+        "Invite the whole team to represent the buyer"
       ],
       "correct": [
         1
@@ -2602,12 +2602,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "One of the strongest developers on your agile team has become quiet and disengaged. In conversation, they mention they feel they are not learning anything new. What should you do?",
+      "stem": "A strong developer disengages, citing a lack of learning. How should you respond?",
       "options": [
-        "Mention the disengagement to the functional manager so it is noted before the annual review",
-        "Explore the member's development goals and look for project work that builds the skills they want",
-        "Ask the functional manager to approve a one-time bonus to recognize the member's past performance",
-        "Take no action for now, because the member's deliverables are still on time and of good quality"
+        "Include the issue in their annual appraisal",
+        "Match assignments to their development goals",
+        "Seek a bonus for their past performance",
+        "Retain their duties while their output is strong"
       ],
       "correct": [
         1
@@ -2654,12 +2654,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Develop and manage scope",
-      "stem": "What is the difference between a user story's acceptance criteria and the team's definition of done?",
+      "stem": "How do acceptance criteria differ from the definition of done?",
       "options": [
-        "Acceptance criteria are specific to one story, while the definition of done applies to every story",
-        "Acceptance criteria are written by the team, while the definition of done is written by the customer",
-        "There is no difference, because the two terms describe the same checklist used in sprint reviews",
-        "Acceptance criteria apply only to the final release, while the definition of done applies to each sprint"
+        "Story-specific conditions versus shared standards",
+        "Team-written rules versus customer-written rules",
+        "Two names for the same review checklist",
+        "Release checks versus sprint checks"
       ],
       "correct": [
         0
@@ -2675,12 +2675,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage schedule",
-      "stem": "Concrete must cure for 3 days after it is poured before the framing can start. How should this be shown in the schedule?",
+      "stem": "Framing must wait three days after pouring ends. Which schedule link models this?",
       "options": [
-        "As 3 days of float on the framing activity in the schedule",
-        "As a 3-day lead on the dependency between pouring and framing",
-        "As a start-to-start dependency between pouring and framing",
-        "As a 3-day lag on the dependency between pouring and framing"
+        "Finish-to-start with three days of float",
+        "Finish-to-start with a three-day lead",
+        "Start-to-start with no offset",
+        "Finish-to-start with a three-day lag"
       ],
       "correct": [
         3
@@ -2696,12 +2696,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage project compliance",
-      "stem": "How should you measure the extent to which your project complies with its regulatory requirements?",
+      "stem": "How should you measure regulatory compliance?",
       "options": [
-        "Ask the team members whether they feel the project is compliant",
-        "Count the number of compliance documents the project has produced",
-        "Audit deliverables and processes against each requirement",
-        "Assume compliance unless the regulator raises a formal concern"
+        "Survey team members about perceived compliance",
+        "Count the compliance documents produced",
+        "Audit processes and outputs against requirements",
+        "Check for formal concerns from the regulator"
       ],
       "correct": [
         2
@@ -2717,12 +2717,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and optimize quality",
-      "stem": "What is the main purpose of a quality audit on a project?",
+      "stem": "Why conduct a project quality audit?",
       "options": [
-        "To check the project follows its quality procedures and find improvements",
-        "To measure the team's productivity so that low performers can be identified",
-        "To inspect each deliverable and reject the ones with defects before delivery",
-        "To approve the final deliverables on behalf of the customer at project closure"
+        "Check procedures and identify improvements",
+        "Measure individual productivity",
+        "Inspect deliverables and reject defective work",
+        "Approve final work on the customer's behalf"
       ],
       "correct": [
         0
@@ -2759,12 +2759,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Develop a common vision",
-      "stem": "On a hybrid project, the product owner and the sponsor describe the minimum viable product differently, and the team is getting conflicting direction. What should you do?",
+      "stem": "On a hybrid project, the sponsor and product owner disagree on MVP scope. Who should settle it?",
       "options": [
-        "Ask the team to build the features from both versions so the conflict can be settled at the demo",
-        "Facilitate a session with the sponsor and product owner to settle the product vision and the scope of the MVP",
-        "Follow the product owner's version, because the product owner is the person accountable for the product backlog",
-        "Follow the sponsor's version, because the sponsor is accountable for the project's funding and benefits"
+        "The team after demonstrating both versions",
+        "Both stakeholders in a facilitated session",
+        "The product owner in backlog refinement",
+        "The sponsor at a funding review"
       ],
       "correct": [
         1
@@ -2780,12 +2780,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "Your stakeholders are spread across five time zones, and many complain that the weekly live status meeting is at an unreasonable hour for them. What should you do?",
+      "stem": "Weekly status calls inconvenience stakeholders in five time zones. Which format best suits them?",
       "options": [
-        "Publish a short recorded update with written highlights, and keep live sessions only for decisions",
-        "Keep the meeting time as it is, since any time chosen will be inconvenient for somebody on the team",
-        "Move the meeting each week to a new time slot and require every stakeholder to attend each session",
-        "Cancel the status meeting and ask stakeholders to contact the team members directly when needed"
+        "Recorded updates with live decision sessions",
+        "Fixed calls with a consistent time slot",
+        "Mandatory calls on a rotating schedule",
+        "Individual updates from the delivery team"
       ],
       "correct": [
         0
@@ -2801,12 +2801,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Help ensure value-based delivery",
-      "stem": "Two backlog features have the same business value. Feature A takes two weeks of work, and Feature B takes six weeks. Delaying either costs the business the same amount per week. Which should be done first?",
+      "stem": "Features A and B have equal value and weekly delay costs. A takes two weeks, B six. Which comes first?",
       "options": [
-        "Feature B, because larger features are more important to the customer",
-        "Feature B, because it carries more risk and should be started first",
-        "Feature A, because it delivers the same value sooner for less effort",
-        "Either one, because value per week of delay is the same for both"
+        "B, because larger features matter more",
+        "B, because it carries greater risk",
+        "A, for faster delivery with less effort",
+        "Either, given equal weekly delay costs"
       ],
       "correct": [
         2
@@ -2851,12 +2851,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Plan and manage project compliance",
-      "stem": "You discover that a software vendor stores your project's customer data in a country where your company's data residency rules do not allow it. What should you do?",
+      "stem": "A vendor stores customer data outside permitted countries under company policy. How should you respond?",
       "options": [
-        "Ignore the issue, since the vendor is responsible for where it chooses to store data",
-        "Ask the vendor to keep the data where it is until the contract ends, and only then to move it elsewhere",
-        "End the contract at once and move the data yourself without involving the vendor",
-        "Examine the noncompliance with your compliance team and negotiate corrective action with the vendor"
+        "Leave the storage decision entirely to the vendor",
+        "Arrange to move the data when the current contract ends",
+        "End the contract and move the data without vendor involvement",
+        "Work with compliance and the vendor on a remedy"
       ],
       "correct": [
         3
@@ -2872,12 +2872,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage conflicts",
-      "stem": "At a retrospective, several team members say the working agreements they wrote at the start are no longer being followed and some no longer make sense. What should happen next?",
+      "stem": "At a retrospective, the team says its working agreements are outdated and ignored. What should happen next?",
       "options": [
-        "The product owner decides which of the agreements stay in force",
-        "You rewrite the working agreements and present the new version",
-        "The team reviews its working agreements together and updates them",
-        "The team drops the agreements and relies on everyday common sense"
+        "The product owner decides which to keep",
+        "You rewrite and announce them",
+        "The team revises them together",
+        "The team drops them and relies on judgment"
       ],
       "correct": [
         2
@@ -2893,12 +2893,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "Your team has found a defect that will push the release date back by two weeks. The sponsor is preparing to announce the release date to customers tomorrow. What should you do?",
+      "stem": "A defect delays release two weeks. The sponsor plans to announce the date tomorrow. What should you do?",
       "options": [
-        "Mention the defect and its impact in the next monthly report as a schedule risk to monitor",
-        "Tell the sponsor today about the defect, its impact and the recovery options",
-        "Ask the team to work through the weekend before deciding whether to tell anyone",
-        "Let the announcement go ahead and look for ways to recover the two weeks later"
+        "Report a schedule risk at the next monthly review",
+        "Share the impact and recovery options today",
+        "Try weekend overtime before disclosing it",
+        "Proceed and try to recover the time afterward"
       ],
       "correct": [
         1
@@ -2914,12 +2914,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Help ensure value-based delivery",
-      "stem": "Six months into a two-year project, a competitor launches a product that cuts the expected market share of your project's product by half. What should you do?",
+      "stem": "Six months into a two-year project, a competitor halves your expected market share. What should you do?",
       "options": [
-        "Reduce the project's scope to cut costs without first discussing the change with the sponsor",
-        "Revisit the business case with the sponsor to confirm the project still delivers value",
-        "Ask the team to speed up the work so the product reaches the market before more competition",
-        "Continue as planned, since the business case was approved before the project started work"
+        "Trim scope before presenting the impact to the sponsor",
+        "Reassess the business case with the sponsor",
+        "Accelerate delivery to beat other competitors",
+        "Proceed on the strength of the original approval"
       ],
       "correct": [
         1
@@ -2935,12 +2935,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage schedule",
-      "stem": "Two critical activities need the same specialist at the same time, and no one else has the skill. You apply resource leveling. What is the likely result?",
+      "stem": "Two critical tasks need the only specialist simultaneously. What could resource leveling do?",
       "options": [
-        "The critical path will be removed entirely",
-        "The project finish date will move earlier",
-        "The project finish date may move later",
-        "The project budget will drop significantly"
+        "Eliminate the critical path",
+        "Bring the finish date forward",
+        "Delay the finish date",
+        "Cut the budget substantially"
       ],
       "correct": [
         2
@@ -2956,12 +2956,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage resources",
-      "stem": "A business analyst is assigned 100 percent to your project and 50 percent to another project during the same month. What should you do?",
+      "stem": "Your analyst is allocated 100% to your project and 50% to another this month. What should you do?",
       "options": [
-        "Remove the analyst's tasks from your project and leave the requirements work until next quarter",
-        "Work with the other project manager and the functional manager to split the analyst's time",
-        "Tell the other project manager that your project's allocation was approved first and takes priority",
-        "Ask the analyst to work extra hours so that both projects get the time they were promised"
+        "Defer the analyst's tasks to next quarter",
+        "Negotiate a split with both managers",
+        "Claim priority based on earlier approval",
+        "Have the analyst cover the gap with overtime"
       ],
       "correct": [
         1
@@ -2977,12 +2977,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Continuous improvement",
-      "stem": "Your team's retrospective produced a list of nine improvement ideas. What is the best next step?",
+      "stem": "A retrospective produced nine improvement ideas. What comes next?",
       "options": [
-        "Pick one or two to act on, and add them to the next sprint's work",
-        "Implement all nine at once so the team improves as fast as it can",
-        "Record all nine ideas in the lessons register for future projects",
-        "Send all nine ideas to the PMO and wait for it to approve them"
+        "Commit to one or two in the next sprint",
+        "Start all nine in parallel next sprint",
+        "File the top three as lessons for future teams",
+        "Submit a shortlist to the PMO for approval"
       ],
       "correct": [
         0
@@ -3028,14 +3028,14 @@
       "difficulty": 2,
       "format": "multi",
       "skill": "Lead the project team",
-      "stem": "You are leading a newly formed team whose members have never met in person. Which TWO actions will most help build trust? (Choose two.)",
+      "stem": "Your new team has never met in person. How can you build trust? (Choose two.)",
       "select": 2,
       "options": [
-        "Communicate only by email so there is always a written record of decisions",
-        "Agree communication norms such as expected response times and core hours",
-        "Monitor each person's online status to confirm they are working their hours",
-        "Hold a video kickoff where members share their backgrounds and working styles",
-        "Divide the work so that members rarely need to depend on one another"
+        "Use email alone to keep a written record",
+        "Agree on core hours and response times",
+        "Monitor time online to verify attendance",
+        "Share working styles at a video kickoff",
+        "Minimize dependencies between teammates"
       ],
       "correct": [
         1,
@@ -3052,14 +3052,14 @@
       "difficulty": 1,
       "format": "multi",
       "skill": "Engage stakeholders",
-      "stem": "Which TWO are main purposes of a project kickoff meeting? (Choose two.)",
+      "stem": "What are the main purposes of a project kickoff? (Choose two.)",
       "select": 2,
       "options": [
-        "Align stakeholders on the objectives, scope and success criteria",
-        "Introduce the roles, responsibilities and ways of communicating",
-        "Approve the change requests submitted so far in the project",
-        "Baseline the detailed schedule for every work package",
-        "Close the procurement agreements with the chosen suppliers"
+        "Agree on goals, scope and success criteria",
+        "Introduce roles and communication methods",
+        "Approve outstanding change requests",
+        "Baseline every work package's schedule",
+        "Close agreements with selected suppliers"
       ],
       "correct": [
         0,
@@ -3076,12 +3076,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "Your newly formed agile team has no historical velocity data, and the sponsor wants to know roughly how many sprints the first release will take. What is the best approach?",
+      "stem": "The sponsor wants a release estimate in sprints. Your new team has no velocity history. What should you do?",
       "options": [
-        "Have the team estimate the backlog with relative sizing, give a range, and refine it as velocity data comes in",
-        "Use the velocity of a different, experienced team in the company to calculate an exact date for the first release",
-        "Refuse to estimate until the team has finished five sprints and has a reliable average velocity",
-        "Ask the product owner to estimate the whole backlog alone so that the team is not distracted from work"
+        "Size stories and refine a range as velocity emerges",
+        "Use another team's velocity to set a date",
+        "Report estimates after five sprints of data",
+        "Ask the product owner to estimate the backlog independently"
       ],
       "correct": [
         0
@@ -3097,12 +3097,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Evaluate project status",
-      "stem": "On a release burnup chart, the completed work line is rising at a steady rate, but the total scope line has risen faster for the last four sprints. What does this indicate?",
+      "stem": "For four sprints, scope has risen faster than steady completions on a release burnup chart. What does this mean?",
       "options": [
-        "Scope is growing faster than the team completes work, so the release date is at risk",
-        "The team's velocity is falling, so the team needs coaching on how to estimate stories",
-        "The team has stopped working on the release and is spending its time on support tickets",
-        "The release is on track, because the completed work line is still rising at a steady rate"
+        "Scope growth threatens the release date",
+        "Falling velocity calls for estimation coaching",
+        "Support tickets have stopped release work",
+        "Steady output keeps the release on track"
       ],
       "correct": [
         0
@@ -3148,12 +3148,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "A normally calm team member has become short-tempered with colleagues since the company announced a reorganization. What should you do first?",
+      "stem": "A usually calm teammate snaps at colleagues after a reorganization announcement. What comes first?",
       "options": [
-        "Remind the whole team about the code of conduct at the next team meeting",
-        "Check in privately with the team member and listen to their concerns",
-        "Ask human resources to speak with the member about the behavior",
-        "Reassign the member's tasks until the reorganization is complete"
+        "A team discussion of conduct expectations",
+        "A private conversation about their concerns",
+        "An HR meeting about their behavior",
+        "A review of duties to reassign during the change"
       ],
       "correct": [
         1
@@ -3169,12 +3169,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Manage stakeholder expectations",
-      "stem": "Without talking to the team, the product owner promised a key customer that a large new feature would be ready in the next release. The team believes it cannot be done in time. What should you do?",
+      "stem": "A product owner promised a feature for next release. The team says it won't fit. What comes first?",
       "options": [
-        "Remove the feature from the backlog until the customer agrees to wait for a release after the next one",
-        "Ask the team to commit to the feature anyway so that the product owner's promise to the customer is kept",
-        "Tell the customer directly that the product owner made a mistake and that the feature will not be ready",
-        "Help the product owner and team size the feature, then present the customer with realistic options"
+        "Remove the feature pending customer agreement",
+        "Seek a team commitment to the promised date",
+        "Notify the customer the date cannot be met",
+        "Size the feature with the product owner and team"
       ],
       "correct": [
         3
@@ -3190,12 +3190,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage resources",
-      "stem": "Two developers on your team will be on leave for half of the next sprint. How should the team plan the sprint?",
+      "stem": "Two developers will miss half of the next sprint. How should the team plan?",
       "options": [
-        "Postpone the sprint until both of the developers are back",
-        "Plan the usual amount of work and ask others to cover the gap",
-        "Plan the sprint using its capacity, adjusted for the time off",
-        "Extend the sprint by a week so the usual amount of work fits"
+        "Wait for both developers to return",
+        "Have others cover the usual workload",
+        "Reduce capacity estimates for leave",
+        "Extend the sprint to fit normal scope"
       ],
       "correct": [
         2
@@ -3211,12 +3211,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage risk",
-      "stem": "Your construction project's outdoor work is planned for midsummer, and the region has had more frequent extreme heat events in recent years. What should you do?",
+      "stem": "Outdoor work is due in midsummer. Extreme heat is increasingly frequent. What should you do?",
       "options": [
-        "Add a large buffer to every activity in the schedule, outdoor or not, to cover any possible delays",
-        "Ignore it, because weather is outside the project's control and cannot be managed by the project team",
-        "Analyze the risk and plan a response, such as rescheduling some outdoor work and monitoring forecasts",
-        "Wait until the first heat event happens and then decide how the work should be rescheduled"
+        "Pad every task, including indoor work",
+        "Exclude weather as beyond project control",
+        "Assess exposure and consider rescheduling",
+        "Wait for a heat event to adjust the schedule"
       ],
       "correct": [
         2
@@ -3253,12 +3253,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage finance",
-      "stem": "How is the total project budget related to the cost baseline?",
+      "stem": "How do you calculate the total project budget?",
       "options": [
-        "The project budget is the cost baseline plus the management reserve",
-        "The project budget is the cost baseline minus the contingency reserve",
-        "The project budget is the cost baseline plus the actual cost to date",
-        "The project budget and the cost baseline are always exactly the same"
+        "Cost baseline plus management reserve",
+        "Cost baseline minus contingency reserve",
+        "Cost baseline plus actual cost to date",
+        "Cost baseline alone"
       ],
       "correct": [
         0
@@ -3274,12 +3274,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Support organizational change",
-      "stem": "Your company is moving to agile delivery, but its culture is strongly hierarchical. Teams keep waiting for managers to approve routine decisions, and progress is slow. What should you do?",
+      "stem": "Your organization is adopting agile. Teams await approval for routine decisions. How should you respond?",
       "options": [
-        "Ask the managers to approve decisions faster so that the teams wait for a shorter time",
-        "Study the culture and coach managers to delegate routine decisions to teams step by step",
-        "Return to predictive delivery, since agile methods do not work in a hierarchical company",
-        "Tell the teams to stop asking for approval and make every decision themselves from now on"
+        "Shorten managers' approval turnaround",
+        "Coach managers on delegating in stages",
+        "Resume predictive work under current rules",
+        "Direct teams to assume decision rights now"
       ],
       "correct": [
         1
@@ -3295,12 +3295,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "Your team has spent two meetings debating which test automation tool to adopt and needs a decision by the end of the week. What is the best way to move forward?",
+      "stem": "After two meetings, your team still needs to choose a test automation tool this week. How should you proceed?",
       "options": [
-        "Use a quick group decision technique such as fist of five, then discuss the objections it reveals",
-        "Ask the sponsor to pick the tool, since it will be paid for from the project budget",
-        "Choose the tool yourself, since the team has already spent too long on the decision",
-        "Postpone the choice until a later sprint, when the team will have more time to evaluate every candidate tool"
+        "Use fist of five and explore objections",
+        "Refer the choice to the budget sponsor",
+        "Make the final selection as project manager",
+        "Extend evaluation into the next sprint"
       ],
       "correct": [
         0
@@ -3316,12 +3316,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "Your PMO requires a monthly earned value report, but the agile team tracks progress with release burnup charts. What is the best approach?",
+      "stem": "The PMO requires monthly earned value reports. Your agile team uses release burnup charts. How should you proceed?",
       "options": [
-        "Produce the earned value report yourself each month without telling the team how the figures are built",
-        "Work with the PMO to map the agile measures to its reporting needs and report on that basis",
-        "Ignore the PMO requirement, because earned value reporting does not apply to agile teams",
-        "Ask the team to stop using burnup charts and track their work in earned value terms instead"
+        "Compile figures independently for submission to the PMO",
+        "Map team metrics to reporting needs with the PMO",
+        "Treat agile reports as exempt from PMO rules",
+        "Replace burnup charts with earned value tracking"
       ],
       "correct": [
         1
@@ -3337,12 +3337,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage project closure",
-      "stem": "Your project will hand a new billing system to the operations team next week. Operations staff say they have not been trained and do not know how to handle the overnight batch jobs. What should you do?",
+      "stem": "Billing goes to operations next week. Staff lack training for overnight batch jobs. What should you do?",
       "options": [
-        "Ask the project team to run the batch jobs indefinitely after the system goes live",
-        "Confirm with operations what readiness for handover requires and arrange the training first",
-        "Report to the sponsor that operations is not ready and close the project on schedule",
-        "Hand over on schedule, since operations can learn the batch jobs as and when problems arise"
+        "Leave batch processing with the project team",
+        "Check readiness and arrange training",
+        "Escalate the training gap and close on schedule",
+        "Train on the job after handover"
       ],
       "correct": [
         1
@@ -3358,12 +3358,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Remove impediments and manage issues",
-      "stem": "Two weeks ago, you escalated an impediment that is blocking your team, and it is still unresolved. What should you do?",
+      "stem": "A blocker persists two weeks after escalation. What should you do?",
       "options": [
-        "Stop tracking it, since it has already been escalated to the right person",
-        "Ask the team to wait patiently and avoid mentioning it in stand-ups again",
-        "Follow up with the owner, update the cost of the delay and keep the status visible",
-        "Escalate it straight to the CEO, citing its impact, since the first escalation failed"
+        "Transfer tracking to the escalation owner",
+        "Remove the item from stand-up discussions",
+        "Follow up and share updated delay costs",
+        "Escalate the delay directly to the CEO"
       ],
       "correct": [
         2
@@ -3433,12 +3433,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Evaluate external business environment changes",
-      "stem": "A new tariff will raise the cost of imported components for your hybrid project by 20 percent from next quarter. What should you do?",
+      "stem": "A tariff raises component costs 20% next quarter. What should you do first on this hybrid project?",
       "options": [
-        "Absorb the cost impact within the existing budget and say nothing about it to anyone",
-        "Buy all the components this week, before the tariff takes effect next quarter",
-        "Estimate the extra cost and schedule effect and present options to the sponsor",
-        "Wait until the first invoice at the higher price arrives before taking action"
+        "Cover the increase from current allocations",
+        "Advance purchases to the current quarter",
+        "Compare cost and timing options for the sponsor",
+        "Revisit funding after the first higher invoice"
       ],
       "correct": [
         2
@@ -3484,12 +3484,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "A key business user has stopped attending sprint reviews, and recent increments have drifted from what her department needs. What should you do first?",
+      "stem": "A key user stopped attending reviews. Increments now miss her department's needs. What comes first?",
       "options": [
-        "Ask the team to build to the original requirements until she starts attending reviews again",
-        "Ask her manager to make attendance at every sprint review a part of her job objectives",
-        "Find out why she has stopped attending and adjust the review's timing or format if needed",
-        "Send her a recording of every review and ask her to send written feedback within two days"
+        "Return to her original specifications",
+        "Seek an attendance goal from her manager",
+        "Ask what keeps her from participating",
+        "Send recordings with feedback deadlines"
       ],
       "correct": [
         2
@@ -3505,12 +3505,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "Your project will roll out a new point-of-sale system to 120 stores. Store layouts vary, and staff in a few stores have struggled with past system changes. Which execution strategy is best?",
+      "stem": "Your 120 stores vary in layout and past adoption success. How should you roll out a point-of-sale system?",
       "options": [
-        "Install the system in the largest stores first, then decide whether to continue",
-        "Run a pilot in a few stores, apply what is learned, then roll out in waves",
-        "Switch all 120 stores to the new system on the same weekend to save time",
-        "Let each store manager decide when and how to install the new system"
+        "Start with large stores and then reassess",
+        "Pilot, adapt and deploy in waves",
+        "Switch all stores in one weekend",
+        "Let managers choose timing and method"
       ],
       "correct": [
         1
@@ -3526,12 +3526,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage finance",
-      "stem": "Your project's cost performance index has been about 0.85 for three months in a row. What should you do?",
+      "stem": "CPI has stayed near 0.85 for three months. What should you do?",
       "options": [
-        "Ask for the cost baseline to be raised so that the index returns to 1.0",
-        "Wait one more month, since index values often recover on their own",
-        "Report the index to the sponsor as 1.0 until the trend can be explained",
-        "Identify the root cause of the overrun and propose corrective action"
+        "Request a higher baseline to restore 1.0",
+        "Allow another month for the index to recover",
+        "Report 1.0 pending a variance review",
+        "Find the cause and propose corrective action"
       ],
       "correct": [
         3
@@ -3547,12 +3547,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Evaluate external business environment changes",
-      "stem": "A new AI service has become available that could automate a large part of the data-entry features on your backlog. What should you do?",
+      "stem": "A new AI service could automate backlog items for data entry. How should you proceed?",
       "options": [
-        "Add the service to the product at once, since it will reduce the amount of work left in the backlog",
-        "Evaluate the service with the product owner, including its effect on the backlog, policy and risks",
-        "Ignore the service until the project is finished, since the backlog was agreed before it existed",
-        "Ask the team to replace the data-entry features with the service without telling the product owner"
+        "Adopt it to reduce development effort",
+        "Evaluate its risks with the product owner",
+        "Revisit it once the backlog is complete",
+        "Let developers replace the proposed features"
       ],
       "correct": [
         1
@@ -3568,12 +3568,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "Customers keep finding defects after each release. The team says the test environment is to blame, while the testers say requirements are unclear. What should you do first?",
+      "stem": "Customers find defects after each release. Developers blame the test setup. Testers blame unclear requirements. What comes first?",
       "options": [
-        "Add a second round of manual testing at the end of every release to catch the defects",
-        "Buy a new test environment, since the team has identified it as the source of the problem",
-        "Ask the business analyst to rewrite every requirement in more detail before the next release",
-        "Lead the team in a root cause analysis of the escaped defects before choosing a fix"
+        "Add a second manual test pass to each release",
+        "Buy a replacement test environment",
+        "Have the analyst rewrite all requirements",
+        "Lead a root cause analysis of escaped defects"
       ],
       "correct": [
         3
@@ -3589,12 +3589,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Help ensure knowledge transfer",
-      "stem": "When should the lessons learned register be updated?",
+      "stem": "When should you update the lessons learned register?",
       "options": [
-        "Only after an audit has identified a process problem",
-        "Only during project closure, once all of the work is accepted",
-        "At any stage of the project, whenever a lesson is identified",
-        "Only at the end of each phase, during phase closure"
+        "After each process audit",
+        "At final acceptance",
+        "As each lesson emerges",
+        "At each phase closure"
       ],
       "correct": [
         2
@@ -3610,12 +3610,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Manage project closure",
-      "stem": "The sponsor has cancelled your project because of a change in company strategy. What should you do?",
+      "stem": "The sponsor cancels your project after a strategy change. What should you do?",
       "options": [
-        "Keep working on the deliverables already in progress so that the effort is not wasted",
-        "Stop all work and release the team at once without recording where the project stands",
-        "Ask the sponsor to reconsider, and keep the whole team working while you wait for a final decision",
-        "Close the project formally: record the status, release resources and capture lessons learned"
+        "Finish work already underway to avoid waste",
+        "Release resources before documenting progress",
+        "Continue work pending sponsor reconsideration",
+        "Record status and lessons, then release resources"
       ],
       "correct": [
         3
@@ -3631,12 +3631,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage risk",
-      "stem": "How often does an agile team typically review its risks?",
+      "stem": "When should an agile team review risk?",
       "options": [
-        "Only at the end of each release, as part of the release review",
-        "Once, at the start, when the team builds the full risk register",
-        "Only when the sponsor asks for a formal risk report on the work",
-        "Continually, in events like planning, stand-ups and retrospectives"
+        "At release boundaries",
+        "During initial risk planning",
+        "On request for sponsor reports",
+        "Throughout regular team events"
       ],
       "correct": [
         3
@@ -3697,12 +3697,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "Your project is behind schedule. Before a board meeting, the sponsor asks you to report the status as green rather than amber. What should you do?",
+      "stem": "Your project is late. The sponsor asks you to show green instead of amber at the board meeting. What should you do?",
       "options": [
-        "Report green this once, since the sponsor is accountable for the project",
-        "Ask a team member to present the status so you are not held responsible",
-        "Report green and add a note about the delay in the appendix of the report",
-        "Report the true status and explain your concerns to the sponsor"
+        "Use the sponsor's green rating for this meeting",
+        "Pass the rating decision to the presenter",
+        "Show green with a note on delays in the appendix",
+        "Report amber and raise concerns with the sponsor"
       ],
       "correct": [
         3
@@ -3718,12 +3718,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "A team member who is deaf has joined your team. Most team communication happens in voice calls. What should you do?",
+      "stem": "A deaf colleague joins a team that relies on voice calls. What comes first?",
       "options": [
-        "Ask a colleague to summarize each voice call for the new member in a short chat message after it ends",
-        "Assign the member work that needs the least discussion so meetings are less of a barrier",
-        "Ask the team member which accommodations work best for them and adjust meeting practices to match",
-        "Move all team communication to email so that every member receives information in the same way"
+        "Arrange written summaries after calls",
+        "Select duties with fewer verbal exchanges",
+        "Discuss call accommodations with the colleague",
+        "Switch team discussions to email"
       ],
       "correct": [
         2
@@ -3739,12 +3739,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Engage stakeholders",
-      "stem": "Your hybrid project needs timely reviews from the IT security team before each release. That team does not report to you and has its own priorities. What is the best way to get its support?",
+      "stem": "A separate IT security team has competing priorities. How can you secure timely reviews for hybrid releases?",
       "options": [
-        "Ask the sponsor to order the security team to make the project's reviews its top priority",
-        "Schedule the reviews in the project plan and then tell the security team when each one is due",
-        "Skip the reviews when the team is late and note them as an accepted risk in the register",
-        "Show how the project serves the security team's goals and settle a timetable with them"
+        "Ask the sponsor for priority scheduling",
+        "Send the team dates from the release schedule",
+        "Treat late reviews as accepted release risks",
+        "Negotiate a schedule around shared goals"
       ],
       "correct": [
         3
@@ -3760,12 +3760,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Plan and optimize quality",
-      "stem": "Your team must choose between two packaging designs. Design A costs less but creates more waste. Design B costs a little more and meets the company's published recycling target. What should you do?",
+      "stem": "Packaging A costs less and creates more waste. B costs more and meets the recycling target. What comes first?",
       "options": [
-        "Choose design B without consulting anyone, since sustainability always outweighs cost on every project",
-        "Leave the decision to the packaging supplier, since it knows the materials better than the project team",
-        "Choose design A, since the project's success is measured mainly by staying within the approved budget",
-        "Include the sustainability target in the quality requirements and evaluate both designs against them"
+        "Choose B against the recycling target",
+        "Request a final selection from the supplier",
+        "Choose A against the approved cost baseline",
+        "Apply quality criteria that include recycling"
       ],
       "correct": [
         3
@@ -3802,12 +3802,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Develop and manage scope",
-      "stem": "A stakeholder insists that a data migration was always part of the project. The approved scope statement lists data migration as an exclusion. What should you do?",
+      "stem": "A stakeholder expects data migration despite its explicit exclusion from scope. How should you respond?",
       "options": [
-        "Show the stakeholder the approved exclusion and, if the need remains, raise a change request",
-        "Add the migration to the project plan, since the stakeholder is sure it was always intended",
-        "Ask the team to do the migration in their spare time so the scope baseline does not change",
-        "Refuse the stakeholder's request outright, since the scope statement has already been signed"
+        "Review the exclusion and offer a change request",
+        "Add the migration based on the stakeholder's recollection",
+        "Ask the team to migrate data in spare time",
+        "Decline because the signed scope excludes it"
       ],
       "correct": [
         0
@@ -3823,12 +3823,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Evaluate project status",
-      "stem": "For four weeks in a row, a team lead has reported that a work package is 90 percent complete. What should you do?",
+      "stem": "A lead has reported a work package 90% complete for four weeks. How should you track progress?",
       "options": [
-        "Ask the team lead to report progress in hours spent instead of percent complete",
-        "Mark the work package as complete in the schedule so it stops delaying the report",
-        "Measure progress by finished deliverables that have passed acceptance",
-        "Accept the reports, since the team lead knows the work better than anyone else"
+        "Switch to reporting hours worked",
+        "Record the package as complete on the schedule",
+        "Track accepted deliverables",
+        "Rely on the lead's percentage estimates"
       ],
       "correct": [
         2
@@ -3844,12 +3844,12 @@
       "difficulty": 3,
       "format": "single",
       "skill": "Define and establish project governance",
-      "stem": "The PMO's phase gate requires a complete requirements document before development can begin, but your team uses an agile approach. What should you do?",
+      "stem": "The PMO requires a full requirements document before development. How should an agile team handle the gate?",
       "options": [
-        "Skip the phase gate, since agile projects are not required to follow the organization's governance process",
-        "Switch the project to a predictive approach so that it fits the PMO's existing governance process exactly",
-        "Write a complete requirements document to pass the gate criteria, then ignore it and work from the backlog anyway",
-        "Work with the PMO to tailor the gate criteria to evidence such as a refined backlog and working increments"
+        "Treat agile delivery as an exemption from the gate",
+        "Switch to predictive delivery to match existing PMO rules",
+        "Write a document for approval and then set it aside",
+        "Tailor the gate with the PMO using backlog evidence"
       ],
       "correct": [
         3
@@ -3865,12 +3865,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "In the daily stand-up, team members face you and report their progress to you rather than talking to each other. What should you do?",
+      "stem": "At stand-up, teammates report to you instead of coordinating with each other. What should you do?",
       "options": [
-        "Replace the stand-up with a written status report that each team member sends to you every morning instead",
-        "Coach the team that the stand-up is for coordinating with each other, and step back from leading it",
-        "Keep running the stand-up, since team members are giving complete and useful status updates",
-        "Ask the product owner to run the stand-up instead so that updates focus on business priorities"
+        "Replace stand-ups with daily written reports",
+        "Coach the team to lead its own stand-up",
+        "Continue leading to get full status updates",
+        "Ask the product owner to lead the stand-up"
       ],
       "correct": [
         1
@@ -3886,12 +3886,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage communication",
-      "stem": "Team members have heard rumors that the project will be cancelled, and morale is falling. What should you do?",
+      "stem": "Rumors of cancellation hurt morale. What should you do first?",
       "options": [
-        "Ask the team members to report whoever started the rumors so that it does not happen again",
-        "Confirm the facts with the sponsor, then share openly with the team what you can",
-        "Tell the team that the rumors are false, even though you are unsure whether that is true",
-        "Avoid the topic so that the rumors die down and the team stays focused on its work"
+        "Trace the source of the cancellation report",
+        "Check the project's status with the sponsor",
+        "Reassure the team that work will continue",
+        "Refocus the discussion on delivery targets"
       ],
       "correct": [
         1
@@ -3925,12 +3925,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Manage conflicts",
-      "stem": "Two team members have had several sharp exchanges this week. You are not yet sure what the disagreement is about. What should you do first?",
+      "stem": "Two teammates clash repeatedly. The cause is unclear. What comes first?",
       "options": [
-        "Ask the team to vote on which member's position is correct",
-        "Separate them by assigning them to different work packages",
-        "Talk with each of them to identify the source of the conflict",
-        "Tell them both that the next incident will be escalated to HR"
+        "Put the dispute to a team vote",
+        "Allocate separate work packages",
+        "Discuss the conflict with each person",
+        "Set expectations for HR escalation"
       ],
       "correct": [
         2
@@ -3990,10 +3990,10 @@
       "skill": "Manage project closure",
       "stem": "How is a procurement contract formally closed?",
       "options": [
-        "The buyer gives the seller written notice that the contract is complete",
-        "The project manager deletes the contract from the procurement system",
-        "The project team stops contacting the seller once the work is delivered",
-        "The seller sends its final invoice and the buyer pays the amount on it"
+        "Buyer issues written notice of completion",
+        "Project manager deletes the contract record",
+        "Team ends contact with the seller after delivery",
+        "Buyer pays the seller's final invoice"
       ],
       "correct": [
         0
@@ -4030,12 +4030,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and manage risk",
-      "stem": "Which information is typically recorded in a risk register?",
+      "stem": "What belongs in a risk register?",
       "options": [
-        "Each stakeholder's contact details and preferred language",
-        "Each team member's working hours and vacation days",
-        "Each deliverable's acceptance date and sign-off record",
-        "Each risk's description, owner, rating and planned response"
+        "Stakeholder role, contact details and language",
+        "Working hours, assignments and leave dates",
+        "Deliverable, acceptance date and sign-off status",
+        "Description, owner, rating and response"
       ],
       "correct": [
         3
@@ -4069,12 +4069,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "Your new team has just come together. Members are polite but unsure of their roles and of what the project is trying to achieve. What should you focus on?",
+      "stem": "New teammates are polite but unsure of their roles and goals. What should you focus on?",
       "options": [
-        "Setting strict performance targets so that members understand the standard expected of them",
-        "Clarifying the project's goals and each member's role, and helping members get to know each other",
-        "Letting members work out their own roles, since the team will settle into a pattern on its own",
-        "Assigning the hardest tasks first so that you can quickly identify the strongest performers on the team"
+        "Setting strict targets to clarify expectations",
+        "Clarifying goals and roles and making introductions",
+        "Letting team members work out roles for themselves",
+        "Using the toughest tasks to identify top performers"
       ],
       "correct": [
         1
@@ -4090,12 +4090,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Manage stakeholder expectations",
-      "stem": "During a sprint review, a customer asks for several changes to the increment. What should happen to these requests?",
+      "stem": "A customer requests changes at a sprint review. How should the team handle them?",
       "options": [
-        "The project manager rejects them because the sprint scope is already fixed",
-        "The team adds them to the current sprint as top priority so the customer sees them",
-        "The product owner adds them to the product backlog and prioritizes them",
-        "The customer submits a formal change request for the change control board"
+        "The project manager rejects scope changes",
+        "The team makes them top priority this sprint",
+        "The product owner ranks them in the backlog",
+        "The customer files a request with the change board"
       ],
       "correct": [
         2
@@ -4113,10 +4113,10 @@
       "skill": "Develop and manage scope",
       "stem": "What is the purpose of the WBS dictionary?",
       "options": [
-        "To define the technical terms used in the project so that every stakeholder uses the same words",
-        "To show the order and dependencies of the activities needed to deliver each work package",
-        "To give the detail for each WBS component, such as its description, owner and estimates",
-        "To list the project's stakeholders with their roles, interests and level of influence on the work"
+        "Define technical terms for all project stakeholders",
+        "Show activity sequence and dependencies",
+        "Detail each component's scope, owner and estimates",
+        "List stakeholder roles, interests and influence"
       ],
       "correct": [
         2
@@ -4132,12 +4132,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Plan and optimize quality",
-      "stem": "Which principle is central to modern quality management?",
+      "stem": "Which principle guides modern quality management?",
       "options": [
-        "Prevention is better than inspection",
-        "Higher grade always means higher quality",
-        "Defects are best found by the customer",
-        "Quality is the inspector's job alone"
+        "Favor prevention over inspection",
+        "Use feature count to measure quality",
+        "Prioritize defect detection by customers",
+        "Assign quality ownership to inspectors"
       ],
       "correct": [
         0
@@ -4155,10 +4155,10 @@
       "skill": "Manage and control changes",
       "stem": "How does configuration management differ from change control?",
       "options": [
-        "Configuration management decides which change requests should be approved",
-        "Configuration management tracks the budget and schedule of each change request",
-        "Configuration management is used only on agile projects, not predictive ones",
-        "Configuration management controls the product's specifications and versions"
+        "It decides which requests to approve",
+        "It tracks cost and timing for each request",
+        "It applies only to agile projects",
+        "It controls product specifications and versions"
       ],
       "correct": [
         3
@@ -4231,12 +4231,12 @@
       "difficulty": 1,
       "format": "single",
       "skill": "Lead the project team",
-      "stem": "At sprint planning, the team asks you to assign the sprint's tasks to each person, as their previous manager did. What should you do?",
+      "stem": "At sprint planning, the team wants you to assign tasks as its last manager did. What should you do?",
       "options": [
-        "Let the most senior developer assign the tasks so that the work is matched to members' skills",
-        "Ask the product owner to assign the tasks, since the product owner knows the priorities best",
-        "Encourage team members to choose their own tasks and coach them during the first few plans",
-        "Assign the tasks this time and plan to hand the job over once the team is more experienced"
+        "Let the senior developer assign by skill",
+        "Have the product owner assign by priority",
+        "Coach the team as members choose tasks",
+        "Assign tasks now and delegate with experience"
       ],
       "correct": [
         2
@@ -4273,12 +4273,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Integrated plan and delivery approach",
-      "stem": "You are managing a small, low-risk internal project with a team of four. The PMO provides a full set of templates for large projects. What should you do?",
+      "stem": "Your four-person team has a small, low-risk project. The PMO provides large-project templates. What should you do?",
       "options": [
-        "Use every template in full, since the PMO provided them for all of the company's projects",
-        "Ask the PMO to write a new set of templates before the project is allowed to begin its work",
-        "Tailor the processes and documents to the project's size and risk, keeping what adds value",
-        "Skip planning documents entirely, since a small project does not need any formal planning"
+        "Complete every PMO template in full",
+        "Request new templates from the PMO before starting",
+        "Tailor processes and documents to size and risk",
+        "Omit formal planning documents for this project"
       ],
       "correct": [
         2
@@ -4315,12 +4315,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Support organizational change",
-      "stem": "A month after a new procurement system went live, many staff are still using their old spreadsheets instead. What should you do first?",
+      "stem": "A month after procurement software launched, staff still use spreadsheets. What should you do first?",
       "options": [
-        "Find out why staff are avoiding the system and address the barriers",
-        "Report the low use to senior managers and ask them to discipline staff",
-        "Ask IT to block the spreadsheets so staff have to use the new system",
-        "Close the project, since the system was delivered and formally accepted"
+        "Identify and address adoption barriers",
+        "Ask managers to enforce the rollout",
+        "Have IT block access to old spreadsheets",
+        "Close the project based on formal acceptance"
       ],
       "correct": [
         0
@@ -4336,12 +4336,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Plan and manage risk",
-      "stem": "How does an agile team usually handle the work needed to respond to an identified risk?",
+      "stem": "Where should an agile team put risk response work?",
       "options": [
-        "It leaves the risk work until all of the features have been delivered",
-        "It adds the risk work to the backlog and prioritizes it alongside features",
-        "It records the risk work in a register that only the sponsor can update",
-        "It hands the risk work to a separate team that runs outside the sprints"
+        "After delivery of all features",
+        "In the backlog alongside features",
+        "In a register only the sponsor controls",
+        "With a separate team outside sprints"
       ],
       "correct": [
         1
@@ -4357,12 +4357,12 @@
       "difficulty": 2,
       "format": "single",
       "skill": "Evaluate project status",
-      "stem": "On a cumulative flow diagram, the band for the testing column keeps getting wider while the band for done stays thin. What does this suggest?",
+      "stem": "A cumulative flow diagram shows a widening testing band and a thin done band. What does this suggest?",
       "options": [
-        "Testing is the fastest stage in the team's workflow",
-        "The team has too few items waiting in its backlog",
-        "Work is piling up in testing, which is a bottleneck",
-        "The team is finishing work faster than it starts it"
+        "Testing is the fastest stage",
+        "The backlog has too few items",
+        "Testing has become a bottleneck",
+        "Finishes outpace new starts"
       ],
       "correct": [
         2
@@ -4378,14 +4378,14 @@
       "difficulty": 2,
       "format": "multi",
       "skill": "Lead the project team",
-      "stem": "Which TWO behaviors are signs of a high-performing team? (Choose two.)",
+      "stem": "Which behaviors signal a high-performing team? (Choose two.)",
       "select": 2,
       "options": [
-        "Members avoid disagreeing with each other to keep the atmosphere positive",
-        "Members raise concerns openly and early, even when they are uncomfortable",
-        "Work is always assigned according to each member's seniority",
-        "Members hold each other accountable for agreed commitments",
-        "The project manager approves every technical decision before work begins"
+        "Members avoid disagreement for harmony",
+        "Members voice concerns early and openly",
+        "Seniority determines who gets each task",
+        "Members hold each other to commitments",
+        "The manager approves each technical decision"
       ],
       "correct": [
         1,
@@ -4402,14 +4402,14 @@
       "difficulty": 2,
       "format": "multi",
       "skill": "Engage stakeholders",
-      "stem": "On a hybrid project, which TWO actions best keep business stakeholders engaged? (Choose two.)",
+      "stem": "How can a hybrid project sustain business stakeholder engagement? (Choose two.)",
       "select": 2,
       "options": [
-        "Send them the full backlog each week without a summary",
-        "Invite them to sprint reviews to see working increments",
-        "Ask team members to email stakeholders on their own",
-        "Share a milestone roadmap that shows the coming releases",
-        "Limit contact with them to the end of each project phase"
+        "Circulate the full backlog weekly",
+        "Invite them to sprint reviews",
+        "Leave outreach to individual members",
+        "Share a release roadmap",
+        "Limit contact to phase endings"
       ],
       "correct": [
         1,

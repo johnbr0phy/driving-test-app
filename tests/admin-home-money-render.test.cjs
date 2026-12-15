@@ -90,6 +90,9 @@ test('Money: profit table, incomplete marks and the fixed bills card', () => {
   assert.match(html, /Vercel is not set up: Add VERCEL_BILLING_TOKEN/);
   assert.match(html, /Show 2 older/); // 12 weeks, top 10 shown
   assert.match(html, /Fixed monthly bills/);
+  assert.match(html, /Tax reserve rate/);
+  assert.match(html, /placeholder="Not set"/);
+  assert.doesNotMatch(html, /Tax reserve \(est\.\)/);
   assert.match(html, /None entered yet/);
   assert.doesNotMatch(html, /NaN|undefined/);
 });

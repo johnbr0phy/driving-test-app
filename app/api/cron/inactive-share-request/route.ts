@@ -37,7 +37,11 @@ export async function GET(req: NextRequest) {
     const twentyDaysAgo = new Date(Date.now() - 20 * 24 * 60 * 60 * 1000);
     const authMap = await buildAuthMap();
     // Win-back: exempt from the three-day rule, bounded at 45 days instead.
-    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, true, notSentAndNotRecent(EMAIL_KEY));
+    const canEmail = notSentAndNotRecent(EMAIL_KEY);
+    // A newer test in the full record can still bring an old save inside
+    // the 45-day limit. Only reject accounts already active too recently.
+    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, true, (u) =>
+      canEmail(u) && u.lastActiveAt <= twentyDaysAgo);
 
     const contextualUsers = users.flatMap((user) => {
       const scoped = withStudyContext(user);

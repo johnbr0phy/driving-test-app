@@ -43,7 +43,11 @@ export async function GET(req: NextRequest) {
   try {
     const now = Date.now();
     const authMap = await buildAuthMap();
-    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, false, notSentAndNotRecent(EMAIL_KEY, GAP_MS));
+    const canEmail = notSentAndNotRecent(EMAIL_KEY, GAP_MS);
+    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, false, {
+      fields: ["superAmazingUnlocks", "superAmazingUnlockedAt", "superAmazing.firstEnabledAt"],
+      matches: (u, data) => canEmail(u) && !!recentSuperAmazingUnlock(data, now),
+    });
 
     const eligible = users.flatMap((u) => {
       if (u.emailsSent.includes(EMAIL_KEY)) return [];

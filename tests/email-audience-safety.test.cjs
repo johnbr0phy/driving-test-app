@@ -3,10 +3,10 @@ const assert=require('node:assert/strict');
 const {test}=require('node:test');
 const Module=require('node:module');
 const original=Module._load;
-let docs=[],getEligibleUsers;
+let docs=[],getEligibleUsers,query,selected,downloads;
 try {
  Module._load=function(request,parent,main){
-  if(request==='@/lib/firebase-admin') return {getAdminDb:()=>({collection:()=>({where(){return this;},select(){return this;},get:async()=>({docs})}),getAll:async(...refs)=>refs.map(r=>r.snap)})};
+  if(request==='@/lib/firebase-admin') return {getAdminDb:()=>({collection:()=>({where(...args){query=args;return this;},select(...fields){selected=fields;return this;},get:async()=>({docs})}),getAll:async(...refs)=>{downloads+=refs.length;return refs.map(r=>r.snap);}})};
   return original.call(this,request,parent,main);
  };
  ({getEligibleUsers}=require('../lib/cron-email.ts'));
@@ -22,8 +22,10 @@ test('candidate prefilter does not apply signup DMV expiry to later CCMA activit
  assert.equal(withStudyContext(users[0]).voice.inactiveDays,14);
 });
 test('missing consent remains blocked even with legacy query flag and broad stale records are skipped',async()=>{
+ query=undefined;
  docs=[row({lastUpdated:new Date().toISOString()})];
  assert.equal((await getEligibleUsers(auth,true)).length,0);
+ assert.deepEqual(query,['emailConsent','==',true]);
  docs=[row({emailConsent:true,lastUpdated:new Date(now-15*day).toISOString()})];
  assert.equal((await getEligibleUsers(auth)).length,0);
 });
@@ -47,4 +49,20 @@ test('choose decides from the small fields whose full record is fetched',async()
  docs=[row({emailConsent:true,unsubscribed:true,lastUpdated:new Date().toISOString()})];
  await getEligibleUsers(auth,false,true,undefined,all=>{seen=all;return all;});
  assert.equal(seen.length,0);
+});
+
+test('only the requesting campaign reads its event fields and downloads matching accounts', async () => {
+  const data = { emailConsent: true, lastUpdated: new Date().toISOString() };
+  const filter = { fields: ['paywallHits'], matches: (_, d) => !!d.paywallHits };
+  downloads = 0;
+  docs = [row(data)];
+  await getEligibleUsers(auth, false, false, filter);
+  assert.ok(selected.includes('paywallHits'));
+  assert.ok(!selected.includes('completedTests'));
+  assert.equal(downloads, 0);
+  docs = [row({ ...data, paywallHits: { stats: { lastAt: data.lastUpdated } } })];
+  await getEligibleUsers(auth, false, false, filter);
+  assert.equal(downloads, 1);
+  await getEligibleUsers(auth);
+  assert.ok(!selected.includes('paywallHits'));
 });

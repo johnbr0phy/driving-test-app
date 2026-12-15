@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { requireAdmin } from '@/lib/server/adminAuth';
-import { cachedAdminPayload, cachedJson, wantsRefresh } from '@/lib/server/adminCache';
+import { ACCOUNT_REPORT_TTL_MS, cachedAdminPayload, cachedJson, wantsRefresh } from '@/lib/server/adminCache';
 import { isInternalEmail } from '@/lib/internal';
 import { getInternalUids } from '@/lib/server/internalUsers';
 import type { DocumentSnapshot, QuerySnapshot } from 'firebase-admin/firestore';
@@ -16,7 +16,7 @@ import { paymentNetUsdCents } from '@/lib/pricing';
 
 const PREMIUM_FALLBACK_CENTS = 999; // premium users who predate the payments collection
 
-// The payload is kept in lib/server/adminCache: fresh for two minutes, and
+// The payload is kept in lib/server/adminCache: fresh for 15 minutes, and
 // an older copy is served at once while a rebuild runs after the response.
 export const maxDuration = 60;
 
@@ -58,7 +58,7 @@ export async function GET(request: NextRequest) {
   try {
     const { payload, cache, at } = await cachedAdminPayload({
       key: 'metrics',
-      ttlMs: 2 * 60_000,
+      ttlMs: ACCOUNT_REPORT_TTL_MS,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),
       build: buildMetrics,

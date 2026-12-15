@@ -20,9 +20,8 @@
  * email and is stamped `topPrepper.group = "holdout"` instead, so the
  * Conversion tab can compare purchases within 7 days with and without it.
  *
- * Paused unless TOP_PREPPER_CAMPAIGN=send: a paused run sends and stamps
- * nothing and returns the eligible count and a sample. `?dry=1` does the same
- * while live.
+ * Paused unless TOP_PREPPER_CAMPAIGN=send. Paused schedules skip both scans.
+ * Use ?dry=1 to preview the count and sample without sending or stamping.
  */
 
 import { NextRequest, NextResponse } from "next/server";
@@ -78,9 +77,12 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
+  const dry = req.nextUrl.searchParams.get("dry") === "1";
+  const enabled = process.env.TOP_PREPPER_CAMPAIGN === "send";
+  if (!enabled && !dry) return NextResponse.json({ paused: true });
+
   try {
     const now = Date.now();
-    const live = process.env.TOP_PREPPER_CAMPAIGN === "send" && req.nextUrl.searchParams.get("dry") !== "1";
     const db = getAdminDb();
 
     // Everyone's answer count, for an honest percentile: every account with
@@ -89,7 +91,16 @@ export async function GET(req: NextRequest) {
     const population = statsSnap.docs.map((d) => answersOf(d.data())).filter((n) => n > 0).sort((a, b) => a - b);
 
     const authMap = await buildAuthMap();
-    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, false, (u) => notSentAndNotRecent(EMAIL_KEY)(u) && (u.language === null || u.language === "en"));
+    const canEmail = notSentAndNotRecent(EMAIL_KEY);
+    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, false, {
+      fields: ["paywallHits", "topPrepper"],
+      matches: (u, data) => {
+        if (!canEmail(u) || data.topPrepper || (u.language !== null && u.language !== "en")) return false;
+        // A hit can cross the minimum age during the run. Check that on the full record.
+        const hit = latestPaywallHit(data.paywallHits);
+        return !!hit && now - hit.at.getTime() <= MAX_AGE_MS;
+      },
+    });
 
     const picks = new Map<string, Pick>();
     const pickFor = (raw: Record<string, any>): Pick | null => {
@@ -124,7 +135,7 @@ export async function GET(req: NextRequest) {
 
     const treated: UserDoc[] = eligible.filter((u) => !inTopPrepperHoldout(u.uid));
 
-    if (!live) {
+    if (dry) {
       const sample = eligible.slice(0, 10).map((u) => {
         const k = picks.get(u.uid)!;
         return { examId: k.examId, answers: k.answers, pct: k.pct, holdout: inTopPrepperHoldout(u.uid) };

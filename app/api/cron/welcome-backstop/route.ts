@@ -21,7 +21,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { verifyCronSecret } from "@/lib/cron-email";
-import { isKnownExamId } from "@/lib/email-voice";
 import { sendWelcomeEmail, WELCOME_KEY, WELCOME_MAX_AGE_MS } from "@/lib/server/welcomeEmail";
 import { retryUnsentReceipts, type ReceiptBackstopSummary } from "@/lib/server/purchaseReceipt";
 
@@ -64,20 +63,24 @@ export async function GET(req: NextRequest) {
     } while (pageToken);
 
     const refs = recent.map((uid) => db.collection("users").doc(uid));
-    const docs = refs.length ? await db.getAll(...refs) : [];
+    // The same new account can be checked every hour. Leave its answer
+    // history out of the response. The sender rechecks each missing welcome.
+    const docs = refs.length ? await db.getAll(...refs, {
+      fieldMask: ["emailsSent", "signupOrigin.teacher", "unsubscribed", "emailConsent"],
+    }) : [];
 
     let sent = 0;
     let failed = 0;
     let stoppedForQuota = false;
-    const missing: { uid: string; examId?: string }[] = [];
+    const missing: string[] = [];
     for (const doc of docs) {
       const data = doc.data();
       if (data?.emailsSent?.includes(WELCOME_KEY)) continue;
       if (data?.signupOrigin?.teacher !== true && (data?.unsubscribed === true || data?.emailConsent !== true)) continue;
-      missing.push({ uid: doc.id, examId: isKnownExamId(data?.firstSignupExamId) ? data?.firstSignupExamId : undefined });
+      missing.push(doc.id);
     }
 
-    for (const { uid } of missing.slice(0, MAX_PER_RUN)) {
+    for (const uid of missing.slice(0, MAX_PER_RUN)) {
       const result = await sendWelcomeEmail(uid);
       if (result.ok) {
         sent++;

@@ -32,6 +32,8 @@ export type CostsPayload = {
   sources: Record<CostSource, SourceStatus>;
   /** Vercel spend over the window by service, largest first. */
   vercelServices: { name: string; cents: number }[];
+  /** Charges after credits, grouped by Google Cloud service and SKU. */
+  firebaseSkus: FirebaseSku[];
   /** This UTC month so far, by source. */
   monthToDate: Record<CostSource, number>;
   apiDailySince: string;
@@ -99,15 +101,17 @@ export function sumVercelCharges(jsonl: string): { byDay: Record<string, number>
   return { byDay: cents(dayUsd), byService: cents(serviceUsd), skipped };
 }
 
-export type BillingExportRow = { day?: unknown; currency?: unknown; usd?: unknown };
+export type BillingExportRow = { day?: unknown; currency?: unknown; usd?: unknown; service?: unknown; sku?: unknown };
+export type FirebaseSku = { service: string; sku: string; cents: number; byDay: Record<string, number> };
 
 /**
  * Sums Google Cloud billing export rows (day, currency, cost after credits in
  * that currency) into cents by day. Rows in another currency are skipped and
  * counted, like Vercel's.
  */
-export function sumBillingExport(rows: BillingExportRow[]): { byDay: Record<string, number>; skipped: number } {
+export function sumBillingExport(rows: BillingExportRow[]) {
   const usdByDay: Record<string, number> = {};
+  const groups = new Map<string, { service: string; sku: string; usd: number; days: Record<string, number> }>();
   let skipped = 0;
   for (const row of rows) {
     const day = String(row.day ?? "");
@@ -117,8 +121,28 @@ export function sumBillingExport(rows: BillingExportRow[]): { byDay: Record<stri
       continue;
     }
     usdByDay[day] = (usdByDay[day] ?? 0) + usd;
+    // The longer Money query only requests daily totals.
+    if (row.service === undefined && row.sku === undefined) continue;
+    const service = String(row.service || "Other services");
+    const sku = String(row.sku || "Other charges");
+    const key = JSON.stringify([service, sku]);
+    const group = groups.get(key) ?? { service, sku, usd: 0, days: {} as Record<string, number> };
+    group.usd += usd;
+    group.days[day] = (group.days[day] ?? 0) + usd;
+    groups.set(key, group);
   }
-  return { byDay: Object.fromEntries(Object.entries(usdByDay).map(([d, v]) => [d, toCents(v)])), skipped };
+  // Round each total once. A small daily charge can add up to several cents.
+  const centsByDay = (days: Record<string, number>) =>
+    Object.fromEntries(Object.entries(days).map(([d, v]) => [d, toCents(v)]));
+  const skus: FirebaseSku[] = Array.from(groups.values(), ({ service, sku, usd, days }) =>
+    ({ service, sku, cents: toCents(usd), byDay: centsByDay(days) }));
+  return { byDay: centsByDay(usdByDay), skus, skipped };
+}
+
+export function firebaseCharges(skus: FirebaseSku[], day = "") {
+  return skus.map(({ service, sku, cents, byDay }) => ({ service, sku, cents: day ? byDay[day] ?? 0 : cents }))
+    .filter((r) => r.cents !== 0)
+    .sort((a, b) => b.cents - a.cents || a.service.localeCompare(b.service) || a.sku.localeCompare(b.sku));
 }
 
 /** Adds a ledger's `days` map (US dollars by UTC day) into cents by day. */

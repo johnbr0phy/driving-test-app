@@ -13,9 +13,8 @@
  * English), or who was emailed in the last 24 hours. DMV and v1 exams only:
  * v2 exams keep no per-answer times.
  *
- * Paused unless EXIT_QUESTION_CAMPAIGN=send: a paused run sends nothing and
- * returns the eligible count plus a few sample question ids. `?dry=1` does
- * the same while live.
+ * Paused unless EXIT_QUESTION_CAMPAIGN=send. Paused schedules skip the scan.
+ * Use ?dry=1 to preview the count and sample question ids without sending.
  */
 
 import { NextRequest, NextResponse } from "next/server";
@@ -55,9 +54,12 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
+  const dry = req.nextUrl.searchParams.get("dry") === "1";
+  const enabled = process.env.EXIT_QUESTION_CAMPAIGN === "send";
+  if (!enabled && !dry) return NextResponse.json({ paused: true });
+
   try {
     const now = Date.now();
-    const live = process.env.EXIT_QUESTION_CAMPAIGN === "send" && req.nextUrl.searchParams.get("dry") !== "1";
 
     const dmvIds = new Set(getQuestionsData("en").map((q) => q.questionId));
     const prefixes = ALL_EXAMS.map((e) => ({ id: e.id, prefix: e.questionIdPrefix }))
@@ -126,7 +128,7 @@ export async function GET(req: NextRequest) {
       return true;
     });
 
-    if (!live) {
+    if (dry) {
       const sample = eligible.slice(0, 10).map((u) => {
         const e = exits.get(u.uid)!.exit;
         return { examId: e.examId, questionId: e.questionId, isCorrect: e.isCorrect, daysQuiet: Math.round((now - e.at) / DAY_MS) };

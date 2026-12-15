@@ -24,8 +24,8 @@ import { isBotUserAgent } from '@/lib/botUserAgent';
 // existed (GUEST_META_SINCE) cannot be re-checked and are counted as
 // unverified on the card.
 //
-// /admin reads analytics/weeklyActiveLearners only. This module's rebuild
-// scans users. The page does not.
+// /admin reads analytics/weeklyActiveLearners only. A rebuild scans users
+// only when its reporting window includes days before guest tracking.
 
 const DAY_MS = 86_400_000;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -311,8 +311,8 @@ function guestMetaMap(value: unknown): Map<string, GuestMeta> {
 const PAGE = 500;
 
 /**
- * Scan signed-in activeDates plus the answer-day docs and write the one
- * rollup /admin reads. Does not write learner ids into that doc.
+ * Rebuild from answer days and guest links. Only historical windows need
+ * signed-in activeDates. The rollup contains no learner ids.
  */
 export async function rebuildWeeklyActiveLearners(db: Firestore, now = new Date()): Promise<WalRollup> {
   const internalUids = await getInternalUids();
@@ -320,20 +320,22 @@ export async function rebuildWeeklyActiveLearners(db: Firestore, now = new Date(
   const earliest = shiftDay(asOfDate, -(WAL_WEEKS * WAL_WINDOW_DAYS - 1));
 
   const activeDatesByUser = new Map<string, string[]>();
-  let cursor: string | null = null;
-  for (;;) {
-    let query = db.collection('users').select('activeDates').orderBy(FieldPath.documentId()).limit(PAGE);
-    if (cursor) query = query.startAfter(cursor);
-    const page = await query.get();
-    for (const doc of page.docs) {
-      if (internalUids.has(doc.id)) continue;
-      const dates = stringList(doc.get('activeDates')).filter(
-        (d) => DATE_RE.test(d) && d >= earliest && d < GUEST_TRACKING_SINCE,
-      );
-      if (dates.length > 0) activeDatesByUser.set(doc.id, dates);
+  if (earliest < GUEST_TRACKING_SINCE) {
+    let cursor: string | null = null;
+    for (;;) {
+      let query = db.collection('users').select('activeDates').orderBy(FieldPath.documentId()).limit(PAGE);
+      if (cursor) query = query.startAfter(cursor);
+      const page = await query.get();
+      for (const doc of page.docs) {
+        if (internalUids.has(doc.id)) continue;
+        const dates = stringList(doc.get('activeDates')).filter(
+          (d) => DATE_RE.test(d) && d >= earliest && d < GUEST_TRACKING_SINCE,
+        );
+        if (dates.length > 0) activeDatesByUser.set(doc.id, dates);
+      }
+      if (page.size < PAGE) break;
+      cursor = page.docs[page.docs.length - 1]!.id;
     }
-    if (page.size < PAGE) break;
-    cursor = page.docs[page.docs.length - 1]!.id;
   }
 
   const answerDays = new Map<string, { users: string[]; guests: string[]; guestMeta: Map<string, GuestMeta> }>();
@@ -356,7 +358,7 @@ export async function rebuildWeeklyActiveLearners(db: Firestore, now = new Date(
   }
 
   const links = new Map<string, string>();
-  cursor = null;
+  let cursor: string | null = null;
   for (;;) {
     let query = db.collection(LEARNER_LINKS_COLLECTION).select('uid').orderBy(FieldPath.documentId()).limit(PAGE);
     if (cursor) query = query.startAfter(cursor);

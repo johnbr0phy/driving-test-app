@@ -6,8 +6,8 @@
  * cron routes: Authorization must be "Bearer $CRON_SECRET". An unset secret
  * fails closed in production.
  *
- * Reads users/{uid}.activeDates (history before guest tracking) and the
- * learnerDays answer docs, then writes analytics/weeklyActiveLearners.
+ * Reads learnerDays and learnerLinks, plus users/{uid}.activeDates only for
+ * dates before guest tracking, then writes analytics/weeklyActiveLearners.
  * The response has counts only.
  */
 

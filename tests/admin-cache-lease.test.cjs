@@ -58,3 +58,19 @@ test('Firestore errors fail open so the numbers still refresh', async () => {
     console.error = err;
   }
 });
+
+test('reopening an account report after ten minutes reuses the result, and Refresh still rebuilds', async (t) => {
+  const { ACCOUNT_REPORT_TTL_MS, cachedAdminPayload } = require('../lib/server/adminCache.ts');
+  let now = 1_000_000;
+  t.mock.method(Date, 'now', () => now);
+  let scans = 0;
+  const options = {
+    key: 'account-report', ttlMs: ACCOUNT_REPORT_TTL_MS, staleMs: 86400000,
+    refresh: false, build: async () => ++scans,
+  };
+  await cachedAdminPayload(options);
+  now += 10 * 60000;
+  assert.equal((await cachedAdminPayload(options)).cache, 'HIT');
+  assert.equal(scans, 1);
+  assert.equal((await cachedAdminPayload({ ...options, refresh: true })).payload, 2);
+});

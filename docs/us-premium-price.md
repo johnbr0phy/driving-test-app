@@ -1,12 +1,12 @@
 # US Premium price test
 
-Premium remains a single purchase. There is no change to access. This test is **off by default**. **Before enabling the split**, update the public $9.99 copy listed below. Set the server variable `US_PREMIUM_PRICE_TEST` on the deployment being tested and rebuild so public structured data matches the checkout mode.
+Premium remains a single purchase. There is no change to access. This test is **off by default**. Public price copy follows the mode on its own (see the last section). Set the server variable `US_PREMIUM_PRICE_TEST` on the deployment being tested and rebuild so public structured data matches the checkout mode.
 
 | Setting | US web offer | Report |
 |---|---|---|
 | Unset, `off`, or unknown | Standard $9.99 | Existing analytics only |
 | `baseline` | $9.99 for everyone | Separate cohort to check measurement |
-| `split` | $9.99 control or $11.99 challenger | Concurrent 50/50 comparison |
+| `split` | $9.99 control or $14.99 challenger | Concurrent 50/50 comparison |
 
 Only visitors on eligible US web pages with analytics permitted can join. The price API uses the IP country. Other countries, even those that use USD, gifts, native shells, passive upgrade pages, children's pages, class or quiz members, test browsers, bots and internal accounts remain outside the experiment. Existing entitlements, including free school access, are unchanged.
 
@@ -33,7 +33,7 @@ The history dates are inclusive UTC. The country series began on November 12, 20
 
 Use **net USD cents per 1,000 exposed browsers** for the split decision. Each arm shows all exposed browsers and the subset with seven complete days since first exposure. Conversion and revenue use only that mature subset. Count payments settled within the first seven days. A fully refunded payment contributes zero revenue and does not count toward paying browsers. Net means after refunds, before payment processing fees. A null rate means there are no mature browsers yet.
 
-Choose a sample size and end date before evaluating the split, using the baseline conversion rate. Compare the concurrent arms. Check conversion, refund share, sample balance, unmatched payments and mismatched prices before interpreting any lift. At equal refund rates, the higher price breaks even if conversion stays above 9.99 / 11.99, or about 83.3% of control. Recheck after the 14-day refund period. Missing exposures or session links can lower attributed results. The report flags unmatched purchases and price discrepancies.
+Choose a sample size and end date before evaluating the split, using the baseline conversion rate. Compare the concurrent arms. Check conversion, refund share, sample balance, unmatched payments and mismatched prices before interpreting any lift. At equal refund rates, the higher price breaks even if conversion stays above 9.99 / 14.99, or about 66.6% of control. Recheck after the 14-day refund period. Missing exposures or session links can lower attributed results. The report flags unmatched purchases and price discrepancies.
 
 ## Verification and rollback
 
@@ -45,4 +45,6 @@ node --test tests/us-premium-price.test.cjs tests/guest-checkout-flow.test.cjs t
 
 Unset the flag and redeploy to end enrollment. Existing Stripe sessions can still settle at the price already accepted. The webhook continues recording them. Start a fresh experiment version before rerunning a finished comparison.
 
-The homepage, About, developer and quiz pages, DMV and exam FAQs, exam facts, translations and llms.txt still advertise a single $9.99 US price. Keep that copy for the baseline. Before enabling the split, update those prices to reflect both offers and check them against the paywall. The structured US offer already shows the range in split mode.
+## Public price copy
+
+The homepage, About, developer and quiz pages, DMV and exam FAQs, exam facts, translations and llms.txt name the US price through `usPremiumPriceText()` in `lib/pricing.ts`. It returns "$9.99" in every mode except `split`, where it returns "$9.99 or $14.99" in the copy's language. `next.config.ts` passes the mode to server and client bundles as `NEXT_PUBLIC_US_PRICE_SPLIT`, so the switch is still one variable and a rebuild. The structured US offer shows the same range as an AggregateOffer. Emails and admin text keep $9.99. New public copy that states the US price uses `usPremiumPriceText()`, not a literal.

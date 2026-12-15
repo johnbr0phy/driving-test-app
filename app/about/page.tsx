@@ -6,6 +6,7 @@ import { TEST_CATALOG } from "@/lib/testCatalog";
 import { REGIONS } from "@/lib/region";
 import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/siteSchema";
 import { ABOUT_PAGE_UPDATED_AT } from "@/lib/seoDates";
+import { usPremiumPriceText } from "@/lib/pricing";
 
 // /about: who makes Tigertest, how the questions are written and what it
 // costs. The page search and AI answer engines read when they ask whether a
@@ -120,8 +121,8 @@ export default function AboutPage() {
           <section>
             <h2 className={h2}>What it costs</h2>
             <p className={p}>
-              Every exam is free to start, with no account and no card. Premium is an optional one-time purchase, $9.99
-              in the US and a local price elsewhere, and it covers the whole site. There is no subscription.
+              Every exam is free to start, with no account and no card. Premium is an optional one-time purchase,
+              {` ${usPremiumPriceText()} in the US`} and a local price elsewhere, and it covers the whole site. There is no subscription.
             </p>
             <ul className={`${p} mt-4 list-disc pl-6 space-y-2`}>
               <li>

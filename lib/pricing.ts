@@ -20,7 +20,25 @@ export interface PremiumPrice {
 
 export const PRICE_COUNTRY_COOKIE = "tt-price-country";
 export const USD_PRICE: PremiumPrice = { currency: "usd", amount: 9.99 };
-export const US_TEST_PRICE: PremiumPrice = { currency: "usd", amount: 11.99 };
+export const US_TEST_PRICE: PremiumPrice = { currency: "usd", amount: 14.99 };
+
+// Public copy names the US price through usPremiumPriceText(). In the 50/50
+// price test (US_PREMIUM_PRICE_TEST=split) a US buyer sees $9.99 or $14.99, so
+// the copy names both. next.config.ts passes the mode to server and client
+// bundles as NEXT_PUBLIC_US_PRICE_SPLIT, so both render the same text. In
+// every other mode the copy stays the single $9.99 price.
+export function usPriceSplit(): boolean {
+  return process.env.NEXT_PUBLIC_US_PRICE_SPLIT === "1";
+}
+
+const OR_WORD: Record<string, string> = { en: "or", es: "o", vi: "hoặc", zh: "或", ko: "또는" };
+
+/** "$9.99", or "$9.99 or $14.99" during the US price split, in the copy's language. */
+export function usPremiumPriceText(lang = "en"): string {
+  const standard = formatPrice(USD_PRICE);
+  if (!usPriceSplit()) return standard;
+  return `${standard} ${OR_WORD[lang] ?? OR_WORD.en} ${formatPrice(US_TEST_PRICE)}`;
+}
 
 /** Price by currency. */
 const PRICES: Record<string, number> = {

@@ -14,6 +14,10 @@ const BUILD_LAST_MODIFIED = new Date().toUTCString();
 const DYNAMIC_INDEXABLE_PAGES = ["/gift"];
 
 const nextConfig: NextConfig = {
+  // Public price copy names both US prices during the 50/50 price test
+  // (docs/us-premium-price.md). The mode comes from the server-only
+  // US_PREMIUM_PRICE_TEST, so the switch stays one Vercel variable.
+  env: { NEXT_PUBLIC_US_PRICE_SPLIT: process.env.US_PREMIUM_PRICE_TEST === "split" ? "1" : "" },
   // Every merge to main deploys, about 40 a day, and build minutes were most
   // of the Vercel bill (Nov 15 2026). Type checking and linting already run
   // on every PR and push in .github/workflows/checks.yml, so the Vercel build

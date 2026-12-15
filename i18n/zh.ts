@@ -1,5 +1,6 @@
 import { PSI_LABELS } from "@/lib/psiTheory";
 import type { TranslationKeys } from './en';
+import { usPremiumPriceText } from "@/lib/pricing";
 
 export const zh: TranslationKeys = {
   // Interface language (Settings, footer) and a test's question language (its dashboard)
@@ -112,7 +113,7 @@ export const zh: TranslationKeys = {
     faq1Q: "DMV 笔试有多少道题？",
     faq1A: "这取决于你所在的州：从宾夕法尼亚的 18 题到佛罗里达、密歇根等州的 50 题不等，大多数州是 25 到 40 题。Tigertest 每州提供 200 道模拟题，让你对每一个可能考到的主题都做好准备。",
     faq2Q: "Tigertest 可以免费使用吗？",
-    faq2A: "可以。Tigertest 在全部 50 个州都可以免费开始，无需信用卡或账户。免费用户可以使用练习组 1 和 2 以及模拟考试 1 和 2。Premium（一次性 $9.99，不是订阅）可解锁练习组 3 和 4、模拟考试 3 和 4 以及完整的题目分析。",
+    faq2A: "可以。Tigertest 在全部 50 个州都可以免费开始，无需信用卡或账户。免费用户可以使用练习组 1 和 2 以及模拟考试 1 和 2。Premium（一次性 " + usPremiumPriceText("zh") + "，不是订阅）可解锁练习组 3 和 4、模拟考试 3 和 4 以及完整的题目分析。",
     faq3Q: "DMV 笔试要考多少分才能通过？",
     faq3A: "大多数州要求达到 80% 或以上才能通过。有些州，例如纽约，只要求 70%，而爱达荷州要求 85%，马里兰州要求 88%（25 道题答对 22 道）。Tigertest 会在你练习时记录进度，并显示你的通过概率。",
     faq4Q: "应该怎样准备 DMV 学习驾照笔试？",

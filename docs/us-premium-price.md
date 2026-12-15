@@ -6,7 +6,7 @@ Premium remains a single purchase. There is no change to access. This test is **
 |---|---|---|
 | Unset, `off`, or unknown | Standard $9.99 | Existing analytics only |
 | `baseline` | $9.99 for everyone | Separate cohort to check measurement |
-| `split` | $9.99 control or $14.99 challenger | Concurrent 50/50 comparison |
+| `split` | $9.99 control or $16.99 challenger | Concurrent 50/50 comparison |
 
 Only visitors on eligible US web pages with analytics permitted can join. The price API uses the IP country. Other countries, even those that use USD, gifts, native shells, passive upgrade pages, children's pages, class or quiz members, test browsers, bots and internal accounts remain outside the experiment. Existing entitlements, including free school access, are unchanged.
 
@@ -33,7 +33,7 @@ The history dates are inclusive UTC. The country series began on November 12, 20
 
 Use **net USD cents per 1,000 exposed browsers** for the split decision. Each arm shows all exposed browsers and the subset with seven complete days since first exposure. Conversion and revenue use only that mature subset. Count payments settled within the first seven days. A fully refunded payment contributes zero revenue and does not count toward paying browsers. Net means after refunds, before payment processing fees. A null rate means there are no mature browsers yet.
 
-Choose a sample size and end date before evaluating the split, using the baseline conversion rate. Compare the concurrent arms. Check conversion, refund share, sample balance, unmatched payments and mismatched prices before interpreting any lift. At equal refund rates, the higher price breaks even if conversion stays above 9.99 / 14.99, or about 66.6% of control. Recheck after the 14-day refund period. Missing exposures or session links can lower attributed results. The report flags unmatched purchases and price discrepancies.
+Choose a sample size and end date before evaluating the split, using the baseline conversion rate. Compare the concurrent arms. Check conversion, refund share, sample balance, unmatched payments and mismatched prices before interpreting any lift. At equal refund rates, the higher price breaks even if conversion stays above 9.99 / 16.99, or about 58.8% of control. Recheck after the 14-day refund period. Missing exposures or session links can lower attributed results. The report flags unmatched purchases and price discrepancies.
 
 ## Verification and rollback
 
@@ -47,4 +47,4 @@ Unset the flag and redeploy to end enrollment. Existing Stripe sessions can stil
 
 ## Public price copy
 
-The homepage, About, developer and quiz pages, DMV and exam FAQs, exam facts, translations and llms.txt name the US price through `usPremiumPriceText()` in `lib/pricing.ts`. It returns "$9.99" in every mode except `split`, where it returns "$9.99 or $14.99" in the copy's language. `next.config.ts` passes the mode to server and client bundles as `NEXT_PUBLIC_US_PRICE_SPLIT`, so the switch is still one variable and a rebuild. The structured US offer shows the same range as an AggregateOffer. Emails and admin text keep $9.99. New public copy that states the US price uses `usPremiumPriceText()`, not a literal.
+The homepage, About, developer and quiz pages, DMV and exam FAQs, exam facts, translations and llms.txt name the US price through `usPremiumPriceText()` in `lib/pricing.ts`. It returns "$9.99" in every mode except `split`, where it returns "$9.99 or $16.99" in the copy's language. `next.config.ts` passes the mode to server and client bundles as `NEXT_PUBLIC_US_PRICE_SPLIT`, so the switch is still one variable and a rebuild. The structured US offer shows the same range as an AggregateOffer. Emails and admin text keep $9.99. New public copy that states the US price uses `usPremiumPriceText()`, not a literal.

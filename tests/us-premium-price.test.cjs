@@ -67,7 +67,7 @@ test("assignment is stable and independent of the baseline, and only an explicit
     assert.equal(priceAssignment(PRICE_TESTS.baseline, browser).price.amount, 9.99);
     arms.add(priceAssignment(PRICE_TESTS.split, browser).price.amount);
   }
-  assert.deepEqual(arms, new Set([9.99, 14.99]));
+  assert.deepEqual(arms, new Set([9.99, 16.99]));
   const body = { browserId, test: PRICE_TESTS.split };
   assert.equal((await POST(req({}, body))).status, 403);
   process.env.US_PREMIUM_PRICE_TEST = "split";
@@ -94,8 +94,8 @@ test("revenue is net of full and partial refunds for unique browsers with a full
     priceCheckoutId: "session-" + key, pricePaidAt: "2026-12-01T00:00:00Z", amount: 999, ...other });
   const payments = [
     payment("a", { status: "partially_refunded", refundedCents: 199 }), payment("a"),
-    payment("b", { status: "refunded" }), payment("c", { amount: 1499 }),
-    payment("new", { amount: 1499, pricePaidAt: "2026-12-08T01:00:00Z" }),
+    payment("b", { status: "refunded" }), payment("c", { amount: 1699 }),
+    payment("new", { amount: 1699, pricePaidAt: "2026-12-08T01:00:00Z" }),
     payment("late", { priceCheckoutId: "session-b", pricePaidAt: "2026-12-08T00:00:01Z" }),
     payment("internal", { userId: "staff" }), payment("missing"), payment("badprice", { priceCheckoutId: "session-c" }),
   ];
@@ -111,7 +111,7 @@ test("revenue is net of full and partial refunds for unique browsers with a full
   assert.equal(report.control.netCentsPer1000Exposed, 400000);
   assert.equal(report.higher.exposedBrowsers, 2);
   assert.equal(report.higher.matureBrowsers, 1);
-  assert.equal(report.higher.netCents, 1499);
+  assert.equal(report.higher.netCents, 1699);
   assert.equal(report.unmatchedPurchases, 1);
   assert.equal(report.priceMismatches, 1);
   assert.equal(priceReport(t, [], [], [], new Set()).control.conversion, null);
@@ -252,9 +252,9 @@ test("public US price copy names both prices only in split mode", () => {
     assert.equal(usPremiumPriceText(), "$9.99");
     assert.equal(usPremiumPriceText("ko"), "$9.99");
     process.env.NEXT_PUBLIC_US_PRICE_SPLIT = "1";
-    assert.equal(usPremiumPriceText(), "$9.99 or $14.99");
-    assert.equal(usPremiumPriceText("es"), "$9.99 o $14.99");
-    assert.equal(usPremiumPriceText("zh"), "$9.99 或 $14.99");
+    assert.equal(usPremiumPriceText(), "$9.99 or $16.99");
+    assert.equal(usPremiumPriceText("es"), "$9.99 o $16.99");
+    assert.equal(usPremiumPriceText("zh"), "$9.99 或 $16.99");
   } finally {
     if (before === undefined) delete process.env.NEXT_PUBLIC_US_PRICE_SPLIT;
     else process.env.NEXT_PUBLIC_US_PRICE_SPLIT = before;

@@ -1013,7 +1013,7 @@ test('card and wallet both use the US server quote, report one confirmed GA purc
           assert.equal(response.status, 200);
           assert.deepEqual((await response.json()).checkoutPrice, assigned.price);
           const params = created.at(-1);
-          const cents = assigned.arm === 'higher' ? 1499 : 999;
+          const cents = assigned.arm === 'higher' ? 1699 : 999;
           assert.equal(params.line_items[0].price_data.unit_amount, cents);
           assert.equal(params.line_items[0].price_data.currency, 'usd');
           assert.equal(params.line_items[0].price_data.product, 'prod');

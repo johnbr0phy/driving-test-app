@@ -1,0 +1,73 @@
+name: Exam pages
+
+# Opens each new exam's pages in a real browser on the dev server
+# (tests/exam-pages/verify-exam.spec.ts): the landing page and dashboard answer 200, no page
+# throws or logs a console error, practice set 1 shows a question and test 1 can be answered
+# through to its results. Plain browser checks, no AI. Screenshots of each step are a download
+# on the run ("exam-page-shots"). Runs only when a PR can add an exam or changes this check.
+on:
+  pull_request:
+    paths:
+      - lib/exams.ts
+      - lib/stateVariantSpecs.json
+      - lib/banks/**
+      - data/*-questions.json
+      - tests/exam-pages/**
+      - playwright.exams.config.ts
+      - lib/newExams.ts
+      - scripts/new-exams.ts
+      - .github/workflows/exam-pages.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: exam-pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Find new exams
+        id: find
+        run: |
+          git fetch --no-tags --depth=1 origin "$GITHUB_BASE_REF"
+          all=$(npx tsx scripts/new-exams.ts FETCH_HEAD | grep -E '^[a-z0-9-]+$' || true)
+          # At most 8 a run keeps the job to a few minutes per exam.
+          exams=$(echo "$all" | head -n 8 | paste -sd, -)
+          if [ "$(echo "$all" | grep -c .)" -gt 8 ]; then echo "::notice::More than 8 new exams: checking the first 8 ($exams)."; fi
+          if [ -z "$exams" ] && git diff --name-only FETCH_HEAD HEAD | grep -qE '^(tests/exam-pages/|playwright\.exams\.config\.ts|lib/newExams\.ts|scripts/new-exams\.ts|\.github/workflows/exam-pages\.yml)'; then
+            # The check itself changed: run it on one v1 exam and one state version.
+            exams=ukhs2,nailtech-pa
+          fi
+          echo "New exams to check: ${exams:-none}"
+          echo "exams=$exams" >> "$GITHUB_OUTPUT"
+
+      - name: Install the browser
+        if: steps.find.outputs.exams != ''
+        run: npx playwright install --with-deps chromium
+
+      - name: Check the exam pages
+        if: steps.find.outputs.exams != ''
+        env:
+          EXAMS: ${{ steps.find.outputs.exams }}
+        run: npm run verify:exams
+
+      - name: Upload screenshots
+        if: always() && steps.find.outputs.exams != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: exam-page-shots
+          path: test-results/exam-pages
+          retention-days: 14

@@ -129,6 +129,9 @@ bash scripts/automerge-checks.sh
 ```
 
 Plus, per test: `tools/check_sources.py`, `validate_bank.py` (v1) or `validate_v2_bank.py` (v2).
+Then `EXAMS=<id>,<id> npm run verify:exams` for the new ids: each landing, dashboard, practice
+set 1 and test 1 must load with no console error and reach results. The `Exam pages` PR job runs
+it too and keeps screenshots as a download.
 The production build is checked with a Vercel preview of the branch (push, wait for READY), not a
 local build. Curl the preview for each landing, `/og/<id>`, the dashboard and `/tests`. No landing
 screenshots: the try card replaces them (see exam-bank wiring.md section 11).

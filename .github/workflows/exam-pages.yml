@@ -43,7 +43,9 @@ jobs:
         id: find
         run: |
           git fetch --no-tags --depth=1 origin "$GITHUB_BASE_REF"
-          all=$(npx tsx scripts/new-exams.ts FETCH_HEAD | grep -E '^[a-z0-9-]+$' || true)
+          # A detector failure must stop the job. A successful run can print no IDs.
+          raw=$(npx tsx scripts/new-exams.ts FETCH_HEAD)
+          all=$(printf '%s\n' "$raw" | sed -nE '/^[a-z0-9-]+$/p')
           # At most 8 a run keeps the job to a few minutes per exam.
           exams=$(echo "$all" | head -n 8 | paste -sd, -)
           if [ "$(echo "$all" | grep -c .)" -gt 8 ]; then echo "::notice::More than 8 new exams: checking the first 8 ($exams)."; fi

@@ -1,6 +1,7 @@
 // Korean homepage copy (components/home/homeCopy.ts): machine-translated, pending native review.
 
 import type { HomeCopy } from "../homeCopy";
+import { usPremiumPriceText } from "@/lib/pricing";
 
 export const ko: HomeCopy = {
   heroTitle: "합격까지 이끌어 주는 무료 모의고사",
@@ -53,7 +54,7 @@ export const ko: HomeCopy = {
     },
     {
       q: "Tigertest는 무료인가요?",
-      a: "모든 시험은 계정 없이 무료로 시작할 수 있고, 대부분의 시험은 무료 문제가 100개 이상입니다. 선택 사항인 $9.99 일회 결제 프리미엄(구독 아님)으로 나머지 문제와 모의고사(DMV는 각각 마지막 2개)와 모든 시험의 전체 통계를 열 수 있습니다.",
+      a: "모든 시험은 계정 없이 무료로 시작할 수 있고, 대부분의 시험은 무료 문제가 100개 이상입니다. 선택 사항인 " + usPremiumPriceText("ko") + " 일회 결제 프리미엄(구독 아님)으로 나머지 문제와 모의고사(DMV는 각각 마지막 2개)와 모든 시험의 전체 통계를 열 수 있습니다.",
     },
     {
       q: "계정이 필요한가요?",

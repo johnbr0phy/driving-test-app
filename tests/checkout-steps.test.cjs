@@ -352,7 +352,7 @@ test('unavailable wallet and invalid wallet returns do not redirect, alert or re
 test('wallet and hosted checkout use the same quoted US offer, and a stale wallet cannot confirm after consent changes', async () => {
   const { loadPremiumPrice, recordVisiblePrice } = require('../lib/localPrice.ts');
   const testId = 'usPriceSplit1';
-  const offer = { currency: 'usd', amount: 11.99 };
+  const offer = { currency: 'usd', amount: 16.99 };
   const exposures = [];
   global.fetch = async (url, options) => {
     const data = options.body && JSON.parse(options.body);
@@ -371,7 +371,7 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
   const wallet = await prepareWalletCheckout(opts);
   assert.equal(exposures.length, 0, 'wallet preparation alone is not a visible offer');
   assert.equal(wallet.isCurrentBuyer(), true);
-  assert.deepEqual(wallet.quote, { currency: 'usd', minorUnitsAmount: 1199 });
+  assert.deepEqual(wallet.quote, { currency: 'usd', minorUnitsAmount: 1699 });
   await recordVisiblePrice('rbt');
   require('../lib/analytics.ts').trackViewItem(opts.feature);
   wallet.onConfirm('google_pay');
@@ -379,9 +379,9 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
   const priced = events.filter(e => e.name === 'view_item' || e.name === 'begin_checkout');
   assert.deepEqual(priced.map(e => e.name), ['view_item', 'begin_checkout', 'begin_checkout']);
   for (const { params } of priced) {
-    assert.equal(params.value, 11.99);
+    assert.equal(params.value, 16.99);
     assert.equal(params.currency, 'USD');
-    assert.equal(params.items[0].price, 11.99);
+    assert.equal(params.items[0].price, 16.99);
   }
   assert.equal(exposures.length, 1);
   assert.equal(requests.length, 2);

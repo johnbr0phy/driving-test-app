@@ -67,7 +67,7 @@ test("assignment is stable and independent of the baseline, and only an explicit
     assert.equal(priceAssignment(PRICE_TESTS.baseline, browser).price.amount, 9.99);
     arms.add(priceAssignment(PRICE_TESTS.split, browser).price.amount);
   }
-  assert.deepEqual(arms, new Set([9.99, 11.99]));
+  assert.deepEqual(arms, new Set([9.99, 16.99]));
   const body = { browserId, test: PRICE_TESTS.split };
   assert.equal((await POST(req({}, body))).status, 403);
   process.env.US_PREMIUM_PRICE_TEST = "split";
@@ -94,8 +94,8 @@ test("revenue is net of full and partial refunds for unique browsers with a full
     priceCheckoutId: "session-" + key, pricePaidAt: "2026-12-01T00:00:00Z", amount: 999, ...other });
   const payments = [
     payment("a", { status: "partially_refunded", refundedCents: 199 }), payment("a"),
-    payment("b", { status: "refunded" }), payment("c", { amount: 1199 }),
-    payment("new", { amount: 1199, pricePaidAt: "2026-12-08T01:00:00Z" }),
+    payment("b", { status: "refunded" }), payment("c", { amount: 1699 }),
+    payment("new", { amount: 1699, pricePaidAt: "2026-12-08T01:00:00Z" }),
     payment("late", { priceCheckoutId: "session-b", pricePaidAt: "2026-12-08T00:00:01Z" }),
     payment("internal", { userId: "staff" }), payment("missing"), payment("badprice", { priceCheckoutId: "session-c" }),
   ];
@@ -111,7 +111,7 @@ test("revenue is net of full and partial refunds for unique browsers with a full
   assert.equal(report.control.netCentsPer1000Exposed, 400000);
   assert.equal(report.higher.exposedBrowsers, 2);
   assert.equal(report.higher.matureBrowsers, 1);
-  assert.equal(report.higher.netCents, 1199);
+  assert.equal(report.higher.netCents, 1699);
   assert.equal(report.unmatchedPurchases, 1);
   assert.equal(report.priceMismatches, 1);
   assert.equal(priceReport(t, [], [], [], new Set()).control.conversion, null);
@@ -240,4 +240,40 @@ test("declining analytics keeps a first visit outside the baseline", async t => 
   await p.recordVisiblePrice();
   assert.equal(p.priceCheckoutFields().priceOffer, undefined);
   assert.deepEqual(p.calls, ["base"]);
+});
+
+test("public US price copy and homepage FAQs follow the configured mode", () => {
+  const { usPremiumPriceText } = require("../lib/pricing.ts");
+  const { homeCopy } = require("../components/home/homeCopy.ts");
+  const { HOME_LANGUAGES } = require("../lib/homeLanguages.ts");
+  const words = {
+    en: "or", de: "oder", es: "o", pt: "ou", fr: "ou", it: "o",
+    nl: "of", pl: "lub", vi: "hoặc", ko: "또는", zh: "或",
+  };
+  const configPath = require.resolve("../next.config.ts");
+  const before = process.env.NEXT_PUBLIC_US_PRICE_SPLIT;
+  try {
+    for (const mode of ["off", "baseline", "split", "unknown"]) {
+      process.env.US_PREMIUM_PRICE_TEST = mode;
+      delete require.cache[configPath];
+      const config = require(configPath);
+      process.env.NEXT_PUBLIC_US_PRICE_SPLIT = (config.default ?? config).env.NEXT_PUBLIC_US_PRICE_SPLIT;
+      for (const lang of HOME_LANGUAGES) {
+        const faq = homeCopy(lang).usFaqs(100).map(item => item.a).join(" ");
+        if (!words[lang]) {
+          // The remaining translations describe Premium without quoting a price.
+          assert.doesNotMatch(faq, /[$€]|\d+[.,]\d{2}/, lang);
+          continue;
+        }
+        const expected = mode === "split" ? `$9.99 ${words[lang]} $16.99` : "$9.99";
+        assert.equal(usPremiumPriceText(lang), expected, `${mode} ${lang}`);
+        assert.ok(faq.includes(expected), `${mode} ${lang} FAQ should include ${expected}`);
+        if (mode !== "split") assert.doesNotMatch(faq, /16[.,]99/, lang);
+      }
+    }
+  } finally {
+    delete require.cache[configPath];
+    if (before === undefined) delete process.env.NEXT_PUBLIC_US_PRICE_SPLIT;
+    else process.env.NEXT_PUBLIC_US_PRICE_SPLIT = before;
+  }
 });

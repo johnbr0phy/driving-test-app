@@ -1,6 +1,7 @@
 // Vietnamese homepage copy (components/home/homeCopy.ts): machine-translated, pending native review.
 
 import type { HomeCopy } from "../homeCopy";
+import { usPremiumPriceText } from "@/lib/pricing";
 
 export const vi: HomeCopy = {
   heroTitle: "Bài thi thử miễn phí giúp bạn thi đậu",
@@ -53,7 +54,7 @@ export const vi: HomeCopy = {
     },
     {
       q: "Tigertest có miễn phí không?",
-      a: "Mọi bài thi đều bắt đầu miễn phí, không cần tài khoản, và hầu hết các kỳ thi có từ 100 câu hỏi miễn phí trở lên. Gói Premium tùy chọn $9.99 trả một lần (không phải gói thuê bao) mở khóa phần câu hỏi và bài thi thử còn lại (hai bộ và hai bài cuối với DMV) cùng thống kê đầy đủ cho mọi kỳ thi.",
+      a: "Mọi bài thi đều bắt đầu miễn phí, không cần tài khoản, và hầu hết các kỳ thi có từ 100 câu hỏi miễn phí trở lên. Gói Premium tùy chọn " + usPremiumPriceText("vi") + " trả một lần (không phải gói thuê bao) mở khóa phần câu hỏi và bài thi thử còn lại (hai bộ và hai bài cuối với DMV) cùng thống kê đầy đủ cho mọi kỳ thi.",
     },
     {
       q: "Tôi có cần tài khoản không?",

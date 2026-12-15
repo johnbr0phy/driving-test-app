@@ -3,6 +3,7 @@ import { shareImageUrl } from "@/lib/shareImageUrl";
 import Link from "next/link";
 import { SITE_URL } from "@/lib/siteUrl";
 import { QUIZZES_PAGES_UPDATED_AT } from "@/lib/seoDates";
+import { usPremiumPriceText } from "@/lib/pricing";
 
 // /developers: the technical page for anyone wiring an agent to Tigertest,
 // and the docs URL the connector directories (Claude, ChatGPT, Meta's Muse)
@@ -181,7 +182,7 @@ export default function DevelopersPage() {
             <dt className="text-gray-600 dark:text-gray-300">Support</dt>
             <dd><a href={`mailto:${SUPPORT_EMAIL}`} className="underline text-gray-900 dark:text-gray-50">{SUPPORT_EMAIL}</a></dd>
             <dt className="text-gray-600 dark:text-gray-300">Payments</dt>
-            <dd className="text-gray-900 dark:text-gray-50">None through the connector. Premium ($9.99 one time) is bought on the site.</dd>
+            <dd className="text-gray-900 dark:text-gray-50">None through the connector. Premium ({usPremiumPriceText()} one time) is bought on the site.</dd>
             <dt className="text-gray-600 dark:text-gray-300">Data</dt>
             <dd className="text-gray-900 dark:text-gray-50">Only the signed-in account&apos;s quizzes and practice progress. No access to other people&apos;s quizzes beyond what a public link shows.</dd>
           </dl>

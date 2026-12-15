@@ -1,5 +1,6 @@
 import { PSI_LABELS } from "@/lib/psiTheory";
 import type { TranslationKeys } from './en';
+import { usPremiumPriceText } from "@/lib/pricing";
 
 export const es: TranslationKeys = {
   // Interface language (Settings, footer) and a test's question language (its dashboard)
@@ -110,7 +111,7 @@ export const es: TranslationKeys = {
     faq1Q: "¿Cuántas preguntas tiene el examen escrito del DMV?",
     faq1A: "Depende de tu estado: desde 18 preguntas en Pensilvania hasta 50 en estados como Florida y Michigan, y la mayoría de los estados hacen entre 25 y 40. Tigertest ofrece 200 preguntas de práctica por estado para que estés completamente preparado para cada posible tema.",
     faq2Q: "¿Puedo usar Tigertest gratis?",
-    faq2A: "Sí. Tigertest es gratis para empezar en los 50 estados, sin tarjeta de crédito ni cuenta. Los usuarios gratuitos tienen los Conjuntos de Entrenamiento 1 y 2 y los Exámenes de Práctica 1 y 2. Premium ($9.99 una sola vez, no es una suscripción) desbloquea los Conjuntos de Entrenamiento 3 y 4, los Exámenes de Práctica 3 y 4 y el análisis completo de preguntas.",
+    faq2A: "Sí. Tigertest es gratis para empezar en los 50 estados, sin tarjeta de crédito ni cuenta. Los usuarios gratuitos tienen los Conjuntos de Entrenamiento 1 y 2 y los Exámenes de Práctica 1 y 2. Premium (" + usPremiumPriceText("es") + " una sola vez, no es una suscripción) desbloquea los Conjuntos de Entrenamiento 3 y 4, los Exámenes de Práctica 3 y 4 y el análisis completo de preguntas.",
     faq3Q: "¿Qué puntuación necesito para aprobar el examen del DMV?",
     faq3A: "La mayoría de los estados requieren una puntuación del 80% o más para aprobar. Algunos estados como Nueva York requieren solo el 70%, mientras que Idaho requiere el 85% y Maryland el 88% (22 de 25). Tigertest rastrea tu progreso y muestra tu probabilidad de aprobar mientras practicas.",
     faq4Q: "¿Cómo debo estudiar para el examen de permiso del DMV?",

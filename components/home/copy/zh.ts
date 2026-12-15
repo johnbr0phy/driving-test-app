@@ -1,6 +1,7 @@
 // Simplified Chinese homepage copy (components/home/homeCopy.ts): machine-translated, pending native review.
 
 import type { HomeCopy } from "../homeCopy";
+import { usPremiumPriceText } from "@/lib/pricing";
 
 export const zh: HomeCopy = {
   heroTitle: "帮你顺利通过的免费模拟考试",
@@ -53,7 +54,7 @@ export const zh: HomeCopy = {
     },
     {
       q: "Tigertest 免费吗？",
-      a: "所有考试都可以免费开始，无需账号，大多数考试有 100 道或更多免费题目。可选的 Premium，一次性 $9.99（不是订阅），可解锁其余的题目和模拟考试（DMV 为最后两组和两套），以及所有考试的完整统计。",
+      a: "所有考试都可以免费开始，无需账号，大多数考试有 100 道或更多免费题目。可选的 Premium，一次性 " + usPremiumPriceText("zh") + "（不是订阅），可解锁其余的题目和模拟考试（DMV 为最后两组和两套），以及所有考试的完整统计。",
     },
     {
       q: "需要注册账户吗？",

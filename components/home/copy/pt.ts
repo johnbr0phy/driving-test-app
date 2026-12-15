@@ -2,6 +2,7 @@
 // Register: European Portuguese (Portugal), like i18n/pt.ts: formal third person
 // ("o seu", "Crie") without "tu" or "você", never Brazilian usage ("telemóvel", "registo").
 
+import { usPremiumPriceText } from "@/lib/pricing";
 import type { HomeCopy } from "../homeCopy";
 
 export const pt: HomeCopy = {
@@ -54,7 +55,7 @@ export const pt: HomeCopy = {
     },
     {
       q: "O Tigertest é grátis?",
-      a: "Todos os testes podem ser começados grátis, sem conta, e a maioria dos exames tem 100 ou mais perguntas grátis. Uma compra Premium opcional, de pagamento único de 9,99 $ (não é uma subscrição), desbloqueia o resto das perguntas e dos testes de treino (os dois últimos de cada no DMV) e as estatísticas completas de todos os exames.",
+      a: "Todos os testes podem ser começados grátis, sem conta, e a maioria dos exames tem 100 ou mais perguntas grátis. Uma compra Premium opcional, de pagamento único de " + usPremiumPriceText("pt") + " (não é uma subscrição), desbloqueia o resto das perguntas e dos testes de treino (os dois últimos de cada no DMV) e as estatísticas completas de todos os exames.",
     },
     {
       q: "Preciso de uma conta?",

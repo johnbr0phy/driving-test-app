@@ -11,6 +11,7 @@
 import type { Language } from "@/i18n";
 import { regionInfo, type Region } from "@/lib/region";
 import { TRANSLATED_COPY, TRANSLATED_COUNTRY_NAMES, TRANSLATED_IN_NAMES } from "./copy";
+import { usPremiumPriceText } from "@/lib/pricing";
 
 export interface HomeCopy {
   heroTitle: string;
@@ -131,7 +132,7 @@ const en: HomeCopy = {
     },
     {
       q: "Is Tigertest free?",
-      a: "Every test is free to start, with no account, and most exams have 100 or more free questions. An optional one-time $9.99 Premium purchase (not a subscription) unlocks the rest of the questions and practice tests (the last two of each on the DMV) and full stats on every exam.",
+      a: "Every test is free to start, with no account, and most exams have 100 or more free questions. An optional one-time " + usPremiumPriceText() + " Premium purchase (not a subscription) unlocks the rest of the questions and practice tests (the last two of each on the DMV) and full stats on every exam.",
     },
     {
       q: "Do I need an account?",
@@ -255,7 +256,7 @@ const de: HomeCopy = {
     },
     {
       q: "Ist Tigertest kostenlos?",
-      a: "Jeder Test lässt sich kostenlos starten, ohne Konto, und die meisten Prüfungen haben 100 oder mehr kostenlose Fragen. Ein optionaler einmaliger Premium-Kauf für 8,99 € (kein Abo) schaltet die restlichen Fragen und Übungstests frei (beim DMV die letzten zwei von jedem) und volle Statistiken für jede Prüfung.",
+      a: "Jeder Test lässt sich kostenlos starten, ohne Konto, und die meisten Prüfungen haben 100 oder mehr kostenlose Fragen. Ein optionaler einmaliger Premium-Kauf für " + usPremiumPriceText("de") + " (kein Abo) schaltet die restlichen Fragen und Übungstests frei (beim DMV die letzten zwei von jedem) und volle Statistiken für jede Prüfung.",
     },
     {
       q: "Brauche ich ein Konto?",

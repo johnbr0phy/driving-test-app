@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
-import { formatPrice, USD_PRICE } from "@/lib/pricing";
+import { usPremiumPriceText } from "@/lib/pricing";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
 
@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     "q": "Is the AWS Solutions Architect Professional practice free?",
-    "a": `It is free to start, with no account needed. The Cloud-Native Design, AI and Hybrid Integration, Networks and Data, and Identity and Encryption drills and Practice Test 1 are free. Premium adds the Governance and Compliance, Cost Optimization, Migration and Resilience, and Operations and Automation drills, Practice Test 2 and full stats for one payment with no subscription. US Premium costs ${formatPrice(USD_PRICE)}; local pricing may differ.`
+    "a": `It is free to start, with no account needed. The Cloud-Native Design, AI and Hybrid Integration, Networks and Data, and Identity and Encryption drills and Practice Test 1 are free. Premium adds the Governance and Compliance, Cost Optimization, Migration and Resilience, and Operations and Automation drills, Practice Test 2 and full stats for one payment with no subscription. US Premium costs ${usPremiumPriceText()}; local pricing may differ.`
   }
 ];
 

@@ -7,6 +7,7 @@ import { ClaudeLogo, OpenAILogo } from "@/components/connect/AssistantLogos";
 import { CreateYourQuizzes } from "@/components/quiz/create/CreateYourQuizzes";
 import CreateQuizDemo from "@/components/stageshow/demos/CreateQuizDemo";
 import { SITE_URL } from "@/lib/siteUrl";
+import { usPremiumPriceText } from "@/lib/pricing";
 
 // /create: make a quiz. Quizzes are written by the person's own Claude or
 // ChatGPT, so this is how to add the Tigertest MCP server (app/api/mcp) as a
@@ -42,7 +43,7 @@ const faqs = [
   },
   {
     q: "Is it free?",
-    a: "Yes. A free account keeps 3 quizzes of up to 50 questions. Premium ($9.99 once) raises that to 100 quizzes of up to 200.",
+    a: "Yes. A free account keeps 3 quizzes of up to 50 questions. Premium (" + usPremiumPriceText() + " once) raises that to 100 quizzes of up to 200.",
   },
   {
     q: "Which plans can add it?",

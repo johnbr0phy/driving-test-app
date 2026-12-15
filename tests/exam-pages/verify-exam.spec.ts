@@ -20,6 +20,7 @@ const SHOTS = "test-results/exam-pages/shots";
 
 /** Console noise that is not the page's fault: requests this check blocks on purpose. */
 const BLOCKED = /Failed to load resource|net::ERR_FAILED|ERR_BLOCKED_BY_CLIENT/;
+const HYDRATION = /^page error: Hydration failed/;
 
 function watch(page: Page): string[] {
   const errors: string[] = [];
@@ -60,20 +61,21 @@ for (const id of ids) {
     const results = routes.results(testId);
     const practice = routes.training(1);
 
-    // The dev server compiles each route on its first visit, and in CI that first load can throw
-    // a hydration mismatch in the root layout's streamed metadata (seen Dec 15 2026 on PR #1308:
-    // only on a route's first compile, never on a second load). So open every page once to
-    // compile it, ignore what that visit logs, then check a fresh load of each. A real error on
-    // the page shows on the checked load too.
-    for (const url of [landing, routes.dashboard, practice, testUrl, results]) {
-      await page.goto(url, { waitUntil: "load", timeout: 180_000 }).catch(() => undefined);
-    }
-    // Start the checked run with no progress from the warm-up visits.
-    await page.evaluate(() => localStorage.clear()).catch(() => undefined);
-    await page.goto("about:blank");
-
     const errors = watch(page);
-    const clean = (where: string) => expect(errors, `${where}: errors on the page`).toEqual([]);
+    // On the dev server in CI, a load sometimes throws a hydration mismatch in the root layout
+    // (a <meta charset> where the layout's first Suspense should be). It came and went on the
+    // same pages between runs (PR #1308), so it is not an exam's own fault. A page whose only
+    // errors are hydration mismatches is loaded once more and checked again; a mismatch that
+    // comes back still fails the check.
+    const clean = async (where: string) => {
+      if (errors.length && errors.every((e) => HYDRATION.test(e))) {
+        console.log(`::warning::${id} ${where}: hydration mismatch on load, loading once more`);
+        errors.length = 0;
+        await page.reload({ waitUntil: "load" });
+        await page.waitForTimeout(1_500);
+      }
+      expect(errors, `${where}: errors on the page`).toEqual([]);
+    };
 
     await test.step(`landing ${landing}`, async () => {
       const res = await page.goto(landing, { waitUntil: "domcontentloaded" });
@@ -81,7 +83,7 @@ for (const id of ids) {
       await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
       await page.waitForLoadState("load");
       await page.screenshot({ path: `${dir}/1-landing.png`, fullPage: true });
-      clean(landing);
+      await clean(landing);
     });
 
     await test.step(`dashboard ${routes.dashboard}`, async () => {
@@ -90,7 +92,7 @@ for (const id of ids) {
       await expect(page.getByRole("heading").first()).toBeVisible();
       await page.waitForLoadState("load");
       await page.screenshot({ path: `${dir}/2-dashboard.png`, fullPage: true });
-      clean(routes.dashboard);
+      await clean(routes.dashboard);
     });
 
     await test.step(`practice ${practice}`, async () => {
@@ -100,7 +102,7 @@ for (const id of ids) {
       await expect(choices.first()).toBeVisible();
       expect(await choices.count(), `${practice}: answer choices`).toBeGreaterThanOrEqual(2);
       await page.screenshot({ path: `${dir}/3-practice.png`, fullPage: true });
-      clean(practice);
+      await clean(practice);
     });
 
     await test.step(`test ${testUrl} to ${results}`, async () => {
@@ -125,7 +127,7 @@ for (const id of ids) {
       await expect(page.getByRole("heading").first()).toBeVisible();
       await page.waitForLoadState("load");
       await page.screenshot({ path: `${dir}/5-results.png`, fullPage: true });
-      clean(results);
+      await clean(results);
     });
   });
 }

@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  mnsalonmgr: {
+    answer:
+      "The Minnesota Salon Manager exam covers the rules for running and supervising a licensed salon. PSI gives you one hour for 30 questions. Of those, 25 count toward your score and five are experimental. The pass mark is 75%.",
+    rows: [
+      { label: "Questions", value: "25 scored and 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 32",
+    source: { name: "PSI Minnesota Board of Cosmetology Candidate Information Bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/6202" },
+  },
   huhajo: {
     answer:
       "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",

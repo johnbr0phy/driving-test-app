@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mnsalonmgrGeneral: "General Information",
+    mnsalonmgrDuties: "Manager Responsibilities",
+    mnsalonmgrPractice: "Practice Requirements",
+    mnsalonmgrEnforcement: "Enforcement",
     huhajoJel: "Vessel Signals and Sounds",
     huhajoUtv: "Giving Way and Overtaking",
     huhajoMut: "Fairways, Bridges and Locks",

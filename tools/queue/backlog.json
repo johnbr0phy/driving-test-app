@@ -6796,6 +6796,23 @@
         "pcnsa"
       ],
       "note": "Added 2026-12-12 (John: top 10 of list 2). Replaces PCNSE (retired Jul 31 2025); PCNSA-style searches land here."
+    },
+    {
+      "id": "mnsalonmgr",
+      "name": "Minnesota Salon Manager licensing exam",
+      "owner": "Minnesota Board of Cosmetology",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "cosmetology",
+        "esthetician"
+      ],
+      "sells": 1.0,
+      "search": [
+        "minnesota salon manager",
+        "mn salon manager license"
+      ],
+      "notDuplicate": "PSI gives a distinct salon manager paper with a separate law outline. The operator cosmetology theory exam does not cover this licence."
     }
   ]
 }

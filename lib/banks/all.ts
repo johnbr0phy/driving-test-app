@@ -593,3 +593,4 @@ import "./series57";
 import "./carssheet";
 import "./ieelect2";
 import "./huhajo";
+import "./mnsalonmgr";

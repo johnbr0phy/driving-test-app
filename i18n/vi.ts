@@ -242,6 +242,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    aumotonswLicence: "General knowledge - rider rules",
+    aumotonswVehicle: "General knowledge - bikes and parking",
+    aumotonswSigns: "Road safety - signs and intersections",
+    aumotonswSkills: "Road safety - rider skills and gear",
+    aumotonswSharing: "Road safety - sharing the road",
     mnschoolmgrLicensing: "Definitions and Licensing",
     mnschoolmgrCurricula: "School Curricula and Credit",
     mnschoolmgrAdministration: "Enrollment and Student Records",

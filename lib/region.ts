@@ -132,6 +132,7 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  aumotonsw: "AU",
   mnschoolmgr: "US",
   aumotoqld: "AU",
   mnsalonmgr: "US",

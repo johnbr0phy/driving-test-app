@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  aumotonsw: {
+    answer:
+      "The NSW Rider Knowledge Test is an untimed computer test for learner motorcyclists. You need at least 12 of 15 general knowledge answers and 29 of 30 road safety answers correct. Tigertest reports your total correct out of 45 without applying the two pass marks.",
+    rows: [
+      { label: "Questions", value: "45 selected at random" },
+      { label: "General knowledge", value: "12 of 15 to pass" },
+      { label: "Road safety", value: "29 of 30 to pass" },
+      { label: "Time", value: "No time limit" },
+    ],
+    basedOn: "Transport for NSW's Rider Knowledge Test information, Motorcycle Rider Handbook and Road User Handbook, checked December 2026",
+    source: { name: "Transport for NSW, Rider Knowledge Test", url: "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/rider/tests/knowledge-test" },
+  },
   mnschoolmgr: {
     answer:
       "Minnesota's School Manager exam tests the laws and rules for managing a cosmetology school. PSI allows one hour for 35 questions. Thirty count toward the score and five are experimental. The pass mark is 75%.",

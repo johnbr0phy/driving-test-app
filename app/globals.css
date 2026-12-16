@@ -10435,6 +10435,20 @@
     --brand-gradient-to: 61 40% 96%;
   }
 
+  /* NSW Rider Knowledge practice */
+  [data-theme="aumotonsw"] {
+    --brand: 271 10% 32%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 271 40% 96%;
+    --brand-hover: 271 10% 28%;
+    --brand-dark: 271 10% 26%;
+    --brand-darker: 271 5% 23%;
+    --brand-muted: 271 30% 68%;
+    --brand-border: 271 30% 80%;
+    --brand-border-light: 271 25% 90%;
+    --brand-gradient-to: 261 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10481,6 +10495,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="aumotonsw"] {
+    --brand: 271 10% 48.9%;
+    --brand-hover: 271 10% 40.9%;
+    --brand-light: 271 40% 13%;
+    --brand-gradient-to: 261 40% 11%;
+    --brand-border-light: 271 25% 24%;
+    --brand-border: 271 30% 34%;
+    --brand-muted: 271 30% 45%;
+    --brand-dark: 271 10% 65%;
+    --brand-darker: 271 5% 78%;
   }
 
   .dark [data-theme="mnschoolmgr"] {

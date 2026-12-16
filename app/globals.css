@@ -10393,6 +10393,20 @@
     --brand-gradient-to: 230 40% 96%;
   }
 
+  /* Saskatchewan Class 3 practice */
+  [data-theme="cask3"] {
+    --brand: 249 85% 65%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 249 40% 96%;
+    --brand-hover: 249 85% 61%;
+    --brand-dark: 249 85% 59%;
+    --brand-darker: 249 80% 56%;
+    --brand-muted: 249 30% 68%;
+    --brand-border: 249 30% 80%;
+    --brand-border-light: 249 25% 90%;
+    --brand-gradient-to: 239 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10439,6 +10453,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cask3"] {
+    --brand-light: 249 40% 13%;
+    --brand-gradient-to: 239 40% 11%;
+    --brand-border-light: 249 25% 24%;
+    --brand-border: 249 30% 34%;
+    --brand-muted: 249 30% 45%;
+    --brand-dark: 249 85% 80%;
+    --brand-darker: 249 80% 90%;
   }
 
   .dark [data-theme="huhajo"] {

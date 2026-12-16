@@ -1,0 +1,38 @@
+Q = [
+    ("How does rear-wheel off-track change when a driver takes the same bend with a longer wheelbase?",
+     "It increases", ["It decreases", "It stays the same", "It changes sides"],
+     "A longer wheelbase increases the difference between the front and rear wheel paths. Allow more room for the rear wheels on the inside of the bend.",
+     "F037 SGI Professional p104 Off-track"),
+    ("All four speeds are safe for this truck. At which does SGI expect the strongest engine retarder effect?",
+     "1,800 rpm", ["1,200 rpm", "1,400 rpm", "1,600 rpm"],
+     "SGI says an engine brake retarder works more effectively at higher engine speeds. Of these readings, 1,800 rpm is the highest within the stated safe range.",
+     "F048 SGI Professional p32 Retarders"),
+
+    ("On a right-hand highway curve, where does SGI recommend keeping your truck's front wheels?",
+     "Near the centre line", ["Near the pavement edge", "Centred in the lane", "Along the shoulder"],
+     "The rear wheels follow a tighter curve. Keeping the front wheels close to the centre line within your lane helps keep the rear wheels on the pavement.",
+     "F039 SGI Professional p105 Steering forward"),
+    ("The brake drums get very hot on a long descent. What change can cause brake fade?",
+     "Drums expand away from linings", ["Drums contract against linings", "Linings expand against drums", "Linings push the shoes inward"],
+     "Heat expands the drums, increasing the gap the shoes must travel to bring the linings into contact. That can reduce braking force.",
+     "F046 SGI Professional p31 Braking"),
+
+    ("Two lanes turn left. Which lanes does SGI recommend a driver use to enter and exit the turn?",
+     "Right lane in, right lane out", ["Left lane in, left lane out", "Left lane in, right lane out", "Right lane in, left lane out"],
+     "SGI recommends the rightmost of the marked left-turn lanes for both approach and exit. It gives the truck a wider turning radius.",
+     "F040 SGI Professional p107 Turns at intersections"),
+    ("On ice, which wheels can an engine retarder lock on a conventional truck with a tag axle?",
+     "Drive axle wheels", ["Steer axle wheels", "Tag axle wheels", "Wheels on all axles"],
+     "Some engine retarders can lock the drive wheels on a slippery surface. That can stall the engine and cause loss of control.",
+     "F047 SGI Professional p32 Retarders"),
+
+    ("After checking clearances on foot, what warning should a driver backing alone give before the horn, according to SGI?",
+     "Switch on four-way flashers", ["Switch on the right signal", "Tap the pedal to flash the brake lights", "Flash the high beams"],
+     "After returning to the cab, switch on the hazard lights and then sound the horn. A turn signal warns in just one direction.",
+     "F042 SGI Professional p45 Backing without a guide"),
+    ("How do a truck's front wheels pivot relative to each other during a turn?",
+     "Inside wheel pivots farther", ["Outside wheel pivots farther", "Both pivot equally", "Inside wheel stays straight"],
+     "The inside front wheel pivots through a larger angle because it follows a tighter curve. The outside wheel follows a wider path.",
+     "F038 SGI Professional p104 Turning radius"),
+]
+CHECKS = [(max(1200, 1400, 1600, 1800), 1800)]

@@ -242,6 +242,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cask3Limits: "Truck Classes, Weights & Dimensions",
+    cask3Checks: "Single-Unit Truck Inspections",
+    cask3Driving: "Turns, Backing & Braking",
+    cask3Loads: "Loading & Securing Cargo",
     huhajoJel: "Vessel Signals and Sounds",
     huhajoUtv: "Giving Way and Overtaking",
     huhajoMut: "Fairways, Bridges and Locks",

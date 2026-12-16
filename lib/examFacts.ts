@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cask3: {
+    answer:
+      "SGI's Saskatchewan Class 3 knowledge paper has 10 questions. If you're applying for a Class 3 licence, SGI also lists the Class 4, Basic Class 5 and Sign papers.",
+    rows: [
+      { label: "Class 3 paper", value: "10 questions" },
+      { label: "Other knowledge papers", value: "Class 4, Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision test, trip inspection and road test" },
+      { label: "Practice score", value: "Number correct out of 10" },
+    ],
+    basedOn: "SGI's Professional Driver's Handbook and exam paper chart, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
   huhajo: {
     answer:
       "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",

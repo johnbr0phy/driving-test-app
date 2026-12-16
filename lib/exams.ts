@@ -43,7 +43,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "snhd" | "casktrailer" | "caskair" | "caskbus" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
+export type ExamId = "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -22478,6 +22478,229 @@ const ukham: ExamConfig = {
 // IDs: tests 8680901-8680904, sets 8680901-8680904 (fast build 2026-12-16).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const cask3: ExamConfig = {
+  id: "cask3",
+  stateCode: "CASK3",
+  idBase: 8950800,
+  slug: "/saskatchewan-class-3",
+  landingPath: "/saskatchewan-class-3-practice-test",
+  name: "Saskatchewan Class 3 Practice Test",
+  shortName: "Saskatchewan Class 3",
+  examLabel: "SGI Class 3 knowledge paper",
+  fullName: "Saskatchewan Class 3 knowledge paper for single-unit trucks",
+  questionIdPrefix: "CASK3-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 10,
+  passPct: null,
+  // SGI Professional Driver's Handbook 2026-27, pp. 4, 12-13, 84-88 and chapter 6, checked
+  // 2026-12-16. Class 3 paper only, 10 questions. Tigertest assigns 3 on limits, 3 on inspection, 2
+  // on handling and 2 on loads. SGI does not give topic weights or a pass mark in the exam chart.
+  blueprint: {
+    cask3Limits: 3,
+    cask3Checks: 3,
+    cask3Driving: 2,
+    cask3Loads: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8950801, name: "Truck Classes, Weights & Dimensions", categories: ["cask3Limits"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 2, id: 8950802, name: "Single-Unit Truck Inspections", categories: ["cask3Checks"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 3, id: 8950803, name: "Turns, Backing & Braking", categories: ["cask3Driving"], size: 8, weightLabel: "2 of 10 test questions" },
+    { setNumber: 4, id: 8950804, name: "Loading & Securing Cargo", categories: ["cask3Loads"], size: 8, weightLabel: "2 of 10 test questions" },
+  ],
+  categoryLabels: {
+    cask3Limits: "Truck Classes, Weights & Dimensions",
+    cask3Checks: "Single-Unit Truck Inspections",
+    cask3Driving: "Turns, Backing & Braking",
+    cask3Loads: "Loading & Securing Cargo",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 3 progress and review missed truck questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise the rules for single-unit trucks in four sets. Questions you miss come back for another try.",
+    testsHeading: "Four Class 3 practice tests · 10 questions each",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Truck Classes, Weights & Dimensions.",
+      "Try a truck inspection set, then take a 10-question test.",
+      "Use your score by topic to choose what to practise next.",
+      "Review the explanations for the questions you missed.",
+      "You've finished the Class 3 sets and tests. Check SGI's list of the other papers you need.",
+    ],
+    sourceLine: "Original questions based on SGI's 2026-27 Saskatchewan Professional Driver's Handbook. This covers the Class 3 paper only.",
+    analyticsKey: "cask3",
+  },
+};
+// IDs: tests 8950801-8950804, sets 8950801-8950804 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cask4: ExamConfig = {
+  id: "cask4",
+  stateCode: "CASK4",
+  idBase: 5188900,
+  slug: "/saskatchewan-class-4",
+  landingPath: "/saskatchewan-class-4-practice-test",
+  name: "Saskatchewan Class 4 Practice Test",
+  shortName: "Saskatchewan Class 4",
+  examLabel: "SGI Class 4 knowledge paper",
+  fullName: "Saskatchewan Class 4 knowledge paper for taxis, ambulances and small buses",
+  questionIdPrefix: "CASK4-",
+  icon: "car",
+  testCount: 4,
+  questionsPerTest: 10,
+  passPct: null,
+  // SGI Professional Driver's Handbook 2026-27, pp. 5, 12-13, 89-92 and chapter 7, checked
+  // 2026-12-16. Class 4 paper only, 10 questions. Tigertest assigns 3 on passenger rules, 3 on taxi
+  // and ambulance driving, 2 on inspections and 2 on small buses. No official topic weights or pass
+  // mark confirmed.
+  blueprint: {
+    cask4Passengers: 3,
+    cask4Taxi: 3,
+    cask4Checks: 2,
+    cask4Buses: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5188901, name: "Passenger Rules & Licence Limits", categories: ["cask4Passengers"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 2, id: 5188902, name: "Taxis & Ambulances", categories: ["cask4Taxi"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 3, id: 5188903, name: "Passenger Vehicle Checks", categories: ["cask4Checks"], size: 8, weightLabel: "2 of 10 test questions" },
+    { setNumber: 4, id: 5188904, name: "Driving a Small Bus", categories: ["cask4Buses"], size: 8, weightLabel: "2 of 10 test questions" },
+  ],
+  categoryLabels: {
+    cask4Passengers: "Passenger Rules & Licence Limits",
+    cask4Taxi: "Taxis & Ambulances",
+    cask4Checks: "Passenger Vehicle Checks",
+    cask4Buses: "Driving a Small Bus",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 4 progress and revisit questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on carrying passengers, driving taxis and ambulances, checking vehicles and handling small buses. Missed questions come back for more practice.",
+    testsHeading: "Four Class 4 practice tests · 10 questions each",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Passenger Rules & Licence Limits.",
+      "Try Taxis & Ambulances or take a 10-question test.",
+      "Check your results to find the next topic to practise.",
+      "Go back to any passenger rules or bus turns you missed.",
+      "You've finished the Class 4 sets and tests. Check the other papers on SGI's list.",
+    ],
+    sourceLine: "Original questions based on SGI's 2026-27 handbooks for Saskatchewan drivers. This covers the Class 4 paper only.",
+    analyticsKey: "cask4",
+  },
+};
+// IDs: tests 5188901-5188904, sets 5188901-5188904 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cask1: ExamConfig = {
+  id: "cask1",
+  stateCode: "CASK1",
+  idBase: 7474600,
+  slug: "/saskatchewan-class-1",
+  landingPath: "/saskatchewan-class-1-practice-test",
+  name: "Saskatchewan Class 1 Tractor-Trailer Practice Test",
+  shortName: "Saskatchewan Class 1",
+  examLabel: "SGI Class 1 Test",
+  fullName: "Saskatchewan Class 1 tractor-trailer knowledge test",
+  questionIdPrefix: "CASK1-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 20,
+  passPct: null,
+  // SGI Examinations and Saskatchewan Professional Driver's Handbook 2026-27, pp 2 and 12-13,
+  // checked 2026-12-16. Class 1 Test only, 20 questions. Tigertest uses 5 inspection, 5 handling, 4
+  // load and 6 coupling questions. SGI topic counts and pass threshold unverified. Raw practice
+  // scores.
+  blueprint: {
+    cask1Inspection: 5,
+    cask1Driving: 5,
+    cask1Loads: 4,
+    cask1Coupling: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7474601, name: "Tractor and Trailer Checks", categories: ["cask1Inspection"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 7474602, name: "Turns, Backing and Road Control", categories: ["cask1Driving"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 7474603, name: "Load Distribution and Freight", categories: ["cask1Loads"], size: 16, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 7474604, name: "Coupling and Uncoupling", categories: ["cask1Coupling"], size: 24, weightLabel: "6 of 20 test questions" },
+  ],
+  categoryLabels: {
+    cask1Inspection: "Tractor and Trailer Checks",
+    cask1Driving: "Turns, Backing and Road Control",
+    cask1Loads: "Load Distribution and Freight",
+    cask1Coupling: "Coupling and Uncoupling",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 1 progress and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise each part of driving a tractor-trailer, from checking the rig to backing it into a dock. Missed questions come back for another try.",
+    testsHeading: "Four Class 1 practice tests with a score out of 20",
+    heroSubs: [
+      "Start with Tractor and Trailer Checks, the first of four training sets.",
+      "Pick another set or try a 20-question test.",
+      "Check how you handle turns, loads and the fifth wheel.",
+      "Review the steps you missed before your next practice test.",
+      "You've completed all four sets and tests. Revisit any tricky manoeuvres.",
+    ],
+    sourceLine: "Original practice for the Class 1 paper based on SGI's Saskatchewan Professional Driver's Handbook. Other papers and practical tests are separate.",
+    analyticsKey: "cask1",
+  },
+};
+// IDs: tests 7474601-7474604, sets 7474601-7474604 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cask2: ExamConfig = {
+  id: "cask2",
+  stateCode: "CASK2",
+  idBase: 3712700,
+  slug: "/saskatchewan-class-2",
+  landingPath: "/saskatchewan-class-2-practice-test",
+  name: "Saskatchewan Class 2 Bus Driver Practice Test",
+  shortName: "Saskatchewan Class 2",
+  examLabel: "SGI Class 2 Test",
+  fullName: "Saskatchewan Class 2 bus driver knowledge test",
+  questionIdPrefix: "CASK2-",
+  icon: "bus",
+  testCount: 4,
+  questionsPerTest: 15,
+  passPct: null,
+  // SGI Examinations chart and Saskatchewan Professional Driver's Handbook 2026-27 pp 3, 12-13,
+  // checked 2026-12-16. Class 2 paper only, 15 questions. Editorial mix of 4 on inspection and
+  // reports, 4 on equipment, 3 on road handling and 4 on passengers. No verified SGI weights or
+  // numerical pass mark. Raw practice scores.
+  blueprint: {
+    cask2Inspection: 4,
+    cask2Equipment: 4,
+    cask2Driving: 3,
+    cask2Passengers: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3712701, name: "Inspections and Trip Reports", categories: ["cask2Inspection"], size: 16, weightLabel: "4 of 15 test questions" },
+    { setNumber: 2, id: 3712702, name: "Bus Equipment Checks", categories: ["cask2Equipment"], size: 16, weightLabel: "4 of 15 test questions" },
+    { setNumber: 3, id: 3712703, name: "Turns and Road Space", categories: ["cask2Driving"], size: 12, weightLabel: "3 of 15 test questions" },
+    { setNumber: 4, id: 3712704, name: "Carrying Passengers", categories: ["cask2Passengers"], size: 16, weightLabel: "4 of 15 test questions" },
+  ],
+  categoryLabels: {
+    cask2Inspection: "Inspections and Trip Reports",
+    cask2Equipment: "Bus Equipment Checks",
+    cask2Driving: "Turns and Road Space",
+    cask2Passengers: "Carrying Passengers",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 2 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on bus inspections, equipment, road handling and passenger service. Retry any questions you miss.",
+    testsHeading: "Four Class 2 practice tests with a score out of 15",
+    heroSubs: [
+      "Begin with Inspections and Trip Reports, the first of four sets.",
+      "Keep practising bus checks or try a 15-question test.",
+      "Review how to turn a long bus and pull away from a stop.",
+      "Look back at any passenger rules you missed.",
+      "You've finished the sets and tests. Revisit any topic for more practice.",
+    ],
+    sourceLine: "Original questions based on SGI's professional driver and driver handbooks. This practice covers the Class 2 Test only.",
+    analyticsKey: "cask2",
+  },
+};
+// IDs: tests 3712701-3712704, sets 3712701-3712704 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
 const caskbus: ExamConfig = {
   id: "caskbus",
   stateCode: "CASKBUS",
@@ -39930,7 +40153,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [snhd, casktrailer, caskair, caskbus, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
+export const EXAMS: ExamConfig[] = [snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
   adjuster,
   caribo,
   kcsa,

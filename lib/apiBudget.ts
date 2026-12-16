@@ -34,7 +34,7 @@ export const JOB_BUDGETS_USD: Readonly<Record<string, number>> = {
   'search-gaps': 16,
   // Weekly, fix $8 and verify $3 in a week with tasks.
   'exam-upkeep': 22,
-  // AI answer check (lib/aiAnswers.ts): 25 questions on Mondays, about $1.70 a run.
+  // AI answer check (lib/aiAnswers.ts): monthly, with the same cap for manual reruns.
   'ai-answers': 9,
 };
 

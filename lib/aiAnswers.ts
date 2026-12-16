@@ -1,7 +1,7 @@
 /**
  * AI answer check (docs/claude/seo.md, "AI answer check").
  *
- * Twice a week scripts/ai-answers.ts asks Claude, with web search, the
+ * Once a month scripts/ai-answers.ts asks Claude, with web search, the
  * questions a person asks before picking a practice test site, and records
  * whether the answer names Tigertest, cites a tigertest.io page, or had one in
  * its search results, plus which sites it cited instead. This measures whether

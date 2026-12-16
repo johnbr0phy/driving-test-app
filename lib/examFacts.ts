@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyg82: {
+    answer:
+      "The FDNY G-82 Certificate of Fitness covers handling and dispensing gaseous and liquid carbon dioxide in New York City. The exam focuses on safety and low-pressure beverage dispensing systems. You have 37 minutes for 25 multiple-choice questions and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Exam site", value: "FDNY Headquarters, 9 MetroTech Center, Brooklyn" },
+    ],
+    basedOn: "the FDNY G-82 Notice of Exam and Study Material, revised January 2026 and checked December 2026",
+    source: { name: "FDNY G-82 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf" },
+  },
   fdnyf60: {
     answer:
       "The FDNY F-60 Certificate of Fitness covers fire guards who watch torch operations at New York City construction sites, on roofs and in buildings where the operator holds a citywide permit. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",

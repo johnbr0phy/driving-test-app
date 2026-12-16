@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyg82Gas: "CO2 Hazards & Supervision",
+    fdnyg82Alarms: "Leaks, Alarms & Signs",
+    fdnyg82Systems: "Equipment, Storage & Deliveries",
+    fdnyg82Inspections: "Inspections, Training & Records",
     fdnyf60Permits: "Permits & Pre-Work Checks",
     fdnyf60Hazards: "Hot Work Hazards",
     fdnyf60Watch: "Fire Watch Duties",

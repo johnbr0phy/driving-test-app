@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyg23Mobile: "Carts, Trucks and Commercial Cooking",
+    fdnyg23Events: "Street Fairs and Fryers",
+    fdnyg23Cylinders: "Cylinders and Connections",
+    fdnyg23Fire: "Leaks and Fire Protection",
     fdnyc93Supervision: "Supervision & Solvent Classes",
     fdnyc93Storage: "Storage, Handling & Signs",
     fdnyc93Operation: "Equipment & Spotting",

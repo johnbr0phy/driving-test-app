@@ -1,0 +1,224 @@
+{
+  "id": "fdnyg23",
+  "stateCode": "FDNYG23",
+  "idBase": 3056000,
+  "slug": "/fdny-g23",
+  "landingPath": "/fdny-g23-practice-test",
+  "bankFile": "data/fdny-g23-questions.json",
+  "sourcesDir": "tools/next100/fdnyg23",
+  "name": "FDNY G-23 Mobile Cooking Practice Test",
+  "shortName": "FDNY G-23 Mobile Cooking",
+  "examLabel": "FDNY G-23 Certificate of Fitness exam",
+  "fullName": "FDNY G-23 Certificate of Fitness for Use of LPG or CNG at Outdoor Events and Mobile Cooking",
+  "questionIdPrefix": "FDNYG23-",
+  "icon": "chef",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "blueprintComment": "FDNY G-23 April 2026 study material, checked December 2026. The exam has 25 multiple-choice questions in 38 minutes with a passing score of 70%. FDNY gives no topic weights in the guide. Each of the four practice tests uses this editorial split of 25 questions. Carts, Trucks and Commercial Cooking 6, Street Fairs and Fryers 6, Cylinders and Connections 7, Leaks and Fire Protection 6.",
+  "categories": [
+    {
+      "key": "fdnyg23Mobile",
+      "label": "Carts, Trucks and Commercial Cooking",
+      "perTest": 6,
+      "segment": "MOB"
+    },
+    {
+      "key": "fdnyg23Events",
+      "label": "Street Fairs and Fryers",
+      "perTest": 6,
+      "segment": "EVT"
+    },
+    {
+      "key": "fdnyg23Cylinders",
+      "label": "Cylinders and Connections",
+      "perTest": 7,
+      "segment": "GAS"
+    },
+    {
+      "key": "fdnyg23Fire",
+      "label": "Leaks and Fire Protection",
+      "perTest": 6,
+      "segment": "FIR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Carts, Trucks and Commercial Cooking",
+      "categories": [
+        "fdnyg23Mobile"
+      ]
+    },
+    {
+      "name": "Street Fairs and Fryers",
+      "categories": [
+        "fdnyg23Events"
+      ]
+    },
+    {
+      "name": "Cylinders and Connections",
+      "categories": [
+        "fdnyg23Cylinders"
+      ]
+    },
+    {
+      "name": "Leaks and Fire Protection",
+      "categories": [
+        "fdnyg23Fire"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your G-23 scores and review the cooking safety rules you missed",
+    "trainingSub": "Work through four sets on mobile units, street fairs, cylinders and fire protection. Missed questions come back for another try.",
+    "testsHeading": "G-23 practice tests with 25 questions each and a 70% pass mark",
+    "heroSubs": [
+      "Start with Carts, Trucks and Commercial Cooking, the first of four sets.",
+      "Try the street fair rules next.",
+      "Check the clearances you mix up before your next test.",
+      "Review your misses and finish the remaining G-23 tests.",
+      "All four sets and four tests complete. Review the latest FDNY booklet before exam day."
+    ],
+    "sourceLine": "Original questions based on the FDNY G-23 booklet and NYC fire rules. Tigertest sets the topic mix."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 333,
+    "saturation": 5,
+    "lightness": 39,
+    "comment": "FDNY G-23 Mobile Cooking practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "NYC G-23 practice on mobile food units, street fairs, LPG and CNG cylinders, and cooking fire protection.",
+    "aliases": "fdny g23 g-23 g 23 nyc cof g23 fdny mobile cooking lpg cng food cart food truck street fairs",
+    "searchCases": [
+      [
+        "fdny g23",
+        "US"
+      ],
+      [
+        "g-23 mobile cooking",
+        "US"
+      ],
+      [
+        "fdny g 23",
+        "US"
+      ]
+    ],
+    "group": "Emergency services",
+    "org": "New York City Fire Department (FDNY) G-23 Certificate of Fitness"
+  },
+  "facts": {
+    "answer": "FDNY G-23 covers cooking with liquefied petroleum gas (LPG) or compressed natural gas (CNG) on mobile units and the fuel rules for outdoor events in New York City. The exam has 25 multiple-choice questions, a 38-minute limit and a 70% pass mark.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "25 multiple choice on a touch screen"
+      },
+      {
+        "label": "Time limit",
+        "value": "38 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      },
+      {
+        "label": "Certificate coverage",
+        "value": "The named holder throughout New York City"
+      }
+    ],
+    "basedOn": "the FDNY G-23 certificate page and April 2026 study material, checked December 2026",
+    "source": {
+      "name": "FDNY G-23 Certificate of Fitness",
+      "url": "https://www.nyc.gov/site/fdny/business/all-certifications/cof-g23.page"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY G-23 Mobile Cooking Practice Test 2026 - LPG and CNG",
+    "metaDescription": "Practice FDNY G-23 with 100 original questions on food carts, trucks, street fairs and gas cylinders. Try four 25-question tests with answer explanations.",
+    "description": "Prepare for the New York City G-23 Certificate of Fitness with decisions a vendor makes before opening. Check where to park a food cart, what fuel a street fair allows, how to read a cylinder label and when a fryer needs a baffle.",
+    "keywords": "FDNY G-23 practice test, G23 mobile cooking NYC, food truck LPG certificate of fitness, G-23 street fair prep, FDNY food cart CNG",
+    "subtitle": "Practice mobile cooking and street fair safety with 100 original G-23 questions. Free to start, no account needed.",
+    "featureList": [
+      "100 original FDNY G-23 practice questions",
+      "Four 25-question practice tests",
+      "Four training sets for mobile cooking and outdoor events",
+      "70% practice pass mark",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Review one kind of work at a time. Start with cart and truck clearances, then cover event rules, cylinders and fire protection. Retry missed questions as you go.",
+    "howTest": "Each test draws 25 questions across all four topics. Aim for at least 18 correct. To practice at exam pace, set your own 38-minute timer.",
+    "blueprintHeading": "What each G-23 practice test covers",
+    "blueprintIntro": "FDNY identifies the common chapters and the cooking section in its LPG/CNG booklet. Tigertest chose the question counts below because the booklet gives no official weights by topic.",
+    "studyHeading": "How to study for G-23",
+    "studyTips": [
+      {
+        "title": "Start with the setting",
+        "body": "Decide whether the question describes a pushcart, a motor vehicle, an established kitchen or a street fair booth. Each setting has its own fuel rules."
+      },
+      {
+        "title": "Read the exposure table in pairs",
+        "body": "Compare a subway vent with an entrance. Then compare a blank wall with a building doorway. Write the distance beside each one."
+      },
+      {
+        "title": "Separate the two fryer controls",
+        "body": "Review what regulates normal frying temperature and what shuts off the energy supply if the fat gets too hot."
+      },
+      {
+        "title": "Trace each missed answer to a condition",
+        "body": "When you miss a question about an extinguisher, check whether the equipment was on a cart or truck, in a booth or beside a fryer."
+      }
+    ],
+    "faqHeading": "FDNY G-23 questions and answers",
+    "faqs": [
+      {
+        "q": "How long is the G-23 exam?",
+        "a": "FDNY gives you 38 minutes for 25 multiple-choice questions on a touch screen."
+      },
+      {
+        "q": "How many answers do I need to pass practice?",
+        "a": "The FDNY minimum is 70%. On a 25-question practice test, 17 correct earns 68% and 18 earns 72%, so 18 is the first passing score."
+      },
+      {
+        "q": "Where can I use a G-23 certificate?",
+        "a": "The certificate belongs to the named individual and applies throughout New York City. Individual locations and events can still have permit and fuel restrictions."
+      },
+      {
+        "q": "Does G-23 let me bring CNG to a street fair?",
+        "a": "No. FDNY bars CNG storage, handling and use at street fairs and similar outdoor gatherings. The booklet lists separate CNG requirements for mobile food units elsewhere."
+      },
+      {
+        "q": "Can I consult the LPG/CNG booklet during the exam?",
+        "a": "FDNY says the booklet will be unavailable during the test. Review the tables as well as the text before exam day."
+      },
+      {
+        "q": "Are these FDNY exam questions?",
+        "a": "Tigertest wrote these practice questions independently using the FDNY booklet, Fire Code and rules. The topic counts are a study plan."
+      }
+    ],
+    "ctaHeading": "Try a G-23 cooking safety set",
+    "ctaText": "Start for free with cart and truck rules. No account required.",
+    "currency": "USD",
+    "contentAreas": [
+      {
+        "name": "Carts, Trucks and Commercial Cooking",
+        "weight": "6 of 25 in practice"
+      },
+      {
+        "name": "Street Fairs and Fryers",
+        "weight": "6 of 25 in practice"
+      },
+      {
+        "name": "Cylinders and Connections",
+        "weight": "7 of 25 in practice"
+      },
+      {
+        "name": "Leaks and Fire Protection",
+        "weight": "6 of 25 in practice"
+      }
+    ]
+  }
+}

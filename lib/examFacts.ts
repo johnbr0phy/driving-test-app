@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyg23: {
+    answer:
+      "FDNY G-23 covers cooking with liquefied petroleum gas (LPG) or compressed natural gas (CNG) on mobile units and the fuel rules for outdoor events in New York City. The exam has 25 multiple-choice questions, a 38-minute limit and a 70% pass mark.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice on a touch screen" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Certificate coverage", value: "The named holder throughout New York City" },
+    ],
+    basedOn: "the FDNY G-23 certificate page and April 2026 study material, checked December 2026",
+    source: { name: "FDNY G-23 Certificate of Fitness", url: "https://www.nyc.gov/site/fdny/business/all-certifications/cof-g23.page" },
+  },
   fdnyc93: {
     answer:
       "The FDNY C-93 Certificate of Fitness covers supervision of New York City dry cleaning facilities that use Class II or III solvents in their systems. The exam has 20 multiple-choice questions in 30 minutes. You need at least 70%, or 14 correct answers, to pass.",

@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nextgenube: {
+    answer:
+      "The new US bar exam has three three-hour sections. Each includes 40 standalone questions, two integrated sets and a performance task. Jurisdictions choose their own passing scores.",
+    rows: [
+      { label: "Exam length", value: "9 hours in three sections" },
+      { label: "Standalone questions", value: "40 per section" },
+      { label: "Integrated sets", value: "2 per section" },
+      { label: "Performance tasks", value: "1 per section" },
+      { label: "Passing score", value: "Set by the admitting jurisdiction" },
+    ],
+    basedOn: "the published February 2027 format and the November 2026 content scope, checked December 2026",
+    source: { name: "Bar examination format and scope", url: "https://www.ncbex.org/" },
+  },
   comlex2ce: {
     answer:
       "The Level 2 cognitive exam has 320 questions. It runs in two four-hour sessions, each with four sections of 40. The current passing score is 400 on a standardized scale.",

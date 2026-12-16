@@ -242,6 +242,15 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nextgenubeBus: "Business Associations",
+    nextgenubeCiv: "Civil Procedure",
+    nextgenubeCon: "Constitutional Law",
+    nextgenubeCtr: "Contracts",
+    nextgenubeCrm: "Criminal Law and Procedure",
+    nextgenubeEvd: "Evidence",
+    nextgenubeRpt: "Real Property",
+    nextgenubeTor: "Torts",
+    nextgenubeMix: "Mixed Legal Analysis",
     comlex2cePre: "Prevention and Population Health",
     comlex2ceDev: "Development and Reproductive Health",
     comlex2ceEnd: "Endocrine and Metabolic Disorders",

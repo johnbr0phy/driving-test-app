@@ -1,0 +1,245 @@
+{
+  "id": "carsmill",
+  "stateCode": "CARSMILL",
+  "idBase": "auto",
+  "slug": "/red-seal-millwright",
+  "landingPath": "/red-seal-millwright-practice-test",
+  "bankFile": "data/carsmill-questions.json",
+  "sourcesDir": "tools/next100/carsmill",
+  "name": "Red Seal Industrial Mechanic (Millwright) Practice Test",
+  "shortName": "Red Seal Millwright",
+  "examLabel": "Red Seal Industrial Mechanic (Millwright) exam",
+  "fullName": "Red Seal Industrial Mechanic (Millwright) interprovincial exam",
+  "questionIdPrefix": "RSMILL-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Red Seal Industrial Mechanic (Millwright) exam information, modified 2026-06-03 and checked 2026-12-16. Red Seal still identifies the 2017 RSOS as the basis of its current 135-question exam. Major work activities A to F have 25, 17, 32, 24, 21 and 16 questions. Each shorter 50-question practice set uses the largest remainders, giving 9, 6, 12, 9, 8 and 6.",
+  "categories": [
+    {
+      "key": "millCommon",
+      "label": "Common Occupational Skills",
+      "segment": "COM",
+      "perTest": 9
+    },
+    {
+      "key": "millRigging",
+      "label": "Rigging and Moving",
+      "segment": "RIG",
+      "perTest": 6
+    },
+    {
+      "key": "millTransmission",
+      "label": "Mechanical Power Transmission",
+      "segment": "TRN",
+      "perTest": 12
+    },
+    {
+      "key": "millProcess",
+      "label": "Material Handling and Process Systems",
+      "segment": "PRO",
+      "perTest": 9
+    },
+    {
+      "key": "millFluid",
+      "label": "Fluid Power Systems",
+      "segment": "FLU",
+      "perTest": 8
+    },
+    {
+      "key": "millMaintenance",
+      "label": "Maintenance and Commissioning",
+      "segment": "MNT",
+      "perTest": 6
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Common Skills and Rigging",
+      "categories": [
+        "millCommon",
+        "millRigging"
+      ]
+    },
+    {
+      "name": "Mechanical Power Transmission",
+      "categories": [
+        "millTransmission"
+      ]
+    },
+    {
+      "name": "Material Handling and Process",
+      "categories": [
+        "millProcess"
+      ]
+    },
+    {
+      "name": "Fluid Power and Maintenance",
+      "categories": [
+        "millFluid",
+        "millMaintenance"
+      ]
+    }
+  ],
+  "region": "CA",
+  "nonDriving": true,
+  "copy": {
+    "guestPrompt": "to save your Millwright progress and review the questions you miss",
+    "trainingSub": "Work through four sets covering all six Red Seal work activities. Questions you miss come back for another try.",
+    "testsHeading": "Millwright practice tests · 50 questions each · 70% to pass",
+    "heroSubs": [
+      "Start with Common Skills and Rigging, the first of four training sets.",
+      "Check the explanations for the questions you missed.",
+      "Try a mixed practice test to see which skills need more work.",
+      "Review your lowest-scoring work activity before your next attempt.",
+      "You've completed all four sets and all four practice tests."
+    ],
+    "sourceLine": "Based on the Red Seal exam breakdown and Occupational Standard for Industrial Mechanic (Millwright). Tigertest wrote the practice questions independently."
+  },
+  "theme": {
+    "hue": 250,
+    "saturation": 25,
+    "lightness": 54,
+    "comment": "Tempered steel violet for the Canadian Millwright trade"
+  },
+  "mascot": "caauto",
+  "catalog": {
+    "blurb": "Study for the Red Seal Industrial Mechanic (Millwright) exam with practice on rigging, shaft alignment, conveyors, fluid power and vibration analysis.",
+    "org": "Red Seal Program · Industrial Mechanic (Millwright)",
+    "group": "Canada trades and workplace certificates",
+    "aliases": "millwright red seal millwright",
+    "searchCases": [
+      [
+        "millwright",
+        "CA"
+      ],
+      [
+        "red seal millwright",
+        "CA"
+      ],
+      [
+        "red seal industrial mechanic millwright",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "an industrial mechanic apprenticeship program",
+  "facts": {
+    "answer": "Canada's Red Seal Industrial Mechanic (Millwright) exam has 135 multiple-choice questions across six major work activities. You have four hours to write it and need 70% to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "135 multiple choice, 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "4 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "Red Seal's Industrial Mechanic (Millwright) exam information and Exam Preparation Guide, checked December 2026",
+    "source": {
+      "name": "Red Seal Industrial Mechanic (Millwright) exam information",
+      "url": "https://red-seal.ca/eng/trades/industrialmech/exam-information.shtml"
+    }
+  },
+  "landing": {
+    "title": "Free Red Seal Millwright Practice Test 2026 - Industrial Mechanic",
+    "metaDescription": "Practise for Canada's Red Seal Millwright exam with 200 original questions on rigging, drives, pumps, fluid power and maintenance. Start free.",
+    "description": "Prepare for the Red Seal Industrial Mechanic (Millwright) exam with 200 original questions. Train by topic, then try four shorter tests of 50 questions. Each test samples all six work activities in roughly the same proportions as the 135-question exam.",
+    "keywords": "Red Seal Millwright practice test, industrial mechanic exam Canada, Millwright practice questions, Red Seal Millwright 2026, millwright apprenticeship practice",
+    "currency": "CAD",
+    "subtitle": "Train for the Industrial Mechanic (Millwright) exam with four topic sets and four shorter practice tests. Free to start, no account needed.",
+    "featureList": [
+      "200 original Millwright practice questions",
+      "4 training sets covering all 6 work activities",
+      "4 mixed practice tests of 50 questions",
+      "70% pass mark on each practice test",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Begin with common skills and rigging, then work through drives, process equipment, fluid power and maintenance. Missed questions return so you can try them again.",
+    "howTest": "Each shorter test draws 50 questions from the same bank you used in training. A score of 35 out of 50 meets the 70% practice pass mark.",
+    "blueprintHeading": "How Red Seal divides the 135 questions",
+    "blueprintIntro": "Mechanical power transmission is the largest section, with 32 questions. Each practice test gives it 12 of 50 places. The counts below show the full Red Seal exam.",
+    "contentAreas": [
+      {
+        "name": "A. Common occupational skills",
+        "weight": "25 of 135"
+      },
+      {
+        "name": "B. Rigging, hoisting, lifting and moving",
+        "weight": "17 of 135"
+      },
+      {
+        "name": "C. Mechanical power transmission",
+        "weight": "32 of 135"
+      },
+      {
+        "name": "D. Material handling and process systems",
+        "weight": "24 of 135"
+      },
+      {
+        "name": "E. Fluid power systems",
+        "weight": "21 of 135"
+      },
+      {
+        "name": "F. Maintenance, commissioning and decommissioning",
+        "weight": "16 of 135"
+      }
+    ],
+    "studyHeading": "How to study for the Millwright exam",
+    "studyTips": [
+      {
+        "title": "Trace the drive train",
+        "body": "Sketch the path from the prime mover through the coupling to the driven shaft. For each component, list the signs of wear and what you would measure to confirm a fault."
+      },
+      {
+        "title": "Mark the dimensions on a sketch",
+        "body": "For a sling problem, label the leg length and vertical rise separately. For a cylinder problem, mark the area exposed to pressure on the working side."
+      },
+      {
+        "title": "Compare readings with a baseline",
+        "body": "When a problem gives vibration data, mark the shaft's running frequency and look at which peaks changed. Check which direction each reading came from."
+      },
+      {
+        "title": "Review the closest alternative",
+        "body": "For each missed question, write down which detail ruled out your choice. Try the question again after you finish another topic."
+      }
+    ],
+    "faqHeading": "Red Seal Millwright exam questions",
+    "faqs": [
+      {
+        "q": "How long is the Red Seal Millwright exam?",
+        "a": "You have four hours for 135 multiple-choice questions. Each has four options and one correct answer."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "Red Seal sets the pass mark at 70%. Each question is worth one mark."
+      },
+      {
+        "q": "What kinds of questions should I practise?",
+        "a": "Red Seal assigns 30 to 40 percent to knowledge and recall, 40 to 50 percent to procedures and application, and 20 to 30 percent to critical thinking. Practise choosing a procedure and diagnosing faults as well as recalling trade terms."
+      },
+      {
+        "q": "How much of the exam covers fluid power?",
+        "a": "Fluid power accounts for 21 of the 135 questions. Twelve cover hydraulic systems and nine cover pneumatic and vacuum systems."
+      },
+      {
+        "q": "How do the practice tests compare with the exam?",
+        "a": "Each Tigertest practice test has 50 questions and covers all six major work activities. It gives you a shorter session with the same 70% pass mark. The official exam has 135 questions."
+      },
+      {
+        "q": "Are these official Red Seal questions?",
+        "a": "No. Tigertest wrote original questions using the public exam breakdown, occupational standard and technical references. Tigertest is independent of the Red Seal Program."
+      }
+    ],
+    "ctaHeading": "Ready to practise Millwright skills?",
+    "ctaText": "Start with common skills and rigging for free. No account needed.",
+    "teachClass": "an industrial mechanic apprenticeship class",
+    "teachWhat": "work activities"
+  }
+}

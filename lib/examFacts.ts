@@ -45,6 +45,52 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  carssheet: {
+    answer:
+      "The Red Seal Sheet Metal Worker exam is the interprovincial exam for the trade in Canada. You have four hours to answer 120 multiple-choice questions. Each has four options and one correct answer. The pass mark is 70%.",
+    rows: [
+      { label: "Questions", value: "120 multiple choice, 4 options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the Red Seal Sheet Metal Worker exam information page and the Red Seal Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal Sheet Metal Worker exam information", url: "https://red-seal.ca/eng/trades/sheetmetalwork/exam-information.shtml" },
+  },
+  series57: {
+    answer:
+      "The Series 57 is FINRA's qualification exam for securities traders. You have 1 hour and 45 minutes for 55 multiple-choice questions. FINRA scores 50 of them and sets the passing score at 70.",
+    rows: [
+      { label: "Format", value: "Computer-based, four choices per question" },
+      { label: "Questions", value: "50 scored and 5 unscored" },
+      { label: "Time", value: "105 minutes" },
+      { label: "Passing score", value: "70 on FINRA's equated scale" },
+      { label: "Corequisite", value: "Securities Industry Essentials (SIE) exam" },
+    ],
+    basedOn: "FINRA's Series 57 exam page and 2024 content outline, checked in December 2026",
+    source: { name: "FINRA Series 57 Securities Trader Representative Exam", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series57" },
+  },
+  nswboat: {
+    answer:
+      "The NSW General Boat Licence Knowledge Test has 50 multiple-choice questions. You must get all 20 correct in one section and at least 24 of 30 in the other. You also need practical boating experience for the licence.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Section targets", value: "20 out of 20 and at least 24 out of 30" },
+      { label: "Where", value: "Service NSW or an Authorised Training Provider" },
+    ],
+    basedOn: "Transport for NSW Boating Handbook and knowledge test guidance, checked December 2026",
+    source: { name: "NSW Government, Practise and book knowledge tests", url: "https://www.nsw.gov.au/driving-boating-and-transport/maritime-licences/boat-and-pwc-licences/knowledge-and-practice-tests" },
+  },
+  carsmill: {
+    answer:
+      "Canada's Red Seal Industrial Mechanic (Millwright) exam has 135 multiple-choice questions across six major work activities. You have four hours to write it and need 70% to pass.",
+    rows: [
+      { label: "Questions", value: "135 multiple choice, 4 options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "Red Seal's Industrial Mechanic (Millwright) exam information and Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal Industrial Mechanic (Millwright) exam information", url: "https://red-seal.ca/eng/trades/industrialmech/exam-information.shtml" },
+  },
   series26: {
     answer:
       "FINRA Series 26 tests how principals supervise sales of investment company and variable contract products. Candidates get 2 hours and 45 minutes for 110 scored questions and 10 unscored questions. FINRA sets the passing score at 70%.",

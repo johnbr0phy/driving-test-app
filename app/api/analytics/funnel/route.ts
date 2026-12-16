@@ -5,7 +5,7 @@ import { isInternalEmail } from '@/lib/internal';
 import { regionFromCountry } from '@/lib/region';
 import { isBotRequest } from '@/lib/botUserAgent';
 import { landingKey, normalizeLanding } from '@/lib/funnelLanding';
-import { isLayoutGroup, LANDING_LAYOUT_DOC } from '@/lib/landingLayoutTest';
+import { isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC } from '@/lib/landingLayoutTest';
 import { CONSENT_COOKIE } from '@/lib/privacyRegion';
 
 // Visitor funnel aggregate (see lib/funnel.ts). One counter per step, total
@@ -58,8 +58,20 @@ export async function POST(request: NextRequest) {
       if ((layoutOnly || step === 'answered') && body.card === true) counts.card = inc;
       if (layoutOnly && (body.answered === true || body.card === true)) counts.answered = inc;
       if (layoutOnly && body.dashboard === true) counts.dashboard = inc;
-      await db.doc(LANDING_LAYOUT_DOC).set({ groups: { [body.layout]: counts } }, { merge: true })
-        .catch((error) => console.error('Error tracking landing comparison:', error));
+      const original = { groups: { [body.layout]: counts } };
+      try {
+        if (layoutOnly && body.activity === true) {
+          // Both denominators advance together. Old clients still contribute to the original one.
+          const batch = db.batch();
+          batch.set(db.doc(LANDING_LAYOUT_DOC), original, { merge: true });
+          batch.set(db.doc(LANDING_ACTIVITY_DOC), { groups: { [body.layout]: { shown: inc } } }, { merge: true });
+          await batch.commit();
+        } else {
+          await db.doc(LANDING_LAYOUT_DOC).set(original, { merge: true });
+        }
+      } catch (error) {
+        console.error('Error tracking landing comparison:', error);
+      }
     }
     if (layoutOnly) return NextResponse.json({ ok: true });
 

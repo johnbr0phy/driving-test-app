@@ -7,7 +7,11 @@ import { auth } from "@/lib/firebase";
 import { getAccountDoc } from "@/lib/accountLoad";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
 import { checkoutHttpFailure, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
-import { checkoutAttribution } from "@/lib/funnel";
+import { checkoutAttribution, layoutActivityExposure } from "@/lib/funnel";
+import { getBrowserId } from "@/lib/enrollment";
+import { isNativeApp } from "@/lib/native-app";
+import { childPreviewContext } from "@/lib/paywallPreviewContext";
+import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 
 export interface CheckoutOptions {
   location: string;
@@ -16,6 +20,17 @@ export interface CheckoutOptions {
   feature?: string;
   itemId?: string;
   originExamId?: string;
+}
+
+function landingCheckoutExposure(opts: CheckoutOptions) {
+  try {
+    const exposure = layoutActivityExposure();
+    const { pathname, search } = window.location;
+    if (!exposure || !checkoutMeasurementAllowed(pathname, auth.currentUser?.email) || isNativeApp() ||
+        childPreviewContext(pathname, search, opts.originExamId) || childPreviewContext(opts.returnPath ?? "")) return;
+    const browserId = getBrowserId();
+    if (browserId) return { group: exposure.group, at: exposure.at, browserId };
+  } catch { /* Optional attribution must never stop a checkout. */ }
 }
 
 /** Both payment interfaces use the same identity, return path, price and attribution. */
@@ -29,6 +44,7 @@ function requestSession(opts: CheckoutOptions, token: string | null, email: stri
       returnUrl: window.location.origin,
       ...checkoutAttribution(),
       ...priceCheckoutFields(opts.originExamId),
+      landingExposure: landingCheckoutExposure(opts),
       ...(opts.returnPath ? { returnPath: opts.returnPath } : {}),
       location: opts.location,
       ...(wallet && { checkoutMode: "wallet" }),

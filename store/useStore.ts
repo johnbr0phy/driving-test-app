@@ -757,7 +757,12 @@ export const useStore = create<AppState>()(
         // Answers were counted as they were given (setAnswer); count the rest
         // (skipped questions) now so a finished test still totals its length.
         const alreadyCounted = Object.values(get().currentTests[testId]?.answers ?? {}).filter(Boolean).length;
-        trackQuestionsAnswered(Math.max(0, questions.length - alreadyCounted), examAnalyticsKey(getExamForTestId(testId)));
+        // The landing comparison counts only actual answers, including any first saved on submit.
+        trackQuestionsAnswered(
+          Math.max(0, questions.length - alreadyCounted),
+          examAnalyticsKey(getExamForTestId(testId)),
+          Math.max(0, userAnswers.filter(a => a.userAnswer).length - alreadyCounted),
+        );
 
         // Clear current test
         get().clearCurrentTest(testId);

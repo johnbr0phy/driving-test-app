@@ -7,11 +7,11 @@ const { checkoutDeviceFor, checkoutItemId, checkoutExamId } = require('../lib/ch
 
 const auth = {};
 const originalLoad = Module._load;
-let startCheckout, prepareWalletCheckout, trackPaywallDismissed, paywall;
+let startCheckout, prepareWalletCheckout, trackPaywallDismissed, paywall, landingExposure;
 try {
   Module._load = function(request, parent, main) {
     if (request === '@/lib/firebase') return { auth };
-    if (request === '@/lib/funnel') return { checkoutAttribution: () => ({}) };
+    if (request === '@/lib/funnel') return { checkoutAttribution: () => ({}), layoutActivityExposure: () => landingExposure };
     if (request === '@/lib/enrollment') return { getBrowserId: () => 'example-browser-42' };
     return originalLoad.call(this, request, parent, main);
   };
@@ -25,6 +25,7 @@ const mobileUA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWe
 let events, requests, storage, response;
 beforeEach(() => {
   events = []; requests = []; storage = new Map();
+  landingExposure = undefined;
   auth.authStateReady = async () => {};
   auth.currentUser = null;
   global.window = { location: { hostname: 'www.tigertest.io', pathname: '/rbt/dashboard', origin: 'https://www.tigertest.io' },
@@ -52,6 +53,7 @@ test('preserves the tapped RBT step and feature on dismissal, click and successf
   assert.equal(events[2].params.value, undefined, 'a missing session total must not become a $9.99 checkout');
   assert.equal(requests[0].checkoutItem, opts.itemId);
   assert.equal(requests[0].checkoutDevice, 'mobile');
+  assert.equal(requests[0].landingExposure, undefined);
   assert.equal(window.location.href, 'https://checkout.stripe.test/');
 });
 
@@ -96,6 +98,7 @@ test('reports bounded failure reasons and only one click per attempt', async t =
 });
 
 test('ineligible browsers still buy without sending checkout analytics or metadata', async () => {
+  landingExposure = { group: 'b_mobile', at: Date.now() };
   for (const block of [
     () => { document.cookie = 'tt-cc=DE'; },
     () => { document.cookie = ''; },
@@ -112,8 +115,23 @@ test('ineligible browsers still buy without sending checkout analytics or metada
     assert.equal(events.length, 0);
     assert.ok(!('checkoutDevice' in requests.at(-1)));
     assert.ok(!('checkoutItem' in requests.at(-1)));
+    assert.ok(!('landingExposure' in requests.at(-1)));
     assert.equal(window.location.href, 'https://checkout.stripe.test/');
   }
+});
+
+test('an upgrade from a child exam or unreadable landing data never blocks checkout or links the layout', async () => {
+  landingExposure = { group: 'b_mobile', at: Date.now() };
+  window.location.pathname = '/upgrade';
+  window.location.search = '?redirect=%2Fks2-sats%2Fdashboard';
+  await startCheckout(opts);
+  window.location.search = '';
+  await startCheckout({ ...opts, originExamId: 'ks2' });
+  await startCheckout({ ...opts, returnPath: '/times-tables/dashboard' });
+  landingExposure = { get group() { throw Error('unavailable'); } };
+  await startCheckout(opts);
+  assert.equal(requests.length, 4);
+  assert.ok(requests.every(body => !('landingExposure' in body)));
 });
 
 test('signed-in token and successful navigation survive an analytics exception', async () => {
@@ -350,6 +368,7 @@ test('unavailable wallet and invalid wallet returns do not redirect, alert or re
 });
 
 test('wallet and hosted checkout use the same quoted US offer, and a stale wallet cannot confirm after consent changes', async () => {
+  landingExposure = { group: 'a_desktop', at: Date.now() };
   const { loadPremiumPrice, recordVisiblePrice } = require('../lib/localPrice.ts');
   const testId = 'usPriceSplit2';
   const offer = { currency: 'usd', amount: 16.99 };
@@ -388,11 +407,15 @@ test('wallet and hosted checkout use the same quoted US offer, and a stale walle
   for (const body of requests) {
     assert.deepEqual(body.displayedPrice, offer);
     assert.deepEqual(body.priceOffer, { test: testId, browserId: 'example-browser-42' });
+    assert.deepEqual(body.landingExposure, { ...landingExposure, browserId: 'example-browser-42' });
   }
+  assert.ok(!JSON.stringify(events).includes('example-browser-42'));
+  assert.ok(!JSON.stringify(events).includes(landingExposure.group));
   document.cookie = 'tt-cc=US; tt-consent=denied';
   assert.equal(wallet.isCurrentOffer(), false);
   const replacement = await prepareWalletCheckout(opts);
   assert.deepEqual(replacement.quote, { currency: 'usd', minorUnitsAmount: 999 });
   assert.equal(requests[2].priceOffer, undefined);
+  assert.equal(requests[2].landingExposure, undefined);
   assert.deepEqual(requests[2].displayedPrice, { currency: 'usd', amount: 9.99 });
 });

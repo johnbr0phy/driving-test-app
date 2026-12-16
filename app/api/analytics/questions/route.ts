@@ -7,6 +7,8 @@ import { isInternalEmail } from '@/lib/internal';
 import { grantAnswers, requestIp } from '@/lib/server/answerRateLimit';
 import { BROWSER_ID_RE, recordAnswerActivity } from '@/lib/server/weeklyActiveLearners';
 import { isBotRequest } from '@/lib/botUserAgent';
+import { isLayoutGroup, LANDING_ACTIVITY_DOC } from '@/lib/landingLayoutTest';
+import { CONSENT_COOKIE } from '@/lib/privacyRegion';
 import { visitorCountry } from '@/lib/server/visitorCountry';
 import { advanceMillionth, handleMillionthWin } from '@/lib/server/millionth';
 
@@ -93,6 +95,13 @@ export async function POST(request: NextRequest) {
       } catch {
         uid = null;
       }
+    }
+    // Only the eligible portion of this batch, never more than the granted total.
+    const layoutQuestions = Math.min(toCount(body.layoutQuestions), count);
+    if (layoutQuestions && isLayoutGroup(body.layout) && !internal && request.cookies.get(CONSENT_COOKIE)?.value !== 'denied') {
+      await db.doc(LANDING_ACTIVITY_DOC).set({
+        groups: { [body.layout]: { questions: FieldValue.increment(layoutQuestions) } },
+      }, { merge: true }).catch(err => console.error('Error counting landing answers:', err));
     }
     // Signed-in clients now send their token on every batch (for the
     // millionth question) and say whether to record the learner with `wal`.

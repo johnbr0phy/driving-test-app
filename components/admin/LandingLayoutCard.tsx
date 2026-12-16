@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { CARD, ROW, STICKY_COL, TableScroll } from "@/components/admin/AdminTabParts";
-import { LAYOUT_SCREENS, type LayoutArm, type LayoutReport, type LayoutScreen, type LayoutTotals } from "@/lib/landingLayoutTest";
+import { LAYOUT_SCREENS, type LayoutActivity, type LayoutArm, type LayoutReport, type LayoutScreen, type LayoutTotals } from "@/lib/landingLayoutTest";
 
 type Screen = "all" | LayoutScreen;
 type Metric = Exclude<keyof LayoutTotals, "shown">;
@@ -12,27 +12,71 @@ const metrics: [Metric, string][] = [
   ["dashboard", "Reached a dashboard"],
   ["signup", "Created an account"],
 ];
-const cell = "py-2 pl-4 text-right tabular-nums whitespace-nowrap";
+const cell = "py-2 pl-1.5 sm:pl-4 text-right tabular-nums sm:whitespace-nowrap";
 
 function totals(report: LayoutReport, arm: LayoutArm, screen: Screen) {
   const sum: LayoutTotals = { shown: 0, card: 0, answered: 0, dashboard: 0, signup: 0 };
+  const activity: LayoutActivity = { shown: 0, questions: 0, premium: 0 };
   for (const size of LAYOUT_SCREENS) {
     if (screen !== "all" && screen !== size) continue;
     const group = report.groups[`${arm}_${size}`];
     sum.shown += group?.shown ?? 0;
     for (const [metric] of metrics) sum[metric] += group?.[metric] ?? 0;
+    // The experiment predates activity tracking. Only use browsers observed for these outcomes.
+    const tracked = report.activity?.groups[`${arm}_${size}`];
+    activity.shown += tracked?.shown ?? 0;
+    activity.questions += tracked?.questions ?? 0;
+    activity.premium += tracked?.premium ?? 0;
   }
-  return sum;
+  return { ...sum, activity };
 }
 
-const points = (x: number) => `${x > 0 ? "+" : ""}${(100 * x).toFixed(1)}`;
-const rate = (k: number, n: number) => n ? `${k.toLocaleString()} (${(100 * k / n).toFixed(1)}%)` : "Pending";
+const count = (n: number) => n.toLocaleString("en-US");
+const rate = (k: number, n: number, digits = 1) => n ? `${count(k)} (${(100 * k / n).toFixed(digits)}%)` : "Pending";
+const average = (group: LayoutActivity) => group.shown ? (group.questions / group.shown).toFixed(2) : "Pending";
+
+function difference(a: number, b: number, digits: number, unit = "") {
+  const rounded = Number((b - a).toFixed(digits));
+  return `${rounded > 0 ? "+" : ""}${rounded.toFixed(digits)}${unit}`;
+}
+
+function row(label: string, a: string, b: string, change = "", primary = false) {
+  return (
+    <tr key={label} className={`${ROW} ${primary ? "font-semibold" : ""}`}>
+      <th scope="row" className={`text-left py-2 pr-1 sm:pr-2 ${primary ? "font-semibold" : "font-normal"} ${STICKY_COL}`}>{label}</th>
+      <td className={cell}>{a}</td>
+      <td className={cell}>{b}</td>
+      <td className={`${cell} whitespace-nowrap`}>{change}</td>
+    </tr>
+  );
+}
+
+function ComparisonTable({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <TableScroll className="mt-2">
+      <table className="w-full text-[13px] sm:text-sm" aria-label={label}>
+        <thead>
+          <tr className={`${ROW} text-xs text-gray-500 dark:text-gray-400`}>
+            <th scope="col" className={`w-[34%] text-left font-medium ${STICKY_COL}`}>Outcome</th>
+            <th scope="col" className={`${cell} w-[22%]`}>A<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">Start</span></th>
+            <th scope="col" className={`${cell} w-[22%]`}>B<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">Question</span></th>
+            <th scope="col" className={`${cell} whitespace-nowrap`}>B minus A</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-gray-100 dark:divide-gray-800">{children}</tbody>
+      </table>
+    </TableScroll>
+  );
+}
 
 export function LandingLayoutCard({ report }: { report: LayoutReport }) {
   const [screen, setScreen] = useState<Screen>("all");
   const a = totals(report, "a", screen);
   const b = totals(report, "b", screen);
   const both = a.shown > 0 && b.shown > 0;
+  const trackedA = a.activity;
+  const trackedB = b.activity;
+  const bothTracked = trackedA.shown > 0 && trackedB.shown > 0;
   return (
     <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-900 dark:text-gray-50`}>
       <h2 className="text-base font-semibold">Does leading with the question get more first answers?</h2>
@@ -49,38 +93,37 @@ export function LandingLayoutCard({ report }: { report: LayoutReport }) {
           </button>
         ))}
       </div>
-      <TableScroll className="mt-2">
-        <table className="w-full">
-          <thead>
-            <tr className="text-xs text-gray-500 dark:text-gray-400">
-              <th className={`text-left font-medium ${STICKY_COL}`}>Outcome</th>
-              <th className={cell}>A · Start</th>
-              <th className={cell}>B · Question</th>
-              <th className={cell}>B minus A</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
-            <tr className={ROW}>
-              <th scope="row" className={`text-left font-normal pr-2 ${STICKY_COL}`}>Browsers</th>
-              <td className={cell}>{a.shown.toLocaleString()}</td>
-              <td className={cell}>{b.shown.toLocaleString()}</td>
-              <td />
-            </tr>
-            {metrics.map(([key, label]) => (
-              <tr key={key} className={`${ROW} ${key === "card" ? "font-semibold" : ""}`}>
-                <th scope="row" className={`text-left font-[inherit] pr-2 ${STICKY_COL}`}>{label}</th>
-                <td className={cell}>{rate(a[key], a.shown)}</td>
-                <td className={cell}>{rate(b[key], b.shown)}</td>
-                <td className={cell}>{both ? `${points(b[key] / b.shown - a[key] / a.shown)} pp` : "Pending"}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </TableScroll>
+      <ComparisonTable label="Landing page results">
+        {row("Browsers", count(a.shown), count(b.shown))}
+        {metrics.map(([key, label]) => row(label, rate(a[key], a.shown), rate(b[key], b.shown),
+          both ? difference(100 * a[key] / a.shown, 100 * b[key] / b.shown, 1, " pp") : "Pending", key === "card"))}
+      </ComparisonTable>
       <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
-        The primary measure is a first answer on the original landing card. All rates use exposed browsers.
-        Outcomes count for 24 hours, so recent visits are still accumulating outcomes. Differences are in percentage points.
-        Mobile means a screen up to 840 pixels wide at the first visit.
+        The primary measure is a first answer on the original landing card. Mobile means a screen up to 840 pixels wide at the first visit.
+      </p>
+      <h3 className="mt-4 border-t border-gray-200 dark:border-gray-800 pt-4 font-semibold">Practice and Premium</h3>
+      <p className="mt-1 text-gray-600 dark:text-gray-300">
+        {report.activity?.since
+          ? <>New browsers since <time dateTime={report.activity.since} className="whitespace-nowrap">{report.activity.since.slice(0, 16).replace("T", " ")} UTC</time>.</>
+          : "Waiting for the first eligible browser."}
+      </p>
+      <ComparisonTable label="Practice and Premium">
+        {row("Browsers tracked", count(trackedA.shown), count(trackedB.shown))}
+        {row("Avg questions answered", average(trackedA), average(trackedB), bothTracked
+          ? difference(trackedA.questions / trackedA.shown, trackedB.questions / trackedB.shown, 2) : "Pending")}
+        {row("Total questions answered", trackedA.shown ? count(trackedA.questions) : "Pending",
+          trackedB.shown ? count(trackedB.questions) : "Pending")}
+        {row("Premium buyers", rate(trackedA.premium, trackedA.shown, 2), rate(trackedB.premium, trackedB.shown, 2), bothTracked
+          ? difference(100 * trackedA.premium / trackedA.shown, 100 * trackedB.premium / trackedB.shown, 2, " pp") : "Pending")}
+      </ComparisonTable>
+      <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
+        Averages include browsers with zero answers. Skipped questions do not count.
+        Premium is a one-time purchase. We count each paying browser once when checkout tracking is allowed.
+        We exclude gifts and fully refunded orders.
+      </p>
+      <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
+        Both tables track the first 24 hours on the same browser. Recent visits are still in progress.
+        Rate differences are in percentage points (pp).
       </p>
     </div>
   );

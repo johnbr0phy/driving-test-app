@@ -8,6 +8,7 @@ import { checkoutDimensions } from '@/lib/server/checkoutDimensions';
 import { isInternalEmail } from '@/lib/internal';
 import { isCohortPaywallTest } from '@/lib/paywallPreviewTestIds';
 import { PRICE_TESTS } from '@/lib/server/usPremiumPrice';
+import { LANDING_CHECKOUTS, LANDING_PREMIUM_TEST } from '@/lib/server/landingPremium';
 import { paywallPurchaseFields } from '@/lib/server/paywallExperiment';
 import { purchaseExam } from '@/lib/purchaseAttribution';
 import { fulfillGift, isGiftSession } from '@/lib/server/gifts';
@@ -232,6 +233,11 @@ export async function POST(request: NextRequest) {
         const priceTest = session.metadata?.priceTest;
         const measuredPrice = (priceTest === PRICE_TESTS.baseline || priceTest === PRICE_TESTS.split)
           && session.livemode !== false && !isInternalEmail(buyerEmail);
+        // Recovery can omit the original metadata. Only include such a
+        // session when its original checkout has an eligible link.
+        const measuredLanding = session.livemode !== false && !isInternalEmail(buyerEmail) &&
+          (session.metadata?.landingTest === LANDING_PREMIUM_TEST ||
+            (session.recovered_from && (await tx.get(adminDb.collection(LANDING_CHECKOUTS).doc(session.recovered_from))).exists));
         const version = session.metadata?.paywallPreviewTest;
         const markedTest = isCohortPaywallTest(version) ? version : undefined;
         const attribution = (markedTest || session.recovered_from) && session.livemode !== false && !isInternalEmail(buyerEmail)
@@ -250,6 +256,11 @@ export async function POST(request: NextRequest) {
         ...pendingRefund,
         email: buyerEmail,
         ...attribution,
+        ...(measuredLanding && {
+          landingTest: LANDING_PREMIUM_TEST,
+          landingCheckoutId: session.recovered_from ?? session.id,
+          landingPaidAt: new Date(event.created * 1000).toISOString(),
+        }),
         ...(measuredPrice && {
           priceTest,
           priceCheckoutId: session.recovered_from ?? session.id,

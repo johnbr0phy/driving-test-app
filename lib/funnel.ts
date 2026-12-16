@@ -3,7 +3,7 @@ import { isInternalBrowser } from "@/lib/internal";
 import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 import { isBotUserAgent, isCrawlerBrowser } from "@/lib/botUserAgent";
 import { inClassOnThisBrowser, isChildPath } from "@/lib/privacyRegion";
-import { isLayoutGroup, layoutPreview, type LayoutArm, type LayoutGroup } from "@/lib/landingLayoutTest";
+import { isLayoutGroup, layoutPreview, LAYOUT_WINDOW_MS, type LayoutArm, type LayoutGroup } from "@/lib/landingLayoutTest";
 
 // ─── Visitor funnel ──────────────────────────────────────────────────────────
 // The account funnel on the /admin Growth tab starts at "Created an account", so it can't
@@ -192,19 +192,47 @@ export function trackFunnelSignup() {
 // Anonymous layout comparison. No identifier, question, path or grade is
 // attached to its counters. Like the rest of this funnel, opt-outs never count.
 const LAYOUT_SEEN = "tigertest-answer-first-1:seen";
-const DAY = 24 * 60 * 60 * 1000;
+type Exposure = { group: LayoutGroup; at: number };
+export type LayoutAnswerExposure = Exposure & { ready?: Promise<void> };
+let restoring: LayoutAnswerExposure | undefined;
 
 function layoutEligible() {
   return !isInternalBrowser(auth.currentUser?.email) && !isBotUserAgent(navigator.userAgent) &&
     !layoutPreview() && !isChildPath(location.pathname) && !inClassOnThisBrowser(true);
 }
 
-function layoutOutcome(): LayoutGroup | undefined {
+function layoutExposure(): (Exposure & { activity?: boolean }) | undefined {
   try {
     const seen = JSON.parse(localStorage.getItem(LAYOUT_SEEN) || "null");
-    const age = Date.now() - seen?.at;
-    if (isLayoutGroup(seen?.group) && age >= 0 && age < DAY && layoutEligible()) return seen.group;
+    if (isLayoutGroup(seen?.group) && Number.isSafeInteger(seen.at) && layoutEligible()) return seen;
   } catch { /* No assignment or storage blocked. */ }
+}
+
+function layoutOutcome() {
+  const seen = layoutExposure();
+  const now = Date.now();
+  if (seen && now >= seen.at && now < seen.at + LAYOUT_WINDOW_MS) return seen;
+}
+
+/** An older impression can still earn its original outcomes, but has no volume denominator. */
+export function layoutActivityExposure(): Exposure | undefined {
+  const seen = layoutOutcome();
+  if (seen?.activity === true) return { group: seen.group, at: seen.at };
+}
+
+// Check the clock on each answer. A tab may flush a minute later, after the cutoff.
+export function layoutForAnswers(): LayoutAnswerExposure | undefined {
+  if (!restoring) return layoutActivityExposure();
+  try {
+    const now = Date.now();
+    if (!auth.currentUser && now >= restoring.at && now < restoring.at + LAYOUT_WINDOW_MS && layoutEligible()) return restoring;
+  } catch { /* Storage may have become unavailable. */ }
+}
+
+/** Recheck the original enrollment and consent immediately before sending a batch. */
+export function canSendLayoutAnswers(exposure: Exposure) {
+  const seen = layoutExposure();
+  return seen?.activity === true && seen.group === exposure.group && seen.at === exposure.at;
 }
 
 // Count the first eligible landing whether or not the visitor scrolls far
@@ -212,7 +240,7 @@ function layoutOutcome(): LayoutGroup | undefined {
 // would throw away the very difference the experiment is trying to measure.
 export function beginLandingComparison(arm: LayoutArm, loading: boolean) {
   try {
-    if (!layoutEligible() || auth.currentUser || localStorage.getItem(LAYOUT_SEEN) ||
+    if (!layoutEligible() || auth.currentUser || restoring || localStorage.getItem(LAYOUT_SEEN) ||
         hasFlag("answered") || hasFlag("dashboard") || hasFlag("signup")) return;
     const group: LayoutGroup = `${arm}_${window.matchMedia("(max-width: 840px)").matches ? "mobile" : "desktop"}`;
     const at = Date.now();
@@ -222,29 +250,33 @@ export function beginLandingComparison(arm: LayoutArm, loading: boolean) {
       // A tap may precede Firebase readiness. Fold those early steps into
       // this impression only after confirming it belongs to a signed-out guest.
       if (auth.currentUser || !layoutEligible() || localStorage.getItem(LAYOUT_SEEN)) return;
-      localStorage.setItem(LAYOUT_SEEN, JSON.stringify({ group, at }));
+      localStorage.setItem(LAYOUT_SEEN, JSON.stringify({ group, at, activity: true }));
       enrolled = true;
-      void post({ step: "layout_shown", layout: group, card: answeredHere,
+      void post({ step: "layout_shown", layout: group, activity: true, card: answeredHere,
         answered: hasFlag("answered"), dashboard: hasFlag("dashboard") });
     };
-    if (loading) void auth.authStateReady().then(enroll).catch(() => {});
-    else enroll();
+    if (loading) {
+      const ready = auth.authStateReady().then(() => {
+        try { enroll(); } finally { restoring = undefined; }
+      }).catch(() => { restoring = undefined; });
+      restoring = { group, at, ready };
+    } else enroll();
     return () => {
       if (answeredHere || auth.currentUser || hasFlag("answered")) return;
       answeredHere = true;
       // Send card and first-answer credit together. The normal store call
       // to trackFunnelStep immediately afterwards sees the same dedupe flag.
-      if (enrolled && layoutOutcome() === group) trackFunnelStep("answered", true);
+      if (enrolled && layoutOutcome()?.group === group) trackFunnelStep("answered", true);
     };
   } catch { /* Unavailable storage must never stop practice. */ }
 }
 
 type PostBody = { step: FunnelStep; card?: boolean; visitDay?: string; triedFirst?: boolean; source?: VisitSource; deep?: boolean; landing?: string }
-  | { step: "layout_shown"; layout: LayoutGroup; card?: boolean; answered?: boolean; dashboard?: boolean };
+  | { step: "layout_shown"; layout: LayoutGroup; activity: true; card?: boolean; answered?: boolean; dashboard?: boolean };
 
 async function post(body: PostBody) {
   try {
-    const layout = body.step === "answered" || body.step === "dashboard" || body.step === "signup" ? layoutOutcome() : undefined;
+    const layout = body.step === "answered" || body.step === "dashboard" || body.step === "signup" ? layoutOutcome()?.group : undefined;
     const headers: Record<string, string> = { "Content-Type": "application/json" };
     const user = auth.currentUser;
     if (body.step === "signup" && user) {

@@ -1,7 +1,7 @@
 import { auth } from "@/lib/firebase";
 import { DMV_ANALYTICS_KEY, type ExamAnalyticsKey } from "@/lib/exams";
 import { getBrowserId, trackEnrollment } from "@/lib/enrollment";
-import { trackFunnelStep } from "@/lib/funnel";
+import { canSendLayoutAnswers, layoutForAnswers, trackFunnelStep, type LayoutAnswerExposure } from "@/lib/funnel";
 import { isInternalBrowser } from "@/lib/internal";
 import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 import { checkoutDeviceFor, checkoutExamId, checkoutItemId, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
@@ -161,6 +161,13 @@ function notePaywallDay(state: "guest" | "signedIn"): { newBrowserToday?: true; 
 // request (Dec 2026, see lib/dailyRankClient.ts).
 const ANSWER_FLUSH_MS = 60_000;
 const pendingByExam: Record<string, number> = {};
+type LayoutAnswers = LayoutAnswerExposure & { count: number };
+let pendingLayout: LayoutAnswers | undefined;
+
+function queueLayoutAnswers(batch: LayoutAnswers) {
+  if (pendingLayout?.at === batch.at && pendingLayout.group === batch.group) pendingLayout.count += batch.count;
+  else pendingLayout = batch;
+}
 let answerFlushTimer: ReturnType<typeof setTimeout> | null = null;
 
 // One learner report per identity per UTC day. Later flushes still send the
@@ -185,11 +192,13 @@ function markWalSent(id: string, day: string) {
 }
 
 // examKey: a v1 analytics key, or a v2 exam id (sat, act...) from useV2Store.
-export function trackQuestionsAnswered(count = 1, examKey: ExamAnalyticsKey | string = DMV_ANALYTICS_KEY) {
+export function trackQuestionsAnswered(count = 1, examKey: ExamAnalyticsKey | string = DMV_ANALYTICS_KEY, answered = count) {
   if (count <= 0 || isInternalBrowser(auth.currentUser?.email)) return;
   trackFunnelStep("answered");
   trackEnrollment(examKey);
   pendingByExam[examKey] = (pendingByExam[examKey] || 0) + count;
+  const exposure = answered > 0 && layoutForAnswers();
+  if (exposure) queueLayoutAnswers({ ...exposure, count: answered });
   if (!answerFlushTimer) {
     answerFlushTimer = setTimeout(() => void flushAnsweredQuestions(), ANSWER_FLUSH_MS);
   }
@@ -201,6 +210,8 @@ async function flushAnsweredQuestions() {
     answerFlushTimer = null;
   }
   const byExam = { ...pendingByExam };
+  const layout = pendingLayout;
+  pendingLayout = undefined;
   for (const key of Object.keys(pendingByExam)) delete pendingByExam[key];
   const count = Object.values(byExam).reduce((a, b) => a + b, 0);
   if (count <= 0) return;
@@ -220,12 +231,16 @@ async function flushAnsweredQuestions() {
         // Record the browser id. The server treats a missing token as logged out.
       }
     }
+    // An immediate tap can precede auth restoration. Confirm the guest before
+    // attributing its answers through the same capped batch as later practice.
+    if (layout?.ready) await layout.ready;
     const res = await fetch("/api/analytics/questions", {
       method: "POST",
       headers,
       body: JSON.stringify({
         count,
         byExam,
+        ...(layout && canSendLayoutAnswers(layout) && { layout: layout.group, layoutQuestions: layout.count }),
         ...(reportLearner && browserId ? { browserId } : {}),
         wal: reportLearner,
       }),
@@ -237,6 +252,7 @@ async function flushAnsweredQuestions() {
     }
   } catch {
     // Re-queue so the counts ride along with the next flush.
+    if (layout && canSendLayoutAnswers(layout)) queueLayoutAnswers(layout);
     for (const [key, n] of Object.entries(byExam)) {
       pendingByExam[key] = (pendingByExam[key] || 0) + n;
     }

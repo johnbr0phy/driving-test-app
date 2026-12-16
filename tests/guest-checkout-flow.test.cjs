@@ -18,8 +18,16 @@ const docRef = key => ({
 const db = {
   collection: name => ({
     doc: id => docRef(`${name}/${id}`),
-    where: (field, _op, value) => ({ limit: () => ({ get: async () => ({ docs: [...rows].filter(([k, v]) => k.startsWith(`${name}/`) && v[field] === value).map(([k, v]) => ({ id: k.slice(name.length + 1), data: () => v })) }) }) }),
+    where: (field, _op, value) => {
+      const get = async () => {
+        const docs = [...rows].filter(([k, v]) => k.startsWith(`${name}/`) && v[field] === value)
+          .map(([k, v]) => ({ id: k.slice(name.length + 1), data: () => v }));
+        return { docs, empty: docs.length === 0 };
+      };
+      return { limit: () => ({ get }), select: () => ({ get }) };
+    },
   }),
+  getAll: async (...refs) => refs.map(({ key }) => ({ id: key.split('/').pop(), data: () => rows.get(key) })),
   runTransaction: async fn => fn({ get: r => r.get(), set: (r, d, o) => r.set(d, o), delete: r => rows.delete(r.key) }),
 };
 const tick = () => new Promise(r => setImmediate(r));
@@ -83,6 +91,7 @@ let checkout, webhook, guestSession, verify, purchaseReceipt, previewExposure, r
 try {
   Module._load = function (request, parent, main) {
     if (request === '@/lib/firebase-admin') return { getAdminDb: () => db, getAdminAuth: () => auth };
+    if (request === '@/lib/server/internalUsers') return { getInternalUids: async () => new Set(['internal']) };
     if (parent?.filename.endsWith('/lib/confirmedPurchase.ts')) {
       if (request === '@/lib/firebase') return { auth: browserAuth };
       if (request === '@/lib/funnel') return { checkoutAttribution: () => ({}) };
@@ -108,6 +117,7 @@ try {
 } finally { Module._load = oldLoad; }
 
 const { NextRequest } = require('next/server');
+const { readLandingPremium, LANDING_PREMIUM_TEST, LANDING_CHECKOUTS } = require('../lib/server/landingPremium.ts');
 let claim, linkRoute;
 {
   const old = Module._load;
@@ -158,6 +168,7 @@ test('guest checkout: no customer, Stripe makes one, metadata has no userId', as
   assert.equal(p.customer, undefined);
   assert.equal(p.customer_creation, 'always');
   assert.deepEqual([p.metadata.guest, p.metadata.userId, p.metadata.email], ['1', undefined, undefined]);
+  assert.equal(p.metadata.landingTest, undefined);
   assert.match(p.metadata.guestKey, /^[0-9a-f]{64}$/);
   assert.ok(!cookie.includes(p.metadata.guestKey), 'the cookie holds the key, the metadata only its hash');
   assert.match(p.success_url, /\/cdl\/stats\?session_id=\{CHECKOUT_SESSION_ID\}&success=true$/);
@@ -801,6 +812,69 @@ const fireRefund = async (intent, amount) => {
   assert.equal((await webhook(req)).status, 200);
 };
 
+test('a recovered Premium checkout counts once by settlement time and loses credit after a full refund', async () => {
+  const seconds = Math.floor(Date.now() / 1000) - 10;
+  const buyer = addUser('recovery@example.com');
+  const landingExposure = { group: 'b_desktop', at: seconds * 1000 - 60_000, browserId: 'sample-guest' };
+  await post(checkout, '/api/stripe/checkout', { landingExposure }, 'tok-' + buyer.uid, 'tt-cc=US', previewHeaders);
+  await flushAfterResponse();
+  const original = [...sessions.keys()].at(-1);
+  assert.deepEqual(await readLandingPremium(db), {});
+  const id = 'cs_recovery';
+  sessions.set(id, { ...sessions.get(original), id, payment_intent: 'pi_recovery',
+    metadata: { userId: buyer.uid }, recovered_from: original });
+  pay(id, buyer.email);
+  await fireWebhook(id, 'checkout.session.async_payment_succeeded', seconds);
+  await fireWebhook(id, 'checkout.session.async_payment_succeeded', seconds + 1);
+  const payment = rows.get('payments/pi_recovery');
+  assert.equal(payment.landingCheckoutId, original);
+  assert.equal(payment.landingPaidAt, new Date(seconds * 1000).toISOString());
+  assert.equal(payment.priceTest, undefined);
+  assert.deepEqual(await readLandingPremium(db), { b_desktop: 1 });
+  await fireRefund('pi_recovery', 250);
+  assert.deepEqual(await readLandingPremium(db), { b_desktop: 1 });
+  await fireRefund('pi_recovery', 999);
+  assert.deepEqual(await readLandingPremium(db), {});
+});
+
+test('landing purchases need a real paid link in the original 24 hours, in any currency', async () => {
+  const at = Math.floor(Date.now() / 1000) * 1000 - 2 * 86400000;
+  const add = (id, time, override) => {
+    rows.set(LANDING_CHECKOUTS + '/cs_' + id, { id, at, group: 'b_mobile' });
+    rows.set('payments/' + id, { landingTest: LANDING_PREMIUM_TEST, status: 'succeeded', amount: 1299,
+      currency: 'cad', landingCheckoutId: 'cs_' + id, landingPaidAt: new Date(time).toISOString(), ...override });
+  };
+  add('tooearly', at - 1000);
+  add('late', at + 86400000);
+  add('staff', at, { userId: 'internal' });
+  add('gift', at, { gift: true });
+  add('pending', at, { status: 'pending' });
+  add('free', at, { amount: 0 });
+  add('foreign', at, { landingTest: 'other' });
+  add('missing', at, { landingCheckoutId: 'cs_absent' });
+  add('future', Date.now() + 3600000);
+  assert.deepEqual(await readLandingPremium(db), {});
+  add('first', at);
+  add('last', at + 86400000 - 1000);
+  assert.deepEqual(await readLandingPremium(db), { b_mobile: 2 });
+});
+
+test('ineligible or malformed landing links never block checkout or reach Stripe', async () => {
+  const exposure = { group: 'a_mobile', at: Date.now() - 1000, browserId: 'original-browser' };
+  for (const [overrides, cookie, referer] of [
+    [{}, 'tt-cc=US; tt-consent=denied'], [{}, 'tt-cc=GB'],
+    [{}, 'tt-cc=US', 'https://www.tigertest.io/upgrade?redirect=%2Fks2-sats%2Fdashboard'],
+    [{ group: 'bad.key' }], [{ at: Date.now() + 3600000 }], [{ at: Date.now() - 86400000 }], [{ browserId: '/' }],
+  ]) {
+    const response = await post(checkout, '/api/stripe/checkout', { landingExposure: { ...exposure, ...overrides } },
+      undefined, cookie ?? 'tt-cc=US', { ...previewHeaders, ...(referer && { referer }) });
+    assert.equal(response.status, 200);
+    assert.equal(created.at(-1).metadata.landingTest, undefined);
+  }
+  await flushAfterResponse();
+  assert.ok(![...rows.keys()].some(key => key.startsWith(LANDING_CHECKOUTS + '/')));
+});
+
 for (const amount of [400, 999]) {
   test(`a ${amount}-cent gift refund before payment is counted once, including after a retry`, async () => {
     const { summarizeGifts } = require('../lib/giftAdmin.ts');
@@ -1003,6 +1077,7 @@ test('card and wallet both use the US server quote, report one confirmed GA purc
       const body = {
         location: 'rbt_dashboard', returnPath: '/rbt/dashboard', checkoutDevice: 'mobile', checkoutItem: 'exam_rbt_set_4',
         priceOffer: { test, browserId }, displayedPrice: assigned.price,
+        landingExposure: { group: 'a_mobile', at: Date.now() - 1000, browserId },
       };
       const launch = (params, cookies = 'tt-cc=US', token) => post(checkout, '/api/stripe/checkout', params, token, cookies, previewHeaders);
       for (const checkoutMode of [undefined, 'wallet']) {
@@ -1019,6 +1094,7 @@ test('card and wallet both use the US server quote, report one confirmed GA purc
           assert.equal(params.line_items[0].price_data.product, 'prod');
           assert.equal(params.adaptive_pricing.enabled, false);
           assert.equal(params.metadata.priceTest, test);
+          assert.equal(params.metadata.landingTest, LANDING_PREMIUM_TEST);
           assert.equal(params.metadata.checkoutDevice, 'mobile');
           assert.ok(!JSON.stringify(params).includes(browserId));
           assert.ok(!JSON.stringify(params).includes(assigned.id));
@@ -1029,7 +1105,15 @@ test('card and wallet both use the US server quote, report one confirmed GA purc
           assert.equal((await fireWebhook(sessionId)).status, 200);
           await flushAfterResponse();
           assert.deepEqual(rows.get('premiumPriceCheckouts/' + sessionId), { id: assigned.id, test });
+          const link = rows.get(LANDING_CHECKOUTS + '/' + sessionId);
+          assert.match(link.id, /^[a-f0-9]{64}$/);
+          assert.notEqual(link.id, assigned.id);
+          assert.deepEqual(link, { id: link.id, group: 'a_mobile', at: body.landingExposure.at });
+          for (const field of Object.values(link)) assert.ok(!JSON.stringify(params).includes(String(field)));
           const payment = rows.get('payments/pi_' + sessionId);
+          assert.equal(payment.landingCheckoutId, sessionId);
+          assert.equal(payment.landingTest, LANDING_PREMIUM_TEST);
+          assert.equal(payment.landingPaidAt, payment.pricePaidAt);
           assert.equal(payment.priceCheckoutId, sessionId);
           assert.equal(payment.priceTest, test);
           assert.ok(Number.isFinite(Date.parse(payment.pricePaidAt)));
@@ -1049,6 +1133,7 @@ test('card and wallet both use the US server quote, report one confirmed GA purc
       process.env.US_PREMIUM_PRICE_TEST = 'split';
     }
     assert.equal(saw.size, 2);
+    assert.deepEqual(await readLandingPremium(db), { a_mobile: 2 }, 'only one buyer per exposed browser, across both prices');
     await startGuest();
     assert.equal(created.at(-1).line_items[0].price, 'price_usd', 'an old browser that saw no experimental quote keeps the original price');
     assert.equal(created.at(-1).metadata.priceTest, undefined);

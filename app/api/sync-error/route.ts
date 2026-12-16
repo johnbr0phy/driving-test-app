@@ -3,12 +3,13 @@
  * save users/{uid}. Logs one "[sync-error]" line to the Vercel runtime logs,
  * with the account document's current size read here, and keeps a tally per
  * account in syncErrors/{uid} (counts by kind and by UTC day, the last error,
- * the document's size), which the /admin Users tab lists
+ * the document's size and latest recovery per kind), which /admin Ops lists
  * (/api/admin/sync-errors). Returns nothing.
  */
 
 import { NextRequest, NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
+import { requireCaller } from "@/lib/server/classAuth";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { isBotUserAgent } from "@/lib/botUserAgent";
 
@@ -28,8 +29,29 @@ export async function POST(request: NextRequest) {
   if (!body || (body.kind !== "load" && body.kind !== "save")) return new NextResponse(null, { status: 400 });
   const kind = body.kind;
 
+  const incidentId = typeof body.incidentId === "string" && /^[a-f0-9-]{36}$/i.test(body.incidentId)
+    ? body.incidentId : null;
+  if (body.recovered === true) {
+    if (!incidentId) return new NextResponse(null, { status: 400 });
+    const caller = await requireCaller(request);
+    if (!caller.ok) return caller.response;
+    if (caller.uid !== body.uid) return new NextResponse(null, { status: 403 });
+    const db = getAdminDb();
+    const ref = db.collection("syncErrors").doc(caller.uid);
+    // An old tab must not resolve a newer error. The update is idempotent
+    // and never creates a tally or touches failure counts, dates or details.
+    await db.runTransaction(async (tx) => {
+      const latest = (await tx.get(ref)).data()?.byKind?.[kind];
+      if (latest?.incidentId === incidentId && latest.recoveredAt === null) {
+        tx.update(ref, { [`byKind.${kind}.recoveredAt`]: new Date().toISOString() });
+      }
+    });
+    return new NextResponse(null, { status: 204 });
+  }
+
   const entry: Record<string, unknown> = {};
   for (const [key, value] of Object.entries(body).slice(0, 20)) {
+    if (key === "incidentId") continue;
     const v = clean(value);
     if (v !== undefined) entry[key.slice(0, 40)] = v;
   }
@@ -78,6 +100,21 @@ export async function POST(request: NextRequest) {
           total: FieldValue.increment(1),
           [kind]: FieldValue.increment(1),
           days: { [day]: FieldValue.increment(1) },
+          byKind: {
+            [kind]: {
+              at: now.toISOString(),
+              code: entry.code ?? "unknown",
+              message: entry.message ?? "",
+              path: entry.path ?? "",
+              docBytes: entry.docBytes ?? null,
+              completedTests: entry.completedTests ?? null,
+              answerHistory: entry.answerHistory ?? null,
+              incidentId,
+              // Older clients cannot confirm recovery. Remove any earlier
+              // timestamp for this kind instead of inheriting its status.
+              recoveredAt: incidentId ? null : FieldValue.delete(),
+            },
+          },
           lastAt: now.toISOString(),
           lastKind: kind,
           lastCode: entry.code ?? "unknown",

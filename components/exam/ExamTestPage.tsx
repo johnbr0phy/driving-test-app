@@ -44,7 +44,11 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
 
   const [questions, setQuestions] = useState<Question[]>([]);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
-  const [answers, setAnswers] = useState<{ [key: number]: string }>({});
+  const [pageAnswers, setAnswers] = useState<{ [key: number]: string }>({});
+  // Include answers merged by a successful sync, but never answers from a
+  // different shuffled test loaded while this page was open.
+  const answers = useStore(state => state.currentTests[testId]?.questions === questions
+    ? state.currentTests[testId].answers : undefined) ?? pageAnswers;
   const [loading, setLoading] = useState(true);
   const paper = statePaperAt(exam, testNumber);
   const mock = paper ? paper.minutes !== null : isMockTest(exam, testNumber);

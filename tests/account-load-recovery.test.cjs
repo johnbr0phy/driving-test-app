@@ -362,3 +362,35 @@ test('network errors are told apart from real failures', () => {
   assert.equal(isNetworkError(new TypeError('Cannot read properties of undefined')), false);
   assert.equal(isNetworkError(Object.assign(new Error('no'), { code: 'invalid-argument' })), false);
 });
+
+test('simultaneous reconnect and manual retries share one account read and apply it once', async t => {
+  setup(t, 'shared');
+  firebaseMock.auth = { currentUser: { uid: 'shared' } };
+  let reads = 0, finish;
+  read = () => new Promise(resolve => { reads++; finish = resolve; });
+  const first = useStore.getState().loadUserData('shared');
+  const second = useStore.getState().loadUserData('shared');
+  assert.equal(reads, 1);
+  finish(snapshot(17));
+  await Promise.all([first, second]);
+  assert.equal(useStore.getState().training.correctCount, 17);
+  assert.equal(useStore.getState().loadedUid, 'shared');
+  read = async () => snapshot(18);
+  await useStore.getState().loadUserData('shared');
+  assert.equal(useStore.getState().training.correctCount, 18, 'a later read can still refresh the account');
+});
+
+test('a previous session cannot replace a new account when its read completes late', async t => {
+  setup(t, 'previous');
+  firebaseMock.auth = { currentUser: { uid: 'previous' } };
+  let finish;
+  read = () => new Promise(resolve => { finish = resolve; });
+  const previous = useStore.getState().loadUserData('previous');
+  firebaseMock.auth.currentUser = { uid: 'new' };
+  read = async () => snapshot(19);
+  await useStore.getState().loadUserData('new');
+  finish(snapshot(20));
+  await previous;
+  assert.equal(useStore.getState().training.correctCount, 19);
+  assert.equal(useStore.getState().loadedUid, 'new');
+});

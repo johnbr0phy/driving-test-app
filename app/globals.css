@@ -10729,6 +10729,62 @@
     --brand-gradient-to: 79 40% 96%;
   }
 
+  /* FDNY C-93 practice */
+  [data-theme="fdnyc93"] {
+    --brand: 262 5% 39%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 262 40% 96%;
+    --brand-hover: 262 5% 35%;
+    --brand-dark: 262 5% 33%;
+    --brand-darker: 262 0% 30%;
+    --brand-muted: 262 30% 68%;
+    --brand-border: 262 30% 80%;
+    --brand-border-light: 262 25% 90%;
+    --brand-gradient-to: 252 40% 96%;
+  }
+
+  /* FDNY G-23 Mobile Cooking practice */
+  [data-theme="fdnyg23"] {
+    --brand: 333 5% 39%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 333 40% 96%;
+    --brand-hover: 333 5% 35%;
+    --brand-dark: 333 5% 33%;
+    --brand-darker: 333 0% 30%;
+    --brand-muted: 333 30% 68%;
+    --brand-border: 333 30% 80%;
+    --brand-border-light: 333 25% 90%;
+    --brand-gradient-to: 323 40% 96%;
+  }
+
+  /* FDNY F-92 Marina Fire Guard practice */
+  [data-theme="fdnyf92"] {
+    --brand: 143 5% 38%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 143 40% 96%;
+    --brand-hover: 143 5% 34%;
+    --brand-dark: 143 5% 32%;
+    --brand-darker: 143 0% 29%;
+    --brand-muted: 143 30% 68%;
+    --brand-border: 143 30% 80%;
+    --brand-border-light: 143 25% 90%;
+    --brand-gradient-to: 133 40% 96%;
+  }
+
+  /* FDNY S-78 Smoke Detector practice */
+  [data-theme="fdnys78"] {
+    --brand: 290 5% 40%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 290 40% 96%;
+    --brand-hover: 290 5% 36%;
+    --brand-dark: 290 5% 34%;
+    --brand-darker: 290 0% 31%;
+    --brand-muted: 290 30% 68%;
+    --brand-border: 290 30% 80%;
+    --brand-border-light: 290 25% 90%;
+    --brand-gradient-to: 280 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10775,6 +10831,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fdnys78"] {
+    --brand: 290 5% 47%;
+    --brand-hover: 290 5% 39%;
+    --brand-light: 290 40% 13%;
+    --brand-gradient-to: 280 40% 11%;
+    --brand-border-light: 290 25% 24%;
+    --brand-border: 290 30% 34%;
+    --brand-muted: 290 30% 45%;
+    --brand-dark: 290 5% 65%;
+    --brand-darker: 290 0% 78%;
+  }
+
+  .dark [data-theme="fdnyf92"] {
+    --brand: 143 5% 44.7%;
+    --brand-hover: 143 5% 36.7%;
+    --brand-light: 143 40% 13%;
+    --brand-gradient-to: 133 40% 11%;
+    --brand-border-light: 143 25% 24%;
+    --brand-border: 143 30% 34%;
+    --brand-muted: 143 30% 45%;
+    --brand-dark: 143 5% 65%;
+    --brand-darker: 143 0% 78%;
+  }
+
+  .dark [data-theme="fdnyg23"] {
+    --brand: 333 5% 47%;
+    --brand-hover: 333 5% 39%;
+    --brand-light: 333 40% 13%;
+    --brand-gradient-to: 323 40% 11%;
+    --brand-border-light: 333 25% 24%;
+    --brand-border: 333 30% 34%;
+    --brand-muted: 333 30% 45%;
+    --brand-dark: 333 5% 65%;
+    --brand-darker: 333 0% 78%;
+  }
+
+  .dark [data-theme="fdnyc93"] {
+    --brand: 262 5% 47.5%;
+    --brand-hover: 262 5% 39.5%;
+    --brand-light: 262 40% 13%;
+    --brand-gradient-to: 252 40% 11%;
+    --brand-border-light: 262 25% 24%;
+    --brand-border: 262 30% 34%;
+    --brand-muted: 262 30% 45%;
+    --brand-dark: 262 5% 65%;
+    --brand-darker: 262 0% 78%;
   }
 
   .dark [data-theme="caab6"] {

@@ -1,0 +1,224 @@
+{
+  "id": "fdnys78",
+  "stateCode": "FDNYS78",
+  "idBase": 9334400,
+  "slug": "/fdny-s78",
+  "landingPath": "/fdny-s78-practice-test",
+  "bankFile": "data/fdny-s78-questions.json",
+  "sourcesDir": "tools/next100/fdnys78",
+  "name": "FDNY S-78 Smoke Detector Practice Test",
+  "shortName": "FDNY S-78 Smoke Detector",
+  "examLabel": "FDNY S-78 Certificate of Fitness exam",
+  "fullName": "FDNY S-78 Certificate of Fitness for Citywide Inspection, Cleaning and Testing of Smoke Detectors",
+  "questionIdPrefix": "FDNYS78-",
+  "icon": "siren",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "blueprintComment": "FDNY S-78 January 2026 study material, checked December 2026. The exam has 25 multiple-choice questions in 37 minutes with a passing score of 70%. FDNY gives no topic weights in the guide. Each of the four practice tests uses this editorial split of 25 questions. Duties and Alarm Signals 5, Detector Types and Locations 7, Inspection, Cleaning and Tests 7, Records and Alarm Prevention 6.",
+  "categories": [
+    {
+      "key": "fdnys78Duties",
+      "label": "Duties and Alarm Signals",
+      "perTest": 5,
+      "segment": "DUT"
+    },
+    {
+      "key": "fdnys78Detectors",
+      "label": "Detector Types and Locations",
+      "perTest": 7,
+      "segment": "DET"
+    },
+    {
+      "key": "fdnys78Testing",
+      "label": "Inspection, Cleaning and Tests",
+      "perTest": 7,
+      "segment": "TST"
+    },
+    {
+      "key": "fdnys78Records",
+      "label": "Records and Alarm Prevention",
+      "perTest": 6,
+      "segment": "LOG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Duties and Alarm Signals",
+      "categories": [
+        "fdnys78Duties"
+      ]
+    },
+    {
+      "name": "Detector Types and Locations",
+      "categories": [
+        "fdnys78Detectors"
+      ]
+    },
+    {
+      "name": "Inspection, Cleaning and Tests",
+      "categories": [
+        "fdnys78Testing"
+      ]
+    },
+    {
+      "name": "Records and Alarm Prevention",
+      "categories": [
+        "fdnys78Records"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your S-78 results and revisit the detector checks you missed",
+    "trainingSub": "Practice in four sets. Review the limits of your certificate, recognize detector types, plan tests and check the two log books. Missed questions return for review.",
+    "testsHeading": "S-78 practice tests with 25 questions each and a 70% pass mark",
+    "heroSubs": [
+      "Start with Duties and Alarm Signals, the first of four sets.",
+      "Compare the sensing methods and check detector locations.",
+      "Review the difference between smoke entry and sensitivity.",
+      "Finish the remaining tests and check your log book answers.",
+      "All four sets and tests complete. Review the latest FDNY study material."
+    ],
+    "sourceLine": "Original questions based on the joint FDNY F-78/S-78 booklet, NYC Fire Code and Fire Department Rules. Topic weights are for practice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 290,
+    "saturation": 5,
+    "lightness": 40,
+    "comment": "FDNY S-78 Smoke Detector practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "NYC S-78 practice on smoke detector cleaning, testing, alarm records and service reports.",
+    "aliases": "fdny s78 s-78 s 78 nyc cof s78 citywide fdny f78 f-78 f 78 s78 smoke detector inspection",
+    "searchCases": [
+      [
+        "fdny s78",
+        "US"
+      ],
+      [
+        "s-78 smoke detector",
+        "US"
+      ],
+      [
+        "fdny s 78",
+        "US"
+      ]
+    ],
+    "group": "Emergency services",
+    "org": "New York City Fire Department (FDNY) S-78 Certificate of Fitness"
+  },
+  "facts": {
+    "answer": "FDNY uses a shared F-78/S-78 examination for smoke detector inspection, cleaning and testing. S-78 covers citywide work through an FDNY-certified company. You have 37 minutes for 25 multiple-choice questions and need at least 70%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "25 multiple choice on a touch screen"
+      },
+      {
+        "label": "Time limit",
+        "value": "37 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      },
+      {
+        "label": "Answer choices",
+        "value": "Four per question with one correct answer"
+      }
+    ],
+    "basedOn": "the FDNY S-78 certificate page and January 2026 study material, checked December 2026",
+    "source": {
+      "name": "FDNY S-78 Certificate of Fitness",
+      "url": "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s78.page"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY S-78 Smoke Detector Practice Test 2026 - F-78 and S-78",
+    "metaDescription": "Prepare for FDNY S-78 with 100 original questions on detector inspection, cleaning, sensitivity and records. Try four 25-question tests with explanations.",
+    "description": "Practice for the citywide S-78 Certificate of Fitness using topics from the shared F-78/S-78 study booklet. Work through the decisions behind a detector visit, from notifying occupants and recognizing the sensing method to checking results and recording service.",
+    "keywords": "FDNY S-78 practice test, S78 smoke detector NYC, F-78 S-78 exam, citywide smoke detector cleaning and testing certificate of fitness, FDNY smoke detector sensitivity",
+    "subtitle": "Review smoke detector inspection, cleaning and testing with 100 original S-78 questions. Free to start, no account needed.",
+    "featureList": [
+      "100 original questions for the joint F-78/S-78 exam",
+      "Four 25-question practice tests",
+      "Four training sets on smoke detector work",
+      "70% practice pass mark",
+      "Explanations for every question"
+    ],
+    "howTrain": "Start with certificate duties and signal types. Then work through detector placement, test intervals and log entries. Each set brings back questions you miss.",
+    "howTest": "Each test has 25 questions covering all four topics. Aim for at least 18 correct. Use your own 37-minute timer to match exam pace.",
+    "blueprintHeading": "Topics on each S-78 practice test",
+    "blueprintIntro": "FDNY lists the subjects in its shared study booklet without publishing a percentage for each. Tigertest assigns the counts below, with extra practice on detector types and test procedures.",
+    "studyHeading": "How to study for S-78",
+    "studyTips": [
+      {
+        "title": "Check who can do the work",
+        "body": "Compare a building employee, a citywide cleaner and a fire alarm service technician. Identify which tasks require qualifications beyond S-78."
+      },
+      {
+        "title": "Read the equipment description",
+        "body": "Look for the light path, chamber current or airflow. Those details tell you which type of detector the question describes."
+      },
+      {
+        "title": "Put the tests on a calendar",
+        "body": "Give cleaning, smoke entry and sensitivity their own rows. Compare conventional detectors with intelligent ones and note which deadlines start with an indication."
+      },
+      {
+        "title": "Use the right record",
+        "body": "Write a short maintenance entry after a cleaning visit, then compare it with the details required for an activated alarm. Check who keeps each record."
+      }
+    ],
+    "faqHeading": "FDNY S-78 questions and answers",
+    "faqs": [
+      {
+        "q": "Do F-78 and S-78 use the same written exam?",
+        "a": "Yes. FDNY publishes one exam description for both certificates. This practice follows the joint booklet and identifies the citywide S-78 role."
+      },
+      {
+        "q": "Where can I work with an S-78?",
+        "a": "S-78 covers work throughout New York City through an FDNY-certified smoke detector company. The F-78 applies to the specified premises for in-house work."
+      },
+      {
+        "q": "What is the S-78 test format?",
+        "a": "You get 37 minutes to answer 25 multiple-choice questions on a touch screen. Each has four choices and one correct answer. FDNY says the study booklet is unavailable during the test."
+      },
+      {
+        "q": "How many correct answers pass a practice test?",
+        "a": "FDNY requires at least 70%. With 25 equally weighted practice questions, 18 correct earns 72% and 17 earns 68%."
+      },
+      {
+        "q": "Does this certificate cover fire alarm repair?",
+        "a": "S-78 alone covers smoke detector inspection, cleaning and testing. Repairs and programming require separate qualifications."
+      },
+      {
+        "q": "Are these official test questions?",
+        "a": "Tigertest wrote the questions independently from FDNY study material and city rules. FDNY does not supply the questions or topic weights."
+      }
+    ],
+    "ctaHeading": "Start an S-78 practice set",
+    "ctaText": "Start for free with detector duties and alarm signals. No account required.",
+    "currency": "USD",
+    "contentAreas": [
+      {
+        "name": "Duties and Alarm Signals",
+        "weight": "5 of 25 in practice"
+      },
+      {
+        "name": "Detector Types and Locations",
+        "weight": "7 of 25 in practice"
+      },
+      {
+        "name": "Inspection, Cleaning and Tests",
+        "weight": "7 of 25 in practice"
+      },
+      {
+        "name": "Records and Alarm Prevention",
+        "weight": "6 of 25 in practice"
+      }
+    ]
+  }
+}

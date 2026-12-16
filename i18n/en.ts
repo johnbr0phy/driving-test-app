@@ -242,6 +242,22 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnys78Duties: "Duties and Alarm Signals",
+    fdnys78Detectors: "Detector Types and Locations",
+    fdnys78Testing: "Inspection, Cleaning and Tests",
+    fdnys78Records: "Records and Alarm Prevention",
+    fdnyf92Patrol: "Patrols and Emergencies",
+    fdnyf92Systems: "Fire Protection Systems",
+    fdnyf92Docks: "Docks and Vessel Storage",
+    fdnyf92Work: "Repairs and Battery Safety",
+    fdnyg23Mobile: "Carts, Trucks and Commercial Cooking",
+    fdnyg23Events: "Street Fairs and Fryers",
+    fdnyg23Cylinders: "Cylinders and Connections",
+    fdnyg23Fire: "Leaks and Fire Protection",
+    fdnyc93Supervision: "Supervision & Solvent Classes",
+    fdnyc93Storage: "Storage, Handling & Signs",
+    fdnyc93Operation: "Equipment & Spotting",
+    fdnyc93Response: "Solvent Hazards & Emergency Response",
     caab6Preparation: "Licensing, Gear & Checks",
     caab6Control: "Motorcycle Control",
     caab6Traffic: "Traffic & Road Conditions",

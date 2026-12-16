@@ -1,0 +1,229 @@
+{
+  "id": "fdnyc93",
+  "stateCode": "FDNYC93",
+  "idBase": 8608300,
+  "slug": "/fdny-c93",
+  "landingPath": "/fdny-c93-practice-test",
+  "bankFile": "data/fdny-c93-questions.json",
+  "sourcesDir": "tools/next100/fdnyc93",
+  "name": "FDNY C-93 Dry Cleaning Supervision Practice Test",
+  "shortName": "FDNY C-93",
+  "examLabel": "FDNY C-93 exam",
+  "fullName": "FDNY C-93 Certificate of Fitness for Supervision of Dry Cleaning Facilities",
+  "questionIdPrefix": "FDNYC93-",
+  "icon": "building",
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "passPct": 70,
+  "blueprintComment": "FDNY C-93 Study Material for Supervision of Dry Cleaning Facilities, March 2024 cover revision, checked December 16, 2026. FDNY gives 20 questions in 30 minutes and requires 70%. No official topic weights appear. Tigertest draws five items from each of four training sets per test.",
+  "categories": [
+    {
+      "key": "fdnyc93Supervision",
+      "label": "Supervision & Solvent Classes",
+      "perTest": 5,
+      "segment": "SUP"
+    },
+    {
+      "key": "fdnyc93Storage",
+      "label": "Storage, Handling & Signs",
+      "perTest": 5,
+      "segment": "STO"
+    },
+    {
+      "key": "fdnyc93Operation",
+      "label": "Equipment & Spotting",
+      "perTest": 5,
+      "segment": "OPS"
+    },
+    {
+      "key": "fdnyc93Response",
+      "label": "Solvent Hazards & Emergency Response",
+      "perTest": 5,
+      "segment": "RES"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Supervision & Solvent Classes",
+      "categories": [
+        "fdnyc93Supervision"
+      ]
+    },
+    {
+      "name": "Storage, Handling & Signs",
+      "categories": [
+        "fdnyc93Storage"
+      ]
+    },
+    {
+      "name": "Equipment & Spotting",
+      "categories": [
+        "fdnyc93Operation"
+      ]
+    },
+    {
+      "name": "Solvent Hazards & Emergency Response",
+      "categories": [
+        "fdnyc93Response"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your C-93 progress and return to questions you missed",
+    "trainingSub": "Start with the supervisor's duties, then work through storage, machine checks and emergencies. Review the explanation after each answer.",
+    "testsHeading": "Practice tests · 20 questions each, 70% to pass",
+    "heroSubs": [
+      "Begin with Supervision & Solvent Classes, the first of four training sets.",
+      "Try a practice test to see how well you know the solvent limits.",
+      "Each test covers all four subjects. Aim for 14 or more correct answers.",
+      "Review the equipment and inspection questions you missed before your next test.",
+      "You finished the four sets and four tests. Check the latest FDNY C-93 study material before exam day."
+    ],
+    "sourceLine": "Tigertest wrote these questions using the FDNY C-93 study material and New York City Fire Code. Tigertest chose the topic mix."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 262,
+    "saturation": 5,
+    "lightness": 39,
+    "comment": "FDNY C-93 practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Review FDNY C-93 dry cleaning supervision, solvent classes, machine operation, spotting and fire protection.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny c93 c-93 c 93 nyc c93",
+    "searchCases": [
+      [
+        "fdny c93",
+        "US"
+      ],
+      [
+        "fdny c-93",
+        "US"
+      ],
+      [
+        "c93 dry cleaning",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf01",
+      "fdnys12",
+      "fdnys13"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY C-93 Certificate of Fitness covers supervision of New York City dry cleaning facilities that use Class II or III solvents in their systems. The exam has 20 multiple-choice questions in 30 minutes. You need at least 70%, or 14 correct answers, to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "20 multiple choice"
+      },
+      {
+        "label": "Time limit",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70% (14 of 20)"
+      },
+      {
+        "label": "Format",
+        "value": "Touchscreen computer at FDNY headquarters"
+      }
+    ],
+    "basedOn": "FDNY's C-93 Exam Specific Information and Study Material for Supervision of Dry Cleaning Facilities, checked December 2026",
+    "source": {
+      "name": "FDNY C-93 Notice of Exam and Study Materials",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c93-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY C-93 Practice Test 2026 - Dry Cleaning Supervision",
+    "metaDescription": "Prepare for the FDNY C-93 dry cleaning exam with four 20-question tests. Study solvents, equipment checks, spotting and fire safety. Free to start.",
+    "description": "Study for the FDNY C-93 Certificate of Fitness for Supervision of Dry Cleaning Facilities. Answer 80 original questions about Class II and III solvents, supervisor duties, storage, machine inspections, spotting limits and fire protection. Each practice test has 20 questions and a 70% pass mark.",
+    "keywords": "FDNY C-93 practice test, C93 dry cleaning supervision, supervision of dry cleaning facilities, NYC C-93 Certificate of Fitness, FDNY C93 exam 2026",
+    "currency": "USD",
+    "subtitle": "Practice dry cleaning supervision with 80 original questions and four full-length C-93 tests. Free to start, no account needed.",
+    "featureList": [
+      "80 original C-93 practice questions",
+      "Four full-length tests with 20 questions each",
+      "Four training sets covering dry cleaning safety",
+      "A passing score of 14 out of 20",
+      "Explanations and a chance to retry missed questions"
+    ],
+    "howTrain": "Choose a topic such as equipment and spotting. Check which rule applies to the specific solvent, machine or workstation in each question. Read the explanation and retry the ones you miss.",
+    "howTest": "Each test draws five questions from each training set. Set a timer for 30 minutes to match the FDNY exam pace. You need 14 correct answers out of 20 to pass.",
+    "blueprintHeading": "What the C-93 Exam Covers",
+    "blueprintIntro": "The FDNY booklet describes the work of a dry cleaning supervisor. It gives no official topic percentages. Tigertest divides each practice test evenly among these four subjects.",
+    "contentAreas": [
+      {
+        "name": "Supervision, permits and solvent classes",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Storage, handling, signs and labels",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Operation, inspection and spotting",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Solvent hazards, fire protection and emergencies",
+        "weight": "5 of 20"
+      }
+    ],
+    "studyHeading": "How to Study for the C-93 Exam",
+    "studyTips": [
+      {
+        "title": "Mark the flash point boundaries",
+        "body": "Draw a number line with 100, 140 and 200 degrees Fahrenheit. Identify the class at each mark, then check a temperature just below it."
+      },
+      {
+        "title": "Match each duty to a person",
+        "body": "List the duties of the owner, the employee supervisor and an authorized representative of the manufacturer. Check when a personal visit or a written entry is due."
+      },
+      {
+        "title": "Label your solvent limits",
+        "body": "Make a row for the whole facility, one container, one spotting station and the scrubbing tubs. Write the solvent class and unit of measure next to each limit."
+      },
+      {
+        "title": "Review a machine inspection",
+        "body": "Compare an outside supervisor's monthly inspection with the periodic test of equipment using Class II or III solvent. Check which records stay at the facility."
+      }
+    ],
+    "faqHeading": "FDNY C-93 Exam Questions",
+    "faqs": [
+      {
+        "q": "Who needs the FDNY C-93 certificate?",
+        "a": "Dry cleaning facilities using Class II or III solvents in their systems need a C-93 holder for general supervision. That person monitors operation and maintenance and instructs employees who use or supervise the equipment."
+      },
+      {
+        "q": "How does C-93 differ from C-92?",
+        "a": "C-93 covers supervision of dry cleaning operations and equipment. FDNY directs people responsible for supervising storage of flammable or combustible dry cleaning solvents to the C-92 test."
+      },
+      {
+        "q": "How many questions are on the C-93 exam?",
+        "a": "FDNY gives 20 multiple-choice questions on a touchscreen at its Brooklyn headquarters. The time limit is 30 minutes. The 70% passing score means 14 correct answers."
+      },
+      {
+        "q": "Can I use the booklet during the test?",
+        "a": "FDNY says the C-93 study material will be unavailable during the exam. Review the tables of liquid classes and dry cleaning system types ahead of time."
+      },
+      {
+        "q": "Does the supervisor have to work for the facility?",
+        "a": "Usually, yes. FDNY allows a qualified outside representative of the equipment manufacturer under specific conditions. These include certification, proof of authorization, employee instruction, personal monthly inspections and a log on the premises."
+      },
+      {
+        "q": "Are these official FDNY questions?",
+        "a": "Tigertest wrote the questions from the FDNY study material and New York City Fire Code. The practice tests follow FDNY's length and pass mark. Tigertest chose the number of questions per subject."
+      }
+    ],
+    "ctaHeading": "Start Your C-93 Practice Test",
+    "ctaText": "Try a 20-question test and see which dry cleaning rules to review. Free to start, no account needed."
+  }
+}

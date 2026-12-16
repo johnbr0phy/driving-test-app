@@ -45,6 +45,54 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnys78: {
+    answer:
+      "FDNY uses a shared F-78/S-78 examination for smoke detector inspection, cleaning and testing. S-78 covers citywide work through an FDNY-certified company. You have 37 minutes for 25 multiple-choice questions and need at least 70%.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice on a touch screen" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Answer choices", value: "Four per question with one correct answer" },
+    ],
+    basedOn: "the FDNY S-78 certificate page and January 2026 study material, checked December 2026",
+    source: { name: "FDNY S-78 Certificate of Fitness", url: "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s78.page" },
+  },
+  fdnyf92: {
+    answer:
+      "FDNY F-92 covers fire guard and supervision duties at New York City boatyards and marinas. The written examination has 25 multiple-choice questions. Candidates get 37 minutes and need at least 70%.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice on a touch screen" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Certificate coverage", value: "The named holder at the approved location" },
+    ],
+    basedOn: "the FDNY F-92 certificate page and January 2026 study material, checked December 2026",
+    source: { name: "FDNY F-92 Certificate of Fitness", url: "https://www.nyc.gov/site/fdny/business/all-certifications/cof-f92.page" },
+  },
+  fdnyg23: {
+    answer:
+      "FDNY G-23 covers cooking with liquefied petroleum gas (LPG) or compressed natural gas (CNG) on mobile units and the fuel rules for outdoor events in New York City. The exam has 25 multiple-choice questions, a 38-minute limit and a 70% pass mark.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice on a touch screen" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Certificate coverage", value: "The named holder throughout New York City" },
+    ],
+    basedOn: "the FDNY G-23 certificate page and April 2026 study material, checked December 2026",
+    source: { name: "FDNY G-23 Certificate of Fitness", url: "https://www.nyc.gov/site/fdny/business/all-certifications/cof-g23.page" },
+  },
+  fdnyc93: {
+    answer:
+      "The FDNY C-93 Certificate of Fitness covers supervision of New York City dry cleaning facilities that use Class II or III solvents in their systems. The exam has 20 multiple-choice questions in 30 minutes. You need at least 70%, or 14 correct answers, to pass.",
+    rows: [
+      { label: "Questions", value: "20 multiple choice" },
+      { label: "Time limit", value: "30 minutes" },
+      { label: "Passing score", value: "70% (14 of 20)" },
+      { label: "Format", value: "Touchscreen computer at FDNY headquarters" },
+    ],
+    basedOn: "FDNY's C-93 Exam Specific Information and Study Material for Supervision of Dry Cleaning Facilities, checked December 2026",
+    source: { name: "FDNY C-93 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c93-noe-study-materials.pdf" },
+  },
   caab6: {
     answer:
       "Alberta's Class 6 motorcycle knowledge test has 30 multiple-choice questions. You need 25 correct answers to pass. The test covers riding skills, licensing, road rules, signs and signals. Pass the knowledge test before taking the Class 6 road test.",

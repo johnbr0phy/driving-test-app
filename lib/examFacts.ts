@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nswboat: {
+    answer:
+      "The NSW General Boat Licence Knowledge Test has 50 multiple-choice questions. You must get all 20 correct in one section and at least 24 of 30 in the other. You also need practical boating experience for the licence.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Section targets", value: "20 out of 20 and at least 24 out of 30" },
+      { label: "Where", value: "Service NSW or an Authorised Training Provider" },
+    ],
+    basedOn: "Transport for NSW Boating Handbook and knowledge test guidance, checked December 2026",
+    source: { name: "NSW Government, Practise and book knowledge tests", url: "https://www.nsw.gov.au/driving-boating-and-transport/maritime-licences/boat-and-pwc-licences/knowledge-and-practice-tests" },
+  },
   carsmill: {
     answer:
       "Canada's Red Seal Industrial Mechanic (Millwright) exam has 135 multiple-choice questions across six major work activities. You have four hours to write it and need 70% to pass.",

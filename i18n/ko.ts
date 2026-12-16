@@ -244,6 +244,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nswbtLaw: "Licensing, Distance and Tow Sports",
+    nswbtKit: "Lifejackets and Onboard Equipment",
+    nswbtNav: "Collision Rules, Lights and Marks",
+    nswbtWat: "Waterways and Marine Life",
+    nswbtSos: "Preparation and Emergencies",
     millCommon: "Common Occupational Skills",
     millRigging: "Rigging and Moving",
     millTransmission: "Mechanical Power Transmission",

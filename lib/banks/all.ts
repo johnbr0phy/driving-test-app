@@ -584,3 +584,4 @@ import "./sgm8a";
 import "./publicadjuster";
 import "./accalw";
 import "./carsmill";
+import "./nswboat";

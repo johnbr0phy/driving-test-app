@@ -1,0 +1,239 @@
+{
+  "id": "txlimited",
+  "stateCode": "TXLIMITED",
+  "mascot": "insurance",
+  "idBase": 5875300,
+  "slug": "/texas-limited-lines-agent",
+  "landingPath": "/texas-limited-lines-agent-practice-test",
+  "bankFile": "data/texas-limited-lines-agent-questions.json",
+  "sourcesDir": "tools/next100/txlimited",
+  "name": "Texas Limited Lines Agent Practice Test",
+  "shortName": "Texas Limited Lines",
+  "examLabel": "Texas Limited Lines Agent exam",
+  "fullName": "Texas Limited Lines Agent (InsTX-LL93)",
+  "questionIdPrefix": "TXLIMITED-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Pearson VUE Texas outline effective September 1, 2026, S22-S24. 50 scored plus five unscored items in 60 minutes. Practice samples 9, 9, 6, 8, 9, 9 across six editorial topics. Practice goal 70/100 is separate from the scaled pass standard.",
+  "categories": [
+    {
+      "key": "txlimitedCon",
+      "segment": "CON",
+      "label": "Insurance concepts",
+      "perTest": 9
+    },
+    {
+      "key": "txlimitedPol",
+      "segment": "POL",
+      "label": "Policy terms and losses",
+      "perTest": 9
+    },
+    {
+      "key": "txlimitedReg",
+      "segment": "REG",
+      "label": "Texas insurance regulation",
+      "perTest": 6
+    },
+    {
+      "key": "txlimitedLic",
+      "segment": "LIC",
+      "label": "Agent licensing and duties",
+      "perTest": 8
+    },
+    {
+      "key": "txlimitedMkt",
+      "segment": "MKT",
+      "label": "Sales and claim practices",
+      "perTest": 9
+    },
+    {
+      "key": "txlimitedPrd",
+      "segment": "PRD",
+      "label": "Limited lines products",
+      "perTest": 9
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Insurance Concepts",
+      "categories": [
+        "txlimitedCon"
+      ]
+    },
+    {
+      "name": "Policies and Losses",
+      "categories": [
+        "txlimitedPol"
+      ]
+    },
+    {
+      "name": "Texas Rules and Licensing",
+      "categories": [
+        "txlimitedReg",
+        "txlimitedLic"
+      ]
+    },
+    {
+      "name": "Sales and Claims",
+      "categories": [
+        "txlimitedMkt"
+      ]
+    },
+    {
+      "name": "Limited Lines Products",
+      "categories": [
+        "txlimitedPrd"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Texas Limited Lines practice and pick up where you left off",
+    "trainingSub": "Work through policy language, claims and the limits of a Texas agent's license.",
+    "testsHeading": "Practice tests with 50 scored questions each",
+    "heroSubs": [
+      "Start with Insurance Concepts, or try a mixed 50-question test.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Written for the Texas Limited Lines Agent outline effective September 2026. The 70% practice target does not predict a scaled score."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 89,
+    "saturation": 5,
+    "lightness": 27,
+    "comment": "Texas Limited Lines practice"
+  },
+  "catalog": {
+    "blurb": "Study for InsTX-LL93 with Texas insurance rules, coverage examples and claims questions.",
+    "org": "Texas Department of Insurance",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "texas limited lines agent insurance instx ll93 instx-ll93 tdi pearson vue",
+    "searchCases": [
+      [
+        "texas limited lines",
+        "US"
+      ],
+      [
+        "instx-ll93",
+        "US"
+      ],
+      [
+        "limited lines agent",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The English Texas Limited Lines Agent exam (InsTX-LL93) allows 60 minutes for 50 scored questions and five unscored questions. The passing score is 70 on a 0 to 100 scale.",
+    "rows": [
+      {
+        "label": "Exam code",
+        "value": "InsTX-LL93 in English"
+      },
+      {
+        "label": "Questions",
+        "value": "50 scored plus 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "Scaled 70 on a 0 to 100 scale"
+      },
+      {
+        "label": "Exam provider",
+        "value": "Pearson VUE"
+      }
+    ],
+    "basedOn": "the September 2026 Texas content outline and Pearson VUE candidate handbook, checked December 2026",
+    "source": {
+      "name": "Pearson VUE Texas insurance exams",
+      "url": "https://www.pearsonvue.com/us/en/tx/insurance.html"
+    }
+  },
+  "landing": {
+    "title": "Free Texas Limited Lines Agent Practice Test 2026",
+    "metaDescription": "Try a free Texas Limited Lines Agent practice test for InsTX-LL93. Study insurance concepts, policy provisions and Texas rules with answer explanations.",
+    "description": "Prepare for the Texas Limited Lines Agent exam with 200 original questions, four mixed tests and explanations of Texas insurance rules and policy terms.",
+    "keywords": "Texas Limited Lines Agent practice test, Texas Limited Lines Agent (InsTX-LL93), texas limited lines, instx-ll93, limited lines agent",
+    "currency": "USD",
+    "subtitle": "Check which losses a policy covers and which rules apply to a Texas agent. Pick one topic or take a mixed practice test. Free to start, no account needed.",
+    "featureList": [
+      "200 original Texas Limited Lines Agent questions",
+      "Four 50-question practice tests",
+      "Five training sets",
+      "Practice with coverage and claim scenarios",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Start with the policy terms. Then work through agent responsibilities and apply the Texas rules to individual scenarios.",
+    "howTest": "Take a 50-question practice test covering all three outline sections. Review missed answers and check which policy term or legal condition changes the outcome.",
+    "blueprintHeading": "What does the Texas Limited Lines Agent exam cover?",
+    "blueprintIntro": "Pearson VUE lists three sections without assigning question counts to each. The counts below show how Tigertest distributes the 50 scored practice questions. The last section includes licensing, sales, claims and limited lines products.",
+    "contentAreas": [
+      {
+        "name": "Insurance terms and related concepts",
+        "weight": "9 practice questions"
+      },
+      {
+        "name": "Policy provisions and losses",
+        "weight": "9 practice questions"
+      },
+      {
+        "name": "Texas statutes and rules",
+        "weight": "32 practice questions"
+      }
+    ],
+    "studyHeading": "How to study for Texas Limited Lines",
+    "studyTips": [
+      {
+        "title": "Identify the party",
+        "body": "Check whether the question concerns an agent, an insurer, the policyholder or a third party. Their duties differ."
+      },
+      {
+        "title": "Follow the coverage decision",
+        "body": "Start with the loss and the coverage grant. Check exclusions and endorsements before applying a deductible or limit."
+      },
+      {
+        "title": "Read the deadline carefully",
+        "body": "Write down the event that starts the clock. Keep calendar days and business days separate."
+      },
+      {
+        "title": "Check authority by product",
+        "body": "Separate what the policy covers from what the license allows an agent to sell. Review each product against the Texas limited lines rules."
+      }
+    ],
+    "faqHeading": "Texas Limited Lines practice questions and answers",
+    "faqs": [
+      {
+        "q": "Which Texas exam does this cover?",
+        "a": "It covers the English Limited Lines Agent exam, InsTX-LL93. The general lines licenses have separate outlines."
+      },
+      {
+        "q": "How much time do I get?",
+        "a": "Pearson VUE allows 60 minutes for 55 questions. Five unscored questions are mixed in with the 50 scored questions, so budget time for all 55."
+      },
+      {
+        "q": "How many questions count on Tigertest?",
+        "a": "All 50 questions in a practice test count. The practice tests omit unscored trial items."
+      },
+      {
+        "q": "Does 70% on a practice test equal a passing score?",
+        "a": "Pearson VUE reports a scaled score. A scaled 70 is required, and a raw practice percentage has no direct conversion. Use 70% here as a study target."
+      },
+      {
+        "q": "Is Texas Limited Lines practice free?",
+        "a": "You can begin for free without an account. Premium unlocks more questions and tests across Tigertest."
+      }
+    ],
+    "ctaHeading": "Try your first Texas Limited Lines question",
+    "ctaText": "Try a policy question now, then move on to Texas licensing rules."
+  }
+}

@@ -1,0 +1,101 @@
+Q = [
+    (
+        'What center and radius describe the surface x² + y² + z² - 6x + 4y = 12?',
+        'Center (3, -2, 0), radius 5',
+        ['Center (-3, 2, 0), radius 5', 'Center (3, -2, 0), radius 25', 'Center (-3, 2, 0), radius 25'],
+        'Completing both squares gives (x - 3)² + (y + 2)² + z² = 12 + 9 + 4. The right side is the squared radius, so the radius is 5.',
+        'F001 Calculus 3, 2.2, spheres',
+    ),
+    (
+        'A concentration satisfies dc/dt = -0.3c with t in seconds. If c(0) = 80 ppm, what is c(5)?',
+        '17.9 ppm',
+        ['53.3 ppm', '59.3 ppm', '35.9 ppm'],
+        'Separate the variables and integrate to obtain ln(c/80) = -0.3t. After five seconds the concentration is 80 exp(-1.5) = 17.9 ppm. Applying one second of decay gives 59.3 ppm.',
+        'F007 Calculus 2, 2.8 Eq. 2.27 and 4.3, separation of variables',
+    ),
+    (
+        'Starting at x = 3, what is the next Newton estimate for a root of x² - 5 = 0?',
+        '2.333',
+        ['1.667', '2.236', '3.667'],
+        'At the starting point the function value is 4 and its derivative is 6. The tangent intercept is 3 - 4/6 = 2.333. The converged positive root is closer to 2.236.',
+        "F010 Calculus 1, 4.9, Newton's method",
+    ),
+    (
+        'Which parametric path traces the line through (1, 2, 0) and (4, 0, 2)?',
+        '(1 + 3t, 2 - 2t, 2t)',
+        ['(1 + 4t, 2, 2t)', '(1 + 3t, 2 + 2t, 2t)', '(1 + 5t, 2 + 2t, 2t)'],
+        'Subtract the first point from the second to obtain the direction (3, -2, 2). Adding t times this direction to the first point reaches the second at t = 1.',
+        'F002 Calculus 3, 2.5, vector equation of a line',
+    ),
+    (
+        'A response is f(x,y) = x²y + 3xy². At (2,1), what is its partial derivative with respect to x?',
+        '7',
+        ['16', '23', '10'],
+        'Hold y fixed. Differentiating with respect to x gives 2xy + 3y², which equals 4 + 3 = 7. Differentiating with respect to y would give 16 at the same point.',
+        'F004 Calculus 3, 4.3, partial derivatives',
+    ),
+    (
+        "Which integrating factor puts 3y' + 6xy = 9 into product derivative form after normalization?",
+        'exp(x²)',
+        ['exp(3x²)', 'exp(2x)', 'exp(-x²)'],
+        "Divide by 3 to give y' + 2xy = 3. The integrating factor is the exponential of the integral of 2x, so multiplying by exp(x²) produces the derivative of y exp(x²).",
+        'F008 Calculus 2, 4.5, integrating factors',
+    ),
+    (
+        'What value of k makes <2, -3, 1> perpendicular to <k, 4, 2>?',
+        '5',
+        ['7', '-5', '-7'],
+        'Set the dot product to zero. The equation 2k - 12 + 2 = 0 gives k = 5. The minus sign on the second component must be retained.',
+        'F003 Calculus 3, 2.3, orthogonal vectors',
+    ),
+    (
+        'In a definite integral from x = 1 to x = 4, use u = 2x² + 1. What are the new bounds?',
+        'From 3 to 33',
+        ['From 1 to 16', 'From 3 to 9', 'From 2 to 32'],
+        'Evaluate the substitution at the original limits. At x = 1 it gives 3 and at x = 4 it gives 33. The constant term still matters when transforming the bounds.',
+        'F006 Calculus 1, 5.5, substitution with definite integrals',
+    ),
+    (
+        'For f(x) = exp(2x), what coefficient multiplies x³ in its Maclaurin series?',
+        '4/3',
+        ['8/3', '1/6', '2/3'],
+        'The third derivative is 8 exp(2x), which is 8 at zero. Divide by 3 factorial, or 6, to get 4/3. The denominator depends on the derivative order.',
+        'F011 Calculus 2, 6.3, Maclaurin series',
+    ),
+    (
+        'At (1,2), in which direction does T = 3x² - xy + y² increase fastest?',
+        'Along <4, 3>',
+        ['Along <4, -3>', 'Along <3, -4>', 'Along <6, 4>'],
+        'The gradient is <6x - y, -x + 2y>. At the given point it is <4, 3>. Omitting the mixed term would incorrectly give <6, 4>.',
+        'F005 Calculus 3, 4.6, maximizing a directional derivative',
+    ),
+    (
+        "Which pair spans the solutions of y'' + 6y' + 9y = 0?",
+        'exp(-3x) and x exp(-3x)',
+        ['exp(3x) and x exp(3x)', 'exp(-3x) and exp(3x)', 'exp(-6x) and exp(-9x)'],
+        'The characteristic polynomial factors as (r + 3)². Its repeated root of -3 gives exp(-3x) and a second independent solution x exp(-3x). Opposite signs would require distinct roots.',
+        'F009 Calculus 3, 7.1, repeated roots',
+    ),
+    (
+        'A Python loop adds every index in range(2, 14, 3) to a total initially zero. What is the final total?',
+        '26',
+        ['40', '20', '22'],
+        'The loop visits 2, 5, 8 and 11 for a sum of 26. Python excludes the stop value, so the next step to 14 contributes nothing.',
+        'F012 Python Tutorial, 4.3, range',
+    ),
+]
+
+from math import exp, sqrt
+
+CHECKS = [
+    (sqrt(12+3**2+2**2),5),
+    (round(80*exp(-.3*5),1),17.9),
+    (round(3-(3**2-5)/(2*3),3),2.333),
+    ((4-1,0-2,2-0),(3,-2,2)),
+    (2*2*1+3*1**2,7),
+    ((3*4-1*2)/2,5),
+    (tuple(2*x**2+1 for x in (1,4)),(3,33)),
+    (2**3/6,4/3),
+    ((6*1-2,-1+2*2),(4,3)),
+    (sum(range(2,14,3)),26),
+]

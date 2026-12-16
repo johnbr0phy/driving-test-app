@@ -1,0 +1,347 @@
+{
+  "id": "fecivil",
+  "stateCode": "FECIVIL",
+  "mascot": "osha",
+  "idBase": 2976300,
+  "slug": "/fe-civil",
+  "landingPath": "/fe-civil-practice-test",
+  "bankFile": "data/fe-civil-questions.json",
+  "sourcesDir": "tools/next100/fecivil",
+  "name": "FE Civil Practice Test",
+  "shortName": "FE Civil",
+  "examLabel": "FE Civil exam",
+  "fullName": "Fundamentals of Engineering Civil exam",
+  "questionIdPrefix": "FECIVIL-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "NCEES FE Civil CBT specifications, effective July 2020, checked December 16, 2026. Official question ranges in order: 8-12, 4-6, 5-8, 8-12, 4-6, 7-11, 5-8, 6-9, 6-9, 10-15, 10-15, 10-15, 9-14, 8-12. Midpoints normalized to 50 by largest remainder, resolving ties in outline order. Single-answer practice only. NCEES does not publish its passing score.",
+  "categories": [
+    {
+      "key": "fecivilMat",
+      "segment": "MAT",
+      "label": "Mathematics and Statistics",
+      "perTest": 4
+    },
+    {
+      "key": "fecivilEth",
+      "segment": "ETH",
+      "label": "Ethics and Professional Practice",
+      "perTest": 2
+    },
+    {
+      "key": "fecivilEco",
+      "segment": "ECO",
+      "label": "Engineering Economics",
+      "perTest": 3
+    },
+    {
+      "key": "fecivilSta",
+      "segment": "STA",
+      "label": "Statics",
+      "perTest": 4
+    },
+    {
+      "key": "fecivilDyn",
+      "segment": "DYN",
+      "label": "Dynamics",
+      "perTest": 2
+    },
+    {
+      "key": "fecivilMom",
+      "segment": "MOM",
+      "label": "Mechanics of Materials",
+      "perTest": 3
+    },
+    {
+      "key": "fecivilMtl",
+      "segment": "MTL",
+      "label": "Materials",
+      "perTest": 3
+    },
+    {
+      "key": "fecivilFlu",
+      "segment": "FLU",
+      "label": "Fluid Mechanics",
+      "perTest": 3
+    },
+    {
+      "key": "fecivilSur",
+      "segment": "SUR",
+      "label": "Surveying",
+      "perTest": 3
+    },
+    {
+      "key": "fecivilWat",
+      "segment": "WAT",
+      "label": "Water Resources and Environmental Engineering",
+      "perTest": 5
+    },
+    {
+      "key": "fecivilStr",
+      "segment": "STR",
+      "label": "Structural Engineering",
+      "perTest": 5
+    },
+    {
+      "key": "fecivilGeo",
+      "segment": "GEO",
+      "label": "Geotechnical Engineering",
+      "perTest": 5
+    },
+    {
+      "key": "fecivilTrn",
+      "segment": "TRN",
+      "label": "Transportation Engineering",
+      "perTest": 4
+    },
+    {
+      "key": "fecivilCon",
+      "segment": "CON",
+      "label": "Construction Engineering",
+      "perTest": 4
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Math, Ethics and Economics",
+      "categories": [
+        "fecivilMat",
+        "fecivilEth",
+        "fecivilEco"
+      ]
+    },
+    {
+      "name": "Statics, Dynamics and Stress",
+      "categories": [
+        "fecivilSta",
+        "fecivilDyn",
+        "fecivilMom"
+      ]
+    },
+    {
+      "name": "Materials, Fluids and Water",
+      "categories": [
+        "fecivilMtl",
+        "fecivilFlu",
+        "fecivilWat"
+      ]
+    },
+    {
+      "name": "Structures and Soils",
+      "categories": [
+        "fecivilStr",
+        "fecivilGeo"
+      ]
+    },
+    {
+      "name": "Surveying, Transportation and Construction",
+      "categories": [
+        "fecivilSur",
+        "fecivilTrn",
+        "fecivilCon"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FE Civil practice and pick up where you left off",
+    "trainingSub": "Practice surveying, mechanics, water, soils and the other FE Civil topics. Work out each answer before you check the explanation.",
+    "testsHeading": "Practice tests with 50 questions across all 14 topics",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Math, Ethics and Economics.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original practice based on the NCEES FE Civil specifications. These shorter tests use single-answer questions and show your raw score."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 161,
+    "saturation": 10,
+    "lightness": 24,
+    "comment": "FE Civil practice"
+  },
+  "catalog": {
+    "blurb": "Prepare for the Fundamentals of Engineering Civil exam with short calculations and applied questions on surveying, structures, soils, water and transportation.",
+    "org": "NCEES",
+    "group": "Workplace & job certifications",
+    "aliases": "fundamentals of engineering civil fe civil ncees eit engineer in training civil engineering",
+    "searchCases": [
+      [
+        "fe civil",
+        "US"
+      ],
+      [
+        "ncees fe civil",
+        "US"
+      ],
+      [
+        "fundamentals of engineering civil exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Fundamentals of Engineering Civil exam is a computer-based NCEES exam with 110 questions. You have 5 hours and 20 minutes of exam time during a six-hour appointment. NCEES reports pass or fail and does not publish a passing score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "110 on the official exam"
+      },
+      {
+        "label": "Exam time",
+        "value": "5 hours and 20 minutes"
+      },
+      {
+        "label": "Appointment",
+        "value": "6 hours including the tutorial and scheduled break"
+      },
+      {
+        "label": "Reference",
+        "value": "Electronic FE Reference Handbook"
+      },
+      {
+        "label": "Scoring",
+        "value": "Pass or fail. NCEES does not publish the cut score."
+      }
+    ],
+    "basedOn": "the NCEES FE Civil CBT specifications and November 2026 Examinee Guide, checked December 2026",
+    "source": {
+      "name": "NCEES FE exam",
+      "url": "https://ncees.org/exams/fe-exam/"
+    }
+  },
+  "landing": {
+    "title": "Free FE Civil Practice Test 2026",
+    "metaDescription": "Try a free FE Civil practice test. Work through 200 original questions on surveying, structures, soils, water and transportation with explanations. Start without an account.",
+    "description": "Study for the Fundamentals of Engineering Civil exam with five training sets and four mixed practice tests. Work through surveying, structures, soils, water and transportation and review the reasoning behind each answer.",
+    "keywords": "FE Civil practice test, Fundamentals of Engineering Civil exam, fe civil, ncees fe civil, fundamentals of engineering civil exam",
+    "currency": "USD",
+    "subtitle": "Work through loads, soil behavior and flow calculations. Try a mixed set of 50 questions or focus on one civil engineering topic. Free to start, no account needed.",
+    "featureList": [
+      "200 original FE Civil questions",
+      "Four practice tests of 50 questions each",
+      "Five topic training sets",
+      "Worked explanations for calculations",
+      "Raw scores and missed question review"
+    ],
+    "howTrain": "Start with Math, Ethics and Economics or choose a subject you want to revisit. Check the explanation after each answer and repeat the problems you missed.",
+    "howTest": "Take one of four 50-question tests. Each covers all 14 topics and uses one correct answer per question. Review your raw score and the worked explanations afterward.",
+    "blueprintHeading": "What does the FE Civil exam cover?",
+    "blueprintIntro": "NCEES gives a range of question counts for each topic on the 110-question exam. We use the midpoints of those ranges to distribute 50 questions across all 14 topics.",
+    "contentAreas": [
+      {
+        "name": "Mathematics and Statistics",
+        "weight": "8 to 12 questions"
+      },
+      {
+        "name": "Ethics and Professional Practice",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Engineering Economics",
+        "weight": "5 to 8 questions"
+      },
+      {
+        "name": "Statics",
+        "weight": "8 to 12 questions"
+      },
+      {
+        "name": "Dynamics",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Mechanics of Materials",
+        "weight": "7 to 11 questions"
+      },
+      {
+        "name": "Materials",
+        "weight": "5 to 8 questions"
+      },
+      {
+        "name": "Fluid Mechanics",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Surveying",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Water Resources and Environmental Engineering",
+        "weight": "10 to 15 questions"
+      },
+      {
+        "name": "Structural Engineering",
+        "weight": "10 to 15 questions"
+      },
+      {
+        "name": "Geotechnical Engineering",
+        "weight": "10 to 15 questions"
+      },
+      {
+        "name": "Transportation Engineering",
+        "weight": "9 to 14 questions"
+      },
+      {
+        "name": "Construction Engineering",
+        "weight": "8 to 12 questions"
+      }
+    ],
+    "studyHeading": "How to study for FE Civil",
+    "studyTips": [
+      {
+        "title": "Sketch the reactions",
+        "body": "Label pins, rollers and load distances before taking moments. Use a point that removes the most unknowns from the equation."
+      },
+      {
+        "title": "Track the water table",
+        "body": "Make a depth column and mark the water table first. For effective stress below it, keep total stress and pore pressure in separate columns."
+      },
+      {
+        "title": "Check the units twice",
+        "body": "Converting feet to inches changes a length by a factor of 12. An area needs the square of that factor, and a volume needs the cube."
+      },
+      {
+        "title": "Log the first wrong step",
+        "body": "Rework one missed item without the choices. Note whether the error came from the model, a sign, a conversion or rounding."
+      }
+    ],
+    "faqHeading": "FE Civil practice questions and answers",
+    "faqs": [
+      {
+        "q": "How many questions are on the FE Civil exam?",
+        "a": "NCEES lists 110 questions. The exam allows 5 hours and 20 minutes for answering questions. The six-hour appointment also includes the agreement, tutorial and a scheduled break."
+      },
+      {
+        "q": "Does NCEES publish a passing percentage?",
+        "a": "No. NCEES converts the number correct into a scaled score and reports pass or fail. There is no deduction for a wrong answer. Tigertest shows a raw practice score only."
+      },
+      {
+        "q": "Do these tests reproduce the full NCEES exam?",
+        "a": "No. Each practice test has 50 single-answer questions. The official computer exam can also ask you to enter a value, choose more than one answer, click a graphic or move items."
+      },
+      {
+        "q": "Can I use a reference book on exam day?",
+        "a": "NCEES supplies an electronic FE Reference Handbook on screen. Access the current edition through MyNCEES before the exam so you can practice finding equations."
+      },
+      {
+        "q": "Which units should I know?",
+        "a": "The FE Civil specifications include SI and US customary units. Write the units alongside each value and convert them before combining terms."
+      },
+      {
+        "q": "How can I practice soil and structural questions together?",
+        "a": "Open Structures and Soils to work on those two topics in one training set. Each mixed practice test also has five questions on each topic."
+      },
+      {
+        "q": "Is this FE Civil practice free?",
+        "a": "You can start for free without an account. Premium unlocks more practice questions and tests across Tigertest."
+      }
+    ],
+    "ctaHeading": "Try your first FE Civil question",
+    "ctaText": "Start with a calculation in Math, Ethics and Economics, or try 50 questions across the whole outline."
+  }
+}

@@ -45,6 +45,58 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  txlimited: {
+    answer:
+      "The English Texas Limited Lines Agent exam (InsTX-LL93) allows 60 minutes for 50 scored questions and five unscored questions. The passing score is 70 on a 0 to 100 scale.",
+    rows: [
+      { label: "Exam code", value: "InsTX-LL93 in English" },
+      { label: "Questions", value: "50 scored plus 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Passing score", value: "Scaled 70 on a 0 to 100 scale" },
+      { label: "Exam provider", value: "Pearson VUE" },
+    ],
+    basedOn: "the September 2026 Texas content outline and Pearson VUE candidate handbook, checked December 2026",
+    source: { name: "Pearson VUE Texas insurance exams", url: "https://www.pearsonvue.com/us/en/tx/insurance.html" },
+  },
+  praxis5331: {
+    answer:
+      "The Praxis Speech-Language Pathology test (5331) has 132 selected-response questions in 150 minutes. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",
+    rows: [
+      { label: "Questions", value: "132 selected-response items, including possible unscored items" },
+      { label: "Time", value: "2 hours and 30 minutes" },
+      { label: "Delivery", value: "Computer delivered" },
+      { label: "ASHA certification", value: "162 on a 100 to 200 scale" },
+      { label: "Content", value: "Three domains of about 44 questions each" },
+    ],
+    basedOn: "the ETS 5331 Study Companion and ASHA national examination guidance, checked December 2026",
+    source: { name: "ASHA national SLP examination", url: "https://www.asha.org/certification/national-exams/speech-language-pathology/" },
+  },
+  femech: {
+    answer:
+      "The Fundamentals of Engineering Mechanical exam is a computer-based NCEES exam with 110 questions. You have 5 hours and 20 minutes of exam time during a six-hour appointment. NCEES reports pass or fail and does not publish a passing score.",
+    rows: [
+      { label: "Questions", value: "110 on the official exam" },
+      { label: "Exam time", value: "5 hours and 20 minutes" },
+      { label: "Appointment", value: "6 hours including the tutorial and scheduled break" },
+      { label: "Reference", value: "Electronic FE Reference Handbook" },
+      { label: "Scoring", value: "Pass or fail. NCEES does not publish the cut score." },
+    ],
+    basedOn: "the NCEES FE Mechanical CBT specifications and November 2026 Examinee Guide, checked December 2026",
+    source: { name: "NCEES FE exam", url: "https://ncees.org/exams/fe-exam/" },
+  },
+  fecivil: {
+    answer:
+      "The Fundamentals of Engineering Civil exam is a computer-based NCEES exam with 110 questions. You have 5 hours and 20 minutes of exam time during a six-hour appointment. NCEES reports pass or fail and does not publish a passing score.",
+    rows: [
+      { label: "Questions", value: "110 on the official exam" },
+      { label: "Exam time", value: "5 hours and 20 minutes" },
+      { label: "Appointment", value: "6 hours including the tutorial and scheduled break" },
+      { label: "Reference", value: "Electronic FE Reference Handbook" },
+      { label: "Scoring", value: "Pass or fail. NCEES does not publish the cut score." },
+    ],
+    basedOn: "the NCEES FE Civil CBT specifications and November 2026 Examinee Guide, checked December 2026",
+    source: { name: "NCEES FE exam", url: "https://ncees.org/exams/fe-exam/" },
+  },
   fdnys78: {
     answer:
       "FDNY uses a shared F-78/S-78 examination for smoke detector inspection, cleaning and testing. S-78 covers citywide work through an FDNY-certified company. You have 37 minutes for 25 multiple-choice questions and need at least 70%.",

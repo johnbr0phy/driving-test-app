@@ -10785,6 +10785,62 @@
     --brand-gradient-to: 280 40% 96%;
   }
 
+  /* FE Civil practice */
+  [data-theme="fecivil"] {
+    --brand: 161 10% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 161 40% 96%;
+    --brand-hover: 161 10% 20%;
+    --brand-dark: 161 10% 18%;
+    --brand-darker: 161 5% 15%;
+    --brand-muted: 161 30% 68%;
+    --brand-border: 161 30% 80%;
+    --brand-border-light: 161 25% 90%;
+    --brand-gradient-to: 151 40% 96%;
+  }
+
+  /* FE Mechanical practice */
+  [data-theme="femech"] {
+    --brand: 229 10% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 229 40% 96%;
+    --brand-hover: 229 10% 20%;
+    --brand-dark: 229 10% 18%;
+    --brand-darker: 229 5% 15%;
+    --brand-muted: 229 30% 68%;
+    --brand-border: 229 30% 80%;
+    --brand-border-light: 229 25% 90%;
+    --brand-gradient-to: 219 40% 96%;
+  }
+
+  /* Praxis SLP practice */
+  [data-theme="praxis5331"] {
+    --brand: 309 10% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 309 40% 96%;
+    --brand-hover: 309 10% 20%;
+    --brand-dark: 309 10% 18%;
+    --brand-darker: 309 5% 15%;
+    --brand-muted: 309 30% 68%;
+    --brand-border: 309 30% 80%;
+    --brand-border-light: 309 25% 90%;
+    --brand-gradient-to: 299 40% 96%;
+  }
+
+  /* Texas Limited Lines practice */
+  [data-theme="txlimited"] {
+    --brand: 89 5% 27%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 89 40% 96%;
+    --brand-hover: 89 5% 23%;
+    --brand-dark: 89 5% 21%;
+    --brand-darker: 89 0% 18%;
+    --brand-muted: 89 30% 68%;
+    --brand-border: 89 30% 80%;
+    --brand-border-light: 89 25% 90%;
+    --brand-gradient-to: 79 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10831,6 +10887,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="txlimited"] {
+    --brand: 89 5% 44.4%;
+    --brand-hover: 89 5% 36.4%;
+    --brand-light: 89 40% 13%;
+    --brand-gradient-to: 79 40% 11%;
+    --brand-border-light: 89 25% 24%;
+    --brand-border: 89 30% 34%;
+    --brand-muted: 89 30% 45%;
+    --brand-dark: 89 5% 65%;
+    --brand-darker: 89 0% 78%;
+  }
+
+  .dark [data-theme="praxis5331"] {
+    --brand: 309 10% 47.8%;
+    --brand-hover: 309 10% 39.8%;
+    --brand-light: 309 40% 13%;
+    --brand-gradient-to: 299 40% 11%;
+    --brand-border-light: 309 25% 24%;
+    --brand-border: 309 30% 34%;
+    --brand-muted: 309 30% 45%;
+    --brand-dark: 309 10% 65%;
+    --brand-darker: 309 5% 78%;
+  }
+
+  .dark [data-theme="femech"] {
+    --brand: 229 10% 48.7%;
+    --brand-hover: 229 10% 40.7%;
+    --brand-light: 229 40% 13%;
+    --brand-gradient-to: 219 40% 11%;
+    --brand-border-light: 229 25% 24%;
+    --brand-border: 229 30% 34%;
+    --brand-muted: 229 30% 45%;
+    --brand-dark: 229 10% 65%;
+    --brand-darker: 229 5% 78%;
+  }
+
+  .dark [data-theme="fecivil"] {
+    --brand: 161 10% 43.4%;
+    --brand-hover: 161 10% 35.4%;
+    --brand-light: 161 40% 13%;
+    --brand-gradient-to: 151 40% 11%;
+    --brand-border-light: 161 25% 24%;
+    --brand-border: 161 30% 34%;
+    --brand-muted: 161 30% 45%;
+    --brand-dark: 161 10% 65%;
+    --brand-darker: 161 5% 78%;
   }
 
   .dark [data-theme="fdnys78"] {

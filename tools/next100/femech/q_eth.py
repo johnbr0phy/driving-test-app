@@ -1,0 +1,58 @@
+Q = [
+    (
+        "An engineer's safety judgment is overruled, endangering the public. Under NCEES Model Rules, whom must the engineer notify?",
+        'The client or employer and any appropriate authority',
+        ["The design team and the manufacturer's legal counsel", 'The client or employer and the liability carrier', 'The local engineering society and project counsel'],
+        'The duty is triggered by an overruled professional judgment that endangers the public. The licensee must notify the employer or client and any appropriate authority. A liability carrier cannot stand in for the appropriate authority.',
+        'F021 NCEES Model Rules 2026, 240.15 A.3',
+    ),
+    (
+        'A valuable US machining process cannot readily be discovered by proper means. What evidence supports the secrecy requirement?',
+        'Controlled access to technical drawings',
+        ['Dated inventorship statements on file', 'Independent verification of the cost savings', 'Priority records from the development team'],
+        'Trade secret protection requires reasonable efforts to keep the information secret. Restricting access helps show such efforts. Savings data may support economic value, but say little about precautions against disclosure.',
+        'F025 USPTO, Trade secret policy, elements of a trade secret',
+    ),
+    (
+        "Under NCEES Model Rules, which basis permits releasing a client's confidential test results without prior consent?",
+        'Statutory permission to release the data',
+        ['A lending institution\'s reporting policy', 'A supplier confidentiality agreement', 'A disclosure clause in an unsigned draft'],
+        "The model permits release if a law or rule authorizes or requires it. A private policy or an agreement with a supplier cannot substitute for client consent or legal authorization.",
+        'F022 NCEES Model Rules 2026, 240.15 B.4',
+    ),
+    (
+        "An active US patent covers a published pump design. Which unauthorized domestic act falls within the patent holder's exclusion right?",
+        'Making a pump covered by the claims',
+        ['Writing a summary of the disclosure', 'Teaching the theory behind the pump', 'Comparing the claims with older patents'],
+        'The claims define the protected invention. Making the claimed pump in the United States can infringe even when its design is public. Reading or discussing the technical disclosure is a different activity.',
+        'F026 USPTO, Trademark, patent, or copyright, patent protection',
+    ),
+    (
+        "Under NCEES Model Rules, another licensee's calculation has a material omission threatening public welfare. Whom should the reviewer reasonably try to inform unless legally barred?",
+        'The licensee who prepared the work',
+        ["The licensee's professional society", "The firm's liability underwriter", "The project's procurement officer"],
+        'The duty to another licensee calls for reasonable efforts to inform the professional whose work contains the suspected omission. This duty is distinct from other obligations that may arise concerning public safety or a practice violation.',
+        'F023 NCEES Model Rules 2026, 240.15 C.4',
+    ),
+    (
+        'A manufacturer registers a distinctive product name federally as a US trademark. What protection can registration provide?',
+        'Nationwide rights tied to the listed goods',
+        ['Rights confined to the filing state', "Exclusive rights in the product's mechanism", 'National rights across unrelated trades'],
+        'The name identifies the source of goods. Federal protection can extend nationwide in connection with the relevant goods or services. Registration does not grant a monopoly on unrelated uses or protect the underlying mechanism.',
+        'F027 USPTO, Trademark, patent, or copyright, trademark or brand',
+    ),
+    (
+        'A licensee practices in two states with different rules. Under NCEES Model Rules, which requirements control?',
+        "Each jurisdiction's rules for practice there",
+        ['The rules of the state of first licensure', "The rules at the client's principal office", "The requirements at the firm's headquarters"],
+        "Professional obligations follow each jurisdiction of practice. The location of the firm's main office or the original license does not displace another jurisdiction's requirements.",
+        'F024 NCEES Model Rules 2026, 240.15 A.10',
+    ),
+    (
+        'A US engineer creates an original training animation. When does copyright in the expression first arise?',
+        'When the creator saves a durable recording',
+        ['When a customer first receives the file', 'When the first public screening takes place', 'When the registration certificate is issued'],
+        "Saving an original work in a sufficiently durable form fixes it. Copyright arises on fixation by or under the author's authority. Registration matters for enforcement but does not create the right.",
+        'F028 US Copyright Office, What is Copyright, fixed works',
+    ),
+]

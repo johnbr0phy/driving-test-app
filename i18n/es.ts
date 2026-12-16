@@ -242,6 +242,22 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyf40Station: "Central Station Duties",
+    fdnyf40Signals: "Signals & Fire Protection Systems",
+    fdnyf40Detection: "Detection & Battery Safety",
+    fdnyf40Dispatch: "Dispatch & Records",
+    fdnyg82Gas: "CO2 Hazards & Supervision",
+    fdnyg82Alarms: "Leaks, Alarms & Signs",
+    fdnyg82Systems: "Equipment, Storage & Deliveries",
+    fdnyg82Inspections: "Inspections, Training & Records",
+    fdnyf60Permits: "Permits & Pre-Work Checks",
+    fdnyf60Hazards: "Hot Work Hazards",
+    fdnyf60Watch: "Fire Watch Duties",
+    fdnyf60Response: "Emergency Response & Equipment",
+    fdnya35Operations: "Permits & Compressor Operation",
+    fdnya35Controls: "Valves, Controls & Cooling",
+    fdnya35Maintenance: "Inspection & Maintenance",
+    fdnya35Safety: "Worksite Safety & Fire Response",
     snhdHygiene: "Personal Hygiene & Illness",
     snhdReceiving: "Receiving & Storage",
     snhdTemperatures: "Time & Temperature",

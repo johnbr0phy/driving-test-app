@@ -10561,6 +10561,62 @@
     --brand-gradient-to: 79 40% 96%;
   }
 
+  /* FDNY A-35 practice */
+  [data-theme="fdnya35"] {
+    --brand: 281 10% 38%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 281 40% 96%;
+    --brand-hover: 281 10% 34%;
+    --brand-dark: 281 10% 32%;
+    --brand-darker: 281 5% 29%;
+    --brand-muted: 281 30% 68%;
+    --brand-border: 281 30% 80%;
+    --brand-border-light: 281 25% 90%;
+    --brand-gradient-to: 271 40% 96%;
+  }
+
+  /* FDNY F-60 practice */
+  [data-theme="fdnyf60"] {
+    --brand: 351 10% 42%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 351 40% 96%;
+    --brand-hover: 351 10% 38%;
+    --brand-dark: 351 10% 36%;
+    --brand-darker: 351 5% 33%;
+    --brand-muted: 351 30% 68%;
+    --brand-border: 351 30% 80%;
+    --brand-border-light: 351 25% 90%;
+    --brand-gradient-to: 341 40% 96%;
+  }
+
+  /* FDNY G-82 practice */
+  [data-theme="fdnyg82"] {
+    --brand: 342 10% 42%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 342 40% 96%;
+    --brand-hover: 342 10% 38%;
+    --brand-dark: 342 10% 36%;
+    --brand-darker: 342 5% 33%;
+    --brand-muted: 342 30% 68%;
+    --brand-border: 342 30% 80%;
+    --brand-border-light: 342 25% 90%;
+    --brand-gradient-to: 332 40% 96%;
+  }
+
+  /* FDNY F-40 practice */
+  [data-theme="fdnyf40"] {
+    --brand: 299 10% 42%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 299 40% 96%;
+    --brand-hover: 299 10% 38%;
+    --brand-dark: 299 10% 36%;
+    --brand-darker: 299 5% 33%;
+    --brand-muted: 299 30% 68%;
+    --brand-border: 299 30% 80%;
+    --brand-border-light: 299 25% 90%;
+    --brand-gradient-to: 289 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10607,6 +10663,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fdnyf40"] {
+    --brand: 299 10% 47.7%;
+    --brand-hover: 299 10% 39.7%;
+    --brand-light: 299 40% 13%;
+    --brand-gradient-to: 289 40% 11%;
+    --brand-border-light: 299 25% 24%;
+    --brand-border: 299 30% 34%;
+    --brand-muted: 299 30% 45%;
+    --brand-dark: 299 10% 65%;
+    --brand-darker: 299 5% 78%;
+  }
+
+  .dark [data-theme="fdnyg82"] {
+    --brand: 342 10% 48.2%;
+    --brand-hover: 342 10% 40.2%;
+    --brand-light: 342 40% 13%;
+    --brand-gradient-to: 332 40% 11%;
+    --brand-border-light: 342 25% 24%;
+    --brand-border: 342 30% 34%;
+    --brand-muted: 342 30% 45%;
+    --brand-dark: 342 10% 65%;
+    --brand-darker: 342 5% 78%;
+  }
+
+  .dark [data-theme="fdnyf60"] {
+    --brand: 351 10% 48.3%;
+    --brand-hover: 351 10% 40.3%;
+    --brand-light: 351 40% 13%;
+    --brand-gradient-to: 341 40% 11%;
+    --brand-border-light: 351 25% 24%;
+    --brand-border: 351 30% 34%;
+    --brand-muted: 351 30% 45%;
+    --brand-dark: 351 10% 65%;
+    --brand-darker: 351 5% 78%;
+  }
+
+  .dark [data-theme="fdnya35"] {
+    --brand: 281 10% 48.5%;
+    --brand-hover: 281 10% 40.5%;
+    --brand-light: 281 40% 13%;
+    --brand-gradient-to: 271 40% 11%;
+    --brand-border-light: 281 25% 24%;
+    --brand-border: 281 30% 34%;
+    --brand-muted: 281 30% 45%;
+    --brand-dark: 281 10% 65%;
+    --brand-darker: 281 5% 78%;
   }
 
   .dark [data-theme="snhd"] {

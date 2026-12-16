@@ -45,6 +45,54 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyf40: {
+    answer:
+      "The FDNY F-40 Certificate of Fitness covers operators who monitor fire alarm signals at a central station and report alarms to FDNY. The exam has 25 multiple-choice questions in 37 minutes. FDNY requires at least 70%. Aim for 18 correct answers on a practice test.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "At least 70%" },
+      { label: "Format", value: "Touchscreen computer at FDNY headquarters" },
+    ],
+    basedOn: "FDNY's F-40 Exam Specific Information and Study Material for Operator of Central Station Signaling Systems, checked December 2026",
+    source: { name: "FDNY F-40 Exam Information and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf" },
+  },
+  fdnyg82: {
+    answer:
+      "The FDNY G-82 Certificate of Fitness covers handling and dispensing gaseous and liquid carbon dioxide in New York City. The exam focuses on safety and low-pressure beverage dispensing systems. You have 37 minutes for 25 multiple-choice questions and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Exam site", value: "FDNY Headquarters, 9 MetroTech Center, Brooklyn" },
+    ],
+    basedOn: "the FDNY G-82 Notice of Exam and Study Material, revised January 2026 and checked December 2026",
+    source: { name: "FDNY G-82 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf" },
+  },
+  fdnyf60: {
+    answer:
+      "The FDNY F-60 Certificate of Fitness covers fire guards who watch torch operations at New York City construction sites, on roofs and in buildings where the operator holds a citywide permit. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Exam site", value: "FDNY Headquarters, 9 MetroTech Center, Brooklyn" },
+    ],
+    basedOn: "the FDNY F-60 Notice of Exam and Study Material, revised January 2026 and checked December 2026",
+    source: { name: "FDNY F-60 Fire Guard for Torch Operations Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f60-noe-study-materials.pdf" },
+  },
+  fdnya35: {
+    answer:
+      "The FDNY A-35 exam has 20 multiple-choice questions on a touchscreen. You have 30 minutes and need at least 14 correct answers to pass. The certificate covers supervision of air compressors throughout New York City.",
+    rows: [
+      { label: "Exam length", value: "20 questions in 30 minutes" },
+      { label: "Question format", value: "Four choices, one correct answer" },
+      { label: "Passing score", value: "70% (14 out of 20)" },
+      { label: "Certificate scope", value: "Citywide in New York City" },
+    ],
+    basedOn: "FDNY's January 2026 A-35 exam notice and study material, checked December 2026",
+    source: { name: "FDNY A-35 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-a35-noe-study-materials.pdf" },
+  },
   snhd: {
     answer:
       "First-time applicants for the Southern Nevada Health District (SNHD) Food Handler Safety Training Card take 20 multiple-choice questions at an SNHD office. SNHD says to finish within 30 minutes. A score of 70% or higher passes, which means at least 14 correct answers.",

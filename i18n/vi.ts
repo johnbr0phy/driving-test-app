@@ -242,6 +242,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caab2Passengers: "Buses and Passengers",
+    caab2Inspections: "Inspections and Hours",
+    caab2Handling: "Bus Handling",
+    caab2Road: "Road Rules and Signs",
     huhajoJel: "Vessel Signals and Sounds",
     huhajoUtv: "Giving Way and Overtaking",
     huhajoMut: "Fairways, Bridges and Locks",

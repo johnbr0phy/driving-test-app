@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caab2: {
+    answer:
+      "Alberta's Class 2 bus driver knowledge test has 30 multiple-choice questions. You need 25 correct. The test stops on the sixth wrong answer. You can take it once a day at a registry agent office.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "25 of 30" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    source: { name: "Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
   huhajo: {
     answer:
       "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",

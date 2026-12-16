@@ -1,0 +1,224 @@
+{
+  "id": "caab2",
+  "stateCode": "CAAB2",
+  "idBase": 2950800,
+  "slug": "/alberta-class-2",
+  "landingPath": "/alberta-class-2-practice-test",
+  "bankFile": "data/alberta-class-2-questions.json",
+  "sourcesDir": "tools/next100/caab2",
+  "name": "Alberta Class 2 Bus Practice Test",
+  "shortName": "Alberta Class 2 Bus",
+  "examLabel": "Alberta Class 2 knowledge test",
+  "fullName": "Alberta Class 2 bus driver knowledge test",
+  "questionIdPrefix": "CAAB2-",
+  "icon": "bus",
+  "passPct": 83,
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "blueprintComment": "Alberta Commercial Driver's Guide, spring 2025, pp. 12-13, and Driver's Guide, spring 2026. Pass at 25 of 30, with 83 rounded up to 25 correct in the app. Alberta publishes no topic counts in these sources. The editorial split is 8 bus and passenger service, 8 inspections and hours, 8 handling, 6 road rules.",
+  "categories": [
+    {
+      "key": "caab2Passengers",
+      "label": "Buses and Passengers",
+      "perTest": 8,
+      "segment": "BUS"
+    },
+    {
+      "key": "caab2Inspections",
+      "label": "Inspections and Hours",
+      "perTest": 8,
+      "segment": "INS"
+    },
+    {
+      "key": "caab2Handling",
+      "label": "Bus Handling",
+      "perTest": 8,
+      "segment": "DRV"
+    },
+    {
+      "key": "caab2Road",
+      "label": "Road Rules and Signs",
+      "perTest": 6,
+      "segment": "RDS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Buses and Passengers",
+      "categories": [
+        "caab2Passengers"
+      ]
+    },
+    {
+      "name": "Inspections and Hours",
+      "categories": [
+        "caab2Inspections"
+      ]
+    },
+    {
+      "name": "Bus Handling",
+      "categories": [
+        "caab2Handling"
+      ]
+    },
+    {
+      "name": "Road Rules and Signs",
+      "categories": [
+        "caab2Road"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Alberta Class 2 progress and review missed questions",
+    "trainingSub": "Practise passenger stops, inspections, coach manoeuvres and Alberta traffic rules. Questions you miss come back for another try.",
+    "testsHeading": "Class 2 practice tests · 30 questions each · 25 correct to pass",
+    "heroSubs": [
+      "Start with Buses and Passengers, the first of four training sets.",
+      "Review the rules for carrying passengers and checking the bus.",
+      "Try a full Class 2 test and see which topics need practice.",
+      "Revisit missed questions before your next 30-question test.",
+      "All four sets and tests are complete. Review your answers whenever you like."
+    ],
+    "sourceLine": "Original questions based on Alberta's Commercial Driver's Guide, Driver's Guide and traffic regulations."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 258,
+    "saturation": 10,
+    "lightness": 48,
+    "comment": "Alberta Class 2 Bus practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Alberta Class 2 bus knowledge test for coach drivers, passenger safety and bus inspections.",
+    "org": "Government of Alberta · Class 2 commercial licence",
+    "group": "Canada driving tests",
+    "aliases": "alberta class 2 bus driver alberta class two bus licence ab class 2 licence alberta class 2 knowledge test",
+    "searchCases": [
+      [
+        "alberta class 2",
+        "CA"
+      ],
+      [
+        "alberta class 2 bus driver knowledge test",
+        "CA"
+      ],
+      [
+        "alberta class 2 bus",
+        "CA"
+      ],
+      [
+        "ab class 2 licence",
+        "CA"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "Alberta's Class 2 bus driver knowledge test has 30 multiple-choice questions. You need 25 correct. The test stops on the sixth wrong answer. You can take it once a day at a registry agent office.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "25 of 30"
+      },
+      {
+        "label": "Attempts",
+        "value": "Once per day"
+      }
+    ],
+    "basedOn": "Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    "source": {
+      "name": "Alberta driver's knowledge test",
+      "url": "https://www.alberta.ca/drivers-knowledge-test"
+    }
+  },
+  "landing": {
+    "title": "Free Alberta Class 2 Bus Practice Test 2026 - 30 Questions",
+    "metaDescription": "Practise for Alberta's Class 2 bus knowledge test with 120 original questions on passenger safety, bus checks, handling and road signs. Pass with 25 of 30.",
+    "description": "Get ready for Alberta's Class 2 bus driver knowledge test. Work through 120 original questions, from helping passengers board to judging clearance on a tight turn. Each practice test has 30 questions, with 25 correct needed to pass.",
+    "keywords": "Alberta Class 2 practice test, Alberta Class 2 bus driver knowledge test, AB Class 2 licence, Alberta coach driver test",
+    "currency": "CAD",
+    "subtitle": "Practise with 120 Alberta Class 2 questions and four tests of 30. Free to start, no account needed.",
+    "featureList": [
+      "120 original Alberta Class 2 questions",
+      "Four 30-question tests with a pass mark of 25",
+      "Four training sets for bus drivers",
+      "Coach, transit and accessible passenger scenarios",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Start with passenger stops and accessibility, then check your knowledge of inspections, handling and signs. Missed questions return during practice.",
+    "howTest": "Answer 30 questions and aim for 25 correct. Each practice test lets you finish all 30 so you can review every topic, even after six mistakes.",
+    "blueprintHeading": "What each Class 2 practice test covers",
+    "blueprintIntro": "Alberta names both the commercial and cars and light trucks guides. Its commercial guide also expects Class 2 drivers to know Class 3 and 4 material. Tigertest chose the counts below to cover those shared rules and give extra practice on buses. Alberta does not specify topic weights in the guides.",
+    "contentAreas": [
+      {
+        "name": "Buses and Passengers",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Inspections and Hours",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Bus Handling",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Road Rules and Signs",
+        "weight": "6 of 30"
+      }
+    ],
+    "studyHeading": "How to study for Alberta Class 2",
+    "studyTips": [
+      {
+        "title": "Identify the bus first",
+        "body": "Decide whether the situation involves a charter coach, a transit bus or a school bus. Look for rules that change with the type of service."
+      },
+      {
+        "title": "Walk through a stop",
+        "body": "Picture the space for a lift and the path passengers will take. Then check which mirrors show the front tires and the doorway."
+      },
+      {
+        "title": "Keep separate clocks",
+        "body": "Write down driving time, other duty time and breaks. Decide whether provincial or federal rules apply before working out how long you can drive."
+      },
+      {
+        "title": "Trace a turn",
+        "body": "Sketch the path of the front and rear wheels through a tight corner. Mark where a cyclist could disappear from view."
+      }
+    ],
+    "faqHeading": "Alberta Class 2 bus test questions",
+    "faqs": [
+      {
+        "q": "How many answers can I miss on the Alberta Class 2 knowledge test?",
+        "a": "You can miss five of the 30 questions. Alberta stops the official test on the sixth wrong answer. Tigertest lets you keep practising through the last question."
+      },
+      {
+        "q": "Where do I take the knowledge test?",
+        "a": "Alberta registry agent offices offer the test. You can take it once per day and pay for each attempt."
+      },
+      {
+        "q": "Which Alberta guides should I study?",
+        "a": "Read the Commercial Driver's Guide alongside the Driver's Guide for cars and light trucks. Include bus procedures, shared commercial vehicle rules, road signs and traffic laws."
+      },
+      {
+        "q": "Does Class 2 cover a school bus?",
+        "a": "Class 2 covers buses of any size. Regular school bus service also requires the S endorsement unless a regulatory exemption applies. The School Bus Driver Improvement Program has separate assessments."
+      },
+      {
+        "q": "What else do I need for Class 2?",
+        "a": "Alberta requires a full Class 5 licence, a minimum age of 18, a vision test, a medical report and a road test as part of the upgrade. Driving an air-braked coach in service also requires the Q endorsement."
+      },
+      {
+        "q": "Are these official Alberta questions?",
+        "a": "No. Tigertest writes original questions from Alberta's guides and regulations and chooses the practice topic mix independently."
+      }
+    ],
+    "ctaHeading": "Try a Class 2 bus practice test",
+    "ctaText": "Start free with 30 questions and check your answers against the 25-correct mark."
+  }
+}

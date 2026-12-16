@@ -242,6 +242,22 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cask2Inspection: "Inspections and Trip Reports",
+    cask2Equipment: "Bus Equipment Checks",
+    cask2Driving: "Turns and Road Space",
+    cask2Passengers: "Carrying Passengers",
+    cask1Inspection: "Tractor and Trailer Checks",
+    cask1Driving: "Turns, Backing and Road Control",
+    cask1Loads: "Load Distribution and Freight",
+    cask1Coupling: "Coupling and Uncoupling",
+    cask4Passengers: "Passenger Rules & Licence Limits",
+    cask4Taxi: "Taxis & Ambulances",
+    cask4Checks: "Passenger Vehicle Checks",
+    cask4Buses: "Driving a Small Bus",
+    cask3Limits: "Truck Classes, Weights & Dimensions",
+    cask3Checks: "Single-Unit Truck Inspections",
+    cask3Driving: "Turns, Backing & Braking",
+    cask3Loads: "Loading & Securing Cargo",
     ukhamLicence: "Licensing Conditions & Station Identification",
     ukhamTechnical: "Technical Aspects",
     ukhamRadios: "Transmitters & Receivers",

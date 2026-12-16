@@ -62,7 +62,7 @@ const dmv: TestCatalogEntry = {
 const EXAM_BLURBS: Record<string, string> = {
   camccqe: "Prepare for the Medical Council of Canada Qualifying Examination with original cases on prevention, acute care, chronic care and psychosocial aspects of practice.",
   patentbar: "Study for the USPTO registration examination with 200 original questions. Apply filing, patentability, amendment, appeal and professional conduct rules to new cases.",
-  auopra: "Prepare for the Australian Pharmacy Council OPRA exam. Practise biomedical science, medicine properties, drug action and patient care with original multiple-choice questions.",
+  auopra: "Prepare for the Australian Pharmacy Council OPRA exam. Practise human physiology, medicine properties, drug action and patient care with original multiple-choice questions.",
   brordem: "Practise for the first phase of Brazil's OAB bar exam in Brazilian Portuguese. Review legal scenarios in 20 subjects, with explanations for every answer.",
   txlimited: "Study for InsTX-LL93 with Texas insurance rules, coverage examples and claims questions.",
   praxis5331: "Practice clinical decisions for Praxis 5331, from selecting an assessment to measuring progress in therapy.",

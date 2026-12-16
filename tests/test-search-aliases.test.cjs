@@ -15,6 +15,7 @@ const CASES = [
   ["patent agent exam", "US", "patentbar"],
   ["opra", "AU", "auopra"],
   ["opra exam", "AU", "auopra"],
+  ["australian pharmacy council", "AU", "auopra"],
   ["overseas pharmacist readiness assessment", "AU", "auopra"],
   ["oab", "BR", "brordem"],
   ["exame de ordem", "BR", "brordem"],

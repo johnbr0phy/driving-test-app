@@ -19,6 +19,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { BarChart3, CheckCircle, ChevronRight, Users } from "lucide-react";
 import { useStore } from "@/store/useStore";
+import { CheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestSaveCard, v1GuestCounts } from "@/components/GuestSaveCard";
 import { useAuth } from "@/contexts/AuthContext";
 import { useHydration } from "@/hooks/useHydration";
@@ -423,14 +424,15 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
       <div className="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-brand-light to-transparent pointer-events-none" />
       <div className="relative container mx-auto px-4 sm:px-6 py-6 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl">
 
-        {/* Sign-up prompt for guests */}
-        {isGuest && (
-          <GuestSaveCard
-            className="mb-4"
-            signupHref={routes.signup}
-            {...guestProgress}
-          />
-        )}
+        <CheckoutRetry dashboardExamId={exam.id}>
+          {isGuest && (
+            <GuestSaveCard
+              className="mb-4"
+              signupHref={routes.signup}
+              {...guestProgress}
+            />
+          )}
+        </CheckoutRetry>
 
         {paywall.modal}
 

@@ -524,6 +524,7 @@ export const nl: TranslationKeys = {
     streakKicker: "Twee op rij. Netjes.",
     keepPracticing: "Blijf oefenen",
     titleFresh: "Sla je voortgang op met een gratis account",
+    titleAnswer: "Je antwoord staat alleen in deze browser",
     titleAnswers: "Je {{n}} antwoorden staan alleen in deze browser",
     titleAnswersTests: "Je {{n}} antwoorden en toetsscores staan alleen in deze browser",
     titleScore: "Je {{score}}/{{total}} staat alleen in deze browser",

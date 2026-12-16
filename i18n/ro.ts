@@ -525,6 +525,7 @@ export const ro: TranslationKeys = {
     streakKicker: "Două corecte la rând. Super.",
     keepPracticing: "Exersează în continuare",
     titleFresh: "Salvează-ți progresul cu un cont gratuit",
+    titleAnswer: "Răspunsul tău este salvat doar în acest browser",
     titleAnswers: "Cele {{n}} răspunsuri ale tale sunt salvate doar în acest browser",
     titleAnswersTests: "Cele {{n}} răspunsuri și scorurile tale la teste sunt salvate doar în acest browser",
     titleScore: "Scorul tău de {{score}}/{{total}} e salvat doar în acest browser",

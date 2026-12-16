@@ -525,6 +525,7 @@ export const el: TranslationKeys = {
     streakKicker: "Δύο σωστές στη σειρά. Μπράβο.",
     keepPracticing: "Συνέχισε την εξάσκηση",
     titleFresh: "Αποθήκευσε την πρόοδό σου με δωρεάν λογαριασμό",
+    titleAnswer: "Η απάντησή σου είναι αποθηκευμένη μόνο σε αυτόν τον browser",
     titleAnswers: "Οι {{n}} απαντήσεις σου είναι αποθηκευμένες μόνο σε αυτόν τον browser",
     titleAnswersTests: "Οι {{n}} απαντήσεις σου και τα αποτελέσματα των τεστ είναι αποθηκευμένα μόνο σε αυτόν τον browser",
     titleScore: "Το {{score}}/{{total}} σου είναι αποθηκευμένο μόνο σε αυτόν τον browser",

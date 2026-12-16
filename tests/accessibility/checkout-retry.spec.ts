@@ -79,3 +79,55 @@ test("a cancellation keeps the Community tab and resume card without URLSearchPa
   await expect(page.getByRole("complementary", { name: "Resume checkout" })).toContainText("CNA", { timeout: 45_000 });
   expect(await page.evaluate(() => sessionStorage.getItem("tigertest-checkout-retry"))).toBeNull();
 });
+
+for (const exam of ["crcst", "dmv", "nclex"]) {
+  test(`${exam} dashboard shares one prompt above the steps after cancellation`, async ({ page, baseURL }) => {
+    test.setTimeout(180_000);
+    const path = `/${exam}/dashboard`;
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.route("**/*", route => {
+      const url = new URL(route.request().url());
+      if (url.origin !== baseURL) return route.abort();
+      if (!url.pathname.startsWith("/api/")) return route.continue();
+      if (url.pathname === "/api/geo") return route.fulfill({ json: { country: "US" } });
+      if (url.pathname === "/api/price") return route.fulfill({ json: { amount: 16.99, currency: "usd", country: "US" } });
+      if (url.pathname === "/api/community-stats/exams") return route.fulfill({ json: { available: [] } });
+      return route.fulfill({ json: {} });
+    });
+    await page.addInitScript(({ exam, path }) => {
+      localStorage.setItem("driving-test-storage", JSON.stringify({ version: 2, state: {
+        isGuest: true, selectedState: "CA", startedExams: [exam],
+        trainingAnswerHistory: [{ questionId: "SPD-DEC-001", isCorrect: true, answeredAt: new Date().toISOString() }],
+      } }));
+      localStorage.setItem("tigertest-v2", JSON.stringify({ version: 1, state: { goals: { nclex: 70 } } }));
+      if (location.search.includes("canceled=true")) {
+        sessionStorage.setItem("tigertest-checkout-retry", JSON.stringify({
+          at: Date.now(), guest: true, location: exam === "dmv" ? "dashboard" : exam + "_dashboard", returnPath: path,
+        }));
+      }
+    }, { exam, path });
+    const main = page.getByRole("main");
+    const steps = main.getByRole("heading", { name: /complete all \d+ steps/i });
+    const signup = main.locator('a[href^="/signup"]');
+    const retry = page.getByRole("complementary", { name: "Resume checkout" });
+    await page.goto(path + "?canceled=true", { waitUntil: "domcontentloaded" });
+    await expect(page).toHaveURL(baseURL + path, { timeout: 45_000 });
+    await expect(retry).toContainText("$16.99", { timeout: 45_000 });
+    await expect(steps).toBeVisible();
+    await expect(signup).toHaveCount(0);
+    await expect(main.getByRole("button", { name: "Google" })).toHaveCount(0);
+    await page.setViewportSize({ width: 320, height: 680 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await retry.getByRole("button", { name: "Keep practicing" }).click();
+    await expect(retry).toBeHidden();
+    await expect(signup).toHaveCount(0);
+    await expect(steps).toBeVisible();
+
+    await page.reload({ waitUntil: "domcontentloaded" });
+    await expect(signup).toBeVisible({ timeout: 45_000 });
+    await expect(main.getByRole("button", { name: "Google" })).toBeVisible();
+    await expect(retry).toHaveCount(0);
+    await expect(steps).toBeVisible();
+    if (exam === "crcst") await expect(main.getByText("Your answer is only saved on this browser")).toBeVisible();
+  });
+}

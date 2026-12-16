@@ -5660,6 +5660,7 @@ export const es: TranslationKeys = {
     streakKicker: "Dos seguidas. ¡Bien!",
     keepPracticing: "Seguir practicando",
     titleFresh: "Guarda tu progreso con una cuenta gratis",
+    titleAnswer: "Tu respuesta solo está guardada en este navegador",
     titleAnswers: "Tus {{n}} respuestas solo están guardadas en este navegador",
     titleAnswersTests: "Tus {{n}} respuestas y resultados solo están guardados en este navegador",
     titleScore: "Tu {{score}}/{{total}} solo está guardado en este navegador",

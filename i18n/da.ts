@@ -525,6 +525,7 @@ export const da: TranslationKeys = {
     streakKicker: "To rigtige i træk. Flot.",
     keepPracticing: "Bliv ved med at øve",
     titleFresh: "Gem dit fremskridt med en gratis konto",
+    titleAnswer: "Dit svar er kun gemt i denne browser",
     titleAnswers: "Dine {{n}} svar er kun gemt i denne browser",
     titleAnswersTests: "Dine {{n}} svar og prøveresultater er kun gemt i denne browser",
     titleScore: "Dine {{score}}/{{total}} er kun gemt i denne browser",

@@ -1,7 +1,7 @@
 import { SkipLink } from "@/components/SkipLink";
 import { ClassMembershipSync } from "@/components/ClassMembershipSync";
 import { SyncNotice } from "@/components/SyncNotice";
-import { CheckoutRetry } from "@/components/CheckoutRetry";
+import { NonDashboardCheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestPurchaseReturn } from "@/components/GuestPurchaseReturn";
 import { Suspense } from "react";
 import { shareImageUrl } from "@/lib/shareImageUrl";
@@ -142,7 +142,7 @@ export default function RootLayout({
           <ScrollToTopOnNavigate />
           <SkipLink />
           <SiteHeader />
-          <Suspense fallback={null}><CheckoutRetry /></Suspense>
+          <Suspense fallback={null}><NonDashboardCheckoutRetry /></Suspense>
           <main id="main-content" tabIndex={-1} className="flex-1 flex flex-col">{children}</main>
           <Footer />
           <AnalyticsConsent />

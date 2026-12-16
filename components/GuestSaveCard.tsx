@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Check } from "lucide-react";
+import { PromptCard, promptPrimary } from "@/components/dashboard/PromptCard";
 import { Button } from "@/components/ui/button";
 import { WebViewGoogleWarning } from "@/components/WebViewGoogleWarning";
 import { useAuth } from "@/contexts/AuthContext";
@@ -102,68 +103,72 @@ export function GuestSaveCard({ signupHref, answered = 0, tests = 0, score, data
 
   const title = score
     ? t("guestSave.titleScore").replace("{{score}}", String(score.score)).replace("{{total}}", String(score.total))
-    : answered > 0
-      ? t(tests > 0 ? "guestSave.titleAnswersTests" : "guestSave.titleAnswers").replace("{{n}}", String(answered))
-      : t("guestSave.titleFresh");
+    : answered === 1 && tests === 0
+      ? t("guestSave.titleAnswer")
+      : answered > 0
+        ? t(tests > 0 ? "guestSave.titleAnswersTests" : "guestSave.titleAnswers").replace("{{n}}", String(answered))
+        : t("guestSave.titleFresh");
 
   const benefits = [t("guestSave.benefitSafe"), t("guestSave.benefitMisses")];
 
   return (
-    <div
-      data-theme={dataTheme}
-      className={`rounded-xl border border-brand-border-light bg-gradient-to-r from-brand-light to-brand-gradient-to p-3 sm:p-4 ${className}`}
+    <PromptCard
+      dataTheme={dataTheme}
+      className={className}
+      title={title}
+      details={
+        <ul className="hidden sm:flex flex-wrap gap-x-4 gap-y-1 mt-2">
+          {benefits.map((b) => (
+            <li key={b} className="flex items-center gap-1.5 text-xs text-gray-700 dark:text-gray-200">
+              <Check className="w-3.5 h-3.5 text-green-600 shrink-0" aria-hidden="true" />
+              {b}
+            </li>
+          ))}
+        </ul>
+      }
+      footer={
+        <>
+          {error && (
+            <p role="alert" className="mt-2 text-xs text-red-700 dark:text-red-300">{t("guestSave.googleFailed")}</p>
+          )}
+          <p className="mt-2 text-center text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            {t("common.alreadyHaveAccount")}{" "}
+            <Link href={signupHref.replace(/^\/signup/, "/login")} className="font-semibold text-brand-dark hover:underline">
+              {t("common.logIn")}
+            </Link>
+          </p>
+        </>
+      }
     >
-      <p className="text-sm sm:text-base font-semibold text-gray-900 dark:text-gray-50 leading-snug">{title}</p>
-      {/* Phone stays to title, one line and two buttons; the extras are desktop only. */}
-      <ul className="hidden sm:flex flex-wrap gap-x-4 gap-y-1 mt-2">
-        {benefits.map((b) => (
-          <li key={b} className="flex items-center gap-1.5 text-xs text-gray-700 dark:text-gray-200">
-            <Check className="w-3.5 h-3.5 text-green-600 shrink-0" aria-hidden="true" />
-            {b}
-          </li>
-        ))}
-      </ul>
-
-      <div className="mt-3 flex gap-2">
-        {/* Hidden in the native app, like the signup page (Google blocks
-            OAuth in WebViews; offering it on iOS would need Apple sign-in). */}
-        {!isNative && (
-          <div className="flex-1 min-w-0">
-            <WebViewGoogleWarning
-              onGoogleSignIn={handleGoogle}
-              disabled={busy}
-              className="h-9 border"
-              label={
-                <>
-                  <span className="sm:hidden">Google</span>
-                  <span className="hidden sm:inline">{t("common.continueWithGoogle")}</span>
-                </>
-              }
-            />
-          </div>
-        )}
-        <Button asChild className="flex-1 h-9 bg-brand text-white hover:bg-brand-hover">
-          <Link href={signupHref} onClick={promptSource ? () => trackGuestPrompt("email", promptSource) : undefined}>
-            {isNative ? (
-              t("guestSave.createCta")
-            ) : (
+      {/* Hidden in the native app, like the signup page (Google blocks
+          OAuth in WebViews; offering it on iOS would need Apple sign-in). */}
+      {!isNative && (
+        <div className="min-w-0">
+          <WebViewGoogleWarning
+            onGoogleSignIn={handleGoogle}
+            disabled={busy}
+            className="h-9 border"
+            label={
               <>
-                <span className="sm:hidden">{t("guestSave.emailShort")}</span>
-                <span className="hidden sm:inline">{t("guestSave.emailCta")}</span>
+                <span className="sm:hidden">Google</span>
+                <span className="hidden sm:inline">{t("common.continueWithGoogle")}</span>
               </>
-            )}
-          </Link>
-        </Button>
-      </div>
-      {error && (
-        <p role="alert" className="mt-2 text-xs text-red-700 dark:text-red-300">{t("guestSave.googleFailed")}</p>
+            }
+          />
+        </div>
       )}
-      <p className="mt-2 text-center text-xs sm:text-sm text-gray-600 dark:text-gray-300">
-        {t("common.alreadyHaveAccount")}{" "}
-        <Link href={signupHref.replace(/^\/signup/, "/login")} className="font-semibold text-brand-dark hover:underline">
-          {t("common.logIn")}
+      <Button asChild className={`h-9 ${promptPrimary}`}>
+        <Link href={signupHref} onClick={promptSource ? () => trackGuestPrompt("email", promptSource) : undefined}>
+          {isNative ? (
+            t("guestSave.createCta")
+          ) : (
+            <>
+              <span className="sm:hidden">{t("guestSave.emailShort")}</span>
+              <span className="hidden sm:inline">{t("guestSave.emailCta")}</span>
+            </>
+          )}
         </Link>
-      </p>
-    </div>
+      </Button>
+    </PromptCard>
   );
 }

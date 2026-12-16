@@ -22,6 +22,7 @@ import { useV2Store, resultsForExam } from "@/store/useV2Store";
 import { useHydration } from "@/hooks/useHydration";
 import { useStore } from "@/store/useStore";
 import { useAuth } from "@/contexts/AuthContext";
+import { CheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestSaveCard, v2GuestAnswered } from "@/components/GuestSaveCard";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
@@ -202,15 +203,19 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             <PurchaseBanner exam={exam} />
           </Suspense>
           <ClassBanner examId={exam.id} className="mb-4" />
-          {signedOut && (
-            <GuestSaveCard
-              className="mb-4"
-              dataTheme={exam.id}
-              signupHref={`/signup?redirect=${encodeURIComponent(routes.dashboard)}`}
-              answered={guestAnswered}
-              tests={history.length}
-            />
-          )}
+          <Suspense fallback={null}>
+            <CheckoutRetry dashboardExamId={exam.id}>
+              {signedOut && (
+                <GuestSaveCard
+                  className="mb-4"
+                  dataTheme={exam.id}
+                  signupHref={`/signup?redirect=${encodeURIComponent(routes.dashboard)}`}
+                  answered={guestAnswered}
+                  tests={history.length}
+                />
+              )}
+            </CheckoutRetry>
+          </Suspense>
           {!hydrated ? (
             <div className="h-40" />
           ) : !fixedGoal && (!hasGoal || editingGoal) ? (

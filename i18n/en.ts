@@ -5760,6 +5760,7 @@ export const en = {
     streakKicker: "Two in a row. Nice.",
     keepPracticing: "Keep practicing",
     titleFresh: "Save your progress with a free account",
+    titleAnswer: "Your answer is only saved on this browser",
     titleAnswers: "Your {{n}} answers are only saved on this browser",
     titleAnswersTests: "Your {{n}} answers and test scores are only saved on this browser",
     titleScore: "Your {{score}}/{{total}} is only saved on this browser",

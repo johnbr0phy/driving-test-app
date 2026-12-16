@@ -691,6 +691,12 @@ export function examUi(lang: Language, locale: "en-US" | "en-GB" | "pt-BR" = "en
     return {
       ...pt, ...mock,
       dateLocale: locale,
+      heroTitle: (done, total) => {
+        if (done === 0) return `Complete as ${total} etapas`;
+        if (done === total) return "Tudo concluído";
+        if (done === total - 1) return "Falta só uma etapa";
+        return `${done} de ${total} etapas`;
+      },
       questionsCount: (n) => `${n} questões`,
       needToPass: (pct) => `Acerte pelo menos ${pct}% das questões para passar`,
       testN: (n) => `🎯 Simulado ${n}`,

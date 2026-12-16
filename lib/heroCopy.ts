@@ -440,6 +440,45 @@ const pt: Pool = {
   ],
 };
 
+const ptBR: Pool = {
+  start: [
+    "Comece pela primeira matéria e confira as explicações.",
+    "Responda às primeiras questões no seu ritmo.",
+    "Escolha um treino ou experimente um simulado.",
+    "Para começar, escolha uma matéria que você quer revisar.",
+  ],
+  early: [
+    "Bom começo. Veja o que você já aprendeu.",
+    "Volte às questões que você errou e tente de novo.",
+    "Você concluiu {done} de {total} etapas.",
+    "Confira as explicações antes de seguir.",
+  ],
+  mid: [
+    "Você já concluiu {done} etapas. Faltam {left}.",
+    "Revise as matérias em que teve mais dificuldade.",
+    "Uma boa hora para praticar com um simulado.",
+    "Confira seu progresso e escolha a próxima etapa.",
+  ],
+  late: [
+    "Faltam {left} etapas para concluir a lista.",
+    "Veja as questões que ainda geram dúvidas.",
+    "Continue no seu ritmo. Falta pouco.",
+    "Você completou {done} de {total} etapas.",
+  ],
+  last: [
+    "Falta só uma etapa para completar a lista.",
+    "Chegou a hora da última etapa.",
+    "Você já concluiu {done} etapas. Só falta uma.",
+    "Complete a última etapa e confira seus resultados.",
+  ],
+  done: [
+    "Você concluiu todas as etapas. Confira seus resultados.",
+    "Você completou as {total} etapas. Revise as questões mais difíceis.",
+    "Veja quais matérias ainda merecem atenção.",
+    "Refaça um simulado para acompanhar seu progresso.",
+  ],
+};
+
 const sv: Pool = {
   start: [
     "Varje steg tar dig närmare att klara det på första försöket.",
@@ -711,12 +750,13 @@ export function heroLine(
   done: number,
   total: number,
   variant: number,
-  lang: Language = "en"
+  lang: Language = "en",
+  locale?: string
 ): string {
   const stage = heroStage(done, total);
   const ownLine = own[OWN_LINE[stage]] ?? own[0] ?? "";
   if (variant <= 0) return ownLine;
-  const pool = POOLS[lang] ?? en;
+  const pool = lang === "pt" && locale === "pt-BR" ? ptBR : POOLS[lang] ?? en;
   const line = pool[stage][(variant - 1) % pool[stage].length];
   return line
     .replace("{done}", String(done))

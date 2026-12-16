@@ -7,12 +7,17 @@ const ARM_KEY = "tigertest-answer-first-1";
 const LONG_HEADING = 52;
 const PREVIEW_PARAM = "layoutTest";
 export const LANDING_LAYOUT_DOC = "analytics/answerFirst1";
+// Only impressions from clients that count practice volume can be in this denominator.
+export const LANDING_ACTIVITY_DOC = "analytics/answerFirst1Activity";
+export const LAYOUT_WINDOW_MS = 24 * 60 * 60 * 1000;
 export const LAYOUT_SCREENS = ["mobile", "desktop"] as const;
 export type LayoutArm = "a" | "b";
 export type LayoutScreen = (typeof LAYOUT_SCREENS)[number];
 export type LayoutGroup = `${LayoutArm}_${LayoutScreen}`;
 export type LayoutTotals = Record<"shown" | "card" | "answered" | "dashboard" | "signup", number>;
-export type LayoutReport = { since: string | null; groups: Partial<Record<LayoutGroup, Partial<LayoutTotals>>> };
+export type LayoutActivity = Record<"shown" | "questions" | "premium", number>;
+type LayoutBreakdown<T> = { since: string | null; groups: Partial<Record<LayoutGroup, Partial<T>>> };
+export type LayoutReport = LayoutBreakdown<LayoutTotals> & { activity?: LayoutBreakdown<LayoutActivity> };
 
 export function isLayoutGroup(group: unknown): group is LayoutGroup {
   return group === "a_mobile" || group === "a_desktop" || group === "b_mobile" || group === "b_desktop";

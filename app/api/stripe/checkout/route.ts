@@ -5,6 +5,7 @@ import { isLockArm } from '@/lib/lockTestIds';
 import { premiumPriceFor, priceFromStripe, stripeUnitAmount } from '@/lib/pricing';
 import { checkoutDimensions, checkoutMeasurementAllowed } from '@/lib/server/checkoutDimensions';
 import { activePriceTest, linkPriceCheckout, priceAssignment } from '@/lib/server/usPremiumPrice';
+import { LANDING_CHECKOUTS, LANDING_PREMIUM_TEST, landingCheckoutLink } from '@/lib/server/landingPremium';
 import { visitorCountry } from '@/lib/server/visitorCountry';
 import { SITE_URL } from '@/lib/siteUrl';
 import { allowGuestCheckout, guestKeyCookie, GUEST_SIGN_IN_WINDOW_MS, newGuestKey, walletGuestKey } from '@/lib/server/guestCheckout';
@@ -149,6 +150,8 @@ export async function POST(request: NextRequest) {
     const referer = request.headers.get('referer');
     const sourcePage = referer && URL.canParse(referer) ? new URL(referer) : null;
     const sourceAllowed = !sourcePage || (sourcePage.origin === request.nextUrl.origin && !childPreviewContext(sourcePage.pathname, sourcePage.search));
+    const landingLink = sourceAllowed && body.landingExposure && paywallMeasurementAllowed(request, returnPath, email, classMember)
+      ? landingCheckoutLink(body.landingExposure) : null;
     const experimentId = sourceAllowed && body.paywallTest === APPLE_PAY_PAYWALL_TEST_ID &&
       isPaywallPreviewId(body.paywallPreviewId) && paywallMeasurementAllowed(request, returnPath, email, classMember)
       ? body.paywallPreviewId : null;
@@ -211,6 +214,7 @@ export async function POST(request: NextRequest) {
         ...(location && { location }),
         ...dimensions,
         ...(assigned && { priceTest: assigned.test }),
+        ...(landingLink && { landingTest: LANDING_PREMIUM_TEST }),
         ...(experimentId && { paywallPreviewTest: APPLE_PAY_PAYWALL_TEST_ID }),
         ...(country && { country }),
         ...(source && { source }),
@@ -229,6 +233,15 @@ export async function POST(request: NextRequest) {
           await linkPriceCheckout(adminDb, session.id, assigned);
         } catch (error) {
           console.error('Could not link US price checkout', error);
+        }
+      });
+    }
+    if (landingLink && session.livemode !== false) {
+      after(async () => {
+        try {
+          await adminDb.collection(LANDING_CHECKOUTS).doc(session.id).set(landingLink);
+        } catch (error) {
+          console.error('Could not link landing checkout', error);
         }
       });
     }

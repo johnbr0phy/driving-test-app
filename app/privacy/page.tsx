@@ -212,9 +212,11 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <strong>Practice page layouts.</strong> Your browser remembers which layout to show. When we compare
-                layouts, it also remembers the first showing time and screen size group so we can count first answers,
-                dashboard visits and signups within 24 hours. We keep anonymous totals by layout and screen size.
-                Turning off analytics stops these counts.
+                layouts, it also remembers when you first saw the page and your screen size group. We count answers,
+                dashboard visits and signups in the first 24 hours by layout and screen size. When checkout analytics
+                is allowed, we link your Premium checkout to that layout, screen size group and time. We use a code
+                made from your existing browser ID to count each paying browser once within those 24 hours. We keep
+                this code at Tigertest. Turning off analytics stops these counts.
               </li>
             </ul>
             <p className={`${p} mt-3`}>

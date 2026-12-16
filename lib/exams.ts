@@ -43,7 +43,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
+export type ExamId = "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -22478,6 +22478,1124 @@ const ukham: ExamConfig = {
 // IDs: tests 8680901-8680904, sets 8680901-8680904 (fast build 2026-12-16).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const cask3: ExamConfig = {
+  id: "cask3",
+  stateCode: "CASK3",
+  idBase: 8950800,
+  slug: "/saskatchewan-class-3",
+  landingPath: "/saskatchewan-class-3-practice-test",
+  name: "Saskatchewan Class 3 Practice Test",
+  shortName: "Saskatchewan Class 3",
+  examLabel: "SGI Class 3 knowledge paper",
+  fullName: "Saskatchewan Class 3 knowledge paper for single-unit trucks",
+  questionIdPrefix: "CASK3-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 10,
+  passPct: null,
+  // SGI Professional Driver's Handbook 2026-27, pp. 4, 12-13, 84-88 and chapter 6, checked
+  // 2026-12-16. Class 3 paper only, 10 questions. Tigertest assigns 3 on limits, 3 on inspection, 2
+  // on handling and 2 on loads. SGI does not give topic weights or a pass mark in the exam chart.
+  blueprint: {
+    cask3Limits: 3,
+    cask3Checks: 3,
+    cask3Driving: 2,
+    cask3Loads: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8950801, name: "Truck Classes, Weights & Dimensions", categories: ["cask3Limits"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 2, id: 8950802, name: "Single-Unit Truck Inspections", categories: ["cask3Checks"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 3, id: 8950803, name: "Turns, Backing & Braking", categories: ["cask3Driving"], size: 8, weightLabel: "2 of 10 test questions" },
+    { setNumber: 4, id: 8950804, name: "Loading & Securing Cargo", categories: ["cask3Loads"], size: 8, weightLabel: "2 of 10 test questions" },
+  ],
+  categoryLabels: {
+    cask3Limits: "Truck Classes, Weights & Dimensions",
+    cask3Checks: "Single-Unit Truck Inspections",
+    cask3Driving: "Turns, Backing & Braking",
+    cask3Loads: "Loading & Securing Cargo",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 3 progress and review missed truck questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise the rules for single-unit trucks in four sets. Questions you miss come back for another try.",
+    testsHeading: "Four Class 3 practice tests · 10 questions each",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Truck Classes, Weights & Dimensions.",
+      "Try a truck inspection set, then take a 10-question test.",
+      "Use your score by topic to choose what to practise next.",
+      "Review the explanations for the questions you missed.",
+      "You've finished the Class 3 sets and tests. Check SGI's list of the other papers you need.",
+    ],
+    sourceLine: "Original questions based on SGI's 2026-27 Saskatchewan Professional Driver's Handbook. This covers the Class 3 paper only.",
+    analyticsKey: "cask3",
+  },
+};
+// IDs: tests 8950801-8950804, sets 8950801-8950804 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cask4: ExamConfig = {
+  id: "cask4",
+  stateCode: "CASK4",
+  idBase: 5188900,
+  slug: "/saskatchewan-class-4",
+  landingPath: "/saskatchewan-class-4-practice-test",
+  name: "Saskatchewan Class 4 Practice Test",
+  shortName: "Saskatchewan Class 4",
+  examLabel: "SGI Class 4 knowledge paper",
+  fullName: "Saskatchewan Class 4 knowledge paper for taxis, ambulances and small buses",
+  questionIdPrefix: "CASK4-",
+  icon: "car",
+  testCount: 4,
+  questionsPerTest: 10,
+  passPct: null,
+  // SGI Professional Driver's Handbook 2026-27, pp. 5, 12-13, 89-92 and chapter 7, checked
+  // 2026-12-16. Class 4 paper only, 10 questions. Tigertest assigns 3 on passenger rules, 3 on taxi
+  // and ambulance driving, 2 on inspections and 2 on small buses. No official topic weights or pass
+  // mark confirmed.
+  blueprint: {
+    cask4Passengers: 3,
+    cask4Taxi: 3,
+    cask4Checks: 2,
+    cask4Buses: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5188901, name: "Passenger Rules & Licence Limits", categories: ["cask4Passengers"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 2, id: 5188902, name: "Taxis & Ambulances", categories: ["cask4Taxi"], size: 12, weightLabel: "3 of 10 test questions" },
+    { setNumber: 3, id: 5188903, name: "Passenger Vehicle Checks", categories: ["cask4Checks"], size: 8, weightLabel: "2 of 10 test questions" },
+    { setNumber: 4, id: 5188904, name: "Driving a Small Bus", categories: ["cask4Buses"], size: 8, weightLabel: "2 of 10 test questions" },
+  ],
+  categoryLabels: {
+    cask4Passengers: "Passenger Rules & Licence Limits",
+    cask4Taxi: "Taxis & Ambulances",
+    cask4Checks: "Passenger Vehicle Checks",
+    cask4Buses: "Driving a Small Bus",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 4 progress and revisit questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on carrying passengers, driving taxis and ambulances, checking vehicles and handling small buses. Missed questions come back for more practice.",
+    testsHeading: "Four Class 4 practice tests · 10 questions each",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Passenger Rules & Licence Limits.",
+      "Try Taxis & Ambulances or take a 10-question test.",
+      "Check your results to find the next topic to practise.",
+      "Go back to any passenger rules or bus turns you missed.",
+      "You've finished the Class 4 sets and tests. Check the other papers on SGI's list.",
+    ],
+    sourceLine: "Original questions based on SGI's 2026-27 handbooks for Saskatchewan drivers. This covers the Class 4 paper only.",
+    analyticsKey: "cask4",
+  },
+};
+// IDs: tests 5188901-5188904, sets 5188901-5188904 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cask1: ExamConfig = {
+  id: "cask1",
+  stateCode: "CASK1",
+  idBase: 7474600,
+  slug: "/saskatchewan-class-1",
+  landingPath: "/saskatchewan-class-1-practice-test",
+  name: "Saskatchewan Class 1 Tractor-Trailer Practice Test",
+  shortName: "Saskatchewan Class 1",
+  examLabel: "SGI Class 1 Test",
+  fullName: "Saskatchewan Class 1 tractor-trailer knowledge test",
+  questionIdPrefix: "CASK1-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 20,
+  passPct: null,
+  // SGI Examinations and Saskatchewan Professional Driver's Handbook 2026-27, pp 2 and 12-13,
+  // checked 2026-12-16. Class 1 Test only, 20 questions. Tigertest uses 5 inspection, 5 handling, 4
+  // load and 6 coupling questions. SGI topic counts and pass threshold unverified. Raw practice
+  // scores.
+  blueprint: {
+    cask1Inspection: 5,
+    cask1Driving: 5,
+    cask1Loads: 4,
+    cask1Coupling: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7474601, name: "Tractor and Trailer Checks", categories: ["cask1Inspection"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 7474602, name: "Turns, Backing and Road Control", categories: ["cask1Driving"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 7474603, name: "Load Distribution and Freight", categories: ["cask1Loads"], size: 16, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 7474604, name: "Coupling and Uncoupling", categories: ["cask1Coupling"], size: 24, weightLabel: "6 of 20 test questions" },
+  ],
+  categoryLabels: {
+    cask1Inspection: "Tractor and Trailer Checks",
+    cask1Driving: "Turns, Backing and Road Control",
+    cask1Loads: "Load Distribution and Freight",
+    cask1Coupling: "Coupling and Uncoupling",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 1 progress and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise each part of driving a tractor-trailer, from checking the rig to backing it into a dock. Missed questions come back for another try.",
+    testsHeading: "Four Class 1 practice tests with a score out of 20",
+    heroSubs: [
+      "Start with Tractor and Trailer Checks, the first of four training sets.",
+      "Pick another set or try a 20-question test.",
+      "Check how you handle turns, loads and the fifth wheel.",
+      "Review the steps you missed before your next practice test.",
+      "You've completed all four sets and tests. Revisit any tricky manoeuvres.",
+    ],
+    sourceLine: "Original practice for the Class 1 paper based on SGI's Saskatchewan Professional Driver's Handbook. Other papers and practical tests are separate.",
+    analyticsKey: "cask1",
+  },
+};
+// IDs: tests 7474601-7474604, sets 7474601-7474604 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cask2: ExamConfig = {
+  id: "cask2",
+  stateCode: "CASK2",
+  idBase: 3712700,
+  slug: "/saskatchewan-class-2",
+  landingPath: "/saskatchewan-class-2-practice-test",
+  name: "Saskatchewan Class 2 Bus Driver Practice Test",
+  shortName: "Saskatchewan Class 2",
+  examLabel: "SGI Class 2 Test",
+  fullName: "Saskatchewan Class 2 bus driver knowledge test",
+  questionIdPrefix: "CASK2-",
+  icon: "bus",
+  testCount: 4,
+  questionsPerTest: 15,
+  passPct: null,
+  // SGI Examinations chart and Saskatchewan Professional Driver's Handbook 2026-27 pp 3, 12-13,
+  // checked 2026-12-16. Class 2 paper only, 15 questions. Editorial mix of 4 on inspection and
+  // reports, 4 on equipment, 3 on road handling and 4 on passengers. No verified SGI weights or
+  // numerical pass mark. Raw practice scores.
+  blueprint: {
+    cask2Inspection: 4,
+    cask2Equipment: 4,
+    cask2Driving: 3,
+    cask2Passengers: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3712701, name: "Inspections and Trip Reports", categories: ["cask2Inspection"], size: 16, weightLabel: "4 of 15 test questions" },
+    { setNumber: 2, id: 3712702, name: "Bus Equipment Checks", categories: ["cask2Equipment"], size: 16, weightLabel: "4 of 15 test questions" },
+    { setNumber: 3, id: 3712703, name: "Turns and Road Space", categories: ["cask2Driving"], size: 12, weightLabel: "3 of 15 test questions" },
+    { setNumber: 4, id: 3712704, name: "Carrying Passengers", categories: ["cask2Passengers"], size: 16, weightLabel: "4 of 15 test questions" },
+  ],
+  categoryLabels: {
+    cask2Inspection: "Inspections and Trip Reports",
+    cask2Equipment: "Bus Equipment Checks",
+    cask2Driving: "Turns and Road Space",
+    cask2Passengers: "Carrying Passengers",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan Class 2 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on bus inspections, equipment, road handling and passenger service. Retry any questions you miss.",
+    testsHeading: "Four Class 2 practice tests with a score out of 15",
+    heroSubs: [
+      "Begin with Inspections and Trip Reports, the first of four sets.",
+      "Keep practising bus checks or try a 15-question test.",
+      "Review how to turn a long bus and pull away from a stop.",
+      "Look back at any passenger rules you missed.",
+      "You've finished the sets and tests. Revisit any topic for more practice.",
+    ],
+    sourceLine: "Original questions based on SGI's professional driver and driver handbooks. This practice covers the Class 2 Test only.",
+    analyticsKey: "cask2",
+  },
+};
+// IDs: tests 3712701-3712704, sets 3712701-3712704 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const caskbus: ExamConfig = {
+  id: "caskbus",
+  stateCode: "CASKBUS",
+  idBase: 6700700,
+  slug: "/saskatchewan-school-bus",
+  landingPath: "/saskatchewan-school-bus-practice-test",
+  name: "Saskatchewan School Bus S Endorsement Practice Test",
+  shortName: "Saskatchewan School Bus S",
+  examLabel: "SGI School Bus Test",
+  fullName: "Saskatchewan SGI School Bus Test for the S endorsement",
+  questionIdPrefix: "CASKBUS-",
+  icon: "bus",
+  testCount: 4,
+  questionsPerTest: 15,
+  passPct: null,
+  // SGI Examinations and Saskatchewan Professional Driver's Handbook 2026-27, pp. 11-13, checked
+  // 2026-12-16. The School Bus Test has 15 questions. Tigertest allocates 4 to driver duties, 4 to
+  // route and railway decisions, 4 to student stops and 3 to inspections. Official topic weights and
+  // a pass mark could not be verified. Raw scores only.
+  blueprint: {
+    caskbusDuties: 4,
+    caskbusRoute: 4,
+    caskbusStops: 4,
+    caskbusChecks: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 6700701, name: "Driver Duties and Student Safety", categories: ["caskbusDuties"], size: 16, weightLabel: "4 of 15 test questions" },
+    { setNumber: 2, id: 6700702, name: "Railway Crossings and Manoeuvres", categories: ["caskbusRoute"], size: 16, weightLabel: "4 of 15 test questions" },
+    { setNumber: 3, id: 6700703, name: "Loading and Unloading", categories: ["caskbusStops"], size: 16, weightLabel: "4 of 15 test questions" },
+    { setNumber: 4, id: 6700704, name: "School Bus Inspections", categories: ["caskbusChecks"], size: 12, weightLabel: "3 of 15 test questions" },
+  ],
+  categoryLabels: {
+    caskbusDuties: "Driver Duties and Student Safety",
+    caskbusRoute: "Railway Crossings and Manoeuvres",
+    caskbusStops: "Loading and Unloading",
+    caskbusChecks: "School Bus Inspections",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan school bus practice scores and review the questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Follow a school bus route from the morning check to the last student drop-off. Each of the four sets brings back missed questions for another try.",
+    testsHeading: "Four SGI school bus practice tests, each scored out of 15",
+    heroSubs: [
+      "Start with Driver Duties and Student Safety, then try a 15-question test.",
+      "Compare a railway stop with a student pickup. Which lights do you need?",
+      "Use your next test to check the topics you have practised.",
+      "Revisit missed questions before your last school bus test.",
+      "You've completed all four sets and tests. Review your results by topic.",
+    ],
+    sourceLine: "Original practice questions based on SGI's Saskatchewan Professional Driver's Handbook and Saskatchewan Driver's Handbook.",
+    analyticsKey: "caskbus",
+  },
+};
+// IDs: tests 6700701-6700704, sets 6700701-6700704 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const caskair: ExamConfig = {
+  id: "caskair",
+  stateCode: "CASKAIR",
+  idBase: 5811300,
+  slug: "/saskatchewan-air-brake",
+  landingPath: "/saskatchewan-air-brake-practice-test",
+  name: "Saskatchewan Air Brake A Endorsement Practice Test",
+  shortName: "Saskatchewan Air Brake A",
+  examLabel: "SGI Air Brake Test",
+  fullName: "Saskatchewan SGI Air Brake Test for the A endorsement",
+  questionIdPrefix: "CASKAIR-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 18,
+  passPct: null,
+  // SGI Examinations and Air Brake Manual 2025-26, chapters 1-7, checked 2026-12-16. The Air Brake
+  // Test has 18 questions. Tigertest chose 5 on basic systems, 4 on dual circuits and spring brakes,
+  // 4 on trailer brakes and 5 on adjustment and checks. Official weights and a numeric pass mark
+  // could not be verified. Raw scores only.
+  blueprint: {
+    caskairSystems: 5,
+    caskairDual: 4,
+    caskairTrailers: 4,
+    caskairChecks: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5811301, name: "Air Supply and Service Brakes", categories: ["caskairSystems"], size: 20, weightLabel: "5 of 18 test questions" },
+    { setNumber: 2, id: 5811302, name: "Dual Circuits and Spring Brakes", categories: ["caskairDual"], size: 16, weightLabel: "4 of 18 test questions" },
+    { setNumber: 3, id: 5811303, name: "Tractor and Trailer Brakes", categories: ["caskairTrailers"], size: 16, weightLabel: "4 of 18 test questions" },
+    { setNumber: 4, id: 5811304, name: "Adjustment and Air Checks", categories: ["caskairChecks"], size: 20, weightLabel: "5 of 18 test questions" },
+  ],
+  categoryLabels: {
+    caskairSystems: "Air Supply and Service Brakes",
+    caskairDual: "Dual Circuits and Spring Brakes",
+    caskairTrailers: "Tractor and Trailer Brakes",
+    caskairChecks: "Adjustment and Air Checks",
+  },
+  copy: {
+    guestPrompt: "to save your Saskatchewan air brake scores and review the questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Trace the air from compressor to wheels, then see what happens when pressure drops. Each set brings back missed questions for another try.",
+    testsHeading: "Four SGI air brake practice tests, each scored out of 18",
+    heroSubs: [
+      "Begin with Air Supply and Service Brakes, then take an 18-question test.",
+      "Follow pressure through both circuits as you work through the next set.",
+      "Try a mixed test to see which brake checks need more work.",
+      "Revisit your missed questions before the last practice test.",
+      "All sets and tests complete. Review your scores by topic.",
+    ],
+    sourceLine: "Original practice questions based on SGI's Air Brake Manual for Saskatchewan drivers.",
+    analyticsKey: "caskair",
+  },
+};
+// IDs: tests 5811301-5811304, sets 5811301-5811304 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const casktrailer: ExamConfig = {
+  id: "casktrailer",
+  stateCode: "CASKTRAILER",
+  idBase: 5787000,
+  slug: "/saskatchewan-heavy-trailer",
+  landingPath: "/saskatchewan-heavy-trailer-practice-test",
+  name: "Saskatchewan Heavy Trailer G Practice Test",
+  shortName: "Saskatchewan Heavy Trailer G",
+  examLabel: "SGI Heavy Trailer knowledge paper",
+  fullName: "Saskatchewan Heavy Trailer G endorsement knowledge paper",
+  questionIdPrefix: "CASKTRAILER-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 20,
+  passPct: null,
+  // SGI Professional Driver's Handbook 2026-27, pp. 10-13, checked 2026-12-16. The Heavy Trailer
+  // paper has 20 questions. SGI lists the study chapters without topic weights. Tigertest uses five
+  // questions each on towing limits, inspections, braking and driving with a trailer. Raw scores
+  // because no pass mark was confirmed.
+  blueprint: {
+    casktrailerLimits: 5,
+    casktrailerInspection: 5,
+    casktrailerBrakes: 5,
+    casktrailerDriving: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5787001, name: "Towing Limits & Trailer Weights", categories: ["casktrailerLimits"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 5787002, name: "Hitches & Trip Inspections", categories: ["casktrailerInspection"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 5787003, name: "Trailer Brakes & ABS", categories: ["casktrailerBrakes"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 4, id: 5787004, name: "Driving With a Heavy Trailer", categories: ["casktrailerDriving"], size: 20, weightLabel: "5 of 20 test questions" },
+  ],
+  categoryLabels: {
+    casktrailerLimits: "Towing Limits & Trailer Weights",
+    casktrailerInspection: "Hitches & Trip Inspections",
+    casktrailerBrakes: "Trailer Brakes & ABS",
+    casktrailerDriving: "Driving With a Heavy Trailer",
+  },
+  copy: {
+    guestPrompt: "to save your Heavy Trailer progress and review questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise weighing a loaded trailer, checking the hitch, testing the brakes and handling a long combination. Missed questions come back for review.",
+    testsHeading: "Four Heavy Trailer practice tests of 20 questions each",
+    heroSubs: [
+      "Start with Towing Limits & Trailer Weights, then try a 20-question test.",
+      "Review the hitch and brake checks before you take your next test.",
+      "Check your results to see which trailer topics need another look.",
+      "Revisit the towing decisions that cost you marks.",
+      "You've finished all four sets and tests. Check SGI's list of other papers for the G endorsement.",
+    ],
+    sourceLine: "Original questions based on SGI's 2026-27 driver handbooks for the Saskatchewan Heavy Trailer paper.",
+    analyticsKey: "casktrailer",
+  },
+};
+// IDs: tests 5787001-5787004, sets 5787001-5787004 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const snhd: ExamConfig = {
+  id: "snhd",
+  stateCode: "SNHD",
+  idBase: 8936000,
+  slug: "/snhd-food-handler",
+  landingPath: "/snhd-food-handler-practice-test",
+  name: "SNHD Food Handler Safety Training Card Practice Test",
+  shortName: "SNHD Food Handler Card",
+  examLabel: "SNHD food handler test",
+  fullName: "Southern Nevada Health District Food Handler Safety Training Card test for first-time applicants",
+  questionIdPrefix: "SNHD-",
+  icon: "utensils",
+  testCount: 4,
+  questionsPerTest: 20,
+  passPct: 70,
+  // SNHD Food Handler Safety Training Card Program, checked December 16, 2026. First-time applicants
+  // have 20 multiple-choice questions, 30 minutes and a 70% passing score. The October 2023 Food
+  // Handler Training Book lists five chapters without question counts. Tigertest groups approved
+  // sources with refrigerated storage and assigns 4 questions to personal hygiene, 5 to receiving
+  // and storage, 6 to temperatures and 5 to contamination.
+  blueprint: {
+    snhdHygiene: 4,
+    snhdReceiving: 5,
+    snhdTemperatures: 6,
+    snhdContamination: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8936001, name: "Personal Hygiene & Illness", categories: ["snhdHygiene"], size: 16, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 8936002, name: "Receiving & Storage", categories: ["snhdReceiving"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 8936003, name: "Time & Temperature", categories: ["snhdTemperatures"], size: 24, weightLabel: "6 of 20 test questions" },
+    { setNumber: 4, id: 8936004, name: "Preventing Contamination", categories: ["snhdContamination"], size: 20, weightLabel: "5 of 20 test questions" },
+  ],
+  categoryLabels: {
+    snhdHygiene: "Personal Hygiene & Illness",
+    snhdReceiving: "Receiving & Storage",
+    snhdTemperatures: "Time & Temperature",
+    snhdContamination: "Preventing Contamination",
+  },
+  copy: {
+    guestPrompt: "to save your SNHD food handler progress and review questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice the rules in the SNHD Food Handler Training Book. Start with handwashing and reporting illness, then work through deliveries, temperature checks and cleaning. Questions you miss come back for review.",
+    testsHeading: "Four SNHD practice tests of 20 questions each. Get 14 right to pass.",
+    heroSubs: [
+      "Start with Personal Hygiene & Illness, then try a 20-question test.",
+      "Check the explanation for each answer you miss.",
+      "Try a mixed test to see which kitchen tasks need more practice.",
+      "Review your weakest topic before you retake a test.",
+      "You've finished all four sets and tests. Review any questions you missed.",
+    ],
+    sourceLine: "Original practice questions based on the SNHD Food Handler Training Book for first-time card applicants. Tigertest chose the topic weights.",
+    analyticsKey: "snhd",
+  },
+};
+// IDs: tests 8936001-8936004, sets 8936001-8936004 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const fdnya35: ExamConfig = {
+  id: "fdnya35",
+  stateCode: "FDNYA35",
+  idBase: 1930100,
+  slug: "/fdny-a35",
+  landingPath: "/fdny-a35-practice-test",
+  name: "FDNY A-35 Air Compressors Practice Test",
+  shortName: "FDNY A-35",
+  examLabel: "FDNY A-35 Certificate of Fitness exam",
+  fullName: "FDNY A-35 Certificate of Fitness for Supervision of Air Compressors",
+  questionIdPrefix: "FDNYA35-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 20,
+  passPct: 70,
+  // FDNY A-35 study material revised January 2026, pp. 3, 5 and 7-28, checked 2026-12-16. The
+  // official test has 20 questions in 30 minutes and a 70% pass mark. No official topic counts
+  // found. Tigertest assigns 5 to permits and operation, 6 to controls, 5 to maintenance and 4 to
+  // worksite safety.
+  blueprint: {
+    fdnya35Operations: 5,
+    fdnya35Controls: 6,
+    fdnya35Maintenance: 5,
+    fdnya35Safety: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1930101, name: "Permits & Compressor Operation", categories: ["fdnya35Operations"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 1930102, name: "Valves, Controls & Cooling", categories: ["fdnya35Controls"], size: 24, weightLabel: "6 of 20 test questions" },
+    { setNumber: 3, id: 1930103, name: "Inspection & Maintenance", categories: ["fdnya35Maintenance"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 4, id: 1930104, name: "Worksite Safety & Fire Response", categories: ["fdnya35Safety"], size: 16, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    fdnya35Operations: "Permits & Compressor Operation",
+    fdnya35Controls: "Valves, Controls & Cooling",
+    fdnya35Maintenance: "Inspection & Maintenance",
+    fdnya35Safety: "Worksite Safety & Fire Response",
+  },
+  copy: {
+    guestPrompt: "to save your A-35 progress and review questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice the duties of an air compressor supervisor, from checking permits to spotting a faulty pressure switch. Missed questions come back for review.",
+    testsHeading: "Four A-35 practice tests of 20 questions each",
+    heroSubs: [
+      "Start with Permits & Compressor Operation, then try a 20-question test.",
+      "Practice reading a pressure gauge or check your knowledge of maintenance intervals.",
+      "Check your results against the A-35 pass mark of 14 out of 20.",
+      "Review missed questions before you take your next A-35 test.",
+      "You've finished the A-35 sets and tests. Review any topics below 70%.",
+    ],
+    sourceLine: "Original questions based on FDNY's January 2026 A-35 study material, the NYC Fire Code and OSHA energy control rules.",
+    analyticsKey: "fdnya35",
+  },
+};
+// IDs: tests 1930101-1930104, sets 1930101-1930104 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const fdnyf60: ExamConfig = {
+  id: "fdnyf60",
+  stateCode: "FDNYF60",
+  idBase: 1559000,
+  slug: "/fdny-f60",
+  landingPath: "/fdny-f60-practice-test",
+  name: "FDNY F-60 Fire Guard for Torch Operations Practice Test",
+  shortName: "FDNY F-60",
+  examLabel: "FDNY F-60 exam",
+  fullName: "FDNY F-60 Certificate of Fitness for Fire Guard for Torch Operations",
+  questionIdPrefix: "FDNYF60-",
+  icon: "siren",
+  testCount: 4,
+  questionsPerTest: 25,
+  passPct: 70,
+  // FDNY F-60 guide, January 2026, pages 2-3. The exam has 25 questions, a 38-minute limit and a 70%
+  // pass mark. FDNY gives no topic weights. Tigertest uses 5 questions on permits and checks, 6 on
+  // hot work hazards, 7 on fire watch duties and 7 on emergency response and equipment.
+  blueprint: {
+    fdnyf60Permits: 5,
+    fdnyf60Hazards: 6,
+    fdnyf60Watch: 7,
+    fdnyf60Response: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1559001, name: "Permits & Pre-Work Checks", categories: ["fdnyf60Permits"], size: 20, weightLabel: "5 of 25 test questions" },
+    { setNumber: 2, id: 1559002, name: "Hot Work Hazards", categories: ["fdnyf60Hazards"], size: 24, weightLabel: "6 of 25 test questions" },
+    { setNumber: 3, id: 1559003, name: "Fire Watch Duties", categories: ["fdnyf60Watch"], size: 28, weightLabel: "7 of 25 test questions" },
+    { setNumber: 4, id: 1559004, name: "Emergency Response & Equipment", categories: ["fdnyf60Response"], size: 28, weightLabel: "7 of 25 test questions" },
+  ],
+  categoryLabels: {
+    fdnyf60Permits: "Permits & Pre-Work Checks",
+    fdnyf60Hazards: "Hot Work Hazards",
+    fdnyf60Watch: "Fire Watch Duties",
+    fdnyf60Response: "Emergency Response & Equipment",
+  },
+  copy: {
+    guestPrompt: "to save your F-60 progress and review the rules you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Walk through a torch job from the first site check to the last inspection. Practice spotting risks on the work floor and the levels below.",
+    testsHeading: "Practice tests · 25 questions each, 18 correct to pass",
+    heroSubs: [
+      "Start with Permits & Pre-Work Checks, the first of four training sets.",
+      "Use the explanations to check who handles each step of a torch job.",
+      "Try a mixed test to see which fire watch rules need more practice.",
+      "Review missed questions and check your watch times.",
+      "You finished four sets and four tests. Revisit the questions you missed.",
+    ],
+    sourceLine: "Based on the January 2026 FDNY F-60 guide, the NYC Fire Code and FDNY rules. Independent practice from Tigertest.",
+    analyticsKey: "fdnyf60",
+  },
+};
+// IDs: tests 1559001-1559004, sets 1559001-1559004 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const fdnyg82: ExamConfig = {
+  id: "fdnyg82",
+  stateCode: "FDNYG82",
+  idBase: 8023300,
+  slug: "/fdny-g82",
+  landingPath: "/fdny-g82-practice-test",
+  name: "FDNY G-82 Carbon Dioxide Handling and Dispensing Practice Test",
+  shortName: "FDNY G-82",
+  examLabel: "FDNY G-82 exam",
+  fullName: "FDNY G-82 Certificate of Fitness for Handling and Dispensing of Carbon Dioxide Containers",
+  questionIdPrefix: "FDNYG82-",
+  icon: "siren",
+  testCount: 4,
+  questionsPerTest: 25,
+  passPct: 70,
+  // FDNY G-82 guide, January 2026, page 6. The real exam gives 37 minutes for 25 questions and
+  // requires 70%. FDNY lists subjects without weights. Tigertest assigns 6 questions to CO2 hazards
+  // and supervision, 6 to leaks and alarms, 7 to equipment and deliveries and 6 to inspections and
+  // records.
+  blueprint: {
+    fdnyg82Gas: 6,
+    fdnyg82Alarms: 6,
+    fdnyg82Systems: 7,
+    fdnyg82Inspections: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8023301, name: "CO2 Hazards & Supervision", categories: ["fdnyg82Gas"], size: 24, weightLabel: "6 of 25 test questions" },
+    { setNumber: 2, id: 8023302, name: "Leaks, Alarms & Signs", categories: ["fdnyg82Alarms"], size: 24, weightLabel: "6 of 25 test questions" },
+    { setNumber: 3, id: 8023303, name: "Equipment, Storage & Deliveries", categories: ["fdnyg82Systems"], size: 28, weightLabel: "7 of 25 test questions" },
+    { setNumber: 4, id: 8023304, name: "Inspections, Training & Records", categories: ["fdnyg82Inspections"], size: 24, weightLabel: "6 of 25 test questions" },
+  ],
+  categoryLabels: {
+    fdnyg82Gas: "CO2 Hazards & Supervision",
+    fdnyg82Alarms: "Leaks, Alarms & Signs",
+    fdnyg82Systems: "Equipment, Storage & Deliveries",
+    fdnyg82Inspections: "Inspections, Training & Records",
+  },
+  copy: {
+    guestPrompt: "to keep your G-82 results and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice reading CO2 gauges, recognizing a possible leak and deciding what to record after an inspection.",
+    testsHeading: "Practice tests · 25 questions each, 18 correct to pass",
+    heroSubs: [
+      "Start with CO2 Hazards & Supervision, the first of four sets.",
+      "Review the exposure limits before moving on to alarm signals.",
+      "Try a mixed test after your next set.",
+      "Check the explanations for any missed inspection questions.",
+      "All four sets and four tests are complete. Review missed questions.",
+    ],
+    sourceLine: "Based on the January 2026 FDNY G-82 study guide, the NYC Fire Code and FDNY rules for CO2 beverage systems. Independent practice from Tigertest.",
+    analyticsKey: "fdnyg82",
+  },
+};
+// IDs: tests 8023301-8023304, sets 8023301-8023304 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const fdnyf40: ExamConfig = {
+  id: "fdnyf40",
+  stateCode: "FDNYF40",
+  idBase: 2378000,
+  slug: "/fdny-f40",
+  landingPath: "/fdny-f40-practice-test",
+  name: "FDNY F-40 Central Station Operator Practice Test",
+  shortName: "FDNY F-40",
+  examLabel: "FDNY F-40 exam",
+  fullName: "FDNY F-40 Certificate of Fitness for Operator of Central Station Signaling Systems",
+  questionIdPrefix: "FDNYF40-",
+  icon: "siren",
+  testCount: 4,
+  questionsPerTest: 25,
+  passPct: 70,
+  // FDNY F-40 Study Material for Operator of Central Station Signaling Systems, January 2026
+  // revision, checked December 16, 2026. FDNY covers the booklet and tables in 25 questions over 37
+  // minutes, with 70% to pass. No topic weights appear. Tigertest assigns 5, 7, 6 and 7 questions
+  // across four subjects on each full-length practice test.
+  blueprint: {
+    fdnyf40Station: 5,
+    fdnyf40Signals: 7,
+    fdnyf40Detection: 6,
+    fdnyf40Dispatch: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2378001, name: "Central Station Duties", categories: ["fdnyf40Station"], size: 20, weightLabel: "5 of 25 test questions" },
+    { setNumber: 2, id: 2378002, name: "Signals & Fire Protection Systems", categories: ["fdnyf40Signals"], size: 28, weightLabel: "7 of 25 test questions" },
+    { setNumber: 3, id: 2378003, name: "Detection & Battery Safety", categories: ["fdnyf40Detection"], size: 24, weightLabel: "6 of 25 test questions" },
+    { setNumber: 4, id: 2378004, name: "Dispatch & Records", categories: ["fdnyf40Dispatch"], size: 28, weightLabel: "7 of 25 test questions" },
+  ],
+  categoryLabels: {
+    fdnyf40Station: "Central Station Duties",
+    fdnyf40Signals: "Signals & Fire Protection Systems",
+    fdnyf40Detection: "Detection & Battery Safety",
+    fdnyf40Dispatch: "Dispatch & Records",
+  },
+  copy: {
+    guestPrompt: "to save your F-40 test scores and review missed signals",
+    trainingHeading: "Train by topic",
+    trainingSub: "Follow an alarm from the building to the central station. Practice reading the signal, choosing whom to call and recording what happened.",
+    testsHeading: "Practice tests · 25 questions each, 70% to pass",
+    heroSubs: [
+      "Start with Central Station Duties, the first of four training sets.",
+      "Try a practice test to see which signals you recognize.",
+      "Aim for at least 18 correct answers on each 25-question test.",
+      "Check your missed questions and review the dispatch sequence before trying again.",
+      "All four tests and training sets are complete. Check FDNY's latest F-40 instructions before exam day.",
+    ],
+    sourceLine: "Tigertest wrote these questions using the FDNY F-40 study booklet and Fire Department Rules. Tigertest chose the topic mix.",
+    analyticsKey: "fdnyf40",
+  },
+};
+// IDs: tests 2378001-2378004, sets 2378001-2378004 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const mnsalonmgr: ExamConfig = {
+  id: "mnsalonmgr",
+  stateCode: "MNSALONMGR",
+  idBase: 4437900,
+  slug: "/minnesota-salon-manager",
+  landingPath: "/minnesota-salon-manager-practice-test",
+  name: "Minnesota Salon Manager Practice Test",
+  shortName: "Minnesota Salon Manager",
+  examLabel: "Minnesota Salon Manager exam",
+  fullName: "Minnesota Board of Cosmetology Salon Manager licensing exam",
+  questionIdPrefix: "MNSALONMGR-",
+  icon: "scissors",
+  testCount: 4,
+  questionsPerTest: 25,
+  passPct: 75,
+  // PSI Minnesota Board of Cosmetology bulletin effective December 15, 2026, pages 3 and 32. General
+  // information 20%, manager responsibilities 25%, practice requirements 40% and enforcement 15%
+  // round to 5, 6, 10 and 4 of 25. Practice omits the five unscored experimental questions.
+  blueprint: {
+    mnsalonmgrGeneral: 5,
+    mnsalonmgrDuties: 6,
+    mnsalonmgrPractice: 10,
+    mnsalonmgrEnforcement: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4437901, name: "Salon Licenses and Services", categories: ["mnsalonmgrGeneral"], size: 20, weightLabel: "5 of 25 test questions" },
+    { setNumber: 2, id: 4437902, name: "Manager Responsibilities", categories: ["mnsalonmgrDuties"], size: 24, weightLabel: "6 of 25 test questions" },
+    { setNumber: 3, id: 4437903, name: "Practice and Infection Control", categories: ["mnsalonmgrPractice"], size: 40, weightLabel: "10 of 25 test questions" },
+    { setNumber: 4, id: 4437904, name: "Inspections and Enforcement", categories: ["mnsalonmgrEnforcement"], size: 16, weightLabel: "4 of 25 test questions" },
+  ],
+  categoryLabels: {
+    mnsalonmgrGeneral: "General Information",
+    mnsalonmgrDuties: "Manager Responsibilities",
+    mnsalonmgrPractice: "Practice Requirements",
+    mnsalonmgrEnforcement: "Enforcement",
+  },
+  copy: {
+    guestPrompt: "to save your Minnesota Salon Manager progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on salon licensing, management, day-to-day practice and inspections. Questions you miss come back for review.",
+    testsHeading: "Four practice tests with 25 scored questions each and a 75% pass mark",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Salon Licenses and Services.",
+      "Check which services each practitioner can offer.",
+      "Practice and Infection Control has the most questions on each test.",
+      "Review your missed questions before you retake a test.",
+      "You've completed all eight steps. Revisit any topic to practice again.",
+    ],
+    sourceLine: "Original questions based on the PSI Salon Manager outline, Minnesota Statutes chapter 155A and Minnesota Rules chapter 2105.",
+    analyticsKey: "mnsalonmgr",
+  },
+};
+// IDs: tests 4437901-4437904, sets 4437901-4437904 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const aumotoqld: ExamConfig = {
+  id: "aumotoqld",
+  stateCode: "AUMOTOQLD",
+  idBase: 3862500,
+  slug: "/queensland-motorcycle",
+  landingPath: "/queensland-motorcycle-practice-test",
+  name: "Queensland Motorcycle Knowledge Practice Test",
+  shortName: "Queensland Motorcycle",
+  examLabel: "Queensland motorcycle knowledge test",
+  fullName: "Queensland class RE or R motorcycle knowledge test",
+  questionIdPrefix: "AUMOTOQLD-",
+  icon: "bike",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 90,
+  // Queensland TMR, Driver tests, updated 1 October 2026. The RE or R motorcycle paper requires 27
+  // of 30 correct (90%). Riders upgrading a Queensland RE licence to R are exempt. TMR names road
+  // rules, risk management and hazard perception. Tigertest chose the 7, 8, 8 and 7 topic counts
+  // from both recommended handbooks.
+  blueprint: {
+    aumotoqldLicences: 7,
+    aumotoqldRules: 8,
+    aumotoqldHazards: 8,
+    aumotoqldControl: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3862501, name: "Rider Licences and Equipment", categories: ["aumotoqldLicences"], size: 28, weightLabel: "7 of 30 test questions" },
+    { setNumber: 2, id: 3862502, name: "Filtering and Road Rules", categories: ["aumotoqldRules"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 3, id: 3862503, name: "Hazards and Risk", categories: ["aumotoqldHazards"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 4, id: 3862504, name: "Bike Control and Emergencies", categories: ["aumotoqldControl"], size: 28, weightLabel: "7 of 30 test questions" },
+  ],
+  categoryLabels: {
+    aumotoqldLicences: "Rider licences and equipment",
+    aumotoqldRules: "Filtering and road rules",
+    aumotoqldHazards: "Spotting hazards and managing risk",
+    aumotoqldControl: "Bike control and emergencies",
+  },
+  copy: {
+    guestPrompt: "to save your Queensland motorcycle practice scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise choosing a safe road position, spotting hazards and applying Queensland motorcycle rules. Questions you miss come back for another try.",
+    testsHeading: "Practice tests · 30 questions each, 27 correct to pass",
+    heroSubs: [
+      "Four training sets and four practice tests. Start with Rider Licences and Equipment.",
+      "Try a test after you finish a topic.",
+      "Each test mixes all four topics.",
+      "Check the explanations for missed questions before you try again.",
+      "All steps complete. Review your results by topic.",
+    ],
+    sourceLine: "Original questions based on Queensland's Motorcycle Riders' Guide, Your Keys to Driving in Queensland and current road rules.",
+    analyticsKey: "aumotoqld",
+  },
+};
+// IDs: tests 3862501-3862504, sets 3862501-3862504 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const mnschoolmgr: ExamConfig = {
+  id: "mnschoolmgr",
+  stateCode: "MNSCHOOLMGR",
+  idBase: 1089600,
+  slug: "/minnesota-school-manager",
+  landingPath: "/minnesota-school-manager-practice-test",
+  name: "Minnesota School Manager Practice Test",
+  shortName: "Minnesota School Manager",
+  examLabel: "Minnesota School Manager exam",
+  fullName: "Minnesota Board of Cosmetology School Manager licensing exam",
+  questionIdPrefix: "MNSCHOOLMGR-",
+  icon: "graduation",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 75,
+  // PSI Minnesota Board of Cosmetology bulletin effective December 15, 2026, pages 3 and 33. The
+  // 15%, 55% and 30% areas round to 5, 16 and 9 questions, giving the first area the tied remainder.
+  // The 16 school operations questions cover curricula (9) and administration (7). Practice omits
+  // the five experimental items.
+  blueprint: {
+    mnschoolmgrLicensing: 5,
+    mnschoolmgrCurricula: 9,
+    mnschoolmgrAdministration: 7,
+    mnschoolmgrOperations: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1089601, name: "Definitions and Licensing", categories: ["mnschoolmgrLicensing"], size: 20, weightLabel: "5 of 30 test questions" },
+    { setNumber: 2, id: 1089602, name: "School Curricula and Credit", categories: ["mnschoolmgrCurricula"], size: 36, weightLabel: "9 of 30 test questions" },
+    { setNumber: 3, id: 1089603, name: "Enrollment and Student Records", categories: ["mnschoolmgrAdministration"], size: 28, weightLabel: "7 of 30 test questions" },
+    { setNumber: 4, id: 1089604, name: "Inspections, Staffing and Clinics", categories: ["mnschoolmgrOperations"], size: 36, weightLabel: "9 of 30 test questions" },
+  ],
+  categoryLabels: {
+    mnschoolmgrLicensing: "Definitions and Licensing",
+    mnschoolmgrCurricula: "School Curricula and Credit",
+    mnschoolmgrAdministration: "Enrollment and Student Records",
+    mnschoolmgrOperations: "Inspections, Staffing and Clinics",
+  },
+  copy: {
+    guestPrompt: "to save your Minnesota School Manager progress and return to missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice decisions about training hours, transfers, recordkeeping and clinic supervision. Missed questions return for another try.",
+    testsHeading: "Four practice tests with 30 scored questions each and a 75% pass mark",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Definitions and Licensing.",
+      "Compare the training hours for each course.",
+      "Use your results to find the student record rules you need to revisit.",
+      "Review missed questions on staffing and clinic supervision.",
+      "All eight steps are complete. You can return to any training set.",
+    ],
+    sourceLine: "Original questions based on PSI's School Manager outline, Minnesota Statutes chapter 155A and Minnesota Rules chapters 2105 and 2110.",
+    analyticsKey: "mnschoolmgr",
+  },
+};
+// IDs: tests 1089601-1089604, sets 1089601-1089604 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const aumotonsw: ExamConfig = {
+  id: "aumotonsw",
+  stateCode: "AUMOTONSW",
+  idBase: 6355800,
+  slug: "/nsw-rider-knowledge",
+  landingPath: "/nsw-rider-knowledge-practice-test",
+  name: "NSW Rider Knowledge Practice Test",
+  shortName: "NSW Rider Knowledge",
+  examLabel: "NSW Rider Knowledge Test",
+  fullName: "New South Wales motorcycle Rider Knowledge Test (RKT)",
+  questionIdPrefix: "AUMOTONSW-",
+  icon: "bike",
+  testCount: 4,
+  questionsPerTest: 45,
+  passPct: null,
+  // Transport for NSW Rider Knowledge Test, checked December 2026. Untimed, 12/15 general knowledge
+  // and 29/30 road safety required separately. Practice draws 8 + 7 general and 10 + 10 + 10 safety
+  // items, a Tigertest allocation within the two official counts. Questions are mixed and results
+  // show the raw score without early termination or separate pass checks.
+  blueprint: {
+    aumotonswLicence: 8,
+    aumotonswVehicle: 7,
+    aumotonswSigns: 10,
+    aumotonswSkills: 10,
+    aumotonswSharing: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 6355801, name: "Rider Rules and Motorcycles", categories: ["aumotonswLicence", "aumotonswVehicle"], size: 60, weightLabel: "15 of 45 test questions" },
+    { setNumber: 2, id: 6355802, name: "Signs and Intersections", categories: ["aumotonswSigns"], size: 40, weightLabel: "10 of 45 test questions" },
+    { setNumber: 3, id: 6355803, name: "Rider Skills and Gear", categories: ["aumotonswSkills"], size: 40, weightLabel: "10 of 45 test questions" },
+    { setNumber: 4, id: 6355804, name: "Sharing the Road", categories: ["aumotonswSharing"], size: 40, weightLabel: "10 of 45 test questions" },
+  ],
+  categoryLabels: {
+    aumotonswLicence: "General knowledge - rider rules",
+    aumotonswVehicle: "General knowledge - bikes and parking",
+    aumotonswSigns: "Road safety - signs and intersections",
+    aumotonswSkills: "Road safety - rider skills and gear",
+    aumotonswSharing: "Road safety - sharing the road",
+  },
+  copy: {
+    guestPrompt: "to save your NSW rider practice scores and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Start with licence conditions and bike checks. Then practise reading signs, spotting hazards and sharing the road. Missed questions come back for another try.",
+    testsHeading: "Practice tests · 45 mixed questions, raw scores only",
+    heroSubs: [
+      "Four training sets and four practice tests. Start with Rider Rules and Motorcycles.",
+      "Practise each topic and learn from the explanations.",
+      "Each test draws 15 general knowledge and 30 road safety questions.",
+      "Check your missed questions, especially the road safety ones.",
+      "All steps complete. Review the topics where you missed marks.",
+    ],
+    sourceLine: "Based on Transport for NSW's two handbooks and current rider rules. The RKT requires 12/15 for general knowledge and 29/30 for road safety. Practice shows your total correct.",
+    analyticsKey: "aumotonsw",
+  },
+};
+// IDs: tests 6355801-6355804, sets 6355801-6355804 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const caab2: ExamConfig = {
+  id: "caab2",
+  stateCode: "CAAB2",
+  idBase: 2950800,
+  slug: "/alberta-class-2",
+  landingPath: "/alberta-class-2-practice-test",
+  name: "Alberta Class 2 Bus Practice Test",
+  shortName: "Alberta Class 2 Bus",
+  examLabel: "Alberta Class 2 knowledge test",
+  fullName: "Alberta Class 2 bus driver knowledge test",
+  questionIdPrefix: "CAAB2-",
+  icon: "bus",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 83,
+  // Alberta Commercial Driver's Guide, spring 2025, pp. 12-13, and Driver's Guide, spring 2026. Pass
+  // at 25 of 30, with 83 rounded up to 25 correct in the app. Alberta publishes no topic counts in
+  // these sources. The editorial split is 8 bus and passenger service, 8 inspections and hours, 8
+  // handling, 6 road rules.
+  blueprint: {
+    caab2Passengers: 8,
+    caab2Inspections: 8,
+    caab2Handling: 8,
+    caab2Road: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2950801, name: "Buses and Passengers", categories: ["caab2Passengers"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 2, id: 2950802, name: "Inspections and Hours", categories: ["caab2Inspections"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 3, id: 2950803, name: "Bus Handling", categories: ["caab2Handling"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 4, id: 2950804, name: "Road Rules and Signs", categories: ["caab2Road"], size: 24, weightLabel: "6 of 30 test questions" },
+  ],
+  categoryLabels: {
+    caab2Passengers: "Buses and Passengers",
+    caab2Inspections: "Inspections and Hours",
+    caab2Handling: "Bus Handling",
+    caab2Road: "Road Rules and Signs",
+  },
+  copy: {
+    guestPrompt: "to save your Alberta Class 2 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise passenger stops, inspections, coach manoeuvres and Alberta traffic rules. Questions you miss come back for another try.",
+    testsHeading: "Class 2 practice tests · 30 questions each · 25 correct to pass",
+    heroSubs: [
+      "Start with Buses and Passengers, the first of four training sets.",
+      "Review the rules for carrying passengers and checking the bus.",
+      "Try a full Class 2 test and see which topics need practice.",
+      "Revisit missed questions before your next 30-question test.",
+      "All four sets and tests are complete. Review your answers whenever you like.",
+    ],
+    sourceLine: "Original questions based on Alberta's Commercial Driver's Guide, Driver's Guide and traffic regulations.",
+    analyticsKey: "caab2",
+  },
+};
+// IDs: tests 2950801-2950804, sets 2950801-2950804 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const caab3: ExamConfig = {
+  id: "caab3",
+  stateCode: "CAAB3",
+  idBase: 6712700,
+  slug: "/alberta-class-3",
+  landingPath: "/alberta-class-3-practice-test",
+  name: "Alberta Class 3 Truck Practice Test",
+  shortName: "Alberta Class 3 Truck",
+  examLabel: "Alberta Class 3 knowledge test",
+  fullName: "Alberta Class 3 commercial vehicle knowledge test",
+  questionIdPrefix: "CAAB3-",
+  icon: "truck",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 83,
+  // Alberta Commercial Driver's Guide, spring 2025, pp. 12-13, and Driver's Guide, spring 2026.
+  // Alberta requires 25 of 30. The app rounds 83 percent of 30 upward to 25. No official weights
+  // were found. The editorial mix is 8 truck and load, 8 inspection and record, 8 handling and 6
+  // road questions.
+  blueprint: {
+    caab3Loads: 8,
+    caab3Checks: 8,
+    caab3Handling: 8,
+    caab3Road: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 6712701, name: "Trucks and Loads", categories: ["caab3Loads"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 2, id: 6712702, name: "Inspections and Records", categories: ["caab3Checks"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 3, id: 6712703, name: "Truck Handling", categories: ["caab3Handling"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 4, id: 6712704, name: "Signs and Road Rules", categories: ["caab3Road"], size: 24, weightLabel: "6 of 30 test questions" },
+  ],
+  categoryLabels: {
+    caab3Loads: "Trucks and Loads",
+    caab3Checks: "Inspections and Records",
+    caab3Handling: "Truck Handling",
+    caab3Road: "Signs and Road Rules",
+  },
+  copy: {
+    guestPrompt: "to save your Alberta Class 3 scores and track questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on hauling loads, inspecting trucks, handling grades and applying Alberta road rules. Missed questions come back for review.",
+    testsHeading: "Class 3 practice tests · 30 questions each · 25 correct to pass",
+    heroSubs: [
+      "Start with Trucks and Loads to practise Class 3 vehicle and cargo rules.",
+      "Work through the inspection checks before tackling truck handling.",
+      "Try a mixed test and see where you lose marks.",
+      "Review missed questions and take another 30-question test.",
+      "You completed the four sets and tests. Revisit any topic for more practice.",
+    ],
+    sourceLine: "Original Class 3 questions drawn from Alberta's commercial and general driver guides and provincial regulations.",
+    analyticsKey: "caab3",
+  },
+};
+// IDs: tests 6712701-6712704, sets 6712701-6712704 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const caab4: ExamConfig = {
+  id: "caab4",
+  stateCode: "CAAB4",
+  idBase: 4427000,
+  slug: "/alberta-class-4",
+  landingPath: "/alberta-class-4-practice-test",
+  name: "Alberta Class 4 Practice Test",
+  shortName: "Alberta Class 4",
+  examLabel: "Alberta Class 4 knowledge test",
+  fullName: "Alberta Class 4 commercial driver's licence knowledge test",
+  questionIdPrefix: "CAAB4-",
+  icon: "bus",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 83,
+  // Alberta's Commercial Driver's Guide, spring 2025, and Driver's Guide, spring 2026, checked
+  // December 16, 2026. No official weights. Tigertest assigns 7, 7, 8 and 8 questions per form.
+  // Alberta requires 25 of 30 correct. Rounding up 83% of 30 gives 25.
+  blueprint: {
+    caab4Licence: 7,
+    caab4Passengers: 7,
+    caab4Inspection: 8,
+    caab4Road: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4427001, name: "Licensing, Taxis & Ambulances", categories: ["caab4Licence"], size: 28, weightLabel: "7 of 30 test questions" },
+    { setNumber: 2, id: 4427002, name: "Passenger & Bus Safety", categories: ["caab4Passengers"], size: 28, weightLabel: "7 of 30 test questions" },
+    { setNumber: 3, id: 4427003, name: "Driving Hours & Inspections", categories: ["caab4Inspection"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 4, id: 4427004, name: "Road Rules & Hazards", categories: ["caab4Road"], size: 32, weightLabel: "8 of 30 test questions" },
+  ],
+  categoryLabels: {
+    caab4Licence: "Licensing, Taxis & Ambulances",
+    caab4Passengers: "Passenger & Bus Safety",
+    caab4Inspection: "Driving Hours & Inspections",
+    caab4Road: "Road Rules & Hazards",
+  },
+  copy: {
+    guestPrompt: "to save your Class 4 scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through passenger pickups, emergency calls and vehicle checks. See how the rules change with the vehicle and the trip.",
+    testsHeading: "Practice tests · 30 questions each, 25 correct to pass",
+    heroSubs: [
+      "Start with Licensing, Taxis & Ambulances, the first of four training sets.",
+      "Try a practice test to see which Class 4 rules need another look.",
+      "Aim for at least 25 correct answers out of 30.",
+      "Review your missed questions before your next practice test.",
+      "All four sets and tests are complete. Check Alberta's current licensing requirements before your registry visit.",
+    ],
+    sourceLine: "Tigertest wrote these questions from Alberta's Commercial Driver's Guide, Driver's Guide and traffic laws. Tigertest chose the topic mix.",
+    analyticsKey: "caab4",
+  },
+};
+// IDs: tests 4427001-4427004, sets 4427001-4427004 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const caab6: ExamConfig = {
+  id: "caab6",
+  stateCode: "CAAB6",
+  idBase: 5903200,
+  slug: "/alberta-class-6",
+  landingPath: "/alberta-class-6-practice-test",
+  name: "Alberta Class 6 Motorcycle Practice Test",
+  shortName: "Alberta Class 6",
+  examLabel: "Alberta Class 6 knowledge test",
+  fullName: "Alberta Class 6 motorcycle driver's licence knowledge test",
+  questionIdPrefix: "CAAB6-",
+  icon: "bike",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 83,
+  // Alberta's Rider's Guide, spring 2023, and Driver's Guide, spring 2026, checked December 16,
+  // 2026. Alberta requires 25 of 30 correct. Rounding 83% of 30 up to a whole answer gives 25.
+  // Alberta gives no topic counts. Tigertest uses 7, 8, 8 and 7 questions across four subjects.
+  blueprint: {
+    caab6Preparation: 7,
+    caab6Control: 8,
+    caab6Traffic: 8,
+    caab6Riding: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5903201, name: "Licensing, Gear & Checks", categories: ["caab6Preparation"], size: 28, weightLabel: "7 of 30 test questions" },
+    { setNumber: 2, id: 5903202, name: "Motorcycle Control", categories: ["caab6Control"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 3, id: 5903203, name: "Traffic & Road Conditions", categories: ["caab6Traffic"], size: 32, weightLabel: "8 of 30 test questions" },
+    { setNumber: 4, id: 5903204, name: "Emergencies, Passengers & Groups", categories: ["caab6Riding"], size: 28, weightLabel: "7 of 30 test questions" },
+  ],
+  categoryLabels: {
+    caab6Preparation: "Licensing, Gear & Checks",
+    caab6Control: "Motorcycle Control",
+    caab6Traffic: "Traffic & Road Conditions",
+    caab6Riding: "Emergencies, Passengers & Groups",
+  },
+  copy: {
+    guestPrompt: "to save your Class 6 scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Review the controls, plan a path through a curve and choose where to ride in traffic. Then try passenger, cargo and group riding situations.",
+    testsHeading: "Practice tests · 30 questions each, 25 correct to pass",
+    heroSubs: [
+      "Start with Licensing, Gear & Checks, the first of four training sets.",
+      "Take a practice test to check your road rules and riding knowledge.",
+      "Aim for 25 or more correct answers out of 30.",
+      "Review the situations you missed before your next practice test.",
+      "All four sets and tests are complete. Check Alberta's Class 6 requirements before you go to the registry.",
+    ],
+    sourceLine: "Tigertest wrote these questions using Alberta's Rider's Guide, Driver's Guide and traffic laws. Tigertest chose the topic mix.",
+    analyticsKey: "caab6",
+  },
+};
+// IDs: tests 5903201-5903204, sets 5903201-5903204 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
 const fdnyc93: ExamConfig = {
   id: "fdnyc93",
   stateCode: "FDNYC93",
@@ -39931,7 +41049,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [fdnys78, fdnyf92, fdnyg23, fdnyc93, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
+export const EXAMS: ExamConfig[] = [fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
   adjuster,
   caribo,
   kcsa,

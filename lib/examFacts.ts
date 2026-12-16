@@ -93,6 +93,240 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "FDNY's C-93 Exam Specific Information and Study Material for Supervision of Dry Cleaning Facilities, checked December 2026",
     source: { name: "FDNY C-93 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c93-noe-study-materials.pdf" },
   },
+  caab6: {
+    answer:
+      "Alberta's Class 6 motorcycle knowledge test has 30 multiple-choice questions. You need 25 correct answers to pass. The test covers riding skills, licensing, road rules, signs and signals. Pass the knowledge test before taking the Class 6 road test.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Passing score", value: "25 out of 30" },
+      { label: "Format", value: "Computer at an Alberta registry agent office" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's driver's knowledge test instructions and Rider's Guide, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
+  caab4: {
+    answer:
+      "Alberta's Class 4 knowledge test covers driving taxis, ambulances and small buses. You need 25 correct answers on a 30-question multiple-choice test. Take it at an Alberta registry agent office. You can try once per day.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Passing score", value: "25 out of 30" },
+      { label: "Location", value: "Alberta registry agent office" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's driver's knowledge test and commercial licence instructions, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
+  caab3: {
+    answer:
+      "The Alberta Class 3 commercial vehicle knowledge test has 30 multiple-choice questions on driving practices, traffic laws and road signs. You need 25 correct. The official test ends on the sixth wrong answer.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "25 of 30" },
+      { label: "Location", value: "Alberta registry agent office" },
+    ],
+    basedOn: "the Government of Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
+  caab2: {
+    answer:
+      "Alberta's Class 2 bus driver knowledge test has 30 multiple-choice questions. You need 25 correct. The test stops on the sixth wrong answer. You can take it once a day at a registry agent office.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "25 of 30" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    source: { name: "Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
+  aumotonsw: {
+    answer:
+      "The NSW Rider Knowledge Test is an untimed computer test for learner motorcyclists. You need at least 12 of 15 general knowledge answers and 29 of 30 road safety answers correct. Tigertest reports your total correct out of 45 without applying the two pass marks.",
+    rows: [
+      { label: "Questions", value: "45 selected at random" },
+      { label: "General knowledge", value: "12 of 15 to pass" },
+      { label: "Road safety", value: "29 of 30 to pass" },
+      { label: "Time", value: "No time limit" },
+    ],
+    basedOn: "Transport for NSW's Rider Knowledge Test information, Motorcycle Rider Handbook and Road User Handbook, checked December 2026",
+    source: { name: "Transport for NSW, Rider Knowledge Test", url: "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/rider/tests/knowledge-test" },
+  },
+  mnschoolmgr: {
+    answer:
+      "Minnesota's School Manager exam tests the laws and rules for managing a cosmetology school. PSI allows one hour for 35 questions. Thirty count toward the score and five are experimental. The pass mark is 75%.",
+    rows: [
+      { label: "Questions", value: "30 scored and 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 33",
+    source: { name: "PSI Minnesota Board of Cosmetology Candidate Information Bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/6202" },
+  },
+  aumotoqld: {
+    answer:
+      "Queensland's class RE or R motorcycle knowledge test has 30 multiple-choice questions. You need at least 27 correct. If you already hold a Queensland RE licence and are upgrading to R, you do not need this knowledge test.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "27 of 30 (90%)" },
+      { label: "Topics", value: "Road rules, risk management and hazard perception" },
+    ],
+    basedOn: "Queensland TMR's driver test information and Motorcycle Riders' Guide, checked December 2026",
+    source: { name: "Queensland Government, class RE or R motorcycle knowledge test", url: "https://www.qld.gov.au/transport/licensing/getting/tests" },
+  },
+  mnsalonmgr: {
+    answer:
+      "The Minnesota Salon Manager exam covers the rules for running and supervising a licensed salon. PSI gives you one hour for 30 questions. Of those, 25 count toward your score and five are experimental. The pass mark is 75%.",
+    rows: [
+      { label: "Questions", value: "25 scored and 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 32",
+    source: { name: "PSI Minnesota Board of Cosmetology Candidate Information Bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/6202" },
+  },
+  fdnyf40: {
+    answer:
+      "The FDNY F-40 Certificate of Fitness covers operators who monitor fire alarm signals at a central station and report alarms to FDNY. The exam has 25 multiple-choice questions in 37 minutes. FDNY requires at least 70%. Aim for 18 correct answers on a practice test.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "At least 70%" },
+      { label: "Format", value: "Touchscreen computer at FDNY headquarters" },
+    ],
+    basedOn: "FDNY's F-40 Exam Specific Information and Study Material for Operator of Central Station Signaling Systems, checked December 2026",
+    source: { name: "FDNY F-40 Exam Information and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf" },
+  },
+  fdnyg82: {
+    answer:
+      "The FDNY G-82 Certificate of Fitness covers handling and dispensing gaseous and liquid carbon dioxide in New York City. The exam focuses on safety and low-pressure beverage dispensing systems. You have 37 minutes for 25 multiple-choice questions and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Exam site", value: "FDNY Headquarters, 9 MetroTech Center, Brooklyn" },
+    ],
+    basedOn: "the FDNY G-82 Notice of Exam and Study Material, revised January 2026 and checked December 2026",
+    source: { name: "FDNY G-82 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf" },
+  },
+  fdnyf60: {
+    answer:
+      "The FDNY F-60 Certificate of Fitness covers fire guards who watch torch operations at New York City construction sites, on roofs and in buildings where the operator holds a citywide permit. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Exam site", value: "FDNY Headquarters, 9 MetroTech Center, Brooklyn" },
+    ],
+    basedOn: "the FDNY F-60 Notice of Exam and Study Material, revised January 2026 and checked December 2026",
+    source: { name: "FDNY F-60 Fire Guard for Torch Operations Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f60-noe-study-materials.pdf" },
+  },
+  fdnya35: {
+    answer:
+      "The FDNY A-35 exam has 20 multiple-choice questions on a touchscreen. You have 30 minutes and need at least 14 correct answers to pass. The certificate covers supervision of air compressors throughout New York City.",
+    rows: [
+      { label: "Exam length", value: "20 questions in 30 minutes" },
+      { label: "Question format", value: "Four choices, one correct answer" },
+      { label: "Passing score", value: "70% (14 out of 20)" },
+      { label: "Certificate scope", value: "Citywide in New York City" },
+    ],
+    basedOn: "FDNY's January 2026 A-35 exam notice and study material, checked December 2026",
+    source: { name: "FDNY A-35 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-a35-noe-study-materials.pdf" },
+  },
+  snhd: {
+    answer:
+      "First-time applicants for the Southern Nevada Health District (SNHD) Food Handler Safety Training Card take 20 multiple-choice questions at an SNHD office. SNHD says to finish within 30 minutes. A score of 70% or higher passes, which means at least 14 correct answers.",
+    rows: [
+      { label: "First-time test", value: "20 multiple-choice questions" },
+      { label: "Time", value: "30 minutes" },
+      { label: "Passing score", value: "70% (14 of 20)" },
+      { label: "Where", value: "In person at an SNHD office by appointment" },
+    ],
+    basedOn: "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 16, 2026",
+    source: { name: "SNHD Food Handler Safety Training Card Program", url: "https://www.southernnevadahealthdistrict.org/programs/food-handler-safety-program/" },
+  },
+  casktrailer: {
+    answer:
+      "SGI lists 20 questions on the Heavy Trailer paper for the G endorsement. Basic Class 5 and Sign are separate papers. Practise the Heavy Trailer paper here with four tests and a score out of 20.",
+    rows: [
+      { label: "Heavy Trailer paper", value: "20 questions" },
+      { label: "Other papers", value: "Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision test, trip inspection and road test" },
+      { label: "Practice score", value: "Number correct out of 20" },
+    ],
+    basedOn: "SGI's exam chart and 2026-27 driver handbooks, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  caskair: {
+    answer:
+      "Saskatchewan's A endorsement has an 18-question Air Brake Test and a separate practical demonstration. Tigertest covers the written knowledge test and shows the number correct out of 18.",
+    rows: [
+      { label: "Air Brake Test", value: "18 questions" },
+      { label: "Practical demonstration", value: "Separate assessment on air brake equipment" },
+      { label: "Practice score", value: "Number correct out of 18" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2025-26 Air Brake Manual, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  caskbus: {
+    answer:
+      "SGI lists 15 questions for Saskatchewan's School Bus Test, the knowledge paper for the S endorsement. Its exam chart also lists the Basic Class 5 and Sign tests separately. Tigertest shows your number correct out of 15.",
+    rows: [
+      { label: "School Bus Test", value: "15 questions" },
+      { label: "Other knowledge papers", value: "Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision, road test and trip inspection" },
+      { label: "Practice score", value: "Number correct out of 15" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  cask2: {
+    answer:
+      "The SGI Class 2 Test has 15 questions. This paper is one part of qualifying to carry passengers in a bus with more than 24 passenger seats. SGI also lists Class 3, Class 4, Basic Class 5 and Sign papers.",
+    rows: [
+      { label: "Class 2 paper", value: "15 questions" },
+      { label: "Practice", value: "4 tests and 4 topic sets" },
+      { label: "Practice score", value: "Correct answers out of 15" },
+      { label: "SGI attempts", value: "One attempt per knowledge exam per day" },
+    ],
+    basedOn: "SGI's Examinations chart and 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    source: { name: "SGI Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  cask1: {
+    answer:
+      "SGI lists 20 questions on the Saskatchewan Class 1 Test. Applicants also write the Class 2, 3, 4, Basic Class 5 and Sign papers. Tigertest covers the Class 1 paper here and gives your score out of 20.",
+    rows: [
+      { label: "Class 1 paper", value: "20 questions" },
+      { label: "Practice", value: "4 tests and 4 training sets" },
+      { label: "Practice score", value: "Correct answers out of 20" },
+      { label: "SGI attempts", value: "One attempt per knowledge exam per day" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    source: { name: "SGI Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  cask4: {
+    answer:
+      "SGI lists 10 questions on the Saskatchewan Class 4 knowledge paper. Class 4 applicants also take the Basic Class 5 and Sign papers. This practice focuses on driving taxis, ambulances and small buses.",
+    rows: [
+      { label: "Class 4 paper", value: "10 questions" },
+      { label: "Other knowledge papers", value: "Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision test, trip inspection and road test" },
+      { label: "Practice score", value: "Number correct out of 10" },
+    ],
+    basedOn: "SGI's Professional Driver's Handbook and exam paper chart, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  cask3: {
+    answer:
+      "SGI's Saskatchewan Class 3 knowledge paper has 10 questions. If you're applying for a Class 3 licence, SGI also lists the Class 4, Basic Class 5 and Sign papers.",
+    rows: [
+      { label: "Class 3 paper", value: "10 questions" },
+      { label: "Other knowledge papers", value: "Class 4, Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision test, trip inspection and road test" },
+      { label: "Practice score", value: "Number correct out of 10" },
+    ],
+    basedOn: "SGI's Professional Driver's Handbook and exam paper chart, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
   ukham: {
     answer:
       "The UK amateur radio Foundation exam is the entry-level exam run by the Radio Society of Great Britain (RSGB). You have 60 minutes to answer 26 multiple-choice questions in English. You need 19 correct answers (73%) to pass. Once the RSGB confirms your result, you can apply to Ofcom for your licence and call sign.",

@@ -1,0 +1,38 @@
+Q = [
+    ("Approaching a sharp right turn in a forward-control bus, what curb gap does SGI suggest?",
+     "1 to 1.5 m", ["0.3 to 0.6 m", "2 to 2.5 m", "3 to 3.5 m"],
+     "SGI recommends starting 1 to 1.5 m from the curb. This gives room for the rear wheels while you watch for traffic trying to pass on the right.",
+     "F051 SGI Professional p127 Right turns"),
+    ("Your bus measures 11.7 m. What following interval does SGI suggest under ideal conditions?",
+     "Four seconds", ["Three seconds", "Five seconds", "Six seconds"],
+     "Round the bus length to 12 m, then divide by three. The result is a four-second gap for this bus.",
+     "F058 SGI Professional p25 Following distance"),
+
+    ("Your bus must turn left into a narrow street. What adjustment might SGI recommend?",
+     "Go straight past the centre first", ["Start steering before the centre", "Start turning at the stop line", "Move right before entering"],
+     "A narrow street can require the bus to travel past the intersection's centre before turning. Check the mirrors and make sure the extra space is clear.",
+     "F055 SGI Professional p128 Left turns"),
+    ("A small bus is still loading. When does SGI say to signal the move away from the curb?",
+     "When ready to pull out", ["When the last rider boards", "While waiting for fares", "As the bus starts moving"],
+     "Wait until you are prepared to leave the curb before signalling. The last passenger stepping aboard does not mean you are ready to move.",
+     "F056 SGI Professional p128 Leaving the curb"),
+
+    ("Before a sharp right turn, where does SGI tell a bus driver to look for the intersecting curb line?",
+     "Through the front entrance door", ["Through the driver's side window", "In the right outside mirror", "Through the first passenger window"],
+     "SGI's method for a bus with a front entrance uses the view through that door. Drive straight until the intersecting curb line comes into view there.",
+     "F052 SGI Professional p127 Right turns"),
+    ("Your regular bus carries passengers towards an uncontrolled railway crossing. Where does SGI require the stop?",
+     "As far right as possible", ["Centred in the traffic lane", "Close to the centre line", "Opposite the crossing sign"],
+     "At a crossing without automatic signals or a flagperson, a bus carrying passengers must stop as far to the right as possible. The stop applies even if no train is visible.",
+     "F059 SGI Professional p130 Precautions"),
+
+    ("Your bus pulls left from the curb beside a pole. Which part can swing towards the pole?",
+     "Rear overhang", ["Front overhang", "Front right tire", "Right rear tire"],
+     "The body behind the rear wheels can swing towards the curb as the bus turns away. Allow room for that movement near poles and signs.",
+     "F057 SGI Professional p128 Leaving the curb"),
+    ("You're leaving a manual bus on level ground. Which gear does SGI advise selecting?",
+     "Lowest gear", ["Highest gear", "Neutral", "Reverse gear"],
+     "SGI calls for the lowest gear on a manual bus. Stop the engine, remove the key and set the brakes as well.",
+     "F061 SGI Professional p129 Precautions"),
+]
+CHECKS = [(round(11.7) / 3, 4)]

@@ -175,14 +175,26 @@ function addHistogramDeltas(a: RankHistogram, b: RankHistogram): RankHistogram {
 
 const cache = new Map<string, { at: number; h: RankHistogram }>();
 
+const loading = new Map<string, Promise<RankHistogram>>();
+
 export async function loadDistribution(db: Firestore, day: string, now = Date.now()): Promise<RankHistogram> {
   const hit = cache.get(day);
   if (hit && now - hit.at < RANK_DISTRIBUTION_TTL_MS) return hit.h;
-  const snaps = await db.collection('dailyRank').doc(day).collection('shards').get();
-  const h = addHistograms(...snaps.docs.map((d) => d.get('h') as RankHistogram | undefined));
-  cache.set(day, { at: now, h });
-  if (cache.size > 8) cache.delete(cache.keys().next().value as string);
-  return h;
+  // Concurrent cold requests share the same shard read, never personal data.
+  const pending = loading.get(day);
+  if (pending) return pending;
+  const read = db.collection('dailyRank').doc(day).collection('shards').get().then(snaps => {
+    const h = addHistograms(...snaps.docs.map((d) => d.get('h') as RankHistogram | undefined));
+    cache.set(day, { at: now, h });
+    if (cache.size > 8) cache.delete(cache.keys().next().value as string);
+    return h;
+  });
+  loading.set(day, read);
+  try {
+    return await read;
+  } finally {
+    loading.delete(day);
+  }
 }
 
 export async function personCorrect(db: Firestore, day: string, personId: string): Promise<number> {

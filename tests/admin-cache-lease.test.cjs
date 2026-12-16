@@ -14,7 +14,10 @@ const fakeDb = {
   }),
   runTransaction: async (fn) =>
     fn({
-      get: async (ref) => ({ get: (f) => docs.get(ref.id)?.[f] }),
+      getAll: async (ref, options) => {
+        assert.deepEqual(options.fieldMask, ['at', 'rebuildingAt']);
+        return [{ get: (f) => docs.get(ref.id)?.[f] }];
+      },
       set: (ref, data, opts) => docs.set(ref.id, opts?.merge ? { ...docs.get(ref.id), ...data } : { ...data }),
     }),
 };
@@ -34,6 +37,14 @@ test('only one STALE rebuild per key runs across instances until the lease ends'
   assert.equal(docs.get('metrics').gz, 'x');
   // A crashed rebuild's claim expires.
   assert.equal(await claimRebuild('metrics', t0 + REBUILD_LEASE_MS + 1), true);
+});
+
+test('a delayed poll skips the scan when another worker already replaced its stale report', async () => {
+  docs.clear();
+  docs.set('metrics', { at: 6000, gz: 'new' });
+  assert.equal(await claimRebuild('metrics', 7000, 1000), false);
+  assert.equal(docs.get('metrics').rebuildingAt, undefined);
+  assert.equal(await claimRebuild('metrics', 9000000, 6000), true);
 });
 
 test('a stored rebuild releases the claim', async () => {

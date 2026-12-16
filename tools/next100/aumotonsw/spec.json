@@ -1,0 +1,223 @@
+{
+  "id": "aumotonsw",
+  "stateCode": "AUMOTONSW",
+  "idBase": 6355800,
+  "slug": "/nsw-rider-knowledge",
+  "landingPath": "/nsw-rider-knowledge-practice-test",
+  "bankFile": "data/nsw-rider-knowledge-questions.json",
+  "sourcesDir": "tools/next100/aumotonsw",
+  "name": "NSW Rider Knowledge Practice Test",
+  "shortName": "NSW Rider Knowledge",
+  "examLabel": "NSW Rider Knowledge Test",
+  "fullName": "New South Wales motorcycle Rider Knowledge Test (RKT)",
+  "questionIdPrefix": "AUMOTONSW-",
+  "icon": "bike",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 45,
+  "blueprintComment": "Transport for NSW Rider Knowledge Test, checked December 2026. Untimed, 12/15 general knowledge and 29/30 road safety required separately. Practice draws 8 + 7 general and 10 + 10 + 10 safety items, a Tigertest allocation within the two official counts. Questions are mixed and results show the raw score without early termination or separate pass checks.",
+  "categories": [
+    {
+      "key": "aumotonswLicence",
+      "label": "General knowledge - rider rules",
+      "perTest": 8,
+      "segment": "LIC"
+    },
+    {
+      "key": "aumotonswVehicle",
+      "label": "General knowledge - bikes and parking",
+      "perTest": 7,
+      "segment": "VEH"
+    },
+    {
+      "key": "aumotonswSigns",
+      "label": "Road safety - signs and intersections",
+      "perTest": 10,
+      "segment": "SIG"
+    },
+    {
+      "key": "aumotonswSkills",
+      "label": "Road safety - rider skills and gear",
+      "perTest": 10,
+      "segment": "SKL"
+    },
+    {
+      "key": "aumotonswSharing",
+      "label": "Road safety - sharing the road",
+      "perTest": 10,
+      "segment": "SHR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Rider Rules and Motorcycles",
+      "categories": [
+        "aumotonswLicence",
+        "aumotonswVehicle"
+      ]
+    },
+    {
+      "name": "Signs and Intersections",
+      "categories": [
+        "aumotonswSigns"
+      ]
+    },
+    {
+      "name": "Rider Skills and Gear",
+      "categories": [
+        "aumotonswSkills"
+      ]
+    },
+    {
+      "name": "Sharing the Road",
+      "categories": [
+        "aumotonswSharing"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NSW rider practice scores and revisit missed questions",
+    "trainingSub": "Start with licence conditions and bike checks. Then practise reading signs, spotting hazards and sharing the road. Missed questions come back for another try.",
+    "testsHeading": "Practice tests · 45 mixed questions, raw scores only",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Rider Rules and Motorcycles.",
+      "Practise each topic and learn from the explanations.",
+      "Each test draws 15 general knowledge and 30 road safety questions.",
+      "Check your missed questions, especially the road safety ones.",
+      "All steps complete. Review the topics where you missed marks."
+    ],
+    "sourceLine": "Based on Transport for NSW's two handbooks and current rider rules. The RKT requires 12/15 for general knowledge and 29/30 for road safety. Practice shows your total correct."
+  },
+  "region": "AU",
+  "nonDriving": false,
+  "theme": {
+    "hue": 271,
+    "saturation": 10,
+    "lightness": 32,
+    "comment": "NSW Rider Knowledge practice"
+  },
+  "mascot": "moto",
+  "catalog": {
+    "blurb": "Practise for the NSW Rider Knowledge Test with 45 questions on motorcycle rules, risk and riding skills per test.",
+    "org": "Transport for NSW · Rider Knowledge Test",
+    "group": "Australia learner driver tests",
+    "aliases": "nsw rider knowledge test nsw rkt nsw motorcycle learner nsw motorbike rkt new south wales rider knowledge test",
+    "searchCases": [
+      [
+        "nsw rider knowledge test",
+        "AU"
+      ],
+      [
+        "nsw rkt",
+        "AU"
+      ],
+      [
+        "nsw motorbike rkt",
+        "AU"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The NSW Rider Knowledge Test is an untimed computer test for learner motorcyclists. You need at least 12 of 15 general knowledge answers and 29 of 30 road safety answers correct. Tigertest reports your total correct out of 45 without applying the two pass marks.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "45 selected at random"
+      },
+      {
+        "label": "General knowledge",
+        "value": "12 of 15 to pass"
+      },
+      {
+        "label": "Road safety",
+        "value": "29 of 30 to pass"
+      },
+      {
+        "label": "Time",
+        "value": "No time limit"
+      }
+    ],
+    "basedOn": "Transport for NSW's Rider Knowledge Test information, Motorcycle Rider Handbook and Road User Handbook, checked December 2026",
+    "source": {
+      "name": "Transport for NSW, Rider Knowledge Test",
+      "url": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/rider/tests/knowledge-test"
+    }
+  },
+  "landing": {
+    "title": "Free NSW Rider Knowledge Practice Test 2026 - Motorcycle RKT",
+    "metaDescription": "Prepare for the NSW Rider Knowledge Test with 180 original questions. Try 45 at a time and learn the two pass marks. Free to start.",
+    "description": "Practise the rules and riding skills needed for a NSW motorcycle learner licence. Four 45-question tests include signs, road position, learner restrictions and the July 2026 gear rules. Practice scores show the total correct.",
+    "keywords": "NSW Rider Knowledge Test, RKT practice test, NSW motorcycle learner licence, Transport for NSW rider test, NSW motorcycle knowledge 2026",
+    "currency": "AUD",
+    "subtitle": "Practise with 180 original questions for the NSW motorcycle learner test. Free to start, no account needed.",
+    "featureList": [
+      "Four 45-question practice tests",
+      "15 general knowledge and 30 road safety questions per test",
+      "Four training sets by topic",
+      "Raw scores out of 45",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Learn which rules depend on your licence, then try situations at roundabouts, crossings and bends. Revisit missed questions in each training set.",
+    "howTest": "Each test mixes 15 general knowledge questions with 30 on road safety and shows your total correct. You can finish all 45. The real test stops after four general knowledge errors or two road safety errors.",
+    "blueprintHeading": "The Two Parts of the NSW Rider Knowledge Test",
+    "blueprintIntro": "Transport for NSW publishes two section counts. Tigertest keeps those counts and chooses the topic mix within each. Road safety includes traffic signs, bike control and hazards.",
+    "contentAreas": [
+      {
+        "name": "General knowledge",
+        "weight": "15 of 45"
+      },
+      {
+        "name": "Road safety",
+        "weight": "30 of 45"
+      }
+    ],
+    "studyHeading": "How to Prepare for the NSW Rider Knowledge Test",
+    "studyTips": [
+      {
+        "title": "Compare licence stages",
+        "body": "Make a short list of the speed, passenger and towing conditions for L, P1 and P2 riders. Check which ones change when you move to green Ps."
+      },
+      {
+        "title": "Read the gear labels",
+        "body": "Check Transport for NSW's July 2026 gear rules alongside the handbook. Learn which riders need approved gloves and when high-visibility clothing is compulsory."
+      },
+      {
+        "title": "Draw the intersection",
+        "body": "Sketch each rider's path before deciding who gives way. Mark the slip lane, turning arrows and pedestrians first."
+      },
+      {
+        "title": "Review road safety errors separately",
+        "body": "The official road safety section allows one mistake. After each practice test, revisit every missed sign, hazard and riding decision."
+      }
+    ],
+    "faqHeading": "NSW Rider Knowledge Test FAQs",
+    "faqs": [
+      {
+        "q": "What are the pass marks for the NSW RKT?",
+        "a": "You need at least 12 of 15 for general knowledge and at least 29 of 30 for road safety. You must reach both marks. The test ends on your fourth general knowledge mistake or second road safety mistake."
+      },
+      {
+        "q": "Why does Tigertest give a score out of 45?",
+        "a": "Tigertest mixes the two groups and counts correct answers. It does not check separate pass marks or stop early. A total alone cannot show whether you met both official requirements."
+      },
+      {
+        "q": "How long do I have for the real test?",
+        "a": "Transport for NSW sets no time limit. The computer selects 45 questions at random."
+      },
+      {
+        "q": "Which books should I study?",
+        "a": "Transport for NSW names the Motorcycle Rider Handbook and the Road User Handbook. Check current learner and provisional gear requirements too, as these changed on 1 July 2026."
+      },
+      {
+        "q": "Do I need a car licence first?",
+        "a": "No. You can apply for a NSW learner rider licence without a car licence. If you live in a serviced area, you need pre-learner rider training."
+      },
+      {
+        "q": "Are these questions from the official test?",
+        "a": "Tigertest writes original practice questions from the NSW handbooks and current rider guidance. Transport for NSW runs the official RKT."
+      }
+    ],
+    "ctaHeading": "Practise for Your NSW Rider Licence",
+    "ctaText": "Try 45 questions and check the explanation for each choice you missed. Free to start."
+  }
+}

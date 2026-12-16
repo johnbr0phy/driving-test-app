@@ -1,0 +1,229 @@
+{
+  "id": "fdnyg82",
+  "stateCode": "FDNYG82",
+  "idBase": 8023300,
+  "slug": "/fdny-g82",
+  "landingPath": "/fdny-g82-practice-test",
+  "bankFile": "data/fdny-g82-questions.json",
+  "sourcesDir": "tools/next100/fdnyg82",
+  "name": "FDNY G-82 Carbon Dioxide Handling and Dispensing Practice Test",
+  "shortName": "FDNY G-82",
+  "examLabel": "FDNY G-82 exam",
+  "fullName": "FDNY G-82 Certificate of Fitness for Handling and Dispensing of Carbon Dioxide Containers",
+  "questionIdPrefix": "FDNYG82-",
+  "icon": "siren",
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "passPct": 70,
+  "blueprintComment": "FDNY G-82 guide, January 2026, page 6. The real exam gives 37 minutes for 25 questions and requires 70%. FDNY lists subjects without weights. Tigertest assigns 6 questions to CO2 hazards and supervision, 6 to leaks and alarms, 7 to equipment and deliveries and 6 to inspections and records.",
+  "categories": [
+    {
+      "key": "fdnyg82Gas",
+      "label": "CO2 Hazards & Supervision",
+      "perTest": 6,
+      "segment": "GAS"
+    },
+    {
+      "key": "fdnyg82Alarms",
+      "label": "Leaks, Alarms & Signs",
+      "perTest": 6,
+      "segment": "ALM"
+    },
+    {
+      "key": "fdnyg82Systems",
+      "label": "Equipment, Storage & Deliveries",
+      "perTest": 7,
+      "segment": "SYS"
+    },
+    {
+      "key": "fdnyg82Inspections",
+      "label": "Inspections, Training & Records",
+      "perTest": 6,
+      "segment": "INS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "CO2 Hazards & Supervision",
+      "categories": [
+        "fdnyg82Gas"
+      ]
+    },
+    {
+      "name": "Leaks, Alarms & Signs",
+      "categories": [
+        "fdnyg82Alarms"
+      ]
+    },
+    {
+      "name": "Equipment, Storage & Deliveries",
+      "categories": [
+        "fdnyg82Systems"
+      ]
+    },
+    {
+      "name": "Inspections, Training & Records",
+      "categories": [
+        "fdnyg82Inspections"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to keep your G-82 results and review missed questions",
+    "trainingHeading": "Train by topic",
+    "trainingSub": "Practice reading CO2 gauges, recognizing a possible leak and deciding what to record after an inspection.",
+    "testsHeading": "Practice tests · 25 questions each, 18 correct to pass",
+    "heroSubs": [
+      "Start with CO2 Hazards & Supervision, the first of four sets.",
+      "Review the exposure limits before moving on to alarm signals.",
+      "Try a mixed test after your next set.",
+      "Check the explanations for any missed inspection questions.",
+      "All four sets and four tests are complete. Review missed questions."
+    ],
+    "sourceLine": "Based on the January 2026 FDNY G-82 study guide, the NYC Fire Code and FDNY rules for CO2 beverage systems. Independent practice from Tigertest."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 342,
+    "saturation": 10,
+    "lightness": 42,
+    "comment": "FDNY G-82 practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the FDNY G-82 exam on carbon dioxide containers, beverage systems, leak checks, alarms and delivery records.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny g82 g-82 g 82 fdnyg82 nyc cof g82",
+    "searchCases": [
+      [
+        "fdny g82",
+        "US"
+      ],
+      [
+        "fdny g-82",
+        "US"
+      ],
+      [
+        "fdny g 82",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY G-82 Certificate of Fitness covers handling and dispensing gaseous and liquid carbon dioxide in New York City. The exam focuses on safety and low-pressure beverage dispensing systems. You have 37 minutes for 25 multiple-choice questions and need at least 70% to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "25 multiple choice"
+      },
+      {
+        "label": "Time limit",
+        "value": "37 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      },
+      {
+        "label": "Exam site",
+        "value": "FDNY Headquarters, 9 MetroTech Center, Brooklyn"
+      }
+    ],
+    "basedOn": "the FDNY G-82 Notice of Exam and Study Material, revised January 2026 and checked December 2026",
+    "source": {
+      "name": "FDNY G-82 Notice of Exam and Study Material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY G-82 Practice Test 2026 - Carbon Dioxide Handling",
+    "metaDescription": "Get ready for the FDNY G-82 exam with 100 practice questions on CO2 systems, leak checks, alarms and inspections. Start a free 25-question test.",
+    "description": "Study for the FDNY G-82 Certificate of Fitness for handling and dispensing carbon dioxide. Practice reading beverage system gauges, recognizing alarm signals and checking inspection records. Four full-length tests use the FDNY passing score of 70% and explain each answer.",
+    "keywords": "FDNY G-82 practice test, G82 exam, carbon dioxide containers, G-82 Certificate of Fitness, NYC CO2 beverage dispensing systems, carbon dioxide handling",
+    "currency": "USD",
+    "subtitle": "Practice with 100 original G-82 questions on carbon dioxide safety and beverage dispensing systems. Free to start, no account needed.",
+    "featureList": [
+      "100 original G-82 practice questions",
+      "4 full-length tests of 25 questions each",
+      "4 topic sets covering the FDNY guide",
+      "70% passing score on each practice test",
+      "Answer explanations and review of missed questions"
+    ],
+    "howTrain": "Start with gas hazards and supervision. Match warning signs to alarm conditions, then follow a delivery from the outside fill box to the inspection record. Missed questions return for another try.",
+    "howTest": "Take 25 questions across all four topics. You need at least 18 right to pass a practice test. Set a timer for 37 minutes to match the FDNY exam pace.",
+    "blueprintHeading": "What the G-82 Practice Tests Cover",
+    "blueprintIntro": "The FDNY guide lists subjects without assigning question counts. Tigertest chose the mix below for each practice test. The inspection set includes maintenance and the guide's short section on lithium-ion battery safety.",
+    "contentAreas": [
+      {
+        "name": "CO2 Hazards & Supervision",
+        "weight": "6 of 25"
+      },
+      {
+        "name": "Leaks, Alarms & Signs",
+        "weight": "6 of 25"
+      },
+      {
+        "name": "Equipment, Storage & Deliveries",
+        "weight": "7 of 25"
+      },
+      {
+        "name": "Inspections, Training & Records",
+        "weight": "6 of 25"
+      }
+    ],
+    "studyHeading": "How to Study for the FDNY G-82 Exam",
+    "studyTips": [
+      {
+        "title": "Pair each limit with a time",
+        "body": "On page 22, write the eight-hour limit next to the short-term limit. Compare the alarm signals for those levels on page 27."
+      },
+      {
+        "title": "Trace the lines",
+        "body": "Find the fill connection, tank, vent and regulator in the guide. Explain which gauge tells you how much liquid remains and which one shows pressure."
+      },
+      {
+        "title": "Compare inspection duties",
+        "body": "Use page 43 to list what a G-82 holder checks during a quick visit. Then add the work that belongs to a full annual inspection."
+      },
+      {
+        "title": "Build a sample record",
+        "body": "Write down what you would record if you found damaged piping. Check page 32 for the details to add once the repair is complete."
+      }
+    ],
+    "faqHeading": "FDNY G-82 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Who needs the FDNY G-82 Certificate of Fitness?",
+        "a": "The certificate covers people responsible for handling and dispensing CO2 in gas or liquid form. Duties include installing covered beverage systems and filling their storage containers from delivery trucks."
+      },
+      {
+        "q": "Does the G-82 exam cover high-pressure container regulations?",
+        "a": "The January 2026 guide excludes regulations specific to high-pressure CO2 containers. It covers general carbon dioxide safety and the rules for low-pressure liquid CO2 beverage systems."
+      },
+      {
+        "q": "How many questions are on the G-82 exam?",
+        "a": "FDNY gives 25 multiple-choice questions on a touchscreen computer. You have 37 minutes and need a score of at least 70%."
+      },
+      {
+        "q": "Where do I take the G-82 exam?",
+        "a": "The January 2026 exam booklet directs applicants to apply and pay online in advance. Take the exam in person at FDNY Headquarters, 9 MetroTech Center in Brooklyn. Enter on Flatbush Avenue."
+      },
+      {
+        "q": "Can I retake the G-82 exam on the same day?",
+        "a": "No. FDNY requires a new application and payment for each attempt and a different calendar day for the next test."
+      },
+      {
+        "q": "Does FDNY write these practice questions?",
+        "a": "Tigertest writes original questions using the FDNY study guide and current New York City rules. The practice tests follow the official exam length and passing score."
+      },
+      {
+        "q": "How much G-82 practice is free?",
+        "a": "The first two training sets and first two tests are free. Premium unlocks two more sets and two more tests."
+      }
+    ],
+    "ctaHeading": "Try Your First G-82 Practice Test",
+    "ctaText": "Answer 25 questions and check each explanation. Free to start, no account needed."
+  }
+}

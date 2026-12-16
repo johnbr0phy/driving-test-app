@@ -1,0 +1,229 @@
+{
+  "id": "caab4",
+  "stateCode": "CAAB4",
+  "idBase": 4427000,
+  "slug": "/alberta-class-4",
+  "landingPath": "/alberta-class-4-practice-test",
+  "bankFile": "data/alberta-class-4-questions.json",
+  "sourcesDir": "tools/next100/caab4",
+  "name": "Alberta Class 4 Practice Test",
+  "shortName": "Alberta Class 4",
+  "examLabel": "Alberta Class 4 knowledge test",
+  "fullName": "Alberta Class 4 commercial driver's licence knowledge test",
+  "questionIdPrefix": "CAAB4-",
+  "icon": "bus",
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "passPct": 83,
+  "blueprintComment": "Alberta's Commercial Driver's Guide, spring 2025, and Driver's Guide, spring 2026, checked December 16, 2026. No official weights. Tigertest assigns 7, 7, 8 and 8 questions per form. Alberta requires 25 of 30 correct. Rounding up 83% of 30 gives 25.",
+  "categories": [
+    {
+      "key": "caab4Licence",
+      "label": "Licensing, Taxis & Ambulances",
+      "perTest": 7,
+      "segment": "LIC"
+    },
+    {
+      "key": "caab4Passengers",
+      "label": "Passenger & Bus Safety",
+      "perTest": 7,
+      "segment": "PAS"
+    },
+    {
+      "key": "caab4Inspection",
+      "label": "Driving Hours & Inspections",
+      "perTest": 8,
+      "segment": "INS"
+    },
+    {
+      "key": "caab4Road",
+      "label": "Road Rules & Hazards",
+      "perTest": 8,
+      "segment": "DRV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licensing, Taxis & Ambulances",
+      "categories": [
+        "caab4Licence"
+      ]
+    },
+    {
+      "name": "Passenger & Bus Safety",
+      "categories": [
+        "caab4Passengers"
+      ]
+    },
+    {
+      "name": "Driving Hours & Inspections",
+      "categories": [
+        "caab4Inspection"
+      ]
+    },
+    {
+      "name": "Road Rules & Hazards",
+      "categories": [
+        "caab4Road"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Class 4 scores and review missed questions",
+    "trainingSub": "Work through passenger pickups, emergency calls and vehicle checks. See how the rules change with the vehicle and the trip.",
+    "testsHeading": "Practice tests · 30 questions each, 25 correct to pass",
+    "heroSubs": [
+      "Start with Licensing, Taxis & Ambulances, the first of four training sets.",
+      "Try a practice test to see which Class 4 rules need another look.",
+      "Aim for at least 25 correct answers out of 30.",
+      "Review your missed questions before your next practice test.",
+      "All four sets and tests are complete. Check Alberta's current licensing requirements before your registry visit."
+    ],
+    "sourceLine": "Tigertest wrote these questions from Alberta's Commercial Driver's Guide, Driver's Guide and traffic laws. Tigertest chose the topic mix."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 279,
+    "saturation": 9,
+    "lightness": 46,
+    "comment": "Alberta Class 4 practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Prepare for Alberta's Class 4 knowledge test for taxi, ambulance and small bus drivers. Review passenger safety, inspections and road rules.",
+    "org": "Government of Alberta · Commercial driver's licence",
+    "group": "Canada driving tests",
+    "aliases": "alberta class 4 ab class 4 class4 taxi cab ambulance limousine rideshare passenger licence alberta taxi",
+    "searchCases": [
+      [
+        "alberta class 4",
+        "CA"
+      ],
+      [
+        "ab class 4 taxi",
+        "CA"
+      ],
+      [
+        "alberta taxi",
+        "CA"
+      ]
+    ],
+    "related": [
+      "caab",
+      "caairbrake",
+      "cam1"
+    ]
+  },
+  "facts": {
+    "answer": "Alberta's Class 4 knowledge test covers driving taxis, ambulances and small buses. You need 25 correct answers on a 30-question multiple-choice test. Take it at an Alberta registry agent office. You can try once per day.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 multiple choice"
+      },
+      {
+        "label": "Passing score",
+        "value": "25 out of 30"
+      },
+      {
+        "label": "Location",
+        "value": "Alberta registry agent office"
+      },
+      {
+        "label": "Attempts",
+        "value": "Once per day"
+      }
+    ],
+    "basedOn": "Alberta's driver's knowledge test and commercial licence instructions, checked December 2026",
+    "source": {
+      "name": "Government of Alberta driver's knowledge test",
+      "url": "https://www.alberta.ca/drivers-knowledge-test"
+    }
+  },
+  "landing": {
+    "title": "Free Alberta Class 4 Practice Test 2026 - Taxi, Ambulance & Bus",
+    "metaDescription": "Prepare for Alberta's Class 4 knowledge test with four 30-question practice tests on taxis, ambulances, small buses and passenger safety. Free to start.",
+    "description": "Study for the Alberta Class 4 commercial driver's licence. Practise deciding how to help a passenger transfer from a scooter, how to respond to a siren and when a bus defect stops a trip. Each of the four tests has 30 questions. You need 25 correct answers to pass.",
+    "keywords": "Alberta Class 4 practice test, AB Class 4 knowledge test, Alberta taxi licence, ambulance driver Alberta, Class 4 commercial driver's licence",
+    "currency": "CAD",
+    "subtitle": "Try 120 original Class 4 questions on passenger transport and driving in Alberta. Free to start, no account needed.",
+    "featureList": [
+      "Four full-length tests of 30 questions",
+      "A passing score of 25 out of 30",
+      "Four training sets with answer explanations",
+      "Taxi, ambulance and small bus situations",
+      "Review of missed questions"
+    ],
+    "howTrain": "Start with the vehicles a Class 4 driver may operate. Then practise passenger assistance and inspection decisions. Pay attention to which rules apply to a bus and which apply to a taxi.",
+    "howTest": "Answer all 30 questions and aim for at least 25 correct. Review your mistakes by topic. For any missed question about driving hours, draw a timeline of the shift.",
+    "blueprintHeading": "What the Alberta Class 4 Test Covers",
+    "blueprintIntro": "Alberta points commercial drivers to both the commercial and general driver's guides. The province gives no topic percentages. Tigertest uses this mix on each full-length practice test.",
+    "contentAreas": [
+      {
+        "name": "Licensing, for-hire service and emergency vehicles",
+        "weight": "7 of 30"
+      },
+      {
+        "name": "Passenger assistance, bus stops and evacuation",
+        "weight": "7 of 30"
+      },
+      {
+        "name": "Hours of service, equipment and trip reports",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Signs, traffic rules, parking and hazards",
+        "weight": "8 of 30"
+      }
+    ],
+    "studyHeading": "How to Study for Alberta Class 4",
+    "studyTips": [
+      {
+        "title": "Compare two vehicles",
+        "body": "Choose a taxi and a 20-seat bus. For each, list the licence, any endorsements and the inspections that apply before taking passengers."
+      },
+      {
+        "title": "Walk through a pickup",
+        "body": "Picture a passenger who uses a scooter. Review how to prepare the scooter for a transfer and when to secure it."
+      },
+      {
+        "title": "Track a shift",
+        "body": "Mark the inspection, loading, driving and breaks on a timeline. Add driving time and on-duty time separately before deciding how much driving remains."
+      },
+      {
+        "title": "Read an intersection twice",
+        "body": "Imagine approaching first in a taxi, then in an ambulance on a call. Compare who must yield and which warnings are active."
+      }
+    ],
+    "faqHeading": "Alberta Class 4 Knowledge Test Questions",
+    "faqs": [
+      {
+        "q": "What can I drive with Class 4?",
+        "a": "Class 4 includes taxis, ambulances, small buses and Class 5 vehicles. Check whether you also need a school bus or air brake endorsement. Municipalities set local taxi permit requirements."
+      },
+      {
+        "q": "Who can upgrade from Class 5?",
+        "a": "You must be at least 18 and hold a full Class 5 licence. You also need a vision assessment, a completed medical report and a passing knowledge test."
+      },
+      {
+        "q": "Do I need a Class 4 road test?",
+        "a": "Alberta no longer requires a road test to upgrade to Class 4. Separate endorsements can have additional requirements."
+      },
+      {
+        "q": "How many questions can I miss?",
+        "a": "You can miss five. Alberta requires 25 correct answers out of 30. The registry test ends on a sixth error. The practice test keeps all 30 questions for review."
+      },
+      {
+        "q": "Where can I take the knowledge test?",
+        "a": "Take it at an Alberta registry agent office. Alberta allows one attempt per day. Ask the registry about oral-assisted testing in English if you need reading support."
+      },
+      {
+        "q": "Are these official Alberta questions?",
+        "a": "Tigertest wrote the questions using Alberta's guides and traffic laws. The question count and passing mark match the provincial test. Tigertest selected the topic mix."
+      }
+    ],
+    "ctaHeading": "Start Your Alberta Class 4 Practice Test",
+    "ctaText": "Try 30 questions and see which passenger transport rules to review. Free to start, no account needed."
+  }
+}

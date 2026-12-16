@@ -1,0 +1,228 @@
+{
+  "id": "cask2",
+  "stateCode": "CASK2",
+  "idBase": 3712700,
+  "slug": "/saskatchewan-class-2",
+  "landingPath": "/saskatchewan-class-2-practice-test",
+  "bankFile": "data/saskatchewan-class-2-questions.json",
+  "sourcesDir": "tools/next100/cask2",
+  "name": "Saskatchewan Class 2 Bus Driver Practice Test",
+  "shortName": "Saskatchewan Class 2",
+  "examLabel": "SGI Class 2 Test",
+  "fullName": "Saskatchewan Class 2 bus driver knowledge test",
+  "questionIdPrefix": "CASK2-",
+  "icon": "bus",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 15,
+  "blueprintComment": "SGI Examinations chart and Saskatchewan Professional Driver's Handbook 2026-27 pp 3, 12-13, checked 2026-12-16. Class 2 paper only, 15 questions. Editorial mix of 4 on inspection and reports, 4 on equipment, 3 on road handling and 4 on passengers. No verified SGI weights or numerical pass mark. Raw practice scores.",
+  "categories": [
+    {
+      "key": "cask2Inspection",
+      "label": "Inspections and Trip Reports",
+      "perTest": 4,
+      "segment": "INS"
+    },
+    {
+      "key": "cask2Equipment",
+      "label": "Bus Equipment Checks",
+      "perTest": 4,
+      "segment": "CHK"
+    },
+    {
+      "key": "cask2Driving",
+      "label": "Turns and Road Space",
+      "perTest": 3,
+      "segment": "DRV"
+    },
+    {
+      "key": "cask2Passengers",
+      "label": "Carrying Passengers",
+      "perTest": 4,
+      "segment": "PAS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Inspections and Trip Reports",
+      "categories": [
+        "cask2Inspection"
+      ]
+    },
+    {
+      "name": "Bus Equipment Checks",
+      "categories": [
+        "cask2Equipment"
+      ]
+    },
+    {
+      "name": "Turns and Road Space",
+      "categories": [
+        "cask2Driving"
+      ]
+    },
+    {
+      "name": "Carrying Passengers",
+      "categories": [
+        "cask2Passengers"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Saskatchewan Class 2 progress and review missed questions",
+    "trainingSub": "Work through four sets on bus inspections, equipment, road handling and passenger service. Retry any questions you miss.",
+    "testsHeading": "Four Class 2 practice tests with a score out of 15",
+    "heroSubs": [
+      "Begin with Inspections and Trip Reports, the first of four sets.",
+      "Keep practising bus checks or try a 15-question test.",
+      "Review how to turn a long bus and pull away from a stop.",
+      "Look back at any passenger rules you missed.",
+      "You've finished the sets and tests. Revisit any topic for more practice."
+    ],
+    "sourceLine": "Original questions based on SGI's professional driver and driver handbooks. This practice covers the Class 2 Test only."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 0,
+    "saturation": 15,
+    "lightness": 46,
+    "comment": "Saskatchewan Class 2 practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Prepare for the 15-question Saskatchewan Class 2 Test with commercial bus checks, handling and passenger procedures.",
+    "org": "Saskatchewan Government Insurance (SGI) · Class 2 Test",
+    "group": "Canada driving tests",
+    "aliases": "Saskatchewan Class 2 bus driver SGI Class 2 SK Class 2 bus Saskatchewan Class 2 motor coach knowledge paper",
+    "searchCases": [
+      [
+        "Saskatchewan Class 2",
+        "CA"
+      ],
+      [
+        "SGI Class 2",
+        "CA"
+      ],
+      [
+        "SK Class 2 bus driver",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a Saskatchewan Class 2 bus driver training program",
+  "facts": {
+    "answer": "The SGI Class 2 Test has 15 questions. This paper is one part of qualifying to carry passengers in a bus with more than 24 passenger seats. SGI also lists Class 3, Class 4, Basic Class 5 and Sign papers.",
+    "rows": [
+      {
+        "label": "Class 2 paper",
+        "value": "15 questions"
+      },
+      {
+        "label": "Practice",
+        "value": "4 tests and 4 topic sets"
+      },
+      {
+        "label": "Practice score",
+        "value": "Correct answers out of 15"
+      },
+      {
+        "label": "SGI attempts",
+        "value": "One attempt per knowledge exam per day"
+      }
+    ],
+    "basedOn": "SGI's Examinations chart and 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    "source": {
+      "name": "SGI Examinations",
+      "url": "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Saskatchewan Class 2 Practice Test 2026 - SGI Bus Driver",
+    "metaDescription": "Study the SGI Class 2 bus paper with 60 original questions on coach inspections, passenger service and driving. Try four 15-question tests with explanations.",
+    "description": "Practise driving decisions for a Saskatchewan Class 2 bus. Work through motor coach checks, curb departures, railway crossings and passenger rules with four practice tests of 15 questions each.",
+    "keywords": "Saskatchewan Class 2 practice test, SGI Class 2 bus driver knowledge test, Saskatchewan Class 2 motor coach practice",
+    "currency": "CAD",
+    "subtitle": "Study for SGI's Class 2 bus paper with 60 original questions. Free to start, no account needed.",
+    "featureList": [
+      "60 original Saskatchewan Class 2 questions",
+      "Four 15-question practice tests",
+      "Four training sets for bus drivers",
+      "Scenarios for transit buses and motor coaches",
+      "A score out of 15 with explanations"
+    ],
+    "howTrain": "Work through a trip from the first inspection to the final stop. Practise checking a coach, turning from the curb and deciding which passenger rules apply. Revisit the questions you missed.",
+    "howTest": "Each practice test mixes 15 questions across the four topics. Read the explanations after each test to see where a different type of bus or stop would change your answer.",
+    "blueprintHeading": "What the Class 2 practice tests cover",
+    "blueprintIntro": "Tigertest chose the counts below from SGI's bus inspection and passenger vehicle guidance. We could confirm the paper length but found no official topic weights.",
+    "contentAreas": [
+      {
+        "name": "Inspections and trip reports",
+        "weight": "4 of 15"
+      },
+      {
+        "name": "Bus equipment checks",
+        "weight": "4 of 15"
+      },
+      {
+        "name": "Turns and road space",
+        "weight": "3 of 15"
+      },
+      {
+        "name": "Carrying passengers",
+        "weight": "4 of 15"
+      }
+    ],
+    "studyHeading": "How to prepare for the bus paper",
+    "studyTips": [
+      {
+        "title": "Choose the inspection schedule",
+        "body": "Compare the standard bus and motor coach inspection requirements. Check how the coach's equipment affects the choice and what applies to a luggage trailer."
+      },
+      {
+        "title": "Walk through the bus",
+        "body": "Picture a trip inspection from the driver's seat to the rear seats. Include the heating and defroster vents in both compartments. Check where the fire extinguisher should be mounted."
+      },
+      {
+        "title": "Picture the turn from the front seat",
+        "body": "For each turn, identify the window or door that gives you a view of the side street's curb. Think about where the back of the bus swings as you pull away."
+      },
+      {
+        "title": "Compare passenger services",
+        "body": "Check when standing passengers are allowed on local transit and how that differs from intercity service. Review where riders can sit without blocking your view."
+      }
+    ],
+    "faqHeading": "Saskatchewan Class 2 bus test questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Class 2 Test?",
+        "a": "SGI lists 15 questions on the Class 2 paper. A Class 2 applicant also needs the Class 3, Class 4, Basic Class 5 and Sign papers, plus a vision test, trip inspection and road test."
+      },
+      {
+        "q": "What is the pass mark?",
+        "a": "We could not verify a numerical Class 2 pass mark in the SGI chart or handbooks. Tigertest shows your number correct out of 15."
+      },
+      {
+        "q": "Which buses does Class 2 cover?",
+        "a": "SGI's Class 2 description covers buses with more than 24 passenger seats while carrying one or more passengers. The Class 2 inspection section includes motor coaches."
+      },
+      {
+        "q": "Does this cover the school bus endorsement?",
+        "a": "SGI has a separate School Bus Test for the S endorsement. This practice focuses on ordinary commercial buses and motor coaches."
+      },
+      {
+        "q": "What if the coach has air brakes?",
+        "a": "Operating an air-braked coach as a licensed driver requires the appropriate air brake endorsement. SGI lists a separate Air Brake Test and practical demonstration."
+      },
+      {
+        "q": "Are the questions from SGI?",
+        "a": "Tigertest writes original practice questions using SGI's published guidance. Study the Saskatchewan Professional Driver's Handbook alongside this practice, especially the bus trip inspection and passenger vehicle sections."
+      }
+    ],
+    "ctaHeading": "Start with a bus trip inspection",
+    "ctaText": "Practise your first set for free, then check your progress with a 15-question test.",
+    "teachClass": "a Saskatchewan bus driver training class",
+    "teachWhat": "commercial bus skills"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/cask2"
+}

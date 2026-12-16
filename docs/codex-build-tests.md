@@ -6,7 +6,10 @@ and quality passes. The separate Claude
 steps here in your own checkout. Keep working files and answer keys outside the repo.
 
 For a new build, use the requested exam IDs from `tools/queue/backlog.json`.
-If no IDs were given, ask for them. Do not run
+For delegated choices, counts and replacements use the [priority guide](exam-priorities.md).
+Compare worldwide, register vetted new candidates and fill each deferred slot with the
+next highest ranked eligible exam. Keep the reason and report the substitution.
+Use further four-exam batches as needed. In cloud do not run
 `scripts/build-queue.ts` and do not ask for the database key.
 
 ## New builds
@@ -28,7 +31,7 @@ If no IDs were given, ask for them. Do not run
 3. **At most 4 tests per run, built one after another.** One PR at the end, titled
    "N new tests: A, B, C" with the table `build-tests/SKILL.md` step 4 describes. Never merge it,
    never push to main. A PR with new tests always waits for John.
-4. **Skip an id** that is already in `lib/testCatalog.ts`, is not in the backlog, or already has an
+4. **Skip an id** that is already in `lib/testCatalog.ts`, has no vetted backlog entry, or already has an
    open PR (`gh pr list --search "<id>"`): a Claude session may be building it. Say so and move on.
 5. **`idBase`:** `npx tsx scripts/next-id.ts <examId>` for each v1 pick (a block of 100 from a
    hash of the id, so parallel builds do not pick the same one). Right before opening the PR, run

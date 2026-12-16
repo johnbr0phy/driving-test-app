@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  de34d: {
+    answer:
+      "The German IHK insurance intermediary exam under § 34d GewO has 118 written questions in 160 minutes. You need at least 50% in each of four subject areas and at least 30% in the fifth. The separate practical consultation requires at least 50% unless you are exempt.",
+    rows: [
+      { label: "Written part", value: "70 questions in 90 minutes, then 48 in 70 minutes" },
+      { label: "Question types", value: "Single choice, multiple selection and short answers" },
+      { label: "Written pass rule", value: "At least 50% in four areas and 30% in the fifth" },
+      { label: "Practical part", value: "Client consultation, usually 20 minutes" },
+      { label: "Tigertest practice", value: "Four 50-question tests on German law, one correct choice per question" },
+    ],
+    basedOn: "the March 2025 DIHK and BWV framework, the BWV exam guide and § 4 VersVermV, checked December 2026",
+    source: { name: "BWV guide to the IHK insurance intermediary exam (in German)", url: "https://www.bwv.de/qualifikationen/gepruefte/-r-fachmann/-frau-fuer-versicherungsvermittlung-ihk" },
+  },
   txlimited: {
     answer:
       "The English Texas Limited Lines Agent exam (InsTX-LL93) allows 60 minutes for 50 scored questions and five unscored questions. The passing score is 70 on a 0 to 100 scale.",

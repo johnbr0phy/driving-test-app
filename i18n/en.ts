@@ -242,6 +242,17 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    de34dPrv: "Private Provision",
+    de34dGrv: "Statutory Pension Insurance",
+    de34dBav: "Occupational Pensions",
+    de34dUnf: "Accident Insurance",
+    de34dKvp: "Health and Long-Term Care Insurance",
+    de34dRec: "Legal Foundations",
+    de34dHau: "Household Contents Insurance",
+    de34dGeb: "Residential Buildings Insurance",
+    de34dKfz: "Motor Insurance",
+    de34dHaf: "Liability Insurance",
+    de34dRsc: "Legal Expenses Insurance",
     txlimitedCon: "Insurance concepts",
     txlimitedPol: "Policy terms and losses",
     txlimitedReg: "Texas insurance regulation",

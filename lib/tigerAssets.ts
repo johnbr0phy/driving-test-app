@@ -74,6 +74,7 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  */
 const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
   series26: "series7",
+  waterdist: "waterop",
   vicboat: "boating",
   fdnyf01: "ffi",
   accalw: "cpafar",

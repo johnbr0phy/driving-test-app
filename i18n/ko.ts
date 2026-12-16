@@ -244,6 +244,16 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    series57Market: "Market making and order entry",
+    series57Trading: "Trading systems and errors",
+    series57Quotations: "Quotations and conduct",
+    series57Offerings: "Offerings and OTC markets",
+    series57Options: "Options",
+    series57Short: "Short sales",
+    series57Customer: "Customer orders",
+    series57National: "National market system",
+    series57Trade: "Trade reporting",
+    series57Records: "Records and settlement",
     nswbtLaw: "Licensing, Distance and Tow Sports",
     nswbtKit: "Lifejackets and Onboard Equipment",
     nswbtNav: "Collision Rules, Lights and Marks",

@@ -10281,6 +10281,20 @@
     --brand-gradient-to: 154 40% 96%;
   }
 
+  /* Series 57, muted violet */
+  [data-theme="series57"] {
+    --brand: 270 20% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 270 40% 96%;
+    --brand-hover: 270 20% 44%;
+    --brand-dark: 270 20% 42%;
+    --brand-darker: 270 15% 39%;
+    --brand-muted: 270 30% 68%;
+    --brand-border: 270 30% 80%;
+    --brand-border-light: 270 25% 90%;
+    --brand-gradient-to: 260 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10327,6 +10341,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="series57"] {
+    --brand: 270 20% 50%;
+    --brand-hover: 270 20% 44%;
+    --brand-light: 270 40% 13%;
+    --brand-gradient-to: 260 40% 11%;
+    --brand-border-light: 270 25% 24%;
+    --brand-border: 270 30% 34%;
+    --brand-muted: 270 30% 45%;
+    --brand-dark: 270 20% 65%;
+    --brand-darker: 270 15% 78%;
   }
 
   .dark [data-theme="nswboat"] {

@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  series57: {
+    answer:
+      "The Series 57 is FINRA's qualification exam for securities traders. You have 1 hour and 45 minutes for 55 multiple-choice questions. FINRA scores 50 of them and sets the passing score at 70.",
+    rows: [
+      { label: "Format", value: "Computer-based, four choices per question" },
+      { label: "Questions", value: "50 scored and 5 unscored" },
+      { label: "Time", value: "105 minutes" },
+      { label: "Passing score", value: "70 on FINRA's equated scale" },
+      { label: "Corequisite", value: "Securities Industry Essentials (SIE) exam" },
+    ],
+    basedOn: "FINRA's Series 57 exam page and 2024 content outline, checked in December 2026",
+    source: { name: "FINRA Series 57 Securities Trader Representative Exam", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series57" },
+  },
   nswboat: {
     answer:
       "The NSW General Boat Licence Knowledge Test has 50 multiple-choice questions. You must get all 20 correct in one section and at least 24 of 30 in the other. You also need practical boating experience for the licence.",

@@ -10393,6 +10393,62 @@
     --brand-gradient-to: 230 40% 96%;
   }
 
+  /* FDNY S-60 practice */
+  [data-theme="fdnys60"] {
+    --brand: 240 100% 65%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 240 40% 96%;
+    --brand-hover: 240 100% 61%;
+    --brand-dark: 240 100% 59%;
+    --brand-darker: 240 95% 56%;
+    --brand-muted: 240 30% 68%;
+    --brand-border: 240 30% 80%;
+    --brand-border-light: 240 25% 90%;
+    --brand-gradient-to: 230 40% 96%;
+  }
+
+  /* FDNY P-15 practice */
+  [data-theme="fdnyp15"] {
+    --brand: 266 100% 60%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 100% 56%;
+    --brand-dark: 266 100% 54%;
+    --brand-darker: 266 95% 51%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
+  /* Queensland Heavy Vehicle practice */
+  [data-theme="auqldhv"] {
+    --brand: 249 100% 65%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 249 40% 96%;
+    --brand-hover: 249 100% 61%;
+    --brand-dark: 249 100% 59%;
+    --brand-darker: 249 95% 56%;
+    --brand-muted: 249 30% 68%;
+    --brand-border: 249 30% 80%;
+    --brand-border-light: 249 25% 90%;
+    --brand-gradient-to: 239 40% 96%;
+  }
+
+  /* UK Radio Foundation practice */
+  [data-theme="ukham"] {
+    --brand: 240 85% 65%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 240 40% 96%;
+    --brand-hover: 240 85% 61%;
+    --brand-dark: 240 85% 59%;
+    --brand-darker: 240 80% 56%;
+    --brand-muted: 240 30% 68%;
+    --brand-border: 240 30% 80%;
+    --brand-border-light: 240 25% 90%;
+    --brand-gradient-to: 230 40% 96%;
+  }
+
   /* Alberta Class 2 Bus practice */
   [data-theme="caab2"] {
     --brand: 258 10% 48%;
@@ -10543,6 +10599,46 @@
     --brand-muted: 258 30% 45%;
     --brand-dark: 258 10% 65%;
     --brand-darker: 258 5% 78%;
+  }
+
+  .dark [data-theme="ukham"] {
+    --brand-light: 240 40% 13%;
+    --brand-gradient-to: 230 40% 11%;
+    --brand-border-light: 240 25% 24%;
+    --brand-border: 240 30% 34%;
+    --brand-muted: 240 30% 45%;
+    --brand-dark: 240 85% 80%;
+    --brand-darker: 240 80% 90%;
+  }
+
+  .dark [data-theme="auqldhv"] {
+    --brand-light: 249 40% 13%;
+    --brand-gradient-to: 239 40% 11%;
+    --brand-border-light: 249 25% 24%;
+    --brand-border: 249 30% 34%;
+    --brand-muted: 249 30% 45%;
+    --brand-dark: 249 100% 80%;
+    --brand-darker: 249 95% 90%;
+  }
+
+  .dark [data-theme="fdnyp15"] {
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 100% 75%;
+    --brand-darker: 266 95% 85%;
+  }
+
+  .dark [data-theme="fdnys60"] {
+    --brand-light: 240 40% 13%;
+    --brand-gradient-to: 230 40% 11%;
+    --brand-border-light: 240 25% 24%;
+    --brand-border: 240 30% 34%;
+    --brand-muted: 240 30% 45%;
+    --brand-dark: 240 100% 80%;
+    --brand-darker: 240 95% 90%;
   }
 
   .dark [data-theme="huhajo"] {

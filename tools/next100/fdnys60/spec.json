@@ -1,0 +1,229 @@
+{
+  "id": "fdnys60",
+  "stateCode": "FDNYS60",
+  "idBase": 9233700,
+  "slug": "/fdny-s60",
+  "landingPath": "/fdny-s60-practice-test",
+  "bankFile": "data/fdny-s60-questions.json",
+  "sourcesDir": "tools/next100/fdnys60",
+  "name": "FDNY S-60 Construction Site Watchperson Practice Test",
+  "shortName": "FDNY S-60",
+  "examLabel": "FDNY S-60 exam",
+  "fullName": "FDNY S-60 Certificate of Fitness for Watchperson at Construction Sites (Citywide)",
+  "questionIdPrefix": "FDNYS60-",
+  "icon": "hardhat",
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "passPct": 70,
+  "blueprintComment": "FDNY Study Material for Watchperson at Construction Sites (Citywide) (S-60), revised March 2024, checked December 16, 2026. The test covers the booklet and tables, with 20 four-option questions in 30 minutes and 70% to pass. FDNY gives no topic weights. Tigertest uses five questions per area on each full-length practice test.",
+  "categories": [
+    {
+      "key": "fdnys60Duties",
+      "label": "Watchperson Duties & Reporting",
+      "perTest": 5,
+      "segment": "PAT"
+    },
+    {
+      "key": "fdnys60Systems",
+      "label": "Standpipes & Firefighter Access",
+      "perTest": 5,
+      "segment": "SYS"
+    },
+    {
+      "key": "fdnys60Hazards",
+      "label": "Site Hazards & Battery Safety",
+      "perTest": 5,
+      "segment": "HAZ"
+    },
+    {
+      "key": "fdnys60Extinguishers",
+      "label": "Portable Fire Extinguishers",
+      "perTest": 5,
+      "segment": "EXT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Watchperson Duties & Reporting",
+      "categories": [
+        "fdnys60Duties"
+      ]
+    },
+    {
+      "name": "Standpipes & Firefighter Access",
+      "categories": [
+        "fdnys60Systems"
+      ]
+    },
+    {
+      "name": "Site Hazards & Battery Safety",
+      "categories": [
+        "fdnys60Hazards"
+      ]
+    },
+    {
+      "name": "Portable Fire Extinguishers",
+      "categories": [
+        "fdnys60Extinguishers"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FDNY S-60 progress and review the questions you miss",
+    "trainingSub": "Practice one part of the watchperson's job at a time, from reporting an incident to checking a standpipe alarm. Missed questions come back for review.",
+    "testsHeading": "Practice tests · 20 questions each, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Watchperson Duties & Reporting.",
+      "Try a practice test after your first training set.",
+      "Each test covers all four topics. Aim for at least 14 correct answers.",
+      "Review the explanations for any questions you missed, then try the test again.",
+      "All done. Check FDNY's current requirements before you take the S-60 exam."
+    ],
+    "sourceLine": "Original Tigertest questions based on FDNY's S-60 study material and New York City codes. Tigertest chose the topic mix."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 240,
+    "saturation": 100,
+    "lightness": 65,
+    "comment": "FDNY S-60 practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the FDNY S-60 Certificate of Fitness in New York City with questions on watchperson duties, standpipe alarms, site hazards and extinguishers.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny s60 s-60 s 60 nyc s60 watchperson",
+    "searchCases": [
+      [
+        "fdny s60",
+        "US"
+      ],
+      [
+        "s60 watchperson",
+        "US"
+      ],
+      [
+        "fdny s-60 watchperson",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf01",
+      "fdnys13",
+      "fdnys12"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY S-60 is the citywide Certificate of Fitness for a watchperson at New York City construction sites. The exam has 20 multiple-choice questions and a 30-minute limit. You need at least 70%, or 14 correct answers, to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "20 multiple choice, 4 options each"
+      },
+      {
+        "label": "Time limit",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70% (14 of 20)"
+      },
+      {
+        "label": "Format",
+        "value": "Touchscreen computer at FDNY headquarters"
+      }
+    ],
+    "basedOn": "FDNY's S-60 Notice of Examination and Study Material for Watchperson at Construction Sites, checked December 2026",
+    "source": {
+      "name": "FDNY S-60 Notice of Examination and Study Material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s60-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY S-60 Practice Test 2026 - Construction Site Watchperson",
+    "metaDescription": "Prepare for the FDNY S-60 Construction Site Watchperson exam with four 20-question tests, a 70% pass mark and explanations for every answer. Free to start.",
+    "description": "Practice for New York City's S-60 Certificate of Fitness for Watchperson at Construction Sites. Work through 80 original questions on duty hours, emergency calls, standpipes, firefighter access, hazardous materials, lithium-ion batteries and portable fire extinguishers. Each of the four tests has 20 questions and a passing score of 70%.",
+    "keywords": "FDNY S-60 practice test, S60 construction site watchperson, watchperson at construction sites citywide, NYC Certificate of Fitness S-60, FDNY S60 exam 2026",
+    "currency": "USD",
+    "subtitle": "Prepare for the Construction Site Watchperson exam with 80 original questions and four full-length tests. Free to start, no account needed.",
+    "featureList": [
+      "80 original FDNY S-60 practice questions",
+      "Four full-length tests of 20 questions each",
+      "Four training sets on construction site fire safety",
+      "The FDNY passing score of 70%",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Start with a single topic, such as firefighter access. Practice spotting what is missing from a site check, then read the explanation and try missed questions again.",
+    "howTest": "Each practice test draws five questions from each training set. Score 14 out of 20 to pass. To practice at the pace of the FDNY exam, set a timer for 30 minutes.",
+    "blueprintHeading": "What the S-60 Study Guide Covers",
+    "blueprintIntro": "FDNY says the whole booklet, including its tables, is in scope. It gives no question count for individual topics. Tigertest uses the following split on each practice test.",
+    "contentAreas": [
+      {
+        "name": "Watchperson duties, patrols and reporting",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Standpipes, alarms and firefighter access",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Site hazards and lithium-ion batteries",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Portable fire extinguishers and tags",
+        "weight": "5 of 20"
+      }
+    ],
+    "studyHeading": "How to Study for the S-60 Exam",
+    "studyTips": [
+      {
+        "title": "Separate the calls you need to make",
+        "body": "Compare a fire, a standpipe pressure alarm and a missing safety sign. For each one, identify who needs to hear from you first and what would trigger a second call."
+      },
+      {
+        "title": "Trace the route firefighters will use",
+        "body": "Sketch a site entrance, the standpipe connection, the first responder box and the hoist. Write down what a watchperson checks at each stop after dark."
+      },
+      {
+        "title": "Check what changes at the end of a shift",
+        "body": "Review where crews can leave cylinders after torch work and why a heater might still be running overnight. Include battery charging and waste disposal in your walkthrough."
+      },
+      {
+        "title": "Read both sides of an extinguisher tag",
+        "body": "Use the tag illustration in the FDNY booklet. Find the service stamp, then locate the record of monthly checks. Review which fire classes the extinguisher can handle."
+      }
+    ],
+    "faqHeading": "FDNY S-60 Exam Questions",
+    "faqs": [
+      {
+        "q": "What does the FDNY S-60 certificate cover?",
+        "a": "It covers the watchperson's duties at construction sites throughout New York City. The watchperson monitors the site when work stops, checks fire safety conditions and reports emergencies. Other assignments, such as serving as a fire guard for a system impairment, have their own requirements."
+      },
+      {
+        "q": "How many questions are on the S-60 exam?",
+        "a": "You have 30 minutes for 20 multiple-choice questions on a touchscreen computer. Each question has four choices and one best answer. You need 14 correct answers to reach 70%."
+      },
+      {
+        "q": "Can I use the FDNY study guide during the exam?",
+        "a": "FDNY says the booklet will be unavailable during the test. Study the tables and illustrations ahead of time, including the standpipe alarm and extinguisher tag."
+      },
+      {
+        "q": "Do I need a New York State security guard license?",
+        "a": "Yes. FDNY requires you to present a valid New York State security guard license to take the S-60 exam. You must keep that license current for your S-60 to remain valid."
+      },
+      {
+        "q": "How do I apply or retake the test?",
+        "a": "Complete the online application and payment before going to FDNY headquarters in Brooklyn. Check the latest S-60 instructions with FDNY before you travel. If you fail, FDNY requires a new application and payment for the retake."
+      },
+      {
+        "q": "Are these official FDNY exam questions?",
+        "a": "Tigertest wrote these practice questions from FDNY's published S-60 study material and New York City codes. The practice tests match the official question count and pass mark. Tigertest chooses the topic mix independently."
+      }
+    ],
+    "ctaHeading": "Start Your S-60 Practice Test",
+    "ctaText": "Try a 20-question test and see which site checks to review. Free to start, no account needed."
+  }
+}

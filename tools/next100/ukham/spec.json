@@ -1,0 +1,276 @@
+{
+  "id": "ukham",
+  "stateCode": "UKHAM",
+  "idBase": 8680900,
+  "slug": "/uk-amateur-radio-foundation",
+  "landingPath": "/uk-amateur-radio-foundation-practice-test",
+  "bankFile": "data/uk-amateur-radio-foundation-questions.json",
+  "sourcesDir": "tools/next100/ukham",
+  "name": "UK Amateur Radio Foundation Practice Test",
+  "shortName": "UK Radio Foundation",
+  "examLabel": "RSGB Foundation exam",
+  "fullName": "UK amateur radio Foundation licence exam (RSGB)",
+  "questionIdPrefix": "UKHAM-",
+  "icon": "radio",
+  "testCount": 4,
+  "questionsPerTest": 26,
+  "passPct": 73,
+  "blueprintComment": "RSGB Combined Syllabus Specification v1.6b (March 2026), Foundation column p1.4, checked 16 December 2026. Four full-length forms follow the eight subjects in order, with 6, 3, 3, 3, 2, 3, 3 and 3 questions. The real exam allows 60 minutes and requires 19 of 26 (73%).",
+  "categories": [
+    {
+      "key": "ukhamLicence",
+      "label": "Licensing Conditions & Station Identification",
+      "perTest": 6,
+      "segment": "LIC"
+    },
+    {
+      "key": "ukhamTechnical",
+      "label": "Technical Aspects",
+      "perTest": 3,
+      "segment": "TEC"
+    },
+    {
+      "key": "ukhamRadios",
+      "label": "Transmitters & Receivers",
+      "perTest": 3,
+      "segment": "TRX"
+    },
+    {
+      "key": "ukhamAntennas",
+      "label": "Feeders & Antennas",
+      "perTest": 3,
+      "segment": "ANT"
+    },
+    {
+      "key": "ukhamPropagation",
+      "label": "Propagation",
+      "perTest": 2,
+      "segment": "PRO"
+    },
+    {
+      "key": "ukhamEmc",
+      "label": "Electromagnetic Compatibility",
+      "perTest": 3,
+      "segment": "EMC"
+    },
+    {
+      "key": "ukhamOperating",
+      "label": "Operating Practices & Procedures",
+      "perTest": 3,
+      "segment": "OPS"
+    },
+    {
+      "key": "ukhamSafety",
+      "label": "Safety",
+      "perTest": 3,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licence Rules & Call Signs",
+      "categories": [
+        "ukhamLicence"
+      ]
+    },
+    {
+      "name": "Circuits, Transmitters & Receivers",
+      "categories": [
+        "ukhamTechnical",
+        "ukhamRadios"
+      ]
+    },
+    {
+      "name": "Antennas, Propagation & EMC",
+      "categories": [
+        "ukhamAntennas",
+        "ukhamPropagation",
+        "ukhamEmc"
+      ]
+    },
+    {
+      "name": "Operating & Safety",
+      "categories": [
+        "ukhamOperating",
+        "ukhamSafety"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your RSGB Foundation progress and revisit questions you missed",
+    "trainingSub": "Work through four sets, from choosing the right call sign to finding the cause of radio interference. You get an explanation for each answer and another chance at questions you miss.",
+    "testsHeading": "Practice tests · 26 questions each, 19 to pass",
+    "heroSubs": [
+      "Start with Licence Rules & Call Signs, then try the first 26-question test.",
+      "Review the questions you missed before your next test.",
+      "Check which topics cost you marks and practise those first.",
+      "Try a full test in the 60 minutes the RSGB allows.",
+      "You've finished all four sets and tests. Review your answers or book your Foundation exam."
+    ],
+    "sourceLine": "Original practice based on the RSGB Foundation syllabus and exam reference data. Use current licence conditions and band plans when operating on air."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 240,
+    "saturation": 85,
+    "lightness": 65,
+    "comment": "UK Radio Foundation practice"
+  },
+  "mascot": "ham",
+  "catalog": {
+    "blurb": "Practise for the RSGB Foundation exam with 26 questions on licence conditions, radio equipment, antennas, propagation, interference, operating and safety.",
+    "org": "Radio Society of Great Britain (RSGB) · UK Foundation licence",
+    "group": "UK workplace and trade certificates",
+    "aliases": "rsgb foundation rsgb exam rsgb foundation licence uk ham radio licence ofcom amateur radio radio society of great britain",
+    "searchCases": [
+      [
+        "rsgb foundation",
+        "UK"
+      ],
+      [
+        "UK amateur radio foundation",
+        "UK"
+      ],
+      [
+        "rsgb foundation licence",
+        "UK"
+      ]
+    ],
+    "related": [
+      "auham",
+      "nzham",
+      "cahambasic"
+    ]
+  },
+  "teacherLed": "an amateur radio club's Foundation course",
+  "facts": {
+    "answer": "The UK amateur radio Foundation exam is the entry-level exam run by the Radio Society of Great Britain (RSGB). You have 60 minutes to answer 26 multiple-choice questions in English. You need 19 correct answers (73%) to pass. Once the RSGB confirms your result, you can apply to Ofcom for your licence and call sign.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "26 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "19 out of 26 (73%)"
+      },
+      {
+        "label": "Reference material",
+        "value": "EX307 Foundation booklet, no formula sheet"
+      }
+    ],
+    "basedOn": "the RSGB exam specifications and Combined Syllabus v1.6b, checked December 2026",
+    "source": {
+      "name": "RSGB exam specifications and pass marks",
+      "url": "https://rsgb.org/main/clubs-training/for-trainers/syllabus-2019/"
+    }
+  },
+  "landing": {
+    "title": "Free UK Amateur Radio Foundation Practice Test 2026 - RSGB",
+    "metaDescription": "Try the UK amateur radio Foundation practice test. Each of four tests has 26 questions, the RSGB pass mark of 19 and an explanation for every answer. Start free.",
+    "description": "Practise for the UK amateur radio Foundation licence with 104 original questions. Each of the four practice tests follows the RSGB subject breakdown and uses the same pass mark of 19 out of 26. Review call signs, trace a signal through a radio and learn to spot the causes of interference.",
+    "keywords": "RSGB Foundation practice test, UK amateur radio Foundation exam, UK ham radio licence questions, RSGB Foundation licence, Ofcom amateur radio",
+    "currency": "GBP",
+    "subtitle": "Try a 26-question test with the RSGB pass mark of 19. Free to start, no account needed.",
+    "featureList": [
+      "104 original UK Foundation questions",
+      "4 tests of 26 questions with 19 to pass",
+      "All 8 subjects in the RSGB exam proportions",
+      "4 training sets with repeat practice for missed questions",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with the licence rules and call signs. Then work through circuits and radio equipment, antennas and propagation, interference, operating and safety. Questions you miss come back for another try.",
+    "howTest": "Each of the four practice tests has a different set of 26 questions. For exam conditions, allow yourself 60 minutes and use a clean copy of the RSGB Foundation reference booklet. Check your score against the 19-mark pass line.",
+    "blueprintHeading": "The eight subjects on the RSGB Foundation exam",
+    "blueprintIntro": "Every practice test follows the Foundation column of the March 2026 RSGB syllabus. Licence conditions and identification account for six questions. Propagation has two, and each other subject has three.",
+    "contentAreas": [
+      {
+        "name": "Licensing conditions and station identification",
+        "weight": "6 of 26"
+      },
+      {
+        "name": "Technical aspects",
+        "weight": "3 of 26"
+      },
+      {
+        "name": "Transmitters and receivers",
+        "weight": "3 of 26"
+      },
+      {
+        "name": "Feeders and antennas",
+        "weight": "3 of 26"
+      },
+      {
+        "name": "Propagation",
+        "weight": "2 of 26"
+      },
+      {
+        "name": "Electromagnetic compatibility",
+        "weight": "3 of 26"
+      },
+      {
+        "name": "Good operating practices and procedures",
+        "weight": "3 of 26"
+      },
+      {
+        "name": "Safety",
+        "weight": "3 of 26"
+      }
+    ],
+    "studyHeading": "How to prepare for the UK Foundation exam",
+    "studyTips": [
+      {
+        "title": "Find a frequency in the licence table",
+        "body": "Pick a frequency in the EX307 booklet. Read across the row to check the amateur service, the satellite service and the power limit. Look for special conditions before moving on."
+      },
+      {
+        "title": "Practise without a formula sheet",
+        "body": "Write down Ohm's law and the power formula from memory. Take turns finding voltage, current and resistance. Check that you have converted milliamps to amps."
+      },
+      {
+        "title": "Follow a signal through your station",
+        "body": "Sketch the path from microphone to antenna. On the receiving side, mark where the radio selects the signal, recovers the audio and drives the loudspeaker."
+      },
+      {
+        "title": "Use a log to investigate interference",
+        "body": "Imagine a neighbour reports noise from a loudspeaker. Compare the times with your station log and think about how the signal could reach the speaker leads. Review what a dummy load test can tell you."
+      }
+    ],
+    "faqHeading": "UK amateur radio Foundation exam questions",
+    "faqs": [
+      {
+        "q": "How many questions do I need to get right?",
+        "a": "The RSGB pass mark is 19 correct answers out of 26 (73%). You have 60 minutes. Each Tigertest practice test uses the same question count and pass mark."
+      },
+      {
+        "q": "Can I take the Foundation exam at home?",
+        "a": "Yes. The RSGB usually offers the online exam either at home with a remote invigilator or through a club. You can choose a date and time when booking with the RSGB."
+      },
+      {
+        "q": "Do I have to take a course first?",
+        "a": "The RSGB recommends a course but allows self-study. Foundation is the entry level, so you do not need an earlier amateur radio qualification."
+      },
+      {
+        "q": "What reference material can I use?",
+        "a": "Online candidates need a clean copy of EX307, the RSGB Foundation reference booklet. It includes licence limits, exam band plans and a decibel conversion table. Foundation candidates do not get a formula sheet."
+      },
+      {
+        "q": "Can I transmit as soon as I pass?",
+        "a": "To operate under your own call sign, wait for the RSGB to confirm your pass. Use the candidate number on your certificate to apply to Ofcom, then wait for Ofcom to issue the licence."
+      },
+      {
+        "q": "Are these the official RSGB questions?",
+        "a": "Tigertest writes original questions from the published syllabus and reference material. This independent practice uses text questions. The real exam can also ask you to recognise circuit symbols, connectors and diagrams."
+      }
+    ],
+    "ctaHeading": "Try a Foundation practice test",
+    "ctaText": "Start for free with Licence Rules & Call Signs or go straight to a 26-question test.",
+    "teachClass": "a Foundation licence course",
+    "teachWhat": "radio topics"
+  }
+}

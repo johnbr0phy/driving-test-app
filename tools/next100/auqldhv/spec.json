@@ -1,0 +1,229 @@
+{
+  "id": "auqldhv",
+  "stateCode": "AUQLDHV",
+  "idBase": 6346000,
+  "slug": "/queensland-heavy-vehicle",
+  "landingPath": "/queensland-heavy-vehicle-practice-test",
+  "bankFile": "data/queensland-heavy-vehicle-questions.json",
+  "sourcesDir": "tools/next100/auqldhv",
+  "name": "Queensland Heavy Vehicle Practice Test",
+  "shortName": "Queensland Heavy Vehicle",
+  "examLabel": "Queensland heavy vehicle road rules knowledge test",
+  "fullName": "Queensland heavy vehicle road rules knowledge test for classes LR, MR, HR, HC and MC",
+  "questionIdPrefix": "AUQLDHV-",
+  "icon": "truck",
+  "passPct": 80,
+  "testCount": 4,
+  "questionsPerTest": 10,
+  "blueprintComment": "Queensland Government, Driver tests - written and online, updated 1 October 2026. One heavy vehicle knowledge test for LR, MR, HR, HC and MC, with 8 of 10 correct to pass. Existing Australian heavy vehicle licence holders are exempt. Tigertest chose the 3/3/2/2 mix from Your Keys to Driving in Queensland because the test page gives no topic weights.",
+  "categories": [
+    {
+      "key": "auqldhvLicences",
+      "label": "Licences & Bus Rules",
+      "perTest": 3,
+      "segment": "LIC"
+    },
+    {
+      "key": "auqldhvRoad",
+      "label": "Road Rules & Breakdowns",
+      "perTest": 3,
+      "segment": "RDS"
+    },
+    {
+      "key": "auqldhvLoads",
+      "label": "Vehicle Size & Loading",
+      "perTest": 2,
+      "segment": "LDS"
+    },
+    {
+      "key": "auqldhvFatigue",
+      "label": "Fatigue & Work Diaries",
+      "perTest": 2,
+      "segment": "FAT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licences & Bus Rules",
+      "categories": [
+        "auqldhvLicences"
+      ]
+    },
+    {
+      "name": "Road Rules & Breakdowns",
+      "categories": [
+        "auqldhvRoad"
+      ]
+    },
+    {
+      "name": "Vehicle Size & Loading",
+      "categories": [
+        "auqldhvLoads"
+      ]
+    },
+    {
+      "name": "Fatigue & Work Diaries",
+      "categories": [
+        "auqldhvFatigue"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Queensland heavy vehicle progress and review missed questions",
+    "trainingSub": "Work through four sets on truck and bus rules, breakdowns, loading and fatigue. Questions you miss come back for another try.",
+    "testsHeading": "Practice tests · 10 questions each, 8 correct to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Licences & Bus Rules.",
+      "Review the rules in each set, then take a 10-question test.",
+      "Each practice test draws questions from all four training sets.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Check the Queensland licence requirements for your vehicle class."
+    ],
+    "sourceLine": "Original questions based on Your Keys to Driving in Queensland and the Queensland Road Rules."
+  },
+  "region": "AU",
+  "nonDriving": false,
+  "theme": {
+    "hue": 249,
+    "saturation": 100,
+    "lightness": 65,
+    "comment": "Queensland Heavy Vehicle practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Queensland heavy vehicle road rules practice for truck and bus drivers. Review licence classes, road signs, load limits and work diaries in four 10-question tests.",
+    "org": "Queensland Department of Transport and Main Roads",
+    "group": "Australia learner driver tests",
+    "aliases": "qld tmr queensland truck licence qld hr test qld heavy vehicle road rules lr mr hc mc",
+    "searchCases": [
+      [
+        "queensland heavy vehicle",
+        "AU"
+      ],
+      [
+        "qld heavy vehicle",
+        "AU"
+      ],
+      [
+        "queensland truck licence test",
+        "AU"
+      ]
+    ],
+    "related": [
+      "auqld",
+      "auhr",
+      "aunsw"
+    ]
+  },
+  "facts": {
+    "answer": "Queensland's heavy vehicle road rules knowledge test has 10 multiple-choice questions. You need at least 8 correct to pass. Queensland lists one test for LR, MR, HR, HC and MC. You are exempt if you already hold an Australian heavy vehicle licence.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "10 multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "8 out of 10 (80%)"
+      },
+      {
+        "label": "Licence classes",
+        "value": "LR, MR, HR, HC and MC"
+      },
+      {
+        "label": "Study guide",
+        "value": "Your Keys to Driving in Queensland"
+      }
+    ],
+    "basedOn": "the Queensland Government's driver tests page and Your Keys to Driving in Queensland, checked December 2026",
+    "source": {
+      "name": "Queensland Government, Driver tests - written and online",
+      "url": "https://www.qld.gov.au/transport/licensing/getting/tests"
+    }
+  },
+  "landing": {
+    "title": "Free Queensland Heavy Vehicle Practice Test 2026 - QLD Road Rules",
+    "metaDescription": "Practise Queensland heavy vehicle road rules with 40 original questions. Take four 10-question tests with the 8 out of 10 pass mark. Free to start.",
+    "description": "Prepare for Queensland's heavy vehicle road rules knowledge test with 40 original questions about licence classes, driving a truck or bus, loading and fatigue. Each practice test has 10 questions and the Queensland pass mark of 8 correct.",
+    "keywords": "Queensland heavy vehicle practice test, QLD truck licence test, TMR heavy vehicle road rules, Queensland HR knowledge test, QLD LR MR HR HC MC",
+    "currency": "AUD",
+    "subtitle": "Practise Queensland truck and bus rules in four 10-question tests. You need 8 correct to pass. Free to start, no account needed.",
+    "featureList": [
+      "40 original Queensland heavy vehicle questions",
+      "Four practice tests of 10 questions each",
+      "Queensland's pass mark of 8 out of 10",
+      "Four training sets covering trucks, buses, loading and fatigue",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with the licence classes or go straight to a rule you want to practise. Each set brings back the questions you miss.",
+    "howTest": "Answer 10 questions from all four topics. You need 8 correct to pass. Read the explanations to see which detail changed the answer.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "Queensland says the test covers heavy vehicle road rules. Tigertest uses the topics in Your Keys to Driving in Queensland to choose the mix below. The official test page gives no question count for individual topics.",
+    "contentAreas": [
+      {
+        "name": "Licences & Bus Rules",
+        "weight": "3 of 10"
+      },
+      {
+        "name": "Road Rules & Breakdowns",
+        "weight": "3 of 10"
+      },
+      {
+        "name": "Vehicle Size & Loading",
+        "weight": "2 of 10"
+      },
+      {
+        "name": "Fatigue & Work Diaries",
+        "weight": "2 of 10"
+      }
+    ],
+    "studyHeading": "How to prepare for Queensland's heavy vehicle test",
+    "studyTips": [
+      {
+        "title": "Read the vehicle description first",
+        "body": "Check the gross vehicle mass (GVM), number of axles and trailer details before choosing a licence class. An articulated bus has its own entry in the handbook."
+      },
+      {
+        "title": "Separate visibility from triangle placement",
+        "body": "Find the speed limit and check how far away drivers can see the truck. Then check where to put each warning triangle. The layout changes on a divided or one-way road."
+      },
+      {
+        "title": "Check what the sign measures",
+        "body": "A bridge sign may limit the gross mass of a whole combination or the mass on an axle group. Name the limit before comparing figures."
+      },
+      {
+        "title": "Use the right work and rest table",
+        "body": "Find the driver's fatigue management scheme and the length of the period in the question. Then check both the work limit and the rest the driver needs."
+      }
+    ],
+    "faqHeading": "Queensland heavy vehicle test questions",
+    "faqs": [
+      {
+        "q": "How many answers do I need to get right?",
+        "a": "You need at least 8 out of 10 multiple-choice questions correct. That is 80%, so you can miss up to two questions."
+      },
+      {
+        "q": "Are there different road rules tests for LR, MR, HR, HC and MC?",
+        "a": "Queensland lists one heavy vehicle knowledge test for all five licence classes. The requirements for upgrading your licence depend on the class you want."
+      },
+      {
+        "q": "Do I have to sit the test again when upgrading from MR to HR?",
+        "a": "No. Queensland exempts drivers who already hold an Australian heavy vehicle licence. You still need to meet the other requirements for the higher class."
+      },
+      {
+        "q": "Which handbook should I study?",
+        "a": "Queensland bases the written test on Your Keys to Driving in Queensland. Start with the Heavy vehicles section on pages 107 to 114 of the November 2022 edition. Check the licence classes on pages 13 and 14 too."
+      },
+      {
+        "q": "Does this cover the practical driving test?",
+        "a": "Tigertest covers the road rules knowledge test. Check the Queensland Government's upgrade requirements for your class. The Department of Transport and Main Roads does not conduct a practical driving test for MC."
+      },
+      {
+        "q": "Are these official test questions?",
+        "a": "No. Tigertest wrote the questions using Queensland's handbook and road rules. The practice tests use the published length and pass mark. Tigertest chose how many questions to include on each topic."
+      }
+    ],
+    "ctaHeading": "Try a Queensland heavy vehicle test",
+    "ctaText": "Start for free with 10 questions on Queensland truck and bus rules. No account needed."
+  }
+}

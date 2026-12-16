@@ -136,6 +136,10 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   casktrailer: "CA",
   caskair: "CA",
   caskbus: "CA",
+  ukham: "UK",
+  auqldhv: "AU",
+  fdnyp15: "US",
+  fdnys60: "US",
   huhajo: "HU",
   ieelect2: "IE",
   carssheet: "CA",
@@ -355,6 +359,9 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
   "snhd",
+  "ukham",
+  "fdnyp15",
+  "fdnys60",
   "huhajo",
   "ieelect2",
   "carssheet",

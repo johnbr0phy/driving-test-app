@@ -21,6 +21,7 @@ const TEACHER_LED = new Set([
   "casktrailer",
   "caskair",
   "caskbus",
+  "ukham",
   "ieelect2",
   "carssheet",
   "carsmill",

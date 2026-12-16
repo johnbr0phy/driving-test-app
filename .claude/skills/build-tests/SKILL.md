@@ -1,6 +1,6 @@
 ---
 name: build-tests
-description: Fallback to /fast-build for v2 exams and translated banks. Starts a run that builds the next Tigertest practice tests toward the 1,000-test goal. Picks the top candidates from live data, builds each one end to end with the exam-bank skill, has a second reviewer check every question, opens one PR, and updates the progress sheet. Use when John types /build-tests or a pick needs v2 or a translated bank (otherwise use fast-build), with an optional number (default 6) and optional test ids.
+description: Fallback to /fast-build for v2 exams and translated banks. Starts a run that builds the next Tigertest practice tests toward the 1,000-test goal. Ranks worldwide candidates by expected incremental Premium contribution, builds each one end to end with the exam-bank skill, has a second reviewer check every question, opens one PR, and updates the progress sheet. Use when John types /build-tests or a pick needs v2 or a translated bank (otherwise use fast-build), with an optional number (default 6) and optional test ids.
 ---
 
 # Build tests
@@ -46,27 +46,22 @@ different test from each hit. A state's version of a family the site already has
 insurance, boating, notary, any test with a state picker) is a new state version through
 `variantOf` + `jurisdiction`, never a standalone exam.
 
-**The database key is never put in a cloud session, on purpose** (John, 2026-11-15: a session that
-reads outside websites should not hold a key to the live database). So there are two ways to pick:
+**Choose by expected new Premium contribution.** Apply the
+[commercial priority guide](../../../docs/exam-priorities.md) for every recommendation,
+delegated pick and replacement. Compare worldwide demand, first purchases, net local
+receipts, competition, buyer overlap and lifetime costs over the first year.
 
-- **Ids given** (`/build-tests bcba,rpt`, the normal way from a phone): John got the list from a
-  desktop session that ran the ranking. Do not run `scripts/build-queue.ts`. Read each id's entry
-  in `tools/queue/backlog.json` (name, owner, region, engine, siblings). An id that is not in the
-  backlog, is already in `lib/testCatalog.ts`, or does not pass `scripts/check-duplicates.ts`, is
-  skipped with a line saying why. For each v1
-  pick get its 100-wide `idBase` from `npx tsx scripts/next-id.ts <examId>` (a block from a hash
-  of the id, so parallel builds do not pick the same one).
-- **A number or nothing** (`/build-tests 6`): this needs the ranking, which needs
-  `FIREBASE_SERVICE_ACCOUNT_KEY`. Where the key is present (John's desktop):
-
-  ```bash
-  npx tsx scripts/build-queue.ts --count <N>
-  ```
-
-  It ranks the backlog from live answers, paywall views, purchases and failed searches and writes
-  `audits/build-queue/<date>.md` and `.json` (each pick with its engine and, for v1, a free
-  `idBase`). Where the key is missing, do not ask for it and do not pick in file order: tell John
-  to ask a desktop session "what should we build next?" and come back with ids.
+- **Ids given** (`/build-tests bcba,rpt`): honor John's choices. Check the owner,
+  region, engine and sibling entries in `tools/queue/backlog.json` and check open PRs.
+- **Count or default** (`/build-tests 6`): refresh the private ranking and compare new
+  candidates outside the backlog. On an authorized desktop with the key, use
+  `npx tsx scripts/build-queue.ts --count <N>` for evidence from the existing backlog.
+  Its output is one input. In cloud, use available aggregate reports and public
+  evidence with the guide's fallback score. Never request or import the database key.
+- **Deferrals**: keep the reason and fill the slot with the highest ranked eligible
+  alternative worldwide. Recheck the backlog and duplicates. Repeat through the usual
+  reviews until the count is complete, subject to John's scope and stop instructions.
+- For each v1 pick get its 100-wide block from `npx tsx scripts/next-id.ts <examId>`.
 
 Tell John the picks in one short list before building, then carry on without waiting.
 

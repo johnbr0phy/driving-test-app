@@ -7,6 +7,11 @@ Follow [the Codex build guide](../../../docs/codex-build-tests.md) from the repo
 Read the project rules and exam-specific notes first. Leave the Claude command, its
 workflow and the shared builder unchanged.
 
+For counts and replacements, apply the [priority guide](../../../docs/exam-priorities.md).
+Compare expected incremental Premium contribution worldwide, account for existing
+buyers and use the evidence score when data is sparse. Replace every deferred slot
+from the global ranking and apply the same quality checks to the replacement.
+
 1. Identify new builds versus corrections and the source builder for each bank.
    Save the base bank before a correction. Edit sources and regenerate the bank.
 2. Prepare a private review with `python3 -I tools/codex/review_bank.py prepare` as

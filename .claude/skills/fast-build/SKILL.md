@@ -34,7 +34,10 @@ What is different:
 
 ## Run
 
-1. **Picks.** Same as `/build-tests` step 1: ids from John, or the ranking where the key exists.
+1. **Picks.** Follow `/build-tests` step 1 and the [priority guide](../../../docs/exam-priorities.md).
+   For counts and replacements, rank worldwide by incremental Premium contribution.
+   Preserve deferrals and fill each slot with the highest ranked eligible alternative
+   through the same checks. Continue in the usual chunks until the count is complete.
    Run `npx tsx scripts/check-duplicates.ts <ids>` first and drop every id it does not clear
    (the workflow runs the same check again before any builder starts). At most 6 a run, and one chunk at a time (John, 2026-12-07):
    build 6, open the PR, get it merged and released, delete the checkout, then start the next 6

@@ -9,6 +9,10 @@ changing the pipeline.
 - Rebuilt on Dec 4 2026, after a run that needed three fix passes per bank. The section "Why it is
   built this way" lists each failure and the step that now prevents it.
 
+Before running the engine, apply the [priority guide](../../docs/exam-priorities.md).
+After a deferral, keep the research and schedule the highest ranked eligible
+replacement through the full flow. Count only successful builds toward the target.
+
 ## The flow
 
 ```mermaid

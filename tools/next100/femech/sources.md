@@ -5,7 +5,6 @@ Every question is original. No NCEES sample question, practice exam, commercial 
 ## Outline
 
 - NCEES FE Mechanical CBT specifications, effective July 2020. All 14 domains and question ranges, both unit systems. https://ncees.org/wp-content/uploads/2022/09/FE-Mechanical-CBT-specs.pdf (fetched 2026-12-16).
-- NCEES news. No replacement dated for this exam was identified in the current notices. https://ncees.org/about/news (fetched 2026-12-16).
 
 ## Format
 
@@ -13,6 +12,7 @@ Every question is original. No NCEES sample question, practice exam, commercial 
 - NCEES Examinee Guide, November 2026. Scheduling and onscreen reference policy. https://ncees.org/wp-content/uploads/2026/11/NCEESExamGuide_November-2026_3.pdf (fetched 2026-12-16).
 - NCEES Exam Scoring. Scaled results, no published pass mark and no penalty for incorrect responses. https://ncees.org/exams/exam-scoring/ (fetched 2026-12-16).
 - NCEES Computer-Based Testing. Alternative question types and scoring. https://ncees.org/computer-based-testing-cbt (fetched 2026-12-16).
+- NCEES news. No replacement dated for this exam was identified in the current notices. https://ncees.org/about/news (fetched 2026-12-16).
 
 Four original 50-question sets use normalized domain midpoints and largest remainders. They cover single-answer applications and do not simulate the full 110-question sitting, other input formats or scaled results. The FE Reference Handbook requires MyNCEES access and was not used or reproduced. The following primary references supply the underlying rules, mechanics and mathematical principles. Equations use the assumptions stated in the question.
 

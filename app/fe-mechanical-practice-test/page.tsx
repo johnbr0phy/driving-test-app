@@ -213,7 +213,7 @@ export default function FemechLandingPage() {
                 What does the FE Mechanical exam cover?
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The NCEES specification gives a question range for each topic on the 110-question paper. Each shorter practice test uses the relative midpoints to sample all 14 topics.
+                NCEES gives a range of question counts for each topic on the 110-question computer exam. We use the midpoints of those ranges to distribute 50 questions across all 14 topics.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

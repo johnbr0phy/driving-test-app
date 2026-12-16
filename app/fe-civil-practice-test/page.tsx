@@ -213,7 +213,7 @@ export default function FecivilLandingPage() {
                 What does the FE Civil exam cover?
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                NCEES publishes a range for each topic on the 110-question exam. A range is a question count, not a percentage. These 50-question practice tests use the midpoint of each range to distribute questions across all 14 topics.
+                NCEES gives a range of question counts for each topic on the 110-question exam. We use the midpoints of those ranges to distribute 50 questions across all 14 topics.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

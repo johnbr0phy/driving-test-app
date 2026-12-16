@@ -974,7 +974,7 @@ export const TEST_GROUPS: { title: string; tests: TestCatalogEntry[] }[] = [
 
 /** Extra words people type that do not appear in the name, org or blurb. */
 const SEARCH_ALIASES: Record<string, string> = {
-  series26: "series 26 series26 finra series 26 investment company and variable contracts products principal",
+  series26: "series 26 series26 finra series 26 mutual fund supervision annuity sales supervision",
   waterdist: "wd1 wpidistribution",
   vicboat: "vicboat vicroads marine licence victoria victorian boat licence safe transport victoria vic recreational boating",
   fdnyf01: "fdny f01 f-01 f 01 fire guard for impairment fireguard citywide nyc cof f01",

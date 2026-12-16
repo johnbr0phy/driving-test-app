@@ -119,7 +119,10 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   // Only on the exam's own pages: a neutral page (/settings) wears the
   // current test's header but keeps the page's language.
   const onExamPage = !!exam && getExamByPath(path)?.id === exam.id;
-  const t = onExamPage ? createT(landingLang ?? testLang) : pageT;
+  const t = onExamPage ? createT(landingLang ?? testLang, exam?.locale === "pt-BR" ? "pt-BR" : undefined) : pageT;
+  const brazilHome = path === "/br" && pageLanguage === "pt";
+  const teachLabel = brazilHome ? "ENSINAR" : "TEACH";
+  const classesLabel = brazilHome ? "TURMAS" : "CLASSES";
   const searchHome = SEARCH_HOMES.has(path);
   const onTeach = path === "/teach" || path.startsWith("/teach/");
 
@@ -229,8 +232,8 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
 
         {!chipTest && !classPill && (
           <nav aria-label="Site" className={`ml-1 flex self-stretch items-stretch ${rankChip ? "gap-3" : "gap-5"} sm:gap-6 text-sm font-semibold tracking-wide`}>
-            <TabLink href="/" active={!onTeach}>TESTS</TabLink>
-            <TabLink href={teachHref} active={onTeach}>{classesTab ? "CLASSES" : "TEACH"}</TabLink>
+            <TabLink href="/" active={!onTeach}>{brazilHome ? "PROVAS" : "TESTS"}</TabLink>
+            <TabLink href={teachHref} active={onTeach}>{classesTab ? classesLabel : teachLabel}</TabLink>
           </nav>
         )}
 

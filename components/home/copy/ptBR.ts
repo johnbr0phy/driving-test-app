@@ -17,7 +17,7 @@ export const ptBR: HomeCopy = {
   requestCta: "Sugerir uma prova",
   search: {
     ...pt.search,
-    placeholder: "Buscar prova ou profissão",
+    placeholder: "Buscar simulados",
     label: "Buscar simulados",
     clear: "Limpar busca",
   },

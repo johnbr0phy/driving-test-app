@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  waterdist: {
+    answer:
+      "Water Professionals International (WPI) sets the standardized Water Distribution Operator Class I exam. It has 100 scored multiple-choice questions and may include up to 10 unscored questions. Ask your certifying authority which version and passing standard it uses.",
+    rows: [
+      { label: "Scored questions", value: "100, including 9 calculations" },
+      { label: "Extra questions", value: "Up to 10 unscored items" },
+      { label: "Time and pass mark", value: "Check with your certifying authority" },
+      { label: "Tigertest practice", value: "Four 50-question tests with raw scores" },
+    ],
+    basedOn: "WPI's 2025 Water Distribution Operator Class I Need-to-Know Criteria, checked December 2026",
+    source: { name: "WPI Class I exam outline", url: "https://gowpi.org/wp-content/uploads/2026/04/WaterDistribution-%E2%80%93-Class-1_mh-fin.pdf" },
+  },
   vicboat: {
     answer:
       "The Victorian marine licence knowledge test has 30 multiple-choice questions. You need at least 26 correct. A jet ski requires a separate personal watercraft endorsement.",

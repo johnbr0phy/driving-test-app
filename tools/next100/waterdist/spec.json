@@ -1,0 +1,239 @@
+{
+  "id": "waterdist",
+  "stateCode": "WATERDIST",
+  "idBase": 2652800,
+  "slug": "/water-distribution",
+  "landingPath": "/water-distribution-operator-practice-test",
+  "bankFile": "data/waterdist-questions.json",
+  "sourcesDir": "tools/next100/waterdist",
+  "name": "Water Distribution Operator Class I Practice Test",
+  "shortName": "Water Distribution I",
+  "examLabel": "water distribution operator exam",
+  "fullName": "WPI Standardized Water Distribution Operator Class I",
+  "questionIdPrefix": "WDIST-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "WPI 2025 Class I Need-to-Know Criteria p. 4. Scale 35/30/15/20 to 18/15/7/10 by largest remainder with ties awarded in outline order. Components split into 10 and 8.",
+  "categories": [
+    {
+      "key": "wdistHydraulics",
+      "label": "Pressure, pumps and storage",
+      "perTest": 10,
+      "segment": "HYD"
+    },
+    {
+      "key": "wdistComponents",
+      "label": "Mains, services and backflow",
+      "perTest": 8,
+      "segment": "COM"
+    },
+    {
+      "key": "wdistField",
+      "label": "Installation, maintenance and repairs",
+      "perTest": 15,
+      "segment": "OPS"
+    },
+    {
+      "key": "wdistQuality",
+      "label": "Sampling and water quality",
+      "perTest": 7,
+      "segment": "WQM"
+    },
+    {
+      "key": "wdistSafety",
+      "label": "Safety, records and customers",
+      "perTest": 10,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Pressure, Pumps and Storage",
+      "categories": [
+        "wdistHydraulics"
+      ]
+    },
+    {
+      "name": "Mains, Services and Backflow",
+      "categories": [
+        "wdistComponents"
+      ]
+    },
+    {
+      "name": "Field Work and Repairs",
+      "categories": [
+        "wdistField"
+      ]
+    },
+    {
+      "name": "Sampling and Water Quality",
+      "categories": [
+        "wdistQuality"
+      ]
+    },
+    {
+      "name": "Safety, Records and Customers",
+      "categories": [
+        "wdistSafety"
+      ]
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "copy": {
+    "guestPrompt": "to save your Water Distribution I progress and track every question you miss",
+    "trainingSub": "Learn the equipment, trace pressure changes and work through field problems. Missed questions come back as you practice.",
+    "testsHeading": "Practice tests · 50 questions each, scored out of 50",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Pressure, Pumps and Storage.",
+      "Trace water from the pump to the customer as you work through each topic.",
+      "Review your missed questions between tests.",
+      "Check your units before you finish each calculation.",
+      "All done. Revisit the topics where you missed the most questions."
+    ],
+    "sourceLine": "Based on WPI's 2025 standardized Class I water distribution outline, with US rules for regulatory questions."
+  },
+  "theme": {
+    "hue": 289,
+    "saturation": 29,
+    "lightness": 50,
+    "comment": "Water Distribution Operator Class I, plum"
+  },
+  "catalog": {
+    "blurb": "Practice for the WPI Water Distribution Operator Class I exam with questions on pumps, valves, storage, water quality, field repairs and safety.",
+    "org": "Water Professionals International (WPI) · ABC Testing, standardized Class I",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "wd1 wpidistribution",
+    "searchCases": [
+      [
+        "Water Distribution Operator Class I",
+        "US"
+      ],
+      [
+        "wd1",
+        "US"
+      ]
+    ],
+    "related": [
+      "waterop",
+      "wastewaterop",
+      "backflow"
+    ]
+  },
+  "shareCard": {
+    "description": "Trace a pressure drop, choose the right valve and practice the field math behind a water distribution system."
+  },
+  "facts": {
+    "answer": "Water Professionals International (WPI) sets the standardized Water Distribution Operator Class I exam. It has 100 scored multiple-choice questions and may include up to 10 unscored questions. Ask your certifying authority which version and passing standard it uses.",
+    "rows": [
+      {
+        "label": "Scored questions",
+        "value": "100, including 9 calculations"
+      },
+      {
+        "label": "Extra questions",
+        "value": "Up to 10 unscored items"
+      },
+      {
+        "label": "Time and pass mark",
+        "value": "Check with your certifying authority"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Four 50-question tests with raw scores"
+      }
+    ],
+    "basedOn": "WPI's 2025 Water Distribution Operator Class I Need-to-Know Criteria, checked December 2026",
+    "source": {
+      "name": "WPI Class I exam outline",
+      "url": "https://gowpi.org/wp-content/uploads/2026/04/WaterDistribution-%E2%80%93-Class-1_mh-fin.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Water Distribution Operator Class I Practice Test 2026 - WPI Prep",
+    "metaDescription": "Practice WPI Water Distribution Operator Class I with 200 original questions on pressure, pumps, repairs, sampling and safety. Free to start.",
+    "description": "Work through 200 original Water Distribution Operator Class I questions. Practice troubleshooting pump problems, checking storage tanks and interpreting water quality results.",
+    "keywords": "water distribution operator class i practice test, water distribution class 1, WPI distribution exam, ABC Testing water distribution",
+    "currency": "USD",
+    "subtitle": "Work through pump problems, pressure readings and water main repairs. Practice by topic, then try a 50-question test. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions",
+      "Five training sets",
+      "Four 50-question practice tests",
+      "US customary units for field math",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Start with pressure and flow. Then practice choosing valves, troubleshooting equipment, checking water quality and keeping crews safe.",
+    "howTest": "Answer 50 questions across the four WPI content areas. Review your raw score and revisit the calculations or field decisions you missed.",
+    "blueprintHeading": "What the WPI Class I exam covers",
+    "blueprintIntro": "These are the counts on the standardized 100-question exam. Each shorter practice test has 18 questions on components, 15 on field work, 7 on water quality and 10 on safety and administration.",
+    "contentAreas": [
+      {
+        "name": "Distribution system components",
+        "weight": "35 of 100"
+      },
+      {
+        "name": "Installation, operation, maintenance and repair",
+        "weight": "30 of 100"
+      },
+      {
+        "name": "Water quality, monitoring and analysis",
+        "weight": "15 of 100"
+      },
+      {
+        "name": "Safety, security, administration and public contact",
+        "weight": "20 of 100"
+      }
+    ],
+    "studyHeading": "How to practice water distribution problems",
+    "studyTips": [
+      {
+        "title": "Draw a pressure profile",
+        "body": "Mark the water surface and the customer elevation on a sketch. Use the vertical difference to find static pressure, then consider friction when water moves."
+      },
+      {
+        "title": "Write units at each step",
+        "body": "Convert a main's inside diameter from inches to feet before finding its area in square feet. Keep the WPI formula table beside you."
+      },
+      {
+        "title": "Trace a service connection",
+        "body": "Draw the route from the main to a customer meter. Mark the stops and explain which section each one isolates."
+      },
+      {
+        "title": "Read the whole record",
+        "body": "Compare the timing of a complaint with changes in demand, tank level or flow direction. Look for evidence that separates two plausible causes."
+      }
+    ],
+    "faqHeading": "Water Distribution Operator Class I questions",
+    "faqs": [
+      {
+        "q": "Which exam does this practice cover?",
+        "a": "It follows the WPI 2025 standardized Water Distribution Operator Class I outline. Some authorities use older or customized exams. Check your local program before you study."
+      },
+      {
+        "q": "How long is each practice test?",
+        "a": "Each Tigertest test has 50 questions. The WPI standardized exam has 100 scored questions and may add up to 10 unscored items."
+      },
+      {
+        "q": "How much math is on the standardized exam?",
+        "a": "WPI lists nine calculations among the 100 scored questions. Six cover system components and three cover equipment and field work. WPI supplies a formula and conversion table."
+      },
+      {
+        "q": "Does this cover Canadian or state rules?",
+        "a": "The practice questions use US customary units and federal rules where stated. Ask your certifying authority for local requirements. WPI presents calculations in both US and metric units."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "Your certifying authority sets the passing standard. Tigertest shows your number correct out of 50 so you can see what to review."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. Start with the early training and practice steps for free. Premium unlocks the later steps."
+      }
+    ],
+    "ctaHeading": "Try a water distribution question",
+    "ctaText": "Start with pressure and pumps, then work through the rest of the system."
+  }
+}

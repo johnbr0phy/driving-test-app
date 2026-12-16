@@ -10281,6 +10281,20 @@
     --brand-gradient-to: 186 40% 96%;
   }
 
+  /* Water Distribution Operator Class I, plum */
+  [data-theme="waterdist"] {
+    --brand: 289 29% 50%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 289 40% 96%;
+    --brand-hover: 289 29% 46%;
+    --brand-dark: 289 29% 44%;
+    --brand-darker: 289 24% 41%;
+    --brand-muted: 289 30% 68%;
+    --brand-border: 289 30% 80%;
+    --brand-border-light: 289 25% 90%;
+    --brand-gradient-to: 279 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10327,6 +10341,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="waterdist"] {
+    --brand-light: 289 40% 13%;
+    --brand-gradient-to: 279 40% 11%;
+    --brand-border-light: 289 25% 24%;
+    --brand-border: 289 30% 34%;
+    --brand-muted: 289 30% 45%;
+    --brand-dark: 289 29% 65%;
+    --brand-darker: 289 24% 78%;
   }
 
   .dark [data-theme="vicboat"] {

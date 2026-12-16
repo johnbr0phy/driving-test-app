@@ -244,6 +244,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    wdistHydraulics: "Pressure, pumps and storage",
+    wdistComponents: "Mains, services and backflow",
+    wdistField: "Installation, maintenance and repairs",
+    wdistQuality: "Sampling and water quality",
+    wdistSafety: "Safety, records and customers",
     vicbtLaw: "Licence, Speed and Tow Sports",
     vicbtKit: "Trip Planning and Equipment",
     vicbtNav: "Giving Way and Reading Buoys",

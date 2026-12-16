@@ -21,6 +21,7 @@ const handleUpgrade = () => purchases.push('hosted');
 
 stub('next/navigation', { useRouter: () => ({}) });
 stub('../hooks/useIsNativeApp.ts', { useIsNativeApp: () => false });
+stub('../hooks/useWalletPreload.ts', { useWalletPreload: () => undefined });
 stub('../hooks/usePremiumPrice.ts', { usePremiumPrice: () => '$9.99' });
 stub('../hooks/useHydration.ts', { useHydration: () => true });
 stub('../hooks/useV2Premium.ts', { useV2Premium: () => ({ isPremium: false, ready: true }) });

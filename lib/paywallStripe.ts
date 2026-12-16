@@ -1,6 +1,6 @@
 import { loadStripe } from "@stripe/stripe-js/pure";
 import type { Stripe } from "@stripe/stripe-js";
-import { availableWallets, canOfferWallet, walletOptions } from "@/lib/paywallWallet";
+import { availableWallets, canOfferWallet, WALLET_BUTTON_HEIGHT, walletOptions } from "@/lib/paywallWallet";
 
 let stripe: Promise<Stripe | null> | undefined;
 
@@ -17,6 +17,12 @@ export function loadPaywallStripe(): Promise<Stripe | null> {
 
 const PROBE_TIMEOUT_MS = 8000;
 let probe: Promise<boolean> | undefined;
+let measuredHeight: number | undefined;
+
+/** Reserve one row on a cold open, none for a known card-only browser. */
+export function walletPlaceholderHeight(): number {
+  return measuredHeight ?? WALLET_BUTTON_HEIGHT;
+}
 
 /**
  * Whether Stripe would show Apple Pay or Google Pay, asked with a
@@ -29,7 +35,7 @@ export function probePaywallWallet(stripe: Stripe): Promise<boolean> {
   probe ??= new Promise<boolean | null>(resolve => {
     const host = document.createElement("div");
     host.setAttribute("aria-hidden", "true");
-    host.style.cssText = "position:fixed;left:0;top:0;width:320px;height:48px;visibility:hidden;pointer-events:none";
+    host.style.cssText = "position:fixed;left:0;top:0;width:320px;visibility:hidden;pointer-events:none";
     // This deferred element is never shown, confirmed or used to price the order.
     const element = stripe.elements({ mode: "payment", amount: 999, currency: "usd" })
       .create("expressCheckout", walletOptions());
@@ -44,7 +50,12 @@ export function probePaywallWallet(stripe: Stripe): Promise<boolean> {
       resolve(value);
     };
     const timer = window.setTimeout(() => finish(null), PROBE_TIMEOUT_MS);
-    element.on("ready", ({ availablePaymentMethods }) => finish(availableWallets(availablePaymentMethods).length > 0));
+    element.on("ready", ({ availablePaymentMethods }) => {
+      if (done) return;
+      const rows = availableWallets(availablePaymentMethods).length;
+      measuredHeight = rows ? Math.max(rows * WALLET_BUTTON_HEIGHT, host.offsetHeight || 0) : 0;
+      finish(rows > 0);
+    });
     element.on("loaderror", () => finish(null));
     element.mount(host);
   }).then(answer => {
@@ -57,9 +68,8 @@ export function probePaywallWallet(stripe: Stripe): Promise<boolean> {
   return probe;
 }
 
-/** Called on a real paywall open, while identity and experiment assignment settle. */
+/** Share this check between a visible Premium control and the open offer. No checkout session. */
 export function warmPaywallWallet(): void {
   if (!canOfferWallet()) return;
-  // Start the wallet check too, so the button waits on it as little as possible.
   void loadPaywallStripe().then(stripe => { if (stripe) void probePaywallWallet(stripe); });
 }

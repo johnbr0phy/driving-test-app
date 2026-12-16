@@ -25,9 +25,15 @@ export function canOfferWallet(): boolean {
   }
 }
 
-/** Both the session-free probe and live element must ask for the same wallets. */
+export const WALLET_BUTTON_HEIGHT = 48;
+
+/** Match the live layout so the probe can also measure the space to reserve. */
 export function walletOptions() {
   return {
+    buttonHeight: WALLET_BUTTON_HEIGHT,
+    buttonTheme: undefined, // Inherit the Checkout appearance.
+    layout: { maxColumns: 1, maxRows: 2 },
+    buttonType: { applePay: "plain", googlePay: "plain" } as const,
     paymentMethodOrder: ["apple_pay", "google_pay"],
     paymentMethods: {
       applePay: "auto", googlePay: googlePayEnabled() ? "auto" : "never",
@@ -115,13 +121,7 @@ export function mountPaywallWallet(container: HTMLElement, view: WalletView, the
       const session = actions.getSession();
       view.show(payment.isCurrentBuyer() && matchesQuote(payment, session) ? session.total.total.amount : null);
     }
-    element = checkout.createExpressCheckoutElement({
-      buttonHeight: 48,
-      buttonTheme: undefined, // Inherit the live Checkout appearance.
-      buttonType: { applePay: "plain", googlePay: "plain" },
-      layout: { maxColumns: 1, maxRows: 2 },
-      ...walletOptions(),
-    });
+    element = checkout.createExpressCheckoutElement(walletOptions());
     element.on("ready", ({ availablePaymentMethods }) => {
       wallets = availableWallets(availablePaymentMethods);
       if (wallets.length) showIfReady();

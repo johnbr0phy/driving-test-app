@@ -24,6 +24,7 @@ import { useStore } from "@/store/useStore";
 import { useAuth } from "@/contexts/AuthContext";
 import { GuestSaveCard, v2GuestAnswered } from "@/components/GuestSaveCard";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { getTigerAsset, TigerExpression } from "@/lib/tigerAssets";
 import { useV2Premium } from "@/hooks/useV2Premium";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
@@ -78,6 +79,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const [expandedTest, setExpandedTest] = useState<number | null>(null);
   const { isPremium, ready: premiumReady } = useV2Premium(exam.id);
   const paywall = useV2Paywall(exam, "dashboard");
+  const unlockRef = useWalletPreload(exam.id);
   // Common Mistakes card, once this exam has enough answers (lib/communityStats.ts).
   const communityOn = useCommunityAvailable(exam.id);
   const { user, loading: authLoading } = useAuth();
@@ -293,6 +295,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                     stepNumber={index + 1}
                     stamp={stamp}
                     isPremiumLocked={gated}
+                    unlockRef={unlockRef}
                     href={gated ? undefined : href}
                     onClick={gated ? () => paywall.open(`drill_${s.def.key}`, ui.drillItemLabel(s.def.name)) : undefined}
                   />
@@ -338,6 +341,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                     stepNumber={phoneSteps.length + index + 1}
                     stamp={stamp}
                     isPremiumLocked={s.locked}
+                    unlockRef={unlockRef}
                     href={hasAttempts || s.locked ? undefined : routes.test(s.def.number)}
                     onClick={
                       s.locked

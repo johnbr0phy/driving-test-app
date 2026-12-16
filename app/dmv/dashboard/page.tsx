@@ -22,6 +22,7 @@ import { states } from "@/data/states";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
 import { computeMissSummary, isDrillFree, testMissNote } from "@/lib/missedQuestions";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { DmvStatePrompt, DmvStateLine, useSuggestedState } from "@/components/dashboard/DmvStatePicker";
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { useTranslation } from "@/contexts/LanguageContext";
@@ -147,6 +148,8 @@ function DashboardContent() {
   }, [needsState, geoState.state, setSelectedState]);
   const showPicker = needsState && geoState.done && !geoState.state;
   const stepsLocked = noState && (!needsState || geoState.done) && !geoState.state;
+  const walletRef = useWalletPreload("dmv");
+  const unlockRef = hydrated && selectedState ? walletRef : undefined;
 
   // Opening this dashboard makes the DMV the current test (the logo's home
   // and the emails' subject), state chosen or not.
@@ -554,6 +557,7 @@ function DashboardContent() {
                             : undefined
                     }
                     isPremiumLocked={trainingLocked}
+                    unlockRef={unlockRef}
                     href={trainingLocked ? undefined : `/practice/${id}`}
                     onClick={
                       trainingLocked
@@ -577,6 +581,7 @@ function DashboardContent() {
                     stepNumber={(id - 1) * 2 + 2}
                     stamp={testStamp}
                     isPremiumLocked={testLocked}
+                    unlockRef={unlockRef}
                     href={testLocked || hasAttempts ? undefined : `/test/${id}`}
                     onClick={
                       testLocked
@@ -630,6 +635,7 @@ function DashboardContent() {
                       <div className="mt-2 space-y-2">
                         {stillMissed > 0 && (
                           <button
+                            ref={isExpanded && drillLocked ? unlockRef : undefined}
                             onClick={() => {
                               if (drillLocked) {
                                 handlePremiumClick("full_stats", `drill_test_${id}`, `Test ${id} Miss Drill`);

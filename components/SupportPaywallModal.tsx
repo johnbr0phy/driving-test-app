@@ -15,7 +15,7 @@ import { CheckCircle } from "lucide-react";
 import { en } from "@/i18n";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { JohnFace } from "@/components/JohnFace";
-import { PaywallWallet } from "@/components/PaywallWallet";
+import { PaywallWallet, type WalletDisplay } from "@/components/PaywallWallet";
 import type { WalletCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import type { PaywallHit } from "@/lib/paywallTestIds";
@@ -82,10 +82,10 @@ export function SupportPaywallModal({
   prepareApplePay,
   walletPreview,
 }: SupportPaywallModalProps) {
-  const [walletPrice, setWalletPrice] = useState<string | null>(null);
-  const price = walletPrice ?? localPrice;
-  const walletVisible = Boolean(walletPrice || walletPreview);
-  const checkoutLabel = walletVisible ? en.paywall.payByCard : `Chip in ${price}`;
+  const [wallet, setWallet] = useState<WalletDisplay | null>(null);
+  const price = wallet?.total ?? localPrice;
+  const showCardLabel = Boolean(wallet || walletPreview);
+  const checkoutLabel = showCardLabel ? en.paywall.payByCard : `Chip in ${price}`;
   const message = MESSAGES[hit];
   const [loading, setLoading] = useState(false);
   const [walletBusy, setWalletBusy] = useState(false);
@@ -141,7 +141,7 @@ export function SupportPaywallModal({
         ) : (
           <div className="flex flex-col items-center gap-1">
             {open && !isNative && (prepareApplePay
-              ? <PaywallWallet key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />
+              ? <PaywallWallet key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onWalletChange={setWallet} />
               : walletPreview)}
             <Button
               onClick={isGuest && isNative ? onSignUp : handleUpgrade}
@@ -156,7 +156,7 @@ export function SupportPaywallModal({
             </Button>
             {!isNative && (
               <div className="text-sm font-medium text-gray-600 dark:text-gray-300">
-                {walletVisible ? `One-time payment of ${price}` : "One-time payment"}
+                {showCardLabel ? `One-time payment of ${price}` : "One-time payment"}
               </div>
             )}
             {/* Guests pay without an account; Stripe's email makes one. */}

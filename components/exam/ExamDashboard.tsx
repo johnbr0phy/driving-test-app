@@ -24,6 +24,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { useHydration } from "@/hooks/useHydration";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
 import { computeMissSummary, testMissNote } from "@/lib/missedQuestions";
 import { ExamConfig, TrainingPart, examFamilyId, examLandingPath, examTestLength, getExamById, examTrainingParts, getExamVariant, isMockTest, statePaperAt, trainingPartName, trainingPartOf } from "@/lib/exams";
@@ -71,6 +72,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   // Premium: the last half of the steps (lib/examLocks.ts).
   const locks = useExamLocks(source);
   const paywall = useExamPaywall(source, routes, "dashboard");
+  const unlockRef = useWalletPreload(source.id);
   const purchase = usePurchaseReturn();
   // Common Mistakes card, once this exam has enough answers (lib/communityStats.ts).
   const communityOn = useCommunityAvailable(source.id);
@@ -252,6 +254,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
         <ProgressCard
           title={partTitle}
           isPremiumLocked={locked}
+          unlockRef={unlockRef}
           onClick={locked ? () => paywall.open(`set_${def.setNumber}`, partTitle) : undefined}
           subtitle={def.weightLabel ? `${progress.correct}/${progress.total} · ${def.weightLabel}` : `${progress.correct}/${progress.total}`}
           completed={progress.complete}
@@ -329,6 +332,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           stepNumber={stepNumber}
           stamp={stamp}
           isPremiumLocked={locked}
+          unlockRef={unlockRef}
           href={locked || hasAttempts ? undefined : routes.test(testId)}
           onClick={
             locked

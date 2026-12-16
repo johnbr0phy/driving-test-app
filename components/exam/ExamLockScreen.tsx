@@ -13,6 +13,7 @@ import { useStore } from "@/store/useStore";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { PaywallModal } from "@/components/PaywallModal";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { examPremiumBullets } from "@/lib/examPaywallCopy";
@@ -78,6 +79,7 @@ export function ExamLockScreen({
   itemKey: string;
 }) {
   const price = usePremiumPrice();
+  const unlockRef = useWalletPreload(exam.id);
   const isNative = useIsNativeApp();
   const paywall = useExamPaywall(exam, routes, where);
   return (
@@ -90,6 +92,7 @@ export function ExamLockScreen({
         <p className="mt-2 text-gray-600 dark:text-gray-300">{ui.premiumStep}</p>
         <button
           type="button"
+          ref={unlockRef}
           onClick={() => paywall.open(itemKey, title)}
           className="mt-6 w-full rounded-xl bg-brand py-3.5 text-base font-bold text-brand-foreground hover:bg-brand-hover focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 transition-colors"
         >

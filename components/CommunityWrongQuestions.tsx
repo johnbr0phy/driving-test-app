@@ -4,6 +4,7 @@ import { Lock } from "lucide-react";
 import { QuizRow } from "@/components/QuizRow";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useCommunityStats, type CommunityStatsData } from "@/hooks/useCommunityStats";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { showsTestTakerCount } from "@/lib/communityStats";
 
@@ -30,6 +31,7 @@ export function CommunityWrongQuestionsList({
   analyticsKey = "stats_community",
 }: Props & { data: CommunityStatsData | null; loading: boolean; analyticsKey?: string }) {
   const { t } = useTranslation();
+  const unlockRef = useWalletPreload();
 
   if (loading) {
     return (
@@ -134,6 +136,7 @@ export function CommunityWrongQuestionsList({
                 {t("stats.upgradeToSeeFullList")}
               </p>
               <button
+                ref={unlockRef}
                 onClick={onUpgradeClick}
                 className="inline-flex items-center px-4 py-2 bg-brand text-white text-sm font-medium rounded-full hover:bg-brand-hover transition-colors shadow-lg"
               >

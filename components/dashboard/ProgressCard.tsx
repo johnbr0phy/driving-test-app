@@ -30,6 +30,7 @@ export function ProgressCard({
   href,
   onClick,
   isPremiumLocked,
+  unlockRef,
   stepNumber,
   attachedBottom,
   expanded,
@@ -42,6 +43,7 @@ export function ProgressCard({
   href?: string;
   onClick?: () => void;
   isPremiumLocked?: boolean;
+  unlockRef?: React.Ref<HTMLButtonElement>;
   stepNumber?: number;
   // Squares off the bottom so an expansion panel can attach flush below
   attachedBottom?: boolean;
@@ -109,7 +111,7 @@ export function ProgressCard({
 
   if (onClick) {
     return (
-      <button type="button" onClick={onClick} aria-expanded={expanded} className="block w-full text-left">
+      <button type="button" ref={isPremiumLocked ? unlockRef : undefined} onClick={onClick} aria-expanded={expanded} className="block w-full text-left">
         {content}
       </button>
     );

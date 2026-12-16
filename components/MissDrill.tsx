@@ -26,6 +26,7 @@ import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useCommunityStats } from "@/hooks/useCommunityStats";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { Question } from "@/types";
 
@@ -35,6 +36,7 @@ function optionText(q: Question, letter: string): string {
 }
 
 export function MissDrill({ routes }: { routes: ExamRoutes }) {
+  const unlockRef = useWalletPreload(routes.id);
   const router = useRouter();
   const searchParams = useSearchParams();
   const hydrated = useHydration();
@@ -216,6 +218,7 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
                 <Fragment key={q.questionId}>
                   {idx === unlockedCount && (
                     <button
+                      ref={unlockRef}
                       onClick={() =>
                         upgrade.openPaywall("full_stats", "drill_locked", "Drill Locked Misses")
                       }

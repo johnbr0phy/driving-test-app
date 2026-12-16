@@ -10,6 +10,7 @@ import { teachPathFor } from "@/lib/teachPages";
 
 export const TEACHES: Record<string, string> = {
   fdnya35: "an FDNY A-35 preparation course",
+  ukham: "an amateur radio club's Foundation course",
   ieelect2: "an ETB electrical apprenticeship Phase 2 course",
   carssheet: "a sheet metal worker apprenticeship program",
   carsmill: "an industrial mechanic apprenticeship program",

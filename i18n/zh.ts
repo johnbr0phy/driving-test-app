@@ -244,6 +244,20 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fecivilMat: "Mathematics and Statistics",
+    fecivilEth: "Ethics and Professional Practice",
+    fecivilEco: "Engineering Economics",
+    fecivilSta: "Statics",
+    fecivilDyn: "Dynamics",
+    fecivilMom: "Mechanics of Materials",
+    fecivilMtl: "Materials",
+    fecivilFlu: "Fluid Mechanics",
+    fecivilSur: "Surveying",
+    fecivilWat: "Water Resources and Environmental Engineering",
+    fecivilStr: "Structural Engineering",
+    fecivilGeo: "Geotechnical Engineering",
+    fecivilTrn: "Transportation Engineering",
+    fecivilCon: "Construction Engineering",
     fdnys78Duties: "Duties and Alarm Signals",
     fdnys78Detectors: "Detector Types and Locations",
     fdnys78Testing: "Inspection, Cleaning and Tests",

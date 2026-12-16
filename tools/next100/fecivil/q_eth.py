@@ -1,0 +1,58 @@
+Q = [
+    (
+        'Under NCEES Model Rules, both project clients know the full terms of dual compensation. Whose written agreement is required?',
+        'All interested parties',
+        ["The engineer's employer", 'The primary fee payer', 'The licensing board'],
+        'Full disclosure is one condition. Everyone with an interest in the arrangement must also agree in writing before the engineer accepts compensation from multiple parties on the project.',
+        'F017 NCEES Model Rules 2026, 240.15 B.7',
+    ),
+    (
+        "A federal contract includes FAR's architect-engineer responsibility clause. Who pays for fixing a calculation error in the plans?",
+        'The designer under the existing fee',
+        ['The agency through a change order', 'The builder under its warranty', 'The parties through a shared allowance'],
+        "The architect-engineer must correct errors in its design services without an additional fee. A request to repair the calculation differs from a change in the agency's scope.",
+        'F023 FAR 52.236-23(a), Responsibility of the Architect-Engineer Contractor',
+    ),
+    (
+        'Under NCEES Model Rules, who must sign and seal each technical segment of a coordinated multidisciplinary design?',
+        'The licensee responsible for its preparation',
+        ['The licensee who assembled the final package', "The firm's designated contract signatory", "The client's licensed project manager"],
+        'Individual professionals retain responsibility for their technical segments. Coordination permits one licensee to organize the project while each responsible licensee signs and seals the work under their charge.',
+        'F018 NCEES Model Rules 2026, 240.15 B.3',
+    ),
+    (
+        'A licensee reasonably suspects a firm violated engineering practice rules. Which recipient do NCEES Model Rules require for reporting?',
+        'The licensing board',
+        ['The contracting authority', 'The local prosecutor', 'The professional society'],
+        'The board must receive the report when there is reason to believe a violation occurred. Notification of legal authorities can accompany the board report but cannot replace it.',
+        'F020 NCEES Model Rules 2026, 240.15 A.8',
+    ),
+    (
+        'Under NCEES Model Rules, which disclosures accompany a sponsored engineering argument by a licensee with a financial stake?',
+        "Sponsor identity and the licensee's interest",
+        ["Sponsor identity and the project's cost", "The licensee's interest and billing rate", "The project's cost and the agreed fee"],
+        'Readers must be told who is behind the paid argument and what personal interest the licensee has. A project budget does not identify either relationship.',
+        'F019 NCEES Model Rules 2026, 240.15 A.6',
+    ),
+    (
+        "An agency paid for negligently prepared plans under FAR's architect-engineer responsibility clause. What happens to liability for resulting damages?",
+        'It remains subject to applicable law',
+        ['It shifts to the accepting agency', 'It is capped at the amount invoiced', 'It passes to the reviewing engineer'],
+        'Government approval or payment leaves the designer responsible under applicable law for damage to the government caused by negligent performance. Acceptance alone gives no fee-based cap.',
+        'F024 FAR 52.236-23(b), approval and payment',
+    ),
+    (
+        "A firm's officer sits on the awarding council. Under NCEES Model Rules, when may its licensee pursue that council's design contract?",
+        'After the officer leaves the council',
+        ['After the officer abstains from voting', 'Once the council requests sealed bids', 'Once the firm discloses the position'],
+        "The restriction covers seeking and accepting professional work from a body on which a firm officer serves. Recusal from one vote leaves the officer's membership in place. Leaving the body removes this specific conflict.",
+        'F021 NCEES Model Rules 2026, 240.15 B.8',
+    ),
+    (
+        'A second licensee revises sealed plans. Under NCEES Model Rules, who signs and seals the dated description of revisions?',
+        'The licensee in charge of the changes',
+        ['The author of the original drawings', 'The licensee managing procurement', "The owner's engineer of record"],
+        'The revisions need a description and date, along with the signature and seal of the licensee in charge of the revisions. The original seal covers the work as first issued.',
+        'F022 NCEES Model Rules 2026, 240.20 E',
+    ),
+]

@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fecivil: {
+    answer:
+      "The Fundamentals of Engineering Civil exam is a computer-based NCEES exam with 110 questions. You have 5 hours and 20 minutes of exam time during a six-hour appointment. NCEES reports pass or fail and does not publish a passing score.",
+    rows: [
+      { label: "Questions", value: "110 on the official exam" },
+      { label: "Exam time", value: "5 hours and 20 minutes" },
+      { label: "Appointment", value: "6 hours including the tutorial and scheduled break" },
+      { label: "Reference", value: "Electronic FE Reference Handbook" },
+      { label: "Scoring", value: "Pass or fail. NCEES does not publish the cut score." },
+    ],
+    basedOn: "the NCEES FE Civil CBT specifications and November 2026 Examinee Guide, checked December 2026",
+    source: { name: "NCEES FE exam", url: "https://ncees.org/exams/fe-exam/" },
+  },
   fdnys78: {
     answer:
       "FDNY uses a shared F-78/S-78 examination for smoke detector inspection, cleaning and testing. S-78 covers citywide work through an FDNY-certified company. You have 37 minutes for 25 multiple-choice questions and need at least 70%.",

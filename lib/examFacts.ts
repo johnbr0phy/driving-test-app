@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cask1: {
+    answer:
+      "SGI lists 20 questions on the Saskatchewan Class 1 Test. Applicants also write the Class 2, 3, 4, Basic Class 5 and Sign papers. Tigertest covers the Class 1 paper here and gives your score out of 20.",
+    rows: [
+      { label: "Class 1 paper", value: "20 questions" },
+      { label: "Practice", value: "4 tests and 4 training sets" },
+      { label: "Practice score", value: "Correct answers out of 20" },
+      { label: "SGI attempts", value: "One attempt per knowledge exam per day" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    source: { name: "SGI Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
   cask4: {
     answer:
       "SGI lists 10 questions on the Saskatchewan Class 4 knowledge paper. Class 4 applicants also take the Basic Class 5 and Sign papers. This practice focuses on driving taxis, ambulances and small buses.",

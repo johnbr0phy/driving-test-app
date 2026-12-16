@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cask1Inspection: "Tractor and Trailer Checks",
+    cask1Driving: "Turns, Backing and Road Control",
+    cask1Loads: "Load Distribution and Freight",
+    cask1Coupling: "Coupling and Uncoupling",
     cask4Passengers: "Passenger Rules & Licence Limits",
     cask4Taxi: "Taxis & Ambulances",
     cask4Checks: "Passenger Vehicle Checks",

@@ -242,6 +242,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caab4Licence: "Licensing, Taxis & Ambulances",
+    caab4Passengers: "Passenger & Bus Safety",
+    caab4Inspection: "Driving Hours & Inspections",
+    caab4Road: "Road Rules & Hazards",
     caab3Loads: "Trucks and Loads",
     caab3Checks: "Inspections and Records",
     caab3Handling: "Truck Handling",

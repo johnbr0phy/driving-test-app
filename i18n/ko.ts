@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyp15Tanks: "Stations, Tanks & Deliveries",
+    fdnyp15Dispensing: "Dispensing & Supervision",
+    fdnyp15Records: "Inventory, Inspections & Spills",
+    fdnyp15Fire: "Fire Control & Battery Safety",
     fdnys60Duties: "Watchperson Duties & Reporting",
     fdnys60Systems: "Standpipes & Firefighter Access",
     fdnys60Hazards: "Site Hazards & Battery Safety",

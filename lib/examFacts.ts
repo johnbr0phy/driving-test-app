@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyp15: {
+    answer:
+      "The FDNY P-15 Certificate of Fitness covers handling and supervising liquid motor fuel dispensing at New York City gas stations and fleet service stations. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Exam site", value: "FDNY Headquarters, 9 MetroTech Center, Brooklyn" },
+    ],
+    basedOn: "the FDNY P-15 Notice of Exam and Study Materials, revised June 2026 and checked December 2026",
+    source: { name: "FDNY P-15 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-p15-study-guide.pdf" },
+  },
   fdnys60: {
     answer:
       "The FDNY S-60 is the citywide Certificate of Fitness for a watchperson at New York City construction sites. The exam has 20 multiple-choice questions and a 30-minute limit. You need at least 70%, or 14 correct answers, to pass.",

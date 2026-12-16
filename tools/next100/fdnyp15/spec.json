@@ -1,0 +1,229 @@
+{
+  "id": "fdnyp15",
+  "stateCode": "FDNYP15",
+  "idBase": 1154000,
+  "slug": "/fdny-p15",
+  "landingPath": "/fdny-p15-practice-test",
+  "bankFile": "data/fdny-p15-questions.json",
+  "sourcesDir": "tools/next100/fdnyp15",
+  "name": "FDNY P-15 Motor Fuel Dispensing Service Station Practice Test",
+  "shortName": "FDNY P-15",
+  "examLabel": "FDNY P-15 exam",
+  "fullName": "FDNY P-15 Certificate of Fitness for Motor Fuel Dispensing and Fleet Service Stations",
+  "questionIdPrefix": "FDNYP15-",
+  "icon": "siren",
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "passPct": 70,
+  "blueprintComment": "FDNY P-15 study guide, revised June 2026, pages B and III. The exam has 25 questions, 38 minutes and a 70% pass mark. FDNY gives no topic weights. Tigertest assigns 6 questions to stations and deliveries, 6 to dispensing and supervision, 6 to records and spills, and 7 to fire control and batteries.",
+  "categories": [
+    {
+      "key": "fdnyp15Tanks",
+      "label": "Stations, Tanks & Deliveries",
+      "perTest": 6,
+      "segment": "TNK"
+    },
+    {
+      "key": "fdnyp15Dispensing",
+      "label": "Dispensing & Supervision",
+      "perTest": 6,
+      "segment": "DSP"
+    },
+    {
+      "key": "fdnyp15Records",
+      "label": "Inventory, Inspections & Spills",
+      "perTest": 6,
+      "segment": "REC"
+    },
+    {
+      "key": "fdnyp15Fire",
+      "label": "Fire Control & Battery Safety",
+      "perTest": 7,
+      "segment": "FIR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Stations, Tanks & Deliveries",
+      "categories": [
+        "fdnyp15Tanks"
+      ]
+    },
+    {
+      "name": "Dispensing & Supervision",
+      "categories": [
+        "fdnyp15Dispensing"
+      ]
+    },
+    {
+      "name": "Inventory, Inspections & Spills",
+      "categories": [
+        "fdnyp15Records"
+      ]
+    },
+    {
+      "name": "Fire Control & Battery Safety",
+      "categories": [
+        "fdnyp15Fire"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FDNY P-15 progress and review missed questions",
+    "trainingHeading": "Train by topic",
+    "trainingSub": "Follow a fuel delivery from the fill port to the tank records. Practice making decisions at the pump and in the control booth.",
+    "testsHeading": "Practice tests · 25 questions each, 18 correct to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Stations, Tanks & Deliveries.",
+      "Check the explanations for the rules you missed.",
+      "Try a mixed test after your next set.",
+      "Revisit missed questions before your last test.",
+      "You finished all four sets and four tests. Review any missed questions."
+    ],
+    "sourceLine": "Based on the June 2026 FDNY P-15 study guide, the NYC Fire Code and New York's petroleum storage rules. Independent practice from Tigertest."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 266,
+    "saturation": 100,
+    "lightness": 60,
+    "comment": "FDNY P-15 practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the FDNY P-15 Certificate of Fitness with questions on fuel deliveries, pump supervision, underground tank records and fire response at New York City gas stations.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny p15 p-15 p 15 fdnyp15 nyc cof p15",
+    "searchCases": [
+      [
+        "fdny p15",
+        "US"
+      ],
+      [
+        "fdny p-15",
+        "US"
+      ],
+      [
+        "fdny p 15",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY P-15 Certificate of Fitness covers handling and supervising liquid motor fuel dispensing at New York City gas stations and fleet service stations. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "25 multiple choice"
+      },
+      {
+        "label": "Time limit",
+        "value": "38 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      },
+      {
+        "label": "Exam site",
+        "value": "FDNY Headquarters, 9 MetroTech Center, Brooklyn"
+      }
+    ],
+    "basedOn": "the FDNY P-15 Notice of Exam and Study Materials, revised June 2026 and checked December 2026",
+    "source": {
+      "name": "FDNY P-15 Notice of Exam and Study Materials",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-p15-study-guide.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY P-15 Practice Test 2026 - Motor Fuel Dispensing",
+    "metaDescription": "Prepare for the FDNY P-15 exam with 100 original questions on fuel deliveries, dispensing, spills and fire safety. Take a 25-question practice test. Start free.",
+    "description": "Practice for the FDNY P-15 Motor Fuel Dispensing Service Station Certificate of Fitness. Work through fuel deliveries, portable container requests, tank inspections and spill reports. Four 25-question tests use the FDNY passing score of 70%. Each question includes an explanation.",
+    "keywords": "FDNY P-15 practice test, FDNY P15 exam, motor fuel dispensing service station, P-15 Certificate of Fitness, New York City gas station attendant exam, fleet service station",
+    "currency": "USD",
+    "subtitle": "100 original FDNY P-15 questions on fuel handling, station duties and fire safety. Free to start, no account needed.",
+    "featureList": [
+      "100 original P-15 practice questions",
+      "4 full-length tests of 25 questions each",
+      "4 training sets based on the FDNY study guide",
+      "70% passing score on each practice test",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Start with the markings on a tank fill port. Move on to customer requests at the pump, daily inspections and emergency controls. Questions you miss come back for another try.",
+    "howTest": "Each test draws 25 questions from all four topics. You need 18 correct answers to reach 70% on a practice test. To practice at exam pace, set a timer for 38 minutes.",
+    "blueprintHeading": "What the P-15 Practice Tests Cover",
+    "blueprintIntro": "FDNY lists the topics in its June 2026 study guide without giving a question count for each one. Tigertest uses the following mix for each practice test. The last group includes both station fire equipment and lithium-ion battery safety.",
+    "contentAreas": [
+      {
+        "name": "Stations, Tanks & Deliveries",
+        "weight": "6 of 25"
+      },
+      {
+        "name": "Dispensing & Supervision",
+        "weight": "6 of 25"
+      },
+      {
+        "name": "Inventory, Inspections & Spills",
+        "weight": "6 of 25"
+      },
+      {
+        "name": "Fire Control & Battery Safety",
+        "weight": "7 of 25"
+      }
+    ],
+    "studyHeading": "How to Study for the FDNY P-15 Exam",
+    "studyTips": [
+      {
+        "title": "Trace a delivery",
+        "body": "Use the fill port chart on page 19 of the guide to match each color to a product. Then walk through the checks before the truck connects and after it leaves."
+      },
+      {
+        "title": "Change one detail at the pump",
+        "body": "Compare a customer filling a car with the same customer bringing a portable can. Decide who may handle the nozzle in each case and where the can may be filled."
+      },
+      {
+        "title": "Practice a daily tank check",
+        "body": "Start with yesterday's closing volume, add deliveries and subtract sales and other use. Compare the result with the actual reading. Keep separate tank systems on separate lines."
+      },
+      {
+        "title": "Separate the emergency controls",
+        "body": "Find the fuel shutoff and the fire suppression controls in the guide's illustration on page 22. Explain what each one does and how the attendant can activate it."
+      }
+    ],
+    "faqHeading": "FDNY P-15 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Who needs the FDNY P-15 Certificate of Fitness?",
+        "a": "A P-15 holder must perform or supervise liquid motor fuel dispensing at a station covered by the certificate. The certificate applies to the person and the specific location. FDNY requires a separate application for each additional location."
+      },
+      {
+        "q": "How many questions are on the P-15 exam?",
+        "a": "FDNY gives you 38 minutes for 25 multiple-choice questions on a touchscreen computer. You need at least 70% to pass. There is no penalty for guessing."
+      },
+      {
+        "q": "Can I use the P-15 study guide during the exam?",
+        "a": "No. You cannot use your own study materials or booklets during the exam. If the exam requires reference material, the exam room staff will provide it."
+      },
+      {
+        "q": "How do I take the FDNY P-15 exam?",
+        "a": "Complete the online application and payment before going to FDNY Headquarters at 9 MetroTech Center in Brooklyn. Bring government-issued photo ID and check the current FDNY requirements before traveling."
+      },
+      {
+        "q": "Can I retake the P-15 exam the same day?",
+        "a": "No. FDNY requires a separate application and payment for each attempt. You must wait until a different calendar day to retest."
+      },
+      {
+        "q": "Are these official FDNY questions?",
+        "a": "Tigertest writes its own questions from the P-15 study guide and the rules it cites. The four practice tests use the real exam length and passing score. FDNY does not publish a question count for each topic."
+      },
+      {
+        "q": "Which P-15 practice tests are free?",
+        "a": "The first two training sets and the first two tests are free to start. Premium unlocks the remaining two sets and two tests."
+      }
+    ],
+    "ctaHeading": "Try Your First P-15 Practice Test",
+    "ctaText": "Start for free with 25 questions and an explanation for each answer. No account needed."
+  }
+}

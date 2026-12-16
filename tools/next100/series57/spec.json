@@ -1,0 +1,266 @@
+{
+  "id": "series57",
+  "idBase": "auto",
+  "name": "Series 57 Practice Test",
+  "passPct": 70,
+  "bankFile": "data/series57-questions.json",
+  "blueprintComment": "FINRA 2024 outline. F1 41 and F2 9 of 50. Subtopic splits are editorial.",
+  "categories": [
+    {
+      "segment": "MAK",
+      "key": "series57Market",
+      "label": "Market making and order entry",
+      "perTest": 6
+    },
+    {
+      "segment": "VEN",
+      "key": "series57Trading",
+      "label": "Trading systems and errors",
+      "perTest": 4
+    },
+    {
+      "segment": "QUO",
+      "key": "series57Quotations",
+      "label": "Quotations and conduct",
+      "perTest": 6
+    },
+    {
+      "segment": "OFF",
+      "key": "series57Offerings",
+      "label": "Offerings and OTC markets",
+      "perTest": 5
+    },
+    {
+      "segment": "OPT",
+      "key": "series57Options",
+      "label": "Options",
+      "perTest": 4
+    },
+    {
+      "segment": "SHO",
+      "key": "series57Short",
+      "label": "Short sales",
+      "perTest": 5
+    },
+    {
+      "segment": "CUS",
+      "key": "series57Customer",
+      "label": "Customer orders",
+      "perTest": 7
+    },
+    {
+      "segment": "NMS",
+      "key": "series57National",
+      "label": "National market system",
+      "perTest": 4
+    },
+    {
+      "segment": "TRD",
+      "key": "series57Trade",
+      "label": "Trade reporting",
+      "perTest": 4
+    },
+    {
+      "segment": "REC",
+      "key": "series57Records",
+      "label": "Records and settlement",
+      "perTest": 5
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Markets and order types",
+      "categories": [
+        "series57Market",
+        "series57Trading"
+      ]
+    },
+    {
+      "name": "Quotes and offerings",
+      "categories": [
+        "series57Quotations",
+        "series57Offerings"
+      ]
+    },
+    {
+      "name": "Options and short sales",
+      "categories": [
+        "series57Options",
+        "series57Short"
+      ]
+    },
+    {
+      "name": "Customer orders and NMS",
+      "categories": [
+        "series57Customer",
+        "series57National"
+      ]
+    },
+    {
+      "name": "Reporting and settlement",
+      "categories": [
+        "series57Trade",
+        "series57Records"
+      ]
+    }
+  ],
+  "stateCode": "SERIES57",
+  "slug": "/series-57",
+  "landingPath": "/series-57-practice-test",
+  "sourcesDir": "tools/next100/series57",
+  "shortName": "Series 57",
+  "examLabel": "Series 57 exam",
+  "fullName": "FINRA Series 57 Securities Trader Representative exam",
+  "questionIdPrefix": "SERIES57-",
+  "icon": "building",
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 270,
+    "saturation": 20,
+    "lightness": 48,
+    "comment": "Series 57, muted violet"
+  },
+  "catalog": {
+    "blurb": "Practice for the FINRA Series 57 Securities Trader exam with questions on order handling, short sales, options, trade reporting and settlement.",
+    "org": "FINRA",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "finra series 57 exam finra series57 securities trader representative series 57",
+    "searchCases": [
+      [
+        "series 57",
+        "US"
+      ],
+      [
+        "finra series 57",
+        "US"
+      ]
+    ],
+    "related": [
+      "sie",
+      "series7",
+      "series24"
+    ]
+  },
+  "copy": {
+    "guestPrompt": "to save your Series 57 progress and review missed questions",
+    "trainingSub": "Follow a trade from order entry to settlement across five training sets. Questions you miss come back for review.",
+    "testsHeading": "Series 57 practice tests with 50 questions and a 70% practice target",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Markets and order types.",
+      "Trace each order from entry to execution.",
+      "Check your scores on trading activities, the larger part of the exam.",
+      "Review missed questions before your next practice test.",
+      "All done. Check your exam appointment with your firm."
+    ],
+    "sourceLine": "Original questions based on FINRA's Series 57 outline, FINRA rules, SEC regulations and Cboe rules."
+  },
+  "facts": {
+    "answer": "The Series 57 is FINRA's qualification exam for securities traders. You have 1 hour and 45 minutes for 55 multiple-choice questions. FINRA scores 50 of them and sets the passing score at 70.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "Computer-based, four choices per question"
+      },
+      {
+        "label": "Questions",
+        "value": "50 scored and 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "105 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70 on FINRA's equated scale"
+      },
+      {
+        "label": "Corequisite",
+        "value": "Securities Industry Essentials (SIE) exam"
+      }
+    ],
+    "basedOn": "FINRA's Series 57 exam page and 2024 content outline, checked in December 2026",
+    "source": {
+      "name": "FINRA Series 57 Securities Trader Representative Exam",
+      "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series57"
+    }
+  },
+  "landing": {
+    "title": "Free Series 57 Practice Test 2026 - FINRA Securities Trader",
+    "metaDescription": "Prepare for the FINRA Series 57 Securities Trader exam with 200 original practice questions, four 50-question tests and explanations. Start free.",
+    "description": "Study order handling, securities trading, trade reporting and settlement with five training sets and four tests. Each test follows the two job functions in the FINRA Series 57 outline.",
+    "keywords": "FINRA Series 57 practice test, Series 57 exam prep, Securities Trader Representative, Series 57 questions",
+    "currency": "USD",
+    "subtitle": "Practice with 200 Series 57 questions, from market making to settlement. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions",
+      "Five training sets by topic",
+      "Four 50-question practice tests",
+      "41 trading questions on each test",
+      "Explanations and missed question review"
+    ],
+    "howTrain": "Work through five sets by topic. For each order, identify the security, the instructions and the rule that applies. Revisit the questions you miss.",
+    "howTest": "Take four tests of 50 questions. Each follows FINRA's split of scored items. Tigertest uses 70% as a practice target and leaves out the five unscored items.",
+    "blueprintHeading": "What the Series 57 covers",
+    "blueprintIntro": "FINRA groups the work of a securities trader into two functions. Each practice test includes 41 questions on trading and nine on records, reporting and settlement. Tigertest groups the topics within those functions for study.",
+    "contentAreas": [
+      {
+        "name": "Trading Activities",
+        "weight": "82%"
+      },
+      {
+        "name": "Maintaining Books and Records, Trade Reporting and Clearance and Settlement",
+        "weight": "18%"
+      }
+    ],
+    "studyHeading": "How to study for Series 57",
+    "studyTips": [
+      {
+        "title": "Trace the order",
+        "body": "For a stop or stop limit, write down what triggers it and what order goes into the market next."
+      },
+      {
+        "title": "Identify the market",
+        "body": "Before applying a quotation or reporting rule, check whether the stock is exchange-listed and where the trade took place."
+      },
+      {
+        "title": "Separate short sale decisions",
+        "body": "Work out the order marking, the locate requirement and the price test separately. An exception to one rule may leave the others in place."
+      },
+      {
+        "title": "Draw a timeline",
+        "body": "Mark execution, reporting and settlement on a timeline. Check whether each deadline counts trading days, settlement days or elapsed seconds."
+      }
+    ],
+    "faqHeading": "Series 57 exam questions",
+    "faqs": [
+      {
+        "q": "Who can take the Series 57?",
+        "a": "Candidates need to be associated with and sponsored by a FINRA member firm or another applicable self-regulatory organization member firm."
+      },
+      {
+        "q": "Do I also need the SIE?",
+        "a": "Yes. FINRA requires both the Securities Industry Essentials exam and the Series 57 for Securities Trader registration."
+      },
+      {
+        "q": "How long is the Series 57?",
+        "a": "FINRA allows 105 minutes for 55 questions. Five are unscored and mixed in with the 50 scored questions. There is no penalty for guessing."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "FINRA sets the passing score at 70 and adjusts scores for differences in difficulty. Tigertest uses 35 correct out of 50 as a practice target. Your practice percentage cannot predict an official score."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "Tigertest writes original questions from the published FINRA outline and trading rules. Each practice test follows the split between the two job functions."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can start training and take Test 1 without an account. Premium unlocks more training sets and tests."
+      }
+    ],
+    "ctaHeading": "Practice the Series 57",
+    "ctaText": "Start with markets and order types, then try a 50-question test."
+  },
+  "mascot": "series7"
+}

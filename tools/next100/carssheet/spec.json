@@ -1,0 +1,260 @@
+{
+  "id": "carssheet",
+  "stateCode": "CASMW",
+  "idBase": "auto",
+  "slug": "/red-seal-sheet-metal-worker",
+  "landingPath": "/red-seal-sheet-metal-worker-practice-test",
+  "bankFile": "data/red-seal-sheet-metal-worker-questions.json",
+  "sourcesDir": "tools/next100/carssheet",
+  "name": "Red Seal Sheet Metal Worker Practice Test",
+  "shortName": "Red Seal Sheet Metal Worker",
+  "examLabel": "Red Seal Sheet Metal Worker exam",
+  "fullName": "Red Seal Sheet Metal Worker interprovincial exam",
+  "questionIdPrefix": "CASMW-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Red Seal Sheet Metal Worker exam information updated June 8, 2026. The 2018 RSOS applies. Published questions by activity A to E are 24, 38, 41, 10 and 7 of 120. Largest remainder gives 10, 16, 17, 4 and 3 per 50. The same method splits fabrication into 12 and 4, and systems installation into 5, 9 and 3.",
+  "categories": [
+    {
+      "segment": "COM",
+      "key": "rssmwCommon",
+      "label": "Common Occupational Skills",
+      "perTest": 10
+    },
+    {
+      "segment": "FAB",
+      "key": "rssmwFabrication",
+      "label": "Patterns and Duct Fabrication",
+      "perTest": 12
+    },
+    {
+      "segment": "SPF",
+      "key": "rssmwSpecialty",
+      "label": "Roofing and Specialty Fabrication",
+      "perTest": 4
+    },
+    {
+      "segment": "SIT",
+      "key": "rssmwSite",
+      "label": "Site Preparation and Venting",
+      "perTest": 5
+    },
+    {
+      "segment": "AIR",
+      "key": "rssmwSystems",
+      "label": "Air and Material Handling",
+      "perTest": 9
+    },
+    {
+      "segment": "TAB",
+      "key": "rssmwTesting",
+      "label": "Insulation and Commissioning",
+      "perTest": 3
+    },
+    {
+      "segment": "ROF",
+      "key": "rssmwRoofing",
+      "label": "Roofing and Specialty Installation",
+      "perTest": 4
+    },
+    {
+      "segment": "REP",
+      "key": "rssmwRepair",
+      "label": "Maintenance and Repair",
+      "perTest": 3
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Common Occupational Skills",
+      "categories": [
+        "rssmwCommon"
+      ]
+    },
+    {
+      "name": "Patterns and Duct Fabrication",
+      "categories": [
+        "rssmwFabrication"
+      ]
+    },
+    {
+      "name": "Specialty Work, Sites and Vents",
+      "categories": [
+        "rssmwSpecialty",
+        "rssmwSite"
+      ]
+    },
+    {
+      "name": "Air and Material Handling",
+      "categories": [
+        "rssmwSystems"
+      ]
+    },
+    {
+      "name": "Testing, Roofing and Repair",
+      "categories": [
+        "rssmwTesting",
+        "rssmwRoofing",
+        "rssmwRepair"
+      ]
+    }
+  ],
+  "region": "CA",
+  "nonDriving": true,
+  "copy": {
+    "guestPrompt": "to save your Red Seal Sheet Metal Worker progress and review missed questions",
+    "trainingSub": "Work through five sets covering the sheet metal trade, from planning a job and laying out a pattern to balancing airflow and finding faults. Missed questions come back for review.",
+    "testsHeading": "Practice tests · 50 questions each, 35 correct to pass",
+    "heroSubs": [
+      "Start with Common Occupational Skills, the first of five training sets.",
+      "Work through the next set, then try a 50-question test.",
+      "Use your topic scores to decide what to practise next.",
+      "Review the questions you missed before retaking a test.",
+      "You finished all five sets and four tests. Check your scores by topic."
+    ],
+    "sourceLine": "Original practice based on the Red Seal Sheet Metal Worker exam breakdown and the 2018 occupational standard. Local code requirements vary."
+  },
+  "theme": {
+    "hue": 300,
+    "saturation": 100,
+    "lightness": 12,
+    "comment": "Red Seal Sheet Metal Worker in Canada, deep plum"
+  },
+  "catalog": {
+    "blurb": "Practice for the Red Seal Sheet Metal Worker exam with questions on pattern development, fabrication, air and material handling, roofing and maintenance.",
+    "org": "Red Seal interprovincial exam · Sheet Metal Worker",
+    "group": "Canada trades and workplace certificates",
+    "aliases": "tinsmith",
+    "searchCases": [
+      [
+        "red seal sheet metal worker",
+        "CA"
+      ],
+      [
+        "tinsmith",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a sheet metal worker apprenticeship program",
+  "facts": {
+    "answer": "The Red Seal Sheet Metal Worker exam is the interprovincial exam for the trade in Canada. You have four hours to answer 120 multiple-choice questions. Each has four options and one correct answer. The pass mark is 70%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "120 multiple choice, 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "4 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "the Red Seal Sheet Metal Worker exam information page and the Red Seal Exam Preparation Guide, checked December 2026",
+    "source": {
+      "name": "Red Seal Sheet Metal Worker exam information",
+      "url": "https://red-seal.ca/eng/trades/sheetmetalwork/exam-information.shtml"
+    }
+  },
+  "landing": {
+    "title": "Free Red Seal Sheet Metal Worker Practice Test 2026",
+    "metaDescription": "Try a Red Seal Sheet Metal Worker practice test. Study duct fabrication, ventilation, roofing and repair with 200 original questions and explanations. Start free.",
+    "description": "Prepare for the Canadian Red Seal Sheet Metal Worker exam with 200 original practice questions. Review pattern development, fabrication, air and material handling, roofing, specialty installations and repairs. Four shorter tests follow the published exam proportions and use the 70% pass mark.",
+    "keywords": "Red Seal Sheet Metal Worker practice test, sheet metal worker exam Canada, tinsmith Red Seal practice, sheet metal fabrication, duct installation, Red Seal exam 2026",
+    "currency": "CAD",
+    "subtitle": "Practise layout, ductwork and repairs with 200 original questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original Sheet Metal Worker questions",
+      "4 tests of 50 questions each",
+      "The Red Seal pass mark of 70%",
+      "5 training sets covering all 19 tasks",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Choose a set and work through one topic at a time. Review why each answer is correct. Questions you miss return for another attempt.",
+    "howTest": "Take a 50-question practice test and aim for at least 35 correct. Use your results to choose which tasks to review before the next test.",
+    "blueprintHeading": "What the Red Seal Sheet Metal Worker exam covers",
+    "blueprintIntro": "Fabrication and the installation of air and material handling systems account for 79 of the 120 questions. Red Seal publishes the counts below. Tigertest rounds those proportions to 10, 16, 17, 4 and 3 questions across the five activities on each practice test.",
+    "contentAreas": [
+      {
+        "name": "A. Common occupational skills",
+        "weight": "24 of 120"
+      },
+      {
+        "name": "B. Fabrication",
+        "weight": "38 of 120"
+      },
+      {
+        "name": "C. Air and material handling system installation",
+        "weight": "41 of 120"
+      },
+      {
+        "name": "D. Roofing and specialty product installation",
+        "weight": "10 of 120"
+      },
+      {
+        "name": "E. Maintenance and repair",
+        "weight": "7 of 120"
+      }
+    ],
+    "studyHeading": "How to prepare for the Sheet Metal Worker exam",
+    "studyTips": [
+      {
+        "title": "Sketch the fitting before you cut",
+        "body": "Draw the fitting and mark the dimensions. Choose a layout method for its shape, then check the seam and edge allowances before sizing the blank."
+      },
+      {
+        "title": "Trace the airflow",
+        "body": "Follow air from the intake through the equipment, ducts and outlets. Identify where a technician can reach dampers, inspect connections and take readings."
+      },
+      {
+        "title": "Practise with the formula sheet",
+        "body": "Use the Red Seal formulas to work through duct areas and airflow. Check that area and velocity use compatible units and leave rounding to the last step."
+      },
+      {
+        "title": "Explain the next step",
+        "body": "After a missed question, name the job condition that determines the answer. For a repair, identify which measurement could confirm the fault before you change a component."
+      }
+    ],
+    "faqHeading": "Red Seal Sheet Metal Worker exam questions",
+    "faqs": [
+      {
+        "q": "How long is the Red Seal Sheet Metal Worker exam?",
+        "a": "You have four hours for 120 multiple-choice questions. Each question has four choices and one correct answer. You need 70% to pass."
+      },
+      {
+        "q": "How do the practice tests compare with the exam?",
+        "a": "Each Tigertest practice test has 50 questions. The five work activities follow the official proportions rounded to 50 questions. A score of 35 out of 50 meets the 70% practice pass mark."
+      },
+      {
+        "q": "Which occupational standard should I study?",
+        "a": "As of December 2026, Red Seal identifies the 2018 Sheet Metal Worker standard as the basis for the current exam. Exams based on the 2026 edition are in development. Check the Red Seal trade page before you book."
+      },
+      {
+        "q": "What types of questions should I expect?",
+        "a": "Red Seal gives ranges of 20% to 30% for knowledge and recall, 60% to 70% for procedures and application, and 5% to 15% for critical thinking. Practise choosing the next step in a job and interpreting measurements."
+      },
+      {
+        "q": "Will I get formulas during the exam?",
+        "a": "Yes. Red Seal publishes the Sheet Metal Worker formula sheet and provides the formulas at the exam. Practise selecting the formula and checking your units."
+      },
+      {
+        "q": "How do I register?",
+        "a": "Contact your provincial or territorial apprenticeship and certification authority to check eligibility, apply and confirm your choice of English or French."
+      },
+      {
+        "q": "Are these official Red Seal questions?",
+        "a": "No. Tigertest writes original practice questions from the published trade standard and exam breakdown. Tigertest is independent of the Red Seal Program. Check the code in force where you work."
+      }
+    ],
+    "ctaHeading": "Ready to practise sheet metal work?",
+    "ctaText": "Start with Common Occupational Skills or try a 50-question test. No account required.",
+    "teachClass": "a sheet metal worker apprenticeship class",
+    "teachWhat": "work activities"
+  },
+  "mascot": "cscs"
+}

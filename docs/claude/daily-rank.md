@@ -53,7 +53,7 @@ Colours (Nov 25 2026): the chip and the stats-page panel use the test's brand to
 
 ## Distribution
 
-No cron and no account scan. Each change moves the person from their old histogram bucket to the new one (`histogramDelta`) on a random shard, inside the same transaction as their own doc. A status read loads the day's 10 shard docs at most once per 15 minutes per server instance. Counts over 1,000 share one bucket.
+No cron and no account scan. Each change moves the person from their old histogram bucket to the new one (`histogramDelta`) on a random shard, inside the same transaction as their own doc. A status read loads the day's 10 shard docs at most once per 15 minutes per server instance. Simultaneous requests for the same day share the pending read. A failed read can retry immediately. Counts over 1,000 share one bucket.
 
 ## Who sees it
 

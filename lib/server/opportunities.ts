@@ -257,7 +257,7 @@ export async function buildOpportunities(
     db.doc('analytics/funnel').get(),
     db.doc('analytics/paywalls').get(),
     db.doc('analytics/shares').get(),
-    db.collection('signupOrigins').get(),
+    db.collection('signupOrigins').select('country', 'source', 'landing').get(),
     db.doc('globalStats/studyTimes').get(),
     readStripe(stripe),
     db.doc('analytics/paywallTest').get(),

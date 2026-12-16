@@ -1,0 +1,223 @@
+{
+  "id": "fdnya35",
+  "stateCode": "FDNYA35",
+  "idBase": 1930100,
+  "slug": "/fdny-a35",
+  "landingPath": "/fdny-a35-practice-test",
+  "bankFile": "data/fdny-a35-questions.json",
+  "sourcesDir": "tools/next100/fdnya35",
+  "name": "FDNY A-35 Air Compressors Practice Test",
+  "shortName": "FDNY A-35",
+  "examLabel": "FDNY A-35 Certificate of Fitness exam",
+  "fullName": "FDNY A-35 Certificate of Fitness for Supervision of Air Compressors",
+  "questionIdPrefix": "FDNYA35-",
+  "icon": "hardhat",
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "passPct": 70,
+  "blueprintComment": "FDNY A-35 study material revised January 2026, pp. 3, 5 and 7-28, checked 2026-12-16. The official test has 20 questions in 30 minutes and a 70% pass mark. No official topic counts found. Tigertest assigns 5 to permits and operation, 6 to controls, 5 to maintenance and 4 to worksite safety.",
+  "categories": [
+    {
+      "key": "fdnya35Operations",
+      "label": "Permits & Compressor Operation",
+      "perTest": 5,
+      "segment": "OPS"
+    },
+    {
+      "key": "fdnya35Controls",
+      "label": "Valves, Controls & Cooling",
+      "perTest": 6,
+      "segment": "CTL"
+    },
+    {
+      "key": "fdnya35Maintenance",
+      "label": "Inspection & Maintenance",
+      "perTest": 5,
+      "segment": "MNT"
+    },
+    {
+      "key": "fdnya35Safety",
+      "label": "Worksite Safety & Fire Response",
+      "perTest": 4,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Permits & Compressor Operation",
+      "categories": [
+        "fdnya35Operations"
+      ]
+    },
+    {
+      "name": "Valves, Controls & Cooling",
+      "categories": [
+        "fdnya35Controls"
+      ]
+    },
+    {
+      "name": "Inspection & Maintenance",
+      "categories": [
+        "fdnya35Maintenance"
+      ]
+    },
+    {
+      "name": "Worksite Safety & Fire Response",
+      "categories": [
+        "fdnya35Safety"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your A-35 progress and review questions you miss",
+    "trainingSub": "Practice the duties of an air compressor supervisor, from checking permits to spotting a faulty pressure switch. Missed questions come back for review.",
+    "testsHeading": "Four A-35 practice tests of 20 questions each",
+    "heroSubs": [
+      "Start with Permits & Compressor Operation, then try a 20-question test.",
+      "Practice reading a pressure gauge or check your knowledge of maintenance intervals.",
+      "Check your results against the A-35 pass mark of 14 out of 20.",
+      "Review missed questions before you take your next A-35 test.",
+      "You've finished the A-35 sets and tests. Review any topics below 70%."
+    ],
+    "sourceLine": "Original questions based on FDNY's January 2026 A-35 study material, the NYC Fire Code and OSHA energy control rules."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 281,
+    "saturation": 10,
+    "lightness": 38,
+    "comment": "FDNY A-35 practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Prepare for the FDNY A-35 air compressor exam with New York City permit rules, valve functions, receiver checks and maintenance schedules.",
+    "org": "Fire Department of the City of New York (FDNY)",
+    "group": "Emergency services",
+    "aliases": "fdny a35 a-35 a 35 nyc air compressor certificate of fitness cof supervision of air compressors operate and maintain air compressors",
+    "searchCases": [
+      [
+        "FDNY A35",
+        "US"
+      ],
+      [
+        "NYC air compressor",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "an FDNY A-35 preparation course",
+  "facts": {
+    "answer": "The FDNY A-35 exam has 20 multiple-choice questions on a touchscreen. You have 30 minutes and need at least 14 correct answers to pass. The certificate covers supervision of air compressors throughout New York City.",
+    "rows": [
+      {
+        "label": "Exam length",
+        "value": "20 questions in 30 minutes"
+      },
+      {
+        "label": "Question format",
+        "value": "Four choices, one correct answer"
+      },
+      {
+        "label": "Passing score",
+        "value": "70% (14 out of 20)"
+      },
+      {
+        "label": "Certificate scope",
+        "value": "Citywide in New York City"
+      }
+    ],
+    "basedOn": "FDNY's January 2026 A-35 exam notice and study material, checked December 2026",
+    "source": {
+      "name": "FDNY A-35 Notice of Exam and Study Materials",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-a35-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY A-35 Practice Test 2026 - Air Compressors",
+    "metaDescription": "Practice for FDNY A-35 with four 20-question tests on air compressor controls, maintenance and NYC permits. Aim for 14 out of 20. Start free.",
+    "description": "Prepare for New York City's A-35 Certificate of Fitness exam with 80 original questions. Practice recognizing when a permit applies, tracing air through the compressor and deciding which checks are due.",
+    "keywords": "FDNY A-35 practice test, A35 air compressor exam, NYC Certificate of Fitness, supervision of air compressors, FDNY compressor questions",
+    "currency": "USD",
+    "subtitle": "Review air compressor operation and maintenance with four tests that match the 20-question A-35 exam length. Free to start, no account needed.",
+    "featureList": [
+      "80 original FDNY A-35 practice questions",
+      "Four practice tests of 20 questions each",
+      "Four training sets for compressor supervisors",
+      "The official pass mark of 70%",
+      "An explanation for every answer"
+    ],
+    "howTrain": "Choose a set and work through decisions a compressor supervisor makes on the job. Read the explanation after each answer and revisit questions you miss.",
+    "howTest": "Try to finish 20 questions in 30 minutes. You need 14 correct answers to reach the FDNY pass mark. Check your results to see which topics to review.",
+    "blueprintHeading": "What Each A-35 Practice Test Covers",
+    "blueprintIntro": "FDNY's study material covers compressor operation, maintenance and fire safety. FDNY gives no question counts by topic. Tigertest uses this mix on each 20-question practice test.",
+    "contentAreas": [
+      {
+        "name": "Permits and compressor operation",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Valves, controls and cooling",
+        "weight": "6 of 20"
+      },
+      {
+        "name": "Inspection and maintenance",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Worksite safety and fire response",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to Study for FDNY A-35",
+    "studyTips": [
+      {
+        "title": "Compare two job sites",
+        "body": "Picture the same compressor at an indoor repair shop and an outdoor festival. Check how the pressure and location affect the FDNY permit rule."
+      },
+      {
+        "title": "Trace the air path",
+        "body": "On paper, follow air from the inlet through a cylinder and into the receiver. Mark where each valve opens or closes during normal operation."
+      },
+      {
+        "title": "Make a maintenance calendar",
+        "body": "Use pages 16 and 17 of the January 2026 guide. Separate weekly checks from longer service intervals. Compare how often you check a filter with how often you replace it."
+      },
+      {
+        "title": "Match each duty to a person",
+        "body": "List the tasks an A-35 holder can handle and the ones that need a qualified technician or electrician. Then review who checks the shop's extinguishers each month and each year."
+      }
+    ],
+    "faqHeading": "FDNY A-35 Exam Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the A-35 exam?",
+        "a": "FDNY gives you 30 minutes for 20 multiple-choice questions on a touchscreen. Each question has four choices and one correct answer."
+      },
+      {
+        "q": "What score do I need to pass FDNY A-35?",
+        "a": "The passing score is 70%. You need at least 14 correct answers out of 20. A blank answer counts as incorrect, and there is no extra penalty for guessing."
+      },
+      {
+        "q": "Where can I use my A-35 certificate?",
+        "a": "The certificate belongs to the person named on it and is valid throughout New York City. A site may also need a permit for the air compression operation."
+      },
+      {
+        "q": "When does an air compressor need an FDNY permit?",
+        "a": "For atmospheric air, the pressure threshold is above 100 pounds per square inch on the gauge. Outdoor air compression is exempt from this permit rule unless it takes place at a fair or festival."
+      },
+      {
+        "q": "What should I study about the air receiver?",
+        "a": "Review how the pressure switch controls normal operation, what the relief valve does and which maintenance checks the receiver needs. Pages 11 to 18 of FDNY's January 2026 guide cover these topics."
+      },
+      {
+        "q": "Are these official FDNY exam questions?",
+        "a": "Tigertest writes original practice questions from the FDNY A-35 study guide, the New York City Fire Code and OSHA energy control rules. FDNY administers the certification exam."
+      }
+    ],
+    "ctaHeading": "Try the FDNY A-35 Practice Test",
+    "ctaText": "Start free with 20 air compressor questions and aim for 14 correct answers. No account needed.",
+    "teachClass": "an FDNY A-35 preparation course",
+    "teachWhat": "air compressor supervision"
+  }
+}

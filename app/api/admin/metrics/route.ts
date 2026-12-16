@@ -84,7 +84,7 @@ async function buildMetrics() {
     db.doc('analytics/questions').get(),
     db.doc('globalStats/studyTimes').get(),
     db.doc('analytics/funnel').get(),
-    db.collection('signupOrigins').get(),
+    db.collection('signupOrigins').select('origin', 'at').get(),
     getInternalUids(),
     db.doc('analytics/paywalls').get(),
     // Accounts that answered at least one question on any test (DMV, v1, v2):

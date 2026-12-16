@@ -91,10 +91,10 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
     },
     {
       id: "ai-answers",
-      title: "AI answer check (Mondays)",
+      title: "AI answer check (monthly)",
       lastAt: iso(aiAnswers.docs[0]?.data().at),
-      // Weekly; nine days allows one late run.
-      maxAgeHours: 9 * 24,
+      // Allow a 31-day month and two days of scheduling delays.
+      maxAgeHours: 33 * 24,
       hint: "Check the AI answer check workflow in GitHub Actions.",
     },
     {

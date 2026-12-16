@@ -242,6 +242,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    casktrailerLimits: "Towing Limits & Trailer Weights",
+    casktrailerInspection: "Hitches & Trip Inspections",
+    casktrailerBrakes: "Trailer Brakes & ABS",
+    casktrailerDriving: "Driving With a Heavy Trailer",
     caskairSystems: "Air Supply and Service Brakes",
     caskairDual: "Dual Circuits and Spring Brakes",
     caskairTrailers: "Tractor and Trailer Brakes",

@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  casktrailer: {
+    answer:
+      "SGI lists 20 questions on the Heavy Trailer paper for the G endorsement. Basic Class 5 and Sign are separate papers. Practise the Heavy Trailer paper here with four tests and a score out of 20.",
+    rows: [
+      { label: "Heavy Trailer paper", value: "20 questions" },
+      { label: "Other papers", value: "Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision test, trip inspection and road test" },
+      { label: "Practice score", value: "Number correct out of 20" },
+    ],
+    basedOn: "SGI's exam chart and 2026-27 driver handbooks, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
   caskair: {
     answer:
       "Saskatchewan's A endorsement has an 18-question Air Brake Test and a separate practical demonstration. Tigertest covers the written knowledge test and shows the number correct out of 18.",

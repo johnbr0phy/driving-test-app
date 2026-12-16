@@ -609,3 +609,7 @@ import "./fdnya35";
 import "./fdnyf60";
 import "./fdnyg82";
 import "./fdnyf40";
+import "./mnsalonmgr";
+import "./aumotoqld";
+import "./mnschoolmgr";
+import "./aumotonsw";

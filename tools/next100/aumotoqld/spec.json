@@ -1,0 +1,220 @@
+{
+  "id": "aumotoqld",
+  "stateCode": "AUMOTOQLD",
+  "idBase": 3862500,
+  "slug": "/queensland-motorcycle",
+  "landingPath": "/queensland-motorcycle-practice-test",
+  "bankFile": "data/queensland-motorcycle-questions.json",
+  "sourcesDir": "tools/next100/aumotoqld",
+  "name": "Queensland Motorcycle Knowledge Practice Test",
+  "shortName": "Queensland Motorcycle",
+  "examLabel": "Queensland motorcycle knowledge test",
+  "fullName": "Queensland class RE or R motorcycle knowledge test",
+  "questionIdPrefix": "AUMOTOQLD-",
+  "icon": "bike",
+  "passPct": 90,
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "blueprintComment": "Queensland TMR, Driver tests, updated 1 October 2026. The RE or R motorcycle paper requires 27 of 30 correct (90%). Riders upgrading a Queensland RE licence to R are exempt. TMR names road rules, risk management and hazard perception. Tigertest chose the 7, 8, 8 and 7 topic counts from both recommended handbooks.",
+  "categories": [
+    {
+      "key": "aumotoqldLicences",
+      "label": "Rider licences and equipment",
+      "perTest": 7,
+      "segment": "LIC"
+    },
+    {
+      "key": "aumotoqldRules",
+      "label": "Filtering and road rules",
+      "perTest": 8,
+      "segment": "LAW"
+    },
+    {
+      "key": "aumotoqldHazards",
+      "label": "Spotting hazards and managing risk",
+      "perTest": 8,
+      "segment": "RSK"
+    },
+    {
+      "key": "aumotoqldControl",
+      "label": "Bike control and emergencies",
+      "perTest": 7,
+      "segment": "RID"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Rider Licences and Equipment",
+      "categories": [
+        "aumotoqldLicences"
+      ]
+    },
+    {
+      "name": "Filtering and Road Rules",
+      "categories": [
+        "aumotoqldRules"
+      ]
+    },
+    {
+      "name": "Hazards and Risk",
+      "categories": [
+        "aumotoqldHazards"
+      ]
+    },
+    {
+      "name": "Bike Control and Emergencies",
+      "categories": [
+        "aumotoqldControl"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Queensland motorcycle practice scores and review missed questions",
+    "trainingSub": "Practise choosing a safe road position, spotting hazards and applying Queensland motorcycle rules. Questions you miss come back for another try.",
+    "testsHeading": "Practice tests · 30 questions each, 27 correct to pass",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Rider Licences and Equipment.",
+      "Try a test after you finish a topic.",
+      "Each test mixes all four topics.",
+      "Check the explanations for missed questions before you try again.",
+      "All steps complete. Review your results by topic."
+    ],
+    "sourceLine": "Original questions based on Queensland's Motorcycle Riders' Guide, Your Keys to Driving in Queensland and current road rules."
+  },
+  "region": "AU",
+  "nonDriving": false,
+  "theme": {
+    "hue": 161,
+    "saturation": 10,
+    "lightness": 40,
+    "comment": "Queensland Motorcycle practice"
+  },
+  "mascot": "moto",
+  "catalog": {
+    "blurb": "Practise Queensland's motorcycle knowledge test with four sets on RE and R licence rules, filtering, road hazards and bike control.",
+    "org": "Queensland Department of Transport and Main Roads · Class RE or R",
+    "group": "Australia learner driver tests",
+    "aliases": "queensland motorcycle knowledge test qld motorbike knowledge qld motorcycle re qld tmr class re",
+    "searchCases": [
+      [
+        "queensland motorcycle knowledge test",
+        "AU"
+      ],
+      [
+        "qld motorbike knowledge",
+        "AU"
+      ],
+      [
+        "qld motorcycle re",
+        "AU"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "Queensland's class RE or R motorcycle knowledge test has 30 multiple-choice questions. You need at least 27 correct. If you already hold a Queensland RE licence and are upgrading to R, you do not need this knowledge test.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "27 of 30 (90%)"
+      },
+      {
+        "label": "Topics",
+        "value": "Road rules, risk management and hazard perception"
+      }
+    ],
+    "basedOn": "Queensland TMR's driver test information and Motorcycle Riders' Guide, checked December 2026",
+    "source": {
+      "name": "Queensland Government, class RE or R motorcycle knowledge test",
+      "url": "https://www.qld.gov.au/transport/licensing/getting/tests"
+    }
+  },
+  "landing": {
+    "title": "Free Queensland Motorcycle Knowledge Practice Test 2026 - RE or R",
+    "metaDescription": "Try 30 Queensland motorcycle questions with the 27/30 pass mark. Practise filtering, passenger rules and handling hazards. Free to start.",
+    "description": "Prepare for Queensland's motorcycle knowledge test with 120 original questions. Learn where you can filter, how much room to leave and how to read a bend. Four practice tests use the official length and pass mark.",
+    "keywords": "Queensland motorcycle knowledge test, QLD motorbike practice test, Queensland RE learner, QLD motorcycle licence, TMR motorcycle test 2026",
+    "currency": "AUD",
+    "subtitle": "Try four 30-question tests on Queensland motorcycle rules and riding skills. Free to start, no account needed.",
+    "featureList": [
+      "120 original Queensland motorcycle questions",
+      "Four practice tests of 30 questions",
+      "27 correct to pass each test",
+      "Four training sets by topic",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Choose a topic and work through situations such as a narrowing lane or a blind bend. Review each explanation and try missed questions again.",
+    "howTest": "Each of the four tests gives you 30 questions. You need 27 correct, the same mark as on Queensland's motorcycle knowledge test.",
+    "blueprintHeading": "What the Queensland Motorcycle Test Covers",
+    "blueprintIntro": "Queensland TMR names road rules, risk management and hazard perception. Tigertest uses both recommended books and chose the following topic counts for practice.",
+    "contentAreas": [
+      {
+        "name": "Rider licences and equipment",
+        "weight": "7 of 30"
+      },
+      {
+        "name": "Filtering and road rules",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Spotting hazards and managing risk",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Bike control and emergencies",
+        "weight": "7 of 30"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Motorcycle Knowledge Test",
+    "studyTips": [
+      {
+        "title": "Check the rider's licence",
+        "body": "Look for both the class and the licence type. An open RE rider and a provisional RE rider can ride the same bike but have different filtering rights."
+      },
+      {
+        "title": "Read the lane markings",
+        "body": "Trace where the lane lines end. A rider changing marked lanes has a different give way rule from two lines of traffic merging into one."
+      },
+      {
+        "title": "Compare three time gaps",
+        "body": "The guide uses different times for scanning ahead, keeping the road in view and leaving stopping space. Practise choosing the one that fits the situation."
+      },
+      {
+        "title": "Follow a bend from entry to exit",
+        "body": "Picture the road edges meeting in the distance. As you read each situation, decide what the movement of that point tells you about the bend."
+      }
+    ],
+    "faqHeading": "Queensland Motorcycle Knowledge Test FAQs",
+    "faqs": [
+      {
+        "q": "How many answers do I need to get right?",
+        "a": "You need at least 27 of 30, or 90%. That leaves room for three mistakes."
+      },
+      {
+        "q": "Do I need this test to move from RE to R?",
+        "a": "If you already have a Queensland class RE licence and are upgrading to class R, TMR exempts you from this knowledge test. Other upgrade requirements still apply."
+      },
+      {
+        "q": "Which books should I use?",
+        "a": "Read Your Keys to Driving in Queensland and the Queensland Motorcycle Riders' Guide. The guide adds motorcycle-specific advice on positioning, braking, bends and hazards."
+      },
+      {
+        "q": "Can I take the RE knowledge test online?",
+        "a": "TMR offers an online option if you hold a valid provisional, probationary or open Queensland licence, have held a car or heavy vehicle licence for at least one year in the past five years and have completed the Q-Ride pre-learner course or obtained an exemption. Returning drivers must take it in person."
+      },
+      {
+        "q": "Does this cover the separate hazard perception test?",
+        "a": "These questions practise spotting hazards for the motorcycle knowledge paper. Queensland also has a separate motorcycle hazard perception test for learners."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "Tigertest writes its own questions from the published Queensland guides and rules. TMR sets and runs the official test."
+      }
+    ],
+    "ctaHeading": "Try a Queensland Motorcycle Test",
+    "ctaText": "Start for free with 30 questions. Review each answer and see which topic to practise next."
+  }
+}

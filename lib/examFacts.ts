@@ -45,6 +45,51 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  aumotonsw: {
+    answer:
+      "The NSW Rider Knowledge Test is an untimed computer test for learner motorcyclists. You need at least 12 of 15 general knowledge answers and 29 of 30 road safety answers correct. Tigertest reports your total correct out of 45 without applying the two pass marks.",
+    rows: [
+      { label: "Questions", value: "45 selected at random" },
+      { label: "General knowledge", value: "12 of 15 to pass" },
+      { label: "Road safety", value: "29 of 30 to pass" },
+      { label: "Time", value: "No time limit" },
+    ],
+    basedOn: "Transport for NSW's Rider Knowledge Test information, Motorcycle Rider Handbook and Road User Handbook, checked December 2026",
+    source: { name: "Transport for NSW, Rider Knowledge Test", url: "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/rider/tests/knowledge-test" },
+  },
+  mnschoolmgr: {
+    answer:
+      "Minnesota's School Manager exam tests the laws and rules for managing a cosmetology school. PSI allows one hour for 35 questions. Thirty count toward the score and five are experimental. The pass mark is 75%.",
+    rows: [
+      { label: "Questions", value: "30 scored and 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 33",
+    source: { name: "PSI Minnesota Board of Cosmetology Candidate Information Bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/6202" },
+  },
+  aumotoqld: {
+    answer:
+      "Queensland's class RE or R motorcycle knowledge test has 30 multiple-choice questions. You need at least 27 correct. If you already hold a Queensland RE licence and are upgrading to R, you do not need this knowledge test.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "27 of 30 (90%)" },
+      { label: "Topics", value: "Road rules, risk management and hazard perception" },
+    ],
+    basedOn: "Queensland TMR's driver test information and Motorcycle Riders' Guide, checked December 2026",
+    source: { name: "Queensland Government, class RE or R motorcycle knowledge test", url: "https://www.qld.gov.au/transport/licensing/getting/tests" },
+  },
+  mnsalonmgr: {
+    answer:
+      "The Minnesota Salon Manager exam covers the rules for running and supervising a licensed salon. PSI gives you one hour for 30 questions. Of those, 25 count toward your score and five are experimental. The pass mark is 75%.",
+    rows: [
+      { label: "Questions", value: "25 scored and 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 32",
+    source: { name: "PSI Minnesota Board of Cosmetology Candidate Information Bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/6202" },
+  },
   fdnyf40: {
     answer:
       "The FDNY F-40 Certificate of Fitness covers operators who monitor fire alarm signals at a central station and report alarms to FDNY. The exam has 25 multiple-choice questions in 37 minutes. FDNY requires at least 70%. Aim for 18 correct answers on a practice test.",

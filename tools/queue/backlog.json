@@ -3931,7 +3931,8 @@
         "rider knowledge test"
       ],
       "trends": 0,
-      "trendsTerm": "dkt motorcycle nsw"
+      "trendsTerm": "dkt motorcycle nsw",
+      "notDuplicate": "NSW examines motorcycle road rules and rider safety for its own licence. The US motorcycle practice covers US rules."
     },
     {
       "id": "auasbestos",
@@ -7046,6 +7047,57 @@
         "fdny f40",
         "fdny f-40"
       ]
+    },
+    {
+      "id": "mnsalonmgr",
+      "name": "Minnesota Salon Manager licensing exam",
+      "owner": "Minnesota Board of Cosmetology",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "cosmetology",
+        "esthetician"
+      ],
+      "sells": 1.0,
+      "search": [
+        "minnesota salon manager",
+        "mn salon manager license"
+      ],
+      "notDuplicate": "PSI gives a distinct salon manager paper with a separate law outline. The operator cosmetology theory exam does not cover this licence."
+    },
+    {
+      "id": "aumotoqld",
+      "name": "Queensland motorcycle knowledge test",
+      "owner": "Queensland Department of Transport and Main Roads",
+      "region": "AU",
+      "engine": "v1",
+      "siblings": [
+        "auqld",
+        "moto"
+      ],
+      "sells": 1.0,
+      "search": [
+        "queensland motorcycle",
+        "qld motorbike knowledge"
+      ],
+      "notDuplicate": "This test covers Queensland RE and R rider rules. The US motorcycle practice and Queensland class C exam are different tests."
+    },
+    {
+      "id": "mnschoolmgr",
+      "name": "Minnesota School Manager licensing exam",
+      "owner": "Minnesota Board of Cosmetology",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "cosmetology",
+        "esthetician"
+      ],
+      "sells": 1.0,
+      "search": [
+        "minnesota school manager",
+        "mn school manager license"
+      ],
+      "notDuplicate": "PSI gives a distinct school manager paper with a separate law outline. The operator cosmetology theory exam does not cover this licence."
     }
   ]
 }

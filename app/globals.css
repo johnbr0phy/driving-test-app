@@ -10617,6 +10617,62 @@
     --brand-gradient-to: 289 40% 96%;
   }
 
+  /* Minnesota Salon Manager practice */
+  [data-theme="mnsalonmgr"] {
+    --brand: 80 10% 38%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 80 40% 96%;
+    --brand-hover: 80 10% 34%;
+    --brand-dark: 80 10% 32%;
+    --brand-darker: 80 5% 29%;
+    --brand-muted: 80 30% 68%;
+    --brand-border: 80 30% 80%;
+    --brand-border-light: 80 25% 90%;
+    --brand-gradient-to: 70 40% 96%;
+  }
+
+  /* Queensland Motorcycle practice */
+  [data-theme="aumotoqld"] {
+    --brand: 161 10% 40%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 161 40% 96%;
+    --brand-hover: 161 10% 36%;
+    --brand-dark: 161 10% 34%;
+    --brand-darker: 161 5% 31%;
+    --brand-muted: 161 30% 68%;
+    --brand-border: 161 30% 80%;
+    --brand-border-light: 161 25% 90%;
+    --brand-gradient-to: 151 40% 96%;
+  }
+
+  /* Minnesota School Manager practice */
+  [data-theme="mnschoolmgr"] {
+    --brand: 71 10% 38%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 71 40% 96%;
+    --brand-hover: 71 10% 34%;
+    --brand-dark: 71 10% 32%;
+    --brand-darker: 71 5% 29%;
+    --brand-muted: 71 30% 68%;
+    --brand-border: 71 30% 80%;
+    --brand-border-light: 71 25% 90%;
+    --brand-gradient-to: 61 40% 96%;
+  }
+
+  /* NSW Rider Knowledge practice */
+  [data-theme="aumotonsw"] {
+    --brand: 271 10% 32%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 271 40% 96%;
+    --brand-hover: 271 10% 28%;
+    --brand-dark: 271 10% 26%;
+    --brand-darker: 271 5% 23%;
+    --brand-muted: 271 30% 68%;
+    --brand-border: 271 30% 80%;
+    --brand-border-light: 271 25% 90%;
+    --brand-gradient-to: 261 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10663,6 +10719,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="aumotonsw"] {
+    --brand: 271 10% 48.9%;
+    --brand-hover: 271 10% 40.9%;
+    --brand-light: 271 40% 13%;
+    --brand-gradient-to: 261 40% 11%;
+    --brand-border-light: 271 25% 24%;
+    --brand-border: 271 30% 34%;
+    --brand-muted: 271 30% 45%;
+    --brand-dark: 271 10% 65%;
+    --brand-darker: 271 5% 78%;
+  }
+
+  .dark [data-theme="mnschoolmgr"] {
+    --brand: 71 10% 42.5%;
+    --brand-hover: 71 10% 34.5%;
+    --brand-light: 71 40% 13%;
+    --brand-gradient-to: 61 40% 11%;
+    --brand-border-light: 71 25% 24%;
+    --brand-border: 71 30% 34%;
+    --brand-muted: 71 30% 45%;
+    --brand-dark: 71 10% 65%;
+    --brand-darker: 71 5% 78%;
+  }
+
+  .dark [data-theme="aumotoqld"] {
+    --brand: 161 10% 43.4%;
+    --brand-hover: 161 10% 36%;
+    --brand-light: 161 40% 13%;
+    --brand-gradient-to: 151 40% 11%;
+    --brand-border-light: 161 25% 24%;
+    --brand-border: 161 30% 34%;
+    --brand-muted: 161 30% 45%;
+    --brand-dark: 161 10% 65%;
+    --brand-darker: 161 5% 78%;
+  }
+
+  .dark [data-theme="mnsalonmgr"] {
+    --brand: 80 10% 42.7%;
+    --brand-hover: 80 10% 34.7%;
+    --brand-light: 80 40% 13%;
+    --brand-gradient-to: 70 40% 11%;
+    --brand-border-light: 80 25% 24%;
+    --brand-border: 80 30% 34%;
+    --brand-muted: 80 30% 45%;
+    --brand-dark: 80 10% 65%;
+    --brand-darker: 80 5% 78%;
   }
 
   .dark [data-theme="fdnyf40"] {

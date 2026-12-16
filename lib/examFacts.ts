@@ -45,6 +45,52 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caab6: {
+    answer:
+      "Alberta's Class 6 motorcycle knowledge test has 30 multiple-choice questions. You need 25 correct answers to pass. The test covers riding skills, licensing, road rules, signs and signals. Pass the knowledge test before taking the Class 6 road test.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Passing score", value: "25 out of 30" },
+      { label: "Format", value: "Computer at an Alberta registry agent office" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's driver's knowledge test instructions and Rider's Guide, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
+  caab4: {
+    answer:
+      "Alberta's Class 4 knowledge test covers driving taxis, ambulances and small buses. You need 25 correct answers on a 30-question multiple-choice test. Take it at an Alberta registry agent office. You can try once per day.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Passing score", value: "25 out of 30" },
+      { label: "Location", value: "Alberta registry agent office" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's driver's knowledge test and commercial licence instructions, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
+  caab3: {
+    answer:
+      "The Alberta Class 3 commercial vehicle knowledge test has 30 multiple-choice questions on driving practices, traffic laws and road signs. You need 25 correct. The official test ends on the sixth wrong answer.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "25 of 30" },
+      { label: "Location", value: "Alberta registry agent office" },
+    ],
+    basedOn: "the Government of Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
+  caab2: {
+    answer:
+      "Alberta's Class 2 bus driver knowledge test has 30 multiple-choice questions. You need 25 correct. The test stops on the sixth wrong answer. You can take it once a day at a registry agent office.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "25 of 30" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    source: { name: "Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
   aumotonsw: {
     answer:
       "The NSW Rider Knowledge Test is an untimed computer test for learner motorcyclists. You need at least 12 of 15 general knowledge answers and 29 of 30 road safety answers correct. Tigertest reports your total correct out of 45 without applying the two pass marks.",

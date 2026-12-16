@@ -10673,6 +10673,62 @@
     --brand-gradient-to: 261 40% 96%;
   }
 
+  /* Alberta Class 2 Bus practice */
+  [data-theme="caab2"] {
+    --brand: 258 10% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 258 40% 96%;
+    --brand-hover: 258 10% 44%;
+    --brand-dark: 258 10% 42%;
+    --brand-darker: 258 5% 39%;
+    --brand-muted: 258 30% 68%;
+    --brand-border: 258 30% 80%;
+    --brand-border-light: 258 25% 90%;
+    --brand-gradient-to: 248 40% 96%;
+  }
+
+  /* Alberta Class 3 Truck practice */
+  [data-theme="caab3"] {
+    --brand: 249 10% 49%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 249 40% 96%;
+    --brand-hover: 249 10% 45%;
+    --brand-dark: 249 10% 43%;
+    --brand-darker: 249 5% 40%;
+    --brand-muted: 249 30% 68%;
+    --brand-border: 249 30% 80%;
+    --brand-border-light: 249 25% 90%;
+    --brand-gradient-to: 239 40% 96%;
+  }
+
+  /* Alberta Class 4 practice */
+  [data-theme="caab4"] {
+    --brand: 279 9% 46%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 279 40% 96%;
+    --brand-hover: 279 9% 42%;
+    --brand-dark: 279 9% 40%;
+    --brand-darker: 279 4% 37%;
+    --brand-muted: 279 30% 68%;
+    --brand-border: 279 30% 80%;
+    --brand-border-light: 279 25% 90%;
+    --brand-gradient-to: 269 40% 96%;
+  }
+
+  /* Alberta Class 6 practice */
+  [data-theme="caab6"] {
+    --brand: 89 9% 43%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 89 40% 96%;
+    --brand-hover: 89 9% 39%;
+    --brand-dark: 89 9% 37%;
+    --brand-darker: 89 4% 34%;
+    --brand-muted: 89 30% 68%;
+    --brand-border: 89 30% 80%;
+    --brand-border-light: 89 25% 90%;
+    --brand-gradient-to: 79 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10719,6 +10775,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="caab6"] {
+    --brand: 89 9% 43.3%;
+    --brand-hover: 89 9% 39%;
+    --brand-light: 89 40% 13%;
+    --brand-gradient-to: 79 40% 11%;
+    --brand-border-light: 89 25% 24%;
+    --brand-border: 89 30% 34%;
+    --brand-muted: 89 30% 45%;
+    --brand-dark: 89 9% 65%;
+    --brand-darker: 89 4% 78%;
+  }
+
+  .dark [data-theme="caab4"] {
+    --brand: 279 9% 48.3%;
+    --brand-hover: 279 9% 42%;
+    --brand-light: 279 40% 13%;
+    --brand-gradient-to: 269 40% 11%;
+    --brand-border-light: 279 25% 24%;
+    --brand-border: 279 30% 34%;
+    --brand-muted: 279 30% 45%;
+    --brand-dark: 279 9% 65%;
+    --brand-darker: 279 4% 78%;
+  }
+
+  .dark [data-theme="caab3"] {
+    --brand: 249 10% 49.7%;
+    --brand-hover: 249 10% 45%;
+    --brand-light: 249 40% 13%;
+    --brand-gradient-to: 239 40% 11%;
+    --brand-border-light: 249 25% 24%;
+    --brand-border: 249 30% 34%;
+    --brand-muted: 249 30% 45%;
+    --brand-dark: 249 10% 65%;
+    --brand-darker: 249 5% 78%;
+  }
+
+  .dark [data-theme="caab2"] {
+    --brand: 258 10% 49.4%;
+    --brand-hover: 258 10% 44%;
+    --brand-light: 258 40% 13%;
+    --brand-gradient-to: 248 40% 11%;
+    --brand-border-light: 258 25% 24%;
+    --brand-border: 258 30% 34%;
+    --brand-muted: 258 30% 45%;
+    --brand-dark: 258 10% 65%;
+    --brand-darker: 258 5% 78%;
   }
 
   .dark [data-theme="aumotonsw"] {

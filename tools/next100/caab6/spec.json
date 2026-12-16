@@ -1,0 +1,229 @@
+{
+  "id": "caab6",
+  "stateCode": "CAAB6",
+  "idBase": 5903200,
+  "slug": "/alberta-class-6",
+  "landingPath": "/alberta-class-6-practice-test",
+  "bankFile": "data/alberta-class-6-questions.json",
+  "sourcesDir": "tools/next100/caab6",
+  "name": "Alberta Class 6 Motorcycle Practice Test",
+  "shortName": "Alberta Class 6",
+  "examLabel": "Alberta Class 6 knowledge test",
+  "fullName": "Alberta Class 6 motorcycle driver's licence knowledge test",
+  "questionIdPrefix": "CAAB6-",
+  "icon": "bike",
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "passPct": 83,
+  "blueprintComment": "Alberta's Rider's Guide, spring 2023, and Driver's Guide, spring 2026, checked December 16, 2026. Alberta requires 25 of 30 correct. Rounding 83% of 30 up to a whole answer gives 25. Alberta gives no topic counts. Tigertest uses 7, 8, 8 and 7 questions across four subjects.",
+  "categories": [
+    {
+      "key": "caab6Preparation",
+      "label": "Licensing, Gear & Checks",
+      "perTest": 7,
+      "segment": "PRE"
+    },
+    {
+      "key": "caab6Control",
+      "label": "Motorcycle Control",
+      "perTest": 8,
+      "segment": "CTL"
+    },
+    {
+      "key": "caab6Traffic",
+      "label": "Traffic & Road Conditions",
+      "perTest": 8,
+      "segment": "TRF"
+    },
+    {
+      "key": "caab6Riding",
+      "label": "Emergencies, Passengers & Groups",
+      "perTest": 7,
+      "segment": "RID"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licensing, Gear & Checks",
+      "categories": [
+        "caab6Preparation"
+      ]
+    },
+    {
+      "name": "Motorcycle Control",
+      "categories": [
+        "caab6Control"
+      ]
+    },
+    {
+      "name": "Traffic & Road Conditions",
+      "categories": [
+        "caab6Traffic"
+      ]
+    },
+    {
+      "name": "Emergencies, Passengers & Groups",
+      "categories": [
+        "caab6Riding"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Class 6 scores and review missed questions",
+    "trainingSub": "Review the controls, plan a path through a curve and choose where to ride in traffic. Then try passenger, cargo and group riding situations.",
+    "testsHeading": "Practice tests · 30 questions each, 25 correct to pass",
+    "heroSubs": [
+      "Start with Licensing, Gear & Checks, the first of four training sets.",
+      "Take a practice test to check your road rules and riding knowledge.",
+      "Aim for 25 or more correct answers out of 30.",
+      "Review the situations you missed before your next practice test.",
+      "All four sets and tests are complete. Check Alberta's Class 6 requirements before you go to the registry."
+    ],
+    "sourceLine": "Tigertest wrote these questions using Alberta's Rider's Guide, Driver's Guide and traffic laws. Tigertest chose the topic mix."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 89,
+    "saturation": 9,
+    "lightness": 43,
+    "comment": "Alberta Class 6 practice"
+  },
+  "mascot": "moto",
+  "catalog": {
+    "blurb": "Study for Alberta's Class 6 motorcycle knowledge test with riding controls, lane position, traffic signals, hazards and group riding.",
+    "org": "Government of Alberta · Motorcycle driver's licence",
+    "group": "Canada driving tests",
+    "aliases": "alberta class 6 ab class 6 class6 motorcycle licence alberta motorcycle rider motorcycle knowledge test",
+    "searchCases": [
+      [
+        "alberta class 6",
+        "CA"
+      ],
+      [
+        "ab class 6",
+        "CA"
+      ],
+      [
+        "alberta motorcycle",
+        "CA"
+      ]
+    ],
+    "related": [
+      "caab",
+      "cam1",
+      "cabc"
+    ]
+  },
+  "facts": {
+    "answer": "Alberta's Class 6 motorcycle knowledge test has 30 multiple-choice questions. You need 25 correct answers to pass. The test covers riding skills, licensing, road rules, signs and signals. Pass the knowledge test before taking the Class 6 road test.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 multiple choice"
+      },
+      {
+        "label": "Passing score",
+        "value": "25 out of 30"
+      },
+      {
+        "label": "Format",
+        "value": "Computer at an Alberta registry agent office"
+      },
+      {
+        "label": "Attempts",
+        "value": "Once per day"
+      }
+    ],
+    "basedOn": "Alberta's driver's knowledge test instructions and Rider's Guide, checked December 2026",
+    "source": {
+      "name": "Government of Alberta driver's knowledge test",
+      "url": "https://www.alberta.ca/drivers-knowledge-test"
+    }
+  },
+  "landing": {
+    "title": "Free Alberta Class 6 Motorcycle Practice Test 2026 - AB",
+    "metaDescription": "Prepare for Alberta's Class 6 motorcycle knowledge test. Take four 30-question practice tests on riding skills, signals and road hazards. Free to start.",
+    "description": "Practise for the Alberta Class 6 motorcycle knowledge test. Work through gear selection, braking, lane position and road hazards, then see how a passenger or a group changes the ride. Each of the four practice tests has 30 questions and requires 25 correct answers.",
+    "keywords": "Alberta Class 6 practice test, Alberta motorcycle knowledge test, AB Class 6 motorcycle licence, Alberta motorcycle written test, Class 6 rider's guide",
+    "currency": "CAD",
+    "subtitle": "Study Alberta motorcycle rules and riding decisions with 120 original questions. Free to start, no account needed.",
+    "featureList": [
+      "Four tests with 30 questions each",
+      "The Alberta passing score of 25 out of 30",
+      "Four training sets with explanations",
+      "Lane markings, lane position and motorcycle control",
+      "Review of missed riding scenarios"
+    ],
+    "howTrain": "Study one riding skill at a time. Picture what your hands and feet do when you brake or change gears, then check the explanation. Use the traffic set to practise choosing a safe lane position.",
+    "howTest": "Answer all 30 questions, then compare your result with the 25 needed to pass. Review any missed question by identifying what changed the decision, such as rain, a lane ending or a vehicle waiting to turn.",
+    "blueprintHeading": "What the Alberta Class 6 Test Covers",
+    "blueprintIntro": "Alberta draws from the Rider's Guide and the Driver's Guide. The province lists subjects without assigning percentages. Tigertest uses this mix for each practice test.",
+    "contentAreas": [
+      {
+        "name": "Learning to ride, protective gear and inspections",
+        "weight": "7 of 30"
+      },
+      {
+        "name": "Controls, shifting, braking and steering",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Traffic rules, lane position, signals and weather",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Emergencies, passengers, loads and group riding",
+        "weight": "7 of 30"
+      }
+    ],
+    "studyHeading": "How to Study for Alberta Class 6",
+    "studyTips": [
+      {
+        "title": "Trace a pre-ride check",
+        "body": "Use the Rider's Guide and the motorcycle owner's manual to make a checklist. Include both brake controls, the tires, the lights and the drive system."
+      },
+      {
+        "title": "Compare two turns",
+        "body": "Picture a walking-speed corner and a sweeping bend at highway speed. Describe how your steering input differs and when you would change gears."
+      },
+      {
+        "title": "Sketch the intersection",
+        "body": "Mark where an oncoming driver could turn across your path. Add a vehicle waiting on your right and decide where you have the best view and room to move."
+      },
+      {
+        "title": "Map a staggered group",
+        "body": "Draw five riders on a straight road. Mark the time gaps and redraw the group for a narrow bridge. Check your spacing against the Rider's Guide."
+      }
+    ],
+    "faqHeading": "Alberta Class 6 Knowledge Test Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Alberta motorcycle knowledge test?",
+        "a": "There are 30 multiple-choice questions. You need 25 correct, so you can miss up to five. Alberta allows one attempt per day at a registry agent office."
+      },
+      {
+        "q": "Which guides should I study?",
+        "a": "Read Alberta's Rider's Guide for motorcycle handling and safety. Use the Driver's Guide for traffic laws, signs, signals and right-of-way."
+      },
+      {
+        "q": "Can I learn to ride with a Class 7 licence?",
+        "a": "Yes, from age 16 with a qualified full Class 6 supervisor. Night restrictions apply. You need at least a year with your learner's licence before applying for Class 6."
+      },
+      {
+        "q": "What if I already have a full Class 5 licence?",
+        "a": "You still need to pass the Class 6 knowledge test and road test. A qualified motorcycle supervisor must oversee your practice."
+      },
+      {
+        "q": "Can I use a three-wheeled motorcycle for the road test?",
+        "a": "Yes. Alberta restricts the resulting motorcycle licence to three-wheelers if you use a three-wheeled motorcycle for the road test. You supply the motorcycle."
+      },
+      {
+        "q": "Are these official Class 6 questions?",
+        "a": "Tigertest wrote these questions from Alberta's guides and traffic laws. They match the test length and passing score. The practice covers the knowledge test only."
+      }
+    ],
+    "ctaHeading": "Start Your Alberta Class 6 Practice Test",
+    "ctaText": "Try 30 motorcycle questions and review the riding decisions you missed. Free to start, no account needed."
+  }
+}

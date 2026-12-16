@@ -244,6 +244,22 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caab6Preparation: "Licensing, Gear & Checks",
+    caab6Control: "Motorcycle Control",
+    caab6Traffic: "Traffic & Road Conditions",
+    caab6Riding: "Emergencies, Passengers & Groups",
+    caab4Licence: "Licensing, Taxis & Ambulances",
+    caab4Passengers: "Passenger & Bus Safety",
+    caab4Inspection: "Driving Hours & Inspections",
+    caab4Road: "Road Rules & Hazards",
+    caab3Loads: "Trucks and Loads",
+    caab3Checks: "Inspections and Records",
+    caab3Handling: "Truck Handling",
+    caab3Road: "Signs and Road Rules",
+    caab2Passengers: "Buses and Passengers",
+    caab2Inspections: "Inspections and Hours",
+    caab2Handling: "Bus Handling",
+    caab2Road: "Road Rules and Signs",
     aumotonswLicence: "General knowledge - rider rules",
     aumotonswVehicle: "General knowledge - bikes and parking",
     aumotonswSigns: "Road safety - signs and intersections",

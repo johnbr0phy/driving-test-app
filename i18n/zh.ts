@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caab6Preparation: "Licensing, Gear & Checks",
+    caab6Control: "Motorcycle Control",
+    caab6Traffic: "Traffic & Road Conditions",
+    caab6Riding: "Emergencies, Passengers & Groups",
     caab4Licence: "Licensing, Taxis & Ambulances",
     caab4Passengers: "Passenger & Bus Safety",
     caab4Inspection: "Driving Hours & Inspections",

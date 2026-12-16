@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caab6: {
+    answer:
+      "Alberta's Class 6 motorcycle knowledge test has 30 multiple-choice questions. You need 25 correct answers to pass. The test covers riding skills, licensing, road rules, signs and signals. Pass the knowledge test before taking the Class 6 road test.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Passing score", value: "25 out of 30" },
+      { label: "Format", value: "Computer at an Alberta registry agent office" },
+      { label: "Attempts", value: "Once per day" },
+    ],
+    basedOn: "Alberta's driver's knowledge test instructions and Rider's Guide, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
   caab4: {
     answer:
       "Alberta's Class 4 knowledge test covers driving taxis, ambulances and small buses. You need 25 correct answers on a 30-question multiple-choice test. Take it at an Alberta registry agent office. You can try once per day.",

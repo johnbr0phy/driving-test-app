@@ -596,3 +596,4 @@ import "./huhajo";
 import "./caskbus";
 import "./caskair";
 import "./casktrailer";
+import "./snhd";

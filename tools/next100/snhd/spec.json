@@ -1,0 +1,233 @@
+{
+  "id": "snhd",
+  "stateCode": "SNHD",
+  "idBase": 8936000,
+  "slug": "/snhd-food-handler",
+  "landingPath": "/snhd-food-handler-practice-test",
+  "bankFile": "data/snhd-food-handler-questions.json",
+  "sourcesDir": "tools/next100/snhd",
+  "name": "SNHD Food Handler Safety Training Card Practice Test",
+  "shortName": "SNHD Food Handler Card",
+  "examLabel": "SNHD food handler test",
+  "fullName": "Southern Nevada Health District Food Handler Safety Training Card test for first-time applicants",
+  "questionIdPrefix": "SNHD-",
+  "icon": "utensils",
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "passPct": 70,
+  "blueprintComment": "SNHD Food Handler Safety Training Card Program, checked December 16, 2026. First-time applicants have 20 multiple-choice questions, 30 minutes and a 70% passing score. The October 2023 Food Handler Training Book lists five chapters without question counts. Tigertest groups approved sources with refrigerated storage and assigns 4 questions to personal hygiene, 5 to receiving and storage, 6 to temperatures and 5 to contamination.",
+  "categories": [
+    {
+      "key": "snhdHygiene",
+      "label": "Personal Hygiene & Illness",
+      "perTest": 4,
+      "segment": "HYG"
+    },
+    {
+      "key": "snhdReceiving",
+      "label": "Receiving & Storage",
+      "perTest": 5,
+      "segment": "REC"
+    },
+    {
+      "key": "snhdTemperatures",
+      "label": "Time & Temperature",
+      "perTest": 6,
+      "segment": "TMP"
+    },
+    {
+      "key": "snhdContamination",
+      "label": "Preventing Contamination",
+      "perTest": 5,
+      "segment": "SAN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Personal Hygiene & Illness",
+      "categories": [
+        "snhdHygiene"
+      ]
+    },
+    {
+      "name": "Receiving & Storage",
+      "categories": [
+        "snhdReceiving"
+      ]
+    },
+    {
+      "name": "Time & Temperature",
+      "categories": [
+        "snhdTemperatures"
+      ]
+    },
+    {
+      "name": "Preventing Contamination",
+      "categories": [
+        "snhdContamination"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your SNHD food handler progress and review questions you miss",
+    "trainingSub": "Practice the rules in the SNHD Food Handler Training Book. Start with handwashing and reporting illness, then work through deliveries, temperature checks and cleaning. Questions you miss come back for review.",
+    "testsHeading": "Four SNHD practice tests of 20 questions each. Get 14 right to pass.",
+    "heroSubs": [
+      "Start with Personal Hygiene & Illness, then try a 20-question test.",
+      "Check the explanation for each answer you miss.",
+      "Try a mixed test to see which kitchen tasks need more practice.",
+      "Review your weakest topic before you retake a test.",
+      "You've finished all four sets and tests. Review any questions you missed."
+    ],
+    "sourceLine": "Original practice questions based on the SNHD Food Handler Training Book for first-time card applicants. Tigertest chose the topic weights."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 89,
+    "saturation": 10,
+    "lightness": 35,
+    "comment": "SNHD Food Handler Card practice"
+  },
+  "mascot": "foodhandler",
+  "catalog": {
+    "blurb": "Practice for the first SNHD Food Handler Safety Training Card in Las Vegas and Clark County. Review handwashing, delivery checks, cooking temperatures and sanitation on four 20-question tests.",
+    "org": "Southern Nevada Health District (SNHD)",
+    "group": "Workplace & job certifications",
+    "aliases": "snhd food card las vegas food handler clark county food handler snhd card",
+    "searchCases": [
+      [
+        "snhd food card",
+        "US"
+      ],
+      [
+        "las vegas food handler",
+        "US"
+      ],
+      [
+        "clark county food handler",
+        "US"
+      ]
+    ],
+    "related": [
+      "foodhandler",
+      "foodmgr",
+      "nycfood"
+    ]
+  },
+  "teacherLed": "a food handler preparation class in Southern Nevada",
+  "facts": {
+    "answer": "First-time applicants for the Southern Nevada Health District (SNHD) Food Handler Safety Training Card take 20 multiple-choice questions at an SNHD office. SNHD says to finish within 30 minutes. A score of 70% or higher passes, which means at least 14 correct answers.",
+    "rows": [
+      {
+        "label": "First-time test",
+        "value": "20 multiple-choice questions"
+      },
+      {
+        "label": "Time",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70% (14 of 20)"
+      },
+      {
+        "label": "Where",
+        "value": "In person at an SNHD office by appointment"
+      }
+    ],
+    "basedOn": "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 16, 2026",
+    "source": {
+      "name": "SNHD Food Handler Safety Training Card Program",
+      "url": "https://www.southernnevadahealthdistrict.org/programs/food-handler-safety-program/"
+    }
+  },
+  "landing": {
+    "title": "Free SNHD Food Handler Practice Test 2026 - Las Vegas Card",
+    "metaDescription": "Study for your first SNHD Food Handler Safety Training Card in Las Vegas. Try four 20-question practice tests with explanations and a 70% pass mark.",
+    "description": "Prepare for the Southern Nevada Health District food handler test with 80 original questions. Practice checking deliveries, choosing cooking temperatures, storing food on the right shelves and sanitizing kitchen equipment. Each practice test has 20 questions and a passing score of 14.",
+    "keywords": "SNHD food handler practice test, Las Vegas food handler card, Clark County food handler test, SNHD Food Handler Safety Training Card, Southern Nevada Health District first-time test",
+    "currency": "USD",
+    "subtitle": "Study for your first SNHD food handler card with 80 original questions. Free to start, no account needed.",
+    "featureList": [
+      "80 original questions based on the SNHD Food Handler Training Book",
+      "Four full-length practice tests of 20 questions each",
+      "Four training sets by topic",
+      "The first-time test's passing score of 14 out of 20",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Choose a set to practice one part of the job, such as checking a delivery or cooling cooked food. Questions you miss come back so you can apply the rule again.",
+    "howTest": "Each of the four tests mixes 20 questions across the topics. Aim for at least 14 correct. Practice is untimed, so set a 30-minute timer if you want to match SNHD's pace.",
+    "blueprintHeading": "What the SNHD Practice Tests Cover",
+    "blueprintIntro": "The district's training book covers personal hygiene, approved sources, proper temperatures, food contamination and refrigerated storage. Tigertest combines receiving and storage in one set. The counts below show how Tigertest divides each practice test. SNHD does not give topic counts in its training materials.",
+    "contentAreas": [
+      {
+        "name": "Personal Hygiene & Illness",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Receiving & Storage",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Time & Temperature",
+        "weight": "6 of 20"
+      },
+      {
+        "name": "Preventing Contamination",
+        "weight": "5 of 20"
+      }
+    ],
+    "studyHeading": "How to Study for Your First SNHD Card",
+    "studyTips": [
+      {
+        "title": "Separate the handwashing steps",
+        "body": "The time in the SNHD handwashing diagram applies to rubbing your hands with soap. Trace the steps that come before and after it, including how to turn off the faucet."
+      },
+      {
+        "title": "Draw the refrigerator shelves",
+        "body": "Place ready-to-eat foods, produce, raw meats and poultry on your own sketch. Compare it with page 12 of the training book. Check where the thermometer goes, too."
+      },
+      {
+        "title": "Match the temperature to the task",
+        "body": "An egg cooked to order and an egg cooked for a buffet have different targets. Before choosing a number, decide whether the food is for immediate service or hot holding."
+      },
+      {
+        "title": "Check both cooling deadlines",
+        "body": "Write down when hot food reaches 135°F. Work out when it must reach 70°F and then 41°F. Check both stages when you review a cooling log."
+      }
+    ],
+    "faqHeading": "SNHD Food Handler Card Questions",
+    "faqs": [
+      {
+        "q": "How many questions can I miss on the first-time SNHD test?",
+        "a": "You can miss up to six of the 20 multiple-choice questions. Fourteen correct answers give you 70%, the minimum passing score. SNHD says to complete the test within 30 minutes."
+      },
+      {
+        "q": "Can I take my first SNHD food handler test online?",
+        "a": "First-time applicants must schedule an appointment and take the test in person at an SNHD office. Bring a valid photo ID that meets the district's requirements."
+      },
+      {
+        "q": "What should I study for the card?",
+        "a": "SNHD offers a free training book and video series. Focus on how to report illness, check food deliveries, control temperatures, prevent contamination and store food safely."
+      },
+      {
+        "q": "Can I use notes during the test?",
+        "a": "SNHD requires you to put your phone away and silence it or switch it off. Using a phone or consulting notes, books or other reference materials during the test results in automatic failure."
+      },
+      {
+        "q": "Does another food handler course count toward the card?",
+        "a": "SNHD still requires you to pass its food safety test even if you completed a course or already have a training certificate. After you pass and pay the required fees, the district issues a card valid for three years."
+      },
+      {
+        "q": "Are these official SNHD questions?",
+        "a": "Tigertest wrote these practice questions from the district's published training book. SNHD runs the official test and issues the card. Tigertest is independent of the district."
+      }
+    ],
+    "ctaHeading": "Practice for Your First SNHD Food Handler Card",
+    "ctaText": "Start for free with personal hygiene and illness reporting, then try a 20-question test.",
+    "teachClass": "a Southern Nevada food handler class",
+    "teachWhat": "food safety topics"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/snhd"
+}

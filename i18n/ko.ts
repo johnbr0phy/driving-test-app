@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    snhdHygiene: "Personal Hygiene & Illness",
+    snhdReceiving: "Receiving & Storage",
+    snhdTemperatures: "Time & Temperature",
+    snhdContamination: "Preventing Contamination",
     casktrailerLimits: "Towing Limits & Trailer Weights",
     casktrailerInspection: "Hitches & Trip Inspections",
     casktrailerBrakes: "Trailer Brakes & ABS",

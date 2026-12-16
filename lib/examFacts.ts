@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  snhd: {
+    answer:
+      "First-time applicants for the Southern Nevada Health District (SNHD) Food Handler Safety Training Card take 20 multiple-choice questions at an SNHD office. SNHD says to finish within 30 minutes. A score of 70% or higher passes, which means at least 14 correct answers.",
+    rows: [
+      { label: "First-time test", value: "20 multiple-choice questions" },
+      { label: "Time", value: "30 minutes" },
+      { label: "Passing score", value: "70% (14 of 20)" },
+      { label: "Where", value: "In person at an SNHD office by appointment" },
+    ],
+    basedOn: "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 16, 2026",
+    source: { name: "SNHD Food Handler Safety Training Card Program", url: "https://www.southernnevadahealthdistrict.org/programs/food-handler-safety-program/" },
+  },
   casktrailer: {
     answer:
       "SGI lists 20 questions on the Heavy Trailer paper for the G endorsement. Basic Class 5 and Sign are separate papers. Practise the Heavy Trailer paper here with four tests and a score out of 20.",

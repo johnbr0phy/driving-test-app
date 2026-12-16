@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  aumotoqld: {
+    answer:
+      "Queensland's class RE or R motorcycle knowledge test has 30 multiple-choice questions. You need at least 27 correct. If you already hold a Queensland RE licence and are upgrading to R, you do not need this knowledge test.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "27 of 30 (90%)" },
+      { label: "Topics", value: "Road rules, risk management and hazard perception" },
+    ],
+    basedOn: "Queensland TMR's driver test information and Motorcycle Riders' Guide, checked December 2026",
+    source: { name: "Queensland Government, class RE or R motorcycle knowledge test", url: "https://www.qld.gov.au/transport/licensing/getting/tests" },
+  },
   mnsalonmgr: {
     answer:
       "The Minnesota Salon Manager exam covers the rules for running and supervising a licensed salon. PSI gives you one hour for 30 questions. Of those, 25 count toward your score and five are experimental. The pass mark is 75%.",

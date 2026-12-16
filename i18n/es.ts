@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    aumotoqldLicences: "Rider licences and equipment",
+    aumotoqldRules: "Filtering and road rules",
+    aumotoqldHazards: "Spotting hazards and managing risk",
+    aumotoqldControl: "Bike control and emergencies",
     mnsalonmgrGeneral: "General Information",
     mnsalonmgrDuties: "Manager Responsibilities",
     mnsalonmgrPractice: "Practice Requirements",

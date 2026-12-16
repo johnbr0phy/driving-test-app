@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  carsmill: {
+    answer:
+      "Canada's Red Seal Industrial Mechanic (Millwright) exam has 135 multiple-choice questions across six major work activities. You have four hours to write it and need 70% to pass.",
+    rows: [
+      { label: "Questions", value: "135 multiple choice, 4 options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "Red Seal's Industrial Mechanic (Millwright) exam information and Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal Industrial Mechanic (Millwright) exam information", url: "https://red-seal.ca/eng/trades/industrialmech/exam-information.shtml" },
+  },
   accalw: {
     answer:
       "ACCA Corporate and Business Law (LW) is a two-hour computer-based exam at the Applied Skills level of the ACCA Qualification, and the Global variant (LW-GLO) is available on demand. Section A has 25 two-mark and 20 one-mark objective test questions, Section B has five multi-task questions worth six marks each, and the pass mark is 50%.",

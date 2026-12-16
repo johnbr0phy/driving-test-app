@@ -244,6 +244,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    millCommon: "Common Occupational Skills",
+    millRigging: "Rigging and Moving",
+    millTransmission: "Mechanical Power Transmission",
+    millProcess: "Material Handling and Process Systems",
+    millFluid: "Fluid Power Systems",
+    millMaintenance: "Maintenance and Commissioning",
     accalwLegal: "Legal Systems & Arbitration",
     accalwSales: "International Sales: CISG & Incoterms",
     accalwPayment: "Transport Documents & Payment",

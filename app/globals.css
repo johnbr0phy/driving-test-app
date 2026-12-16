@@ -10295,6 +10295,20 @@
     --brand-gradient-to: 260 40% 96%;
   }
 
+  /* Red Seal Sheet Metal Worker in Canada, deep plum */
+  [data-theme="carssheet"] {
+    --brand: 300 100% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 300 40% 96%;
+    --brand-hover: 300 100% 8%;
+    --brand-dark: 300 100% 6%;
+    --brand-darker: 300 95% 4%;
+    --brand-muted: 300 30% 68%;
+    --brand-border: 300 30% 80%;
+    --brand-border-light: 300 25% 90%;
+    --brand-gradient-to: 290 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10341,6 +10355,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="carssheet"] {
+    --brand: 300 100% 40.6%;
+    --brand-hover: 300 100% 32.6%;
+    --brand-light: 300 40% 13%;
+    --brand-gradient-to: 290 40% 11%;
+    --brand-border-light: 300 25% 24%;
+    --brand-border: 300 30% 34%;
+    --brand-muted: 300 30% 45%;
+    --brand-dark: 300 100% 65%;
+    --brand-darker: 300 95% 78%;
   }
 
   .dark [data-theme="series57"] {

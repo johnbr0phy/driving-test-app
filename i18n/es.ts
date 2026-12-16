@@ -242,6 +242,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    rssmwCommon: "Common Occupational Skills",
+    rssmwFabrication: "Patterns and Duct Fabrication",
+    rssmwSpecialty: "Roofing and Specialty Fabrication",
+    rssmwSite: "Site Preparation and Venting",
+    rssmwSystems: "Air and Material Handling",
+    rssmwTesting: "Insulation and Commissioning",
+    rssmwRoofing: "Roofing and Specialty Installation",
+    rssmwRepair: "Maintenance and Repair",
     series57Market: "Market making and order entry",
     series57Trading: "Trading systems and errors",
     series57Quotations: "Quotations and conduct",

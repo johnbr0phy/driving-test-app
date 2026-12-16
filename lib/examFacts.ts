@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  carssheet: {
+    answer:
+      "The Red Seal Sheet Metal Worker exam is the interprovincial exam for the trade in Canada. You have four hours to answer 120 multiple-choice questions. Each has four options and one correct answer. The pass mark is 70%.",
+    rows: [
+      { label: "Questions", value: "120 multiple choice, 4 options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the Red Seal Sheet Metal Worker exam information page and the Red Seal Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal Sheet Metal Worker exam information", url: "https://red-seal.ca/eng/trades/sheetmetalwork/exam-information.shtml" },
+  },
   series57: {
     answer:
       "The Series 57 is FINRA's qualification exam for securities traders. You have 1 hour and 45 minutes for 55 multiple-choice questions. FINRA scores 50 of them and sets the passing score at 70.",

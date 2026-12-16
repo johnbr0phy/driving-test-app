@@ -1,0 +1,220 @@
+{
+  "id": "vicboat",
+  "stateCode": "VICBT",
+  "idBase": 3972700,
+  "questionIdPrefix": "VICBT-",
+  "slug": "/victoria-marine-licence",
+  "landingPath": "/victoria-marine-licence-practice-test",
+  "bankFile": "data/vicboat-questions.json",
+  "sourcesDir": "tools/next100/vicboat",
+  "name": "Victoria Marine Licence Practice Test",
+  "shortName": "Victoria Marine Licence",
+  "examLabel": "Victorian marine licence knowledge test",
+  "fullName": "Victoria recreational marine licence knowledge test",
+  "icon": "sailboat",
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "passPct": 86.66,
+  "blueprintComment": "Safe Transport Victoria, Victorian Recreational Boating Safety Handbook 2024, p136, and VicRoads, checked 2026-12-16. The full handbook is in scope. 26 of 30 answers must be correct. Topic weights below are Tigertest's own. The separate PWC endorsement is excluded.",
+  "categories": [
+    {
+      "key": "vicbtLaw",
+      "label": "Licence, Speed and Tow Sports",
+      "segment": "LAW",
+      "perTest": 7
+    },
+    {
+      "key": "vicbtKit",
+      "label": "Trip Planning and Equipment",
+      "segment": "KIT",
+      "perTest": 8
+    },
+    {
+      "key": "vicbtNav",
+      "label": "Giving Way and Reading Buoys",
+      "segment": "NAV",
+      "perTest": 8
+    },
+    {
+      "key": "vicbtSig",
+      "label": "Signals and Emergencies",
+      "segment": "SIG",
+      "perTest": 7
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licence, Speed and Tow Sports",
+      "categories": [
+        "vicbtLaw"
+      ]
+    },
+    {
+      "name": "Trip Planning and Equipment",
+      "categories": [
+        "vicbtKit"
+      ]
+    },
+    {
+      "name": "Giving Way and Reading Buoys",
+      "categories": [
+        "vicbtNav"
+      ]
+    },
+    {
+      "name": "Signals and Emergencies",
+      "categories": [
+        "vicbtSig"
+      ]
+    }
+  ],
+  "region": "AU",
+  "nonDriving": true,
+  "mascot": "boating",
+  "theme": {
+    "hue": 196,
+    "saturation": 5,
+    "lightness": 13,
+    "comment": "Victorian marine licence (Australia), harbour slate"
+  },
+  "copy": {
+    "guestPrompt": "to save your Victorian marine licence practice and track missed questions",
+    "trainingSub": "Work through four sets on boating in Victoria, from towing limits to distress calls. Missed questions come back for another try.",
+    "testsHeading": "Four 30-question practice tests. Aim for 26 correct on each.",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Licence, Speed and Tow Sports.",
+      "Master each topic, then test yourself.",
+      "Keep practising the topics you find hardest.",
+      "Review your mistakes and try the tests again.",
+      "You've completed the sets and tests. Revisit the rules you missed."
+    ],
+    "sourceLine": "Based on Safe Transport Victoria's recreational boating handbook and current guidance. The PWC endorsement has a separate test."
+  },
+  "catalog": {
+    "blurb": "Practise Victorian marine licence rules for restricted masters, tow sports, lifejackets, handling emergencies, channel marks and giving way. Four tests of 30 questions follow the VicRoads knowledge test length.",
+    "org": "Safe Transport Victoria and VicRoads",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "vicboat vicroads marine licence victoria victorian boat licence safe transport victoria vic recreational boating",
+    "searchCases": [
+      [
+        "VicRoads marine licence",
+        "AU"
+      ],
+      [
+        "Safe Transport Victoria marine licence",
+        "AU"
+      ],
+      [
+        "Victorian marine licence",
+        "AU"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Victorian marine licence knowledge test has 30 multiple-choice questions. You need at least 26 correct. A jet ski requires a separate personal watercraft endorsement.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "26 out of 30"
+      },
+      {
+        "label": "Where",
+        "value": "VicRoads or an accredited training provider"
+      }
+    ],
+    "basedOn": "VicRoads and the 2024 Victorian Recreational Boating Safety Handbook, checked December 2026",
+    "source": {
+      "name": "VicRoads, Marine boat licence",
+      "url": "https://www.vicroads.vic.gov.au/licences/boat-motorbike-other-licences/marine-boat-licence"
+    }
+  },
+  "landing": {
+    "title": "Free Victoria Marine Licence Practice Test 2026 - VicRoads",
+    "metaDescription": "Practise for Victoria's marine licence with four 30-question tests on lifejackets, speed limits, navigation and emergencies. Free to start.",
+    "description": "Study the Victorian rules for operating a recreational powerboat. Practise deciding who gives way, reading channel marks and choosing safety equipment for your trip. Each of the four practice tests has 30 questions and a target of 26 correct.",
+    "keywords": "Victoria marine licence practice test, VicRoads boat licence, Victorian boating knowledge test, marine licence Victoria",
+    "currency": "AUD",
+    "subtitle": "Practise 120 original boating questions in four 30-question tests. Free to start, no account needed.",
+    "featureList": [
+      "120 questions based on Victorian guidance",
+      "Four 30-question tests",
+      "26 correct answers to meet the practice target",
+      "Four topic sets",
+      "Explanations after each answer"
+    ],
+    "howTrain": "Choose a set and work through its questions. Revisit missed rules before you move on to a mixed test.",
+    "howTest": "Answer 30 questions from all four topics. See whether you reached 26 correct and review the explanations for the ones you missed.",
+    "blueprintHeading": "What the Victorian marine licence test covers",
+    "blueprintIntro": "Safe Transport Victoria draws questions from across its handbook. Tigertest uses the following mix for practice. The authority does not specify these topic weights in the handbook.",
+    "contentAreas": [
+      {
+        "name": "Licence, Speed and Tow Sports",
+        "weight": "7 of 30 in practice"
+      },
+      {
+        "name": "Trip Planning and Equipment",
+        "weight": "8 of 30 in practice"
+      },
+      {
+        "name": "Giving Way and Reading Buoys",
+        "weight": "8 of 30 in practice"
+      },
+      {
+        "name": "Signals and Emergencies",
+        "weight": "7 of 30 in practice"
+      }
+    ],
+    "studyHeading": "How to study for the Victorian marine licence",
+    "studyTips": [
+      {
+        "title": "Check the waterway",
+        "body": "Find out whether your trip is on inland, enclosed or coastal waters. Compare the lifejacket requirements for each area."
+      },
+      {
+        "title": "Sketch the crossing",
+        "body": "Draw both boats and mark the direction each one travels. Decide whether they are meeting, crossing or overtaking before you work out who gives way."
+      },
+      {
+        "title": "Use the handbook diagrams",
+        "body": "Compare the cones, colours and light rhythms of cardinal marks in the official diagrams. These practice questions describe them in words."
+      },
+      {
+        "title": "Review by topic",
+        "body": "After each test, check which rules you missed. Practise that set again and explain how a different condition could change your answer."
+      }
+    ],
+    "faqHeading": "Victoria marine licence questions",
+    "faqs": [
+      {
+        "q": "How many answers do I need to get right?",
+        "a": "VicRoads requires at least 26 correct answers out of 30. That allows up to four mistakes."
+      },
+      {
+        "q": "Where can I sit the test?",
+        "a": "You can sit it at a VicRoads Customer Service Centre or through an accredited training provider. VicRoads also lists an eyesight test."
+      },
+      {
+        "q": "Does the general licence cover a jet ski?",
+        "a": "You need a PWC endorsement on your marine licence to operate a jet ski independently. The separate endorsement test requires 13 correct answers out of 15. This practice covers the general marine licence."
+      },
+      {
+        "q": "Which handbook should I read?",
+        "a": "Use the Victorian Recreational Boating Safety Handbook linked from Safe Transport Victoria. Check current local rules for the waterway where you intend to boat."
+      },
+      {
+        "q": "Are these the official test questions?",
+        "a": "Tigertest writes original questions from Victorian boating rules and guidance. VicRoads and Safe Transport Victoria do not supply the questions or endorse this practice."
+      },
+      {
+        "q": "Can I start without paying?",
+        "a": "You can start for free without an account. Premium unlocks later practice steps."
+      }
+    ],
+    "ctaHeading": "Practise the Victorian boating rules",
+    "ctaText": "Start with a topic set or take a 30-question test. No account needed."
+  }
+}

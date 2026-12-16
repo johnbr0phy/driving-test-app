@@ -1,82 +1,27 @@
-# FDNY F-01 Fire Guard for Impairment (fdnyf01): sources
+# FDNY F-01 Fire Guard for Impairment
 
-Every question in this bank is original, written by Tigertest from the facts in `facts.py`. The
-three sample questions printed in the FDNY booklet (they are about exam-room conduct) are not
-used, reworded or imitated, and no prep-site question was read for content.
+Every question is original. No official sample question, past paper or commercial item was used. The citywide impairment watch is distinct from the F-02 shelter and F-03 assembly credentials.
 
-Status check, 2026-12-07: the FDNY booklet for F-01 is current (cover: "Revised January 2026
-(Contact/Payment info)") and says nothing about the certificate being retired or replaced. It notes
-that F-92 certificates stay valid and renewable and that F-03, F-04 and F-92 are separate tests.
-Not a duplicate of `fdnyf03` (Indoor Place of Assembly Safety Personnel, a different booklet and
-exam).
+## Outline and format
 
-## Outline and format (exam owner)
+- FDNY, [Certificate of Fitness F-01](https://www.nyc.gov/site/fdny/business/all-certifications/cof-f01.page), fetched 2026-12-16. Credential and issuing authority.
+- FDNY, [Study Material for the Certificate of Fitness Examination F-01, Fire Guard for Impairment (Citywide)](https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf), revised January 2026, fetched 2026-12-16. F01 page numbers in the fact sheet refer to the printed pages. Page 3 gives 20 multiple-choice questions on a touchscreen, 30 minutes and at least 70%. Page 5 covers the whole booklet and tables. The four practice tests follow that length. The equal five-question mix per group is a practice choice because FDNY publishes no topic counts.
 
-- **Study Material for the Certificate of Fitness Examination F-01, Fire Guard for Impairment
-  (Citywide)**, Fire Department, City of New York, revised January 2026, 35 numbered pages.
-  https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf
-  fetched 2026-12-07. Gave everything about the exam and almost all of the content:
-  - Format (page 3): 20 multiple-choice questions on a touch-screen computer, 30 minutes, at
-    least 70% to pass, taken at FDNY Headquarters, 9 MetroTech Center, Brooklyn. No alternative
-    issuance procedure. No special application requirements. Retesting on the same calendar day
-    is not permitted. Study material may not be used in the exam room.
-  - Scope (page 5): "The exam covers the entire booklet and any tables." Candidates should be
-    familiar with 2022 Fire Code sections 401.3, 408, 901 and 906 and NFPA 25 chapter 14 (2002
-    edition). FDNY publishes no per-topic weights.
-  - Content: Introduction (who may conduct a fire watch, the 4-hour and 50,000 square foot
-    limits, hourly patrol, owner and impairment coordinator), construction sites, Definitions,
-    Part 1 (orientation and its checklist, patrols, inspection record and the example daily
-    log, Fire Department notification, emergency procedures, pull stations, safety signs),
-    Part 2 (sprinkler, standpipe and fire alarm systems, portable fire extinguishers, tags and
-    inspections), Part 3 (lithium-ion battery safety) and Appendix A (impairment coordinator,
-    fire watch and hot work rules at construction sites, three tables with footnotes).
+## Standards and content
 
-## Law and FDNY guidance
+- F01 pp. 7-8, 11 and Appendix A pp. 33-34 cover staffing, continuous patrol, construction status, hot work and core loops. Page 33 rows 1-3B apply to new buildings occupied only by construction staff. Page 34 row 5C concerns occupied alterations after permitted sprinkler removal.
+- F01 pp. 9-10, 13 and 16-18 cover exits, orientation, door checks and the daily log. Use the guide's general aisle width only in the context of its patrol checklist.
+- F01 pp. 9, 12 and 19-22 cover alarm devices, emergency calls, evacuation priority, the reset and which outages require notice. The coordinator handles routine outage notification. A guard reports an actual fire immediately.
+- F01 pp. 24-29 and 31-32 cover water systems, extinguisher selection and inspections, charging and delayed reignition.
+- New York City Fire Department, [2022 Fire Code Chapter 9, Fire Protection Systems](https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf), fetched 2026-12-16. NYC FC ch9 pp. 5-6, 901.7.1-2 cover the owner's role, duties, coverage and the four-hour exception. Pages 7-10, 901.7.4-7 cover reports, standpipes and restoration. Pages 32-33, 906.2.1.1 cover portable extinguisher inspections.
 
-- **New York City Fire Code 2022, Chapter 9, Fire Protection Systems** (FDNY copy, 48 pages).
-  https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf
-  fetched 2026-12-07. Read FC 901.6 to 901.7.7 and FC 906.1 to 906.5. Gave the code wording behind
-  the booklet: evacuate or keep a fire watch (901.7.2); the seven fire watch duties, including
-  "have no other duties" and the record kept at least 48 hours after the watch (901.7.2.1); the
-  4-hour and 50,000 square foot exception (901.7.2.2); hourly patrol and 50,000 square feet per
-  guard, which the department may reduce (901.7.2.3); the impairment coordinator's steps for a
-  planned removal, including the 30-minute occupant notice and the out-of-service tags (901.7.3);
-  anyone finding an unplanned condition tells the owner and coordinator (901.7.4); when the
-  department must be told (901.7.5); restoring to service (901.7.6); standpipes at construction
-  sites, 24 hours' notice of a planned removal (901.7.7); monthly extinguisher inspection (906.2.1.1).
-- **Fire Protection Systems** (FDNY Business Support guidance sheet, 4 pages).
-  https://www.nyc.gov/assets/fdny/downloads/pdf/business/Support/fire-protection-systems.pdf
-  fetched 2026-12-07. Confirms in FDNY's plain words the fire watch duties, the F-01 requirement
-  after 4 hours or above 50,000 square feet, the coordinator's steps and the borough numbers for
-  non-emergency notification. Used as a cross-check only.
+## Limits and differences
 
-## Could not be confirmed
+- The fire watch record question asks specifically about FC 901.7.2.1(6), at least 48 hours after the watch ends. The guide also discusses keeping records for three years. No item advises disposal.
+- For alarms the guide says more than eight hours in 24 hours. The Code includes exactly eight and a monthly threshold. The case uses nine hours with no other outages. For sprinklers, use the restoration window in the Code.
+- The booklet gives two ways to record the monthly extinguisher check. Code provisions also allow other records. Questions about those two methods name the booklet. Battery spacing uses 50 kWh only because the wording at 20 kWh overlaps.
+- No test of fees, phone numbers, rules from an unread NFPA standard, extinguisher mounting heights, system design or separate trade certification duties. The training material does not replace a building's emergency plan.
 
-- Fire Code sections 401.3 and 408 (Chapter 4) and NFPA 25 chapter 14 were not fetched. Facts on
-  reporting a fire and on evacuation come only from the booklet's own Part 1.4, and nothing is
-  taken from NFPA 25 directly.
-- The booklet cites "Fire Rule 901-04(d)(11)" for the inspection record. A search did not find a
-  current FDNY rule with that number on this subject, so the rule is not cited anywhere.
-- The booklet gives two periods for records in one paragraph (kept on the premises at least 3
-  years; maintained at least 48 hours after the fire watch). The Fire Code gives 48 hours for the
-  fire watch record. Both facts name their source in the fact text.
-- For fire alarm systems the booklet says "more than 8 hours in any 24-hour period" and the Fire
-  Code says "8 hours or more in any 24-hour period or 30 hours or more in any month". The fact is
-  written as "8 hours in a 24-hour period" and questions must not turn on exactly 8 hours. The
-  monthly 30-hour figure is left out.
-- The booklet's pull station heights ("handle at least 4 feet from the floor", "within 5 feet of
-  the exit doorway") are the booklet's wording and are attributed to it in the fact text.
+## Additional items after independent review
 
-## Left out
-
-- Fees, payment methods, fee waivers, renewal steps, the exam address and anything about the
-  exam itself: format facts go in the spec and landing, never in questions.
-- The borough telephone numbers, the PFE tag deadline date (2019), the hologram strip's size, the
-  sprinkler date for apartment buildings (March 1999) and the aerosol quantity examples.
-- The "special circumstances" list in Appendix A footnote 6 (hydrant and access distances), the
-  Building Code and DOB bulletin references, and coordinator arrangements in partially occupied
-  buildings: figures and duties for the Fire Department, owner or planner, not the fire guard.
-- Fire Code extinguisher sizing tables (ratings, floor area per unit, travel distances): designer
-  figures the booklet does not teach.
-- The booklet's risk examples that any adult would guess (a crowd is harder to evacuate than ten
-  people) and the general lithium-ion household tips that repeat each other.
+F01 p. 16 covers the patrol checklist's direction of door travel. Pages 17-18 separate violations from defects and include access to hydrants and fire department connections on the example log. Page 21 shows a single-action lever cover. Page 28 distinguishes an unverifiable tag from a suspected counterfeit. NYC FC ch9 p. 46, 912.4.1(4) gives the yellow caps for combined connections.

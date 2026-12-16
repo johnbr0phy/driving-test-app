@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  waterdist: { description: "Trace a pressure drop, choose the right valve and practice the field math behind a water distribution system." },
   accalw: { description: "200 original ACCA Corporate and Business Law (Global) questions on the CISG, arbitration, company law, insolvency and corporate crime." },
   cfal2: { title: "CFA Level II", description: "Practice equity valuation, fixed income, FSA, derivatives and the Standards with worked cases." },
   ukecs: { description: "Practice for the ECS Health, Safety and Environmental assessment: 182 original questions across the 11 topics, with the 43 of 50 pass mark." },

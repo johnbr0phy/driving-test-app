@@ -1,0 +1,16 @@
+{
+  "_": "SGI Class 4 paper on vehicles carrying passengers. Tigertest's topic mix follows the Class 4 pages and chapter 7. Each of 40 items uses a distinct fact. At least 14 cases must turn on the vehicle, passenger, driver restriction, road layout or inspection finding.",
+  "appliedCaseTarget": 0.35,
+  "topics": [
+    {"name": "Class 4 vehicles and restrictions", "group": 1, "target": 4, "min": 3, "max": 6},
+    {"name": "Seating and passenger restraints", "group": 1, "target": 5, "min": 3, "max": 6},
+    {"name": "Fares and passenger service", "group": 1, "target": 3, "min": 2, "max": 4},
+    {"name": "Taxi service and pickups", "group": 2, "target": 5, "min": 4, "max": 6},
+    {"name": "Ambulances and emergency traffic", "group": 2, "target": 4, "min": 3, "max": 6},
+    {"name": "Following and stopping", "group": 2, "target": 3, "min": 2, "max": 4},
+    {"name": "Passenger vehicle inspections", "group": 3, "target": 4, "min": 3, "max": 5},
+    {"name": "Lights, gauges and passenger compartments", "group": 3, "target": 4, "min": 3, "max": 5},
+    {"name": "Bus turns and curb departures", "group": 4, "target": 5, "min": 3, "max": 6},
+    {"name": "Bus spacing, crossings and parking", "group": 4, "target": 3, "min": 2, "max": 5}
+  ]
+}

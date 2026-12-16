@@ -116,3 +116,19 @@ test("the job has a budget share and is priced at Sonnet rates", () => {
   const usd = usageCostUsd({ input_tokens: 1_000_000, output_tokens: 100_000, server_tool_use: { web_search_requests: 2 } }, SONNET_PRICES);
   assert.strictEqual(Math.round(usd * 100) / 100, 2 + 1 + 0.02);
 });
+
+test("the monthly visibility check and its alert allow a long month and a delayed run", async () => {
+  const workflow = fs.readFileSync(path.join(__dirname, "../.github/workflows/ai-answers.yml"), "utf8");
+  assert.deepStrictEqual([...workflow.matchAll(/- cron: "([^"]+)"/g)].map(m => m[1]), ["23 9 1 * *"]);
+  assert.match(workflow, /workflow_dispatch:/);
+  const { readJobHeartbeats } = require("../lib/server/ownerWatch.ts");
+  const { staleJobs } = require("../lib/ownerWatch.ts");
+  const at = "2027-01-01T09:23:00Z";
+  const doc = { data: () => ({ at }) };
+  const query = { orderBy: () => query, limit: () => query, get: async () => ({ docs: [doc] }) };
+  const jobs = await readJobHeartbeats({ doc: () => ({ get: async () => doc }), collection: () => query });
+  const job = jobs.find(j => j.id === AI_ANSWERS_JOB);
+  assert.ok(job);
+  assert.deepStrictEqual(staleJobs([job], Date.parse("2027-02-02T09:23:00Z")), []);
+  assert.strictEqual(staleJobs([job], Date.parse("2027-02-04T09:23:00Z")).length, 1);
+});

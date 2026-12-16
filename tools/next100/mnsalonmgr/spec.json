@@ -1,0 +1,216 @@
+{
+  "id": "mnsalonmgr",
+  "stateCode": "MNSALONMGR",
+  "idBase": 4437900,
+  "slug": "/minnesota-salon-manager",
+  "landingPath": "/minnesota-salon-manager-practice-test",
+  "bankFile": "data/minnesota-salon-manager-questions.json",
+  "sourcesDir": "tools/next100/mnsalonmgr",
+  "name": "Minnesota Salon Manager Practice Test",
+  "shortName": "Minnesota Salon Manager",
+  "examLabel": "Minnesota Salon Manager exam",
+  "fullName": "Minnesota Board of Cosmetology Salon Manager licensing exam",
+  "questionIdPrefix": "MNSALONMGR-",
+  "icon": "scissors",
+  "passPct": 75,
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "blueprintComment": "PSI Minnesota Board of Cosmetology bulletin effective December 15, 2026, pages 3 and 32. General information 20%, manager responsibilities 25%, practice requirements 40% and enforcement 15% round to 5, 6, 10 and 4 of 25. Practice omits the five unscored experimental questions.",
+  "categories": [
+    {
+      "key": "mnsalonmgrGeneral",
+      "label": "General Information",
+      "perTest": 5,
+      "segment": "GEN"
+    },
+    {
+      "key": "mnsalonmgrDuties",
+      "label": "Manager Responsibilities",
+      "perTest": 6,
+      "segment": "MGR"
+    },
+    {
+      "key": "mnsalonmgrPractice",
+      "label": "Practice Requirements",
+      "perTest": 10,
+      "segment": "PRC"
+    },
+    {
+      "key": "mnsalonmgrEnforcement",
+      "label": "Enforcement",
+      "perTest": 4,
+      "segment": "ENF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Salon Licenses and Services",
+      "categories": [
+        "mnsalonmgrGeneral"
+      ]
+    },
+    {
+      "name": "Manager Responsibilities",
+      "categories": [
+        "mnsalonmgrDuties"
+      ]
+    },
+    {
+      "name": "Practice and Infection Control",
+      "categories": [
+        "mnsalonmgrPractice"
+      ]
+    },
+    {
+      "name": "Inspections and Enforcement",
+      "categories": [
+        "mnsalonmgrEnforcement"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Minnesota Salon Manager progress and review missed questions",
+    "trainingSub": "Work through four sets on salon licensing, management, day-to-day practice and inspections. Questions you miss come back for review.",
+    "testsHeading": "Four practice tests with 25 scored questions each and a 75% pass mark",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Salon Licenses and Services.",
+      "Check which services each practitioner can offer.",
+      "Practice and Infection Control has the most questions on each test.",
+      "Review your missed questions before you retake a test.",
+      "You've completed all eight steps. Revisit any topic to practice again."
+    ],
+    "sourceLine": "Original questions based on the PSI Salon Manager outline, Minnesota Statutes chapter 155A and Minnesota Rules chapter 2105."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 80,
+    "saturation": 10,
+    "lightness": 38,
+    "comment": "Minnesota Salon Manager practice"
+  },
+  "mascot": "cosmetology",
+  "catalog": {
+    "blurb": "Minnesota Salon Manager practice with salon licensing, designated manager duties, infection control and inspections.",
+    "org": "Minnesota Board of Cosmetology · PSI Salon Manager exam",
+    "group": "Workplace & job certifications",
+    "aliases": "MN salon manager license Minnesota salon manager exam DLSM",
+    "searchCases": [
+      [
+        "minnesota salon manager",
+        "US"
+      ],
+      [
+        "mn salon manager license",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Minnesota Salon Manager exam covers the rules for running and supervising a licensed salon. PSI gives you one hour for 30 questions. Of those, 25 count toward your score and five are experimental. The pass mark is 75%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "25 scored and 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 32",
+    "source": {
+      "name": "PSI Minnesota Board of Cosmetology Candidate Information Bulletin",
+      "url": "https://test-takers.psiexams.com/api/content/bulletin/6202"
+    }
+  },
+  "landing": {
+    "title": "Free Minnesota Salon Manager Practice Test 2026 - PSI Exam Prep",
+    "metaDescription": "Study Minnesota salon rules with 100 original questions on managing staff, renewing licenses, preparing for inspections and controlling infection.",
+    "description": "Prepare for Minnesota's Salon Manager exam with 100 questions on salon law and daily decisions. Practice checking license scope, supervising renters, setting up workstations and responding to an inspection report.",
+    "keywords": "Minnesota salon manager practice test, MN salon manager license, PSI salon manager exam, Minnesota DLSM, Minnesota salon manager laws and rules",
+    "currency": "USD",
+    "subtitle": "Practice Minnesota salon law with 100 original questions and four 25-question tests. Free to start, no account needed.",
+    "featureList": [
+      "100 original Minnesota Salon Manager questions",
+      "Four training sets organized by topic",
+      "Four tests of 25 scored questions",
+      "75% pass mark",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with the services each license covers. Then practice handling a change of manager, choosing the right cleaning procedure and following up on inspection findings.",
+    "howTest": "Each practice test has 25 questions. All count, so you need at least 19 correct to reach 75%. Practice omits PSI's five unscored experimental questions.",
+    "blueprintHeading": "What's on the Minnesota Salon Manager Exam?",
+    "blueprintIntro": "PSI gives practice requirements the largest share. To fit 25 questions, each test uses five on general information, six on manager responsibilities, ten on practice requirements and four on enforcement. The percentages below are PSI's published weights.",
+    "contentAreas": [
+      {
+        "name": "General Information",
+        "weight": "20%"
+      },
+      {
+        "name": "Manager Responsibilities",
+        "weight": "25%"
+      },
+      {
+        "name": "Practice Requirements",
+        "weight": "40%"
+      },
+      {
+        "name": "Enforcement",
+        "weight": "15%"
+      }
+    ],
+    "studyHeading": "How to Study Minnesota Salon Rules",
+    "studyTips": [
+      {
+        "title": "Compare the two renewal calendars",
+        "body": "Make one timeline for your manager license and another for the salon. Mark the birth month on the first and the salon's original licensing month on the second."
+      },
+      {
+        "title": "Separate each person's duties",
+        "body": "For a salon with booth renters, write down who provides a way to record hours, who uses it and who keeps the records."
+      },
+      {
+        "title": "Sort tools by cleaning method",
+        "body": "Compare shears, brushes, disposable files and reusable tools. Check which need immersion and where the rules allow a spray or wipe."
+      },
+      {
+        "title": "Follow an inspection from start to finish",
+        "body": "List what the inspector can access, what goes on the wall and what the manager must send to the board. Check which deadlines use business days."
+      }
+    ],
+    "faqHeading": "Minnesota Salon Manager Exam Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Minnesota Salon Manager exam?",
+        "a": "PSI allows 60 minutes for 30 questions. Twenty-five count toward your result. The five experimental questions do not count and are omitted from these practice tests."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "PSI sets a 75% pass mark. On a 25-question practice test, 18 correct is 72% and 19 correct is 76%."
+      },
+      {
+        "q": "What does DLSM mean?",
+        "a": "It stands for designated licensed salon manager. The owner appoints and registers this manager with the board. Both share responsibility for salon and practitioner compliance."
+      },
+      {
+        "q": "Which rules should I study?",
+        "a": "Use the Salon Manager outline on page 32 of the PSI bulletin alongside Minnesota Statutes chapter 155A and Minnesota Rules chapter 2105. Pay particular attention to salon supervision, infection control and inspections."
+      },
+      {
+        "q": "Is this the School Manager exam?",
+        "a": "No. PSI has a separate outline for school managers covering curricula, student records and school clinics. This practice covers the responsibilities of managing a salon."
+      },
+      {
+        "q": "Are these official PSI questions?",
+        "a": "Tigertest writes its own questions from the published outline and Minnesota law. Each answer includes an explanation."
+      }
+    ],
+    "ctaHeading": "Practice Your First Salon Decision",
+    "ctaText": "Start for free with Salon Licenses and Services, then try a 25-question test."
+  }
+}

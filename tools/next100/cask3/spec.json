@@ -1,0 +1,223 @@
+{
+  "id": "cask3",
+  "stateCode": "CASK3",
+  "idBase": 8950800,
+  "slug": "/saskatchewan-class-3",
+  "landingPath": "/saskatchewan-class-3-practice-test",
+  "bankFile": "data/saskatchewan-class-3-questions.json",
+  "sourcesDir": "tools/next100/cask3",
+  "name": "Saskatchewan Class 3 Practice Test",
+  "shortName": "Saskatchewan Class 3",
+  "examLabel": "SGI Class 3 knowledge paper",
+  "fullName": "Saskatchewan Class 3 knowledge paper for single-unit trucks",
+  "questionIdPrefix": "CASK3-",
+  "icon": "truck",
+  "testCount": 4,
+  "questionsPerTest": 10,
+  "passPct": null,
+  "blueprintComment": "SGI Professional Driver's Handbook 2026-27, pp. 4, 12-13, 84-88 and chapter 6, checked 2026-12-16. Class 3 paper only, 10 questions. Tigertest assigns 3 on limits, 3 on inspection, 2 on handling and 2 on loads. SGI does not give topic weights or a pass mark in the exam chart.",
+  "categories": [
+    {
+      "key": "cask3Limits",
+      "label": "Truck Classes, Weights & Dimensions",
+      "perTest": 3,
+      "segment": "LIM"
+    },
+    {
+      "key": "cask3Checks",
+      "label": "Single-Unit Truck Inspections",
+      "perTest": 3,
+      "segment": "INS"
+    },
+    {
+      "key": "cask3Driving",
+      "label": "Turns, Backing & Braking",
+      "perTest": 2,
+      "segment": "DRV"
+    },
+    {
+      "key": "cask3Loads",
+      "label": "Loading & Securing Cargo",
+      "perTest": 2,
+      "segment": "LOD"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Truck Classes, Weights & Dimensions",
+      "categories": [
+        "cask3Limits"
+      ]
+    },
+    {
+      "name": "Single-Unit Truck Inspections",
+      "categories": [
+        "cask3Checks"
+      ]
+    },
+    {
+      "name": "Turns, Backing & Braking",
+      "categories": [
+        "cask3Driving"
+      ]
+    },
+    {
+      "name": "Loading & Securing Cargo",
+      "categories": [
+        "cask3Loads"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Saskatchewan Class 3 progress and review missed truck questions",
+    "trainingSub": "Practise the rules for single-unit trucks in four sets. Questions you miss come back for another try.",
+    "testsHeading": "Four Class 3 practice tests · 10 questions each",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Truck Classes, Weights & Dimensions.",
+      "Try a truck inspection set, then take a 10-question test.",
+      "Use your score by topic to choose what to practise next.",
+      "Review the explanations for the questions you missed.",
+      "You've finished the Class 3 sets and tests. Check SGI's list of the other papers you need."
+    ],
+    "sourceLine": "Original questions based on SGI's 2026-27 Saskatchewan Professional Driver's Handbook. This covers the Class 3 paper only."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 249,
+    "saturation": 85,
+    "lightness": 65,
+    "comment": "Saskatchewan Class 3 practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Saskatchewan Class 3 knowledge paper for single-unit trucks. Practise trip inspections, load placement and tight turns.",
+    "org": "Saskatchewan Government Insurance (SGI) · Class 3",
+    "group": "Canada driving tests",
+    "aliases": "sgi class 3 saskatchewan class 3 truck sgi class 3 knowledge test",
+    "searchCases": [
+      [
+        "Saskatchewan Class 3 truck",
+        "CA"
+      ],
+      [
+        "SGI Class 3 knowledge test",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a Saskatchewan Class 3 driver training course",
+  "facts": {
+    "answer": "SGI's Saskatchewan Class 3 knowledge paper has 10 questions. If you're applying for a Class 3 licence, SGI also lists the Class 4, Basic Class 5 and Sign papers.",
+    "rows": [
+      {
+        "label": "Class 3 paper",
+        "value": "10 questions"
+      },
+      {
+        "label": "Other knowledge papers",
+        "value": "Class 4, Basic Class 5 and Sign"
+      },
+      {
+        "label": "Other assessments",
+        "value": "Vision test, trip inspection and road test"
+      },
+      {
+        "label": "Practice score",
+        "value": "Number correct out of 10"
+      }
+    ],
+    "basedOn": "SGI's Professional Driver's Handbook and exam paper chart, checked December 2026",
+    "source": {
+      "name": "SGI Professional Driver's Handbook, Examinations",
+      "url": "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Saskatchewan Class 3 Practice Test 2026 - SGI Truck Prep",
+    "metaDescription": "Study for SGI's 10-question Class 3 truck paper with 40 original questions on inspections, loads, turns and weight limits. Start free.",
+    "description": "Practise for the Saskatchewan Class 3 truck knowledge paper. Four tests cover truck limits, trip inspections, handling and cargo. Check your score out of 10 and review the explanation for each answer.",
+    "keywords": "Saskatchewan Class 3 practice test, SGI Class 3 knowledge paper, Saskatchewan Class 3 truck questions, single-unit truck inspection",
+    "currency": "CAD",
+    "subtitle": "Practise for SGI's Class 3 truck paper with four 10-question tests. Free to start, no account needed.",
+    "featureList": [
+      "40 original Class 3 truck questions",
+      "Four 10-question practice tests",
+      "Four training sets by topic",
+      "Scores out of 10",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with a topic such as truck dimensions or cargo. Work through each question and read the explanation. Missed questions come back for another try.",
+    "howTest": "Each test mixes four truck topics across 10 questions. Check your score and review the decisions you missed, from choosing a turning lane to placing a heavy load.",
+    "blueprintHeading": "What Each Class 3 Practice Test Covers",
+    "blueprintIntro": "SGI lists 10 questions for the Class 3 paper. Tigertest uses the following mix from the Professional Driver's Handbook. SGI does not give a topic breakdown in its exam chart.",
+    "contentAreas": [
+      {
+        "name": "Truck classes, weights and dimensions",
+        "weight": "3 of 10"
+      },
+      {
+        "name": "Single-unit truck inspections",
+        "weight": "3 of 10"
+      },
+      {
+        "name": "Turns, backing and braking",
+        "weight": "2 of 10"
+      },
+      {
+        "name": "Loading and securing cargo",
+        "weight": "2 of 10"
+      }
+    ],
+    "studyHeading": "How to Study for the Class 3 Truck Paper",
+    "studyTips": [
+      {
+        "title": "Start with the truck",
+        "body": "Count the axles, check how the truck is registered and find the loaded weight of what it tows. Each detail matters when you check the licence class."
+      },
+      {
+        "title": "Walk through an inspection",
+        "body": "Use the single-unit checklist on pages 84 to 88. For each item, explain what you would look for and how you would test it."
+      },
+      {
+        "title": "Sketch a tight turn",
+        "body": "Draw the path of the front wheels and then the rear wheels. Try a longer wheelbase and see how the rear wheels cut farther inside the turn."
+      },
+      {
+        "title": "Move the load on paper",
+        "body": "Sketch one heavy crate on the deck. Move it towards the tailgate and then to one side. Predict which wheels gain or lose weight in each position."
+      }
+    ],
+    "faqHeading": "Saskatchewan Class 3 Knowledge Test Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the SGI Class 3 paper?",
+        "a": "SGI lists 10 questions on the Class 3 paper. Each of the four Tigertest practice tests has 10 questions too."
+      },
+      {
+        "q": "Which other papers do I need for a Class 3 licence?",
+        "a": "SGI also lists the Class 4 paper with 10 questions, Basic Class 5 with 20 and Sign with 30. This page covers the Class 3 truck paper only."
+      },
+      {
+        "q": "What kind of truck does Class 3 cover?",
+        "a": "A typical example is a non-farm single-unit truck with three axles. Towing, farm registration and the type of brakes can affect which licence or endorsements you need."
+      },
+      {
+        "q": "How do I book my knowledge exams?",
+        "a": "SGI says you can book and prepay through MySGI or call or visit a motor licence issuer. You can attempt a knowledge exam once per day."
+      },
+      {
+        "q": "How does Tigertest score the practice tests?",
+        "a": "You see how many questions you got right out of 10. SGI's exam chart gives the paper length without a pass mark, so Tigertest reports your score only."
+      },
+      {
+        "q": "Are these SGI exam questions?",
+        "a": "Tigertest writes original practice questions from SGI's published handbooks. SGI runs the official tests, including the separate trip inspection and road test."
+      }
+    ],
+    "ctaHeading": "Try a Class 3 Truck Question",
+    "ctaText": "Start for free with a topic set or a 10-question test. No account needed.",
+    "teachClass": "a Saskatchewan Class 3 driver training course",
+    "teachWhat": "truck topics"
+  }
+}

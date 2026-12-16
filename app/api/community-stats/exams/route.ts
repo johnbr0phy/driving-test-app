@@ -6,17 +6,17 @@
  */
 
 import { NextResponse } from "next/server";
+import { readExamStats } from "@/lib/server/mostMissed";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { COMMUNITY_DMV_KEY, COMMUNITY_MIN_QUESTIONS } from "@/lib/communityStats";
 
 export async function GET() {
   try {
-    const db = getAdminDb();
-    const snap = await db.collection("globalStats").doc("examWrongQuestions").get();
-    let available: string[] = Array.isArray(snap.data()?.available) ? snap.data()!.available : [];
+    const data = await readExamStats();
+    let available: string[] = Array.isArray(data?.available) ? data.available : [];
     // Before the cron's first run with exams, the DMV list alone decides.
-    if (!snap.exists) {
-      const dmv = await db.collection("globalStats").doc("wrongQuestions").get();
+    if (!data) {
+      const dmv = await getAdminDb().collection("globalStats").doc("wrongQuestions").get();
       const n = Array.isArray(dmv.data()?.questions) ? dmv.data()!.questions.length : 0;
       available = n >= COMMUNITY_MIN_QUESTIONS ? [COMMUNITY_DMV_KEY] : [];
     }

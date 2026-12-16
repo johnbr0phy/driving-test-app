@@ -95,11 +95,15 @@ function rebuild<T>(key: string, build: () => Promise<T>): Promise<Entry<T>> {
 export const REBUILD_LEASE_MS = 120_000;
 
 /** True when this caller may rebuild: no other rebuild claimed in the last REBUILD_LEASE_MS. */
-export async function claimRebuild(key: string, now = Date.now()): Promise<boolean> {
+export async function claimRebuild(key: string, now = Date.now(), staleAt?: number): Promise<boolean> {
   const ref = getAdminDb().collection(COLLECTION).doc(key);
   try {
     return await getAdminDb().runTransaction(async (tx) => {
-      const snap = await tx.get(ref);
+      // A different worker can finish between the stale response and this
+      // callback. Check the version without downloading the report again.
+      const [snap] = await tx.getAll(ref, { fieldMask: ['at', 'rebuildingAt'] });
+      const at = snap.get('at');
+      if (staleAt !== undefined && typeof at === 'number' && at > staleAt) return false;
       const claimed = snap.get('rebuildingAt');
       if (typeof claimed === 'number' && now - claimed < REBUILD_LEASE_MS) return false;
       tx.set(ref, { rebuildingAt: now }, { merge: true });
@@ -112,10 +116,10 @@ export async function claimRebuild(key: string, now = Date.now()): Promise<boole
   }
 }
 
-function revalidateLater<T>(key: string, build: () => Promise<T>): void {
+function revalidateLater<T>(key: string, staleAt: number, build: () => Promise<T>): void {
   const run = async () => {
     // Same instance: share the running job without touching Firestore.
-    if (!inFlight.has(key) && !(await claimRebuild(key))) return;
+    if (!inFlight.has(key) && !(await claimRebuild(key, Date.now(), staleAt))) return;
     await rebuild(key, build);
   };
   const safeRun = () => run().catch((error) => console.error(`[adminCache] ${key}: rebuild failed`, error));
@@ -149,7 +153,7 @@ export async function cachedAdminPayload<T>(opts: Options<T>): Promise<{ payload
       const age = now - entry.at;
       if (age < ttlMs) return { payload: entry.payload, cache: 'HIT', at: entry.at };
       if (age < staleMs) {
-        revalidateLater(key, build);
+        revalidateLater(key, entry.at, build);
         return { payload: entry.payload, cache: 'STALE', at: entry.at };
       }
     }

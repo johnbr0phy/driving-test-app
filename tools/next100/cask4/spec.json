@@ -1,0 +1,227 @@
+{
+  "id": "cask4",
+  "stateCode": "CASK4",
+  "idBase": 5188900,
+  "slug": "/saskatchewan-class-4",
+  "landingPath": "/saskatchewan-class-4-practice-test",
+  "bankFile": "data/saskatchewan-class-4-questions.json",
+  "sourcesDir": "tools/next100/cask4",
+  "name": "Saskatchewan Class 4 Practice Test",
+  "shortName": "Saskatchewan Class 4",
+  "examLabel": "SGI Class 4 knowledge paper",
+  "fullName": "Saskatchewan Class 4 knowledge paper for taxis, ambulances and small buses",
+  "questionIdPrefix": "CASK4-",
+  "icon": "car",
+  "testCount": 4,
+  "questionsPerTest": 10,
+  "passPct": null,
+  "blueprintComment": "SGI Professional Driver's Handbook 2026-27, pp. 5, 12-13, 89-92 and chapter 7, checked 2026-12-16. Class 4 paper only, 10 questions. Tigertest assigns 3 on passenger rules, 3 on taxi and ambulance driving, 2 on inspections and 2 on small buses. No official topic weights or pass mark confirmed.",
+  "categories": [
+    {
+      "key": "cask4Passengers",
+      "label": "Passenger Rules & Licence Limits",
+      "perTest": 3,
+      "segment": "PAS"
+    },
+    {
+      "key": "cask4Taxi",
+      "label": "Taxis & Ambulances",
+      "perTest": 3,
+      "segment": "TAX"
+    },
+    {
+      "key": "cask4Checks",
+      "label": "Passenger Vehicle Checks",
+      "perTest": 2,
+      "segment": "CHK"
+    },
+    {
+      "key": "cask4Buses",
+      "label": "Driving a Small Bus",
+      "perTest": 2,
+      "segment": "BUS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Passenger Rules & Licence Limits",
+      "categories": [
+        "cask4Passengers"
+      ]
+    },
+    {
+      "name": "Taxis & Ambulances",
+      "categories": [
+        "cask4Taxi"
+      ]
+    },
+    {
+      "name": "Passenger Vehicle Checks",
+      "categories": [
+        "cask4Checks"
+      ]
+    },
+    {
+      "name": "Driving a Small Bus",
+      "categories": [
+        "cask4Buses"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Saskatchewan Class 4 progress and revisit questions you miss",
+    "trainingSub": "Work through four sets on carrying passengers, driving taxis and ambulances, checking vehicles and handling small buses. Missed questions come back for more practice.",
+    "testsHeading": "Four Class 4 practice tests · 10 questions each",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Passenger Rules & Licence Limits.",
+      "Try Taxis & Ambulances or take a 10-question test.",
+      "Check your results to find the next topic to practise.",
+      "Go back to any passenger rules or bus turns you missed.",
+      "You've finished the Class 4 sets and tests. Check the other papers on SGI's list."
+    ],
+    "sourceLine": "Original questions based on SGI's 2026-27 handbooks for Saskatchewan drivers. This covers the Class 4 paper only."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 231,
+    "saturation": 83,
+    "lightness": 62,
+    "comment": "Saskatchewan Class 4 practice"
+  },
+  "mascot": "driving",
+  "catalog": {
+    "blurb": "Saskatchewan Class 4 knowledge paper for taxis, ambulances and small buses. Practise passenger rules, vehicle checks and bus turns.",
+    "org": "Saskatchewan Government Insurance (SGI) · Class 4",
+    "group": "Canada driving tests",
+    "aliases": "sgi class 4 saskatchewan class 4 taxi sgi class 4 ambulance sgi class 4 knowledge test",
+    "searchCases": [
+      [
+        "Saskatchewan Class 4 taxi",
+        "CA"
+      ],
+      [
+        "SGI Class 4 knowledge test",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a Saskatchewan Class 4 driver training course",
+  "facts": {
+    "answer": "SGI lists 10 questions on the Saskatchewan Class 4 knowledge paper. Class 4 applicants also take the Basic Class 5 and Sign papers. This practice focuses on driving taxis, ambulances and small buses.",
+    "rows": [
+      {
+        "label": "Class 4 paper",
+        "value": "10 questions"
+      },
+      {
+        "label": "Other knowledge papers",
+        "value": "Basic Class 5 and Sign"
+      },
+      {
+        "label": "Other assessments",
+        "value": "Vision test, trip inspection and road test"
+      },
+      {
+        "label": "Practice score",
+        "value": "Number correct out of 10"
+      }
+    ],
+    "basedOn": "SGI's Professional Driver's Handbook and exam paper chart, checked December 2026",
+    "source": {
+      "name": "SGI Professional Driver's Handbook, Examinations",
+      "url": "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Saskatchewan Class 4 Practice Test 2026 - SGI Passenger Vehicles",
+    "metaDescription": "Practise for SGI's Class 4 paper with four 10-question tests on taxis, ambulances and small buses. Review every answer and start free.",
+    "description": "Prepare for Saskatchewan's Class 4 knowledge paper with 40 original questions. Practise carrying passengers, making taxi pickups, driving around emergency traffic, checking equipment and turning a small bus.",
+    "keywords": "Saskatchewan Class 4 practice test, SGI Class 4 knowledge paper, Saskatchewan taxi driver questions, Class 4 ambulance driver, SGI small bus",
+    "currency": "CAD",
+    "subtitle": "Work through 40 original questions on carrying passengers in taxis, ambulances and small buses. Free to start, no account needed.",
+    "featureList": [
+      "40 original Class 4 questions",
+      "Four tests of 10 questions each",
+      "Four training sets for passenger vehicle drivers",
+      "A score out of 10 after each test",
+      "An explanation for each answer"
+    ],
+    "howTrain": "Choose a topic such as passenger restraints or bus turns. Read why the answer fits the situation, then try missed questions again when they come back.",
+    "howTest": "Each test has 10 questions, the length SGI lists for the Class 4 paper. Check your score and revisit any taxi, ambulance or bus situations that caught you out.",
+    "blueprintHeading": "Inside a Class 4 Practice Test",
+    "blueprintIntro": "SGI's handbooks describe what changes when you carry passengers, from where a taxi can stop to how a bus approaches a tight turn. Tigertest uses the mix below for each practice test. SGI's exam chart gives no counts by topic.",
+    "contentAreas": [
+      {
+        "name": "Passenger rules and licence limits",
+        "weight": "3 of 10"
+      },
+      {
+        "name": "Taxis and ambulances",
+        "weight": "3 of 10"
+      },
+      {
+        "name": "Passenger vehicle checks",
+        "weight": "2 of 10"
+      },
+      {
+        "name": "Driving a small bus",
+        "weight": "2 of 10"
+      }
+    ],
+    "studyHeading": "How to Study for the Class 4 Paper",
+    "studyTips": [
+      {
+        "title": "Count the passenger seats",
+        "body": "For a bus carrying passengers, check how many passenger seats it has. Count the seats even if most are empty."
+      },
+      {
+        "title": "Plan a taxi pickup",
+        "body": "Picture an active bus lane. Check who can drive in it, who can stop there and how an accessible taxi pickup affects the answer."
+      },
+      {
+        "title": "Check the passenger area",
+        "body": "Use pages 89 to 92 of the Professional Driver's Handbook. Walk through the checks for passenger seats, belts, exits and ventilation."
+      },
+      {
+        "title": "Practise turns from the driver's seat",
+        "body": "Sketch the front entrance door and the front left window of a small bus. For each turn, mark where you should see the curb before you start steering."
+      }
+    ],
+    "faqHeading": "Saskatchewan Class 4 Knowledge Test Questions",
+    "faqs": [
+      {
+        "q": "How long is the Class 4 knowledge paper?",
+        "a": "SGI lists 10 questions on the Class 4 paper. Each Tigertest practice test has 10 questions and shows your number correct."
+      },
+      {
+        "q": "Does this cover every Class 4 licence requirement?",
+        "a": "This practice covers the Class 4 paper. SGI also lists a 20-question Basic Class 5 paper, a 30-question Sign paper, a vision test, a trip inspection and a road test."
+      },
+      {
+        "q": "What buses can I drive with Class 4?",
+        "a": "SGI sets the limit for a regular bus carrying passengers at 24 passenger seats. Check which additional endorsements you need for vehicles with air brakes or for school buses."
+      },
+      {
+        "q": "Do all Saskatchewan taxi drivers need Class 4?",
+        "a": "SGI also lists a route for eligible experienced Class 5 drivers. Check SGI's licensing conditions and authorizations for the service you plan to drive."
+      },
+      {
+        "q": "Where do I book a knowledge exam?",
+        "a": "You can book and prepay through MySGI or call or visit a motor licence issuer. SGI limits knowledge exam attempts to once per day."
+      },
+      {
+        "q": "What score do the practice tests show?",
+        "a": "Tigertest shows your score out of 10 and explains each answer. SGI's chart lists the paper length without a pass mark."
+      },
+      {
+        "q": "Does SGI provide the practice questions?",
+        "a": "Tigertest writes original questions using the Saskatchewan Professional Driver's Handbook and Saskatchewan Driver's Handbook. SGI administers the official exams."
+      }
+    ],
+    "ctaHeading": "Try the Class 4 Practice Test",
+    "ctaText": "Start for free with 10 questions on driving passenger vehicles. No account needed.",
+    "teachClass": "a Saskatchewan Class 4 driver training course",
+    "teachWhat": "passenger vehicle topics"
+  }
+}

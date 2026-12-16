@@ -1,0 +1,228 @@
+{
+  "id": "cask1",
+  "stateCode": "CASK1",
+  "idBase": 7474600,
+  "slug": "/saskatchewan-class-1",
+  "landingPath": "/saskatchewan-class-1-practice-test",
+  "bankFile": "data/saskatchewan-class-1-questions.json",
+  "sourcesDir": "tools/next100/cask1",
+  "name": "Saskatchewan Class 1 Tractor-Trailer Practice Test",
+  "shortName": "Saskatchewan Class 1",
+  "examLabel": "SGI Class 1 Test",
+  "fullName": "Saskatchewan Class 1 tractor-trailer knowledge test",
+  "questionIdPrefix": "CASK1-",
+  "icon": "truck",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "blueprintComment": "SGI Examinations and Saskatchewan Professional Driver's Handbook 2026-27, pp 2 and 12-13, checked 2026-12-16. Class 1 Test only, 20 questions. Tigertest uses 5 inspection, 5 handling, 4 load and 6 coupling questions. SGI topic counts and pass threshold unverified. Raw practice scores.",
+  "categories": [
+    {
+      "key": "cask1Inspection",
+      "label": "Tractor and Trailer Checks",
+      "perTest": 5,
+      "segment": "INS"
+    },
+    {
+      "key": "cask1Driving",
+      "label": "Turns, Backing and Road Control",
+      "perTest": 5,
+      "segment": "DRV"
+    },
+    {
+      "key": "cask1Loads",
+      "label": "Load Distribution and Freight",
+      "perTest": 4,
+      "segment": "LOD"
+    },
+    {
+      "key": "cask1Coupling",
+      "label": "Coupling and Uncoupling",
+      "perTest": 6,
+      "segment": "CPL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Tractor and Trailer Checks",
+      "categories": [
+        "cask1Inspection"
+      ]
+    },
+    {
+      "name": "Turns, Backing and Road Control",
+      "categories": [
+        "cask1Driving"
+      ]
+    },
+    {
+      "name": "Load Distribution and Freight",
+      "categories": [
+        "cask1Loads"
+      ]
+    },
+    {
+      "name": "Coupling and Uncoupling",
+      "categories": [
+        "cask1Coupling"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Saskatchewan Class 1 progress and revisit missed questions",
+    "trainingSub": "Practise each part of driving a tractor-trailer, from checking the rig to backing it into a dock. Missed questions come back for another try.",
+    "testsHeading": "Four Class 1 practice tests with a score out of 20",
+    "heroSubs": [
+      "Start with Tractor and Trailer Checks, the first of four training sets.",
+      "Pick another set or try a 20-question test.",
+      "Check how you handle turns, loads and the fifth wheel.",
+      "Review the steps you missed before your next practice test.",
+      "You've completed all four sets and tests. Revisit any tricky manoeuvres."
+    ],
+    "sourceLine": "Original practice for the Class 1 paper based on SGI's Saskatchewan Professional Driver's Handbook. Other papers and practical tests are separate."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 321,
+    "saturation": 30,
+    "lightness": 48,
+    "comment": "Saskatchewan Class 1 practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Practise coupling, inspections, handling and freight for SGI's 20-question Saskatchewan Class 1 Test.",
+    "org": "Saskatchewan Government Insurance (SGI) · Class 1 Test",
+    "group": "Canada driving tests",
+    "aliases": "Saskatchewan Class 1 tractor trailer SGI Class 1 SK Class 1 semi truck Saskatchewan Class 1 knowledge paper",
+    "searchCases": [
+      [
+        "Saskatchewan Class 1",
+        "CA"
+      ],
+      [
+        "SGI Class 1",
+        "CA"
+      ],
+      [
+        "SK Class 1 tractor trailer",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a Saskatchewan Class 1 driver training program",
+  "facts": {
+    "answer": "SGI lists 20 questions on the Saskatchewan Class 1 Test. Applicants also write the Class 2, 3, 4, Basic Class 5 and Sign papers. Tigertest covers the Class 1 paper here and gives your score out of 20.",
+    "rows": [
+      {
+        "label": "Class 1 paper",
+        "value": "20 questions"
+      },
+      {
+        "label": "Practice",
+        "value": "4 tests and 4 training sets"
+      },
+      {
+        "label": "Practice score",
+        "value": "Correct answers out of 20"
+      },
+      {
+        "label": "SGI attempts",
+        "value": "One attempt per knowledge exam per day"
+      }
+    ],
+    "basedOn": "SGI's Examinations chart and the 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    "source": {
+      "name": "SGI Examinations",
+      "url": "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Saskatchewan Class 1 Practice Test 2026 - SGI Tractor-Trailer",
+    "metaDescription": "Practise the SGI Saskatchewan Class 1 paper with four 20-question tests on coupling, backing, loads and inspections. Get explanations and a raw score.",
+    "description": "Study for Saskatchewan's Class 1 tractor-trailer paper with 80 original questions. Work through the steps of coupling an air ride tractor, plan a tight turn and check how the load affects traction.",
+    "keywords": "Saskatchewan Class 1 practice test, SGI Class 1 tractor trailer knowledge test, SK Class 1 semi truck practice",
+    "currency": "CAD",
+    "subtitle": "Practise the SGI Class 1 paper with 80 tractor-trailer questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "80 original Saskatchewan Class 1 questions",
+      "Four practice tests of 20 questions each",
+      "Four training sets by topic",
+      "Backing, coupling and loading scenarios",
+      "Explanations and a score out of 20"
+    ],
+    "howTrain": "Follow a rig from the yard to the road. Start with the trip inspection, then work through turns, loads and coupling. Questions you miss come back in training.",
+    "howTest": "Each practice test has 20 questions, the length of SGI's Class 1 paper. Check your score and read the explanations for any steps you missed.",
+    "blueprintHeading": "What each Class 1 practice test covers",
+    "blueprintIntro": "Tigertest chose this mix from SGI's professional handbook. It gives the most room to coupling and uncoupling. We could not verify official question counts by topic.",
+    "contentAreas": [
+      {
+        "name": "Tractor and trailer checks",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Turns, backing and road control",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Load distribution and freight",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Coupling and uncoupling",
+        "weight": "6 of 20"
+      }
+    ],
+    "studyHeading": "How to study for the Class 1 paper",
+    "studyTips": [
+      {
+        "title": "Trace the trailer's path",
+        "body": "Sketch a tight turn. Mark where the tractor's front wheels travel, then draw the path of the trailer wheels. Check which curb or lane line needs extra space."
+      },
+      {
+        "title": "Separate the two suspensions",
+        "body": "Write down each stop in the air ride coupling and uncoupling procedures. At each stop, identify which air bags change height and what supports the trailer."
+      },
+      {
+        "title": "Read the weight on each axle",
+        "body": "Compare the load on each axle with the total weight. Picture how moving freight toward the rear changes traction at the tractor."
+      },
+      {
+        "title": "Review the whole connection",
+        "body": "Use the inspection chapter to follow the connection from the tractor frame to the trailer kingpin. Compare the checks before coupling with the checks after the jaws close."
+      }
+    ],
+    "faqHeading": "Saskatchewan Class 1 test questions",
+    "faqs": [
+      {
+        "q": "How many questions are on SGI's Class 1 Test?",
+        "a": "The Class 1 paper has 20 questions. SGI lists five additional knowledge papers for Class 1 applicants, covering Classes 2, 3 and 4, Basic Class 5 and signs."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "We could not verify a numeric pass mark for this paper in SGI's published exam chart or handbook. Your practice result shows how many answers you got right out of 20."
+      },
+      {
+        "q": "Does this include the air brake endorsement?",
+        "a": "SGI lists the Air Brake Test separately. This practice covers Class 1 tasks such as checking the trailer's brake response. An air brake endorsement also has its own practical demonstration."
+      },
+      {
+        "q": "What else does SGI require for Class 1?",
+        "a": "SGI lists medical and vision requirements, Mandatory Entry-Level Training, a trip inspection and a road test. You'll also demonstrate how to couple and uncouple a trailer."
+      },
+      {
+        "q": "Where can I book a knowledge exam?",
+        "a": "SGI offers booking and prepayment through MySGI. You can also call or visit a motor licence issuer. SGI limits attempts on a knowledge exam to once per day."
+      },
+      {
+        "q": "Are these SGI exam questions?",
+        "a": "Tigertest writes original questions from SGI's published guidance. Use them alongside the Saskatchewan Professional Driver's Handbook, especially the Class 1 inspection and tractor-trailer chapters."
+      }
+    ],
+    "ctaHeading": "Practise the Class 1 trip inspection",
+    "ctaText": "Start for free with tractor and trailer checks, then try a 20-question test.",
+    "teachClass": "a Saskatchewan Class 1 driver training class",
+    "teachWhat": "tractor-trailer skills"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/cask1"
+}

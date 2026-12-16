@@ -1,0 +1,212 @@
+{
+  "id": "mnschoolmgr",
+  "stateCode": "MNSCHOOLMGR",
+  "idBase": 1089600,
+  "slug": "/minnesota-school-manager",
+  "landingPath": "/minnesota-school-manager-practice-test",
+  "bankFile": "data/minnesota-school-manager-questions.json",
+  "sourcesDir": "tools/next100/mnschoolmgr",
+  "name": "Minnesota School Manager Practice Test",
+  "shortName": "Minnesota School Manager",
+  "examLabel": "Minnesota School Manager exam",
+  "fullName": "Minnesota Board of Cosmetology School Manager licensing exam",
+  "questionIdPrefix": "MNSCHOOLMGR-",
+  "icon": "graduation",
+  "passPct": 75,
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "blueprintComment": "PSI Minnesota Board of Cosmetology bulletin effective December 15, 2026, pages 3 and 33. The 15%, 55% and 30% areas round to 5, 16 and 9 questions, giving the first area the tied remainder. The 16 school operations questions cover curricula (9) and administration (7). Practice omits the five experimental items.",
+  "categories": [
+    {
+      "key": "mnschoolmgrLicensing",
+      "label": "Definitions and Licensing",
+      "perTest": 5,
+      "segment": "LIC"
+    },
+    {
+      "key": "mnschoolmgrCurricula",
+      "label": "School Curricula and Credit",
+      "perTest": 9,
+      "segment": "CUR"
+    },
+    {
+      "key": "mnschoolmgrAdministration",
+      "label": "Enrollment and Student Records",
+      "perTest": 7,
+      "segment": "ADM"
+    },
+    {
+      "key": "mnschoolmgrOperations",
+      "label": "Inspections, Staffing and Clinics",
+      "perTest": 9,
+      "segment": "OPS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Definitions and Licensing",
+      "categories": [
+        "mnschoolmgrLicensing"
+      ]
+    },
+    {
+      "name": "School Curricula and Credit",
+      "categories": [
+        "mnschoolmgrCurricula"
+      ]
+    },
+    {
+      "name": "Enrollment and Student Records",
+      "categories": [
+        "mnschoolmgrAdministration"
+      ]
+    },
+    {
+      "name": "Inspections, Staffing and Clinics",
+      "categories": [
+        "mnschoolmgrOperations"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Minnesota School Manager progress and return to missed questions",
+    "trainingSub": "Practice decisions about training hours, transfers, recordkeeping and clinic supervision. Missed questions return for another try.",
+    "testsHeading": "Four practice tests with 30 scored questions each and a 75% pass mark",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Definitions and Licensing.",
+      "Compare the training hours for each course.",
+      "Use your results to find the student record rules you need to revisit.",
+      "Review missed questions on staffing and clinic supervision.",
+      "All eight steps are complete. You can return to any training set."
+    ],
+    "sourceLine": "Original questions based on PSI's School Manager outline, Minnesota Statutes chapter 155A and Minnesota Rules chapters 2105 and 2110."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 71,
+    "saturation": 10,
+    "lightness": 38,
+    "comment": "Minnesota School Manager practice"
+  },
+  "mascot": "cosmetology",
+  "catalog": {
+    "blurb": "Minnesota School Manager practice for cosmetology schools covering curricula, student credits, instructors and clinics.",
+    "org": "Minnesota Board of Cosmetology · PSI School Manager exam",
+    "group": "Workplace & job certifications",
+    "aliases": "MN school manager license Minnesota cosmetology school manager exam",
+    "searchCases": [
+      [
+        "minnesota school manager",
+        "US"
+      ],
+      [
+        "mn school manager license",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "Minnesota's School Manager exam tests the laws and rules for managing a cosmetology school. PSI allows one hour for 35 questions. Thirty count toward the score and five are experimental. The pass mark is 75%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 scored and 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 33",
+    "source": {
+      "name": "PSI Minnesota Board of Cosmetology Candidate Information Bulletin",
+      "url": "https://test-takers.psiexams.com/api/content/bulletin/6202"
+    }
+  },
+  "landing": {
+    "title": "Free Minnesota School Manager Practice Test 2026 - Cosmetology",
+    "metaDescription": "Prepare for Minnesota's cosmetology School Manager exam with 120 original questions about course hours, transfers, instructors and school clinics.",
+    "description": "Study Minnesota cosmetology school rules with 120 original questions. Practice assigning credit for earlier training, checking student files, planning instructor coverage and deciding when students may serve clients.",
+    "keywords": "Minnesota school manager practice test, MN cosmetology school manager license, PSI school manager exam, Minnesota cosmetology school rules, Minnesota school manager exam prep",
+    "currency": "USD",
+    "subtitle": "Study the rules for running a Minnesota cosmetology school with 120 original questions. Free to start, no account needed.",
+    "featureList": [
+      "120 original Minnesota School Manager questions",
+      "Four topic training sets",
+      "Four tests of 30 scored questions",
+      "75% pass mark",
+      "An explanation for each answer"
+    ],
+    "howTrain": "Start with licensing, then compare the four training programs. Practice reviewing transfer files and attendance records before you tackle the staffing and clinic rules.",
+    "howTest": "Each test has 30 questions and you need at least 23 correct to reach the 75% mark. All practice questions count. The five unscored questions on the PSI exam are omitted.",
+    "blueprintHeading": "What the School Manager Exam Covers",
+    "blueprintIntro": "PSI assigns 55% to school operations, including curricula, enrollment and student records. Each practice test uses five questions on licensing, 16 on school operations and nine on facilities, staffing, inspections and clinics. The published weights below are rounded to whole questions for practice.",
+    "contentAreas": [
+      {
+        "name": "Definitions and Licensing",
+        "weight": "15%"
+      },
+      {
+        "name": "School Operational Requirements",
+        "weight": "55%"
+      },
+      {
+        "name": "Operational Requirements",
+        "weight": "30%"
+      }
+    ],
+    "studyHeading": "How to Study Cosmetology School Rules",
+    "studyTips": [
+      {
+        "title": "Build a course chart",
+        "body": "Give each program its own row. Separate total hours from preclinical hours and required exercises so you can see when a student can begin clinic work."
+      },
+      {
+        "title": "Check which license the student holds",
+        "body": "For a student seeking a second license, write down the current field and the intended field. Reversing the two can change how much credit the school may award."
+      },
+      {
+        "title": "Trace a student's records",
+        "body": "Follow one file from enrollment through graduation. Mark who confirms daily hours, who signs the monthly report and who must sign a correction."
+      },
+      {
+        "title": "Check the teaching schedule",
+        "body": "Count students on site and those attending live online. Work out the instructor coverage and check when a substitute can count toward it."
+      }
+    ],
+    "faqHeading": "Minnesota School Manager Exam Questions",
+    "faqs": [
+      {
+        "q": "Who takes this exam?",
+        "a": "It is for people seeking a Minnesota cosmetology school manager license. Applicants must already hold an active Minnesota cosmetology salon manager license."
+      },
+      {
+        "q": "How long is the School Manager exam?",
+        "a": "PSI allows 60 minutes for 35 questions, including five unscored experimental items. Each Tigertest practice test covers the 30 scored questions and leaves out the experimental items."
+      },
+      {
+        "q": "How many answers do I need to get right?",
+        "a": "The pass mark is 75%. On a 30-question practice test, 22 correct falls below that mark and 23 correct clears it."
+      },
+      {
+        "q": "Why are there four training sets for three exam areas?",
+        "a": "The largest area covers both course requirements and school administration. You can study those separately. Each test includes nine questions on curricula and credit and seven on enrollment, records and related duties."
+      },
+      {
+        "q": "What should I read before the exam?",
+        "a": "Start with the School Manager outline on page 33 of the PSI bulletin. Minnesota Rules chapter 2110 covers cosmetology schools. Use chapter 2105 for practice scope and instructor renewal, and Minnesota Statutes chapter 155A for definitions and school requirements."
+      },
+      {
+        "q": "Where do the practice questions come from?",
+        "a": "Tigertest writes original questions from Minnesota law and the published exam outline. Each explanation helps you check which rule applies."
+      }
+    ],
+    "ctaHeading": "Start With School Licensing",
+    "ctaText": "Try the first training set for free, then test yourself on 30 school management decisions."
+  }
+}

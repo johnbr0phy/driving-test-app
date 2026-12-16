@@ -4056,7 +4056,8 @@
         "foundation licence"
       ],
       "trends": 0,
-      "trendsTerm": "amateur radio foundation licence"
+      "trendsTerm": "amateur radio foundation licence",
+      "notDuplicate": "The UK RSGB Foundation licence tests amateur radio operation under Ofcom. UK theory covers driving and auham covers Australian licensing."
     },
     {
       "id": "ukdrone",
@@ -6797,6 +6798,55 @@
         "pcnsa"
       ],
       "note": "Added 2026-12-12 (John: top 10 of list 2). Replaces PCNSE (retired Jul 31 2025); PCNSA-style searches land here."
+    },
+    {
+      "id": "fdnys60",
+      "name": "FDNY S-60 Watchperson at Construction Site (Citywide)",
+      "owner": "Fire Department of the City of New York",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fdnyf01",
+        "fdnyf03"
+      ],
+      "sells": 1.0,
+      "search": [
+        "fdny s60",
+        "fdny s-60"
+      ]
+    },
+    {
+      "id": "fdnyp15",
+      "name": "FDNY P-15 Motor Fuel-Dispensing Service Station",
+      "owner": "Fire Department of the City of New York",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fdnyf01",
+        "fdnyf03"
+      ],
+      "sells": 1.0,
+      "search": [
+        "fdny p15",
+        "fdny p-15"
+      ]
+    },
+    {
+      "id": "auqldhv",
+      "name": "Queensland heavy vehicle road rules test",
+      "owner": "Queensland Department of Transport and Main Roads",
+      "region": "AU",
+      "engine": "v1",
+      "siblings": [
+        "auhr",
+        "auqld"
+      ],
+      "sells": 1.0,
+      "search": [
+        "queensland heavy vehicle",
+        "qld heavy vehicle test"
+      ],
+      "notDuplicate": "This shared Queensland paper covers all five heavy vehicle classes. The NSW HR test follows a separate state handbook. Queensland class C covers learner cars."
     },
     {
       "id": "mnsalonmgr",

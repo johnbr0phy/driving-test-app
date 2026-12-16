@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cask4Passengers: "Passenger Rules & Licence Limits",
+    cask4Taxi: "Taxis & Ambulances",
+    cask4Checks: "Passenger Vehicle Checks",
+    cask4Buses: "Driving a Small Bus",
     cask3Limits: "Truck Classes, Weights & Dimensions",
     cask3Checks: "Single-Unit Truck Inspections",
     cask3Driving: "Turns, Backing & Braking",

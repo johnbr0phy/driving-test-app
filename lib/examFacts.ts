@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  camccqe: {
+    answer:
+      "The Medical Council of Canada Qualifying Examination (MCCQE) has 230 multiple-choice questions. Each of the two 115-question sections lasts 160 minutes. The current pass score is 439 on a scale from 300 to 600.",
+    rows: [
+      { label: "Exam provider", value: "Medical Council of Canada" },
+      { label: "Questions", value: "230 in two sections of 115" },
+      { label: "Time", value: "160 minutes per section" },
+      { label: "Break", value: "Optional 45 minutes between sections" },
+      { label: "Pass score", value: "439 on the 300 to 600 scale" },
+    ],
+    basedOn: "the Medical Council of Canada examination blueprint, exam day guidance and scoring information, checked December 2026",
+    source: { name: "Medical Council of Canada MCCQE overview", url: "https://mcc.ca/examinations-assessments/mccqe/" },
+  },
   patentbar: {
     answer:
       "The USPTO registration examination has 100 questions in two three-hour sessions. You need 63 correct answers out of 90 scored questions to pass. Ten unmarked questions do not count.",

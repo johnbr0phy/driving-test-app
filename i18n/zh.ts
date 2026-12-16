@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    camccqePrv: "Health Promotion and Illness Prevention",
+    camccqeAcu: "Acute Care",
+    camccqeChr: "Chronic Care",
+    camccqePsy: "Psychosocial Aspects",
     patentbarPri: "Applicant Rights, Ownership and Priority",
     patentbarFil: "Filing Requirements and Publication",
     patentbarPro: "Prosecution and Replies",

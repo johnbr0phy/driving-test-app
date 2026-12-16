@@ -242,6 +242,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mnschoolmgrLicensing: "Definitions and Licensing",
+    mnschoolmgrCurricula: "School Curricula and Credit",
+    mnschoolmgrAdministration: "Enrollment and Student Records",
+    mnschoolmgrOperations: "Inspections, Staffing and Clinics",
     aumotoqldLicences: "Rider licences and equipment",
     aumotoqldRules: "Filtering and road rules",
     aumotoqldHazards: "Spotting hazards and managing risk",

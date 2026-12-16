@@ -132,6 +132,7 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  mnschoolmgr: "US",
   aumotoqld: "AU",
   mnsalonmgr: "US",
   huhajo: "HU",
@@ -352,6 +353,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "mnschoolmgr",
   "mnsalonmgr",
   "huhajo",
   "ieelect2",

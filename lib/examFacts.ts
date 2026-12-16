@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  mnschoolmgr: {
+    answer:
+      "Minnesota's School Manager exam tests the laws and rules for managing a cosmetology school. PSI allows one hour for 35 questions. Thirty count toward the score and five are experimental. The pass mark is 75%.",
+    rows: [
+      { label: "Questions", value: "30 scored and 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "the PSI Minnesota Board of Cosmetology Candidate Information Bulletin, effective December 15, 2026, pages 3 and 33",
+    source: { name: "PSI Minnesota Board of Cosmetology Candidate Information Bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/6202" },
+  },
   aumotoqld: {
     answer:
       "Queensland's class RE or R motorcycle knowledge test has 30 multiple-choice questions. You need at least 27 correct. If you already hold a Queensland RE licence and are upgrading to R, you do not need this knowledge test.",

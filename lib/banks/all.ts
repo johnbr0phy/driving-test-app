@@ -595,3 +595,4 @@ import "./ieelect2";
 import "./huhajo";
 import "./mnsalonmgr";
 import "./aumotoqld";
+import "./mnschoolmgr";

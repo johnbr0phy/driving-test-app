@@ -1,0 +1,293 @@
+{
+  "id": "huhajo",
+  "stateCode": "HUHAJO",
+  "idBase": 4513000,
+  "questionIdPrefix": "HUHAJO-",
+  "slug": "/hajozasi-szabalyzat",
+  "landingPath": "/hu/hajozasi-szabalyzat-teszt",
+  "bankFile": "data/huhajo-questions.json",
+  "sourcesDir": "tools/next100/huhajo",
+  "name": "Hajózási szabályzat teszt",
+  "shortName": "Hajózási szabályzat",
+  "examLabel": "Hajózási szabályzat (belvízi kedvtelési célú)",
+  "fullName": "A belvízi kedvtelési célú kishajó-vezetői vizsga közös Hajózási szabályzat tárgya",
+  "icon": "sailboat",
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "passPct": 75,
+  "language": "hu",
+  "locale": "hu-HU",
+  "review": "model",
+  "english": {
+    "name": "Hungary Inland Skipper Rules Test (Hajózási szabályzat)",
+    "shortName": "Hungarian skipper rules",
+    "fullName": "Hungary inland recreational skipper exam, shared navigation rules paper (Hajózási szabályzat), in Hungarian"
+  },
+  "blueprintComment": "KAV's inland recreational Hajózási szabályzat subject, checked 2026-12-16. Under KAV rules 3/2024 effective 2024-02-03 and the current subject page, 20 single-answer items in 20 minutes, up to one minute per question, 15 correct to pass. Five per topic is Tigertest's own distribution across Decree 57/2011, Annex 1. Separate motorboat and sailing knowledge and practical exams are excluded.",
+  "categories": [
+    {
+      "key": "huhajoJel",
+      "label": "Hajójelzések és hangjelek",
+      "english": "Vessel Signals and Sounds",
+      "segment": "JEL",
+      "perTest": 5
+    },
+    {
+      "key": "huhajoUtv",
+      "label": "Kitérés és előzés",
+      "english": "Giving Way and Overtaking",
+      "segment": "UTV",
+      "perTest": 5
+    },
+    {
+      "key": "huhajoMut",
+      "label": "Hajóút és műtárgyak",
+      "english": "Fairways, Bridges and Locks",
+      "segment": "MUT",
+      "perTest": 5
+    },
+    {
+      "key": "huhajoBiz",
+      "label": "Biztonság a fedélzeten",
+      "english": "Safety on Board",
+      "segment": "BIZ",
+      "perTest": 5
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Hajójelzések és hangjelek",
+      "categories": [
+        "huhajoJel"
+      ]
+    },
+    {
+      "name": "Kitérés és előzés",
+      "categories": [
+        "huhajoUtv"
+      ]
+    },
+    {
+      "name": "Hajóút és műtárgyak",
+      "categories": [
+        "huhajoMut"
+      ]
+    },
+    {
+      "name": "Biztonság a fedélzeten",
+      "categories": [
+        "huhajoBiz"
+      ]
+    }
+  ],
+  "region": "HU",
+  "nonDriving": true,
+  "theme": {
+    "hue": 240,
+    "saturation": 10,
+    "lightness": 49,
+    "comment": "Hungarian inland navigation rules, slate blue"
+  },
+  "mascot": "boating",
+  "copy": {
+    "guestPrompt": "hogy elmentsd az eredményeidet, és újra gyakorolhasd a hibás válaszaidat",
+    "trainingHeading": "Gyakorlás témánként",
+    "trainingSub": "Ismerd fel a hajók jelzéseit, és döntsd el, kinek kell kitérnie. A magyarázatot rögtön látod. A rontott kérdéseket újra megkapod.",
+    "testsHeading": "Próbavizsgák · 20 kérdés",
+    "heroSubs": [
+      "Négy témakör és négy próbavizsga vár rád. Kezdd a Hajójelzések és hangjelek témakörrel.",
+      "Nézd át a jelzéseket, majd próbáld ki az első tesztet.",
+      "Nézd meg, melyik témakörben hibáztál, és gyakorold újra.",
+      "Térj vissza a rontott kérdésekhez, majd tölts ki egy újabb tesztet.",
+      "Mind a négy témakört és a négy próbavizsgát teljesítetted."
+    ],
+    "sourceLine": "A Tigertest saját kérdései a belvízi Hajózási Szabályzat alapján. A hajófajtánkénti vizsgákra külön kell készülni.",
+    "weightLabel": "{n} kérdés a {total} közül"
+  },
+  "catalog": {
+    "blurb": "Practise Hajózási szabályzat, the shared theory paper for Hungarian inland recreational motorboat and sailing licences. Choose who gives way, recognise vessel signals and read channel markers.",
+    "org": "KAV · Hungarian inland navigation rules paper",
+    "group": "Hungary licences and professional exams",
+    "aliases": "huhajo hajóvezetői vizsga hajovezetoi vizsga kishajó vizsga kishajo vizsga hajós teszt hajos teszt hajózási szabályzat teszt hajozasi szabalyzat belvízi hajóvezetői vizsga hajóvezetői teszt hajózási szabályzat practice hajózási szabályzat test",
+    "searchCases": [
+      [
+        "hajóvezetői vizsga",
+        "HU"
+      ],
+      [
+        "kishajó vizsga",
+        "HU"
+      ],
+      [
+        "hajós teszt",
+        "HU"
+      ],
+      [
+        "hajózási szabályzat",
+        "HU"
+      ],
+      [
+        "hajózási szabályzat test",
+        "US"
+      ]
+    ],
+    "related": [
+      "huhorgasz",
+      "hukresz",
+      "huelsoseg"
+    ]
+  },
+  "shareCard": {
+    "title": "Hungarian Inland Navigation Rules",
+    "description": "Practise vessel lights, sound signals and passing rules for the Hajózási szabályzat paper in Hungarian."
+  },
+  "facts": {
+    "answer": "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",
+    "rows": [
+      {
+        "label": "Exam centre",
+        "value": "KAV, Hungary"
+      },
+      {
+        "label": "Format",
+        "value": "20 multiple-choice questions, one correct answer each"
+      },
+      {
+        "label": "Time",
+        "value": "Up to 20 minutes, one minute per question"
+      },
+      {
+        "label": "Pass mark",
+        "value": "15 of 20 (75%)"
+      },
+      {
+        "label": "Tigertest",
+        "value": "Four 20-question practice tests in Hungarian on the common rules paper"
+      }
+    ],
+    "basedOn": "KAV inland recreational exam outline and the navigation code in Annex 1 to Decree 57/2011, checked 16 December 2026",
+    "source": {
+      "name": "KAV inland recreational exam requirements (in Hungarian)",
+      "url": "https://vizsgakozpont.hu/hajozas/belvizi-kedvtelesi-celu-vizsgatematika-es-kerdesbank"
+    }
+  },
+  "landing": {
+    "metaTitle": "Hajózási szabályzat teszt 2026 | Belvízi hajóvezetői vizsga",
+    "metaDescription": "Gyakorolj a belvízi kishajó-vezetői vizsga közös tárgyára. Négy 20 kérdéses próbavizsga vár rád hajójelzésekkel, kitérési szabályokkal és magyarázatokkal.",
+    "keywords": "hajózási szabályzat teszt, belvízi hajóvezetői vizsga, hajós teszt, kishajó vizsga, hajózási szabályzat gyakorlás",
+    "breadcrumb": {
+      "home": "Főoldal",
+      "allTests": "Összes teszt",
+      "current": "Hajózási szabályzat"
+    },
+    "h1": "Hajózási szabályzat teszt 2026",
+    "subtitle": "80 saját kérdéssel gyakorolhatod a belvízi motoros és vitorlás kishajó-vezetők közös vizsgatárgyát. Ingyen kezdhetsz, regisztráció nélkül.",
+    "facts": {
+      "h2": "Mi kell a sikeres vizsgához ebből a tárgyból?",
+      "answer": "A Hajózási szabályzat vizsgán a 20 kérdésből legalább 15-re kell helyesen válaszolnod. Kérdésenként egy helyes választ jelölhetsz meg. Egy válaszra legfeljebb egy perced van, és segédeszközt nem használhatsz.",
+      "tigertest": "A négy próbavizsga csak a közös szabályokat kéri számon. A jelzéseket szöveggel írjuk le. Az első két témakört és az első két próbavizsgát ingyen használhatod. A másik két témakört és két próbavizsgát a Premium nyitja meg.",
+      "rows": [
+        {
+          "label": "Vizsgaközpont",
+          "value": "KAV"
+        },
+        {
+          "label": "Kérdések",
+          "value": "20 feleletválasztós kérdés"
+        },
+        {
+          "label": "Időkeret",
+          "value": "Legfeljebb 20 perc"
+        },
+        {
+          "label": "Ponthatár",
+          "value": "15 pont a 20-ból (75%)"
+        },
+        {
+          "label": "Jelentkezés",
+          "value": "A KAV e-Hivatal felületén"
+        }
+      ],
+      "footnote": "A KAV vizsgatematikája és az 57/2011. (XI. 22.) NFM rendelet 1. melléklete alapján, 2026. december 16-án ellenőrizve. A Tigertest a KAV-tól független gyakorlófelület.",
+      "source": {
+        "name": "A KAV belvízi vizsgatematikája",
+        "url": "https://vizsgakozpont.hu/hajozas/belvizi-kedvtelesi-celu-vizsgatematika-es-kerdesbank"
+      }
+    },
+    "howItWorks": {
+      "h2": "Így gyakorolhatsz",
+      "cards": [
+        {
+          "h3": "Tanulj témánként",
+          "p": "Ha összekevered a fényeket vagy a hangjeleket, válaszd az első témakört. Minden válasz után elolvashatod a magyarázatot, és a rontott kérdések visszatérnek."
+        },
+        {
+          "h3": "Próbáld ki vegyesen",
+          "p": "Mindegyik próbavizsgán 20 kérdést kapsz a négy témakörből. A végén nézd át, melyik szabályt alkalmaztad rosszul."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Mit gyakorolhatsz a teszteken?",
+      "p": "A Tigertest próbavizsgáin mindegyik témakörből öt kérdést kapsz. A KAV a közös tárgyon belül nem közöl témánkénti kérdésszámot.",
+      "items": [
+        "Hajójelzések és hangjelek, nappali jelzőtestek és éjszakai fények",
+        "Kitérés és előzés folyón és tavon, védőtávolságok",
+        "A hajóút jelei, hidak, zsilipek és veszteglőhelyek",
+        "Fedélzeti biztonság, terhelés, vontatás és viharjelzés"
+      ]
+    },
+    "howToPass": {
+      "h2": "Hogyan készülj a közös vizsgatárgyra?",
+      "steps": [
+        {
+          "h3": "1. Rajzold le a találkozást",
+          "p": "Jelöld be, merre halad a két hajó. Aztán nézd meg, milyen hajtást használnak, és melyik oldalról érkeznek."
+        },
+        {
+          "h3": "2. Különítsd el a jelzéseket",
+          "p": "A fények színe mellett jegyezd meg az elrendezésüket is. A zsilipnél például az is számít, hogy a két fény egymás mellett vagy egymás felett világít."
+        },
+        {
+          "h3": "3. Figyelj a vízterületre",
+          "p": "Egyes tavakon külön szabályok érvényesek. Ha elrontasz egy távolságot, írd mellé a helyszínt és a hajó típusát is."
+        },
+        {
+          "h3": "4. Mérd az időt",
+          "p": "Gyakorláskor figyeld meg, melyik kérdésen gondolkodsz egy percnél tovább. A vizsga előtt térj vissza ezekhez a helyzetekhez."
+        }
+      ]
+    },
+    "faqTitle": "Gyakori kérdések a hajóvezetői vizsgáról",
+    "faqs": [
+      {
+        "q": "Elég a Hajózási szabályzat vizsga a képesítéshez?",
+        "a": "A közös vizsgatárgyon kívül a választott hajófajtából hajózási ismeretek vizsgát és gyakorlati vizsgát is kell tenned. A kombinált képesítéshez mindkét hajófajtából teljesítened kell ezeket."
+      },
+      {
+        "q": "Újra vizsgáznom kell a szabályzatból, ha már van belvízi képesítésem?",
+        "a": "Ha már van belvízi kedvtelési célú kisgéphajó-vezetői vagy vitorlás kishajó-vezetői képesítésed, a másik megszerzésekor mentesülsz a közös tárgy alól."
+      },
+      {
+        "q": "Hány éves kortól jelentkezhetek vizsgára?",
+        "a": "Az elméleti vizsgához be kell töltened a 17. életévedet, a gyakorlatihoz a 18. életévedet. A KAV további feltételeket is előír, köztük a jóváhagyott képzés igazolását."
+      },
+      {
+        "q": "Hol lehet jelentkezni a belvízi kedvtelési vizsgára?",
+        "a": "A KAV e-Hivatal felületén jelentkezhetsz. A szükséges mellékleteket a kiválasztott képesítés leírásánál találod."
+      },
+      {
+        "q": "Hány hibát enged a közös elméleti vizsga?",
+        "a": "Legfeljebb ötöt. A 20 kérdés mindegyike egy pontot ér, és 15 ponttól sikeres a vizsga. A hajófajtához tartozó ismereti vizsgát külön értékelik."
+      },
+      {
+        "q": "Honnan származnak a gyakorlókérdések?",
+        "a": "A Tigertest saját kérdéseit a Hajózási Szabályzat belvízi rendelkezései alapján írtuk. A hivatalos vizsgán más megfogalmazásokkal is találkozhatsz."
+      }
+    ],
+    "finalCta": {
+      "h2": "Gyakorold a hajójelzéseket",
+      "p": "Kezdd az első témakörrel, majd próbáld ki a 20 kérdéses tesztet. Ingyen kezdhetsz, regisztráció nélkül."
+    }
+  }
+}

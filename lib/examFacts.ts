@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  huhajo: {
+    answer:
+      "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",
+    rows: [
+      { label: "Exam centre", value: "KAV, Hungary" },
+      { label: "Format", value: "20 multiple-choice questions, one correct answer each" },
+      { label: "Time", value: "Up to 20 minutes, one minute per question" },
+      { label: "Pass mark", value: "15 of 20 (75%)" },
+      { label: "Tigertest", value: "Four 20-question practice tests in Hungarian on the common rules paper" },
+    ],
+    basedOn: "KAV inland recreational exam outline and the navigation code in Annex 1 to Decree 57/2011, checked 16 December 2026",
+    source: { name: "KAV inland recreational exam requirements (in Hungarian)", url: "https://vizsgakozpont.hu/hajozas/belvizi-kedvtelesi-celu-vizsgatematika-es-kerdesbank" },
+  },
   ieelect2: {
     answer:
       "The SOLAS electrical apprenticeship brochure lists 22 weeks in a training centre for Phase 2. Apprentices study electrical science, installation, motor control, alternative energy, communications and team leadership. Assessments include theory exams, practical work and skills demonstrations. The SOLAS pass grade is 50%.",

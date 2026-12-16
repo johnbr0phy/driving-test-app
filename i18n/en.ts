@@ -242,6 +242,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    huhajoJel: "Vessel Signals and Sounds",
+    huhajoUtv: "Giving Way and Overtaking",
+    huhajoMut: "Fairways, Bridges and Locks",
+    huhajoBiz: "Safety on Board",
     iee2Science: "Electrical Science",
     iee2Safety: "Safe Isolation & Site Supplies",
     iee2Install: "Protection, Testing & Certification",

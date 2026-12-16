@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyf60: {
+    answer:
+      "The FDNY F-60 Certificate of Fitness covers fire guards who watch torch operations at New York City construction sites, on roofs and in buildings where the operator holds a citywide permit. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "38 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Exam site", value: "FDNY Headquarters, 9 MetroTech Center, Brooklyn" },
+    ],
+    basedOn: "the FDNY F-60 Notice of Exam and Study Material, revised January 2026 and checked December 2026",
+    source: { name: "FDNY F-60 Fire Guard for Torch Operations Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f60-noe-study-materials.pdf" },
+  },
   fdnya35: {
     answer:
       "The FDNY A-35 exam has 20 multiple-choice questions on a touchscreen. You have 30 minutes and need at least 14 correct answers to pass. The certificate covers supervision of air compressors throughout New York City.",

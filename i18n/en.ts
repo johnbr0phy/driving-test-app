@@ -242,6 +242,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyf60Permits: "Permits & Pre-Work Checks",
+    fdnyf60Hazards: "Hot Work Hazards",
+    fdnyf60Watch: "Fire Watch Duties",
+    fdnyf60Response: "Emergency Response & Equipment",
     fdnya35Operations: "Permits & Compressor Operation",
     fdnya35Controls: "Valves, Controls & Cooling",
     fdnya35Maintenance: "Inspection & Maintenance",

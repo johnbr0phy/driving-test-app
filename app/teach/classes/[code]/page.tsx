@@ -13,6 +13,7 @@ import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import type { TeachCopy } from "@/components/teach/teachCopy";
 import { classLink, teachFetch } from "@/lib/teachClient";
 import { normalizeClassCode, type ClassReport, type ClassStudentRow } from "@/lib/classes";
+import { studyLanguages } from "@/lib/v2/studyTranslations";
 import { ClassShare } from "@/components/teach/ClassShare";
 import { ClassQuestions } from "@/components/teach/ClassQuestions";
 import { StudentDetail } from "@/components/teach/StudentDetail";
@@ -97,7 +98,9 @@ export default function ClassPage() {
               <ClassDetailsForm
                 user={user}
                 code={code}
-                details={{ name: report.name, teacherName: report.teacherName, school: report.school }}
+                details={{ name: report.name, teacherName: report.teacherName, school: report.school,
+                  ...(studyLanguages(report.examId).includes("es") ? { guidedSpanish: !!report.guidedSpanish } : {}),
+                }}
                 onSaved={(d) => { setReport({ ...report, ...d }); setEditing(false); }}
                 onCancel={() => setEditing(false)}
               />
@@ -112,6 +115,9 @@ export default function ClassPage() {
             <p className="text-sm text-gray-600 dark:text-gray-300">
               {report.examName} · {c.students(report.memberCount)}
             </p>
+            {!editing && report.guidedSpanish && (
+              <p className="text-sm font-medium text-green-700 dark:text-green-300">{c.guidedSpanish}</p>
+            )}
             {!editing && (
               <p className="text-sm text-gray-600 dark:text-gray-300">
                 {[report.teacherName, report.school].filter(Boolean).join(" · ")}

@@ -182,6 +182,7 @@ export const fi: TeachCopy = {
   loadingClass: "Ladataan luokkaasi…",
   editDetailsAria: "Muokkaa luokan tietoja",
   editDetailsTitle: "Muokkaa luokan nimeä, nimeäsi ja oppilaitosta",
+  guidedSpanish: "Ohjatut espanjankieliset käännökset (ensin englanti, vain harjoituksissa)",
   editDetails: "Muokkaa tietoja",
   classLinkHint: "Luokan linkki: jaa se Wilmassa, Teamsissa, Google Classroomissa tai sähköpostilla",
   noStudentsYet: "Ei vielä opiskelijoita",

@@ -183,6 +183,7 @@ export const pt: TeachCopy = {
   loadingClass: "A carregar a sua turma…",
   editDetailsAria: "Editar os dados da turma",
   editDetailsTitle: "Editar o nome da turma, o seu nome e a escola",
+  guidedSpanish: "Traduções guiadas para espanhol (inglês primeiro, apenas nos exercícios)",
   editDetails: "Editar dados",
   classLinkHint: "Link da turma: partilhe-o no Google Classroom, Teams, Moodle ou por email",
   noStudentsYet: "Ainda sem alunos",

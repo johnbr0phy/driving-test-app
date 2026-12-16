@@ -19,5 +19,5 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     ? Promise.resolve()
     : classRef.update({ teacherViews: FieldValue.increment(1), teacherLastViewedAt: new Date().toISOString() }).then(() => undefined, () => undefined);
   const [snap] = await Promise.all([classRef.collection("members").get(), loadClassBank(owner.classData.examId), viewed]);
-  return NextResponse.json({ ...buildClassReport(code, owner.classData, snap.docs.map((d) => d.data() as MemberDoc)), role: owner.role });
+  return NextResponse.json({ ...buildClassReport(code, owner.classData, snap.docs.map((d) => d.data() as MemberDoc)), role: owner.role, guidedSpanish: owner.classData.guidedSpanish === true });
 }

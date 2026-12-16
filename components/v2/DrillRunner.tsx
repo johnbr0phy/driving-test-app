@@ -56,6 +56,7 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
   const router = useRouter();
   const ui = useV2Ui();
   const study = useStudyTranslation(exam.id);
+  const { setShown } = study;
   const t = ui.drill;
   const routes = v2Routes(exam);
   // Primary school exams get the warmer celebration copy.
@@ -138,12 +139,13 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
     setQuestion(next);
     setOrder(optionOrderFor(next));
     setAnswer(undefined);
+    setShown(false);
     answerSubmitted.current = false;
     setRevealed(false);
     setBrushUp(false);
     setDone(false);
     scroller.current?.scrollTo({ top: 0 });
-  }, [drill, exam.id, allQuestions, questions]);
+  }, [drill, exam.id, allQuestions, questions, setShown]);
 
   useEffect(() => {
     if (hydrated && drill && gateReady && !locked && !question && !done) load();
@@ -163,6 +165,7 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
     answerSubmitted.current = true;
     setAnswer(final);
     const ok = isCorrect(question, final);
+    if (!ok) setShown(false);
     setRevealed(true);
     guestPrompt.record(ok);
     sharePrompt.record(ok);
@@ -193,11 +196,11 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
   const onAnswer = (value: AnswerValue) => {
     if (revealed) return;
     setAnswer(value);
-    // One tap checks a single-choice item; every other format waits for Check.
-    if (question?.format === "single") check(value);
+    // Guided students can reconsider their first choice before scoring.
+    if (question?.format === "single" && !study.guided) check(value);
   };
 
-  if (!hydrated || !drill || !gateReady) {
+  if (!hydrated || !drill || !gateReady || study.guided === null) {
     return <FocusMode className="v2-focus items-center justify-center text-gray-600 dark:text-gray-300">{ui.common.loading}</FocusMode>;
   }
 
@@ -256,7 +259,14 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
           ) : question ? (
             <>
             {study.language && (
-              <div className="mb-3 flex items-center justify-end gap-2">
+              <div className="mb-3 flex flex-wrap items-center justify-end gap-2">
+                {study.guided && !revealed && (
+                  <p className="mr-auto text-sm text-gray-600 dark:text-gray-300">
+                    Pick an answer in English, then compare it in Spanish before you check.
+                    <br /><span lang="es">Elige en inglés y compara en español antes de confirmar.</span>
+                  </p>
+                )}
+                {study.on && study.failed && <span role="alert" lang="es">No se pudo cargar. Oculta y vuelve a mostrar el español.</span>}
                 {study.loading && <span role="status" className="text-xs text-gray-500 dark:text-gray-400">{STUDY_LANGUAGE_LABELS[study.language].loading}</span>}
                 <button
                   type="button"
@@ -319,8 +329,8 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
         </div>
       </FocusScroll>
 
-      {/* Only formats that need a Check button (select-all, numeric, ordering...) keep a bottom bar; single choice answers on tap like v1. */}
-      {!done && question && !revealed && question.format !== "single" && !guestPrompt.showing && !sharePrompt.showing && (
+      {/* Guided drills also wait for Check on single-choice questions. */}
+      {!done && question && !revealed && (study.guided || question.format !== "single") && !guestPrompt.showing && !sharePrompt.showing && (
         <div className="v2-safe-bottom shrink-0 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pt-3">
           <div className="mx-auto flex max-w-2xl gap-2">
             <button type="button" onClick={() => check()} disabled={!isComplete(question, answer)} className="v2-tap w-full rounded-xl bg-brand text-base font-bold text-white disabled:opacity-40">{t.check}</button>

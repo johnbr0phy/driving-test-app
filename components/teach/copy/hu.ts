@@ -180,6 +180,7 @@ export const hu: TeachCopy = {
   loadingClass: "Osztályod betöltése…",
   editDetailsAria: "Osztály adatainak szerkesztése",
   editDetailsTitle: "Az osztály nevének, a nevednek és az iskolának a szerkesztése",
+  guidedSpanish: "Irányított spanyol fordítás (először angolul, csak a gyakorlófeladatokban)",
   editDetails: "Adatok szerkesztése",
   classLinkHint: "Az osztály linkje: oszd meg a KRÉTÁ-ban, a Teamsben, a Google Classroomban vagy e-mailben",
   noStudentsYet: "Még nincs tanuló",

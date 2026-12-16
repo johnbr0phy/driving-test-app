@@ -179,6 +179,7 @@ export const zh: TeachCopy = {
   loadingClass: "正在加载你的班级…",
   editDetailsAria: "编辑班级信息",
   editDetailsTitle: "编辑班级名称、你的名字和学校",
+  guidedSpanish: "西班牙语翻译引导（先看英语，仅限练习）",
   editDetails: "编辑信息",
   classLinkHint: "班级链接：可发到 Teams、Google Classroom、Canvas 或邮件里",
   noStudentsYet: "还没有学生",

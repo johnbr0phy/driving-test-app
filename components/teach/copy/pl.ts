@@ -187,6 +187,7 @@ export const pl: TeachCopy = {
   loadingClass: "Wczytywanie klasy…",
   editDetailsAria: "Edytuj dane klasy",
   editDetailsTitle: "Edytuj nazwę klasy, swoje imię i szkołę",
+  guidedSpanish: "Tłumaczenia na hiszpański ze wskazówkami (najpierw angielski, tylko ćwiczenia)",
   editDetails: "Edytuj dane",
   classLinkHint: "Link do klasy: udostępnij go w Teams, Google Classroom, dzienniku lub e-mailu",
   noStudentsYet: "Brak uczniów",

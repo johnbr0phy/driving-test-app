@@ -181,6 +181,7 @@ export const el: TeachCopy = {
   loadingClass: "Φόρτωση της τάξης σου…",
   editDetailsAria: "Επεξεργασία στοιχείων τάξης",
   editDetailsTitle: "Επεξεργασία ονόματος τάξης, του ονόματός σου και του σχολείου",
+  guidedSpanish: "Καθοδηγούμενη μετάφραση στα ισπανικά (πρώτα αγγλικά, μόνο στις ασκήσεις)",
   editDetails: "Επεξεργασία στοιχείων",
   classLinkHint: "Σύνδεσμος τάξης: μοιράσου τον στο e-class, στο Teams, στο Google Classroom ή σε email",
   noStudentsYet: "Δεν υπάρχουν μαθητές ακόμα",

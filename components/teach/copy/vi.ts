@@ -179,6 +179,7 @@ export const vi: TeachCopy = {
   loadingClass: "Đang tải lớp của bạn…",
   editDetailsAria: "Sửa thông tin lớp",
   editDetailsTitle: "Sửa tên lớp, tên của bạn và trường",
+  guidedSpanish: "Bản dịch tiếng Tây Ban Nha có hướng dẫn (tiếng Anh trước, chỉ trong bài luyện tập)",
   editDetails: "Sửa thông tin",
   classLinkHint: "Link lớp: chia sẻ trên Teams, Google Classroom, Canvas hoặc email",
   noStudentsYet: "Chưa có học viên",

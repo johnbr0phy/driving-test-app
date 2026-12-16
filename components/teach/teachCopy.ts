@@ -163,6 +163,7 @@ export interface TeachCopy {
   loadingClass: string;
   editDetailsAria: string;
   editDetailsTitle: string;
+  guidedSpanish: string;
   editDetails: string;
   classLinkHint: string;
   noStudentsYet: string;
@@ -489,6 +490,7 @@ export const teachEn: TeachCopy = {
   loadingClass: "Loading your class…",
   editDetailsAria: "Edit class details",
   editDetailsTitle: "Edit class name, your name and school",
+  guidedSpanish: "Guided Spanish translations (English first, drills only)",
   editDetails: "Edit details",
   classLinkHint: "Class link: post it in Teams, Google Classroom, Canvas or an email",
   noStudentsYet: "No students yet",

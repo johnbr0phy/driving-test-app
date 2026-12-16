@@ -181,6 +181,7 @@ export const sv: TeachCopy = {
   loadingClass: "Laddar din klass…",
   editDetailsAria: "Redigera klassuppgifter",
   editDetailsTitle: "Redigera klassens namn, ditt namn och skolan",
+  guidedSpanish: "Guidade spanska översättningar (engelska först, endast övningar)",
   editDetails: "Redigera uppgifter",
   classLinkHint: "Klasslänk: dela den i Teams, Google Classroom, lärplattformen eller ett mejl",
   noStudentsYet: "Inga elever än",

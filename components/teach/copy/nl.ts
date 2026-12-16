@@ -181,6 +181,7 @@ export const nl: TeachCopy = {
   loadingClass: "Je klas wordt geladen…",
   editDetailsAria: "Klasgegevens bewerken",
   editDetailsTitle: "Naam van de klas, je naam en de school bewerken",
+  guidedSpanish: "Begeleide Spaanse vertalingen (eerst Engels, alleen bij oefeningen)",
   editDetails: "Gegevens bewerken",
   classLinkHint: "Klaslink: deel hem in Teams, Google Classroom, je ELO of een e-mail",
   noStudentsYet: "Nog geen leerlingen",

@@ -244,6 +244,15 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    huhajoJel: "Vessel Signals and Sounds",
+    huhajoUtv: "Giving Way and Overtaking",
+    huhajoMut: "Fairways, Bridges and Locks",
+    huhajoBiz: "Safety on Board",
+    iee2Science: "Electrical Science",
+    iee2Safety: "Safe Isolation & Site Supplies",
+    iee2Install: "Protection, Testing & Certification",
+    iee2Motor: "Panel Wiring & Motor Control",
+    iee2Renewable: "Alternative Energy & Microgeneration",
     rssmwCommon: "Common Occupational Skills",
     rssmwFabrication: "Patterns and Duct Fabrication",
     rssmwSpecialty: "Roofing and Specialty Fabrication",

@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  praxis5331: {
+    answer:
+      "The Praxis Speech-Language Pathology test (5331) has 132 selected-response questions in 150 minutes. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",
+    rows: [
+      { label: "Questions", value: "132 selected-response items, including possible unscored items" },
+      { label: "Time", value: "2 hours and 30 minutes" },
+      { label: "Delivery", value: "Computer delivered" },
+      { label: "ASHA certification", value: "162 on a 100 to 200 scale" },
+      { label: "Content", value: "Three domains of about 44 questions each" },
+    ],
+    basedOn: "the ETS 5331 Study Companion and ASHA national examination guidance, checked December 2026",
+    source: { name: "ASHA national SLP examination", url: "https://www.asha.org/certification/national-exams/speech-language-pathology/" },
+  },
   femech: {
     answer:
       "The Fundamentals of Engineering Mechanical exam is a computer-based NCEES exam with 110 questions. You have 5 hours and 20 minutes of exam time during a six-hour appointment. NCEES reports pass or fail and does not publish a passing score.",

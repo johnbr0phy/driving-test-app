@@ -1,0 +1,238 @@
+{
+  "id": "praxis5331",
+  "stateCode": "PRAXIS5331",
+  "idBase": 7970200,
+  "slug": "/speech-language-pathology",
+  "landingPath": "/speech-language-pathology-practice-test",
+  "bankFile": "data/speech-language-pathology-questions.json",
+  "sourcesDir": "tools/next100/praxis5331",
+  "name": "Praxis Speech-Language Pathology Practice Test",
+  "shortName": "Praxis SLP",
+  "examLabel": "Praxis SLP exam",
+  "fullName": "Praxis Speech-Language Pathology (5331)",
+  "questionIdPrefix": "PRAXIS5331-",
+  "icon": "activity",
+  "passPct": 81,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "ETS Speech-Language Pathology 5331, 2026. Three domains of about 44 items each. Each 50-item practice form allots 17, 17, 16 and splits these into six training topics. ASHA standard 162 scaled. Practice target 162/200 = 81%, no raw score conversion.",
+  "categories": [
+    {
+      "key": "praxis5331Fnd",
+      "segment": "FND",
+      "label": "Communication and Swallowing Foundations",
+      "perTest": 9
+    },
+    {
+      "key": "praxis5331Prf",
+      "segment": "PRF",
+      "label": "Professional and Ethical Practice",
+      "perTest": 8
+    },
+    {
+      "key": "praxis5331Asm",
+      "segment": "ASM",
+      "label": "Screening and Assessment",
+      "perTest": 9
+    },
+    {
+      "key": "praxis5331Dia",
+      "segment": "DIA",
+      "label": "Diagnosis and Causes",
+      "perTest": 8
+    },
+    {
+      "key": "praxis5331Int",
+      "segment": "INT",
+      "label": "Intervention Methods",
+      "perTest": 8
+    },
+    {
+      "key": "praxis5331Mgt",
+      "segment": "MGT",
+      "label": "Treatment Planning and Outcomes",
+      "perTest": 8
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Foundations",
+      "categories": [
+        "praxis5331Fnd"
+      ]
+    },
+    {
+      "name": "Professional Practice",
+      "categories": [
+        "praxis5331Prf"
+      ]
+    },
+    {
+      "name": "Screening and Assessment",
+      "categories": [
+        "praxis5331Asm"
+      ]
+    },
+    {
+      "name": "Diagnosis",
+      "categories": [
+        "praxis5331Dia"
+      ]
+    },
+    {
+      "name": "Treatment and Outcomes",
+      "categories": [
+        "praxis5331Int",
+        "praxis5331Mgt"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Praxis SLP practice and pick up where you left off",
+    "trainingSub": "Choose a clinical topic and compare your decision with the reasoning after each answer.",
+    "testsHeading": "Practice tests with 50 clinical and professional questions",
+    "heroSubs": [
+      "Start with Foundations or try a 50-question mix of all three exam domains.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original questions based on the ETS 5331 outline and ASHA guidance. The 81% practice goal does not predict your scaled score."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 309,
+    "saturation": 10,
+    "lightness": 24,
+    "comment": "Praxis SLP practice"
+  },
+  "catalog": {
+    "blurb": "Practice clinical decisions for Praxis 5331, from selecting an assessment to measuring progress in therapy.",
+    "org": "ETS / ASHA",
+    "group": "Healthcare certification exams",
+    "aliases": "praxis speech language pathology 5331 slp ccc slp national speech language pathology examination asha",
+    "searchCases": [
+      [
+        "praxis 5331",
+        "US"
+      ],
+      [
+        "slp praxis",
+        "US"
+      ],
+      [
+        "speech language pathology",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Praxis Speech-Language Pathology test (5331) has 132 selected-response questions in 150 minutes. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "132 selected-response items, including possible unscored items"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours and 30 minutes"
+      },
+      {
+        "label": "Delivery",
+        "value": "Computer delivered"
+      },
+      {
+        "label": "ASHA certification",
+        "value": "162 on a 100 to 200 scale"
+      },
+      {
+        "label": "Content",
+        "value": "Three domains of about 44 questions each"
+      }
+    ],
+    "basedOn": "the ETS 5331 Study Companion and ASHA national examination guidance, checked December 2026",
+    "source": {
+      "name": "ASHA national SLP examination",
+      "url": "https://www.asha.org/certification/national-exams/speech-language-pathology/"
+    }
+  },
+  "landing": {
+    "title": "Free Praxis Speech-Language Pathology Practice Test 2026",
+    "metaDescription": "Try a free Praxis Speech-Language Pathology 5331 practice test. Work through clinical cases, assessment choices and treatment goals with explanations.",
+    "description": "Prepare for the speech-language pathology exam with 200 original questions on foundations, professional practice, assessment and treatment. Each answer includes an explanation.",
+    "keywords": "Praxis Speech-Language Pathology practice test, Praxis Speech-Language Pathology (5331), praxis 5331, slp praxis, speech language pathology",
+    "currency": "USD",
+    "subtitle": "Choose an assessment, interpret clinical findings and plan treatment. Practice by topic or take a 50-question mixed test. Free to start, no account needed.",
+    "featureList": [
+      "200 original speech-language pathology questions",
+      "Four 50-question practice tests",
+      "Five topic training sets",
+      "Clinical cases and professional decisions",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Choose a training set. For each case, identify the finding that should guide your decision before reading the explanation.",
+    "howTest": "Try 50 questions across the three domains. Use your results to find topics to revisit. The 81% study target has no official scaled-score equivalent.",
+    "blueprintHeading": "What does the Praxis SLP exam cover?",
+    "blueprintIntro": "ETS divides the 132 questions about evenly across three domains. Each shorter practice test has 17 questions in the first, 17 in the second and 16 in the third.",
+    "contentAreas": [
+      {
+        "name": "Foundations and professional practice",
+        "weight": "About 44 questions"
+      },
+      {
+        "name": "Screening, assessment, evaluation and diagnosis",
+        "weight": "About 44 questions"
+      },
+      {
+        "name": "Planning, implementation and evaluation of treatment",
+        "weight": "About 44 questions"
+      }
+    ],
+    "studyHeading": "How to study for Praxis SLP",
+    "studyTips": [
+      {
+        "title": "Separate screening from diagnosis",
+        "body": "Underline what the clinician needs to decide. A referral decision can require different evidence from a differential diagnosis."
+      },
+      {
+        "title": "Check the comparison group",
+        "body": "When interpreting a test score, check the client's language history and how well the test norms represent the client."
+      },
+      {
+        "title": "Connect treatment to a goal",
+        "body": "Identify the behavior the client wants to change. Then compare the proposed tasks with that behavior and the setting in which it matters."
+      },
+      {
+        "title": "Track your reasoning",
+        "body": "For each missed case, note the clue you overlooked. Try the case again and explain why a competing answer is weaker."
+      }
+    ],
+    "faqHeading": "Praxis SLP practice questions and answers",
+    "faqs": [
+      {
+        "q": "How long is the Praxis SLP test?",
+        "a": "ETS allows 150 minutes for 132 selected-response questions. Some questions may be unscored. The shorter Tigertest sets have 50 scored questions each."
+      },
+      {
+        "q": "What score does ASHA require?",
+        "a": "ASHA requires 162 on a scale of 100 to 200 for certification. Check the relevant state agency for its own requirement. A practice percentage cannot be converted directly to this score."
+      },
+      {
+        "q": "What changes in 2027?",
+        "a": "ASHA says PSI will administer the National Speech-Language Pathology Examination beginning January 11, 2027. The content, format and passing standard stay the same. Check ASHA for current registration instructions."
+      },
+      {
+        "q": "Which topics can I practice?",
+        "a": "You can study foundations, professional practice, screening and assessment, diagnosis, and treatment. Each mixed test combines those topics."
+      },
+      {
+        "q": "Is Praxis SLP practice free?",
+        "a": "You can start for free without creating an account. Premium unlocks additional questions and tests across Tigertest."
+      }
+    ],
+    "ctaHeading": "Try your first Praxis SLP question",
+    "ctaText": "Start with one clinical decision and check the reasoning behind it."
+  }
+}

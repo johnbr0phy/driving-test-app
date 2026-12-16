@@ -242,6 +242,12 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    praxis5331Fnd: "Communication and Swallowing Foundations",
+    praxis5331Prf: "Professional and Ethical Practice",
+    praxis5331Asm: "Screening and Assessment",
+    praxis5331Dia: "Diagnosis and Causes",
+    praxis5331Int: "Intervention Methods",
+    praxis5331Mgt: "Treatment Planning and Outcomes",
     femechMat: "Mathematics",
     femechPro: "Probability and Statistics",
     femechEth: "Ethics and Professional Practice",

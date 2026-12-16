@@ -10869,6 +10869,20 @@
     --brand-gradient-to: 173 40% 96%;
   }
 
+  /* USPTO Registration Examination (Patent Bar) practice */
+  [data-theme="patentbar"] {
+    --brand: 29 5% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 29 40% 96%;
+    --brand-hover: 29 5% 30%;
+    --brand-dark: 29 5% 28%;
+    --brand-darker: 29 0% 25%;
+    --brand-muted: 29 30% 68%;
+    --brand-border: 29 30% 80%;
+    --brand-border-light: 29 25% 90%;
+    --brand-gradient-to: 19 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10915,6 +10929,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="patentbar"] {
+    --brand: 29 5% 45.6%;
+    --brand-hover: 29 5% 37.6%;
+    --brand-light: 29 40% 13%;
+    --brand-gradient-to: 19 40% 11%;
+    --brand-border-light: 29 25% 24%;
+    --brand-border: 29 30% 34%;
+    --brand-muted: 29 30% 45%;
+    --brand-dark: 29 5% 65%;
+    --brand-darker: 29 0% 78%;
   }
 
   .dark [data-theme="auopra"] {

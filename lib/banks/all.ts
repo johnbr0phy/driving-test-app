@@ -627,3 +627,4 @@ import "./praxis5331";
 import "./txlimited";
 import "./brordem";
 import "./auopra";
+import "./patentbar";

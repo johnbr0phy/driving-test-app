@@ -244,6 +244,17 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    patentbarPri: "Applicant Rights, Ownership and Priority",
+    patentbarFil: "Filing Requirements and Publication",
+    patentbarPro: "Prosecution and Replies",
+    patentbarPat: "Patentability and Disclosure",
+    patentbarRes: "Restriction and Double Patenting",
+    patentbarApl: "Appeals",
+    patentbarPct: "International Applications",
+    patentbarGrn: "Allowance, Correction and Term",
+    patentbarRev: "Post-Grant Proceedings",
+    patentbarEth: "Professional Responsibility",
+    patentbarDes: "Design, Plant and Hague Applications",
     auopraBio: "Biomedical Sciences",
     auopraChm: "Medicinal Chemistry and Biopharmaceutics",
     auopraPkn: "Pharmacokinetics and Pharmacodynamics",

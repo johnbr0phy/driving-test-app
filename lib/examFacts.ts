@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  patentbar: {
+    answer:
+      "The USPTO registration examination has 100 questions in two three-hour sessions. You need 63 correct answers out of 90 scored questions to pass. Ten unmarked questions do not count.",
+    rows: [
+      { label: "Administered by", value: "USPTO Office of Enrollment and Discipline" },
+      { label: "Format", value: "Two sessions of 50 questions, five choices each" },
+      { label: "Time", value: "3 hours per session" },
+      { label: "Scoring", value: "90 scored and 10 unscored questions" },
+      { label: "Passing score", value: "63 of 90 scored questions (70%)" },
+    ],
+    basedOn: "the USPTO registration page, General Requirements Bulletin and Office of Enrollment and Discipline exam reference list, checked December 2026",
+    source: { name: "USPTO registration examination", url: "https://www.uspto.gov/learning-and-resources/patent-and-trademark-practitioners/becoming-patent-practitioner/registration" },
+  },
   auopra: {
     answer:
       "The Overseas Pharmacist Readiness Assessment (OPRA) has 120 questions in 150 minutes. The Australian Pharmacy Council uses an overall scaled passing standard. Of the 120 items, 108 count towards the result.",

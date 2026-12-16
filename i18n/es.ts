@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukmrcsaAsf: "Anatomy and Physiology",
+    ukmrcsaPbs: "Pathology and Applied Sciences",
+    ukmrcsaScp: "Surgical Conditions and Perioperative Care",
+    ukmrcsaTrm: "Trauma Assessment",
     txlimitedCon: "Insurance concepts",
     txlimitedPol: "Policy terms and losses",
     txlimitedReg: "Texas insurance regulation",

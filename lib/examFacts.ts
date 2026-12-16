@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukmrcsa: {
+    answer:
+      "Part A has two papers on one day. You have three hours for 180 applied science questions and two hours for 120 questions on surgical principles. You must meet each paper minimum and the overall standard.",
+    rows: [
+      { label: "Papers", value: "Two written papers on the same day" },
+      { label: "Applied Basic Sciences", value: "180 questions in 3 hours" },
+      { label: "Principles of Surgery in General", value: "120 questions in 2 hours" },
+      { label: "Answer format", value: "One best answer from five" },
+      { label: "Marking", value: "No penalty for an incorrect answer" },
+    ],
+    basedOn: "the intercollegiate Part A regulations, candidate guide and test centre instructions, checked December 2026",
+    source: { name: "Royal College of Physicians and Surgeons of Glasgow, Part A and content guide", url: "https://rcpsg.ac.uk/exams/mrcs-part-a" },
+  },
   txlimited: {
     answer:
       "The English Texas Limited Lines Agent exam (InsTX-LL93) allows 60 minutes for 50 scored questions and five unscored questions. The passing score is 70 on a 0 to 100 scale.",

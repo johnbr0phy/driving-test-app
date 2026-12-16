@@ -117,3 +117,10 @@ export function subscribeProgressSyncConflicts(listener: () => void): () => void
 
 export const getProgressSyncConflicts = () => conflicts;
 export const getServerProgressSyncConflicts = () => EMPTY_CONFLICTS;
+
+/** Two browser edits to the same progress cannot safely be combined. Use
+ * the same persistent conflict notice even if the MCP revision is unchanged. */
+export function pauseCatalogWrites(uid: string): never {
+  const revision = revisions.get(keyFor(uid, 'catalog'));
+  return conflict(uid, 'catalog', revision, revision ?? 0);
+}

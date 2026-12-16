@@ -1,12 +1,12 @@
-import { captureMcpProgressRevision, assertMcpProgressRevision, throwIfMcpProgressConflict, mcpProgressRevisionChanged, rebaseMcpProgress } from '@/lib/mcpProgressGuard';
+import { isMcpProgressConflict, pauseCatalogWrites, captureMcpProgressRevision, assertMcpProgressRevision, throwIfMcpProgressConflict, mcpProgressRevisionChanged, rebaseMcpProgress } from '@/lib/mcpProgressGuard';
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import { Question, TestSession, UserAnswer, TestAttemptStats, QuestionPerformance, Subscription } from '@/types';
 import { doc, updateDoc, runTransaction } from 'firebase/firestore';
 import { compactCompletedTests, expandCompletedTests } from '@/lib/testHistoryCompact';
+import { catalogStats, matchesWrite, reconcileCatalog, syncedAnswers } from '@/lib/reconcileCatalog';
 import { fitUserDocPayload } from '@/lib/userDocBudget';
-import { reportSyncError } from '@/lib/syncErrorReport';
-import { isMcpProgressConflict } from '@/lib/mcpProgressGuard';
+import { reportSyncError, reportSyncRecovery } from '@/lib/syncErrorReport';
 import { createSaveQueue } from '@/lib/saveQueue';
 import { getAccountDoc, readAccount, QUIET_RETRY_DELAY_MS, QUIET_RETRY_TIMEOUT_MS } from '@/lib/accountLoad';
 import { Region, isRegion } from "@/lib/region";
@@ -358,10 +358,31 @@ function storedCompletedTests(completedTests: TestSession[]): unknown[] {
 interface NumberedSnapshot { state: AppState; seq: number }
 let snapshotSeq = 0;
 let savedSeq = 0;
+let writingSeq = 0;
+// The local side of the last successful save. Changes from other devices
+// remain remote edits on subsequent saves until this page loads them.
+type CatalogBase = { uid: string; data: Record<string, unknown>; exists: boolean };
+let catalogBase: CatalogBase | undefined;
+let pendingWrite: { seq: number; base: CatalogBase; payload: Record<string, unknown> } | undefined;
+// Online, the notice, inline retry buttons and auth can all request the same
+// read. Share the entire operation, including applying the result and reporting.
+let loadingAccount: { uid: string; session: typeof auth.currentUser; done: Promise<void> } | undefined;
+function loadOnce(uid: string, load: (current: () => boolean) => Promise<void>) {
+  const session = auth?.currentUser;
+  if (session === null || (session && session.uid !== uid)) return Promise.resolve();
+  if (loadingAccount?.uid === uid && loadingAccount.session === session) return loadingAccount.done;
+  const current = () => auth?.currentUser === session && loadingAccount?.done === done;
+  const done: Promise<void> = load(current).finally(() => {
+    if (loadingAccount?.done === done) loadingAccount = undefined;
+  });
+  loadingAccount = { uid, session, done };
+  return done;
+}
+
 // Accounts whose failed first read this page has already retried quietly.
 const quietRetried = new Set<string>();
 // After a failed save, the store saves again by itself (scheduleResave).
-let resaveTimer: ReturnType<typeof setTimeout> | null = null;
+let cancelResave: (() => void) | undefined;
 
 /**
  * A failed save is progress that is only on this device until the next save
@@ -371,15 +392,18 @@ let resaveTimer: ReturnType<typeof setTimeout> | null = null;
  * a save that works resets syncFailures, which ends the chain.
  */
 function scheduleResave(failuresInARow: number, save: () => Promise<void>): void {
-  if (typeof window === 'undefined' || resaveTimer) return;
+  if (typeof window === 'undefined' || cancelResave) return;
   const run = () => {
-    if (resaveTimer) clearTimeout(resaveTimer);
-    resaveTimer = null;
-    window.removeEventListener('online', run);
+    cancelResave?.();
     void save();
   };
-  resaveTimer = setTimeout(run, Math.min(10_000 * 2 ** Math.max(0, failuresInARow - 1), 300_000));
+  const timer = setTimeout(run, Math.min(10_000 * 2 ** Math.max(0, failuresInARow - 1), 300_000));
   window.addEventListener('online', run);
+  cancelResave = () => {
+    clearTimeout(timer);
+    window.removeEventListener('online', run);
+    cancelResave = undefined;
+  };
 }
 let writeAccount: (snapshot: AppState, seq: number) => Promise<void> = async () => {};
 const saveQueue = createSaveQueue<NumberedSnapshot>(({ state, seq }) => writeAccount(state, seq));
@@ -1115,12 +1139,14 @@ export const useStore = create<AppState>()(
       },
 
       // Firebase sync functions
-      loadUserData: async (userId: string, quiet = false) => {
+      loadUserData: async (userId: string, quiet = false) => loadOnce(userId, async (current) => {
         let movedLegacyIds = false;
         const loadStarted = Date.now();
         try {
           const userDoc = await readAccount(userId, quiet ? QUIET_RETRY_TIMEOUT_MS : undefined);
+          if (!current()) return;
           captureMcpProgressRevision(userId, 'catalog', userDoc.data());
+          catalogBase = { uid: userId, data: userDoc.data() ?? {}, exists: userDoc.exists() };
           if (userDoc.exists()) {
             // Old ids of exams that moved (ASWB Clinical shared K53 Code 3's block).
             const stored = userDoc.data();
@@ -1213,9 +1239,11 @@ export const useStore = create<AppState>()(
           if (userDoc.exists() && region && region !== userDoc.data().region) {
             updateDoc(doc(db, 'users', userId), { region, regionAt }).catch(() => {});
           }
+          reportSyncRecovery('load', userId);
           // Write the moved records back so server readers (admin, emails) see them too.
           if (movedLegacyIds) get().saveToFirestore();
         } catch (error) {
+          if (!current()) return;
           console.error('Error loading user data:', error);
           // The first failure on a page is retried once, quietly: the page
           // keeps working and saves stay paused (loadedUid is unset), and only
@@ -1225,7 +1253,8 @@ export const useStore = create<AppState>()(
             quietRetried.add(userId);
             set({ firestoreLoaded: true, loadRetrying: true });
             setTimeout(() => {
-              const retry = auth?.currentUser?.uid === userId ? get().loadUserData(userId, true) : Promise.resolve();
+              const retry = auth?.currentUser?.uid === userId && get().loadedUid !== userId
+                ? get().loadUserData(userId, true) : Promise.resolve();
               void retry.finally(() => set({ loadRetrying: false }));
             }, QUIET_RETRY_DELAY_MS);
             return;
@@ -1234,7 +1263,7 @@ export const useStore = create<AppState>()(
           // Mark as loaded even on failure so gated UI doesn't hang forever
           set({ firestoreLoaded: true });
         }
-      },
+      }),
 
       checkUserHasData: async (userId: string) => {
         try {
@@ -1276,7 +1305,9 @@ export const useStore = create<AppState>()(
 
       writeSnapshot: async (snapshot: AppState, seq: number) => {
         const { userId, selectedState, currentTests, completedTests, testAttempts, training, trainingSets, trainingAnswerHistory, activeDates, photoURL, language, languageChosen, testLanguages, emailConsent, superAmazing, superAmazingUnlockedAt, superAmazingUnlocks, primaryExam, primaryExamAt, region, regionAt, examStates, startedExams } = snapshot;
-        if (!userId) return;
+        if (!userId || seq < writingSeq) return;
+        writingSeq = seq;
+        const superseded = () => seq < writingSeq || get().userId !== userId;
 
         let sizes: Record<string, number> = {};
         try {
@@ -1305,40 +1336,6 @@ export const useStore = create<AppState>()(
             set({ activeDates: updatedActiveDates });
           }
 
-          // Compute denormalized stats counters for fast admin queries
-          const onboardingMastered = training?.masteredQuestionIds?.length || 0;
-          let trainingQCount = onboardingMastered;
-          for (const setId of [1, 2, 3, 4]) {
-            const s = trainingSets?.[setId];
-            if (s) {
-              trainingQCount += (s.masteredIds?.length || 0) + (s.wrongQueue?.length || 0);
-            }
-          }
-          let testQCount = completedTests.reduce((sum, t) => sum + (t.answers?.length || 0), 0);
-          for (const testId of Object.keys(currentTestsForFirestore)) {
-            const t = currentTestsForFirestore[testId];
-            if (t?.answers) testQCount += Object.keys(t.answers).length;
-          }
-
-          // Super Amazing Mode eligibility (8/8: 4 training sets mastered + 4
-          // tests at 80%+), denormalized so the admin dashboard can count it
-          // across all users without full docs. Mirrors the dashboard gate.
-          let samEligible = [1, 2, 3, 4].every((setId) => {
-            let mastered = trainingSets?.[setId]?.masteredIds?.length || 0;
-            if (setId === 1 && mastered === 0) {
-              mastered = Math.min(50, training?.totalCorrectAllTime || 0);
-            }
-            return mastered >= 50;
-          });
-          if (samEligible) {
-            const stateFilter = selectedState || 'CA';
-            samEligible = [1, 2, 3, 4].every((testNum) =>
-              testAttempts.some(
-                (a) => a.testNumber === testNum && a.state === stateFilter && a.bestScore >= 40,
-              ),
-            );
-          }
-
           // Per-field write that leaves server-owned fields untouched.
           //
           // We deliberately omit:
@@ -1353,7 +1350,7 @@ export const useStore = create<AppState>()(
           // still clears them as expected. updateDoc requires the doc to
           // exist; on first save for a new user we fall back to setDoc.
           const userRef = doc(db, 'users', userId);
-          const payload = {
+          const local = {
             selectedState,
             photoURL,
             emailConsent,
@@ -1381,61 +1378,86 @@ export const useStore = create<AppState>()(
             superAmazingUnlockedAt,
             superAmazingUnlocks,
             lastUpdated: new Date().toISOString(),
-            // Denormalized counters for admin dashboard
-            _stats: {
-              trainingQuestionsAnswered: trainingQCount,
-              testQuestionsAnswered: testQCount,
-              testsCompleted: completedTests.length,
-              superAmazingEligible: samEligible,
-            },
           };
-          // Past Firestore's 1 MiB limit every save is refused, so the stored
-          // copy drops its oldest detail first (lib/userDocBudget.ts).
-          const fitted = fitUserDocPayload(payload);
-          if (fitted.testsTrimmed || fitted.historyDropped) {
-            console.warn(
-              `Progress document trimmed to fit Firestore's limit: ${fitted.before} -> ${fitted.after} bytes, ` +
-                `${fitted.testsTrimmed} old tests without question text, ${fitted.historyDropped} oldest training answers dropped.`,
-            );
-          }
-          const toWrite = fitted.payload;
-          sizes = { payloadBytes: fitted.before, writtenBytes: fitted.after, testsTrimmed: fitted.testsTrimmed, historyDropped: fitted.historyDropped };
-          // The SDK already retries a transaction a few times; when something
-          // else (another tab or device, a server write) keeps changing the
-          // document the whole save can still fail with failed-precondition or
-          // aborted (Dec 1, 2026). Those are momentary: try again after a pause
-          // before counting it as a failed save. Other errors are not retried.
+
+          let updatedAnswers: ReturnType<typeof syncedAnswers> = {};
+          let nextBase: CatalogBase = { uid: userId, data: local, exists: true };
+          // Each SDK retry and each outer retry reads the latest document.
+          // A stalled or page-hide save can outlive its successor. It must
+          // neither commit an old snapshot nor report a spurious recovery.
           for (let attempt = 1; ; attempt++) {
+            if (superseded()) return;
             try {
-              await runTransaction(db, async (transaction) => {
+              const committed = await runTransaction(db, async (transaction) => {
                 const remote = await transaction.get(userRef);
+                if (superseded()) return false;
                 assertMcpProgressRevision(userId, 'catalog', remote.data());
-                // A newer snapshot from this page is already on the account: this
-                // one is older and must not replace it.
-                if (seq < savedSeq) return;
+                const stored = remote.data();
+                let base = catalogBase?.uid === userId ? catalogBase : undefined;
+                if (stored && pendingWrite?.base.uid === userId && pendingWrite.seq < seq && matchesWrite(stored, pendingWrite.payload)) {
+                  base = pendingWrite.base;
+                }
+                if (base?.exists && !remote.exists()) pauseCatalogWrites(userId);
+                const merged = base && stored ? reconcileCatalog(userId, base.data, local, stored) : local;
+                updatedAnswers = syncedAnswers(local.currentTests, merged.currentTests ?? {});
+                const payload = { ...merged, _stats: catalogStats(merged) };
+                const fitted = fitUserDocPayload(payload);
+                const toWrite = fitted.payload;
+                sizes = { payloadBytes: fitted.before, writtenBytes: fitted.after, testsTrimmed: fitted.testsTrimmed, historyDropped: fitted.historyDropped };
+                nextBase = {
+                  uid: userId, exists: true,
+                  data: fitted.testsTrimmed || fitted.historyDropped
+                    ? fitUserDocPayload({ ...local, _stats: catalogStats(local) }).payload : local,
+                };
+                pendingWrite = { seq, base: nextBase, payload: toWrite };
                 if (remote.exists()) transaction.update(userRef, toWrite);
                 else transaction.set(userRef, { ...toWrite, createdAt: new Date().toISOString() }, { merge: true });
+                return true;
               });
+              if (!committed || seq < savedSeq || get().userId !== userId) return;
               break;
             } catch (error) {
+              if (superseded()) return;
               const code = (error as { code?: unknown } | null)?.code;
-              // unavailable ("Connection failed") and deadline-exceeded are a
-              // dropped or slow connection (Dec 3, 2026): worth a longer pause.
               const connection = code === 'unavailable' || code === 'deadline-exceeded';
-              if (attempt >= 3 || (code !== 'failed-precondition' && code !== 'aborted' && !connection)) throw error;
-              await new Promise((resolve) => setTimeout(resolve, attempt * (connection ? 2_000 : 700)));
+              const contention = code === 'failed-precondition' || code === 'aborted';
+              if (!connection && !contention) throw error;
+              // Let the queue start the newer snapshot instead of competing
+              // with another writer for a snapshot we already know is stale.
+              if (contention && seq < snapshotSeq) return;
+              if (attempt >= (connection ? 3 : 5)) throw error;
+              const delay = connection ? attempt * 2_000 : (250 + Math.random() * 500) * 2 ** (attempt - 1);
+              await new Promise((resolve) => setTimeout(resolve, delay));
             }
           }
-          savedSeq = Math.max(savedSeq, seq);
-          if (get().userId === userId && get().syncFailures !== 0) set({ syncFailures: 0 });
+          catalogBase = nextBase;
+          savedSeq = seq;
+          if (pendingWrite?.seq === seq) pendingWrite = undefined;
+          if (superseded()) return;
+          // A later queued snapshot must merge against its own local view.
+          // Never patch a test the user edited or submitted during the save.
+          if (seq === snapshotSeq && get().currentTests === currentTests && Object.keys(updatedAnswers).length) {
+            const tests = { ...currentTests };
+            for (const [id, answers] of Object.entries(updatedAnswers)) {
+              tests[Number(id)] = { ...tests[Number(id)], answers };
+              currentTestsForFirestore[id] = { ...currentTestsForFirestore[id], answers };
+            }
+            set({ currentTests: tests });
+          }
+          cancelResave?.();
+          if (get().syncFailures !== 0) set({ syncFailures: 0 });
+          reportSyncRecovery('save', userId);
         } catch (error) {
+          if (superseded()) return;
           console.error('Error saving to Firestore:', error);
           // A save that fails is progress that exists on this device only.
           // Count it so the person is told (an assistant-reset conflict has
           // its own handling and is not a failure to report).
           if (!isMcpProgressConflict(error) && get().userId === userId) {
             set({ syncFailures: get().syncFailures + 1 });
-            scheduleResave(get().syncFailures, () => get().saveToFirestore());
+            scheduleResave(get().syncFailures, async () => {
+              if (get().userId === userId && get().syncFailures) await get().saveToFirestore();
+            });
           }
           reportSyncError('save', userId, error, { ...sizes, conflict: isMcpProgressConflict(error), failuresInARow: get().syncFailures });
         }
@@ -1503,6 +1525,10 @@ export const useStore = create<AppState>()(
       },
 
       clearAllDataOnLogout: () => {
+        cancelResave?.();
+        catalogBase = undefined;
+        pendingWrite = undefined;
+        loadingAccount = undefined;
         // The fireworks flag is a device setting (SUPER_AMAZING_KEY / _EVENT in
         // components/SuperAmazingFireworks.tsx); the next person to sign in
         // here has not earned it.

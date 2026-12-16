@@ -1,12 +1,14 @@
 import { Timestamp, type DocumentData } from 'firebase/firestore';
 import { doc, getDoc } from 'firebase/firestore/lite';
 import { auth, restDb } from '@/lib/firebase';
+import { decodeAccountFields } from '@/lib/accountRest';
 
 export const ACCOUNT_LOAD_TIMEOUT_MS = 10_000;
 // After a read on this page has timed out, later reads (Try again) wait longer.
 // A large account on a slow phone connection can need more than 10 seconds,
 // and until it loads once nothing can save (or shrink it, lib/userDocBudget.ts).
 export const ACCOUNT_LOAD_RETRY_TIMEOUT_MS = 45_000;
+export const ACCOUNT_LOAD_FALLBACK_MS = 4_000;
 
 let timedOut = false;
 
@@ -69,13 +71,14 @@ export function isNetworkError(error: unknown): boolean {
 // momentary (Dec 1, 2026): permission-denied right after sign-in, when the
 // first request can leave before the new session's token is attached (a
 // refreshed token fixes it), and unavailable or a network error, when the
-// connection was not up yet. Anything else, or a second failure, is reported as before.
-async function readOnce(userId: string) {
+// connection was not up yet. Repeated connection failures can use the relay.
+async function readOnce(userId: string, signal: AbortSignal) {
+  const session = auth?.currentUser;
   try {
     return await getAccountDoc(userId);
   } catch (error) {
     const code = codeOf(error);
-    if (code !== 'permission-denied' && code !== 'unavailable' && !isNetworkError(error)) throw error;
+    if (signal.aborted || (code !== 'permission-denied' && code !== 'unavailable' && !isNetworkError(error))) throw error;
     if (code === 'permission-denied') {
       // Only the account that is signed in can be read; never retry for another uid.
       if (auth?.currentUser?.uid !== userId) throw error;
@@ -83,17 +86,54 @@ async function readOnce(userId: string) {
     } else {
       await wait(1_500);
     }
+    if (signal.aborted || auth?.currentUser !== session) throw error;
     return await getAccountDoc(userId);
   }
+}
+
+async function readViaSite(userId: string, signal: AbortSignal): Promise<AccountSnapshot> {
+  const user = auth?.currentUser;
+  if (user?.uid !== userId) throw new Error('Account changed');
+  const token = await user.getIdToken();
+  if (signal.aborted || auth.currentUser !== user) throw new Error('Account changed');
+  const response = await fetch('/api/account/load', {
+    method: 'POST', headers: { Authorization: `Bearer ${token}` }, signal, cache: 'no-store', redirect: 'error',
+  });
+  if (!response.ok) throw new Error('Account fallback unavailable');
+  const { uid, fields } = await response.json();
+  if (auth.currentUser !== user || uid !== userId || !fields || typeof fields !== 'object' || Array.isArray(fields)) {
+    throw new Error('Invalid account response');
+  }
+  const data = decodeAccountFields(fields);
+  return { exists: () => true, data: () => data };
 }
 
 /** A stalled read must not keep auth and practice screens waiting forever. */
 export async function readAccount(userId: string, timeoutMs?: number) {
   let timer: ReturnType<typeof setTimeout> | undefined;
+  let fallbackTimer: ReturnType<typeof setTimeout> | undefined;
+  const controller = new AbortController();
   const ms = timeoutMs ?? (timedOut ? ACCOUNT_LOAD_RETRY_TIMEOUT_MS : ACCOUNT_LOAD_TIMEOUT_MS);
   try {
+    const direct = readOnce(userId, controller.signal);
+    // Leave fast reads alone. On a stall, take the first success within
+    // the same deadline. A failed relay must not cancel a working SDK read.
+    const fallback = new Promise<AccountSnapshot>((resolve, reject) => {
+      const start = () => {
+        fallbackTimer = undefined;
+        resolve(readViaSite(userId, controller.signal));
+      };
+      fallbackTimer = setTimeout(start, ACCOUNT_LOAD_FALLBACK_MS);
+      direct.catch((error) => {
+        if (controller.signal.aborted || fallbackTimer === undefined) return;
+        clearTimeout(fallbackTimer);
+        // A blocked host can also fail both direct attempts immediately.
+        if (isNetworkError(error) || codeOf(error) === 'unavailable') start();
+        else reject(error);
+      });
+    });
     return await Promise.race([
-      readOnce(userId),
+      Promise.any([direct, fallback]).catch((error: AggregateError) => { throw error.errors[0]; }),
       new Promise<never>((_, reject) => {
         timer = setTimeout(() => {
           timedOut = true;
@@ -103,6 +143,8 @@ export async function readAccount(userId: string, timeoutMs?: number) {
     ]);
   } finally {
     clearTimeout(timer);
+    clearTimeout(fallbackTimer);
+    controller.abort();
   }
 }
 

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "December 15, 2026";
+const UPDATED = "December 16, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -124,7 +124,8 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <strong>Errors saving your progress:</strong> if your progress fails to load or save, the error, the page,
-                your browser type and the size of your saved progress, so we can fix it.
+                your browser type and the size of your saved progress, so we can fix it. Your browser keeps a
+                reference to the error so we can record when loading or saving works again.
               </li>
             </ul>
           </section>

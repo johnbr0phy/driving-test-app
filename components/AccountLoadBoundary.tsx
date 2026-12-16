@@ -35,16 +35,32 @@ export function AccountLoadBoundary({ children }: { children: React.ReactNode })
 // unmounts with the notice as soon as a read succeeds.
 function AutoRetry({ uid }: { uid: string }) {
   useEffect(() => {
-    let autoTries = 0;
-    const retry = () => { void useStore.getState().loadUserData(uid); };
-    const timer = setInterval(() => {
-      if (autoTries >= 3) return clearInterval(timer);
-      autoTries++;
-      retry();
-    }, 15_000);
+    // A slow retry can take 45 seconds. Wait for it to settle before
+    // starting the next countdown, including after a reconnect.
+    let stopped = false;
+    let running = false;
+    let remaining = 3;
+    let timer: ReturnType<typeof setTimeout>;
+    const schedule = () => {
+      if (!stopped && remaining > 0) timer = setTimeout(() => {
+        remaining--;
+        retry();
+      }, 15_000);
+    };
+    const retry = () => {
+      if (stopped || running || useStore.getState().loadedUid === uid) return;
+      clearTimeout(timer);
+      running = true;
+      void useStore.getState().loadUserData(uid).finally(() => {
+        running = false;
+        schedule();
+      });
+    };
+    schedule();
     window.addEventListener('online', retry);
     return () => {
-      clearInterval(timer);
+      stopped = true;
+      clearTimeout(timer);
       window.removeEventListener('online', retry);
     };
   }, [uid]);

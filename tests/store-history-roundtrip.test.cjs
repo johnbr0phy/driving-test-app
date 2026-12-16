@@ -54,7 +54,7 @@ Module._load = function (request, parent, ...rest) {
 
 function freshStore() {
   for (const key of Object.keys(require.cache)) {
-    if (/store[\\/]useStore\.ts$/.test(key) || /lib[\\/]mcpProgressGuard\.ts$/.test(key)) delete require.cache[key];
+    if (/store[\\/]useStore\.ts$/.test(key) || /lib[\\/](mcpProgressGuard|reconcileCatalog)\.ts$/.test(key)) delete require.cache[key];
   }
   return require('../store/useStore.ts');
 }
@@ -263,4 +263,96 @@ test('answers-only entries are dropped when the account or device copy is read i
   const q = universal.slice(0, 1);
   assert.deepEqual(Object.keys(usableCurrentTests({ 1: { answers: { 0: 'A' } }, 2: { questions: [] }, 3: { questions: q, answers: {} } })), ['3']);
   assert.deepEqual(usableCurrentTests(undefined), {});
+});
+
+test('a version conflict rereads the account, preserves answers from a second tab and recomputes counters', async t => {
+  docs.clear();
+  const questions = universal.slice(0, 4).map(shuffleQuestionOptions);
+  const attempt = { questions, startedAt: '2026-01-01T10:00:00Z', answers: { 0: 'A' } };
+  docs.set(PATH, { currentTests: { 1: attempt } });
+  const { useStore, flushPendingSaves } = await signIn();
+  const transact = fakeFirestore.runTransaction;
+  let calls = 0;
+  t.mock.method(fakeFirestore, 'runTransaction', async (db, fn) => {
+    if (++calls === 1) {
+      docs.set(PATH, { currentTests: { 1: { ...attempt, answers: { 0: 'A', 1: 'B' } } }, subscription: { isPremium: true } });
+      throw Object.assign(new Error('Stored version changed'), { code: 'failed-precondition' });
+    }
+    return transact(db, fn);
+  });
+  useStore.getState().setAnswer(1, 2, 'C');
+  await flushPendingSaves();
+  assert.equal(calls, 2);
+  assert.deepEqual(docs.get(PATH).currentTests[1].answers, { 0: 'A', 1: 'B', 2: 'C' });
+  assert.equal(docs.get(PATH)._stats.testQuestionsAnswered, 3);
+  assert.equal(docs.get(PATH).subscription.isPremium, true);
+  assert.equal(useStore.getState().syncFailures, 0);
+  useStore.getState().setAnswer(1, 3, 'D');
+  await flushPendingSaves();
+  const merged = useStore.getState().currentTests[1].answers;
+  assert.deepEqual(merged, { 0: 'A', 1: 'B', 2: 'C', 3: 'D' });
+  assert.deepEqual(docs.get(PATH).currentTests[1].answers, merged);
+  const score = questions.filter((q, i) => q.correctAnswer === merged[i]).length;
+  useStore.getState().completeTest(1, score, questions, merged);
+  await flushPendingSaves();
+  assert.deepEqual(docs.get(PATH).completedTests[0].answers.map(a => a.userAnswer), ['A', 'B', 'C', 'D']);
+  assert.deepEqual(docs.get(PATH).currentTests, {});
+});
+
+test('a concurrent reset cannot be undone by a stale test answer', async t => {
+  t.mock.method(console, 'error', () => {});
+  const questions = universal.slice(0, 3);
+  docs.set(PATH, { currentTests: { 1: { questions, startedAt: '2026-01-01T10:00:00Z', answers: {} } } });
+  const { useStore, flushPendingSaves } = await signIn();
+  docs.set(PATH, { currentTests: {} });
+  useStore.getState().setAnswer(1, 1, 'B');
+  await flushPendingSaves();
+  assert.deepEqual(docs.get(PATH).currentTests, {});
+  assert.equal(useStore.getState().currentTests[1].answers[1], 'B');
+  assert.throws(() => require('../lib/mcpProgressGuard.ts').throwIfMcpProgressConflict(UID, 'catalog'));
+});
+
+test('a page-hide save can follow a committed write before its acknowledgement arrives', async t => {
+  docs.clear();
+  docs.set(PATH, {});
+  const { useStore } = await signIn();
+  const transact = fakeFirestore.runTransaction;
+  let notify, ack;
+  const arrived = new Promise(resolve => { notify = resolve; });
+  const held = new Promise(resolve => { ack = resolve; });
+  t.mock.method(fakeFirestore, 'runTransaction', async (db, fn) => {
+    const result = await transact(db, fn);
+    notify();
+    await held;
+    return result;
+  }, { times: 1 });
+  const questions = universal.slice(0, 3);
+  const attempt = { questions, startedAt: new Date(), answers: { 0: 'A' } };
+  const state = useStore.getState();
+  const first = state.writeSnapshot({ ...state, currentTests: { 1: attempt } }, 1);
+  await arrived;
+  const next = { ...attempt, answers: { 0: 'A', 1: 'B' } };
+  await state.writeSnapshot({ ...state, currentTests: { 1: next } }, 2);
+  ack();
+  await first;
+  assert.deepEqual(docs.get(PATH).currentTests[1].answers, next.answers);
+  assert.equal(useStore.getState().syncFailures, 0);
+});
+
+test('overlapping training saves retain each independent set and append history once', async () => {
+  docs.clear();
+  docs.set(PATH, { trainingSets: {}, trainingAnswerHistory: [] });
+  const a = await signIn(), b = await signIn();
+  a.useStore.getState().answerTrainingSetQuestion(1, 'q1', true);
+  await a.flushPendingSaves();
+  b.useStore.getState().answerTrainingSetQuestion(2, 'q2', false);
+  await b.flushPendingSaves();
+  b.useStore.getState().answerTrainingSetQuestion(2, 'q3', true);
+  await b.flushPendingSaves();
+  const result = docs.get(PATH);
+  assert.deepEqual(result.trainingSets[1].masteredIds, ['q1']);
+  assert.deepEqual(result.trainingSets[2].wrongQueue, ['q2']);
+  assert.deepEqual(result.trainingSets[2].masteredIds, ['q3']);
+  assert.deepEqual(result.trainingAnswerHistory.map(h => h.questionId), ['q1', 'q2', 'q3']);
+  assert.equal(result._stats.trainingQuestionsAnswered, 3);
 });

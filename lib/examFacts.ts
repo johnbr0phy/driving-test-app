@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  series26: {
+    answer:
+      "FINRA Series 26 tests how principals supervise sales of investment company and variable contract products. Candidates get 2 hours and 45 minutes for 110 scored questions and 10 unscored questions. FINRA sets the passing score at 70%.",
+    rows: [
+      { label: "Questions", value: "110 scored and 10 unscored" },
+      { label: "Time", value: "2 hours and 45 minutes" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FINRA Series 26 Content Outline and exam page, checked December 2026",
+    source: { name: "FINRA Series 26 exam", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series26" },
+  },
   waterdist: {
     answer:
       "Water Professionals International (WPI) sets the standardized Water Distribution Operator Class I exam. It has 100 scored multiple-choice questions and may include up to 10 unscored questions. Ask your certifying authority which version and passing standard it uses.",

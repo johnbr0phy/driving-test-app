@@ -586,3 +586,4 @@ import "./accalw";
 import "./fdnyf01";
 import "./vicboat";
 import "./waterdist";
+import "./series26";

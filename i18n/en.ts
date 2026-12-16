@@ -242,6 +242,16 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    series26Personnel: "Personnel and training",
+    series26Sales: "Sales oversight",
+    series26Communications: "Communications",
+    series26Recommendations: "Recommendations",
+    series26Compensation: "Compensation",
+    series26Outside: "Outside interests and discipline",
+    series26Operations: "Operations",
+    series26Money: "Money laundering controls",
+    series26Controls: "Controls and inspections",
+    series26Reporting: "Reporting and capital",
     wdistHydraulics: "Pressure, pumps and storage",
     wdistComponents: "Mains, services and backflow",
     wdistField: "Installation, maintenance and repairs",

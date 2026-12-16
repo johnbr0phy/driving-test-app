@@ -1,0 +1,261 @@
+{
+  "id": "series26",
+  "idBase": "auto",
+  "name": "Series 26 Practice Test",
+  "passPct": 70,
+  "bankFile": "data/series26-questions.json",
+  "blueprintComment": "FINRA 2024 outline. F1 16, F2 49, F3 45 of 110. Largest remainder gives 7, 22 and 21 per 50. Subtopic splits are editorial.",
+  "categories": [
+    {
+      "segment": "PER",
+      "key": "series26Personnel",
+      "label": "Personnel and training",
+      "perTest": 7
+    },
+    {
+      "segment": "SUP",
+      "key": "series26Sales",
+      "label": "Sales oversight",
+      "perTest": 3
+    },
+    {
+      "segment": "COM",
+      "key": "series26Communications",
+      "label": "Communications",
+      "perTest": 5
+    },
+    {
+      "segment": "REC",
+      "key": "series26Recommendations",
+      "label": "Recommendations",
+      "perTest": 7
+    },
+    {
+      "segment": "PAY",
+      "key": "series26Compensation",
+      "label": "Compensation",
+      "perTest": 3
+    },
+    {
+      "segment": "OUT",
+      "key": "series26Outside",
+      "label": "Outside interests and discipline",
+      "perTest": 4
+    },
+    {
+      "segment": "OPS",
+      "key": "series26Operations",
+      "label": "Operations",
+      "perTest": 6
+    },
+    {
+      "segment": "AML",
+      "key": "series26Money",
+      "label": "Money laundering controls",
+      "perTest": 4
+    },
+    {
+      "segment": "CTR",
+      "key": "series26Controls",
+      "label": "Controls and inspections",
+      "perTest": 5
+    },
+    {
+      "segment": "RPT",
+      "key": "series26Reporting",
+      "label": "Reporting and capital",
+      "perTest": 6
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Registration and supervision",
+      "categories": [
+        "series26Personnel",
+        "series26Sales"
+      ]
+    },
+    {
+      "name": "Communications and recommendations",
+      "categories": [
+        "series26Communications",
+        "series26Recommendations"
+      ]
+    },
+    {
+      "name": "Pay, outside interests and accounts",
+      "categories": [
+        "series26Compensation",
+        "series26Outside",
+        "series26Operations"
+      ]
+    },
+    {
+      "name": "AML, controls and reporting",
+      "categories": [
+        "series26Money",
+        "series26Controls",
+        "series26Reporting"
+      ]
+    }
+  ],
+  "stateCode": "FN26",
+  "slug": "/series26",
+  "landingPath": "/series-26-practice-test",
+  "sourcesDir": "tools/next100/series26",
+  "shortName": "Series 26",
+  "examLabel": "FINRA Series 26 exam",
+  "fullName": "FINRA Series 26 Investment Company and Variable Contracts Products Principal Qualification Examination",
+  "questionIdPrefix": "FN26-",
+  "icon": "building",
+  "region": "US",
+  "nonDriving": true,
+  "mascot": "series7",
+  "theme": {
+    "hue": 289,
+    "saturation": 15,
+    "lightness": 23,
+    "comment": "Series 26: plum slate"
+  },
+  "copy": {
+    "guestPrompt": "to save your Series 26 scores and review the rules you missed",
+    "trainingSub": "Work through four sets on registration, sales practices, customer accounts and compliance. Each explanation shows how the rule applies.",
+    "testsHeading": "Four 50-question tests with a 70% practice target",
+    "heroSubs": [
+      "Start with Registration and supervision, then try a mixed test.",
+      "Check who must approve each transaction and when.",
+      "Review the deadlines you missed before your next test.",
+      "Return to your lowest scoring topic for another round.",
+      "You have completed all eight steps. Revisit any rules you missed."
+    ],
+    "sourceLine": "Original practice based on the FINRA Series 26 Content Outline, FINRA rules and US federal regulations."
+  },
+  "catalog": {
+    "blurb": "FINRA Series 26 practice on supervising mutual fund and variable annuity sales, employee registration, complaints and branch inspections.",
+    "org": "FINRA Series 26 Content Outline",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "series 26 series26 finra series 26 investment company and variable contracts products principal",
+    "searchCases": [
+      [
+        "series 26",
+        "US"
+      ],
+      [
+        "series26",
+        "US"
+      ],
+      [
+        "finra series 26",
+        "US"
+      ]
+    ],
+    "related": [
+      "series6",
+      "series24",
+      "series7"
+    ]
+  },
+  "facts": {
+    "answer": "FINRA Series 26 tests how principals supervise sales of investment company and variable contract products. Candidates get 2 hours and 45 minutes for 110 scored questions and 10 unscored questions. FINRA sets the passing score at 70%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "110 scored and 10 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours and 45 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "the FINRA Series 26 Content Outline and exam page, checked December 2026",
+    "source": {
+      "name": "FINRA Series 26 exam",
+      "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series26"
+    }
+  },
+  "landing": {
+    "title": "Free Series 26 Practice Test 2026 - FINRA Principal Exam",
+    "metaDescription": "Practice FINRA Series 26 with 200 original questions on sales supervision, registration and compliance. Try a 50-question test with explanations.",
+    "description": "Practice decisions a Series 26 principal makes when reviewing mutual fund ads, annuity exchanges, account records and complaints. Work through four topic sets and four shorter practice tests with an explanation for every answer.",
+    "keywords": "FINRA Series 26 practice test, Series 26 exam prep, investment company and variable contracts products principal",
+    "currency": "USD",
+    "subtitle": "Practice supervising fund and annuity sales with 200 original questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original Series 26 questions",
+      "Four topic sets",
+      "Four 50-question practice tests",
+      "All three FINRA job functions",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Start with registration and supervision. Then review communications, sales, accounts and compliance. Questions you miss return for another try.",
+    "howTest": "Each test draws seven questions on personnel, 22 on sales supervision and 21 on compliance. The 70% practice target is 35 out of 50.",
+    "blueprintHeading": "How FINRA weights Series 26",
+    "blueprintIntro": "FINRA assigns 110 scored questions to three job functions. Each practice test follows those proportions as closely as 50 questions allow. The real exam also has ten unscored questions.",
+    "contentAreas": [
+      {
+        "name": "Personnel and registration",
+        "weight": "16 of 110"
+      },
+      {
+        "name": "Supervision of sales practices",
+        "weight": "49 of 110"
+      },
+      {
+        "name": "Compliance and business processes",
+        "weight": "45 of 110"
+      }
+    ],
+    "studyHeading": "How to study for Series 26",
+    "studyTips": [
+      {
+        "title": "Trace the approval path",
+        "body": "For each case, identify who makes the recommendation and who must sign the decision."
+      },
+      {
+        "title": "Mark the starting date",
+        "body": "Distinguish when a firm receives a complaint from when a calendar quarter ends. Put each reporting deadline on a calendar."
+      },
+      {
+        "title": "Check who sees the message",
+        "body": "For an ad or email, count the retail recipients and check whether an institutional recipient plans to share it."
+      },
+      {
+        "title": "Work through an exchange",
+        "body": "Compare the benefits the buyer would lose with the fees and surrender period on a replacement annuity."
+      }
+    ],
+    "faqHeading": "Series 26 exam questions",
+    "faqs": [
+      {
+        "q": "What is FINRA Series 26?",
+        "a": "It is the Investment Company and Variable Contracts Products Principal qualification exam. It covers supervision of products such as mutual funds and variable annuities."
+      },
+      {
+        "q": "How long is Series 26?",
+        "a": "FINRA allows 2 hours and 45 minutes for 120 questions. Of those, 110 count toward the score and ten are unidentified pretest questions."
+      },
+      {
+        "q": "What is the Series 26 passing score?",
+        "a": "FINRA publishes a 70% passing score. On Tigertest, 35 correct answers out of 50 meet the practice target."
+      },
+      {
+        "q": "Do I need a sponsor?",
+        "a": "FINRA requires association with and sponsorship by a FINRA member firm or another applicable self-regulatory organization member firm. Registration also requires the SIE and either Series 6 or Series 7."
+      },
+      {
+        "q": "Are the practice tests full length?",
+        "a": "Each practice test has 50 original questions covering the three job functions. Each answer counts. Tigertest is independent of FINRA."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. Start without an account. Later training sets and tests require Premium."
+      }
+    ],
+    "ctaHeading": "Practice Series 26 supervision decisions",
+    "ctaText": "Try the first set or take a mixed 50-question test."
+  }
+}

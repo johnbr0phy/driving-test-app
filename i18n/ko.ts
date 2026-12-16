@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caab3Loads: "Trucks and Loads",
+    caab3Checks: "Inspections and Records",
+    caab3Handling: "Truck Handling",
+    caab3Road: "Signs and Road Rules",
     caab2Passengers: "Buses and Passengers",
     caab2Inspections: "Inspections and Hours",
     caab2Handling: "Bus Handling",

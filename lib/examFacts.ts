@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caab3: {
+    answer:
+      "The Alberta Class 3 commercial vehicle knowledge test has 30 multiple-choice questions on driving practices, traffic laws and road signs. You need 25 correct. The official test ends on the sixth wrong answer.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "25 of 30" },
+      { label: "Location", value: "Alberta registry agent office" },
+    ],
+    basedOn: "the Government of Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    source: { name: "Government of Alberta driver's knowledge test", url: "https://www.alberta.ca/drivers-knowledge-test" },
+  },
   caab2: {
     answer:
       "Alberta's Class 2 bus driver knowledge test has 30 multiple-choice questions. You need 25 correct. The test stops on the sixth wrong answer. You can take it once a day at a registry agent office.",

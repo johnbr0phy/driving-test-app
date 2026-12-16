@@ -10407,6 +10407,20 @@
     --brand-gradient-to: 248 40% 96%;
   }
 
+  /* Alberta Class 3 Truck practice */
+  [data-theme="caab3"] {
+    --brand: 249 10% 49%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 249 40% 96%;
+    --brand-hover: 249 10% 45%;
+    --brand-dark: 249 10% 43%;
+    --brand-darker: 249 5% 40%;
+    --brand-muted: 249 30% 68%;
+    --brand-border: 249 30% 80%;
+    --brand-border-light: 249 25% 90%;
+    --brand-gradient-to: 239 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10453,6 +10467,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="caab3"] {
+    --brand: 249 10% 49.7%;
+    --brand-hover: 249 10% 45%;
+    --brand-light: 249 40% 13%;
+    --brand-gradient-to: 239 40% 11%;
+    --brand-border-light: 249 25% 24%;
+    --brand-border: 249 30% 34%;
+    --brand-muted: 249 30% 45%;
+    --brand-dark: 249 10% 65%;
+    --brand-darker: 249 5% 78%;
   }
 
   .dark [data-theme="caab2"] {

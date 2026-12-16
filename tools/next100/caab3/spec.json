@@ -1,0 +1,228 @@
+{
+  "id": "caab3",
+  "stateCode": "CAAB3",
+  "idBase": 6712700,
+  "slug": "/alberta-class-3",
+  "landingPath": "/alberta-class-3-practice-test",
+  "bankFile": "data/alberta-class-3-questions.json",
+  "sourcesDir": "tools/next100/caab3",
+  "name": "Alberta Class 3 Truck Practice Test",
+  "shortName": "Alberta Class 3 Truck",
+  "examLabel": "Alberta Class 3 knowledge test",
+  "fullName": "Alberta Class 3 commercial vehicle knowledge test",
+  "questionIdPrefix": "CAAB3-",
+  "icon": "truck",
+  "passPct": 83,
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "blueprintComment": "Alberta Commercial Driver's Guide, spring 2025, pp. 12-13, and Driver's Guide, spring 2026. Alberta requires 25 of 30. The app rounds 83 percent of 30 upward to 25. No official weights were found. The editorial mix is 8 truck and load, 8 inspection and record, 8 handling and 6 road questions.",
+  "categories": [
+    {
+      "key": "caab3Loads",
+      "label": "Trucks and Loads",
+      "perTest": 8,
+      "segment": "LOD"
+    },
+    {
+      "key": "caab3Checks",
+      "label": "Inspections and Records",
+      "perTest": 8,
+      "segment": "CHK"
+    },
+    {
+      "key": "caab3Handling",
+      "label": "Truck Handling",
+      "perTest": 8,
+      "segment": "DRV"
+    },
+    {
+      "key": "caab3Road",
+      "label": "Signs and Road Rules",
+      "perTest": 6,
+      "segment": "RDS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Trucks and Loads",
+      "categories": [
+        "caab3Loads"
+      ]
+    },
+    {
+      "name": "Inspections and Records",
+      "categories": [
+        "caab3Checks"
+      ]
+    },
+    {
+      "name": "Truck Handling",
+      "categories": [
+        "caab3Handling"
+      ]
+    },
+    {
+      "name": "Signs and Road Rules",
+      "categories": [
+        "caab3Road"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Alberta Class 3 scores and track questions you miss",
+    "trainingSub": "Work through four sets on hauling loads, inspecting trucks, handling grades and applying Alberta road rules. Missed questions come back for review.",
+    "testsHeading": "Class 3 practice tests · 30 questions each · 25 correct to pass",
+    "heroSubs": [
+      "Start with Trucks and Loads to practise Class 3 vehicle and cargo rules.",
+      "Work through the inspection checks before tackling truck handling.",
+      "Try a mixed test and see where you lose marks.",
+      "Review missed questions and take another 30-question test.",
+      "You completed the four sets and tests. Revisit any topic for more practice."
+    ],
+    "sourceLine": "Original Class 3 questions drawn from Alberta's commercial and general driver guides and provincial regulations."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 249,
+    "saturation": 10,
+    "lightness": 49,
+    "comment": "Alberta Class 3 Truck practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Alberta Class 3 truck knowledge test for dump trucks, load securement and vehicle checks.",
+    "org": "Government of Alberta · Class 3 commercial licence",
+    "group": "Canada driving tests",
+    "aliases": "alberta class 3 truck driver ab class 3 licence alberta class three truck licence alberta class 3 commercial vehicle knowledge test",
+    "searchCases": [
+      [
+        "alberta class 3",
+        "CA"
+      ],
+      [
+        "alberta class 3 commercial vehicle knowledge test",
+        "CA"
+      ],
+      [
+        "alberta class 3 truck",
+        "CA"
+      ],
+      [
+        "ab class 3 licence",
+        "CA"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Alberta Class 3 commercial vehicle knowledge test has 30 multiple-choice questions on driving practices, traffic laws and road signs. You need 25 correct. The official test ends on the sixth wrong answer.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "25 of 30"
+      },
+      {
+        "label": "Location",
+        "value": "Alberta registry agent office"
+      }
+    ],
+    "basedOn": "the Government of Alberta's Driver's knowledge test page and Commercial Driver's Guide, pages 12 and 13, checked December 2026",
+    "source": {
+      "name": "Government of Alberta driver's knowledge test",
+      "url": "https://www.alberta.ca/drivers-knowledge-test"
+    }
+  },
+  "landing": {
+    "title": "Free Alberta Class 3 Truck Practice Test 2026 - 30 Questions",
+    "metaDescription": "Study for Alberta's Class 3 truck knowledge test with four 30-question tests on dump trucks, cargo, inspections, shifting and road signs. Pass with 25 correct.",
+    "description": "Practise for the Alberta Class 3 commercial vehicle knowledge test with 120 original questions. Decide which trailers a truck can tow, check a load before departure and choose how to handle a steep descent. Each test uses the 25-of-30 pass mark.",
+    "keywords": "Alberta Class 3 practice test, Class 3 truck knowledge test Alberta, AB Class 3 licence, Alberta dump truck driver test",
+    "currency": "CAD",
+    "subtitle": "Work through 120 Class 3 truck questions with explanations and four 30-question tests. Free to start, no account needed.",
+    "featureList": [
+      "120 original Alberta Class 3 questions",
+      "Four tests with 25 out of 30 needed to pass",
+      "Four training sets by topic",
+      "Dump truck, cargo and inspection scenarios",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Begin with vehicle limits and loads. Move on to trip checks, truck handling and road signs. Practise missed questions again in each set.",
+    "howTest": "Take a mixed 30-question test. You need 25 correct and can review all 30, even if you make more than five mistakes.",
+    "blueprintHeading": "Inside each Class 3 practice test",
+    "blueprintIntro": "Alberta directs candidates to both driver guides for safe driving, traffic law and road signs. Tigertest chose the counts below to give truck drivers practice with commercial rules and everyday road decisions. The guides do not set topic weights.",
+    "contentAreas": [
+      {
+        "name": "Trucks and Loads",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Inspections and Records",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Truck Handling",
+        "weight": "8 of 30"
+      },
+      {
+        "name": "Signs and Road Rules",
+        "weight": "6 of 30"
+      }
+    ],
+    "studyHeading": "How to prepare for Alberta Class 3",
+    "studyTips": [
+      {
+        "title": "Check both parts of a combination",
+        "body": "Count the truck's axles. Check which brakes are fitted to the truck and which are on the trailer before deciding what Class 3 allows."
+      },
+      {
+        "title": "Follow a load through the trip",
+        "body": "Review how to distribute material in a dump box, secure it on the road and choose a location to unload. Compare how an overhang is marked by day and at night."
+      },
+      {
+        "title": "Separate the inspection from the report",
+        "body": "Compare the weight rules for daily inspections and written reports. Check whether the carrier operates only in Alberta before applying a reporting threshold."
+      },
+      {
+        "title": "Plan for the grade",
+        "body": "Picture a loaded truck approaching a hill. Think through the gear choice, the gauges to watch and how slippery conditions change your use of a retarder."
+      }
+    ],
+    "faqHeading": "Alberta Class 3 truck test questions",
+    "faqs": [
+      {
+        "q": "What can I drive with an Alberta Class 3 licence?",
+        "a": "Class 3 covers single trucks with three or more axles, such as dump trucks and concrete mixers, and vehicles allowed under Class 5. A truck with three or more axles may tow a trailer under this rule if the trailer has no air brakes. Passenger restrictions apply."
+      },
+      {
+        "q": "How many questions do I need to get right?",
+        "a": "You need 25 correct answers out of 30. Alberta ends the official test after six mistakes. The practice tests let you finish the remaining questions."
+      },
+      {
+        "q": "Where can I take the Class 3 knowledge test?",
+        "a": "Take it at an Alberta registry agent office. You may try once a day and must pay for each attempt."
+      },
+      {
+        "q": "Does Class 3 include the air brake endorsement?",
+        "a": "No. For an ordinary freight truck with full air brakes you also need the Q endorsement. Having Q does not extend Class 3 towing privileges to an air-braked trailer behind a three-axle truck."
+      },
+      {
+        "q": "What should I read before the test?",
+        "a": "Study Alberta's Commercial Driver's Guide and the Driver's Guide for cars and light trucks. Include shared commercial driving rules, truck loading, dangerous goods responsibilities, signs and traffic laws."
+      },
+      {
+        "q": "Is the knowledge test the last step?",
+        "a": "Alberta's Class 3 upgrade requires a full Class 5 licence and a minimum age of 18. There are also vision and road tests. These practice questions cover the knowledge test."
+      },
+      {
+        "q": "Does Tigertest use official questions?",
+        "a": "No. Tigertest writes original questions using Alberta's published driver guides and regulations."
+      }
+    ],
+    "ctaHeading": "Take a Class 3 practice test",
+    "ctaText": "Start free and see how many of the 30 questions you can answer correctly."
+  }
+}

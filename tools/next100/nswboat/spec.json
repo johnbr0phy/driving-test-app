@@ -1,0 +1,240 @@
+{
+  "id": "nswboat",
+  "stateCode": "NSWBT",
+  "idBase": 6771300,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "passPct": null,
+  "bankFile": "data/nswboat-questions.json",
+  "sourcesDir": "tools/next100/nswboat",
+  "categories": [
+    {
+      "key": "nswbtLaw",
+      "label": "Licensing, Distance and Tow Sports",
+      "segment": "LAW",
+      "perTest": 10
+    },
+    {
+      "key": "nswbtKit",
+      "label": "Lifejackets and Onboard Equipment",
+      "segment": "KIT",
+      "perTest": 10
+    },
+    {
+      "key": "nswbtNav",
+      "label": "Collision Rules, Lights and Marks",
+      "segment": "NAV",
+      "perTest": 10
+    },
+    {
+      "key": "nswbtWat",
+      "label": "Waterways and Marine Life",
+      "segment": "WAT",
+      "perTest": 10
+    },
+    {
+      "key": "nswbtSos",
+      "label": "Preparation and Emergencies",
+      "segment": "SOS",
+      "perTest": 10
+    }
+  ],
+  "questionIdPrefix": "NSWBT-",
+  "slug": "/nsw-boat-licence",
+  "landingPath": "/nsw-boat-licence-practice-test",
+  "name": "NSW General Boat Licence Practice Test",
+  "shortName": "NSW Boat Licence",
+  "examLabel": "NSW General Boat Licence Knowledge Test",
+  "fullName": "New South Wales General Boat Licence Knowledge Test",
+  "icon": "sailboat",
+  "blueprintComment": "Transport for NSW Boating Handbook (2026), pp6 and 15, and Practise and book knowledge tests, checked 2026-12-16. The real test requires 20/20 and at least 24/30 in separate sections. Practice shows raw scores. Five equal topic weights are our own.",
+  "trainingSets": [
+    {
+      "name": "Licensing, Distance and Tow Sports",
+      "categories": [
+        "nswbtLaw"
+      ]
+    },
+    {
+      "name": "Lifejackets and Onboard Equipment",
+      "categories": [
+        "nswbtKit"
+      ]
+    },
+    {
+      "name": "Collision Rules, Lights and Marks",
+      "categories": [
+        "nswbtNav"
+      ]
+    },
+    {
+      "name": "Waterways and Marine Life",
+      "categories": [
+        "nswbtWat"
+      ]
+    },
+    {
+      "name": "Preparation and Emergencies",
+      "categories": [
+        "nswbtSos"
+      ]
+    }
+  ],
+  "region": "AU",
+  "nonDriving": true,
+  "mascot": "boating",
+  "theme": {
+    "hue": 164,
+    "saturation": 8,
+    "lightness": 14,
+    "comment": "NSW waterways, dark sea green"
+  },
+  "copy": {
+    "guestPrompt": "to save your NSW boating practice and revisit the rules you missed",
+    "trainingSub": "Work through five sets based on the NSW Boating Handbook. Each has 40 questions and explanations.",
+    "testsHeading": "Four 50-question tests. Check your score out of 50 and review each mistake.",
+    "heroSubs": [
+      "Start with Licensing, Distance and Tow Sports, then work through the other four sets.",
+      "Try a mixed test when you are ready to apply the rules on the water.",
+      "Check the explanations and revisit the topics you find hardest.",
+      "Retake a test to see how your answers have changed.",
+      "You have finished every set and test. Review the questions you missed."
+    ],
+    "sourceLine": "Based on the Transport for NSW Boating Handbook. The official test requires all 20 in one section and at least 24 of 30 in the other. Practice shows your total only."
+  },
+  "catalog": {
+    "blurb": "Practise for the NSW General Boat Licence Knowledge Test with four 50-question tests covering speed and distance rules, safety equipment, channel marks and emergency calls.",
+    "org": "Transport for NSW",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "nswboat NSW general boat driving licence Service NSW Maritime New South Wales boating handbook",
+    "searchCases": [
+      [
+        "NSW boat licence",
+        "AU"
+      ],
+      [
+        "Transport for NSW boat licence",
+        "AU"
+      ],
+      [
+        "New South Wales boat licence",
+        "AU"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The NSW General Boat Licence Knowledge Test has 50 multiple-choice questions. You must get all 20 correct in one section and at least 24 of 30 in the other. You also need practical boating experience for the licence.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice"
+      },
+      {
+        "label": "Section targets",
+        "value": "20 out of 20 and at least 24 out of 30"
+      },
+      {
+        "label": "Where",
+        "value": "Service NSW or an Authorised Training Provider"
+      }
+    ],
+    "basedOn": "Transport for NSW Boating Handbook and knowledge test guidance, checked December 2026",
+    "source": {
+      "name": "NSW Government, Practise and book knowledge tests",
+      "url": "https://www.nsw.gov.au/driving-boating-and-transport/maritime-licences/boat-and-pwc-licences/knowledge-and-practice-tests"
+    }
+  },
+  "landing": {
+    "title": "Free NSW General Boat Licence Practice Test 2026 - 50 Questions",
+    "metaDescription": "Practise NSW boat licence questions on lifejackets, towing, navigation and rescue. Try four 50-question tests and review your answers. Free to start.",
+    "description": "Work through the rules for driving a recreational boat in New South Wales. Learn which vessels give way, when passengers need lifejackets and how to read the lights at a harbour entrance. Each practice test gives you a score out of 50. The official test checks two sections separately.",
+    "keywords": "NSW boat licence practice test, NSW general boat knowledge test, Transport for NSW boating handbook, New South Wales boat licence",
+    "currency": "AUD",
+    "subtitle": "Practise with 200 original questions across five topic sets and four mixed tests. Free to start, no account needed.",
+    "featureList": [
+      "200 questions based on the NSW Boating Handbook",
+      "Four mixed tests of 50 questions",
+      "Five training sets of 40 questions",
+      "Explanations for each answer",
+      "Scores out of 50 for practice"
+    ],
+    "howTrain": "Pick a topic, answer its questions and check why each rule applies. Missed questions come back for another try.",
+    "howTest": "Answer ten questions from each topic. Check your total out of 50 and read the explanations for missed answers. This score cannot tell you whether you would pass both official sections.",
+    "blueprintHeading": "What to study for the NSW boat licence",
+    "blueprintIntro": "Transport for NSW directs candidates to the Boating Handbook. Tigertest gives each topic the same share of practice questions. The test authority does not specify these topic weights.",
+    "contentAreas": [
+      {
+        "name": "Licensing, Distance and Tow Sports",
+        "weight": "10 of 50 in practice"
+      },
+      {
+        "name": "Lifejackets and Onboard Equipment",
+        "weight": "10 of 50 in practice"
+      },
+      {
+        "name": "Collision Rules, Lights and Marks",
+        "weight": "10 of 50 in practice"
+      },
+      {
+        "name": "Waterways and Marine Life",
+        "weight": "10 of 50 in practice"
+      },
+      {
+        "name": "Preparation and Emergencies",
+        "weight": "10 of 50 in practice"
+      }
+    ],
+    "studyHeading": "How to use the NSW Boating Handbook",
+    "studyTips": [
+      {
+        "title": "Mark the waterway on a map",
+        "body": "Check whether your route crosses into open waters or takes you over a coastal bar. Compare the equipment and lifejackets needed for each part of the trip."
+      },
+      {
+        "title": "Sketch each encounter",
+        "body": "Draw arrows for both boats and mark the wind direction if sails are involved. Check whether a boat is overtaking before using a crossing rule."
+      },
+      {
+        "title": "Read the lights in both directions",
+        "body": "Use the handbook diagrams to picture your approach from sea and your return downstream. The practice questions describe the marks in words."
+      },
+      {
+        "title": "Keep the section targets in mind",
+        "body": "Review every missed answer, even after a high score. A single mistake in the 20-question section would mean falling short on the real test."
+      }
+    ],
+    "faqHeading": "NSW boat licence questions",
+    "faqs": [
+      {
+        "q": "How many questions must I get right?",
+        "a": "You must answer all 20 correctly in one section and at least 24 of 30 in the other. Both requirements apply."
+      },
+      {
+        "q": "Does 44 out of 50 guarantee a pass?",
+        "a": "No. For example, 19 out of 20 and 25 out of 30 add to 44, but the 20-question section would still fall short. Tigertest shows a practice total only."
+      },
+      {
+        "q": "Where can I take the knowledge test?",
+        "a": "You can sit it at a Service NSW centre or take it as part of a course with an Authorised Training Provider."
+      },
+      {
+        "q": "Do I also need practical experience?",
+        "a": "Yes. You can record at least three qualifying trips with an experienced skipper in a practical logbook or complete training with an Authorised Training Provider."
+      },
+      {
+        "q": "Will a general boat licence cover a jet ski?",
+        "a": "You need a personal watercraft licence to drive a jet ski. These questions cover the general boat knowledge test."
+      },
+      {
+        "q": "Are these the official questions?",
+        "a": "Tigertest writes its own questions from the Transport for NSW Boating Handbook. The NSW Government does not supply or endorse this practice."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can begin without an account. Premium unlocks later practice steps."
+      }
+    ],
+    "ctaHeading": "Try NSW boating questions",
+    "ctaText": "Start with a 40-question topic set or take a mixed test of 50 questions."
+  }
+}

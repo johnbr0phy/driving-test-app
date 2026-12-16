@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 312" width="360" height="312" role="img" aria-labelledby="title desc">
+  <title id="title">Collateral ligaments of the right knee</title>
+  <desc id="desc">From the front, the lateral side and fibula are on your left. The deep medial collateral ligament joins the medial meniscus on your right. The lateral collateral ligament passes the lateral meniscus to insert on the fibula.</desc>
+  <defs>
+    <linearGradient id="bone" x1="0" y1=".15" x2="1" y2=".1">
+      <stop stop-color="#d6b07c"/><stop offset=".44" stop-color="#fff3d6"/><stop offset="1" stop-color="#e0bd85"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="312" rx="14" fill="#f9f7f3"/>
+  <g font-family="Arial, sans-serif" fill="#213448">
+    <text x="14" y="23" font-size="12" font-weight="bold" letter-spacing="1">LATERAL</text>
+    <text x="346" y="23" text-anchor="end" font-size="12" font-weight="bold" letter-spacing="1">MEDIAL</text>
+    <text x="180" y="23" text-anchor="middle" font-size="13">Right knee from front</text>
+    <g stroke="#976a43" stroke-width="1.8" fill="url(#bone)">
+      <path d="M149 41 C148 75 125 71 122 102 C119 128 153 139 164 115 C172 96 185 96 193 115 C205 139 240 128 236 102 C232 71 210 75 209 41"/>
+      <path d="M147 249 Q147 213 136 195 C128 180 110 151 131 151 L160 151 L172 143 L180 149 L187 143 L198 151 H226 Q248 151 227 186 C217 201 212 224 212 249"/>
+      <path d="M102 249 Q105 221 95 196 C83 165 106 165 117 180 Q123 186 114 203 L114 249"/>
+    </g>
+    <path d="M127 119 Q149 141 166 115 M192 115 Q209 141 231 119 M128 150 L159 150 173 143 M188 143 L199 150 230 150" fill="none" stroke="#678eaa" stroke-width="5" stroke-linecap="round"/>
+    <path d="M124 126 L124 147 L161 147 Q137 142 124 126 M234 126 L234 147 H198 Q221 142 234 126" fill="#235570"/>
+    <path d="M123 99 Q104 141 105 179" stroke="#496d87" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M234 95 Q255 148 214 209" fill="none" stroke="#65bdb4" stroke-width="12" stroke-linecap="round"/>
+    <path d="M237 110 L228 137 232 144 239 139 242 114 M231 140 L239 140 232 166 226 155" fill="#007469" stroke="#007469" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="none" stroke="#42546b" stroke-width="1.35">
+      <path d="M179 61 H263 M121 104 L87 72 H14 M139 139 L71 130 H14 M105 188 H35 M176 221 H273"/>
+      <path d="M233 136 L273 96 H346 M221 140 L273 164 H346" stroke="#00655c"/>
+    </g>
+    <g font-size="13.5">
+      <text x="14" y="52">Lateral</text><text x="14" y="67">ligament</text>
+      <text x="14" y="110">Lateral</text><text x="14" y="125">meniscus</text>
+      <text x="14" y="204">Fibula</text><text x="270" y="65">Femur</text><text x="280" y="225">Tibia</text>
+      <g text-anchor="end" fill="#00565b" font-weight="bold">
+        <text x="346" y="91">Deep MCL</text>
+        <text x="346" y="180">Medial</text><text x="346" y="195">meniscus</text>
+      </g>
+    </g>
+    <circle cx="233" cy="136" r="3" fill="#fff" stroke="#00565b" stroke-width="1.5"/>
+    <rect x="12" y="261" width="336" height="39" rx="8" fill="#e0f2ee"/>
+    <text x="180" y="285" font-size="14" text-anchor="middle" fill="#075d61" font-weight="bold">MCL means medial collateral ligament.</text>
+  </g>
+</svg>

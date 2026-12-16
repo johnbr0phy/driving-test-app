@@ -6,6 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CheckCircle2, XCircle } from "lucide-react";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { QuestionImage } from "@/components/QuestionImage";
+import { ExplanationDiagram } from "@/components/ExplanationDiagram";
 
 interface QuestionCardProps {
   question: Question;
@@ -93,7 +94,10 @@ export function QuestionCard({
         {showResult && (
           <div className="mt-6 p-4 border rounded-lg bg-brand-light border-brand-border-light">
             <div className="font-semibold mb-2 text-brand-darker">{t("questionCard.explanation")}</div>
-            <div className="text-brand-dark">{question.explanation}</div>
+            <div className="text-brand-dark">
+              {question.explanation}
+              <ExplanationDiagram questionId={question.questionId} />
+            </div>
           </div>
         )}
       </CardContent>

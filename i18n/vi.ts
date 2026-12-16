@@ -242,6 +242,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    iee2Science: "Electrical Science",
+    iee2Safety: "Safe Isolation & Site Supplies",
+    iee2Install: "Protection, Testing & Certification",
+    iee2Motor: "Panel Wiring & Motor Control",
+    iee2Renewable: "Alternative Energy & Microgeneration",
     rssmwCommon: "Common Occupational Skills",
     rssmwFabrication: "Patterns and Duct Fabrication",
     rssmwSpecialty: "Roofing and Specialty Fabrication",

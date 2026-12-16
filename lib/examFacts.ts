@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ieelect2: {
+    answer:
+      "The SOLAS electrical apprenticeship brochure lists 22 weeks in a training centre for Phase 2. Apprentices study electrical science, installation, motor control, alternative energy, communications and team leadership. Assessments include theory exams, practical work and skills demonstrations. The SOLAS pass grade is 50%.",
+    rows: [
+      { label: "Where", value: "22 weeks in a training centre" },
+      { label: "Assessment", value: "Theory exams, practical assessments and skills demonstrations" },
+      { label: "Pass grade", value: "50%" },
+    ],
+    basedOn: "the SOLAS electrical apprenticeship brochure (Ver 4) and the SOLAS Craft Apprenticeship Assessment Rules 2023, checked December 2026",
+    source: { name: "SOLAS Craft Apprenticeship Assessment Rules 2023", url: "https://www.solas.ie/f/70398/x/04d6f462bc/solas-craft-apprenticeship-assessment-rules-2023.pdf" },
+  },
   carssheet: {
     answer:
       "The Red Seal Sheet Metal Worker exam is the interprovincial exam for the trade in Canada. You have four hours to answer 120 multiple-choice questions. Each has four options and one correct answer. The pass mark is 70%.",

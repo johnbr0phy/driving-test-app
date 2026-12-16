@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyc93Supervision: "Supervision & Solvent Classes",
+    fdnyc93Storage: "Storage, Handling & Signs",
+    fdnyc93Operation: "Equipment & Spotting",
+    fdnyc93Response: "Solvent Hazards & Emergency Response",
     huhajoJel: "Vessel Signals and Sounds",
     huhajoUtv: "Giving Way and Overtaking",
     huhajoMut: "Fairways, Bridges and Locks",

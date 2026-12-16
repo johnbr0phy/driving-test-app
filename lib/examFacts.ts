@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyc93: {
+    answer:
+      "The FDNY C-93 Certificate of Fitness covers supervision of New York City dry cleaning facilities that use Class II or III solvents in their systems. The exam has 20 multiple-choice questions in 30 minutes. You need at least 70%, or 14 correct answers, to pass.",
+    rows: [
+      { label: "Questions", value: "20 multiple choice" },
+      { label: "Time limit", value: "30 minutes" },
+      { label: "Passing score", value: "70% (14 of 20)" },
+      { label: "Format", value: "Touchscreen computer at FDNY headquarters" },
+    ],
+    basedOn: "FDNY's C-93 Exam Specific Information and Study Material for Supervision of Dry Cleaning Facilities, checked December 2026",
+    source: { name: "FDNY C-93 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c93-noe-study-materials.pdf" },
+  },
   huhajo: {
     answer:
       "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",

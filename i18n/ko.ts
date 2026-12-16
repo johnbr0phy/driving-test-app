@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnys60Duties: "Watchperson Duties & Reporting",
+    fdnys60Systems: "Standpipes & Firefighter Access",
+    fdnys60Hazards: "Site Hazards & Battery Safety",
+    fdnys60Extinguishers: "Portable Fire Extinguishers",
     huhajoJel: "Vessel Signals and Sounds",
     huhajoUtv: "Giving Way and Overtaking",
     huhajoMut: "Fairways, Bridges and Locks",

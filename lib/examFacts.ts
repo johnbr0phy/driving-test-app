@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnys60: {
+    answer:
+      "The FDNY S-60 is the citywide Certificate of Fitness for a watchperson at New York City construction sites. The exam has 20 multiple-choice questions and a 30-minute limit. You need at least 70%, or 14 correct answers, to pass.",
+    rows: [
+      { label: "Questions", value: "20 multiple choice, 4 options each" },
+      { label: "Time limit", value: "30 minutes" },
+      { label: "Passing score", value: "70% (14 of 20)" },
+      { label: "Format", value: "Touchscreen computer at FDNY headquarters" },
+    ],
+    basedOn: "FDNY's S-60 Notice of Examination and Study Material for Watchperson at Construction Sites, checked December 2026",
+    source: { name: "FDNY S-60 Notice of Examination and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s60-noe-study-materials.pdf" },
+  },
   huhajo: {
     answer:
       "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",

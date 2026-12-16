@@ -10841,6 +10841,62 @@
     --brand-gradient-to: 79 40% 96%;
   }
 
+  /* Geprüfter Fachmann für Versicherungsvermittlung IHK § 34d practice */
+  [data-theme="de34d"] {
+    --brand: 229 5% 42%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 229 40% 96%;
+    --brand-hover: 229 5% 38%;
+    --brand-dark: 229 5% 36%;
+    --brand-darker: 229 0% 33%;
+    --brand-muted: 229 30% 68%;
+    --brand-border: 229 30% 80%;
+    --brand-border-light: 229 25% 90%;
+    --brand-gradient-to: 219 40% 96%;
+  }
+
+  /* ARE 5.0 Practice Management (PcM) practice */
+  [data-theme="arepcm"] {
+    --brand: 71 15% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 71 40% 96%;
+    --brand-hover: 71 15% 18%;
+    --brand-dark: 71 15% 16%;
+    --brand-darker: 71 10% 13%;
+    --brand-muted: 71 30% 68%;
+    --brand-border: 71 30% 80%;
+    --brand-border-light: 71 25% 90%;
+    --brand-gradient-to: 61 40% 96%;
+  }
+
+  /* JAIIB (Junior Associate of IIBF) practice */
+  [data-theme="injaiib"] {
+    --brand: 170 5% 38%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 170 40% 96%;
+    --brand-hover: 170 5% 34%;
+    --brand-dark: 170 5% 32%;
+    --brand-darker: 170 0% 29%;
+    --brand-muted: 170 30% 68%;
+    --brand-border: 170 30% 80%;
+    --brand-border-light: 170 25% 90%;
+    --brand-gradient-to: 160 40% 96%;
+  }
+
+  /* FTCE Professional Education Test (083) practice */
+  [data-theme="ftceprof"] {
+    --brand: 131 10% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 131 40% 96%;
+    --brand-hover: 131 10% 20%;
+    --brand-dark: 131 10% 18%;
+    --brand-darker: 131 5% 15%;
+    --brand-muted: 131 30% 68%;
+    --brand-border: 131 30% 80%;
+    --brand-border-light: 131 25% 90%;
+    --brand-gradient-to: 121 40% 96%;
+  }
+
   /* Intercollegiate Surgical Membership, Part A practice */
   [data-theme="ukmrcsa"] {
     --brand: 324 5% 34%;
@@ -10991,6 +11047,54 @@
     --brand-muted: 324 30% 45%;
     --brand-dark: 324 5% 65%;
     --brand-darker: 324 0% 78%;
+  }
+
+  .dark [data-theme="ftceprof"] {
+    --brand: 131 10% 43.7%;
+    --brand-hover: 131 10% 35.7%;
+    --brand-light: 131 40% 13%;
+    --brand-gradient-to: 121 40% 11%;
+    --brand-border-light: 131 25% 24%;
+    --brand-border: 131 30% 34%;
+    --brand-muted: 131 30% 45%;
+    --brand-dark: 131 10% 65%;
+    --brand-darker: 131 5% 78%;
+  }
+
+  .dark [data-theme="injaiib"] {
+    --brand: 170 5% 44.6%;
+    --brand-hover: 170 5% 36.6%;
+    --brand-light: 170 40% 13%;
+    --brand-gradient-to: 160 40% 11%;
+    --brand-border-light: 170 25% 24%;
+    --brand-border: 170 30% 34%;
+    --brand-muted: 170 30% 45%;
+    --brand-dark: 170 5% 65%;
+    --brand-darker: 170 0% 78%;
+  }
+
+  .dark [data-theme="arepcm"] {
+    --brand: 71 15% 41%;
+    --brand-hover: 71 15% 33%;
+    --brand-light: 71 40% 13%;
+    --brand-gradient-to: 61 40% 11%;
+    --brand-border-light: 71 25% 24%;
+    --brand-border: 71 30% 34%;
+    --brand-muted: 71 30% 45%;
+    --brand-dark: 71 15% 65%;
+    --brand-darker: 71 10% 78%;
+  }
+
+  .dark [data-theme="de34d"] {
+    --brand: 229 5% 47.3%;
+    --brand-hover: 229 5% 39.3%;
+    --brand-light: 229 40% 13%;
+    --brand-gradient-to: 219 40% 11%;
+    --brand-border-light: 229 25% 24%;
+    --brand-border: 229 30% 34%;
+    --brand-muted: 229 30% 45%;
+    --brand-dark: 229 5% 65%;
+    --brand-darker: 229 0% 78%;
   }
 
   .dark [data-theme="txlimited"] {

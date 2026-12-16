@@ -79,3 +79,20 @@ test("the Brazilian landing quotes the existing BRL offer and Portugal retains E
   assert.deepEqual(premiumPriceInCurrency(currency), premiumPriceFor("BR"));
   assert.equal(translatedLandingCurrency("PT"), "EUR");
 });
+
+test("Brazilian practice controls preserve every placeholder and leave other dictionaries intact", () => {
+  const { createT } = require("../i18n/index.ts");
+  const { ptBR } = require("../i18n/ptBR.ts");
+  const brazil = createT("pt", "pt-BR");
+  const portugal = createT("pt");
+  const tokens = (s) => (s.match(/\{\{?\w+\}?\}/g) || []).sort();
+  for (const [key, value] of Object.entries(ptBR)) {
+    assert.notEqual(portugal(key), key);
+    assert.equal(brazil(key), value);
+    assert.deepEqual(tokens(value), tokens(portugal(key)), key);
+  }
+  assert.equal(brazil("testPage.submitTest"), "Finalizar simulado");
+  assert.equal(portugal("testPage.submitTest"), "Entregar o teste");
+  assert.equal(brazil("common.back"), portugal("common.back"));
+  assert.equal(createT("en", "pt-BR")("common.signIn"), createT("en")("common.signIn"));
+});

@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["fdny s78", "US", "fdnys78"],
+  ["s-78 smoke detector", "US", "fdnys78"],
+  ["fdny s 78", "US", "fdnys78"],
   ["fdny f92", "US", "fdnyf92"],
   ["f-92 marina", "US", "fdnyf92"],
   ["fdny f 92", "US", "fdnyf92"],

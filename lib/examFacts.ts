@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnys78: {
+    answer:
+      "FDNY uses a shared F-78/S-78 examination for smoke detector inspection, cleaning and testing. S-78 covers citywide work through an FDNY-certified company. You have 37 minutes for 25 multiple-choice questions and need at least 70%.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice on a touch screen" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Answer choices", value: "Four per question with one correct answer" },
+    ],
+    basedOn: "the FDNY S-78 certificate page and January 2026 study material, checked December 2026",
+    source: { name: "FDNY S-78 Certificate of Fitness", url: "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s78.page" },
+  },
   fdnyf92: {
     answer:
       "FDNY F-92 covers fire guard and supervision duties at New York City boatyards and marinas. The written examination has 25 multiple-choice questions. Candidates get 37 minutes and need at least 70%.",

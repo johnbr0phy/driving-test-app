@@ -242,6 +242,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnys78Duties: "Duties and Alarm Signals",
+    fdnys78Detectors: "Detector Types and Locations",
+    fdnys78Testing: "Inspection, Cleaning and Tests",
+    fdnys78Records: "Records and Alarm Prevention",
     fdnyf92Patrol: "Patrols and Emergencies",
     fdnyf92Systems: "Fire Protection Systems",
     fdnyf92Docks: "Docks and Vessel Storage",

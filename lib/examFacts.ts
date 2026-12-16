@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnya35: {
+    answer:
+      "The FDNY A-35 exam has 20 multiple-choice questions on a touchscreen. You have 30 minutes and need at least 14 correct answers to pass. The certificate covers supervision of air compressors throughout New York City.",
+    rows: [
+      { label: "Exam length", value: "20 questions in 30 minutes" },
+      { label: "Question format", value: "Four choices, one correct answer" },
+      { label: "Passing score", value: "70% (14 out of 20)" },
+      { label: "Certificate scope", value: "Citywide in New York City" },
+    ],
+    basedOn: "FDNY's January 2026 A-35 exam notice and study material, checked December 2026",
+    source: { name: "FDNY A-35 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-a35-noe-study-materials.pdf" },
+  },
   huhajo: {
     answer:
       "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",

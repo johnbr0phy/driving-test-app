@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnya35Operations: "Permits & Compressor Operation",
+    fdnya35Controls: "Valves, Controls & Cooling",
+    fdnya35Maintenance: "Inspection & Maintenance",
+    fdnya35Safety: "Worksite Safety & Fire Response",
     huhajoJel: "Vessel Signals and Sounds",
     huhajoUtv: "Giving Way and Overtaking",
     huhajoMut: "Fairways, Bridges and Locks",

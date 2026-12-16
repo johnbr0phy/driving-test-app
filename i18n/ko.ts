@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    auqldhvLicences: "Licences & Bus Rules",
+    auqldhvRoad: "Road Rules & Breakdowns",
+    auqldhvLoads: "Vehicle Size & Loading",
+    auqldhvFatigue: "Fatigue & Work Diaries",
     fdnyp15Tanks: "Stations, Tanks & Deliveries",
     fdnyp15Dispensing: "Dispensing & Supervision",
     fdnyp15Records: "Inventory, Inspections & Spills",

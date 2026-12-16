@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  auqldhv: {
+    answer:
+      "Queensland's heavy vehicle road rules knowledge test has 10 multiple-choice questions. You need at least 8 correct to pass. Queensland lists one test for LR, MR, HR, HC and MC. You are exempt if you already hold an Australian heavy vehicle licence.",
+    rows: [
+      { label: "Questions", value: "10 multiple choice" },
+      { label: "Pass mark", value: "8 out of 10 (80%)" },
+      { label: "Licence classes", value: "LR, MR, HR, HC and MC" },
+      { label: "Study guide", value: "Your Keys to Driving in Queensland" },
+    ],
+    basedOn: "the Queensland Government's driver tests page and Your Keys to Driving in Queensland, checked December 2026",
+    source: { name: "Queensland Government, Driver tests - written and online", url: "https://www.qld.gov.au/transport/licensing/getting/tests" },
+  },
   fdnyp15: {
     answer:
       "The FDNY P-15 Certificate of Fitness covers handling and supervising liquid motor fuel dispensing at New York City gas stations and fleet service stations. The exam has 25 multiple-choice questions. You have 38 minutes and need at least 70% to pass.",

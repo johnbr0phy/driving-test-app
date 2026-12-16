@@ -242,6 +242,22 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    snhdHygiene: "Personal Hygiene & Illness",
+    snhdReceiving: "Receiving & Storage",
+    snhdTemperatures: "Time & Temperature",
+    snhdContamination: "Preventing Contamination",
+    casktrailerLimits: "Towing Limits & Trailer Weights",
+    casktrailerInspection: "Hitches & Trip Inspections",
+    casktrailerBrakes: "Trailer Brakes & ABS",
+    casktrailerDriving: "Driving With a Heavy Trailer",
+    caskairSystems: "Air Supply and Service Brakes",
+    caskairDual: "Dual Circuits and Spring Brakes",
+    caskairTrailers: "Tractor and Trailer Brakes",
+    caskairChecks: "Adjustment and Air Checks",
+    caskbusDuties: "Driver Duties and Student Safety",
+    caskbusRoute: "Railway Crossings and Manoeuvres",
+    caskbusStops: "Loading and Unloading",
+    caskbusChecks: "School Bus Inspections",
     cask2Inspection: "Inspections and Trip Reports",
     cask2Equipment: "Bus Equipment Checks",
     cask2Driving: "Turns and Road Space",

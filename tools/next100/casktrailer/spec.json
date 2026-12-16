@@ -1,0 +1,223 @@
+{
+  "id": "casktrailer",
+  "stateCode": "CASKTRAILER",
+  "idBase": 5787000,
+  "slug": "/saskatchewan-heavy-trailer",
+  "landingPath": "/saskatchewan-heavy-trailer-practice-test",
+  "bankFile": "data/saskatchewan-heavy-trailer-questions.json",
+  "sourcesDir": "tools/next100/casktrailer",
+  "name": "Saskatchewan Heavy Trailer G Practice Test",
+  "shortName": "Saskatchewan Heavy Trailer G",
+  "examLabel": "SGI Heavy Trailer knowledge paper",
+  "fullName": "Saskatchewan Heavy Trailer G endorsement knowledge paper",
+  "questionIdPrefix": "CASKTRAILER-",
+  "icon": "truck",
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "passPct": null,
+  "blueprintComment": "SGI Professional Driver's Handbook 2026-27, pp. 10-13, checked 2026-12-16. The Heavy Trailer paper has 20 questions. SGI lists the study chapters without topic weights. Tigertest uses five questions each on towing limits, inspections, braking and driving with a trailer. Raw scores because no pass mark was confirmed.",
+  "categories": [
+    {
+      "key": "casktrailerLimits",
+      "label": "Towing Limits & Trailer Weights",
+      "perTest": 5,
+      "segment": "TOW"
+    },
+    {
+      "key": "casktrailerInspection",
+      "label": "Hitches & Trip Inspections",
+      "perTest": 5,
+      "segment": "HIT"
+    },
+    {
+      "key": "casktrailerBrakes",
+      "label": "Trailer Brakes & ABS",
+      "perTest": 5,
+      "segment": "BRK"
+    },
+    {
+      "key": "casktrailerDriving",
+      "label": "Driving With a Heavy Trailer",
+      "perTest": 5,
+      "segment": "DRV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Towing Limits & Trailer Weights",
+      "categories": [
+        "casktrailerLimits"
+      ]
+    },
+    {
+      "name": "Hitches & Trip Inspections",
+      "categories": [
+        "casktrailerInspection"
+      ]
+    },
+    {
+      "name": "Trailer Brakes & ABS",
+      "categories": [
+        "casktrailerBrakes"
+      ]
+    },
+    {
+      "name": "Driving With a Heavy Trailer",
+      "categories": [
+        "casktrailerDriving"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Heavy Trailer progress and review questions you miss",
+    "trainingSub": "Practise weighing a loaded trailer, checking the hitch, testing the brakes and handling a long combination. Missed questions come back for review.",
+    "testsHeading": "Four Heavy Trailer practice tests of 20 questions each",
+    "heroSubs": [
+      "Start with Towing Limits & Trailer Weights, then try a 20-question test.",
+      "Review the hitch and brake checks before you take your next test.",
+      "Check your results to see which trailer topics need another look.",
+      "Revisit the towing decisions that cost you marks.",
+      "You've finished all four sets and tests. Check SGI's list of other papers for the G endorsement."
+    ],
+    "sourceLine": "Original questions based on SGI's 2026-27 driver handbooks for the Saskatchewan Heavy Trailer paper."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 249,
+    "saturation": 10,
+    "lightness": 41,
+    "comment": "Saskatchewan Heavy Trailer G practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Practise for SGI's Heavy Trailer G paper with towing weights, hitch checks, trailer brakes and winter driving in Saskatchewan.",
+    "org": "Saskatchewan Government Insurance (SGI)",
+    "group": "Canada driving tests",
+    "aliases": "sgi heavy trailer saskatchewan heavy trailer g endorsement sgi g endorsement heavy trailer knowledge test sk camper towing",
+    "searchCases": [
+      [
+        "SGI heavy trailer",
+        "CA"
+      ],
+      [
+        "Saskatchewan heavy trailer",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a Saskatchewan heavy trailer driver training course",
+  "facts": {
+    "answer": "SGI lists 20 questions on the Heavy Trailer paper for the G endorsement. Basic Class 5 and Sign are separate papers. Practise the Heavy Trailer paper here with four tests and a score out of 20.",
+    "rows": [
+      {
+        "label": "Heavy Trailer paper",
+        "value": "20 questions"
+      },
+      {
+        "label": "Other papers",
+        "value": "Basic Class 5 and Sign"
+      },
+      {
+        "label": "Other assessments",
+        "value": "Vision test, trip inspection and road test"
+      },
+      {
+        "label": "Practice score",
+        "value": "Number correct out of 20"
+      }
+    ],
+    "basedOn": "SGI's exam chart and 2026-27 driver handbooks, checked December 2026",
+    "source": {
+      "name": "SGI Professional Driver's Handbook, Examinations",
+      "url": "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Saskatchewan Heavy Trailer G Practice Test 2026 - SGI Towing",
+    "metaDescription": "Prepare for SGI's Heavy Trailer G paper with four 20-question tests on towing weights, hitches, brakes and winter driving. Start free.",
+    "description": "Towing a loaded camper or utility trailer in Saskatchewan? Work through 80 original questions on what the G endorsement covers, how to inspect the combination and how a trailer changes braking and backing.",
+    "keywords": "Saskatchewan heavy trailer practice test, SGI G endorsement, Saskatchewan trailer licence, SGI Heavy Trailer Test, camper towing Saskatchewan",
+    "currency": "CAD",
+    "subtitle": "Prepare for the Heavy Trailer paper with 80 questions about towing behind a two-axle truck. Free to start, no account needed.",
+    "featureList": [
+      "80 original Saskatchewan towing questions",
+      "Four tests of 20 questions each",
+      "Four training sets on heavy trailer driving",
+      "A score out of 20 after each test",
+      "An explanation for each answer"
+    ],
+    "howTrain": "Choose a set and practise one decision at a time, from adding two loaded trailer weights to checking a breakaway switch. Read the explanations and try missed questions again.",
+    "howTest": "Take 20 questions in one sitting, the length of SGI's Heavy Trailer paper. Use your results to pick a topic for more practice.",
+    "blueprintHeading": "Inside Each Heavy Trailer Practice Test",
+    "blueprintIntro": "SGI lists the handbooks and chapters to study for G. The exam chart gives no question count by topic. Tigertest divides each test equally among these four areas.",
+    "contentAreas": [
+      {
+        "name": "Towing limits and trailer weights",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Hitches and trip inspections",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Trailer brakes and ABS",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Driving with a heavy trailer",
+        "weight": "5 of 20"
+      }
+    ],
+    "studyHeading": "How to Study for the G Endorsement",
+    "studyTips": [
+      {
+        "title": "Draw the combination",
+        "body": "Sketch a non-farm pickup towing a camper and a boat trailer. Write each loaded weight below it and decide which weights count towards 4,600 kg."
+      },
+      {
+        "title": "Trace the hitch connection",
+        "body": "Follow the connection from the truck frame to the trailer. Locate the locking device, safety chains and electrical cord on your own equipment."
+      },
+      {
+        "title": "Separate the brake checks",
+        "body": "Use page 97 of SGI's Professional Driver's Handbook to compare the breakaway, hand control and foot brake tests. Note which control you release before each check."
+      },
+      {
+        "title": "Plan for changing traction",
+        "body": "Picture a polished intersection as the temperature rises towards freezing. Review how the ice changes your stopping distance and where to slow before a curve."
+      }
+    ],
+    "faqHeading": "Saskatchewan Heavy Trailer G Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the SGI Heavy Trailer paper?",
+        "a": "SGI lists 20 questions. Each practice test has 20 questions and shows how many you got right. The exam chart gives no pass percentage for this paper."
+      },
+      {
+        "q": "Does the pickup count towards the 4,600 kg trailer limit?",
+        "a": "For a non-farm two-axle pickup, count the trailer and everything it carries. Leave out the pickup. When you tow two trailers, add both loaded trailer weights."
+      },
+      {
+        "q": "What does a heavy trailer G endorsement cover?",
+        "a": "SGI lists the endorsement for Class 2, 3, 4 or 5 drivers using a two-axle truck to tow a utility or recreational trailer over 4,600 kg loaded. Power units fall outside this endorsement. Check SGI's separate rules for farm-plated vehicles."
+      },
+      {
+        "q": "Does this cover the entire G endorsement?",
+        "a": "This practice focuses on the Heavy Trailer paper. SGI also lists a 20-question Basic Class 5 paper, a 30-question Sign paper, a vision test, a trip inspection and a road test. Check SGI's medical requirements before booking."
+      },
+      {
+        "q": "What should I read for the Heavy Trailer test?",
+        "a": "SGI names the Saskatchewan Driver's Handbook and chapters 2, 3, 4, 5, 6 and 9 of the Professional Driver's Handbook. The G inspection starts on page 93 of the 2026-27 edition."
+      },
+      {
+        "q": "Where do the practice questions come from?",
+        "a": "Tigertest writes original questions based on SGI's handbooks. SGI administers the official exams."
+      }
+    ],
+    "ctaHeading": "Try the Heavy Trailer Practice Test",
+    "ctaText": "Start free with 20 questions on towing in Saskatchewan. No account needed.",
+    "teachClass": "a Saskatchewan heavy trailer driver training course",
+    "teachWhat": "heavy trailer topics"
+  }
+}

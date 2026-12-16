@@ -45,6 +45,53 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  snhd: {
+    answer:
+      "First-time applicants for the Southern Nevada Health District (SNHD) Food Handler Safety Training Card take 20 multiple-choice questions at an SNHD office. SNHD says to finish within 30 minutes. A score of 70% or higher passes, which means at least 14 correct answers.",
+    rows: [
+      { label: "First-time test", value: "20 multiple-choice questions" },
+      { label: "Time", value: "30 minutes" },
+      { label: "Passing score", value: "70% (14 of 20)" },
+      { label: "Where", value: "In person at an SNHD office by appointment" },
+    ],
+    basedOn: "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 16, 2026",
+    source: { name: "SNHD Food Handler Safety Training Card Program", url: "https://www.southernnevadahealthdistrict.org/programs/food-handler-safety-program/" },
+  },
+  casktrailer: {
+    answer:
+      "SGI lists 20 questions on the Heavy Trailer paper for the G endorsement. Basic Class 5 and Sign are separate papers. Practise the Heavy Trailer paper here with four tests and a score out of 20.",
+    rows: [
+      { label: "Heavy Trailer paper", value: "20 questions" },
+      { label: "Other papers", value: "Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision test, trip inspection and road test" },
+      { label: "Practice score", value: "Number correct out of 20" },
+    ],
+    basedOn: "SGI's exam chart and 2026-27 driver handbooks, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  caskair: {
+    answer:
+      "Saskatchewan's A endorsement has an 18-question Air Brake Test and a separate practical demonstration. Tigertest covers the written knowledge test and shows the number correct out of 18.",
+    rows: [
+      { label: "Air Brake Test", value: "18 questions" },
+      { label: "Practical demonstration", value: "Separate assessment on air brake equipment" },
+      { label: "Practice score", value: "Number correct out of 18" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2025-26 Air Brake Manual, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
+  caskbus: {
+    answer:
+      "SGI lists 15 questions for Saskatchewan's School Bus Test, the knowledge paper for the S endorsement. Its exam chart also lists the Basic Class 5 and Sign tests separately. Tigertest shows your number correct out of 15.",
+    rows: [
+      { label: "School Bus Test", value: "15 questions" },
+      { label: "Other knowledge papers", value: "Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision, road test and trip inspection" },
+      { label: "Practice score", value: "Number correct out of 15" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
   cask2: {
     answer:
       "The SGI Class 2 Test has 15 questions. This paper is one part of qualifying to carry passengers in a bus with more than 24 passenger seats. SGI also lists Class 3, Class 4, Basic Class 5 and Sign papers.",

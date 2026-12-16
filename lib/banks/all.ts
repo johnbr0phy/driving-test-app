@@ -601,3 +601,7 @@ import "./cask3";
 import "./cask4";
 import "./cask1";
 import "./cask2";
+import "./caskbus";
+import "./caskair";
+import "./casktrailer";
+import "./snhd";

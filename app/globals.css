@@ -10505,6 +10505,62 @@
     --brand-gradient-to: 350 40% 96%;
   }
 
+  /* Saskatchewan School Bus S practice */
+  [data-theme="caskbus"] {
+    --brand: 300 15% 26%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 300 40% 96%;
+    --brand-hover: 300 15% 22%;
+    --brand-dark: 300 15% 20%;
+    --brand-darker: 300 10% 17%;
+    --brand-muted: 300 30% 68%;
+    --brand-border: 300 30% 80%;
+    --brand-border-light: 300 25% 90%;
+    --brand-gradient-to: 290 40% 96%;
+  }
+
+  /* Saskatchewan Air Brake A practice */
+  [data-theme="caskair"] {
+    --brand: 289 14% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 289 40% 96%;
+    --brand-hover: 289 14% 44%;
+    --brand-dark: 289 14% 42%;
+    --brand-darker: 289 9% 39%;
+    --brand-muted: 289 30% 68%;
+    --brand-border: 289 30% 80%;
+    --brand-border-light: 289 25% 90%;
+    --brand-gradient-to: 279 40% 96%;
+  }
+
+  /* Saskatchewan Heavy Trailer G practice */
+  [data-theme="casktrailer"] {
+    --brand: 249 10% 41%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 249 40% 96%;
+    --brand-hover: 249 10% 37%;
+    --brand-dark: 249 10% 35%;
+    --brand-darker: 249 5% 32%;
+    --brand-muted: 249 30% 68%;
+    --brand-border: 249 30% 80%;
+    --brand-border-light: 249 25% 90%;
+    --brand-gradient-to: 239 40% 96%;
+  }
+
+  /* SNHD Food Handler Card practice */
+  [data-theme="snhd"] {
+    --brand: 89 10% 35%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 89 40% 96%;
+    --brand-hover: 89 10% 31%;
+    --brand-dark: 89 10% 29%;
+    --brand-darker: 89 5% 26%;
+    --brand-muted: 89 30% 68%;
+    --brand-border: 89 30% 80%;
+    --brand-border-light: 89 25% 90%;
+    --brand-gradient-to: 79 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10551,6 +10607,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="snhd"] {
+    --brand: 89 10% 43%;
+    --brand-hover: 89 10% 35%;
+    --brand-light: 89 40% 13%;
+    --brand-gradient-to: 79 40% 11%;
+    --brand-border-light: 89 25% 24%;
+    --brand-border: 89 30% 34%;
+    --brand-muted: 89 30% 45%;
+    --brand-dark: 89 10% 65%;
+    --brand-darker: 89 5% 78%;
+  }
+
+  .dark [data-theme="casktrailer"] {
+    --brand: 249 10% 49.7%;
+    --brand-hover: 249 10% 41.7%;
+    --brand-light: 249 40% 13%;
+    --brand-gradient-to: 239 40% 11%;
+    --brand-border-light: 249 25% 24%;
+    --brand-border: 249 30% 34%;
+    --brand-muted: 249 30% 45%;
+    --brand-dark: 249 10% 65%;
+    --brand-darker: 249 5% 78%;
+  }
+
+  .dark [data-theme="caskair"] {
+    --brand: 289 14% 49%;
+    --brand-hover: 289 14% 44%;
+    --brand-light: 289 40% 13%;
+    --brand-gradient-to: 279 40% 11%;
+    --brand-border-light: 289 25% 24%;
+    --brand-border: 289 30% 34%;
+    --brand-muted: 289 30% 45%;
+    --brand-dark: 289 14% 65%;
+    --brand-darker: 289 9% 78%;
+  }
+
+  .dark [data-theme="caskbus"] {
+    --brand: 300 15% 48.4%;
+    --brand-hover: 300 15% 40.4%;
+    --brand-light: 300 40% 13%;
+    --brand-gradient-to: 290 40% 11%;
+    --brand-border-light: 300 25% 24%;
+    --brand-border: 300 30% 34%;
+    --brand-muted: 300 30% 45%;
+    --brand-dark: 300 15% 65%;
+    --brand-darker: 300 10% 78%;
   }
 
   .dark [data-theme="cask2"] {

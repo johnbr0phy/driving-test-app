@@ -1,0 +1,227 @@
+{
+  "id": "caskbus",
+  "stateCode": "CASKBUS",
+  "idBase": 6700700,
+  "slug": "/saskatchewan-school-bus",
+  "landingPath": "/saskatchewan-school-bus-practice-test",
+  "bankFile": "data/saskatchewan-school-bus-questions.json",
+  "sourcesDir": "tools/next100/caskbus",
+  "name": "Saskatchewan School Bus S Endorsement Practice Test",
+  "shortName": "Saskatchewan School Bus S",
+  "examLabel": "SGI School Bus Test",
+  "fullName": "Saskatchewan SGI School Bus Test for the S endorsement",
+  "questionIdPrefix": "CASKBUS-",
+  "icon": "bus",
+  "testCount": 4,
+  "questionsPerTest": 15,
+  "passPct": null,
+  "blueprintComment": "SGI Examinations and Saskatchewan Professional Driver's Handbook 2026-27, pp. 11-13, checked 2026-12-16. The School Bus Test has 15 questions. Tigertest allocates 4 to driver duties, 4 to route and railway decisions, 4 to student stops and 3 to inspections. Official topic weights and a pass mark could not be verified. Raw scores only.",
+  "categories": [
+    {
+      "key": "caskbusDuties",
+      "label": "Driver Duties and Student Safety",
+      "perTest": 4,
+      "segment": "DUT"
+    },
+    {
+      "key": "caskbusRoute",
+      "label": "Railway Crossings and Manoeuvres",
+      "perTest": 4,
+      "segment": "RTE"
+    },
+    {
+      "key": "caskbusStops",
+      "label": "Loading and Unloading",
+      "perTest": 4,
+      "segment": "STP"
+    },
+    {
+      "key": "caskbusChecks",
+      "label": "School Bus Inspections",
+      "perTest": 3,
+      "segment": "INS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Driver Duties and Student Safety",
+      "categories": [
+        "caskbusDuties"
+      ]
+    },
+    {
+      "name": "Railway Crossings and Manoeuvres",
+      "categories": [
+        "caskbusRoute"
+      ]
+    },
+    {
+      "name": "Loading and Unloading",
+      "categories": [
+        "caskbusStops"
+      ]
+    },
+    {
+      "name": "School Bus Inspections",
+      "categories": [
+        "caskbusChecks"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Saskatchewan school bus practice scores and review the questions you miss",
+    "trainingSub": "Follow a school bus route from the morning check to the last student drop-off. Each of the four sets brings back missed questions for another try.",
+    "testsHeading": "Four SGI school bus practice tests, each scored out of 15",
+    "heroSubs": [
+      "Start with Driver Duties and Student Safety, then try a 15-question test.",
+      "Compare a railway stop with a student pickup. Which lights do you need?",
+      "Use your next test to check the topics you have practised.",
+      "Revisit missed questions before your last school bus test.",
+      "You've completed all four sets and tests. Review your results by topic."
+    ],
+    "sourceLine": "Original practice questions based on SGI's Saskatchewan Professional Driver's Handbook and Saskatchewan Driver's Handbook."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 300,
+    "saturation": 15,
+    "lightness": 26,
+    "comment": "Saskatchewan School Bus S practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Practise for the Saskatchewan SGI school bus driver S endorsement with student stops, school bus inspections, railway crossings and driver duties.",
+    "org": "Saskatchewan Government Insurance (SGI) · School Bus Test",
+    "group": "Canada driving tests",
+    "aliases": "saskatchewan school bus driver endorsement s sgi school bus driver endorsement s sgi s endorsement",
+    "searchCases": [
+      [
+        "saskatchewan school bus driver endorsement s",
+        "CA"
+      ],
+      [
+        "sgi school bus driver endorsement s",
+        "CA"
+      ],
+      [
+        "sgi s endorsement",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a Saskatchewan school bus driver training program",
+  "facts": {
+    "answer": "SGI lists 15 questions for Saskatchewan's School Bus Test, the knowledge paper for the S endorsement. Its exam chart also lists the Basic Class 5 and Sign tests separately. Tigertest shows your number correct out of 15.",
+    "rows": [
+      {
+        "label": "School Bus Test",
+        "value": "15 questions"
+      },
+      {
+        "label": "Other knowledge papers",
+        "value": "Basic Class 5 and Sign"
+      },
+      {
+        "label": "Other assessments",
+        "value": "Vision, road test and trip inspection"
+      },
+      {
+        "label": "Practice score",
+        "value": "Number correct out of 15"
+      }
+    ],
+    "basedOn": "SGI's Examinations chart and the 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    "source": {
+      "name": "SGI Professional Driver's Handbook, Examinations",
+      "url": "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Saskatchewan School Bus Practice Test 2026 - SGI S Endorsement",
+    "metaDescription": "Practise for the SGI School Bus Test in Saskatchewan with four 15-question tests on student stops, railway crossings, inspections and driver duties.",
+    "description": "Prepare for Saskatchewan's school bus S endorsement with 60 original questions. Decide when to use the stop arm, where to unload a student and how to approach a railway crossing. Each practice test matches SGI's School Bus Test length and includes explanations.",
+    "keywords": "Saskatchewan school bus practice test, SGI S endorsement, SGI school bus knowledge test, Saskatchewan school bus driver test 2026",
+    "currency": "CAD",
+    "subtitle": "Practise student pickups, railway crossings and school bus checks with four 15-question tests. Free to start, no account needed.",
+    "featureList": [
+      "60 original questions for Saskatchewan's S endorsement",
+      "Four practice tests of 15 questions each",
+      "Four training sets by topic",
+      "Decisions about student stops on rural and urban routes",
+      "Scores out of 15 and explanations for each answer"
+    ],
+    "howTrain": "Choose a set on driver duties, railway crossings and manoeuvres, loading and unloading, or inspections. Questions you miss come back so you can try the decision again.",
+    "howTest": "Each test draws 15 questions from the four topics. See how many you got right and read the explanation for any rule you missed.",
+    "blueprintHeading": "What each school bus practice test covers",
+    "blueprintIntro": "SGI lists 15 questions for the School Bus Test. Tigertest chose the topic counts below from the school bus duties and procedures in SGI's handbooks. These are practice weights.",
+    "contentAreas": [
+      {
+        "name": "Driver duties and student safety",
+        "weight": "4 of 15"
+      },
+      {
+        "name": "Railway crossings and manoeuvres",
+        "weight": "4 of 15"
+      },
+      {
+        "name": "Loading and unloading",
+        "weight": "4 of 15"
+      },
+      {
+        "name": "School bus inspections",
+        "weight": "3 of 15"
+      }
+    ],
+    "studyHeading": "How to study for the SGI School Bus Test",
+    "studyTips": [
+      {
+        "title": "Name the reason for the stop",
+        "body": "Picture a student pickup and then a railway crossing. List the lights you use on each approach and the point when you switch them off."
+      },
+      {
+        "title": "Check the speed limit",
+        "body": "Try the same pickup at two different posted speed limits. Work out how far from the stop you need to warn other drivers."
+      },
+      {
+        "title": "Plan an urban drop-off",
+        "body": "Sketch the student's home, the nearest intersection and the bus. Decide what changes if local rules prohibit safety lights and the stop arm."
+      },
+      {
+        "title": "Separate daily checks from periodic inspections",
+        "body": "Find the inspection decal and review what the driver still has to check before the morning route. Include the passenger area and emergency exits."
+      }
+    ],
+    "faqHeading": "Saskatchewan school bus test questions",
+    "faqs": [
+      {
+        "q": "How many questions are on SGI's School Bus Test?",
+        "a": "The School Bus Test has 15 questions. Each of the four Tigertest practice tests also has 15 questions."
+      },
+      {
+        "q": "Does this cover every test for the S endorsement?",
+        "a": "This practice covers the School Bus Test. SGI also lists the Basic Class 5 and Sign papers, a vision test, a road test and a trip inspection. Check with SGI about your own requirements."
+      },
+      {
+        "q": "Is this the same as the Class 2 bus test?",
+        "a": "SGI lists Class 2 and School Bus as separate knowledge papers. The S endorsement material focuses on transporting students, including the rules for loading and unloading them."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "We could not verify a numeric pass mark for the School Bus Test in SGI's guidance. Tigertest shows your number correct out of 15. Ask SGI for the current passing standard."
+      },
+      {
+        "q": "Which handbooks should I read?",
+        "a": "SGI points S endorsement applicants to the Saskatchewan Driver's Handbook and chapters 2, 4, 7 and 8 of the Professional Driver's Handbook. Chapter 8 covers school buses. Pages 98 to 101 show the school bus trip inspection."
+      },
+      {
+        "q": "Are these official SGI questions?",
+        "a": "Tigertest wrote the practice questions from SGI's public driver handbooks. SGI administers the official exams."
+      }
+    ],
+    "ctaHeading": "Practise your first school bus route",
+    "ctaText": "Start for free with driver duties and student safety, then try a 15-question practice test.",
+    "teachClass": "a Saskatchewan school bus driver training class",
+    "teachWhat": "school bus procedures"
+  }
+}

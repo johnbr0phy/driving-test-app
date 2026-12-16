@@ -685,8 +685,23 @@ const el: ExamUi = {
 const EXAM_UI: Partial<Record<Language, ExamUi>> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
 const EXAM_UI_MOCK: Partial<Record<Language, ExamUiMock>> = { en: enMock, es: esMock };
 
-export function examUi(lang: Language, englishLocale: "en-US" | "en-GB" = "en-US"): ExamUiFull {
+export function examUi(lang: Language, locale: "en-US" | "en-GB" | "pt-BR" = "en-US"): ExamUiFull {
   const mock = EXAM_UI_MOCK[lang] ?? enMock;
-  if (lang === "en" && englishLocale === "en-GB") return { ...en, ...enMock, dateLocale: "en-GB" };
+  if (lang === "pt" && locale === "pt-BR") {
+    return {
+      ...pt, ...mock,
+      dateLocale: locale,
+      questionsCount: (n) => `${n} questões`,
+      needToPass: (pct) => `Acerte pelo menos ${pct}% das questões para passar`,
+      testN: (n) => `🎯 Simulado ${n}`,
+      examTestN: (shortName, n) => `${shortName}, simulado ${n}`,
+      yourStats: "Suas estatísticas",
+      yourStatsSub: "Veja primeiro as questões que você mais errou",
+      aboutThisTest: "Sobre este simulado",
+      nextPart: (name) => `Próxima parte: ${name}`,
+      statsSeen: (seen, total, shortName) => `Você já viu ${seen} de ${total} questões de ${shortName}. Toque em uma delas para responder de novo.`,
+    };
+  }
+  if (lang === "en" && locale === "en-GB") return { ...en, ...enMock, dateLocale: "en-GB" };
   return { ...(EXAM_UI[lang] ?? en), ...mock };
 }

@@ -8,9 +8,10 @@ import { examBaseLanguage, getExamById } from "@/lib/exams";
 import { TOPIC_ALSO, examTopics, hasTopicPages, topicPath } from "@/lib/topicPages";
 import { examTopicsV2, topicExamV2, topicPathV2 } from "@/lib/v2/topicPages";
 import { COUNTRY_NAMES } from "@/components/home/homeCopy";
+import { landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import { hubOfExam } from "@/lib/examHubs";
 
-const RELATED_COPY: Partial<Record<Language, { title: string; sub: string; country: (name: string) => string; all: (n: number) => string }>> = {
+const RELATED_COPY: Partial<Record<LandingCopyLanguage, { title: string; sub: string; country: (name: string) => string; all: (n: number) => string }>> = {
   en: {
     title: "Related practice tests",
     sub: "Every test on Tigertest is free to start, with no account needed.",
@@ -58,6 +59,12 @@ const RELATED_COPY: Partial<Record<Language, { title: string; sub: string; count
     sub: "Todos os testes do Tigertest são gratuitos e não é preciso conta para começar.",
     country: (name) => `Testes de treino gratuitos: ${name}`,
     all: (n) => `Ver os ${n} testes de treino`,
+  },
+  "pt-BR": {
+    title: "Outros simulados",
+    sub: "Você pode começar qualquer simulado de graça, sem criar uma conta.",
+    country: (name) => `Simulados para o ${name}`,
+    all: (n) => `Ver os ${n} simulados`,
   },
   sv: {
     title: "Fler övningsprov",
@@ -202,7 +209,7 @@ function ExamLanguageLinks({ examId, lang }: { examId: string; lang: Language })
 // Every landing renders it, so it also carries the exam's "Short on time?"
 // Common Mistakes upsell, which appears once the exam has enough answers.
 export function ExamRelatedTests({ examId, lang = "en" }: { examId: string; lang?: Language }) {
-  const copy = RELATED_COPY[lang] ?? RELATED_COPY.en!;
+  const copy = RELATED_COPY[landingCopyLanguage(lang, examId)] ?? RELATED_COPY.en!;
   const tests = relatedTests(examId);
   // A country's exam links up to that country's homepage (/ph, /uk...), the
   // hub that collects its tests, so the country page earns links from them.

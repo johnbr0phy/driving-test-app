@@ -542,6 +542,31 @@ const zh: SearchCopy = {
 
 const SEARCH_COPY: Record<HomeLanguage, SearchCopy> = { en, de, es, pt, fr, it, nl, pl, vi, ko, zh, sv, da, nb, fi, hu, ro, el };
 
-export function searchCopy(lang: string): SearchCopy {
+const ptBR: SearchCopy = {
+  ...pt,
+  tagline: "Estude para a sua prova. Comece grátis.",
+  notYet: (q) => `Ainda não temos “${q}”. Veja resultados parecidos.`,
+  closest: "Resultados parecidos",
+  listening: "Ouvindo",
+  pickUp: "Continue de onde parou",
+  trending: "Buscas em alta",
+  questionsMastered: (n) => plural(n, "questão dominada", "questões dominadas"),
+  testsTaken: (n) => plural(n, "simulado feito", "simulados feitos"),
+  started: "Iniciado",
+  missing: {
+    ...pt.missing,
+    title: "Não encontrou sua prova?",
+    body: "Diga qual simulado você procura. Deixe seu e-mail para receber um aviso quando ele estiver disponível.",
+    send: "Quero receber um aviso",
+    sending: "Enviando...",
+    thanks: "Obrigado pela sugestão!",
+    willEmail: (email, q) => `Quando o simulado “${q}” estiver disponível, vamos avisar você pelo e-mail ${email}.`,
+    error: "Não foi possível enviar. Tente de novo.",
+    makeQuiz: "Crie seu próprio quiz agora",
+  },
+};
+
+export function searchCopy(lang: string, locale?: string): SearchCopy {
+  if (lang === "pt" && locale === "pt-BR") return ptBR;
   return SEARCH_COPY[lang as HomeLanguage] ?? en;
 }

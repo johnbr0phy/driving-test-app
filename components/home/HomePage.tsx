@@ -92,6 +92,7 @@ const AUTHORITY: Record<Exclude<Region, "US">, string> = {
   SA: "the General Department of Traffic (Muroor) or any driving school",
   ES: "the DGT (Dirección General de Tráfico)",
   PT: "the IMT",
+  BR: "the Brazilian Bar Association (OAB) or Fundação Getulio Vargas (FGV)",
   RO: "the DGPCI (formerly DRPCIV), the ARR, the Ministry of Health or the universities of medicine",
   SE: "Trafikverket, Transportstyrelsen, Naturvårdsverket or UHR",
   GR: "the Ministry of Infrastructure and Transport, any Transport Directorate, the General Secretariat for Citizenship or ΕΟΠΠΕΠ",
@@ -129,6 +130,7 @@ const AUTHORITY_DE_AT = "den Führerscheinbehörden, den Fahrschulen";
 const AUTHORITY_RO_RO = "DGPCI (fostul DRPCIV), ARR, Ministerul Sănătății, universitățile de medicină";
 function authorityIn(region: Exclude<Region, "US">, lang: Language): string {
   if (lang === "en") return AUTHORITY[region];
+  if (region === "BR" && lang === "pt") return "a Ordem dos Advogados do Brasil (OAB) nem com a Fundação Getulio Vargas (FGV)";
   if (region === "BE" && lang === "nl") return AUTHORITY_NL_BE;
   if (region === "SE" && lang === "sv") return AUTHORITY_SV_SE;
   if (region === "DK" && lang === "da") return AUTHORITY_DA_DK;
@@ -150,7 +152,7 @@ function faqsFor(region: Region, lang: Language = regionInfo(region).lang) {
   const local = own.filter((t) => !NON_DRIVING_TESTS.has(t.id)).length;
   // Every other test of the country (school, trade, citizenship...), so the FAQ's count is the whole list.
   const others = own.length - local;
-  return homeCopy(lang).faqs({ local, others, inName: countryNameIn(region, lang), authority: authorityIn(region, lang), examCount });
+  return homeCopy(lang, region).faqs({ local, others, inName: countryNameIn(region, lang), authority: authorityIn(region, lang), examCount });
 }
 
 /** "About each test": the exam's facts answer, in English (EXAM_FACTS) or, on a
@@ -188,7 +190,7 @@ function jsonLdFor(region: Region) {
     },
     {
       "@type": "ItemList",
-      name: us ? "Tigertest practice tests" : homeCopy(regionInfo(region).lang).listName(countryNameIn(region, regionInfo(region).lang)),
+      name: us ? "Tigertest practice tests" : homeCopy(regionInfo(region).lang, region).listName(countryNameIn(region, regionInfo(region).lang)),
       itemListElement: listed.map((t, i) => ({
         "@type": "ListItem",
         position: i + 1,
@@ -249,7 +251,7 @@ export async function HomePage({ region, lang: pickedLang }: { region: Region; l
   const native = lang === nativeLang;
   const faqs = faqsFor(region, lang);
   const inName = countryNameIn(region, lang);
-  const c = homeCopy(lang);
+  const c = homeCopy(lang, region);
   // Every homepage opens on the search (one box over every test): English since Nov 2026,
   // the other languages since Nov 18 2026 (they had a hero, How it works and a card catalog).
   const popularity: Record<string, number> = {};

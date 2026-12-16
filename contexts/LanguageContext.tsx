@@ -7,6 +7,7 @@ import { useStore } from "@/store/useStore";
 import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
 import { countryLanguage, languageIsChosen, readLanguageCookie, writeLanguageCookie } from "@/lib/language";
 import { REGION_COOKIE, isRegion, type Region } from "@/lib/region";
+import { getExamByPath } from "@/lib/exams";
 import { urlLanguage } from "@/lib/urlLanguage";
 
 interface LanguageContextType {
@@ -91,7 +92,8 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   // written in another language (/es/..., /de/...) keeps its URL's language:
   // its content is in it even when the header and footer follow the person's.
   useEffect(() => {
-    const pageLang = urlLanguage(pathname) ?? language;
+    const brazilian = language === "pt" && (pathname === "/br" || getExamByPath(pathname)?.locale === "pt-BR");
+    const pageLang = urlLanguage(pathname) ?? (brazilian ? "pt-BR" : language);
     document.documentElement.lang = pageLang === "en" ? englishLocale : pageLang;
   }, [language, pathname, englishLocale]);
 

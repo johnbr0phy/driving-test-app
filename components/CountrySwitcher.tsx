@@ -28,7 +28,7 @@ export function CountrySwitcher() {
   const { language } = useLanguage();
   const names = COUNTRY_NAMES[language];
   const nameOf = (r: Region) => names?.[r] ?? regionInfo(r).name;
-  const pills = homeCopy(language).pills;
+  const pills = homeCopy(language, region).pills;
   // The second sentence of "Saved for next time. Your progress is the same in every country."
   const sameEverywhere = pills.saved.split(/(?<=[.。])\s*/).slice(1).join(" ") || pills.saved;
   useEffect(() => setRegion(pageRegion ?? readRegionCookie() ?? storeRegion ?? "US"), [pageRegion, storeRegion]);

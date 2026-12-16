@@ -11,7 +11,7 @@ import { ORGANIZATION_ID } from "@/lib/siteSchema";
 import { examBaseLanguage, getExamById, localizeExam, type ExamId } from "@/lib/exams";
 import { examLandingAlternates, examLandingLocale, examOffers, landingExam } from "@/lib/examSeo";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
-import { regionOfTest } from "@/lib/region";
+import { regionOfTest, type TestRegion } from "@/lib/region";
 import type { TranslatedLandingContent } from "@/lib/landingContent";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
@@ -34,11 +34,15 @@ export type { TranslatedLandingContent };
 
 const siteUrl = SITE_URL;
 
-// Offers on an EU exam's page are in euros (or the country's own currency).
+// Structured offers use the currency of the exam's country.
 const CURRENCY: Record<string, string> = {
   ES: "EUR", PT: "EUR", DE: "EUR", GR: "EUR", BE: "EUR", FI: "EUR", MT: "EUR", IE: "EUR", IT: "EUR", FR: "EUR", NL: "EUR", AT: "EUR", PL: "PLN",
-  SE: "SEK", NO: "NOK", DK: "DKK", HU: "HUF", RO: "RON",
+  BR: "BRL", SE: "SEK", NO: "NOK", DK: "DKK", HU: "HUF", RO: "RON",
 };
+
+export function translatedLandingCurrency(region: TestRegion) {
+  return CURRENCY[region] ?? "USD";
+}
 
 function urls(examId: string, lang: Language) {
   const found = landingUrls(examId, lang);
@@ -98,7 +102,7 @@ export function TranslatedExamLanding({
   const facts = EXAM_FACTS[examId];
   const source = c.facts.source ?? facts?.source;
   const inLanguage = examLandingLocale(examId, lang);
-  const currency = CURRENCY[regionOfTest(examId)] ?? "USD";
+  const currency = translatedLandingCurrency(regionOfTest(examId));
 
   const jsonLd = {
     "@context": "https://schema.org",

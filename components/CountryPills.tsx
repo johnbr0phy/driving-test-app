@@ -16,7 +16,7 @@ import type { Language } from "@/i18n";
 import { COUNTRY_NAMES, countryNameIn, homeCopy } from "@/components/home/homeCopy";
 
 export const FLAGS: Record<Region, string> = { US: "🇺🇸", CA: "🇨🇦", UK: "🇬🇧", IE: "🇮🇪", AU: "🇦🇺", NZ: "🇳🇿", IN: "🇮🇳",
-  PH: "🇵🇭", MY: "🇲🇾", SG: "🇸🇬", HK: "🇭🇰", AE: "🇦🇪", ZA: "🇿🇦", NG: "🇳🇬", KE: "🇰🇪", PK: "🇵🇰", SA: "🇸🇦", ES: "🇪🇸", PT: "🇵🇹", RO: "🇷🇴", SE: "🇸🇪", GR: "🇬🇷", DK: "🇩🇰", NO: "🇳🇴", HU: "🇭🇺", BE: "🇧🇪", FI: "🇫🇮", MT: "🇲🇹", DE: "🇩🇪", IT: "🇮🇹", FR: "🇫🇷", CH: "🇨🇭", PL: "🇵🇱", NL: "🇳🇱", AT: "🇦🇹" };
+  PH: "🇵🇭", MY: "🇲🇾", SG: "🇸🇬", HK: "🇭🇰", AE: "🇦🇪", ZA: "🇿🇦", NG: "🇳🇬", KE: "🇰🇪", PK: "🇵🇰", SA: "🇸🇦", ES: "🇪🇸", PT: "🇵🇹", BR: "🇧🇷", RO: "🇷🇴", SE: "🇸🇪", GR: "🇬🇷", DK: "🇩🇰", NO: "🇳🇴", HU: "🇭🇺", BE: "🇧🇪", FI: "🇫🇮", MT: "🇲🇹", DE: "🇩🇪", IT: "🇮🇹", FR: "🇫🇷", CH: "🇨🇭", PL: "🇵🇱", NL: "🇳🇱", AT: "🇦🇹" };
 
 /** Always in the row: the countries with the most Tigertest tests and visitors. */
 const LARGEST: Region[] = ["US", "UK", "IN", "CA", "AU"];
@@ -86,7 +86,7 @@ export function CountryPills({ current, onChange, lang = "en" }: { current: Regi
     setSource(src);
     if (src === "geo") setGeo(readRegionCookie());
   }, []);
-  const c = homeCopy(lang).pills;
+  const c = homeCopy(lang, current).pills;
   const nameOf = (r: Region) => COUNTRY_NAMES[lang]?.[r] ?? regionInfo(r).name;
 
   // The account remembers the picked country (useStore region, synced like

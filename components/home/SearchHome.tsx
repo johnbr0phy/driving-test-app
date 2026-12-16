@@ -70,7 +70,7 @@ export function SearchHome({
   /** Strings the homepage copy already has, in the page's language (homeCopy). English pages keep the defaults. */
   labels?: { placeholder: string; label: string; clear: string; answered: string; findYourTest: string };
 }) {
-  const s = searchCopy(lang);
+  const s = searchCopy(lang, locale);
   const l = labels ?? { placeholder: "Search for your test", label: "Search for a test", clear: "Clear search", answered: "questions answered this week", findYourTest: "Find your test" };
   const router = useRouter();
   const { user } = useAuth();

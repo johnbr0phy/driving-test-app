@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caskairSystems: "Air Supply and Service Brakes",
+    caskairDual: "Dual Circuits and Spring Brakes",
+    caskairTrailers: "Tractor and Trailer Brakes",
+    caskairChecks: "Adjustment and Air Checks",
     caskbusDuties: "Driver Duties and Student Safety",
     caskbusRoute: "Railway Crossings and Manoeuvres",
     caskbusStops: "Loading and Unloading",

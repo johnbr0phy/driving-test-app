@@ -45,6 +45,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caskair: {
+    answer:
+      "Saskatchewan's A endorsement has an 18-question Air Brake Test and a separate practical demonstration. Tigertest covers the written knowledge test and shows the number correct out of 18.",
+    rows: [
+      { label: "Air Brake Test", value: "18 questions" },
+      { label: "Practical demonstration", value: "Separate assessment on air brake equipment" },
+      { label: "Practice score", value: "Number correct out of 18" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2025-26 Air Brake Manual, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
   caskbus: {
     answer:
       "SGI lists 15 questions for Saskatchewan's School Bus Test, the knowledge paper for the S endorsement. Its exam chart also lists the Basic Class 5 and Sign tests separately. Tigertest shows your number correct out of 15.",

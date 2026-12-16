@@ -1,0 +1,223 @@
+{
+  "id": "caskair",
+  "stateCode": "CASKAIR",
+  "idBase": 5811300,
+  "slug": "/saskatchewan-air-brake",
+  "landingPath": "/saskatchewan-air-brake-practice-test",
+  "bankFile": "data/saskatchewan-air-brake-questions.json",
+  "sourcesDir": "tools/next100/caskair",
+  "name": "Saskatchewan Air Brake A Endorsement Practice Test",
+  "shortName": "Saskatchewan Air Brake A",
+  "examLabel": "SGI Air Brake Test",
+  "fullName": "Saskatchewan SGI Air Brake Test for the A endorsement",
+  "questionIdPrefix": "CASKAIR-",
+  "icon": "truck",
+  "testCount": 4,
+  "questionsPerTest": 18,
+  "passPct": null,
+  "blueprintComment": "SGI Examinations and Air Brake Manual 2025-26, chapters 1-7, checked 2026-12-16. The Air Brake Test has 18 questions. Tigertest chose 5 on basic systems, 4 on dual circuits and spring brakes, 4 on trailer brakes and 5 on adjustment and checks. Official weights and a numeric pass mark could not be verified. Raw scores only.",
+  "categories": [
+    {
+      "key": "caskairSystems",
+      "label": "Air Supply and Service Brakes",
+      "perTest": 5,
+      "segment": "SYS"
+    },
+    {
+      "key": "caskairDual",
+      "label": "Dual Circuits and Spring Brakes",
+      "perTest": 4,
+      "segment": "DUA"
+    },
+    {
+      "key": "caskairTrailers",
+      "label": "Tractor and Trailer Brakes",
+      "perTest": 4,
+      "segment": "TRL"
+    },
+    {
+      "key": "caskairChecks",
+      "label": "Adjustment and Air Checks",
+      "perTest": 5,
+      "segment": "CHK"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Air Supply and Service Brakes",
+      "categories": [
+        "caskairSystems"
+      ]
+    },
+    {
+      "name": "Dual Circuits and Spring Brakes",
+      "categories": [
+        "caskairDual"
+      ]
+    },
+    {
+      "name": "Tractor and Trailer Brakes",
+      "categories": [
+        "caskairTrailers"
+      ]
+    },
+    {
+      "name": "Adjustment and Air Checks",
+      "categories": [
+        "caskairChecks"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Saskatchewan air brake scores and review the questions you miss",
+    "trainingSub": "Trace the air from compressor to wheels, then see what happens when pressure drops. Each set brings back missed questions for another try.",
+    "testsHeading": "Four SGI air brake practice tests, each scored out of 18",
+    "heroSubs": [
+      "Begin with Air Supply and Service Brakes, then take an 18-question test.",
+      "Follow pressure through both circuits as you work through the next set.",
+      "Try a mixed test to see which brake checks need more work.",
+      "Revisit your missed questions before the last practice test.",
+      "All sets and tests complete. Review your scores by topic."
+    ],
+    "sourceLine": "Original practice questions based on SGI's Air Brake Manual for Saskatchewan drivers."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 289,
+    "saturation": 14,
+    "lightness": 48,
+    "comment": "Saskatchewan Air Brake A practice"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Prepare for the Saskatchewan SGI air brake A endorsement with questions on pressure readings, dual circuits, trailer brakes and brake adjustment.",
+    "org": "Saskatchewan Government Insurance (SGI) · Air Brake Test",
+    "group": "Canada driving tests",
+    "aliases": "saskatchewan air brake endorsement a sgi air brake endorsement a sgi air brakes",
+    "searchCases": [
+      [
+        "saskatchewan air brake endorsement a",
+        "CA"
+      ],
+      [
+        "sgi air brake endorsement a",
+        "CA"
+      ],
+      [
+        "sgi air brakes",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a Saskatchewan air brake training program",
+  "facts": {
+    "answer": "Saskatchewan's A endorsement has an 18-question Air Brake Test and a separate practical demonstration. Tigertest covers the written knowledge test and shows the number correct out of 18.",
+    "rows": [
+      {
+        "label": "Air Brake Test",
+        "value": "18 questions"
+      },
+      {
+        "label": "Practical demonstration",
+        "value": "Separate assessment on air brake equipment"
+      },
+      {
+        "label": "Practice score",
+        "value": "Number correct out of 18"
+      }
+    ],
+    "basedOn": "SGI's Examinations chart and the 2025-26 Air Brake Manual, checked December 2026",
+    "source": {
+      "name": "SGI Professional Driver's Handbook, Examinations",
+      "url": "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Saskatchewan Air Brake Practice Test 2026 - SGI A Endorsement",
+    "metaDescription": "Prepare for Saskatchewan's SGI Air Brake Test with four 18-question practice tests on service brakes, dual circuits, trailers and pressure checks.",
+    "description": "Practise for the Saskatchewan air brake A endorsement with 72 original questions. Read pressure gauges, trace the air through a dual system and compare trailer brake failures. Each of the four tests has 18 questions with explanations.",
+    "keywords": "SGI air brake practice test, Saskatchewan air brake test 2026, SGI A endorsement, Saskatchewan air brake knowledge exam",
+    "currency": "CAD",
+    "subtitle": "Work through 72 questions on air brake systems, pressure loss and driver checks. Free to start, no account needed.",
+    "featureList": [
+      "72 original Saskatchewan air brake questions",
+      "Four 18-question practice tests",
+      "Four training sets based on SGI's Air Brake Manual",
+      "Pressure readings for single units and combinations",
+      "Scores out of 18 with explanations"
+    ],
+    "howTrain": "Follow the air from the reservoirs to the brakes. Then practise dual circuits, trailer protection and brake checks. Missed questions come back for another try.",
+    "howTest": "Take an 18-question test covering all four topics. Check your score, review the explanations and use the next set to work on the systems you found difficult.",
+    "blueprintHeading": "Inside each air brake practice test",
+    "blueprintIntro": "SGI's chart gives 18 questions for the Air Brake Test. Tigertest chose the topic mix below from chapters 2 to 7 of the Air Brake Manual. The counts describe each practice test.",
+    "contentAreas": [
+      {
+        "name": "Air supply and service brakes",
+        "weight": "5 of 18"
+      },
+      {
+        "name": "Dual circuits and spring brakes",
+        "weight": "4 of 18"
+      },
+      {
+        "name": "Tractor and trailer brakes",
+        "weight": "4 of 18"
+      },
+      {
+        "name": "Adjustment and air checks",
+        "weight": "5 of 18"
+      }
+    ],
+    "studyHeading": "How to study for the SGI Air Brake Test",
+    "studyTips": [
+      {
+        "title": "Trace an application and release",
+        "body": "Use the manual's diagrams to follow air from the reservoir to a brake chamber. Then trace where the air goes when you release the pedal."
+      },
+      {
+        "title": "Compare service and spring brakes",
+        "body": "Make two columns. For each brake, write down what supplies the force to apply it and what releases it. Use that comparison to predict what a loss of air will do."
+      },
+      {
+        "title": "Identify the damaged trailer line",
+        "body": "Ask whether the lost air carried the brake signal or charged the trailer. Check how the answer changes when the driver presses the pedal."
+      },
+      {
+        "title": "Label every pressure reading",
+        "body": "For each check, note the vehicle type, whether the engine runs and when timing starts. Compare the single unit with the combination before memorizing any limits."
+      }
+    ],
+    "faqHeading": "Saskatchewan air brake test questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the SGI Air Brake Test?",
+        "a": "SGI lists 18 questions for the Air Brake Test. Each Tigertest practice test has 18 questions and includes all four training topics."
+      },
+      {
+        "q": "Does passing the written test complete the A endorsement?",
+        "a": "SGI also requires a separate practical demonstration on air brake equipment you provide. These questions cover the knowledge portion."
+      },
+      {
+        "q": "What is the pass mark for the Saskatchewan Air Brake Test?",
+        "a": "We could not verify a numeric pass mark for this paper in SGI's published guidance. Tigertest reports how many answers you got right out of 18. Confirm the passing standard with SGI."
+      },
+      {
+        "q": "Which manual should I use?",
+        "a": "SGI's Professional Driver's Handbook directs A endorsement applicants to the Air Brake Manual. Chapters 2 to 7 explain braking, components, dual systems, trailers, adjustment and pre-trip checks."
+      },
+      {
+        "q": "Does this test cover a commercial licence class too?",
+        "a": "SGI lists the Air Brake Test separately from the Class 1, 2, 3 and 4 knowledge papers. This practice focuses on air brakes."
+      },
+      {
+        "q": "Are the questions from SGI's exam?",
+        "a": "Tigertest wrote these original questions using the public Air Brake Manual. SGI administers the official exams."
+      }
+    ],
+    "ctaHeading": "Start with air supply and service brakes",
+    "ctaText": "Try the first topic for free, then check your score on an 18-question practice test.",
+    "teachClass": "a Saskatchewan air brake class",
+    "teachWhat": "air brake systems"
+  }
+}

@@ -10407,6 +10407,20 @@
     --brand-gradient-to: 290 40% 96%;
   }
 
+  /* Saskatchewan Air Brake A practice */
+  [data-theme="caskair"] {
+    --brand: 289 14% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 289 40% 96%;
+    --brand-hover: 289 14% 44%;
+    --brand-dark: 289 14% 42%;
+    --brand-darker: 289 9% 39%;
+    --brand-muted: 289 30% 68%;
+    --brand-border: 289 30% 80%;
+    --brand-border-light: 289 25% 90%;
+    --brand-gradient-to: 279 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10453,6 +10467,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="caskair"] {
+    --brand: 289 14% 49%;
+    --brand-hover: 289 14% 44%;
+    --brand-light: 289 40% 13%;
+    --brand-gradient-to: 279 40% 11%;
+    --brand-border-light: 289 25% 24%;
+    --brand-border: 289 30% 34%;
+    --brand-muted: 289 30% 45%;
+    --brand-dark: 289 14% 65%;
+    --brand-darker: 289 9% 78%;
   }
 
   .dark [data-theme="caskbus"] {

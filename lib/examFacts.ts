@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ftceprof: {
+    answer:
+      "The Florida FTCE Professional Education Test (083) has about 80 multiple-choice questions in 2 hours and 30 minutes. A scaled score of at least 200 is required to pass.",
+    rows: [
+      { label: "Test code", value: "083" },
+      { label: "Format", value: "Computer-based multiple choice" },
+      { label: "Questions", value: "About 80" },
+      { label: "Testing time", value: "2 hours and 30 minutes" },
+      { label: "Passing score", value: "Scaled score of 200 or higher" },
+    ],
+    basedOn: "the Florida Professional Education Test guide and the Florida Department of Education scoring table, checked December 2026",
+    source: { name: "FTCE Professional Education Test (083)", url: "https://www.fl.nesinc.com/testPage.asp?test=PET" },
+  },
   injaiib: {
     answer:
       "JAIIB has four online papers of 100 marks each. IIBF allows two hours per paper. The usual pass mark is 50 per subject. You can also qualify in one attempt with at least 45 in each and 50% overall.",

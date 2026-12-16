@@ -1,0 +1,273 @@
+{
+  "id": "ftceprof",
+  "stateCode": "FTCEPROF",
+  "idBase": 6353200,
+  "slug": "/ftce-professional-education",
+  "landingPath": "/ftce-professional-education-practice-test",
+  "bankFile": "data/ftce-professional-education-questions.json",
+  "sourcesDir": "tools/next100/ftceprof",
+  "questionIdPrefix": "FTCEPROF-",
+  "icon": "graduation",
+  "passPct": 69,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "ftceprofPln",
+      "segment": "PLN",
+      "label": "Instructional Design and Planning",
+      "perTest": 9
+    },
+    {
+      "key": "ftceprofEnv",
+      "segment": "ENV",
+      "label": "Student-Centered Learning Environments",
+      "perTest": 8
+    },
+    {
+      "key": "ftceprofIns",
+      "segment": "INS",
+      "label": "Instructional Delivery",
+      "perTest": 9
+    },
+    {
+      "key": "ftceprofAsm",
+      "segment": "ASM",
+      "label": "Assessment",
+      "perTest": 7
+    },
+    {
+      "key": "ftceprofDev",
+      "segment": "DEV",
+      "label": "Professional Growth",
+      "perTest": 6
+    },
+    {
+      "key": "ftceprofEth",
+      "segment": "ETH",
+      "label": "Florida Educator Conduct",
+      "perTest": 5
+    },
+    {
+      "key": "ftceprofEll",
+      "segment": "ELL",
+      "label": "English Learners",
+      "perTest": 3
+    },
+    {
+      "key": "ftceprofLit",
+      "segment": "LIT",
+      "label": "Literacy Across the Curriculum",
+      "perTest": 3
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 131,
+    "saturation": 10,
+    "lightness": 24,
+    "comment": "FTCE Professional Education Test (083) practice"
+  },
+  "mascot": "praxisplt",
+  "name": "FTCE Professional Education Practice Test",
+  "shortName": "FTCE Professional Education",
+  "examLabel": "FTCE Professional Education Test",
+  "fullName": "Florida Teacher Certification Examinations Professional Education Test (083)",
+  "blueprintComment": "Florida Professional Education Test (083), FTCE 29th edition and current online blueprint, checked December 16, 2026. Approximate weights in outline order are 18%, 15%, 18%, 14%, 12%, 9%, 7%, 7%. Largest remainders, tied halves in outline order, give 9, 8, 9, 7, 6, 5, 3, 3 items per practice form. Florida requires a scaled score of 200. Practice uses the state table maximum of 69% across forms as a study target only.",
+  "trainingSets": [
+    {
+      "name": "Instructional Planning",
+      "categories": [
+        "ftceprofPln"
+      ]
+    },
+    {
+      "name": "Classrooms and English Learners",
+      "categories": [
+        "ftceprofEnv",
+        "ftceprofEll"
+      ]
+    },
+    {
+      "name": "Instructional Delivery",
+      "categories": [
+        "ftceprofIns"
+      ]
+    },
+    {
+      "name": "Assessment and Literacy",
+      "categories": [
+        "ftceprofAsm",
+        "ftceprofLit"
+      ]
+    },
+    {
+      "name": "Professional Growth and Conduct",
+      "categories": [
+        "ftceprofDev",
+        "ftceprofEth"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FTCE Professional Education practice and pick up where you left off",
+    "trainingSub": "Start with planning, or choose a topic such as assessment. Use the explanation to identify the classroom detail that changes your answer.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Instructional Planning.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Based on the Florida Professional Education Test (083) competencies. The 69% practice target does not convert your score to the official scale."
+  },
+  "catalog": {
+    "blurb": "Practice for Florida's FTCE Professional Education Test (083). Work through planning, classroom instruction, assessment, literacy and the state's rules for educators.",
+    "org": "Florida Department of Education",
+    "group": "US teacher certification exams",
+    "aliases": "ftce professional education test 083 florida professional education ped ftce pedagogy",
+    "searchCases": [
+      [
+        "ftce 083",
+        "US"
+      ],
+      [
+        "ftce professional education",
+        "US"
+      ],
+      [
+        "florida professional education test",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Florida FTCE Professional Education Test (083) has about 80 multiple-choice questions in 2 hours and 30 minutes. A scaled score of at least 200 is required to pass.",
+    "rows": [
+      {
+        "label": "Test code",
+        "value": "083"
+      },
+      {
+        "label": "Format",
+        "value": "Computer-based multiple choice"
+      },
+      {
+        "label": "Questions",
+        "value": "About 80"
+      },
+      {
+        "label": "Testing time",
+        "value": "2 hours and 30 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "Scaled score of 200 or higher"
+      }
+    ],
+    "basedOn": "the Florida Professional Education Test guide and the Florida Department of Education scoring table, checked December 2026",
+    "source": {
+      "name": "FTCE Professional Education Test (083)",
+      "url": "https://www.fl.nesinc.com/testPage.asp?test=PET"
+    }
+  },
+  "landing": {
+    "title": "Free FTCE Professional Education Practice Test 2026",
+    "metaDescription": "Try a free FTCE Professional Education practice test for Florida exam 083. Study all eight competencies with 200 original questions and explanations.",
+    "description": "Choose a teaching scenario and decide how to plan a lesson, assess understanding or support a learner. Practice all eight competencies on Florida's Professional Education Test (083).",
+    "keywords": "FTCE Professional Education practice test, Florida Teacher Certification Examinations Professional Education Test (083), ftce 083, ftce professional education, florida professional education test",
+    "currency": "USD",
+    "subtitle": "Choose what to do next in a Florida classroom. Practice all eight competencies with questions about planning, teaching and assessment. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Five topic sets",
+      "Four 50-question practice tests",
+      "All eight Florida competencies",
+      "Review of missed questions"
+    ],
+    "howTrain": "Pick a classroom topic. After each answer, check why the approach fits that learner, objective or assessment.",
+    "howTest": "Try a 50-question test drawn from all eight competencies. Review the questions you missed before taking the next test.",
+    "blueprintHeading": "What does the FTCE Professional Education Test cover?",
+    "blueprintIntro": "Florida lists eight competencies. Instructional planning and delivery each account for about 18% of the test. Here are the approximate shares in the state blueprint.",
+    "contentAreas": [
+      {
+        "name": "Instructional Design and Planning",
+        "weight": "18%"
+      },
+      {
+        "name": "Student-Centered Learning Environments",
+        "weight": "15%"
+      },
+      {
+        "name": "Instructional Delivery",
+        "weight": "18%"
+      },
+      {
+        "name": "Assessment",
+        "weight": "14%"
+      },
+      {
+        "name": "Professional Growth",
+        "weight": "12%"
+      },
+      {
+        "name": "Florida Educator Conduct",
+        "weight": "9%"
+      },
+      {
+        "name": "English Learners",
+        "weight": "7%"
+      },
+      {
+        "name": "Literacy Across the Curriculum",
+        "weight": "7%"
+      }
+    ],
+    "studyHeading": "How to study for FTCE Professional Education",
+    "studyTips": [
+      {
+        "title": "Identify the goal",
+        "body": "Before choosing an activity, name the skill students need to demonstrate. Check that the task calls for that skill."
+      },
+      {
+        "title": "Use the evidence in the question",
+        "body": "A whole class missing one step calls for a different response from one student making an isolated error. Look for the pattern in the work."
+      },
+      {
+        "title": "Check the assessment",
+        "body": "Decide whether a question asks how to adjust the next lesson or how to report a final result. The purpose changes which evidence the teacher needs."
+      },
+      {
+        "title": "Separate access from the learning goal",
+        "body": "For English learners, ask which part of the task is testing subject knowledge and which part is adding a language demand."
+      }
+    ],
+    "faqHeading": "FTCE Professional Education practice questions and answers",
+    "faqs": [
+      {
+        "q": "How long is the FTCE Professional Education Test?",
+        "a": "Florida allows 2 hours and 30 minutes for about 80 multiple-choice questions. Breaks count against that time. Each practice test here is shorter, with 50 questions."
+      },
+      {
+        "q": "What score do I need on test 083?",
+        "a": "The passing score is 200 on the FTCE scale. Florida lists 69% as the maximum percentage of correct answers needed across current forms. A harder form can require fewer correct answers. The practice target is a study guide only."
+      },
+      {
+        "q": "Is this the same as FTCE General Knowledge?",
+        "a": "Professional Education (083) tests decisions about teaching and learning. General Knowledge (082) covers basic skills such as reading and mathematics."
+      },
+      {
+        "q": "Does every Florida applicant need this test?",
+        "a": "Florida lists several routes for demonstrating professional preparation and education competence. Check the Florida Department of Education requirements for your certification route."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "You can start the first topic set and Test 1 without an account. Premium opens the remaining locked practice steps."
+      }
+    ],
+    "ctaHeading": "Try your first FTCE Professional Education question",
+    "ctaText": "Start with a lesson planning decision. Check your answer and read the explanation."
+  }
+}

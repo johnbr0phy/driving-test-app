@@ -242,6 +242,14 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ftceprofPln: "Instructional Design and Planning",
+    ftceprofEnv: "Student-Centered Learning Environments",
+    ftceprofIns: "Instructional Delivery",
+    ftceprofAsm: "Assessment",
+    ftceprofDev: "Professional Growth",
+    ftceprofEth: "Florida Educator Conduct",
+    ftceprofEll: "English Learners",
+    ftceprofLit: "Literacy Across the Curriculum",
     injaiibIef: "Indian Economy and Indian Financial System",
     injaiibPpb: "Principles and Practices of Banking",
     injaiibAfm: "Accounting and Financial Management for Bankers",

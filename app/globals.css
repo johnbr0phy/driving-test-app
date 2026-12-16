@@ -10309,6 +10309,90 @@
     --brand-gradient-to: 279 40% 96%;
   }
 
+  /* Tempered steel violet for the Canadian Millwright trade */
+  [data-theme="carsmill"] {
+    --brand: 250 25% 54%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 250 40% 96%;
+    --brand-hover: 250 25% 50%;
+    --brand-dark: 250 25% 48%;
+    --brand-darker: 250 20% 45%;
+    --brand-muted: 250 30% 68%;
+    --brand-border: 250 30% 80%;
+    --brand-border-light: 250 25% 90%;
+    --brand-gradient-to: 240 40% 96%;
+  }
+
+  /* NSW waterways, dark sea green */
+  [data-theme="nswboat"] {
+    --brand: 164 8% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 164 40% 96%;
+    --brand-hover: 164 8% 10%;
+    --brand-dark: 164 8% 8%;
+    --brand-darker: 164 3% 5%;
+    --brand-muted: 164 30% 68%;
+    --brand-border: 164 30% 80%;
+    --brand-border-light: 164 25% 90%;
+    --brand-gradient-to: 154 40% 96%;
+  }
+
+  /* Series 57, muted violet */
+  [data-theme="series57"] {
+    --brand: 270 20% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 270 40% 96%;
+    --brand-hover: 270 20% 44%;
+    --brand-dark: 270 20% 42%;
+    --brand-darker: 270 15% 39%;
+    --brand-muted: 270 30% 68%;
+    --brand-border: 270 30% 80%;
+    --brand-border-light: 270 25% 90%;
+    --brand-gradient-to: 260 40% 96%;
+  }
+
+  /* Red Seal Sheet Metal Worker in Canada, deep plum */
+  [data-theme="carssheet"] {
+    --brand: 300 100% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 300 40% 96%;
+    --brand-hover: 300 100% 8%;
+    --brand-dark: 300 100% 6%;
+    --brand-darker: 300 95% 4%;
+    --brand-muted: 300 30% 68%;
+    --brand-border: 300 30% 80%;
+    --brand-border-light: 300 25% 90%;
+    --brand-gradient-to: 290 40% 96%;
+  }
+
+  /* Ireland electrical apprenticeship Phase 2, deep amber */
+  [data-theme="ieelect2"] {
+    --brand: 47 80% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 47 40% 96%;
+    --brand-hover: 47 80% 6%;
+    --brand-dark: 47 80% 5%;
+    --brand-darker: 47 75% 4%;
+    --brand-muted: 47 30% 68%;
+    --brand-border: 47 30% 80%;
+    --brand-border-light: 47 25% 90%;
+    --brand-gradient-to: 37 40% 96%;
+  }
+
+  /* Hungarian inland navigation rules, slate blue */
+  [data-theme="huhajo"] {
+    --brand: 240 10% 49%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 240 40% 96%;
+    --brand-hover: 240 10% 45%;
+    --brand-dark: 240 10% 43%;
+    --brand-darker: 240 5% 40%;
+    --brand-muted: 240 30% 68%;
+    --brand-border: 240 30% 80%;
+    --brand-border-light: 240 25% 90%;
+    --brand-gradient-to: 230 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10355,6 +10439,76 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="huhajo"] {
+    --brand: 240 10% 50%;
+    --brand-hover: 240 10% 45%;
+    --brand-light: 240 40% 13%;
+    --brand-gradient-to: 230 40% 11%;
+    --brand-border-light: 240 25% 24%;
+    --brand-border: 240 30% 34%;
+    --brand-muted: 240 30% 45%;
+    --brand-dark: 240 10% 65%;
+    --brand-darker: 240 5% 78%;
+  }
+
+  .dark [data-theme="ieelect2"] {
+    --brand: 47 80% 30.8%;
+    --brand-hover: 47 80% 22.8%;
+    --brand-light: 47 40% 13%;
+    --brand-gradient-to: 37 40% 11%;
+    --brand-border-light: 47 25% 24%;
+    --brand-border: 47 30% 34%;
+    --brand-muted: 47 30% 45%;
+    --brand-dark: 47 80% 65%;
+    --brand-darker: 47 75% 78%;
+  }
+
+  .dark [data-theme="carssheet"] {
+    --brand: 300 100% 40.6%;
+    --brand-hover: 300 100% 32.6%;
+    --brand-light: 300 40% 13%;
+    --brand-gradient-to: 290 40% 11%;
+    --brand-border-light: 300 25% 24%;
+    --brand-border: 300 30% 34%;
+    --brand-muted: 300 30% 45%;
+    --brand-dark: 300 100% 65%;
+    --brand-darker: 300 95% 78%;
+  }
+
+  .dark [data-theme="series57"] {
+    --brand: 270 20% 50%;
+    --brand-hover: 270 20% 44%;
+    --brand-light: 270 40% 13%;
+    --brand-gradient-to: 260 40% 11%;
+    --brand-border-light: 270 25% 24%;
+    --brand-border: 270 30% 34%;
+    --brand-muted: 270 30% 45%;
+    --brand-dark: 270 20% 65%;
+    --brand-darker: 270 15% 78%;
+  }
+
+  .dark [data-theme="nswboat"] {
+    --brand: 164 8% 43.9%;
+    --brand-hover: 164 8% 35.9%;
+    --brand-light: 164 40% 13%;
+    --brand-gradient-to: 154 40% 11%;
+    --brand-border-light: 164 25% 24%;
+    --brand-border: 164 30% 34%;
+    --brand-muted: 164 30% 45%;
+    --brand-dark: 164 8% 65%;
+    --brand-darker: 164 3% 78%;
+  }
+
+  .dark [data-theme="carsmill"] {
+    --brand-light: 250 40% 13%;
+    --brand-gradient-to: 240 40% 11%;
+    --brand-border-light: 250 25% 24%;
+    --brand-border: 250 30% 34%;
+    --brand-muted: 250 30% 45%;
+    --brand-dark: 250 25% 69%;
+    --brand-darker: 250 20% 79%;
   }
 
   .dark [data-theme="series26"] {

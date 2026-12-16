@@ -43,7 +43,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
+export type ExamId = "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -21872,6 +21872,381 @@ const series26: ExamConfig = {
 // IDs: tests 4510401-4510404, sets 4510401-4510404 (fast build 2026-12-16).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const carsmill: ExamConfig = {
+  id: "carsmill",
+  stateCode: "CARSMILL",
+  idBase: 6150400,
+  slug: "/red-seal-millwright",
+  landingPath: "/red-seal-millwright-practice-test",
+  name: "Red Seal Industrial Mechanic (Millwright) Practice Test",
+  shortName: "Red Seal Millwright",
+  examLabel: "Red Seal Industrial Mechanic (Millwright) exam",
+  fullName: "Red Seal Industrial Mechanic (Millwright) interprovincial exam",
+  questionIdPrefix: "RSMILL-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Red Seal Industrial Mechanic (Millwright) exam information, modified 2026-06-03 and checked
+  // 2026-12-16. Red Seal still identifies the 2017 RSOS as the basis of its current 135-question
+  // exam. Major work activities A to F have 25, 17, 32, 24, 21 and 16 questions. Each shorter
+  // 50-question practice set uses the largest remainders, giving 9, 6, 12, 9, 8 and 6.
+  blueprint: {
+    millCommon: 9,
+    millRigging: 6,
+    millTransmission: 12,
+    millProcess: 9,
+    millFluid: 8,
+    millMaintenance: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 6150401, name: "Common Skills and Rigging", categories: ["millCommon", "millRigging"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 6150402, name: "Mechanical Power Transmission", categories: ["millTransmission"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 6150403, name: "Material Handling and Process", categories: ["millProcess"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 6150404, name: "Fluid Power and Maintenance", categories: ["millFluid", "millMaintenance"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    millCommon: "Common Occupational Skills",
+    millRigging: "Rigging and Moving",
+    millTransmission: "Mechanical Power Transmission",
+    millProcess: "Material Handling and Process Systems",
+    millFluid: "Fluid Power Systems",
+    millMaintenance: "Maintenance and Commissioning",
+  },
+  copy: {
+    guestPrompt: "to save your Millwright progress and review the questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets covering all six Red Seal work activities. Questions you miss come back for another try.",
+    testsHeading: "Millwright practice tests · 50 questions each · 70% to pass",
+    heroSubs: [
+      "Start with Common Skills and Rigging, the first of four training sets.",
+      "Check the explanations for the questions you missed.",
+      "Try a mixed practice test to see which skills need more work.",
+      "Review your lowest-scoring work activity before your next attempt.",
+      "You've completed all four sets and all four practice tests.",
+    ],
+    sourceLine: "Based on the Red Seal exam breakdown and Occupational Standard for Industrial Mechanic (Millwright). Tigertest wrote the practice questions independently.",
+    analyticsKey: "carsmill",
+  },
+};
+// IDs: tests 6150401-6150404, sets 6150401-6150404 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nswboat: ExamConfig = {
+  id: "nswboat",
+  stateCode: "NSWBT",
+  idBase: 6771300,
+  slug: "/nsw-boat-licence",
+  landingPath: "/nsw-boat-licence-practice-test",
+  name: "NSW General Boat Licence Practice Test",
+  shortName: "NSW Boat Licence",
+  examLabel: "NSW General Boat Licence Knowledge Test",
+  fullName: "New South Wales General Boat Licence Knowledge Test",
+  questionIdPrefix: "NSWBT-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Transport for NSW Boating Handbook (2026), pp6 and 15, and Practise and book knowledge tests,
+  // checked 2026-12-16. The real test requires 20/20 and at least 24/30 in separate sections.
+  // Practice shows raw scores. Five equal topic weights are our own.
+  blueprint: {
+    nswbtLaw: 10,
+    nswbtKit: 10,
+    nswbtNav: 10,
+    nswbtWat: 10,
+    nswbtSos: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 6771301, name: "Licensing, Distance and Tow Sports", categories: ["nswbtLaw"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 6771302, name: "Lifejackets and Onboard Equipment", categories: ["nswbtKit"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 6771303, name: "Collision Rules, Lights and Marks", categories: ["nswbtNav"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 6771304, name: "Waterways and Marine Life", categories: ["nswbtWat"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 6771305, name: "Preparation and Emergencies", categories: ["nswbtSos"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nswbtLaw: "Licensing, Distance and Tow Sports",
+    nswbtKit: "Lifejackets and Onboard Equipment",
+    nswbtNav: "Collision Rules, Lights and Marks",
+    nswbtWat: "Waterways and Marine Life",
+    nswbtSos: "Preparation and Emergencies",
+  },
+  copy: {
+    guestPrompt: "to save your NSW boating practice and revisit the rules you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets based on the NSW Boating Handbook. Each has 40 questions and explanations.",
+    testsHeading: "Four 50-question tests. Check your score out of 50 and review each mistake.",
+    heroSubs: [
+      "Start with Licensing, Distance and Tow Sports, then work through the other four sets.",
+      "Try a mixed test when you are ready to apply the rules on the water.",
+      "Check the explanations and revisit the topics you find hardest.",
+      "Retake a test to see how your answers have changed.",
+      "You have finished every set and test. Review the questions you missed.",
+    ],
+    sourceLine: "Based on the Transport for NSW Boating Handbook. The official test requires all 20 in one section and at least 24 of 30 in the other. Practice shows your total only.",
+    analyticsKey: "nswboat",
+  },
+};
+// IDs: tests 6771301-6771304, sets 6771301-6771305 (fast build 2026-12-16).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const series57: ExamConfig = {
+  id: "series57",
+  stateCode: "SERIES57",
+  idBase: 9114400,
+  slug: "/series-57",
+  landingPath: "/series-57-practice-test",
+  name: "Series 57 Practice Test",
+  shortName: "Series 57",
+  examLabel: "Series 57 exam",
+  fullName: "FINRA Series 57 Securities Trader Representative exam",
+  questionIdPrefix: "SERIES57-",
+  icon: "building",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // FINRA 2024 outline. F1 41 and F2 9 of 50. Subtopic splits are editorial.
+  blueprint: {
+    series57Market: 6,
+    series57Trading: 4,
+    series57Quotations: 6,
+    series57Offerings: 5,
+    series57Options: 4,
+    series57Short: 5,
+    series57Customer: 7,
+    series57National: 4,
+    series57Trade: 4,
+    series57Records: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 9114401, name: "Markets and order types", categories: ["series57Market", "series57Trading"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 9114402, name: "Quotes and offerings", categories: ["series57Quotations", "series57Offerings"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 9114403, name: "Options and short sales", categories: ["series57Options", "series57Short"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 9114404, name: "Customer orders and NMS", categories: ["series57Customer", "series57National"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 9114405, name: "Reporting and settlement", categories: ["series57Trade", "series57Records"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    series57Market: "Market making and order entry",
+    series57Trading: "Trading systems and errors",
+    series57Quotations: "Quotations and conduct",
+    series57Offerings: "Offerings and OTC markets",
+    series57Options: "Options",
+    series57Short: "Short sales",
+    series57Customer: "Customer orders",
+    series57National: "National market system",
+    series57Trade: "Trade reporting",
+    series57Records: "Records and settlement",
+  },
+  copy: {
+    guestPrompt: "to save your Series 57 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Follow a trade from order entry to settlement across five training sets. Questions you miss come back for review.",
+    testsHeading: "Series 57 practice tests with 50 questions and a 70% practice target",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Markets and order types.",
+      "Trace each order from entry to execution.",
+      "Check your scores on trading activities, the larger part of the exam.",
+      "Review missed questions before your next practice test.",
+      "All done. Check your exam appointment with your firm.",
+    ],
+    sourceLine: "Original questions based on FINRA's Series 57 outline, FINRA rules, SEC regulations and Cboe rules.",
+    analyticsKey: "series57",
+  },
+};
+// IDs: tests 9114401-9114404, sets 9114401-9114405 (fast build 2026-12-16).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const carssheet: ExamConfig = {
+  id: "carssheet",
+  stateCode: "CASMW",
+  idBase: 8720100,
+  slug: "/red-seal-sheet-metal-worker",
+  landingPath: "/red-seal-sheet-metal-worker-practice-test",
+  name: "Red Seal Sheet Metal Worker Practice Test",
+  shortName: "Red Seal Sheet Metal Worker",
+  examLabel: "Red Seal Sheet Metal Worker exam",
+  fullName: "Red Seal Sheet Metal Worker interprovincial exam",
+  questionIdPrefix: "CASMW-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Red Seal Sheet Metal Worker exam information updated June 8, 2026. The 2018 RSOS applies.
+  // Published questions by activity A to E are 24, 38, 41, 10 and 7 of 120. Largest remainder gives
+  // 10, 16, 17, 4 and 3 per 50. The same method splits fabrication into 12 and 4, and systems
+  // installation into 5, 9 and 3.
+  blueprint: {
+    rssmwCommon: 10,
+    rssmwFabrication: 12,
+    rssmwSpecialty: 4,
+    rssmwSite: 5,
+    rssmwSystems: 9,
+    rssmwTesting: 3,
+    rssmwRoofing: 4,
+    rssmwRepair: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8720101, name: "Common Occupational Skills", categories: ["rssmwCommon"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 8720102, name: "Patterns and Duct Fabrication", categories: ["rssmwFabrication"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 8720103, name: "Specialty Work, Sites and Vents", categories: ["rssmwSpecialty", "rssmwSite"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 8720104, name: "Air and Material Handling", categories: ["rssmwSystems"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 8720105, name: "Testing, Roofing and Repair", categories: ["rssmwTesting", "rssmwRoofing", "rssmwRepair"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    rssmwCommon: "Common Occupational Skills",
+    rssmwFabrication: "Patterns and Duct Fabrication",
+    rssmwSpecialty: "Roofing and Specialty Fabrication",
+    rssmwSite: "Site Preparation and Venting",
+    rssmwSystems: "Air and Material Handling",
+    rssmwTesting: "Insulation and Commissioning",
+    rssmwRoofing: "Roofing and Specialty Installation",
+    rssmwRepair: "Maintenance and Repair",
+  },
+  copy: {
+    guestPrompt: "to save your Red Seal Sheet Metal Worker progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets covering the sheet metal trade, from planning a job and laying out a pattern to balancing airflow and finding faults. Missed questions come back for review.",
+    testsHeading: "Practice tests · 50 questions each, 35 correct to pass",
+    heroSubs: [
+      "Start with Common Occupational Skills, the first of five training sets.",
+      "Work through the next set, then try a 50-question test.",
+      "Use your topic scores to decide what to practise next.",
+      "Review the questions you missed before retaking a test.",
+      "You finished all five sets and four tests. Check your scores by topic.",
+    ],
+    sourceLine: "Original practice based on the Red Seal Sheet Metal Worker exam breakdown and the 2018 occupational standard. Local code requirements vary.",
+    analyticsKey: "carssheet",
+  },
+};
+// IDs: tests 8720101-8720104, sets 8720101-8720105 (fast build 2026-12-16).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ieelect2: ExamConfig = {
+  id: "ieelect2",
+  stateCode: "IEELECT2",
+  idBase: 7263200,
+  slug: "/electrical-apprenticeship-phase-2",
+  landingPath: "/electrical-apprenticeship-phase-2-practice-test",
+  name: "Electrical Apprenticeship Phase 2 Practice Test",
+  shortName: "Electrical Phase 2",
+  examLabel: "Electrical Phase 2",
+  fullName: "electrical apprenticeship Phase 2 theory exams",
+  questionIdPrefix: "IEE2-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 50,
+  // SOLAS, The Craft of Electrical, version 4, page 1, checked 16 December 2026. The 22-week
+  // training-centre phase covers Electrical Science, Installation Techniques 1 and 2, Panel Wiring
+  // and Motor Control, Fundamentals of Alternative Electrical Energy Sources, and Communications and
+  // Team Leadership. Tigertest covers technical theory and assigns 15, 7, 9, 11 and 8 questions to
+  // its five topics per test. The training provider sets the Phase 2 assessment schedule. The 50%
+  // pass grade comes from section 11.5 of the SOLAS Craft Apprenticeship Assessment Rules 2023.
+  blueprint: {
+    iee2Science: 15,
+    iee2Safety: 7,
+    iee2Install: 9,
+    iee2Motor: 11,
+    iee2Renewable: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7263201, name: "Electrical Science", categories: ["iee2Science"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 7263202, name: "Safe Isolation & Site Supplies", categories: ["iee2Safety"], size: 28, weightLabel: "7 of 50 test questions" },
+    { setNumber: 3, id: 7263203, name: "Protection, Testing & Certification", categories: ["iee2Install"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 7263204, name: "Panel Wiring & Motor Control", categories: ["iee2Motor"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 7263205, name: "Alternative Energy & Microgeneration", categories: ["iee2Renewable"], size: 32, weightLabel: "8 of 50 test questions" },
+  ],
+  categoryLabels: {
+    iee2Science: "Electrical Science",
+    iee2Safety: "Safe Isolation & Site Supplies",
+    iee2Install: "Protection, Testing & Certification",
+    iee2Motor: "Panel Wiring & Motor Control",
+    iee2Renewable: "Alternative Energy & Microgeneration",
+  },
+  copy: {
+    guestPrompt: "to save your Electrical Phase 2 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise the technical parts of Phase 2, from DC circuits to motor starters and solar PV. Missed questions return for another try.",
+    testsHeading: "Four practice tests of 50 questions each, with a 50% pass mark",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Electrical Science.",
+      "Master each module, then test yourself.",
+      "Keep going. Every module you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Review your weakest module before your Phase 2 exams.",
+    ],
+    sourceLine: "Based on the SOLAS Phase 2 electrical modules, the HSA electricity guidance, ESB Networks connection rules and the SEAI solar PV code. Original questions.",
+    analyticsKey: "ieelect2",
+  },
+};
+// IDs: tests 7263201-7263204, sets 7263201-7263205 (fast build 2026-12-16).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const huhajo: ExamConfig = {
+  id: "huhajo",
+  stateCode: "HUHAJO",
+  idBase: 4513000,
+  slug: "/hajozasi-szabalyzat",
+  landingPath: "/hu/hajozasi-szabalyzat-teszt",
+  name: "Hajózási szabályzat teszt",
+  shortName: "Hajózási szabályzat",
+  examLabel: "Hajózási szabályzat (belvízi kedvtelési célú)",
+  fullName: "A belvízi kedvtelési célú kishajó-vezetői vizsga közös Hajózási szabályzat tárgya",
+  questionIdPrefix: "HUHAJO-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 20,
+  passPct: 75,
+  language: "hu",
+  locale: "hu-HU",
+  english: {
+    name: "Hungary Inland Skipper Rules Test (Hajózási szabályzat)",
+    shortName: "Hungarian skipper rules",
+    fullName: "Hungary inland recreational skipper exam, shared navigation rules paper (Hajózási szabályzat), in Hungarian",
+  },
+  review: { hu: "model" },
+  // KAV's inland recreational Hajózási szabályzat subject, checked 2026-12-16. Under KAV rules
+  // 3/2024 effective 2024-02-03 and the current subject page, 20 single-answer items in 20 minutes,
+  // up to one minute per question, 15 correct to pass. Five per topic is Tigertest's own
+  // distribution across Decree 57/2011, Annex 1. Separate motorboat and sailing knowledge and
+  // practical exams are excluded.
+  blueprint: {
+    huhajoJel: 5,
+    huhajoUtv: 5,
+    huhajoMut: 5,
+    huhajoBiz: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4513001, name: "Hajójelzések és hangjelek", categories: ["huhajoJel"], size: 20, weightLabel: "5 kérdés a 20 közül" },
+    { setNumber: 2, id: 4513002, name: "Kitérés és előzés", categories: ["huhajoUtv"], size: 20, weightLabel: "5 kérdés a 20 közül" },
+    { setNumber: 3, id: 4513003, name: "Hajóút és műtárgyak", categories: ["huhajoMut"], size: 20, weightLabel: "5 kérdés a 20 közül" },
+    { setNumber: 4, id: 4513004, name: "Biztonság a fedélzeten", categories: ["huhajoBiz"], size: 20, weightLabel: "5 kérdés a 20 közül" },
+  ],
+  categoryLabels: {
+    huhajoJel: "Hajójelzések és hangjelek",
+    huhajoUtv: "Kitérés és előzés",
+    huhajoMut: "Hajóút és műtárgyak",
+    huhajoBiz: "Biztonság a fedélzeten",
+  },
+  copy: {
+    guestPrompt: "hogy elmentsd az eredményeidet, és újra gyakorolhasd a hibás válaszaidat",
+    trainingHeading: "Gyakorlás témánként",
+    trainingSub: "Ismerd fel a hajók jelzéseit, és döntsd el, kinek kell kitérnie. A magyarázatot rögtön látod. A rontott kérdéseket újra megkapod.",
+    testsHeading: "Próbavizsgák · 20 kérdés",
+    heroSubs: [
+      "Négy témakör és négy próbavizsga vár rád. Kezdd a Hajójelzések és hangjelek témakörrel.",
+      "Nézd át a jelzéseket, majd próbáld ki az első tesztet.",
+      "Nézd meg, melyik témakörben hibáztál, és gyakorold újra.",
+      "Térj vissza a rontott kérdésekhez, majd tölts ki egy újabb tesztet.",
+      "Mind a négy témakört és a négy próbavizsgát teljesítetted.",
+    ],
+    sourceLine: "A Tigertest saját kérdései a belvízi Hajózási Szabályzat alapján. A hajófajtánkénti vizsgákra külön kell készülni.",
+    analyticsKey: "huhajo",
+  },
+};
+// IDs: tests 4513001-4513004, sets 4513001-4513004 (fast build 2026-12-16).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -39099,7 +39474,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
+export const EXAMS: ExamConfig[] = [huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
   adjuster,
   caribo,
   kcsa,

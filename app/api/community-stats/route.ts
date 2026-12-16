@@ -11,6 +11,7 @@
  */
 
 import { NextRequest, NextResponse } from "next/server";
+import { readExamStats } from "@/lib/server/mostMissed";
 import { getAdminDb } from "@/lib/firebase-admin";
 import questionsEs from "@/data/questions_es.json";
 import questionsVi from "@/data/questions_vi.json";
@@ -54,16 +55,15 @@ export async function GET(req: NextRequest) {
   const exam = req.nextUrl.searchParams.get("exam");
 
   try {
-    const db = getAdminDb();
     if (exam) {
-      const snap = await db.collection("globalStats").doc("examWrongQuestions").get();
-      const stats = snap.data()?.exams?.[exam];
+      const data = await readExamStats(exam);
+      const stats = data?.exams?.[exam];
       return NextResponse.json(
-        { questions: stats?.questions ?? [], totalUsers: stats?.users ?? 0, updatedAt: snap.data()?.updatedAt ?? null },
+        { questions: stats?.questions ?? [], totalUsers: stats?.users ?? 0, updatedAt: data?.updatedAt ?? null },
         { headers: CACHE },
       );
     }
-    const snap = await db.collection("globalStats").doc("wrongQuestions").get();
+    const snap = await getAdminDb().collection("globalStats").doc("wrongQuestions").get();
 
     if (!snap.exists) {
       return NextResponse.json({ questions: [], totalUsers: 0, updatedAt: null });

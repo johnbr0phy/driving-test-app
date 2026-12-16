@@ -1,0 +1,40 @@
+{
+ "runId": "2026-12-16-be4b70",
+ "at": "2026-12-16T15:41:30.243Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 20
+ },
+ "checked": 10,
+ "blindChecked": 10,
+ "disagreements": 9,
+ "adjudicated": 10,
+ "findings": [
+  {
+   "examId": "ugcnet",
+   "questionId": "UGCNET-T1-032",
+   "verdict": "unclear",
+   "confidence": "medium",
+   "reason": "The key is correct. History grew 15→23 (8/15 = 53.3%), ahead of Botany 24→36 (50%), Physics 33→42 (27.3%) and Chemistry 42→51 (21.4%); Economics, at 16.7%, is not an option. However, the explanation's last sentence is false: Chemistry rose by 9, the same as Physics, while Botany rose by 12, the largest absolute increase. This misstatement would mislead candidates about the very distinction the question tests, so the explanation needs correcting even though the key stands.",
+   "fix": "Replace the explanation with: \"History rose from 15 to 23, an increase of 8/15 = 53.3%. Botany rose 12/24 = 50%, Physics 9/33 = 27.3% and Chemistry 9/42 = 21.4%. Chemistry had the most admissions and Botany had the largest rise in numbers (12), but History had the largest percentage rise because it started from the smallest base.\"",
+   "correctAnswer": [
+    "C"
+   ],
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "ugcnet",
+   "runId": "2026-12-15-9e7082",
+   "status": "open",
+   "createdAt": "2026-12-15T01:58:43.748Z",
+   "attempts": 2,
+   "id": "ugcnet__UGCNET-T1-032",
+   "file": "data/v2/ugcnet/questions.json",
+   "question": "Passage:\nData interpretation: research scholars admitted\n\nStudy the table and answer the questions that follow.\n\nThe table shows the number of research scholars admitted by five departments of a university from 2022 to 2025.\n\n| Department | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|\n| Botany | 24 | 30 | 27 | 36 |\n| Chemistry | 42 | 38 | 45 | 51 |\n| Economics | 18 | 22 | 26 | 21 |\n| History | 15 | 12 | 19 | 23 |\n| Physics | 33 | 36 | 39 | 42 |\n\nQuestion: Which department had the highest percentage increase in admissions from 2022 to 2025?\nA) Chemistry\nB) Botany\nC) History\nD) Physics\n\nAnswer key: C\nExplanation: History rose from 15 to 23, an increase of 8/15 = 53.3%. Botany rose 12/24 = 50%, Physics 9/33 = 27.3% and Chemistry 9/42 = 21.4%. Chemistry had the largest rise in numbers, not in percentage.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 10
+}

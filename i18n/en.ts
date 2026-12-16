@@ -242,6 +242,20 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    femechMat: "Mathematics",
+    femechPro: "Probability and Statistics",
+    femechEth: "Ethics and Professional Practice",
+    femechEco: "Engineering Economics",
+    femechElm: "Electricity and Magnetism",
+    femechSta: "Statics",
+    femechDyn: "Dynamics, Kinematics, and Vibrations",
+    femechMom: "Mechanics of Materials",
+    femechMtl: "Material Properties and Processing",
+    femechFlu: "Fluid Mechanics",
+    femechThm: "Thermodynamics",
+    femechHtx: "Heat Transfer",
+    femechIns: "Measurements, Instrumentation, and Controls",
+    femechDes: "Mechanical Design and Analysis",
     fecivilMat: "Mathematics and Statistics",
     fecivilEth: "Ethics and Professional Practice",
     fecivilEco: "Engineering Economics",

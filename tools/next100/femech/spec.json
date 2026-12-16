@@ -1,0 +1,346 @@
+{
+  "id": "femech",
+  "stateCode": "FEMECH",
+  "idBase": 8010500,
+  "slug": "/fe-mechanical",
+  "landingPath": "/fe-mechanical-practice-test",
+  "bankFile": "data/fe-mechanical-questions.json",
+  "sourcesDir": "tools/next100/femech",
+  "name": "FE Mechanical Practice Test",
+  "shortName": "FE Mechanical",
+  "examLabel": "FE Mechanical exam",
+  "fullName": "Fundamentals of Engineering Mechanical exam",
+  "questionIdPrefix": "FEMECH-",
+  "icon": "calculator",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "NCEES FE Mechanical CBT specifications, effective July 2020, checked December 16, 2026. Official question ranges in order: 6-9, 4-6, 4-6, 4-6, 5-8, 9-14, 10-15, 9-14, 7-11, 10-15, 10-15, 7-11, 5-8, 10-15. Midpoints normalized to 50 by largest remainder, resolving ties in outline order. Single-answer practice only. NCEES does not publish its passing score.",
+  "categories": [
+    {
+      "key": "femechMat",
+      "segment": "MAT",
+      "label": "Mathematics",
+      "perTest": 3
+    },
+    {
+      "key": "femechPro",
+      "segment": "PRO",
+      "label": "Probability and Statistics",
+      "perTest": 2
+    },
+    {
+      "key": "femechEth",
+      "segment": "ETH",
+      "label": "Ethics and Professional Practice",
+      "perTest": 2
+    },
+    {
+      "key": "femechEco",
+      "segment": "ECO",
+      "label": "Engineering Economics",
+      "perTest": 2
+    },
+    {
+      "key": "femechElm",
+      "segment": "ELM",
+      "label": "Electricity and Magnetism",
+      "perTest": 3
+    },
+    {
+      "key": "femechSta",
+      "segment": "STA",
+      "label": "Statics",
+      "perTest": 4
+    },
+    {
+      "key": "femechDyn",
+      "segment": "DYN",
+      "label": "Dynamics, Kinematics, and Vibrations",
+      "perTest": 5
+    },
+    {
+      "key": "femechMom",
+      "segment": "MOM",
+      "label": "Mechanics of Materials",
+      "perTest": 4
+    },
+    {
+      "key": "femechMtl",
+      "segment": "MTL",
+      "label": "Material Properties and Processing",
+      "perTest": 4
+    },
+    {
+      "key": "femechFlu",
+      "segment": "FLU",
+      "label": "Fluid Mechanics",
+      "perTest": 5
+    },
+    {
+      "key": "femechThm",
+      "segment": "THM",
+      "label": "Thermodynamics",
+      "perTest": 5
+    },
+    {
+      "key": "femechHtx",
+      "segment": "HTX",
+      "label": "Heat Transfer",
+      "perTest": 3
+    },
+    {
+      "key": "femechIns",
+      "segment": "INS",
+      "label": "Measurements, Instrumentation, and Controls",
+      "perTest": 3
+    },
+    {
+      "key": "femechDes",
+      "segment": "DES",
+      "label": "Mechanical Design and Analysis",
+      "perTest": 5
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Math, Statistics and Practice",
+      "categories": [
+        "femechMat",
+        "femechPro",
+        "femechEth",
+        "femechEco"
+      ]
+    },
+    {
+      "name": "Circuits, Statics and Dynamics",
+      "categories": [
+        "femechElm",
+        "femechSta",
+        "femechDyn"
+      ]
+    },
+    {
+      "name": "Mechanics and Materials",
+      "categories": [
+        "femechMom",
+        "femechMtl"
+      ]
+    },
+    {
+      "name": "Fluids, Thermodynamics and Heat",
+      "categories": [
+        "femechFlu",
+        "femechThm",
+        "femechHtx"
+      ]
+    },
+    {
+      "name": "Measurement and Design",
+      "categories": [
+        "femechIns",
+        "femechDes"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FE Mechanical practice and pick up where you left off",
+    "trainingSub": "Study forces, energy, heat transfer and design by topic. Use the explanations to check assumptions, equations and units.",
+    "testsHeading": "Practice tests with 50 questions across all 14 topics",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Math, Statistics and Practice.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original practice based on the NCEES FE Mechanical specifications. These shorter tests use single-answer questions and show your raw score."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 229,
+    "saturation": 10,
+    "lightness": 24,
+    "comment": "FE Mechanical practice"
+  },
+  "catalog": {
+    "blurb": "Prepare for the Fundamentals of Engineering Mechanical exam with short calculations and applied questions on dynamics, thermodynamics, heat transfer, controls and machine design.",
+    "org": "NCEES",
+    "group": "Workplace & job certifications",
+    "aliases": "fundamentals of engineering mechanical fe mechanical ncees eit engineer in training mechanical engineering",
+    "searchCases": [
+      [
+        "fe mechanical",
+        "US"
+      ],
+      [
+        "ncees fe mechanical",
+        "US"
+      ],
+      [
+        "fundamentals of engineering mechanical exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Fundamentals of Engineering Mechanical exam is a computer-based NCEES exam with 110 questions. You have 5 hours and 20 minutes of exam time during a six-hour appointment. NCEES reports pass or fail and does not publish a passing score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "110 on the official exam"
+      },
+      {
+        "label": "Exam time",
+        "value": "5 hours and 20 minutes"
+      },
+      {
+        "label": "Appointment",
+        "value": "6 hours including the tutorial and scheduled break"
+      },
+      {
+        "label": "Reference",
+        "value": "Electronic FE Reference Handbook"
+      },
+      {
+        "label": "Scoring",
+        "value": "Pass or fail. NCEES does not publish the cut score."
+      }
+    ],
+    "basedOn": "the NCEES FE Mechanical CBT specifications and November 2026 Examinee Guide, checked December 2026",
+    "source": {
+      "name": "NCEES FE exam",
+      "url": "https://ncees.org/exams/fe-exam/"
+    }
+  },
+  "landing": {
+    "title": "Free FE Mechanical Practice Test 2026",
+    "metaDescription": "Try a free FE Mechanical practice test. Work through 200 original questions on dynamics, thermodynamics, heat transfer, controls and machine design with explanations. Start without an account.",
+    "description": "Study for the Fundamentals of Engineering Mechanical exam with five training sets and four mixed practice tests. Work through dynamics, thermodynamics, heat transfer, controls and machine design and review the reasoning behind each answer.",
+    "keywords": "FE Mechanical practice test, Fundamentals of Engineering Mechanical exam, fe mechanical, ncees fe mechanical, fundamentals of engineering mechanical exam",
+    "currency": "USD",
+    "subtitle": "Practice heat balances, moving parts and mechanical design. Work by topic or try 50 questions across the mechanical engineering outline. Free to start, no account needed.",
+    "featureList": [
+      "200 original FE Mechanical questions",
+      "Four practice tests of 50 questions each",
+      "Five topic training sets",
+      "Worked explanations for calculations",
+      "Raw scores and missed question review"
+    ],
+    "howTrain": "Start with Math, Statistics and Practice or choose a subject you want to revisit. Check the explanation after each answer and repeat the problems you missed.",
+    "howTest": "Take one of four 50-question tests. Each covers all 14 topics and uses one correct answer per question. Review your raw score and the worked explanations afterward.",
+    "blueprintHeading": "What does the FE Mechanical exam cover?",
+    "blueprintIntro": "The NCEES specification gives a question range for each topic on the 110-question paper. Each shorter practice test uses the relative midpoints to sample all 14 topics.",
+    "contentAreas": [
+      {
+        "name": "Mathematics",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Probability and Statistics",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Ethics and Professional Practice",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Engineering Economics",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Electricity and Magnetism",
+        "weight": "5 to 8 questions"
+      },
+      {
+        "name": "Statics",
+        "weight": "9 to 14 questions"
+      },
+      {
+        "name": "Dynamics, Kinematics, and Vibrations",
+        "weight": "10 to 15 questions"
+      },
+      {
+        "name": "Mechanics of Materials",
+        "weight": "9 to 14 questions"
+      },
+      {
+        "name": "Material Properties and Processing",
+        "weight": "7 to 11 questions"
+      },
+      {
+        "name": "Fluid Mechanics",
+        "weight": "10 to 15 questions"
+      },
+      {
+        "name": "Thermodynamics",
+        "weight": "10 to 15 questions"
+      },
+      {
+        "name": "Heat Transfer",
+        "weight": "7 to 11 questions"
+      },
+      {
+        "name": "Measurements, Instrumentation, and Controls",
+        "weight": "5 to 8 questions"
+      },
+      {
+        "name": "Mechanical Design and Analysis",
+        "weight": "10 to 15 questions"
+      }
+    ],
+    "studyHeading": "How to study for FE Mechanical",
+    "studyTips": [
+      {
+        "title": "Identify the system",
+        "body": "Mark what crosses your system boundary. Decide whether mass crosses it before choosing the energy equation."
+      },
+      {
+        "title": "Check the temperature scale",
+        "body": "A temperature difference has the same numerical size in kelvins and degrees Celsius. A ratio of absolute temperatures needs an absolute scale."
+      },
+      {
+        "title": "Separate speed and acceleration",
+        "body": "Draw the radius and the tangent at the point of interest. A point can have constant speed and still accelerate toward the center."
+      },
+      {
+        "title": "Compare before calculating",
+        "body": "Predict how changing a single dimension should affect stress or heat flow. Use that prediction to check your result before you round."
+      }
+    ],
+    "faqHeading": "FE Mechanical practice questions and answers",
+    "faqs": [
+      {
+        "q": "How many questions are on the FE Mechanical exam?",
+        "a": "NCEES lists 110 questions. The exam allows 5 hours and 20 minutes for answering questions. The six-hour appointment also includes the agreement, tutorial and a scheduled break."
+      },
+      {
+        "q": "Does NCEES publish a passing percentage?",
+        "a": "No. NCEES converts the number correct into a scaled score and reports pass or fail. There is no deduction for a wrong answer. Tigertest shows a raw practice score only."
+      },
+      {
+        "q": "Do these tests reproduce the full NCEES exam?",
+        "a": "No. Each practice test has 50 single-answer questions. The official computer exam can also ask you to enter a value, choose more than one answer, click a graphic or move items."
+      },
+      {
+        "q": "Can I use a reference book on exam day?",
+        "a": "NCEES supplies an electronic FE Reference Handbook on screen. Access the current edition through MyNCEES before the exam so you can practice finding equations."
+      },
+      {
+        "q": "Which units should I know?",
+        "a": "The FE Mechanical specifications include SI and US customary units. Write the units alongside each value and convert them before combining terms."
+      },
+      {
+        "q": "Can I focus on heat transfer?",
+        "a": "Choose Fluids, Thermodynamics and Heat to study related thermal questions. Each mixed practice test also includes heat transfer alongside the other topics."
+      },
+      {
+        "q": "Is this FE Mechanical practice free?",
+        "a": "You can start for free without an account. Premium unlocks more practice questions and tests across Tigertest."
+      }
+    ],
+    "ctaHeading": "Try your first FE Mechanical question",
+    "ctaText": "Choose a thermal or mechanical topic to review, or practice with a mixed test of 50 questions."
+  }
+}

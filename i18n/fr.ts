@@ -525,6 +525,7 @@ export const fr: TranslationKeys = {
     streakKicker: "Deux d'affilée. Bravo.",
     keepPracticing: "Continuer",
     titleFresh: "Enregistrez votre progression avec un compte gratuit",
+    titleAnswer: "Votre réponse n'est enregistrée que dans ce navigateur",
     titleAnswers: "Vos {{n}} réponses ne sont enregistrées que dans ce navigateur",
     titleAnswersTests: "Vos {{n}} réponses et scores ne sont enregistrés que dans ce navigateur",
     titleScore: "Votre {{score}}/{{total}} n'est enregistré que dans ce navigateur",

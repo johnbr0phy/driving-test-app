@@ -48,6 +48,7 @@ const stubs = {
     resultsForExam: (results, id) => Object.values(results).filter((r) => r.examId === id),
   },
   './V2Paywall': { useV2Paywall: () => ({ modalProps: {} }), V2Paywall: () => null },
+  '@/components/CheckoutRetry': { CheckoutRetry: () => null },
   '@/components/GuestSaveCard': { GuestSaveCard: () => null, v2GuestAnswered: () => 0 },
   '@/components/exam/ClassBanner': { ClassBanner: () => null },
   '@/components/TeachNudge': { TeachNudge: () => null },

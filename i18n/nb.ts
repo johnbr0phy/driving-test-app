@@ -481,6 +481,7 @@ export const nb: TranslationKeys = {
     streakKicker: "To riktige på rad.",
     keepPracticing: "Fortsett å øve",
     titleFresh: "Lagre framgangen med en gratis konto",
+    titleAnswer: "Svaret ditt er bare lagret i denne nettleseren",
     titleAnswers: "De {{n}} svarene dine er bare lagret i denne nettleseren",
     titleAnswersTests: "De {{n}} svarene og prøveresultatene dine er bare lagret i denne nettleseren",
     titleScore: "Resultatet ditt på {{score}}/{{total}} er bare lagret i denne nettleseren",

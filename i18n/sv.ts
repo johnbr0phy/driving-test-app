@@ -525,6 +525,7 @@ export const sv: TranslationKeys = {
     streakKicker: "Två rätt i rad. Snyggt.",
     keepPracticing: "Fortsätt öva",
     titleFresh: "Spara dina framsteg med ett gratis konto",
+    titleAnswer: "Ditt svar sparas bara i den här webbläsaren",
     titleAnswers: "Dina {{n}} svar sparas bara i den här webbläsaren",
     titleAnswersTests: "Dina {{n}} svar och provresultat sparas bara i den här webbläsaren",
     titleScore: "Dina {{score}}/{{total}} sparas bara i den här webbläsaren",

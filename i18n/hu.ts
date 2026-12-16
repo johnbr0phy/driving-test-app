@@ -525,6 +525,7 @@ export const hu: TranslationKeys = {
     streakKicker: "Kettő helyes egymás után. Szép!",
     keepPracticing: "Gyakorolj tovább",
     titleFresh: "Mentsd el a haladásodat egy ingyenes fiókkal",
+    titleAnswer: "A válaszod csak ebben a böngészőben van elmentve",
     titleAnswers: "A(z) {{n}} válaszod csak ebben a böngészőben van elmentve",
     titleAnswersTests: "A(z) {{n}} válaszod és a teszteredményeid csak ebben a böngészőben vannak elmentve",
     titleScore: "A(z) {{score}}/{{total}} eredményed csak ebben a böngészőben van elmentve",

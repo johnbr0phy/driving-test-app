@@ -525,6 +525,7 @@ export const de: TranslationKeys = {
     streakKicker: "Zwei richtig hintereinander. Stark.",
     keepPracticing: "Weiter üben",
     titleFresh: "Speichere deinen Fortschritt mit einem kostenlosen Konto",
+    titleAnswer: "Deine Antwort ist nur in diesem Browser gespeichert",
     titleAnswers: "Deine {{n}} Antworten sind nur in diesem Browser gespeichert",
     titleAnswersTests: "Deine {{n}} Antworten und Testergebnisse sind nur in diesem Browser gespeichert",
     titleScore: "Deine {{score}}/{{total}} sind nur in diesem Browser gespeichert",

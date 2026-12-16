@@ -5637,6 +5637,7 @@ export const vi: TranslationKeys = {
     streakKicker: "Đúng hai câu liên tiếp. Tuyệt!",
     keepPracticing: "Tiếp tục luyện tập",
     titleFresh: "Lưu tiến độ với tài khoản miễn phí",
+    titleAnswer: "Câu trả lời của bạn chỉ được lưu trên trình duyệt này",
     titleAnswers: "{{n}} câu trả lời của bạn chỉ được lưu trên trình duyệt này",
     titleAnswersTests: "{{n}} câu trả lời và điểm thi của bạn chỉ được lưu trên trình duyệt này",
     titleScore: "Điểm {{score}}/{{total}} của bạn chỉ được lưu trên trình duyệt này",

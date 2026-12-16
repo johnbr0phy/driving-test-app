@@ -525,6 +525,7 @@ export const fi: TranslationKeys = {
     streakKicker: "Kaksi oikein peräkkäin. Hienoa.",
     keepPracticing: "Harjoittele lisää",
     titleFresh: "Tallenna edistymisesi ilmaisella tilillä",
+    titleAnswer: "Vastauksesi on tallennettu vain tähän selaimeen",
     titleAnswers: "{{n}} vastaustasi on tallennettu vain tähän selaimeen",
     titleAnswersTests: "{{n}} vastaustasi ja koetuloksesi on tallennettu vain tähän selaimeen",
     titleScore: "Tuloksesi {{score}}/{{total}} on tallennettu vain tähän selaimeen",

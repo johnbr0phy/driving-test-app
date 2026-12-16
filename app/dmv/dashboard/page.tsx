@@ -9,6 +9,7 @@ import { useEffect, useRef, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { PaywallModal } from "@/components/PaywallModal";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
+import { CheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestSaveCard, v1GuestCounts } from "@/components/GuestSaveCard";
 import { Card, CardContent } from "@/components/ui/card";
 import { BarChart3, ChevronRight, CheckCircle, Lock, Users } from "lucide-react";
@@ -402,14 +403,15 @@ function DashboardContent() {
         <ClassBanner examId="dmv" className="mb-4" />
         <ClassMissRecovery examId="dmv" />
 
-        {/* Sign-up prompt for guests */}
-        {isGuest && (
-          <GuestSaveCard
-            className="mb-4"
-            signupHref="/signup"
-            {...guestProgress}
-          />
-        )}
+        <CheckoutRetry dashboardExamId="dmv">
+          {isGuest && !showSchoolJoined && (
+            <GuestSaveCard
+              className="mb-4"
+              signupHref="/signup"
+              {...guestProgress}
+            />
+          )}
+        </CheckoutRetry>
 
         {showPicker && <DmvStatePrompt nudge={stateNudge} />}
 

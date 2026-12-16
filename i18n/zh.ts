@@ -5639,6 +5639,7 @@ export const zh: TranslationKeys = {
     streakKicker: "连对两题，真棒！",
     keepPracticing: "继续练习",
     titleFresh: "创建免费账户，保存你的进度",
+    titleAnswer: "你的答案只保存在这个浏览器中",
     titleAnswers: "你的 {{n}} 个答案只保存在这个浏览器中",
     titleAnswersTests: "你的 {{n}} 个答案和考试成绩只保存在这个浏览器中",
     titleScore: "你的 {{score}}/{{total}} 成绩只保存在这个浏览器中",

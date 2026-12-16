@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cask2Inspection: "Inspections and Trip Reports",
+    cask2Equipment: "Bus Equipment Checks",
+    cask2Driving: "Turns and Road Space",
+    cask2Passengers: "Carrying Passengers",
     cask1Inspection: "Tractor and Trailer Checks",
     cask1Driving: "Turns, Backing and Road Control",
     cask1Loads: "Load Distribution and Freight",

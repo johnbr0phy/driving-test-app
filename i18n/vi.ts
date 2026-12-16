@@ -242,6 +242,14 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukhamLicence: "Licensing Conditions & Station Identification",
+    ukhamTechnical: "Technical Aspects",
+    ukhamRadios: "Transmitters & Receivers",
+    ukhamAntennas: "Feeders & Antennas",
+    ukhamPropagation: "Propagation",
+    ukhamEmc: "Electromagnetic Compatibility",
+    ukhamOperating: "Operating Practices & Procedures",
+    ukhamSafety: "Safety",
     auqldhvLicences: "Licences & Bus Rules",
     auqldhvRoad: "Road Rules & Breakdowns",
     auqldhvLoads: "Vehicle Size & Loading",

@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukham: {
+    answer:
+      "The UK amateur radio Foundation exam is the entry-level exam run by the Radio Society of Great Britain (RSGB). You have 60 minutes to answer 26 multiple-choice questions in English. You need 19 correct answers (73%) to pass. Once the RSGB confirms your result, you can apply to Ofcom for your licence and call sign.",
+    rows: [
+      { label: "Questions", value: "26 multiple choice" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "19 out of 26 (73%)" },
+      { label: "Reference material", value: "EX307 Foundation booklet, no formula sheet" },
+    ],
+    basedOn: "the RSGB exam specifications and Combined Syllabus v1.6b, checked December 2026",
+    source: { name: "RSGB exam specifications and pass marks", url: "https://rsgb.org/main/clubs-training/for-trainers/syllabus-2019/" },
+  },
   auqldhv: {
     answer:
       "Queensland's heavy vehicle road rules knowledge test has 10 multiple-choice questions. You need at least 8 correct to pass. Queensland lists one test for LR, MR, HR, HC and MC. You are exempt if you already hold an Australian heavy vehicle licence.",

@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    injaiibIef: "Indian Economy and Indian Financial System",
+    injaiibPpb: "Principles and Practices of Banking",
+    injaiibAfm: "Accounting and Financial Management for Bankers",
+    injaiibRbw: "Retail Banking and Wealth Management",
     arepcmOps: "Business Operations",
     arepcmFin: "Practice Finances",
     arepcmRsk: "Risk and Practice Development",

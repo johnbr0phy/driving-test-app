@@ -10869,6 +10869,20 @@
     --brand-gradient-to: 61 40% 96%;
   }
 
+  /* JAIIB (Junior Associate of IIBF) practice */
+  [data-theme="injaiib"] {
+    --brand: 170 5% 38%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 170 40% 96%;
+    --brand-hover: 170 5% 34%;
+    --brand-dark: 170 5% 32%;
+    --brand-darker: 170 0% 29%;
+    --brand-muted: 170 30% 68%;
+    --brand-border: 170 30% 80%;
+    --brand-border-light: 170 25% 90%;
+    --brand-gradient-to: 160 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10915,6 +10929,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="injaiib"] {
+    --brand: 170 5% 44.6%;
+    --brand-hover: 170 5% 36.6%;
+    --brand-light: 170 40% 13%;
+    --brand-gradient-to: 160 40% 11%;
+    --brand-border-light: 170 25% 24%;
+    --brand-border: 170 30% 34%;
+    --brand-muted: 170 30% 45%;
+    --brand-dark: 170 5% 65%;
+    --brand-darker: 170 0% 78%;
   }
 
   .dark [data-theme="arepcm"] {

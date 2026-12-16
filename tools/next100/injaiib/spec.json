@@ -1,0 +1,228 @@
+{
+  "id": "injaiib",
+  "stateCode": "INJAIIB",
+  "idBase": 9200100,
+  "slug": "/jaiib",
+  "landingPath": "/jaiib-practice-test",
+  "bankFile": "data/jaiib-questions.json",
+  "sourcesDir": "tools/next100/injaiib",
+  "questionIdPrefix": "INJAIIB-",
+  "icon": "calculator",
+  "passPct": 50,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "injaiibIef",
+      "segment": "IEF",
+      "label": "Indian Economy and Indian Financial System",
+      "perTest": 12
+    },
+    {
+      "key": "injaiibPpb",
+      "segment": "PPB",
+      "label": "Principles and Practices of Banking",
+      "perTest": 13
+    },
+    {
+      "key": "injaiibAfm",
+      "segment": "AFM",
+      "label": "Accounting and Financial Management for Bankers",
+      "perTest": 13
+    },
+    {
+      "key": "injaiibRbw",
+      "segment": "RBW",
+      "label": "Retail Banking and Wealth Management",
+      "perTest": 12
+    }
+  ],
+  "region": "IN",
+  "nonDriving": true,
+  "theme": {
+    "hue": 170,
+    "saturation": 5,
+    "lightness": 38,
+    "comment": "JAIIB (Junior Associate of IIBF) practice"
+  },
+  "mascot": "ibpspo",
+  "name": "JAIIB Practice Test",
+  "shortName": "JAIIB",
+  "examLabel": "JAIIB exam",
+  "fullName": "Junior Associate of the Indian Institute of Banking and Finance",
+  "blueprintComment": "IIBF JAIIB Rules and Syllabus 2026, four papers worth 100 marks each, checked December 16, 2026. The four mixed 50-question practice forms sample the papers in syllabus order with 12, 13, 13 and 12 questions. The two extra slots go to banking practice and accounting. Topic weights are editorial. The 50% practice target is based on the individual subject pass mark. The separate aggregate route is not simulated.",
+  "trainingSets": [
+    {
+      "name": "Economy and Financial System",
+      "categories": [
+        "injaiibIef"
+      ]
+    },
+    {
+      "name": "Banking Principles and Practices",
+      "categories": [
+        "injaiibPpb"
+      ]
+    },
+    {
+      "name": "Accounting and Financial Management",
+      "categories": [
+        "injaiibAfm"
+      ]
+    },
+    {
+      "name": "Retail Banking and Wealth",
+      "categories": [
+        "injaiibRbw"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your JAIIB practice and pick up where you left off",
+    "trainingSub": "Choose one of the four papers to practise branch decisions, calculations and banking rules before mixing subjects in a test.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Economy and Financial System.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Based on the IIBF JAIIB Rules and Syllabus 2026. Each mixed practice result is a study score. Official results depend on your marks in the four papers."
+  },
+  "catalog": {
+    "blurb": "English practice for JAIIB, the IIBF qualification for banking professionals in India. Four subject sets and four mixed tests cover all four papers.",
+    "org": "Indian Institute of Banking and Finance",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "jaiib iibf junior associate indian institute banking finance ie ifs ppb afm rbwm jaiib banking",
+    "searchCases": [
+      [
+        "jaiib",
+        "IN"
+      ],
+      [
+        "iibf jaiib",
+        "IN"
+      ],
+      [
+        "junior associate of iibf",
+        "IN"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "JAIIB has four online papers of 100 marks each. IIBF allows two hours per paper. The usual pass mark is 50 per subject. You can also qualify in one attempt with at least 45 in each and 50% overall.",
+    "rows": [
+      {
+        "label": "Papers",
+        "value": "Four online papers"
+      },
+      {
+        "label": "Questions",
+        "value": "About 100 multiple-choice questions per paper, subject to variation"
+      },
+      {
+        "label": "Time",
+        "value": "Two hours per paper"
+      },
+      {
+        "label": "Marks",
+        "value": "100 per paper, with no negative marking"
+      },
+      {
+        "label": "Languages",
+        "value": "English or Hindi on the official exam. These practice questions are in English."
+      }
+    ],
+    "basedOn": "the IIBF JAIIB Rules and Syllabus 2026, checked December 2026",
+    "source": {
+      "name": "IIBF JAIIB Rules and Syllabus 2026",
+      "url": "https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/21%20-%20JAIIB-Final_Exam_24.07.25_Final_23.02.2026.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free JAIIB Practice Test 2026",
+    "metaDescription": "Try a free JAIIB practice test in English. Study all four IIBF papers with 200 original questions and explanations, from branch banking to accounting.",
+    "description": "Prepare for JAIIB with a study set for each paper. Practise banking decisions, financial calculations and customer situations, then review your answers in four mixed tests.",
+    "keywords": "JAIIB practice test, Junior Associate of the Indian Institute of Banking and Finance, jaiib, iibf jaiib, junior associate of iibf",
+    "currency": "INR",
+    "subtitle": "Choose a JAIIB paper for focused practice or try a mixed test. Work through 200 original questions in English with explanations. Free to start, no account needed.",
+    "featureList": [
+      "Four subject sets, one for each paper",
+      "Four mixed tests of 50 questions",
+      "200 original questions in English",
+      "Explanations for calculations and banking decisions",
+      "Review of missed questions"
+    ],
+    "howTrain": "Pick a subject. Each set stays with one paper, so you can practise accounting without switching to retail banking.",
+    "howTest": "Each mixed test combines all four papers. Use your result to decide which subject to revisit. Each official paper is longer and scored separately.",
+    "blueprintHeading": "What does the JAIIB exam cover?",
+    "blueprintIntro": "IIBF lists four subjects. The counts below show the mix in one 50-question practice test. On exam day, each subject has a separate paper worth 100 marks.",
+    "contentAreas": [
+      {
+        "name": "Indian Economy and Indian Financial System",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Principles and Practices of Banking",
+        "weight": "13 of 50"
+      },
+      {
+        "name": "Accounting and Financial Management for Bankers",
+        "weight": "13 of 50"
+      },
+      {
+        "name": "Retail Banking and Wealth Management",
+        "weight": "12 of 50"
+      }
+    ],
+    "studyHeading": "How to study for JAIIB",
+    "studyTips": [
+      {
+        "title": "Map the institutions",
+        "body": "For each financial service, identify who provides it and who regulates that activity. Pay close attention to how the functions differ."
+      },
+      {
+        "title": "Read the account instructions",
+        "body": "Before choosing a branch action, check who owns the account and what the operating mandate allows."
+      },
+      {
+        "title": "Set up the calculation",
+        "body": "Write the rate period next to the cash flows. Check whether the problem calls for a present value or a future value before you calculate."
+      },
+      {
+        "title": "Distinguish borrowing from investing",
+        "body": "Start with the customer objective, time horizon and cash needs. Compare products against those details."
+      }
+    ],
+    "faqHeading": "JAIIB practice questions and answers",
+    "faqs": [
+      {
+        "q": "How many papers are there in JAIIB?",
+        "a": "There are four papers. Each typically has about 100 multiple-choice questions for 100 marks, and IIBF can vary the question count. The time limit is two hours per paper."
+      },
+      {
+        "q": "Can I pass with 45 marks in a subject?",
+        "a": "Yes, if you score at least 45 in every subject and an aggregate of at least 50% across all four in a single attempt. Otherwise, the individual subject pass mark is 50 out of 100."
+      },
+      {
+        "q": "Is there negative marking?",
+        "a": "IIBF lists no negative marking for wrong answers in its 2026 JAIIB rules."
+      },
+      {
+        "q": "Does this include full JAIIB papers?",
+        "a": "No. The four training sets let you practise one subject at a time. Each shorter, 50-question test then mixes questions from all four papers."
+      },
+      {
+        "q": "Which language can I choose?",
+        "a": "The official papers are offered in English and Hindi. These practice sets and explanations are in English."
+      },
+      {
+        "q": "Who can sit JAIIB?",
+        "a": "IIBF limits the exam to its ordinary members and sets additional eligibility conditions. Check the current IIBF rules before you register."
+      }
+    ],
+    "ctaHeading": "Try your first JAIIB question",
+    "ctaText": "Try a question on the Indian economy and financial system, then check your answer."
+  }
+}

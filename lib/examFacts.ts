@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  injaiib: {
+    answer:
+      "JAIIB has four online papers of 100 marks each. IIBF allows two hours per paper. The usual pass mark is 50 per subject. You can also qualify in one attempt with at least 45 in each and 50% overall.",
+    rows: [
+      { label: "Papers", value: "Four online papers" },
+      { label: "Questions", value: "About 100 multiple-choice questions per paper, subject to variation" },
+      { label: "Time", value: "Two hours per paper" },
+      { label: "Marks", value: "100 per paper, with no negative marking" },
+      { label: "Languages", value: "English or Hindi on the official exam. These practice questions are in English." },
+    ],
+    basedOn: "the IIBF JAIIB Rules and Syllabus 2026, checked December 2026",
+    source: { name: "IIBF JAIIB Rules and Syllabus 2026", url: "https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/21%20-%20JAIIB-Final_Exam_24.07.25_Final_23.02.2026.pdf" },
+  },
   arepcm: {
     answer:
       "The NCARB Practice Management division of the ARE has 65 items. You have 2 hours and 40 minutes of testing time. NCARB scores 59 items and reports pass or fail.",

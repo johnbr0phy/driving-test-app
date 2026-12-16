@@ -1,0 +1,224 @@
+{
+  "id": "caogl",
+  "stateCode": "CAOGL",
+  "idBase": 3509700,
+  "slug": "/alberta-general-insurance-level-1",
+  "landingPath": "/alberta-general-insurance-level-1-practice-test",
+  "bankFile": "data/alberta-general-insurance-level-1-questions.json",
+  "sourcesDir": "tools/next100/caogl",
+  "questionIdPrefix": "CAOGL-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "caoglPlt",
+      "segment": "PLT",
+      "label": "Property, Liability and Travel",
+      "perTest": 16
+    },
+    {
+      "key": "caoglArm",
+      "segment": "ARM",
+      "label": "Automobile Insurance and Risk Management",
+      "perTest": 14
+    },
+    {
+      "key": "caoglEth",
+      "segment": "ETH",
+      "label": "Ethics and Professionalism",
+      "perTest": 10
+    },
+    {
+      "key": "caoglInd",
+      "segment": "IND",
+      "label": "Insurance Industry",
+      "perTest": 10
+    }
+  ],
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 342,
+    "saturation": 5,
+    "lightness": 34,
+    "comment": "Alberta General Insurance Level 1 practice"
+  },
+  "mascot": "insurance",
+  "name": "Alberta General Insurance Level 1 Practice Test",
+  "shortName": "Alberta Level 1",
+  "examLabel": "Alberta General Insurance Level 1 exam",
+  "fullName": "Alberta General Insurance Level 1 Examination",
+  "blueprintComment": "Alberta Insurance Council General Level 1 CDD, March 2021, pages 24 and 25. Per 50 practice questions, 30 technical, 10 ethics, 10 industry. Each pair follows the 100-item curriculum distribution. Check current legislation and the AIC curriculum before each sitting.",
+  "trainingSets": [
+    {
+      "name": "Property, Liability and Travel",
+      "categories": [
+        "caoglPlt"
+      ]
+    },
+    {
+      "name": "Automobile Insurance and Risk",
+      "categories": [
+        "caoglArm"
+      ]
+    },
+    {
+      "name": "Ethics and Professionalism",
+      "categories": [
+        "caoglEth"
+      ]
+    },
+    {
+      "name": "Insurance Industry",
+      "categories": [
+        "caoglInd"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Alberta Level 1 practice and pick up where you left off",
+    "trainingSub": "Start with a type of insurance or review the responsibilities of a Level 1 agent. Read the explanation after each case.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Property, Liability and Travel.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent practice based on the Alberta Insurance Council Level 1 curriculum. The official exam has 100 questions. Each practice set has 50."
+  },
+  "catalog": {
+    "blurb": "Prepare for Alberta General Insurance Level 1 with 200 original questions. Practise coverage decisions, risk management and professional conduct.",
+    "org": "Alberta Insurance Council",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "alberta general insurance level 1 1st licence alberta general level one general licence qualification program glqp aic alberta broker",
+    "searchCases": [
+      [
+        "alberta general insurance level 1",
+        "CA"
+      ],
+      [
+        "alberta glqp",
+        "CA"
+      ],
+      [
+        "alberta insurance broker",
+        "CA"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Alberta General Insurance Level 1 exam has 100 multiple-choice questions in two hours. Each correct answer earns one mark. The overall pass mark is 70%.",
+    "rows": [
+      {
+        "label": "Exam provider",
+        "value": "Alberta Insurance Council"
+      },
+      {
+        "label": "Questions",
+        "value": "100 multiple-choice questions"
+      },
+      {
+        "label": "Time",
+        "value": "120 minutes"
+      },
+      {
+        "label": "Passing mark",
+        "value": "70% overall"
+      },
+      {
+        "label": "Technical knowledge and risk management",
+        "value": "60 questions"
+      }
+    ],
+    "basedOn": "the Alberta Insurance Council Level 1 exam summary and curriculum, checked December 2026",
+    "source": {
+      "name": "General insurance exam preparation",
+      "url": "https://www.abcouncil.ab.ca/applying-for-a-license/exam-prerequisites-preparation/general-license-qualification-program-glqp/"
+    }
+  },
+  "landing": {
+    "title": "Free Alberta General Insurance Level 1 Practice Test 2026",
+    "metaDescription": "Try free Alberta General Insurance Level 1 practice. Work through 200 original questions with explanations in four half-length tests.",
+    "description": "Practise Alberta Level 1 insurance decisions with 200 questions on technical knowledge, risk, professional conduct and the insurance industry.",
+    "keywords": "Alberta General Insurance Level 1 practice test, Alberta General Insurance Level 1 Examination, alberta general insurance level 1, alberta glqp, alberta insurance broker",
+    "currency": "CAD",
+    "subtitle": "Read the client's request, check the policy details and choose the best next step. Explanations show which fact affects the answer. Free to start, no account needed.",
+    "featureList": [
+      "200 questions with explanations",
+      "Four practice tests of 50 questions",
+      "Four topic groups",
+      "30 technical questions per test",
+      "35 correct answers for a 70% study target"
+    ],
+    "howTrain": "Start with a coverage topic. Check who is insured, what happened and which condition matters before deciding how to respond.",
+    "howTest": "Allow one hour for 50 questions at the official pace. Review missed questions by topic. A score of 35 out of 50 matches the 70% study target.",
+    "blueprintHeading": "What does the Alberta General Insurance Level 1 exam cover?",
+    "blueprintIntro": "The official exam has 60 questions on technical knowledge and risk management, 20 on ethics and 20 on the industry. Each practice set uses half those counts.",
+    "contentAreas": [
+      {
+        "name": "Property, liability and travel",
+        "weight": "16 questions"
+      },
+      {
+        "name": "Automobile insurance and risk management",
+        "weight": "14 questions"
+      },
+      {
+        "name": "Ethics and professionalism",
+        "weight": "10 questions"
+      },
+      {
+        "name": "Industry knowledge",
+        "weight": "10 questions"
+      }
+    ],
+    "studyHeading": "How to study for Alberta Level 1",
+    "studyTips": [
+      {
+        "title": "Start with the loss",
+        "body": "Identify the property or person affected and the event that caused the loss. Then check what the wording covers."
+      },
+      {
+        "title": "Check dates and conditions",
+        "body": "For auto insurance, read the accident date and policy terms carefully. Check the current Alberta rules for your exam date."
+      },
+      {
+        "title": "Review your authority",
+        "body": "In an ethics case, separate what the client wants from what you may promise. Identify when to document a request or consult a supervisor."
+      },
+      {
+        "title": "Calculate the payment",
+        "body": "Work out the insured share of the loss and check how the deductible applies. Compare your calculation with the policy limit."
+      }
+    ],
+    "faqHeading": "Alberta Level 1 practice questions and answers",
+    "faqs": [
+      {
+        "q": "How long is the Alberta Level 1 exam?",
+        "a": "It lasts two hours and contains 100 multiple-choice questions. Each practice test is half that length."
+      },
+      {
+        "q": "How many questions do I need to get right?",
+        "a": "The overall pass mark is 70 out of 100. For a 50-question practice test, 35 correct answers gives the same percentage."
+      },
+      {
+        "q": "Does practising here meet the education requirement?",
+        "a": "No. Check the Alberta Insurance Council for approved training and eligibility requirements. This is independent revision material."
+      },
+      {
+        "q": "Which auto insurance rules should I study?",
+        "a": "Check the date in each case and the latest exam guidance. Alberta's Care-First rules apply to accidents on or after January 1, 2027. That date does not establish when exam questions will change."
+      },
+      {
+        "q": "Does passing the exam give me a licence?",
+        "a": "Passing is one requirement. You must still satisfy the licensing requirements and complete the application process."
+      }
+    ],
+    "ctaHeading": "Try your first Alberta Level 1 question",
+    "ctaText": "Try one client scenario and check the coverage decision."
+  }
+}

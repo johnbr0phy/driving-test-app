@@ -242,6 +242,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caoglPlt: "Property, Liability and Travel",
+    caoglArm: "Automobile Insurance and Risk Management",
+    caoglEth: "Ethics and Professionalism",
+    caoglInd: "Insurance Industry",
     ukmrcsaAsf: "Anatomy and Physiology",
     ukmrcsaPbs: "Pathology and Applied Sciences",
     ukmrcsaScp: "Surgical Conditions and Perioperative Care",

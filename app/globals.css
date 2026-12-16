@@ -10855,6 +10855,20 @@
     --brand-gradient-to: 314 40% 96%;
   }
 
+  /* Alberta General Insurance Level 1 practice */
+  [data-theme="caogl"] {
+    --brand: 342 5% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 342 40% 96%;
+    --brand-hover: 342 5% 30%;
+    --brand-dark: 342 5% 28%;
+    --brand-darker: 342 0% 25%;
+    --brand-muted: 342 30% 68%;
+    --brand-border: 342 30% 80%;
+    --brand-border-light: 342 25% 90%;
+    --brand-gradient-to: 332 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10901,6 +10915,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="caogl"] {
+    --brand: 342 5% 47.1%;
+    --brand-hover: 342 5% 39.1%;
+    --brand-light: 342 40% 13%;
+    --brand-gradient-to: 332 40% 11%;
+    --brand-border-light: 342 25% 24%;
+    --brand-border: 342 30% 34%;
+    --brand-muted: 342 30% 45%;
+    --brand-dark: 342 5% 65%;
+    --brand-darker: 342 0% 78%;
   }
 
   .dark [data-theme="ukmrcsa"] {

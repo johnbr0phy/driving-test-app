@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caogl: {
+    answer:
+      "The Alberta General Insurance Level 1 exam has 100 multiple-choice questions in two hours. Each correct answer earns one mark. The overall pass mark is 70%.",
+    rows: [
+      { label: "Exam provider", value: "Alberta Insurance Council" },
+      { label: "Questions", value: "100 multiple-choice questions" },
+      { label: "Time", value: "120 minutes" },
+      { label: "Passing mark", value: "70% overall" },
+      { label: "Technical knowledge and risk management", value: "60 questions" },
+    ],
+    basedOn: "the Alberta Insurance Council Level 1 exam summary and curriculum, checked December 2026",
+    source: { name: "General insurance exam preparation", url: "https://www.abcouncil.ab.ca/applying-for-a-license/exam-prerequisites-preparation/general-license-qualification-program-glqp/" },
+  },
   ukmrcsa: {
     answer:
       "Part A has two papers on one day. You have three hours for 180 applied science questions and two hours for 120 questions on surgical principles. You must meet each paper minimum and the overall standard.",

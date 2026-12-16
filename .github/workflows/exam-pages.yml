@@ -4,7 +4,7 @@ name: Exam pages
 # (tests/exam-pages/verify-exam.spec.ts): the landing page and dashboard answer 200, no page
 # throws or logs a console error, practice set 1 shows a question and test 1 can be answered
 # through to its results. Plain browser checks, no AI. Screenshots of each step are a download
-# on the run ("exam-page-shots"). Runs only when a PR can add an exam or changes this check.
+# on the run ("exam-page-shots-<id>"). Runs only when a PR can add an exam or changes this check.
 on:
   pull_request:
     paths:
@@ -26,7 +26,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  pages:
+  find:
+    outputs:
+      exams: ${{ steps.find.outputs.exams }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -54,22 +56,65 @@ jobs:
             exams=ukhs2,nailtech-pa
           fi
           echo "New exams to check: ${exams:-none}"
-          echo "exams=$exams" >> "$GITHUB_OUTPUT"
+          ids=$(printf '%s\n' "$exams" | jq -Rc 'split(",") | map(select(length > 0))')
+          echo "exams=$ids" >> "$GITHUB_OUTPUT"
+
+  # Isolate the dev servers. Keeping several compiled exams in one process
+  # can exhaust the runner before the last exam gets to results.
+  browser:
+    needs: find
+    if: needs.find.outputs.exams != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        exam: ${{ fromJSON(needs.find.outputs.exams) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
 
       - name: Install the browser
-        if: steps.find.outputs.exams != ''
         run: npx playwright install --with-deps chromium
 
       - name: Check the exam pages
-        if: steps.find.outputs.exams != ''
         env:
-          EXAMS: ${{ steps.find.outputs.exams }}
+          EXAMS: ${{ matrix.exam }}
         run: npm run verify:exams
 
       - name: Upload screenshots
-        if: always() && steps.find.outputs.exams != ''
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: exam-page-shots
+          name: exam-page-shots-${{ matrix.exam }}
           path: test-results/exam-pages
           retention-days: 14
+
+  # Preserve the single pages check. A failed detector or a failed, missing
+  # or cancelled browser run must never report a successful check.
+  pages:
+    needs: [find, browser]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require all selected exams to pass
+        env:
+          DETECTION: ${{ needs.find.result }}
+          EXAMS: ${{ needs.find.outputs.exams }}
+          BROWSER: ${{ needs.browser.result }}
+        run: |
+          test "$DETECTION" = success
+          if [ "$EXAMS" = '[]' ]; then
+            test "$BROWSER" = skipped
+          else
+            test -n "$EXAMS"
+            test "$BROWSER" = success
+          fi

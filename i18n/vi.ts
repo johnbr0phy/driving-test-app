@@ -242,6 +242,14 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    vicbtLaw: "Licence, Speed and Tow Sports",
+    vicbtKit: "Trip Planning and Equipment",
+    vicbtNav: "Giving Way and Reading Buoys",
+    vicbtSig: "Signals and Emergencies",
+    fdnyf01Watch: "Fire Watch & Construction",
+    fdnyf01Patrol: "Patrols, Exits & Records",
+    fdnyf01Alarm: "Notifications & Alarms",
+    fdnyf01Equipment: "Fire Equipment & Batteries",
     accalwLegal: "Legal Systems & Arbitration",
     accalwSales: "International Sales: CISG & Incoterms",
     accalwPayment: "Transport Documents & Payment",

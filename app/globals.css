@@ -10253,6 +10253,34 @@
     --brand-gradient-to: 275 40% 96%;
   }
 
+  /* FDNY F-01 fire watch */
+  [data-theme="fdnyf01"] {
+    --brand: 271 70% 58%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 271 40% 96%;
+    --brand-hover: 271 70% 54%;
+    --brand-dark: 271 70% 52%;
+    --brand-darker: 271 65% 49%;
+    --brand-muted: 271 30% 68%;
+    --brand-border: 271 30% 80%;
+    --brand-border-light: 271 25% 90%;
+    --brand-gradient-to: 261 40% 96%;
+  }
+
+  /* Victorian marine licence (Australia), harbour slate */
+  [data-theme="vicboat"] {
+    --brand: 196 5% 13%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 196 40% 96%;
+    --brand-hover: 196 5% 9%;
+    --brand-dark: 196 5% 7%;
+    --brand-darker: 196 0% 4%;
+    --brand-muted: 196 30% 68%;
+    --brand-border: 196 30% 80%;
+    --brand-border-light: 196 25% 90%;
+    --brand-gradient-to: 186 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10299,6 +10327,28 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="vicboat"] {
+    --brand: 196 5% 45.4%;
+    --brand-hover: 196 5% 37.4%;
+    --brand-light: 196 40% 13%;
+    --brand-gradient-to: 186 40% 11%;
+    --brand-border-light: 196 25% 24%;
+    --brand-border: 196 30% 34%;
+    --brand-muted: 196 30% 45%;
+    --brand-dark: 196 5% 65%;
+    --brand-darker: 196 0% 78%;
+  }
+
+  .dark [data-theme="fdnyf01"] {
+    --brand-light: 271 40% 13%;
+    --brand-gradient-to: 261 40% 11%;
+    --brand-border-light: 271 25% 24%;
+    --brand-border: 271 30% 34%;
+    --brand-muted: 271 30% 45%;
+    --brand-dark: 271 70% 73%;
+    --brand-darker: 271 65% 83%;
   }
 
   .dark [data-theme="accalw"] {

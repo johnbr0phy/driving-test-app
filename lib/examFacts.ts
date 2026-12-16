@@ -45,6 +45,29 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  vicboat: {
+    answer:
+      "The Victorian marine licence knowledge test has 30 multiple-choice questions. You need at least 26 correct. A jet ski requires a separate personal watercraft endorsement.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice" },
+      { label: "Pass mark", value: "26 out of 30" },
+      { label: "Where", value: "VicRoads or an accredited training provider" },
+    ],
+    basedOn: "VicRoads and the 2024 Victorian Recreational Boating Safety Handbook, checked December 2026",
+    source: { name: "VicRoads, Marine boat licence", url: "https://www.vicroads.vic.gov.au/licences/boat-motorbike-other-licences/marine-boat-licence" },
+  },
+  fdnyf01: {
+    answer:
+      "The FDNY F-01 exam covers fire watch duties when a fire protection system is out of service in New York City. You have 30 minutes for 20 multiple-choice questions and need at least 70% to pass.",
+    rows: [
+      { label: "Credential", value: "Citywide Fire Guard for Impairment" },
+      { label: "Format", value: "20 multiple-choice questions on a touchscreen" },
+      { label: "Time limit", value: "30 minutes" },
+      { label: "Pass mark", value: "70% (14 of 20)" },
+    ],
+    basedOn: "the FDNY F-01 study booklet, revised January 2026, pages 3 and 5",
+    source: { name: "FDNY F-01 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf" },
+  },
   accalw: {
     answer:
       "ACCA Corporate and Business Law (LW) is a two-hour computer-based exam at the Applied Skills level of the ACCA Qualification, and the Global variant (LW-GLO) is available on demand. Section A has 25 two-mark and 20 one-mark objective test questions, Section B has five multi-task questions worth six marks each, and the pass mark is 50%.",

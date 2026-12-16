@@ -1,0 +1,220 @@
+{
+  "id": "fdnyf01",
+  "stateCode": "FDNYF01",
+  "idBase": "auto",
+  "slug": "/fdny-f01",
+  "landingPath": "/fdny-f01-practice-test",
+  "bankFile": "data/fdnyf01-questions.json",
+  "sourcesDir": "tools/next100/fdnyf01",
+  "name": "FDNY F-01 Fire Guard for Impairment Practice Test",
+  "shortName": "FDNY F-01",
+  "examLabel": "FDNY F-01 exam",
+  "fullName": "FDNY F-01 Certificate of Fitness for Fire Guard for Impairment (Citywide)",
+  "questionIdPrefix": "F01-",
+  "icon": "siren",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 20,
+  "blueprintComment": "FDNY F-01 study material, revised January 2026, pages 3 and 5. 20 questions, 30 minutes, 70% pass mark. No published weights. Practice uses five questions per topic group.",
+  "categories": [
+    {
+      "key": "fdnyf01Watch",
+      "label": "Fire Watch & Construction",
+      "perTest": 5,
+      "segment": "WAT"
+    },
+    {
+      "key": "fdnyf01Patrol",
+      "label": "Patrols, Exits & Records",
+      "perTest": 5,
+      "segment": "PAT"
+    },
+    {
+      "key": "fdnyf01Alarm",
+      "label": "Notifications & Alarms",
+      "perTest": 5,
+      "segment": "ALM"
+    },
+    {
+      "key": "fdnyf01Equipment",
+      "label": "Fire Equipment & Batteries",
+      "perTest": 5,
+      "segment": "EQU"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Fire Watch & Construction",
+      "categories": [
+        "fdnyf01Watch"
+      ]
+    },
+    {
+      "name": "Patrols, Exits & Records",
+      "categories": [
+        "fdnyf01Patrol"
+      ]
+    },
+    {
+      "name": "Notifications & Alarms",
+      "categories": [
+        "fdnyf01Alarm"
+      ]
+    },
+    {
+      "name": "Fire Equipment & Batteries",
+      "categories": [
+        "fdnyf01Equipment"
+      ]
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "mascot": "ffi",
+  "theme": {
+    "hue": 271,
+    "saturation": 70,
+    "lightness": 58,
+    "comment": "FDNY F-01 fire watch"
+  },
+  "copy": {
+    "guestPrompt": "to save your FDNY F-01 progress and review missed questions",
+    "trainingSub": "Start with a system outage. Choose who can cover the watch, trace the patrol route and decide which calls to make.",
+    "testsHeading": "Practice tests · 20 questions each, 14 correct to pass",
+    "heroSubs": [
+      "Start with Fire Watch & Construction, then take your first practice test.",
+      "Check the explanations for the rules you missed.",
+      "Try a mixed test after your next set.",
+      "Revisit missed questions before your last test.",
+      "You finished all four sets and four tests. Review any missed questions."
+    ],
+    "sourceLine": "Based on the January 2026 FDNY F-01 booklet and NYC Fire Code. Independent practice from Tigertest."
+  },
+  "catalog": {
+    "blurb": "Practice New York City fire watches during sprinkler, standpipe and alarm outages for the FDNY F-01 Certificate of Fitness.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny f01 f-01 f 01 fire guard for impairment fireguard citywide nyc cof f01",
+    "searchCases": [
+      [
+        "fdny f01",
+        "US"
+      ],
+      [
+        "f-01 fire guard for impairment",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf02",
+      "fdnys12",
+      "fdnys13"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY F-01 exam covers fire watch duties when a fire protection system is out of service in New York City. You have 30 minutes for 20 multiple-choice questions and need at least 70% to pass.",
+    "rows": [
+      {
+        "label": "Credential",
+        "value": "Citywide Fire Guard for Impairment"
+      },
+      {
+        "label": "Format",
+        "value": "20 multiple-choice questions on a touchscreen"
+      },
+      {
+        "label": "Time limit",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% (14 of 20)"
+      }
+    ],
+    "basedOn": "the FDNY F-01 study booklet, revised January 2026, pages 3 and 5",
+    "source": {
+      "name": "FDNY F-01 Notice of Exam and Study Material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY F-01 Practice Test 2026 - Fire Guard for Impairment",
+    "metaDescription": "Study for the NYC F-01 exam with 20-question practice tests. Review fire watch coverage, patrol logs, outage notifications and equipment with explanations.",
+    "description": "Try four FDNY F-01 practice tests with 80 original questions. Each test covers the decisions a fire guard makes when a protection system goes out of service.",
+    "keywords": "FDNY F-01 practice test, NYC fire guard for impairment, F01 Certificate of Fitness, fire watch practice",
+    "currency": "USD",
+    "subtitle": "Work through a fire watch from the first outage report to the last log entry. Free to start, no account needed.",
+    "featureList": [
+      "80 original questions",
+      "Four 20-question practice tests",
+      "Four topic drills",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Choose one part of the job, such as checking exits or reporting outages. Each answer comes with an explanation. Missed questions come back for another try.",
+    "howTest": "For exam pace, set a timer for 30 minutes and aim for at least 14 correct answers out of 20. Check each missed rule against the booklet.",
+    "blueprintHeading": "What the F-01 practice tests cover",
+    "blueprintIntro": "FDNY covers the whole study booklet, including its tables. It gives no weights by topic. Tigertest uses this mix in each test.",
+    "contentAreas": [
+      {
+        "name": "Fire Watch & Construction",
+        "weight": "5 of 20 in practice"
+      },
+      {
+        "name": "Patrols, Exits & Records",
+        "weight": "5 of 20 in practice"
+      },
+      {
+        "name": "Notifications & Alarms",
+        "weight": "5 of 20 in practice"
+      },
+      {
+        "name": "Fire Equipment & Batteries",
+        "weight": "5 of 20 in practice"
+      }
+    ],
+    "studyHeading": "How to study for a fire watch",
+    "studyTips": [
+      {
+        "title": "Draw the affected area",
+        "body": "Mark the floors and square footage. Check who can cover the first four hours and when the assignment changes."
+      },
+      {
+        "title": "Compare the construction tables",
+        "body": "Look up the same outage in an occupied building and a vacant new building. Check the watch and hot work columns separately."
+      },
+      {
+        "title": "Separate the two calls",
+        "body": "Write down how you would report an outage. Then list the steps you would take if you discovered a fire during that watch."
+      },
+      {
+        "title": "Read a tag on patrol",
+        "body": "Compare the monthly record with the tag on a portable extinguisher. Find the check date and identify which company the QR code helps you verify."
+      }
+    ],
+    "faqHeading": "FDNY F-01 exam questions",
+    "faqs": [
+      {
+        "q": "What does F-01 cover?",
+        "a": "The Citywide Fire Guard for Impairment certificate covers fire watch during outages of fire protection systems such as standpipes, sprinklers and fire alarms."
+      },
+      {
+        "q": "How long is the F-01 exam?",
+        "a": "You have 30 minutes for 20 multiple-choice questions. That gives you about 90 seconds per question."
+      },
+      {
+        "q": "How many answers do I need to pass?",
+        "a": "The pass mark is 70%. On a 20-question test that means 14 correct answers."
+      },
+      {
+        "q": "Can I use the study guide during the test?",
+        "a": "No. FDNY does not allow study materials during the exam. Practise the tables from memory, then check your answers against the booklet."
+      },
+      {
+        "q": "Are these official FDNY questions?",
+        "a": "No. Tigertest wrote these questions independently using the FDNY booklet and New York City Fire Code. Read the current FDNY study material before the exam."
+      }
+    ],
+    "ctaHeading": "Practise for the F-01",
+    "ctaText": "Start with a fire watch drill or take a 20-question practice test. Free to start, no account needed."
+  }
+}

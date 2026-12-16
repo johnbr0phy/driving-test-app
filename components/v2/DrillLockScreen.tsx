@@ -11,6 +11,7 @@ import { useV2Paywall, V2Paywall } from "./V2Paywall";
 import { FocusMode } from "./FocusMode";
 import { FocusScroll } from "./FocusScroll";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { useV2Ui } from "@/lib/v2/ui";
 
 /**
@@ -20,6 +21,7 @@ import { useV2Ui } from "@/lib/v2/ui";
  */
 export function DrillLockScreen({ exam, drill, detail, backHref }: { exam: ExamV2Config; drill: DrillDef; detail: string; backHref?: string }) {
   const price = usePremiumPrice();
+  const unlockRef = useWalletPreload(exam.id);
   const allUi = useV2Ui();
   const ui = allUi.dashboard;
   // The Premium test's name ("Practice Test 2"), for the lock copy.
@@ -48,6 +50,7 @@ export function DrillLockScreen({ exam, drill, detail, backHref }: { exam: ExamV
           </p>
           <button
             type="button"
+            ref={unlockRef}
             onClick={() => paywall.open(itemKey, label)}
             className="v2-tap mt-6 w-full rounded-xl bg-brand text-base font-bold text-brand-foreground hover:bg-brand-hover focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
           >

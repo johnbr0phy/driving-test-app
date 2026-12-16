@@ -13,6 +13,7 @@ import { DailyRankCard } from "@/components/DailyRank";
 import { examUi } from "@/lib/examUi";
 import { getTigerFace } from "@/lib/resultsCopy";
 import type { ReadyTestResults } from "@/hooks/useTestResults";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { useStore } from "@/store/useStore";
 import { getExamById, isMockTest } from "@/lib/exams";
 
@@ -35,6 +36,7 @@ export function ResultsHeroDebrief({
   categoryLabels?: Record<string, string>;
 }) {
   const router = useRouter();
+  const unlockRef = useWalletPreload(results.routes.id);
   const [showFireworks, setShowFireworks] = useState(false);
   const [earned, setEarned] = useState(false);
   const checkedResult = useRef<string | null>(null);
@@ -190,7 +192,7 @@ export function ResultsHeroDebrief({
             <Button asChild className="h-12 w-full bg-brand text-base font-bold text-white hover:bg-brand-hover">
               <Link href={`${routes.dashboard}?completed=${encodeURIComponent(`test:${displayTestNumber(testId)}`)}`}>{progressLabel}</Link>
             </Button>
-            <Button variant="outline" onClick={startNext} className="h-auto min-h-12 w-full whitespace-normal bg-white font-semibold dark:bg-gray-900">{passCtaLabel}</Button>
+            <Button variant="outline" ref={nextTestOffer ? unlockRef : undefined} onClick={startNext} className="h-auto min-h-12 w-full whitespace-normal bg-white font-semibold dark:bg-gray-900">{passCtaLabel}</Button>
             <div className="flex flex-wrap gap-2">
               {missCount > 0 && <Button variant="ghost" onClick={onDrill} className="h-11 flex-1 whitespace-normal">{passGhostLabel}</Button>}
               <ShareButton score={score} totalQuestions={totalQuestions} percentage={percentage} passed={passed === true} testId={testId} stateCode={testSession.state} className="h-11 flex-1 border border-gray-200 bg-white font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800" />

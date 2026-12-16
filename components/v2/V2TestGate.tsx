@@ -14,6 +14,7 @@ import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { useV2Paywall, V2Paywall } from "./V2Paywall";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { useV2Ui } from "@/lib/v2/ui";
 
 /**
@@ -31,6 +32,7 @@ export function V2TestGate({
   children: React.ReactNode;
 }) {
   const price = usePremiumPrice();
+  const unlockRef = useWalletPreload(exam.id);
   const allUi = useV2Ui();
   const ui = allUi.dashboard;
   const hydrated = useHydration();
@@ -62,6 +64,7 @@ export function V2TestGate({
         </p>
         <button
           type="button"
+          ref={unlockRef}
           onClick={() => paywall.open(itemKey, testName)}
           className="mt-6 w-full rounded-xl bg-brand py-3.5 text-base font-bold text-brand-foreground hover:bg-brand-hover focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
         >

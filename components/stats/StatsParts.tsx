@@ -10,6 +10,7 @@
 import Link from "next/link";
 import { ArrowLeft, BarChart3, Lock, Users } from "lucide-react";
 import type { ReactNode } from "react";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 
 /** Rows shown before the Premium lock: 5 on wider screens, 2 on phones. */
 export const STATS_FREE_ROWS = 5;
@@ -164,6 +165,7 @@ function LockedPreview({ rows, total, title, subtitle, cta, onUnlock }: {
   cta: string;
   onUnlock: () => void;
 }) {
+  const unlockRef = useWalletPreload();
   return (
     <div className={total <= STATS_FREE_ROWS ? "relative md:hidden" : "relative"}>
       <div
@@ -196,6 +198,7 @@ function LockedPreview({ rows, total, title, subtitle, cta, onUnlock }: {
           </p>
           <p className="text-xs text-gray-500 dark:text-gray-400 mb-2.5">{subtitle}</p>
           <button
+            ref={unlockRef}
             onClick={onUnlock}
             className="inline-flex items-center px-4 py-2 bg-brand text-white text-sm font-medium rounded-full hover:bg-brand-hover transition-colors shadow-lg"
           >

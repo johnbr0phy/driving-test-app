@@ -18,7 +18,7 @@ import { SupportPaywallModal } from "@/components/SupportPaywallModal";
 import type { PaywallHit } from "@/lib/paywallTestIds";
 import { usePaywallExperiment } from "@/hooks/usePaywallExperiment";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
-import { PaywallWallet } from "@/components/PaywallWallet";
+import { PaywallWallet, type WalletDisplay } from "@/components/PaywallWallet";
 import type { WalletCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import { guestPaidEmail } from "@/lib/guestPaidHint";
@@ -78,8 +78,8 @@ export function PaywallModal({
   walletPreview,
   prepareApplePay,
 }: PaywallModalProps) {
-  const [walletPrice, setWalletPrice] = useState<string | null>(null);
-  const walletVisible = Boolean(walletPrice || walletPreview);
+  const [wallet, setWallet] = useState<WalletDisplay | null>(null);
+  const showCardLabel = Boolean(wallet || walletPreview);
   const { t, language } = useTranslation();
   const dict = dicts[language] ?? dicts.en;
   const [loading, setLoading] = useState(false);
@@ -100,7 +100,7 @@ export function PaywallModal({
     examId,
     exposed: open && !passive && !designPreview && !isNative && !paidEmail && assignment !== undefined,
   });
-  const price = walletPrice ?? localPrice;
+  const price = wallet?.total ?? localPrice;
   const lastAssignment = useRef(assignment);
   if (open) lastAssignment.current = assignment;
   const shown = open ? assignment : lastAssignment.current;
@@ -234,13 +234,13 @@ export function PaywallModal({
         ) : (
           <div className="flex flex-col items-center gap-2">
             {open && !passive && (prepareApplePay ?
-              <PaywallWallet key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} /> : walletPreview)}
+              <PaywallWallet key={localPrice} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onWalletChange={setWallet} /> : walletPreview)}
             <Button
               onClick={handleUpgrade}
               disabled={loading || walletBusy}
               className="h-12 w-full rounded-full bg-brand text-base font-semibold text-white hover:bg-brand-hover"
             >
-              {loading ? t("common.loading") : t(walletVisible ? "paywall.payByCard" : "paywall.getPremium")}
+              {loading ? t("common.loading") : t(showCardLabel ? "paywall.payByCard" : "paywall.getPremium")}
             </Button>
             {/* Guests can pay without an account (lib/startCheckout.ts); one is
                 made from the email they give Stripe. */}

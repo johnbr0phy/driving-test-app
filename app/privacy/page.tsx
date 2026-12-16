@@ -89,8 +89,9 @@ export default function PrivacyPage() {
                 We keep daily totals without account identifiers to understand whether people use Tiger Time.
               </li>
               <li>
-                <strong>Payments.</strong> On compatible web browsers, opening a Premium offer can load Stripe to display
-                Apple Pay or Google Pay and prepare a checkout. If you pay, Stripe processes the payment. We receive
+                <strong>Payments.</strong> On compatible browsers, we may load Stripe to check for Apple Pay or Google Pay
+                when a Premium button comes into view if you allow analytics. When you open a Premium offer, we may
+                run that check and prepare checkout even if you decline analytics. If you pay, Stripe processes the payment. We receive
                 the amount, currency, country, date, the page you bought from and how you first found Tigertest (the
                 first page you opened and whether you came from a search engine, an AI assistant, a friend&apos;s link
                 or directly), never your card number. If you buy without being signed in, we use the email you give

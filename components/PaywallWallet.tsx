@@ -1,21 +1,27 @@
 "use client";
 
 import { useLayoutEffect, useRef, useState } from "react";
+import { LoaderCircle } from "lucide-react";
 import { useTheme } from "@/contexts/ThemeContext";
 import { useTranslation } from "@/contexts/LanguageContext";
-import { loadPaywallStripe, probePaywallWallet } from "@/lib/paywallStripe";
+import { loadPaywallStripe, probePaywallWallet, walletPlaceholderHeight } from "@/lib/paywallStripe";
 import { useStore } from "@/store/useStore";
 import type { WalletCheckout } from "@/lib/startCheckout";
 import { canOfferWallet, mountPaywallWallet } from "@/lib/paywallWallet";
+
+/** Choose the card label before first paint. Only Stripe can supply the final total. */
+export interface WalletDisplay {
+  total: string | null;
+}
 
 interface Props {
   prepare: () => Promise<WalletCheckout>;
   disabled?: boolean;
   onBusyChange?: (busy: boolean) => void;
-  onTotalChange?: (price: string | null) => void;
+  onWalletChange: (display: WalletDisplay | null) => void;
 }
 
-export function PaywallWallet({ prepare, disabled = false, onBusyChange, onTotalChange }: Props) {
+export function PaywallWallet({ prepare, disabled = false, onBusyChange, onWalletChange }: Props) {
   const { resolvedTheme } = useTheme();
   const { t } = useTranslation();
   // Shown in place of a second charge; the page shows Premium once reloaded.
@@ -26,7 +32,7 @@ export function PaywallWallet({ prepare, disabled = false, onBusyChange, onTotal
   const container = useRef<HTMLDivElement>(null);
   const disabledRef = useRef(disabled);
   const [total, setTotal] = useState<string | null>(null);
-  const [checking, setChecking] = useState(false);
+  const [placeholderHeight, setPlaceholderHeight] = useState(0);
   const [error, setError] = useState("");
   disabledRef.current = disabled;
 
@@ -38,13 +44,18 @@ export function PaywallWallet({ prepare, disabled = false, onBusyChange, onTotal
   useLayoutEffect(() => {
     setTotal(null);
     setError("");
-    setChecking(false);
+    setPlaceholderHeight(0);
     const key = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY;
-    if (!key || !container.current || !canOfferWallet()) return;
-    setChecking(true);
-    // Keep the hosted button in place while Stripe checks the wallet. Release
-    // the space if a browser extension or a stalled connection silences Stripe.
-    const timeout = window.setTimeout(() => setChecking(false), 8000);
+    const height = walletPlaceholderHeight();
+    if (!key || !container.current || !height || !canOfferWallet()) return;
+    setPlaceholderHeight(height);
+    onWalletChange({ total: null });
+    // Once the space is released, a late response must not insert a button under a tap.
+    const timeout = window.setTimeout(() => {
+      controller.current?.destroy();
+      controller.current = null;
+      setPlaceholderHeight(0);
+    }, 8000);
     controller.current = mountPaywallWallet(container.current, {
       load: loadPaywallStripe,
       available: probePaywallWallet,
@@ -57,9 +68,9 @@ export function PaywallWallet({ prepare, disabled = false, onBusyChange, onTotal
       disabled: () => disabledRef.current,
       show: price => {
         window.clearTimeout(timeout);
-        setChecking(false);
+        setPlaceholderHeight(0);
         setTotal(price);
-        onTotalChange?.(price);
+        onWalletChange({ total: price });
       },
       error: setError,
       busy: busy => {
@@ -72,14 +83,23 @@ export function PaywallWallet({ prepare, disabled = false, onBusyChange, onTotal
       window.clearTimeout(timeout);
       controller.current?.destroy();
       controller.current = null;
-      onTotalChange?.(null);
+      onWalletChange(null);
     };
-  }, [prepare, onBusyChange, onTotalChange]);
+  }, [prepare, onBusyChange, onWalletChange]);
 
   return (
-    <div className={total || checking ? "relative w-full" : "pointer-events-none invisible absolute h-0 w-full overflow-hidden"} aria-hidden={!total} inert={!total || disabled}>
-      {checking && <div className="h-12 w-full rounded-full bg-gray-100 motion-safe:animate-pulse dark:bg-gray-800" />}
-      <div ref={container} className={total ? undefined : "invisible absolute inset-x-0 top-0"} />
+    <div className={total || placeholderHeight ? "relative w-full" : "pointer-events-none invisible absolute h-0 w-full overflow-hidden"} aria-hidden={!total} inert={!total || disabled}>
+      {placeholderHeight > 0 && (
+        <div className="flex items-center justify-center text-gray-400" style={{ height: placeholderHeight }}>
+          <LoaderCircle className="h-5 w-5 motion-safe:animate-spin" />
+        </div>
+      )}
+      <div
+        ref={container}
+        className={total
+          ? "opacity-100 motion-safe:transition-opacity motion-safe:duration-150 motion-safe:ease-out"
+          : "pointer-events-none absolute inset-x-0 top-0 opacity-0"}
+      />
       {error && total && <p className="mt-1 text-sm text-red-700 dark:text-red-300" role="alert">{error}</p>}
     </div>
   );

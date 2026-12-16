@@ -16,6 +16,7 @@ import { Question } from "@/types";
 import type { ReadyTestResults } from "@/hooks/useTestResults";
 import type { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 
@@ -40,6 +41,7 @@ interface Props {
 //   5. Guest save banner, after they've seen what there is to lose.
 export function ResultsDebriefBody({ results, upgrade }: Props) {
   const price = usePremiumPrice();
+  const unlockRef = useWalletPreload(results.routes.id);
   const isNative = useIsNativeApp();
   const router = useRouter();
   const {
@@ -151,6 +153,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
           {planSteps.map((step, i) => (
             <button
               key={step.key}
+              ref={step.locked ? unlockRef : undefined}
               onClick={step.onClick}
               className="w-full flex items-center gap-3 py-3 text-left group"
             >
@@ -216,6 +219,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                 <Fragment key={index}>
                 {drillIdx === FREE_RATE_LIMIT && ratesLockable && hasCommunityRates && (
                   <button
+                    ref={unlockRef}
                     onClick={() =>
                       upgrade.openPaywall("full_stats", "results_drill_rates", "Results Miss Rates")
                     }
@@ -297,6 +301,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                 : t("results.postDrillNextSub").replace("{{n}}", String(displayTestNumber(nextTestId)))}
             </p>
             <Button
+              ref={nextTestOffer ? unlockRef : undefined}
               className="h-auto min-h-10 whitespace-normal font-bold bg-brand text-white hover:bg-brand-hover px-6"
               onClick={() =>
                 nextTestOffer ? nextTestOffer.open() : router.push(routes.test(nextTestId))

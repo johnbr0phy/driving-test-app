@@ -242,6 +242,12 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    txlimitedCon: "Insurance concepts",
+    txlimitedPol: "Policy terms and losses",
+    txlimitedReg: "Texas insurance regulation",
+    txlimitedLic: "Agent licensing and duties",
+    txlimitedMkt: "Sales and claim practices",
+    txlimitedPrd: "Limited lines products",
     praxis5331Fnd: "Communication and Swallowing Foundations",
     praxis5331Prf: "Professional and Ethical Practice",
     praxis5331Asm: "Screening and Assessment",

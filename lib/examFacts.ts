@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  txlimited: {
+    answer:
+      "The English Texas Limited Lines Agent exam (InsTX-LL93) allows 60 minutes for 50 scored questions and five unscored questions. The passing score is 70 on a 0 to 100 scale.",
+    rows: [
+      { label: "Exam code", value: "InsTX-LL93 in English" },
+      { label: "Questions", value: "50 scored plus 5 unscored" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Passing score", value: "Scaled 70 on a 0 to 100 scale" },
+      { label: "Exam provider", value: "Pearson VUE" },
+    ],
+    basedOn: "the September 2026 Texas content outline and Pearson VUE candidate handbook, checked December 2026",
+    source: { name: "Pearson VUE Texas insurance exams", url: "https://www.pearsonvue.com/us/en/tx/insurance.html" },
+  },
   praxis5331: {
     answer:
       "The Praxis Speech-Language Pathology test (5331) has 132 selected-response questions in 150 minutes. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",

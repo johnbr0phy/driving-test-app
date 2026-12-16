@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  arepcm: {
+    answer:
+      "The NCARB Practice Management division of the ARE has 65 items. You have 2 hours and 40 minutes of testing time. NCARB scores 59 items and reports pass or fail.",
+    rows: [
+      { label: "Division", value: "Practice Management (PcM)" },
+      { label: "Items", value: "59 scored and 6 unscored pretest items" },
+      { label: "Testing time", value: "2 hours and 40 minutes" },
+      { label: "Appointment", value: "3 hours and 20 minutes, including an optional 30-minute break" },
+      { label: "Case studies", value: "Up to 6, with up to 14 case study items in total" },
+    ],
+    basedOn: "the October 2026 NCARB ARE 5.0 Guidelines, pages 71 to 76, checked December 2026",
+    source: { name: "NCARB ARE 5.0 Guidelines", url: "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf" },
+  },
   de34d: {
     answer:
       "The German IHK insurance intermediary exam under § 34d GewO has 118 written questions in 160 minutes. You need at least 50% in each of four subject areas and at least 30% in the fifth. The separate practical consultation requires at least 50% unless you are exempt.",

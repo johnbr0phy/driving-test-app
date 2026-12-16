@@ -242,6 +242,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    arepcmOps: "Business Operations",
+    arepcmFin: "Practice Finances",
+    arepcmRsk: "Risk and Practice Development",
+    arepcmDel: "Practice-Wide Delivery of Services",
+    arepcmMet: "Practice Methodologies",
     de34dPrv: "Private Provision",
     de34dGrv: "Statutory Pension Insurance",
     de34dBav: "Occupational Pensions",

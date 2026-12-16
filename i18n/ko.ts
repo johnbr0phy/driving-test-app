@@ -244,6 +244,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    auopraBio: "Biomedical Sciences",
+    auopraChm: "Medicinal Chemistry and Biopharmaceutics",
+    auopraPkn: "Pharmacokinetics and Pharmacodynamics",
+    auopraPha: "Pharmacology and Toxicology",
+    auopraThr: "Therapeutics and Patient Care",
     brordemEti: "Professional Ethics and OAB Statute",
     brordemDhu: "Human Rights",
     brordemFil: "Legal Philosophy",

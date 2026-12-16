@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  auopra: {
+    answer:
+      "The Overseas Pharmacist Readiness Assessment (OPRA) has 120 questions in 150 minutes. The Australian Pharmacy Council uses an overall scaled passing standard. Of the 120 items, 108 count towards the result.",
+    rows: [
+      { label: "Exam provider", value: "Australian Pharmacy Council (APC)" },
+      { label: "Length", value: "150 minutes of exam time" },
+      { label: "Questions", value: "108 scored and 12 unscored" },
+      { label: "Format", value: "Computer-based, closed book" },
+      { label: "Result", value: "Pass or fail based on overall performance" },
+    ],
+    basedOn: "the Australian Pharmacy Council OPRA Exam Guide, version 3.0, November 2026",
+    source: { name: "APC OPRA Exam Guide", url: "https://www.pharmacycouncil.org.au/resources/opra-exam-guide-and-sample-content/opra-exam-guide.pdf" },
+  },
   brordem: {
     answer:
       "The first phase of Brazil's 48th OAB bar exam is a closed-book test of 80 questions in five hours. Candidates need 40 correct answers to qualify for the second phase.",

@@ -596,3 +596,4 @@ import "./huhajo";
 import "./fdnya35";
 import "./fdnyf60";
 import "./fdnyg82";
+import "./fdnyf40";

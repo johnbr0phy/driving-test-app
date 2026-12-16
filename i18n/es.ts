@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnyf40Station: "Central Station Duties",
+    fdnyf40Signals: "Signals & Fire Protection Systems",
+    fdnyf40Detection: "Detection & Battery Safety",
+    fdnyf40Dispatch: "Dispatch & Records",
     fdnyg82Gas: "CO2 Hazards & Supervision",
     fdnyg82Alarms: "Leaks, Alarms & Signs",
     fdnyg82Systems: "Equipment, Storage & Deliveries",

@@ -1,0 +1,18 @@
+{
+  "_": "FDNY F-40, December 16, 2026. Tigertest targets for four 25-question tests. At least 35 questions will use a specific signal, occupancy, time or incident to decide the answer.",
+  "appliedShareMin": 0.35,
+  "topics": [
+    {"name":"Station responsibilities and accounts","group":1,"target":8,"min":5,"max":11},
+    {"name":"Tests and runner service","group":1,"target":6,"min":4,"max":9},
+    {"name":"Building and system types","group":1,"target":6,"min":4,"max":9},
+    {"name":"Panel and signal priorities","group":2,"target":8,"min":6,"max":11},
+    {"name":"Water supply and supervisory signals","group":2,"target":11,"min":8,"max":14},
+    {"name":"Power and occupant notification","group":2,"target":9,"min":7,"max":12},
+    {"name":"Manual boxes and automatic detection","group":3,"target":10,"min":7,"max":13},
+    {"name":"Heat and waterflow devices","group":3,"target":9,"min":6,"max":11},
+    {"name":"Lithium-ion battery safety","group":3,"target":5,"min":3,"max":7},
+    {"name":"Fire alarm dispatch","group":4,"target":9,"min":7,"max":12},
+    {"name":"Supervisory, trouble and CO dispatch","group":4,"target":9,"min":7,"max":12},
+    {"name":"Records and service interruptions","group":4,"target":10,"min":7,"max":13}
+  ]
+}

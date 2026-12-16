@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyf40: {
+    answer:
+      "The FDNY F-40 Certificate of Fitness covers operators who monitor fire alarm signals at a central station and report alarms to FDNY. The exam has 25 multiple-choice questions in 37 minutes. FDNY requires at least 70%. Aim for 18 correct answers on a practice test.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "At least 70%" },
+      { label: "Format", value: "Touchscreen computer at FDNY headquarters" },
+    ],
+    basedOn: "FDNY's F-40 Exam Specific Information and Study Material for Operator of Central Station Signaling Systems, checked December 2026",
+    source: { name: "FDNY F-40 Exam Information and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf" },
+  },
   fdnyg82: {
     answer:
       "The FDNY G-82 Certificate of Fitness covers handling and dispensing gaseous and liquid carbon dioxide in New York City. The exam focuses on safety and low-pressure beverage dispensing systems. You have 37 minutes for 25 multiple-choice questions and need at least 70% to pass.",

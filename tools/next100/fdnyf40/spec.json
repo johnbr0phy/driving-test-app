@@ -1,0 +1,229 @@
+{
+  "id": "fdnyf40",
+  "stateCode": "FDNYF40",
+  "idBase": 2378000,
+  "slug": "/fdny-f40",
+  "landingPath": "/fdny-f40-practice-test",
+  "bankFile": "data/fdny-f40-questions.json",
+  "sourcesDir": "tools/next100/fdnyf40",
+  "name": "FDNY F-40 Central Station Operator Practice Test",
+  "shortName": "FDNY F-40",
+  "examLabel": "FDNY F-40 exam",
+  "fullName": "FDNY F-40 Certificate of Fitness for Operator of Central Station Signaling Systems",
+  "questionIdPrefix": "FDNYF40-",
+  "icon": "siren",
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "passPct": 70,
+  "blueprintComment": "FDNY F-40 Study Material for Operator of Central Station Signaling Systems, January 2026 revision, checked December 16, 2026. FDNY covers the booklet and tables in 25 questions over 37 minutes, with 70% to pass. No topic weights appear. Tigertest assigns 5, 7, 6 and 7 questions across four subjects on each full-length practice test.",
+  "categories": [
+    {
+      "key": "fdnyf40Station",
+      "label": "Central Station Duties",
+      "perTest": 5,
+      "segment": "STA"
+    },
+    {
+      "key": "fdnyf40Signals",
+      "label": "Signals & Fire Protection Systems",
+      "perTest": 7,
+      "segment": "SIG"
+    },
+    {
+      "key": "fdnyf40Detection",
+      "label": "Detection & Battery Safety",
+      "perTest": 6,
+      "segment": "DET"
+    },
+    {
+      "key": "fdnyf40Dispatch",
+      "label": "Dispatch & Records",
+      "perTest": 7,
+      "segment": "DIS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Central Station Duties",
+      "categories": [
+        "fdnyf40Station"
+      ]
+    },
+    {
+      "name": "Signals & Fire Protection Systems",
+      "categories": [
+        "fdnyf40Signals"
+      ]
+    },
+    {
+      "name": "Detection & Battery Safety",
+      "categories": [
+        "fdnyf40Detection"
+      ]
+    },
+    {
+      "name": "Dispatch & Records",
+      "categories": [
+        "fdnyf40Dispatch"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your F-40 test scores and review missed signals",
+    "trainingSub": "Follow an alarm from the building to the central station. Practice reading the signal, choosing whom to call and recording what happened.",
+    "testsHeading": "Practice tests · 25 questions each, 70% to pass",
+    "heroSubs": [
+      "Start with Central Station Duties, the first of four training sets.",
+      "Try a practice test to see which signals you recognize.",
+      "Aim for at least 18 correct answers on each 25-question test.",
+      "Check your missed questions and review the dispatch sequence before trying again.",
+      "All four tests and training sets are complete. Check FDNY's latest F-40 instructions before exam day."
+    ],
+    "sourceLine": "Tigertest wrote these questions using the FDNY F-40 study booklet and Fire Department Rules. Tigertest chose the topic mix."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 299,
+    "saturation": 10,
+    "lightness": 42,
+    "comment": "FDNY F-40 practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the FDNY F-40 exam with central station alarms, signal dispatch, fire detection and outage reporting.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny f40 f-40 f 40 nyc f40",
+    "searchCases": [
+      [
+        "fdny f40",
+        "US"
+      ],
+      [
+        "fdny f-40",
+        "US"
+      ],
+      [
+        "f40 central station",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf01",
+      "fdnys12",
+      "fdnys13"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY F-40 Certificate of Fitness covers operators who monitor fire alarm signals at a central station and report alarms to FDNY. The exam has 25 multiple-choice questions in 37 minutes. FDNY requires at least 70%. Aim for 18 correct answers on a practice test.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "25 multiple choice"
+      },
+      {
+        "label": "Time limit",
+        "value": "37 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "At least 70%"
+      },
+      {
+        "label": "Format",
+        "value": "Touchscreen computer at FDNY headquarters"
+      }
+    ],
+    "basedOn": "FDNY's F-40 Exam Specific Information and Study Material for Operator of Central Station Signaling Systems, checked December 2026",
+    "source": {
+      "name": "FDNY F-40 Exam Information and Study Material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY F-40 Practice Test 2026 - Central Station Operator",
+    "metaDescription": "Study for the FDNY F-40 central station operator exam with four 25-question practice tests. Review alarm signals, FDNY dispatch and logs. Free to start.",
+    "description": "Prepare for New York City's F-40 Certificate of Fitness for Operator of Central Station Signaling Systems. Work through 100 questions on monitoring alarms, interpreting sprinkler and panel signals, calling FDNY and keeping station records. Each of the four tests has 25 questions and a 70% passing score.",
+    "keywords": "FDNY F-40 practice test, F40 central station operator, operator of central station signaling systems, NYC F-40 Certificate of Fitness, FDNY F40 exam 2026",
+    "currency": "USD",
+    "subtitle": "Review signal handling and dispatch with 100 original questions and four full-length F-40 tests. Free to start, no account needed.",
+    "featureList": [
+      "100 original F-40 practice questions",
+      "Four tests with 25 questions each",
+      "Four training sets from station duties to dispatch",
+      "The FDNY passing score of 70%",
+      "Answer explanations and review of missed questions"
+    ],
+    "howTrain": "Study one set at a time. Compare fire alarm, supervisory and trouble signals. Read each explanation to see why a similar signal might need a different response.",
+    "howTest": "Each test covers all four subjects. Set a timer for 37 minutes to match FDNY's exam pace. You need at least 18 correct answers to pass a 25-question practice test.",
+    "blueprintHeading": "What the F-40 Exam Covers",
+    "blueprintIntro": "FDNY includes the study booklet and its tables in the exam scope. It gives no question count for each topic. Tigertest uses this mix for each practice test.",
+    "contentAreas": [
+      {
+        "name": "Station duties, runners and system types",
+        "weight": "5 of 25"
+      },
+      {
+        "name": "Panel signals, water supply and notification",
+        "weight": "7 of 25"
+      },
+      {
+        "name": "Detection devices and lithium-ion battery safety",
+        "weight": "6 of 25"
+      },
+      {
+        "name": "Dispatch, station logs and service outages",
+        "weight": "7 of 25"
+      }
+    ],
+    "studyHeading": "How to Study for the F-40 Exam",
+    "studyTips": [
+      {
+        "title": "Trace a signal",
+        "body": "Sketch the path from a detector to the fire alarm control panel, transmitter and central station. Add the people involved when the alarm reaches the operator."
+      },
+      {
+        "title": "Read the signals in order",
+        "body": "Compare a low water level signal from one tank with two low water signals in quick succession from different tanks. Check what the combination can tell you about waterflow."
+      },
+      {
+        "title": "Rehearse the Class 3 call",
+        "body": "Use the FDNY chart to practice reporting the borough, assignment, address and alarm type. Add the precise location, occupancy, company and dispatcher details."
+      },
+      {
+        "title": "Work through a carbon monoxide call",
+        "body": "Review what to ask the person who answers, when to call FDNY back and what to leave on voicemail. Keep the emergency contact list handy as you study the sequence."
+      }
+    ],
+    "faqHeading": "FDNY F-40 Exam Questions",
+    "faqs": [
+      {
+        "q": "Who needs an FDNY F-40?",
+        "a": "Operators who monitor fire alarm signals and relay alarms to FDNY at an approved central station need the F-40. The individual certificate applies to the operator's station. The company also needs its own certificate of operation."
+      },
+      {
+        "q": "How long is the F-40 exam?",
+        "a": "FDNY gives you 37 minutes for 25 multiple-choice questions on a touchscreen computer. The exam takes place at FDNY headquarters in Brooklyn."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "FDNY requires at least 70%. On a Tigertest practice test, 17 out of 25 gives you 68% and 18 gives you 72%. Aim for 18 or more."
+      },
+      {
+        "q": "Do I need an employer letter?",
+        "a": "Yes. FDNY's F-40 exam instructions require a letter of recommendation from your employer, an FDNY-approved central station company. Apply and pay online before arriving for the exam."
+      },
+      {
+        "q": "Can I use my study booklet during the exam?",
+        "a": "No. FDNY says exam room staff will provide any reference material required for the test. Study the dispatch chart and the tables before exam day."
+      },
+      {
+        "q": "Are these official FDNY questions?",
+        "a": "Tigertest wrote the practice questions using FDNY's F-40 booklet and the Fire Department Rules. The practice tests match the official question count and pass mark. Tigertest chooses how many questions to give each topic."
+      }
+    ],
+    "ctaHeading": "Start Your F-40 Practice Test",
+    "ctaText": "Try 25 questions and find out which signal types to review. Free to start, no account needed."
+  }
+}

@@ -10,6 +10,14 @@ import { teachPathFor } from "@/lib/teachPages";
 
 export const TEACHES: Record<string, string> = {
   fdnya35: "an FDNY A-35 preparation course",
+  snhd: "a food handler preparation class in Southern Nevada",
+  casktrailer: "a Saskatchewan heavy trailer driver training course",
+  caskair: "a Saskatchewan air brake training program",
+  caskbus: "a Saskatchewan school bus driver training program",
+  cask2: "a Saskatchewan Class 2 bus driver training program",
+  cask1: "a Saskatchewan Class 1 driver training program",
+  cask4: "a Saskatchewan Class 4 driver training course",
+  cask3: "a Saskatchewan Class 3 driver training course",
   ukham: "an amateur radio club's Foundation course",
   ieelect2: "an ETB electrical apprenticeship Phase 2 course",
   carssheet: "a sheet metal worker apprenticeship program",

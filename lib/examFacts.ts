@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caskbus: {
+    answer:
+      "SGI lists 15 questions for Saskatchewan's School Bus Test, the knowledge paper for the S endorsement. Its exam chart also lists the Basic Class 5 and Sign tests separately. Tigertest shows your number correct out of 15.",
+    rows: [
+      { label: "School Bus Test", value: "15 questions" },
+      { label: "Other knowledge papers", value: "Basic Class 5 and Sign" },
+      { label: "Other assessments", value: "Vision, road test and trip inspection" },
+      { label: "Practice score", value: "Number correct out of 15" },
+    ],
+    basedOn: "SGI's Examinations chart and the 2026-27 Saskatchewan Professional Driver's Handbook, checked December 2026",
+    source: { name: "SGI Professional Driver's Handbook, Examinations", url: "https://sgi.sk.ca/pro-driver/-/knowledge_base/pro-drivers/examinations" },
+  },
   huhajo: {
     answer:
       "Hajózási szabályzat is the rules paper shared by the Hungarian inland recreational motorboat and sailing qualifications. KAV requires 15 correct answers out of 20. Each craft also has its own knowledge and practical exams.",

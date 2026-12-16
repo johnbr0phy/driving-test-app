@@ -6796,6 +6796,23 @@
         "pcnsa"
       ],
       "note": "Added 2026-12-12 (John: top 10 of list 2). Replaces PCNSE (retired Jul 31 2025); PCNSA-style searches land here."
+    },
+    {
+      "id": "caskbus",
+      "name": "Saskatchewan school bus driver endorsement S",
+      "owner": "Saskatchewan Government Insurance",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "cask",
+        "caairbrake"
+      ],
+      "sells": 1.0,
+      "search": [
+        "saskatchewan school bus driver endorsement s",
+        "sgi school bus driver endorsement s"
+      ],
+      "notDuplicate": "SGI lists this as a separate school bus driver endorsement S. The Saskatchewan learner exam is Class 5. Ontario has a separate provincial air brake exam."
     }
   ]
 }

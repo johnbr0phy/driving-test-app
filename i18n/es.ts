@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caskbusDuties: "Driver Duties and Student Safety",
+    caskbusRoute: "Railway Crossings and Manoeuvres",
+    caskbusStops: "Loading and Unloading",
+    caskbusChecks: "School Bus Inspections",
     huhajoJel: "Vessel Signals and Sounds",
     huhajoUtv: "Giving Way and Overtaking",
     huhajoMut: "Fairways, Bridges and Locks",

@@ -10841,6 +10841,20 @@
     --brand-gradient-to: 79 40% 96%;
   }
 
+  /* Exame de Ordem Unificado, 1ª fase (OAB) practice */
+  [data-theme="brordem"] {
+    --brand: 120 5% 40%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 120 40% 96%;
+    --brand-hover: 120 5% 36%;
+    --brand-dark: 120 5% 34%;
+    --brand-darker: 120 0% 31%;
+    --brand-muted: 120 30% 68%;
+    --brand-border: 120 30% 80%;
+    --brand-border-light: 120 25% 90%;
+    --brand-gradient-to: 110 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10887,6 +10901,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="brordem"] {
+    --brand: 120 5% 44.9%;
+    --brand-hover: 120 5% 36.9%;
+    --brand-light: 120 40% 13%;
+    --brand-gradient-to: 110 40% 11%;
+    --brand-border-light: 120 25% 24%;
+    --brand-border: 120 30% 34%;
+    --brand-muted: 120 30% 45%;
+    --brand-dark: 120 5% 65%;
+    --brand-darker: 120 0% 78%;
   }
 
   .dark [data-theme="txlimited"] {

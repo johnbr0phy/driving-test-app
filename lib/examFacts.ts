@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  brordem: {
+    answer:
+      "The first phase of Brazil's 48th OAB bar exam is a closed-book test of 80 questions in five hours. Candidates need 40 correct answers to qualify for the second phase.",
+    rows: [
+      { label: "Exam", value: "48th Exame de Ordem Unificado, first phase" },
+      { label: "Format", value: "80 questions with one correct choice out of four" },
+      { label: "Time", value: "5 hours" },
+      { label: "Pass mark", value: "40 of 80 points" },
+      { label: "Language", value: "Brazilian Portuguese" },
+    ],
+    basedOn: "the 48th Exame de Ordem Unificado notice dated 21 September 2026",
+    source: { name: "OAB opening notice for the 48th examination", url: "https://s.oab.org.br/arquivos/2026/09/fb43fb37-838e-4d33-a863-99fa1f98b921.pdf" },
+  },
   txlimited: {
     answer:
       "The English Texas Limited Lines Agent exam (InsTX-LL93) allows 60 minutes for 50 scored questions and five unscored questions. The passing score is 70 on a 0 to 100 scale.",

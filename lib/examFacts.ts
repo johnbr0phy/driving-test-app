@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyf92: {
+    answer:
+      "FDNY F-92 covers fire guard and supervision duties at New York City boatyards and marinas. The written examination has 25 multiple-choice questions. Candidates get 37 minutes and need at least 70%.",
+    rows: [
+      { label: "Questions", value: "25 multiple choice on a touch screen" },
+      { label: "Time limit", value: "37 minutes" },
+      { label: "Passing score", value: "70%" },
+      { label: "Certificate coverage", value: "The named holder at the approved location" },
+    ],
+    basedOn: "the FDNY F-92 certificate page and January 2026 study material, checked December 2026",
+    source: { name: "FDNY F-92 Certificate of Fitness", url: "https://www.nyc.gov/site/fdny/business/all-certifications/cof-f92.page" },
+  },
   fdnyg23: {
     answer:
       "FDNY G-23 covers cooking with liquefied petroleum gas (LPG) or compressed natural gas (CNG) on mobile units and the fuel rules for outdoor events in New York City. The exam has 25 multiple-choice questions, a 38-minute limit and a 70% pass mark.",

@@ -595,3 +595,4 @@ import "./ieelect2";
 import "./huhajo";
 import "./fdnyc93";
 import "./fdnyg23";
+import "./fdnyf92";

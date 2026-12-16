@@ -1,0 +1,224 @@
+{
+  "id": "fdnyf92",
+  "stateCode": "FDNYF92",
+  "idBase": 2401100,
+  "slug": "/fdny-f92",
+  "landingPath": "/fdny-f92-practice-test",
+  "bankFile": "data/fdny-f92-questions.json",
+  "sourcesDir": "tools/next100/fdnyf92",
+  "name": "FDNY F-92 Marina Fire Guard Practice Test",
+  "shortName": "FDNY F-92 Marina Fire Guard",
+  "examLabel": "FDNY F-92 Certificate of Fitness exam",
+  "fullName": "FDNY F-92 Certificate of Fitness for Fire Guard and Supervision at Boatyards and Marinas",
+  "questionIdPrefix": "FDNYF92-",
+  "icon": "sailboat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 25,
+  "blueprintComment": "FDNY F-92 January 2026 study material, checked December 2026. The exam has 25 multiple-choice questions in 37 minutes with a passing score of 70%. FDNY gives no topic weights in the guide. Each of the four practice tests uses this editorial split of 25 questions. Patrols and Emergencies 6, Fire Protection Systems 6, Docks and Vessel Storage 7, Repairs and Battery Safety 6.",
+  "categories": [
+    {
+      "key": "fdnyf92Patrol",
+      "label": "Patrols and Emergencies",
+      "perTest": 6,
+      "segment": "PAT"
+    },
+    {
+      "key": "fdnyf92Systems",
+      "label": "Fire Protection Systems",
+      "perTest": 6,
+      "segment": "SYS"
+    },
+    {
+      "key": "fdnyf92Docks",
+      "label": "Docks and Vessel Storage",
+      "perTest": 7,
+      "segment": "DOC"
+    },
+    {
+      "key": "fdnyf92Work",
+      "label": "Repairs and Battery Safety",
+      "perTest": 6,
+      "segment": "WRK"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Patrols and Emergencies",
+      "categories": [
+        "fdnyf92Patrol"
+      ]
+    },
+    {
+      "name": "Fire Protection Systems",
+      "categories": [
+        "fdnyf92Systems"
+      ]
+    },
+    {
+      "name": "Docks and Vessel Storage",
+      "categories": [
+        "fdnyf92Docks"
+      ]
+    },
+    {
+      "name": "Repairs and Battery Safety",
+      "categories": [
+        "fdnyf92Work"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your F-92 scores and revisit the patrol decisions you missed",
+    "trainingSub": "Follow a marina guard through four sets. Practice emergency duties, check equipment, inspect the docks and review repairs and battery charging.",
+    "testsHeading": "F-92 practice tests with 25 questions each and a 70% pass mark",
+    "heroSubs": [
+      "Start with Patrols and Emergencies, the first of four marina sets.",
+      "Follow the inspection route from the office to the dock.",
+      "Try a mixed test and mark the topics you want to revisit.",
+      "Finish your tests and review the rules behind any misses.",
+      "You completed the four F-92 sets and tests. Revisit the FDNY guide before the exam."
+    ],
+    "sourceLine": "Original questions from the FDNY F-92 guide and applicable NYC Fire Code provisions. Tigertest chose the topic weights."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 143,
+    "saturation": 5,
+    "lightness": 38,
+    "comment": "FDNY F-92 Marina Fire Guard practice"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "NYC F-92 practice for boatyard and marina fire guards on dock patrols, vessel storage, fueling and fire protection.",
+    "aliases": "fdny f92 f-92 f 92 nyc cof f92 fdny boatyards marinas f92 boatyard marina",
+    "searchCases": [
+      [
+        "fdny f92",
+        "US"
+      ],
+      [
+        "f-92 marina",
+        "US"
+      ],
+      [
+        "fdny f 92",
+        "US"
+      ]
+    ],
+    "group": "Emergency services",
+    "org": "New York City Fire Department (FDNY) F-92 Certificate of Fitness"
+  },
+  "facts": {
+    "answer": "FDNY F-92 covers fire guard and supervision duties at New York City boatyards and marinas. The written examination has 25 multiple-choice questions. Candidates get 37 minutes and need at least 70%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "25 multiple choice on a touch screen"
+      },
+      {
+        "label": "Time limit",
+        "value": "37 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      },
+      {
+        "label": "Certificate coverage",
+        "value": "The named holder at the approved location"
+      }
+    ],
+    "basedOn": "the FDNY F-92 certificate page and January 2026 study material, checked December 2026",
+    "source": {
+      "name": "FDNY F-92 Certificate of Fitness",
+      "url": "https://www.nyc.gov/site/fdny/business/all-certifications/cof-f92.page"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY F-92 Marina Fire Guard Practice Test 2026 - Boatyards",
+    "metaDescription": "Practice FDNY F-92 with four 25-question tests. Check marina patrol duties, extinguishers, fuel docks, vessel storage and repair safety with explanations.",
+    "description": "Prepare for the FDNY F-92 exam with 100 original questions on patrols around New York City marinas and boatyards. Review what to check on the dock, who to notify during an outage and which rules apply when a vessel moves from storage to a repair area.",
+    "keywords": "FDNY F-92 practice test, F92 marina fire guard NYC, boatyard fire guard certificate of fitness, FDNY marina supervision exam",
+    "subtitle": "Study boatyard and marina fire guard duties with 100 original F-92 questions. Free to start, no account needed.",
+    "featureList": [
+      "Four full-length F-92 practice tests",
+      "25 questions per test with a 70% pass mark",
+      "Four topic sets for marina fire guards",
+      "100 original questions on patrol and fire safety",
+      "Answer explanations for all questions"
+    ],
+    "howTrain": "Work through patrols and emergencies, then inspect fire equipment, dock conditions and repair areas. The sets bring missed questions back for another attempt.",
+    "howTest": "Each test combines all four areas in 25 questions. The practice cutoff is 18 correct. Set a 37-minute timer if you want to rehearse FDNY pacing.",
+    "blueprintHeading": "F-92 topics on each practice test",
+    "blueprintIntro": "The FDNY guide covers fire guards, protection systems, marina duties and battery safety. Tigertest uses the following counts to practice those duties. FDNY gives no topic weights in the guide.",
+    "studyHeading": "How to study for the F-92 exam",
+    "studyTips": [
+      {
+        "title": "Separate the two patrols",
+        "body": "Compare routine rounds of the whole marina with a fire watch in the area affected by an outage. Keep track of which duties can overlap."
+      },
+      {
+        "title": "Make a short inspection calendar",
+        "body": "Put the guard's visual examination, the monthly quick check and annual extinguisher service on separate lines. Add the person responsible for each."
+      },
+      {
+        "title": "Sketch a dock",
+        "body": "Label the slip directions, walkway, standpipe connections and staging space. Check the drawing as if you were reporting a blocked route."
+      },
+      {
+        "title": "Follow a boat through the yard",
+        "body": "Review what stays aboard in storage, what changes before repair work and what the guard checks during fueling."
+      }
+    ],
+    "faqHeading": "FDNY F-92 questions and answers",
+    "faqs": [
+      {
+        "q": "What does the F-92 Certificate of Fitness cover?",
+        "a": "It covers fire guard and supervisory work at boatyards and marinas. FDNY identifies facilities without sprinklers and situations where a fire protection system is temporarily out of service."
+      },
+      {
+        "q": "Can I use an F-92 certificate at another marina?",
+        "a": "FDNY limits F-92 to the person named on the certificate and the location for which it was issued."
+      },
+      {
+        "q": "How many questions are on the written exam?",
+        "a": "There are 25 questions in 37 minutes. Each has four choices and one correct answer. FDNY lists no penalty for guessing."
+      },
+      {
+        "q": "What is a passing F-92 score?",
+        "a": "FDNY requires at least 70%. On these 25-question practice tests, 18 correct earns 72% and passes. A score of 17 earns 68%."
+      },
+      {
+        "q": "Do all applicants need the written test?",
+        "a": "FDNY lists an alternative issuance procedure for qualifying applicants. Check the eligibility information on its F-92 page."
+      },
+      {
+        "q": "Are these official FDNY questions?",
+        "a": "Tigertest wrote the questions independently from the F-92 study material and current New York City Fire Code. The topic mix is a practice plan."
+      }
+    ],
+    "ctaHeading": "Start your first marina patrol",
+    "ctaText": "Try the F-92 patrol set for free. No account required.",
+    "currency": "USD",
+    "contentAreas": [
+      {
+        "name": "Patrols and Emergencies",
+        "weight": "6 of 25 in practice"
+      },
+      {
+        "name": "Fire Protection Systems",
+        "weight": "6 of 25 in practice"
+      },
+      {
+        "name": "Docks and Vessel Storage",
+        "weight": "7 of 25 in practice"
+      },
+      {
+        "name": "Repairs and Battery Safety",
+        "weight": "6 of 25 in practice"
+      }
+    ]
+  }
+}

@@ -10421,6 +10421,20 @@
     --brand-gradient-to: 323 40% 96%;
   }
 
+  /* FDNY F-92 Marina Fire Guard practice */
+  [data-theme="fdnyf92"] {
+    --brand: 143 5% 38%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 143 40% 96%;
+    --brand-hover: 143 5% 34%;
+    --brand-dark: 143 5% 32%;
+    --brand-darker: 143 0% 29%;
+    --brand-muted: 143 30% 68%;
+    --brand-border: 143 30% 80%;
+    --brand-border-light: 143 25% 90%;
+    --brand-gradient-to: 133 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10467,6 +10481,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fdnyf92"] {
+    --brand: 143 5% 44.7%;
+    --brand-hover: 143 5% 36.7%;
+    --brand-light: 143 40% 13%;
+    --brand-gradient-to: 133 40% 11%;
+    --brand-border-light: 143 25% 24%;
+    --brand-border: 143 30% 34%;
+    --brand-muted: 143 30% 45%;
+    --brand-dark: 143 5% 65%;
+    --brand-darker: 143 0% 78%;
   }
 
   .dark [data-theme="fdnyg23"] {

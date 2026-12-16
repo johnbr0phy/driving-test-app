@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { studyLanguages } from "@/lib/v2/studyTranslations";
 import { FieldValue } from "firebase-admin/firestore";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireClassOwner, requireClassTeacher } from "@/lib/server/classAuth";
@@ -34,7 +35,13 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
   if (!owner.ok) return owner.response;
 
   const body = await request.json().catch(() => ({}));
-  const update: { name?: string; teacherName?: string; school?: string } = {};
+  const update: { name?: string; teacherName?: string; school?: string; guidedSpanish?: boolean } = {};
+  if (body?.guidedSpanish !== undefined) {
+    if (typeof body.guidedSpanish !== "boolean" || !studyLanguages(owner.classData.examId).includes("es")) {
+      return NextResponse.json({ error: "Invalid study setting" }, { status: 400 });
+    }
+    update.guidedSpanish = body.guidedSpanish;
+  }
   if (body.name !== undefined) {
     const name = cleanName(body.name);
     if (!name) return NextResponse.json({ error: "Give the class a name" }, { status: 400 });

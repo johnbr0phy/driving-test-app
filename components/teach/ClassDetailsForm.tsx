@@ -14,6 +14,7 @@ export interface ClassDetails {
   name: string;
   teacherName: string;
   school: string;
+  guidedSpanish?: boolean;
 }
 
 export function ClassDetailsForm({
@@ -33,12 +34,13 @@ export function ClassDetailsForm({
   const [name, setName] = useState(details.name);
   const [teacherName, setTeacherName] = useState(details.teacherName);
   const [school, setSchool] = useState(details.school);
+  const [guidedSpanish, setGuidedSpanish] = useState(details.guidedSpanish);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
 
   const save = async (e: FormEvent) => {
     e.preventDefault();
-    const next = { name: name.trim(), teacherName: teacherName.trim(), school: school.trim() };
+    const next = { name: name.trim(), teacherName: teacherName.trim(), school: school.trim(), guidedSpanish };
     if (!next.name) return setError(c.errNameClass);
     if (!next.teacherName) return setError(c.errTeacherName);
     const changed = Object.fromEntries(
@@ -78,6 +80,13 @@ export function ClassDetailsForm({
         </label>
         <Input id="school" value={school} onChange={(e) => setSchool(e.target.value)} placeholder={c.schoolPlaceholder} maxLength={MAX_NAME_LENGTH} />
       </div>
+      {guidedSpanish !== undefined && (
+        <label className="flex items-start gap-2 text-sm font-medium text-gray-900 dark:text-gray-50">
+          <input type="checkbox" className="mt-0.5 h-4 w-4 shrink-0" checked={guidedSpanish}
+            onChange={(e) => setGuidedSpanish(e.target.checked)} />
+          {c.guidedSpanish}
+        </label>
+      )}
       <p className="text-xs text-gray-500 dark:text-gray-400">
         {c.editNote}
       </p>

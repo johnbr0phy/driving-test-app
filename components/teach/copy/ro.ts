@@ -183,6 +183,7 @@ export const ro: TeachCopy = {
   loadingClass: "Se încarcă clasa ta…",
   editDetailsAria: "Editează detaliile clasei",
   editDetailsTitle: "Editează numele clasei, numele tău și școala",
+  guidedSpanish: "Traduceri ghidate în spaniolă (mai întâi în engleză, doar la exerciții)",
   editDetails: "Editează detaliile",
   classLinkHint: "Linkul clasei: distribuie-l în Google Classroom, Teams, catalogul electronic sau un e-mail",
   noStudentsYet: "Niciun elev încă",

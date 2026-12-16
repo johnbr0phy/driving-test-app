@@ -181,6 +181,7 @@ export const da: TeachCopy = {
   loadingClass: "Henter din klasse…",
   editDetailsAria: "Rediger klassens oplysninger",
   editDetailsTitle: "Rediger klassens navn, dit navn og skolen",
+  guidedSpanish: "Guidede spanske oversættelser (engelsk først, kun i øvelser)",
   editDetails: "Rediger oplysninger",
   classLinkHint: "Klasselink: del det i Aula, Teams, Google Classroom eller en mail",
   noStudentsYet: "Ingen elever endnu",

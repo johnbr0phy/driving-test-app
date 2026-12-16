@@ -283,6 +283,7 @@ export interface ClassQuestionRow {
 }
 
 export interface ClassReport extends Omit<ClassSummary, "role"> {
+  guidedSpanish?: boolean;
   /** The caller's access, set by the class report route (not on quiz reports). */
   role?: "owner" | "coteacher" | "admin";
   passPct: number | null;

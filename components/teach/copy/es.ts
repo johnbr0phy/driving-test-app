@@ -181,6 +181,7 @@ export const es: TeachCopy = {
   loadingClass: "Cargando tu clase…",
   editDetailsAria: "Editar los datos de la clase",
   editDetailsTitle: "Editar el nombre de la clase, tu nombre y el centro",
+  guidedSpanish: "Traducciones guiadas al español (primero en inglés, solo en ejercicios)",
   editDetails: "Editar datos",
   classLinkHint: "Enlace de la clase: compártelo en Google Classroom, Teams, Moodle o por correo",
   noStudentsYet: "Aún no hay alumnos",

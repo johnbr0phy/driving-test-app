@@ -179,6 +179,7 @@ export const ko: TeachCopy = {
   loadingClass: "반을 불러오는 중…",
   editDetailsAria: "반 정보 수정",
   editDetailsTitle: "반 이름, 선생님 이름, 학교 수정",
+  guidedSpanish: "스페인어 번역 안내 (영어 먼저, 연습 문제만)",
   editDetails: "정보 수정",
   classLinkHint: "반 링크: Teams, Google Classroom, Canvas나 이메일에 공유하세요",
   noStudentsYet: "아직 학생이 없어요",

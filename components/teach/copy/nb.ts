@@ -168,6 +168,7 @@ export const nb: TeachCopy = {
   loadingClass: "Laster klassen …",
   editDetailsAria: "Rediger klasseopplysningene",
   editDetailsTitle: "Endre klassenavn, lærernavn og skole",
+  guidedSpanish: "Veiledet spansk oversettelse (engelsk først, bare i øvelser)",
   editDetails: "Rediger opplysninger",
   classLinkHint: "Del klasselenken i Teams, Google Classroom eller en e-post.",
   noStudentsYet: "Ingen elever ennå",

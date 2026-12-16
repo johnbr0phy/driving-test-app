@@ -97,6 +97,58 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the 48th Exame de Ordem Unificado notice dated 21 September 2026",
     source: { name: "OAB opening notice for the 48th examination", url: "https://s.oab.org.br/arquivos/2026/09/fb43fb37-838e-4d33-a863-99fa1f98b921.pdf" },
   },
+  ftceprof: {
+    answer:
+      "The Florida FTCE Professional Education Test (083) has about 80 multiple-choice questions in 2 hours and 30 minutes. A scaled score of at least 200 is required to pass.",
+    rows: [
+      { label: "Test code", value: "083" },
+      { label: "Format", value: "Computer-based multiple choice" },
+      { label: "Questions", value: "About 80" },
+      { label: "Testing time", value: "2 hours and 30 minutes" },
+      { label: "Passing score", value: "Scaled score of 200 or higher" },
+    ],
+    basedOn: "the Florida Professional Education Test guide and the Florida Department of Education scoring table, checked December 2026",
+    source: { name: "FTCE Professional Education Test (083)", url: "https://www.fl.nesinc.com/testPage.asp?test=PET" },
+  },
+  injaiib: {
+    answer:
+      "JAIIB has four online papers of 100 marks each. IIBF allows two hours per paper. The usual pass mark is 50 per subject. You can also qualify in one attempt with at least 45 in each and 50% overall.",
+    rows: [
+      { label: "Papers", value: "Four online papers" },
+      { label: "Questions", value: "About 100 multiple-choice questions per paper, subject to variation" },
+      { label: "Time", value: "Two hours per paper" },
+      { label: "Marks", value: "100 per paper, with no negative marking" },
+      { label: "Languages", value: "English or Hindi on the official exam. These practice questions are in English." },
+    ],
+    basedOn: "the IIBF JAIIB Rules and Syllabus 2026, checked December 2026",
+    source: { name: "IIBF JAIIB Rules and Syllabus 2026", url: "https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/21%20-%20JAIIB-Final_Exam_24.07.25_Final_23.02.2026.pdf" },
+  },
+  arepcm: {
+    answer:
+      "The NCARB Practice Management division of the ARE has 65 items. You have 2 hours and 40 minutes of testing time. NCARB scores 59 items and reports pass or fail.",
+    rows: [
+      { label: "Division", value: "Practice Management (PcM)" },
+      { label: "Items", value: "59 scored and 6 unscored pretest items" },
+      { label: "Testing time", value: "2 hours and 40 minutes" },
+      { label: "Appointment", value: "3 hours and 20 minutes, including an optional 30-minute break" },
+      { label: "Case studies", value: "Up to 6, with up to 14 case study items in total" },
+    ],
+    basedOn: "the October 2026 NCARB ARE 5.0 Guidelines, pages 71 to 76, checked December 2026",
+    source: { name: "NCARB ARE 5.0 Guidelines", url: "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf" },
+  },
+  de34d: {
+    answer:
+      "The German IHK insurance intermediary exam under § 34d GewO has 118 written questions in 160 minutes. You need at least 50% in each of four subject areas and at least 30% in the fifth. The separate practical consultation requires at least 50% unless you are exempt.",
+    rows: [
+      { label: "Written part", value: "70 questions in 90 minutes, then 48 in 70 minutes" },
+      { label: "Question types", value: "Single choice, multiple selection and short answers" },
+      { label: "Written pass rule", value: "At least 50% in four areas and 30% in the fifth" },
+      { label: "Practical part", value: "Client consultation, usually 20 minutes" },
+      { label: "Tigertest practice", value: "Four 50-question tests on German law, one correct choice per question" },
+    ],
+    basedOn: "the March 2025 DIHK and BWV framework, the BWV exam guide and § 4 VersVermV, checked December 2026",
+    source: { name: "BWV guide to the IHK insurance intermediary exam (in German)", url: "https://www.bwv.de/qualifikationen/gepruefte/-r-fachmann/-frau-fuer-versicherungsvermittlung-ihk" },
+  },
   txlimited: {
     answer:
       "The English Texas Limited Lines Agent exam (InsTX-LL93) allows 60 minutes for 50 scored questions and five unscored questions. The passing score is 70 on a 0 to 100 scale.",

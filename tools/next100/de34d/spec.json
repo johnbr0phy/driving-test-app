@@ -1,0 +1,342 @@
+{
+  "id": "de34d",
+  "stateCode": "DE34D",
+  "idBase": 7253100,
+  "slug": "/ihk-34d",
+  "landingPath": "/de/ihk-34d-test",
+  "bankFile": "data/ihk-34d-questions.json",
+  "sourcesDir": "tools/next100/de34d",
+  "questionIdPrefix": "DE34D-",
+  "icon": "umbrella",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "de34dPrv",
+      "segment": "PRV",
+      "label": "Private Vorsorge",
+      "perTest": 8,
+      "english": "Private Provision"
+    },
+    {
+      "key": "de34dGrv",
+      "segment": "GRV",
+      "label": "Gesetzliche Rentenversicherung",
+      "perTest": 3,
+      "english": "Statutory Pension Insurance"
+    },
+    {
+      "key": "de34dBav",
+      "segment": "BAV",
+      "label": "Betriebliche Altersversorgung",
+      "perTest": 2,
+      "english": "Occupational Pensions"
+    },
+    {
+      "key": "de34dUnf",
+      "segment": "UNF",
+      "label": "Unfallversicherung",
+      "perTest": 4,
+      "english": "Accident Insurance"
+    },
+    {
+      "key": "de34dKvp",
+      "segment": "KVP",
+      "label": "Kranken- und Pflegeversicherung",
+      "perTest": 5,
+      "english": "Health and Long-Term Care Insurance"
+    },
+    {
+      "key": "de34dRec",
+      "segment": "REC",
+      "label": "Rechtliche Grundlagen",
+      "perTest": 8,
+      "english": "Legal Foundations"
+    },
+    {
+      "key": "de34dHau",
+      "segment": "HAU",
+      "label": "Hausratversicherung",
+      "perTest": 5,
+      "english": "Household Contents Insurance"
+    },
+    {
+      "key": "de34dGeb",
+      "segment": "GEB",
+      "label": "Wohngebäudeversicherung",
+      "perTest": 4,
+      "english": "Residential Buildings Insurance"
+    },
+    {
+      "key": "de34dKfz",
+      "segment": "KFZ",
+      "label": "Kraftfahrtversicherung",
+      "perTest": 3,
+      "english": "Motor Insurance"
+    },
+    {
+      "key": "de34dHaf",
+      "segment": "HAF",
+      "label": "Haftpflichtversicherung",
+      "perTest": 5,
+      "english": "Liability Insurance"
+    },
+    {
+      "key": "de34dRsc",
+      "segment": "RSC",
+      "label": "Rechtsschutzversicherung",
+      "perTest": 3,
+      "english": "Legal Expenses Insurance"
+    }
+  ],
+  "region": "DE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 229,
+    "saturation": 5,
+    "lightness": 42,
+    "comment": "Geprüfter Fachmann für Versicherungsvermittlung IHK § 34d practice"
+  },
+  "mascot": "insurance",
+  "language": "de",
+  "locale": "de-DE",
+  "review": "model",
+  "name": "IHK-Sachkundeprüfung Versicherungsvermittlung (§ 34d GewO)",
+  "shortName": "IHK § 34d",
+  "examLabel": "Sachkundeprüfung für Versicherungsvermittlung",
+  "fullName": "IHK-Sachkundeprüfung für Versicherungsvermittlung nach § 34d GewO, Rechtsfragen zum schriftlichen Teil",
+  "english": {
+    "name": "German Insurance Intermediary Exam (IHK § 34d)",
+    "shortName": "IHK § 34d",
+    "fullName": "German IHK insurance intermediary exam under § 34d GewO, legal practice for the written part, in German"
+  },
+  "blueprintComment": "DIHK and BWV framework, March 2025, and BWV written exam distribution, checked December 2026. The 118 items split into A 18/6/6, B 10/12, C 18, D 11/11 and E 8/12/6. Scale to 50 by largest remainder across areas, then within each area, breaking ties in BWV order. Each form has 13/9/8/9/11 items. These are German legal drills with one correct choice. They omit Proximus 5 terms, multiple selections, short answers and the practical consultation. Raw practice scores only. Section 4(7) VersVermV requires at least 50% in each of four written areas and 30% in the remaining one, plus 50% on the practical part unless exempt.",
+  "trainingSets": [
+    {
+      "name": "Vorsorge und Rente",
+      "categories": [
+        "de34dPrv",
+        "de34dGrv",
+        "de34dBav"
+      ]
+    },
+    {
+      "name": "Unfall, Krankheit und Pflege",
+      "categories": [
+        "de34dUnf",
+        "de34dKvp"
+      ]
+    },
+    {
+      "name": "Rechtliche Grundlagen",
+      "categories": [
+        "de34dRec"
+      ]
+    },
+    {
+      "name": "Hausrat und Wohngebäude",
+      "categories": [
+        "de34dHau",
+        "de34dGeb"
+      ]
+    },
+    {
+      "name": "Kfz, Haftpflicht und Rechtsschutz",
+      "categories": [
+        "de34dKfz",
+        "de34dHaf",
+        "de34dRsc"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "um deinen Lernstand für die Sachkundeprüfung nach § 34d GewO zu speichern",
+    "trainingHeading": "Nach Sachgebiet üben",
+    "trainingSub": "Wähle eines der fünf Sachgebiete. Nach jeder Antwort erfährst du, welche Regel für den Fall gilt.",
+    "testsHeading": "Vier Übungstests mit je 50 Rechtsfragen",
+    "heroSubs": [
+      "Starte mit dem Übungsset Vorsorge und Rente. Im ersten Test kommen alle fünf Sachgebiete vor.",
+      "Lies nach jeder Antwort die Erklärung und achte auf die entscheidende Ausnahme.",
+      "Vergleiche deine Ergebnisse in den fünf Sachgebieten. Wo verwechselst du noch zwei Regeln?",
+      "Wiederhole die Fragen, die du falsch beantwortet hast, und versuche es noch einmal.",
+      "Du hast alle fünf Übungssets und vier Tests abgeschlossen. Geh die kniffligen Fälle noch einmal durch."
+    ],
+    "sourceLine": "Eigene Rechtsfragen zu den fünf schriftlichen Sachgebieten nach dem Rahmenplan von DIHK und BWV. Die Tests zeigen deinen Punktestand. Für die IHK gelten eigene Bestehensregeln je Sachgebiet.",
+    "weightLabel": "{n} von {total} Fragen je Übungstest"
+  },
+  "catalog": {
+    "blurb": "Practice the law behind the German IHK insurance intermediary exam (§ 34d GewO). Four 50-question tests in German cover pensions, health and accident cover, intermediary duties, property and liability.",
+    "org": "IHK",
+    "group": "Germany professional and licensing exams",
+    "aliases": "34d § 34d gewo ihk sachkundeprüfung sachkundepruefung sachkunde 34d prüfung 34d test versicherungsvermittlung versicherungsfachmann versicherungsfachfrau versicherungsvermittler versicherungsvermittlerin versicherungsmakler versicherungsberater bwv german insurance intermediary exam insurance broker germany",
+    "searchCases": [
+      [
+        "ihk 34d",
+        "DE"
+      ],
+      [
+        "versicherungsvermittlung",
+        "DE"
+      ],
+      [
+        "versicherungsfachmann",
+        "DE"
+      ],
+      [
+        "german insurance intermediary",
+        "DE"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The German IHK insurance intermediary exam under § 34d GewO has 118 written questions in 160 minutes. You need at least 50% in each of four subject areas and at least 30% in the fifth. The separate practical consultation requires at least 50% unless you are exempt.",
+    "rows": [
+      {
+        "label": "Written part",
+        "value": "70 questions in 90 minutes, then 48 in 70 minutes"
+      },
+      {
+        "label": "Question types",
+        "value": "Single choice, multiple selection and short answers"
+      },
+      {
+        "label": "Written pass rule",
+        "value": "At least 50% in four areas and 30% in the fifth"
+      },
+      {
+        "label": "Practical part",
+        "value": "Client consultation, usually 20 minutes"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Four 50-question tests on German law, one correct choice per question"
+      }
+    ],
+    "basedOn": "the March 2025 DIHK and BWV framework, the BWV exam guide and § 4 VersVermV, checked December 2026",
+    "source": {
+      "name": "BWV guide to the IHK insurance intermediary exam (in German)",
+      "url": "https://www.bwv.de/qualifikationen/gepruefte/-r-fachmann/-frau-fuer-versicherungsvermittlung-ihk"
+    }
+  },
+  "landing": {
+    "metaTitle": "IHK § 34d GewO 2026 - Versicherungsvermittlung üben",
+    "metaDescription": "Übe für die IHK-Sachkundeprüfung nach § 34d GewO. 200 Rechtsfragen mit Erklärungen zu allen fünf schriftlichen Sachgebieten. Kostenlos starten.",
+    "keywords": "IHK § 34d GewO, Sachkundeprüfung Versicherungsvermittlung, Versicherungsfachmann IHK, Versicherungsfachfrau IHK, 34d Prüfungsfragen, 34d Übungstest, Versicherungsvermittler Prüfung",
+    "breadcrumb": {
+      "home": "Start",
+      "allTests": "Alle Tests",
+      "current": "IHK § 34d"
+    },
+    "h1": "IHK § 34d GewO 2026 - Test zu Rechtsfragen",
+    "subtitle": "Bereite dich mit 200 Fragen auf den schriftlichen Teil der Sachkundeprüfung für Versicherungsvermittlung vor. Jede Lösung wird erklärt. Kostenlos starten, ohne Anmeldung.",
+    "facts": {
+      "h2": "So läuft die IHK-Sachkundeprüfung ab",
+      "answer": "Im schriftlichen Teil der IHK-Sachkundeprüfung für Versicherungsvermittlung beantwortest du 118 Aufgaben am Computer. Du hast 90 Minuten für die ersten 70 Aufgaben und 70 Minuten für die übrigen 48. Die IHK bewertet fünf Sachgebiete getrennt.",
+      "tigertest": "Bei Tigertest übst du die gesetzlichen Regeln in vier kürzeren Tests mit je 50 Fragen. Pro Frage ist eine Antwort richtig. Die besonderen Vertragsbedingungen aus Proximus 5 und das praktische Beratungsgespräch sind ausgenommen.",
+      "rows": [
+        {
+          "label": "Prüfungszeit",
+          "value": "160 Minuten reine Bearbeitungszeit"
+        },
+        {
+          "label": "Aufgaben",
+          "value": "Einfachauswahl, Mehrfachauswahl und Kurzantwort"
+        },
+        {
+          "label": "Schriftlich bestanden",
+          "value": "Mindestens 50 % in vier Bereichen und mindestens 30 % im fünften"
+        },
+        {
+          "label": "Praktischer Teil",
+          "value": "In der Regel 20 Minuten Beratungsgespräch"
+        },
+        {
+          "label": "Praktisch bestanden",
+          "value": "Mindestens 50 % der Punkte, sofern keine Befreiung gilt"
+        }
+      ],
+      "footnote": "Grundlage sind der Rahmenplan von DIHK und BWV vom März 2025 und § 4 VersVermV, geprüft im Dezember 2026. Den aktuellen Prüfungsablauf findest du beim",
+      "source": {
+        "name": "BWV Bildungsverband",
+        "url": "https://www.bwv.de/qualifikationen/gepruefte/-r-fachmann/-frau-fuer-versicherungsvermittlung-ihk"
+      }
+    },
+    "howItWorks": {
+      "h2": "So übst du mit Tigertest",
+      "cards": [
+        {
+          "h3": "Ein Sachgebiet auswählen",
+          "p": "Beginne mit Vorsorge und Rente oder wähle ein anderes freigeschaltetes Übungsset. Lies nach jeder Frage, welche gesetzliche Regel den Ausschlag gibt."
+        },
+        {
+          "h3": "50 gemischte Fragen beantworten",
+          "p": "In jedem Test kommen alle fünf Sachgebiete vor. Sieh dir danach an, welche Fragen du falsch beantwortet hast. Dein Ergebnis zeigt, wie viele Fragen du richtig gelöst hast."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Wie verteilen sich die Fragen?",
+      "p": "Die vier Übungstests orientieren sich an der Verteilung der 118 schriftlichen IHK-Aufgaben. So viele Fragen entfallen in jedem Test auf die fünf Bereiche.",
+      "items": [
+        "13 Fragen zur privaten Vorsorge, gesetzlichen Rente und betrieblichen Altersversorgung",
+        "9 Fragen zur Unfall-, Kranken- und Pflegeversicherung",
+        "8 Fragen zu rechtlichen Grundlagen der Versicherungsvermittlung",
+        "9 Fragen zur Hausrat- und Wohngebäudeversicherung",
+        "11 Fragen zur Kraftfahrt-, Haftpflicht- und Rechtsschutzversicherung"
+      ]
+    },
+    "howToPass": {
+      "h2": "So gehst du an Rechtsfragen heran",
+      "steps": [
+        {
+          "h3": "Kläre zuerst die Rolle",
+          "p": "Wer hat den Vermittler beauftragt? Das hilft dir, einen Versicherungsmakler von einem Versicherungsvertreter zu unterscheiden."
+        },
+        {
+          "h3": "Zeichne eine Zeitachse",
+          "p": "Markiere bei Fristfragen den Tag, an dem eine Erklärung abgeschickt wurde, und den Tag, an dem sie ankam. Prüfe, welches Ereignis die Frist auslöst."
+        },
+        {
+          "h3": "Wechsle die Perspektive",
+          "p": "Was tut der Haftpflichtversicherer, wenn der Anspruch eines Dritten unbegründet ist? Vergleiche die Abwehr dieses Anspruchs mit der Freistellung bei einem berechtigten, versicherten Anspruch."
+        },
+        {
+          "h3": "Prüfe jedes Sachgebiet einzeln",
+          "p": "Ein hoher Gesamtwert kann Lücken in einem Bereich verdecken. Notiere dir für jedes Sachgebiet, welche Regeln du noch verwechselst."
+        }
+      ]
+    },
+    "faqTitle": "Häufige Fragen zur Sachkundeprüfung nach § 34d GewO",
+    "faqs": [
+      {
+        "q": "Reichen 50 % der Gesamtpunkte zum Bestehen?",
+        "a": "Die IHK prüft jedes Sachgebiet einzeln. Nach § 4 Absatz 7 VersVermV brauchst du in vier Bereichen jeweils mindestens 50 % und im verbleibenden Bereich mindestens 30 %. Mit weniger als 30 % in einem Bereich fällst du auch dann durch, wenn du insgesamt mehr als die Hälfte der Punkte hast."
+      },
+      {
+        "q": "Sind das Originalfragen der IHK?",
+        "a": "Tigertest hat alle 200 Fragen selbst erstellt. Die offiziellen Prüfungsaufgaben bleiben unter Verschluss. Die Übungen konzentrieren sich auf die gesetzlichen Regeln. Arbeite die prüfungsrelevanten Bedingungen und Tarife von Proximus 5 zusätzlich durch."
+      },
+      {
+        "q": "Welche Aufgaben erwarten mich am Computer?",
+        "a": "Bei der IHK wählst du je nach Aufgabe eine oder mehrere Antworten aus oder trägst ein Rechenergebnis oder ein Datum ein. Einen Punkt gibt es nur für eine vollständig richtige Lösung. Bei Tigertest wählst du jeweils eine von vier Antworten."
+      },
+      {
+        "q": "Wie läuft der praktische Teil ab?",
+        "a": "Nach dem bestandenen schriftlichen Teil führst du anhand eines Falls ein simuliertes Beratungsgespräch. In der Regel hast du etwa 15 Minuten Vorbereitungszeit und 20 Minuten für das Gespräch. Die Ausnahmen vom praktischen Teil regelt § 4 Absatz 5 VersVermV."
+      },
+      {
+        "q": "Was ändert sich 2027 bei der Förderung durch Zulagen?",
+        "a": "Nach Angaben des BWV gilt ab Januar 2027 die neue Rechtslage. Schriftliche Aufgaben zur neuen Förderungslogik kommen ab der Prüfung im Juni 2027 zum Einsatz. Im Beratungsgespräch kann das Thema schon vorher zur Sprache kommen, wenn du es selbst ansprichst."
+      },
+      {
+        "q": "Was kann ich kostenlos ausprobieren?",
+        "a": "Du kannst ohne Anmeldung mit dem ersten Übungsset und Test 1 beginnen. Premium schaltet die weiteren gesperrten Übungssets und Tests frei."
+      }
+    ],
+    "finalCta": {
+      "h2": "Wie gut kennst du die Regeln zur Vorsorge?",
+      "p": "Beantworte die erste Frage und lies direkt danach die Erklärung."
+    }
+  }
+}

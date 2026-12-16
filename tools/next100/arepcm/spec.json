@@ -1,0 +1,236 @@
+{
+  "id": "arepcm",
+  "stateCode": "AREPCM",
+  "idBase": 5291500,
+  "slug": "/are-practice-management",
+  "landingPath": "/are-practice-management-practice-test",
+  "bankFile": "data/are-practice-management-questions.json",
+  "sourcesDir": "tools/next100/arepcm",
+  "questionIdPrefix": "AREPCM-",
+  "icon": "building",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "arepcmOps",
+      "segment": "OPS",
+      "label": "Business Operations",
+      "perTest": 12
+    },
+    {
+      "key": "arepcmFin",
+      "segment": "FIN",
+      "label": "Practice Finances",
+      "perTest": 7
+    },
+    {
+      "key": "arepcmRsk",
+      "segment": "RSK",
+      "label": "Risk and Practice Development",
+      "perTest": 9
+    },
+    {
+      "key": "arepcmDel",
+      "segment": "DEL",
+      "label": "Practice-Wide Delivery of Services",
+      "perTest": 12
+    },
+    {
+      "key": "arepcmMet",
+      "segment": "MET",
+      "label": "Practice Methodologies",
+      "perTest": 10
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 71,
+    "saturation": 15,
+    "lightness": 22,
+    "comment": "ARE 5.0 Practice Management (PcM) practice"
+  },
+  "mascot": "nhie",
+  "name": "ARE 5.0 Practice Management Practice Test",
+  "shortName": "ARE Practice Management",
+  "examLabel": "ARE 5.0 Practice Management division",
+  "fullName": "Architect Registration Examination 5.0 Practice Management (PcM)",
+  "blueprintComment": "NCARB ARE 5.0 Guidelines, October 2026, pp. 71-76. Ranges 20-26%, 29-35%, 22-28% and 17-23%. Scale midpoints to 50. Equal remainders break in outline order, giving 12, 16, 12, 10. The second section is split editorially between finances (7) and risk and development (9). Four single-answer practice forms. NCARB equates forms, so no fixed raw cutoff.",
+  "trainingSets": [
+    {
+      "name": "Business Operations",
+      "categories": [
+        "arepcmOps"
+      ]
+    },
+    {
+      "name": "Practice Finances",
+      "categories": [
+        "arepcmFin"
+      ]
+    },
+    {
+      "name": "Risk and Practice Development",
+      "categories": [
+        "arepcmRsk"
+      ]
+    },
+    {
+      "name": "Practice-Wide Delivery",
+      "categories": [
+        "arepcmDel"
+      ]
+    },
+    {
+      "name": "Practice Methodologies",
+      "categories": [
+        "arepcmMet"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ARE Practice Management practice and pick up where you left off",
+    "trainingSub": "Study how a firm runs, earns fees and manages risk. Use the explanations to check each calculation and contract decision.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Business Operations.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original practice based on the NCARB ARE 5.0 Guidelines. Your score is the share you answered correctly. The official passing threshold varies by form."
+  },
+  "catalog": {
+    "blurb": "Practice Management (PcM) for the NCARB Architect Registration Examination. Work through staffing decisions, firm finances, consultant agreements and delivery methods.",
+    "org": "NCARB",
+    "group": "Workplace & job certifications",
+    "aliases": "ncarb are 5.0 pcm architect registration examination architecture practice management are pcm",
+    "searchCases": [
+      [
+        "are pcm",
+        "US"
+      ],
+      [
+        "ncarb practice management",
+        "US"
+      ],
+      [
+        "are 5.0 practice management",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The NCARB Practice Management division of the ARE has 65 items. You have 2 hours and 40 minutes of testing time. NCARB scores 59 items and reports pass or fail.",
+    "rows": [
+      {
+        "label": "Division",
+        "value": "Practice Management (PcM)"
+      },
+      {
+        "label": "Items",
+        "value": "59 scored and 6 unscored pretest items"
+      },
+      {
+        "label": "Testing time",
+        "value": "2 hours and 40 minutes"
+      },
+      {
+        "label": "Appointment",
+        "value": "3 hours and 20 minutes, including an optional 30-minute break"
+      },
+      {
+        "label": "Case studies",
+        "value": "Up to 6, with up to 14 case study items in total"
+      }
+    ],
+    "basedOn": "the October 2026 NCARB ARE 5.0 Guidelines, pages 71 to 76, checked December 2026",
+    "source": {
+      "name": "NCARB ARE 5.0 Guidelines",
+      "url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free ARE 5.0 Practice Management Practice Test 2026",
+    "metaDescription": "Try a free ARE 5.0 Practice Management test. Study all four PcM sections with 200 original questions on firm finances, contracts, staffing and risk.",
+    "description": "Practice decisions an architecture firm makes before it accepts a commission. Study contracts, costs, staffing, firm structures and professional obligations in five topic sets.",
+    "keywords": "ARE 5.0 Practice Management practice test, Architect Registration Examination 5.0 Practice Management (PcM), are pcm, ncarb practice management, are 5.0 practice management",
+    "currency": "USD",
+    "subtitle": "Can the firm take on a new commission? Work through staffing, fees, contracts and risk across all four PcM sections. Free to start, no account needed.",
+    "featureList": [
+      "200 original single-answer questions",
+      "Five topic training sets",
+      "Four mixed tests of 50 questions",
+      "Explanations for calculations and scenarios",
+      "Raw practice scores"
+    ],
+    "howTrain": "Start with a topic such as Practice Finances. Use the explanation to check which expense, time entry or contract term matters.",
+    "howTest": "Try a mix of questions from the four PcM sections. Each short scenario gives you the information you need in the question.",
+    "blueprintHeading": "What does the ARE 5.0 Practice Management division cover?",
+    "blueprintIntro": "NCARB gives a range for each section. On each 50-question practice test, 12 questions cover operations, 16 cover finances and risk, 12 cover service delivery and 10 cover practice methods.",
+    "contentAreas": [
+      {
+        "name": "Business Operations",
+        "weight": "20% to 26%"
+      },
+      {
+        "name": "Finances, Risk, and Development of Practice",
+        "weight": "29% to 35%"
+      },
+      {
+        "name": "Practice-Wide Delivery of Services",
+        "weight": "22% to 28%"
+      },
+      {
+        "name": "Practice Methodologies",
+        "weight": "17% to 23%"
+      }
+    ],
+    "studyHeading": "How to study for ARE Practice Management",
+    "studyTips": [
+      {
+        "title": "Draw the contract relationships",
+        "body": "Write down who hired the architect and who hired each consultant. Check those relationships before assigning a duty."
+      },
+      {
+        "title": "Sort the hours first",
+        "body": "Separate direct project hours from time spent running the office. Label both parts of a ratio before substituting numbers."
+      },
+      {
+        "title": "State what the client wants",
+        "body": "A client seeking early pricing may choose a different delivery method from one seeking a single contract. Identify the priority before comparing options."
+      },
+      {
+        "title": "Trace a change through the agreement",
+        "body": "Identify the original scope, the requested change and the person authorized to approve it. Then check what notice the agreement requires."
+      }
+    ],
+    "faqHeading": "ARE Practice Management practice questions and answers",
+    "faqs": [
+      {
+        "q": "How long is the PcM exam?",
+        "a": "The official division has 65 items and 2 hours and 40 minutes of test time. NCARB schedules a 3-hour, 20-minute appointment with an optional 30-minute break."
+      },
+      {
+        "q": "What percentage do I need to pass PcM?",
+        "a": "NCARB reports that the percentage of scored items needed to pass can range from 59% to 71% by form. Tigertest reports your raw practice result. It cannot predict your official score."
+      },
+      {
+        "q": "Does the official exam have case studies?",
+        "a": "Yes. The October 2026 Guidelines allow up to six case studies and up to 14 case study questions in total. Practice here uses self-contained situations with one right answer. It omits the official exhibit interface and other response formats."
+      },
+      {
+        "q": "How are the practice tests organized?",
+        "a": "Each test has 50 questions across all four sections. For focused study, the second section has separate sets for finances and for risk and practice development."
+      },
+      {
+        "q": "Are these official NCARB questions?",
+        "a": "Tigertest wrote the questions using the published outline and professional references. The examples use original scenarios and figures."
+      }
+    ],
+    "ctaHeading": "Try your first ARE Practice Management question",
+    "ctaText": "Make a decision about running an architecture practice, then check the reasoning behind the answer."
+  }
+}

@@ -104,6 +104,7 @@ import huhorgaszHu from "@/lib/landings/huhorgasz.hu.json";
 import attheorieDe from "@/lib/landings/attheorie.de.json";
 import huhajoHu from "@/lib/landings/huhajo.hu.json";
 import brordemPt from "@/lib/landings/brordem.pt.json";
+import de34dDe from "@/lib/landings/de34d.de.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nocarb.nb": nocarbNb as TranslatedLandingContent,
@@ -180,6 +181,7 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "attheorie.de": attheorieDe as TranslatedLandingContent,
   "huhajo.hu": huhajoHu as TranslatedLandingContent,
   "brordem.pt": brordemPt as TranslatedLandingContent,
+  "de34d.de": de34dDe as TranslatedLandingContent,
 };
 
 /** The landing content of `examId` in `lang`, if one is registered. */

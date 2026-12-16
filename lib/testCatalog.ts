@@ -61,7 +61,7 @@ const dmv: TestCatalogEntry = {
 
 const EXAM_BLURBS: Record<string, string> = {
   vicboat: "Practise Victorian marine licence rules for restricted masters, tow sports, lifejackets, handling emergencies, channel marks and giving way. Four tests of 30 questions follow the VicRoads knowledge test length.",
-  fdnyf01: "Practice New York City fire watches during sprinkler, standpipe and alarm outages for the FDNY F-01 Certificate of Fitness.",
+  fdnyf01: "Prepare for the FDNY F-01 Certificate of Fitness with questions on fire watch duties during fire protection system outages in New York City.",
   accalw: "ACCA Corporate and Business Law (LW) Global variant practice on the 2026-27 syllabus: arbitration under the UNCITRAL Model Law, the CISG and Incoterms, bills of lading and letters of credit, agency, partnerships, company formation, share and loan capital, directors, meetings, insolvency and corporate crime.",
   cfal2: "CFA Level II practice on all ten topics, weighted like CFA Institute's outline: regression and machine learning, exchange rates and growth, intercorporate investments and pensions, cost of capital, dividend, free cash flow and residual income valuation, arbitrage-free bond pricing and credit default swaps, forwards and swaps, real estate and commodities, multifactor models and VaR, and applying the Standards.",
   ukecs: "Practice for the ECS Health, Safety and Environmental assessment needed for an ECS card: general duties, manual handling, RIDDOR reporting, PPE, noise and vibration, fire and first aid, work at height, work equipment, asbestos and confined spaces, electrical safety and waste, weighted like the real 50-question assessment with its 43 of 50 pass mark.",

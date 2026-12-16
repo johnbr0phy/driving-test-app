@@ -10869,6 +10869,20 @@
     --brand-gradient-to: 332 40% 96%;
   }
 
+  /* Osteopathic Clinical Knowledge, Level 2-CE practice */
+  [data-theme="comlex2ce"] {
+    --brand: 253 5% 33%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 253 40% 96%;
+    --brand-hover: 253 5% 29%;
+    --brand-dark: 253 5% 27%;
+    --brand-darker: 253 0% 24%;
+    --brand-muted: 253 30% 68%;
+    --brand-border: 253 30% 80%;
+    --brand-border-light: 253 25% 90%;
+    --brand-gradient-to: 243 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10915,6 +10929,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="comlex2ce"] {
+    --brand: 253 5% 47.7%;
+    --brand-hover: 253 5% 39.7%;
+    --brand-light: 253 40% 13%;
+    --brand-gradient-to: 243 40% 11%;
+    --brand-border-light: 253 25% 24%;
+    --brand-border: 253 30% 34%;
+    --brand-muted: 253 30% 45%;
+    --brand-dark: 253 5% 65%;
+    --brand-darker: 253 0% 78%;
   }
 
   .dark [data-theme="caogl"] {

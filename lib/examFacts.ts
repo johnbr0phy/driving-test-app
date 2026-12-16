@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  comlex2ce: {
+    answer:
+      "The Level 2 cognitive exam has 320 questions. It runs in two four-hour sessions, each with four sections of 40. The current passing score is 400 on a standardized scale.",
+    rows: [
+      { label: "Exam", value: "Level 2 cognitive evaluation" },
+      { label: "Format", value: "320 single-best-answer questions" },
+      { label: "Timing", value: "Two 4-hour sessions" },
+      { label: "Sections", value: "8 sections of 40 questions" },
+      { label: "Passing score", value: "400 on the standardized scale" },
+    ],
+    basedOn: "the February 2025 examination blueprint and the 2026-27 bulletin, checked December 2026",
+    source: { name: "Medical licensing examination bulletin", url: "https://www.nbome.org/" },
+  },
   caogl: {
     answer:
       "The Alberta General Insurance Level 1 exam has 100 multiple-choice questions in two hours. Each correct answer earns one mark. The overall pass mark is 70%.",

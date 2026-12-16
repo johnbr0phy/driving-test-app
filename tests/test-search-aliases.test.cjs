@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["osteopathic clinical knowledge", "US", "comlex2ce"],
+  ["comlex level 2", "US", "comlex2ce"],
+  ["level 2 ce", "US", "comlex2ce"],
   ["alberta general insurance level 1", "CA", "caogl"],
   ["alberta glqp", "CA", "caogl"],
   ["alberta insurance broker", "CA", "caogl"],

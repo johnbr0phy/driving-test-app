@@ -242,6 +242,16 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    comlex2cePre: "Prevention and Population Health",
+    comlex2ceDev: "Development and Reproductive Health",
+    comlex2ceEnd: "Endocrine and Metabolic Disorders",
+    comlex2ceNeu: "Neurology and Mental Health",
+    comlex2ceMsk: "Musculoskeletal Care",
+    comlex2ceRen: "Genitourinary and Breast Care",
+    comlex2ceDig: "Gastrointestinal Care and Nutrition",
+    comlex2ceCvr: "Cardiovascular and Blood Disorders",
+    comlex2ceRsp: "Respiratory Care",
+    comlex2ceSkn: "Skin Conditions",
     caoglPlt: "Property, Liability and Travel",
     caoglArm: "Automobile Insurance and Risk Management",
     caoglEth: "Ethics and Professionalism",

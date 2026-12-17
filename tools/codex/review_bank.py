@@ -291,7 +291,7 @@ def verify(bank, folder, options_only=False):
     require(wrong * 10 <= len(rows), "Blind agreement below 90%")
     missing = [qid for qid in flags if not explained(review["blind_resolutions"].get(qid))]
     require(not missing, f"Unresolved blind findings: {missing}")
-    print(f"Complete review for {bank.name} at {fingerprint(rows)[:12]}")
+    print(f"Private review for {bank.name} at {fingerprint(rows)[:12]}")
 
 
 def main():
@@ -309,6 +309,9 @@ def main():
             if args.before or args.previous:
                 parser.error("--before and --previous are used at preparation")
             verify(args.bank, args.folder, args.action == "check-options")
+            if args.action == "verify":
+                run_tool("evidence/verify.py", "verify", args.bank)
+                print(f"Complete review for {args.bank.name}")
     except (OSError, ValueError, KeyError, TypeError, AttributeError) as err:
         sys.exit(f"Review blocked: {err}")
 

@@ -230,6 +230,12 @@ jobs:
             then run that exam's build script so data/ matches. A key change must also be
             made in every translated bank of that exam (data/<bank>_<lang>.json).
 
+            For changed questions including translations, follow steps 1 to 4 in
+            tools/evidence/README.md. Use --ids for affected items and include any
+            prior reviews invalidated by source changes. Write one private packet
+            per bank in /tmp/tiger-evidence/. Leave verdicts to the second reader.
+            If evidence cannot be supplied, leave the change unsettled.
+
             After all fixes run:
               python3 -I tools/check_banks.py
               npx tsx scripts/build-training-parts.ts
@@ -303,8 +309,12 @@ jobs:
           prompt: |
             You are the second reviewer of an automatic fix to Tigertest's question
             banks. Another run changed questions after an audit; nobody else will read
-            the change before it is merged and shown to students. Do not edit any bank,
-            source or other repository file. Your only output is the verdict file.
+            the change before it is merged and shown to students. Never edit the questions or sources.
+            For every changed question follow steps 5 and 6 in tools/evidence/README.md.
+            Independently read the packets under /tmp/tiger-evidence/ and primary
+            documents. Write only the packet reviews, record the same --ids into
+            audits/evidence/ and write your verdict file. Object if required evidence
+            is missing or fails. Unchanged legacy items can remain uncovered.
 
             Run git status and git diff (data/ and tools/) to see every change. For
             each changed question, read the question as it now stands (stem, options,

@@ -17,6 +17,9 @@ What is different:
   question is written from an approved fact (`check_bank.py --require-facts`).
 - **Options-only gate before the blind review**, with every surface flag confirmed by a second
   reader; the blind review runs once, on the final bank.
+- **Evidence after the last edit.** Follow [the verification guide](../../../tools/evidence/README.md).
+  A collector records primary passages and calculations for every final item. A fresh reader
+  checks each item in context and records the reasons. Run the strict verifier before wiring.
 - Builders read `tools/fastbuild/BUILDER.md` (about 6 KB) instead of the exam-bank skill,
   wiring.md and `tools/next100/BRIEF.md` (about 130 KB).
 - Builders write `sources.md`, `facts.py`, `spec.json` and `q_<segment>.py` files only. `tools/fastbuild/build_bank.py`
@@ -51,15 +54,15 @@ What is different:
 3. **Workflow.** Run the saved workflow `fast-build-tests` with
    `args: {ids: [...], branch: "<branch>", repo: "<checkout path>", prebuilt: [...]}`. Per exam:
    research and fact sheet, fact gate, write, options-only gate, source check, blind review with
-   a fix and re-read loop. Then integration agents wire only the exams that passed every gate,
+   a fix and re-read loop, then the evidence gate. Integration agents wire only exams that passed every gate,
    eight at a time with a push after each group (no screenshots: the try card replaces them), a
    step commits the research of every deferred exam, and a Learn step turns new kinds of fault
-   into rules. `prebuilt` lists exams that passed every gate in an earlier run and only need
-   wiring. The checkout must be a worktree under `~/tt-work/` (kept out of Spotlight), never /tmp (a wiped /tmp
+   into rules. `prebuilt` lists exams that passed the earlier reviews in a previous run.
+   They still require the full evidence gate. The checkout must be a worktree under `~/tt-work/` (kept out of Spotlight), never /tmp (a wiped /tmp
    worktree lost a whole run on Oct 31 2026).
 4. **PR.** Only after the workflow has returned (Learn included): one PR per chunk against main, "N new
    tests: A, B, C", with the same table as `/build-tests` step 4, the review findings, what is not
-   modelled, failed ids with reasons. Take the review numbers from the workflow's result, never
+   modelled, verified counts and failed ids with reasons. Take the review numbers from the workflow's result, never
    from memory, and claim no re-check the result does not show. No model names in the PR text.
    Then write the PR number into the run's `tools/queue/reviews.json` entries. New tests wait for
    John, unless he has said to deploy the chunks as they finish. After the merge, remove the
@@ -69,11 +72,11 @@ What is different:
 5. **Sheet and report.** As `/build-tests` steps 5 and 6.
 
 Without the Workflow tool, do the same by hand, in the same order and with the same models: for
-each pick, the research, fact gate, write, options-only (read, confirm, score, fix) and blind
+each pick, the research, fact gate, write, options-only (read, confirm, score, fix), source check, blind and evidence
 prompts from `.claude/workflows/fast-build-tests.js`, then the integration and Learn steps
 yourself. Keep the order: never write questions before the fact gate passes, never run the blind
-review before the options-only gate passes, and never integrate an exam that has not passed
-both (tools/fastbuild/WORKFLOW.md, "Running it by hand").
+review before the options-only gate passes, and never integrate an exam until the full bank
+passes strict evidence verification (tools/fastbuild/WORKFLOW.md, "Running it by hand").
 
 ## Learn from every review (John, 2026-12-04)
 
@@ -88,7 +91,7 @@ fails.
 
 ## Scaffolder by itself
 
-Useful for any v1 exam whose bank and sources are done:
+Use only once the v1 bank has passed all reviews, including evidence verification.
 
 ```bash
 npx tsx tools/fastbuild/scaffold.ts tools/next100/<id>/spec.json --dry-run

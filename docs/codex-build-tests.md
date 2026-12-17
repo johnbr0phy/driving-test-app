@@ -112,9 +112,19 @@ Pass them just their assigned `rev/` directory. Only the coordinator may see the
    flagged ID's disposition in `decisions` and support for retained keys in
    `blind_resolutions`. If the shortest-choice strategy gains more than four marks per
    50, explain the check in `length_review`. Correct weak distractors without padding.
-5. **Verify.** Run the command below. Missing responses, stale content, an unresolved
+5. **Verify the final evidence.** Apply [the evidence protocol](../tools/evidence/README.md)
+   after all edits and before the final private check. Prepare a ledger for the entire
+   rendered bank. The collector reads official documents, records exact passages,
+   editions and locations, and adds reproducible calculations. Generate a fresh packet.
+   A separate reader checks each claim in context, every alternative and the full
+   explanation. Record the verdicts. Repair or replace unsupported items at source,
+   rebuild and repeat the affected reviews. Defer any bank with unresolved evidence.
+   Stage the verified file under `audits/evidence/` with the bank. For retrospective
+   batches use [verify-banks](../.agents/skills/verify-banks/SKILL.md).
+6. **Verify.** Run the command below. Missing responses, stale content, an unresolved
    flag, a requested reread or a failed score block completion. Rebuild and use fresh
-   packets when the bank changes. The tool checks coverage and consistency. Reviewers
+   packets when the bank changes. The final command also reopens the official
+   documents and checks each quote, calculation and independent verdict. Reviewers
    establish factual support from the cited documents.
 
 ```bash
@@ -130,7 +140,8 @@ new shuffled letter and scores the full bank. Reconfirm source coverage and deci
 running the checks on the new folder.
 
 Run the isolated regression tests with `python3 -I tools/codex/test_review_bank.py`.
-The private review runs alongside existing bank validation and does not change shared CI.
+Private packets stay outside the checkout. Shared CI checks published evidence
+for new and changed rows. Include verified counts and any remaining gaps in the PR.
 
 ## Other exam formats
 

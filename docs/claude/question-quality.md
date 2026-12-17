@@ -2,6 +2,19 @@
 
 Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code changes.
 
+### Source evidence before release and retrospective verification
+
+Both fast builds follow the [source verification guide](../../tools/evidence/README.md)
+after the last edit. Each item needs exact primary passages, reproducible calculations
+where applicable and a fresh reader's decision. Checks compares new and changed rows
+to the PR base or to production on main. Previously covered rows cannot silently
+lose their evidence. Untouched older rows remain eligible for a separate backfill.
+A failed check defers publication. The review covers the rendered text, shared
+material, translations and figures. Use `verify-banks` for resumable batches.
+The read-only inventory command is `python3 -I tools/evidence/verify.py audit --out
+<private-report-dir>`. Missing evidence means unverified. Never count it as an
+inaccuracy or an approval. The recurring audit below still detects later problems.
+
 ### Question quality (Nov 2026)
 
 Answer keys are what the product is judged on, so the banks are watched after they ship, in five layers. **No person is in any of these loops** (John, Nov 19 2026: he does not know these subjects and will not review banks, findings, flags or source pages). Every finding, report, flag, changed page, dated exam change and yearly review is settled by an automated run that fixes, double-checks and merges its own change or keeps the question as it is; never add a step that waits for John to judge a question. Shared types and the flag rules are in `lib/questionQuality.ts`.

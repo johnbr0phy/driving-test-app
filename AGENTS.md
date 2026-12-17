@@ -12,7 +12,10 @@ repository. They are the same rules Claude Code follows.
    `.claude/skills/exam-bank/references/wiring.md`. A run that builds several tests also follows
    `.claude/skills/build-tests/SKILL.md`, and `docs/codex-build-tests.md` says how you run one
    (own worktree, ids from John, the fresh-session second review).
-3. **Before you open a PR, run `bash scripts/automerge-checks.sh`.** It is the same list of checks
+3. **New or changed questions:** after the last edit follow
+   [the source evidence guide](tools/evidence/README.md). For backfills use
+   [verify-banks](.agents/skills/verify-banks/SKILL.md). Never approve your own work.
+4. **Before you open a PR, run `bash scripts/automerge-checks.sh`.** It is the same list of checks
    CI runs. Do not lower a threshold or add your bank to a baseline file to make a check pass.
 
 ## Question writing: rules that were broken before

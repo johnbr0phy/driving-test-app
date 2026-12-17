@@ -24,6 +24,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Final question evidence
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python3 -I -m unittest discover -s tools/evidence
+          # Keep an unverified change on main from riding a later green commit to production.
+          base="${PR_BASE:-production}"
+          git fetch --no-tags --depth=1 origin "$base"
+          python3 -I tools/evidence/verify.py changed --base FETCH_HEAD
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22

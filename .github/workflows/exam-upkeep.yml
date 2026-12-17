@@ -141,6 +141,12 @@ jobs:
             exam-bank skill: original questions only, every key checked, the exam's
             validator passing.
 
+            For changed questions including translations, follow steps 1 to 4 in
+            tools/evidence/README.md. Use --ids for affected items and include any
+            prior reviews invalidated by source changes. Write one private packet
+            per bank in /tmp/tiger-evidence/. Leave verdicts to the second reader.
+            If evidence cannot be supplied, leave the change unsettled.
+
             After your changes run python3 -I tools/build_exam_sources.py if you changed a
             sources.md, and for every bank you changed: python3 -I tools/check_banks.py,
             npx tsx scripts/build-training-parts.ts, the exam's validator, and
@@ -185,7 +191,12 @@ jobs:
             You are the second reviewer of an automatic update to Tigertest's exams
             (tasks in ${{ steps.pick.outputs.file }}, summary in
             ${{ steps.pick.outputs.report }}). Nobody else reads it before students see
-            it. Do not edit any repository file; your only output is the verdict file.
+            it. Never edit the questions or sources.
+            For every changed question follow steps 5 and 6 in tools/evidence/README.md.
+            Independently read the packets under /tmp/tiger-evidence/ and primary
+            documents. Write only the packet reviews, record the same --ids into
+            audits/evidence/ and write your verdict file. Object if required evidence
+            is missing or fails. Unchanged legacy items can remain uncovered.
 
             Run git status and git diff to see every change. Check each changed question,
             fact, figure and blueprint against the official source yourself (WebFetch).
@@ -231,6 +242,7 @@ jobs:
           body-path: ${{ steps.pick.outputs.report }}
           add-paths: |
             audits/upkeep/**
+            audits/evidence/**
             data/**
             tools/**
             lib/**

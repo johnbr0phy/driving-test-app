@@ -45,6 +45,58 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nextgenube: {
+    answer:
+      "The new US bar exam has three three-hour sections. Each includes 40 standalone questions, two integrated sets and a performance task. Jurisdictions choose their own passing scores.",
+    rows: [
+      { label: "Exam length", value: "9 hours in three sections" },
+      { label: "Standalone questions", value: "40 per section" },
+      { label: "Integrated sets", value: "2 per section" },
+      { label: "Performance tasks", value: "1 per section" },
+      { label: "Passing score", value: "Set by the admitting jurisdiction" },
+    ],
+    basedOn: "the published February 2027 format and the November 2026 content scope, checked December 2026",
+    source: { name: "Bar examination format and scope", url: "https://www.ncbex.org/" },
+  },
+  comlex2ce: {
+    answer:
+      "The Level 2 cognitive exam has 320 questions. It runs in two four-hour sessions, each with four sections of 40. The current passing score is 400 on a standardized scale.",
+    rows: [
+      { label: "Exam", value: "Level 2 cognitive evaluation" },
+      { label: "Format", value: "320 single-best-answer questions" },
+      { label: "Timing", value: "Two 4-hour sessions" },
+      { label: "Sections", value: "8 sections of 40 questions" },
+      { label: "Passing score", value: "400 on the standardized scale" },
+    ],
+    basedOn: "the February 2025 examination blueprint and the 2026-27 bulletin, checked December 2026",
+    source: { name: "Medical licensing examination bulletin", url: "https://www.nbome.org/" },
+  },
+  caogl: {
+    answer:
+      "The Alberta General Insurance Level 1 exam has 100 multiple-choice questions in two hours. Each correct answer earns one mark. The overall pass mark is 70%.",
+    rows: [
+      { label: "Exam provider", value: "Alberta Insurance Council" },
+      { label: "Questions", value: "100 multiple-choice questions" },
+      { label: "Time", value: "120 minutes" },
+      { label: "Passing mark", value: "70% overall" },
+      { label: "Technical knowledge and risk management", value: "60 questions" },
+    ],
+    basedOn: "the Alberta Insurance Council Level 1 exam summary and curriculum, checked December 2026",
+    source: { name: "General insurance exam preparation", url: "https://www.abcouncil.ab.ca/applying-for-a-license/exam-prerequisites-preparation/general-license-qualification-program-glqp/" },
+  },
+  ukmrcsa: {
+    answer:
+      "Part A has two papers on one day. You have three hours for 180 applied science questions and two hours for 120 questions on surgical principles. You must meet each paper minimum and the overall standard.",
+    rows: [
+      { label: "Papers", value: "Two written papers on the same day" },
+      { label: "Applied Basic Sciences", value: "180 questions in 3 hours" },
+      { label: "Principles of Surgery in General", value: "120 questions in 2 hours" },
+      { label: "Answer format", value: "One best answer from five" },
+      { label: "Marking", value: "No penalty for an incorrect answer" },
+    ],
+    basedOn: "the intercollegiate Part A regulations, candidate guide and test centre instructions, checked December 2026",
+    source: { name: "Royal College of Physicians and Surgeons of Glasgow, Part A and content guide", url: "https://rcpsg.ac.uk/exams/mrcs-part-a" },
+  },
   ftceprof: {
     answer:
       "The Florida FTCE Professional Education Test (083) has about 80 multiple-choice questions in 2 hours and 30 minutes. A scaled score of at least 200 is required to pass.",

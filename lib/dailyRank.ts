@@ -125,6 +125,13 @@ export const TIGER_TIME_CHECK_FROM = 50;
 export const TIGER_TIME_MAX_PER_MINUTE = 6;
 /** This many correct with not one wrong is not believable either. */
 export const TIGER_TIME_PERFECT_FROM = 200;
+/**
+ * The check only passes over a day that is also way ahead of the field: at
+ * least this many times the best day that does not look scripted (John,
+ * Dec 17 2026: "should only fire up if a user is way way ahead"; 198 vs 181
+ * is fine). A close lead wins even at a fast pace.
+ */
+export const TIGER_TIME_LEAD_FACTOR = 2;
 
 /**
  * Why a day looks scripted, or null. "fast": more than 6 correct a minute
@@ -145,8 +152,23 @@ export function suspiciousDay(c: TigerCandidate): { reason: "fast" | "perfect"; 
 }
 
 /**
- * The winner after the cheat check: suspicious days are passed over (and
- * returned in `flagged` so John hears about them) and the next account wins.
+ * Whether `c` is way ahead of the field: TIGER_TIME_LEAD_FACTOR times the
+ * best other day that does not look scripted (guests count, since they show
+ * what a person reached). Nobody else on the board counts as way ahead.
+ */
+export function wayAhead(c: TigerCandidate, candidates: TigerCandidate[]): boolean {
+  let best = 0;
+  for (const o of candidates) {
+    if (o === c || suspiciousDay(o)) continue;
+    if (o.correct > best) best = o.correct;
+  }
+  return c.correct >= TIGER_TIME_LEAD_FACTOR * best;
+}
+
+/**
+ * The winner after the cheat check: a suspicious day that is also way ahead
+ * of the field is passed over (and returned in `flagged` so John hears about
+ * it) and the next account wins. A suspicious day with a close lead stands.
  */
 export function pickCheckedWinner(
   candidates: TigerCandidate[],
@@ -156,8 +178,9 @@ export function pickCheckedWinner(
   const clean = candidates.filter((c) => {
     if (!c.uid) return true;
     const s = suspiciousDay(c);
-    if (s) flagged.push({ ...c, ...s });
-    return !s;
+    if (!s || !wayAhead(c, candidates)) return true;
+    flagged.push({ ...c, ...s });
+    return false;
   });
   const winner = pickTigerTimeWinner(clean, excluded);
   // Only flags that changed the result (they would have won or out-scored the winner) matter.

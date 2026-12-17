@@ -244,6 +244,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    phceStr: "Structural Analysis and Design",
+    phceApp: "Mathematics, Surveying and Construction",
+    phceHyd: "Hydraulics and Geotechnical Principles",
+    phceMix: "Mixed Engineering Problems",
     nceesfsFld: "Field Surveys",
     nceesfsMap: "Mapping and Spatial Data",
     nceesfsBnd: "Property and Boundary Evidence",

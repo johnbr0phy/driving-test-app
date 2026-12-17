@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  phce: {
+    answer:
+      "The Philippine Civil Engineers Licensure Examination covers three subjects over two days. Structures and applied mathematics each carry 35% of the result. Hydraulics and geotechnical engineering carry 30%.",
+    rows: [
+      { label: "Schedule", value: "Three papers over two days" },
+      { label: "Structural analysis and design", value: "6 hours, 35%" },
+      { label: "Applied mathematics, surveying, transport and construction", value: "5 hours, 35%" },
+      { label: "Hydraulics and geotechnical engineering", value: "4 hours, 30%" },
+      { label: "Practice format", value: "Four mixed tests with 50 questions each" },
+    ],
+    basedOn: "the 2022 board tables and the September 2026 examination program, checked in December 2026",
+    source: { name: "PRC Civil Engineering board", url: "https://www.prc.gov.ph/Pages/PRBv4/CivilEngineering.htm" },
+  },
   nceesfs: {
     answer:
       "The Fundamentals of Surveying exam has 110 questions. You have 5 hours and 20 minutes to answer them during a six-hour appointment. The official result is pass or fail.",

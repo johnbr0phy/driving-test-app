@@ -1,0 +1,426 @@
+{
+  "bank": "data/medication-aide-questions.json",
+  "sources": "tools/next100/mace/sources.md",
+  "items": {
+    "MACE-ROL-001": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 1, Preamble, Overview",
+          "claim": "Licensed nurses delegate selected tasks and remain accountable for delegation and supervision.",
+          "quote": "Licensed nurses may delegate selected tasks of medication administration to MA-Cs, and therefore licensed nurses are accountable for the delegation and supervision of MA-Cs."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 1, Preamble, Overview",
+          "claim": "Jurisdictions can adapt the model curriculum.",
+          "quote": "This comprehensive document can be adopted in full, or it can be adapted to meet the individual needs of jurisdictions."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 2, Preamble",
+          "claim": "Licensed nurse supervision applies in settings defined by law.",
+          "quote": "in settings as determined by state and federal laws, under the supervision of a licensed nurse."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8278577b6f5cac7ffcd07554822dc79a70e3d51b90410add8ec36e4487062579",
+        "reviewer": "mac-practice-reader",
+        "reason": "The preamble on pp. 1-2 places supervision and accountability for delegated medication tasks with the licensed nurse (A). Neither a physician nor a consultant pharmacist fills that supervisory role in the model, and senior aide status confers no nursing license. Jurisdictions may adapt the model within applicable state and federal law.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-003": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 9, Ethical and Legal, Role of MA-C, C.1",
+          "claim": "An aide must not administer when a dose conversion or calculation is required.",
+          "quote": "MA-C shall not perform a task involving the administration of medication if: 1. The medication administration requires an assessment of the client’s need for medication, a calculation of the dosage of the medication or the conversion of the dosage;"
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 1, Preamble, Overview",
+          "claim": "Drug dosage conversion is part of the licensed nurse's role.",
+          "quote": "performing the conversions or calculations of drug dosages whenever necessary."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 8, Location of Resources and References, A",
+          "claim": "The nurse is a resource for clarification of medication questions.",
+          "quote": "Location of Resources and References A. Nurse"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dae1c595a319c75193ea07e4ff4dfa0f0089f0d06de03382b62b880b25cfb0c5",
+        "reviewer": "mac-practice-reader",
+        "reason": "Reconciling grains with milligrams requires a dose conversion. Pages 1 and 9 reserve that work for the nurse, a resource for clarification on p. 8, so C comes before administration. The label alone cannot establish the ordered dose, one tablet would be a guess, and a chart would still leave the aide performing the conversion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-006": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 9, Ethical and Legal, Role of MA-C, C",
+          "claim": "The following conditions prohibit the aide from administering medication.",
+          "quote": "MA-C shall not perform a task involving the administration of medication if:"
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 9, Ethical and Legal, Role of MA-C, C.3",
+          "claim": "Unstable clients or those with changing needs are excluded.",
+          "quote": "The client is not stable or has changing needs."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 1, Preamble, Overview",
+          "claim": "The licensed nurse has responsibility for medication administration.",
+          "quote": "Under the state and territory nurse practice acts, medication administration is the responsibility of licensed registered nurses (RNs) and licensed practical and vocational nurses (LPN/VNs)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4863fb12050397062fdba63a0f5715c1abbd595bc94df18e16beee6c26cbf20b",
+        "reviewer": "mac-practice-reader",
+        "reason": "The continuing change in condition indicates instability. Page 9, C.3 bars the aide from administering in these circumstances and p. 1 places responsibility with the nurse (B). Extra checks, a signature and a single pulse reading each leave that restriction in force.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-007": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 9, Ethical and Legal, Role of MA-C, C",
+          "claim": "The following conditions prohibit the aide from administering medication.",
+          "quote": "MA-C shall not perform a task involving the administration of medication if:"
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 9, Ethical and Legal, Role of MA-C, C.2",
+          "claim": "The supervising nurse must be available to monitor progress and medication effect.",
+          "quote": "The supervising nurse is unavailable to monitor the progress of the client and the effect on the client of the medication;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efa5e8396f388e0c0251ff38a69133a2109408ba1cf6ddc945ec59aff49ef3f5",
+        "reviewer": "mac-practice-reader",
+        "reason": "The decisive fact is that no nurse can monitor progress and medication effects. Page 9, C.2 requires the aide to wait for that monitoring to be available (C). Scheduled oral drugs have no exemption, a later call cannot supply monitoring at the time, and a CNA cannot substitute for the supervising nurse.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-008": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, C",
+          "claim": "Assistive personnel may not pass on a delegated task.",
+          "quote": "A task delegated to assistive personnel cannot be redelegated"
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 1, Preamble, Overview",
+          "claim": "Licensed nurses delegate selected tasks and remain accountable for delegation and supervision.",
+          "quote": "Licensed nurses may delegate selected tasks of medication administration to MA-Cs, and therefore licensed nurses are accountable for the delegation and supervision of MA-Cs."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 7, Role of the Delegating/Supervising Nurse, E",
+          "claim": "The aide and nurse resolve delegation issues through communication.",
+          "quote": "Both nurse and MA-C need the appropriate interpersonal and communication skills and organizational support to successfully resolve delegation issues."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b73e1f0a29f1bbc368db7a1f949eaa3563f20e2e21f80a9fd377ed7e131fb60f",
+        "reviewer": "mac-practice-reader",
+        "reason": "Page 10, C prohibits assistive personnel from passing on a delegated task (D). Neither CNA certification nor the oral route creates an exception, and telling the nurse afterward cannot authorize the transfer. Pages 1 and 7 support raising the workload issue with the nurse who controls delegation and supervision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-009": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, B",
+          "claim": "Delegation for one client does not transfer to another client or situation.",
+          "quote": "Delegation is client specific. Having done a task for one client does not automatically mean assistive personnel can do the task for all clients. In addition, delegation is also situation specific"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0020f9c4a9f5dd090f689b2926e5c6f1bba1bc817c519b066e20539190e8077f",
+        "reviewer": "mac-practice-reader",
+        "reason": "Page 10, B makes delegation specific to the client and situation (A). Prior eye drop assignments therefore give no blanket authority over every resident and do not transfer with the identical task. The model grants no year of automatic authorization across changing circumstances.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-010": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, A",
+          "claim": "Aides must decline assignments beyond their knowledge and skills.",
+          "quote": "The MA-C has the responsibility not to accept a delegation that she/he knows is beyond her/his knowledge and skills."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, D",
+          "claim": "Aides are expected to speak up and request training.",
+          "quote": "The MA-C is expected to speak up and ask for training"
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, D, main column",
+          "claim": "An aide may ask for help or request that the task not be delegated to them.",
+          "quote": "assistance in performing the delegation, or request not to be"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75da4ac925c2c262f6fae24f2eff01773292f5e9c106990180b8bca51d15177e",
+        "reviewer": "mac-practice-reader",
+        "reason": "Page 10, A and D direct the aide to raise skill limits and seek training or help before accepting unfamiliar work (B). Watching a video alone or having the resident demonstrate does not resolve the training gap with the delegating nurse. A careful first attempt would still expose the resident to untrained use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-013": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 7, Role of the Delegating/Supervising Nurse, A",
+          "claim": "The supervising nurse sets the level of oversight and availability.",
+          "quote": "The nurse must determine the level of supervision, monitoring and accessibility she or he must provide for nursing assistive personnel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a2be4f7833195c168af364cf22e40a5fd813036a367b2d081e0771103aeb512d",
+        "reviewer": "mac-practice-reader",
+        "reason": "Page 7, A assigns the supervising nurse (A) the decision on monitoring, supervision and accessibility. The model gives neither the facility administrator nor the board this individual decision, and the aide's comfort cannot determine the nurse's availability.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-014": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 7, Role of the Delegating/Supervising Nurse, D",
+          "claim": "Nursing administration validates employee qualifications, typically through HR.",
+          "quote": "Nursing administration (typically through human resources/ personnel) has the responsibility for validating credentials and qualifications of employees."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 7, Role of the Delegating/Supervising Nurse, C",
+          "claim": "The delegating nurse relies on those credentials, particularly at the first assignment.",
+          "quote": "nurses need to be able to rely on nursing assistive personnel’s credentials and job descriptions, especially for a first time assignment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a96f396a043e8a3b6ac9dc0763ecdc33f87c209bdef28704cacf9be03da32171",
+        "reviewer": "mac-practice-reader",
+        "reason": "Page 7, D assigns employee credential and qualification checks to nursing administration (B), typically through human resources. Under C the delegating nurse relies on those checks, especially on first assignment. The aide cannot self-validate and the consultant pharmacist has no assigned credentialing role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-015": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, D",
+          "claim": "Aides are expected to speak up and request training.",
+          "quote": "The MA-C is expected to speak up and ask for training"
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, D, main column",
+          "claim": "An aide may ask for help or request that the task not be delegated to them.",
+          "quote": "assistance in performing the delegation, or request not to be"
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 7, Role of the Delegating/Supervising Nurse, E",
+          "claim": "The aide and nurse resolve delegation issues through communication.",
+          "quote": "Both nurse and MA-C need the appropriate interpersonal and communication skills and organizational support to successfully resolve delegation issues."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 10, Ethical and Legal, Accepting delegation tasks, B",
+          "claim": "Permission to perform a task can depend on today's circumstances.",
+          "quote": "delegation is also situation specific; doing a task for one client in one situation does not mean the nursing assistive personnel may perform that task for this client in all situations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e9d72f0d556237faf4c7694aa29eb0c97b93e4fa5a4bb704a6cb404f9f1e6e8",
+        "reviewer": "mac-practice-reader",
+        "reason": "Pages 7 and 10 require communication about the particular situation so the aide can seek help or decline the task (C). Charting after acting and telling the nurse after acting both leave the safety concern unresolved during care. Silently deferring it leaves the assigned care undone and the nurse uninformed until later.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    },
+    "MACE-ROL-018": {
+      "author": "mace-evidence-collector",
+      "citations": [
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 9, Ethical and Legal, Role of MA-C, A.1-2",
+          "claim": "Administration requires an assignment under a licensed nurse's supervision and lawful delegation.",
+          "quote": "MA-C’s assignment is to administer medications under the supervision of a licensed nurse in accordance with provisions of this act and rules; and 2. The delegation is not prohibited by any provision of this act and rules."
+        },
+        {
+          "url": "https://www.ncsbn.org/public-files/07_Final_MAC.pdf",
+          "edition": "NCSBN Medication Assistant-Certified Model Curriculum, adopted August 9, 2007",
+          "locator": "p. 1, Preamble, Overview",
+          "claim": "Licensed nurses delegate selected tasks and remain accountable for delegation and supervision.",
+          "quote": "Licensed nurses may delegate selected tasks of medication administration to MA-Cs, and therefore licensed nurses are accountable for the delegation and supervision of MA-Cs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e446f63c4e711ca287c901b285ac617773f360fcc611964be905e775c27a9a9",
+        "reviewer": "mac-practice-reader",
+        "reason": "Pages 1 and 9, A.1-2 require a lawful assignment under licensed nurse supervision (B). Pharmacy filling, a resident request and preparation by a second aide are each absent from the model's prerequisites for delegation. The nurse's assignment remains subject to the rules limiting what may be delegated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncsbn.org/public-files/07_Final_MAC.pdf": "3bc269c2a3f7decc826ce8043bad736223785e25650f7ca015ea682d76b11bbc"
+      }
+    }
+  }
+}

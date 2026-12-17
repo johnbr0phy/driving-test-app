@@ -28,7 +28,7 @@ class EvidenceTests(unittest.TestCase):
         self.bank = self.root / BANK
         self.log = v.ledger(self.root, BANK)
         self.packet = self.out / "reader.json"
-        self.download = self.enterContext(patch("passages._download", return_value=QUOTE))
+        self.download = self.enterContext(patch("passages._download", return_value=(QUOTE.encode(), "text/plain", None)))
         self.rows = {i: dict(questionId=i, question="How old?", optionA="18", optionB="20",
                              optionC="22", optionD="26", correctAnswer="A", correctIndex=0,
                              explanation="The minimum age is 18.") for i in ["one", "two"]}
@@ -78,9 +78,9 @@ class EvidenceTests(unittest.TestCase):
         report = v.read(self.out / "out/summary.json")
         self.assertEqual(report["counts"], dict(verified=1, blocked=1))
         self.assertEqual(report["scope"], "all")
-        self.download.return_value = QUOTE + " Except in winter."
+        self.download.return_value = ((QUOTE + " Except in winter.").encode(), "text/plain", None)
         self.assertIn("stale", self.status()["one"])
-        self.download.return_value = "This passage has been removed."
+        self.download.return_value = (b"This passage has been removed.", "text/plain", None)
         self.assertIn("absent", self.status()["one"])
         self.download.side_effect = TimeoutError()
         self.assertIn("cannot verify", self.status()["one"])

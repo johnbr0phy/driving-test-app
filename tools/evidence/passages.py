@@ -52,7 +52,7 @@ class _HTML(HTMLParser):
 
 
 def _extract(body, kind, charset):
-    if kind == "application/pdf" or body.startswith(b"%PDF-"):
+    if kind == "application/pdf":
         try:
             body = subprocess.run(
                 ["pdftotext", "-q", "-enc", "UTF-8", "-", "-"], input=body,
@@ -162,8 +162,8 @@ def _download(url):
                         raise ValueError("source exceeds size or time limit")
                 if expected is not None and len(body) != expected:
                     raise ValueError("incomplete source body")
-                return _extract(body, response.headers.get_content_type(),
-                                response.headers.get_content_charset())
+                kind = "application/pdf" if body.startswith(b"%PDF-") else response.headers.get_content_type()
+                return body, kind, response.headers.get_content_charset()
         finally:
             conn.close()
     raise ValueError("too many source redirects")
@@ -181,10 +181,15 @@ class Sources:
             raise ValueError(self.failures[url])
         if url not in self.docs:
             try:
-                text = normalize(_download(url))
+                body, kind, charset = _download(url)
+                text = normalize(_extract(body, kind, charset))
                 if not text:
                     raise ValueError("empty source text")
-                self.docs[url] = text, hashlib.sha256(text.encode()).hexdigest()
+                # Different Poppler releases can order the same page differently.
+                # Bind the review to every byte of the PDF, including diagrams.
+                # Each quote must still occur in the current extraction.
+                fingerprint = hashlib.sha256(body if kind == "application/pdf" else text.encode()).hexdigest()
+                self.docs[url] = text, fingerprint
             except (OSError, http.client.HTTPException, ValueError, LookupError, AssertionError) as error:
                 self.failures[url] = f"cannot verify source ({error})"
                 raise ValueError(self.failures[url]) from error

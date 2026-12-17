@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nceesfs: {
+    answer:
+      "The Fundamentals of Surveying exam has 110 questions. You have 5 hours and 20 minutes to answer them during a six-hour appointment. The official result is pass or fail.",
+    rows: [
+      { label: "Questions", value: "110" },
+      { label: "Answering time", value: "5 hours and 20 minutes" },
+      { label: "Appointment", value: "6 hours including a break and introductory steps" },
+      { label: "Units", value: "US customary and SI" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the current surveying exam specification and candidate guidance, checked December 2026. The state board link covers the California certification process",
+    source: { name: "California board guidance for surveyor applicants", url: "https://www.bpelsg.ca.gov/applicants/eit_lsitapp.shtml" },
+  },
   nlwftpesz: {
     answer:
       "The Dutch PE exam for commercial insurance advisers has 23 questions in 60 minutes. The pass mark is 68% of 31 weighted points.",

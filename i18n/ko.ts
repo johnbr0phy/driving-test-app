@@ -244,6 +244,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nceesfsFld: "Field Surveys",
+    nceesfsMap: "Mapping and Spatial Data",
+    nceesfsBnd: "Property and Boundary Evidence",
+    nceesfsGeo: "Survey Principles and Geodesy",
+    nceesfsCal: "Survey Calculations",
+    nceesfsBus: "Practice Management",
+    nceesfsMat: "Mathematics and Data Quality",
     nlwftpeszBak: "Core knowledge",
     nlwftpeszPak: "Personal insurance",
     nlwftpeszZak: "Commercial insurance",

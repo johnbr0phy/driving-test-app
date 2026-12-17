@@ -27,8 +27,11 @@ flowchart TD
   OO -- pass --> SC[Source check: key, stem, options, explanation] --> BR{Blind review}
   BR -- disagreements --> BF[Settle against sources] --> RR{Re-read changed items}
   RR -- not clean --> BF
-  RR -- clean --> I[Integrate: scaffold, checks, commit, eight at a time]
-  BR -- pass --> I
+  RR -- clean --> E{Final evidence verified?}
+  BR -- pass --> E
+  PB[Prebuilt] --> E
+  E -- yes --> I[Integrate: scaffold, checks, commit, eight at a time]
+  E -- no --> X
   OO -- 3 rounds failed --> X[Defer: commit research]
   FG -- segment short after 2 rounds --> X
   BR -- under floor, or 3 fix rounds --> X
@@ -50,6 +53,7 @@ every gate reach Integrate.
 | 5 | Options-only gate | reader, confirmer, scorer (Sonnet); fixer (Fable) | fixes only | `options_only.py score` PASS |
 | 5b | Source check | two readers, half the bank each (Fable); fixer (Fable) | fixes only | every finding settled against the sources |
 | 6 | Blind review | blind reader (Fable); fixer (Fable) | fixes only | disagreements settled, the last re-read of changed items clean, agreement at or above the floor |
+| 6b | Evidence | collector, independent reader, verifier | evidence file per bank | strict verification passes on every final item |
 | 7 | Integrate | one agent per eight exams (Fable) | wiring, commits, deferred research | `automerge-checks.sh` PASS, pushed after each group |
 | 8 | Learn | one agent (Fable) | `BUILDER.md`, this file | rules committed, run logged |
 
@@ -139,6 +143,26 @@ the results:
 
 If agreement on the first full read is under the floor, the exam is deferred.
 
+### 6b. Final evidence
+
+Use [the verification guide](../evidence/README.md) on the **finished bank**, including
+every `prebuilt` bank. Use the spec's `bankFile` and the same exam's `sources.md`.
+
+1. The collector runs `prepare`, records exact quotations, editions, locations and calculations
+   for each item, then runs `packet` for the full bank in a fresh private directory.
+2. A fresh independent reader checks the cited documents in context. For every question,
+   check the conditions in the stem, why the key follows, why each alternative fails and
+   every claim in the explanation. Recompute the numbers. Edit only the packet's review fields.
+3. The verifier runs `record`, then `verify` on the complete bank. Include coverage in the
+   report. Commit the verified file under `audits/evidence/` with the bank. Keep packets private.
+
+A reader objection allows one replacement attempt using spare approved facts. The
+rebuilt bank needs fresh options-only and blind reviews and a new evidence packet.
+A missing reviewer, unreadable source, remaining dispute or failed command defers the exam.
+On retry, replace unsupported items in the source files, rebuild and repeat the affected
+checks including options-only, blind review and the final evidence gate. Never patch an
+answer during integration. A source change also requires new verification.
+
 ### 7. Integrate
 Exams are wired eight at a time. One agent scaffolds each passed exam in its group, records its
 review, and commits it alone. It rebuilds the generated files, runs
@@ -172,6 +196,7 @@ It adds one line to the run log at the end of this file.
 | Confirmed surface cues | at most 3% of items | (same rounds) | `tools/options_only.py` |
 | Source check | every finding settled against the sources | 1 fix, then an options-only re-read of changed items | the Source check step |
 | Blind agreement | at or above 0.90 on the first full read, every disagreement settled against sources | fix and re-read changed items until clean, at most 3 | `GATE.blindFloor`, `GATE.blindFixRounds` |
+| Final evidence | every final item passes live verification | defer on any gap | `tools/evidence/verify.py` |
 | Site checks | `automerge-checks.sh` PASS | integration fixes | `scripts/automerge-checks.sh` |
 
 The reviewer models set the scale. The 82% ceiling was calibrated on Sonnet options-only
@@ -226,7 +251,7 @@ with the same models. Three rules hold:
 
 1. Never write questions before the fact gate passes.
 2. Never run the blind review before the options-only gate passes.
-3. Never integrate an exam that has not passed both.
+3. Run step 6b after the last edit and before integration, even for prebuilt banks.
 
 Make each review file fresh (`make` again) after any change to the bank. A score from an old
 file is not a pass.

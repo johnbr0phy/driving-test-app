@@ -1,0 +1,175 @@
+import io
+import subprocess
+import tempfile
+import unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+from unittest.mock import patch
+
+import verify as v
+from changes import gate
+
+URL = "https://example.org/handbook"
+QUOTE = "The minimum age is eighteen on the date of application."
+BANK = "data/example-questions.json"
+SOURCES = "tools/next100/example/sources.md"
+
+
+class EvidenceTests(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(redirect_stdout(io.StringIO()))
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.out = Path(temp.name)
+        self.root = self.out / "repo"
+        self.src = self.root / SOURCES
+        self.src.parent.mkdir(parents=True)
+        self.src.write_text(URL + " fetched 2026-12-01\n")
+        self.bank = self.root / BANK
+        self.log = v.ledger(self.root, BANK)
+        self.packet = self.out / "reader.json"
+        self.download = self.enterContext(patch("passages._download", return_value=QUOTE))
+        self.rows = {i: dict(questionId=i, question="How old?", optionA="18", optionB="20",
+                             optionC="22", optionD="26", correctAnswer="A", correctIndex=0,
+                             explanation="The minimum age is 18.") for i in ["one", "two"]}
+        v.write(self.bank, list(self.rows.values()))
+        self.git("init", "-q")
+        self.commit()
+        v.prepare(self.root, BANK, self.rows, "writer", SOURCES)
+        book = v.read(self.log)
+        for entry in book["items"].values():
+            entry["citations"].append(dict(claim="Age at filing", quote=QUOTE, url=URL,
+                                           edition="2026", locator="Section 7"))
+        v.write(self.log, book)
+
+    def git(self, *args):
+        subprocess.run(["git", *args], cwd=self.root, check=True)
+
+    def commit(self):
+        self.git("add", ".")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "base")
+
+    def reviews(self, rows):
+        v.make_packet(self.root, BANK, rows, self.packet)
+        packet = v.read(self.packet)
+        for p in packet.values():
+            p["review"].update(reviewer="reader", reason="Section 7 expressly fixes this age.",
+                               math="checked" if p["evidence"]["calculations"] else "none", **dict.fromkeys(v.CRITERIA, True))
+        v.write(self.packet, packet)
+        return packet
+
+    def complete(self):
+        self.reviews(self.rows)
+        v.record(self.root, BANK, self.rows, self.packet)
+
+    def status(self):
+        return v.check(self.root, BANK, self.rows)
+
+    def test_live_recheck_and_partial_resume(self):
+        part = {"one": self.rows["one"]}
+        self.reviews(part)
+        v.record(self.root, BANK, part, self.packet)
+        self.assertEqual(self.status()["one"], "verified")
+        self.assertIn("blocked", self.status()["two"])
+        batch = v.next_batch(self.root, [BANK], 10)
+        self.assertEqual(list(batch["items"]), ["two"])
+        self.assertFalse(v.next_batch(self.root, [BANK], 10, batch["through"])["items"])
+        self.assertFalse(v.audit(self.root, [BANK], self.out / "out"))
+        report = v.read(self.out / "out/summary.json")
+        self.assertEqual(report["counts"], dict(verified=1, blocked=1))
+        self.assertEqual(report["scope"], "all")
+        self.download.return_value = QUOTE + " Except in winter."
+        self.assertIn("stale", self.status()["one"])
+        self.download.return_value = "This passage has been removed."
+        self.assertIn("absent", self.status()["one"])
+        self.download.side_effect = TimeoutError()
+        self.assertIn("cannot verify", self.status()["one"])
+
+    def test_no_implicit_pass_for_review_errors(self):
+        response = self.reviews(self.rows)
+        for field, value in (("reviewer", " Writer "), ("alternatives", False), ("question", 1),
+                             ("explanation", None), ("math", "checked"), ("reason", ""),
+                             ("revision", "old"), ("official", False)):
+            updated = v.read(self.packet)
+            updated["two"]["review"][field] = value
+            v.write(self.packet, updated)
+            with self.assertRaises(ValueError):
+                v.record(self.root, BANK, self.rows, self.packet)
+            self.assertNotIn("review", v.read(self.log)["items"]["one"])
+            v.write(self.packet, response)
+        response.pop("two")
+        v.write(self.packet, response)
+        with self.assertRaisesRegex(ValueError, "IDs"):
+            v.record(self.root, BANK, self.rows, self.packet)
+
+    def test_item_and_source_inputs_are_bound(self):
+        self.complete()
+        self.assertEqual(self.status(), {"one": "verified", "two": "verified"})
+        for field in ("correctAnswer", "optionC", "question", "explanation", "_stimulus"):
+            changed = {**self.rows["one"], field: "edited"}
+            result = v.check(self.root, BANK, {"one": changed}, full=False)
+            self.assertIn("stale", result["one"])
+        self.src.write_text(URL + " changed edition")
+        self.assertIn("stale", self.status()["one"])
+        self.src.write_text(URL + "-unrelated")
+        self.assertIn("missing from", self.status()["one"])
+
+    def test_fact_sheet_and_tag_changes(self):
+        v.write(self.src.with_name("spec.json"), dict(bankFile=BANK))
+        self.src.with_name("facts.py").write_text("FACTS = []")
+        with self.assertRaisesRegex(ValueError, "keysources"):
+            self.status()
+        v.write(self.src.with_name("keysources.json"), dict(one="F001 section 7", two="F002 section 8"))
+        self.complete()
+        self.src.with_name("facts.py").write_text("# revised")
+        self.assertIn("stale", self.status()["one"])
+        v.write(self.src.with_name("keysources.json"), dict(one="bad"))
+        self.assertIn("mapping", self.status()["one"])
+
+    def test_math_and_prep_sources(self):
+        self.rows["one"]["explanation"] = "9 + 9 = 18."
+        self.rows["two"]["numeric"] = dict(answers=["18"])
+        self.assertIn("equation", self.status()["one"])
+        self.assertIn("answer calculation", self.status()["two"])
+        book = v.read(self.log)
+        for entry in book["items"].values():
+            entry["calculations"] = [dict(expression="9+9", result="18", unit="", target=t)
+                                     for t in ("answer", "explanation")]
+        v.write(self.log, book)
+        self.complete()
+        self.assertEqual(self.status()["one"], "verified")
+        self.src.write_text("https://quizlet.com/example")
+        self.log.write_text(self.log.read_text().replace(URL, "https://quizlet.com/example"))
+        self.assertIn("unacceptable", self.status()["one"])
+
+    def test_change_gate_incremental_and_no_evidence_deletion(self):
+        self.assertTrue(gate(self.root, "HEAD"))  # untracked drafts are not committed
+        self.git("add", "audits")
+        self.assertFalse(gate(self.root, "HEAD"))
+        self.complete()
+        self.assertTrue(gate(self.root, "HEAD"))
+        self.commit()
+        self.src.write_text(URL + " amended")
+        self.assertFalse(gate(self.root, "HEAD"))
+        self.log.unlink()
+        self.assertFalse(gate(self.root, "HEAD"))
+
+    def test_new_or_modified_unverified_row_blocks_legacy_bank(self):
+        self.log.unlink()
+        v.write(self.bank, [self.rows["one"], dict(self.rows["two"], explanation="Changed.")])
+        self.assertFalse(gate(self.root, "HEAD"))
+        v.write(self.bank, list(self.rows.values()))
+        v.write(self.root / "data/new.json", [self.rows["one"]])
+        self.git("add", "data")
+        self.assertFalse(gate(self.root, "HEAD"))
+
+    def test_unreadable_files_and_unsafe_report_directory(self):
+        with self.assertRaises(ValueError):
+            v.audit(self.root, [BANK], self.root / "data")
+        self.bank.write_text("[]")
+        folder = self.out / "out"
+        self.assertFalse(v.audit(self.root, [BANK], folder))
+        self.assertEqual(v.read(folder / "summary.json")["unreadable"], [BANK])
+        self.log.write_text('{"items": {}, "items": {}}')
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            self.status()

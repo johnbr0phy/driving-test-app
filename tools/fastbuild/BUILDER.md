@@ -26,6 +26,9 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
 - `sources.md`: a line that every question is original; sections for outline, format, law or
   standards; each source as title, full https URL, "fetched YYYY-MM-DD", what it gave; what could
   not be confirmed; what was left out.
+- For the [evidence gate](../evidence/README.md), cite the final public HTTPS document,
+  its edition and the precise page or section for each fact. Use passages whose text can
+  be retrieved and matched. If a fact cannot be supported, replace it before writing.
 - **If no official outline, handbook or primary law can be fetched, stop and return
   `failed: <why>`.**
 - **A test with no right answers is not built** (Dec 6 2026, postal474): a personality,
@@ -176,7 +179,7 @@ guarantee a pass, never state a fee or figure not from the owner.
 Q = [
     ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Why the key is right. Why the tempting wrong one is wrong.", "F012 HSE L74 para 81"),
 ]
-CHECKS = [(24 / 6, 4)]  # optional: recompute every calculated key
+CHECKS = [(24 / 6, 4)]  # optional early check, before final evidence verification
 ```
 The fifth field is the source tag: the fact id first, then the sources.md section, document and
 paragraph the key rests on. Every key is one approved fact. The wrong options come from the same sheet where possible: the neighbouring
@@ -329,6 +332,9 @@ WARN lines are noisy on one category: fix if cheap. When all categories are writ
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts
 ```
 Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors.
+After the final blind read, a separate collector records passages and calculations for the
+finished bank. The independent evidence reader must be able to reproduce each calculation
+in the answer and explanation, including units and rounding. Keep all inputs available.
 
 Every rewrite is a new item. On Dec 13 2026 the attheorie and cacsc2 retries fixed cues and
 blind-review findings, and the rewrites brought new cues three rounds running. So after any fix,

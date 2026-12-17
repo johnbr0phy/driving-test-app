@@ -26,7 +26,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { execSync } from "node:child_process";
+import { execFileSync, execSync } from "node:child_process";
 import { examIdBaseFor, rangesFromIdBases } from "../../lib/idBlocks";
 
 // ---------- spec ----------
@@ -796,6 +796,10 @@ function docsNote(idBase: number): string {
 
 // ---------- run ----------
 validate();
+if (!DRY) {
+  // Check the exact rendered bank again before making the first wiring change.
+  execFileSync("python3", ["-I", "tools/evidence/verify.py", "verify", spec.bankFile], { stdio: "inherit" });
+}
 let idBase: number;
 if (spec.idBase === "auto") {
   // A block from a hash of the exam id (lib/idBlocks.ts), so a parallel build on another

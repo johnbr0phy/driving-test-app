@@ -9,6 +9,9 @@ npm run lint
 npm test
 # Needs gh with read access to pull requests; exits early when the branch adds no ID block or bank.
 npx tsx scripts/check-open-pr-ids.ts
+# The preceding step fetches the base, including on shallow bot checkouts.
+python3 -I -m unittest discover -s tools/evidence
+python3 -I tools/evidence/verify.py changed --base "origin/${GITHUB_BASE_REF:-main}"
 npx tsx scripts/build-training-parts.ts --check
 python3 -I tools/build_state_exam_facts.py --check
 python3 -I scripts/review-question-banks.py

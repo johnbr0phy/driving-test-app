@@ -24914,7 +24914,7 @@ const praxis5403: ExamConfig = {
     praxis5403Pro: 13,
   },
   trainingSets: [
-    { setNumber: 1, id: 4817401, name: "Assessment and Consultation", categories: ["praxis5403Asc"], size: 64, weightLabel: "16 of 50 test questions" },
+    { setNumber: 1, id: 4817401, name: "Assessment and Consultation", categories: ["praxis5403Asc"], size: 64, weightLabel: "16 of 50 test questions", partNames: ["Screening and Team Decisions", "Assessment and Student Access"] },
     { setNumber: 2, id: 4817402, name: "Instruction and Student Support", categories: ["praxis5403Ins"], size: 44, weightLabel: "11 of 50 test questions" },
     { setNumber: 3, id: 4817403, name: "School Systems and Families", categories: ["praxis5403Sys"], size: 40, weightLabel: "10 of 50 test questions" },
     { setNumber: 4, id: 4817404, name: "Equity, Evidence and Professional Duties", categories: ["praxis5403Pro"], size: 52, weightLabel: "13 of 50 test questions" },
@@ -25102,8 +25102,8 @@ const phce: ExamConfig = {
     phceMix: 2,
   },
   trainingSets: [
-    { setNumber: 1, id: 3138101, name: "Structural Analysis and Design", categories: ["phceStr"], size: 72, weightLabel: "18 of 50 test questions" },
-    { setNumber: 2, id: 3138102, name: "Applied Mathematics, Surveying and Construction", categories: ["phceApp"], size: 72, weightLabel: "18 of 50 test questions" },
+    { setNumber: 1, id: 3138101, name: "Structural Analysis and Design", categories: ["phceStr"], size: 72, weightLabel: "18 of 50 test questions", partNames: ["Beam Loads and Member Design", "Structural Forces and Connections"] },
+    { setNumber: 2, id: 3138102, name: "Applied Mathematics, Surveying and Construction", categories: ["phceApp"], size: 72, weightLabel: "18 of 50 test questions", partNames: ["Surveying, Roads and Project Costs", "Site Geometry and Construction"] },
     { setNumber: 3, id: 3138103, name: "Hydraulics and Soil Mechanics", categories: ["phceHyd"], size: 48, weightLabel: "12 of 50 test questions" },
     { setNumber: 4, id: 3138104, name: "Eight Mixed Engineering Problems", categories: ["phceMix"], size: 8, weightLabel: "2 of 50 test questions" },
   ],

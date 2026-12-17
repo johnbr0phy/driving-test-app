@@ -209,11 +209,11 @@
       "author": "salon-safety-editor",
       "citations": [
         {
-          "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
-          "edition": "CDC, Your Feet and Diabetes, May 15, 2024",
-          "locator": "Tips for healthy feet, daily washing",
-          "claim": "Routine care includes washing, drying and applying lotion to the tops and bottoms of feet. Avoid soaking and keep lotion out from between the toes.",
-          "quote": "Wash your feet every day in warm (not hot) water. Don't soak your feet. Dry your feet completely and apply lotion to the top and bottom. Don't put lotion between your toes; that could lead to infection."
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes & Foot Problems, last reviewed January 2017",
+          "locator": "What can I do to keep my feet healthy? / Wash your feet every day",
+          "claim": "People with diabetes should wash their feet daily with warm water.",
+          "quote": "Wash your feet every day Wash your feet with soap in warm, not hot, water."
         },
         {
           "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
@@ -221,13 +221,27 @@
           "locator": "What can I do to keep my feet healthy? / Wash your feet every day",
           "claim": "Soaking can dry out the skin.",
           "quote": "Do not soak your feet because your skin will get too dry."
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes & Foot Problems, last reviewed January 2017",
+          "locator": "What can I do to keep my feet healthy? / Wash your feet every day",
+          "claim": "Dry the feet after washing, taking care to keep the spaces between the toes dry.",
+          "quote": "After washing and drying your feet, put talcum powder or cornstarch between your toes. Skin between the toes tends to stay moist. Powder will keep the skin dry to help prevent an infection."
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes & Foot Problems, last reviewed January 2017",
+          "locator": "What can I do to keep my feet healthy? / Smooth corns and calluses gently",
+          "claim": "Lotion is appropriate on the tops and bottoms of feet. Keep it out from between the toes.",
+          "quote": "To keep your skin smooth and soft, rub a thin coat of lotion, cream, or petroleum jelly on the tops and bottoms of your feet. Do not put lotion or cream between your toes because moistness might cause an infection."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "48e68f6f80a16b263b5cfde28ec86cae54ddc1cfe2f89da520e366682ada8f6e",
-        "reviewer": "safety-provisions-reader",
-        "reason": "CDC's May 2024 tips for people with diabetes specifically recommend daily washing in warm water (A), complete drying (B) and lotion on the tops (D) and bottoms of the feet, keeping it out from between the toes. Only soaking (C) is discouraged even in warm water. NIDDK's daily washing guidance, reviewed in January 2017, explains that soaking dries out the skin.",
+        "revision": "b4bd3a25c6547488b916a833529ade908b3da6e25d9b063322d7a5299801a1f7",
+        "reviewer": "foot-care-reader",
+        "reason": "NIDDK advises people with diabetes to avoid soaking their feet, even in warm water, because it can dry out the skin. It recommends daily washing in warm water and describes drying the feet and keeping the spaces between the toes dry. It also recommends a thin coat of lotion on the tops and bottoms of the feet and warns against putting it between the toes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -237,7 +251,6 @@
       },
       "verified_on": "2026-12-17",
       "documents": {
-        "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html": "06adccafa08abf8d72da5e0f3aadf43fca4de3795342f16ee7a4a28b869cc6c9",
         "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems": "975767a97673f95ee96918a938854f32f11d4863e1043dff85ba20b216c3cd3d"
       }
     }

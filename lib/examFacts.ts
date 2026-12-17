@@ -57,57 +57,6 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the CDFD initial module and examination terms for April 2026 through March 2027",
     source: { name: "CDFD initial personal insurance exam", url: "https://cdfd.nl/initieel-examen-schadeverzekeringen-particulier/" },
   },
-  phce: {
-    answer:
-      "The Philippine Civil Engineers Licensure Examination covers three subjects over two days. Structures and applied mathematics each carry 35% of the result. Hydraulics and geotechnical engineering carry 30%.",
-    rows: [
-      { label: "Schedule", value: "Three papers over two days" },
-      { label: "Structural analysis and design", value: "6 hours, 35%" },
-      { label: "Applied mathematics, surveying, transport and construction", value: "5 hours, 35%" },
-      { label: "Hydraulics and geotechnical engineering", value: "4 hours, 30%" },
-      { label: "Practice format", value: "Four mixed tests with 50 questions each" },
-    ],
-    basedOn: "the 2022 board tables and the September 2026 examination program, checked in December 2026",
-    source: { name: "PRC Civil Engineering board", url: "https://www.prc.gov.ph/Pages/PRBv4/CivilEngineering.htm" },
-  },
-  nceesfs: {
-    answer:
-      "The Fundamentals of Surveying exam has 110 questions. You have 5 hours and 20 minutes to answer them during a six-hour appointment. The official result is pass or fail.",
-    rows: [
-      { label: "Questions", value: "110" },
-      { label: "Answering time", value: "5 hours and 20 minutes" },
-      { label: "Appointment", value: "6 hours including a break and introductory steps" },
-      { label: "Units", value: "US customary and SI" },
-      { label: "Result", value: "Pass or fail" },
-    ],
-    basedOn: "the current surveying exam specification and candidate guidance, checked December 2026. The state board link covers the California certification process",
-    source: { name: "California board guidance for surveyor applicants", url: "https://www.bpelsg.ca.gov/applicants/eit_lsitapp.shtml" },
-  },
-  nlwftpesz: {
-    answer:
-      "The Dutch PE exam for commercial insurance advisers has 23 questions in 60 minutes. The pass mark is 68% of 31 weighted points.",
-    rows: [
-      { label: "Knowledge and understanding", value: "15 questions worth 1 point each" },
-      { label: "Skills and competencies", value: "8 questions worth 2 points each" },
-      { label: "Time", value: "60 minutes" },
-      { label: "Practice format", value: "50 single-answer questions per test with equal weight" },
-    ],
-    basedOn: "the CDFD composition document and matrix for 1 April 2026 through 31 March 2027",
-    source: { name: "CDFD commercial insurance adviser PE exam", url: "https://cdfd.nl/pe-examen-adviseur-schadeverzekering-zakelijk/" },
-  },
-  praxis5403: {
-    answer:
-      "The School Psychologist 5403 exam has 125 questions in 2 hours and 5 minutes. Each licensing agency sets its own qualifying score on the 100 to 200 scale.",
-    rows: [
-      { label: "Test code", value: "5403" },
-      { label: "Questions", value: "125 selected-response questions" },
-      { label: "Time", value: "2 hours and 5 minutes" },
-      { label: "Score range", value: "100 to 200" },
-      { label: "Qualifying score", value: "Set by the agency receiving your score" },
-    ],
-    basedOn: "the School Psychologist 5403 guide and the 2026 to 2027 scoring information, checked in December 2026",
-    source: { name: "Test provider, search for test 5403", url: "https://www.ets.org/" },
-  },
   camccqe: {
     answer:
       "The Medical Council of Canada Qualifying Examination (MCCQE) has 230 multiple-choice questions. Each of the two 115-question sections lasts 160 minutes. The current pass score is 439 on a scale from 300 to 600.",

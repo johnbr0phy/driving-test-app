@@ -468,7 +468,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
                 {completedRawPractice
                   ? "Check your results by topic and revisit any questions you missed."
-                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang)}
+                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang, exam.locale)}
               </p>
             </div>
             <div className="flex-shrink-0 text-right">

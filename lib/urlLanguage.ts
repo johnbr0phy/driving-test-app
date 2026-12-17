@@ -14,6 +14,7 @@
 export const URL_LANGUAGE_PREFIXES: { prefix: string; lang: string; includeRoot: boolean }[] = [
   { prefix: "/es", lang: "es", includeRoot: false },
   { prefix: "/pt", lang: "pt", includeRoot: false },
+  { prefix: "/br", lang: "pt-BR", includeRoot: false },
   { prefix: "/vi", lang: "vi", includeRoot: false },
   { prefix: "/ko", lang: "ko", includeRoot: false },
   { prefix: "/zh", lang: "zh-Hans", includeRoot: false },
@@ -64,6 +65,7 @@ export function urlLanguageHeaders() {
 export const COUNTRY_HOME_LANGUAGES: { path: string; lang: string }[] = [
   { path: "/es", lang: "es" },
   { path: "/pt", lang: "pt" },
+  { path: "/br", lang: "pt" },
   { path: "/ro", lang: "ro" },
   { path: "/se", lang: "sv" },
   { path: "/gr", lang: "el" },

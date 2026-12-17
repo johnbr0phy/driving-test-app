@@ -10953,6 +10953,62 @@
     --brand-gradient-to: 99 40% 96%;
   }
 
+  /* Exame de Ordem Unificado, 1ª fase (OAB) practice */
+  [data-theme="brordem"] {
+    --brand: 120 5% 40%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 120 40% 96%;
+    --brand-hover: 120 5% 36%;
+    --brand-dark: 120 5% 34%;
+    --brand-darker: 120 0% 31%;
+    --brand-muted: 120 30% 68%;
+    --brand-border: 120 30% 80%;
+    --brand-border-light: 120 25% 90%;
+    --brand-gradient-to: 110 40% 96%;
+  }
+
+  /* Overseas Pharmacist Readiness Assessment (OPRA) practice */
+  [data-theme="auopra"] {
+    --brand: 183 5% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 183 40% 96%;
+    --brand-hover: 183 5% 30%;
+    --brand-dark: 183 5% 28%;
+    --brand-darker: 183 0% 25%;
+    --brand-muted: 183 30% 68%;
+    --brand-border: 183 30% 80%;
+    --brand-border-light: 183 25% 90%;
+    --brand-gradient-to: 173 40% 96%;
+  }
+
+  /* USPTO Registration Examination (Patent Bar) practice */
+  [data-theme="patentbar"] {
+    --brand: 29 5% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 29 40% 96%;
+    --brand-hover: 29 5% 30%;
+    --brand-dark: 29 5% 28%;
+    --brand-darker: 29 0% 25%;
+    --brand-muted: 29 30% 68%;
+    --brand-border: 29 30% 80%;
+    --brand-border-light: 29 25% 90%;
+    --brand-gradient-to: 19 40% 96%;
+  }
+
+  /* Medical Council of Canada Qualifying Examination (MCCQE) practice */
+  [data-theme="camccqe"] {
+    --brand: 300 5% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 300 40% 96%;
+    --brand-hover: 300 5% 30%;
+    --brand-dark: 300 5% 28%;
+    --brand-darker: 300 0% 25%;
+    --brand-muted: 300 30% 68%;
+    --brand-border: 300 30% 80%;
+    --brand-border-light: 300 25% 90%;
+    --brand-gradient-to: 290 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -10999,6 +11055,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="camccqe"] {
+    --brand: 300 5% 46.8%;
+    --brand-hover: 300 5% 38.8%;
+    --brand-light: 300 40% 13%;
+    --brand-gradient-to: 290 40% 11%;
+    --brand-border-light: 300 25% 24%;
+    --brand-border: 300 30% 34%;
+    --brand-muted: 300 30% 45%;
+    --brand-dark: 300 5% 65%;
+    --brand-darker: 300 0% 78%;
+  }
+
+  .dark [data-theme="patentbar"] {
+    --brand: 29 5% 45.6%;
+    --brand-hover: 29 5% 37.6%;
+    --brand-light: 29 40% 13%;
+    --brand-gradient-to: 19 40% 11%;
+    --brand-border-light: 29 25% 24%;
+    --brand-border: 29 30% 34%;
+    --brand-muted: 29 30% 45%;
+    --brand-dark: 29 5% 65%;
+    --brand-darker: 29 0% 78%;
+  }
+
+  .dark [data-theme="auopra"] {
+    --brand: 183 5% 44.7%;
+    --brand-hover: 183 5% 36.7%;
+    --brand-light: 183 40% 13%;
+    --brand-gradient-to: 173 40% 11%;
+    --brand-border-light: 183 25% 24%;
+    --brand-border: 183 30% 34%;
+    --brand-muted: 183 30% 45%;
+    --brand-dark: 183 5% 65%;
+    --brand-darker: 183 0% 78%;
+  }
+
+  .dark [data-theme="brordem"] {
+    --brand: 120 5% 44.9%;
+    --brand-hover: 120 5% 36.9%;
+    --brand-light: 120 40% 13%;
+    --brand-gradient-to: 110 40% 11%;
+    --brand-border-light: 120 25% 24%;
+    --brand-border: 120 30% 34%;
+    --brand-muted: 120 30% 45%;
+    --brand-dark: 120 5% 65%;
+    --brand-darker: 120 0% 78%;
   }
 
   .dark [data-theme="nextgenube"] {

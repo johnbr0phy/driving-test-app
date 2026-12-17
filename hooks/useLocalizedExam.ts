@@ -15,10 +15,11 @@ import { useTestLanguage } from "@/hooks/useTestLanguage";
  */
 export function useLocalizedExam(source: ExamConfig) {
   const { lang, offered, picked, setLang } = useTestLanguage(source.id, examLanguages(source), examBaseLanguage(source));
+  const locale = source.locale === "pt-BR" && lang === "pt" ? "pt-BR" : regionOfTest(source.id) === "UK" ? "en-GB" : "en-US";
   return {
     exam: localizeExam(source, lang),
     routes: getExamRoutes(source.id, lang),
-    ui: examUi(lang, regionOfTest(source.id) === "UK" ? "en-GB" : "en-US"),
+    ui: examUi(lang, locale),
     lang,
     testLanguages: offered,
     testLanguagePicked: picked,

@@ -10,6 +10,7 @@
 
 import type { Language } from "@/i18n";
 import { regionInfo, type Region } from "@/lib/region";
+import { ptBR } from "./copy/ptBR";
 import { TRANSLATED_COPY, TRANSLATED_COUNTRY_NAMES, TRANSLATED_IN_NAMES } from "./copy";
 import { usPremiumPriceText } from "@/lib/pricing";
 
@@ -330,7 +331,8 @@ const de: HomeCopy = {
 
 const HOME_COPY: Partial<Record<Language, HomeCopy>> = { en, de, ...TRANSLATED_COPY };
 
-export function homeCopy(lang: Language): HomeCopy {
+export function homeCopy(lang: Language, region?: Region): HomeCopy {
+  if (lang === "pt" && region === "BR") return ptBR;
   return HOME_COPY[lang] ?? en;
 }
 

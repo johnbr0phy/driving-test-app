@@ -1,7 +1,7 @@
 // Which country's tests a visitor sees first. Each country has its own
 // indexable homepage: the US at "/", the others at /uk, /ie, /ca, /au, /nz, /in,
 // /ph, /my, /sg, /hk, /ae, /za, /ng, /ke, /pk, /sa,
-// /es, /pt, /ro, /se, /gr, /dk, /hu, /be, /fi, /mt, /de, /it, /fr, /ch, /pl, /nl and /at. A view
+// /es, /pt, /ro, /se, /gr, /dk, /hu, /be, /fi, /mt, /de, /it, /fr, /ch, /pl, /nl, /at and /br. A view
 // setting only: it never touches progress, and every test stays reachable from
 // every country. middleware.ts sets it from Vercel's request country on the
 // first visit and sends a visitor from any other country we cover from "/" to their
@@ -9,7 +9,7 @@
 
 import type { Language } from "@/i18n";
 
-export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT";
+export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT" | "BR";
 
 /**
  * Every country with its own homepage. `lang` is the language its homepage is
@@ -37,6 +37,7 @@ export const REGIONS: { code: Region; name: string; short: string; inName: strin
   { code: "SA", name: "Saudi Arabia", short: "KSA", inName: "Saudi Arabia", lang: "en", locale: "en-SA" },
   { code: "ES", name: "Spain", short: "ES", inName: "Spain", lang: "es", locale: "es-ES" },
   { code: "PT", name: "Portugal", short: "PT", inName: "Portugal", lang: "pt", locale: "pt-PT" },
+  { code: "BR", name: "Brazil", short: "BR", inName: "Brazil", lang: "pt", locale: "pt-BR" },
   { code: "RO", name: "Romania", short: "RO", inName: "Romania", lang: "ro", locale: "ro-RO" },
   { code: "SE", name: "Sweden", short: "SE", inName: "Sweden", lang: "sv", locale: "sv-SE" },
   { code: "GR", name: "Greece", short: "GR", inName: "Greece", lang: "el", locale: "el-GR" },
@@ -87,6 +88,7 @@ export function regionFromCountry(cc: string | null | undefined): Region | null 
     case "SA": return "SA";
     case "ES": return "ES";
     case "PT": return "PT";
+    case "BR": return "BR";
     case "RO": return "RO";
     case "SE": return "SE";
     case "GR": return "GR";
@@ -132,6 +134,10 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  camccqe: "CA",
+  patentbar: "US",
+  auopra: "AU",
+  brordem: "BR",
   nextgenube: "US",
   comlex2ce: "US",
   caogl: "CA",
@@ -390,6 +396,10 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "camccqe",
+  "patentbar",
+  "auopra",
+  "brordem",
   "nextgenube",
   "comlex2ce",
   "caogl",
@@ -817,6 +827,15 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     cta: { label: "Exame de código IMT", href: "/pt/testes-codigo-imt" },
     testsTitle: "Testes de prática para Portugal",
     testsSub: "O exame de código do IMT (categoria B): 200 perguntas sobre o Código da Estrada, em km/h e com circulação pela direita, seis testes de 30, passa com 27. Também o exame de código para mota (em inglês), o exame CAM para motoristas de pesados, o exame TVDE para motoristas de plataformas e o exame de vigilante da PSP.",
+  },
+
+  BR: {
+    title: "Simulados para a 1ª fase da OAB no Brasil | Tigertest",
+    description: "Estude para a 1ª fase da OAB com questões originais e respostas comentadas. Pratique por matéria ou faça um simulado. Comece grátis, sem cadastro.",
+    lead: "Prepare-se para a prova objetiva do Exame de Ordem Unificado. Resolva questões de Ética, Direito Constitucional, Direito Civil e outras matérias.",
+    cta: { label: "Ver simulados", href: "/br#all-tests" },
+    testsTitle: "Simulados para a OAB",
+    testsSub: "Estude para a 1ª fase do Exame de Ordem. Escolha uma matéria ou faça um simulado com questões de várias áreas do Direito. Cada resposta tem uma explicação. Comece grátis, sem cadastro.",
   },
 
   // In Romanian (REGIONS[].lang), machine-written, pending native review.

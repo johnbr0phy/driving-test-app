@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { groupAnchor, landingIn, searchTestGroups } from "@/lib/testCatalog";
+import { groupTitlesBR } from "@/components/home/copy/ptBR";
 import { CountryPills } from "@/components/CountryPills";
 import { Region, orderGroupsForRegion, regionOfTest } from "@/lib/region";
 import type { Language } from "@/i18n";
@@ -26,6 +27,7 @@ export function TestCatalogStatic({
   /** Questions answered this week per test id, to put the busiest first. */
   popularity?: Record<string, number>;
 }) {
+  const brazilian = region === "BR" && lang === "pt";
   const local = (t: { id: string }) => regionOfTest(t.id) === region || regionOfTest(t.id) === "GLOBAL";
   const groups = orderGroupsForRegion(
     searchTestGroups("")
@@ -41,11 +43,12 @@ export function TestCatalogStatic({
       <div className="columns-1 gap-8 sm:columns-2 lg:columns-3">
         {groups.map((group) => {
           const tests = [...group.tests].sort((a, b) => (popularity[b.id] ?? 0) - (popularity[a.id] ?? 0));
+          const heading = brazilian ? groupTitlesBR[group.title] ?? group.title : group.title;
           const shown = tests.slice(0, PER_GROUP);
           const more = tests.length - shown.length;
           return (
             <div key={group.title} className="mb-8 break-inside-avoid">
-              <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{group.title}</h3>
+              <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{heading}</h3>
               <ul className="space-y-1.5">
                 {shown.map((t) => (
                   <li key={t.id}>
@@ -60,9 +63,8 @@ export function TestCatalogStatic({
                 ))}
                 {more > 0 && (
                   <li>
-                    {/* The search homepages are English only, so this line is too. */}
                     <Link prefetch={false} href={`/tests#${groupAnchor(group.title)}`} className="text-sm font-medium text-brand-dark hover:underline">
-                      +{more} more
+                      {brazilian ? `Ver mais ${more}` : `+${more} more`}
                     </Link>
                   </li>
                 )}

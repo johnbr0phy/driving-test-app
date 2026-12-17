@@ -1,4 +1,12 @@
 import type { Language } from "@/i18n";
+import { regionOfTest } from "@/lib/region";
+
+// Keep the stored language and bank key as "pt". Only the landing copy
+// needs to distinguish Brazilian Portuguese from European Portuguese.
+export type LandingCopyLanguage = Language | "pt-BR";
+export function landingCopyLanguage(lang: Language | undefined, examId: string): LandingCopyLanguage {
+  return lang === "pt" && regionOfTest(examId) === "BR" ? "pt-BR" : lang ?? "en";
+}
 
 type AnswerFirstCopy = {
   instruction: string;
@@ -7,7 +15,7 @@ type AnswerFirstCopy = {
   explore: string;
 };
 
-const COPY: Record<Language, AnswerFirstCopy> = {
+const COPY: Record<LandingCopyLanguage, AnswerFirstCopy> = {
   en: {
     instruction: "Tap an answer to start. No sign-up.",
     question: "Question 1",
@@ -74,6 +82,12 @@ const COPY: Record<Language, AnswerFirstCopy> = {
     explanation: "Acerte ou erre, recebe uma explicação.",
     explore: "Ver o teste completo",
   },
+  "pt-BR": {
+    instruction: "Escolha uma alternativa. Não precisa de cadastro.",
+    question: "Questão 1",
+    explanation: "Veja a explicação mesmo se errar.",
+    explore: "Conheça o simulado",
+  },
   sv: {
     instruction: "Välj ett svar. Inget konto behövs.",
     question: "Fråga 1",
@@ -118,6 +132,6 @@ const COPY: Record<Language, AnswerFirstCopy> = {
   },
 };
 
-export function answerFirstCopy(lang?: Language): AnswerFirstCopy {
+export function answerFirstCopy(lang?: LandingCopyLanguage): AnswerFirstCopy {
   return COPY[lang ?? "en"];
 }

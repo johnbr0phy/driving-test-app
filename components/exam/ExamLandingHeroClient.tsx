@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { useLandingLayoutTest } from "@/hooks/useLandingLayoutTest";
 import { LANDING_LAYOUT_SCRIPT } from "@/lib/landingLayoutTest";
-import { answerFirstCopy } from "@/lib/landingAnswerFirstCopy";
+import { answerFirstCopy, landingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import "./landingAnswerFirst.css";
 import { LandingIntro } from "@/components/exam/LandingIntro";
 import { ThemedScreenshot } from "@/components/ThemedScreenshot";
@@ -122,6 +122,14 @@ const COPY = {
     mobileAlt: (name: string) => `Tigertest ${name}: modo de treino no telemóvel`,
     desktopAlt: (name: string) => `Tigertest ${name}: teste de treino no computador`,
   },
+  "pt-BR": {
+    start: "Começar a praticar",
+    dashboard: "Ir para o painel",
+    mobile: "Praticar no celular",
+    desktop: "Fazer o simulado no computador",
+    mobileAlt: (name: string) => `Tigertest ${name} no celular`,
+    desktopAlt: (name: string) => `Simulado de ${name} no computador`,
+  },
   sv: {
     start: "Börja öva",
     dashboard: "Till översikten",
@@ -187,13 +195,14 @@ function useStartCta(dashboardHref: string, lang?: Language, examId?: string) {
   const { setLanguage } = useTranslation();
   const isGuest = useStore((state) => state.isGuest);
   const startGuestSession = useStore((state) => state.startGuestSession);
-  const started = useExamStarted(examId ?? getExamByPath(dashboardHref)?.id ?? "");
+  const id = examId ?? getExamByPath(dashboardHref)?.id ?? "";
+  const started = useExamStarted(id);
   const hasSession = (!!user || isGuest) && started;
   const onStart = () => {
     if (lang) setLanguage(lang);
     if (!loading && !user && !isGuest) startGuestSession();
   };
-  const baseCopy = COPY[(lang ?? "en") as CopyLang] ?? COPY.en;
+  const baseCopy = COPY[landingCopyLanguage(lang, id) as CopyLang] ?? COPY.en;
   const copy = (!lang || lang === "en") && pageEnglishLocale(dashboardHref) === "en-GB"
     ? { ...baseCopy, start: "Start practising" } : baseCopy;
   return { hasSession, user, loading, onStart, copy };
@@ -263,7 +272,7 @@ export function ExamLandingHeroClient({
     }
   });
   if (tryQuestion && !returning) {
-    const prompt = answerFirstCopy(lang);
+    const prompt = answerFirstCopy(landingCopyLanguage(lang, tryQuestion.examId));
     return (
       <>
         {!tryQuestion.v2 && <script

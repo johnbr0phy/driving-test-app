@@ -1,0 +1,711 @@
+{
+  "bank": "data/fdnyf01-questions.json",
+  "sources": "tools/next100/fdnyf01/sources.md",
+  "items": {
+    "F01-WAT-001": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "Without a designated impairment coordinator the building owner fills that role.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.1, p. 5",
+          "quote": "In the absence of a specific designee, the owner shall be considered the impairment coordinator."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40821ba1ba726245efdaf96315c74249db188faf939a135fad14f83344044723",
+        "reviewer": "safety-reader-02",
+        "reason": "FC 901.7.1 makes the building owner the coordinator when nobody has been designated. Neither an alarm contract, seniority as a guard, nor the engineer's job title confers that designation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53"
+      }
+    },
+    "F01-WAT-002": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "Only for the first four hours and up to 50,000 square feet can the coordinator or a qualified designee perform the watch.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 7, Requirements",
+          "quote": "For the first 4 hours of an unplanned or planned out of service condition when the effected area does not exceed 50,000 square feet, the impairment coordinator or a trained and knowledgeable person who is capable of performing fire watch duties and is designated by the building owner may perform the duties of the fire watch."
+        },
+        {
+          "claim": "Only F-01 guards may continue the patrol after four hours.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 7, Requirements",
+          "quote": "After 4 hours of an out of service condition, such patrols can only be conducted by fire guards holding the F-01 certificate of fitness."
+        },
+        {
+          "claim": "For a planned outage the trained staff window starts on removal from service.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.2.2 exception, p. 6",
+          "quote": "The impairment coordinator or other building staff trained and knowledgeable in conducting a fire watch may conduct a fire watch in lieu of a fire guard during the initial 4 hours of a planned removal from service"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8+4",
+          "result": "12",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "f7664da4bb5501eb59afcb59a18b512d0713736c7d372b4f7bc7f838e245bfc8",
+        "reviewer": "safety-reader-02",
+        "reason": "The 32,000 ft² area qualifies under the 50,000 ft² limit. FC 901.7.2.2 starts the four hours at planned removal. From 8 a.m. that gives noon. At 10 a.m. only two hours have elapsed, while 2 and 4 p.m. are six and eight hours later. F-01 p. 7 requires certified relief by noon if the qualified designee's watch continues.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53"
+      }
+    },
+    "F01-WAT-004": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "All affected areas require patrol at least hourly.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.2.3, p. 6",
+          "quote": "A sufficient number of fire guards shall be provided such that each floor or area in which the fire protection system is out of service is patrolled at least once an hour."
+        },
+        {
+          "claim": "Only for the first four hours and up to 50,000 square feet can the coordinator or a qualified designee perform the watch.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 7, Requirements",
+          "quote": "For the first 4 hours of an unplanned or planned out of service condition when the effected area does not exceed 50,000 square feet, the impairment coordinator or a trained and knowledgeable person who is capable of performing fire watch duties and is designated by the building owner may perform the duties of the fire watch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6278648fbcb3c7960fb9758d188d1cc3993d5fbfd3498f86047d27ddbdc64054",
+        "reviewer": "safety-reader-02",
+        "reason": "FC 901.7.2.3 requires a visit to each affected floor at least hourly. Half-hour visits exceed the minimum, and two- or four-hour intervals miss it. The initial four hours on p. 7 govern staff eligibility.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-005": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The department may lower coverage for obstructions or layout.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.2.3, p. 6",
+          "quote": "The area patrolled by each fire guard may be further limited by the department depending on the configuration of the premises, impediments to patrol, nature of the occupancy, fire risk, and other fire safety considerations."
+        },
+        {
+          "claim": "The department means FDNY.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 9, Definitions, Department",
+          "quote": "DEPARTMENT. The Fire Department of the City of New York."
+        },
+        {
+          "claim": "Central stations receive and forward alarm signals.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 9, Definitions, Central station",
+          "quote": "CENTRAL STATION. A facility that receives alarm signals from a protected premises and retransmits or otherwise reports such alarm signals to the department."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9abcf9898dc3977f6f37aa1177746863b881fbbfe2d139526d4dc8af814430c",
+        "reviewer": "safety-reader-02",
+        "reason": "Under FC 901.7.2.3 a patrol impediment can justify a smaller area per guard. F-01 p. 9 identifies the department as FDNY and assigns the central station signal handling. The provision gives neither DOB nor the alarm contractor authority to set this limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-006": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The list governs people conducting a fire watch.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.2.1, pp. 5-6, lead-in",
+          "quote": "901.7.2.1 Duties and responsibilities. Persons conducting a fire watch shall:"
+        },
+        {
+          "claim": "No additional duty can be assigned to a guard while on watch.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.2.1(7), p. 6",
+          "quote": "7. have no other duties."
+        },
+        {
+          "claim": "Other duties during patrol are prohibited.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 16, section 1.2 Fire Guard Patrols",
+          "quote": "The fire guards need to make regular inspections of the assigned area. They cannot be given any other responsibilities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8a7d5dc49348135930dafad2a4561239c11cfeb8fde668f172e5c3bef8d39bb",
+        "reviewer": "safety-reader-02",
+        "reason": "FC 901.7.2.1(7) and F-01 p. 16 bar other duties throughout the watch. The guard remains assigned between circuits, at lobby crossings and during hour one. Only a completed handover frees the guard for badge checks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-007": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "For an installed and approved system outage, the construction site fire safety manager is the required impairment coordinator.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 8, Special requirements for construction sites",
+          "quote": "The Construction Site Fire Safety Manager (S-56) must be designated to be the impairment coordinator if any installed and approved fire protection system is out of service."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "129f6d3763b14cda9b648fae910f6344cef9bf34c7e4b389d33d520aafac64a0",
+        "reviewer": "safety-reader-02",
+        "reason": "F-01 p. 8 requires designation of the S-56 site fire safety manager for the installed and approved system. Sprinkler supervision, hot work watch and impairment patrol are each insufficient grounds to replace that manager.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-009": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "Each guard's coverage is capped at 50,000 square feet.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.2.3, p. 6",
+          "quote": "The area to be patrolled by each fire guard shall not exceed more than 50,000 square feet (4645 m2) of floor area."
+        },
+        {
+          "claim": "The department may lower coverage for obstructions or layout.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.2.3, p. 6",
+          "quote": "The area patrolled by each fire guard may be further limited by the department depending on the configuration of the premises, impediments to patrol, nature of the occupancy, fire risk, and other fire safety considerations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "420481e25950635a58b492c18ba6b8d0fed79c03f6ec30a36f89691f0901ec8d",
+        "reviewer": "safety-reader-02",
+        "reason": "FC 901.7.2.3 caps one guard at 50,000 ft². With no FDNY reduction, 25,000 is below the maximum. Both 75,000 and 100,000 exceed the cap regardless of patrol speed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53"
+      }
+    },
+    "F01-WAT-012": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "An approved standpipe outage in a new construction-only building requires a watch even when vacant.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, row 1",
+          "quote": "Standpipe system Installed and approved Yes Yes. Fire watch required at all times (regardless of whether building vacant or occupied by construction personnel)."
+        },
+        {
+          "claim": "When approved sprinklers are down in a new construction-only building, absent special circumstances the exception requires the whole building to be vacant.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, row 2B",
+          "quote": "Yes, as required by FC901.7. No fire watch required when entire building vacant/evacuated of construction personnel, except where special circumstances require.6 No hot work allowed."
+        },
+        {
+          "claim": "An approved fire alarm outage has a vacancy exception absent special circumstances.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, row 3B",
+          "quote": "No fire watch required when entire building vacant/evacuated of construction personnel, except where special circumstances require.6 Hot work allowed, except no hot work allowed when fire alarm system sprinkler water flow alarm is out of service."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7b310b9ef8f0000a509a00007b4786a4c142f3396c33695c32a704087eca338",
+        "reviewer": "safety-reader-02",
+        "reason": "Appendix A row 1 requires continuous watch for an approved standpipe outage even in a vacant new building. Without special circumstances, rows 2B and 3B exempt the empty building for sprinkler impairment, including a branch, and fire alarm impairment, including its panel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-013": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "When approved sprinklers are down in a new construction-only building, absent special circumstances the exception requires the whole building to be vacant.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, row 2B",
+          "quote": "Yes, as required by FC901.7. No fire watch required when entire building vacant/evacuated of construction personnel, except where special circumstances require.6 No hot work allowed."
+        },
+        {
+          "claim": "An approved standpipe outage in a new construction-only building requires a watch even when vacant.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, row 1",
+          "quote": "Standpipe system Installed and approved Yes Yes. Fire watch required at all times (regardless of whether building vacant or occupied by construction personnel)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ec0c9283bd99db4dbf1c6f6aad49fdcb40afdfbc4bf97ded1248a166f68479d",
+        "reviewer": "safety-reader-02",
+        "reason": "Appendix A row 2B makes vacancy of the entire affected building sufficient absent special circumstances. A single floor or wing leaves other spaces potentially occupied. The rule does not extend vacancy to the other towers on the property. Row 1 keeps the standpipe watch in force even during vacancy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-014": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "Only F-01 guards may continue the patrol after four hours.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 7, Requirements",
+          "quote": "After 4 hours of an out of service condition, such patrols can only be conducted by fire guards holding the F-01 certificate of fitness."
+        },
+        {
+          "claim": "F-60 alone does not qualify the construction watchperson for impairment fire watch.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, footnote 3",
+          "quote": "The presence of a “watchperson” (holding a Fire Department F-60 Certificate of Fitness) at the construction site, as required by Building Code 3303.3, does not constitute compliance with the fire watch requirement of FC901.7.2."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0f87b18ddcb3ad9eb674336131bdee919cb7db300669bdb7a00d49ac0ed5480",
+        "reviewer": "safety-reader-02",
+        "reason": "Six hours exceeds the initial four-hour staffing allowance on F-01 p. 7. The express F-01 requirement rules out S-12, F-03 and S-95 as substitutes. Appendix A note 3 also expressly excludes relying on the F-60 watchperson alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-015": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The FDNY hot work definition covers welding, grinding and thawing pipe.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 11, Definitions, Hot work",
+          "quote": "HOT WORK. Cutting, welding, thermit welding, brazing, soldering, grinding, thermal spraying, thawing pipe, cadwelding, installation of torch-applied roof systems or any other similar operation or activity."
+        },
+        {
+          "claim": "Hot work at a construction site requires the standpipe and its alarm to be operational.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.7(4.3), p. 9",
+          "quote": "4.3. that in no circumstance shall hot work be conducted on the construction site until such time as the standpipe system is restored to service and the standpipe alarm reactivated."
+        },
+        {
+          "claim": "The standpipe ban applies anywhere on site.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, footnote 5",
+          "quote": "In accordance with FC901.7.7(4.3), hot work is not allowed anywhere on the construction site if the standpipe system is out of service."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a35e4e6e0dbcf262a73ad655b739346a1604f3e418e32f2bc48104902efdf9e",
+        "reviewer": "safety-reader-02",
+        "reason": "Welding is hot work on p. 11. FC 901.7.7(4.3) and Appendix A note 5 bar ordinary hot work anywhere on site during a standpipe outage. Stopping only on one floor, at the riser or in the immediate work zone would leave other prohibited locations in use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53"
+      }
+    },
+    "F01-WAT-016": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The FDNY hot work definition covers welding, grinding and thawing pipe.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 11, Definitions, Hot work",
+          "quote": "HOT WORK. Cutting, welding, thermit welding, brazing, soldering, grinding, thermal spraying, thawing pipe, cadwelding, installation of torch-applied roof systems or any other similar operation or activity."
+        },
+        {
+          "claim": "The exception concerns work needed to restore the fire protection system to service.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, footnote 5",
+          "quote": "Hot work restrictions do not preclude hot work required to restore a fire protection system to service."
+        },
+        {
+          "claim": "Hot work at a construction site requires the standpipe and its alarm to be operational.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "2022 New York City Fire Code, Chapter 9",
+          "locator": "FC 901.7.7(4.3), p. 9",
+          "quote": "4.3. that in no circumstance shall hot work be conducted on the construction site until such time as the standpipe system is restored to service and the standpipe alarm reactivated."
+        },
+        {
+          "claim": "When approved sprinklers are down in a new construction-only building, absent special circumstances the exception requires the whole building to be vacant.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 33, row 2B",
+          "quote": "Yes, as required by FC901.7. No fire watch required when entire building vacant/evacuated of construction personnel, except where special circumstances require.6 No hot work allowed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ad982b0d080b1496e35255064e7279b96e6175e6b2674816d7a7a02ff893196",
+        "reviewer": "safety-reader-02",
+        "reason": "Welding falls under p. 11. Appendix A row 2B and note 5 allow the welding required to restore the failed sprinklers. Extending either system adds coverage and steam repair serves a different system. Only sprinklers are down here, so the separate standpipe and alarm restriction in FC 901.7.7(4.3) does not bar restoration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "2ae7e9c7e1bfdcba5452193af746600939e1cdc5c12a9f41580c802fa0ea6a53"
+      }
+    },
+    "F01-WAT-018": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The FDNY hot work definition covers welding, grinding and thawing pipe.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 11, Definitions, Hot work",
+          "quote": "HOT WORK. Cutting, welding, thermit welding, brazing, soldering, grinding, thermal spraying, thawing pipe, cadwelding, installation of torch-applied roof systems or any other similar operation or activity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "78fcc9d0931972337fa5b7cda7c2e67b9846a77d110f91692602e84fcf699a23",
+        "reviewer": "safety-reader-02",
+        "reason": "F-01 p. 11 expressly includes grinding without any torch condition. Clamping a beam, ordinary cold bending of tubing and threading plastic pipe do not by themselves specify a listed heat-producing or spark-producing operation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-019": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "After permitted removal, an approved core loop outage requires a watch during occupancy, subject to the stated vacancy exception.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 34, row 5C",
+          "quote": "Fire watch required when core loop system out of service and building occupied. No fire watch required when entire building vacant/evacuated, except where special circumstances require.6"
+        },
+        {
+          "claim": "This row concerns sprinkler removal by permit with an approved core loop.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "Appendix A, p. 34, row 5C, system status",
+          "quote": "Removed pursuant to DOB permit.8 Core loop system installed and approved."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ce47e883dce941c833386b05191e5600a4c0d88abc1d6cb7c0392fbde79a367",
+        "reviewer": "safety-reader-02",
+        "reason": "Appendix A row 5C applies after permitted sprinkler removal with the approved core loop in place. Loss of that protection requires a watch during occupancy, independent of hot work and without a four-hour delay. Absent special circumstances full vacancy removes the requirement, even after eight hours.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-WAT-020": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The FDNY hot work definition covers welding, grinding and thawing pipe.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 11, Definitions, Hot work",
+          "quote": "HOT WORK. Cutting, welding, thermit welding, brazing, soldering, grinding, thermal spraying, thawing pipe, cadwelding, installation of torch-applied roof systems or any other similar operation or activity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09b7371aab4125af8e87dcf20c7ec54601ff247731124f42a0bacd8104cc6e7b",
+        "reviewer": "safety-reader-02",
+        "reason": "The p. 11 hot work definition expressly includes thawing pipe. Bleeding a radiator releases air, draining a hose removes water and testing a valve checks operation. None of those tasks by itself entails thawing or another listed hot work process.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-PAT-001": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The fallback for building orientation is the owner or responsible designee.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 13, section 1.1 Orientation",
+          "quote": "If there is no FLSD available in the building, the fire guard should speak to the building owner or the responsible person designated by the building owner to become familiar with the specifics of the building."
+        },
+        {
+          "claim": "Familiarity with the specific building is necessary before patrol.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 13, section 1.1 Orientation",
+          "quote": "Before starting to patrol the affected area, the fire guard should have enough knowledge to identify: (1) the entry routes to the affected area;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f90432d27b51591e2c86234863a273997ff78a6a084fa13be4567a6f7d88e2b",
+        "reviewer": "safety-reader-02",
+        "reason": "Section 1.1 directs the guard to the owner or responsible designee for building details such as entry routes when the FLSD is unavailable. A dispatcher or crew chief, vendor or installer, and tenant or broker have no such standing by title alone. Equipment knowledge alone does not establish familiarity with entry routes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-PAT-002": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The access leads to the exit. Discharge leads from its termination to the public way.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 10, Definitions, Exit access and Exit discharge",
+          "quote": "EXIT ACCESS. That portion of a means of egress system that leads from any occupied portion of a building, structure or premises to an exit. EXIT DISCHARGE. That portion of a means of egress system between the termination of an exit and a public way."
+        },
+        {
+          "claim": "Exit passageways belong to the exit. Corridors leading to it are excluded.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 9, Definitions, Exit",
+          "quote": "exit passageways, exterior exit stairs, exterior exit ramps and horizontal exits, but do not include access stairways, aisles, exit access doors opening to corridors or corridors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "810f4c5eca338b3b49b07f41310845b17bb53818c5deacfe973f0834db964f87",
+        "reviewer": "safety-reader-02",
+        "reason": "The corridor leads from occupied space to the exit stair, meeting the p. 10 definition of exit access. Page 9 excludes corridors from the exit, ruling out both horizontal and vertical exits. Discharge follows the termination of the exit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-PAT-003": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The access leads to the exit. Discharge leads from its termination to the public way.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 10, Definitions, Exit access and Exit discharge",
+          "quote": "EXIT ACCESS. That portion of a means of egress system that leads from any occupied portion of a building, structure or premises to an exit. EXIT DISCHARGE. That portion of a means of egress system between the termination of an exit and a public way."
+        },
+        {
+          "claim": "Exit passageways belong to the exit. Corridors leading to it are excluded.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 9, Definitions, Exit",
+          "quote": "exit passageways, exterior exit stairs, exterior exit ramps and horizontal exits, but do not include access stairways, aisles, exit access doors opening to corridors or corridors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57890e8f47705a3840723a785a29296fbf77a1029e204870b0d521268b5812ce",
+        "reviewer": "safety-reader-02",
+        "reason": "The outdoor path runs from the end of the protected stair to a public way, the p. 10 definition of exit discharge. An access aisle precedes the exit. Page 9 places passageways and horizontal exits within the exit itself.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    },
+    "F01-PAT-004": {
+      "author": "retro-safety-collector",
+      "citations": [
+        {
+          "claim": "The general exit aisle minimum is three feet.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf",
+          "edition": "FDNY F-01 Study Material, revised January 2026",
+          "locator": "p. 16, section 1.2(a) Fire Guard Patrols",
+          "quote": "The exit aisle is generally required to be at least 3 feet wide."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*12",
+          "result": "36",
+          "unit": "inches",
+          "target": "answer"
+        },
+        {
+          "expression": "3*12",
+          "result": "36",
+          "unit": "inches",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "763727ea0bfd5b71b9bed92c0defbcd187d86772b3ab39f0733687208cda3db1",
+        "reviewer": "safety-reader-02",
+        "reason": "Section 1.2(a) gives a general minimum of three feet. Multiplying 3 feet by 12 inches per foot gives 36 inches in both the answer and explanation. An aisle of 30 inches falls short, while 42 and 48 inches exceed the stated minimum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f01-noe-study-materials.pdf": "82bb5b9ebb6794130c2b95c5115a410d8dc8179e3e0be96c4b8a920b7fadeead"
+      }
+    }
+  }
+}

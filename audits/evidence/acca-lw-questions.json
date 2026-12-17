@@ -1,0 +1,391 @@
+{
+  "bank": "data/acca-lw-questions.json",
+  "sources": "tools/next100/accalw/sources.md",
+  "items": {
+    "ACCALW-LEG-005": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Explanatory Note, paras 1 and 3",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The UN recommends the model to States as a flexible basis for legislation.",
+          "quote": "The form of a model law was chosen as the vehicle for harmonization and modernization in view of the flexibility it gives to States in preparing new arbitration laws."
+        },
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Explanatory Note, paras 1 and 3",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The UN recommends the model to States as a flexible basis for legislation.",
+          "quote": "that all States give favourable consideration to the enactment of the revised articles of the UNCITRAL Model Law on International Commercial Arbitration, or the revised UNCITRAL Model Law on International Commercial Arbitration, when they enact or revise their laws (…)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0efd9ab6a7fd35442bb8158709fe355ffb3b8b93304ce7bc8d603bfaeeb83eef",
+        "reviewer": "legal-reader-02",
+        "reason": "Explanatory Note paragraphs 1 and 3 describe a flexible model for States modernising arbitration legislation. General Assembly resolution 61/33 recommends consideration for enactment, ruling out a binding treaty. The audience is national legislators, which excludes a centre's rules, and the subject is arbitration, which excludes a convention on court judgments.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-006": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 1(3)(a)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The different States test uses the date of the arbitration agreement.",
+          "quote": "An arbitration is international if: (a) the parties to an arbitration agreement have, at the time of the conclusion of that agreement, their places of business in different States;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cc03c697b27af7fadb1efd1563cefc50e5e6b92c8bd7e5ba0f979f1245a1675",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 1(3)(a) fixes the parties' places of business at conclusion of the arbitration agreement for this test. A later move cannot change that reference date. The dispute arising, tribunal formation and final award are all irrelevant to this test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-008": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 10(1) and (2)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The default panel size is three.",
+          "quote": "The parties are free to determine the number of arbitrators. (2) Failing such determination, the number of arbitrators shall be three."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b708ebddf0315f8a9583553e02465000bd79a1900812bbc7121b068d4c396808",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 10 lets the parties choose the number and expressly sets three when they have made no determination. One, five and seven would each require a departure from that default.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-009": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 11(3)(a)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The two party-appointed arbitrators appoint the third by default.",
+          "quote": "Failing such agreement, (a) in an arbitration with three arbitrators, each party shall appoint one arbitrator, and the two arbitrators thus appointed shall appoint the third arbitrator;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "44e393123cbf9e741fa98e6bb1732a411ce26b3232bdbc5da025a45362cd0eaf",
+        "reviewer": "legal-reader-02",
+        "reason": "Under article 11(3)(a) each party appoints one arbitrator and those two choose the third. Neither the claimant alone nor the parties jointly make that choice by default. A designated court or authority steps in on request if the appointment process fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-010": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 11(3)(a)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The default appointment period runs for thirty days from receipt of the request.",
+          "quote": "if a party fails to appoint the arbitrator within thirty days of receipt of a request to do so from the other party, or if the two arbitrators fail to agree on the third arbitrator within thirty days of their appointment, the appointment shall be made, upon request of a party, by the court or other authority specified in article 6;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80e347ca6a52c0fc5774373588e5a063c0d804059cefc7630ae241cf06415147",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 11(3)(a) allows 30 days from receipt of the other party's request for a party to appoint its arbitrator. A party may then ask the court or other authority designated under article 6 to act if the appointment remains outstanding. Both 15 and 20 days cut the period short, and 60 days would extend it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-012": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 13(2)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "By default the party has fifteen days to send written reasons for its challenge.",
+          "quote": "Failing such agreement, a party who intends to challenge an arbitrator shall, within fifteen days after becoming aware of the constitution of the arbitral tribunal or after becoming aware of any circumstance referred to in article 12(2), send a written statement of the reasons for the challenge to the arbitral tribunal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2402cfe3056f817fb668ac1ce3e93569aee1eb5f16de7f157f6a7ba731b02217",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 13(2) gives 15 days from awareness of the tribunal's constitution or the relevant grounds to send written reasons to the tribunal. Neither seven days nor three months applies. The 30 days in article 13(3) concern review after notice of an unsuccessful challenge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-013": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 16(1)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The arbitration clause is separable and the tribunal can rule on its own jurisdiction.",
+          "quote": "The arbitral tribunal may rule on its own jurisdiction, including any objections with respect to the existence or validity of the arbitration agreement. For that purpose, an arbitration clause which forms part of a contract shall be treated as an agreement independent of the other terms of the contract. A decision by the arbitral tribunal that the contract is null and void shall not entail ipso jure the invalidity of the arbitration clause."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cde747bf3fd7cb2379273e56a89458379ef46b10938da78e4e7c085b23b1ce47",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 16(1) lets the tribunal decide its jurisdiction and treats the clause as independent. A finding that the contract is void cannot by itself invalidate the clause, require a fresh signature or restrict the clause to payment disputes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-015": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Articles 17 B(1), 17 C(4) and (5)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "An ex parte preliminary order expires twenty days from issue and is not enforceable by a court.",
+          "quote": "a party may, without notice to any other party, make a request for an interim measure together with an application for a preliminary order"
+        },
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Articles 17 B(1), 17 C(4) and (5)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "An ex parte preliminary order expires twenty days from issue and is not enforceable by a court.",
+          "quote": "A preliminary order shall expire after twenty days from the date on which it was issued by the arbitral tribunal."
+        },
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Articles 17 B(1), 17 C(4) and (5)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "An ex parte preliminary order expires twenty days from issue and is not enforceable by a court.",
+          "quote": "A preliminary order shall be binding on the parties but shall not be subject to enforcement by a court."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28e0140b8637ad25991841f4e7f9484563b3d81c1cabf4cfef4d98d235e12d33",
+        "reviewer": "legal-reader-02",
+        "reason": "Articles 17 B and 17 C of the 2006 text allow a preliminary order without prior notice. It expires 20 days from issue and cannot be enforced in court. Service and the final award do not trigger expiry, and the rule specifies neither 15 nor 30 days.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-016": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 21",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "Receipt by the respondent determines commencement unless the parties agree otherwise.",
+          "quote": "Unless otherwise agreed by the parties, the arbitral proceedings in respect of a particular dispute commence on the date on which a request for that dispute to be referred to arbitration is received by the respondent."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "72707e3e77d2cce3aa86c2f36c806dd748753d5d45a696c96c6761339750b974",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 21 fixes commencement at the respondent's receipt of the request to arbitrate the dispute unless the parties agree otherwise. Dispatch by the claimant, acceptance by the last arbitrator and filing the statement of claim are separate events with no such default effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-018": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 28(3)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The parties must expressly authorize a decision ex aequo et bono.",
+          "quote": "The arbitral tribunal shall decide ex aequo et bono or as amiable compositeur only if the parties have expressly authorized it to do so."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb3cbd06e5c0b5a6f6ff7f955179427eb7219dfa0ce49744fbbfbff14455a0f4",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 28(3) requires express party authorisation to decide on principles the tribunal considers just. Unanimous arbitrators or an unclear legal rule cannot supply it. Where the parties choose no law, article 28(2) instead directs the tribunal to conflict of laws rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-019": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 29",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The default voting threshold is a majority of the entire tribunal.",
+          "quote": "In arbitral proceedings with more than one arbitrator, any decision of the arbitral tribunal shall be made, unless otherwise agreed by the parties, by a majority of all its members."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50569f594bf0456a6cf04db638ab1ddb003458536d52f3adb4adcdc1261221a3",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 29 counts a majority of the whole panel by default. It neither requires unanimity nor bases the threshold on attendance. The presiding arbitrator can decide procedural questions alone only with the specified authorisation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-020": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 30(2)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "An agreed award has the status and effect of a merits award.",
+          "quote": "An award on agreed terms shall be made in accordance with the provisions of article 31 and shall state that it is an award. Such an award has the same status and effect as any other award on the merits of the case."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50a274f6efaec6d50333d4440ae313ff7a571d5f217a2903df0487110fbf5ead",
+        "reviewer": "legal-reader-02",
+        "reason": "Article 30(2) gives a settlement already recorded as an award the status and effect of a merits award. That excludes a mere contract requiring a fresh claim, a provisional order awaiting court approval and a nonbinding recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    },
+    "ACCALW-LEG-021": {
+      "author": "retro-law-collector",
+      "citations": [
+        {
+          "url": "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf",
+          "locator": "Article 33(1)(a)",
+          "edition": "UNCITRAL Model Law on International Commercial Arbitration (1985), with amendments adopted in 2006",
+          "claim": "The default correction request period for clerical or computation errors is thirty days from receipt.",
+          "quote": "Within thirty days of receipt of the award, unless another period of time has been agreed upon by the parties: (a) a party, with notice to the other party, may request the arbitral Part One. UNCITRAL Model Law on International Commercial Arbitration 19 tribunal to correct in the award any errors in computation, any clerical or typographical errors"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65f418897124bfca677ca184d6b69bfc1c506a798a483c3308a06db48da71791",
+        "reviewer": "legal-reader-02",
+        "reason": "Under article 33(1)(a) a party giving notice to the other party has 30 days from receipt of the award by default to seek correction of computation or clerical errors. Neither 14 days nor a year applies. Three months is the article 34(3) period for seeking to set aside an award.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.commerce.gov/sites/default/files/19-09955_e_ebook.pdf": "b6136cad2666a4d603daba3011aa0e2f982b70e43e8f5b3a65bb227d5b6f5c60"
+      }
+    }
+  }
+}

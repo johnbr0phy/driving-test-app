@@ -1,0 +1,172 @@
+{
+  "bank": "data/property-casualty-questions.json",
+  "sources": "tools/pnc/sources.md",
+  "items": {
+    "PC-HO-009": {
+      "author": "pnc-form-editor",
+      "citations": [
+        {
+          "claim": "Coverage B includes detached structures on the residence premises, including those joined only by a fence.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraph 1",
+          "quote": "We cover other structures on the \"residence premises\" set apart from the dwelling by clear space. This includes structures connected to the dwelling by only a fence, utility line, or similar connection."
+        },
+        {
+          "claim": "The rental exclusion applies to the shed rented for storage to a nontenant. A rental used solely as a private garage is excepted.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraph 2.b",
+          "quote": "We do not cover: a. Land, including land on which the other structures are located; b. Other structures rented or held for rental to any person not a tenant of the dwelling, unless used solely as a private garage;"
+        },
+        {
+          "claim": "The separate business exclusions do not describe storage of personal garden tools.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraphs 2.c and 2.d",
+          "quote": "c. Other structures from which any \"business\" is conducted; or d. Other structures used to store \"business\" property. However, we do cover a structure that contains \"business\" property solely owned by an \"insured\" or a tenant of the dwelling, provided that \"business\" property does not include gaseous or liquid fuel, other than fuel in a permanently installed fuel tank of a vehicle or craft parked or stored in the structure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a751e0fe6cdd40fcbde8634c805529baee1a6d2990ab96dea8d0285a18c82b7",
+        "reviewer": "policy-provision-reader",
+        "reason": "Section I, B.2.b excludes C because the shed is rented for storage to a nontenant of the dwelling. The exception for exclusive use as a private garage applies to D. B.1 expressly includes the fence connection in A. Storing the owner's garden tools in B gives no basis for a rental or business exclusion under B.2.b through d.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PC-HO-029": {
+      "author": "pnc-form-editor",
+      "citations": [
+        {
+          "claim": "The insurer pays reasonable expenses to remove debris of covered property damaged by a covered peril.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 5, Section I, Additional Coverages, E.1.a(1)",
+          "quote": "We will pay your reasonable expense for the removal of: (1) Debris of covered property if a Peril Insured Against that applies to the damaged property causes the loss;"
+        },
+        {
+          "claim": "Debris removal ordinarily counts toward the property limit. The combined damage payment and removal expense must exceed it to trigger the additional 5% for removal.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 5, Section I, Additional Coverages, E.1.a, final paragraph",
+          "quote": "This expense is included in the limit of liability that applies to the damaged property. If the amount to be paid for the actual damage to the property plus the debris removal expense is more than the limit of liability for the damaged property, an additional 5% of that limit is available for such expense."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5000-4600",
+          "result": "400",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "5000-4600",
+          "result": "400",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "dee3c571d1f019ad28745805b485186ab04e9dbc7f17d735fe750054d6db1c40",
+        "reviewer": "policy-provision-reader",
+        "reason": "Section I, E.1.a counts reasonable removal of the fire debris against the property limit. The extra 5% becomes available only above that limit. Both the key and explanation give the exact difference of $5,000 - $4,600 = $400 (A). At $400 the total only equals the limit. B is the $250 extra allowance, C is $230 based on 5% of the damage payment, and D is the full $650 available for removal including the extension.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PC-HO-027": {
+      "author": "pnc-form-editor",
+      "citations": [
+        {
+          "claim": "The dwelling is a Coverage A building.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Property Coverages, A.1.a",
+          "quote": "Coverage A – Dwelling 1. We cover: a. The dwelling on the \"residence premises\" shown in the Declarations, including structures attached to the dwelling;"
+        },
+        {
+          "claim": "The replacement cost conditions apply to covered buildings under A or B. The example concerns structural damage.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 14, Section I, Conditions, D.2, introductory sentence",
+          "quote": "2. Buildings covered under Coverage A or B at replacement cost without deduction for depreciation, subject to the following:"
+        },
+        {
+          "claim": "For insurance below 80% of preloss replacement cost, compare the actual cash value of the damaged part with repair cost times the amount of insurance divided by 80% of replacement cost. The greater amount applies, capped at the building limit.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.b(1)-(2)",
+          "quote": "b. If, at the time of loss, the amount of insurance in this policy on the damaged building is less than 80% of the full replacement cost of the building immediately before the loss, we will pay the greater of the following amounts, but not more than the limit of liability under this policy that applies to the building: (1) The actual cash value of that part of the building damaged; or (2) That proportion of the cost to repair or replace, without deduction for depreciation, that part of the building damaged, which the total amount of insurance in this policy on the damaged building bears to 80% of the replacement cost of the building."
+        },
+        {
+          "claim": "The given preloss replacement cost is the policy figure for the 80% test. It already excludes the listed supports and underground items.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.c(1)-(3)",
+          "quote": "c. To determine the amount of insurance required to equal 80% of the full replacement cost of the building immediately before the loss, do not include the value of: (1) Excavations, footings, foundations, piers, or any other structures or devices that support all or part of the building, which are below the undersurface of the lowest basement floor; (2) Those supports described in (1) above which are below the surface of the ground inside the foundation walls, if there is no basement; and (3) Underground flues, pipes, wiring and drains."
+        },
+        {
+          "claim": "Completed repairs permit the D.2.b settlement. Before completion the payment cap is ACV unless both small-loss tests are met. A $50,000 repair exceeds the dollar threshold.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.d(1)-(2)",
+          "quote": "d. We will pay no more than the actual cash value of the damage until actual repair or replacement is complete. Once actual repair or replacement is complete, we will settle the loss as noted in 2.a. and b. above. However, if the cost to repair or replace the damage is both: (1) Less than 5% of the amount of insurance in this policy on the building; and (2) Less than $2,500; we will settle the loss as noted in 2.a. and b. above whether or not actual repair or replacement is complete."
+        },
+        {
+          "claim": "An insured may elect to claim only actual cash value. The question specifies the total replacement cost settlement after completed repairs.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.e",
+          "quote": "e. You may disregard the replacement cost loss settlement provisions and make claim under this policy for loss to buildings on an actual cash value basis. You may then make claim for any additional liability according to the provisions of this Condition D. Loss Settlement, provided you notify us, within 180 days after the date of loss, of your intent to repair or replace the damaged building."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240000/(0.80*400000)*50000",
+          "result": "37500",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "240000/(0.80*400000)*50000",
+          "result": "37500",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3d3b7bbfe83b4437db427ab9908c236d2cbc45a87e35dea2ce460e41354b3c56",
+        "reviewer": "property-policy-reader",
+        "reason": "ISO HO 00 03 05 11 covers the dwelling under A. Under D.2.b–d, completed structural repairs allow the replacement cost comparison. Insurance is $240,000 against an 80% requirement of $320,000. Three quarters of $50,000 is $37,500 (C), above the $35,000 ACV (A) and below the policy limit. B prorates ACV instead of repair cost. D divides by full replacement cost and omits the 80% factor. No initial ACV election under D.2.e is stated.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    }
+  }
+}

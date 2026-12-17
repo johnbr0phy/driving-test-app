@@ -17,7 +17,7 @@ const groups = {
   'FITHE-': ['finland-driving-theory-questions', 'finland-driving-theory-questions_fi'].map(read),
   'DKTEO-': ['denmark-driving-theory-questions', 'denmark-driving-theory-questions_da'].map(read),
   'BEMOTO-': [read('belgium-motorcycle-questions')],
-  'U-': [read('questions')],
+  'U-': ['questions', 'questions_es', 'questions_ko', 'questions_vi', 'questions_zh'].map(read),
 };
 
 test('every picture has a question, a file and alt text', () => {
@@ -37,7 +37,7 @@ test('every picture has a question, a file and alt text', () => {
 
 test('a stem that points at a picture has one', () => {
   const points = /\bthis (\w+ )?(sign|cross|marking|arrow|triangle|line|signal|plate|light|traffic light|box)\b|\bthese (signs|posts|two lines)\b|like this\b|\b(dit|deze) (\w+ )?(\w*bord|borden|kruis|markering|streep|twee strepen|signaal)\b|\b(ce|cette|ces) (signal|signaux|croix|marquage|ligne|deux lignes)\b|(^|\s)(ez a|ezt a|ehhez a|e|e kék) (\p{L}+ )?(tábl|háromszög)|\b(denne|dette|disse) (\p{L}+ )?(tavle|tavler|skilt|symbol|signal|linje|linjer|pil)\b|(^|\s)(tämä|tämän|tässä|tällä|nämä) (\p{L}+ )?(merkki|merkin|merkit|lisäkil\p{L}*|valo|nuoli)(\s|[,.?:])/iu;
-  const missing = Object.keys(groups).filter((p) => p !== 'U-').flatMap((p) => groups[p]).flat()
+  const missing = Object.values(groups).flat(2)
     .filter((q) => points.test(q.question) && !SIGN_BY_QUESTION_ID[q.questionId]).map((q) => `${q.questionId}: ${q.question}`);
   assert.deepEqual(missing, []);
 });

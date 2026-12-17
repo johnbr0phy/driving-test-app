@@ -154,6 +154,27 @@ class EvidenceTests(unittest.TestCase):
         self.log.unlink()
         self.assertFalse(gate(self.root, "HEAD"))
 
+    def test_shared_handbook_is_live_once_per_run_and_each_bank_is_checked(self):
+        self.complete()
+        sibling = "data/sibling-questions.json"
+        v.write(self.root / sibling, list(self.rows.values()))
+        v.write(v.ledger(self.root, sibling), dict(v.read(self.log), bank=sibling))
+        self.git("add", "data", "audits")
+        self.download.reset_mock()
+        # Copying the verdict to a different bank must still fail.
+        self.assertFalse(gate(self.root, "HEAD"))
+        self.download.assert_called_once_with(URL)
+        self.download.side_effect = TimeoutError()
+        out = self.out / "audit"
+        self.assertFalse(v.audit(self.root, [BANK, sibling], out))
+        self.assertEqual(self.download.call_count, 2)
+        self.assertEqual(v.read(out / "summary.json")["counts"], {"blocked": 4})
+        self.assertIn("example.org", v.read(out / "example-questions.json")["results"]["one"])
+        self.download.side_effect = None
+        self.assertFalse(v.audit(self.root, [BANK, sibling], out))
+        self.assertEqual(self.download.call_count, 3)
+        self.assertEqual(v.read(out / "summary.json")["counts"], {"verified": 2, "blocked": 2})
+
     def test_new_or_modified_unverified_row_blocks_legacy_bank(self):
         self.log.unlink()
         v.write(self.bank, [self.rows["one"], dict(self.rows["two"], explanation="Changed.")])

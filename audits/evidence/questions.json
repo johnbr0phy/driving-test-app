@@ -1,0 +1,364 @@
+{
+  "bank": "data/questions.json",
+  "sources": "tools/dmv/sources.md",
+  "items": {
+    "U-001": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The stop sign is an eight-sided octagon.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 83, Regulatory Signs, STOP text and illustration",
+          "quote": "The eight-sided (or octagon) sign is the stop sign."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f1b0cabc8eef572a3f1ac1fd6d244d2f4e96499482ca77f2da8f220adbaefb9",
+        "reviewer": "manual-english-reader",
+        "reason": "North Carolina p. 83 names and shows the eight-sided STOP octagon. A triangle has three sides, a circle has no straight sides and a diamond has four. Only A fits the stated shape and side count.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76"
+      }
+    },
+    "U-002": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A diamond warns of hazards or special conditions ahead.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 7, Sign Shapes, Diamond",
+          "quote": "Diamond (Warning): These signs warn you of special conditions or hazards ahead."
+        },
+        {
+          "claim": "The yellow diamond with a black arrow turning sharply right warns of a sharp turn ahead.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 9, Sharp Right Turn text and illustration",
+          "quote": "Sharp Right Turn: Slow down and be prepared for a sharp right turn in the road ahead."
+        },
+        {
+          "claim": "Black and white speed limit signs convey regulations. Yellow with black conveys a warning.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "Black used with white conveys regulatory information. Speed limit, do not pass, no turns are examples where the operation is regulated by law and the black and white sign would be found. Yellow used with black conveys a warning."
+        },
+        {
+          "claim": "Green signs give destination information and blue signs identify services.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "The green sign is used to provide destination types of information, while the blue sign is used to inform regarding motorists services."
+        },
+        {
+          "claim": "Yellow and black indicate a warning.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "Yellow used with black conveys a warning."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "10ee4a866b9b87b42e455ab8579ea66197b6a0e1ee8bc35c460bd7987bccfd51",
+        "reviewer": "manual-english-reader",
+        "reason": "Virginia pp. 6–7 classify a yellow diamond with black markings as a warning of conditions or hazards ahead. The right-angle arrow matches the sharp turn on p. 9, confirming B. Posted limits are regulatory, blue identifies services and green gives route guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428"
+      }
+    },
+    "U-003": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The red and white yield sign forms a triangle with the point at the bottom.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 83, Regulatory Signs, YIELD text and illustration",
+          "quote": "The yield sign is triangular shaped with the point at the bottom. This sign is red and white with the word “YIELD” in large letters at the top."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9350d9183a331fd393d04788fb31a5e17ce6f583ed97d798b51ea69034674c7",
+        "reviewer": "manual-english-reader",
+        "reason": "North Carolina p. 83 specifies red and white for YIELD and shows the triangle pointing down. Only C has both colors. Yellow and black, green and white, and blue and white each conflict with the red border and white field in the figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76"
+      }
+    },
+    "U-004": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The circular yellow sign with a black X and an R on each side warns of a railroad crossing ahead.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 84, Warning Signs, railroad crossing paragraph and round sign illustration",
+          "quote": "A circular sign, with a black cross and the black letters “RR” on a yellow background, gives advance warning of a railroad crossing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17d0d9a5572322abb40645d59178cc9c408de872d97d0d4d35ee05ee667cec73",
+        "reviewer": "manual-english-reader",
+        "reason": "North Carolina p. 84 identifies this yellow circle, black X and two flanking Rs as advance warning of a railroad crossing, D. The crossing itself has a crossbuck. The circular symbol gives no rest-area directions, road closure notice or restriction on right turns.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76"
+      }
+    },
+    "U-005": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The school warning sign with two walking figures is a five-sided pentagon.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 85, Warning Signs, school crossing paragraph and adjacent illustration",
+          "quote": "The five-sided (or pentagon) sign warns of a school zone or a school crossing. You should be especially watchful for children in these areas."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "93b1c48eaf6941e29e8e4f5a18d41dd4aadb46ac7c8e4012ed702ee99d04d355",
+        "reviewer": "manual-english-reader",
+        "reason": "The two walking figures beside the school warning on North Carolina p. 85 appear inside the five-sided pentagon named in the text, A. A rectangle has four sides, a triangle three, and a circle lacks straight sides.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76"
+      }
+    },
+    "U-008": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "Construction warnings have black messages on an orange background.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 84, Warning Signs, diamond-shaped signs",
+          "quote": "Diamond-shaped caution or warning signs that are orange with black messages warn about construction or maintenance areas."
+        },
+        {
+          "claim": "Construction warnings use orange and black. Black and white signs can convey temporary regulations in the same area.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "Orange and black and pink and black signs are used to advise and warn in construction (orange) and incident (pink) areas. They are used with black and white signs that convey regulations that might exist only because of the construction effort or the incident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "110a9ca1f35e6c322992b46a909b21bf7c863669ecbf2054a5847be94429678a",
+        "reviewer": "manual-english-reader",
+        "reason": "North Carolina p. 84 specifies black messages on orange for construction warnings, D. Virginia p. 6 confirms that temporary rules can appear alongside them in black and white. Yellow covers ordinary warnings, green gives destination information and blue identifies services.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76",
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428"
+      }
+    },
+    "U-012": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The yellow pennant on the left points to the beginning of a no-passing zone.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 84, Warning Signs, first paragraph and yellow NO PASSING ZONE pennant illustration",
+          "quote": "The pennant is located on the left side of the road and points to the beginning of the no-passing zone (solid yellow line in your lane)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "15c58e9cc81c00c7bb50dff525de6a6b9b1adc00e6db38e25c3598dc0b3ee72f",
+        "reviewer": "manual-english-reader",
+        "reason": "North Carolina p. 84 places the yellow pennant on the left at the start of a no-passing zone, D. The image omits the legend but preserves the right-pointing pennant tested here. The school pentagon and diamond warnings for a yield ahead or a merge have different outlines.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76"
+      }
+    },
+    "U-028": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The depicted D11-1 guide sign identifies a designated route for bicyclists.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 9D.02, paragraphs 1-2, p. 1615 and Figure 9D-1, sheet 2, p. 1626, D11-1",
+          "quote": "Bike Route Guide signs may be provided along designated unnumbered, unnamed bicycle routes to inform bicyclists of bicycle route direction changes and to confirm route direction and destination."
+        },
+        {
+          "claim": "A rider entering from another street can tell they are on the route.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 9D.02, paragraph 3, p. 1615",
+          "quote": "If used, Bike Route Guide signs may be repeated at regular intervals so that bicycles entering from side streets will have an opportunity to know that they are on a bicycle route."
+        },
+        {
+          "claim": "A different sign directs riders to designated parking.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 9D.09, paragraph 2, p. 1620",
+          "quote": "The Bicycle Parking Area (D4-3) guide sign (see Figure 9D-1) may be installed where it is desirable to show the direction to a designated bicycle parking area."
+        },
+        {
+          "claim": "D11-1 can be used on shared-use paths.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 9D.11, paragraph 3, p. 1621",
+          "quote": "The Bicycle Directional (D11-11) sign, when combined with the BIKE ROUTE (D11-1bP) supplemental plaque, may be substituted for the D11-1 Bike Route Guide sign on shared-use paths."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a6888aa813e99a4474b2a9022607e5351f62ad2cea45b2c0935f86ed60134d4",
+        "reviewer": "manual-english-reader",
+        "reason": "The green BIKE ROUTE sign matches D11-1 in Figure 9D-1. Section 9D.02 explains how riders entering from a side street can confirm that their street carries the route, D. It indicates neither a crossing nor a dedicated lane. Section 9D.09 assigns parking guidance to D4-3, and 9D.11 recognizes D11-1 on shared-use paths.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf": "85b62600e16bb95c0f3f8ebafc246c35f3b46302daec93a76d19e975b9a4509b"
+      }
+    },
+    "U-019": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "W12-1 allows passage to either side of an island or obstruction.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 2C.23, paragraph 1, p. 319 and Figure 2C-6, p. 357, W12-1",
+          "quote": "The Double Arrow (W12-1) sign (see Figure 2C-6) may be used to advise road users that traffic is permitted to pass on either side of an island, obstruction, or gore in the roadway."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d740d7c0f99cf121d68fa3c2ca55f6a6adda171f1184095707e1e0fe41348878",
+        "reviewer": "manual-english-reader",
+        "reason": "Figure 2C-6 shows the same two outward, downward arrows on W12-1. Under section 2C.23 traffic may pass either side of an island, C. Neither side is mandatory, and the separated streams can rejoin, so the sign imposes no left or right turn.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf": "9ee8c5da6216095b9becfed0bd95a1b807f8545695e40d8c251606213ba62ab7"
+      }
+    },
+    "U-017": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "W4-1 warns drivers on the main road that two traffic streams merge into one lane.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 2C.45, paragraph 1, p. 330 and Figure 2C-11, p. 364, W4-1",
+          "quote": "A Merge (W4-1) sign (see Figure 2C-11) may be used to warn road users on the major roadway that merging movements might be encountered in advance of a point where lanes from two separate roadways converge as a single traffic lane and no turning conflict occurs."
+        },
+        {
+          "claim": "The curved line on the right identifies traffic entering from the right.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 2C.45, paragraph 4, p. 330 and Figure 2C-11, p. 364, W4-1",
+          "quote": "When a Merge sign is installed on a major roadway, the symbol should be oriented right or left as appropriate to depict the side from which the merge occurs, with the arrow representing the major roadway and the curved stem representing the entering roadway (see Figure 2C-11)."
+        },
+        {
+          "claim": "The sign does not indicate a lane ending on a single road.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 2C.45, paragraph 8, p. 330",
+          "quote": "The Merge sign shall not be used in place of a Lane Ends (W4-2) sign (see Section 2C.47) where lanes of traffic moving on a single roadway must merge because of a reduction in the actual or usable pavement width."
+        },
+        {
+          "claim": "An added lane with no merge has a different sign.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf",
+          "edition": "Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition, effective January 18, 2026",
+          "locator": "Section 2C.46, paragraph 1, p. 330 and Figure 2C-11, p. 364, W4-3",
+          "quote": "The Added Lane (W4-3) sign (see Figure 2C-11) should be installed in advance of a point where two roadways converge and merging movements are not required."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7d1ae495daacf2630d2dd678e79277a2f762c2a1fd8074e1d07c05250765b061",
+        "reviewer": "manual-english-reader",
+        "reason": "Under section 2C.45 the straight arrow depicts the main road. The curved stem joins from the right in the image and in Figure 2C-11, establishing B and ruling out a left merge. Both added-lane choices conflict with the single converging lane. Section 2C.46 shows W4-3 for an added lane.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf": "9ee8c5da6216095b9becfed0bd95a1b807f8545695e40d8c251606213ba62ab7"
+      }
+    }
+  }
+}

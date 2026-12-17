@@ -4,6 +4,7 @@ import json
 import subprocess
 
 import banks
+from passages import Sources
 from verify import LEDGERS, check, digest, ledger, load, require, summary
 
 
@@ -38,6 +39,7 @@ def gate(root, base):
                 affected.add(path)
 
     passed = True
+    live = Sources()
     for path in sorted(affected):
         rows = dict(banks.items(root, path))
         existed = path in prior
@@ -55,6 +57,6 @@ def gate(root, base):
             require(not entries.keys() - rows.keys(), f"obsolete evidence in {rel}")
             needed.update(entries)
         if needed:
-            results = check(root, path, {i: rows[i] for i in sorted(needed)}, full=False)
+            results = check(root, path, {i: rows[i] for i in sorted(needed)}, full=False, live=live)
             passed &= summary(path, results)
     return passed

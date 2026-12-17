@@ -5,27 +5,27 @@
   "questionId": "U-001",
   "category": "roadSigns",
   "question": "Biển báo STOP có hình dạng gì?",
-  "optionA": "Hình bát giác (tám cạnh)",
+  "optionA": "Hình bát giác",
   "optionB": "Hình tam giác",
   "optionC": "Hình tròn",
   "optionD": "Hình thoi",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Biển báo STOP luôn có hình bát giác (8 cạnh) để có thể nhận ra ngay cả khi bị phai màu hay bị tuyết che phủ."
+  "explanation": "Biển STOP có tám cạnh, tức là hình bát giác."
  },
  {
   "type": "Universal",
   "state": "ALL",
   "questionId": "U-002",
   "category": "roadSigns",
-  "question": "Biển báo hình thoi màu vàng cho biết điều gì?",
-  "optionA": "Thay đổi giới hạn tốc độ",
-  "optionB": "Cảnh báo phía trước",
-  "optionC": "Có bệnh viện gần đó",
-  "optionD": "Khu vực cấm vượt",
+  "question": "Biển báo hình thoi màu vàng truyền đạt loại thông tin nào?",
+  "optionA": "Giới hạn tốc độ",
+  "optionB": "Cảnh báo nguy hiểm",
+  "optionC": "Dịch vụ ven đường",
+  "optionD": "Chỉ đường",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Biển báo hình thoi màu vàng cảnh báo tài xế về những nguy hiểm tiềm ẩn hoặc thay đổi điều kiện đường phía trước."
+  "explanation": "Biển báo hình thoi màu vàng cảnh báo người lái xe về nguy hiểm có thể gặp ở phía trước."
  },
  {
   "type": "Universal",
@@ -60,14 +60,14 @@
   "state": "ALL",
   "questionId": "U-005",
   "category": "roadSigns",
-  "question": "Hình dạng nào cho biết khu vực trường học?",
+  "question": "Biển cảnh báo khu vực trường học có hình hai trẻ em đi bộ có dạng gì?",
   "optionA": "Hình ngũ giác",
   "optionB": "Hình chữ nhật",
   "optionC": "Hình tam giác",
   "optionD": "Hình tròn",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Biển báo khu vực trường học có hình năm cạnh (ngũ giác) để dễ nhận biết."
+  "explanation": "Biển cảnh báo khu vực trường học có dạng ngũ giác, tức là có năm cạnh."
  },
  {
   "type": "Universal",
@@ -102,14 +102,14 @@
   "state": "ALL",
   "questionId": "U-008",
   "category": "roadSigns",
-  "question": "Biển báo khu vực thi công có màu gì?",
+  "question": "Biển cảnh báo thi công đường bộ có nền màu gì?",
   "optionA": "Màu vàng",
   "optionB": "Màu xanh lá",
   "optionC": "Màu xanh dương",
   "optionD": "Màu cam",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Biển báo màu cam cho biết cảnh báo về khu vực thi công và bảo trì."
+  "explanation": "Biển cảnh báo thi công có nền màu cam. Trong cùng khu vực, biển màu đen trắng có thể cho biết các quy định tạm thời."
  },
  {
   "type": "Universal",
@@ -165,7 +165,7 @@
   "optionD": "Cấm vượt",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Hình cờ đuôi nheo chỉ được dùng riêng để cảnh báo khu vực cấm vượt."
+  "explanation": "Biển hình cờ đuôi nheo màu vàng ở bên trái đường đánh dấu nơi bắt đầu khu vực cấm vượt."
  },
  {
   "type": "Universal",
@@ -228,14 +228,14 @@
   "state": "ALL",
   "questionId": "U-017",
   "category": "roadSigns",
-  "question": "Biển báo thể hiện các làn đường nhập lại cho biết điều gì?",
-  "optionA": "Làn đường kết thúc, nhập sang trái",
-  "optionB": "Xe từ bên phải nhập vào làn",
-  "optionC": "Đường có dải phân cách kết thúc",
-  "optionD": "Có giao lộ phía trước",
+  "question": "Bạn thấy biển báo màu vàng này trên đường chính. Phía trước sẽ có gì?",
+  "optionA": "Thêm một làn đường bên trái",
+  "optionB": "Xe từ bên phải nhập làn",
+  "optionC": "Xe từ bên trái nhập làn",
+  "optionD": "Thêm một làn đường bên phải",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Biển báo nhập làn cảnh báo xe từ bên phải sẽ nhập vào làn của bạn phía trước, vì vậy hãy sẵn sàng điều chỉnh tốc độ và nhường chỗ. Biển báo hết làn mới là biển cho biết làn của chính bạn sắp kết thúc."
+  "explanation": "Mũi tên thẳng biểu thị đường chính. Nét vẽ bên phải cho biết xe từ bên đó sẽ nhập vào dòng xe trên đường chính."
  },
  {
   "type": "Universal",
@@ -256,14 +256,14 @@
   "state": "ALL",
   "questionId": "U-019",
   "category": "roadSigns",
-  "question": "Biển báo mũi tên đôi có nghĩa là gì?",
-  "optionA": "Xe cộ phải nhập về một bên đường",
-  "optionB": "Xe cộ có thể đi vào từ cả hai hướng phía trước",
-  "optionC": "Xe cộ có thể đi qua ở cả hai bên của vật cản",
-  "optionD": "Xe cộ phải dừng lại trước khi tiến về phía trước",
+  "question": "Biển báo màu vàng này trên đảo giao thông có ý nghĩa gì?",
+  "optionA": "Đi về bên trái",
+  "optionB": "Đi về bên phải",
+  "optionC": "Đi bên nào cũng được",
+  "optionD": "Rẽ trái hoặc phải",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Biển báo mũi tên đôi cho biết xe cộ có thể đi qua ở cả hai bên của vật cản."
+  "explanation": "Hai mũi tên chỉ xuống và chếch ra hai bên. Bạn có thể đi qua bên trái hoặc bên phải đảo giao thông."
  },
  {
   "type": "Universal",
@@ -382,14 +382,14 @@
   "state": "ALL",
   "questionId": "U-028",
   "category": "roadSigns",
-  "question": "Biển báo tuyến đường dành cho xe đạp cho biết điều gì?",
-  "optionA": "Chỉ xe đạp được phép đi trên con đường này",
-  "optionB": "Xe đạp bị cấm đi trên con đường này",
-  "optionC": "Phía trước trên tuyến đường có chỗ thuê xe đạp",
-  "optionD": "Đây là đường dùng chung với xe đạp",
+  "question": "Một người đi xe đạp rẽ vào một con phố và thấy biển màu xanh lá cây này. Biển xác nhận điều gì?",
+  "optionA": "Tuyến đường có làn xe đạp",
+  "optionB": "Tuyến đường cắt ngang phố này",
+  "optionC": "Tuyến đường có chỗ đỗ xe đạp",
+  "optionD": "Tuyến đường đi dọc theo phố này",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Biển báo tuyến đường xe đạp cho biết người đi xe đạp dùng chung lòng đường với xe cộ."
+  "explanation": "Người đi xe đạp từ đường nhánh đi vào có thể biết mình đang đi đúng tuyến đã định. Biển này cũng có thể chỉ dẫn cho người đi xe đạp trên lối đi dùng chung."
  },
  {
   "type": "Universal",

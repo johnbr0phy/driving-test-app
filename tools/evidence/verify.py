@@ -86,10 +86,10 @@ def prepare(root, path, rows, author, sources):
 
 
 class Evidence:
-    def __init__(self, root, path, book):
+    def __init__(self, root, path, book, live=None):
         self.path = path
         self.book = book
-        self.live = Sources()
+        self.live = live if live is not None else Sources()
         src = Path(book["sources"])
         require(src.name == "sources.md" and src.parts[0] == "tools" and ".." not in src.parts and
                 (root / src).resolve().is_relative_to((root / "tools").resolve()), "expected tools/.../sources.md")
@@ -189,14 +189,14 @@ def record(root, path, rows, packet):
     print(f"Recorded {len(rows)} independent verdicts.")
 
 
-def check(root, path, rows, *, full=True):
+def check(root, path, rows, *, full=True, live=None):
     """Return one status per row, even on missing records or inaccessible documents."""
     if not ledger(root, path).exists():
         return {qid: "missing" for qid in rows}
     book = load(root, path)
     if full:
         require(not book["items"].keys() - rows.keys(), "ledger contains obsolete IDs")
-    evidence = Evidence(root, path, book)
+    evidence = Evidence(root, path, book, live)
     result = {}
     for qid, row in rows.items():
         if qid not in book["items"]:
@@ -219,7 +219,12 @@ def summary(path, results):
     counts = Counter(r.split(":")[0] for r in results.values())
     print(f"{path}: {counts['verified']}/{len(results)} verified, {counts['missing']} missing, "
           f"{counts['blocked']} blocked")
-    for qid, reason in [(k, v) for k, v in results.items() if v.startswith("blocked")][:5]:
+    # Show each distinct failure before repeated errors from the same host.
+    examples = {}
+    for qid, reason in results.items():
+        if reason.startswith("blocked"):
+            examples.setdefault(reason, qid)
+    for reason, qid in list(examples.items())[:10]:
         print(f"  {qid}: {reason}")
     return counts["verified"] == len(results)
 
@@ -234,11 +239,12 @@ def audit(root, paths, folder):
     marker.touch()
     total = Counter()
     failures = []
+    live = Sources()
     for path in paths:
         try:
             rows = dict(banks.items(root, path))
             try:
-                results = check(root, path, rows)
+                results = check(root, path, rows, live=live)
             except ERRORS as error:
                 results = dict.fromkeys(rows, f"blocked: {error}")
             total.update(r.split(":")[0] for r in results.values())

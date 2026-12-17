@@ -1,0 +1,258 @@
+{
+  "bank": "data/cosmetology-questions.json",
+  "sources": "tools/cosmetology/sources.md",
+  "items": {
+    "COSMO-INF-023": {
+      "author": "cosmo-osha-editor",
+      "citations": [
+        {
+          "claim": "Universal precautions cover every client's blood and certain other fluids.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1030(b), Universal Precautions, p. 296",
+          "quote": "According to the concept of Universal Precautions, all human blood and certain human body fluids are treated as if known to be infectious for HIV, HBV, and other bloodborne pathogens."
+        },
+        {
+          "claim": "OSHA lists covered fluids, including any visibly contaminated with blood. Identifiable sweat without visible blood falls outside this list.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1030(b), Other Potentially Infectious Materials, item (1), p. 296",
+          "quote": "Other Potentially Infectious Materials means (1) The following human body fluids: semen, vaginal secretions, cerebrospinal fluid, synovial fluid, pleural fluid, pericardial fluid, peritoneal fluid, amniotic fluid, saliva in dental procedures, any body fluid that is visibly contaminated with blood, and all body fluids in situations where it is difficult or impossible to differentiate between body fluids"
+        },
+        {
+          "claim": "Treat all fluids as potentially infectious if telling them apart is difficult or impossible.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1030(d)(1), p. 297",
+          "quote": "Universal precautions shall be observed to prevent contact with blood or other potentially infectious materials. Under circumstances in which differentiation between body fluid types is difficult or impossible, all body fluids shall be considered potentially infectious materials."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa16ff090cc09916a34d0f48cd416a414290554940695dc93c908e3ce00840ed",
+        "reviewer": "safety-provisions-reader",
+        "reason": "Under 29 CFR 1910.1030(b), all human blood is treated as infectious, ruling out sweat alone (A) and neither fluid (D). The two fluids are identified, and the sweat has no visible blood. It falls outside the list of covered body fluids, ruling out both (B) and leaving the blood on the comb (C). Paragraph (d)(1) extends precautions to all fluids if distinguishing them is difficult or impossible. Both provisions match the December 15, 2026 eCFR.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "COSMO-INF-026": {
+      "author": "cosmo-osha-editor",
+      "citations": [
+        {
+          "claim": "An SDS is a safety data sheet for a hazardous chemical prepared under paragraph (g).",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(c), Safety data sheet (SDS), p. 545",
+          "quote": "Safety data sheet (SDS) means written or printed material concerning a hazardous chemical that is prepared in accordance with paragraph (g) of this section."
+        },
+        {
+          "claim": "Employers must have a safety data sheet for each covered hazardous chemical used at work.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(g)(1), p. 548",
+          "quote": "(g) Safety data sheets. (1) Chemical manufacturers and importers shall obtain or develop a safety data sheet for each hazardous chemical they produce or import. Employers shall have a safety data sheet in the workplace for each hazardous chemical which they use."
+        },
+        {
+          "claim": "OSHA requires section numbers and headings in the listed order.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(g)(2), p. 548",
+          "quote": "includes at least the following section numbers and headings, and associated information under each heading, in the order listed"
+        },
+        {
+          "claim": "Section 4 of the safety data sheet covers first aid and Section 7 covers handling and storage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(g)(2)(i)-(vii), p. 548",
+          "quote": "(i) Section 1, Identification; (ii) Section 2, Hazard(s) identification; (iii) Section 3, Composition/information on ingredients; (iv) Section 4, First-aid measures; (v) Section 5, Fire-fighting measures; (vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage;"
+        },
+        {
+          "claim": "Workers must have ready access in their work areas on every shift, including through electronic copies if access is immediate.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(g)(8), p. 549",
+          "quote": "The employer shall maintain in the workplace copies of the required safety data sheets for each hazardous chemical, and shall ensure that they are readily accessible during each work shift to employees when they are in their work area(s). (Electronic access and other alternatives to maintaining paper copies of the safety data sheets are permitted as long as no barriers to immediate employee access in each workplace are created by such options.)"
+        },
+        {
+          "claim": "The written program describes compliance and includes an inventory identifying chemicals by reference to their safety data sheets.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(e)(1) and (e)(1)(i), p. 546",
+          "quote": "a written hazard communication program which at least describes how the criteria specified in paragraphs (f), (g), and (h) of this section for labels and other forms of warning, safety data sheets, and employee information and training will be met, and which also includes the following: (i) A list of the hazardous chemicals known to be present using a product identifier that is referenced on the appropriate safety data sheet (the list may be compiled for the workplace as a whole or for individual work areas)"
+        },
+        {
+          "claim": "Shipped container labels identify products and give hazard warnings.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(f)(1)(i)-(v), p. 547",
+          "quote": "(i) Product identifier; (ii) Signal word; (iii) Hazard statement(s); (iv) Pictogram(s); (v) Precautionary statement(s)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "025c31fda6a12e78466a61ad6f39119b4695c1dbfa972b3cdf2bc990f5e5f0a8",
+        "reviewer": "safety-provisions-reader",
+        "reason": "Under 29 CFR 1910.1200(g)(2), the SDS (B) has first aid in section 4 and handling and storage in section 7. Appendix D, Table D.1 on page 663 places safe handling precautions in section 7. The inventory (A) lists chemicals, the written program (C) describes compliance under (e), and the label (D) identifies the product and warns of hazards under (f). None has that prescribed section order. Paragraphs (g)(1) and (8) require SDS coverage and ready work-area access each shift, including by electronic means with immediate access. The December 15, 2026 eCFR retains these requirements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "COSMO-INF-033": {
+      "author": "cosmo-osha-editor",
+      "citations": [
+        {
+          "claim": "The person who transferred the chemical must retain control and be the sole user, with use limited to that same shift.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(c), Immediate use, p. 544",
+          "quote": "Immediate use means that the hazardous chemical will be under the control of and used only by the person who transfers it from a labeled container and only within the work shift in which it is transferred."
+        },
+        {
+          "claim": "This labeling exception covers portable containers filled from labeled containers for the immediate use of the employee performing the transfer.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(f)(8), p. 548",
+          "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer."
+        },
+        {
+          "claim": "For shared or later-shift use, one permitted method is to copy the required product and hazard information from the shipped label. OSHA also allows an alternative workplace marking.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(f)(6)(i)-(ii), p. 547",
+          "quote": "Except as provided in paragraphs (f)(7) and (f)(8) of this section, the employer shall ensure that each container of hazardous chemicals in the workplace is labeled, tagged or marked with either: (i) The information specified under paragraphs (f)(1)(i) through (v) of this section for labels on shipped containers; or, (ii) Product identifier and words, pictures, symbols, or combination thereof, which provide at least general information regarding the hazards of the chemicals, and which, in conjunction with the other information immediately available to employees under the hazard communication program, will provide employees with the specific information regarding the physical and health hazards of the hazardous chemical."
+        },
+        {
+          "claim": "The shipped label provides the product identifier, signal word, hazard statements, pictograms and precautionary statements.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1200(f)(1)(i)-(v), p. 547",
+          "quote": "(i) Product identifier; (ii) Signal word; (iii) Hazard statement(s); (iv) Pictogram(s); (v) Precautionary statement(s)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2161147dc836624549aac9a902e21be74351a048f42c644cdc1c66d280bb3553",
+        "reviewer": "container-label-reader",
+        "reason": "The July 2024 GPO text and the December 15, 2026 eCFR agree on all four passages. The July 19, 2024 amendments and the transition dates in (j) leave this result unchanged. Under (f)(8) and the definition in (c), only A keeps the portable bottle filled from the labeled jug under the transferor's control for that employee's sole use during the transfer shift. B delays use until the next shift. C gives control and use to a coworker. D fails both conditions. For shared or later use, (f)(6)(i) permits the five shipped-label elements listed in (f)(1)(i) through (v), and (f)(6)(ii) allows an alternative workplace marking.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "COSMO-INF-015": {
+      "author": "salon-safety-editor",
+      "citations": [
+        {
+          "claim": "After use, promptly place contaminated reusable sharps in appropriate labeled or color-coded containers until reprocessing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1030(d)(2)(viii)(A)-(D), p. 298",
+          "quote": "(viii) Immediately or as soon as possible after use, contaminated reusable sharps shall be placed in appropriate containers until properly reprocessed. These containers shall be: (A) Puncture resistant; (B) Labeled or color-coded in accordance with this standard; (C) Leakproof on the sides and bottom; and (D) In accordance with the requirements set forth in paragraph (d)(4)(ii)(E) for reusable sharps."
+        },
+        {
+          "claim": "The container must allow handling without reaching inside for the sharps.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1030(d)(4)(ii)(E), p. 300",
+          "quote": "(E) Reusable sharps that are contaminated with blood or other potentially infectious materials shall not be stored or processed in a manner that requires employees to reach by hand into the containers where these sharps have been placed."
+        },
+        {
+          "claim": "Only red containers are specified as a substitute for labels. Fluorescent orange or orange-red describes the label itself.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "1910.1030(g)(1)(i)(C)-(E), p. 305",
+          "quote": "(C) These labels shall be fluorescent orange or orange-red or predominantly so, with lettering and symbols in a contrasting color. (D) Labels shall be affixed as close as feasible to the container by string, wire, adhesive, or other method that prevents their loss or unintentional removal. (E) Red bags or red containers may be substituted for labels."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ce81e88f623a31672e485857b4c128956ba1618b72866171683a069becc3676",
+        "reviewer": "safety-provisions-reader",
+        "reason": "Under 29 CFR 1910.1030(g)(1)(i)(E), only red (C) substitutes for the warning label. Fluorescent orange or orange-red describes the label itself under (C), so an orange container (A) does not qualify. Neither yellow (B) nor blue (D) is authorized. Paragraphs (d)(2)(viii) and (d)(4)(ii)(E) require prompt containment pending reprocessing, with puncture resistance, leakproof sides and bottom, and no need to reach inside by hand. The December 15, 2026 eCFR retains these rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "COSMO-NAL-019": {
+      "author": "salon-safety-editor",
+      "citations": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes & Foot Problems, last reviewed January 2017",
+          "locator": "What can I do to keep my feet healthy? / Wash your feet every day",
+          "claim": "People with diabetes should wash their feet daily with warm water.",
+          "quote": "Wash your feet every day Wash your feet with soap in warm, not hot, water."
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes & Foot Problems, last reviewed January 2017",
+          "locator": "What can I do to keep my feet healthy? / Wash your feet every day",
+          "claim": "Soaking can dry out the skin.",
+          "quote": "Do not soak your feet because your skin will get too dry."
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes & Foot Problems, last reviewed January 2017",
+          "locator": "What can I do to keep my feet healthy? / Wash your feet every day",
+          "claim": "Dry the feet after washing, taking care to keep the spaces between the toes dry.",
+          "quote": "After washing and drying your feet, put talcum powder or cornstarch between your toes. Skin between the toes tends to stay moist. Powder will keep the skin dry to help prevent an infection."
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes & Foot Problems, last reviewed January 2017",
+          "locator": "What can I do to keep my feet healthy? / Smooth corns and calluses gently",
+          "claim": "Lotion is appropriate on the tops and bottoms of feet. Keep it out from between the toes.",
+          "quote": "To keep your skin smooth and soft, rub a thin coat of lotion, cream, or petroleum jelly on the tops and bottoms of your feet. Do not put lotion or cream between your toes because moistness might cause an infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4bd3a25c6547488b916a833529ade908b3da6e25d9b063322d7a5299801a1f7",
+        "reviewer": "foot-care-reader",
+        "reason": "NIDDK advises people with diabetes to avoid soaking their feet, even in warm water, because it can dry out the skin. It recommends daily washing in warm water and describes drying the feet and keeping the spaces between the toes dry. It also recommends a thin coat of lotion on the tops and bottoms of the feet and warns against putting it between the toes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems": "975767a97673f95ee96918a938854f32f11d4863e1043dff85ba20b216c3cd3d"
+      }
+    }
+  }
+}

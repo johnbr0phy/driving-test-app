@@ -1,5 +1,6 @@
 import { getExamQuestions } from "@/lib/examData";
 import { examBaseLanguage, getExamById, localizeExam, type ExamId } from "@/lib/exams";
+import { landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import { examLandingLocale } from "@/lib/examSeo";
 import type { Language } from "@/i18n";
 import { getCatalogEntry } from "@/lib/testCatalog";
@@ -78,7 +79,7 @@ function rotateKeyTo(q: Question, target: number): Question {
 }
 
 // Headings in each language a landing is written in; English otherwise.
-export const SAMPLE_COPY: Partial<Record<Language, { title: (name: string) => string; sub: (n: number, total: string) => string; answer: string; quiz: (name: string) => string }>> = {
+export const SAMPLE_COPY: Partial<Record<LandingCopyLanguage, { title: (name: string) => string; sub: (n: number, total: string) => string; answer: string; quiz: (name: string) => string }>> = {
   en: {
     title: (name) => `${name} sample questions and answers`,
     sub: (n, total) => `${n} of the ${total} practice questions, with the answer explained.`,
@@ -126,6 +127,12 @@ export const SAMPLE_COPY: Partial<Record<Language, { title: (name: string) => st
     sub: (n, total) => `${n} das ${total} perguntas de treino, com a resposta explicada.`,
     answer: "Resposta",
     quiz: (name) => `${name}: perguntas de exemplo`,
+  },
+  "pt-BR": {
+    title: (name) => `Questões comentadas de ${name}`,
+    sub: (n, total) => `Confira ${n} das ${total} questões e entenda cada resposta.`,
+    answer: "Resposta",
+    quiz: (name) => `Questões de ${name}`,
   },
   sv: {
     title: (name) => `${name}: exempelfrågor med svar`,
@@ -199,7 +206,7 @@ export function ExamSampleQuestions({
   const eligible = page?.tryId ? bank.filter(q => q.questionId !== page.tryId) : bank;
   const sample = pickSampleQuestions(eligible, count, !!page);
   if (sample.length === 0) return null;
-  const copy = SAMPLE_COPY[language] ?? SAMPLE_COPY.en!;
+  const copy = SAMPLE_COPY[landingCopyLanguage(language, examId)] ?? SAMPLE_COPY.en!;
   // English pages keep the catalog's English name; other languages use the exam's own.
   const shortName = language === "en" ? test.shortName : localizeExam(exam, language).shortName;
   const locale = examLandingLocale(examId, language);

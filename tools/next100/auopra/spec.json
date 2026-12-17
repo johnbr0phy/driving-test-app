@@ -1,0 +1,252 @@
+{
+  "id": "auopra",
+  "stateCode": "AUOPRA",
+  "idBase": 3506500,
+  "slug": "/opra",
+  "landingPath": "/opra-practice-test",
+  "bankFile": "data/opra-questions.json",
+  "sourcesDir": "tools/next100/auopra",
+  "questionIdPrefix": "AUOPRA-",
+  "icon": "pill",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "auopraBio",
+      "segment": "BIO",
+      "label": "Biomedical Sciences",
+      "perTest": 10
+    },
+    {
+      "key": "auopraChm",
+      "segment": "CHM",
+      "label": "Medicinal Chemistry and Biopharmaceutics",
+      "perTest": 5
+    },
+    {
+      "key": "auopraPkn",
+      "segment": "PKN",
+      "label": "Pharmacokinetics and Pharmacodynamics",
+      "perTest": 5
+    },
+    {
+      "key": "auopraPha",
+      "segment": "PHA",
+      "label": "Pharmacology and Toxicology",
+      "perTest": 7
+    },
+    {
+      "key": "auopraThr",
+      "segment": "THR",
+      "label": "Therapeutics and Patient Care",
+      "perTest": 23
+    }
+  ],
+  "region": "AU",
+  "nonDriving": true,
+  "theme": {
+    "hue": 183,
+    "saturation": 5,
+    "lightness": 34,
+    "comment": "Overseas Pharmacist Readiness Assessment (OPRA) practice"
+  },
+  "mascot": "ptcb",
+  "name": "OPRA Practice Test",
+  "shortName": "OPRA",
+  "examLabel": "OPRA exam",
+  "fullName": "Overseas Pharmacist Readiness Assessment",
+  "blueprintComment": "Australian Pharmacy Council OPRA Exam Guide v3.0 (November 2026), tables 1 and 2. Approximate content weights 20%, 10%, 10%, 15%, 45%. Practice tests split 10, 5, 5, 7 and 23. The last two weights round to 14% and 46%. Original four-choice practice only. The exam changes to typed calculation responses from January 2027.",
+  "trainingSets": [
+    {
+      "name": "Biomedical Sciences",
+      "categories": [
+        "auopraBio"
+      ]
+    },
+    {
+      "name": "Medicinal Chemistry and Biopharmaceutics",
+      "categories": [
+        "auopraChm"
+      ]
+    },
+    {
+      "name": "Pharmacokinetics and Pharmacodynamics",
+      "categories": [
+        "auopraPkn"
+      ]
+    },
+    {
+      "name": "Pharmacology and Toxicology",
+      "categories": [
+        "auopraPha"
+      ]
+    },
+    {
+      "name": "Therapeutics and Patient Care",
+      "categories": [
+        "auopraThr"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your OPRA practice and pick up where you left off",
+    "trainingSub": "Choose one of five areas. Check the explanation for the clinical detail, principle or calculation that determines the answer.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Biomedical Sciences.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Based on the APC OPRA Exam Guide, November 2026. All practice questions use four choices. The official exam requires typed answers for calculations from January 2027."
+  },
+  "catalog": {
+    "blurb": "Prepare for the Australian Pharmacy Council OPRA exam. Practise human physiology, medicine properties, drug action and patient care with original multiple-choice questions.",
+    "org": "Australian Pharmacy Council",
+    "group": "Australia work certificates",
+    "aliases": "OPRA overseas pharmacist readiness assessment australia australian pharmacy council apc international pharmacist pharmacy knowledge stream",
+    "searchCases": [
+      [
+        "opra",
+        "AU"
+      ],
+      [
+        "opra exam",
+        "AU"
+      ],
+      [
+        "australian pharmacy council",
+        "AU"
+      ],
+      [
+        "overseas pharmacist readiness assessment",
+        "AU"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Overseas Pharmacist Readiness Assessment (OPRA) has 120 questions in 150 minutes. The Australian Pharmacy Council uses an overall scaled passing standard. Of the 120 items, 108 count towards the result.",
+    "rows": [
+      {
+        "label": "Exam provider",
+        "value": "Australian Pharmacy Council (APC)"
+      },
+      {
+        "label": "Length",
+        "value": "150 minutes of exam time"
+      },
+      {
+        "label": "Questions",
+        "value": "108 scored and 12 unscored"
+      },
+      {
+        "label": "Format",
+        "value": "Computer-based, closed book"
+      },
+      {
+        "label": "Result",
+        "value": "Pass or fail based on overall performance"
+      }
+    ],
+    "basedOn": "the Australian Pharmacy Council OPRA Exam Guide, version 3.0, November 2026",
+    "source": {
+      "name": "APC OPRA Exam Guide",
+      "url": "https://www.pharmacycouncil.org.au/resources/opra-exam-guide-and-sample-content/opra-exam-guide.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free OPRA Practice Test 2026",
+    "metaDescription": "Try a free OPRA practice test for overseas pharmacists. Study five exam areas with 200 original multiple-choice questions and explanations.",
+    "description": "Review pharmaceutical science and patient care for the Australian Pharmacy Council OPRA exam. Use the explanations to check your reasoning across all five areas.",
+    "keywords": "OPRA practice test, Overseas Pharmacist Readiness Assessment, opra, opra exam, overseas pharmacist readiness assessment",
+    "currency": "AUD",
+    "subtitle": "Connect medicine properties and drug action to patient care. Practise all five areas of the Overseas Pharmacist Readiness Assessment. Free to start, no account needed.",
+    "featureList": [
+      "200 original multiple-choice questions",
+      "Five subject training sets",
+      "Four mixed tests of 50 questions",
+      "Explanations after practice",
+      "Raw practice scores"
+    ],
+    "howTrain": "Choose an area and work through its questions. For patient cases, identify the most relevant symptom, medicine history or risk factor before selecting an answer.",
+    "howTest": "Try a 50-question practice test. For calculation questions, work out your answer before reading the options. The official exam uses typed answers for calculations from January 2027.",
+    "blueprintHeading": "What does the OPRA exam cover?",
+    "blueprintIntro": "APC gives approximate weights for the five content areas. Each practice test uses 10, 5, 5, 7 and 23 questions respectively. APC excludes unscored questions from the official targets.",
+    "contentAreas": [
+      {
+        "name": "Biomedical sciences",
+        "weight": "20%"
+      },
+      {
+        "name": "Medicinal chemistry and biopharmaceutics",
+        "weight": "10%"
+      },
+      {
+        "name": "Pharmacokinetics and pharmacodynamics",
+        "weight": "10%"
+      },
+      {
+        "name": "Pharmacology and toxicology",
+        "weight": "15%"
+      },
+      {
+        "name": "Therapeutics and patient care",
+        "weight": "45%"
+      }
+    ],
+    "studyHeading": "How to study for OPRA",
+    "studyTips": [
+      {
+        "title": "Read the patient details first",
+        "body": "Note the reason for the consultation and any relevant history. Identify what has changed before comparing the choices."
+      },
+      {
+        "title": "Separate concentration from effect",
+        "body": "For pharmacokinetics, trace how concentrations change over time. For pharmacodynamics, look at how a concentration relates to a response."
+      },
+      {
+        "title": "Practise entering numbers",
+        "body": "Cover the choices and write out the units. At the end, check the question for the required number of decimal places."
+      },
+      {
+        "title": "Use the topic breakdown",
+        "body": "Spend time on therapeutics and patient care, the largest area. When you miss a case, go back to the science that explains it."
+      }
+    ],
+    "faqHeading": "OPRA practice questions and answers",
+    "faqs": [
+      {
+        "q": "What is OPRA?",
+        "a": "The Overseas Pharmacist Readiness Assessment is an Australian Pharmacy Council exam for overseas-trained pharmacists in the Knowledge Stream. It assesses the science and clinical knowledge that underpin practice."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "The 120 questions share a 150-minute exam clock. That averages 75 seconds per question. Allow additional time for the other parts of the test centre appointment."
+      },
+      {
+        "q": "Are all OPRA questions multiple choice?",
+        "a": "From January 2027, APC requires typed numerical responses for pharmaceutical calculations. The other questions use four options with one correct answer. The exercises here use four choices throughout."
+      },
+      {
+        "q": "What percentage do I need to pass?",
+        "a": "APC sets a scaled standard across the whole exam. Its guide does not publish a universal raw percentage. Your practice percentage shows which areas to review."
+      },
+      {
+        "q": "Do I need to study Australian pharmacy law for OPRA?",
+        "a": "APC focuses OPRA on pharmaceutical science and clinical knowledge. Country-specific legislation and practice standards are outside the exam scope."
+      },
+      {
+        "q": "Does passing OPRA give me registration?",
+        "a": "Passing is one step. Check the current APC pathway and Pharmacy Board requirements for provisional registration, supervision and further training."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "The practice questions are original and independent of APC. They cover selected topics across the five areas."
+      }
+    ],
+    "ctaHeading": "Try your first OPRA question",
+    "ctaText": "Try one question, read the explanation and choose the subject you want to study next."
+  }
+}

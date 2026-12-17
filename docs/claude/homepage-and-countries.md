@@ -2,6 +2,8 @@
 
 Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code changes.
 
+Brazil uses `/br` for its country homepage and `/br/<slug>` for its landings. The region is `BR`, with the existing Portuguese language key `pt` and locale `pt-BR`. The homepage uses `components/home/copy/ptBR.ts` and the Brazilian variant in `components/home/searchCopy.ts`. Its FAQ covers the first phase of the OAB. The language choice stays shared with Portugal, whose locale is `pt-PT`. The homepage header follows `REGIONS[].lang` (`pt`), while the landing header, page markup and metadata identify Brazilian Portuguese. The landing's structured offers use the existing BRL price.
+
 Search also matches state-specific exam titles when a query names the state, including partial exam names. For example, "texas life" returns both Texas Life & Health Insurance and Texas Life Agent. These matches keep their state dashboard links and appear only once in a bare-state search.
 
 Search and its analytics group "TOEFL Reading Prc" with "TOEFL Reading practice". Other uses of PRC keep their meaning for Philippine licensing exams.

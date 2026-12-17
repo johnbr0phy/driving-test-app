@@ -60,6 +60,7 @@ const hubs: Record<string, ShareCard> = {
   sa: { title: "Saudi driving theory practice tests", lines: ["Saudi driving", "theory practice"], description: "The theory test at your driving school: Traffic Law, road signs and signals. Free to start.", footer: "Find your test at tigertest.io/sa", color: "#00573A", tint: "#E6F3EC", mascots: ["dmv", "sat", "aws"] },
   no: { title: "Øvingsprøver i Norge", lines: ["Øvingsprøver", "i Norge"], description: "Teoriprøve klasse B på bokmål. Start gratis, alle svar forklart.", footer: "Finn prøven din på tigertest.io/no", color: "#A50E2D", tint: "#FCECEF", mascots: ["dmv", "sat", "aws"] },
   pl: { title: "Testy próbne dla Polski", lines: ["Testy próbne", "dla Polski"], description: "Prawo jazdy kat. B i egzaminy zawodowe. Zacznij za darmo, każda odpowiedź wyjaśniona.", footer: "Znajdź swój test na tigertest.io/pl", color: "#B0102A", tint: "#FDEDEF", mascots: ["dmv", "sat", "aws"] },
+  br: { title: "Simulados para a 1ª fase da OAB", lines: ["Simulados para a", "1ª fase da OAB"], description: "Pratique com questões originais e respostas comentadas. Comece grátis.", footer: "Estude em tigertest.io/br", color: "#006447", tint: "#EBF8EF", mascots: ["lsat"] },
   at: { title: "Übungstests für Österreich", lines: ["Übungstests", "für Österreich"], description: "Führerschein-Theorie Klasse B auf Deutsch. Gratis starten, jede Antwort erklärt.", footer: "Finde deinen Test auf tigertest.io/at", color: "#A6192E", tint: "#FDEDEF", mascots: ["dmv", "sat", "aws"] },
   nl: { title: "Oefenexamens voor Nederland", lines: ["Oefenexamens", "voor Nederland"], description: "CBR theorie-examen auto, motor en bromfiets. Gratis beginnen, elk antwoord uitgelegd.", footer: "Vind je examen op tigertest.io/nl", color: "#1E4785", tint: "#ECF1FA", mascots: ["dmv", "sat", "aws"] },
   // Hub landing /concealed-carry-practice-test (lib/examHubs.ts).
@@ -129,7 +130,8 @@ export function getShareCard(id: string, language = "en"): ShareCard | undefined
   const color = theme ? `hsl(${theme.brand.replace(/ /g, ", ")})` : SHARE_COLORS[id]?.color ?? SHARE_COLORS[id.split("-")[0]]?.color ?? general.color;
   const tint = theme ? `hsl(${theme.brandLight.replace(/ /g, ", ")})` : SHARE_COLORS[id]?.tint ?? SHARE_COLORS[id.split("-")[0]]?.tint ?? general.tint;
   const ink = color.replace(/(hsl\([^,]+,[^,]+,)\s*([\d.]+)%\)/, (_, prefix, lightness) => `${prefix} ${Math.min(35, Number(lightness))}%)`);
-  return { ...general, footer: CARD_FOOTERS[cardLang], title: copy?.title ?? exam.name.replace(/ Practice Tests?$/i, ""), description: copy?.description ?? ("blurb" in exam ? exam.blurb : `Practise ${exam.fullName}. Review the topics to work on next.`), color: ink, tint, mascots: [hasTigerSet(id) ? id : hasTigerSet(id.split("-")[0]) ? id.split("-")[0] : id] };
+  const footer = localized?.locale === "pt-BR" && cardLang === "pt" ? "Comece grátis. Cada resposta tem uma explicação." : CARD_FOOTERS[cardLang];
+  return { ...general, footer, title: copy?.title ?? exam.name.replace(/ Practice Tests?$/i, ""), description: copy?.description ?? ("blurb" in exam ? exam.blurb : `Practise ${exam.fullName}. Review the topics to work on next.`), color: ink, tint, mascots: [hasTigerSet(id) ? id : hasTigerSet(id.split("-")[0]) ? id.split("-")[0] : id] };
 }
 
 // Light-mode exam brand colours, matching globals.css.

@@ -45,6 +45,58 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  camccqe: {
+    answer:
+      "The Medical Council of Canada Qualifying Examination (MCCQE) has 230 multiple-choice questions. Each of the two 115-question sections lasts 160 minutes. The current pass score is 439 on a scale from 300 to 600.",
+    rows: [
+      { label: "Exam provider", value: "Medical Council of Canada" },
+      { label: "Questions", value: "230 in two sections of 115" },
+      { label: "Time", value: "160 minutes per section" },
+      { label: "Break", value: "Optional 45 minutes between sections" },
+      { label: "Pass score", value: "439 on the 300 to 600 scale" },
+    ],
+    basedOn: "the Medical Council of Canada examination blueprint, exam day guidance and scoring information, checked December 2026",
+    source: { name: "Medical Council of Canada MCCQE overview", url: "https://mcc.ca/examinations-assessments/mccqe/" },
+  },
+  patentbar: {
+    answer:
+      "The USPTO registration examination has 100 questions in two three-hour sessions. You need 63 correct answers out of 90 scored questions to pass. Ten unmarked questions do not count.",
+    rows: [
+      { label: "Administered by", value: "USPTO Office of Enrollment and Discipline" },
+      { label: "Format", value: "Two sessions of 50 questions, five choices each" },
+      { label: "Time", value: "3 hours per session" },
+      { label: "Scoring", value: "90 scored and 10 unscored questions" },
+      { label: "Passing score", value: "63 of 90 scored questions (70%)" },
+    ],
+    basedOn: "the USPTO registration page, General Requirements Bulletin and Office of Enrollment and Discipline exam reference list, checked December 2026",
+    source: { name: "USPTO registration examination", url: "https://www.uspto.gov/learning-and-resources/patent-and-trademark-practitioners/becoming-patent-practitioner/registration" },
+  },
+  auopra: {
+    answer:
+      "The Overseas Pharmacist Readiness Assessment (OPRA) has 120 questions in 150 minutes. The Australian Pharmacy Council uses an overall scaled passing standard. Of the 120 items, 108 count towards the result.",
+    rows: [
+      { label: "Exam provider", value: "Australian Pharmacy Council (APC)" },
+      { label: "Length", value: "150 minutes of exam time" },
+      { label: "Questions", value: "108 scored and 12 unscored" },
+      { label: "Format", value: "Computer-based, closed book" },
+      { label: "Result", value: "Pass or fail based on overall performance" },
+    ],
+    basedOn: "the Australian Pharmacy Council OPRA Exam Guide, version 3.0, November 2026",
+    source: { name: "APC OPRA Exam Guide", url: "https://www.pharmacycouncil.org.au/resources/opra-exam-guide-and-sample-content/opra-exam-guide.pdf" },
+  },
+  brordem: {
+    answer:
+      "The first phase of Brazil's 48th OAB bar exam is a closed-book test of 80 questions in five hours. Candidates need 40 correct answers to qualify for the second phase.",
+    rows: [
+      { label: "Exam", value: "48th Exame de Ordem Unificado, first phase" },
+      { label: "Format", value: "80 questions with one correct choice out of four" },
+      { label: "Time", value: "5 hours" },
+      { label: "Pass mark", value: "40 of 80 points" },
+      { label: "Language", value: "Brazilian Portuguese" },
+    ],
+    basedOn: "the 48th Exame de Ordem Unificado notice dated 21 September 2026",
+    source: { name: "OAB opening notice for the 48th examination", url: "https://s.oab.org.br/arquivos/2026/09/fb43fb37-838e-4d33-a863-99fa1f98b921.pdf" },
+  },
   nextgenube: {
     answer:
       "The new US bar exam has three three-hour sections. Each includes 40 standalone questions, two integrated sets and a performance task. Jurisdictions choose their own passing scores.",

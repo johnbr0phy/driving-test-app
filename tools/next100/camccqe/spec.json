@@ -1,0 +1,232 @@
+{
+  "id": "camccqe",
+  "stateCode": "CAMCCQE",
+  "idBase": 1169200,
+  "slug": "/mccqe",
+  "landingPath": "/mccqe-practice-test",
+  "bankFile": "data/mccqe-questions.json",
+  "sourcesDir": "tools/next100/camccqe",
+  "questionIdPrefix": "CAMCCQE-",
+  "icon": "stethoscope",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "camccqePrv",
+      "segment": "PRV",
+      "label": "Health Promotion and Illness Prevention",
+      "perTest": 10
+    },
+    {
+      "key": "camccqeAcu",
+      "segment": "ACU",
+      "label": "Acute Care",
+      "perTest": 18
+    },
+    {
+      "key": "camccqeChr",
+      "segment": "CHR",
+      "label": "Chronic Care",
+      "perTest": 15
+    },
+    {
+      "key": "camccqePsy",
+      "segment": "PSY",
+      "label": "Psychosocial Aspects",
+      "perTest": 7
+    }
+  ],
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 300,
+    "saturation": 5,
+    "lightness": 34,
+    "comment": "Medical Council of Canada Qualifying Examination (MCCQE) practice"
+  },
+  "mascot": "rorezid",
+  "name": "MCCQE Practice Test",
+  "shortName": "MCCQE",
+  "examLabel": "MCCQE",
+  "fullName": "Medical Council of Canada Qualifying Examination",
+  "blueprintComment": "The Medical Council of Canada MCCQE blueprint gives two axes with a five percentage point tolerance. Practice forms allocate 10, 18, 15 and 7 questions to prevention, acute care, chronic care and psychosocial aspects (targets 20%, 35%, 30%, 15%). Task targets are 45% assessment, 35% management, 10% communication and 10% professional behaviours. Each short practice test has 50 single-answer questions. No scale conversion.",
+  "trainingSets": [
+    {
+      "name": "Prevention and Health Promotion",
+      "categories": [
+        "camccqePrv"
+      ]
+    },
+    {
+      "name": "Acute Care",
+      "categories": [
+        "camccqeAcu"
+      ]
+    },
+    {
+      "name": "Chronic Care",
+      "categories": [
+        "camccqeChr"
+      ]
+    },
+    {
+      "name": "Psychosocial Aspects",
+      "categories": [
+        "camccqePsy"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your MCCQE practice and pick up where you left off",
+    "trainingSub": "Select a dimension of care. Think through each clinical decision, then check how the explanation uses the findings in the case.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Prevention and Health Promotion.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original practice based on Medical Council of Canada objectives. These are shorter four-choice case sets. Scores are raw percentages and cannot be converted to the MCCQE scale."
+  },
+  "catalog": {
+    "blurb": "Prepare for the Medical Council of Canada Qualifying Examination with original cases on prevention, acute care, chronic care and psychosocial aspects of practice.",
+    "org": "Medical Council of Canada",
+    "group": "Canada healthcare and first aid",
+    "aliases": "mccqe mccqe1 part i part 1 mccqe part 1 medical council of canada qualifying examination canadian medical licensing exam",
+    "searchCases": [
+      [
+        "mccqe",
+        "CA"
+      ],
+      [
+        "mccqe part i",
+        "CA"
+      ],
+      [
+        "medical council of canada qualifying examination",
+        "CA"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Medical Council of Canada Qualifying Examination (MCCQE) has 230 multiple-choice questions. Each of the two 115-question sections lasts 160 minutes. The current pass score is 439 on a scale from 300 to 600.",
+    "rows": [
+      {
+        "label": "Exam provider",
+        "value": "Medical Council of Canada"
+      },
+      {
+        "label": "Questions",
+        "value": "230 in two sections of 115"
+      },
+      {
+        "label": "Time",
+        "value": "160 minutes per section"
+      },
+      {
+        "label": "Break",
+        "value": "Optional 45 minutes between sections"
+      },
+      {
+        "label": "Pass score",
+        "value": "439 on the 300 to 600 scale"
+      }
+    ],
+    "basedOn": "the Medical Council of Canada examination blueprint, exam day guidance and scoring information, checked December 2026",
+    "source": {
+      "name": "Medical Council of Canada MCCQE overview",
+      "url": "https://mcc.ca/examinations-assessments/mccqe/"
+    }
+  },
+  "landing": {
+    "title": "Free MCCQE Practice Test 2026",
+    "metaDescription": "Try a free MCCQE practice test with clinical cases across the four dimensions of care. Review 200 original questions with explanations.",
+    "description": "Prepare for the Medical Council of Canada Qualifying Examination. Review clinical findings, next steps, communication and professional duties across four dimensions of care.",
+    "keywords": "MCCQE practice test, Medical Council of Canada Qualifying Examination, mccqe, mccqe part i, medical council of canada qualifying examination",
+    "currency": "CAD",
+    "subtitle": "Read a short patient case, weigh the findings and choose the best next step. Review selected MCC objectives across all four dimensions of care. Free to start, no account needed.",
+    "featureList": [
+      "200 original four-choice questions",
+      "Training in four dimensions of care",
+      "Four mixed practice tests",
+      "Case explanations",
+      "Raw results for review"
+    ],
+    "howTrain": "Pick a dimension of care. Identify what the question asks you to decide before comparing the responses. Read the explanation to see which finding matters most.",
+    "howTest": "Work through a 50-question practice test. Use missed questions to identify a topic or physician activity that needs more attention.",
+    "blueprintHeading": "What does the MCCQE cover?",
+    "blueprintIntro": "The MCC blueprint describes both the dimension of care and the physician activity. The figures below are the official targets for care, each with a tolerance of five percentage points. A practice test has 10 prevention, 18 acute, 15 chronic and 7 psychosocial questions.",
+    "contentAreas": [
+      {
+        "name": "Health promotion and illness prevention",
+        "weight": "20%"
+      },
+      {
+        "name": "Acute care",
+        "weight": "35%"
+      },
+      {
+        "name": "Chronic care",
+        "weight": "30%"
+      },
+      {
+        "name": "Psychosocial aspects",
+        "weight": "15%"
+      }
+    ],
+    "studyHeading": "How to study for MCCQE",
+    "studyTips": [
+      {
+        "title": "Establish the time course",
+        "body": "Separate new changes from baseline findings. A sudden deterioration in someone with a chronic condition can change the immediate priority."
+      },
+      {
+        "title": "Identify the task",
+        "body": "A question may ask for an assessment, a management decision or a response to a patient. Check that your choice addresses that specific task."
+      },
+      {
+        "title": "Consider the patient perspective",
+        "body": "Read what the patient has already been told, what they understand and what they want to decide. These details shape a useful response."
+      },
+      {
+        "title": "Review by activity as well as topic",
+        "body": "After a mixed test, check if you keep missing the same kind of decision across several conditions. Revisit the corresponding MCC objective."
+      }
+    ],
+    "faqHeading": "MCCQE practice questions and answers",
+    "faqs": [
+      {
+        "q": "Is this the exam formerly called MCCQE Part I?",
+        "a": "Yes. The Medical Council of Canada now calls it the MCCQE. Older material may still use the name MCCQE Part I."
+      },
+      {
+        "q": "What is the current exam format?",
+        "a": "The current exam is entirely multiple choice. There are two sections of 115 questions, with one best answer for each. This practice bank uses shorter four-choice forms."
+      },
+      {
+        "q": "How long is the appointment?",
+        "a": "The MCC gives a total appointment of six and a half hours, including two sections of two hours and 40 minutes each and an optional 45-minute break between them."
+      },
+      {
+        "q": "Can I return to an earlier section?",
+        "a": "Review the questions in a section before ending it. Once you leave a section, you cannot go back to it."
+      },
+      {
+        "q": "How are physician activities weighted?",
+        "a": "The target mix is 45% assessment and diagnosis, 35% management, 10% communication and 10% professional behaviours. These activities appear across the dimensions of care."
+      },
+      {
+        "q": "What percentage corresponds to a score of 439?",
+        "a": "There is no fixed conversion from a raw practice percentage to the reported score. The MCC adjusts for differences in difficulty across exam forms."
+      },
+      {
+        "q": "Are these official MCC questions?",
+        "a": "No. These independent practice cases sample selected objectives. The Medical Council of Canada provides its own examination information and preparation resources."
+      }
+    ],
+    "ctaHeading": "Try your first MCCQE question",
+    "ctaText": "Choose a clinical case and check your reasoning against the explanation."
+  }
+}

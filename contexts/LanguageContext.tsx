@@ -7,6 +7,7 @@ import { useStore } from "@/store/useStore";
 import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
 import { countryLanguage, languageIsChosen, readLanguageCookie, writeLanguageCookie } from "@/lib/language";
 import { REGION_COOKIE, isRegion, type Region } from "@/lib/region";
+import { getExamByPath } from "@/lib/exams";
 import { urlLanguage } from "@/lib/urlLanguage";
 
 interface LanguageContextType {
@@ -90,12 +91,17 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   // Update the html lang attribute when the page's language changes. A page
   // written in another language (/es/..., /de/...) keeps its URL's language:
   // its content is in it even when the header and footer follow the person's.
+  const urlLang = urlLanguage(pathname);
+  const brazilian = language === "pt" && (
+    pathname === "/br" || urlLang === "pt-BR" || getExamByPath(pathname)?.locale === "pt-BR"
+  );
+  const pageLang = urlLang ?? (brazilian ? "pt-BR" : language);
   useEffect(() => {
-    const pageLang = urlLanguage(pathname) ?? language;
     document.documentElement.lang = pageLang === "en" ? englishLocale : pageLang;
-  }, [language, pathname, englishLocale]);
+  }, [pageLang, englishLocale]);
 
-  const t = useMemo(() => createT(language, englishLocale), [language, englishLocale]);
+  const locale = brazilian ? "pt-BR" : englishLocale;
+  const t = useMemo(() => createT(language, locale), [language, locale]);
 
   const value = useMemo(
     () => ({ language, englishLocale, preferredLanguage, setLanguage, t }),

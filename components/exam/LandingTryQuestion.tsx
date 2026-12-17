@@ -12,7 +12,7 @@ import { useSound } from "@/hooks/useSound";
 import { useStartedTests } from "@/hooks/useStartedTests";
 import { recordClassAnswer, recordClassAnswerById } from "@/lib/classProgress";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
-import { answerFirstCopy } from "@/lib/landingAnswerFirstCopy";
+import { answerFirstCopy, landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import type { Language } from "@/i18n";
 import type { Question } from "@/types";
 
@@ -26,7 +26,7 @@ const LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
 /** Rich text drawn on the server (ExamLandingHero) for a question with markup. */
 export type TryRichNodes = { stem: ReactNode; options: ReactNode[]; explanation: ReactNode; passage?: ReactNode };
 
-const COPY: Partial<Record<Language, { label: string; hint: string; right: string; wrong: string; next: string; saved: string; more: string }>> = {
+const COPY: Partial<Record<LandingCopyLanguage, { label: string; hint: string; right: string; wrong: string; next: string; saved: string; more: string }>> = {
   nb: { label: "Prøv en oppgave", hint: "Velg et svar", right: "Riktig!", wrong: "Ikke helt.", next: "Fortsett", saved: "Teller med i øvingen din.", more: "Rull ned for å lese hele teksten" },
   en: { label: "Try one now", hint: "Pick an answer", right: "Correct!", wrong: "Not quite.", next: "Keep going", saved: "Counted in your practice.", more: "Scroll for the full passage" },
   es: { label: "Prueba una ahora", hint: "Elige una respuesta", right: "¡Correcto!", wrong: "No exactamente.", next: "Seguir", saved: "Cuenta para tu práctica.", more: "Desliza para ver todo el texto" },
@@ -39,6 +39,7 @@ const COPY: Partial<Record<Language, { label: string; hint: string; right: strin
   pl: { label: "Spróbuj jednego pytania", hint: "Wybierz odpowiedź", right: "Dobrze!", wrong: "Nie do końca.", next: "Dalej", saved: "Odpowiedź wliczona do ćwiczeń.", more: "Przewiń, aby przeczytać cały tekst" },
   nl: { label: "Probeer er een", hint: "Kies een antwoord", right: "Goed!", wrong: "Niet helemaal.", next: "Verder oefenen", saved: "Telt mee voor je oefening.", more: "Scroll voor de hele tekst" },
   pt: { label: "Experimente uma", hint: "Escolha uma resposta", right: "Correto!", wrong: "Não exatamente.", next: "Continuar", saved: "Conta para o seu treino.", more: "Role para ler o texto completo" },
+  "pt-BR": { label: "Resolva uma questão", hint: "Escolha uma alternativa", right: "Você acertou!", wrong: "Não foi dessa vez.", next: "Continuar", saved: "Sua resposta conta para o treino.", more: "Role para ler o texto completo" },
   sv: { label: "Testa en fråga", hint: "Välj ett svar", right: "Rätt!", wrong: "Inte riktigt.", next: "Fortsätt", saved: "Räknas med i din träning.", more: "Scrolla för hela texten" },
   da: { label: "Prøv et spørgsmål", hint: "Vælg et svar", right: "Rigtigt!", wrong: "Ikke helt.", next: "Fortsæt", saved: "Tæller med i din træning.", more: "Rul for at læse hele teksten" },
   fi: { label: "Kokeile yhtä kysymystä", hint: "Valitse vastaus", right: "Oikein!", wrong: "Ei aivan.", next: "Jatka", saved: "Vastaus lasketaan mukaan harjoitteluun.", more: "Vieritä lukeaksesi koko tekstin" },
@@ -84,8 +85,9 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   const [picked, setPicked] = useState<number | null>(null);
   // False when onAnswer declined to record it: then the card does not say it was counted.
   const [recorded, setRecorded] = useState(true);
-  const copy = COPY[lang ?? "en"] ?? COPY.en!;
-  const prompt = first && answerFirstCopy(lang);
+  const copyLang = landingCopyLanguage(lang, q.examId);
+  const copy = COPY[copyLang] ?? COPY.en!;
+  const prompt = first && answerFirstCopy(copyLang);
   const answered = picked !== null;
   const correct = picked === q.correctIndex;
   const feedbackRef = useRef<HTMLDivElement>(null);

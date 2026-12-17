@@ -1,5 +1,6 @@
 import { en, TranslationKeys } from './en';
 import { enGB } from './enGB';
+import { ptBR } from './ptBR';
 
 export type EnglishLocale = 'en-US' | 'en-GB';
 import { es } from './es';
@@ -72,11 +73,12 @@ function getNestedValue(obj: Record<string, unknown>, path: string): string | un
  * dictionary lacks (the newer dictionaries carry no DMV category names) reads
  * English, and a key no dictionary has reads as its key path.
  */
-export function createT(language: Language, englishLocale: EnglishLocale = 'en-US') {
+export function createT(language: Language, locale: EnglishLocale | 'pt-BR' = 'en-US') {
   const dict = translations[language] as unknown as Record<string, unknown>;
   const fallback = en as unknown as Record<string, unknown>;
   return function t(key: string): string {
-    if (language === 'en' && englishLocale === 'en-GB' && enGB[key]) return enGB[key];
+    if (language === 'en' && locale === 'en-GB' && enGB[key]) return enGB[key];
+    if (language === 'pt' && locale === 'pt-BR' && Object.hasOwn(ptBR, key)) return ptBR[key];
     return getNestedValue(dict, key) ?? (language === 'en' ? undefined : getNestedValue(fallback, key)) ?? key;
   };
 }

@@ -103,6 +103,7 @@ import nodrosjeNb from "@/lib/landings/nodrosje.nb.json";
 import huhorgaszHu from "@/lib/landings/huhorgasz.hu.json";
 import attheorieDe from "@/lib/landings/attheorie.de.json";
 import huhajoHu from "@/lib/landings/huhajo.hu.json";
+import brordemPt from "@/lib/landings/brordem.pt.json";
 import de34dDe from "@/lib/landings/de34d.de.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
@@ -179,6 +180,7 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "huhorgasz.hu": huhorgaszHu as TranslatedLandingContent,
   "attheorie.de": attheorieDe as TranslatedLandingContent,
   "huhajo.hu": huhajoHu as TranslatedLandingContent,
+  "brordem.pt": brordemPt as TranslatedLandingContent,
   "de34d.de": de34dDe as TranslatedLandingContent,
 };
 

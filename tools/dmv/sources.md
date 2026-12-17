@@ -19,3 +19,11 @@ own sources.
   https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf
   Additional cross-check of shapes, illustrations and colours of STOP, YIELD, warning, railroad, school
   and work zone signs (U-001 to U-005 and U-008).
+- Caltrans, California Manual on Uniform Traffic Control Devices, 2026 edition,
+  effective January 18, 2026, fetched 2026-12-17.
+  [Warning signs, chapter 2C](https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-2c-a11y.pdf),
+  sections 2C.23, 2C.45 and 2C.46, figures 2C-6 and 2C-11.
+  The merge and double arrow symbols shown in U-017 and U-019.
+  [Bicycle guide signs, chapter 9D](https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf),
+  sections 9D.02, 9D.09 and 9D.11, figure 9D-1. The bicycle route guide sign
+  in U-028 can also be used on shared-use paths.

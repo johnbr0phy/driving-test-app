@@ -228,14 +228,14 @@
     "state": "ALL",
     "questionId": "U-017",
     "category": "roadSigns",
-    "question": "¿Qué indica una señal que muestra carriles que se unen?",
-    "optionA": "Carril termina, incorporarse a la izquierda",
-    "optionB": "Tráfico que se incorpora desde la derecha",
-    "optionC": "Fin de carretera dividida",
-    "optionD": "Intersección adelante",
+    "question": "Ves esta señal amarilla en la vía principal. ¿Qué debes esperar?",
+    "optionA": "Se abre un carril a la izquierda",
+    "optionB": "Se incorpora tráfico desde la derecha",
+    "optionC": "Se incorpora tráfico desde la izquierda",
+    "optionD": "Se abre un carril a la derecha",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "La señal de incorporación advierte que el tráfico de la derecha se unirá a su carril más adelante, así que esté listo para ajustar la velocidad y dejar espacio. La señal de fin de carril es la que indica que su propio carril termina."
+    "explanation": "La flecha recta representa la vía principal. La línea de la derecha muestra por dónde se incorpora el tráfico."
   },
   {
     "type": "Universal",
@@ -256,14 +256,14 @@
     "state": "ALL",
     "questionId": "U-019",
     "category": "roadSigns",
-    "question": "¿Qué significa una señal de doble flecha?",
-    "optionA": "Una señal de doble flecha indica tráfico en ambos sentidos",
-    "optionB": "Una señal de doble flecha indica que el camino curva en ambas direcciones",
-    "optionC": "El tráfico puede pasar por cualquier lado de la obstrucción",
-    "optionD": "Una señal de doble flecha indica una carretera dividida",
+    "question": "¿Qué indica esta señal amarilla en una isla de tránsito?",
+    "optionA": "Mantente a la izquierda",
+    "optionB": "Mantente a la derecha",
+    "optionC": "Pasa por cualquiera de los dos lados",
+    "optionD": "Gira a la izquierda o a la derecha",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Una señal de doble flecha indica que el tráfico puede pasar por cualquier lado de una obstrucción."
+    "explanation": "Las dos flechas apuntan hacia abajo y hacia afuera. Puedes pasar por la izquierda o por la derecha de la isla."
   },
   {
     "type": "Universal",
@@ -382,14 +382,14 @@
     "state": "ALL",
     "questionId": "U-028",
     "category": "roadSigns",
-    "question": "¿Qué indica una señal de ruta ciclista?",
-    "optionA": "Solo se permiten bicicletas en este camino",
-    "optionB": "Las bicicletas están prohibidas en este camino",
-    "optionC": "Hay un lugar de renta de bicicletas adelante en la ruta",
-    "optionD": "Este es un camino compartido con tráfico de bicicletas",
+    "question": "Un ciclista gira para entrar en una calle y ve esta señal verde. ¿Qué confirma la señal?",
+    "optionA": "La ruta tiene un carril para bicicletas",
+    "optionB": "La ruta cruza esta calle",
+    "optionC": "La ruta tiene estacionamiento para bicicletas",
+    "optionD": "La ruta sigue por esta calle",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Las señales de ruta ciclista indican que los ciclistas comparten el camino con vehículos."
+    "explanation": "Quienes se incorporan desde una calle lateral pueden confirmar que están en la ruta designada. Esta señal también puede guiar a los ciclistas en senderos de uso compartido."
   },
   {
     "type": "Universal",

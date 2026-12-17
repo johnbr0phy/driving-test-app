@@ -166,6 +166,10 @@ verified. Run `verify` without a selection for the final decision.
   32 MiB. Cross-host redirects are rejected. Direct connections pin a checked
   public address. A managed machine's HTTP CONNECT proxy, if configured, is trusted
   to resolve the public host safely. A failed fetch blocks verification.
+  During one audit or change check, sibling banks can reuse the same live
+  download. The verifier keeps the last eight documents and remembers fetch
+  failures for that run only. Every bank still gets its own quotation, item,
+  calculation and verdict checks. The next invocation starts with an empty cache.
 - `changed --base origin/main` checks tracked changes including staged files.
   Stage new files first. New or changed items need evidence. Unchanged legacy rows
   can be backfilled incrementally. A changed bank must retain passing evidence for

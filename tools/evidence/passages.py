@@ -189,9 +189,13 @@ class Sources:
                 # Bind the review to every byte of the PDF, including diagrams.
                 # Each quote must still occur in the current extraction.
                 fingerprint = hashlib.sha256(body if kind == "application/pdf" else text.encode()).hexdigest()
+                # Sibling banks often cite one handbook. Bound memory when a
+                # full inventory visits many different sources in one run.
+                if len(self.docs) >= 8:
+                    self.docs.pop(next(iter(self.docs)))
                 self.docs[url] = text, fingerprint
             except (OSError, http.client.HTTPException, ValueError, LookupError, AssertionError) as error:
-                self.failures[url] = f"cannot verify source ({error})"
+                self.failures[url] = f"cannot verify source on {urlsplit(url).hostname} ({error})"
                 raise ValueError(self.failures[url]) from error
         return self.docs[url]
 

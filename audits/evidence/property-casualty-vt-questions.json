@@ -91,6 +91,82 @@
       "documents": {
         "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
       }
+    },
+    "PCVT-HO-027": {
+      "author": "pnc-form-editor",
+      "citations": [
+        {
+          "claim": "The dwelling is a Coverage A building.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Property Coverages, A.1.a",
+          "quote": "Coverage A – Dwelling 1. We cover: a. The dwelling on the \"residence premises\" shown in the Declarations, including structures attached to the dwelling;"
+        },
+        {
+          "claim": "The replacement cost conditions apply to covered buildings under A or B. The example concerns structural damage.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 14, Section I, Conditions, D.2, introductory sentence",
+          "quote": "2. Buildings covered under Coverage A or B at replacement cost without deduction for depreciation, subject to the following:"
+        },
+        {
+          "claim": "For insurance below 80% of preloss replacement cost, compare the actual cash value of the damaged part with repair cost times the amount of insurance divided by 80% of replacement cost. The greater amount applies, capped at the building limit.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.b(1)-(2)",
+          "quote": "b. If, at the time of loss, the amount of insurance in this policy on the damaged building is less than 80% of the full replacement cost of the building immediately before the loss, we will pay the greater of the following amounts, but not more than the limit of liability under this policy that applies to the building: (1) The actual cash value of that part of the building damaged; or (2) That proportion of the cost to repair or replace, without deduction for depreciation, that part of the building damaged, which the total amount of insurance in this policy on the damaged building bears to 80% of the replacement cost of the building."
+        },
+        {
+          "claim": "The given preloss replacement cost is the policy figure for the 80% test. It already excludes the listed supports and underground items.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.c(1)-(3)",
+          "quote": "c. To determine the amount of insurance required to equal 80% of the full replacement cost of the building immediately before the loss, do not include the value of: (1) Excavations, footings, foundations, piers, or any other structures or devices that support all or part of the building, which are below the undersurface of the lowest basement floor; (2) Those supports described in (1) above which are below the surface of the ground inside the foundation walls, if there is no basement; and (3) Underground flues, pipes, wiring and drains."
+        },
+        {
+          "claim": "Completed repairs permit the D.2.b settlement. Before completion the payment cap is ACV unless both small-loss tests are met. A $50,000 repair exceeds the dollar threshold.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.d(1)-(2)",
+          "quote": "d. We will pay no more than the actual cash value of the damage until actual repair or replacement is complete. Once actual repair or replacement is complete, we will settle the loss as noted in 2.a. and b. above. However, if the cost to repair or replace the damage is both: (1) Less than 5% of the amount of insurance in this policy on the building; and (2) Less than $2,500; we will settle the loss as noted in 2.a. and b. above whether or not actual repair or replacement is complete."
+        },
+        {
+          "claim": "An insured may elect to claim only actual cash value. The question specifies the total replacement cost settlement after completed repairs.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 15, Section I, Conditions, D.2.e",
+          "quote": "e. You may disregard the replacement cost loss settlement provisions and make claim under this policy for loss to buildings on an actual cash value basis. You may then make claim for any additional liability according to the provisions of this Condition D. Loss Settlement, provided you notify us, within 180 days after the date of loss, of your intent to repair or replace the damaged building."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240000/(0.80*400000)*50000",
+          "result": "37500",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "240000/(0.80*400000)*50000",
+          "result": "37500",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1a1316998d06d8d7145101b9057d6ffcb5c831fe4a81389cfdf4c3af814fe8ef",
+        "reviewer": "property-policy-reader",
+        "reason": "Vermont includes this as a national ISO form item. D.2.b–d allows the full comparison once Coverage A repairs are complete. The 80% requirement is $320,000 and $240,000 covers 75% of it. That share of $50,000 is $37,500 (C), more than the ACV in A and under the limit. B scales ACV to $26,250. D uses 60% of repairs by omitting the 80% factor. Neither reaches ACV.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
     }
   }
 }

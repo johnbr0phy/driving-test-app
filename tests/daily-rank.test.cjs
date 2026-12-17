@@ -454,6 +454,16 @@ test('Tiger Time cheat check: scripted days are passed over and John is told', (
   assert.equal(winner.uid, 'b', 'the next honest account wins');
   assert.deepEqual(flagged.map((f) => f.uid), ['bot']);
   assert.deepEqual(R.pickCheckedWinner([day('b', 400, 300), day('slow-bot', 60, 1)]).flagged, [], 'flags that change nothing are not reported');
+  // Only a day way ahead of the field is passed over (John, Dec 17 2026).
+  const close = R.pickCheckedWinner([day('fast', 198, 19.8), day('next', 181, 300)]);
+  assert.equal(close.winner.uid, 'fast', 'Dec 16: 198 at 10 a minute vs 181 wins');
+  assert.deepEqual(close.flagged, []);
+  assert.equal(R.pickCheckedWinner([day('fast', 240, 25.8), day('next', 163, 300)]).winner.uid, 'fast', 'Dec 14: 240 vs 163 wins');
+  const far = R.pickCheckedWinner([day('fast', 400, 40), day('next', 199, 300)]);
+  assert.equal(far.winner.uid, 'next', 'twice the next clean day is passed over');
+  assert.deepEqual(far.flagged.map((f) => f.uid), ['fast']);
+  assert.equal(R.pickCheckedWinner([day('bot1', 900, 30), day('bot2', 880, 30), day('h', 100, 60)]).winner.uid, 'h', 'two scripted days far ahead of the field are both passed over');
+  assert.equal(R.pickCheckedWinner([day('bot', 300, 10)]).winner, null, 'a scripted day alone on the board is passed over');
   const server = read('lib/server/dailyRank.ts');
   assert.match(server, /firstAt: firstAt \?\? now\.toISOString\(\)/, 'the first answer time is kept');
   assert.match(server, /firstAtOf\(snap\)\)/, 'updates keep it');

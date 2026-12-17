@@ -11023,6 +11023,20 @@
     --brand-gradient-to: 323 40% 96%;
   }
 
+  /* Wft PE Adviseur Schadeverzekering zakelijk practice */
+  [data-theme="nlwftpesz"] {
+    --brand: 118 10% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 118 40% 96%;
+    --brand-hover: 118 10% 20%;
+    --brand-dark: 118 10% 18%;
+    --brand-darker: 118 5% 15%;
+    --brand-muted: 118 30% 68%;
+    --brand-border: 118 30% 80%;
+    --brand-border-light: 118 25% 90%;
+    --brand-gradient-to: 108 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11069,6 +11083,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nlwftpesz"] {
+    --brand: 118 10% 43.7%;
+    --brand-hover: 118 10% 35.7%;
+    --brand-light: 118 40% 13%;
+    --brand-gradient-to: 108 40% 11%;
+    --brand-border-light: 118 25% 24%;
+    --brand-border: 118 30% 34%;
+    --brand-muted: 118 30% 45%;
+    --brand-dark: 118 10% 65%;
+    --brand-darker: 118 5% 78%;
   }
 
   .dark [data-theme="praxis5403"] {

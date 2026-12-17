@@ -244,6 +244,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nlwftpeszBak: "Core knowledge",
+    nlwftpeszPak: "Personal insurance",
+    nlwftpeszZak: "Commercial insurance",
+    nlwftpeszBav: "Applying core knowledge",
+    nlwftpeszPav: "Advising individuals",
+    nlwftpeszZav: "Advising businesses",
     praxis5403Asc: "Assessment and Consultation",
     praxis5403Ins: "Instruction and Student Support",
     praxis5403Sys: "School Systems and Families",

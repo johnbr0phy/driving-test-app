@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nlwftpesz: {
+    answer:
+      "The Dutch PE exam for commercial insurance advisers has 23 questions in 60 minutes. The pass mark is 68% of 31 weighted points.",
+    rows: [
+      { label: "Knowledge and understanding", value: "15 questions worth 1 point each" },
+      { label: "Skills and competencies", value: "8 questions worth 2 points each" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Practice format", value: "50 single-answer questions per test with equal weight" },
+    ],
+    basedOn: "the CDFD composition document and matrix for 1 April 2026 through 31 March 2027",
+    source: { name: "CDFD commercial insurance adviser PE exam", url: "https://cdfd.nl/pe-examen-adviseur-schadeverzekering-zakelijk/" },
+  },
   praxis5403: {
     answer:
       "The School Psychologist 5403 exam has 125 questions in 2 hours and 5 minutes. Each licensing agency sets its own qualifying score on the 100 to 200 scale.",

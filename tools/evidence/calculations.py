@@ -53,7 +53,13 @@ def result_pattern(check: dict) -> str:
 
     if set(check) - {"expression", "result", "places", "unit", "target"}:
         raise ValueError("unexpected calculation field")
-    if not re.fullmatch(r"-?(?:[0-9]+|[0-9]*\.[0-9]+)", result) or len(result) > 160:
+    # A Dutch euro amount uses a comma and exactly two cents digits.
+    # Parse only that unambiguous form. The displayed result still has to
+    # match the original string exactly, including its decimal separator.
+    decimal = result
+    if check.get("unit") == "€" and re.fullmatch(r"-?[0-9]+,[0-9]{2}", result):
+        decimal = result.replace(",", ".")
+    if not re.fullmatch(r"-?(?:[0-9]+|[0-9]*\.[0-9]+)", decimal) or len(decimal) > 160:
         raise ValueError("expected a decimal result")
     value = compute(check["expression"])
     if "places" in check:
@@ -63,7 +69,7 @@ def result_pattern(check: dict) -> str:
         scale = 10**places
         # Round halves away from zero. Never round unless explicitly requested.
         value = Fraction(int(abs(value) * scale + Fraction(1, 2)), scale) * (-1 if value < 0 else 1)
-    if value != Fraction(result):
+    if value != Fraction(decimal):
         raise ValueError(f"expected {value}")
     unit = check["unit"]
     if not isinstance(unit, str) or len(unit) > 32 or unit.strip() != unit:

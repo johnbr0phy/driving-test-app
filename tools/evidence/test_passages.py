@@ -78,6 +78,21 @@ class PassagesTest(unittest.TestCase):
                         src.verify(URL, QUOTE)
 
     @patch.object(subprocess, "run")
+    def test_pdf_binds_file_and_rechecks_text(self, run):
+        pdf = b"%PDF-document"
+        self.get.side_effect = [response(pdf, "application/pdf"), response(pdf, "application/octet-stream"),
+                                response(pdf + b"changed", "application/pdf"), response(pdf, "application/pdf")]
+        run.return_value = Mock(stdout=QUOTE.encode())
+        digest = hashlib.sha256(pdf).hexdigest()
+        self.assertEqual(self.sources.verify(URL, QUOTE), digest)
+        run.return_value = Mock(stdout=("Header " + QUOTE).encode())
+        self.assertEqual(passages.Sources().verify(URL, QUOTE), digest)
+        self.assertNotEqual(passages.Sources().verify(URL, QUOTE), digest)
+        run.return_value = Mock(stdout=b"Only the header")
+        with self.assertRaisesRegex(ValueError, "absent"):
+            passages.Sources().verify(URL, QUOTE)
+
+    @patch.object(subprocess, "run")
     def test_pdf(self, run):
         run.return_value = Mock(stdout=QUOTE.encode())
         self.get.side_effect = [response(b"%PDF-test", "application/pdf") for _ in range(2)]

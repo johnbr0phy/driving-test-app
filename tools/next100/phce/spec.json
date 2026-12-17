@@ -1,0 +1,232 @@
+{
+  "id": "phce",
+  "stateCode": "PHCE",
+  "idBase": 3138100,
+  "slug": "/civil-engineers-licensure",
+  "landingPath": "/civil-engineers-licensure-practice-test",
+  "bankFile": "data/civil-engineers-licensure-questions.json",
+  "sourcesDir": "tools/next100/phce",
+  "questionIdPrefix": "PHCE-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "phceStr",
+      "segment": "STR",
+      "label": "Structural Analysis and Design",
+      "perTest": 18
+    },
+    {
+      "key": "phceApp",
+      "segment": "APP",
+      "label": "Mathematics, Surveying and Construction",
+      "perTest": 18
+    },
+    {
+      "key": "phceHyd",
+      "segment": "HYD",
+      "label": "Hydraulics and Geotechnical Principles",
+      "perTest": 12
+    },
+    {
+      "key": "phceMix",
+      "segment": "MIX",
+      "label": "Mixed Engineering Problems",
+      "perTest": 2
+    }
+  ],
+  "region": "PH",
+  "nonDriving": true,
+  "theme": {
+    "hue": 262,
+    "saturation": 5,
+    "lightness": 31,
+    "comment": "Civil Engineers Licensure Examination practice"
+  },
+  "mascot": "osha",
+  "name": "Philippine Civil Engineers Licensure Practice Test",
+  "shortName": "Civil Engineering PH",
+  "examLabel": "Civil Engineers Licensure Examination",
+  "fullName": "Civil Engineers Licensure Examination in the Philippines",
+  "blueprintComment": "The 2022 PRC table allocates 75, 75 and 50 items. Across four mixed forms add two rotating items to 18 structural, 18 applied and 12 hydraulics or soils. Pairs are structural plus applied, structural plus hydraulics or soils, applied plus hydraulics or soils, and structural plus applied. The official weights are 35, 35 and 30 percent. The practice result uses one point per question.",
+  "trainingSets": [
+    {
+      "name": "Structural Analysis and Design",
+      "categories": [
+        "phceStr"
+      ]
+    },
+    {
+      "name": "Applied Mathematics, Surveying and Construction",
+      "categories": [
+        "phceApp"
+      ]
+    },
+    {
+      "name": "Hydraulics and Soil Mechanics",
+      "categories": [
+        "phceHyd"
+      ]
+    },
+    {
+      "name": "Eight Mixed Engineering Problems",
+      "categories": [
+        "phceMix"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Civil Engineering PH practice and pick up where you left off",
+    "trainingSub": "Sketch the problem and write down the units. Check your method after you choose an answer.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Structural Analysis and Design.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent Philippine civil engineering practice. The 200 questions span the three board subjects. Each practice test mixes all three and reports an unweighted result."
+  },
+  "catalog": {
+    "blurb": "Practice for the Philippine civil engineering boards with problems on structures, site measurements, water flow and soil mechanics.",
+    "org": "Professional Regulation Commission",
+    "group": "Philippines government and licensure exams",
+    "aliases": "cele prc civil engineers licensure examination philippines prc civil engineering board exam",
+    "searchCases": [
+      [
+        "Civil Engineers Licensure Examination",
+        "PH"
+      ],
+      [
+        "PRC civil engineering",
+        "PH"
+      ],
+      [
+        "PRC CELE",
+        "PH"
+      ],
+      [
+        "CELE",
+        "PH"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Philippine Civil Engineers Licensure Examination covers three subjects over two days. Structures and applied mathematics each carry 35% of the result. Hydraulics and geotechnical engineering carry 30%.",
+    "rows": [
+      {
+        "label": "Schedule",
+        "value": "Three papers over two days"
+      },
+      {
+        "label": "Structural analysis and design",
+        "value": "6 hours, 35%"
+      },
+      {
+        "label": "Applied mathematics, surveying, transport and construction",
+        "value": "5 hours, 35%"
+      },
+      {
+        "label": "Hydraulics and geotechnical engineering",
+        "value": "4 hours, 30%"
+      },
+      {
+        "label": "Practice format",
+        "value": "Four mixed tests with 50 questions each"
+      }
+    ],
+    "basedOn": "the 2022 board tables and the September 2026 examination program, checked in December 2026",
+    "source": {
+      "name": "PRC Civil Engineering board",
+      "url": "https://www.prc.gov.ph/Pages/PRBv4/CivilEngineering.htm"
+    }
+  },
+  "landing": {
+    "title": "Free Philippine Civil Engineers Licensure Practice Test 2026",
+    "metaDescription": "Try a free Philippine civil engineering board practice test. Solve 200 original problems on structures, surveying, hydraulics and more.",
+    "description": "Review the three civil engineering board subjects with worked explanations, topic practice and four mixed tests of 50 questions.",
+    "keywords": "Philippine Civil Engineers Licensure practice test, Civil Engineers Licensure Examination in the Philippines",
+    "currency": "PHP",
+    "subtitle": "Find a support reaction, check a survey calculation or compare water levels. See how the conditions change the answer. Free to start, no account needed.",
+    "featureList": [
+      "200 original civil engineering questions",
+      "Practice across all three board subjects",
+      "Four mixed tests of 50 questions",
+      "Worked explanations and numerical checks",
+      "Results with missed questions to review"
+    ],
+    "howTrain": "Start with a topic. Solve the problem before reading the choices. When you answer, compare your units, assumptions and result with the explanation.",
+    "howTest": "Try a mixed set of 50. If you want to practice the average pace across all three papers, allow about 225 minutes. The actual time per question varies by paper.",
+    "blueprintHeading": "What does the Civil Engineers Licensure Examination cover?",
+    "blueprintIntro": "Across the four practice sets, the questions follow the item counts in the board tables. The percentages below are the official subject weights. They differ from the proportions of questions.",
+    "contentAreas": [
+      {
+        "name": "Structures",
+        "weight": "35%"
+      },
+      {
+        "name": "Applied mathematics, surveying, transport and construction",
+        "weight": "35%"
+      },
+      {
+        "name": "Hydraulics and geotechnical engineering",
+        "weight": "30%"
+      }
+    ],
+    "studyHeading": "How to study for Civil Engineering PH",
+    "studyTips": [
+      {
+        "title": "Draw the load path",
+        "body": "Start with a free-body diagram. Label each force and moment arm, and choose a consistent sign convention before you calculate."
+      },
+      {
+        "title": "Estimate first",
+        "body": "Use the dimensions to estimate a reasonable range. A simple check can reveal a missed conversion between millimeters and meters."
+      },
+      {
+        "title": "Identify the reference level",
+        "body": "Mark the datum for a head calculation. For a soil problem, mark the water table and separate total stress from effective stress."
+      },
+      {
+        "title": "Keep an error log",
+        "body": "Record whether a wrong answer came from the model, the equation, the units or the arithmetic. Retry one problem from that category the following day."
+      }
+    ],
+    "faqHeading": "Civil Engineering PH practice questions and answers",
+    "faqs": [
+      {
+        "q": "How are the civil engineering board papers scheduled?",
+        "a": "Under the 2026 program, the first day covers structures. The second covers applied mathematics and related subjects, then hydraulics and geotechnical engineering. Check the program for your own sitting."
+      },
+      {
+        "q": "Are there 200 questions in the practice material?",
+        "a": "Yes. You get 75 structural questions, 75 on applied mathematics and related subjects, and 50 on hydraulics and soils. They appear across four mixed tests."
+      },
+      {
+        "q": "How should I interpret my score?",
+        "a": "Each correct answer earns one practice point. The board weights the three subjects separately. A Tigertest result cannot establish an official rating or pass."
+      },
+      {
+        "q": "Can I use my own calculator?",
+        "a": "For practice, use a model permitted for your sitting. Check the current PRC instructions before the exam. The September 2026 program allowed one approved nonprogrammable calculator."
+      },
+      {
+        "q": "Will I need a particular code book?",
+        "a": "These independent practice problems provide the assumptions needed to work out the answer. Check the governing codes and allowed references for your sitting with the board."
+      },
+      {
+        "q": "Is this an official PRC test?",
+        "a": "No. Tigertest writes its own problems and has no affiliation with the Professional Regulation Commission."
+      },
+      {
+        "q": "Can I try a practice test for free?",
+        "a": "Yes. The first two practice tests are free without an account. Premium opens the last two tests and the rest of the training."
+      }
+    ],
+    "ctaHeading": "Try your first Civil Engineering PH question",
+    "ctaText": "Try a structural problem. Draw your diagram, choose an answer and check your working."
+  }
+}

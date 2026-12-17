@@ -6,6 +6,15 @@
 // behavior*. Skip "what does X look like / what shape / what color is X"
 // questions — showing the sign there gives away the answer.
 export const SIGN_BY_QUESTION_ID: Record<string, string> = {
+  // Original engineering and surveying diagrams. The questions supply all values in text.
+  "PHCE-STR-001": "engineering/partial-load",
+  "PHCE-STR-022": "engineering/axial-step",
+  "PHCE-STR-038": "engineering/inclined-pull",
+  "PHCE-STR-059": "engineering/moving-load",
+  "NCEESFS-CAL-003": "engineering/upright-rods",
+  "NCEESFS-CAL-015": "engineering/crest-profile",
+  "NCEESFS-CAL-024": "engineering/stake-chord",
+  "NCEESFS-CAL-028": "engineering/boundary-point",
   // Skipped (image would reveal answer):
   //   U-001 "What shape is a stop sign?"
   //   U-003 "What color is a yield sign?"
@@ -620,6 +629,15 @@ export function signCreditText(signId: string): string | null {
 // Describe only visible shapes, symbols and printed words. Do not supply the
 // meaning or required driving action: those are what the question assesses.
 export const SIGN_DESCRIPTIONS: Record<string, string> = {
+  // Original engineering and surveying diagrams. The questions supply all values in text.
+  "engineering/partial-load": "A 12 m beam has a downward load of 9 kN/m between 2 m and 6 m from support A. Support B is at the right end.",
+  "engineering/axial-step": "Equal end pulls tension a tie. Its left section is 800 mm² at 30 MPa. The right section is 500 mm².",
+  "engineering/inclined-pull": "A 200 N force pulls a 600 N block at 30° above the horizontal. The coefficient of static friction is 0.4.",
+  "engineering/moving-load": "The 45 kN wheel moves along the highlighted part of a 15 m span, from 5 m to 9 m from the left support.",
+  "engineering/upright-rods": "The sight line crosses the upright rod at the 82.400 m benchmark at 1.735 m and the turning point rod at 2.180 m.",
+  "engineering/crest-profile": "A 200 m crest changes from +3% to -1%. The vertical at 60 m meets both the curve and the entering tangent. Vertical scale enlarged.",
+  "engineering/stake-chord": "Two 75 m radii meet at an angle of 48°. A dashed straight line connects the stakes at the ends of the arc.",
+  "engineering/boundary-point": "Easting increases to the right and northing increases upward. The mark is 30% of the way from (120, 340) to (200, 280).",
   "warning-diamond": "Yellow diamond with a black arrow bending sharply to the right.",
   "railroad-crossing-circle": "Yellow circle with a black X and an R on each side.",
   "signal-flashing-red": "Vertical traffic signal with the top red lamp illuminated and rings around it; the yellow and green lamps are dark.",

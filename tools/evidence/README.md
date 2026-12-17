@@ -57,6 +57,9 @@ Calculations accept decimal arithmetic with parentheses and `+ - * /`, or ISO
 dates plus integer calendar days. Specify an empty unit for unitless numbers.
 Use `places` only for a required rounding rule (halves away from zero). Each
 result must occur in its selected answer or explanation, including units.
+For euro amounts written with decimal commas, give the exact displayed result
+with both cents digits, e.g. `"result":"68,25","unit":"€"`. Use a decimal point
+in the arithmetic expression. Thousands separators are unsupported.
 For example, separate items might use these records.
 
 ```json
@@ -156,14 +159,21 @@ verified. Run `verify` without a selection for the final decision.
 
 - A normalized verbatim quote of at least 20 characters must occur in the source.
   Only whitespace and Unicode composition are normalized. Reviews cover the
-  complete PDF file (including images) or full normalized HTML or plain text.
+  complete PDF file (including images) or full normalized text from HTML,
+  supported Dutch legislative XML or plain text.
   PDF text extraction can vary between Poppler releases. Each run checks every
   quotation against its own extraction. Even metadata edits to a PDF require a
   new review. The document, citations, calculations, item including context, source list, author,
   bank path and applicable fact sheet and tag are bound to the review by SHA-256.
   Even a document edit away from the quotation can require a new review.
 - Downloads require public HTTPS, a readable PDF, HTML or plain text and at most
-  32 MiB. Cross-host redirects are rejected. Direct connections pin a checked
+  32 MiB. Dated Dutch legislation is also supported directly from the official
+  [Basiswettenbestand](https://repository.officiele-overheidspublicaties.nl/)
+  XML consolidations. Cite the specific law and effective date under
+  `/bwb/BWBR…/YYYY-MM-DD_0/xml/BWBR…_YYYY-MM-DD_0.xml`. The URL must
+  match the document's ID and effective date. Only the legislative text is
+  searchable. Metadata, revision logs and attributes cannot support quotations.
+  Other XML and redirected XML are rejected. Cross-host redirects are rejected. Direct connections pin a checked
   public address. A managed machine's HTTP CONNECT proxy, if configured, is trusted
   to resolve the public host safely. A failed fetch blocks verification.
 - `changed --base origin/main` checks tracked changes including staged files.

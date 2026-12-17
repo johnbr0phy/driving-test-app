@@ -21,6 +21,19 @@ class CalculationTests(unittest.TestCase):
         verify([dict(DOSE, expression="-9/4", result="-2.3", unit="", places=1)],
                {"numeric": {"answers": ["-2.3"]}})
 
+    def test_euro_cents(self):
+        check = {"expression": "325 * .21", "unit": "€", "result": "68,25", "target": "answer"}
+        item = dict(ITEM, optionA="€ 68,25")
+        verify([check], item)
+        for text in ["€ 68.25", "€ 68,250", "€ 168,25", "€ 68,26", "68,25", "£ 68,25"]:
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                verify([check], dict(item, optionA=text))
+        for amount in ["68,250", "68,2", "68,24", "0.068,25", "6,8,25"]:
+            with self.subTest(amount=amount), self.assertRaises(ValueError):
+                verify([dict(check, result=amount)], dict(item, optionA="€ " + amount))
+        with self.assertRaises(ValueError):
+            verify([dict(check, unit="£")], dict(item, optionA="£ 68,25"))
+
     def test_dates(self):
         item = {"correct": [1], "options": ["2024-03-02", "2024-03-01"]}
         check = {"start": "2024-02-28", "days": 2, "result": "2024-03-01", "target": "answer"}

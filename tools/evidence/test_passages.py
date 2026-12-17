@@ -9,6 +9,11 @@ from unittest.mock import Mock, patch
 import passages
 
 URL = "https://manual.example.org/handbook"
+LAW = ("https://repository.officiele-overheidspublicaties.nl/bwb/"
+       "BWBR0005290/2026-01-01_0/xml/BWBR0005290_2026-01-01_0.xml")
+BWB = ('<toestand bwb-id="BWBR0005290" inwerkingtreding="2026-01-01">'
+       '<bwb-wijzigingen>Unofficial revision history</bwb-wijzigingen>'
+       '<wetgeving label="A long attribute value">{}</wetgeving></toestand>')
 QUOTE = "The maximum distance is 30 metres."
 
 
@@ -46,6 +51,54 @@ class PassagesTest(unittest.TestCase):
         self.get.assert_called_once()
         self.get.return_value = response(QUOTE.encode(), "text/plain")
         self.assertNotEqual(passages.Sources().verify(URL, QUOTE), digest)
+
+    def test_dutch_consolidation(self):
+        self.get.return_value = response(
+            BWB.format(
+                '<artikel><kop><label>Artikel</label><nr>10</nr></kop>'
+                '<lid><lidnr>1.</lidnr><al>Een ver<intref>zekering</intref> met '
+                'een <nadruk>termijn</nadruk> van acht jaar.</al></lid>'
+                '<meta-data>Unrelated historical wording</meta-data>'
+                '<bwb-wijzigingen>Nested revision history</bwb-wijzigingen></artikel>'
+            ).encode(), "application/xml"
+        )
+        content = "Artikel 10 1. Een verzekering met een termijn van acht jaar."
+        self.assertEqual(self.sources.document(LAW), (content, hashlib.sha256(content.encode()).hexdigest()))
+        self.sources.verify(LAW, "Een verzekering met een termijn van acht jaar.")
+        for quote in ["Nested revision history", "Unrelated historical wording", "Unofficial revision history", "A long attribute value",
+                      "Een verzekering met een termijn van vier jaar."]:
+            with self.assertRaisesRegex(ValueError, "absent"):
+                self.sources.verify(LAW, quote)
+
+    def test_xml_is_restricted_to_exact_publication(self):
+        for url in [URL, LAW.replace("BWBR0005290", "BWBR0005291", 1),
+                    LAW.replace("BWBR0005290", "BWBR0005291"),
+                    LAW.replace("2026-01-01", "2025-01-01"), LAW + "?download=1"]:
+            self.get.return_value = response(BWB.format(QUOTE).encode(), "text/xml")
+            with self.assertRaises(ValueError):
+                self.sources.verify(url, QUOTE)
+        self.get.side_effect = [response(status=302, location=LAW), response(BWB.format(QUOTE).encode(), "text/xml")]
+        with self.assertRaisesRegex(ValueError, "directly"):
+            passages.Sources().verify(LAW.replace("2026-01-01", "2025-01-01"), QUOTE)
+
+    def test_legislative_url_cannot_fall_back_to_html_or_text(self):
+        for kind in ("text/plain", "text/html", "application/pdf"):
+            self.get.return_value = response(BWB.format(QUOTE).encode(), kind)
+            with self.assertRaisesRegex(ValueError, "expected a legislative XML"):
+                passages.Sources().document(LAW)
+        self.get.side_effect = [response(status=302, location=LAW), response(BWB.format(QUOTE).encode(), "text/xml")]
+        with self.assertRaisesRegex(ValueError, "directly"):
+            passages.Sources().document(LAW)
+        self.assertEqual(self.get.call_count, 4)
+
+    def test_reject_invalid_consolidations(self):
+        for doc in [BWB.format(QUOTE)[:-4], BWB.format(""), BWB.format(QUOTE).replace("wetgeving", "other"),
+                    BWB.format(QUOTE + "</wetgeving><wetgeving>" + QUOTE),
+                    BWB.format("<al>" * 130 + QUOTE + "</al>" * 130),
+                    '<!DOCTYPE toestand [<!ENTITY x "extra">]>' + BWB.format("&x;" + QUOTE)]:
+            self.get.return_value = response(doc.encode(), "application/xml")
+            with self.assertRaises(ValueError):
+                passages.Sources().document(LAW)
 
     def test_empty_and_unsafe_inputs(self):
         for url, quote in [(URL, "  "), (URL, "30 metres"), (URL, None), (None, QUOTE),

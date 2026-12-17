@@ -14,6 +14,8 @@ from html.parser import HTMLParser
 from urllib.request import getproxies
 from urllib.parse import quote as encode_path, urldefrag, urljoin, urlsplit
 
+import bwb
+
 MAX_BYTES = 32 * 1024 * 1024
 MIN_QUOTE = 20
 
@@ -131,21 +133,24 @@ def _connection(host):
 
 
 def _download(url):
-    host = _target(url).hostname
+    original = _target(url)
+    legislative = bwb.is_consolidation(original)
     deadline = time.monotonic() + 45
-    for _ in range(5):
+    for redirects in range(5):
         parts = _target(url)
-        if parts.hostname != host:
+        if parts.hostname != original.hostname:
             raise ValueError("cross-host redirect, cite the final official URL directly")
         path = (parts.path or "/") + ("?" + parts.query if parts.query else "")
         path = encode_path(path, safe="/%?=&+:@,;!$'()*~-._[]")
         if time.monotonic() > deadline:
             raise ValueError("source timed out")
-        conn = _connection(host)
+        conn = _connection(original.hostname)
         try:
             conn.request("GET", path, headers={"User-Agent": "Tigertest source verification/1.0"})
             with conn.getresponse() as response:
                 if response.status in (301, 302, 303, 307, 308):
+                    if legislative:
+                        raise ValueError("cite the dated legislative URL directly")
                     url = urljoin(url, response.getheader("Location") or "")
                     continue
                 if response.status != 200:
@@ -163,6 +168,11 @@ def _download(url):
                 if expected is not None and len(body) != expected:
                     raise ValueError("incomplete source body")
                 kind = "application/pdf" if body.startswith(b"%PDF-") else response.headers.get_content_type()
+                if legislative or kind in {"application/xml", "text/xml"} or bwb.is_consolidation(parts):
+                    if redirects:
+                        raise ValueError("cite the dated legislative URL directly")
+                    if kind not in {"application/xml", "text/xml"}:
+                        raise ValueError("expected a legislative XML document")
                 return body, kind, response.headers.get_content_charset()
         finally:
             conn.close()
@@ -182,7 +192,10 @@ class Sources:
         if url not in self.docs:
             try:
                 body, kind, charset = _download(url)
-                text = normalize(_extract(body, kind, charset))
+                if kind in {"application/xml", "text/xml"}:
+                    text = normalize(bwb.extract(body, _target(url)))
+                else:
+                    text = normalize(_extract(body, kind, charset))
                 if not text:
                     raise ValueError("empty source text")
                 # Different Poppler releases can order the same page differently.

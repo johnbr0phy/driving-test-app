@@ -312,14 +312,14 @@
     "state": "ALL",
     "questionId": "COSMO-INF-023",
     "category": "cosInfection",
-    "question": "Standard (universal) precautions require treating:",
-    "optionA": "Only clients with a known infection",
-    "optionB": "Only visibly bleeding clients",
-    "optionC": "Every client's blood as infectious",
-    "optionD": "Only clients with open sores",
+    "question": "A comb has blood on it. A cape has sweat without visible blood. Which fluids do OSHA's universal precautions cover?",
+    "optionA": "Sweat on the cape only",
+    "optionB": "Both blood and sweat",
+    "optionC": "Blood on the comb only",
+    "optionD": "Neither blood nor sweat",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Many infected people show no signs, so all blood and body fluids are handled as if infectious. That is the basis of gloves, disinfection and sharps rules."
+    "explanation": "Treat every client's blood as infectious. OSHA's list of other potentially infectious fluids excludes identifiable sweat without visible blood. If you can't tell the fluids apart, treat them all as potentially infectious."
   },
   {
     "type": "COSMO",
@@ -354,14 +354,14 @@
     "state": "ALL",
     "questionId": "COSMO-INF-026",
     "category": "cosInfection",
-    "question": "Which document lists a product's ingredients, hazards, handling and first aid steps?",
-    "optionA": "The EPA registration label",
-    "optionB": "Safety Data Sheet (SDS)",
-    "optionC": "OSHA inspection report",
-    "optionD": "Product warranty card",
+    "question": "Under OSHA rules, which document lists first aid in Section 4 and safe handling in Section 7?",
+    "optionA": "Chemical inventory",
+    "optionB": "Safety data sheet",
+    "optionC": "Hazard communication program",
+    "optionD": "Manufacturer's label",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Manufacturers supply an SDS for every chemical product and salons must keep them available to staff. It replaced the older MSDS format."
+    "explanation": "The safety data sheet (SDS) has standard sections for first aid, handling and storage. Employers must make the SDS for each covered hazardous chemical readily available to workers on every shift."
   },
   {
     "type": "COSMO",
@@ -452,14 +452,14 @@
     "state": "ALL",
     "questionId": "COSMO-INF-033",
     "category": "cosInfection",
-    "question": "Chemical products in the salon should be stored:",
-    "optionA": "In labeled, closed containers",
-    "optionB": "In open bowls at the station",
-    "optionC": "In unlabeled spray bottles",
-    "optionD": "Near a heat source for mixing",
+    "question": "You fill a portable bottle from a labeled jug of hazardous solvent. Which plan qualifies for OSHA's labeling exception?",
+    "optionA": "You alone control and use it this shift",
+    "optionB": "You alone control and use it next shift",
+    "optionC": "A coworker controls and uses it this shift",
+    "optionD": "A coworker controls and uses it next shift",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "OSHA requires every container to be labeled with its contents and kept closed. Unlabeled bottles are a leading cause of chemical injuries in salons."
+    "explanation": "OSHA's immediate-use exception applies only if the person who filled the bottle keeps control and uses it alone within that shift. For shared use or storage beyond that shift, label the bottle with the manufacturer's information."
   },
   {
     "type": "COSMO",

@@ -4,28 +4,28 @@
   "state": "ALL",
   "questionId": "U-001",
   "category": "roadSigns",
-  "question": "停车标志是什么形状？",
+  "question": "停车让行标志是什么形状？",
   "optionA": "八角形",
   "optionB": "三角形",
   "optionC": "圆形",
   "optionD": "菱形",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "停车标志总是八角形（8条边），这样即使褪色或被雪覆盖也能认出来。"
+  "explanation": "停车让行标志有八条边，呈八角形。"
  },
  {
   "type": "Universal",
   "state": "ALL",
   "questionId": "U-002",
   "category": "roadSigns",
-  "question": "黄色菱形标志表示什么？",
-  "optionA": "限速变化",
-  "optionB": "前方有警示",
-  "optionC": "附近有医院",
-  "optionD": "禁止超车区",
+  "question": "黄色菱形标志传达哪类信息？",
+  "optionA": "限速规定",
+  "optionB": "危险警告",
+  "optionC": "沿途服务设施",
+  "optionD": "目的地方向",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "黄色菱形标志提醒驾驶人前方可能有危险或路况变化。"
+  "explanation": "黄色菱形标志提醒驾驶人前方可能有危险。"
  },
  {
   "type": "Universal",
@@ -60,14 +60,14 @@
   "state": "ALL",
   "questionId": "U-005",
   "category": "roadSigns",
-  "question": "哪种形状表示学校区域？",
+  "question": "画有两名儿童步行图案的学校警告标志是什么形状？",
   "optionA": "五边形",
   "optionB": "长方形",
   "optionC": "三角形",
   "optionD": "圆形",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "学校区域标志为五边形，便于辨认。"
+  "explanation": "学校警告标志有五条边，呈五边形。"
  },
  {
   "type": "Universal",
@@ -102,14 +102,14 @@
   "state": "ALL",
   "questionId": "U-008",
   "category": "roadSigns",
-  "question": "施工区标志是什么颜色？",
+  "question": "道路施工警告标志的底色是什么？",
   "optionA": "黄色",
   "optionB": "绿色",
   "optionC": "蓝色",
   "optionD": "橙色",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "橙色标志表示施工和道路维护警示。"
+  "explanation": "施工警告标志的底色是橙色。同一施工区内的黑白标志可以表示临时交通规定。"
  },
  {
   "type": "Universal",
@@ -165,7 +165,7 @@
   "optionD": "禁止超车",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "三角旗形状专门用于警示禁止超车区。"
+  "explanation": "道路左侧的黄色三角旗形标志表示禁止超车区的起点。"
  },
  {
   "type": "Universal",

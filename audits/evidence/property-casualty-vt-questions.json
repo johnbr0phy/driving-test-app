@@ -1,0 +1,96 @@
+{
+  "bank": "data/property-casualty-vt-questions.json",
+  "sources": "tools/pnc/sources.md",
+  "items": {
+    "PCVT-HO-009": {
+      "author": "pnc-form-editor",
+      "citations": [
+        {
+          "claim": "Coverage B includes detached structures on the residence premises, including those joined only by a fence.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraph 1",
+          "quote": "We cover other structures on the \"residence premises\" set apart from the dwelling by clear space. This includes structures connected to the dwelling by only a fence, utility line, or similar connection."
+        },
+        {
+          "claim": "The rental exclusion applies to the shed rented for storage to a nontenant. A rental used solely as a private garage is excepted.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraph 2.b",
+          "quote": "We do not cover: a. Land, including land on which the other structures are located; b. Other structures rented or held for rental to any person not a tenant of the dwelling, unless used solely as a private garage;"
+        },
+        {
+          "claim": "The separate business exclusions do not describe storage of personal garden tools.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraphs 2.c and 2.d",
+          "quote": "c. Other structures from which any \"business\" is conducted; or d. Other structures used to store \"business\" property. However, we do cover a structure that contains \"business\" property solely owned by an \"insured\" or a tenant of the dwelling, provided that \"business\" property does not include gaseous or liquid fuel, other than fuel in a permanently installed fuel tank of a vehicle or craft parked or stored in the structure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f53d24d11a748601310709bcbe186c00f53e4c48413f937d9c1d5b0f30725ac",
+        "reviewer": "policy-provision-reader",
+        "reason": "The Vermont question tests Coverage B of the cited HO-3. Paragraph 1 includes A because the only link is a fence. B describes ordinary storage of the owner's garden tools without facts supporting a rental or business exclusion. Paragraph 2.b excludes C because the renter is a nontenant of the dwelling and uses the shed for storage. D fits the express exception for sole use as a private garage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCVT-HO-029": {
+      "author": "pnc-form-editor",
+      "citations": [
+        {
+          "claim": "The insurer pays reasonable expenses to remove debris of covered property damaged by a covered peril.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 5, Section I, Additional Coverages, E.1.a(1)",
+          "quote": "We will pay your reasonable expense for the removal of: (1) Debris of covered property if a Peril Insured Against that applies to the damaged property causes the loss;"
+        },
+        {
+          "claim": "Debris removal ordinarily counts toward the property limit. The combined damage payment and removal expense must exceed it to trigger the additional 5% for removal.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 5, Section I, Additional Coverages, E.1.a, final paragraph",
+          "quote": "This expense is included in the limit of liability that applies to the damaged property. If the amount to be paid for the actual damage to the property plus the debris removal expense is more than the limit of liability for the damaged property, an additional 5% of that limit is available for such expense."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5000-4600",
+          "result": "400",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "5000-4600",
+          "result": "400",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2b6f660e3c667fe215a26cd4ec4fe493a00d0f3db1126ee998bf27f0ca84209b",
+        "reviewer": "policy-provision-reader",
+        "reason": "This Vermont item applies the HO-3 debris provision in E.1.a. The $4,600 covered fire payment plus reasonable removal expense must exceed $5,000 for the extra 5% to apply. Subtracting gives $400 (A), consistent with the explanation that equality is insufficient. B and C bring the totals to only $4,850 and $4,830 respectively. D would use the entire $250 extension, which becomes available as soon as costs exceed $400.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    }
+  }
+}

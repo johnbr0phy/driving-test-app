@@ -1,0 +1,248 @@
+{
+  "bank": "data/questions_vi.json",
+  "sources": "tools/dmv/sources.md",
+  "items": {
+    "U-001": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A stop sign is an octagon with eight sides.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 65, Regulatory Signs, Stop",
+          "quote": "Stop An eight-sided (octagon) sign tells you to always make a full stop at the stop line."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b499d0025179eb605a630b352f76071ebf941a238677e35ee124f485368e973a",
+        "reviewer": "vietnamese-road-reader",
+        "reason": "Illinois p. 65 calls the STOP shape an eight-sided octagon. A, “Hình bát giác,” matches that definition and “tám cạnh” in the explanation. The triangle in B has three sides, the circle in C has no straight sides and the diamond in D has four.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-002": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A yellow diamond with black markings warns of possible road hazards.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 63, Shapes of Signs",
+          "quote": "This diamond-shaped sign means WARNING. It may be yellow, yellow-green, or orange with black wording or symbols. This sign warns you about hazards or possible hazards on or near the roadway."
+        },
+        {
+          "claim": "Yellow warning signs alert drivers to conditions and dangers ahead.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 64, Colors of Signs",
+          "quote": "YELLOW is used for warning signs. These signs tell you of road conditions and dangers ahead."
+        },
+        {
+          "claim": "Black and white convey regulations, including posted speed limits.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "Black used with white conveys regulatory information. Speed limit, do not pass, no turns are examples where the operation is regulated by law and the black and white sign would be found."
+        },
+        {
+          "claim": "Green signs provide destination information, blue signs indicate motorist services, and brown signs identify historical or cultural sites.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "The green sign is used to provide destination types of information, while the blue sign is used to inform regarding motorists services. The brown sign is used to advise of historical or cultural interests that might exist in the area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7924737eb8641b3694f4959241b9d337a5c84399b732283d43149074557256b",
+        "reviewer": "vietnamese-road-reader",
+        "reason": "Illinois pp. 63–64 classify the pictured yellow diamond and black turn arrow as a warning. B, “Cảnh báo nguy hiểm,” fits, and “có thể gặp ở phía trước” preserves the possibility of danger ahead. Virginia p. 6 distinguishes regulatory speed limits (A, black and white), services (C, blue) and directions (D, green).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd",
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428"
+      }
+    },
+    "U-003": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The YIELD sign is a red and white triangle with its point at the bottom.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, p. 63, Shapes of Signs, YIELD text and illustration",
+          "quote": "This three-sided sign means YIELD the right of way. You must let all traffic and pedestrians go before proceeding. YIELD signs are red and white."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b366e1f2d2c52739e0c12217b54eaf9862d70312dc53a5c2574f161428e4760f",
+        "reviewer": "vietnamese-road-reader",
+        "reason": "Illinois p. 63 identifies YIELD as giving the right of way (“nhường đường”) and specifies red and white, C. Its illustration confirms the downward-pointing triangle in the explanation. Yellow and black in A omit both colors, while green in B and blue in D each replace the required red.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-004": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A round yellow sign with a black X and the letters RR warns of a railroad crossing ahead.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 63, Shapes of Signs",
+          "quote": "This round sign indicates a RAILROAD CROSSING ahead. RAILROAD CROSSING signs are yellow with a black crossbuck “X” and the letters “RR.” It is an advance warning sign that means a railroad track will cross the roadway ahead."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "07e448fa79d3fbfa65fc5ed1bc964f2a8c81b469cf3968467ba6fd6659d1bbb8",
+        "reviewer": "vietnamese-road-reader",
+        "reason": "The artwork shows a black X between two Rs on a yellow circle, the advance railroad warning described on Illinois p. 63. D describes tracks crossing the road and “phía trước” correctly places the crossing ahead. The X represents the crossing, so it gives no road closure (B) or right-turn ban (C). The RR lettering identifies rail tracks and rules out a rest area (A).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-005": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A pentagon has five sides and marks school zones or warns of school crossings.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 7, Sign Shapes, Pentagon",
+          "quote": "Pentagon (School Zone/School Crossing): This five-sided shape marks school zones and warns you about school crossings."
+        },
+        {
+          "claim": "A five-sided school sign depicts two children walking. A downward arrow identifies the crossing location.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 64, Shapes of Signs",
+          "quote": "This five-sided sign is yellow or yellow-green with black symbols. It means either SCHOOL ZONE or SCHOOL CROSSING. If the sign shows two children walking, a school is nearby. If the sign shows two children walking with a downward pointing arrow, you are at a school crossing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ab3c55a0212807dc5b76aad58f1a2acc398c1c8264e4928becc8ec1d6a203ee",
+        "reviewer": "vietnamese-road-reader",
+        "reason": "The two walking children in the Vietnamese question specify the school warning described on Illinois p. 64. A downward arrow would mark the crossing itself. Virginia p. 7 names the five-sided outline a pentagon, matching A, “Hình ngũ giác,” and “năm cạnh.” The rectangle (B), triangle (C) and circle (D) all lack that five-sided outline.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428",
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-008": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "Construction and maintenance warning signs are orange.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 68, Warning Signs",
+          "quote": "Construction and maintenance warning signs are orange."
+        },
+        {
+          "claim": "Construction warnings use orange and black. Black and white signs can convey temporary regulations.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "Orange and black and pink and black signs are used to advise and warn in construction (orange) and incident (pink) areas. They are used with black and white signs that convey regulations that might exist only because of the construction effort or the incident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6adaf8105551a2e49ce92865db0956882376c27d8f4aea3342a566637ce822d8",
+        "reviewer": "vietnamese-road-reader",
+        "reason": "“Cảnh báo thi công đường bộ” limits the question to road construction warnings. Illinois p. 68 specifies orange (D) for these warnings. Virginia p. 6 distinguishes ordinary yellow warnings (A), green destination signs (B) and blue service signs (C). It also supports “có thể” because black-and-white signs in that area can convey temporary work rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd",
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428"
+      }
+    },
+    "U-012": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A pennant on the left side of the road marks the start of a no-passing zone.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 84, 2. Warning Signs",
+          "quote": "The pennant is located on the left side of the road and points to the beginning of the no-passing zone (solid yellow line in your lane)."
+        },
+        {
+          "claim": "The yellow pennant marks a no-passing zone.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, p. 64, Shapes of Signs, no-passing text and illustration",
+          "quote": "This three-sided sign is yellow with black letters and indicates a NO PASSING ZONE."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e044a81531e5fd4698e356b75019bc77ed4f4d051352d9eb50acffa927e99192",
+        "reviewer": "vietnamese-road-reader",
+        "reason": "The right-pointing yellow pennant matches the Illinois p. 64 illustration for a no-passing zone, so D, “Cấm vượt,” is correct. North Carolina p. 84 confirms the left-side placement and the start of the restriction in the explanation. The pennant marks a passing restriction, excluding a school zone (A), advance yield notice (B) and merge lane (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76",
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "bank": "data/questions_es.json",
+  "sources": "tools/dmv/sources.md",
+  "items": {
+    "U-001": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A stop sign is an octagon with eight sides.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 65, Regulatory Signs, Stop",
+          "quote": "Stop An eight-sided (octagon) sign tells you to always make a full stop at the stop line."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36e50135a924a81dbb8e606fa5e9216b22f8447c41d1ee38a9962afa3e39c1a2",
+        "reviewer": "bilingual-road-reader",
+        "reason": "“Señal de alto” means STOP. Illinois p. 65 gives both “ocho lados” and the name “octágono” (A). A “triángulo” has three straight sides, a “círculo” has none and a “diamante” has four.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-002": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A yellow diamond with black markings warns of possible road hazards.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 63, Shapes of Signs",
+          "quote": "This diamond-shaped sign means WARNING. It may be yellow, yellow-green, or orange with black wording or symbols. This sign warns you about hazards or possible hazards on or near the roadway."
+        },
+        {
+          "claim": "Yellow warning signs alert drivers to conditions and dangers ahead.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 64, Colors of Signs",
+          "quote": "YELLOW is used for warning signs. These signs tell you of road conditions and dangers ahead."
+        },
+        {
+          "claim": "Black and white convey regulations, including posted speed limits.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "Black used with white conveys regulatory information. Speed limit, do not pass, no turns are examples where the operation is regulated by law and the black and white sign would be found."
+        },
+        {
+          "claim": "Green signs provide destination information, blue signs indicate motorist services, and brown signs identify historical or cultural sites.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "The green sign is used to provide destination types of information, while the blue sign is used to inform regarding motorists services. The brown sign is used to advise of historical or cultural interests that might exist in the area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b511b7bc29d13de19ec2b5ef7220061115439dfc4f53cc152c69b85a29e58a57",
+        "reviewer": "bilingual-road-reader",
+        "reason": "The drawing shows the “rombo” with a yellow background and black turn symbol. Illinois pp. 63–64 support “advertencia de peligro” (B) and the qualification “posible peligro más adelante.” Virginia p. 6 distinguishes a regulatory speed limit, blue service information and green route guidance from this warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd",
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428"
+      }
+    },
+    "U-003": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "The YIELD sign is a red and white triangle with its point at the bottom.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, p. 63, Shapes of Signs, YIELD text and illustration",
+          "quote": "This three-sided sign means YIELD the right of way. You must let all traffic and pedestrians go before proceeding. YIELD signs are red and white."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "482e8bdf48d1616106f57f805018cda27c35ab5ac730dc85ab29f1f974a8b704",
+        "reviewer": "bilingual-road-reader",
+        "reason": "“Ceder el paso” correctly identifies YIELD. Illinois p. 63 gives “rojo y blanco” (C) and depicts the downward-pointing triangle described in Spanish. “Amarillo y negro” omits both colors. The green and blue choices each replace the red border.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-004": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A round yellow sign with a black X and the letters RR warns of a railroad crossing ahead.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 63, Shapes of Signs",
+          "quote": "This round sign indicates a RAILROAD CROSSING ahead. RAILROAD CROSSING signs are yellow with a black crossbuck “X” and the letters “RR.” It is an advance warning sign that means a railroad track will cross the roadway ahead."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d42c27b980bd59e3639707e844b0ce14ac2448f2f3fe89379c7ac47ec5732629",
+        "reviewer": "bilingual-road-reader",
+        "reason": "The pictured yellow circle with a black X between two Rs matches Illinois p. 63. “Cruce de ferrocarril” (D) identifies the crossing, and “adelante” preserves the advance warning. The symbol identifies tracks, with no indication of a rest area, a closed road or a prohibited right turn.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-005": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A pentagon has five sides and marks school zones or warns of school crossings.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 7, Sign Shapes, Pentagon",
+          "quote": "Pentagon (School Zone/School Crossing): This five-sided shape marks school zones and warns you about school crossings."
+        },
+        {
+          "claim": "A five-sided school sign depicts two children walking. A downward arrow identifies the crossing location.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 64, Shapes of Signs",
+          "quote": "This five-sided sign is yellow or yellow-green with black symbols. It means either SCHOOL ZONE or SCHOOL CROSSING. If the sign shows two children walking, a school is nearby. If the sign shows two children walking with a downward pointing arrow, you are at a school crossing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4586c229095b4f8ba6378b5b2b511777a2a06648ed62213642299559bffb7cc4",
+        "reviewer": "bilingual-road-reader",
+        "reason": "“Dos niños caminando” identifies the school warning described on Illinois p. 64. Virginia p. 7 confirms “pentágono” (A) and “cinco lados” for the school sign. Neither a four-sided “rectángulo,” a three-sided “triángulo” nor a round “círculo” fits that silhouette.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428",
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    },
+    "U-008": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "Construction and maintenance warning signs are orange.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, Roadway Signs, p. 68, Warning Signs",
+          "quote": "Construction and maintenance warning signs are orange."
+        },
+        {
+          "claim": "Construction warnings use orange and black. Black and white signs can convey temporary regulations.",
+          "url": "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf",
+          "edition": "Virginia DMV, Virginia Driver's Manual, DMV 39 (online PDF, accessed 2026-12-17)",
+          "locator": "Section 2, Signals, Signs and Pavement Markings, p. 6, Sign Colors",
+          "quote": "Orange and black and pink and black signs are used to advise and warn in construction (orange) and incident (pink) areas. They are used with black and white signs that convey regulations that might exist only because of the construction effort or the incident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4662fb337f486326bc3968d8942fb555cda69ff8289ff613d1b90cc5a36cf8a6",
+        "reviewer": "bilingual-road-reader",
+        "reason": "“Señales que advierten de obras” limits the question to construction warnings. Illinois p. 68 specifies “naranja” (D) in place of ordinary warning yellow. Virginia p. 6 assigns green to destinations and blue to services. “Pueden indicar normas temporales” preserves the possibility of separate black and white rules during the work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd",
+        "https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf": "886137824ac880e7356d1d1ab2de5c3d38beef9a7287dbaa74d80d3b883a9428"
+      }
+    },
+    "U-012": {
+      "author": "road-sign-editor",
+      "citations": [
+        {
+          "claim": "A pennant on the left side of the road marks the start of a no-passing zone.",
+          "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf",
+          "edition": "North Carolina Driver Handbook, revised May 2025",
+          "locator": "Chapter 5, Signals and Signs, p. 84, 2. Warning Signs",
+          "quote": "The pennant is located on the left side of the road and points to the beginning of the no-passing zone (solid yellow line in your lane)."
+        },
+        {
+          "claim": "The yellow pennant marks a no-passing zone.",
+          "url": "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
+          "edition": "Illinois Secretary of State, Illinois Rules of the Road 2026",
+          "locator": "Chapter 9, p. 64, Shapes of Signs, no-passing text and illustration",
+          "quote": "This three-sided sign is yellow with black letters and indicates a NO PASSING ZONE."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33a864a86e0d09a306f1d96b7e08958b4034378561fd7af0ac6cf7577cec3eab",
+        "reviewer": "bilingual-road-reader",
+        "reason": "“Banderín” describes the pictured yellow triangle pointing right, as on Illinois p. 64. North Carolina p. 84 confirms its left-side position and the start of the “no rebasar” zone (D). A school zone has a five-sided sign. “Ceder el paso adelante” and “carril de incorporación” describe yielding and merging, neither of which means a ban on passing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf": "249180edf098a989416287d058c78cc270dd35ff8306754e24d64e635590fe76",
+        "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf": "8b637e0702708585c19a9747f6eddf51af8cc373eb4721cbcd8f48c1014061dd"
+      }
+    }
+  }
+}

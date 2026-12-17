@@ -1,0 +1,154 @@
+{
+  "bank": "data/cosmetology-questions.json",
+  "sources": "tools/cosmetology/sources.md",
+  "items": {
+    "COSMO-INF-023": {
+      "author": "cosmo-osha-editor",
+      "citations": [
+        {
+          "claim": "Universal precautions cover every client's blood and specified other body fluids, regardless of infection status.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030",
+          "edition": "OSHA, 29 CFR 1910.1030, Bloodborne pathogens, amended May 14, 2019",
+          "locator": "1910.1030(b), Universal Precautions",
+          "quote": "According to the concept of Universal Precautions, all human blood and certain human body fluids are treated as if known to be infectious for HIV, HBV, and other bloodborne pathogens."
+        },
+        {
+          "claim": "The list covers any fluid with visible blood and fluids that cannot be distinguished. Identifiable sweat without visible blood falls outside the list.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030",
+          "edition": "OSHA, 29 CFR 1910.1030, Bloodborne pathogens, amended May 14, 2019",
+          "locator": "1910.1030(b), Other Potentially Infectious Materials, item (1)",
+          "quote": "Other Potentially Infectious Materials means (1) The following human body fluids: semen, vaginal secretions, cerebrospinal fluid, synovial fluid, pleural fluid, pericardial fluid, peritoneal fluid, amniotic fluid, saliva in dental procedures, any body fluid that is visibly contaminated with blood, and all body fluids in situations where it is difficult or impossible to differentiate between body fluids"
+        },
+        {
+          "claim": "When workers have trouble identifying the fluids, they must treat all of them as potentially infectious.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030",
+          "edition": "OSHA, 29 CFR 1910.1030, Bloodborne pathogens, amended May 14, 2019",
+          "locator": "1910.1030(d)(1), General",
+          "quote": "Under circumstances in which differentiation between body fluid types is difficult or impossible, all body fluids shall be considered potentially infectious materials."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0c1b6f244809ceb16bab66a162eb43ce783b6571661312c41311ac563af75e0",
+        "reviewer": "workplace-rule-reader",
+        "reason": "Under 1910.1030(b), universal precautions treat all human blood as infectious, so the client's blood on the comb is covered. A and D both omit it. B adds sweat even though the cape fluid is identified as sweat, contains no visible blood and falls outside the listed fluids. That leaves C. Paragraph (d)(1) confirms that all fluids count if distinguishing them is difficult or impossible.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030": "436113ae382737e5eca6d315cb53a98616a5c6623c9fa7c3e28ff98e555dc3a7"
+      }
+    },
+    "COSMO-INF-026": {
+      "author": "cosmo-osha-editor",
+      "citations": [
+        {
+          "claim": "An SDS is the safety data sheet for a hazardous chemical.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(c), Safety data sheet (SDS)",
+          "quote": "Safety data sheet (SDS) means written or printed material concerning a hazardous chemical that is prepared in accordance with paragraph (g) of this section."
+        },
+        {
+          "claim": "OSHA assigns the numbered first-aid and handling sections to the safety data sheet.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(g)(2)(i)-(vii), Safety data sheets",
+          "quote": "The chemical manufacturer or importer shall ensure that the safety data sheet is in English (although the employer may maintain copies in other languages as well), and includes at least the following section numbers and headings, and associated information under each heading, in the order listed (see appendix D to this section, for the specific content of each section of the safety data sheet): 1910.1200(g)(2)(i) Section 1, Identification; 1910.1200(g)(2)(ii) Section 2, Hazard(s) identification; 1910.1200(g)(2)(iii) Section 3, Composition/information on ingredients; 1910.1200(g)(2)(iv) Section 4, First-aid measures; 1910.1200(g)(2)(v) Section 5, Fire-fighting measures; 1910.1200(g)(2)(vi) Section 6, Accidental release measures; 1910.1200(g)(2)(vii) Section 7, Handling and storage;"
+        },
+        {
+          "claim": "Workers must have ready access to the required sheets for hazardous chemicals throughout each shift.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(g)(8), Safety data sheets",
+          "quote": "The employer shall maintain in the workplace copies of the required safety data sheets for each hazardous chemical, and shall ensure that they are readily accessible during each work shift to employees when they are in their work area(s)."
+        },
+        {
+          "claim": "The written program describes how the employer meets the requirements and includes an inventory that refers to the safety data sheets.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(e)(1) and (e)(1)(i), Written hazard communication program",
+          "quote": "Employers shall develop, implement, and maintain at each workplace, a written hazard communication program which at least describes how the criteria specified in paragraphs (f), (g), and (h) of this section for labels and other forms of warning, safety data sheets, and employee information and training will be met, and which also includes the following: 1910.1200(e)(1)(i) A list of the hazardous chemicals known to be present using a product identifier that is referenced on the appropriate safety data sheet (the list may be compiled for the workplace as a whole or for individual work areas)"
+        },
+        {
+          "claim": "OSHA lists product identification, warning elements and contact details as required information for the manufacturer's label.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(f)(1)(i)-(vi), Labels on shipped containers",
+          "quote": "Where the chemical manufacturer, importer, or distributor is required to label, tag or mark the following shall be provided: 1910.1200(f)(1)(i) Product identifier; 1910.1200(f)(1)(ii) Signal word; 1910.1200(f)(1)(iii) Hazard statement(s); 1910.1200(f)(1)(iv) Pictogram(s); 1910.1200(f)(1)(v) Precautionary statement(s); 1910.1200(f)(1)(vi) Name, U.S. address, and U.S. telephone number of the chemical manufacturer, importer, or other responsible party."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6f131f6e5316581718f32b59d2ece34f5ec778c10babccf77e19d1b3079cf08",
+        "reviewer": "workplace-rule-reader",
+        "reason": "1910.1200(c) and (g)(2) identify the SDS (B) and assign first aid to section 4 and handling and storage to section 7. Under (e)(1), the inventory (A) lists chemical identifiers and the program (C) describes how the employer communicates hazards. The shipped label (D) carries warnings and identifying details under (f)(1). Only the SDS has these prescribed section numbers. Paragraph (g)(8) requires ready access to the required sheets in work areas on every shift.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200": "fb8719b3217fb63f8d4a7bcef9d70efe193ed29277c0b17c995339c3df4cf962"
+      }
+    },
+    "COSMO-INF-033": {
+      "author": "cosmo-osha-editor",
+      "citations": [
+        {
+          "claim": "OSHA advises copying the manufacturer's label information onto the smaller bottle.",
+          "url": "https://www.osha.gov/nail-salons/chemical-hazards",
+          "edition": "OSHA, Chemical Hazards in Nail Salons, web guidance read 2026-12-17",
+          "locator": "Use Safe Work Practices to Avoid Regular and Accidental Exposures",
+          "quote": "Label chemicals moved from large bottles to smaller bottles with the information from the manufacturer's label. Close bottles tightly when they are not being used so the product does not spill or get into the air."
+        },
+        {
+          "claim": "Workplace containers of hazardous chemicals generally need a label, tag or mark.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(f)(6), Workplace labeling",
+          "quote": "Except as provided in paragraphs (f)(7) and (f)(8) of this section, the employer shall ensure that each container of hazardous chemicals in the workplace is labeled, tagged or marked with either:"
+        },
+        {
+          "claim": "The portable container exception is specific to immediate use by the person who transferred the chemical.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(f)(8), Portable containers",
+          "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer."
+        },
+        {
+          "claim": "The worker who transferred the chemical must retain control and be the sole user, with use limited to that same shift.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "edition": "OSHA, 29 CFR 1910.1200, Hazard Communication, amended January 15, 2026",
+          "locator": "1910.1200(c), Immediate use",
+          "quote": "Immediate use means that the hazardous chemical will be under the control of and used only by the person who transfers it from a labeled container and only within the work shift in which it is transferred."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c13063e27587202a45b50decca5385ca5d36351b1760c5a3fe48bf52c6e9d2c1",
+        "reviewer": "workplace-rule-reader",
+        "reason": "For a workplace transfer from a labeled jug into a portable bottle, 1910.1200(f)(8) and (c) require the transferring employee to retain control and be the only user during the transfer shift to qualify for immediate use. Only A meets both conditions. B delays use to the next shift, C gives control and use to a coworker, and D fails both tests. Copying the manufacturer's label information for shared or later use follows OSHA's nail salon guidance and is one permitted way to meet (f)(6), which also allows other compliant workplace markings.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://www.osha.gov/nail-salons/chemical-hazards": "fbf24bb17ee56cb3c82228ade14cdf63b585fec2a2ea6e105eb2988e44bbd06e",
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200": "fb8719b3217fb63f8d4a7bcef9d70efe193ed29277c0b17c995339c3df4cf962"
+      }
+    }
+  }
+}

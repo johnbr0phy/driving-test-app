@@ -1,0 +1,48 @@
+{
+  "bank": "data/property-casualty-az-questions.json",
+  "sources": "tools/pnc/sources.md",
+  "items": {
+    "PCAZ-HO-009": {
+      "author": "pnc-form-editor",
+      "citations": [
+        {
+          "claim": "Coverage B includes detached structures on the residence premises, including those joined only by a fence.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraph 1",
+          "quote": "We cover other structures on the \"residence premises\" set apart from the dwelling by clear space. This includes structures connected to the dwelling by only a fence, utility line, or similar connection."
+        },
+        {
+          "claim": "The rental exclusion applies to the shed rented for storage to a nontenant. A rental used solely as a private garage is excepted.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraph 2.b",
+          "quote": "We do not cover: a. Land, including land on which the other structures are located; b. Other structures rented or held for rental to any person not a tenant of the dwelling, unless used solely as a private garage;"
+        },
+        {
+          "claim": "The separate business exclusions do not describe storage of personal garden tools.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Page 3, Section I, Coverage B, paragraphs 2.c and 2.d",
+          "quote": "c. Other structures from which any \"business\" is conducted; or d. Other structures used to store \"business\" property. However, we do cover a structure that contains \"business\" property solely owned by an \"insured\" or a tenant of the dwelling, provided that \"business\" property does not include gaseous or liquid fuel, other than fuel in a permanently installed fuel tank of a vehicle or craft parked or stored in the structure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd72fb23a1907769dbdf33baf2bde5e3f7423abbfb3462ece9db3802222d646d",
+        "reviewer": "policy-provision-reader",
+        "reason": "This Arizona item asks about the standard HO-3 form. Coverage B.2.b excludes the storage rental to a nontenant in C. The exception requires exclusive private garage use, which D describes and C lacks. A remains a separate structure under B.1 despite the fence. The owner's garden shed in B has no stated rental or business use to trigger B.2.b, c or d.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-17",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    }
+  }
+}

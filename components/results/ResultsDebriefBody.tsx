@@ -10,6 +10,7 @@ import { PaywallModal } from "@/components/PaywallModal";
 import { GuestSaveCard } from "@/components/GuestSaveCard";
 import { QuizRow } from "@/components/QuizRow";
 import { QuestionImage } from "@/components/QuestionImage";
+import { ExplanationDiagram } from "@/components/ExplanationDiagram";
 import { getSignIdForQuestion } from "@/lib/signImages";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { Question } from "@/types";
@@ -267,6 +268,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                       {answered && question.explanation && (
                         <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed animate-in fade-in duration-300">
                           {question.explanation}
+                          <ExplanationDiagram questionId={question.questionId} />
                         </p>
                       )}
                     </div>
@@ -349,6 +351,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                       answered && question.explanation ? (
                         <p className="pt-1 px-1 text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
                           {question.explanation}
+                          <ExplanationDiagram questionId={question.questionId} />
                         </p>
                       ) : null
                     }

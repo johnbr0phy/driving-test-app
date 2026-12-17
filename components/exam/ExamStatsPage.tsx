@@ -29,6 +29,7 @@ import { getExamQuestions } from "@/lib/examData";
 import { ExamConfig } from "@/lib/exams";
 import { QuizRow } from "@/components/QuizRow";
 import { QuestionImage } from "@/components/QuestionImage";
+import { ExplanationDiagram } from "@/components/ExplanationDiagram";
 import { getSignIdForQuestion } from "@/lib/signImages";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
 import { examPaywallCopy } from "@/lib/examPaywallCopy";
@@ -177,6 +178,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
             {answered && item.question.explanation && (
               <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed animate-in fade-in duration-300">
                 {item.question.explanation}
+                <ExplanationDiagram questionId={item.question.questionId} />
               </p>
             )}
           </div>

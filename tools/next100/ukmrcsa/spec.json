@@ -1,0 +1,224 @@
+{
+  "id": "ukmrcsa",
+  "stateCode": "UKMRCSA",
+  "idBase": 7432300,
+  "slug": "/surgical-membership-part-a",
+  "landingPath": "/surgical-membership-part-a-practice-test",
+  "bankFile": "data/surgical-membership-part-a-questions.json",
+  "sourcesDir": "tools/next100/ukmrcsa",
+  "questionIdPrefix": "UKMRCSA-",
+  "icon": "activity",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "ukmrcsaAsf",
+      "segment": "ASF",
+      "label": "Anatomy and Physiology",
+      "perTest": 20
+    },
+    {
+      "key": "ukmrcsaPbs",
+      "segment": "PBS",
+      "label": "Pathology and Applied Sciences",
+      "perTest": 10
+    },
+    {
+      "key": "ukmrcsaScp",
+      "segment": "SCP",
+      "label": "Surgical Conditions and Perioperative Care",
+      "perTest": 15
+    },
+    {
+      "key": "ukmrcsaTrm",
+      "segment": "TRM",
+      "label": "Trauma Assessment",
+      "perTest": 5
+    }
+  ],
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 324,
+    "saturation": 5,
+    "lightness": 34,
+    "comment": "Intercollegiate Surgical Membership, Part A practice"
+  },
+  "mascot": "rorezid",
+  "name": "Surgical Membership Part A Practice Test",
+  "shortName": "Surgical Part A",
+  "examLabel": "surgical membership Part A exam",
+  "fullName": "Intercollegiate Surgical Membership Examination, Part A",
+  "blueprintComment": "Part A, January 2025 regulations and August 2021 guide pp. 8 to 12. Each practice test samples 30 applied science and 20 surgical principles questions, reflecting the two papers. No claim of full coverage.",
+  "trainingSets": [
+    {
+      "name": "Anatomy and Physiology",
+      "categories": [
+        "ukmrcsaAsf"
+      ]
+    },
+    {
+      "name": "Pathology and Applied Sciences",
+      "categories": [
+        "ukmrcsaPbs"
+      ]
+    },
+    {
+      "name": "Conditions and Perioperative Care",
+      "categories": [
+        "ukmrcsaScp"
+      ]
+    },
+    {
+      "name": "Trauma Assessment",
+      "categories": [
+        "ukmrcsaTrm"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Surgical Part A practice and pick up where you left off",
+    "trainingSub": "Choose a subject to revise, from basic science to surgical presentations. Read the explanation after each question.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Anatomy and Physiology.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent Part A revision. Each practice set has 30 science questions and 20 on surgical principles. Practice uses four options. The official papers use five."
+  },
+  "catalog": {
+    "blurb": "Revise applied anatomy, physiology, pathology and the principles of surgery for the written Part A exam. Check your reasoning on 200 original questions.",
+    "org": "Intercollegiate Committee for Basic Surgical Examinations",
+    "group": "International doctor, nurse and pharmacist licensing exams",
+    "aliases": "intercollegiate royal colleges surgeons mrcs part a mrcsa mrcs a icbse applied basic sciences principles of surgery in general surgical membership",
+    "searchCases": [
+      [
+        "mrcs part a",
+        "UK"
+      ],
+      [
+        "surgical membership",
+        "UK"
+      ],
+      [
+        "mrcsa",
+        "UK"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "Part A has two papers on one day. You have three hours for 180 applied science questions and two hours for 120 questions on surgical principles. You must meet each paper minimum and the overall standard.",
+    "rows": [
+      {
+        "label": "Papers",
+        "value": "Two written papers on the same day"
+      },
+      {
+        "label": "Applied Basic Sciences",
+        "value": "180 questions in 3 hours"
+      },
+      {
+        "label": "Principles of Surgery in General",
+        "value": "120 questions in 2 hours"
+      },
+      {
+        "label": "Answer format",
+        "value": "One best answer from five"
+      },
+      {
+        "label": "Marking",
+        "value": "No penalty for an incorrect answer"
+      }
+    ],
+    "basedOn": "the intercollegiate Part A regulations, candidate guide and test centre instructions, checked December 2026",
+    "source": {
+      "name": "Royal College of Physicians and Surgeons of Glasgow, Part A and content guide",
+      "url": "https://rcpsg.ac.uk/exams/mrcs-part-a"
+    }
+  },
+  "landing": {
+    "title": "Free Surgical Membership Part A Practice Test 2026",
+    "metaDescription": "Try a free surgical membership Part A practice test. Revise applied science and surgical principles with 200 original questions and explanations.",
+    "description": "Practise clinical reasoning for the written surgical membership exam with cases on anatomy, pathology, perioperative care and trauma assessment.",
+    "keywords": "Surgical Membership Part A practice test, Intercollegiate Surgical Membership Examination, Part A",
+    "currency": "GBP",
+    "subtitle": "Use the clinical findings to decide which structure, process or principle explains the case. Then check why the answer fits. Free to start, no account needed.",
+    "featureList": [
+      "Four 50-question revision sets",
+      "200 original questions",
+      "30 science and 20 surgical principles questions per test",
+      "Four options and one best answer",
+      "An explanation for every question"
+    ],
+    "howTrain": "Choose a subject and answer at your own pace. If you miss a question, identify the anatomical relationship or clinical finding that changed the answer.",
+    "howTest": "Try 50 questions in 50 minutes for a pace of one minute per item. The practice score counts every question and cannot predict the pass mark.",
+    "blueprintHeading": "What does the surgical membership Part A exam cover?",
+    "blueprintIntro": "Each mixed practice test gives the two papers their relative share of questions. The breakdown below shows how we group topics for revision.",
+    "contentAreas": [
+      {
+        "name": "Anatomy and physiology",
+        "weight": "20 questions"
+      },
+      {
+        "name": "Pathology and other applied sciences",
+        "weight": "10 questions"
+      },
+      {
+        "name": "Surgical conditions and perioperative care",
+        "weight": "15 questions"
+      },
+      {
+        "name": "Trauma assessment",
+        "weight": "5 questions"
+      }
+    ],
+    "studyHeading": "How to study for Surgical Part A",
+    "studyTips": [
+      {
+        "title": "Localise a finding",
+        "body": "Before reading the options, identify the region and the function affected. Test the proposed structure against both."
+      },
+      {
+        "title": "Explain the change",
+        "body": "For a physiology question, predict the direction of change before looking at the values."
+      },
+      {
+        "title": "Separate the two papers",
+        "body": "Review your science errors separately from decisions about patients. The official examination sets minimum standards for both papers."
+      },
+      {
+        "title": "Draw the anatomy from memory",
+        "body": "Sketch the structures in the explanation before you look at the diagram. Label the two structures you were most likely to confuse."
+      }
+    ],
+    "faqHeading": "Surgical Part A practice questions and answers",
+    "faqs": [
+      {
+        "q": "How many questions are on Part A?",
+        "a": "There are 300. The first paper contains 180 questions and the second contains 120. Each practice test samples 50."
+      },
+      {
+        "q": "Is there a fixed pass percentage?",
+        "a": "The standard depends on the sitting. Candidates must meet a minimum on each paper and reach the overall cut-off. The practice percentage is for revision."
+      },
+      {
+        "q": "Should I answer every question?",
+        "a": "There is no negative marking. An incorrect answer earns no mark, so leaving an item blank does not improve your score."
+      },
+      {
+        "q": "How many options does each question have?",
+        "a": "The official papers offer five choices. These shorter practice questions have four options and one best response."
+      },
+      {
+        "q": "Does this cover Part B?",
+        "a": "No. The practice sets focus on written knowledge. They do not assess clinical examination, communication at stations or practical skills. Tigertest is independent of the examining colleges."
+      }
+    ],
+    "ctaHeading": "Try your first Surgical Part A question",
+    "ctaText": "Try an applied science question, then check which finding points to the answer."
+  }
+}

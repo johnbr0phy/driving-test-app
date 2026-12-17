@@ -1,0 +1,275 @@
+{
+  "id": "comlex2ce",
+  "stateCode": "COMLEX2CE",
+  "idBase": 7825500,
+  "slug": "/osteopathic-clinical-knowledge",
+  "landingPath": "/osteopathic-clinical-knowledge-practice-test",
+  "bankFile": "data/osteopathic-clinical-knowledge-questions.json",
+  "sourcesDir": "tools/next100/comlex2ce",
+  "questionIdPrefix": "COMLEX2CE-",
+  "icon": "stethoscope",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "comlex2cePre",
+      "segment": "PRE",
+      "label": "Prevention and Population Health",
+      "perTest": 7
+    },
+    {
+      "key": "comlex2ceDev",
+      "segment": "DEV",
+      "label": "Development and Reproductive Health",
+      "perTest": 4
+    },
+    {
+      "key": "comlex2ceEnd",
+      "segment": "END",
+      "label": "Endocrine and Metabolic Disorders",
+      "perTest": 3
+    },
+    {
+      "key": "comlex2ceNeu",
+      "segment": "NEU",
+      "label": "Neurology and Mental Health",
+      "perTest": 6
+    },
+    {
+      "key": "comlex2ceMsk",
+      "segment": "MSK",
+      "label": "Musculoskeletal Care",
+      "perTest": 7
+    },
+    {
+      "key": "comlex2ceRen",
+      "segment": "REN",
+      "label": "Genitourinary and Breast Care",
+      "perTest": 3
+    },
+    {
+      "key": "comlex2ceDig",
+      "segment": "DIG",
+      "label": "Gastrointestinal Care and Nutrition",
+      "perTest": 5
+    },
+    {
+      "key": "comlex2ceCvr",
+      "segment": "CVR",
+      "label": "Cardiovascular and Blood Disorders",
+      "perTest": 6
+    },
+    {
+      "key": "comlex2ceRsp",
+      "segment": "RSP",
+      "label": "Respiratory Care",
+      "perTest": 6
+    },
+    {
+      "key": "comlex2ceSkn",
+      "segment": "SKN",
+      "label": "Skin Conditions",
+      "perTest": 3
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 253,
+    "saturation": 5,
+    "lightness": 33,
+    "comment": "Osteopathic Clinical Knowledge, Level 2-CE practice"
+  },
+  "mascot": "pance",
+  "name": "Osteopathic Clinical Knowledge Practice Test",
+  "shortName": "Osteopathic Level 2-CE",
+  "examLabel": "Level 2 clinical knowledge exam",
+  "fullName": "Osteopathic Medical Licensing, Level 2 Cognitive Evaluation",
+  "blueprintComment": "Level 2-CE, February 2025 blueprint and 2026-27 bulletin. The 50-item practice sets sample ten presentations and seven competencies. Content is independent. No clinical skills exam, audio, video or hands-on demonstrations.",
+  "trainingSets": [
+    {
+      "name": "Prevention and Development",
+      "categories": [
+        "comlex2cePre",
+        "comlex2ceDev"
+      ]
+    },
+    {
+      "name": "Hormones, Kidneys and Digestion",
+      "categories": [
+        "comlex2ceEnd",
+        "comlex2ceRen",
+        "comlex2ceDig"
+      ]
+    },
+    {
+      "name": "Movement and Neurology",
+      "categories": [
+        "comlex2ceMsk",
+        "comlex2ceNeu"
+      ]
+    },
+    {
+      "name": "Heart, Blood and Lungs",
+      "categories": [
+        "comlex2ceCvr",
+        "comlex2ceRsp"
+      ]
+    },
+    {
+      "name": "Skin Conditions",
+      "categories": [
+        "comlex2ceSkn"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Osteopathic Level 2-CE practice and pick up where you left off",
+    "trainingSub": "Start with a presentation you see on rotations. Practice choosing the next step and explaining why it fits the patient.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Prevention and Development.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent study cases for the Level 2 cognitive exam. Four text-based sets of 50 questions each. Results show practice accuracy only."
+  },
+  "catalog": {
+    "blurb": "Work through clinical cases for the second osteopathic medical licensing exam. Connect symptoms with underlying science, patient preferences and care decisions.",
+    "org": "National Board of Osteopathic Medical Examiners",
+    "group": "Healthcare certification exams",
+    "aliases": "osteopathic medical licensing clinical knowledge level 2 ce comlex comlex-usa level 2-ce level 2ce nbome clinical decision making",
+    "searchCases": [
+      [
+        "osteopathic clinical knowledge",
+        "US"
+      ],
+      [
+        "comlex level 2",
+        "US"
+      ],
+      [
+        "level 2 ce",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Level 2 cognitive exam has 320 questions. It runs in two four-hour sessions, each with four sections of 40. The current passing score is 400 on a standardized scale.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "Level 2 cognitive evaluation"
+      },
+      {
+        "label": "Format",
+        "value": "320 single-best-answer questions"
+      },
+      {
+        "label": "Timing",
+        "value": "Two 4-hour sessions"
+      },
+      {
+        "label": "Sections",
+        "value": "8 sections of 40 questions"
+      },
+      {
+        "label": "Passing score",
+        "value": "400 on the standardized scale"
+      }
+    ],
+    "basedOn": "the February 2025 examination blueprint and the 2026-27 bulletin, checked December 2026",
+    "source": {
+      "name": "Medical licensing examination bulletin",
+      "url": "https://www.nbome.org/"
+    }
+  },
+  "landing": {
+    "title": "Free Osteopathic Clinical Knowledge Practice Test 2026",
+    "metaDescription": "Try free osteopathic clinical knowledge practice. Work through 200 original patient cases in four mixed tests with explanations for each answer.",
+    "description": "Review osteopathic clinical knowledge with 200 original questions on symptoms, clinical reasoning and patient care.",
+    "keywords": "Osteopathic Clinical Knowledge practice test, Osteopathic Medical Licensing, Level 2 Cognitive Evaluation",
+    "currency": "USD",
+    "subtitle": "What finding changes your assessment? Use the history and examination to choose the best answer and check your reasoning. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Four mixed sets of 50 questions",
+      "Five practice groups by presentation",
+      "A single best answer from four choices",
+      "Raw scores for study planning"
+    ],
+    "howTrain": "Choose a presentation. Before looking at the choices, identify one finding that could change the diagnosis or plan. Compare it with the explanation.",
+    "howTest": "Try a mixed set at your own pace. For a timed study session, allow 75 minutes for 50 questions. The official exam uses shorter sections and may include audio or video.",
+    "blueprintHeading": "What does the Level 2 clinical knowledge exam cover?",
+    "blueprintIntro": "Each question has a primary presentation. A case about shortness of breath can also ask you to interpret evidence, discuss preferences or make a referral.",
+    "contentAreas": [
+      {
+        "name": "Prevention and development",
+        "weight": "11 questions"
+      },
+      {
+        "name": "Endocrine, renal and digestive concerns",
+        "weight": "11 questions"
+      },
+      {
+        "name": "Movement and neurology",
+        "weight": "13 questions"
+      },
+      {
+        "name": "Heart, blood and lungs",
+        "weight": "12 questions"
+      },
+      {
+        "name": "Skin conditions",
+        "weight": "3 questions"
+      }
+    ],
+    "studyHeading": "How to study for Osteopathic Level 2-CE",
+    "studyTips": [
+      {
+        "title": "Summarize the presentation",
+        "body": "Name the main symptom, its duration and the finding that separates the two most likely explanations."
+      },
+      {
+        "title": "Connect structure to function",
+        "body": "When a patient describes a limitation, link the history to an examination finding before choosing an explanation."
+      },
+      {
+        "title": "Review the decision",
+        "body": "Write down the clue you missed. Decide whether you overlooked a clinical detail or applied a familiar rule to the wrong patient."
+      },
+      {
+        "title": "Read the numbers in context",
+        "body": "Check the units and the time period for each measurement. When comparing risks, identify the population used for each rate."
+      }
+    ],
+    "faqHeading": "Osteopathic Level 2-CE practice questions and answers",
+    "faqs": [
+      {
+        "q": "What does a score of 400 mean?",
+        "a": "It is the current passing standard on the official scale. A practice percentage cannot be converted directly to that score."
+      },
+      {
+        "q": "How long should I spend on a practice set?",
+        "a": "About 75 minutes gives you the average time per item on the official exam. Allow extra time to read explanations during review."
+      },
+      {
+        "q": "Are these the official questions?",
+        "a": "No. Tigertest writes independent practice material. No examination board supplies, approves or endorses these cases."
+      },
+      {
+        "q": "Is this a practical skills test?",
+        "a": "No. The cases ask you to interpret written findings and choose an answer. They cannot assess a physical examination or hands-on skills."
+      },
+      {
+        "q": "Do the practice sets cover the whole exam?",
+        "a": "They sample ten presentation areas. The official exam is longer, may use multimedia and assesses a broader range of clinical skills."
+      }
+    ],
+    "ctaHeading": "Try your first Osteopathic Level 2-CE question",
+    "ctaText": "Start with a patient presentation. Check your answer and see which detail matters most."
+  }
+}

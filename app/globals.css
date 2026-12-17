@@ -10897,6 +10897,62 @@
     --brand-gradient-to: 121 40% 96%;
   }
 
+  /* Intercollegiate Surgical Membership, Part A practice */
+  [data-theme="ukmrcsa"] {
+    --brand: 324 5% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 324 40% 96%;
+    --brand-hover: 324 5% 30%;
+    --brand-dark: 324 5% 28%;
+    --brand-darker: 324 0% 25%;
+    --brand-muted: 324 30% 68%;
+    --brand-border: 324 30% 80%;
+    --brand-border-light: 324 25% 90%;
+    --brand-gradient-to: 314 40% 96%;
+  }
+
+  /* Alberta General Insurance Level 1 practice */
+  [data-theme="caogl"] {
+    --brand: 342 5% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 342 40% 96%;
+    --brand-hover: 342 5% 30%;
+    --brand-dark: 342 5% 28%;
+    --brand-darker: 342 0% 25%;
+    --brand-muted: 342 30% 68%;
+    --brand-border: 342 30% 80%;
+    --brand-border-light: 342 25% 90%;
+    --brand-gradient-to: 332 40% 96%;
+  }
+
+  /* Osteopathic Clinical Knowledge, Level 2-CE practice */
+  [data-theme="comlex2ce"] {
+    --brand: 253 5% 33%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 253 40% 96%;
+    --brand-hover: 253 5% 29%;
+    --brand-dark: 253 5% 27%;
+    --brand-darker: 253 0% 24%;
+    --brand-muted: 253 30% 68%;
+    --brand-border: 253 30% 80%;
+    --brand-border-light: 253 25% 90%;
+    --brand-gradient-to: 243 40% 96%;
+  }
+
+  /* US Bar Exam, Standalone Legal Reasoning practice */
+  [data-theme="nextgenube"] {
+    --brand: 109 5% 30%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 109 40% 96%;
+    --brand-hover: 109 5% 26%;
+    --brand-dark: 109 5% 24%;
+    --brand-darker: 109 0% 21%;
+    --brand-muted: 109 30% 68%;
+    --brand-border: 109 30% 80%;
+    --brand-border-light: 109 25% 90%;
+    --brand-gradient-to: 99 40% 96%;
+  }
+
   /* Exame de Ordem Unificado, 1ª fase (OAB) practice */
   [data-theme="brordem"] {
     --brand: 120 5% 40%;
@@ -11047,6 +11103,54 @@
     --brand-muted: 120 30% 45%;
     --brand-dark: 120 5% 65%;
     --brand-darker: 120 0% 78%;
+  }
+
+  .dark [data-theme="nextgenube"] {
+    --brand: 109 5% 44.7%;
+    --brand-hover: 109 5% 36.7%;
+    --brand-light: 109 40% 13%;
+    --brand-gradient-to: 99 40% 11%;
+    --brand-border-light: 109 25% 24%;
+    --brand-border: 109 30% 34%;
+    --brand-muted: 109 30% 45%;
+    --brand-dark: 109 5% 65%;
+    --brand-darker: 109 0% 78%;
+  }
+
+  .dark [data-theme="comlex2ce"] {
+    --brand: 253 5% 47.7%;
+    --brand-hover: 253 5% 39.7%;
+    --brand-light: 253 40% 13%;
+    --brand-gradient-to: 243 40% 11%;
+    --brand-border-light: 253 25% 24%;
+    --brand-border: 253 30% 34%;
+    --brand-muted: 253 30% 45%;
+    --brand-dark: 253 5% 65%;
+    --brand-darker: 253 0% 78%;
+  }
+
+  .dark [data-theme="caogl"] {
+    --brand: 342 5% 47.1%;
+    --brand-hover: 342 5% 39.1%;
+    --brand-light: 342 40% 13%;
+    --brand-gradient-to: 332 40% 11%;
+    --brand-border-light: 342 25% 24%;
+    --brand-border: 342 30% 34%;
+    --brand-muted: 342 30% 45%;
+    --brand-dark: 342 5% 65%;
+    --brand-darker: 342 0% 78%;
+  }
+
+  .dark [data-theme="ukmrcsa"] {
+    --brand: 324 5% 47%;
+    --brand-hover: 324 5% 39%;
+    --brand-light: 324 40% 13%;
+    --brand-gradient-to: 314 40% 11%;
+    --brand-border-light: 324 25% 24%;
+    --brand-border: 324 30% 34%;
+    --brand-muted: 324 30% 45%;
+    --brand-dark: 324 5% 65%;
+    --brand-darker: 324 0% 78%;
   }
 
   .dark [data-theme="ftceprof"] {

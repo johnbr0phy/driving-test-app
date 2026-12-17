@@ -244,6 +244,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nlwftspInt: "Client interviews and insurance law",
+    nlwftspRis: "Risk assessment and prevention",
+    nlwftspAdv: "Product selection and advice",
+    nlwftspBeh: "Policy servicing and claims",
     phceStr: "Structural Analysis and Design",
     phceApp: "Mathematics, Surveying and Construction",
     phceHyd: "Hydraulics and Geotechnical Principles",

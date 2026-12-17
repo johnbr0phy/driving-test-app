@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nlwftsp: {
+    answer:
+      "The initial Wft personal insurance exam has 48 questions in 120 minutes. The pass threshold is 68% of 71 weighted points.",
+    rows: [
+      { label: "Knowledge and understanding", value: "25 questions worth one point each" },
+      { label: "Professional conduct", value: "One question worth two points" },
+      { label: "Skills and competencies", value: "22 questions worth two points each" },
+      { label: "Practice format", value: "50 equally weighted questions per set" },
+    ],
+    basedOn: "the CDFD initial module and examination terms for April 2026 through March 2027",
+    source: { name: "CDFD initial personal insurance exam", url: "https://cdfd.nl/initieel-examen-schadeverzekeringen-particulier/" },
+  },
   phce: {
     answer:
       "The Philippine Civil Engineers Licensure Examination covers three subjects over two days. Structures and applied mathematics each carry 35% of the result. Hydraulics and geotechnical engineering carry 30%.",

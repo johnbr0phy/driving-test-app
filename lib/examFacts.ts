@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  praxis5403: {
+    answer:
+      "The School Psychologist 5403 exam has 125 questions in 2 hours and 5 minutes. Each licensing agency sets its own qualifying score on the 100 to 200 scale.",
+    rows: [
+      { label: "Test code", value: "5403" },
+      { label: "Questions", value: "125 selected-response questions" },
+      { label: "Time", value: "2 hours and 5 minutes" },
+      { label: "Score range", value: "100 to 200" },
+      { label: "Qualifying score", value: "Set by the agency receiving your score" },
+    ],
+    basedOn: "the School Psychologist 5403 guide and the 2026 to 2027 scoring information, checked in December 2026",
+    source: { name: "Test provider, search for test 5403", url: "https://www.ets.org/" },
+  },
   camccqe: {
     answer:
       "The Medical Council of Canada Qualifying Examination (MCCQE) has 230 multiple-choice questions. Each of the two 115-question sections lasts 160 minutes. The current pass score is 439 on a scale from 300 to 600.",

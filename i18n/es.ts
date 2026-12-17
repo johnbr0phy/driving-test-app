@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    praxis5403Asc: "Assessment and Consultation",
+    praxis5403Ins: "Instruction and Student Support",
+    praxis5403Sys: "School Systems and Families",
+    praxis5403Pro: "Equity, Evidence and Professional Duties",
     camccqePrv: "Health Promotion and Illness Prevention",
     camccqeAcu: "Acute Care",
     camccqeChr: "Chronic Care",

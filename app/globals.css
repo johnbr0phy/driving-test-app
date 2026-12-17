@@ -11009,6 +11009,20 @@
     --brand-gradient-to: 290 40% 96%;
   }
 
+  /* School Psychologist 5403 practice */
+  [data-theme="praxis5403"] {
+    --brand: 333 5% 31%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 333 40% 96%;
+    --brand-hover: 333 5% 27%;
+    --brand-dark: 333 5% 25%;
+    --brand-darker: 333 0% 22%;
+    --brand-muted: 333 30% 68%;
+    --brand-border: 333 30% 80%;
+    --brand-border-light: 333 25% 90%;
+    --brand-gradient-to: 323 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11055,6 +11069,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="praxis5403"] {
+    --brand: 333 5% 47%;
+    --brand-hover: 333 5% 39%;
+    --brand-light: 333 40% 13%;
+    --brand-gradient-to: 323 40% 11%;
+    --brand-border-light: 333 25% 24%;
+    --brand-border: 333 30% 34%;
+    --brand-muted: 333 30% 45%;
+    --brand-dark: 333 5% 65%;
+    --brand-darker: 333 0% 78%;
   }
 
   .dark [data-theme="camccqe"] {

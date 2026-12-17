@@ -8,6 +8,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
   ["5403", "US", "praxis5403"],
+  ["praxis 5403", "US", "praxis5403"],
+  ["praxis5403", "US", "praxis5403"],
+  ["praxis 5403 practice test", "US", "praxis5403"],
   ["school psychologist 5403", "US", "praxis5403"],
   ["school psychology 5403", "US", "praxis5403"],
   ["school psychologist", "US", "praxis5403"],

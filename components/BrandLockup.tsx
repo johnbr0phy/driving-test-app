@@ -6,7 +6,7 @@ import { useIsPremium } from "@/hooks/useIsPremium";
 
 /**
  * The header logo goes to the homepage. It never uses a test's own tiger.
- * Landing pages always use the smiling logo, including for Premium members.
+ * When landing is true, use the smiling logo even for Premium members.
  */
 export function BrandLockup({ landing = false }: { landing?: boolean }) {
   const { isPremium } = useIsPremium();

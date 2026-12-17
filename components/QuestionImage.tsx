@@ -11,6 +11,21 @@ export function QuestionImage({ questionId }: QuestionImageProps) {
   const signId = getSignIdForQuestion(questionId);
   if (!signId) return null;
 
+  if (signId.startsWith("engineering/")) {
+    return (
+      <div className="w-full md:w-72 shrink-0">
+        <Image
+          src={signImagePath(signId)}
+          alt={SIGN_DESCRIPTIONS[signId]}
+          width={360}
+          height={208}
+          unoptimized
+          className="mx-auto h-auto w-full max-w-[360px] rounded-xl"
+        />
+      </div>
+    );
+  }
+
   if (isFishPicture(signId)) {
     const credit = SIGN_CREDITS[signId];
     return (

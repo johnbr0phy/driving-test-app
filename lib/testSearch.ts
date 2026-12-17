@@ -506,6 +506,15 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
     return { hits: [...lead, ...states, ...tests, ...later].slice(0, MAX_HITS), fuzzy: false };
   }
 
+  // Try the catalog ID before treating a four-digit exam code as a typo.
+  // Accept a space before the number, and require it in the displayed title.
+  const code = /^([a-z]+) ?(\d{4})$/.exec(terms.join(" "));
+  if (code) {
+    const id = code[1] + code[2];
+    const match = candidates().find((c) => c.test.id === id && c.titleWords.includes(code[2]));
+    if (match) return { hits: [testHit(match.test)], fuzzy: false };
+  }
+
   // "california dmc": a slip in a driving word next to a state.
   const corrected = correctDrivingTypos(allTerms);
   if (corrected) return { ...searchAllTests(corrected, region, popularity), fuzzy: true };

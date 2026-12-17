@@ -1,0 +1,12 @@
+name: Set up question evidence checks
+description: Provide the PDF reader used to verify quotations against primary sources.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        if ! command -v pdftotext >/dev/null; then
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils
+        fi
+        pdftotext -v

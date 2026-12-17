@@ -158,8 +158,12 @@ verified. Run `verify` without a selection for the final decision.
 ## What the checks enforce
 
 - A normalized verbatim quote of at least 20 characters must occur in the source.
-  Only whitespace and Unicode composition are normalized. The full normalized
-  document, citations, calculations, item including context, source list, author,
+  Only whitespace and Unicode composition are normalized. Reviews cover the
+  complete PDF file (including images) or full normalized text from HTML,
+  supported Dutch legislative XML or plain text.
+  PDF text extraction can vary between Poppler releases. Each run checks every
+  quotation against its own extraction. Even metadata edits to a PDF require a
+  new review. The document, citations, calculations, item including context, source list, author,
   bank path and applicable fact sheet and tag are bound to the review by SHA-256.
   Even a document edit away from the quotation can require a new review.
 - Downloads require public HTTPS, a readable PDF, HTML or plain text and at most

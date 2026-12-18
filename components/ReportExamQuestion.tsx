@@ -112,6 +112,11 @@ const COPY: Record<string, Copy> = {
     thanks: "谢谢。我们会查看每一份报告,题目有误就会修正。", error: "发送失败,请重试。",
     reasons: { wrong_answer: "标出的答案是错的", two_answers: "不止一个答案正确", unclear: "题目不清楚", outdated: "规定或事实已过时", typo: "有错别字", other: "其他" },
   },
+  ja: {
+    open: "この問題の誤りを報告", what: "気になる点を選んでください", note: "詳しい内容や修正案（任意）", email: "返信先のメールアドレス（任意）", send: "送信", sending: "送信中…", cancel: "キャンセル",
+    thanks: "ご報告ありがとうございます。内容を確認し、誤りがあれば修正します。", error: "送信できませんでした。もう一度お試しください。",
+    reasons: { wrong_answer: "表示された正解に誤りがある", two_answers: "正解が複数ある", unclear: "問題文がわかりにくい", outdated: "情報が古い", typo: "誤字・脱字がある", other: "その他" },
+  },
 };
 
 export function ReportExamQuestion({ examId, questionId, picked }: { examId: string; questionId: string; picked?: number }) {

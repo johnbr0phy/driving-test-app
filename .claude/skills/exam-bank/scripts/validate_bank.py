@@ -65,6 +65,7 @@ LANG_RULES = {
     "nl": (r"alle bovenstaande|geen van de bovenstaande|alle antwoorden", ["en", "of"], ["beide"]),
     "pt": (r"todas as anteriores|nenhuma das anteriores|todas as respostas", ["e", "ou"], ["ambas", "ambos"]),
     "sv": (r"alla ovanstående|inget av ovanstående|ingen av ovanstående|alla svaren|alla alternativen", ["och", "eller"], ["båda"]),
+    "ja": (r"上記の(?:すべて|全て|どれでもない|いずれでもない)|該当なし|^以上の(?:すべて|全て)|^(?:両方|どちらも)[。.]?$|^[A-DＡ-Ｄアイウエ]\s*(?:と|または|および|及び|、)\s*[A-DＡ-Ｄアイウエ](?:の両方|のいずれか)?[。.]?$", ["と", "または", "及び", "および"], ["両方", "どちらも"]),
     "nb": (r"alle alternativene|ingen av alternativene|alle svarene|ingen av svarene", ["og", "eller"], ["begge"]),
     "da": (r"alle ovenstående|ingen af ovenstående|alle svar(ene)? er rigtige|ingen af svarene", ["og", "eller"], ["begge"]),
     "fi": (r"kaikki edellä mainitut|kaikki yllä olevat|ei mikään edellä mainituista|ei mikään yllä olevista|kaikki vastaukset|kaikki vaihtoehdot", ["ja", "tai"], ["molemmat"]),
@@ -262,7 +263,8 @@ def main() -> int:
             if isinstance(r[k], str) and not r[k].strip():
                 errs.append(f"{qid}: empty {k}")
         q = r["question"].strip()
-        if not (q.endswith("?") or q.endswith(":") or (args.lang == "el" and q.endswith(";"))):
+        if not (q.endswith("?") or q.endswith(":") or (args.lang == "el" and q.endswith(";"))
+                or (args.lang == "ja" and q.endswith(("？", "：")))):
             errs.append(f"{qid}: stem does not end with ? or :")
         if variant_state:
             # Ids come from the national bank (or the state's form), so they skip numbers

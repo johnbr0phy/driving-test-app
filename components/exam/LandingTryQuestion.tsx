@@ -27,6 +27,7 @@ const LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
 export type TryRichNodes = { stem: ReactNode; options: ReactNode[]; explanation: ReactNode; passage?: ReactNode };
 
 const COPY: Partial<Record<LandingCopyLanguage, { label: string; hint: string; right: string; wrong: string; next: string; saved: string; more: string }>> = {
+  ja: { label: "1問解いてみましょう", hint: "答えを一つ選んでください", right: "正解です！", wrong: "不正解です", next: "次へ", saved: "練習の記録に反映されます。", more: "下にスクロールして続きをお読みください" },
   nb: { label: "Prøv en oppgave", hint: "Velg et svar", right: "Riktig!", wrong: "Ikke helt.", next: "Fortsett", saved: "Teller med i øvingen din.", more: "Rull ned for å lese hele teksten" },
   en: { label: "Try one now", hint: "Pick an answer", right: "Correct!", wrong: "Not quite.", next: "Keep going", saved: "Counted in your practice.", more: "Scroll for the full passage" },
   es: { label: "Prueba una ahora", hint: "Elige una respuesta", right: "¡Correcto!", wrong: "No exactamente.", next: "Seguir", saved: "Cuenta para tu práctica.", more: "Desliza para ver todo el texto" },

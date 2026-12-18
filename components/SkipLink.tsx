@@ -10,6 +10,7 @@ const SKIP: Record<Language, string> = {
   vi: "Chuyển đến nội dung chính",
   ko: "본문으로 건너뛰기",
   zh: "跳到主要内容",
+  ja: "本文へ移動",
   de: "Zum Hauptinhalt springen",
   fr: "Aller au contenu principal",
   it: "Vai al contenuto principale",

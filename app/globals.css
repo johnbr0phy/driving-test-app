@@ -11093,6 +11093,62 @@
     --brand-gradient-to: 289 40% 96%;
   }
 
+  /* Løyveeksamen for varebil practice */
+  [data-theme="nolv"] {
+    --brand: 69 30% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 69 40% 96%;
+    --brand-hover: 69 30% 8%;
+    --brand-dark: 69 30% 6%;
+    --brand-darker: 69 25% 4%;
+    --brand-muted: 69 30% 68%;
+    --brand-border: 69 30% 80%;
+    --brand-border-light: 69 25% 90%;
+    --brand-gradient-to: 59 40% 96%;
+  }
+
+  /* IPA IT Passport (ITパスポート試験) practice */
+  [data-theme="jpip"] {
+    --brand: 336 20% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 336 40% 96%;
+    --brand-hover: 336 20% 8%;
+    --brand-dark: 336 20% 6%;
+    --brand-darker: 336 15% 4%;
+    --brand-muted: 336 30% 68%;
+    --brand-border: 336 30% 80%;
+    --brand-border-light: 336 25% 90%;
+    --brand-gradient-to: 326 40% 96%;
+  }
+
+  /* All India Bar Examination (AIBE) practice */
+  [data-theme="inaibe"] {
+    --brand: 299 35% 50%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 299 40% 96%;
+    --brand-hover: 299 35% 46%;
+    --brand-dark: 299 35% 44%;
+    --brand-darker: 299 30% 41%;
+    --brand-muted: 299 30% 68%;
+    --brand-border: 299 30% 80%;
+    --brand-border-light: 299 25% 90%;
+    --brand-gradient-to: 289 40% 96%;
+  }
+
+  /* Praxis Special Education Foundational Knowledge (5355) practice */
+  [data-theme="praxis5355"] {
+    --brand: 313 20% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 313 40% 96%;
+    --brand-hover: 313 20% 8%;
+    --brand-dark: 313 20% 6%;
+    --brand-darker: 313 15% 4%;
+    --brand-muted: 313 30% 68%;
+    --brand-border: 313 30% 80%;
+    --brand-border-light: 313 25% 90%;
+    --brand-gradient-to: 303 40% 96%;
+  }
+
   /* Construction Health and Safety Technician (CHST) practice */
   [data-theme="bcspchst"] {
     --brand: 67 30% 12%;
@@ -11215,6 +11271,52 @@
     --brand-muted: 67 30% 45%;
     --brand-dark: 67 30% 65%;
     --brand-darker: 67 25% 78%;
+  }
+
+  .dark [data-theme="praxis5355"] {
+    --brand: 313 20% 49.4%;
+    --brand-hover: 313 20% 41.4%;
+    --brand-light: 313 40% 13%;
+    --brand-gradient-to: 303 40% 11%;
+    --brand-border-light: 313 25% 24%;
+    --brand-border: 313 30% 34%;
+    --brand-muted: 313 30% 45%;
+    --brand-dark: 313 20% 65%;
+    --brand-darker: 313 15% 78%;
+  }
+
+  .dark [data-theme="inaibe"] {
+    --brand-light: 299 40% 13%;
+    --brand-gradient-to: 289 40% 11%;
+    --brand-border-light: 299 25% 24%;
+    --brand-border: 299 30% 34%;
+    --brand-muted: 299 30% 45%;
+    --brand-dark: 299 35% 65%;
+    --brand-darker: 299 30% 78%;
+  }
+
+  .dark [data-theme="jpip"] {
+    --brand: 336 20% 50%;
+    --brand-hover: 336 20% 42%;
+    --brand-light: 336 40% 13%;
+    --brand-gradient-to: 326 40% 11%;
+    --brand-border-light: 336 25% 24%;
+    --brand-border: 336 30% 34%;
+    --brand-muted: 336 30% 45%;
+    --brand-dark: 336 20% 65%;
+    --brand-darker: 336 15% 78%;
+  }
+
+  .dark [data-theme="nolv"] {
+    --brand: 69 30% 36.7%;
+    --brand-hover: 69 30% 28.7%;
+    --brand-light: 69 40% 13%;
+    --brand-gradient-to: 59 40% 11%;
+    --brand-border-light: 69 25% 24%;
+    --brand-border: 69 30% 34%;
+    --brand-muted: 69 30% 45%;
+    --brand-dark: 69 30% 65%;
+    --brand-darker: 69 25% 78%;
   }
 
   .dark [data-theme="okroof"] {

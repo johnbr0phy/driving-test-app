@@ -206,6 +206,45 @@ const zh: Pool = {
   ],
 };
 
+const ja: Pool = {
+  start: [
+    "ステップ1から始めましょう。",
+    "自分のペースで、1問ずつ進めましょう。",
+    "迷った問題は、解いたあとに解説を読んでみましょう。",
+    "最初の1問に挑戦してみましょう。",
+  ],
+  early: [
+    "いいスタートです。この調子で進めましょう。",
+    "次のステップにも挑戦してみましょう。",
+    "あと{left}ステップです。焦らず進めましょう。",
+    "間違えた問題は、もう一度解いてみましょう。",
+  ],
+  mid: [
+    "ここまでに{done}ステップを終えました。",
+    "迷った問題を振り返ってみましょう。",
+    "ここまで順調です。次のステップに進みましょう。",
+    "苦手なところは、繰り返し練習してみましょう。",
+  ],
+  late: [
+    "ここまで順調です。もうひと頑張り！",
+    "あと少しです。落ち着いて進めましょう。",
+    "全{total}ステップのうち{done}ステップを終えました。",
+    "最後まで自分のペースで進めましょう。",
+  ],
+  last: [
+    "最後のステップに挑戦しましょう。",
+    "ここまでの練習の成果を確かめましょう。",
+    "最後まで一問ずつ、丁寧に解きましょう。",
+    "あと少しで全ステップ完了です。",
+  ],
+  done: [
+    "全{total}ステップ、お疲れさまでした！",
+    "間違えた問題をもう一度解いてみましょう。",
+    "苦手なところを重点的に復習しましょう。",
+    "最後までよく頑張りました！",
+  ],
+};
+
 const de: Pool = {
   start: [
     "Jeder Schritt bringt dich näher ans Bestehen beim ersten Versuch.",
@@ -722,7 +761,7 @@ const el: Pool = {
   ],
 };
 
-const POOLS: Record<Language, Pool> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
+const POOLS: Record<Language, Pool> = { en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
 
 /** How many lines a stage has to pick from: the exam's own plus four shared. */
 export const HERO_VARIANTS = 5;

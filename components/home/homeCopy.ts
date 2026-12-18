@@ -165,7 +165,9 @@ const en: HomeCopy = {
           ? `Tigertest is a free practice test site. For ${inName} it has certifications that are the same everywhere, such as CompTIA and AWS. Every question explains the right answer.`
           : others === 0
             ? `Tigertest is a free practice test site. For ${inName} it has ${local === 1 ? "a driving test" : `${local} driving tests`} written from the official ${local === 1 ? "rules" : "handbooks"}, plus certifications that are the same everywhere, such as CompTIA and AWS. Every question explains the right answer.`
-            : `Tigertest is a free practice test site. For ${inName} it has ${local + others} practice tests${local > 0 ? `, ${local === 1 ? "one of them a driving test" : `${local} of them driving tests`},` : ""} written from the official handbooks and syllabuses, plus certifications that are the same everywhere, such as CompTIA and AWS. Every question explains the right answer.`,
+            : local === 0
+              ? `Tigertest offers practice for ${others === 1 ? "one exam" : `${others} exams`} in ${inName}, plus international certifications such as CompTIA and AWS. You can start for free, and every question has an explanation.`
+              : `Tigertest is a free practice test site. For ${inName} it has ${local + others} practice tests, ${local === 1 ? "one of them a driving test" : `${local} of them driving tests`}, written from the official handbooks and syllabuses, plus certifications that are the same everywhere, such as CompTIA and AWS. Every question explains the right answer.`,
     },
     { q: "Is Tigertest free?", a: `Every test for ${inName} is free to start, with no account and no subscription. An optional one-time Premium purchase unlocks the rest of each exam's questions and practice tests, and full stats.` },
     {
@@ -340,7 +342,7 @@ export function homeCopy(lang: Language, region?: Region): HomeCopy {
 export const COUNTRY_NAMES: Partial<Record<Language, Record<string, string>>> = {
   ...TRANSLATED_COUNTRY_NAMES,
   de: {
-    NO: "Norwegen", US: "USA", CA: "Kanada", UK: "Vereinigtes Königreich", IE: "Irland", AU: "Australien", NZ: "Neuseeland", IN: "Indien",
+    JP: "Japan", NO: "Norwegen", US: "USA", CA: "Kanada", UK: "Vereinigtes Königreich", IE: "Irland", AU: "Australien", NZ: "Neuseeland", IN: "Indien",
     PH: "Philippinen", MY: "Malaysia", SG: "Singapur", HK: "Hongkong", AE: "Vereinigte Arabische Emirate", ZA: "Südafrika",
     NG: "Nigeria", KE: "Kenia", PK: "Pakistan", SA: "Saudi-Arabien", ES: "Spanien", PT: "Portugal", RO: "Rumänien", SE: "Schweden", GR: "Griechenland",
     DK: "Dänemark", HU: "Ungarn", BE: "Belgien", FI: "Finnland", MT: "Malta", DE: "Deutschland", IT: "Italien", FR: "Frankreich", PL: "Polen", NL: "Niederlande", AT: "Österreich",

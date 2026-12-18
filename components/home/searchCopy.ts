@@ -316,6 +316,34 @@ const da: SearchCopy = {
   },
 };
 
+const ja: SearchCopy = {
+  tagline: "どこでも気軽に、無料でスタート。",
+  srExams: (n) => `で、${n}種類の試験対策を無料で始められます。`,
+  notYet: (q) => `「${q}」はまだありません。関連する試験を表示しています。`,
+  closest: "検索条件に近い試験",
+  voice: "音声で検索",
+  listening: "音声を聞き取り中",
+  worldwide: "世界共通",
+  pickUp: "続きから練習",
+  trending: "人気の検索キーワード",
+  mastered: (n) => `${n}問習得済み`,
+  questionsMastered: (n) => `${n}問習得済み`,
+  testsTaken: (n) => `練習テスト${n}回`,
+  started: "学習中",
+  missing: {
+    title: "お探しの試験が見つかりませんか？",
+    body: "試験の追加をリクエストできます。メールアドレスを入力すると、練習テストの公開時にお知らせします。",
+    email: "メールアドレス",
+    send: "通知を受け取る",
+    sending: "送信中…",
+    thanks: "リクエストを受け付けました。",
+    willEmail: (email, q) => `「${q}」を公開したら、${email}にお知らせします。`,
+    error: "送信できませんでした。もう一度お試しください。",
+    cantWait: "今すぐ練習したい方は",
+    makeQuiz: "自分でクイズを作る",
+  },
+};
+
 const nb: SearchCopy = {
   tagline: "Øv til prøven din, uansett hvor du er. Start gratis.",
   srExams: (n) => `: øv gratis til ${plural(n, "prøve", "prøver")}`,
@@ -540,7 +568,7 @@ const zh: SearchCopy = {
   },
 };
 
-const SEARCH_COPY: Record<HomeLanguage, SearchCopy> = { en, de, es, pt, fr, it, nl, pl, vi, ko, zh, sv, da, nb, fi, hu, ro, el };
+const SEARCH_COPY: Record<HomeLanguage, SearchCopy> = { en, de, es, pt, fr, it, nl, pl, vi, ko, zh, sv, da, ja, nb, fi, hu, ro, el };
 
 const ptBR: SearchCopy = {
   ...pt,

@@ -229,7 +229,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   ].filter(Boolean).length;
   const totalSteps = parts.length + routes.testIds.length;
   // Completing every step on a raw-score exam says nothing about passing it.
-  const completedRawPractice = lang === "en" && exam.passPct === null && completedSteps === totalSteps;
+  const completedRawPractice = exam.passPct === null && completedSteps === totalSteps ? ui.rawPracticeComplete : undefined;
   const anyProgress =
     completedSteps > 0 ||
     exam.trainingSets.some((s) => hydrated && getTrainingSetProgress(s.id).correct > 0);
@@ -443,7 +443,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               <p className="text-sm font-bold text-green-900 dark:text-green-200">{t("dashboard.welcomePremium")}</p>
               <GiftPlacement examId={examFamilyId(exam)} />
             </div>
-            <button onClick={purchase.dismiss} aria-label="Close" className="text-green-700 dark:text-green-300 text-lg leading-none px-1">×</button>
+            <button onClick={purchase.dismiss} aria-label={lang === "ja" ? "閉じる" : "Close"} className="text-green-700 dark:text-green-300 text-lg leading-none px-1">×</button>
           </div>
         )}
 
@@ -457,18 +457,16 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           <div className="flex items-center gap-4">
             <Image
               src={getTigerFace(completedSteps, totalSteps, exam.id)}
-              alt="Tiger mascot"
+              alt={lang === "ja" ? "トラのマスコット" : "Tiger mascot"}
               width={48}
               height={48}
               className="w-12 h-12 flex-shrink-0"
               priority
             />
             <div className="flex-1 min-w-0">
-              <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{completedRawPractice ? "Practice complete" : ui.heroTitle(completedSteps, totalSteps)}</h1>
+              <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{completedRawPractice?.title ?? ui.heroTitle(completedSteps, totalSteps)}</h1>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                {completedRawPractice
-                  ? "Check your results by topic and revisit any questions you missed."
-                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang, exam.locale)}
+                {completedRawPractice?.description ?? heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang, exam.locale)}
               </p>
             </div>
             <div className="flex-shrink-0 text-right">

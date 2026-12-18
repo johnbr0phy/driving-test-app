@@ -122,3 +122,29 @@ Federal public-land instructions apply to the stated federal survey context. The
 Use the stated north reference, datum realization, grid or ground convention, units, stationing direction and response precision. Keep unrounded intermediate values. Distinguish arc distances from chords, horizontal run from slope distance, and ellipsoid heights from elevations. A legacy survey foot requires explicit identification. State any tolerances, instrument conventions or project requirements that govern a decision. Use software behavior only for the named system.
 
 Volume estimates depend on the stated geometry. A linear change in cross-sectional area makes the mean of the two end areas exact over an interval. A uniform depth error shifts a volume by plan area times that error if the entire footprint remains in cut. Curve calculations assume a simple circular arc or a single symmetric vertical parabola when stated. Uncertainty calculations require the specified dependence between inputs. No practice result certifies field accuracy or legal compliance.
+
+## Additional copies and supporting references
+
+The California Legislature links above identify the official texts. The statutory passages below are reproduced by Public.Law. Each section was compared with the Legislature's version on 2026-12-18. The reprints format section headings and numbered paragraphs differently.
+
+- California Code of Civil Procedure section 325, fetched 2026-12-18, <https://california.public.law/codes/code_of_civil_procedure_section_325>.
+- California Code of Civil Procedure section 2077, fetched 2026-12-18, <https://california.public.law/codes/code_of_civil_procedure_section_2077>.
+- California Civil Code section 806, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_806>.
+- California Civil Code section 807, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_807>.
+- California Civil Code section 811, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_811>.
+- California Civil Code section 1091, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1091>.
+- California Civil Code section 1104, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1104>.
+- California Civil Code section 1106, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1106>.
+- California Civil Code section 1113, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1113>.
+- California Civil Code section 1114, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1114>.
+- California Civil Code section 1213, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1213>.
+- California Civil Code section 1214, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1214>.
+- California Civil Code section 1217, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1217>.
+- California Civil Code section 1468, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_1468>.
+- California Civil Code section 2897, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_2897>.
+- California Civil Code section 2927, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_2927>.
+- California Civil Code section 2338, fetched 2026-12-18, <https://california.public.law/codes/civil_code_section_2338>.
+
+- US Government Publishing Office, 29 CFR 1926.651, 1 July 2025 edition, paragraphs (c)(1)(i), (c)(2), (d), (f) and (k)(1), fetched 2026-12-18, <https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-651.pdf>. Excavation ramps, safe exit distances, visibility, equipment warning systems and inspections.
+- Chris Hendrickson, Carl Haas and Tung Au, Project Management for Construction (and Deconstruction), University of Waterloo and Carnegie Mellon University, March 2024, sections 10.2 to 10.4 and 10.9, fetched 2026-12-18, <https://ecampusontario.pressbooks.pub/projectmanagementforconstructionanddeconstruction/chapter/fundamental-scheduling-procedures/>. Critical path calculations, activity float and scheduling with resource constraints.
+- US Government Publishing Office, 48 CFR 52.232-7, 2025 edition, paragraphs (a)(2), (a)(4) and (b)(5)(i), fetched 2026-12-18, <https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-232-7.pdf>. Hourly labor calculations and included costs. The exercise specifies its own rates and overhead.

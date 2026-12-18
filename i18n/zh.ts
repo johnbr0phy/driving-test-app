@@ -244,6 +244,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    faaadxOps: "Operational control",
+    faaadxMet: "Weather and hazards",
+    faaadxWxr: "Reports and forecasts",
+    faaadxNav: "IFR navigation and ATC",
+    faaadxPfm: "Loading and performance",
+    faaadxCrm: "Dispatcher judgment",
     jpjdlaAim: "Foundations of AI",
     jpjdlaHis: "Search and knowledge representation",
     jpjdlaMlg: "Machine learning",

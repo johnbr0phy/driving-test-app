@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faaadx: {
+    answer:
+      "The FAA Aircraft Dispatcher (ADX) knowledge test has 80 scored questions in 210 minutes. The FAA may add unscored questions. The passing score is 70%. In a 50-question practice test, that is 35 correct answers.",
+    rows: [
+      { label: "Test code", value: "ADX" },
+      { label: "Scored questions", value: "80" },
+      { label: "Time", value: "210 minutes" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "FAA Airman Knowledge Testing Matrix, September 25, 2026. Checked December 2026.",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   jpjdla: {
     answer:
       "The JDLA G Test has about 145 questions. The online exam lasts 100 minutes and the test centre exam lasts 120 minutes. Each practice set contains 50 questions. Use the number correct to plan your revision.",

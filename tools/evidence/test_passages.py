@@ -145,12 +145,22 @@ class PassagesTest(unittest.TestCase):
         self.get.side_effect = [response(status=503), response(BWB.format(QUOTE).encode(), "text/xml")]
         passages.Sources().verify(LAW, QUOTE)
 
+    def test_timeout_retries_once_and_still_requires_the_quote(self):
+        self.get.side_effect = [TimeoutError(), response(QUOTE.encode())]
+        self.sources.verify(URL, QUOTE)
+        self.get.side_effect = [TimeoutError(), response(b"Other text")]
+        with self.assertRaisesRegex(ValueError, "absent"):
+            passages.Sources().verify(URL, QUOTE)
+        self.get.side_effect = [TimeoutError(), TimeoutError()]
+        with self.assertRaises(ValueError):
+            passages.Sources().verify(URL, QUOTE)
+
     def test_invalid_downloads(self):
         with patch.object(passages, "MAX_BYTES", 64):
             truncated = response(QUOTE.encode())
             truncated.length += 1
             for reply in [response(status=500), response(QUOTE.encode(), "image/png"),
-                          response(b"a" * 65), response(b""), TimeoutError(), truncated]:
+                          response(b"a" * 65), response(b""), truncated]:
                 self.get.side_effect = [reply]
                 src = passages.Sources()
                 for _ in range(2):

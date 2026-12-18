@@ -238,6 +238,12 @@ def _download(url):
                     if kind not in {"application/xml", "text/xml"}:
                         raise ValueError("expected a legislative XML document")
                 return body, kind, response.headers.get_content_charset()
+        except TimeoutError:
+            # Retry a dropped connection once, within the original deadline.
+            # Always start a fresh GET. Never retain a partial response.
+            if retries or time.monotonic() + 12 >= deadline:
+                raise
+            retries += 1
         finally:
             conn.close()
     raise ValueError("too many source redirects")

@@ -142,7 +142,11 @@ class Evidence:
             require("scan_page" not in c or type(c["scan_page"]) is int, "expected integer scan_page")
             url = c["url"]
             self.allow(url)
-            proofs.append({**c, "sha256": self.live.verify(url, c["quote"], c.get("scan_page"))})
+            try:
+                fingerprint = self.live.verify(url, c["quote"], c.get("scan_page"))
+            except ValueError as error:
+                raise ValueError(f"{error} ({urlsplit(url).hostname}, citation {len(proofs) + 1})") from error
+            proofs.append({**c, "sha256": fingerprint})
         return dict(bank=self.path, id=qid, item=item, inputs=self.inputs, fact=tag,
                     author=entry["author"], citations=proofs, calculations=checks)
 
@@ -228,13 +232,13 @@ def summary(path, results):
     counts = Counter(r.split(":")[0] for r in results.values())
     print(f"{path}: {counts['verified']}/{len(results)} verified, {counts['missing']} missing, "
           f"{counts['blocked']} blocked")
-    # Show each distinct failure before repeated errors from the same host.
+    # Group by cause so all affected IDs can be located even on a remote runner.
     examples = {}
     for qid, reason in results.items():
         if reason.startswith("blocked"):
-            examples.setdefault(reason, qid)
-    for reason, qid in list(examples.items())[:10]:
-        print(f"  {qid}: {reason}")
+            examples.setdefault(reason, []).append(qid)
+    for reason, ids in list(examples.items())[:30]:
+        print(f"  {', '.join(ids[:30])}{' ...' if len(ids) > 30 else ''}: {reason}")
     return counts["verified"] == len(results)
 
 

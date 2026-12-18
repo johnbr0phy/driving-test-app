@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pecivilwr: {
+    answer:
+      "The PE Civil Water Resources and Environmental exam has 80 questions with eight hours of testing time in a nine-hour appointment. The official result is pass or fail. NCEES has no published passing score for this exam.",
+    rows: [
+      { label: "Discipline", value: "Water resources and environmental" },
+      { label: "Questions on exam", value: "80" },
+      { label: "Testing time", value: "8 hours" },
+      { label: "Appointment", value: "9 hours" },
+      { label: "Official result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES PE Civil Water Resources and Environmental examination specifications effective April 2024 and April 2027 and the November 2026 NCEES Examinee Guide. The state board link explains where the national exam fits into licensure",
+    source: { name: "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer", url: "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml" },
+  },
   peciviltr: {
     answer:
       "The PE Civil Transportation exam has 80 questions with eight hours of testing time in a nine-hour appointment. The official result is pass or fail. NCEES has no published passing score for this exam.",

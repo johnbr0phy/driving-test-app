@@ -1,0 +1,316 @@
+{
+  "id": "pecivilwr",
+  "stateCode": "PECIVILWR",
+  "idBase": 9377600,
+  "slug": "/pe-civil-water-resources-environmental",
+  "landingPath": "/pe-civil-water-resources-environmental-practice-test",
+  "bankFile": "data/pe-civil-water-resources-environmental-questions.json",
+  "sourcesDir": "tools/next100/pecivilwr",
+  "questionIdPrefix": "PECIVILWR-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "pecivilwrPln",
+      "segment": "PLN",
+      "label": "Project planning",
+      "perTest": 3
+    },
+    {
+      "key": "pecivilwrSoi",
+      "segment": "SOI",
+      "label": "Soil mechanics",
+      "perTest": 2
+    },
+    {
+      "key": "pecivilwrMat",
+      "segment": "MAT",
+      "label": "Materials",
+      "perTest": 3
+    },
+    {
+      "key": "pecivilwrFlw",
+      "segment": "FLW",
+      "label": "Balances and flow measurement",
+      "perTest": 4
+    },
+    {
+      "key": "pecivilwrPre",
+      "segment": "PRE",
+      "label": "Pressurized systems",
+      "perTest": 5
+    },
+    {
+      "key": "pecivilwrOpn",
+      "segment": "OPN",
+      "label": "Open channels",
+      "perTest": 5
+    },
+    {
+      "key": "pecivilwrHyd",
+      "segment": "HYD",
+      "label": "Hydrology",
+      "perTest": 6
+    },
+    {
+      "key": "pecivilwrAqf",
+      "segment": "AQF",
+      "label": "Aquifers and wells",
+      "perTest": 3
+    },
+    {
+      "key": "pecivilwrRec",
+      "segment": "REC",
+      "label": "Receiving water quality",
+      "perTest": 4
+    },
+    {
+      "key": "pecivilwrDri",
+      "segment": "DRI",
+      "label": "Drinking water",
+      "perTest": 4
+    },
+    {
+      "key": "pecivilwrWst",
+      "segment": "WST",
+      "label": "Wastewater",
+      "perTest": 5
+    },
+    {
+      "key": "pecivilwrSte",
+      "segment": "STE",
+      "label": "Sitework",
+      "perTest": 6
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 325,
+    "saturation": 15,
+    "lightness": 22,
+    "comment": "PE Civil Water Resources and Environmental practice"
+  },
+  "mascot": "osha",
+  "name": "PE Civil Water Resources and Environmental Practice Test",
+  "shortName": "PE Water Resources",
+  "examLabel": "PE Civil Water Resources and Environmental exam",
+  "fullName": "PE Civil Water Resources and Environmental discipline exam",
+  "blueprintComment": "Independent practice in applied methods. The PE Civil Water Resources and Environmental specifications effective April 2024 and April 2027 give topic ranges for 80 questions. Each set covers all 12 areas using 50 original cases and calculations. No fixed passing score is published.",
+  "trainingSets": [
+    {
+      "name": "Planning, Soils and Sitework",
+      "categories": [
+        "pecivilwrPln",
+        "pecivilwrSoi",
+        "pecivilwrMat",
+        "pecivilwrSte"
+      ]
+    },
+    {
+      "name": "Flow, Pipes and Channels",
+      "categories": [
+        "pecivilwrFlw",
+        "pecivilwrPre",
+        "pecivilwrOpn"
+      ]
+    },
+    {
+      "name": "Hydrology and Water Quality",
+      "categories": [
+        "pecivilwrHyd",
+        "pecivilwrAqf",
+        "pecivilwrRec"
+      ]
+    },
+    {
+      "name": "Drinking Water and Wastewater",
+      "categories": [
+        "pecivilwrDri",
+        "pecivilwrWst"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PE Water Resources practice and pick up where you left off",
+    "trainingSub": "Trace flow through a system and decide which inputs control a pipe, channel or treatment calculation.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Planning, Soils and Sitework.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent practice using public engineering references. NCEES does not sponsor these questions. The four sets give raw scores and cover applied methods. Check the specifications for your exam date and use the listed design references for lookup practice."
+  },
+  "catalog": {
+    "blurb": "Review water systems, drainage, hydraulic design and treatment for PE Civil Water Resources and Environmental.",
+    "org": "NCEES",
+    "group": "Workplace & job certifications",
+    "aliases": "pe civil water resources environmental ncees wre hydraulics hydrology",
+    "searchCases": [
+      [
+        "PE Civil Water Resources and Environmental",
+        "US"
+      ],
+      [
+        "PE water resources",
+        "US"
+      ],
+      [
+        "NCEES PE Civil WRE",
+        "US"
+      ],
+      [
+        "WRE PE exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The PE Civil Water Resources and Environmental exam has 80 questions with eight hours of testing time in a nine-hour appointment. The official result is pass or fail. NCEES has no published passing score for this exam.",
+    "rows": [
+      {
+        "label": "Discipline",
+        "value": "Water resources and environmental"
+      },
+      {
+        "label": "Questions on exam",
+        "value": "80"
+      },
+      {
+        "label": "Testing time",
+        "value": "8 hours"
+      },
+      {
+        "label": "Appointment",
+        "value": "9 hours"
+      },
+      {
+        "label": "Official result",
+        "value": "Pass or fail"
+      }
+    ],
+    "basedOn": "the NCEES PE Civil Water Resources and Environmental examination specifications effective April 2024 and April 2027 and the November 2026 NCEES Examinee Guide. The state board link explains where the national exam fits into licensure",
+    "source": {
+      "name": "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer",
+      "url": "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml"
+    }
+  },
+  "landing": {
+    "title": "Free PE Civil Water Resources and Environmental Practice Test 2026",
+    "metaDescription": "Try a free PE Civil Water Resources and Environmental practice test. Study with 200 original questions, four mixed sets and explanations for each answer.",
+    "description": "Review water systems, drainage, hydraulic design and treatment for PE Civil Water Resources and Environmental. Each set has 50 questions, a raw score and a topic breakdown.",
+    "keywords": "PE Civil Water Resources and Environmental practice test, PE Civil Water Resources and Environmental discipline exam",
+    "currency": "USD",
+    "subtitle": "Trace flow through a system and decide which inputs control a pipe, channel or treatment calculation. Free to start, no account needed.",
+    "featureList": [
+      "200 original engineering questions",
+      "Four mixed tests with 50 questions each",
+      "Practice across 12 subject areas",
+      "Answer explanations and topic review",
+      "Raw scores for independent practice"
+    ],
+    "howTrain": "Choose a subject and work with a pencil and calculator. Keep units beside the values you use. Check the explanation after each question.",
+    "howTest": "Use a mixed set to check your approach across subjects. Review the questions you missed before starting another set.",
+    "blueprintHeading": "What does the PE Civil Water Resources and Environmental exam cover?",
+    "blueprintIntro": "These are the counts in one 50-question practice set. The official exam samples topics within ranges. Practice focuses on methods and project decisions. Review the design publications listed for your exam date separately.",
+    "contentAreas": [
+      {
+        "name": "Project planning",
+        "weight": "3 questions"
+      },
+      {
+        "name": "Soil mechanics",
+        "weight": "2 questions"
+      },
+      {
+        "name": "Materials",
+        "weight": "3 questions"
+      },
+      {
+        "name": "Balances and flow measurement",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Pressurized systems",
+        "weight": "5 questions"
+      },
+      {
+        "name": "Open channels",
+        "weight": "5 questions"
+      },
+      {
+        "name": "Hydrology",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Aquifers and wells",
+        "weight": "3 questions"
+      },
+      {
+        "name": "Receiving water quality",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Drinking water",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Wastewater",
+        "weight": "5 questions"
+      },
+      {
+        "name": "Sitework",
+        "weight": "6 questions"
+      }
+    ],
+    "studyHeading": "How to study for PE Water Resources",
+    "studyTips": [
+      {
+        "title": "Draw a boundary",
+        "body": "List the flows that enter and leave the part of the system in the question. Show any change in storage."
+      },
+      {
+        "title": "Choose a time unit",
+        "body": "Write minutes, seconds or days beside each flow rate before comparing quantities."
+      },
+      {
+        "title": "Check the result",
+        "body": "Use the stated operating conditions to decide whether a calculated flow or concentration makes sense."
+      },
+      {
+        "title": "Test both limits",
+        "body": "A pump may meet the demand and still fall short of the required suction margin. Check each operating limit separately."
+      }
+    ],
+    "faqHeading": "PE Water Resources practice questions and answers",
+    "faqs": [
+      {
+        "q": "Is this the full exam length?",
+        "a": "A practice set has 50 single-answer questions. The official exam has 80 questions and can also use other item formats."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "NCEES reports a pass or fail result and does not publish a fixed passing percentage. Use your practice score to choose what to review."
+      },
+      {
+        "q": "Do I need the official references?",
+        "a": "Yes. Study the handbook and the design standards listed for your exam date. The official test uses electronic references. These exercises do not reproduce those books or provide a searchable handbook."
+      },
+      {
+        "q": "Why does the exam date matter?",
+        "a": "The specifications change in April 2027. Check which reference editions apply when you schedule your exam. The questions here focus on methods common to both versions."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can start a training set and take a mixed practice test without creating an account."
+      }
+    ],
+    "ctaHeading": "Try your first PE Water Resources question",
+    "ctaText": "Work through one engineering decision and check your reasoning against the explanation."
+  }
+}

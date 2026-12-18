@@ -242,6 +242,18 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pecivilwrPln: "Project planning",
+    pecivilwrSoi: "Soil mechanics",
+    pecivilwrMat: "Materials",
+    pecivilwrFlw: "Balances and flow measurement",
+    pecivilwrPre: "Pressurized systems",
+    pecivilwrOpn: "Open channels",
+    pecivilwrHyd: "Hydrology",
+    pecivilwrAqf: "Aquifers and wells",
+    pecivilwrRec: "Receiving water quality",
+    pecivilwrDri: "Drinking water",
+    pecivilwrWst: "Wastewater",
+    pecivilwrSte: "Sitework",
     peciviltrMgt: "Management and economics",
     peciviltrOps: "Operations, demand and safety",
     peciviltrCrs: "Roadside and cross sections",

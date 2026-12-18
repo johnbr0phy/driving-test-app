@@ -11093,6 +11093,20 @@
     --brand-gradient-to: 70 40% 96%;
   }
 
+  /* PE Civil Transportation practice */
+  [data-theme="peciviltr"] {
+    --brand: 174 10% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 174 40% 96%;
+    --brand-hover: 174 10% 18%;
+    --brand-dark: 174 10% 16%;
+    --brand-darker: 174 5% 13%;
+    --brand-muted: 174 30% 68%;
+    --brand-border: 174 30% 80%;
+    --brand-border-light: 174 25% 90%;
+    --brand-gradient-to: 164 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11139,6 +11153,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="peciviltr"] {
+    --brand: 174 10% 43.3%;
+    --brand-hover: 174 10% 35.3%;
+    --brand-light: 174 40% 13%;
+    --brand-gradient-to: 164 40% 11%;
+    --brand-border-light: 174 25% 24%;
+    --brand-border: 174 30% 34%;
+    --brand-muted: 174 30% 45%;
+    --brand-dark: 174 10% 65%;
+    --brand-darker: 174 5% 78%;
   }
 
   .dark [data-theme="txmassage"] {

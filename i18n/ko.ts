@@ -244,6 +244,16 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    peciviltrMgt: "Management and economics",
+    peciviltrOps: "Operations, demand and safety",
+    peciviltrCrs: "Roadside and cross sections",
+    peciviltrHor: "Horizontal geometry",
+    peciviltrVer: "Vertical geometry",
+    peciviltrJct: "Junctions and ramps",
+    peciviltrSig: "Signals",
+    peciviltrTrf: "Control devices and work zones",
+    peciviltrPav: "Subgrade and pavement",
+    peciviltrDrn: "Drainage",
     txmassageTec: "Massage and Client Care",
     txmassageAna: "Anatomy",
     txmassagePhy: "Physiology",

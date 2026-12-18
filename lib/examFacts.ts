@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nold: {
+    answer:
+      "The taxi operator exam is one way to show professional competence when applying for a drosjeløyve from the county authority. Statens vegvesen sets 35 multiple-choice questions. You have 60 minutes and need 30 correct. Each practice test is longer, with a study target of 43 out of 50.",
+    rows: [
+      { label: "Set by", value: "Statens vegvesen" },
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "30 of 35" },
+      { label: "Language", value: "Norwegian" },
+    ],
+    basedOn: "Statens vegvesen exam page and June 2023 taxi operator topic list, checked 18 December 2026",
+    source: { name: "Statens vegvesen, taxi operator exam", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-drosje/" },
+  },
   pecivilwr: {
     answer:
       "The PE Civil Water Resources and Environmental exam has 80 questions with eight hours of testing time in a nine-hour appointment. The official result is pass or fail. NCEES has no published passing score for this exam.",

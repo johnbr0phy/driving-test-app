@@ -1,0 +1,345 @@
+{
+  "id": "nold",
+  "stateCode": "NOLD",
+  "idBase": 3240200,
+  "slug": "/loyveeksamen-drosje",
+  "landingPath": "/no/loyveeksamen-drosje",
+  "bankFile": "data/loyveeksamen-drosje-questions.json",
+  "sourcesDir": "tools/next100/nold",
+  "questionIdPrefix": "NOLD-",
+  "icon": "car",
+  "passPct": 86,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "noldLoy",
+      "segment": "LOY",
+      "label": "Løyve og drift",
+      "perTest": 10,
+      "english": "Licences and operations"
+    },
+    {
+      "key": "noldVeg",
+      "segment": "VEG",
+      "label": "Vegtrafikk og kjøretøy",
+      "perTest": 4,
+      "english": "Traffic and vehicles"
+    },
+    {
+      "key": "noldArb",
+      "segment": "ARB",
+      "label": "Arbeidsforhold og ferie",
+      "perTest": 8,
+      "english": "Employment and leave"
+    },
+    {
+      "key": "noldOpl",
+      "segment": "OPL",
+      "label": "Opplæring av ansatte",
+      "perTest": 4,
+      "english": "Staff training"
+    },
+    {
+      "key": "noldHms",
+      "segment": "HMS",
+      "label": "Internkontroll",
+      "perTest": 3,
+      "english": "Internal controls"
+    },
+    {
+      "key": "noldFor",
+      "segment": "FOR",
+      "label": "Foretaksformer",
+      "perTest": 4,
+      "english": "Business structures"
+    },
+    {
+      "key": "noldOko",
+      "segment": "OKO",
+      "label": "Økonomi og regnskap",
+      "perTest": 5,
+      "english": "Finance and accounting"
+    },
+    {
+      "key": "noldPri",
+      "segment": "PRI",
+      "label": "Priser og prisopplysning",
+      "perTest": 4,
+      "english": "Prices and disclosure"
+    },
+    {
+      "key": "noldLog",
+      "segment": "LOG",
+      "label": "Loggføring av turer",
+      "perTest": 1,
+      "english": "Journey logs"
+    },
+    {
+      "key": "noldSka",
+      "segment": "SKA",
+      "label": "Skatt og rapportering",
+      "perTest": 4,
+      "english": "Tax and reporting"
+    },
+    {
+      "key": "noldAvg",
+      "segment": "AVG",
+      "label": "Avgifter",
+      "perTest": 3,
+      "english": "Duties and VAT"
+    }
+  ],
+  "region": "NO",
+  "nonDriving": true,
+  "theme": {
+    "hue": 37,
+    "saturation": 10,
+    "lightness": 24,
+    "comment": "Løyveeksamen for drosje practice"
+  },
+  "mascot": "driving",
+  "language": "nb",
+  "locale": "nb-NO",
+  "english": {
+    "name": "Norway Taxi Operator Licence Exam",
+    "shortName": "Norway taxi operator",
+    "fullName": "Taxi operator licensing exam in Norway (Løyveeksamen for drosje), in Norwegian"
+  },
+  "name": "Løyveeksamen for drosje",
+  "fullName": "Løyveeksamen for drosje hos Statens vegvesen",
+  "shortName": "Drosjeløyve",
+  "examLabel": "Løyveeksamen for drosje",
+  "blueprintComment": "Statens vegvesen taxi operator syllabus, June 2023, and the official page on the exam checked 18 December 2026. Real exam 35 questions, 30 correct, 60 minutes. Four 50-question practice sets with 43 correct as the target. The eleven allocations are editorial. The separate taxi driver theory test is excluded.",
+  "trainingSets": [
+    {
+      "name": "Løyve og kjøretøy",
+      "categories": [
+        "noldLoy",
+        "noldVeg"
+      ]
+    },
+    {
+      "name": "Arbeidsgiveransvar og HMS",
+      "categories": [
+        "noldArb",
+        "noldOpl",
+        "noldHms"
+      ]
+    },
+    {
+      "name": "Foretak og økonomi",
+      "categories": [
+        "noldFor",
+        "noldOko"
+      ]
+    },
+    {
+      "name": "Pris, turdata og skatt",
+      "categories": [
+        "noldPri",
+        "noldLog",
+        "noldSka",
+        "noldAvg"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "for å lagre fremgangen din og finne igjen spørsmål om drosjeløyve",
+    "trainingHeading": "Øv etter tema",
+    "trainingSub": "Velg et tema og se forklaringen etter hvert svar. Spørsmål du svarer feil på, kommer tilbake.",
+    "testsHeading": "Fire øvingsprøver med 50 spørsmål hver",
+    "heroSubs": [
+      "Start med kravene til løyve og kjøretøy.",
+      "Øv på reglene du trenger når du har ansatte.",
+      "Se hvordan en tur påvirker både regnskapet og kassen.",
+      "Sjekk hva kunden skal få vite om prisen.",
+      "Prøv en blandet prøve. Målet er 43 riktige av 50."
+    ],
+    "sourceLine": "Egne oppgaver etter temalisten fra Statens vegvesen og norske regler, sjekket i desember 2026. Tigertest er en uavhengig øvingstjeneste.",
+    "weightLabel": "{n} av {total} spørsmål per øvingsprøve"
+  },
+  "catalog": {
+    "blurb": "Practise in Norwegian Bokmål for the taxi operator licence exam. Work through licensing decisions, employment, fares, accounts and tax in four sets of 50 questions.",
+    "org": "Statens vegvesen · taxi operator licence, Norway",
+    "group": "European driving theory tests",
+    "aliases": "løyveeksamen for drosje loyveeksamen drosje drosjeløyve drosjeloyve drosjeløyveeksamen løyveprøve taxi drosjeløyve temaliste løyvekurs drosje norway taxi operator licence norwegian taxi business permit",
+    "searchCases": [
+      [
+        "drosjeløyve",
+        "NO"
+      ],
+      [
+        "loyveeksamen drosje",
+        "NO"
+      ],
+      [
+        "norway taxi operator",
+        "US"
+      ]
+    ],
+    "related": [
+      "nodrosje",
+      "nocarb",
+      "nomc",
+      "rotaxi"
+    ]
+  },
+  "shareCard": {
+    "title": "Øv til løyveeksamen for drosje",
+    "description": "200 spørsmål på bokmål om drosjeløyve, ansatte, priser og økonomi. Se forklaringen etter hvert svar."
+  },
+  "teacherLed": "a Norwegian taxi operator licence course",
+  "facts": {
+    "answer": "The taxi operator exam is one way to show professional competence when applying for a drosjeløyve from the county authority. Statens vegvesen sets 35 multiple-choice questions. You have 60 minutes and need 30 correct. Each practice test is longer, with a study target of 43 out of 50.",
+    "rows": [
+      {
+        "label": "Set by",
+        "value": "Statens vegvesen"
+      },
+      {
+        "label": "Questions",
+        "value": "35"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "30 of 35"
+      },
+      {
+        "label": "Language",
+        "value": "Norwegian"
+      }
+    ],
+    "basedOn": "Statens vegvesen exam page and June 2023 taxi operator topic list, checked 18 December 2026",
+    "source": {
+      "name": "Statens vegvesen, taxi operator exam",
+      "url": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-drosje/"
+    }
+  },
+  "landing": {
+    "metaTitle": "Løyveeksamen for drosje 2026 | Øv gratis på bokmål",
+    "metaDescription": "Øv til løyveeksamen for drosje med 200 spørsmål på bokmål. Lær om drosjeløyve, priser, arbeidsforhold og skatt. Få forklaringer etter hvert svar.",
+    "keywords": "løyveeksamen drosje, drosjeløyve, løyveprøve for drosje, drosjeløyveeksamen, temaliste drosje",
+    "breadcrumb": {
+      "home": "Forside",
+      "allTests": "Alle prøver",
+      "current": "Løyveeksamen for drosje"
+    },
+    "h1": "Løyveeksamen for drosje",
+    "subtitle": "Øv på å drive drosjeforetak. Hvilket ansvar har du for bilen, for de ansatte og for prisen kunden betaler?",
+    "facts": {
+      "h2": "Slik foregår løyveeksamen",
+      "answer": "Du tar eksamen på en trafikkstasjon. Du får 35 flervalgsoppgaver på en datamaskin og har inntil 60 minutter. Du må svare riktig på minst 30 oppgaver.",
+      "tigertest": "Her får du 200 egne oppgaver på bokmål. Hver øvingsprøve har 50 spørsmål, og målet er 43 riktige. Du kan begynne gratis.",
+      "rows": [
+        {
+          "label": "Ansvarlig",
+          "value": "Statens vegvesen"
+        },
+        {
+          "label": "Oppgaver",
+          "value": "35"
+        },
+        {
+          "label": "Tid",
+          "value": "60 minutter"
+        },
+        {
+          "label": "Krav",
+          "value": "30 riktige"
+        },
+        {
+          "label": "Språk",
+          "value": "Norsk"
+        }
+      ],
+      "footnote": "Opplysningene om eksamen er sjekket i desember 2026. Fordelingen på øvingsprøvene er vår egen.",
+      "source": {
+        "name": "Statens vegvesen om løyveeksamen for drosje",
+        "url": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-drosje/"
+      }
+    },
+    "howItWorks": {
+      "h2": "Slik øver du",
+      "cards": [
+        {
+          "h3": "Velg ett tema",
+          "p": "Begynn for eksempel med arbeidsforhold. Les begrunnelsen etter hvert svar, og prøv på nytt når oppgaven kommer tilbake."
+        },
+        {
+          "h3": "Ta en blandet prøve",
+          "p": "Svar på 50 spørsmål fra alle de elleve temaene. Se over feilene etterpå og gå tilbake til temaene du trenger å øve mer på."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Hva bør du kunne?",
+      "p": "Statens vegvesen har elleve temaer på listen for drosjeløyve. Slik fordeler vi dem på hver øvingsprøve.",
+      "items": [
+        "Løyve og drift (10 av 50)",
+        "Vegtrafikk og kjøretøy (4 av 50)",
+        "Arbeidsforhold og ferie (8 av 50)",
+        "Opplæring av ansatte (4 av 50)",
+        "Internkontroll (3 av 50)",
+        "Foretaksformer (4 av 50)",
+        "Økonomi og regnskap (5 av 50)",
+        "Priser og prisopplysning (4 av 50)",
+        "Loggføring av turer (1 av 50)",
+        "Skatt og rapportering (4 av 50)",
+        "Avgifter (3 av 50)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Forbered deg til prøven",
+      "steps": [
+        {
+          "h3": "1. Finn riktig prøve",
+          "p": "Skal du drive drosjeforetak, bør du lese temalisten for drosjeløyve. Sjåfører som trenger kjøreseddel, har en egen prøve."
+        },
+        {
+          "h3": "2. Fordel ansvaret",
+          "p": "Skriv ned hva løyvehaveren, sjåføren og sentralen hver har ansvar for. Legg spesielt merke til hvem som skal dokumentere en tur."
+        },
+        {
+          "h3": "3. Regn på en tur",
+          "p": "Skill mellom beløpet kunden betaler og det foretaket sitter igjen med etter kostnader. Se også når pengene går inn og ut av kontoen."
+        },
+        {
+          "h3": "4. Se over feilene",
+          "p": "Prøv å forklare hvilken opplysning i oppgaven som avgjorde svaret. Slå opp i regelverket hvis to svar virker like."
+        }
+      ]
+    },
+    "faqTitle": "Vanlige spørsmål om drosjeløyve",
+    "faqs": [
+      {
+        "q": "Hvor mange feil kan jeg ha?",
+        "a": "Du kan ha fem feil på den offisielle prøven. Du må ha minst 30 riktige av 35."
+      },
+      {
+        "q": "Hvor søker jeg om drosjeløyve?",
+        "a": "Du søker hos fylkeskommunen via Altinn. Bestått eksamen dokumenterer fagkompetanse. Du må også oppfylle de andre kravene til løyve."
+      },
+      {
+        "q": "Må alle ta eksamen?",
+        "a": "Det finnes unntak, blant annet for enkelte som har hatt drosjeløyve før. Sjekk vilkårene hos Statens vegvesen før du bestiller time."
+      },
+      {
+        "q": "Kan jeg bruke tolk?",
+        "a": "Du må ta prøven på norsk uten tolk. Du kan be om hodetelefoner og velge bokmål for å få oppgavene lest opp."
+      },
+      {
+        "q": "Er dette prøven for drosjesjåfører?",
+        "a": "Dette er øving for deg som skal søke om å drive drosjeforetak. Det finnes en egen teoriprøve for drosjesjåfører."
+      }
+    ],
+    "finalCta": {
+      "h2": "Klar til å øve?",
+      "p": "Begynn med spørsmål om løyve og kjøretøy."
+    }
+  }
+}

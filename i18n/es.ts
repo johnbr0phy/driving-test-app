@@ -242,6 +242,17 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    noldLoy: "Licences and operations",
+    noldVeg: "Traffic and vehicles",
+    noldArb: "Employment and leave",
+    noldOpl: "Staff training",
+    noldHms: "Internal controls",
+    noldFor: "Business structures",
+    noldOko: "Finance and accounting",
+    noldPri: "Prices and disclosure",
+    noldLog: "Journey logs",
+    noldSka: "Tax and reporting",
+    noldAvg: "Duties and VAT",
     pecivilwrPln: "Project planning",
     pecivilwrSoi: "Soil mechanics",
     pecivilwrMat: "Materials",

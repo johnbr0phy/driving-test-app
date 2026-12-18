@@ -71,8 +71,8 @@ The four study sets use 50 single-answer problems each and raw scores. The offic
 - [WSDOT Traffic Manual M 51-02.12, Chapter 2, July 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M51-02/Chapter2.pdf), checked 2026-12-18. F149, F153.
 - [WSDOT Traffic Manual M 51-02.12, Chapter 3, July 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M51-02/Chapter3.pdf), checked 2026-12-18. F150, F154, F158, F162.
 - [WSDOT Traffic Manual M 51-02.12, Chapter 5, July 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M51-02/Chapter5.pdf), checked 2026-12-18. F152, F156, F160, F164.
-- [USDOT Maritime Administration, Preparing a Benefit-Cost Analysis for the Port Infrastructure Development Program, April 20, 2026](https://www.maritime.dot.gov/sites/marad.dot.gov/files/2026-04/PIDP%20Grants%20Preparing%20a%20Benefit-Cost%20Analysis%204-20-26.pdf), checked 2026-12-18. F007, F011, F015.
 - [FAA Airport Benefit-Cost Analysis Guidance, 2026](https://www.faa.gov/regulations_policies/policy_guidance/benefit_cost/FAA-Airport-Benefit-Cost-Guidance.pdf), checked 2026-12-18. F011, F012, F015.
 - [NASA Schedule Management Handbook, Revision 2, March 15, 2024](https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf), checked 2026-12-18. F002, F005, F008, F010, F014.
 - [NIST/SEMATECH e-Handbook of Statistical Methods, Series model, online edition accessed December 18, 2026](https://www.itl.nist.gov/div898/handbook/apr/section1/apr182.htm), checked 2026-12-18. F014.
 - [OMB Circular A-94, October 29, 1992, reinstated by M-25-23 on April 8, 2025](https://www.whitehouse.gov/wp-content/uploads/2025/12/a094.pdf), checked 2026-12-18. F003, F007, F012, F015.
+- [NIST Handbook 135e2025, Life Cycle Costing Manual for the Federal Energy Management Program, August 2025](https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf), checked 2026-12-18. F007.

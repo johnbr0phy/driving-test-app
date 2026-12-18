@@ -74,14 +74,14 @@
     "state": "ALL",
     "questionId": "PECIVILWR-PLN-006",
     "category": "pecivilwrPln",
-    "question": "Present values are $80000 benefits, $50000 capital, $8000 added maintenance costs and zero salvage. What is the modified benefit-cost ratio with capital alone in the denominator?",
+    "question": "Only three present values change from baseline. Water costs fall $80000, initial investment rises $50000, and maintenance rises $8000. What is the savings-to-investment ratio?",
     "optionA": "1.60",
     "optionB": "1.44",
     "optionC": "1.76",
     "optionD": "1.38",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Subtract the added maintenance cost from benefits at the common valuation date. Keep capital alone in the denominator."
+    "explanation": "Subtract the added maintenance cost from the water savings at the same valuation date. Divide that net operating saving by the extra initial investment, the only change in investment costs."
   },
   {
     "type": "PECIVILWR",

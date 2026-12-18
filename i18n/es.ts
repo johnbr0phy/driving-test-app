@@ -242,6 +242,23 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    feeeMat: "Mathematics",
+    feeePro: "Probability and statistics",
+    feeeEth: "Ethics and professional practice",
+    feeeEco: "Engineering economics",
+    feeeMtr: "Electrical materials",
+    feeeCir: "Circuit analysis",
+    feeeLin: "Linear systems",
+    feeeSig: "Signal processing",
+    feeeEle: "Electronics",
+    feeePow: "Power systems",
+    feeeEmf: "Electromagnetics",
+    feeeCtl: "Control systems",
+    feeeCom: "Communications",
+    feeeNet: "Computer networks",
+    feeeDig: "Digital systems",
+    feeeCmp: "Computer systems",
+    feeeSwr: "Software engineering",
     bcspchstHaz: "Identifying and controlling hazards",
     bcspchstEmr: "Emergency response and investigations",
     bcspchstPrg: "Safety programs",

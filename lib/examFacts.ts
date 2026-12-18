@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  feee: {
+    answer:
+      "The FE Electrical and Computer exam has 110 questions. NCEES allows five hours and 20 minutes of testing in a six-hour appointment. Candidates use an electronic reference. Each mixed practice set here contains 50 single-answer questions.",
+    rows: [
+      { label: "Exam", value: "FE Electrical and Computer" },
+      { label: "Questions", value: "110" },
+      { label: "Testing time", value: "5 hours 20 minutes" },
+      { label: "Appointment", value: "6 hours" },
+      { label: "Reference", value: "Electronic handbook" },
+    ],
+    basedOn: "NCEES exam specification, FE exam information and scoring policy, checked 18 December 2026",
+    source: { name: "NCEES, FE Electrical and Computer exam specifications", url: "https://ncees.org/wp-content/uploads/2022/09/FE-Electrical-and-Computer-CBT-specs.pdf" },
+  },
   bcspchst: {
     answer:
       "The Construction Health and Safety Technician examination has 200 multiple-choice questions. BCSP allows four hours. Each question has four choices and one correct answer. Each practice test here has 50 questions and shows how many you answered correctly.",

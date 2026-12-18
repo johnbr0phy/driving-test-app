@@ -5,7 +5,7 @@ import { isInternalEmail } from '@/lib/internal';
 import { regionFromCountry } from '@/lib/region';
 import { isBotRequest } from '@/lib/botUserAgent';
 import { landingKey, normalizeLanding } from '@/lib/funnelLanding';
-import { isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC } from '@/lib/landingLayoutTest';
+import { isLayoutCohort, isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC, LANDING_RETURNS_DOC, LAYOUT_RETURNS } from '@/lib/landingLayoutTest';
 import { CONSENT_COOKIE } from '@/lib/privacyRegion';
 
 // Visitor funnel aggregate (see lib/funnel.ts). One counter per step, total
@@ -22,6 +22,7 @@ export async function POST(request: NextRequest) {
     const body = await request.json().catch(() => ({}));
     const step = typeof body.step === 'string' ? body.step : '';
     const layoutOnly = step === 'layout_shown';
+    if (step === 'layout_return') return trackReturn(request, body);
     if (layoutOnly ? !isLayoutGroup(body.layout) : !STEPS.has(step)) {
       return NextResponse.json({ ok: false, error: 'invalid' }, { status: 400 });
     }
@@ -65,6 +66,11 @@ export async function POST(request: NextRequest) {
           const batch = db.batch();
           batch.set(db.doc(LANDING_LAYOUT_DOC), original, { merge: true });
           batch.set(db.doc(LANDING_ACTIVITY_DOC), { groups: { [body.layout]: { shown: inc } } }, { merge: true });
+          // Return visits need the enrollment day as their denominator. Clients
+          // from before Dec 18 send no cohort and stay out of that table.
+          if (body.returns === true && isLayoutCohort(body.cohort, Date.now(), 1)) {
+            batch.set(db.doc(LANDING_RETURNS_DOC), { days: { [body.cohort]: { [body.layout]: { shown: inc } } } }, { merge: true });
+          }
           await batch.commit();
         } else {
           await db.doc(LANDING_LAYOUT_DOC).set(original, { merge: true });
@@ -141,4 +147,23 @@ export async function POST(request: NextRequest) {
     console.error('Error tracking funnel step:', error);
     return NextResponse.json({ ok: false }, { status: 500 });
   }
+}
+
+// A later page view by an enrolled browser, filed under its enrollment day
+// (lib/landingLayoutTest.ts). Anonymous: layout, screen group and day only.
+async function trackReturn(request: NextRequest, body: Record<string, unknown>) {
+  const back = Array.isArray(body.back) ? LAYOUT_RETURNS.filter(w => (body.back as unknown[]).includes(w.key)) : [];
+  // The week window closes 7 days after the impression, so its day is at most 8 back.
+  if (!isLayoutGroup(body.layout) || !isLayoutCohort(body.cohort, Date.now(), 8) || !back.length) {
+    return NextResponse.json({ ok: false, error: 'invalid' }, { status: 400 });
+  }
+  if (request.cookies.get(CONSENT_COOKIE)?.value === 'denied') return NextResponse.json({ ok: true });
+  try {
+    const counts: Record<string, FieldValue> = {};
+    for (const w of back) counts[w.key] = FieldValue.increment(1);
+    await getAdminDb().doc(LANDING_RETURNS_DOC).set({ days: { [body.cohort]: { [body.layout]: counts } } }, { merge: true });
+  } catch (error) {
+    console.error('Error tracking landing return:', error);
+  }
+  return NextResponse.json({ ok: true });
 }

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "December 16, 2026";
+const UPDATED = "December 18, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -214,7 +214,9 @@ export default function PrivacyPage() {
               <li>
                 <strong>Practice page layouts.</strong> Your browser remembers which layout to show. When we compare
                 layouts, it also remembers when you first saw the page and your screen size group. We count answers,
-                dashboard visits and signups in the first 24 hours by layout and screen size. When checkout analytics
+                dashboard visits and signups in the first 24 hours by layout and screen size. We also count whether your
+                browser comes back to Tigertest one to seven days later, added up by layout, screen size group and the
+                day you first saw the page. When checkout analytics
                 is allowed, we link your Premium checkout to that layout, screen size group and time. We use a code
                 made from your existing browser ID to count each paying browser once within those 24 hours. We keep
                 this code at Tigertest. Turning off analytics stops these counts.

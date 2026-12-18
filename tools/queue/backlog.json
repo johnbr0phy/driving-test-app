@@ -7554,6 +7554,63 @@
         "Schadeverzekeringen particulier initieel"
       ],
       "notDuplicate": "This initial personal insurance module is separate from the Wft Basis entry module and the continuing education exam for existing commercial advisers."
+    },
+    {
+      "id": "txmassage",
+      "name": "Texas Massage Therapist",
+      "owner": "Texas Department of Licensing and Regulation",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "Texas Massage Therapist Examination",
+        "Texas massage therapy",
+        "TDLR massage"
+      ],
+      "notDuplicate": "The Texas state written exam includes Texas law. The existing MBLEx is a different licensing route that requires a separate Texas jurisprudence exam."
+    },
+    {
+      "id": "peciviltr",
+      "name": "PE Civil Transportation",
+      "owner": "NCEES",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "PE Civil Transportation",
+        "PE transportation"
+      ],
+      "notDuplicate": "Transportation covers highway design, operations and drainage. This is a distinct PE Civil discipline with its own specification, separate from FE Civil and FS."
+    },
+    {
+      "id": "pecivilwr",
+      "name": "PE Civil Water Resources and Environmental",
+      "owner": "NCEES",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "PE Civil Water Resources",
+        "PE water resources"
+      ],
+      "notDuplicate": "Water Resources and Environmental covers hydraulics, hydrology and treatment. This is a distinct PE Civil discipline with its own specification, separate from FE Civil and FS."
+    },
+    {
+      "id": "nold",
+      "name": "Løyveeksamen for drosje",
+      "owner": "Statens vegvesen",
+      "region": "NO",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "drosjeløyve",
+        "løyveeksamen drosje"
+      ],
+      "notDuplicate": "The operator licensing exam is distinct from the driver qualification for individual taxi drivers and the goods transport permit."
     }
   ]
 }

@@ -7,6 +7,11 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["texas massage therapist", "US", "txmassage"],
+  ["tdlr massage", "US", "txmassage"],
+  ["texas massage therapy", "US", "txmassage"],
+  ["Texas state massage exam", "US", "txmassage"],
+  ["Texas LMT", "US", "txmassage"],
   ["Wft Schadeverzekeringen particulier", "NL", "nlwftsp"],
   ["Wft Schade particulier", "NL", "nlwftsp"],
   ["Schade particulier initieel", "NL", "nlwftsp"],

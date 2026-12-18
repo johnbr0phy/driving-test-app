@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  txmassage: {
+    answer:
+      "The Texas state massage therapist exam includes state law and rules. Candidates who use the MBLEx route must also pass the Texas jurisprudence exam.",
+    rows: [
+      { label: "Texas state route", value: "Law and rules included" },
+      { label: "MBLEx route", value: "Separate Texas jurisprudence exam" },
+      { label: "Practice format", value: "Four sets of 50 original questions" },
+      { label: "Feedback", value: "Answer explanations and topic review" },
+    ],
+    basedOn: "the Texas Department of Licensing and Regulation exam guidance and Texas Occupations Code Chapter 455, accessed December 16, 2026. Neither the State of Texas nor any state agency endorses Tigertest or the information presented here",
+    source: { name: "Texas Department of Licensing and Regulation, Massage Therapy Examinations", url: "https://www.tdlr.texas.gov/mas/masexam.htm" },
+  },
   nlwftsp: {
     answer:
       "The initial Wft personal insurance exam has 48 questions in 120 minutes. The pass threshold is 68% of 71 weighted points.",

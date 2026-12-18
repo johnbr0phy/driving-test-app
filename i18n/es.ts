@@ -242,6 +242,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    txmassageTec: "Massage and Client Care",
+    txmassageAna: "Anatomy",
+    txmassagePhy: "Physiology",
+    txmassageMov: "Movement",
+    txmassagePat: "Pathology and Referral",
+    txmassageHyd: "Hydrotherapy",
+    txmassageHyg: "Health and Hygiene",
+    txmassageLaw: "Texas Law and Professional Duties",
     nlwftspInt: "Client interviews and insurance law",
     nlwftspRis: "Risk assessment and prevention",
     nlwftspAdv: "Product selection and advice",

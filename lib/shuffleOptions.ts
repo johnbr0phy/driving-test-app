@@ -30,6 +30,8 @@ export function hasPositionDependentAnswers(question: Question): boolean {
   // they stay last like the Spanish, Vietnamese and Chinese "of the above".
   const positionReferencePattern = /\b(A|B|C|D)\s+(and|or|y|o|và|hoặc|,)\s+(A|B|C|D)\b|\bBoth\s+(A|B|C|D)\s+and\s+(A|B|C|D)\b|\bTanto\s+(A|B|C|D)\s+como\s+(A|B|C|D)\b|\bAll of the above\b|\bNone of the above\b|^All of these$|^이 모두$|\bTodas las anteriores\b|\bNinguna de las anteriores\b|Tất cả các câu trên|Không câu nào đúng|(A|B|C|D)\s*(와|과|및)\s*(A|B|C|D)|위의 모든 것|위의 어느 것도 아님|위 항목 모두|정답 없음|(A|B|C|D)\s*(和|与|或|及|、)\s*(A|B|C|D)|^以上/i;
 
+  // Japanese particles can join option labels without spaces.
+  if (options.some(option => /^[A-DＡ-Ｄアイウエ]\s*(?:と|または|及び|および|、)\s*[A-DＡ-Ｄアイウエ](?:の両方|のいずれか)?[。.]?$/.test(option.trim()))) return true;
   if (options.some(option => positionReferencePattern.test(option) || OTHER_LANGUAGE_PATTERNS.some((p) => p.test(option)))) return true;
 
   // "All these choices are correct" (the ham radio pool's wording) is always
@@ -57,6 +59,7 @@ const LANGUAGE_PATTERNS: Record<string, { connectors: string[]; phrases: string[
   nl: { connectors: ["en", "of"], phrases: ["Alle bovenstaande", "Geen van de bovenstaande", "Alle antwoorden"], both: ["Beide", "Beide antwoorden"] },
   pt: { connectors: ["e", "ou"], phrases: ["Todas as anteriores", "Nenhuma das anteriores", "Todas as respostas"], both: ["Ambas", "Ambos", "Ambas as anteriores", "Ambas estão corretas"] },
   sv: { connectors: ["och", "eller"], phrases: ["Alla ovanstående", "Inget av ovanstående", "Ingen av ovanstående", "Alla svaren", "Alla alternativen"], both: ["Båda", "Båda är rätt", "Båda svaren", "Båda alternativen"] },
+  ja: { connectors: ["と", "または", "及び", "および"], phrases: ["上記のすべて", "上記の全て", "上記のどれでもない", "上記のいずれでもない", "該当なし"], both: ["両方", "どちらも"] },
   nb: { connectors: ["og", "eller"], phrases: ["Alle alternativene", "Ingen av alternativene", "Alle svarene", "Ingen av svarene"], both: ["begge"] },
   da: { connectors: ["og", "eller"], phrases: ["Alle ovenstående", "Ingen af ovenstående", "Alle svarene er rigtige", "Alle svar er rigtige", "Ingen af svarene"], both: ["Begge", "Begge dele", "Begge svar", "Begge svar er rigtige"] },
   fi: { connectors: ["ja", "tai"], phrases: ["Kaikki edellä mainitut", "Kaikki yllä olevat", "Ei mikään edellä mainituista", "Ei mikään yllä olevista", "Kaikki vastaukset", "Kaikki vaihtoehdot"], both: ["Molemmat", "Molemmat ovat oikein", "Molemmat vastaukset", "Molemmat vaihtoehdot"] },

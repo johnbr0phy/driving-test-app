@@ -12,6 +12,8 @@ export interface ExamUi {
   needToPass: (pct: number) => string;
   /** Dashboard test subtitle for an exam with no numeric pass mark (`passPct: null`). */
   rawPracticeScore: string;
+  /** Neutral completion copy in place of the usual dashboard hero. */
+  rawPracticeComplete?: { title: string; description: string };
   fullLengthExam: string;
   testN: (n: number) => string;
   /** "CDL Test 2" in the test page's progress heading. */
@@ -64,6 +66,10 @@ const en: ExamUi = {
   questionsCount: (n) => `${n} questions`,
   needToPass: (pct) => `Need ${pct}%+ to pass`,
   rawPracticeScore: "Raw practice score",
+  rawPracticeComplete: {
+    title: "Practice complete",
+    description: "Check your results by topic and revisit any questions you missed.",
+  },
   fullLengthExam: "🎯 Full-length exam",
   testN: (n) => `🎯 Test ${n}`,
   examTestN: (shortName, n) => `${shortName} Test ${n}`,
@@ -242,6 +248,53 @@ const zh: ExamUi = {
   setN: (n) => `练习组 ${n}`,
   statsSeen: (seen, total, shortName) => `已做过 ${shortName} 的 ${total} 道题中的 ${seen} 道。点任意一行可以再答一次。`,
   dateLocale: "zh-CN",
+};
+
+const ja: ExamUi = {
+  heroTitle: (done, total) => {
+    if (done === 0) return `全${total}ステップに挑戦`;
+    if (done === total) return "全ステップ完了！";
+    if (done === total - 1) return "あと1ステップ！";
+    if (done === 1) return "1ステップ完了！";
+    if (done * 2 === total) return "半分まで進みました";
+    if (done * 2 > total) return `残り${total - done}ステップ`;
+    return `${done}ステップ完了`;
+  },
+  questionsCount: (n) => `全${n}問`,
+  needToPass: (pct) => `正答率${pct}%以上で合格`,
+  rawPracticeScore: "練習テストの正解数と正答率",
+  rawPracticeComplete: {
+    title: "全ステップ完了！",
+    description: "成績を確認して、間違えた問題を解き直しましょう。",
+  },
+  fullLengthExam: "🎯 本番形式の練習テスト",
+  testN: (n) => `🎯 練習テスト${n}`,
+  examTestN: (shortName, n) => `${shortName} 練習テスト${n}`,
+  pctToPass: (pct) => `合格ライン ${pct}%`,
+  yourStats: "自分の成績",
+  yourStatsSub: "これまでに解いた問題を、間違えた回数が多い順に確認できます。",
+  aboutThisTest: "この練習テストについて",
+  premiumStep: "このステップはTigertest Premiumで利用できます。",
+  unlockPremium: "Premiumでロック解除",
+  backToDashboard: "ダッシュボードに戻る",
+  trainingBadge: (shortName) => `${shortName} 練習セット`,
+  masteredMyTraining: (shortName) => `${shortName}の練習セットで全問正解！`,
+  mastered: "全問正解",
+  nextPart: (name) => `次のパート「${name}」へ`,
+  setN: (n) => `練習セット${n}`,
+  statsSeen: (seen, total, shortName) => `${shortName}の全${total}問中${seen}問を解きました。問題をタップすると、もう一度解けます。`,
+  dateLocale: "ja-JP",
+};
+
+const jaMock: ExamUiMock = {
+  mockN: (n) => `⏱️ 模擬試験${n}`,
+  mockSub: (q, min) => `全${q}問・制限時間${min}分`,
+  mockStartTitle: (shortName, n) => `${shortName} 模擬試験${n}`,
+  mockStartBody: (q, min) =>
+    `全${q}問、制限時間は${min}分です。試験を始めると、ページを離れても時間は進みます。時間切れになると自動で採点し、未解答の問題は不正解になります。`,
+  mockStart: "模擬試験を始める",
+  timeLeft: (clock) => `残り${clock}`,
+  timeUp: "制限時間になりました。採点中です。",
 };
 
 const de: ExamUi = {
@@ -682,8 +735,8 @@ const el: ExamUi = {
   dateLocale: "el-GR",
 };
 
-const EXAM_UI: Partial<Record<Language, ExamUi>> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
-const EXAM_UI_MOCK: Partial<Record<Language, ExamUiMock>> = { en: enMock, es: esMock };
+const EXAM_UI: Partial<Record<Language, ExamUi>> = { en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
+const EXAM_UI_MOCK: Partial<Record<Language, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock };
 
 export function examUi(lang: Language, locale: "en-US" | "en-GB" | "pt-BR" = "en-US"): ExamUiFull {
   const mock = EXAM_UI_MOCK[lang] ?? enMock;

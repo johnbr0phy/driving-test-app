@@ -97,6 +97,20 @@ const COPY: Record<Language, ExamPaywallCopy> = {
       "一次付款，永久使用",
     ],
   },
+  ja: {
+    premium: (s) => [
+      `${s}の残りの練習セットと練習テストに挑戦`,
+      `${s}で間違えた問題ごとに詳しい成績を確認`,
+      "Tigertestのほかの試験でもPremiumを利用可能",
+      "お支払いは1回だけで、利用期限なし",
+    ],
+    stats: (n, s) => [
+      `${s}の全${n}問で問題ごとの正答率を確認`,
+      "間違えた回数が多い順に問題を表示",
+      "Tigertestの全試験で詳しい成績を確認",
+      "お支払いは1回だけで、利用期限なし",
+    ],
+  },
   de: {
     premium: (s) => [
       `Die späteren Übungsschritte und Übungstests für ${s}`,

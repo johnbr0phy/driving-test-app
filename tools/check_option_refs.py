@@ -33,6 +33,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # meaning of "first choice" ("the first choice for venepuncture").
 _NOT_A_PICK = r"(?!\s+(?:for|among|of|in|when|to|drug|treatment|vein|site)\b)"
 ORDINALS = [
+    # Japanese labels and ordinals can be attached without spaces.
+    r"(?:第?[一二三四五六1-6１-６]番目|最初|最後)の(?:選択肢|選択枝|解答欄)",
+    r"第[一二三四五六1-6１-６]選択肢",
     r"\b[Tt]he\s+(?:first|second|third|fourth|fifth|sixth|last|final|top|bottom|1st|2nd|3rd|4th)\s+(?:two\s+|three\s+)?"
     r"(?:options?|choices?|answer\s+choices?|distractors?|alternatives?)\b" + _NOT_A_PICK,
     r"\b(?:options?|choices?)\s+(?:above|below)\b",
@@ -58,6 +61,7 @@ ORDINAL_RE = re.compile("|".join(ORDINALS))
 # "Choice B", "options A and C", "(D)": a capital letter only, so "answers a
 # question" is never a hit.
 LETTER_RE = re.compile(
+    r"(?:選択肢|選択枝|解答欄)\s*[（(]?[A-FＡ-Ｆアイウエオカ1-6１-６][）)]?(?![a-zA-ZＡ-Ｚ])|"
     r"\b(?:[Cc]hoices?|[Oo]ptions?|[Aa]nswers?|[Dd]istractors?|[Oo]pci(?:ón|ones)|[Rr]espuestas?|[Aa]ntwort(?:en)?|[Rr]éponses?|[Oo]pç(?:ão|ões))"
     r"\s+\(?[A-F]\)?(?![\w'’])"
 )
@@ -71,6 +75,8 @@ ALLOWED = [
 # The runtime guards that keep a question's options in bank order.
 V2_KEEPS_ORDER = re.compile(r"\b(all|none) of the above\b|\b(both|either|neither)\b.*\b[A-E]\b|\b[A-E]\s+(and|or)\s+[A-E]\b", re.I)
 V1_KEEPS_ORDER = re.compile(
+    r"^[A-DＡ-Ｄアイウエ]\s*(?:と|または|および|及び|、)\s*[A-DＡ-Ｄアイウエ](?:の両方|のいずれか)?[。.]?$"
+    r"|上記の(?:すべて|全て|どれでもない|いずれでもない)|該当なし|^(?:両方|どちらも)[。.]?$|"
     r"\b[A-D]\s+(?:and|or|y|o|và|hoặc|,|und|oder|et|ou|en|of|e|och|eller|og|ja|tai|és|vagy|și|sau|και|ή)\s+[A-D]\b"
     r"|[A-D]\s*(?:와|과|및|和|与|或|及|、)\s*[A-D]"
     r"|all of the above|none of the above|^all of these$|todas las anteriores|ninguna de las anteriores"

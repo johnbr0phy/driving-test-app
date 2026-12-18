@@ -15,10 +15,19 @@ const freeV2 = new Set(EXAMS_V2.filter((e) => !e.premium).map((e) => e.id));
 
 const FREE_TO_START = [
   /free to start/i, /empieza gratis/i, /começa grátis/i, /gratuit pour commencer/i, /kostenlos starten/i,
-  /gratis starten/i, /inizia gratis/i, /börja gratis/i, /start gratis/i, /aloita ilmaiseksi/i,
+  /gratis starten/i, /inizia gratis/i, /börja gratis/i, /start gratis/i, /無料で始められます/, /aloita ilmaiseksi/i,
   /ingyen kezdhetsz/i, /începe gratuit/i, /ξεκίνα δωρεάν/i, /bắt đầu miễn phí/i, /무료로 시작/, /zacznij za darmo/i,
 ];
-const ALL_FREE = /everything is free|all free|both are free|completely free|100% free|all of it is free/i;
+const ALL_FREE = /everything is free|all free|both are free|completely free|100% free|all of it is free|(?:すべて|全て|全部|全問|全問題|全ての問題|すべての問題)(?:が|は|を)?無料|完全無料/i;
+
+test('a Japanese invitation to start is distinct from a promise of full access', () => {
+  const start = '無料で始められます。アカウントは不要です。';
+  assert.ok(FREE_TO_START.some((re) => re.test(start)));
+  assert.ok(!ALL_FREE.test(start));
+  for (const text of ['全問無料', 'すべての問題が無料です', '全て無料', '完全無料です']) {
+    assert.ok(ALL_FREE.test(text));
+  }
+});
 
 function pages(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -51,6 +60,7 @@ test('a paid exam landing in another language says it too', () => {
   for (const name of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
     if (freeV2.has(name.split('.')[0])) continue;
     const { subtitle } = JSON.parse(fs.readFileSync(path.join(dir, name), 'utf8'));
+    assert.ok(!ALL_FREE.test(subtitle), `${name}: a paid exam must not promise that all content is free`);
     assert.ok(FREE_TO_START.some((re) => re.test(subtitle)), `lib/landings/${name}: the subtitle must say "free to start" in its language`);
   }
 });

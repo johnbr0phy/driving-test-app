@@ -1,5 +1,7 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
   nold: { title: "Øv til løyveeksamen for drosje", description: "200 spørsmål på bokmål om drosjeløyve, ansatte, priser og økonomi. Se forklaringen etter hvert svar." },
+  jpip: { title: "Japan IT Passport practice", description: "Try original IT Passport questions in Japanese, with explanations for strategy, management and technology." },
+  nolv: { title: "Øv til løyveeksamen for varebil", description: "Prøv 200 spørsmål på bokmål om nasjonalt varebilløyve, opplæring, arbeidsforhold og økonomi." },
   huhajo: { title: "Hungarian Inland Navigation Rules", description: "Practise vessel lights, sound signals and passing rules for the Hajózási szabályzat paper in Hungarian." },
   waterdist: { description: "Trace a pressure drop, choose the right valve and practice the field math behind a water distribution system." },
   accalw: { description: "200 original ACCA Corporate and Business Law (Global) questions on the CISG, arbitration, company law, insolvency and corporate crime." },

@@ -10,6 +10,8 @@ import { teachPathFor } from "@/lib/teachPages";
 
 export const TEACHES: Record<string, string> = {
   nold: "a Norwegian taxi operator licence course",
+  jpip: "an IT Passport exam prep course in Japan",
+  nolv: "a Norwegian van operator licence course",
   fdnya35: "an FDNY A-35 preparation course",
   snhd: "a food handler preparation class in Southern Nevada",
   casktrailer: "a Saskatchewan heavy trailer driver training course",

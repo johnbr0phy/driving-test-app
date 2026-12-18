@@ -100,6 +100,12 @@ const COPY: Record<LandingCopyLanguage, AnswerFirstCopy> = {
     explanation: "Du får en forklaring, uanset hvad du svarer.",
     explore: "Se hele testen",
   },
+  ja: {
+    instruction: "答えを一つ選んでください。登録は不要です。",
+    question: "第1問",
+    explanation: "正解しても間違えても、解説を読めます。",
+    explore: "試験の内容を見る",
+  },
   nb: {
     instruction: "Velg et svar. Ingen registrering.",
     question: "Oppgave 1",

@@ -72,6 +72,12 @@ const RELATED_COPY: Partial<Record<LandingCopyLanguage, { title: string; sub: st
     country: (name) => `Gratis övningsprov: ${name}`,
     all: (n) => `Se alla ${n} övningsprov`,
   },
+  ja: {
+    title: "関連する試験",
+    sub: "登録なしで無料で始められます。",
+    country: (name) => `${name}の試験`,
+    all: (n) => `全${n}件の試験を見る`,
+  },
   nb: {
     title: "Andre øvingsprøver",
     sub: "Start gratis uten konto.",

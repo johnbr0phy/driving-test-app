@@ -112,6 +112,9 @@ export async function GET(request: NextRequest) {
   // Certification exams (HTL, CST, CRCST) share this card. They are not US
   // states, so they resolve to a label from the exam registry instead.
   const exam = getExamByStateCode(stateCode);
+  // The score card uses Inter, which has no Japanese glyphs.
+  const useEnglishName = exam?.language === "ja";
+  const shortName = useEnglishName ? exam.english?.shortName ?? exam.id : exam?.shortName;
   const maxSetId = exam ? exam.trainingSets.length : 4;
   if (setId !== null && (isNaN(setId) || setId < 1 || setId > maxSetId)) {
     return new Response("Invalid setId", { status: 400 });
@@ -120,7 +123,7 @@ export async function GET(request: NextRequest) {
   const isTraining = setId !== null;
 
   const stateObj = exam
-    ? { name: exam.examLabel }
+    ? { name: useEnglishName ? shortName : exam.examLabel }
     : states.find((s) => s.code === stateCode.toUpperCase());
   if (!stateObj) {
     return new Response("Invalid state code", { status: 400 });
@@ -145,7 +148,7 @@ export async function GET(request: NextRequest) {
   const tagline = rawScore && !isTraining
     ? (lang === "es" ? "PRÁCTICA COMPLETADA" : lang === "vi" ? "ĐÃ HOÀN THÀNH BÀI LUYỆN TẬP" : "PRACTICE COMPLETE")
     : isTraining && exam
-    ? `MASTERED MY ${exam.shortName} TRAINING`
+    ? `MASTERED MY ${shortName} TRAINING`
     : isTraining
     ? (lang === "es"
       ? "DOMINÉ MI ENTRENAMIENTO DEL DMV"
@@ -153,15 +156,15 @@ export async function GET(request: NextRequest) {
         ? "ĐÃ THÀNH THẠO PHẦN LUYỆN TẬP DMV"
         : "MASTERED MY DMV TRAINING")
     : getTagline(exam ? exactPercentage : percentage, passed === true, lang, !exam)
-      .replace("DMV", exam?.shortName.toUpperCase() ?? "DMV");
+      .replace("DMV", shortName?.toUpperCase() ?? "DMV");
   const stateName = stateObj.name;
 
   // The DMV's own names for its sets and tests ("Signs & Signals", "Test A"),
-  // in the card's language; Korean and Chinese cards are English (no CJK font).
+  // in the card's language; Japanese, Korean and Chinese cards are English (no CJK font).
   const t = createT(lang === "es" || lang === "vi" ? lang : "en");
 
   const examSetName = exam && isTraining
-    ? exam.trainingSets.find((def) => def.setNumber === setId)?.name
+    ? useEnglishName ? `Training Set ${setId}` : exam.trainingSets.find((def) => def.setNumber === setId)?.name
     : undefined;
   const displayTestId = exam && testId !== null ? testId - exam.idBase : testId;
   const modeLabel = isTraining
@@ -184,7 +187,7 @@ export async function GET(request: NextRequest) {
         ? (passed ? "ĐẬU" : "RỚT")
         : (passed ? "PASSED" : "FAILED"));
   const subtitle = exam
-    ? (isTraining ? `${exam.shortName} TRAINING` : `${exam.shortName} PRACTICE TEST`)
+    ? (isTraining ? `${shortName} TRAINING` : `${shortName} PRACTICE TEST`)
     : isTraining
     ? (lang === "es" ? "ENTRENAMIENTO DMV" : lang === "vi" ? "LUYỆN TẬP DMV" : "DMV TRAINING")
     : (lang === "es" ? "EXAMEN DE PRÁCTICA DEL DMV" : lang === "vi" ? "BÀI THI THỬ DMV" : "DMV PRACTICE TEST");

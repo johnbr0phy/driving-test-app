@@ -43,7 +43,9 @@ export function TestCatalogStatic({
       <div className="columns-1 gap-8 sm:columns-2 lg:columns-3">
         {groups.map((group) => {
           const tests = [...group.tests].sort((a, b) => (popularity[b.id] ?? 0) - (popularity[a.id] ?? 0));
-          const heading = brazilian ? groupTitlesBR[group.title] ?? group.title : group.title;
+          const heading = lang === "ja" && group.title === "IT certifications"
+            ? "IT資格"
+            : brazilian ? groupTitlesBR[group.title] ?? group.title : group.title;
           const shown = tests.slice(0, PER_GROUP);
           const more = tests.length - shown.length;
           return (
@@ -64,7 +66,7 @@ export function TestCatalogStatic({
                 {more > 0 && (
                   <li>
                     <Link prefetch={false} href={`/tests#${groupAnchor(group.title)}`} className="text-sm font-medium text-brand-dark hover:underline">
-                      {brazilian ? `Ver mais ${more}` : `+${more} more`}
+                      {lang === "ja" ? `ほか${more}件` : brazilian ? `Ver mais ${more}` : `+${more} more`}
                     </Link>
                   </li>
                 )}

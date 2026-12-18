@@ -58,6 +58,7 @@ const hubs: Record<string, ShareCard> = {
   ch: { title: "Free practice tests for Switzerland", lines: ["Free practice tests", "for Switzerland"], description: "The Swiss basic theory test for a car licence, in English.", footer: "Find your test at tigertest.io/ch", color: "#700006", tint: "#FDEDED", mascots: ["dmv", "sat", "aws"] },
   // Country homepages added after the first hub set (Nov 2026); without a card /og/<code> returned 404.
   sa: { title: "Saudi driving theory practice tests", lines: ["Saudi driving", "theory practice"], description: "The theory test at your driving school: Traffic Law, road signs and signals. Free to start.", footer: "Find your test at tigertest.io/sa", color: "#00573A", tint: "#E6F3EC", mascots: ["dmv", "sat", "aws"] },
+  jp: { title: "Practice tests for Japan", lines: ["Practice tests", "for Japan"], description: "Prepare for the IT Passport exam in Japanese with original questions and explanations.", footer: "Start free at tigertest.io/jp", color: "#AC173B", tint: "#FFF0F4", mascots: ["aws", "sat", "dmv"] },
   no: { title: "Øvingsprøver i Norge", lines: ["Øvingsprøver", "i Norge"], description: "Teoriprøve klasse B på bokmål. Start gratis, alle svar forklart.", footer: "Finn prøven din på tigertest.io/no", color: "#A50E2D", tint: "#FCECEF", mascots: ["dmv", "sat", "aws"] },
   pl: { title: "Testy próbne dla Polski", lines: ["Testy próbne", "dla Polski"], description: "Prawo jazdy kat. B i egzaminy zawodowe. Zacznij za darmo, każda odpowiedź wyjaśniona.", footer: "Znajdź swój test na tigertest.io/pl", color: "#B0102A", tint: "#FDEDEF", mascots: ["dmv", "sat", "aws"] },
   br: { title: "Simulados para a 1ª fase da OAB", lines: ["Simulados para a", "1ª fase da OAB"], description: "Pratique com questões originais e respostas comentadas. Comece grátis.", footer: "Estude em tigertest.io/br", color: "#006447", tint: "#EBF8EF", mascots: ["lsat"] },
@@ -77,7 +78,7 @@ const dmvCopy: Record<string, { title: (state?: string) => string; description: 
 };
 
 // The footer line of an exam card in each language a card can be drawn in.
-// Inter (the card font) has no CJK glyphs, so ko and zh cards stay English.
+// Inter (the card font) has no CJK glyphs, so ja, ko and zh cards stay English.
 const CARD_FOOTERS: Record<string, string> = {
   en: general.footer,
   es: "Práctica gratis. Cada respuesta explicada.",

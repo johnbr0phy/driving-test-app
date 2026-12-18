@@ -138,6 +138,14 @@ const COPY = {
     mobileAlt: (name: string) => `Tigertest ${name}: träningsläge i mobilen`,
     desktopAlt: (name: string) => `Tigertest ${name}: övningsprov på datorn`,
   },
+  ja: {
+    start: "練習を始める",
+    dashboard: "学習記録を見る",
+    mobile: "スマートフォンで練習",
+    desktop: "パソコンで練習テストに挑戦",
+    mobileAlt: (name: string) => `スマートフォンで見るTigertestの${name}練習問題`,
+    desktopAlt: (name: string) => `パソコンで解くTigertestの${name}練習テスト`,
+  },
   nb: {
     start: "Begynn å øve",
     dashboard: "Gå til oversikten",

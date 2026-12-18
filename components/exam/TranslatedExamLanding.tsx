@@ -37,7 +37,7 @@ const siteUrl = SITE_URL;
 // Structured offers use the currency of the exam's country.
 const CURRENCY: Record<string, string> = {
   ES: "EUR", PT: "EUR", DE: "EUR", GR: "EUR", BE: "EUR", FI: "EUR", MT: "EUR", IE: "EUR", IT: "EUR", FR: "EUR", NL: "EUR", AT: "EUR", PL: "PLN",
-  BR: "BRL", SE: "SEK", NO: "NOK", DK: "DKK", HU: "HUF", RO: "RON",
+  BR: "BRL", SE: "SEK", JP: "JPY", NO: "NOK", DK: "DKK", HU: "HUF", RO: "RON",
 };
 
 export function translatedLandingCurrency(region: TestRegion) {

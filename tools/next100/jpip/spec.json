@@ -1,0 +1,317 @@
+{
+  "id": "jpip",
+  "stateCode": "JPIP",
+  "idBase": 1185400,
+  "slug": "/it-passport",
+  "landingPath": "/jp/it-passport",
+  "bankFile": "data/it-passport-questions.json",
+  "sourcesDir": "tools/next100/jpip",
+  "questionIdPrefix": "JPIP-",
+  "icon": "cpu",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "jpipBus",
+      "segment": "BUS",
+      "label": "企業と法務",
+      "perTest": 7,
+      "english": "Business and law"
+    },
+    {
+      "key": "jpipStr",
+      "segment": "STR",
+      "label": "経営戦略",
+      "perTest": 5,
+      "english": "Business strategy"
+    },
+    {
+      "key": "jpipSys",
+      "segment": "SYS",
+      "label": "システム戦略",
+      "perTest": 5,
+      "english": "Systems strategy"
+    },
+    {
+      "key": "jpipDev",
+      "segment": "DEV",
+      "label": "開発技術",
+      "perTest": 4,
+      "english": "Development techniques"
+    },
+    {
+      "key": "jpipPrj",
+      "segment": "PRJ",
+      "label": "プロジェクトマネジメント",
+      "perTest": 3,
+      "english": "Project management"
+    },
+    {
+      "key": "jpipSrv",
+      "segment": "SRV",
+      "label": "サービスマネジメント",
+      "perTest": 3,
+      "english": "Service management"
+    },
+    {
+      "key": "jpipBas",
+      "segment": "BAS",
+      "label": "基礎理論",
+      "perTest": 5,
+      "english": "Basic theory"
+    },
+    {
+      "key": "jpipCmp",
+      "segment": "CMP",
+      "label": "コンピュータシステム",
+      "perTest": 6,
+      "english": "Computer systems"
+    },
+    {
+      "key": "jpipTec",
+      "segment": "TEC",
+      "label": "技術要素",
+      "perTest": 12,
+      "english": "Technical elements"
+    }
+  ],
+  "region": "JP",
+  "nonDriving": true,
+  "theme": {
+    "hue": 336,
+    "saturation": 20,
+    "lightness": 12,
+    "comment": "IPA IT Passport (ITパスポート試験) practice"
+  },
+  "mascot": "aws",
+  "language": "ja",
+  "locale": "ja-JP",
+  "english": {
+    "name": "Japan IT Passport Examination",
+    "shortName": "IT Passport",
+    "fullName": "IT Passport Examination (IP) in Japan, in Japanese"
+  },
+  "name": "ITパスポート試験",
+  "fullName": "ITパスポート試験（IP）の練習問題",
+  "shortName": "ITパスポート",
+  "examLabel": "ITパスポート試験",
+  "blueprintComment": "IPA IP syllabus Ver.6.5 and exam outline checked 18 December 2026. The 100-item exam includes 92 scored items, 32 strategy, 18 management and 42 technology. Short practice tests use 17, 10 and 23 respectively. The nine subject allocations are editorial. IRT requires 600 of 1000 overall and 300 in each field. No published raw conversion is available.",
+  "trainingSets": [
+    {
+      "name": "企業活動と経営戦略",
+      "categories": [
+        "jpipBus",
+        "jpipStr"
+      ]
+    },
+    {
+      "name": "システム戦略と開発の管理",
+      "categories": [
+        "jpipSys",
+        "jpipDev",
+        "jpipPrj"
+      ]
+    },
+    {
+      "name": "サービス管理とコンピュータの基礎",
+      "categories": [
+        "jpipSrv",
+        "jpipBas",
+        "jpipCmp"
+      ]
+    },
+    {
+      "name": "データベースやネットワークなどの技術要素",
+      "categories": [
+        "jpipTec"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "学習記録を保存して、ITパスポート試験の練習を続けましょう。",
+    "trainingHeading": "分野別の練習",
+    "trainingSub": "分野を選んで、解答したら解説を読みましょう。間違えた問題にはもう一度挑戦できます。",
+    "testsHeading": "練習テストは全4回、各50問",
+    "heroSubs": [
+      "会社の利益や費用を、身近な例で計算してみましょう。",
+      "システムの導入で何を改善したいのか、考えてみましょう。",
+      "作業の順序を整理して、プロジェクトの進み具合を確かめましょう。",
+      "表計算やネットワークの仕組みを復習しましょう。",
+      "3分野から出題される練習テストに挑戦しましょう。"
+    ],
+    "sourceLine": "IPAのシラバスVer.6.5を参考に、Tigertestが独自に作成した問題です。IPAの公式問題ではありません。",
+    "weightLabel": "練習テスト1回につき{total}問中{n}問"
+  },
+  "catalog": {
+    "blurb": "Practice in Japanese for the IT Passport exam. Use workplace examples to interpret company figures, plan software delivery, choose network settings and protect business information.",
+    "org": "Information-technology Promotion Agency, Japan",
+    "group": "IT certifications",
+    "aliases": "ITパスポート試験 ITパスポート ＩＴパスポート アイパス ｉパス iパス 情報処理推進機構 IT Passport Examination IPA IT Passport IP exam Japan Japanese",
+    "searchCases": [
+      [
+        "ITパスポート",
+        "JP"
+      ],
+      [
+        "アイパス",
+        "JP"
+      ],
+      [
+        "japan it passport",
+        "US"
+      ]
+    ]
+  },
+  "shareCard": {
+    "title": "Japan IT Passport practice",
+    "description": "Try original IT Passport questions in Japanese, with explanations for strategy, management and technology."
+  },
+  "teacherLed": "an IT Passport exam prep course in Japan",
+  "facts": {
+    "answer": "The Japanese IT Passport exam has 100 questions in 120 minutes. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",
+    "rows": [
+      {
+        "label": "Set by",
+        "value": "IPA, Japan"
+      },
+      {
+        "label": "Questions",
+        "value": "100, including 92 scored"
+      },
+      {
+        "label": "Time",
+        "value": "120 minutes"
+      },
+      {
+        "label": "Overall score needed",
+        "value": "600 of 1,000"
+      },
+      {
+        "label": "Minimum in each field",
+        "value": "300 of 1,000"
+      }
+    ],
+    "basedOn": "IPA IT Passport examination outline and syllabus Ver.6.5, checked 18 December 2026",
+    "source": {
+      "name": "IPA, IT Passport Examination",
+      "url": "https://www.ipa.go.jp/shiken/kubun/ip.html"
+    }
+  },
+  "landing": {
+    "metaTitle": "ITパスポート試験の練習問題200問（2026年版）｜無料で始める",
+    "metaDescription": "ITパスポート試験のシラバスVer.6.5に沿った練習問題です。ストラテジ系、マネジメント系、テクノロジ系を分野別に学び、各50問の練習テストで理解度を確認できます。全問に解説があります。",
+    "keywords": "ITパスポート試験, ITパスポート 練習問題, アイパス, シラバスVer.6.5",
+    "breadcrumb": {
+      "home": "ホーム",
+      "allTests": "試験一覧",
+      "current": "ITパスポート試験"
+    },
+    "h1": "ITパスポート試験の練習問題",
+    "subtitle": "職場での判断や計算を題材にした全200問。解答後に解説を読めます。無料で始められます。アカウントは不要です。",
+    "facts": {
+      "h2": "ITパスポート試験の形式と合格基準",
+      "answer": "試験会場のコンピュータで、120分間に100問を解きます。各問の選択肢は四つです。総合評価点が1,000点中600点以上で、さらに3分野の評価点がそれぞれ1,000点中300点以上なら合格です。",
+      "tigertest": "Tigertestでは1回50問の練習テストを4回分用意しています。結果には正解数が表示されます。",
+      "rows": [
+        {
+          "label": "実施機関",
+          "value": "情報処理推進機構（IPA）"
+        },
+        {
+          "label": "出題数",
+          "value": "100問（採点対象は92問）"
+        },
+        {
+          "label": "試験時間",
+          "value": "120分"
+        },
+        {
+          "label": "総合評価点",
+          "value": "600点以上"
+        },
+        {
+          "label": "分野別評価点",
+          "value": "各分野で300点以上"
+        }
+      ],
+      "footnote": "2026年12月にIPAの試験要綱とシラバスVer.6.5を確認しました。練習問題はTigertestが独自に作成しています。",
+      "source": {
+        "name": "IPAのITパスポート試験案内",
+        "url": "https://www.ipa.go.jp/shiken/kubun/ip.html"
+      }
+    },
+    "howItWorks": {
+      "h2": "練習の進め方",
+      "cards": [
+        {
+          "h3": "分野を選ぶ",
+          "p": "例えば、会社の経営や法律に関する問題から始めてみましょう。解答後の解説で、判断の決め手を確かめられます。"
+        },
+        {
+          "h3": "3分野をまとめて解く",
+          "p": "練習テストでは、ストラテジ系が17問、マネジメント系が10問、テクノロジ系が23問出ます。"
+        }
+      ]
+    },
+    "topics": {
+      "h2": "練習テストの出題内容",
+      "p": "シラバスの九つの大分類から毎回出題します。次の内訳はTigertestが練習用に決めたものです。",
+      "items": [
+        "企業と法務（7問）",
+        "経営戦略（5問）",
+        "システム戦略（5問）",
+        "開発技術（4問）",
+        "プロジェクトマネジメント（3問）",
+        "サービスマネジメント（3問）",
+        "基礎理論（5問）",
+        "コンピュータシステム（6問）",
+        "技術要素（12問）"
+      ]
+    },
+    "howToPass": {
+      "h2": "苦手な分野を見つけるには",
+      "steps": [
+        {
+          "h3": "1. 計算の根拠を書く",
+          "p": "費用の計算では、売上に応じて変わる金額と固定費を分けて書き出しましょう。"
+        },
+        {
+          "h3": "2. 作業の順番を図にする",
+          "p": "複数の作業がある場合は、同時に始められる作業と、別の作業が終わるまで待つ作業を線で結びましょう。"
+        },
+        {
+          "h3": "3. 分野別に振り返る",
+          "p": "本試験では3分野全てに基準点があります。間違えた理由を分野ごとに確かめ、苦手な分野から復習しましょう。"
+        }
+      ]
+    },
+    "faqTitle": "ITパスポート試験についてよくある質問",
+    "faqs": [
+      {
+        "q": "本試験は何問正解すると合格ですか？",
+        "a": "IPAは項目応答理論（IRT）で評価点を算出します。正解数だけで合否は決まりません。練習テストでは正解数を復習の目安にしてください。"
+      },
+      {
+        "q": "練習テスト1回の出題数と内訳は？",
+        "a": "1回50問です。ストラテジ系17問、マネジメント系10問、テクノロジ系23問を出題します。全4回で異なる200問に取り組めます。"
+      },
+      {
+        "q": "100問全てが採点されますか？",
+        "a": "採点の対象はストラテジ系32問、マネジメント系18問、テクノロジ系42問の計92問です。残りの8問は今後の出題を検討するために使われます。"
+      },
+      {
+        "q": "過去の試験問題ですか？",
+        "a": "いいえ。シラバスを参考にTigertestが作成した練習問題で、全問に解説があります。"
+      },
+      {
+        "q": "無料で練習できますか？",
+        "a": "一部の練習セットと練習テストは無料です。全ての問題を解くにはPremiumが必要です。"
+      }
+    ],
+    "finalCta": {
+      "h2": "最初の問題を解いてみましょう",
+      "p": "企業活動と経営戦略の練習セットから始められます。"
+    }
+  }
+}

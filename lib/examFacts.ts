@@ -96,6 +96,44 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the Texas Department of Licensing and Regulation exam guidance and Texas Occupations Code Chapter 455, accessed December 16, 2026. Neither the State of Texas nor any state agency endorses Tigertest or the information presented here",
     source: { name: "Texas Department of Licensing and Regulation, Massage Therapy Examinations", url: "https://www.tdlr.texas.gov/mas/masexam.htm" },
   },
+  pcap: {
+    answer:
+      "The PCAP-31-04 exam has 42 questions in 65 minutes and a 72% pass mark. These 50-question practice tests use one correct answer per question. A score of 36 out of 50 meets the practice target.",
+    rows: [
+      { label: "Version", value: "PCAP-31-04" },
+      { label: "Questions", value: "42" },
+      { label: "Time", value: "65 minutes" },
+      { label: "Pass mark", value: "72%" },
+    ],
+    basedOn: "Python Institute exam format and syllabus for PCAP-31-04, checked December 2026.",
+    source: { name: "Python Institute PCAP exam", url: "https://pythoninstitute.org/pcap" },
+  },
+  feee: {
+    answer:
+      "The FE Electrical and Computer exam has 110 questions. NCEES allows five hours and 20 minutes of testing in a six-hour appointment. Candidates use an electronic reference. Each mixed practice set here contains 50 single-answer questions.",
+    rows: [
+      { label: "Exam", value: "FE Electrical and Computer" },
+      { label: "Questions", value: "110" },
+      { label: "Testing time", value: "5 hours 20 minutes" },
+      { label: "Appointment", value: "6 hours" },
+      { label: "Reference", value: "Electronic handbook" },
+    ],
+    basedOn: "NCEES exam specification, FE exam information and scoring policy, checked 18 December 2026",
+    source: { name: "NCEES, FE Electrical and Computer exam specifications", url: "https://ncees.org/wp-content/uploads/2022/09/FE-Electrical-and-Computer-CBT-specs.pdf" },
+  },
+  bcspchst: {
+    answer:
+      "The Construction Health and Safety Technician examination has 200 multiple-choice questions. BCSP allows four hours. Each question has four choices and one correct answer. Each practice test here has 50 questions and shows how many you answered correctly.",
+    rows: [
+      { label: "Certification", value: "CHST" },
+      { label: "Time limit", value: "4 hours" },
+      { label: "Questions", value: "200" },
+      { label: "Choices per item", value: "4" },
+      { label: "Format", value: "Closed book" },
+    ],
+    basedOn: "BCSP CHST5 blueprint, CHST certification page and A Complete Guide to Safety Certification, 12th edition, checked 18 December 2026",
+    source: { name: "BCSP, Construction Health and Safety Technician", url: "https://www.bcsp.org/construction-health-and-safety-technician-chst" },
+  },
   praxis5355: {
     answer:
       "Praxis Special Education Foundational Knowledge (5355) is a computer-delivered exam for prospective special education teachers. ETS lists 120 selected-response questions in two hours. Your state or licensing agency sets the required score. Each practice test here has 50 questions and gives you a raw score.",

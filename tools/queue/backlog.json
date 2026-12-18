@@ -7627,6 +7627,52 @@
       "notDuplicate": "A dedicated special education licensure exam, distinct from Praxis Core, Principles of Learning and Teaching and other subject assessments."
     },
     {
+      "id": "bcspchst",
+      "name": "Construction Health and Safety Technician (CHST)",
+      "owner": "BCSP",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "BCSP CHST",
+        "CHST",
+        "construction health and safety technician"
+      ],
+      "notDuplicate": "The BCSP construction technician certification has its own CHST5 blueprint, distinct from OSHA training, OHST and STSC."
+    },
+    {
+      "id": "feee",
+      "name": "FE Electrical and Computer",
+      "owner": "NCEES",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "FE Electrical",
+        "fundamentals of engineering electrical",
+        "FE Electrical and Computer",
+        "FE ECE"
+      ],
+      "notDuplicate": "The NCEES FE Electrical and Computer specification differs from FE Civil, Mechanical and the professional engineering exams."
+    },
+    {
+      "id": "pcap",
+      "name": "Python Institute PCAP-31-04 Associate Python Programmer",
+      "owner": "Python Institute",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "PCAP",
+        "PCAP-31-04",
+        "Python programmer"
+      ],
+      "notDuplicate": "The Python Institute associate programmer exam, version 31-04, assesses Python programming. Distinct from the PCEP entry credential and data science credentials. No parallel bank for the older PCAP version."
+    },
+    {
       "id": "txmassage",
       "name": "Texas Massage Therapist",
       "owner": "Texas Department of Licensing and Regulation",

@@ -1,0 +1,315 @@
+{
+  "id": "feee",
+  "stateCode": "FEEE",
+  "idBase": 2587400,
+  "slug": "/fe-electrical-computer",
+  "landingPath": "/fe-electrical-computer-practice-test",
+  "bankFile": "data/fe-electrical-computer-questions.json",
+  "sourcesDir": "tools/next100/feee",
+  "questionIdPrefix": "FEEE-",
+  "icon": "calculator",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "feeeMat",
+      "segment": "MAT",
+      "label": "Mathematics",
+      "perTest": 5
+    },
+    {
+      "key": "feeePro",
+      "segment": "PRO",
+      "label": "Probability and statistics",
+      "perTest": 2
+    },
+    {
+      "key": "feeeEth",
+      "segment": "ETH",
+      "label": "Ethics and professional practice",
+      "perTest": 2
+    },
+    {
+      "key": "feeeEco",
+      "segment": "ECO",
+      "label": "Engineering economics",
+      "perTest": 3
+    },
+    {
+      "key": "feeeMtr",
+      "segment": "MTR",
+      "label": "Electrical materials",
+      "perTest": 2
+    },
+    {
+      "key": "feeeCir",
+      "segment": "CIR",
+      "label": "Circuit analysis",
+      "perTest": 5
+    },
+    {
+      "key": "feeeLin",
+      "segment": "LIN",
+      "label": "Linear systems",
+      "perTest": 3
+    },
+    {
+      "key": "feeeSig",
+      "segment": "SIG",
+      "label": "Signal processing",
+      "perTest": 3
+    },
+    {
+      "key": "feeeEle",
+      "segment": "ELE",
+      "label": "Electronics",
+      "perTest": 3
+    },
+    {
+      "key": "feeePow",
+      "segment": "POW",
+      "label": "Power systems",
+      "perTest": 4
+    },
+    {
+      "key": "feeeEmf",
+      "segment": "EMF",
+      "label": "Electromagnetics",
+      "perTest": 2
+    },
+    {
+      "key": "feeeCtl",
+      "segment": "CTL",
+      "label": "Control systems",
+      "perTest": 3
+    },
+    {
+      "key": "feeeCom",
+      "segment": "COM",
+      "label": "Communications",
+      "perTest": 3
+    },
+    {
+      "key": "feeeNet",
+      "segment": "NET",
+      "label": "Computer networks",
+      "perTest": 2
+    },
+    {
+      "key": "feeeDig",
+      "segment": "DIG",
+      "label": "Digital systems",
+      "perTest": 4
+    },
+    {
+      "key": "feeeCmp",
+      "segment": "CMP",
+      "label": "Computer systems",
+      "perTest": 2
+    },
+    {
+      "key": "feeeSwr",
+      "segment": "SWR",
+      "label": "Software engineering",
+      "perTest": 2
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 229,
+    "saturation": 41,
+    "lightness": 21,
+    "comment": "FE Electrical and Computer practice"
+  },
+  "mascot": "caauto",
+  "name": "FE Electrical and Computer Practice Test",
+  "shortName": "FE Electrical",
+  "examLabel": "FE Electrical and Computer",
+  "fullName": "Fundamentals of Engineering Electrical and Computer",
+  "blueprintComment": "NCEES FE Electrical and Computer CBT specification effective July 2020, retrieved December 2026. The practice blueprint uses the 17 published range midpoints normalized to 50 questions per set, rounded by largest remainder in outline order. The full FE has 110 questions and includes other response formats. Only raw practice results are shown.",
+  "trainingSets": [
+    {
+      "name": "Math and Professional Practice",
+      "categories": [
+        "feeeMat",
+        "feeePro",
+        "feeeEth",
+        "feeeEco"
+      ]
+    },
+    {
+      "name": "Materials, Circuits and Signals",
+      "categories": [
+        "feeeMtr",
+        "feeeCir",
+        "feeeLin",
+        "feeeSig"
+      ]
+    },
+    {
+      "name": "Electronics, Power and Fields",
+      "categories": [
+        "feeeEle",
+        "feeePow",
+        "feeeEmf",
+        "feeeCtl"
+      ]
+    },
+    {
+      "name": "Communications and Computing",
+      "categories": [
+        "feeeCom",
+        "feeeNet",
+        "feeeDig",
+        "feeeCmp",
+        "feeeSwr"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FE Electrical practice and pick up where you left off",
+    "trainingSub": "Choose a group of subjects. Check each assumption before you start your calculation.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Math and Professional Practice.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original practice based on the NCEES FE Electrical and Computer specification and public technical references. Independent of NCEES."
+  },
+  "catalog": {
+    "blurb": "Practice for FE Electrical and Computer with 200 problems on circuits, power, digital logic, software and the other subjects in the NCEES specification.",
+    "org": "National Council of Examiners for Engineering and Surveying",
+    "group": "Workplace & job certifications",
+    "aliases": "NCEES FE Electrical and Computer Fundamentals of Engineering electrical computer engineering FE ECE EIT electrical engineering intern",
+    "searchCases": [
+      [
+        "FE Electrical",
+        "US"
+      ],
+      [
+        "FE Electrical and Computer",
+        "US"
+      ],
+      [
+        "fundamentals of engineering electrical",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The FE Electrical and Computer exam has 110 questions. NCEES allows five hours and 20 minutes of testing in a six-hour appointment. Candidates use an electronic reference. Each mixed practice set here contains 50 single-answer questions.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "FE Electrical and Computer"
+      },
+      {
+        "label": "Questions",
+        "value": "110"
+      },
+      {
+        "label": "Testing time",
+        "value": "5 hours 20 minutes"
+      },
+      {
+        "label": "Appointment",
+        "value": "6 hours"
+      },
+      {
+        "label": "Reference",
+        "value": "Electronic handbook"
+      }
+    ],
+    "basedOn": "NCEES exam specification, FE exam information and scoring policy, checked 18 December 2026",
+    "source": {
+      "name": "NCEES, FE Electrical and Computer exam specifications",
+      "url": "https://ncees.org/wp-content/uploads/2022/09/FE-Electrical-and-Computer-CBT-specs.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FE Electrical and Computer Practice Test 2026",
+    "metaDescription": "Practice for FE Electrical and Computer with 200 questions across 17 subjects. Check circuits, controls, digital logic and software with answer explanations.",
+    "description": "Four FE Electrical and Computer practice tests of 50 questions each, plus subject training from mathematics to software engineering.",
+    "keywords": "FE Electrical and Computer practice test, Fundamentals of Engineering Electrical and Computer",
+    "currency": "USD",
+    "subtitle": "Work through a circuit, interpret a signal or trace a digital system. Check the reasoning and units behind each choice. Free to start, no account needed.",
+    "featureList": [
+      "200 original engineering questions",
+      "Four mixed practice tests",
+      "Coverage of all 17 subject areas",
+      "Single-answer problems with explanations",
+      "Training by related subjects"
+    ],
+    "howTrain": "Choose a subject group. Draw any needed circuit, define your signs and label each variable with its units.",
+    "howTest": "Work through a 50-question mix. Review errors by subject and check whether your reasoning changed at the setup, calculation or interpretation step.",
+    "blueprintHeading": "What does the FE Electrical and Computer cover?",
+    "blueprintIntro": "NCEES publishes a range of question counts for each of 17 subjects. These study groups combine those subjects. Each weight below is the number of positions in one practice set.",
+    "contentAreas": [
+      {
+        "name": "Math, statistics, ethics and economics",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Materials, circuits, linear systems and signal processing",
+        "weight": "13 of 50"
+      },
+      {
+        "name": "Electronics, power, electromagnetics and control",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Communications, networks, digital and computer systems and software",
+        "weight": "13 of 50"
+      }
+    ],
+    "studyHeading": "How to study for FE Electrical",
+    "studyTips": [
+      {
+        "title": "Draw the connections",
+        "body": "Label the reference node, polarity and current directions before writing a circuit equation."
+      },
+      {
+        "title": "Separate peak and RMS values",
+        "body": "Check how the problem defines a voltage or current. Use consistent values before computing power."
+      },
+      {
+        "title": "Keep the time index visible",
+        "body": "Mark the present state and next state separately. For sequential logic, note which clock edge changes the stored value."
+      },
+      {
+        "title": "Estimate the scale",
+        "body": "Work out the likely sign and order of magnitude. If the calculation differs, check prefixes and reference directions."
+      }
+    ],
+    "faqHeading": "FE Electrical practice questions and answers",
+    "faqs": [
+      {
+        "q": "How many questions are on the FE?",
+        "a": "The full FE has 110 questions. Each of the four practice tests here contains 50 questions with one correct answer per question."
+      },
+      {
+        "q": "What formats should I expect?",
+        "a": "NCEES uses multiple-choice and alternative formats. These practice sets cover the subject matter with four choices per question."
+      },
+      {
+        "q": "How much time do I have?",
+        "a": "The six-hour appointment includes a tutorial, an agreement and a scheduled break. The time available for the exam itself is five hours and 20 minutes."
+      },
+      {
+        "q": "Is the reference handbook available?",
+        "a": "NCEES provides the electronic reference during the official exam. Check your NCEES account for the current handbook when preparing."
+      },
+      {
+        "q": "What percentage do I need?",
+        "a": "NCEES does not publish a fixed passing percentage. Use the number you answered correctly on a practice set to identify weak subjects."
+      }
+    ],
+    "ctaHeading": "Try your first FE Electrical question",
+    "ctaText": "Choose your first electrical or computer engineering problem and check your solution."
+  }
+}

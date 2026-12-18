@@ -9,7 +9,7 @@ import { AuthProvider, useAuth } from "@/contexts/AuthContext";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import { useStore } from "@/store/useStore";
-import { trackFunnelStep } from "@/lib/funnel";
+import { trackFunnelStep, trackLayoutReturn } from "@/lib/funnel";
 import { syncLandingResume } from "@/lib/landingResume";
 import { trackSchoolReferral } from "@/lib/schoolReferral";
 
@@ -43,6 +43,21 @@ function FunnelVisit() {
   return null;
 }
 
+// Return visits for the landing comparison: every page view, signed in or
+// not, and a tab brought back into view (lib/funnel.ts trackLayoutReturn).
+function LayoutReturn() {
+  const { loading } = useAuth();
+  const pathname = usePathname();
+  useEffect(() => {
+    if (loading || pathname.startsWith("/admin")) return;
+    trackLayoutReturn();
+    const onVisible = () => { if (document.visibilityState === "visible") trackLayoutReturn(); };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => document.removeEventListener("visibilitychange", onVisible);
+  }, [loading, pathname]);
+  return null;
+}
+
 // A visit from a school's LMS or website, signed in or not (lib/schoolReferral).
 // The referrer survives client-side navigation, so the per-school flag keeps
 // this to one report per browser.
@@ -68,6 +83,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
           <ProgressSyncConflictNotice />
           <PremiumTheme />
           <FunnelVisit />
+          <LayoutReturn />
           <SchoolReferral />
         </AuthProvider>
       </LanguageProvider>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { CARD, ROW, STICKY_COL, TableScroll } from "@/components/admin/AdminTabParts";
-import { LAYOUT_SCREENS, type LayoutActivity, type LayoutArm, type LayoutReport, type LayoutScreen, type LayoutTotals } from "@/lib/landingLayoutTest";
+import { LAYOUT_SCREENS, type LayoutActivity, type LayoutArm, type LayoutReport, type LayoutReturnTotals, type LayoutScreen, type LayoutTotals } from "@/lib/landingLayoutTest";
 
 type Screen = "all" | LayoutScreen;
 type Metric = Exclude<keyof LayoutTotals, "shown">;
@@ -17,6 +17,7 @@ const cell = "py-2 pl-1.5 sm:pl-4 text-right tabular-nums sm:whitespace-nowrap";
 function totals(report: LayoutReport, arm: LayoutArm, screen: Screen) {
   const sum: LayoutTotals = { shown: 0, card: 0, answered: 0, dashboard: 0, signup: 0 };
   const activity: LayoutActivity = { shown: 0, questions: 0, premium: 0 };
+  const returns: LayoutReturnTotals = { shown: 0, day1: 0, back1: 0, day3: 0, back3: 0, day7: 0, back7: 0 };
   for (const size of LAYOUT_SCREENS) {
     if (screen !== "all" && screen !== size) continue;
     const group = report.groups[`${arm}_${size}`];
@@ -27,8 +28,10 @@ function totals(report: LayoutReport, arm: LayoutArm, screen: Screen) {
     activity.shown += tracked?.shown ?? 0;
     activity.questions += tracked?.questions ?? 0;
     activity.premium += tracked?.premium ?? 0;
+    const back = report.returns?.groups[`${arm}_${size}`];
+    for (const key of ["shown", "day1", "back1", "day3", "back3", "day7", "back7"] as const) returns[key] += back?.[key] ?? 0;
   }
-  return { ...sum, activity };
+  return { ...sum, activity, returns };
 }
 
 const count = (n: number) => n.toLocaleString("en-US");
@@ -77,6 +80,11 @@ export function LandingLayoutCard({ report }: { report: LayoutReport }) {
   const trackedA = a.activity;
   const trackedB = b.activity;
   const bothTracked = trackedA.shown > 0 && trackedB.shown > 0;
+  const backA = a.returns;
+  const backB = b.returns;
+  const backRow = (label: string, base: "day1" | "day3" | "day7", back: "back1" | "back3" | "back7") =>
+    row(label, rate(backA[back], backA[base]), rate(backB[back], backB[base]), backA[base] && backB[base]
+      ? difference(100 * backA[back] / backA[base], 100 * backB[back] / backB[base], 1, " pp") : "Pending");
   return (
     <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-900 dark:text-gray-50`}>
       <h2 className="text-base font-semibold">Does leading with the question get more first answers?</h2>
@@ -121,8 +129,29 @@ export function LandingLayoutCard({ report }: { report: LayoutReport }) {
         Premium is a one-time purchase. We count each paying browser once when checkout tracking is allowed.
         We exclude gifts and fully refunded orders.
       </p>
+      <h3 className="mt-4 border-t border-gray-200 dark:border-gray-800 pt-4 font-semibold">Coming back</h3>
+      <p className="mt-1 text-gray-600 dark:text-gray-300">
+        {report.returns?.since
+          ? <>New browsers since <time dateTime={report.returns.since} className="whitespace-nowrap">{report.returns.since.slice(0, 16).replace("T", " ")} UTC</time>.</>
+          : "Waiting for the first eligible browser."}
+      </p>
+      <ComparisonTable label="Coming back">
+        {row("Browsers tracked", count(backA.shown), count(backB.shown))}
+        {row("Old enough for day 1", count(backA.day1), count(backB.day1))}
+        {backRow("Back on day 1", "day1", "back1")}
+        {row("Old enough for day 3", count(backA.day3), count(backB.day3))}
+        {backRow("Back within 3 days", "day3", "back3")}
+        {row("Old enough for day 7", count(backA.day7), count(backB.day7))}
+        {backRow("Back within 7 days", "day7", "back7")}
+      </ComparisonTable>
       <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
-        Both tables track the first 24 hours on the same browser. Recent visits are still in progress.
+        A return is any later page view on the same browser, signed in or not. Day 1 means 24 to 48 hours after the
+        first landing. Within 3 days and within 7 days mean from 24 hours after it up to day 3 or day 7. Each rate counts only browsers first seen on a
+        UTC day that is fully past its window, so recent browsers wait in the tracked count.
+        Arms are random, so a clear gap here comes from the layout itself, not from who chose to open a dashboard.
+      </p>
+      <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
+        The first two tables track the first 24 hours on the same browser. Recent visits are still in progress.
         Rate differences are in percentage points (pp).
       </p>
     </div>

@@ -50,3 +50,24 @@ test("a measured zero is distinct from a missing cohort, including cached report
   assert.match(old, /Avg questions answered Pending Pending Pending/);
   assert.doesNotMatch(text + old, /NaN|Infinity|undefined/);
 });
+
+test("return rates use only browsers old enough for each window, summed across screens", () => {
+  const report = {
+    since: "2026-01-01T00:00:00.000Z",
+    groups: { a_mobile: { shown: 10 }, b_mobile: { shown: 10 } },
+    returns: { since: "2026-12-18T20:00:00.000Z", groups: {
+      a_mobile: { shown: 300, day1: 200, back1: 20, day3: 150, back3: 25, day7: 100, back7: 30 },
+      a_desktop: { shown: 100, day1: 100, back1: 10, day3: 50, back3: 5, day7: 0, back7: 0 },
+      b_mobile: { shown: 320, day1: 300, back1: 15, day3: 200, back3: 20, day7: 100, back7: 20 },
+    } },
+  };
+  const text = renderToStaticMarkup(React.createElement(LandingLayoutCard, { report }))
+    .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  assert.match(text, /Coming back New browsers since 2026-12-18 20:00 UTC/);
+  assert.match(text, /Browsers tracked 400 320 Old enough for day 1 300 300 Back on day 1 30 \(10\.0%\) 15 \(5\.0%\) -5\.0 pp/);
+  assert.match(text, /Old enough for day 3 200 200 Back within 3 days 30 \(15\.0%\) 20 \(10\.0%\) -5\.0 pp/);
+  assert.match(text, /Old enough for day 7 100 100 Back within 7 days 30 \(30\.0%\) 20 \(20\.0%\) -10\.0 pp/);
+  const empty = render();
+  assert.match(empty, /Back on day 1 Pending Pending Pending/);
+  assert.match(empty, /Coming back Waiting for the first eligible browser/);
+});

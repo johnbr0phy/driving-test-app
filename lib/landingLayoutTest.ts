@@ -10,14 +10,71 @@ export const LANDING_LAYOUT_DOC = "analytics/answerFirst1";
 // Only impressions from clients that count practice volume can be in this denominator.
 export const LANDING_ACTIVITY_DOC = "analytics/answerFirst1Activity";
 export const LAYOUT_WINDOW_MS = 24 * 60 * 60 * 1000;
+// Return visits by the day the browser was first enrolled (UTC), for impressions since Dec 18.
+export const LANDING_RETURNS_DOC = "analytics/answerFirst1Returns";
 export const LAYOUT_SCREENS = ["mobile", "desktop"] as const;
 export type LayoutArm = "a" | "b";
 export type LayoutScreen = (typeof LAYOUT_SCREENS)[number];
 export type LayoutGroup = `${LayoutArm}_${LayoutScreen}`;
 export type LayoutTotals = Record<"shown" | "card" | "answered" | "dashboard" | "signup", number>;
 export type LayoutActivity = Record<"shown" | "questions" | "premium", number>;
+/** Browsers enrolled, then for each return window the browsers old enough to judge and those that came back. */
+export type LayoutReturnTotals = Record<"shown" | "day1" | "back1" | "day3" | "back3" | "day7" | "back7", number>;
 type LayoutBreakdown<T> = { since: string | null; groups: Partial<Record<LayoutGroup, Partial<T>>> };
-export type LayoutReport = LayoutBreakdown<LayoutTotals> & { activity?: LayoutBreakdown<LayoutActivity> };
+export type LayoutReport = LayoutBreakdown<LayoutTotals> & {
+  activity?: LayoutBreakdown<LayoutActivity>;
+  returns?: LayoutBreakdown<LayoutReturnTotals>;
+};
+
+// A return is any page view on this browser in the window after the first
+// landing, measured from the original impression time. Day 1 is hours 24 to
+// 48; "within 3 days" and "within 7 days" run from hour 24 to day 3 or 7, so
+// one view can count for several. Same-day repeat views never count.
+const DAY_MS = 24 * 60 * 60 * 1000;
+export const LAYOUT_RETURNS = [
+  { key: "back1", base: "day1", from: DAY_MS, to: 2 * DAY_MS },
+  { key: "back3", base: "day3", from: DAY_MS, to: 3 * DAY_MS },
+  { key: "back7", base: "day7", from: DAY_MS, to: 7 * DAY_MS },
+] as const;
+export type LayoutReturnKey = (typeof LAYOUT_RETURNS)[number]["key"];
+type CohortCounts = Partial<Record<"shown" | LayoutReturnKey, number>>;
+export type LayoutReturnDays = Record<string, Partial<Record<LayoutGroup, CohortCounts>>>;
+
+/** UTC day of the first impression. Both the enrollment and the return posts use it. */
+export function layoutCohort(at: number) {
+  return new Date(at).toISOString().slice(0, 10);
+}
+
+/** A cohort day the server accepts: a real date, not ahead of today, at most `maxDays` back. */
+export function isLayoutCohort(day: unknown, now: number, maxDays: number): day is string {
+  if (typeof day !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return false;
+  const start = Date.parse(`${day}T00:00:00Z`);
+  if (!Number.isFinite(start) || layoutCohort(start) !== day) return false;
+  const today = Date.parse(`${layoutCohort(now)}T00:00:00Z`);
+  return start <= today + DAY_MS && start >= today - maxDays * DAY_MS;
+}
+
+// Only whole cohort days whose last browser has passed the window count, so
+// the share is never diluted by browsers that have not had the chance to come back.
+export function matureReturns(days: LayoutReturnDays | undefined, now: number) {
+  const groups: Partial<Record<LayoutGroup, LayoutReturnTotals>> = {};
+  for (const [day, byGroup] of Object.entries(days ?? {})) {
+    const start = Date.parse(`${day}T00:00:00Z`);
+    if (!Number.isFinite(start)) continue;
+    for (const [group, counts] of Object.entries(byGroup ?? {})) {
+      if (!isLayoutGroup(group) || !counts) continue;
+      const total = groups[group] ??= { shown: 0, day1: 0, back1: 0, day3: 0, back3: 0, day7: 0, back7: 0 };
+      const shown = counts.shown ?? 0;
+      total.shown += shown;
+      for (const w of LAYOUT_RETURNS) {
+        if (start + DAY_MS + w.to > now) continue;
+        total[w.base] += shown;
+        total[w.key] += counts[w.key] ?? 0;
+      }
+    }
+  }
+  return groups;
+}
 
 export function isLayoutGroup(group: unknown): group is LayoutGroup {
   return group === "a_mobile" || group === "a_desktop" || group === "b_mobile" || group === "b_desktop";

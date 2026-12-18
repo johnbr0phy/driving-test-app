@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const { NextRequest } = require("next/server");
 const { FieldValue } = require("firebase-admin/firestore");
 const { ADMIN_EMAILS } = require("../lib/admin.ts");
-const { LANDING_LAYOUT_DOC, LANDING_ACTIVITY_DOC, LAYOUT_WINDOW_MS } = require("../lib/landingLayoutTest.ts");
+const { LANDING_LAYOUT_DOC, LANDING_ACTIVITY_DOC, LANDING_RETURNS_DOC, LAYOUT_WINDOW_MS } = require("../lib/landingLayoutTest.ts");
 
 function mock(path, exports) {
   const id = require.resolve(path);
@@ -79,9 +79,9 @@ test("the original card, later practice and signed-in answers count once, with t
   assert.deepEqual(batch.byExam, { cdl: 5, sat: 2 });
   await send(funnel, shown);
   await send(questions, { ...batch, wal: false });
-  assert.deepEqual(writes.map(w => w.id), [LANDING_LAYOUT_DOC, LANDING_ACTIVITY_DOC, "analytics/questions", LANDING_ACTIVITY_DOC]);
+  assert.deepEqual(writes.map(w => w.id), [LANDING_LAYOUT_DOC, LANDING_ACTIVITY_DOC, LANDING_RETURNS_DOC, "analytics/questions", LANDING_ACTIVITY_DOC]);
   assert.deepEqual(writes[1].data.groups.a_mobile, { shown: FieldValue.increment(1) });
-  assert.deepEqual(writes[3].data.groups.a_mobile, { questions: FieldValue.increment(3) });
+  assert.deepEqual(writes[4].data.groups.a_mobile, { questions: FieldValue.increment(3) });
 });
 
 test("an answer before auth settles earns volume once, only if a guest was restored", async () => {
@@ -173,6 +173,10 @@ test("the admin report keeps the two start times and exposes only aggregated out
     doc: key => ({ get: async () => {
       reads++;
       const activity = key === LANDING_ACTIVITY_DOC;
+      if (key === LANDING_RETURNS_DOC) return {
+        createTime: { toDate: () => new Date(at) },
+        data: () => ({ days: { "2026-01-01": { b_mobile: { shown: 4, back1: 1, back3: 1, back7: 2 } } } }),
+      };
       return {
         createTime: { toDate: () => new Date(activity ? at : at - LAYOUT_WINDOW_MS) },
         data: () => ({ groups: { b_mobile: activity ? { shown: 5, questions: 9 } : { shown: 15, card: 7 } } }),
@@ -210,10 +214,11 @@ test("the admin report keeps the two start times and exposes only aggregated out
   assert.equal(report.activity.since, new Date(at).toISOString());
   assert.deepEqual(report.groups.b_mobile, { shown: 15, card: 7 });
   assert.deepEqual(report.activity.groups.b_mobile, { shown: 5, questions: 9, premium: 1 });
+  assert.deepEqual(report.returns.groups.b_mobile, { shown: 4, day1: 4, back1: 1, day3: 4, back3: 1, day7: 4, back7: 2 });
   assert.doesNotMatch(JSON.stringify(report), /private|buyer@/);
   assert.equal((await read("admin")).headers.get("x-cache"), "HIT");
   assert.equal((await read("guest")).status, 403);
-  assert.equal(reads, 2);
+  assert.equal(reads, 3);
 });
 
 test("real practice stores count the landing tap and later answers once across changes, skips and submit", () => {

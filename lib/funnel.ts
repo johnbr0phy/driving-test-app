@@ -3,7 +3,7 @@ import { isInternalBrowser } from "@/lib/internal";
 import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
 import { isBotUserAgent, isCrawlerBrowser } from "@/lib/botUserAgent";
 import { inClassOnThisBrowser, isChildPath } from "@/lib/privacyRegion";
-import { isLayoutGroup, layoutPreview, LAYOUT_WINDOW_MS, type LayoutArm, type LayoutGroup } from "@/lib/landingLayoutTest";
+import { isLayoutGroup, layoutCohort, layoutPreview, LAYOUT_RETURNS, LAYOUT_WINDOW_MS, type LayoutArm, type LayoutGroup, type LayoutReturnKey } from "@/lib/landingLayoutTest";
 
 // ─── Visitor funnel ──────────────────────────────────────────────────────────
 // The account funnel on the /admin Growth tab starts at "Created an account", so it can't
@@ -201,7 +201,9 @@ function layoutEligible() {
     !layoutPreview() && !isChildPath(location.pathname) && !inClassOnThisBrowser(true);
 }
 
-function layoutExposure(): (Exposure & { activity?: boolean }) | undefined {
+type SeenRecord = Exposure & { activity?: boolean; returns?: boolean } & Partial<Record<LayoutReturnKey, boolean>>;
+
+function layoutExposure(): SeenRecord | undefined {
   try {
     const seen = JSON.parse(localStorage.getItem(LAYOUT_SEEN) || "null");
     if (isLayoutGroup(seen?.group) && Number.isSafeInteger(seen.at) && layoutEligible()) return seen;
@@ -250,10 +252,10 @@ export function beginLandingComparison(arm: LayoutArm, loading: boolean) {
       // A tap may precede Firebase readiness. Fold those early steps into
       // this impression only after confirming it belongs to a signed-out guest.
       if (auth.currentUser || !layoutEligible() || localStorage.getItem(LAYOUT_SEEN)) return;
-      localStorage.setItem(LAYOUT_SEEN, JSON.stringify({ group, at, activity: true }));
+      localStorage.setItem(LAYOUT_SEEN, JSON.stringify({ group, at, activity: true, returns: true }));
       enrolled = true;
       void post({ step: "layout_shown", layout: group, activity: true, card: answeredHere,
-        answered: hasFlag("answered"), dashboard: hasFlag("dashboard") });
+        answered: hasFlag("answered"), dashboard: hasFlag("dashboard"), returns: true, cohort: layoutCohort(at) });
     };
     if (loading) {
       const ready = auth.authStateReady().then(() => {
@@ -271,8 +273,29 @@ export function beginLandingComparison(arm: LayoutArm, loading: boolean) {
   } catch { /* Unavailable storage must never stop practice. */ }
 }
 
+/**
+ * Did this enrolled browser come back? Runs on every page view and when a tab
+ * becomes visible again, signed in or not, and reports each return window
+ * once. Only impressions enrolled since return tracking began (returns: true)
+ * report, because only they are in the per-day denominator.
+ */
+export function trackLayoutReturn() {
+  try {
+    const seen = layoutExposure();
+    if (!seen || seen.activity !== true || seen.returns !== true) return;
+    const elapsed = Date.now() - seen.at;
+    const back = LAYOUT_RETURNS.filter(w => !seen[w.key] && elapsed >= w.from && elapsed < w.to).map(w => w.key);
+    if (!back.length) return;
+    const next: SeenRecord = { ...seen };
+    for (const key of back) next[key] = true;
+    localStorage.setItem(LAYOUT_SEEN, JSON.stringify(next));
+    void post({ step: "layout_return", layout: seen.group, cohort: layoutCohort(seen.at), back });
+  } catch { /* Storage blocked: no return to report. */ }
+}
+
 type PostBody = { step: FunnelStep; card?: boolean; visitDay?: string; triedFirst?: boolean; source?: VisitSource; deep?: boolean; landing?: string }
-  | { step: "layout_shown"; layout: LayoutGroup; activity: true; card?: boolean; answered?: boolean; dashboard?: boolean };
+  | { step: "layout_shown"; layout: LayoutGroup; activity: true; card?: boolean; answered?: boolean; dashboard?: boolean; returns: true; cohort: string }
+  | { step: "layout_return"; layout: LayoutGroup; cohort: string; back: LayoutReturnKey[] };
 
 async function post(body: PostBody) {
   try {

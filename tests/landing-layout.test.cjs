@@ -78,8 +78,10 @@ test("a quick answer is credited after auth settles", async () => {
   trackFunnelStep("answered");
   assert.equal(posts[0].layout, undefined);
   await Promise.resolve();
-  assert.deepEqual(posts[1], { step: "layout_shown", layout: "a_mobile", activity: true,
-    card: true, answered: true, dashboard: false });
+  const { cohort, ...shown } = posts[1];
+  assert.match(cohort, /^\d{4}-\d{2}-\d{2}$/);
+  assert.deepEqual(shown, { step: "layout_shown", layout: "a_mobile", activity: true,
+    card: true, answered: true, dashboard: false, returns: true });
   assert.equal(posts.length, 2);
 });
 

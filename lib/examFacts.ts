@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  jpjdla: {
+    answer:
+      "The JDLA G Test has about 145 questions. The online exam lasts 100 minutes and the test centre exam lasts 120 minutes. Each practice set contains 50 questions. Use the number correct to plan your revision.",
+    rows: [
+      { label: "Questions", value: "About 145" },
+      { label: "Online", value: "100 minutes" },
+      { label: "Test centre", value: "120 minutes" },
+      { label: "Language", value: "Japanese" },
+    ],
+    basedOn: "JDLA syllabus v1.4 and the January 2027 exam notice, checked December 2026.",
+    source: { name: "JDLA G Test", url: "https://www.jdla.org/certificate/general/" },
+  },
   nold: {
     answer:
       "The taxi operator exam is one way to show professional competence when applying for a drosjeløyve from the county authority. Statens vegvesen sets 35 multiple-choice questions. You have 60 minutes and need 30 correct. Each practice test is longer, with a study target of 43 out of 50.",

@@ -11247,6 +11247,20 @@
     --brand-gradient-to: 27 40% 96%;
   }
 
+  /* JDLA G検定 practice */
+  [data-theme="jpjdla"] {
+    --brand: 322 20% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 322 40% 96%;
+    --brand-hover: 322 20% 8%;
+    --brand-dark: 322 20% 6%;
+    --brand-darker: 322 15% 4%;
+    --brand-muted: 322 30% 68%;
+    --brand-border: 322 30% 80%;
+    --brand-border-light: 322 25% 90%;
+    --brand-gradient-to: 312 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11293,6 +11307,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="jpjdla"] {
+    --brand: 322 20% 49.7%;
+    --brand-hover: 322 20% 41.7%;
+    --brand-light: 322 40% 13%;
+    --brand-gradient-to: 312 40% 11%;
+    --brand-border-light: 322 25% 24%;
+    --brand-border: 322 30% 34%;
+    --brand-muted: 322 30% 45%;
+    --brand-dark: 322 20% 65%;
+    --brand-darker: 322 15% 78%;
   }
 
   .dark [data-theme="nold"] {

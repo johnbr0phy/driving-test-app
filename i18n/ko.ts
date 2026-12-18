@@ -244,6 +244,16 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    jpjdlaAim: "Foundations of AI",
+    jpjdlaHis: "Search and knowledge representation",
+    jpjdlaMlg: "Machine learning",
+    jpjdlaDpl: "Deep learning basics",
+    jpjdlaNet: "Neural network components",
+    jpjdlaApp: "Deep learning applications",
+    jpjdlaOps: "Deploying AI",
+    jpjdlaMat: "Mathematics and statistics",
+    jpjdlaLaw: "Law and contracts",
+    jpjdlaGov: "Ethics and AI governance",
     noldLoy: "Licences and operations",
     noldVeg: "Traffic and vehicles",
     noldArb: "Employment and leave",

@@ -18,22 +18,23 @@ BCSP gives candidates four hours to answer 200 multiple-choice questions. Each i
 | Safety programs | 22.5% | 11 | 44 |
 | Leadership and training | 21.0% | 11 | 44 |
 
-The published percentages are rounded to a 50-question set using largest remainders. US federal construction provisions apply within their stated scopes. Guidance and voluntary recommendations are identified separately from legal duties. Citations to the annual CFR edition were compared with the December 2026 eCFR text.
+The published percentages are rounded to a 50-question set using largest remainders. US federal construction provisions apply within their stated scopes. Guidance and voluntary recommendations are identified separately from legal duties. The cited provisions in Parts 1904 and 1926 were checked against the December 2026 eCFR. The cited clauses in Parts 1903 and 1910 were compared with the OSHA text or the current CFR as reproduced by Cornell LII. The training questions use the OSHA 2015 manual. The same principles appear in the 2021 edition.
 
 ## Supporting authorities
 
 - [BCSP Code of Ethics, revised November 4, 2022, effective January 1, 2023](https://www.bcsp.org/hubfs/Website/Downloads-PDFs-and-PPTs/BCSPcodeofethics.pdf?hsLang=en), fetched 2026-12-18. F165.
-- [NIOSH 2007-122, 2007](https://www.cdc.gov/niosh/docs/2007-122/pdfs/2007-122.pdf), fetched 2026-12-18. F017, F036.
-- [NIOSH 2017-112, Fundamentals of Total Worker Health Approaches, December 2016](https://www.cdc.gov/niosh/docs/2017-112/pdfs/2017_112.pdf), fetched 2026-12-18. F167, F178, F189, F200.
-- [NIOSH Poisonous Plants and Work, October 2026](https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html), fetched 2026-12-18. F053.
 - [29 CFR Part 1904, July 1, 2025 edition, Title 29, Volume 5](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-part1904.pdf), fetched 2026-12-18. F117, F118, F119, F128, F129, F130, F139, F140, F141, F145, F150, F151, F152.
 - [29 CFR Part 1926, July 1, 2025 edition](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-part1926.pdf), fetched 2026-12-18. F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013, F014, F015, F016, F019, F020, F021, F022, F023, F024, F025, F026, F027, F028, F029, F030, F031, F032, F033, F034, F037, F038, F039, F040, F041, F042, F043, F044, F045, F046, F047, F048, F049, F050, F051, F052, F055, F056, F057, F058, F059, F060, F061, F062, F063, F064, F065, F066, F067, F068, F069, F070, F073, F074, F075, F076, F077, F078, F079, F080, F081, F082, F083, F084, F085, F086, F087, F088, F089, F090, F091, F092, F093, F094, F095, F096, F097, F098, F099, F100, F101, F102, F103, F104, F105, F106, F107, F108, F109, F110, F111, F112, F114, F115, F116, F121, F122, F124, F125, F126, F127, F131, F133, F134, F135, F136, F137, F138, F142, F144, F146, F148, F149, F155, F156, F157, F159, F160, F161, F162, F163, F166, F168, F170, F171, F172, F173, F174, F175, F176, F177, F179, F181, F182, F183, F184, F185, F186, F187, F188, F191, F192, F193, F194, F195, F196, F197, F198, F199.
-- [OSHA Occupational Heat Exposure, accessed December 18, 2026](https://www.osha.gov/heat-exposure/hazards), fetched 2026-12-18. F035, F071.
-- [29 CFR 1903.8, OSHA online regulation, verified December 18, 2026](https://www.osha.gov/laws-regs/regulations/standardnumber/1903/1903.8), fetched 2026-12-18. F123.
-- [Federal OSHA, 29 CFR 1910.1020, Access to employee exposure and medical records, current text accessed December 18, 2026](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1020), fetched 2026-12-18. F176, F187, F188, F199.
-- [29 CFR 1910.1200, OSHA text accessed December 18, 2026](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200), fetched 2026-12-18. F032, F068.
-- [OSHA, Incident (Accident) Investigations: A Guide for Employers, December 2015](https://www.osha.gov/sites/default/files/IncInvGuide4Empl_Dec2015.pdf), fetched 2026-12-18. F120, F132, F143, F147, F153, F154.
-- [OSHA 3886, October 2016](https://www.osha.gov/sites/default/files/publications/OSHA3886.pdf), fetched 2026-12-18. F018, F054, F113, F154, F164.
-- [OSHA FactSheet, OSHA's Bloodborne Pathogens Standard, DSG 1/2011](https://www.osha.gov/sites/default/files/publications/bbfact01.pdf), fetched 2026-12-18. F111.
-- [OSHA 3071, revised 2002](https://www.osha.gov/sites/default/files/publications/osha3071.pdf), fetched 2026-12-18. F072.
-- [OSHA 3824-05R, Resource for Development and Delivery of Training to Workers, 2021](https://www.osha.gov/sites/default/files/publications/osha3824.pdf), fetched 2026-12-18. F158, F169, F180, F190.
+- [29 CFR §1910.1200, GovInfo, July 1, 2024](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/xhtml/CFR-2024-title29-vol6-sec1910-1200.html), fetched 2026-12-18. F032, F068.
+- [29 CFR §1903.8, GovInfo, July 1, 2025](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1903-8.pdf), fetched 2026-12-18. F123.
+- [29 CFR §1910.1020, GovInfo, July 1, 2024](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/xhtml/CFR-2024-title29-vol6-sec1910-1020.html), fetched 2026-12-18. F176, F187, F188, F199.
+- [OSHA 3824-08, Resource for Development and Delivery of Training to Workers, 2015 (CPWR eLCOSH archive)](https://www.elcosh.org/record/document/4147/d001452.pdf), fetched 2026-12-18. F158, F169, F180, F190.
+- [OSHA, Heat Injury and Illness Prevention in Outdoor and Indoor Work Settings, proposed rule preamble, 89 FR 70698, August 30, 2024](https://www.govinfo.gov/content/pkg/FR-2024-08-30/pdf/2024-14824.pdf), fetched 2026-12-18. F035, F071.
+- [NIOSH 2016-106, Criteria for a Recommended Standard, Occupational Exposure to Heat and Hot Environments, revised 2016](https://stacks.cdc.gov/view/cdc/37911/cdc_37911_DS1.pdf), fetched 2026-12-18. F035, F071.
+- [NIOSH 2007-122, Simple Solutions, Ergonomics for Construction Workers, August 2007](https://stacks.cdc.gov/view/cdc/6912/cdc_6912_DS1.pdf), fetched 2026-12-18. F017, F036.
+- [NIOSH 2010-118, Fast Facts, Protecting Yourself from Poisonous Plants, April 2010](https://stacks.cdc.gov/view/cdc/5684/cdc_5684_DS1.pdf), fetched 2026-12-18. F053.
+- [NIOSH 2017-112, Fundamentals of Total Worker Health Approaches, December 2016](https://stacks.cdc.gov/view/cdc/43275/cdc_43275_DS1.pdf), fetched 2026-12-18. F167, F178, F189, F200.
+- [OSHA 3886, Recommended Practices for Safety and Health Programs in Construction, October 2016](https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo142339/pdf/GOVPUB-L35-PURL-gpo142339.pdf), fetched 2026-12-18. F018, F054, F113, F154, F164.
+- [OSHA 3071, Job Hazard Analysis, revised 2002](https://oshce.uw.edu/sites/default/files/documents/osha3071.pdf), fetched 2026-12-18. F072.
+- [29 CFR §1910.1030, GovInfo, July 1, 2024](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/xhtml/CFR-2024-title29-vol6-sec1910-1030.html), fetched 2026-12-18. F111.
+- [OSHA, Incident (Accident) Investigations, A Guide for Employers, December 2015](https://oshce.uw.edu/sites/default/files/documents/IncInvGuide4Empl_Dec2015.pdf), fetched 2026-12-18. F120, F132, F143, F147, F153, F154.

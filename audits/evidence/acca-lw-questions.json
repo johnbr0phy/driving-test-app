@@ -3,21 +3,21 @@
   "sources": "tools/next100/accalw/sources.md",
   "items": {
     "ACCALW-MGT-001": {
-      "author": "uk-part10-collector",
+      "author": "uk-act-print-collector",
       "citations": [
         {
           "claim": "A public company must have at least two directors. The minimum for a private company is one.",
-          "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/10",
-          "edition": "Companies Act 2006, revised UK text",
-          "locator": "Part 10, section 154(1) and (2)",
-          "quote": "(1)A private company must have at least one director. (2)A public company must have at least two directors."
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf",
+          "edition": "Companies Act 2006 (UK, c. 46), official PDF as enacted. Cited text in force and unchanged per the changes register checked 2026-12-18.",
+          "locator": "Part 10, section 154(1) and (2), PDF page 131",
+          "quote": "(1) A private company must have at least one director. (2) A public company must have at least two directors."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0dccf7b2ecaba52c262f3e21aae6953e9308089de31af93d03e24eb98f505efe",
-        "reviewer": "directors-act-reader",
-        "reason": "Section 154(2) sets the public company minimum at two directors (A). One (B) is the private company minimum in subsection (1). Three (C) and seven (D) both exceed the public company minimum. Section 155 separately requires at least one natural person among the directors.",
+        "revision": "a34ad53a3fd6ad14d5b6eeb6a2657a0b5736e2a7d143f9311024e80beb4adc6c",
+        "reviewer": "independent-uk-directors-reader",
+        "reason": "Section 154(2) sets the public company minimum at two directors. One falls short and is the private company minimum under subsection (1), as the explanation states. Both three and seven exceed the required minimum.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,27 +25,27 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
-        "https://www.legislation.gov.uk/ukpga/2006/46/part/10": "5f3494f6857022bbbed2175c73e8e2253dfa1ed517e1a1c5ab4f2a7d2629c595"
+        "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf": "41dd5a0a1a2ad14f3f7806b22a443b98ede830eaa8a144e7b29c95b76b315d62"
       }
     },
     "ACCALW-MGT-004": {
-      "author": "uk-part10-collector",
+      "author": "uk-act-print-collector",
       "citations": [
         {
           "claim": "A later discovery of a defect in appointment or disqualification leaves acts already done as a director valid.",
-          "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/10",
-          "edition": "Companies Act 2006, revised UK text",
-          "locator": "Part 10, section 161(1) and (2)",
-          "quote": "(1)The acts of a person acting as a director are valid notwithstanding that it is afterwards discovered— (a)that there was a defect in his appointment; (b)that he was disqualified from holding office; (c)that he had ceased to hold office; (d)that he was not entitled to vote on the matter in question. (2)This applies even if the resolution for his appointment is void under section 160 (appointment of directors of public company to be voted on individually)."
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf",
+          "edition": "Companies Act 2006 (UK, c. 46), official PDF as enacted. Cited text in force and unchanged per the changes register checked 2026-12-18.",
+          "locator": "Part 10, section 161(1) and (2), PDF page 134",
+          "quote": "(1) The acts of a person acting as a director are valid notwithstanding that it is afterwards discovered— (a) that there was a defect in his appointment; (b) that he was disqualified from holding office; (c) that he had ceased to hold office; (d) that he was not entitled to vote on the matter in question. (2) This applies even if the resolution for his appointment is void under section 160 (appointment of directors of public company to be voted on individually)."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f58c242728bf583bad8bb3538fab21a4d148627c965dd7dac983fc2b9d392dd8",
-        "reviewer": "directors-act-reader",
-        "reason": "Section 161(1)(a) preserves the validity of acts already done as director when an appointment defect comes to light later (D). Paragraph (b) also covers the disqualification in the explanation. The defect alone neither voids those acts (A) nor lets the company avoid them (B) or confines their effect to the director personally (C). Subsection (2) expressly covers even a void appointment resolution under section 160.",
+        "revision": "a1b5c03bf6bc7ebed8481d66a27292a2267c3fea6d895d2e537d76a7c06fa24b",
+        "reviewer": "independent-uk-directors-reader",
+        "reason": "Section 161(1)(a) preserves acts already done as director when an appointment defect is discovered later. That defect does not make the acts void, give the company a right to avoid them or make them binding on the director alone. Subsection (2) even covers a void appointment resolution under section 160. Subsection (1)(b) confirms the explanation's separate example of later discovery of disqualification.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,41 +53,41 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
-        "https://www.legislation.gov.uk/ukpga/2006/46/part/10": "5f3494f6857022bbbed2175c73e8e2253dfa1ed517e1a1c5ab4f2a7d2629c595"
+        "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf": "41dd5a0a1a2ad14f3f7806b22a443b98ede830eaa8a144e7b29c95b76b315d62"
       }
     },
     "ACCALW-MGT-007": {
-      "author": "uk-part10-collector",
+      "author": "uk-act-print-collector",
       "citations": [
         {
           "claim": "A company can remove a director early by ordinary resolution at a meeting with special notice, even if the contract provides otherwise.",
-          "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/10",
-          "edition": "Companies Act 2006, revised UK text",
-          "locator": "Part 10, section 168(1) and (2)",
-          "quote": "(1)A company may by ordinary resolution at a meeting remove a director before the expiration of his period of office, notwithstanding anything in any agreement between it and him. (2)Special notice is required of a resolution to remove a director under this section or to appoint somebody instead of a director so removed at the meeting at which he is removed."
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf",
+          "edition": "Companies Act 2006 (UK, c. 46), official PDF as enacted. Cited text in force and unchanged per the changes register checked 2026-12-18.",
+          "locator": "Part 10, section 168(1) and (2), PDF page 137",
+          "quote": "(1) A company may by ordinary resolution at a meeting remove a director before the expiration of his period of office, notwithstanding anything in any agreement between it and him. (2) Special notice is required of a resolution to remove a director under this section or to appoint somebody instead of a director so removed at the meeting at which he is removed."
         },
         {
           "claim": "Removal preserves any existing entitlement to compensation or damages for termination, including for an appointment that ends with the directorship.",
-          "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/10",
-          "edition": "Companies Act 2006, revised UK text",
-          "locator": "Part 10, section 168(5)",
-          "quote": "(5)This section is not to be taken— (a)as depriving a person removed under it of compensation or damages payable to him in respect of the termination of his appointment as director or of any appointment terminating with that as director, or (b)as derogating from any power to remove a director that may exist apart from this section."
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf",
+          "edition": "Companies Act 2006 (UK, c. 46), official PDF as enacted. Cited text in force and unchanged per the changes register checked 2026-12-18.",
+          "locator": "Part 10, section 168(5), PDF page 137",
+          "quote": "(5) This section is not to be taken— (a) as depriving a person removed under it of compensation or damages payable to him in respect of the termination of his appointment as director or of any appointment terminating with that as director, or (b) as derogating from any power to remove a director that may exist apart from this section."
         },
         {
           "claim": "A company can pay damages in good faith for breach of an existing obligation or settle a termination claim in good faith without member approval under sections 217 to 219.",
-          "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/10",
-          "edition": "Companies Act 2006, revised UK text",
-          "locator": "Part 10, section 220(1) and (2)",
-          "quote": "(1)Approval is not required under section 217, 218 or 219 (payments requiring members' approval) for a payment made in good faith— (a)in discharge of an existing legal obligation (as defined below), (b)by way of damages for breach of such an obligation, (c)by way of settlement or compromise of any claim arising in connection with the termination of a person's office or employment, or (d)by way of pension in respect of past services. (2)In relation to a payment within section 217 (payment by company) an existing legal obligation means an obligation of the company, or any body corporate associated with it, that was not entered into in connection with, or in consequence of, the event giving rise to the payment for loss of office."
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf",
+          "edition": "Companies Act 2006 (UK, c. 46), official PDF as enacted. Cited text in force and unchanged per the changes register checked 2026-12-18.",
+          "locator": "Part 10, section 220(1) and (2), PDF page 164",
+          "quote": "(1) Approval is not required under section 217, 218 or 219 (payments requiring members’ approval) for a payment made in good faith— (a) in discharge of an existing legal obligation (as defined below), (b) by way of damages for breach of such an obligation, (c) by way of settlement or compromise of any claim arising in connection with the termination of a person’s office or employment, or (d) by way of pension in respect of past services. (2) In relation to a payment within section 217 (payment by company) an existing legal obligation means an obligation of the company, or any body corporate associated with it, that was not entered into in connection with, or in consequence of, the event giving rise to the payment for loss of office."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "02bf45a36784b2b6c7747f12155a5ccde380721661231baaaba436845ec258e5",
-        "reviewer": "directors-act-reader",
-        "reason": "Section 168 permits early removal by ordinary resolution at a meeting with special notice. Subsection (5)(a) preserves any damages otherwise payable (C), so removal neither extinguishes the claim (A) nor caps it at one year's pay (B). Members need not approve the claim itself (D). Section 220 exempts qualifying good-faith payments from sections 217 to 219. Approval of a guaranteed term under section 188 and rules on payments by quoted companies are separate questions. The five-year contract alone establishes no particular award.",
+        "revision": "748e5d0084d647f651cd0a7c9c3bfe61a10292dbe9582d1977b91ffd331c8e54",
+        "reviewer": "independent-uk-directors-reader",
+        "reason": "Section 168(1) and (2) permit early removal by ordinary resolution at a meeting with special notice. Subsection (5)(a) preserves any compensation or damages otherwise payable, so removal neither ends the existing claim nor imposes a year's pay cap. Section 220(1) and (2) exempt good-faith damages for breach of a qualifying existing obligation and good-faith termination settlements from approval under sections 217 to 219. The claim itself needs no member vote. The five-year term alone establishes no amount due.",
         "math": "none",
         "official": true,
         "question": true,
@@ -95,27 +95,34 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
-        "https://www.legislation.gov.uk/ukpga/2006/46/part/10": "5f3494f6857022bbbed2175c73e8e2253dfa1ed517e1a1c5ab4f2a7d2629c595"
+        "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf": "41dd5a0a1a2ad14f3f7806b22a443b98ede830eaa8a144e7b29c95b76b315d62"
       }
     },
     "ACCALW-MGT-008": {
-      "author": "uk-part10-collector",
+      "author": "uk-act-print-collector",
       "citations": [
         {
-          "claim": "The standard of care reflects both what a reasonably diligent person performing those functions should know and be able to do and the director's actual knowledge, skill and experience.",
-          "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/10",
-          "edition": "Companies Act 2006, revised UK text",
-          "locator": "Part 10, section 174(1) and (2)",
-          "quote": "(1)A director of a company must exercise reasonable care, skill and diligence. (2)This means the care, skill and diligence that would be exercised by a reasonably diligent person with— (a)the general knowledge, skill and experience that may reasonably be expected of a person carrying out the functions carried out by the director in relation to the company, and (b)the general knowledge, skill and experience that the director has."
+          "claim": "Directors must exercise reasonable care, skill and diligence. The standard includes the knowledge, skill and experience reasonably expected of a person performing the same functions.",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf",
+          "edition": "Companies Act 2006 (UK, c. 46), official PDF as enacted. Cited text in force and unchanged per the changes register checked 2026-12-18.",
+          "locator": "Part 10, section 174(1) and (2)(a), PDF page 139",
+          "quote": "(1) A director of a company must exercise reasonable care, skill and diligence. (2) This means the care, skill and diligence that would be exercised by a reasonably diligent person with— (a) the general knowledge, skill and experience that may reasonably be expected of a person carrying out the functions carried out by the director in relation to the company, and"
+        },
+        {
+          "claim": "The standard also takes account of the director's actual knowledge, skill and experience.",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf",
+          "edition": "Companies Act 2006 (UK, c. 46), official PDF as enacted. Cited text in force and unchanged per the changes register checked 2026-12-18.",
+          "locator": "Part 10, section 174(2)(b), PDF page 140",
+          "quote": "the general knowledge, skill and experience that the director has."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "827e1ce86495639d604dc608f26b12869396db144cbf03c9d579e30d20edda53",
-        "reviewer": "directors-act-reader",
-        "reason": "Section 174(2)(a) requires the standard reasonably expected of a diligent person carrying out the director's functions (D). The functions vary, ruling out a universal professional standard (A). Paragraph (b) adds the director's actual knowledge, skill and experience, so limited skill alone cannot set the standard (B). Subsection (1) imposes the duty without any condition about pay (C).",
+        "revision": "ee83f3639ca72a9483df4ae1b400265a293f22318e88383534b57515e1aa0bfd",
+        "reviewer": "independent-uk-directors-reader",
+        "reason": "Section 174(1) and (2) require reasonable care, skill and diligence. Paragraph (a) looks to what a person performing these functions should reasonably know and be able to do. Paragraph (b) also counts the director's actual knowledge, skill and experience. Inexperience cannot displace the first test. The Act sets no uniform professional standard and makes neither test conditional on pay.",
         "math": "none",
         "official": true,
         "question": true,
@@ -123,9 +130,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
-        "https://www.legislation.gov.uk/ukpga/2006/46/part/10": "5f3494f6857022bbbed2175c73e8e2253dfa1ed517e1a1c5ab4f2a7d2629c595"
+        "https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf": "41dd5a0a1a2ad14f3f7806b22a443b98ede830eaa8a144e7b29c95b76b315d62"
       }
     }
   }

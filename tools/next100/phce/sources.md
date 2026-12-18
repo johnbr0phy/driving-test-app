@@ -219,3 +219,27 @@ The following chapters of Fundamentals of Transportation on Engineering LibreTex
 - [US Environmental Protection Agency, Using Cool Roofs to Reduce Heat Islands](https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands), fetched 2026-12-16. What is a Cool Roof, solar reflectance.
 - [US Department of Energy, Compressed Air Tip Sheet 1 (2004)](https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf), fetched 2026-12-16. Page 1, power use over a duty cycle.
 - [US Energy Information Administration, Measuring Electricity](https://www.eia.gov/energyexplained/electricity/measuring-electricity.php), fetched 2026-12-16. Distinction between electrical power and energy.
+
+## Additional mechanics references for final question verification
+
+- [Felix Udoeyo, Structural Analysis, Engineering LibreTexts, Chapter 9, Influence Lines for Statically Determinate Structures](https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.09%3A_Influence_Lines_for_Statically_Determinate_Structures), fetched 2026-12-18. Sections 9.1 to 9.4, response to a traversing unit load and distributed loads.
+- [Baker and Haynes, Engineering Statics, 4.4, Moments in Three Dimensions](https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html), fetched 2026-12-18. Equation 4.4.2, moment components in a right-handed frame.
+- [Baker and Haynes, Engineering Statics, 7.5, Centroids using Composite Parts](https://engineeringstatics.org/composite-parts.html), fetched 2026-12-18. Equation 7.5.1, centroid of component areas.
+- [Moehle and Hooper, NIST GCR 16-917-40, Seismic Design of Reinforced Concrete Special Moment Frames, second edition, 2016](https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf), fetched 2026-12-18. Figure 5-19 and the notation for Ash, hoop area by direction.
+- [Baker and Haynes, Engineering Statics, 9.1, Dry Friction](https://engineeringstatics.org/Chapter_09-dry-friction.html), fetched 2026-12-18. Normal and tangential components of contact force.
+- [Baker and Haynes, Engineering Statics, 7.9, Fluid Statics](https://engineeringstatics.org/Chapter_07-fluid-statics.html), fetched 2026-12-18. Sections 7.9.1 and 7.9.2, specific weight and line of action of hydrostatic force.
+- [OpenStax College Physics, BCcampus edition, 8.1, Linear Momentum and Force](https://pressbooks.bccampus.ca/collegephysics/chapter/linear-momentum-and-force/), fetched 2026-12-18. Force as a rate of momentum change.
+
+## Additional construction and economics references
+
+- [UK Health and Safety Executive, Shift handover](https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm), fetched 2026-12-18.
+- [Concrete Masonry and Hardscapes Association, TEK 04-02A, Estimating Concrete Masonry Materials](https://www.cmha.org/resource/tek-04-02a/), fetched 2026-12-18.
+- [APA, The Engineered Wood Association, Plywood](https://www.apawood.org/plywood), fetched 2026-12-18.
+- [APA, The Engineered Wood Association, Oriented Strand Board](https://www.apawood.org/osb), fetched 2026-12-18.
+- [US Access Board, Guide to the ADA Accessibility Standards, Chapter 4, Entrances, Doors and Gates](https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/), fetched 2026-12-18.
+- [OpenStax, Principles of Finance, 6.6 Profitability Ratios and the DuPont Method](https://openstax.org/books/principles-finance/pages/6-6-profitability-ratios-and-the-dupont-method), fetched 2026-12-18.
+- [US Energy Information Administration, Glossary, Passenger-miles traveled](https://www.eia.gov/tools/glossary/index.php?id=P), fetched 2026-12-18.
+- [Carl Haas, Project Management for Construction (and Deconstruction), eCampusOntario (2024), Fundamental Scheduling Procedures](https://ecampusontario.pressbooks.pub/projectmanagementforconstructionanddeconstruction/chapter/fundamental-scheduling-procedures/), fetched 2026-12-18.
+- [Carl Haas, Project Management for Construction (and Deconstruction), eCampusOntario (2024), Cost and Schedule Control, Monitoring and Accounting](https://ecampusontario.pressbooks.pub/projectmanagementforconstructionanddeconstruction/chapter/cost-and-schedule-control-monitoring-and-accounting/), fetched 2026-12-18.
+- [Corzan, CPVC Thermal Expansion and Contraction](https://www.corzan.com/en-us/specification/thermal-expansion-and-contraction), fetched 2026-12-18.
+- [CS Cavity Sliders, What Is a Pocket Door? Types, Benefits and How It Works](https://www.cavitysliders.com/what-is-a-pocket-door/), fetched 2026-12-18.

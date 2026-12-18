@@ -1,7 +1,9 @@
 """No network or system PDF reader required."""
 import hashlib
 import io
+import socket
 import subprocess
+import sys
 import unittest
 from email.message import Message
 from unittest.mock import Mock, patch
@@ -51,6 +53,15 @@ class PassagesTest(unittest.TestCase):
         self.get.assert_called_once()
         self.get.return_value = response(QUOTE.encode(), "text/plain")
         self.assertNotEqual(passages.Sources().verify(URL, QUOTE), digest)
+
+    def test_legacy_html_declared_windows_encoding(self):
+        html = (b'<html>\r\n<head><meta http-equiv="content-type" '
+                b'content="text/html; charset=windows-1252"></head><body>\x93Act\x94</body></html>')
+        self.assertEqual(passages.normalize(passages._extract(html, "text/html", None)), "“Act”")
+        for data, kind, charset in [(html, "text/html", "UTF-8"), (html, "text/plain", None),
+                                    (b"<p>\x93Act\x94</p>", "text/html", None)]:
+            with self.assertRaises(UnicodeDecodeError):
+                passages._extract(data, kind, charset)
 
     def test_dutch_consolidation(self):
         self.get.return_value = response(
@@ -118,17 +129,60 @@ class PassagesTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 passages.Sources().verify(URL, QUOTE)
 
+    @patch("time.sleep")
+    def test_transient_gateway_error_still_requires_valid_source(self, sleep):
+        self.get.side_effect = [response(status=503), response(status=502), response(QUOTE.encode())]
+        self.sources.verify(URL, QUOTE)
+        self.assertEqual(sleep.call_count, 2)
+        self.get.side_effect = [response(status=504) for _ in range(3)]
+        with self.assertRaisesRegex(ValueError, "504"):
+            passages.Sources().verify(URL, QUOTE)
+        busy = response(status=503)
+        busy.headers["Retry-After"] = "180"
+        self.get.side_effect = [busy]
+        with self.assertRaisesRegex(ValueError, "503"):
+            passages.Sources().verify(URL, QUOTE)
+        self.get.side_effect = [response(status=503), response(BWB.format(QUOTE).encode(), "text/xml")]
+        passages.Sources().verify(LAW, QUOTE)
+
+    def test_timeout_retries_once_and_still_requires_the_quote(self):
+        self.get.side_effect = [TimeoutError(), response(QUOTE.encode())]
+        self.sources.verify(URL, QUOTE)
+        self.get.side_effect = [TimeoutError(), response(b"Other text")]
+        with self.assertRaisesRegex(ValueError, "absent"):
+            passages.Sources().verify(URL, QUOTE)
+        self.get.side_effect = [TimeoutError(), TimeoutError()]
+        with self.assertRaises(ValueError):
+            passages.Sources().verify(URL, QUOTE)
+
     def test_invalid_downloads(self):
         with patch.object(passages, "MAX_BYTES", 64):
             truncated = response(QUOTE.encode())
             truncated.length += 1
             for reply in [response(status=500), response(QUOTE.encode(), "image/png"),
-                          response(b"a" * 65), response(b""), TimeoutError(), truncated]:
+                          response(b"a" * 65), response(b""), truncated]:
                 self.get.side_effect = [reply]
                 src = passages.Sources()
                 for _ in range(2):
                     with self.assertRaises(ValueError):
                         src.verify(URL, QUOTE)
+
+    @patch.object(subprocess, "run")
+    def test_larger_pdf_limit_requires_signature_and_bounds_text(self, run):
+        pdf = b"%PDF-" + b"p" * 75
+        streamed = response(pdf + b"x")
+        streamed.length = None
+        with patch.object(passages, "MAX_BYTES", 64), patch.object(passages, "MAX_PDF_BYTES", 80):
+            run.return_value = Mock(stdout=QUOTE.encode())
+            self.get.side_effect = [response(pdf), response(b"p" * 80, "application/pdf"),
+                                    response(pdf + b"x"), streamed, response(pdf)]
+            self.sources.verify(URL, QUOTE)
+            for _ in range(3):
+                with self.assertRaisesRegex(ValueError, "size|large"):
+                    passages.Sources().verify(URL, QUOTE)
+            run.return_value = Mock(stdout=b"x" * 65)
+            with self.assertRaisesRegex(ValueError, "PDF text too large"):
+                passages.Sources().verify(URL, QUOTE)
 
     @patch.object(subprocess, "run")
     def test_pdf_binds_file_and_rechecks_text(self, run):
@@ -154,6 +208,33 @@ class PassagesTest(unittest.TestCase):
         run.side_effect = FileNotFoundError()
         with self.assertRaisesRegex(ValueError, "pdftotext"):
             passages.Sources().verify(URL, QUOTE)
+
+    @patch("socket.getaddrinfo")
+    @patch("time.sleep")
+    def test_dns_retries_remain_bounded_and_validated(self, sleep, dns):
+        failure = socket.gaierror(socket.EAI_NONAME, "lookup failed")
+        dns.side_effect = [failure, [(0, 0, 0, "", ("127.0.0.1",))]]
+        with self.assertRaisesRegex(ValueError, "not public"):
+            passages._addresses("manual.example.org")
+        self.assertEqual(dns.call_count, 2)
+        dns.reset_mock()
+        dns.side_effect = failure
+        with self.assertRaises(socket.gaierror):
+            passages._addresses("manual.example.org")
+        self.assertEqual(dns.call_count, 3)
+
+    def test_cache_keeps_interleaved_handbooks_for_one_run(self):
+        with patch.object(passages, "MAX_CACHE_BYTES", 10 * sys.getsizeof(QUOTE)):
+            self.get.side_effect = [response(QUOTE.encode(), "text/plain") for _ in range(13)]
+            for i in range(10):
+                self.sources.verify(URL + str(i), QUOTE)
+            self.sources.verify(URL + "0", QUOTE)
+            self.assertEqual(self.get.call_count, 10)
+            self.sources.verify(URL + "10", QUOTE)
+            self.sources.verify(URL + "0", QUOTE)
+            self.assertEqual(self.get.call_count, 12)
+            passages.Sources().verify(URL + "0", QUOTE)
+            self.assertEqual(self.get.call_count, 13)
 
     @patch("socket.getaddrinfo")
     def test_privacy(self, dns):

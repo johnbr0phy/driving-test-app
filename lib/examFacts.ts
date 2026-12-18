@@ -96,6 +96,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the Texas Department of Licensing and Regulation exam guidance and Texas Occupations Code Chapter 455, accessed December 16, 2026. Neither the State of Texas nor any state agency endorses Tigertest or the information presented here",
     source: { name: "Texas Department of Licensing and Regulation, Massage Therapy Examinations", url: "https://www.tdlr.texas.gov/mas/masexam.htm" },
   },
+  okroof: {
+    answer:
+      "The Oklahoma commercial roofing trade exam is open book. You have 150 minutes for 50 scored questions. You need 35 correct answers (70%) to pass.",
+    rows: [
+      { label: "Scored questions", value: "50" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Pass mark", value: "35 of 50 (70%)" },
+      { label: "References", value: "Open book, approved materials only" },
+      { label: "Other requirement", value: "Separate Business and Law exam for applicants qualifying by examination" },
+    ],
+    basedOn: "the Oklahoma Construction Industries Board trade outline and current code notice",
+    source: { name: "PSI candidate bulletin, page 40", url: "https://oklahoma.gov/content/dam/ok/en/cib/documents/your-industry/psi-candidate-information-bulletin-2023.pdf" },
+  },
   nlwftsp: {
     answer:
       "The initial Wft personal insurance exam has 48 questions in 120 minutes. The pass threshold is 68% of 71 weighted points.",

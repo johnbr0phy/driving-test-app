@@ -11079,6 +11079,20 @@
     --brand-gradient-to: 270 40% 96%;
   }
 
+  /* Oklahoma Commercial Roofing Contractor Endorsement practice */
+  [data-theme="okroof"] {
+    --brand: 299 35% 50%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 299 40% 96%;
+    --brand-hover: 299 35% 46%;
+    --brand-dark: 299 35% 44%;
+    --brand-darker: 299 30% 41%;
+    --brand-muted: 299 30% 68%;
+    --brand-border: 299 30% 80%;
+    --brand-border-light: 299 25% 90%;
+    --brand-gradient-to: 289 40% 96%;
+  }
+
   /* Texas Massage Therapist practice */
   [data-theme="txmassage"] {
     --brand: 80 3% 30%;
@@ -11229,6 +11243,16 @@
     --brand-muted: 80 30% 45%;
     --brand-dark: 80 3% 65%;
     --brand-darker: 80 0% 78%;
+  }
+
+  .dark [data-theme="okroof"] {
+    --brand-light: 299 40% 13%;
+    --brand-gradient-to: 289 40% 11%;
+    --brand-border-light: 299 25% 24%;
+    --brand-border: 299 30% 34%;
+    --brand-muted: 299 30% 45%;
+    --brand-dark: 299 35% 65%;
+    --brand-darker: 299 30% 78%;
   }
 
   .dark [data-theme="nlwftsp"] {

@@ -26,6 +26,8 @@ ACCA's redesigned qualification brings Business Law (K3 GLO), examined from July
   - Part 2 formation https://www.legislation.gov.uk/ukpga/2006/46/part/2 (ss 7 to 16)
   - Part 3 constitution https://www.legislation.gov.uk/ukpga/2006/46/part/3 (ss 17 to 33)
   - Part 10 directors https://www.legislation.gov.uk/ukpga/2006/46/part/10 , chapter 1 https://www.legislation.gov.uk/ukpga/2006/46/part/10/chapter/1 (ss 154 to 169), chapter 2 https://www.legislation.gov.uk/ukpga/2006/46/part/10/chapter/2 (ss 170 to 181), chapter 4 https://www.legislation.gov.uk/ukpga/2006/46/part/10/chapter/4 (ss 188 to 201)
+  - Companies Act 2006, c. 46, official text as enacted https://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en.pdf fetched 2026-12-18. Part 10, sections 154, 161, 168, 174 and 220, PDF pages 131, 134, 137, 139 to 140 and 164. The Part 10 HTML page displayed a link to this PDF in place of the statutory text.
+  - Changes affecting the Companies Act 2006 https://www.legislation.gov.uk/changes/affected/ukpga/2006/46?results-count=1000 fetched 2026-12-18. The register lists commencement under SI 2007/2194, article 2(1)(d), for these five sections and a separate application of section 174(2) by SI 2017/1212, regulation 83(4). It lists no textual change to the five provisions cited above.
   - Part 12 secretaries https://www.legislation.gov.uk/ukpga/2006/46/part/12 (ss 270 to 280)
   - Part 13 resolutions and meetings https://www.legislation.gov.uk/ukpga/2006/46/part/13 (ss 281 to 330)
   - Part 5 names https://www.legislation.gov.uk/ukpga/2006/46/part/5 (ss 53 to 68)

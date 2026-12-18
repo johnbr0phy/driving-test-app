@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 import hashlib
 import json
@@ -135,11 +136,16 @@ class Evidence:
             require(nonblank(tag) and re.match(r"F\d{3,}\b", tag), "missing question to fact mapping")
         proofs = []
         for c in citations:
-            require(isinstance(c, dict) and set(c) == {"claim", "url", "edition", "locator", "quote"}
-                    and all(nonblank(v) for v in c.values()), "need claim, url, edition, locator and quote")
+            fields = {"claim", "url", "edition", "locator", "quote"}
+            require(isinstance(c, dict) and set(c) == fields
+                    and all(nonblank(c[k]) for k in fields), "need claim, url, edition, locator and quote")
             url = c["url"]
             self.allow(url)
-            proofs.append({**c, "sha256": self.live.verify(url, c["quote"])})
+            try:
+                fingerprint = self.live.verify(url, c["quote"])
+            except ValueError as error:
+                raise ValueError(f"{error} ({urlsplit(url).hostname}, citation {len(proofs) + 1})") from error
+            proofs.append({**c, "sha256": fingerprint})
         return dict(bank=self.path, id=qid, item=item, inputs=self.inputs, fact=tag,
                     author=entry["author"], citations=proofs, calculations=checks)
 
@@ -155,17 +161,27 @@ def approve(packet, review):
     require(nonblank(review["reason"]), "missing support for the verdict")
 
 
+def _by_id(rows, visit):
+    """Preserve input order. The shared Sources object serializes each host."""
+    if len(rows) < 4:
+        return {qid: visit(qid) for qid in rows}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return dict(zip(rows, pool.map(visit, rows), strict=True))
+
+
 def make_packet(root, path, rows, dest):
     require(not dest.exists(), "use a new private packet path")
     evidence = Evidence(root, path, load(root, path))
-    out = {}
-    for qid, row in rows.items():
+
+    def prepare_one(qid):
         try:
-            payload = evidence.packet(qid, row)
+            payload = evidence.packet(qid, rows[qid])
         except ERRORS as error:
             raise ValueError(f"{qid}: {error}") from error
         review = dict(revision=digest(payload), reviewer="", reason="", math="", **dict.fromkeys(CRITERIA))
-        out[qid] = dict(evidence=payload, review=review)
+        return dict(evidence=payload, review=review)
+
+    out = _by_id(rows, prepare_one)
     write(dest, out)
     print(f"Checked passages for {len(out)} questions. Send {dest} to a fresh reader.")
 
@@ -175,16 +191,20 @@ def record(root, path, rows, packet):
     evidence = Evidence(root, path, book)
     responses = read(packet)
     require(set(responses) == set(rows), "missing or extra IDs in reader packet")
-    for qid, row in rows.items():
+
+    def validate_one(qid):
         try:
-            payload = evidence.packet(qid, row)
+            payload = evidence.packet(qid, rows[qid])
             response = responses[qid]
             require(response["evidence"] == payload, "changed question, document or evidence")
             approve(payload, response["review"])
-            book["items"][qid].update(review=response["review"], verified_on=str(date.today()),
-                                      documents={c["url"]: c["sha256"] for c in payload["citations"]})
+            return {c["url"]: c["sha256"] for c in payload["citations"]}
         except ERRORS as error:
             raise ValueError(f"{qid}: {error}") from error
+
+    for qid, documents in _by_id(rows, validate_one).items():
+        book["items"][qid].update(review=responses[qid]["review"], verified_on=str(date.today()),
+                                  documents=documents)
     write(ledger(root, path), book)
     print(f"Recorded {len(rows)} independent verdicts.")
 
@@ -197,11 +217,11 @@ def check(root, path, rows, *, full=True, live=None):
     if full:
         require(not book["items"].keys() - rows.keys(), "ledger contains obsolete IDs")
     evidence = Evidence(root, path, book, live)
-    result = {}
-    for qid, row in rows.items():
+
+    def verify_one(qid):
         if qid not in book["items"]:
-            result[qid] = "missing"
-            continue
+            return "missing"
+        row = rows[qid]
         try:
             payload = evidence.packet(qid, row)
             entry = book["items"][qid]
@@ -209,23 +229,26 @@ def check(root, path, rows, *, full=True, live=None):
             require(entry.get("documents") == {c["url"]: c["sha256"] for c in payload["citations"]},
                     "document hashes missing or changed")
             require(date.fromisoformat(entry["verified_on"]) <= date.today(), "future review date")
-            result[qid] = "verified"
+            return "verified"
         except ERRORS as error:
-            result[qid] = f"blocked: {error}"
-    return result
+            return f"blocked: {error}"
+
+    if len(book["items"]) < 4:
+        return {qid: verify_one(qid) for qid in rows}
+    return _by_id(rows, verify_one)
 
 
 def summary(path, results):
     counts = Counter(r.split(":")[0] for r in results.values())
     print(f"{path}: {counts['verified']}/{len(results)} verified, {counts['missing']} missing, "
           f"{counts['blocked']} blocked")
-    # Show each distinct failure before repeated errors from the same host.
+    # Group by cause so all affected IDs can be located even on a remote runner.
     examples = {}
     for qid, reason in results.items():
         if reason.startswith("blocked"):
-            examples.setdefault(reason, qid)
-    for reason, qid in list(examples.items())[:10]:
-        print(f"  {qid}: {reason}")
+            examples.setdefault(reason, []).append(qid)
+    for reason, ids in list(examples.items())[:30]:
+        print(f"  {', '.join(ids[:30])}{' ...' if len(ids) > 30 else ''}: {reason}")
     return counts["verified"] == len(results)
 
 

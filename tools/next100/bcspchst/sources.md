@@ -30,10 +30,10 @@ The published percentages are rounded to a 50-question set using largest remaind
 - [29 CFR §1910.1020, GovInfo, July 1, 2024](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/xhtml/CFR-2024-title29-vol6-sec1910-1020.html), fetched 2026-12-18. F176, F187, F188, F199.
 - [OSHA 3824-08, Resource for Development and Delivery of Training to Workers, 2015 (CPWR eLCOSH archive)](https://www.elcosh.org/record/document/4147/d001452.pdf), fetched 2026-12-18. F158, F169, F180, F190.
 - [OSHA, Heat Injury and Illness Prevention in Outdoor and Indoor Work Settings, proposed rule preamble, 89 FR 70698, August 30, 2024](https://www.govinfo.gov/content/pkg/FR-2024-08-30/pdf/2024-14824.pdf), fetched 2026-12-18. F035, F071.
-- [NIOSH 2016-106, Criteria for a Recommended Standard, Occupational Exposure to Heat and Hot Environments, revised 2016](https://stacks.cdc.gov/view/cdc/37911/cdc_37911_DS1.pdf), fetched 2026-12-18. F035, F071.
-- [NIOSH 2007-122, Simple Solutions, Ergonomics for Construction Workers, August 2007](https://stacks.cdc.gov/view/cdc/6912/cdc_6912_DS1.pdf), fetched 2026-12-18. F017, F036.
-- [NIOSH 2010-118, Fast Facts, Protecting Yourself from Poisonous Plants, April 2010](https://stacks.cdc.gov/view/cdc/5684/cdc_5684_DS1.pdf), fetched 2026-12-18. F053.
-- [NIOSH 2017-112, Fundamentals of Total Worker Health Approaches, December 2016](https://stacks.cdc.gov/view/cdc/43275/cdc_43275_DS1.pdf), fetched 2026-12-18. F167, F178, F189, F200.
+- [NIOSH 2016-106, Criteria for a Recommended Standard, Occupational Exposure to Heat and Hot Environments, revised 2016](https://www.govinfo.gov/content/pkg/GOVPUB-HE20_7100-PURL-gpo67041/pdf/GOVPUB-HE20_7100-PURL-gpo67041.pdf), fetched 2026-12-18. F035, F071.
+- [NIOSH 2007-122, Simple Solutions, Ergonomics for Construction Workers, August 2007](https://web.archive.org/web/20241219210747id_/https://www.cdc.gov/niosh/docs/2007-122/pdfs/2007-122.pdf), fetched 2026-12-18. F017, F036.
+- [NIOSH 2010-118, Fast Facts, Protecting Yourself from Poisonous Plants, April 2010](https://web.archive.org/web/20241221055920id_/https://www.cdc.gov/niosh/docs/2010-118/pdfs/2010-118.pdf), fetched 2026-12-18. F053.
+- [NIOSH 2017-112, Fundamentals of Total Worker Health Approaches, December 2016](https://web.archive.org/web/20241225225028id_/https://www.cdc.gov/niosh/docs/2017-112/pdfs/2017_112.pdf), fetched 2026-12-18. F167, F178, F189, F200.
 - [OSHA 3886, Recommended Practices for Safety and Health Programs in Construction, October 2016](https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo142339/pdf/GOVPUB-L35-PURL-gpo142339.pdf), fetched 2026-12-18. F018, F054, F113, F154, F164.
 - [OSHA 3071, Job Hazard Analysis, revised 2002](https://oshce.uw.edu/sites/default/files/documents/osha3071.pdf), fetched 2026-12-18. F072.
 - [29 CFR §1910.1030, GovInfo, July 1, 2024](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/xhtml/CFR-2024-title29-vol6-sec1910-1030.html), fetched 2026-12-18. F111.

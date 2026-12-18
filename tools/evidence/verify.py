@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 import hashlib
 import json
@@ -135,11 +136,13 @@ class Evidence:
             require(nonblank(tag) and re.match(r"F\d{3,}\b", tag), "missing question to fact mapping")
         proofs = []
         for c in citations:
-            require(isinstance(c, dict) and set(c) == {"claim", "url", "edition", "locator", "quote"}
-                    and all(nonblank(v) for v in c.values()), "need claim, url, edition, locator and quote")
+            fields = {"claim", "url", "edition", "locator", "quote"}
+            require(isinstance(c, dict) and set(c) - {"scan_page"} == fields
+                    and all(nonblank(c[k]) for k in fields), "need claim, url, edition, locator and quote")
+            require("scan_page" not in c or type(c["scan_page"]) is int, "expected integer scan_page")
             url = c["url"]
             self.allow(url)
-            proofs.append({**c, "sha256": self.live.verify(url, c["quote"])})
+            proofs.append({**c, "sha256": self.live.verify(url, c["quote"], c.get("scan_page"))})
         return dict(bank=self.path, id=qid, item=item, inputs=self.inputs, fact=tag,
                     author=entry["author"], citations=proofs, calculations=checks)
 
@@ -197,11 +200,11 @@ def check(root, path, rows, *, full=True, live=None):
     if full:
         require(not book["items"].keys() - rows.keys(), "ledger contains obsolete IDs")
     evidence = Evidence(root, path, book, live)
-    result = {}
-    for qid, row in rows.items():
+
+    def verify_one(qid):
         if qid not in book["items"]:
-            result[qid] = "missing"
-            continue
+            return "missing"
+        row = rows[qid]
         try:
             payload = evidence.packet(qid, row)
             entry = book["items"][qid]
@@ -209,10 +212,16 @@ def check(root, path, rows, *, full=True, live=None):
             require(entry.get("documents") == {c["url"]: c["sha256"] for c in payload["citations"]},
                     "document hashes missing or changed")
             require(date.fromisoformat(entry["verified_on"]) <= date.today(), "future review date")
-            result[qid] = "verified"
+            return "verified"
         except ERRORS as error:
-            result[qid] = f"blocked: {error}"
-    return result
+            return f"blocked: {error}"
+
+    if len(book["items"]) < 4 or len(rows) < 4:
+        return {qid: verify_one(qid) for qid in rows}
+    # Keep full-bank release checks practical across many source hosts. Map
+    # preserves row order and each reader still validates the entire packet.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return dict(zip(rows, pool.map(verify_one, rows), strict=True))
 
 
 def summary(path, results):
@@ -305,6 +314,7 @@ def main():
     p = commands.add_parser("source")
     p.add_argument("bank")
     p.add_argument("--url", required=True)
+    p.add_argument("--scan-page", type=int, help="read a single scanned PDF page with OCR")
     p.add_argument("--out", required=True, type=Path)
     p = commands.add_parser("next")
     p.add_argument("--bank", help="limit this run to one data/ path")
@@ -344,7 +354,7 @@ def main():
     if args.action == "source":
         evidence = Evidence(ROOT, path, load(ROOT, path))
         evidence.allow(args.url)
-        text, _ = evidence.live.document(args.url)
+        text, _ = evidence.live.document(args.url, args.scan_page)
         with args.out.open("x", encoding="utf-8") as output:
             output.write(text)
     elif args.action == "prepare":

@@ -1,7 +1,8 @@
 # Verify TigerTest questions against primary sources
 
 Use the same commands on a finished fast build and on an existing bank. Run from
-the repository root with Python 3.11+ and `pdftotext` from Poppler for PDFs. The
+the repository root with Python 3.11+ and `pdftotext` from Poppler for PDFs.
+For scanned pages also install `pdftoppm` and Tesseract with English data. The
 program makes public HTTPS requests and needs no model or database credentials.
 Reviewers run in separate agent sessions. The program never calls a paid model.
 
@@ -59,11 +60,35 @@ Use `places` only for a required rounding rule (halves away from zero). Each
 result must occur in its selected answer or explanation, including units.
 For euro amounts written with decimal commas, give the exact displayed result
 with both cents digits, e.g. `"result":"68,25","unit":"€"`. Use a decimal point
-in the arithmetic expression. Thousands separators are unsupported.
+in the arithmetic expression. Use the exact printed result, including separators
+and capitalization. The verifier accepts these explicit display formats.
+
+| Format | Example result | Arithmetic value |
+| --- | --- | --- |
+| `grouped-en` | `1,999.50` | 1999.50 |
+| `grouped-nl` | `28.000` | 28000 |
+| `cardinal-en` or `cardinal-nl` | `Three` or `drie` | 3 (zero through twelve) |
+| `multiplier-en` | `Double`, `Doubles`, `twice` or `halve`, `halves`, `half` | 2 or 0.5 |
+| `fraction` | `5/3` | 5 divided by 3 |
+| `station-100` or `station-1000` | `16+38.50` or `2+503` | 1638.50 or 2503 |
+| `deg-min` | `356°35′` | 356 + 35/60 degrees, empty unit |
+
+For a printed currency rate such as `₱170/m³`, use `"unit":"₱/m³"`.
+For angles and lengths, `sqrt(x)`, `root(x,n)` for integer n from 2 to 12,
+`sin(x)`, `cos(x)`, `tan(x)`, `acos(x)` and `atan2(y,x)` use degrees and require
+explicit `places` from 0 through 8. These functions use floating point, so check
+precision and rounding independently. Other arithmetic uses exact fractions.
+For Dutch calendar dates use `format` of `date-nl` (YYYY-MM-DD start) or
+`day-month-nl` (MM-DD start), with a signed integer `months` or `days` offset.
+Yearless offsets must be shorter than a year and independent of leap days.
+Impossible dates and ambiguous month-end adjustments fail.
+
 For example, separate items might use these records.
 
 ```json
 [
+  {"expression":"46*30","result":"1,380","format":"grouped-en","unit":"kN","target":"answer"},
+  {"start":"10-10","months":3,"format":"day-month-nl","result":"10 januari","target":"answer"},
   {"expression":"(23-15)/15*100","places":1,"result":"53.3","unit":"%","target":"explanation"},
   {"expression":"12*2.5","result":"30","unit":"mg","target":"answer"},
   {"start":"2024-02-28","days":2,"result":"2024-03-01","target":"answer"}
@@ -160,25 +185,35 @@ verified. Run `verify` without a selection for the final decision.
 - A normalized verbatim quote of at least 20 characters must occur in the source.
   Only whitespace and Unicode composition are normalized. Reviews cover the
   complete PDF file (including images) or full normalized text from HTML,
-  supported Dutch legislative XML or plain text.
+  supported Dutch legislation and judgments or plain text.
   PDF text extraction can vary between Poppler releases. Each run checks every
   quotation against its own extraction. Even metadata edits to a PDF require a
   new review. The document, citations, calculations, item including context, source list, author,
   bank path and applicable fact sheet and tag are bound to the review by SHA-256.
   Even a document edit away from the quotation can require a new review.
-- Downloads require public HTTPS, a readable PDF, HTML or plain text and at most
-  32 MiB. Dated Dutch legislation is also supported directly from the official
+- For a scanned English PDF page, add an integer `scan_page` to its citation.
+  Use the one-based PDF page number and pass `--scan-page N` to `source`.
+  This requires Poppler and Tesseract with English data. Inspect the original
+  page visually for recognition errors. The quote must match the OCR on that page,
+  and the review still binds the full PDF and the page selection.
+- Downloads require public HTTPS. The size limit is 40 MiB for PDFs with a PDF
+  signature, 32 MiB for extracted text and other downloads. Dated Dutch
+  legislation is supported directly from the official
   [Basiswettenbestand](https://repository.officiele-overheidspublicaties.nl/)
   XML consolidations. Cite the specific law and effective date under
   `/bwb/BWBR…/YYYY-MM-DD_0/xml/BWBR…_YYYY-MM-DD_0.xml`. The URL must
   match the document's ID and effective date. Only the legislative text is
   searchable. Metadata, revision logs and attributes cannot support quotations.
-  Other XML and redirected XML are rejected. Cross-host redirects are rejected. Direct connections pin a checked
+  Dutch Supreme Court decisions from `https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:HR:YYYY:N`
+  must match the case identifier in the metadata and judgment. Only the reasoning
+  and decision sections are searchable. Other XML and redirects to XML are rejected.
+  Cross-host redirects are rejected. Direct connections pin a checked
   public address. A managed machine's HTTP CONNECT proxy, if configured, is trusted
   to resolve the public host safely. A failed fetch blocks verification.
   During one audit or change check, sibling banks can reuse the same live
-  download. The verifier keeps the last eight documents and remembers fetch
-  failures for that run only. Every bank still gets its own quotation, item,
+  download. Checks process up to four rows in parallel, with one download at
+  a time per host. The verifier caches up to 512 extracts (128 MiB of text) and remembers
+  fetch failures for that run only. Every bank still gets its own quotation, item,
   calculation and verdict checks. The next invocation starts with an empty cache.
 - `changed --base origin/main` checks tracked changes including staged files.
   Stage new files first. New or changed items need evidence. Unchanged legacy rows

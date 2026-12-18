@@ -85,6 +85,42 @@ class EvidenceTests(unittest.TestCase):
         self.download.side_effect = TimeoutError()
         self.assertIn("cannot verify", self.status()["one"])
 
+    def test_scan_page_is_part_of_review(self):
+        self.download.return_value = (b"%PDF-scanned", "application/pdf", None)
+        self.enterContext(patch("passages._scan", return_value=QUOTE))
+        book = v.read(self.log)
+        for entry in book["items"].values():
+            entry["citations"][0]["scan_page"] = 9
+        v.write(self.log, book)
+        self.complete()
+        book = v.read(self.log)
+        book["items"]["one"]["citations"][0]["scan_page"] = 8
+        v.write(self.log, book)
+        self.assertIn("stale", self.status()["one"])
+        self.assertEqual(self.status()["two"], "verified")
+
+    def test_parallel_verification_keeps_every_row_and_checks_shared_source_once(self):
+        self.complete()
+        book = v.read(self.log)
+        for n in range(10):
+            qid = str(n)
+            self.rows[qid] = dict(self.rows["one"], questionId=qid)
+            book["items"][qid] = book["items"]["one"]
+        self.rows["missing"] = self.rows["one"]
+        v.write(self.log, book)
+        self.download.reset_mock()
+        statuses = self.status()
+        self.assertEqual(list(statuses), list(self.rows))
+        self.assertEqual(statuses["missing"], "missing")
+        self.assertEqual(statuses["one"], "verified")
+        self.assertEqual(statuses["two"], "verified")
+        for n in range(10):
+            self.assertIn("stale", statuses[str(n)])
+        self.download.assert_called_once()
+        self.download.side_effect = TimeoutError()
+        self.assertTrue(all(value.startswith("blocked") for key, value in self.status().items() if key != "missing"))
+        self.assertEqual(self.download.call_count, 2)
+
     def test_no_implicit_pass_for_review_errors(self):
         response = self.reviews(self.rows)
         for field, value in (("reviewer", " Writer "), ("alternatives", False), ("question", 1),

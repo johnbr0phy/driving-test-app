@@ -242,6 +242,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    okroofGen: "General Roofing Knowledge",
+    okroofLow: "Low-Slope Roofing",
+    okroofMet: "Metal Roofing and Sheet Metal Flashing",
+    okroofMoi: "Moisture and Energy Control",
+    okroofRep: "Repairs and Reroofing",
+    okroofSaf: "Safety",
     nlwftspInt: "Client interviews and insurance law",
     nlwftspRis: "Risk assessment and prevention",
     nlwftspAdv: "Product selection and advice",

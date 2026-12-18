@@ -7,6 +7,10 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["Oklahoma commercial roofing", "US", "okroof"],
+  ["Oklahoma roofing contractor commercial endorsement", "US", "okroof"],
+  ["Oklahoma commercial roofer", "US", "okroof"],
+  ["OK commercial roofing", "US", "okroof"],
   ["Wft Schadeverzekeringen particulier", "NL", "nlwftsp"],
   ["Wft Schade particulier", "NL", "nlwftsp"],
   ["Schade particulier initieel", "NL", "nlwftsp"],

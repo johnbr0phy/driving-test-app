@@ -244,6 +244,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pcapMod: "Imports and packages",
+    pcapExc: "Handling exceptions",
+    pcapTxt: "Working with text",
+    pcapObj: "Classes and objects",
+    pcapAdv: "Expressions and file handling",
+    pcapDev: "Testing and collaboration",
     feeeMat: "Mathematics",
     feeePro: "Probability and statistics",
     feeeEth: "Ethics and professional practice",

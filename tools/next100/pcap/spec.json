@@ -1,0 +1,247 @@
+{
+  "id": "pcap",
+  "stateCode": "PCAP",
+  "idBase": 7282900,
+  "slug": "/pcap-python-programmer",
+  "landingPath": "/pcap-python-programmer-practice-test",
+  "bankFile": "data/pcap-python-programmer-questions.json",
+  "sourcesDir": "tools/next100/pcap",
+  "questionIdPrefix": "PCAP-",
+  "icon": "cpu",
+  "passPct": 72,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "pcapMod",
+      "segment": "MOD",
+      "label": "Imports and packages",
+      "perTest": 6
+    },
+    {
+      "key": "pcapExc",
+      "segment": "EXC",
+      "label": "Handling exceptions",
+      "perTest": 6
+    },
+    {
+      "key": "pcapTxt",
+      "segment": "TXT",
+      "label": "Working with text",
+      "perTest": 5
+    },
+    {
+      "key": "pcapObj",
+      "segment": "OBJ",
+      "label": "Classes and objects",
+      "perTest": 14
+    },
+    {
+      "key": "pcapAdv",
+      "segment": "ADV",
+      "label": "Expressions and file handling",
+      "perTest": 12
+    },
+    {
+      "key": "pcapDev",
+      "segment": "DEV",
+      "label": "Testing and collaboration",
+      "perTest": 7
+    }
+  ],
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 213,
+    "saturation": 45,
+    "lightness": 25,
+    "comment": "Python Institute PCAP-31-04 Associate Python Programmer practice"
+  },
+  "mascot": "aws",
+  "name": "PCAP Python Practice Test",
+  "shortName": "PCAP",
+  "examLabel": "PCAP-31-04",
+  "fullName": "PCAP Certified Associate Python Programmer",
+  "blueprintComment": "PCAP-31-04, Python Institute, November 2026. The published 5, 5, 4, 12, 10 and 6 questions by domain round to 6, 6, 5, 14, 12 and 7 for practice. Use 72% as a practice target. Single-answer format.",
+  "trainingSets": [
+    {
+      "name": "Imports and Exceptions",
+      "categories": [
+        "pcapMod",
+        "pcapExc"
+      ]
+    },
+    {
+      "name": "Text and Strings",
+      "categories": [
+        "pcapTxt"
+      ]
+    },
+    {
+      "name": "Classes and Objects",
+      "categories": [
+        "pcapObj"
+      ]
+    },
+    {
+      "name": "Python Expressions and Files",
+      "categories": [
+        "pcapAdv"
+      ]
+    },
+    {
+      "name": "Tests and Teamwork",
+      "categories": [
+        "pcapDev"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PCAP practice and pick up where you left off",
+    "trainingSub": "Choose a topic. Predict the result before you look at the choices.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Imports and Exceptions.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent PCAP-31-04 practice based on the Python language reference and software documentation."
+  },
+  "catalog": {
+    "blurb": "Practice Python for the PCAP-31-04 exam. Trace exception handling, predict how an object changes and check which test will catch a bug.",
+    "org": "Python Institute",
+    "group": "IT certifications",
+    "aliases": "PCAP-31-04 Python Institute associate Python programmer Python certification programming PCAP Python",
+    "searchCases": [
+      [
+        "PCAP-31-04",
+        "US"
+      ],
+      [
+        "PCAP Python",
+        "US"
+      ],
+      [
+        "python programmer",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The PCAP-31-04 exam has 42 questions in 65 minutes and a 72% pass mark. These 50-question practice tests use one correct answer per question. A score of 36 out of 50 meets the practice target.",
+    "rows": [
+      {
+        "label": "Version",
+        "value": "PCAP-31-04"
+      },
+      {
+        "label": "Questions",
+        "value": "42"
+      },
+      {
+        "label": "Time",
+        "value": "65 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "72%"
+      }
+    ],
+    "basedOn": "Python Institute exam format and syllabus for PCAP-31-04, checked December 2026.",
+    "source": {
+      "name": "Python Institute PCAP exam",
+      "url": "https://pythoninstitute.org/pcap"
+    }
+  },
+  "landing": {
+    "title": "Free PCAP Python Practice Test 2026",
+    "metaDescription": "Try 200 original PCAP-31-04 Python practice questions. Trace code, check how objects change and review the reasons behind each answer in four mixed tests.",
+    "description": "Which object changes when two names point to the same list? Which handler catches an exception? Work through small Python decisions like these, then check your reasoning.",
+    "keywords": "PCAP Python practice test, PCAP Certified Associate Python Programmer",
+    "currency": "USD",
+    "subtitle": "Practice for PCAP-31-04 with 200 Python questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "Four 50-question practice tests",
+      "Five training sets",
+      "Python expressions and short scenarios",
+      "Coverage of all six exam areas",
+      "An explanation for each answer"
+    ],
+    "howTrain": "Choose a topic and follow one small program or decision at a time. When two choices look alike, name the rule that distinguishes them.",
+    "howTest": "Work through all six areas in a mixed set. At the pace of the real exam, 50 questions take about 77 minutes.",
+    "blueprintHeading": "What does the PCAP-31-04 cover?",
+    "blueprintIntro": "The PCAP-31-04 exam contains 42 items. Each practice set rounds the same six proportions to 50 single-answer questions.",
+    "contentAreas": [
+      {
+        "name": "Imports and packages",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Handling exceptions",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Working with text",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Classes and objects",
+        "weight": "14 of 50"
+      },
+      {
+        "name": "Expressions and file handling",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Testing and collaboration",
+        "weight": "7 of 50"
+      }
+    ],
+    "studyHeading": "How to study for PCAP",
+    "studyTips": [
+      {
+        "title": "Track names and objects",
+        "body": "Sketch which names refer to the same object. When a value changes, check whether the program changed the object or assigned a new one."
+      },
+      {
+        "title": "Follow the first error",
+        "body": "Stop at the first exception, find a matching handler and check whether a final block still runs."
+      },
+      {
+        "title": "Check the input type",
+        "body": "Tell text and bytes apart before deciding what a read or write returns."
+      },
+      {
+        "title": "Pick a test that could fail",
+        "body": "Find an input that would expose the suspected bug. Decide the expected result before looking at the actual one."
+      }
+    ],
+    "faqHeading": "PCAP practice questions and answers",
+    "faqs": [
+      {
+        "q": "Which PCAP exam does this cover?",
+        "a": "PCAP-31-04, the associate Python programmer exam released in 2026. This version includes testing and collaboration."
+      },
+      {
+        "q": "How long is the official exam?",
+        "a": "You have 65 minutes for 42 questions. That works out to about 93 seconds per question."
+      },
+      {
+        "q": "What score should I aim for?",
+        "a": "The published pass mark is 72%. Here that gives a practice target of 36 out of 50."
+      },
+      {
+        "q": "Does practice use every official question type?",
+        "a": "Each practice question has one correct answer. The official exam also includes multiple selections and interactive items."
+      },
+      {
+        "q": "Do I need to install Python?",
+        "a": "You can answer in the browser. For extra practice, run a small example of your own after you predict the result."
+      }
+    ],
+    "ctaHeading": "Try your first PCAP question",
+    "ctaText": "Trace one Python example and check your answer."
+  }
+}

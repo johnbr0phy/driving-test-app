@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pcap: {
+    answer:
+      "The PCAP-31-04 exam has 42 questions in 65 minutes and a 72% pass mark. These 50-question practice tests use one correct answer per question. A score of 36 out of 50 meets the practice target.",
+    rows: [
+      { label: "Version", value: "PCAP-31-04" },
+      { label: "Questions", value: "42" },
+      { label: "Time", value: "65 minutes" },
+      { label: "Pass mark", value: "72%" },
+    ],
+    basedOn: "Python Institute exam format and syllabus for PCAP-31-04, checked December 2026.",
+    source: { name: "Python Institute PCAP exam", url: "https://pythoninstitute.org/pcap" },
+  },
   feee: {
     answer:
       "The FE Electrical and Computer exam has 110 questions. NCEES allows five hours and 20 minutes of testing in a six-hour appointment. Candidates use an electronic reference. Each mixed practice set here contains 50 single-answer questions.",

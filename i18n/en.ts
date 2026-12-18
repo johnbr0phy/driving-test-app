@@ -242,6 +242,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    faaiarIns: "Inspection authority",
+    faaiarRec: "Records and directives",
+    faaiarDat: "Major work and approved data",
+    faaiarStr: "Structures and corrosion",
+    faaiarSys: "Powerplant and systems",
+    faaiarWgt: "Weight and balance",
     faaadxOps: "Operational control",
     faaadxMet: "Weather and hazards",
     faaadxWxr: "Reports and forecasts",

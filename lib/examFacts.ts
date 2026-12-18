@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faaiar: {
+    answer:
+      "The FAA Inspection Authorization (IAR) knowledge test has 50 scored questions in 180 minutes. The FAA may add unscored questions. The passing score is 70%. In a 50-question practice test, that is 35 correct answers.",
+    rows: [
+      { label: "Test code", value: "IAR" },
+      { label: "Scored questions", value: "50" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "FAA Airman Knowledge Testing Matrix, September 25, 2026. Checked December 2026.",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   faaadx: {
     answer:
       "The FAA Aircraft Dispatcher (ADX) knowledge test has 80 scored questions in 210 minutes. The FAA may add unscored questions. The passing score is 70%. In a 50-question practice test, that is 35 correct answers.",

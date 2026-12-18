@@ -108,6 +108,7 @@ import de34dDe from "@/lib/landings/de34d.de.json";
 import nlwftpeszNl from "@/lib/landings/nlwftpesz.nl.json";
 import nlwftspNl from "@/lib/landings/nlwftsp.nl.json";
 import nolvNb from "@/lib/landings/nolv.nb.json";
+import jpipJa from "@/lib/landings/jpip.ja.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nocarb.nb": nocarbNb as TranslatedLandingContent,
@@ -188,6 +189,7 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nlwftpesz.nl": nlwftpeszNl as TranslatedLandingContent,
   "nlwftsp.nl": nlwftspNl as TranslatedLandingContent,
   "nolv.nb": nolvNb as TranslatedLandingContent,
+  "jpip.ja": jpipJa as TranslatedLandingContent,
 };
 
 /** The landing content of `examId` in `lang`, if one is registered. */

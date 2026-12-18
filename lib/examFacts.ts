@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  jpip: {
+    answer:
+      "The Japanese IT Passport exam has 100 questions in 120 minutes. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",
+    rows: [
+      { label: "Set by", value: "IPA, Japan" },
+      { label: "Questions", value: "100, including 92 scored" },
+      { label: "Time", value: "120 minutes" },
+      { label: "Overall score needed", value: "600 of 1,000" },
+      { label: "Minimum in each field", value: "300 of 1,000" },
+    ],
+    basedOn: "IPA IT Passport examination outline and syllabus Ver.6.5, checked 18 December 2026",
+    source: { name: "IPA, IT Passport Examination", url: "https://www.ipa.go.jp/shiken/kubun/ip.html" },
+  },
   nolv: {
     answer:
       "The transport manager can use this exam to demonstrate professional competence for a national van operator licence in Norway. Statens vegvesen gives you 70 minutes to answer 35 multiple-choice questions. You need 30 correct. Each practice test has 50 questions, with a study target of 43 correct.",

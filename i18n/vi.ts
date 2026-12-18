@@ -242,6 +242,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    jpipBus: "Business and law",
+    jpipStr: "Business strategy",
+    jpipSys: "Systems strategy",
+    jpipDev: "Development techniques",
+    jpipPrj: "Project management",
+    jpipSrv: "Service management",
+    jpipBas: "Basic theory",
+    jpipCmp: "Computer systems",
+    jpipTec: "Technical elements",
     nolvLoy: "Operating licences and permits",
     nolvVeg: "Road traffic",
     nolvArb: "Employment and leave",

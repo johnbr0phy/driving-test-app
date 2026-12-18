@@ -105,6 +105,7 @@ class CalculationTests(unittest.TestCase):
             ("180*tan(30)", 2, "103.92"), ("atan2(3,4)", 2, "36.87"),
             ("acos(cos(30)*cos(60))", 2, "64.34"), ("cos(90)", 2, "0.00"),
             ("(root(2,5)-1)*100", 0, "15"), ("sin(-90)", 0, "-1"),
+            ("sqrt(100000000000001)-10000000", 8, "0.00000005"),
         ]:
             check = dict(DOSE, expression=expression, unit="", result=result, places=places)
             with self.subTest(expression=expression):
@@ -144,7 +145,9 @@ class CalculationTests(unittest.TestCase):
         for text in ["-30 mg", "−30 mg", "130 mg", "0.30 mg", "30 mg/kg", "30 mgx", "30 g"]:
             with self.subTest(text=text), self.assertRaises(ValueError):
                 verify([DOSE], dict(ITEM, optionA=text))
-        for text in ["30,000", "30.5", "30/4", "30 %", "30%"]:
+        verify([dict(DOSE, unit="")], dict(ITEM, optionA="+30"))
+        for text in ["30,000", "30.5", "30/4", "30 %", "30%", "1+30", "30+50",
+                     "30°15′", "10°30′", "₱30", "€ 30", "$30"]:
             with self.subTest(text=text), self.assertRaises(ValueError):
                 verify([dict(DOSE, unit="")], dict(ITEM, optionA=text))
 

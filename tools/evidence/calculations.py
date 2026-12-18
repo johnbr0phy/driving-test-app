@@ -10,6 +10,7 @@ rounding rules and completeness. These checks only reproduce the supplied work.
 
 import ast
 from datetime import date, timedelta
+from decimal import Decimal, localcontext
 from fractions import Fraction
 import math
 import operator
@@ -36,10 +37,15 @@ def engineering(name, args):
         result = math.degrees(math.acos(args[0]))
     elif name == "atan2" and len(args) == 2 and any(args):
         result = math.degrees(math.atan2(*args))
-    elif name == "sqrt" and len(args) == 1:
-        result = math.sqrt(args[0])
-    elif name == "root" and len(args) == 2 and args[0] >= 0 and args[1] in range(2, 13):
-        result = math.pow(args[0], 1 / int(args[1]))
+    elif ((name == "sqrt" and len(args) == 1) or
+          (name == "root" and len(args) == 2 and args[1] in range(2, 13))):
+        if args[0] < 0:
+            raise ValueError("expected a nonnegative radicand")
+        with localcontext() as ctx:
+            ctx.prec = 50
+            value = Decimal(args[0].numerator) / Decimal(args[0].denominator)
+            degree = 2 if name == "sqrt" else int(args[1])
+            return Fraction(value.sqrt() if degree == 2 else value ** (Decimal(1) / degree))
     else:
         raise ValueError("unsupported function or arguments")
     # Keep guard digits beyond the displayed precision, then resume rational arithmetic.
@@ -214,9 +220,14 @@ def verify(checks: list, item: dict) -> None:
             if not isinstance(check, dict):
                 raise ValueError("expected a calculation object")
             pattern = result_pattern(check)
-            # Avoid matching 5 inside -5, 1.5, 50, 5/8 or 5,000, and mg inside mg/kg.
-            token = rf"(?<![\w.,/-]){pattern}(?![\w/%]|[.,]\d)"
-            if not any(re.search(token, text.replace("−", "-")) for text in targets(item, check["target"])):
+            # Require a complete result, including the currency or any station
+            # and angle components. Keep an explicit unary plus valid.
+            token = rf"(?<![\w.,/°′″-])(?<!\d\+){pattern}(?![\w/%°′″]|[.,+]\d)"
+            if not any(
+                not text[:match.start()].rstrip().endswith(("$", "£", "€", "¥", "₹", "₱"))
+                for text in targets(item, check["target"])
+                for match in re.finditer(token, text.replace("−", "-"))
+            ):
                 raise ValueError("result with its unit not found in the selected target")
         except (ArithmeticError, AttributeError, LookupError, SyntaxError, TypeError, ValueError) as exc:
             raise ValueError(f"calculation {n}: {exc}") from exc

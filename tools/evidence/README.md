@@ -74,10 +74,10 @@ and capitalization. The verifier accepts these explicit display formats.
 | `deg-min` | `356°35′` | 356 + 35/60 degrees, empty unit |
 
 For a printed currency rate such as `₱170/m³`, use `"unit":"₱/m³"`.
-For angles and lengths, `sqrt(x)`, `root(x,n)` for integer n from 2 to 12,
-`sin(x)`, `cos(x)`, `tan(x)`, `acos(x)` and `atan2(y,x)` use degrees and require
-explicit `places` from 0 through 8. These functions use floating point, so check
-precision and rounding independently. Other arithmetic uses exact fractions.
+Roots use `sqrt(x)` or `root(x,n)` for nonnegative x and integer n from 2 to 12.
+Angles in `sin(x)`, `cos(x)`, `tan(x)`, `acos(x)` and `atan2(y,x)` use degrees.
+All these functions require `places` from 0 through 8. Check the precision and
+rounding independently. Other arithmetic uses exact fractions.
 For Dutch calendar dates use `format` of `date-nl` (YYYY-MM-DD start) or
 `day-month-nl` (MM-DD start), with a signed integer `months` or `days` offset.
 Yearless offsets must be shorter than a year and independent of leap days.

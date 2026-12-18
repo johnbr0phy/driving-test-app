@@ -1,0 +1,258 @@
+{
+  "id": "okroof",
+  "stateCode": "OKROOF",
+  "idBase": 9256900,
+  "slug": "/oklahoma-commercial-roofing",
+  "landingPath": "/oklahoma-commercial-roofing-practice-test",
+  "bankFile": "data/oklahoma-commercial-roofing-questions.json",
+  "sourcesDir": "tools/next100/okroof",
+  "questionIdPrefix": "OKROOF-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "okroofGen",
+      "segment": "GEN",
+      "label": "General Roofing Knowledge",
+      "perTest": 5
+    },
+    {
+      "key": "okroofLow",
+      "segment": "LOW",
+      "label": "Low-Slope Roofing",
+      "perTest": 15
+    },
+    {
+      "key": "okroofMet",
+      "segment": "MET",
+      "label": "Metal Roofing and Sheet Metal Flashing",
+      "perTest": 9
+    },
+    {
+      "key": "okroofMoi",
+      "segment": "MOI",
+      "label": "Moisture and Energy Control",
+      "perTest": 6
+    },
+    {
+      "key": "okroofRep",
+      "segment": "REP",
+      "label": "Repairs and Reroofing",
+      "perTest": 8
+    },
+    {
+      "key": "okroofSaf",
+      "segment": "SAF",
+      "label": "Safety",
+      "perTest": 7
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 299,
+    "saturation": 35,
+    "lightness": 50,
+    "comment": "Oklahoma Commercial Roofing Contractor Endorsement practice"
+  },
+  "mascot": "osha",
+  "name": "Oklahoma Commercial Roofing Practice Test",
+  "shortName": "OK Commercial Roofing",
+  "examLabel": "Oklahoma commercial roofing trade exam",
+  "fullName": "Oklahoma Roofing Contractor Commercial Endorsement trade exam",
+  "blueprintComment": "PSI Oklahoma Construction Industries Board Candidate Information Bulletin, September 2026, page 40. Each 50-question form follows the six trade counts. The separate Business and Law test is outside this bank.",
+  "trainingSets": [
+    {
+      "name": "Roof Basics, Moisture and Energy",
+      "categories": [
+        "okroofGen",
+        "okroofMoi"
+      ]
+    },
+    {
+      "name": "Low-Slope Roofing",
+      "categories": [
+        "okroofLow"
+      ]
+    },
+    {
+      "name": "Metal Roofs and Flashing",
+      "categories": [
+        "okroofMet"
+      ]
+    },
+    {
+      "name": "Repairs, Reroofing and Safety",
+      "categories": [
+        "okroofRep",
+        "okroofSaf"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your OK Commercial Roofing practice and pick up where you left off",
+    "trainingSub": "Work through materials, roof details and safety. Review the reason for each answer.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Roof Basics, Moisture and Energy.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Based on the Oklahoma Construction Industries Board trade outline. Practice covers the 2024 code cycle. Business and Law is a separate exam."
+  },
+  "catalog": {
+    "blurb": "Practice the trade portion of the Oklahoma commercial roofing endorsement. Choose roof systems, trace leaks and plan safe repairs.",
+    "org": "Oklahoma Construction Industries Board",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "oklahoma commercial roofing contractor endorsement cib psi trade roofer low slope roof",
+    "searchCases": [
+      [
+        "Oklahoma commercial roofing",
+        "US"
+      ],
+      [
+        "Oklahoma roofing contractor commercial endorsement",
+        "US"
+      ],
+      [
+        "Oklahoma commercial roofer",
+        "US"
+      ],
+      [
+        "OK commercial roofing",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Oklahoma commercial roofing trade exam is open book. You have 150 minutes for 50 scored questions. You need 35 correct answers (70%) to pass.",
+    "rows": [
+      {
+        "label": "Scored questions",
+        "value": "50"
+      },
+      {
+        "label": "Time",
+        "value": "150 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "35 of 50 (70%)"
+      },
+      {
+        "label": "References",
+        "value": "Open book, approved materials only"
+      },
+      {
+        "label": "Other requirement",
+        "value": "Separate Business and Law exam for applicants qualifying by examination"
+      }
+    ],
+    "basedOn": "the Oklahoma Construction Industries Board trade outline and current code notice",
+    "source": {
+      "name": "PSI candidate bulletin, page 40",
+      "url": "https://oklahoma.gov/content/dam/ok/en/cib/documents/your-industry/psi-candidate-information-bulletin-2023.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Oklahoma Commercial Roofing Practice Test 2026",
+    "metaDescription": "Practice for the Oklahoma Commercial Roofing Endorsement with 200 questions on low-slope roofs, flashing, moisture, repairs and safety. Start a free test.",
+    "description": "Study for the trade portion of the Oklahoma Roofing Contractor Commercial Endorsement with four 50-question tests and explanations.",
+    "keywords": "Oklahoma Commercial Roofing practice test, Oklahoma Roofing Contractor Commercial Endorsement trade exam",
+    "currency": "USD",
+    "subtitle": "Practice the Oklahoma roofing trade exam with four 50-question tests. Work through low-slope systems, flashing, moisture, repairs and safety. Free to start, no account needed.",
+    "featureList": [
+      "200 original trade questions with explanations",
+      "Four 50-question tests with the published topic counts",
+      "Low-slope membranes and roof drainage",
+      "Metal panels, flashing and moisture control",
+      "Reroofing decisions and construction safety"
+    ],
+    "howTrain": "Choose a topic and work through roofing problems. Review the explanation after each choice, then try missed questions again.",
+    "howTest": "Set aside 150 minutes. Use your approved books and aim for at least 35 correct answers on each 50-question test.",
+    "blueprintHeading": "What does the Oklahoma commercial roofing trade exam cover?",
+    "blueprintIntro": "Each practice test follows the six topic counts from the state candidate bulletin. Low-slope roofing accounts for 15 of the 50 scored questions.",
+    "contentAreas": [
+      {
+        "name": "General roofing knowledge",
+        "weight": "5 questions"
+      },
+      {
+        "name": "Low-slope roofing",
+        "weight": "15 questions"
+      },
+      {
+        "name": "Architectural metal roofing and sheet metal flashing",
+        "weight": "9 questions"
+      },
+      {
+        "name": "Moisture and energy control",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Repairs and reroofing",
+        "weight": "8 questions"
+      },
+      {
+        "name": "Safety",
+        "weight": "7 questions"
+      }
+    ],
+    "studyHeading": "How to study for OK Commercial Roofing",
+    "studyTips": [
+      {
+        "title": "Trace water across a roof detail",
+        "body": "Sketch the route from the high point to the drain. At a curb or wall, mark where water could get behind the flashing."
+      },
+      {
+        "title": "Compare membrane seams",
+        "body": "Make a short list of membrane types. For each one, note how the crew joins the sheets and checks the finished seam."
+      },
+      {
+        "title": "Separate leaks from condensation",
+        "body": "For a damp roof, note when the moisture appears. Compare the timing with rain, indoor humidity and changes in surface temperature."
+      },
+      {
+        "title": "Practice looking up a rule",
+        "body": "Use the index in your approved references to find the rule. Read the conditions and exceptions before choosing an answer."
+      }
+    ],
+    "faqHeading": "OK Commercial Roofing practice questions and answers",
+    "faqs": [
+      {
+        "q": "How many questions are on the Oklahoma commercial roofing trade exam?",
+        "a": "There are 50 scored questions in 150 minutes. PSI may add up to 10 unscored questions. Time spent on those questions does not count against the exam time."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "The trade exam requires 35 correct answers out of 50, or 70%. The practice tests use that same target."
+      },
+      {
+        "q": "Is the Oklahoma commercial roofing exam open book?",
+        "a": "Yes. Bring only the references permitted by the current PSI bulletin. Check its edition and binding rules before exam day. The federal project specifications used in some practice cases are study material."
+      },
+      {
+        "q": "Which building code should I use?",
+        "a": "The Construction Industries Board now uses the 2024 International Building Code with Oklahoma amendments for this exam. Check the latest state notice before buying a book."
+      },
+      {
+        "q": "Does this practice cover Roofing Business and Law?",
+        "a": "This page covers the commercial roofing trade portion. Candidates qualifying by examination also need to pass Roofing Business and Law separately."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "Tigertest writes independent practice questions. The six topic counts match the public outline. Practice cases include job specifications and trade decisions that can differ from those on your exam."
+      },
+      {
+        "q": "How much can I try for free?",
+        "a": "You can try 104 training questions and two practice tests for free. Premium unlocks the rest of the course."
+      }
+    ],
+    "ctaHeading": "Try your first OK Commercial Roofing question",
+    "ctaText": "Start with a roofing decision, then use the explanation to check your reasoning."
+  }
+}

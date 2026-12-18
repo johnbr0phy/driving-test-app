@@ -25415,8 +25415,8 @@ const nold: ExamConfig = {
   language: "nb",
   locale: "nb-NO",
   english: {
-    name: "Norway Taxi Operator Licence Exam",
-    shortName: "Norway taxi operator",
+    name: "Norwegian Taxi Operator Licence Exam",
+    shortName: "Norwegian taxi operator",
     fullName: "Taxi operator licensing exam in Norway (Løyveeksamen for drosje), in Norwegian",
   },
   review: { nb: "model" },

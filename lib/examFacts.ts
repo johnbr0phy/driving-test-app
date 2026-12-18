@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nolv: {
+    answer:
+      "The transport manager can use this exam to demonstrate professional competence for a national van operator licence in Norway. Statens vegvesen gives you 70 minutes to answer 35 multiple-choice questions. You need 30 correct. Each practice test has 50 questions, with a study target of 43 correct.",
+    rows: [
+      { label: "Set by", value: "Statens vegvesen" },
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "70 minutes" },
+      { label: "Pass mark", value: "30 of 35" },
+      { label: "Language", value: "Norwegian Bokmål or Nynorsk" },
+    ],
+    basedOn: "Statens vegvesen exam page and June 2025 van operator topic list, checked 18 December 2026",
+    source: { name: "Statens vegvesen, van operator exam", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/" },
+  },
   nlwftsp: {
     answer:
       "The initial Wft personal insurance exam has 48 questions in 120 minutes. The pass threshold is 68% of 71 weighted points.",

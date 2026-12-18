@@ -11079,6 +11079,20 @@
     --brand-gradient-to: 270 40% 96%;
   }
 
+  /* Løyveeksamen for varebil practice */
+  [data-theme="nolv"] {
+    --brand: 69 30% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 69 40% 96%;
+    --brand-hover: 69 30% 8%;
+    --brand-dark: 69 30% 6%;
+    --brand-darker: 69 25% 4%;
+    --brand-muted: 69 30% 68%;
+    --brand-border: 69 30% 80%;
+    --brand-border-light: 69 25% 90%;
+    --brand-gradient-to: 59 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11125,6 +11139,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nolv"] {
+    --brand: 69 30% 36.7%;
+    --brand-hover: 69 30% 28.7%;
+    --brand-light: 69 40% 13%;
+    --brand-gradient-to: 59 40% 11%;
+    --brand-border-light: 69 25% 24%;
+    --brand-border: 69 30% 34%;
+    --brand-muted: 69 30% 45%;
+    --brand-dark: 69 30% 65%;
+    --brand-darker: 69 25% 78%;
   }
 
   .dark [data-theme="nlwftsp"] {

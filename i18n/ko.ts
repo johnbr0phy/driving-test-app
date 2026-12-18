@@ -244,6 +244,15 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nolvLoy: "Operating licences and permits",
+    nolvVeg: "Road traffic",
+    nolvArb: "Employment and leave",
+    nolvOpl: "Training and safety",
+    nolvHms: "Internal controls",
+    nolvFor: "Business structures",
+    nolvOko: "Finance and accounting",
+    nolvSka: "Tax and reporting",
+    nolvAvg: "Duties and VAT",
     nlwftspInt: "Client interviews and insurance law",
     nlwftspRis: "Risk assessment and prevention",
     nlwftspAdv: "Product selection and advice",

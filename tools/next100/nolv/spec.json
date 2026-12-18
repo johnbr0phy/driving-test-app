@@ -1,0 +1,332 @@
+{
+  "id": "nolv",
+  "stateCode": "NOLV",
+  "idBase": 1906800,
+  "slug": "/loyveeksamen-varebil",
+  "landingPath": "/no/loyveeksamen-varebil",
+  "bankFile": "data/loyveeksamen-varebil-questions.json",
+  "sourcesDir": "tools/next100/nolv",
+  "questionIdPrefix": "NOLV-",
+  "icon": "truck",
+  "passPct": 86,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "nolvLoy",
+      "segment": "LOY",
+      "label": "Løyver og transportrett",
+      "perTest": 9,
+      "english": "Operating licences and permits"
+    },
+    {
+      "key": "nolvVeg",
+      "segment": "VEG",
+      "label": "Vegtrafikk",
+      "perTest": 4,
+      "english": "Road traffic"
+    },
+    {
+      "key": "nolvArb",
+      "segment": "ARB",
+      "label": "Arbeidsforhold og ferie",
+      "perTest": 9,
+      "english": "Employment and leave"
+    },
+    {
+      "key": "nolvOpl",
+      "segment": "OPL",
+      "label": "Opplæring og sikkerhet",
+      "perTest": 7,
+      "english": "Training and safety"
+    },
+    {
+      "key": "nolvHms",
+      "segment": "HMS",
+      "label": "Internkontroll",
+      "perTest": 3,
+      "english": "Internal controls"
+    },
+    {
+      "key": "nolvFor",
+      "segment": "FOR",
+      "label": "Foretaksformer",
+      "perTest": 4,
+      "english": "Business structures"
+    },
+    {
+      "key": "nolvOko",
+      "segment": "OKO",
+      "label": "Økonomi og regnskap",
+      "perTest": 6,
+      "english": "Finance and accounting"
+    },
+    {
+      "key": "nolvSka",
+      "segment": "SKA",
+      "label": "Skatt og rapportering",
+      "perTest": 4,
+      "english": "Tax and reporting"
+    },
+    {
+      "key": "nolvAvg",
+      "segment": "AVG",
+      "label": "Avgifter",
+      "perTest": 4,
+      "english": "Duties and VAT"
+    }
+  ],
+  "region": "NO",
+  "nonDriving": true,
+  "theme": {
+    "hue": 157,
+    "saturation": 54,
+    "lightness": 26,
+    "comment": "Løyveeksamen for varebil practice"
+  },
+  "mascot": "driving",
+  "language": "nb",
+  "locale": "nb-NO",
+  "english": {
+    "name": "Norway Light Goods Vehicle Operator Licence Exam",
+    "shortName": "Norway van operator",
+    "fullName": "National van operator licensing exam in Norway (Løyveeksamen for varebil), in Norwegian"
+  },
+  "name": "Løyveeksamen for varebil",
+  "fullName": "Løyveeksamen for nasjonalt varebilløyve hos Statens vegvesen",
+  "shortName": "Varebilløyve",
+  "examLabel": "Løyveeksamen for varebil",
+  "blueprintComment": "Statens vegvesen national van operator topic list of June 2025 and exam page checked 18 December 2026. Real exam 35 questions, 30 correct, 70 minutes. All nine topics are represented in each practice set. The proportions and 43 of 50 study goal are editorial choices.",
+  "trainingSets": [
+    {
+      "name": "Løyve og vegtrafikk",
+      "categories": [
+        "nolvLoy",
+        "nolvVeg"
+      ]
+    },
+    {
+      "name": "Arbeidsforhold og ferie",
+      "categories": [
+        "nolvArb"
+      ]
+    },
+    {
+      "name": "Opplæring og HMS",
+      "categories": [
+        "nolvOpl",
+        "nolvHms"
+      ]
+    },
+    {
+      "name": "Foretak og regnskap",
+      "categories": [
+        "nolvFor",
+        "nolvOko"
+      ]
+    },
+    {
+      "name": "Skatt og avgifter",
+      "categories": [
+        "nolvSka",
+        "nolvAvg"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "for å lagre fremgangen din og øve videre til løyveeksamen for varebil",
+    "trainingHeading": "Øv etter tema",
+    "trainingSub": "Velg et tema og les forklaringen etter hvert svar. Du får en ny sjanse på oppgaver du svarer feil på.",
+    "testsHeading": "Fire øvingsprøver med 50 spørsmål hver",
+    "heroSubs": [
+      "Start med å finne ut hvilke oppdrag som krever løyve.",
+      "Sjekk hvilke regler som gjelder når du ansetter en sjåfør.",
+      "Gå gjennom kravene til opplæring på arbeidsplassen.",
+      "Regn på kostnadene ved å drive en varebil.",
+      "Ta en blandet prøve og sikt mot 43 riktige av 50."
+    ],
+    "sourceLine": "Vi har laget egne oppgaver etter temalisten fra Statens vegvesen og norske regler, sjekket i desember 2026. Tigertest er en uavhengig øvingstjeneste.",
+    "weightLabel": "{n} av {total} spørsmål per øvingsprøve"
+  },
+  "catalog": {
+    "blurb": "Prepare in Norwegian Bokmål for the national van operator exam. Decide which journeys require a permit, plan staff training and work out what a delivery costs.",
+    "org": "Statens vegvesen · national van operator licence, Norway",
+    "group": "European driving theory tests",
+    "aliases": "løyveeksamen for varebil loyveeksamen varebil nasjonalt varebilløyve varebilloyve løyveprøve varebil løyvekurs varebil transportleder godstransport varebil temaliste norway van operator licence norwegian light goods vehicle permit",
+    "searchCases": [
+      [
+        "varebilløyve",
+        "NO"
+      ],
+      [
+        "loyveeksamen varebil",
+        "NO"
+      ],
+      [
+        "norway van operator",
+        "US"
+      ]
+    ],
+    "related": [
+      "nocarb",
+      "nodrosje",
+      "nomc",
+      "rotaxi"
+    ]
+  },
+  "shareCard": {
+    "title": "Øv til løyveeksamen for varebil",
+    "description": "Prøv 200 spørsmål på bokmål om nasjonalt varebilløyve, opplæring, arbeidsforhold og økonomi."
+  },
+  "teacherLed": "a Norwegian van operator licence course",
+  "facts": {
+    "answer": "The transport manager can use this exam to demonstrate professional competence for a national van operator licence in Norway. Statens vegvesen gives you 70 minutes to answer 35 multiple-choice questions. You need 30 correct. Each practice test has 50 questions, with a study target of 43 correct.",
+    "rows": [
+      {
+        "label": "Set by",
+        "value": "Statens vegvesen"
+      },
+      {
+        "label": "Questions",
+        "value": "35"
+      },
+      {
+        "label": "Time",
+        "value": "70 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "30 of 35"
+      },
+      {
+        "label": "Language",
+        "value": "Norwegian Bokmål or Nynorsk"
+      }
+    ],
+    "basedOn": "Statens vegvesen exam page and June 2025 van operator topic list, checked 18 December 2026",
+    "source": {
+      "name": "Statens vegvesen, van operator exam",
+      "url": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/"
+    }
+  },
+  "landing": {
+    "metaTitle": "Løyveeksamen for varebil 2026 | Øv gratis på bokmål",
+    "metaDescription": "Øv til løyveeksamen for varebil med 200 spørsmål på bokmål. Lær om løyveplikt, ansvar for ansatte og økonomi. Få forklaringer etter hvert svar.",
+    "keywords": "løyveeksamen varebil, varebilløyve, løyveprøve for varebil, nasjonalt varebilløyve, temaliste varebil",
+    "breadcrumb": {
+      "home": "Forside",
+      "allTests": "Alle prøver",
+      "current": "Løyveeksamen for varebil"
+    },
+    "h1": "Løyveeksamen for varebil",
+    "subtitle": "Når trenger du løyve for å kjøre varer for andre? Øv på ansvaret som transportleder. Start gratis uten konto.",
+    "facts": {
+      "h2": "Slik foregår løyveeksamen",
+      "answer": "Du tar prøven på en datamaskin på en trafikkstasjon. Du har inntil 70 minutter på 35 flervalgsoppgaver. Minst 30 svar må være riktige.",
+      "tigertest": "Her kan du begynne gratis med egne oppgaver på bokmål. Vi har fire øvingsprøver med 50 spørsmål hver. Målet er 43 riktige på hver prøve.",
+      "rows": [
+        {
+          "label": "Ansvarlig",
+          "value": "Statens vegvesen"
+        },
+        {
+          "label": "Oppgaver",
+          "value": "35"
+        },
+        {
+          "label": "Tid",
+          "value": "70 minutter"
+        },
+        {
+          "label": "Krav",
+          "value": "30 riktige"
+        },
+        {
+          "label": "Språk",
+          "value": "Bokmål eller nynorsk"
+        }
+      ],
+      "footnote": "Vi sjekket opplysningene om eksamen i desember 2026. Vi har selv valgt fordelingen av oppgavene på øvingsprøvene.",
+      "source": {
+        "name": "Statens vegvesen om løyveeksamen for varebil",
+        "url": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/"
+      }
+    },
+    "howItWorks": {
+      "h2": "Slik øver du",
+      "cards": [
+        {
+          "h3": "Velg et tema",
+          "p": "Begynn med løyver og vegtrafikk. Les forklaringen etter hvert svar og se hvilken opplysning som avgjør saken."
+        },
+        {
+          "h3": "Ta en blandet prøve",
+          "p": "Svar på 50 spørsmål fra alle de ni temaene. Se over feilene dine og bruk dem til å velge hva du vil øve på neste gang."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Hva bør du kunne?",
+      "p": "Temalisten fra Statens vegvesen har ni temaer. Vi har fordelt dem slik på hver øvingsprøve.",
+      "items": [
+        "Løyver og transportrett (9 av 50)",
+        "Vegtrafikk (4 av 50)",
+        "Arbeidsforhold og ferie (9 av 50)",
+        "Opplæring og sikkerhet (7 av 50)",
+        "Internkontroll (3 av 50)",
+        "Foretaksformer (4 av 50)",
+        "Økonomi og regnskap (6 av 50)",
+        "Skatt og rapportering (4 av 50)",
+        "Avgifter (4 av 50)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Slik kan du forberede deg",
+      "steps": [
+        {
+          "h3": "1. Beskriv oppdraget",
+          "p": "Skriv ned hvem som eier varene, hvem som betaler for transporten, og hvor turen går. Sjekk bilens tillatte totalvekt i vognkortet."
+        },
+        {
+          "h3": "2. Følg en ny sjåfør",
+          "p": "Tenk gjennom hva som må være på plass fra arbeidsavtalen er inngått til sjåføren skal ut på første oppdrag."
+        },
+        {
+          "h3": "3. Regn på leveransen",
+          "p": "Sett opp inntektene og kostnadene for en tur. Sjekk om beløpene er oppgitt med eller uten merverdiavgift."
+        },
+        {
+          "h3": "4. Bruk tilbakemeldingene",
+          "p": "Har du tatt eksamen før, kan du bruke utskriften fra trafikkstasjonen til å se hvilke temaer du trenger å øve mer på."
+        }
+      ]
+    },
+    "faqTitle": "Vanlige spørsmål om varebilløyve",
+    "faqs": [
+      {
+        "q": "Hvor mange feil kan jeg ha?",
+        "a": "Du kan ha fem feil og fortsatt bestå prøven hos Statens vegvesen."
+      },
+      {
+        "q": "Må jeg ta kurs før eksamen?",
+        "a": "Det er ingen obligatorisk opplæring til løyveeksamen for varebil. Du kan bruke temalisten til å planlegge lesingen selv."
+      },
+      {
+        "q": "Får jeg løyvet når jeg har bestått?",
+        "a": "Bestått eksamen dokumenterer faglig kompetanse. Foretaket må søke om løyve og oppfylle de øvrige vilkårene."
+      },
+      {
+        "q": "Kan jeg få lest opp oppgavene?",
+        "a": "Ja. Velg bokmål og be om hodetelefoner på trafikkstasjonen. Du kan ikke bruke tolk."
+      },
+      {
+        "q": "Når får jeg resultatet?",
+        "a": "Resultatet vises på skjermen med en gang du har levert. Du kan også be prøvelederen om en utskrift."
+      }
+    ],
+    "finalCta": {
+      "h2": "Klar til å øve?",
+      "p": "Begynn med spørsmål om løyver og vegtrafikk."
+    }
+  }
+}

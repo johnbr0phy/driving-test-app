@@ -17,6 +17,7 @@ const COPY: Partial<Record<Language, { leave: string; title: string; body: strin
   vi: { leave: "Rời đi", title: "Rời bài thi?", body: "Câu trả lời của bạn đã được lưu. Bạn có thể làm tiếp từ bảng điều khiển.", keep: "Tiếp tục làm" },
   ko: { leave: "나가기", title: "시험을 나가시겠어요?", body: "지금까지의 답은 저장됩니다. 대시보드에서 이어서 풀 수 있어요.", keep: "계속하기" },
   zh: { leave: "离开", title: "离开测试？", body: "你的答案已保存。可以从控制面板继续完成。", keep: "继续答题" },
+  ja: { leave: "中断する", title: "テストを中断しますか？", body: "ここまでの解答は保存されています。ダッシュボードから再開できます。", keep: "続ける" },
 };
 
 interface FocusBarProps {

@@ -106,7 +106,9 @@ export function routesForExam(exam: ExamConfig, lang: Language = "en"): ExamRout
       return {
         setNumber: set.setNumber,
         label:
-          lang === "es"
+          lang === "ja"
+            ? `練習セット「${set.name}」で復習する`
+            : lang === "es"
             ? `Practica el grupo ${set.name}: el mismo material, hasta dominarlo`
             : `Train the ${set.name} set — same material, mastery-style`,
       };

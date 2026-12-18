@@ -140,6 +140,12 @@ export const SAMPLE_COPY: Partial<Record<LandingCopyLanguage, { title: (name: st
     answer: "Svar",
     quiz: (name) => `${name}: exempelfrågor`,
   },
+  ja: {
+    title: (name) => `${name}の例題と解説`,
+    sub: (n, total) => `全${total}問から${n}問を解説付きで紹介します。`,
+    answer: "正解",
+    quiz: (name) => `${name}の例題`,
+  },
   nb: {
     title: (name) => `${name}: eksempeloppgaver med svar`,
     sub: (n, total) => `${n} av ${total} øvingsoppgaver med forklaring.`,

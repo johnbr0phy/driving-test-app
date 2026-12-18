@@ -129,6 +129,7 @@ export const pt: HomeCopy = {
 
 /** Every country's name in Portuguese, for the country pills and "Practice tests for <country>". */
 export const countryNames: Record<string, string> = {
+  JP: "Japão",
   BR: "Brasil", NO: "Noruega",
   US: "Estados Unidos", CA: "Canadá", UK: "Reino Unido", IE: "Irlanda", AU: "Austrália", NZ: "Nova Zelândia", IN: "Índia",
   PH: "Filipinas", MY: "Malásia", SG: "Singapura", HK: "Hong Kong", AE: "Emirados Árabes Unidos", ZA: "África do Sul",
@@ -140,6 +141,7 @@ export const countryNames: Record<string, string> = {
 
 /** Each country as a sentence names it after "para", with its article ("para o Reino Unido"). */
 export const inNames: Record<string, string> = {
+  JP: "o Japão",
   BR: "o Brasil", NO: "a Noruega",
   US: "os Estados Unidos", CA: "o Canadá", UK: "o Reino Unido", IE: "a Irlanda", AU: "a Austrália", NZ: "a Nova Zelândia", IN: "a Índia",
   PH: "as Filipinas", MY: "a Malásia", SG: "Singapura", HK: "Hong Kong", AE: "os Emirados Árabes Unidos", ZA: "a África do Sul",

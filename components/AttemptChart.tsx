@@ -57,7 +57,10 @@ export function AttemptChart({
   passPct?: number | null;
   passLabel?: string;
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
+  const japanese = language === "ja";
+  const jaAttempt = (a: AttemptPoint) =>
+    `第${a.n}回、${a.date}、${a.total}問中${a.score}問正解（${a.pct}%）${a.passed === null ? "" : a.passed ? "、合格" : "、不合格"}`;
   const [hover, setHover] = useState<number | null>(null);
 
   // Size the viewBox to the container so text renders at true pixel size on
@@ -103,7 +106,9 @@ export function AttemptChart({
       viewBox={`0 0 ${W} ${H}`}
       className="w-full h-auto"
       role="group"
-      aria-label={`Attempt history. ${passPct === null ? "Raw practice scores." : `Pass mark ${passPct}%.`} ${attempts.map((a) => `Attempt ${a.n}, ${a.date}: ${a.score} out of ${a.total}, ${a.pct}%${a.passed === null ? "" : a.passed ? ", passed" : ", not passed"}`).join(". ")}`}
+      aria-label={japanese
+        ? `練習テストの成績。${passPct === null ? "正解数を表示します。" : `合格ラインは${passPct}%です。`}${attempts.map(jaAttempt).join("。")}`
+        : `Attempt history. ${passPct === null ? "Raw practice scores." : `Pass mark ${passPct}%.`} ${attempts.map((a) => `Attempt ${a.n}, ${a.date}: ${a.score} out of ${a.total}, ${a.pct}%${a.passed === null ? "" : a.passed ? ", passed" : ", not passed"}`).join(". ")}`}
       onMouseLeave={() => setHover(null)}
     >
       {/* Gridlines + y labels */}
@@ -166,7 +171,7 @@ export function AttemptChart({
             fill="transparent"
             tabIndex={0}
             role="img"
-            aria-label={`Attempt ${a.n}, ${a.date}: ${a.score} of ${a.total}, ${a.pct}%`}
+            aria-label={japanese ? jaAttempt(a) : `Attempt ${a.n}, ${a.date}: ${a.score} of ${a.total}, ${a.pct}%`}
             onFocus={() => setHover(i)}
             onBlur={() => setHover(null)}
             onMouseEnter={() => setHover(i)}

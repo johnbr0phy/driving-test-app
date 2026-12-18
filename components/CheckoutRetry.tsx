@@ -19,7 +19,7 @@ import { startCheckout, type CheckoutOptions } from "@/lib/startCheckout";
 import { upgradeCourse } from "@/lib/upgradeCourse";
 
 const RESUME: Record<Language, string> = {
-  en: "Resume checkout", es: "Retomar el pago", vi: "Tiếp tục thanh toán", ko: "결제 계속하기", zh: "继续结账",
+  en: "Resume checkout", es: "Retomar el pago", vi: "Tiếp tục thanh toán", ko: "결제 계속하기", zh: "继续结账", ja: "購入手続きを再開",
   de: "Zurück zur Kasse", fr: "Reprendre le paiement", it: "Riprendi il pagamento", pl: "Wróć do płatności",
   nl: "Verder met afrekenen", pt: "Continuar o pagamento", sv: "Fortsätt till kassan", da: "Fortsæt til betaling",
   nb: "Fortsett til betaling", fi: "Jatka maksamista", hu: "Fizetés folytatása", ro: "Continuă plata", el: "Συνέχεια πληρωμής",

@@ -9,7 +9,7 @@
 
 import type { Language } from "@/i18n";
 
-export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT" | "BR";
+export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "JP" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT" | "BR";
 
 /**
  * Every country with its own homepage. `lang` is the language its homepage is
@@ -41,6 +41,7 @@ export const REGIONS: { code: Region; name: string; short: string; inName: strin
   { code: "RO", name: "Romania", short: "RO", inName: "Romania", lang: "ro", locale: "ro-RO" },
   { code: "SE", name: "Sweden", short: "SE", inName: "Sweden", lang: "sv", locale: "sv-SE" },
   { code: "GR", name: "Greece", short: "GR", inName: "Greece", lang: "el", locale: "el-GR" },
+  { code: "JP", name: "Japan", short: "JP", inName: "Japan", lang: "ja", locale: "ja-JP" },
   { code: "NO", name: "Norway", short: "NO", inName: "Norway", lang: "nb", locale: "nb-NO" },
   { code: "DK", name: "Denmark", short: "DK", inName: "Denmark", lang: "da", locale: "da-DK" },
   { code: "HU", name: "Hungary", short: "HU", inName: "Hungary", lang: "hu", locale: "hu-HU" },
@@ -92,6 +93,7 @@ export function regionFromCountry(cc: string | null | undefined): Region | null 
     case "RO": return "RO";
     case "SE": return "SE";
     case "GR": return "GR";
+    case "JP": return "JP";
     case "NO": return "NO";
     case "DK": return "DK";
     case "HU": return "HU";
@@ -876,6 +878,14 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     testsSub: "Τεστ ΚΟΚ για δίπλωμα κατηγορίας Β: 200 ερωτήσεις με βάση τον Κώδικα Οδικής Κυκλοφορίας, σε km/h, για κυκλοφορία στα δεξιά, έξι τεστ των 30 ερωτήσεων, επιτυχία με 29, στα ελληνικά ή στα αγγλικά. Επίσης, η θεωρητική εξέταση για δίπλωμα μηχανής (Α1, Α2 και Α), στα αγγλικά, και οι εξετάσεις ΠΕΓΠ για την πολιτογράφηση και η πιστοποίηση προσωπικού ιδιωτικής ασφάλειας, στα ελληνικά.",
   },
   // In Danish (REGIONS[].lang), machine-written, pending native review.
+  JP: {
+    title: "ITパスポート試験の練習問題 | Tigertest",
+    description: "ITパスポート試験に向けて、ストラテジ系、マネジメント系、テクノロジ系の問題を日本語で練習できます。全問に解説があり、アカウントなしで無料で始められます。",
+    lead: "仕事での情報技術の活用から、プロジェクトの進め方、情報セキュリティまで。身近な事例で考え、解説で確かめましょう。",
+    cta: { label: "ITパスポート試験", href: "/jp/it-passport" },
+    testsTitle: "日本の資格試験",
+    testsSub: "ITパスポート試験の3分野を学べます。分野別の練習セットと、各50問の練習テストが4回分あります。",
+  },
   NO: {
     title: "Gratis øvingsprøver til norske prøver | Tigertest",
     description: "Øv til norske prøver: teoriprøven for bil og motorsykkel, båtførerprøven, jegerprøven, drosjeprøven, statsborgerprøven og samfunnskunnskapsprøven. Egne spørsmål med forklaring. Start gratis uten konto.",

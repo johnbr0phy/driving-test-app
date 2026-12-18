@@ -242,6 +242,7 @@ const TEST_SET_NAMES: Record<Language, (n: number) => string> = {
   pt: (n) => `Conjunto de treino ${n}`,
   sv: (n) => `Övningsset ${n}`,
   da: (n) => `Træningssæt ${n}`,
+  ja: (n) => `練習セット${n}`,
   nb: (n) => `Øvingssett ${n}`,
   fi: (n) => `Harjoitussarja ${n}`,
   hu: (n) => `${n}. gyakorlósorozat`,
@@ -43034,6 +43035,7 @@ export function trainingPartName(p: TrainingPart, lang: Language = "en"): string
   if (lang === "nl") return `${p.set.name}, deel ${p.part} van ${p.partCount}`;
   if (lang === "pt") return `${p.set.name}, parte ${p.part} de ${p.partCount}`;
   if (lang === "sv") return `${p.set.name}, del ${p.part} av ${p.partCount}`;
+  if (lang === "ja") return `${p.set.name}（${p.part}/${p.partCount}）`;
   if (lang === "da") return `${p.set.name}, del ${p.part} af ${p.partCount}`;
   if (lang === "fi") return `${p.set.name}, osa ${p.part}/${p.partCount}`;
   if (lang === "hu") return `${p.set.name}, ${p.part}/${p.partCount}. rész`;

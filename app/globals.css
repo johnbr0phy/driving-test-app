@@ -11289,6 +11289,20 @@
     --brand-gradient-to: 240 40% 96%;
   }
 
+  /* Praxis School Counselor (5422) practice */
+  [data-theme="praxis5422"] {
+    --brand: 109 10% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 109 40% 96%;
+    --brand-hover: 109 10% 18%;
+    --brand-dark: 109 10% 16%;
+    --brand-darker: 109 5% 13%;
+    --brand-muted: 109 30% 68%;
+    --brand-border: 109 30% 80%;
+    --brand-border-light: 109 25% 90%;
+    --brand-gradient-to: 99 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11335,6 +11349,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="praxis5422"] {
+    --brand: 109 10% 43.5%;
+    --brand-hover: 109 10% 35.5%;
+    --brand-light: 109 40% 13%;
+    --brand-gradient-to: 99 40% 11%;
+    --brand-border-light: 109 25% 24%;
+    --brand-border: 109 30% 34%;
+    --brand-muted: 109 30% 45%;
+    --brand-dark: 109 10% 65%;
+    --brand-darker: 109 5% 78%;
   }
 
   .dark [data-theme="faaiar"] {

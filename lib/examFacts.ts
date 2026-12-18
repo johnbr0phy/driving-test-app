@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  praxis5422: {
+    answer:
+      "The School Counselor 5422 assessment has 120 selected-response questions in two hours. Some questions may have more than one correct answer. Each practice question asks for a single best answer. Your licensing agency sets the required score.",
+    rows: [
+      { label: "Test code", value: "5422" },
+      { label: "Questions", value: "120" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "Set by your agency" },
+    ],
+    basedOn: "Exam format and content outline checked in December 2026.",
+    source: { name: "School Counselor 5422 exam information", url: "https://praxis.ets.org/test/school-counselor-5422.html" },
+  },
   faaiar: {
     answer:
       "The FAA Inspection Authorization (IAR) knowledge test has 50 scored questions in 180 minutes. The FAA may add unscored questions. The passing score is 70%. In a 50-question practice test, that is 35 correct answers.",

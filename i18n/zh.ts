@@ -244,6 +244,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    praxis5422Rol: "Role and student development",
+    praxis5422Eth: "Ethics and student rights",
+    praxis5422Dir: "Direct services",
+    praxis5422Col: "Collaboration and student support",
+    praxis5422Mgt: "Program management",
+    praxis5422Eva: "Program assessment",
     faaiarIns: "Inspection authority",
     faaiarRec: "Records and directives",
     faaiarDat: "Major work and approved data",

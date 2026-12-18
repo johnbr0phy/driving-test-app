@@ -657,3 +657,4 @@ import "./nold";
 import "./jpjdla";
 import "./faaadx";
 import "./faaiar";
+import "./praxis5422";

@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  inaibe: {
+    answer:
+      "The All India Bar Examination is a multiple-choice exam for law graduates. The AIBE XXII syllabus allocates 100 questions across 19 subjects. Each practice test has 50 questions and shows how many you answered correctly. Check your current examination notice for the qualifying marks and timing.",
+    rows: [
+      { label: "Exam authority", value: "Bar Council of India Trust" },
+      { label: "Questions", value: "100" },
+      { label: "Subjects", value: "19" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Practice language", value: "English" },
+    ],
+    basedOn: "Bar Council of India Trust, AIBE XXII syllabus and examination guidelines, checked 18 December 2026",
+    source: { name: "Bar Council of India Trust, AIBE XXII syllabus", url: "https://www.allindiabarexamination.com/img/SyllabusAIBE-XXIIExam.pdf" },
+  },
   jpip: {
     answer:
       "The Japanese IT Passport exam has 100 questions in 120 minutes. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",

@@ -120,6 +120,20 @@ The Centers for Disease Control and Prevention (CDC) materials address preventiv
 | [NIMH Psychotherapies](https://www.nimh.nih.gov/health/topics/psychotherapies) | fetched 2026-12-16 | Elements of psychotherapy, including cognitive techniques and supportive counseling. |
 | [NIMH Helping Children and Adolescents Cope With Traumatic Events](https://www.nimh.nih.gov/health/publications/helping-children-and-adolescents-cope-with-disasters-and-other-traumatic-events) | fetched 2026-12-16 | Reactions by age and support through routines and choices. |
 
+## Additional primary texts for question review
+
+The dated eCFR texts below match the regulatory text in the current editions above, which displayed a currency date of December 16, 2026 when checked on 2026-12-18. The additional reading, mathematics and wildlife references cover the content of instructional examples.
+
+| Source | Retrieved | Evidence |
+|---|---|---|
+| [WWC Foundational Skills to Support Reading for Understanding, NCEE 2016-4008](https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/wwc_foundationalreading_040717.pdf) | fetched 2026-12-18 | Recommendation 2, PDF pp. 20 and 22 on phonemes and segmenting spoken words. |
+| [U.S. Fish and Wildlife Service, Migration of Birds, Circular 16 (1998 revision)](https://www.fws.gov/sites/default/files/documents/2024-04/1914.pdf) | fetched 2026-12-18 | Introduction, PDF p. 8 on the seasonal movement that defines migration for the vocabulary example. |
+| [California Common Core State Standards for Mathematics (2013)](https://www.cde.ca.gov/be/st/ss/documents/ccssmathstandardaug2013.pdf) | fetched 2026-12-18 | Sections 1.NBT.2, 2.NBT.7 and 3.NF.2 and Glossary Table 1 for the place value, regrouping, number line and comparison examples. |
+| [NCII Considerations for Effective Implementation, 5 Elements of Fidelity](https://intensiveintervention.org/sites/default/files/5_Elements_Fidelity_508.pdf) | fetched 2026-12-18 | Exposure and duration, consistency across providers and the effect of implementation on interpreting results. |
+| [34 CFR Part 300, eCFR on December 16, 2026](https://www.ecfr.gov/on/2026-12-16/title-34/subtitle-B/chapter-III/part-300) | fetched 2026-12-18 | IDEA evaluation, eligibility, services, team procedures and discipline. |
+| [34 CFR Part 104, eCFR on December 16, 2026](https://www.ecfr.gov/on/2026-12-16/title-34/subtitle-B/chapter-I/part-104) | fetched 2026-12-18 | Section 504 educational placement, costs and participation. |
+| [34 CFR Part 99, eCFR on December 16, 2026](https://www.ecfr.gov/on/2026-12-16/title-34/subtitle-A/part-99) | fetched 2026-12-18 | FERPA education records, inspection, consent and disclosure. |
+
 ## Limits
 
 The sets sample decisions within the outline. A crisis scenario concerns professional roles, ongoing support, recovery or records obligations. The material does not provide emergency protocols or instructions for conducting threat assessments. Behavioral signs do not establish a diagnosis. Clinical diagnostic criteria, proprietary test administration, local reporting requirements, state-specific exceptions and individual treatment advice are outside the scope of this practice.

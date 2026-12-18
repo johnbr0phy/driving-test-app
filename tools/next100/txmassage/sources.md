@@ -50,14 +50,23 @@ The public evidence file includes limited source excerpts, with formatting norma
 
 These educational works use the [Creative Commons Attribution 4.0 licence](https://creativecommons.org/licenses/by/4.0/). The licence excludes logos, coats of arms, trademarks and third-party content where indicated. The original publishers do not endorse these adaptations.
 
+## Ingredient labels, ergonomics and warning signs
+
+The January 1, 2022 amendment to 16 TAC §117.91 covers updates to a consultation. Subsection (c) separately governs written consent for the session it describes. The Texas Register table above records both histories. The Australian units supply technical comparisons for posture and client assessment. Texas rules govern the license.
+
+The federal cosmetic labeling examples use the printed editions of 21 CFR listed below. A comparison against the consolidated December 2026 text was unavailable. The question on fragrance tests what a single entry reveals about a blend. It makes no claim about other disclosures. Health Canada supplies ingredient names and general safety information. Washington Ecology supplies the chemical example. The EPA document explains its terms for fragrances and masking ingredients.
+
+Clinical sources describe potential risks and warning signs for referral. The NHS pages distinguish skin irritation and allergy. Both show a May 3, 2023 review date and a May 3, 2026 next review date.
+
+Information from the NHS website is licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). See the [NHS terms](https://www.nhs.uk/our-policies/terms-and-conditions/). The excerpts are attributed separately from the original questions and explanations.
+
+- [Information from the NHS website](https://www.nhs.uk/conditions/contact-dermatitis/causes/), as at 181226. © Crown copyright. Causes of contact dermatitis, including exposure at work, common cosmetic irritants and atopic eczema.
+- [Information from the NHS website](https://www.nhs.uk/conditions/contact-dermatitis/symptoms/), as at 181226. © Crown copyright. Symptoms and timing of irritant and allergic contact dermatitis.
+
 ## Public sources
 
 - [TDLR, Massage Therapy Examination Requirements](https://www.tdlr.texas.gov/mas/masexam.htm), fetched 2026-12-16. Texas and MBLEx routes, jurisprudence.
 - [Anatomy & Physiology, OpenStaxCollege, 2013, University of Hawaii OER, CC BY 4.0 (Anatomical terminology)](https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology/chapter/anatomical-terminology/), checked 2026-12-18. F072, F073, F099, F105.
-- [CDC, About Venous Thromboembolism (Blood Clots), March 5, 2025](https://www.cdc.gov/blood-clots/about/index.html), checked 2026-12-18. F062, F151, F163.
-- [FDA, Allergens in Cosmetics](https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics), checked 2026-12-18. F033, F055, F077, F084.
-- [FDA, Aromatherapy, September 8, 2023](https://www.fda.gov/cosmetics/cosmetic-products/aromatherapy), checked 2026-12-18. F012, F034, F056, F078.
-- [FDA, Fragrances in Cosmetics, February 28, 2022](https://www.fda.gov/cosmetics/cosmetic-ingredients/fragrances-cosmetics), checked 2026-12-18. F011, F034, F056.
 - [HLT Health Release 9.0, Commonwealth of Australia, 11 August 2026](https://training.gov.au/TrainingComponentFiles/HLT/HLT_R9.0.pdf), checked 2026-12-18. F007, F014, F017, F028, F029, F035, F036, F037, F038, F044, F048, F051, F058, F061, F062, F072, F079, F080, F081, F083.
 - [NCCIH, Ginkgo, Usefulness and Safety, February 2025](https://www.nccih.nih.gov/health/ginkgo), checked 2026-12-18. F082.
 - [NCCIH, Massage Therapy for Health, December 2018](https://www.nccih.nih.gov/health/providers/digest/massage-therapy-for-health), checked 2026-12-18. F085, F086.
@@ -104,15 +113,28 @@ These educational works use the [Creative Commons Attribution 4.0 licence](https
 - [SHB Hairdressing and Beauty Services Training Package Release 4.0, Commonwealth of Australia, 3 February 2025](https://training.gov.au/TrainingComponentFiles/SHB/SHB_R4.0.pdf), checked 2026-12-18. F060, F084, F085.
 - [TDLR, Continuing Education Requirements for Massage Therapists and Instructors](https://www.tdlr.texas.gov/mas/masce.htm), checked 2026-12-18. F087, F182, F185, F190, F195, F197.
 - [TDLR, Massage Therapists and Establishments Penalties and Sanctions](https://www.tdlr.texas.gov/enforcement/mtsanctions.htm), checked 2026-12-18. F031, F174, F176, F177, F182, F184, F187, F188, F189, F191, F192, F193, F194.
-- [TDLR, Massage Therapy Basic Curriculum Outline, 500 Hour Course, 20171020](https://www.tdlr.texas.gov/mas/forms/curriculumoutline500.pdf), checked 2026-12-18. F001, F002, F003, F004, F005, F006, F007, F010, F013, F015, F019, F020, F023, F024, F025, F026, F027, F029, F035, F040, F042, F046, F047, F049, F057, F059, F060, F063, F067, F068, F069, F070, F071, F072, F073, F081, F082, F088, F166, F168, F170, F171.
+- [TDLR, Massage Therapy Basic Curriculum Outline, 500 Hour Course, 20171020](https://www.tdlr.texas.gov/mas/forms/curriculumoutline500.pdf), checked 2026-12-18. F001, F002, F003, F004, F005, F006, F007, F010, F011, F012, F013, F015, F019, F020, F023, F024, F025, F026, F027, F029, F034, F035, F040, F042, F046, F047, F049, F055, F056, F057, F059, F060, F063, F067, F068, F069, F070, F071, F072, F073, F078, F081, F082, F088, F166, F168, F170, F171.
 - [TDLR, Massage Therapy Frequently Asked Questions](https://www.tdlr.texas.gov/mas/masfaq.htm), checked 2026-12-18. F022, F043, F066.
-- [TDLR, Massage Therapy Session Consultation, May 2022](https://www.tdlr.texas.gov/mas/forms/consultation.pdf), checked 2026-12-18. F006, F008, F009, F030, F031, F032, F050, F052, F053, F074, F076.
+- [TDLR, Massage Therapy Session Consultation, May 2022](https://www.tdlr.texas.gov/mas/forms/consultation.pdf), checked 2026-12-18. F006, F009, F030, F031, F032, F050, F052, F053, F074, F076.
 - [TDLR, Renew a Massage Therapist License, online edition](https://www.tdlr.texas.gov/mas/renew-therapist.htm), checked 2026-12-18. F200.
 - [Texas Commission of Licensing and Regulation, 16 TAC §117.83, amended February 1, 2020, Texas Register text reproduced by LII](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-117-83), checked 2026-12-18. F173, F174, F175, F176, F177, F178, F179.
 - [Texas Commission of Licensing and Regulation, 16 TAC §117.90, effective November 1, 2017, 42 TexReg 2110-2111, adopted at 4991 and 4998, LII reproduction](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-117-90), checked 2026-12-18. F010, F050, F184, F187, F188, F189.
 - [Texas Commission of Licensing and Regulation, 16 TAC §117.93, amended February 1, 2020, Texas Register text reproduced by LII](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-117-93), checked 2026-12-18. F183, F198.
 - [Texas Legislature, Occupations Code Chapter 455](https://tcss.legis.texas.gov/resources/OC/pdf/OC.455.pdf), checked 2026-12-18. F001, F003, F021, F023, F025, F043, F044, F045, F064, F068, F087, F088, F181, F186, F191, F192, F193, F194, F196, F199.
-- [Texas TDLR, 16 TAC §117.91(c), effective April 1, 2021, 45 TexReg 8236 adopted at 46 TexReg 2003 and 2006, retained January 1, 2022, LII reproduction](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-117-91), checked 2026-12-18. F074.
-- [U.S. Department of Labor, Guidelines for Retail Grocery Stores, OSHA 3192-05N 2004, general posture guidance](https://www.osha.gov/sites/default/files/publications/OSHA3192.pdf), checked 2026-12-18. F026, F048, F049.
+- [Texas Commission of Licensing and Regulation, 16 TAC §117.91(a)(1)-(2), (b) amended January 1, 2022, (c) effective April 1, 2021, Cornell LII reproduction](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-117-91), checked 2026-12-18. F008, F074.
 - [U.S. Government Publishing Office, 38 CFR, volume 1, July 1, 2025 edition](https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec4-73.pdf), checked 2026-12-18. F127, F128, F129, F133, F135, F139, F140, F141, F143, F147, F148.
-- [US Occupational Safety and Health Administration, Ergonomics](https://www.osha.gov/ergonomics), checked 2026-12-18. F049.
+- [US EPA, Safer Choice Label - Fragrance-Free, undated, terminology on p. 1](https://www.epa.gov/sites/default/files/2015-02/documents/fragrance-free_criteria.pdf), checked 2026-12-18. F011, F055.
+- [National Cancer Institute, Aromatherapy With Essential Oils (PDQ), health professional edition, October 31, 2024, Adverse Effects](https://www.cancer.gov/about-cancer/treatment/cam/hp/aromatherapy-pdq), checked 2026-12-18. F012, F078.
+- [NIH Office of Research Services, The Computer Workstation, undated, arm alignment](https://ors.od.nih.gov/sr/dohs/Documents/poster-ergonomics-computer-workstation.pdf), checked 2026-12-18. F026.
+- [Texas Department of Insurance, Division of Workers’ Compensation, Ergonomics for General Industry, HS02-005E, January 2021, pp. 6, 22, 24, 25](https://www.tdi.texas.gov/pubs/videoresource/wpgenergo.pdf), checked 2026-12-18. F026, F048, F049.
+- [Health Canada, Cosmetic Ingredient Hotlist, November 23, 2026, MI and MCI terminology, CAS 2682-20-4](https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html), checked 2026-12-18. F033.
+- [Health Canada, Use cosmetics safely, February 28, 2019, Safety tips, hypoallergenic products](https://www.canada.ca/en/health-canada/services/cosmetics/cosmetics-safety.html), checked 2026-12-18. F033.
+- [US Government Publishing Office, 21 CFR §701.3(a), (d), (f), GovInfo 2025 package, printed April 1, 2024, pp. 146 and 148](https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol7/pdf/CFR-2025-title21-vol7-sec701-3.pdf), checked 2026-12-18. F034, F055, F056.
+- [University of Washington Environmental Health and Safety, Office Ergonomics, October 2020, slides 4 and 7](https://www.ehs.washington.edu/system/files/resources/office-ergonomics.pdf), checked 2026-12-18. F048, F049.
+- [US Government Publishing Office, 21 CFR §201.66(c)(1), (2), (7)-(9), April 1, 2025, pp. 47-49](https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-66.pdf), checked 2026-12-18. F056.
+- [American Heart Association, Venous Thromboembolism and Its Risk Factors, February 23, 2026, DVT and risk factors](https://www.heart.org/en/health-topics/venous-thromboembolism/risk-factors-for-venous-thromboembolism-vte), checked 2026-12-18. F062, F151.
+- [National Library of Medicine, MedlinePlus, Pulmonary Embolism, August 3, 2026, risk factors, symptoms and urgency](https://medlineplus.gov/pulmonaryembolism.html), checked 2026-12-18. F062, F163.
+- [Washington Department of Ecology, Chemical Facts for Cosmetologists, Formaldehyde & Formaldehyde Releasers, 24-04-039, July 2024, pp. 1-2](https://apps.ecology.wa.gov/publications/documents/2404039.pdf), checked 2026-12-18. F077.
+- [NHS, Contact dermatitis, Causes, reviewed May 3, 2023, review due May 3, 2026](https://www.nhs.uk/conditions/contact-dermatitis/causes/), checked 2026-12-18. F078, F084.
+- [NHS, Contact dermatitis, Symptoms, reviewed May 3, 2023, review due May 3, 2026](https://www.nhs.uk/conditions/contact-dermatitis/symptoms/), checked 2026-12-18. F084.
+- [Cleveland Clinic, Deep Vein Thrombosis, December 23, 2025, definition and symptoms](https://my.clevelandclinic.org/health/diseases/16911-deep-vein-thrombosis-dvt), checked 2026-12-18. F151, F163.

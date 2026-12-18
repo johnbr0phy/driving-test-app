@@ -31,7 +31,6 @@ The four study sets use 50 single-answer problems each and raw scores. The offic
 - [EPA Storm Water Management Model User's Manual, version 5.2, EPA-600/R-22/030, revised February 2022](https://www.epa.gov/system/files/documents/2022-04/swmm-users-manual-version-5.2.pdf), checked 2026-12-18. F185, F190, F198.
 - [EPA Stormwater Best Management Practice, Check Dams, EPA-832-F-21-028B, December 2021](https://www.epa.gov/system/files/documents/2021-11/bmp-check-dams.pdf), checked 2026-12-18. F195.
 - [EPA Stormwater Best Management Practice, Sediment Basins and Rock Dams, EPA-832-F-21-028W, December 2021](https://www.epa.gov/system/files/documents/2021-11/bmp-sediment-basins-and-rock-dams.pdf), checked 2026-12-18. F195.
-- [GAO Schedule Assessment Guide, GAO-16-89G, December 2015](https://www.gao.gov/assets/gao-16-89g.pdf), checked 2026-12-18. F002, F005, F008, F010, F014.
 - [ODOT Analysis Procedures Manual, Version 2, Chapter 11, December 2025](https://www.oregon.gov/odot/Planning/Documents/APMv2_Ch11.pdf), checked 2026-12-18. F018, F024, F031.
 - [ODOT Analysis Procedures Manual, Version 2, Chapter 12, July 2025](https://www.oregon.gov/odot/Planning/Documents/APMv2_Ch12.pdf), checked 2026-12-18. F019, F040, F133, F141, F145.
 - [ODOT Analysis Procedures Manual, Version 2, Chapter 13, July 2025](https://www.oregon.gov/odot/Planning/Documents/APMv2_Ch13.pdf), checked 2026-12-18. F033, F143, F147.
@@ -48,7 +47,6 @@ The four study sets use 50 single-answer problems each and raw scores. The offic
 - [USACE HEC-RAS Hydraulic Reference Manual 7.0, Equations for Basic Profile Calculations, read December 18, 2026](https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/latest/theoretical-basis-for-one-dimensional-and-two-dimensional-hydrodynamic-calculations/1d-steady-flow-water-surface-profiles/equations-for-basic-profile-calculations), checked 2026-12-18. F194, F199.
 - [USBR Earth Manual, Part 1, third edition, 1998](https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/earth.pdf), checked 2026-12-18. F165, F166, F169, F170, F171, F174, F175, F178, F179.
 - [USBR Water Measurement Manual, online edition read December 18, 2026, chapter 2](https://www.usbr.gov/tsc/techreferences/mands/wmm/chap02_12.html), checked 2026-12-18. F189.
-- [USDOT Benefit-Cost Analysis Guidance for Discretionary Grant Programs, December 2025](https://www.transportation.gov/sites/dot.gov/files/2025-12/Benefit%20Cost%20Analysis%20Guidance%202026%20Update%20%28Final%29.pdf), checked 2026-12-18. F003, F007, F011, F012, F015.
 - [WSDOT Construction Manual M 41-01.50, August 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M41-01/Chapter10.pdf), checked 2026-12-18. F001.
 - [WSDOT Cost Estimating Manual for Projects M 3034.07, November 2026](https://www.wsdot.wa.gov/publications/manuals/fulltext/M3034/EstimatingGuidelines.pdf), checked 2026-12-18. F004, F006, F009, F013, F016, F167.
 - [WSDOT Design Manual M 22-01.24, Chapter 1010, November 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M22-01/1010.pdf), checked 2026-12-18. F151, F152, F155, F159, F163.
@@ -73,3 +71,8 @@ The four study sets use 50 single-answer problems each and raw scores. The offic
 - [WSDOT Traffic Manual M 51-02.12, Chapter 2, July 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M51-02/Chapter2.pdf), checked 2026-12-18. F149, F153.
 - [WSDOT Traffic Manual M 51-02.12, Chapter 3, July 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M51-02/Chapter3.pdf), checked 2026-12-18. F150, F154, F158, F162.
 - [WSDOT Traffic Manual M 51-02.12, Chapter 5, July 2026](https://wsdot.wa.gov/publications/manuals/fulltext/M51-02/Chapter5.pdf), checked 2026-12-18. F152, F156, F160, F164.
+- [USDOT Maritime Administration, Preparing a Benefit-Cost Analysis for the Port Infrastructure Development Program, April 20, 2026](https://www.maritime.dot.gov/sites/marad.dot.gov/files/2026-04/PIDP%20Grants%20Preparing%20a%20Benefit-Cost%20Analysis%204-20-26.pdf), checked 2026-12-18. F007, F011, F015.
+- [FAA Airport Benefit-Cost Analysis Guidance, 2026](https://www.faa.gov/regulations_policies/policy_guidance/benefit_cost/FAA-Airport-Benefit-Cost-Guidance.pdf), checked 2026-12-18. F011, F012, F015.
+- [NASA Schedule Management Handbook, Revision 2, March 15, 2024](https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf), checked 2026-12-18. F002, F005, F008, F010, F014.
+- [NIST/SEMATECH e-Handbook of Statistical Methods, Series model, online edition accessed December 18, 2026](https://www.itl.nist.gov/div898/handbook/apr/section1/apr182.htm), checked 2026-12-18. F014.
+- [OMB Circular A-94, October 29, 1992, reinstated by M-25-23 on April 8, 2025](https://www.whitehouse.gov/wp-content/uploads/2025/12/a094.pdf), checked 2026-12-18. F003, F007, F012, F015.

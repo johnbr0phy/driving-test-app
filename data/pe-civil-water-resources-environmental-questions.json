@@ -60,28 +60,28 @@
     "state": "ALL",
     "questionId": "PECIVILWR-PLN-005",
     "category": "pecivilwrPln",
-    "question": "Piping started before excavation finished despite a zero-lag finish-to-start link. How does retained logic reschedule piping?",
+    "question": "Early piping work is accepted. Unfinished excavation has a zero-lag finish-to-start link to the remaining piping. How should piping be rescheduled?",
     "optionA": "Resume remaining work after excavation",
     "optionB": "Restart full duration after excavation",
     "optionC": "Continue remaining work in parallel",
     "optionD": "Split remaining time across both tasks",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Retained logic credits actual progress and preserves the predecessor link for the unfinished portion. Continuing in parallel would override that link."
+    "explanation": "Credit the accepted work. The finish-to-start link requires excavation to finish before piping resumes, so the two tasks cannot continue in parallel."
   },
   {
     "type": "PECIVILWR",
     "state": "ALL",
     "questionId": "PECIVILWR-PLN-006",
     "category": "pecivilwrPln",
-    "question": "Present values are $80000 benefits, $50000 capital, $8000 added operating costs and zero salvage. What is the modified benefit-cost ratio with capital alone in the denominator?",
+    "question": "Present values are $80000 benefits, $50000 capital, $8000 added maintenance costs and zero salvage. What is the modified benefit-cost ratio with capital alone in the denominator?",
     "optionA": "1.60",
     "optionB": "1.44",
     "optionC": "1.76",
     "optionD": "1.38",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Subtract the added operating cost from benefits at the common valuation date. Keep capital alone in the denominator."
+    "explanation": "Subtract the added maintenance cost from benefits at the common valuation date. Keep capital alone in the denominator."
   },
   {
     "type": "PECIVILWR",
@@ -298,7 +298,7 @@
     "state": "ALL",
     "questionId": "PECIVILWR-MAT-002",
     "category": "pecivilwrMat",
-    "question": "Cement, fly ash and ground granulated blast-furnace slag contribute 260, 40 and 50 kg of binder respectively. Water limits are 165 kg and a water-to-cementitious ratio of 0.45. With 98 kg mixed in, how much more water fits both limits?",
+    "question": "Cement, fly ash and ground granulated blast-furnace slag contribute 260, 40 and 50 kg of binder respectively. Water limits are 165 kg and a water-to-cementitious ratio of 0.45. With 98 kg mixed in, what is the maximum additional water mass?",
     "optionA": "67.0 kg",
     "optionB": "59.5 kg",
     "optionC": "37.0 kg",

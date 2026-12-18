@@ -33,7 +33,11 @@ jobs:
           # Keep an unverified change on main from riding a later green commit to production.
           base="${PR_BASE:-production}"
           git fetch --no-tags --depth=1 origin "$base"
-          python3 -I tools/evidence/verify.py changed --base FETCH_HEAD
+          # On main, a source site that times out, blocks or rate limits only warns.
+          # A pull request already loaded every source. Missing or stale evidence still fails.
+          lenient=""
+          if [ -z "$PR_BASE" ]; then lenient="--allow-unreachable"; fi
+          python3 -I tools/evidence/verify.py changed --base FETCH_HEAD $lenient
 
       - uses: actions/setup-node@v4
         with:

@@ -189,6 +189,21 @@ class PassagesTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             passages.Sources().verify(URL, QUOTE)
 
+    def test_site_failures_are_unreachable_and_citation_faults_are_not(self):
+        for reply in [TimeoutError, ConnectionResetError, lambda: response(status=403),
+                      lambda: response(status=429), lambda: response(status=503)]:
+            self.get.side_effect = [reply() for _ in range(3)]
+            src = passages.Sources()
+            for _ in range(2):  # the remembered failure keeps its kind
+                with self.assertRaises(passages.Unreachable):
+                    src.verify(URL, QUOTE)
+        for reply in [response(status=404), response(status=410), response(b"Other text"),
+                      response(QUOTE.encode(), "image/png")]:
+            self.get.side_effect = [reply]
+            with self.assertRaises(ValueError) as caught:
+                passages.Sources().verify(URL, QUOTE)
+            self.assertNotIsInstance(caught.exception, passages.Unreachable)
+
     def test_invalid_downloads(self):
         with patch.object(passages, "MAX_BYTES", 64):
             truncated = response(QUOTE.encode())

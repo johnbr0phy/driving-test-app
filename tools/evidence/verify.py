@@ -19,7 +19,7 @@ sys.path[:0] = [str(HERE), str(HERE.parent)]  # also under python -I
 import banks
 import calculations
 import check_sources
-from passages import Sources
+from passages import Sources, Unreachable
 
 LEDGERS = Path("audits/evidence")
 CRITERIA = ("official", "question", "answer", "alternatives", "explanation")
@@ -144,7 +144,8 @@ class Evidence:
             try:
                 fingerprint = self.live.verify(url, c["quote"])
             except ValueError as error:
-                raise ValueError(f"{error} ({urlsplit(url).hostname}, citation {len(proofs) + 1})") from error
+                kind = Unreachable if isinstance(error, Unreachable) else ValueError
+                raise kind(f"{error} ({urlsplit(url).hostname}, citation {len(proofs) + 1})") from error
             proofs.append({**c, "sha256": fingerprint})
         return dict(bank=self.path, id=qid, item=item, inputs=self.inputs, fact=tag,
                     author=entry["author"], citations=proofs, calculations=checks)
@@ -209,8 +210,10 @@ def record(root, path, rows, packet):
     print(f"Recorded {len(rows)} independent verdicts.")
 
 
-def check(root, path, rows, *, full=True, live=None):
-    """Return one status per row, even on missing records or inaccessible documents."""
+def check(root, path, rows, *, full=True, live=None, unreachable=False):
+    """Return one status per row, even on missing records or inaccessible documents.
+    With unreachable=True, a source that could not be fetched reads "unreachable"
+    instead of "blocked"."""
     if not ledger(root, path).exists():
         return {qid: "missing" for qid in rows}
     book = load(root, path)
@@ -230,6 +233,8 @@ def check(root, path, rows, *, full=True, live=None):
                     "document hashes missing or changed")
             require(date.fromisoformat(entry["verified_on"]) <= date.today(), "future review date")
             return "verified"
+        except Unreachable as error:
+            return f"{'unreachable' if unreachable else 'blocked'}: {error}"
         except ERRORS as error:
             return f"blocked: {error}"
 
@@ -238,18 +243,26 @@ def check(root, path, rows, *, full=True, live=None):
     return _by_id(rows, verify_one)
 
 
-def summary(path, results):
+def summary(path, results, allow_unreachable=False):
+    """Pass only if every row is verified. allow_unreachable also passes rows whose
+    source could not be fetched (timeout, block, rate limit, server error). Those
+    rows were not checked, so they print as warnings."""
     counts = Counter(r.split(":")[0] for r in results.values())
     print(f"{path}: {counts['verified']}/{len(results)} verified, {counts['missing']} missing, "
-          f"{counts['blocked']} blocked")
+          f"{counts['blocked']} blocked, {counts['unreachable']} unreachable")
     # Group by cause so all affected IDs can be located even on a remote runner.
     examples = {}
     for qid, reason in results.items():
-        if reason.startswith("blocked"):
+        if reason.startswith(("blocked", "unreachable")):
             examples.setdefault(reason, []).append(qid)
     for reason, ids in list(examples.items())[:30]:
-        print(f"  {', '.join(ids[:30])}{' ...' if len(ids) > 30 else ''}: {reason}")
-    return counts["verified"] == len(results)
+        line = f"{', '.join(ids[:30])}{' ...' if len(ids) > 30 else ''}: {reason}"
+        if allow_unreachable and reason.startswith("unreachable"):
+            print(f"::warning title=Source not checked::{path}: {line}")
+        else:
+            print(f"  {line}")
+    passed = counts["verified"] + (counts["unreachable"] if allow_unreachable else 0)
+    return passed == len(results)
 
 
 def audit(root, paths, folder):
@@ -340,10 +353,12 @@ def main():
     p.add_argument("--limit", type=int, help="maximum bank files in this batch")
     p = commands.add_parser("changed")
     p.add_argument("--base", required=True)
+    p.add_argument("--allow-unreachable", action="store_true",
+                   help="warn instead of fail when a source site times out, blocks or rate limits")
     args = parser.parse_args()
     if args.action == "changed":
         from changes import gate
-        return gate(ROOT, args.base)
+        return gate(ROOT, args.base, allow_unreachable=args.allow_unreachable)
     paths = banks.discover(ROOT)
     if args.action == "next":
         require(not args.out.exists(), "choose a fresh private work file")

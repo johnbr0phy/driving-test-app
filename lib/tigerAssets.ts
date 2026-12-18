@@ -73,6 +73,9 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  * Remove an entry once that exam has its own eight expressions.
  */
 const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
+  pcap: "aws",
+  feee: "caauto",
+  bcspchst: "osha",
   praxis5355: "praxis",
   inaibe: "lsat",
   jpip: "aws",

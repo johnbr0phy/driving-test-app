@@ -1,0 +1,224 @@
+{
+  "id": "bcspchst",
+  "stateCode": "BCSPCHST",
+  "idBase": 3469300,
+  "slug": "/construction-health-safety-technician",
+  "landingPath": "/construction-health-safety-technician-practice-test",
+  "bankFile": "data/construction-health-safety-technician-questions.json",
+  "sourcesDir": "tools/next100/bcspchst",
+  "questionIdPrefix": "BCSPCHST-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "bcspchstHaz",
+      "segment": "HAZ",
+      "label": "Identifying and controlling hazards",
+      "perTest": 18
+    },
+    {
+      "key": "bcspchstEmr",
+      "segment": "EMR",
+      "label": "Emergency response and investigations",
+      "perTest": 10
+    },
+    {
+      "key": "bcspchstPrg",
+      "segment": "PRG",
+      "label": "Safety programs",
+      "perTest": 11
+    },
+    {
+      "key": "bcspchstLdr",
+      "segment": "LDR",
+      "label": "Leadership and training",
+      "perTest": 11
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 42,
+    "saturation": 43,
+    "lightness": 18,
+    "comment": "Construction Health and Safety Technician (CHST) practice"
+  },
+  "mascot": "osha",
+  "name": "CHST Practice Test",
+  "shortName": "CHST",
+  "examLabel": "CHST",
+  "fullName": "Construction Health and Safety Technician (CHST)",
+  "blueprintComment": "Board of Certified Safety Professionals CHST5 blueprint. The four percentages round to 18 hazards, 10 emergency, 11 safety programs and 11 leadership questions per form. The official exam has 200 multiple-choice questions. Practice scores are raw.",
+  "trainingSets": [
+    {
+      "name": "Recognizing and Controlling Hazards",
+      "categories": [
+        "bcspchstHaz"
+      ]
+    },
+    {
+      "name": "Emergency Response",
+      "categories": [
+        "bcspchstEmr"
+      ]
+    },
+    {
+      "name": "Safety Programs",
+      "categories": [
+        "bcspchstPrg"
+      ]
+    },
+    {
+      "name": "Leadership and Training",
+      "categories": [
+        "bcspchstLdr"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CHST practice and pick up where you left off",
+    "trainingSub": "Choose a topic, then check which jobsite conditions determine the safest action.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Recognizing and Controlling Hazards.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original practice based on the BCSP CHST5 outline, federal construction standards and public safety guidance. Independent of BCSP."
+  },
+  "catalog": {
+    "blurb": "Prepare for the CHST exam with 200 construction safety questions. Work through jobsite hazards, emergency planning, safety programs and crew training.",
+    "org": "Board of Certified Safety Professionals",
+    "group": "Workplace & job certifications",
+    "aliases": "BCSP CHST Construction Health and Safety Technician CHST5 construction safety certification",
+    "searchCases": [
+      [
+        "CHST",
+        "US"
+      ],
+      [
+        "BCSP CHST",
+        "US"
+      ],
+      [
+        "construction health and safety technician",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Construction Health and Safety Technician examination has 200 multiple-choice questions. BCSP allows four hours. Each question has four choices and one correct answer. Each practice test here has 50 questions and shows how many you answered correctly.",
+    "rows": [
+      {
+        "label": "Certification",
+        "value": "CHST"
+      },
+      {
+        "label": "Time limit",
+        "value": "4 hours"
+      },
+      {
+        "label": "Questions",
+        "value": "200"
+      },
+      {
+        "label": "Choices per item",
+        "value": "4"
+      },
+      {
+        "label": "Format",
+        "value": "Closed book"
+      }
+    ],
+    "basedOn": "BCSP CHST5 blueprint, CHST certification page and A Complete Guide to Safety Certification, 12th edition, checked 18 December 2026",
+    "source": {
+      "name": "BCSP, Construction Health and Safety Technician",
+      "url": "https://www.bcsp.org/construction-health-and-safety-technician-chst"
+    }
+  },
+  "landing": {
+    "title": "Free CHST Practice Test 2026",
+    "metaDescription": "Practice for the CHST certification with 200 construction safety questions and explanations. Work through jobsite cases and review each of the four domains.",
+    "description": "Four CHST practice tests cover hazard control, emergency response, safety programs and training on construction sites.",
+    "keywords": "CHST practice test, Construction Health and Safety Technician (CHST)",
+    "currency": "USD",
+    "subtitle": "An opening in a deck, a failed inspection or a change of crews can alter the jobsite plan. Practice deciding which rule applies and who needs to act. Free to start, no account needed.",
+    "featureList": [
+      "200 original construction safety questions",
+      "Four tests with 50 questions each",
+      "Training in all four CHST5 domains",
+      "Jobsite decisions and scenarios",
+      "An explanation after each question"
+    ],
+    "howTrain": "Choose one domain and note the trade, hazard and person responsible before you select your answer.",
+    "howTest": "Try a mix of 50 questions across all four domains. Check each missed answer and find the detail that changes the decision.",
+    "blueprintHeading": "What does the CHST cover?",
+    "blueprintIntro": "BCSP publishes percentages for its 200-question exam. We round the four shares to whole questions for each 50-question practice set.",
+    "contentAreas": [
+      {
+        "name": "Hazard and risk identification and control",
+        "weight": "18 of 50"
+      },
+      {
+        "name": "Emergency preparedness and response",
+        "weight": "10 of 50"
+      },
+      {
+        "name": "Safety programs",
+        "weight": "11 of 50"
+      },
+      {
+        "name": "Leadership and training",
+        "weight": "11 of 50"
+      }
+    ],
+    "studyHeading": "How to study for CHST",
+    "studyTips": [
+      {
+        "title": "Look for the exposure",
+        "body": "Identify who could be harmed, what could go wrong and which controls are already in place."
+      },
+      {
+        "title": "Check the role",
+        "body": "Match the duty to the employer, supervisor, competent person or worker named in the rule."
+      },
+      {
+        "title": "Read the conditions",
+        "body": "A control can depend on the type of work, the dimensions involved and the available equipment. Look for exceptions before choosing it."
+      },
+      {
+        "title": "Review the outcome",
+        "body": "After a missed question, explain what would change if a single site condition were different."
+      }
+    ],
+    "faqHeading": "CHST practice questions and answers",
+    "faqs": [
+      {
+        "q": "How long should I allow for 50 questions?",
+        "a": "At the pace of the full exam, allow an hour. Four hours for 200 questions works out to 72 seconds per question."
+      },
+      {
+        "q": "Is the CHST examination open book?",
+        "a": "BCSP describes a closed-book examination. Use the explanations to review after you try each question."
+      },
+      {
+        "q": "Is the CHST the same as an OSHA course card?",
+        "a": "The CHST is a certification from the Board of Certified Safety Professionals. OSHA outreach training has a separate course completion process."
+      },
+      {
+        "q": "Do these scores determine whether I will pass?",
+        "a": "Your practice result shows the questions you answered correctly. BCSP determines the official result."
+      },
+      {
+        "q": "Are these official examination questions?",
+        "a": "The questions and examples were written for independent practice using the public exam outline and technical references."
+      }
+    ],
+    "ctaHeading": "Try your first CHST question",
+    "ctaText": "Try one jobsite decision and check the rule behind the answer."
+  }
+}

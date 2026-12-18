@@ -54,6 +54,40 @@ class PassagesTest(unittest.TestCase):
         self.get.return_value = response(QUOTE.encode(), "text/plain")
         self.assertNotEqual(passages.Sources().verify(URL, QUOTE), digest)
 
+    def test_versioned_pmc_text(self):
+        url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC123.2/PMC123.2.txt"
+        data = ("\nJOURNAL INFORMATION\n===\n\nARTICLE INFORMATION\n===\nPMCID: PMC123\n"
+                "Article version: 2\n\n" + QUOTE + "\n").encode()
+        self.get.return_value = response(data, "binary/octet-stream")
+        digest = hashlib.sha256(passages.normalize(data.decode()).encode()).hexdigest()
+        self.assertEqual(self.sources.verify(url, QUOTE), digest)
+        with self.assertRaisesRegex(ValueError, "absent"):
+            self.sources.verify(url, QUOTE.replace("30", "40"))
+
+    def test_pmc_requires_direct_matching_text(self):
+        url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC123.2/PMC123.2.txt"
+        data = b"JOURNAL INFORMATION\n===\n\nARTICLE INFORMATION\n===\nPMCID: PMC123\nArticle version: 2\n\n"
+        for target, content in [
+            (url.replace("s3.amazonaws.com", "example.org"), data),
+            (url.replace("123.2.txt", "123.1.txt"), data),
+            (url + "?other", data),
+            (url, data.replace(b"PMC123", b"PMC124")),
+            (url, data.replace(b"version: 2", b"version: 1")),
+            (url, data.replace(b"PMCID:", b"\n\nPMCID:")),
+            (url, data + b"\x00"),
+            (url, data + b"\xff"),
+        ]:
+            with self.subTest(target=target, content=content):
+                self.get.return_value = response(content, "binary/octet-stream")
+                with self.assertRaises(ValueError):
+                    passages.Sources().document(target)
+        self.get.return_value = response(status=302, location=url + ".html")
+        with self.assertRaisesRegex(ValueError, "direct"):
+            passages.Sources().document(url)
+        self.get.side_effect = [response(status=302, location=url), response(data, "binary/octet-stream")]
+        with self.assertRaisesRegex(ValueError, "direct"):
+            passages.Sources().document(url.rsplit("/", 1)[0] + "/redirect")
+
     def test_legacy_html_declared_windows_encoding(self):
         html = (b'<html>\r\n<head><meta http-equiv="content-type" '
                 b'content="text/html; charset=windows-1252"></head><body>\x93Act\x94</body></html>')

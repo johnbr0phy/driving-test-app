@@ -56,7 +56,7 @@ Dive into Deep Learning 第2版のPyTorch版（2026.12.02）を参照。各巻�
 TensorFlowの各ページは更新日を併記した。別の表示がある部分を除き、本文はCC BY 4.0。
 
 - [Intro to Autoencoders, 2026-11-05](https://www.tensorflow.org/tutorials/generative/autoencoder)（fetched 2026-12-18）。次元削減と画像のノイズ除去。 F078、F085
-- [Convolutional Variational Autoencoder, 2026-11-05](https://www.tensorflow.org/tutorials/generative/cvae)（fetched 2026-12-18）。潜在変数の近似事後分布。 F093×2
+- [Kingma and Welling, Auto-Encoding Variational Bayes, arXiv v11, 2022-12-10](https://arxiv.org/pdf/1312.6114v11)（fetched 2026-12-18）。第3節の式(9)と付録C.2の式(12)。入力ごとに異なるガウス分布のパラメータ。 F093×3
 - [Data augmentation, 2026-12-18](https://www.tensorflow.org/tutorials/images/data_augmentation)（fetched 2026-12-18）。訓練画像への変換と評価用データの扱い。 F086×2
 - [Transfer learning and fine-tuning, 2026-12-18](https://www.tensorflow.org/tutorials/images/transfer_learning)（fetched 2026-12-18）。特徴抽出器の固定と重みを更新する順序。 F107×2、F115
 - [Image captioning with visual attention, 2026-10-31](https://www.tensorflow.org/tutorials/text/image_captioning)（fetched 2026-12-18）。画像の説明文を作る際の自己注意と交差注意。 F104×2

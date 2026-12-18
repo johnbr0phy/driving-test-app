@@ -91,7 +91,7 @@ FACTS = [
     ('F090', 'NET', 'condition', '長い系列を区間に分けてRNNを学習する打ち切りBPTTでは、隠れ状態の値を次の区間に引き継ぐ場合も、勾配の逆伝播は区間の境界で止める。', 'D2L Basics §8.5.2 p.570'),
     ('F091', 'NET', 'sequence', '同じ系列から複数の関係を並行して捉えるMulti-Head Attentionでは、各ヘッドが独自の変換でクエリ、キー、バリューを作り、各ヘッドの出力を連結して線形変換する。', 'D2L Advanced §10.3.3.1 p.141'),
     ('F092', 'NET', 'role', 'エンコーダとデコーダを備えたTransformerのSource-Target Attentionでは、クエリはデコーダ側で作り、キーとバリューはエンコーダの出力から作る。', 'D2L Advanced §11.4.3.2 p.249、D2L Advanced §10.3.4 p.147'),
-    ('F093', 'NET', 'role', '変分オートエンコーダ（VAE）には、入力ごとに潜在変数の事後分布をガウス分布で近似し、エンコーダがその平均と分散を表すパラメータを出力する構成がある。', 'TensorFlow, Convolutional Variational Autoencoder, introduction and Encoder network'),
+    ('F093', 'NET', 'role', '変分オートエンコーダ（VAE）には、入力ごとに潜在変数の事後分布をガウス分布で近似し、エンコーダがその平均と分散を表すパラメータを出力する構成がある。', 'Kingma and Welling, Auto-Encoding Variational Bayes v11, section 3 eq. (9) and appendix C.2 eq. (12)'),
     ('F094', 'NET', 'sequence', 'Depthwise Separable Convolutionでは、入力チャネルごとに独立に空間方向の畳み込みを行い、続く1×1の畳み込みでチャネル間の情報を組み合わせる。', 'D2L Basics §7.5.1.1 p.446'),
     ('F095', 'NET', 'number', '一辺が奇数のk×kのカーネルで通常の畳み込みを行う場合、ストライドを1にして上下左右にそれぞれ（k−1）÷2画素のパディングを加えると、入力と同じ縦横サイズを保てる。', 'D2L Basics §6.3.1.2 p.363、D2L Basics §6.3.4 p.368'),
     ('F096', 'NET', 'condition', 'ResNetで残差を求める経路の解像度やチャネル数が変わるときは、スキップ結合の経路にストライドを合わせた1×1の畳み込みを入れて加算前に形状をそろえられる。', 'D2L Basics §7.4.2 p.432'),

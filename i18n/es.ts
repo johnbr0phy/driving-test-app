@@ -242,6 +242,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    bcspchstHaz: "Identifying and controlling hazards",
+    bcspchstEmr: "Emergency response and investigations",
+    bcspchstPrg: "Safety programs",
+    bcspchstLdr: "Leadership and training",
     nlwftspInt: "Client interviews and insurance law",
     nlwftspRis: "Risk assessment and prevention",
     nlwftspAdv: "Product selection and advice",

@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  bcspchst: {
+    answer:
+      "The Construction Health and Safety Technician examination has 200 multiple-choice questions. BCSP allows four hours. Each question has four choices and one correct answer. Each practice test here has 50 questions and shows how many you answered correctly.",
+    rows: [
+      { label: "Certification", value: "CHST" },
+      { label: "Time limit", value: "4 hours" },
+      { label: "Questions", value: "200" },
+      { label: "Choices per item", value: "4" },
+      { label: "Format", value: "Closed book" },
+    ],
+    basedOn: "BCSP CHST5 blueprint, CHST certification page and A Complete Guide to Safety Certification, 12th edition, checked 18 December 2026",
+    source: { name: "BCSP, Construction Health and Safety Technician", url: "https://www.bcsp.org/construction-health-and-safety-technician-chst" },
+  },
   nlwftsp: {
     answer:
       "The initial Wft personal insurance exam has 48 questions in 120 minutes. The pass threshold is 68% of 71 weighted points.",

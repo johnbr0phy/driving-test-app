@@ -85,6 +85,49 @@ class EvidenceTests(unittest.TestCase):
         self.download.side_effect = TimeoutError()
         self.assertIn("cannot verify", self.status()["one"])
 
+    def test_parallel_record_rechecks_live_sources_and_rejects_whole_incomplete_batch(self):
+        book = v.read(self.log)
+        for qid in ("three", "four", "five"):
+            self.rows[qid] = dict(self.rows["one"], questionId=qid)
+            book["items"][qid] = book["items"]["one"]
+        v.write(self.log, book)
+        packet = self.reviews(self.rows)
+        self.assertEqual(list(packet), list(self.rows))
+        self.download.assert_called_once()
+        packet["five"]["review"]["answer"] = False
+        v.write(self.packet, packet)
+        with self.assertRaisesRegex(ValueError, "five"):
+            v.record(self.root, BANK, self.rows, self.packet)
+        self.assertEqual(v.read(self.log), book)
+        self.assertEqual(self.download.call_count, 2)
+        packet["five"]["review"]["answer"] = True
+        v.write(self.packet, packet)
+        v.record(self.root, BANK, self.rows, self.packet)
+        self.assertEqual(self.download.call_count, 3)
+        self.assertEqual(self.status(), dict.fromkeys(self.rows, "verified"))
+
+    def test_parallel_verification_keeps_every_row_and_checks_shared_source_once(self):
+        self.complete()
+        book = v.read(self.log)
+        for n in range(10):
+            qid = str(n)
+            self.rows[qid] = dict(self.rows["one"], questionId=qid)
+            book["items"][qid] = book["items"]["one"]
+        self.rows["missing"] = self.rows["one"]
+        v.write(self.log, book)
+        self.download.reset_mock()
+        statuses = self.status()
+        self.assertEqual(list(statuses), list(self.rows))
+        self.assertEqual(statuses["missing"], "missing")
+        self.assertEqual(statuses["one"], "verified")
+        self.assertEqual(statuses["two"], "verified")
+        for n in range(10):
+            self.assertIn("stale", statuses[str(n)])
+        self.download.assert_called_once()
+        self.download.side_effect = TimeoutError()
+        self.assertTrue(all(value.startswith("blocked") for key, value in self.status().items() if key != "missing"))
+        self.assertEqual(self.download.call_count, 2)
+
     def test_no_implicit_pass_for_review_errors(self):
         response = self.reviews(self.rows)
         for field, value in (("reviewer", " Writer "), ("alternatives", False), ("question", 1),

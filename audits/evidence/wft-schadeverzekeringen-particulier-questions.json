@@ -5375,7 +5375,7 @@
       }
     },
     "NLWFTSP-ADV-030": {
-      "author": "team-nlwftsp-06",
+      "author": "nl-personal-law-collector",
       "citations": [
         {
           "claim": "Voor een volwassene bedraagt het verplichte eigen risico per kalenderjaar € 385.",
@@ -5383,6 +5383,20 @@
           "edition": "Zorgverzekeringswet, 2026-01-01 (geldig op 1 januari 2026)",
           "locator": "Zvw art. 19 lid 1",
           "quote": "Iedere verzekerde van achttien jaar of ouder heeft een verplicht eigen risico van € 385 per kalenderjaar."
+        },
+        {
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01",
+          "claim": "De gewone indexering volgt de geraamde uitgaven voor zorg en overige diensten.",
+          "locator": "Zvw art. 19 lid 2",
+          "quote": "Het bedrag, genoemd in het eerste lid, wordt jaarlijks geïndexeerd overeenkomstig het verschil in geraamde uitgaven voor de zorg en overige diensten, bedoeld in artikel 11, tussen het kalenderjaar waarop het verplicht eigen risico betrekking zal hebben en vergelijkbare uitgaven voor het jaar voorafgaand aan dat kalenderjaar."
+        },
+        {
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01",
+          "claim": "De gewone indexeringsregel kan leiden tot aanpassing van het wettelijke bedrag.",
+          "locator": "Zvw art. 19 lid 3",
+          "quote": "Indien het geïndexeerde bedrag naar beneden afgerond € 5 of een veelvoud daarvan verschilt van het in het eerste lid genoemde bedrag, wordt dit bedrag bij ministeriële regeling gewijzigd, waarna het in die regeling genoemde bedrag in de plaats treedt van het in het eerste lid genoemde bedrag."
         },
         {
           "claim": "De indexering van het verplichte eigen risico is tot en met 2026 buiten toepassing.",
@@ -5406,11 +5420,18 @@
           "quote": "De zorgverzekeraar kan voor de verzekering van een persoon van achttien jaar of ouder varianten van de zorgverzekering aanbieden met een vrijwillig eigen risico van € 100, € 200, € 300, € 400 of € 500 per kalenderjaar, waartegenover hij een korting op de grondslag van de premie verleent."
         },
         {
-          "claim": "De vrijwillige verhoging komt bovenop het verplichte bedrag.",
-          "url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering",
-          "edition": "Rijksoverheid, geraadpleegd op 16 december 2026",
-          "locator": "Vrijwillig hoger eigen risico",
-          "quote": "U kunt het verplichte eigen risico vrijwillig verhogen met € 100, € 200, € 300, € 400 of € 500."
+          "claim": "Bij een vrijwillige verhoging draagt de verzekerde zowel het verplichte als het overeengekomen vrijwillige deel.",
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01 (geldig op 1 januari 2026)",
+          "locator": "Zvw art. 1, onderdelen g en h",
+          "quote": "g. verplicht eigen risico: een bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat voor rekening van de verzekerde blijft; h. vrijwillig eigen risico: een door de verzekeringnemer met de zorgverzekeraar als onderdeel van de zorgverzekering overeengekomen bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat de verzekerde voor zijn rekening zal nemen;"
+        },
+        {
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01",
+          "claim": "Kosten die voor beide delen meetellen, verbruiken eerst het verplichte deel. Bovenop € 385 past bij een grens van € 600 nog de toegestane stap van € 200, maar niet die van € 300.",
+          "locator": "Zvw art. 23 lid 3",
+          "quote": "Een zorgverzekeraar brengt kosten van zorg of overige diensten die zowel ten laste van het verplicht als het vrijwillig eigen risico kunnen komen, eerst ten laste van het verplicht eigen risico."
         }
       ],
       "calculations": [
@@ -5428,9 +5449,9 @@
         }
       ],
       "review": {
-        "revision": "1550e2bd5a903f34a9de3cb38c0e44bbbb3be56bcf2f0fc6cd9a7c64bdfeeb36",
-        "reviewer": "wft-evidence-3",
-        "reason": "Art. 19 leden 1 en 7 Zvw handhaaft voor heel 2026 € 385 verplicht eigen risico. Van € 600 resteert € 215, maar dat is geen stap van art. 20 lid 2 (A). € 100 (D) geeft € 485 en is niet maximaal. € 385 + € 200 = € 585 (B) past nog. € 385 + € 300 = € 685 (C) en hogere stappen overschrijden het budget.",
+        "revision": "d20aeb339f58c8a2fdc074594668aa40f444c9d82742663178750a626f8dfc9f",
+        "reviewer": "nl-legacy-independent-reader",
+        "reason": "Zvw art. 19 leden 1 en 7 houden het jaarbedrag voor volwassenen in 2026 op € 385. Van de bedragen in art. 20 lid 2 past € 200 als hoogste verhoging binnen de grens van € 600. Dat geeft € 585 totaal. Met € 300 wordt het € 685. De ruimte van € 215 is geen toegestane verhoging en € 100 laat nog een toegestane stap over.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -5438,10 +5459,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
-        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e",
-        "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering": "94cb56c94654412a0991c3721262dc1a01697c460f261fcddc6bc3b6e3573fba"
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e"
       }
     },
     "NLWFTSP-ADV-031": {
@@ -7923,7 +7943,7 @@
       }
     },
     "NLWFTSP-BEH-016": {
-      "author": "team-nlwftsp-06",
+      "author": "nl-personal-law-collector",
       "citations": [
         {
           "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
@@ -7961,11 +7981,11 @@
           "quote": "Het percentage, bedoeld in artikel 21, eerste lid, van de wet, bedraagt 100."
         },
         {
-          "url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering",
-          "edition": "Rijksoverheid, toelichting voor 2026, geraadpleegd op 16 december 2026",
-          "claim": "Tot het resterende verplichte eigen risico betaalt de verzekerde de meetellende zorgkosten zelf.",
-          "locator": "Wanneer u een eigen risico betaalt",
-          "quote": "U betaalt in 2026 dus zelf de eerste € 385 aan zorgkosten die onder het eigen risico vallen."
+          "claim": "Van de € 400 na aftrek van de eigen bijdrage blijft het resterende verplichte eigen risico van € 150 voor rekening van de verzekerde. De basisverzekeraar vergoedt € 250.",
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01 (geldig op 1 januari 2026)",
+          "locator": "Zvw art. 1, onderdeel g",
+          "quote": "g. verplicht eigen risico: een bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat voor rekening van de verzekerde blijft;"
         }
       ],
       "calculations": [
@@ -7989,9 +8009,9 @@
         }
       ],
       "review": {
-        "revision": "710c1139a4efdc52208a82ecfea46eba260c79a8cf651f415c9e856851632b7e",
-        "reviewer": "wft-evidence-5",
-        "reason": "De eigen bijdrage blijft ingevolge art. 11 en 23 lid 2 Zvw buiten het eigen risico. Van € 480 resteert na € 80 dus € 400. Deze kosten tellen voor 100% mee volgens art. 21 Zvw en art. 2.19 Besluit zorgverzekering. Na het resterende risico van € 150 vergoedt de verzekeraar € 250 (D). A is het eigen aandeel, B slaat de bijdrage over en C het eigen risico.",
+        "revision": "42926531776470200fd4ee43f8dcbd470b7d3712396e551c31626def38d1314d",
+        "reviewer": "nl-legacy-independent-reader",
+        "reason": "Zvw art. 11 en 23 lid 2 laten de wettelijke eigen bijdrage buiten het eigen risico. Van € 480 resteert daardoor € 400. Volgens art. 21 lid 1 en Besluit zorgverzekering art. 2.19 telt die som voor 100% mee tot de resterende € 150. Zonder vrijwillig deel vergoedt de verzekeraar € 250. De € 230 is het aandeel van de klant, € 330 negeert de eigen bijdrage en € 400 laat het eigen risico buiten beschouwing.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -7999,11 +8019,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e",
-        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018492/2026-01-01_0/xml/BWBR0018492_2026-01-01_0.xml": "11f61e9675190fa2ef8dad2e5814da4a017463a582bb64d0d532000080653717",
-        "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering": "94cb56c94654412a0991c3721262dc1a01697c460f261fcddc6bc3b6e3573fba"
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018492/2026-01-01_0/xml/BWBR0018492_2026-01-01_0.xml": "11f61e9675190fa2ef8dad2e5814da4a017463a582bb64d0d532000080653717"
       }
     },
     "NLWFTSP-BEH-017": {
@@ -8627,7 +8646,7 @@
       }
     },
     "NLWFTSP-BEH-030": {
-      "author": "team-nlwftsp-06",
+      "author": "nl-personal-law-collector",
       "citations": [
         {
           "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0032957/2026-04-01_0/xml/BWBR0032957_2026-04-01_0.xml",
@@ -8665,11 +8684,11 @@
           "quote": "Een overeenkomst heeft niet alleen de door partijen overeengekomen rechtsgevolgen, maar ook die welke, naar de aard van de overeenkomst, uit de wet, de gewoonte of de eisen van redelijkheid en billijkheid voortvloeien."
         },
         {
-          "url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering",
-          "edition": "Rijksoverheid, toelichting voor 2026, geraadpleegd op 16 december 2026",
-          "claim": "Tot het resterende verplichte eigen risico betaalt de verzekerde de meetellende zorgkosten zelf.",
-          "locator": "Wanneer u een eigen risico betaalt",
-          "quote": "U betaalt in 2026 dus zelf de eerste € 385 aan zorgkosten die onder het eigen risico vallen."
+          "claim": "Zowel het verplichte als het vrijwillige eigen risico komt voor rekening van de verzekerde. De ingehouden € 300 zit al in het tekort van € 900 en valt volgens de gegeven reispolis buiten de aanvullende dekking.",
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01 (geldig op 1 januari 2026)",
+          "locator": "Zvw art. 1, onderdelen g en h",
+          "quote": "g. verplicht eigen risico: een bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat voor rekening van de verzekerde blijft; h. vrijwillig eigen risico: een door de verzekeringnemer met de zorgverzekeraar als onderdeel van de zorgverzekering overeengekomen bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat de verzekerde voor zijn rekening zal nemen;"
         }
       ],
       "calculations": [
@@ -8693,9 +8712,9 @@
         }
       ],
       "review": {
-        "revision": "80dc23731ccd441f98d0ef5c8dda2cff13650a20a8a0659851e6c8cc762ba122",
-        "reviewer": "wft-evidence-5",
-        "reason": "De netto zorgvergoeding laat € 3.000 − € 2.100 = € 900 open. Volgens de gegeven aanvullende reisdekking en art. 6:248 BW draagt de klant het uitgesloten eigen risico van € 300. De reisverzekeraar betaalt € 900 − € 300 = € 600 (B). A verwisselt de aandelen, C dekt ook het eigen risico en D laat de aanvullende dekking geheel buiten beschouwing.",
+        "revision": "53f3c0cc142941c18c1e4c44807b6b43a99fc1fccfcb81e4da7baefc262e74f8",
+        "reviewer": "nl-legacy-independent-reader",
+        "reason": "BW 7 art. 925 en 932 en BW 6 art. 248 geven de overeengekomen dekking betekenis. De reisverzekering dekt hier uitdrukkelijk het tekort behalve het eigen risico. De netto-uitkering van € 2100 op € 3000 laat € 900 open, inclusief de ingehouden € 300 die de klant draagt. De reisverzekeraar betaalt € 600. Omwisselen belast de klant met € 300 te veel, alles vergoeden dekt de uitgesloten € 300 en niets vergoeden miskent de dekking van het verdere tekort.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -8703,12 +8722,12 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0032957/2026-04-01_0/xml/BWBR0032957_2026-04-01_0.xml": "2b01975ad7486bef9c66fba0cf68135539c49b17786cbdf225cc8cd3d9b90003",
         "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-01-01_0/xml/BWBR0005290_2026-01-01_0.xml": "a28311a17be08ed93aa19e99d70cd4a700cf6cf6eb1a1b37b78ef8a911fc775c",
         "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2025-07-01_0/xml/BWBR0005289_2025-07-01_0.xml": "60e15480db928b52d4373ea264dad3aa5e7e94c2c3ce7d5bd26711f2b41a74e0",
-        "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering": "94cb56c94654412a0991c3721262dc1a01697c460f261fcddc6bc3b6e3573fba"
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e"
       }
     },
     "NLWFTSP-BEH-031": {
@@ -8925,7 +8944,7 @@
       }
     },
     "NLWFTSP-BEH-035": {
-      "author": "team-nlwftsp-06",
+      "author": "nl-personal-law-collector",
       "citations": [
         {
           "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
@@ -8963,11 +8982,11 @@
           "quote": "De zorgverzekeraar kan vormen van zorg of overige diensten aanwijzen waarvan de kosten niet onder het vrijwillig eigen risico vallen, met dien verstande dat bij algemene maatregel van bestuur vormen van zorg of overige diensten kunnen worden aangewezen waarvan de kosten geheel of gedeeltelijk buiten het vrijwillig eigen risico vallen."
         },
         {
-          "url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering",
-          "edition": "Rijksoverheid, toelichting voor 2026, geraadpleegd op 16 december 2026",
-          "claim": "Tot het resterende verplichte eigen risico betaalt de verzekerde de meetellende zorgkosten zelf.",
-          "locator": "Wanneer u een eigen risico betaalt",
-          "quote": "U betaalt in 2026 dus zelf de eerste € 385 aan zorgkosten die onder het eigen risico vallen."
+          "claim": "Beide delen komen voor rekening van de verzekerde. Na de eerste € 60 past de resterende € 200 volledig binnen het vrijwillige saldo van € 300.",
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01 (geldig op 1 januari 2026)",
+          "locator": "Zvw art. 1, onderdelen g en h",
+          "quote": "g. verplicht eigen risico: een bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat voor rekening van de verzekerde blijft; h. vrijwillig eigen risico: een door de verzekeringnemer met de zorgverzekeraar als onderdeel van de zorgverzekering overeengekomen bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat de verzekerde voor zijn rekening zal nemen;"
         }
       ],
       "calculations": [
@@ -8985,9 +9004,9 @@
         }
       ],
       "review": {
-        "revision": "49047c7d30663e52267ea8444e3921b9bd998021ea447d44aa4dac3d5c61da1a",
-        "reviewer": "wft-evidence-5",
-        "reason": "Art. 23 lid 3 Zvw geeft het verplichte eigen risico voorrang. De nota telt volledig mee volgens de casus en art. 2.19 Besluit zorgverzekering. Eerst gaat € 60 naar het verplichte deel, daarna € 260 − € 60 = € 200 naar het vrijwillige deel binnen de beschikbare € 300 (C). A slaat de voorrang over, B mist € 200 en D mist de verplichte € 60.",
+        "revision": "1400107d73adc75c3bc1bc7f8f63496472e18af1039a19a9aba9ce6f9163f723",
+        "reviewer": "nl-legacy-independent-reader",
+        "reason": "Bij kosten die voor beide delen volledig meetellen, schrijft Zvw art. 23 lid 3 voor het verplichte deel eerst aan te spreken. Het percentage van 100 volgens Besluit zorgverzekering art. 2.19 benut de hele resterende € 60. Van € 260 past de overige € 200 binnen het vrijwillige saldo van € 300. Volledig vrijwillig boeken draait de volgorde om. Alleen € 60 verplicht boeken laat € 200 onverrekend en alleen € 200 vrijwillig boeken slaat de verplichte € 60 over.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -8995,11 +9014,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e",
-        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018492/2026-01-01_0/xml/BWBR0018492_2026-01-01_0.xml": "11f61e9675190fa2ef8dad2e5814da4a017463a582bb64d0d532000080653717",
-        "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering": "94cb56c94654412a0991c3721262dc1a01697c460f261fcddc6bc3b6e3573fba"
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018492/2026-01-01_0/xml/BWBR0018492_2026-01-01_0.xml": "11f61e9675190fa2ef8dad2e5814da4a017463a582bb64d0d532000080653717"
       }
     },
     "NLWFTSP-BEH-036": {
@@ -9822,7 +9840,7 @@
       }
     },
     "NLWFTSP-BEH-051": {
-      "author": "team-nlwftsp-06",
+      "author": "nl-personal-law-collector",
       "citations": [
         {
           "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
@@ -9848,7 +9866,7 @@
         {
           "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
           "edition": "Zorgverzekeringswet, 2026-01-01",
-          "claim": "De indexering en aanpassing gelden niet voor 2026.",
+          "claim": "In 2026 zijn de indexering en de aanpassing van het bedrag buiten toepassing. Voor de 32-jarige geldt dus het jaarbedrag van € 385 uit lid 1 als basis voor de berekening.",
           "locator": "Zvw art. 19 lid 7",
           "quote": "Het tweede en derde lid blijven buiten toepassing voor de jaren 2019 tot en met 2026."
         },
@@ -9867,11 +9885,11 @@
           "quote": "Het op grond van het eerste of tweede lid berekende bedrag wordt afgerond op hele euro’s."
         },
         {
-          "url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering",
-          "edition": "Rijksoverheid, toelichting voor 2026, geraadpleegd op 16 december 2026",
-          "claim": "De toelichting bevestigt het verplichte jaarbedrag van € 385 voor 2026.",
-          "locator": "Wanneer u een eigen risico betaalt",
-          "quote": "Het verplichte eigen risico voor 2026 is € 385."
+          "claim": "Het naar tijdsevenredigheid berekende verplichte eigen risico bepaalt welk bedrag aan meetellende zorgkosten voor rekening van de verzekerde blijft.",
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01 (geldig op 1 januari 2026)",
+          "locator": "Zvw art. 1, onderdeel g",
+          "quote": "g. verplicht eigen risico: een bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat voor rekening van de verzekerde blijft;"
         }
       ],
       "calculations": [
@@ -9891,9 +9909,9 @@
         }
       ],
       "review": {
-        "revision": "b43d95ff4c3c7cb7d6e86bbf49cfe0723c1386d74a4876b97a89a6b69ec92383",
-        "reviewer": "wft-evidence-6",
-        "reason": "Voor een 32-jarige blijft het jaarbedrag in 2026 € 385 door art. 19 leden 1 en 7 Zvw. Art. 22 leden 1 en 3 geeft € 385 × 150 / 365 = € 158,219… en dus € 158 (C). A rondt ten onrechte op een veelvoud van vijf af, B gebruikt de 215 onverzekerde dagen en D neemt het hele jaar.",
+        "revision": "4f71b67eb329a596aa2516fa64a431063a2e67d3a1284694cc5745c337d4efe2",
+        "reviewer": "nl-legacy-independent-reader",
+        "reason": "Voor de 32-jarige geldt in 2026 het ongeïndexeerde jaarbedrag van € 385 volgens Zvw art. 19 leden 1 en 7. Artikel 22 leden 1 en 3 vereisen de verzekerde dagen als teller en afronding op hele euro's. Het jaar heeft 365 dagen. € 385 maal 150 gedeeld door 365 is circa € 158,22 en wordt € 158. € 160 zou afronding op vijftallen vergen, € 227 gebruikt de 215 onverzekerde dagen en € 385 veronderstelt een vol jaar.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -9901,10 +9919,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
-        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e",
-        "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering": "94cb56c94654412a0991c3721262dc1a01697c460f261fcddc6bc3b6e3573fba"
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e"
       }
     },
     "NLWFTSP-BEH-052": {
@@ -10835,7 +10852,7 @@
       }
     },
     "NLWFTSP-BEH-069": {
-      "author": "team-nlwftsp-06",
+      "author": "nl-personal-law-collector",
       "citations": [
         {
           "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018492/2026-01-01_0/xml/BWBR0018492_2026-01-01_0.xml",
@@ -10873,21 +10890,20 @@
           "quote": "Het percentage, bedoeld in artikel 21, eerste lid, van de wet, bedraagt 100."
         },
         {
-          "url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering",
-          "edition": "Rijksoverheid, toelichting voor 2026, geraadpleegd op 16 december 2026",
-          "claim": "Een huisartsconsult is uitgesloten van het verplichte eigen risico.",
-          "locator": "Geen eigen risico voor bepaalde zorg",
-          "quote": "Voor de volgende zorg uit het basispakket betaalt u geen eigen risico: huisartsenzorg (waaronder de huisartsenpost);"
-        },
-        {
-          "url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering",
-          "edition": "Rijksoverheid, toelichting voor 2026, geraadpleegd op 16 december 2026",
-          "claim": "Tot het resterende verplichte eigen risico betaalt de verzekerde de meetellende zorgkosten zelf.",
-          "locator": "Wanneer u een eigen risico betaalt",
-          "quote": "U betaalt in 2026 dus zelf de eerste € 385 aan zorgkosten die onder het eigen risico vallen."
+          "claim": "De verzekerde draagt de meetellende kosten tot het resterende verplichte eigen risico. De € 120 voor specialistische zorg past geheel binnen € 200. Na verrekening resteert € 80.",
+          "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml",
+          "edition": "Zorgverzekeringswet, 2026-01-01 (geldig op 1 januari 2026)",
+          "locator": "Zvw art. 1, onderdeel g",
+          "quote": "g. verplicht eigen risico: een bedrag aan kosten van zorg of overige diensten als bedoeld bij of krachtens artikel 11, dat voor rekening van de verzekerde blijft;"
         }
       ],
       "calculations": [
+        {
+          "expression": "120*100/100",
+          "result": "120",
+          "unit": "€",
+          "target": "answer"
+        },
         {
           "expression": "200-120",
           "result": "80",
@@ -10896,9 +10912,9 @@
         }
       ],
       "review": {
-        "revision": "00e5395a372e353c492f09843f8736943d7b11c11fbb14aa1a420b312c7a37f0",
-        "reviewer": "wft-evidence-6",
-        "reason": "Volgens art. 21 Zvw en art. 2.17 en 2.19 Besluit zorgverzekering telt het huisartsconsult van € 45 niet mee en valt de volledige € 120 aan meetellende specialistische zorg binnen het saldo van € 200 (A). B neemt beide posten, D alleen de vrijgestelde post. C geeft het nieuwe saldo van € 200 − € 120 = € 80.",
+        "revision": "efd554b9d1577ad6260409772921bfdb11cdf753dfdbf0d06699ae70bd3deff4",
+        "reviewer": "nl-legacy-independent-reader",
+        "reason": "Besluit zorgverzekering art. 2.17 lid 1 onder c sluit het huisartsconsult uit. Daarom valt zowel € 45 voor dat consult alleen als € 165 voor beide posten samen af. De gegeven € 120 aan meetellende specialistische zorg valt volgens art. 2.19 voor 100% binnen de resterende € 200. De inhouding is dus € 120 en de € 80 die na aftrek overblijft is het nieuwe saldo.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -10906,11 +10922,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018492/2026-01-01_0/xml/BWBR0018492_2026-01-01_0.xml": "11f61e9675190fa2ef8dad2e5814da4a017463a582bb64d0d532000080653717",
-        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e",
-        "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/zorgverzekering/vraag-en-antwoord/zorgverzekering/eigen-risico-zorgverzekering": "94cb56c94654412a0991c3721262dc1a01697c460f261fcddc6bc3b6e3573fba"
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0018450/2026-01-01_0/xml/BWBR0018450_2026-01-01_0.xml": "efd001f2dabd38ece48c42efee6cb2c1a9a0941e79e44b467804aab34fb3a62e"
       }
     },
     "NLWFTSP-BEH-070": {

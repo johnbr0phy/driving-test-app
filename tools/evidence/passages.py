@@ -6,8 +6,11 @@ here confirms the words exist, not that they establish the answer.
 import hashlib
 import http.client
 import ipaddress
+import re
 import socket
 import subprocess
+import sys
+import threading
 import time
 import unicodedata
 from html.parser import HTMLParser
@@ -15,8 +18,12 @@ from urllib.request import getproxies
 from urllib.parse import quote as encode_path, urldefrag, urljoin, urlsplit
 
 import bwb
+import rechtspraak
 
 MAX_BYTES = 32 * 1024 * 1024
+# Allow illustrated survey manuals. The extracted text still has the smaller cap.
+MAX_PDF_BYTES = 40 * 1024 * 1024
+MAX_CACHE_BYTES = 128 * 1024 * 1024
 MIN_QUOTE = 20
 
 
@@ -67,6 +74,13 @@ def _extract(body, kind, charset):
         return body.decode("utf-8")
     if kind not in {"text/plain", "text/html", "application/xhtml+xml"}:
         raise ValueError("unsupported source type")
+    # Some enactments declare their encoding only in a legacy HTML meta tag.
+    # Give the HTTP charset and any UTF-8 BOM precedence. Never guess on failure.
+    if kind == "text/html" and not charset and re.match(
+        rb'''\s*<html>\s*<head>\s*<meta\s+http-equiv=["']content-type["']\s+'''
+        rb'''content=["']text/html;\s*charset=windows-1252["']\s*/?>''', body[:1024], re.I
+    ):
+        charset = "cp1252"
     text = body.decode(charset or "utf-8-sig")
     if kind == "text/plain":
         return text
@@ -87,7 +101,16 @@ def _target(url):
 
 
 def _addresses(host):
-    records = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+    # Public resolvers can briefly return no records. Validate the full answer
+    # after every lookup, and never retry a rejected address.
+    for attempt in range(3):
+        try:
+            records = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+            break
+        except socket.gaierror as error:
+            if attempt == 2 or error.errno not in (socket.EAI_AGAIN, socket.EAI_NONAME):
+                raise
+            time.sleep(0.25 * (attempt + 1))
     addresses = []
     for _, _, _, _, sockaddr in records:
         ip = ipaddress.ip_address(sockaddr[0])
@@ -135,8 +158,10 @@ def _connection(host):
 def _download(url):
     original = _target(url)
     legislative = bwb.is_consolidation(original)
+    judgment = rechtspraak.is_endpoint(original)
     deadline = time.monotonic() + 45
-    for redirects in range(5):
+    redirects = retries = 0
+    while redirects < 5:
         parts = _target(url)
         if parts.hostname != original.hostname:
             raise ValueError("cross-host redirect, cite the final official URL directly")
@@ -151,29 +176,51 @@ def _download(url):
                 if response.status in (301, 302, 303, 307, 308):
                     if legislative:
                         raise ValueError("cite the dated legislative URL directly")
+                    if judgment:
+                        raise ValueError("cite the judgment URL directly")
                     url = urljoin(url, response.getheader("Location") or "")
+                    redirects += 1
                     continue
+                if response.status in (502, 503, 504) and retries < 2:
+                    delay = response.getheader("Retry-After")
+                    if delay is None:
+                        delay = str(2 ** retries)
+                    if (delay.isascii() and delay.isdigit() and len(delay) <= 2
+                            and time.monotonic() + int(delay) < deadline):
+                        retries += 1
+                        time.sleep(int(delay))
+                        continue
                 if response.status != 200:
                     raise ValueError(f"source returned HTTP {response.status}")
                 if response.getheader("Content-Encoding", "identity").lower() != "identity":
                     raise ValueError("unsupported source encoding")
                 expected = response.length
-                if expected is not None and expected > MAX_BYTES:
+                if expected is not None and expected > MAX_PDF_BYTES:
                     raise ValueError("source too large")
                 body = bytearray()
                 while chunk := response.read1(65536):
                     body.extend(chunk)
-                    if len(body) > MAX_BYTES or time.monotonic() > deadline:
+                    limit = MAX_PDF_BYTES if body.startswith(b"%PDF-") else MAX_BYTES
+                    if len(body) > limit or time.monotonic() > deadline:
                         raise ValueError("source exceeds size or time limit")
                 if expected is not None and len(body) != expected:
                     raise ValueError("incomplete source body")
                 kind = "application/pdf" if body.startswith(b"%PDF-") else response.headers.get_content_type()
+                if judgment or rechtspraak.is_endpoint(parts):
+                    if redirects or kind not in {"application/xml", "text/xml"}:
+                        raise ValueError("expected a direct judgment XML document")
                 if legislative or kind in {"application/xml", "text/xml"} or bwb.is_consolidation(parts):
                     if redirects:
                         raise ValueError("cite the dated legislative URL directly")
                     if kind not in {"application/xml", "text/xml"}:
                         raise ValueError("expected a legislative XML document")
                 return body, kind, response.headers.get_content_charset()
+        except TimeoutError:
+            # Retry a dropped connection once, within the original deadline.
+            # Always start a fresh GET. Never retain a partial response.
+            if retries or time.monotonic() + 12 >= deadline:
+                raise
+            retries += 1
         finally:
             conn.close()
     raise ValueError("too many source redirects")
@@ -182,18 +229,31 @@ def _download(url):
 class Sources:
     def __init__(self):
         self.docs = {}
+        self.cache_bytes = 0
+        self.cache_lock = threading.Lock()
+        self.host_locks = {}
         self.failures = {}
 
     def document(self, url: str) -> tuple[str, str]:
         _target(url)
         url = urldefrag(url).url
-        if url in self.failures:
-            raise ValueError(self.failures[url])
-        if url not in self.docs:
+        # Fetch at most one document per authority at a time, including when
+        # several rows cite the same source. Keep network I/O outside cache_lock.
+        host = urlsplit(url).hostname
+        with self.cache_lock:
+            host_lock = self.host_locks.setdefault(host, threading.Lock())
+        with host_lock:
+            with self.cache_lock:
+                if url in self.failures:
+                    raise ValueError(self.failures[url])
+                if url in self.docs:
+                    return self.docs[url]
             try:
                 body, kind, charset = _download(url)
                 if kind in {"application/xml", "text/xml"}:
-                    text = normalize(bwb.extract(body, _target(url)))
+                    parts = _target(url)
+                    source = rechtspraak if rechtspraak.is_endpoint(parts) else bwb
+                    text = normalize(source.extract(body, parts))
                 else:
                     text = normalize(_extract(body, kind, charset))
                 if not text:
@@ -202,15 +262,26 @@ class Sources:
                 # Bind the review to every byte of the PDF, including diagrams.
                 # Each quote must still occur in the current extraction.
                 fingerprint = hashlib.sha256(body if kind == "application/pdf" else text.encode()).hexdigest()
-                # Sibling banks often cite one handbook. Bound memory when a
-                # full inventory visits many different sources in one run.
-                if len(self.docs) >= 8:
-                    self.docs.pop(next(iter(self.docs)))
-                self.docs[url] = text, fingerprint
+                # Keep interleaved citations to many manuals affordable in one
+                # run. No documents or decisions are cached across runs.
+                with self.cache_lock:
+                    self._remember(url, text, fingerprint)
+                return text, fingerprint
             except (OSError, http.client.HTTPException, ValueError, LookupError, AssertionError) as error:
-                self.failures[url] = f"cannot verify source on {urlsplit(url).hostname} ({error})"
-                raise ValueError(self.failures[url]) from error
-        return self.docs[url]
+                message = f"cannot verify source on {host} ({error})"
+                with self.cache_lock:
+                    self.failures[url] = message
+                raise ValueError(message) from error
+
+    def _remember(self, key, text, fingerprint):
+        size = sys.getsizeof(text)
+        if size > MAX_CACHE_BYTES:
+            return
+        while self.cache_bytes + size > MAX_CACHE_BYTES or len(self.docs) >= 512:
+            old, _ = self.docs.pop(next(iter(self.docs)))
+            self.cache_bytes -= sys.getsizeof(old)
+        self.docs[key] = text, fingerprint
+        self.cache_bytes += size
 
     def verify(self, url: str, quote: str) -> str:
         quote = normalize(quote) if isinstance(quote, str) else ""

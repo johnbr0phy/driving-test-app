@@ -97,6 +97,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "Statens vegvesen exam page and June 2025 van operator topic list, checked 18 December 2026",
     source: { name: "Statens vegvesen, van operator exam", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/" },
   },
+  okroof: {
+    answer:
+      "The Oklahoma commercial roofing trade exam is open book. You have 150 minutes for 50 scored questions. You need 35 correct answers (70%) to pass.",
+    rows: [
+      { label: "Scored questions", value: "50" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Pass mark", value: "35 of 50 (70%)" },
+      { label: "References", value: "Open book, approved materials only" },
+      { label: "Other requirement", value: "Separate Business and Law exam for applicants qualifying by examination" },
+    ],
+    basedOn: "the Oklahoma Construction Industries Board trade outline and current code notice",
+    source: { name: "PSI candidate bulletin, page 40", url: "https://oklahoma.gov/content/dam/ok/en/cib/documents/your-industry/psi-candidate-information-bulletin-2023.pdf" },
+  },
   nlwftsp: {
     answer:
       "The initial Wft personal insurance exam has 48 questions in 120 minutes. The pass threshold is 68% of 71 weighted points.",

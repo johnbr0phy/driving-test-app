@@ -77,6 +77,7 @@ const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
   inaibe: "lsat",
   jpip: "aws",
   nolv: "driving",
+  okroof: "osha",
   nlwftsp: "insurance",
   phce: "osha",
   nceesfs: "osha",

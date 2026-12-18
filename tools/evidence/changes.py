@@ -8,7 +8,7 @@ from passages import Sources
 from verify import LEDGERS, check, digest, ledger, load, require, summary
 
 
-def gate(root, base):
+def gate(root, base, allow_unreachable=False):
     def git(*args):
         return subprocess.check_output(["git", *args], cwd=root).decode()
 
@@ -57,6 +57,7 @@ def gate(root, base):
             require(not entries.keys() - rows.keys(), f"obsolete evidence in {rel}")
             needed.update(entries)
         if needed:
-            results = check(root, path, {i: rows[i] for i in sorted(needed)}, full=False, live=live)
-            passed &= summary(path, results)
+            results = check(root, path, {i: rows[i] for i in sorted(needed)}, full=False, live=live,
+                            unreachable=True)
+            passed &= summary(path, results, allow_unreachable)
     return passed

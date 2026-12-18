@@ -11121,6 +11121,20 @@
     --brand-gradient-to: 289 40% 96%;
   }
 
+  /* Praxis Special Education Foundational Knowledge (5355) practice */
+  [data-theme="praxis5355"] {
+    --brand: 313 20% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 313 40% 96%;
+    --brand-hover: 313 20% 8%;
+    --brand-dark: 313 20% 6%;
+    --brand-darker: 313 15% 4%;
+    --brand-muted: 313 30% 68%;
+    --brand-border: 313 30% 80%;
+    --brand-border-light: 313 25% 90%;
+    --brand-gradient-to: 303 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11167,6 +11181,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="praxis5355"] {
+    --brand: 313 20% 49.4%;
+    --brand-hover: 313 20% 41.4%;
+    --brand-light: 313 40% 13%;
+    --brand-gradient-to: 303 40% 11%;
+    --brand-border-light: 313 25% 24%;
+    --brand-border: 313 30% 34%;
+    --brand-muted: 313 30% 45%;
+    --brand-dark: 313 20% 65%;
+    --brand-darker: 313 15% 78%;
   }
 
   .dark [data-theme="inaibe"] {

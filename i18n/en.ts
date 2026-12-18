@@ -242,6 +242,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    praxis5355Dev: "Development and learning",
+    praxis5355Ins: "Planning and instruction",
+    praxis5355Asm: "Assessment",
+    praxis5355Prf: "Foundations and professional responsibility",
     inaibeCon: "Constitutional law",
     inaibePen: "Penal law",
     inaibeCrp: "Criminal procedure",

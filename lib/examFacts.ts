@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  praxis5355: {
+    answer:
+      "Praxis Special Education Foundational Knowledge (5355) is a computer-delivered exam for prospective special education teachers. ETS lists 120 selected-response questions in two hours. Your state or licensing agency sets the required score. Each practice test here has 50 questions and gives you a raw score.",
+    rows: [
+      { label: "Test code", value: "5355" },
+      { label: "Questions", value: "120 selected response" },
+      { label: "Testing time", value: "2 hours" },
+      { label: "Score scale", value: "100 to 200" },
+      { label: "Required score", value: "Varies by licensing agency" },
+    ],
+    basedOn: "ETS Study Companion, test description and score guidance for Praxis 5355, checked 18 December 2026",
+    source: { name: "ETS, Special Education Foundational Knowledge (5355)", url: "https://praxis.ets.org/test/special-education-foundational-knowledge-5355.html" },
+  },
   inaibe: {
     answer:
       "The All India Bar Examination is a multiple-choice exam for law graduates. The AIBE XXII syllabus allocates 100 questions across 19 subjects. Each practice test has 50 questions and shows how many you answered correctly. Check your current examination notice for the qualifying marks and timing.",

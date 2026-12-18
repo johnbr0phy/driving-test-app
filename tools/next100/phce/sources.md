@@ -219,3 +219,13 @@ The following chapters of Fundamentals of Transportation on Engineering LibreTex
 - [US Environmental Protection Agency, Using Cool Roofs to Reduce Heat Islands](https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands), fetched 2026-12-16. What is a Cool Roof, solar reflectance.
 - [US Department of Energy, Compressed Air Tip Sheet 1 (2004)](https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf), fetched 2026-12-16. Page 1, power use over a duty cycle.
 - [US Energy Information Administration, Measuring Electricity](https://www.eia.gov/energyexplained/electricity/measuring-electricity.php), fetched 2026-12-16. Distinction between electrical power and energy.
+
+## Additional mechanics references for final question verification
+
+- [Felix Udoeyo, Structural Analysis, Engineering LibreTexts, Chapter 9, Influence Lines for Statically Determinate Structures](https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%3A_Chapters/1.09%3A_Influence_Lines_for_Statically_Determinate_Structures), fetched 2026-12-18. Sections 9.1 to 9.4, response to a traversing unit load and distributed loads.
+- [Baker and Haynes, Engineering Statics, 4.4, Moments in Three Dimensions](https://engineeringstatics.org/Chapter_04-moments-in-three-dimensions.html), fetched 2026-12-18. Equation 4.4.2, moment components in a right-handed frame.
+- [Baker and Haynes, Engineering Statics, 7.5, Centroids using Composite Parts](https://engineeringstatics.org/composite-parts.html), fetched 2026-12-18. Equation 7.5.1, centroid of component areas.
+- [Moehle and Hooper, NIST GCR 16-917-40, Seismic Design of Reinforced Concrete Special Moment Frames, second edition, 2016](https://nvlpubs.nist.gov/nistpubs/gcr/2016/NIST.GCR.16-917-40.pdf), fetched 2026-12-18. Figure 5-19 and the notation for Ash, hoop area by direction.
+- [Baker and Haynes, Engineering Statics, 9.1, Dry Friction](https://engineeringstatics.org/Chapter_09-dry-friction.html), fetched 2026-12-18. Normal and tangential components of contact force.
+- [Baker and Haynes, Engineering Statics, 7.9, Fluid Statics](https://engineeringstatics.org/Chapter_07-fluid-statics.html), fetched 2026-12-18. Sections 7.9.1 and 7.9.2, specific weight and line of action of hydrostatic force.
+- [OpenStax College Physics, BCcampus edition, 8.1, Linear Momentum and Force](https://pressbooks.bccampus.ca/collegephysics/chapter/linear-momentum-and-force/), fetched 2026-12-18. Force as a rate of momentum change.

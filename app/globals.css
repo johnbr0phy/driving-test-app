@@ -11191,6 +11191,62 @@
     --brand-gradient-to: 303 40% 96%;
   }
 
+  /* Texas Massage Therapist practice */
+  [data-theme="txmassage"] {
+    --brand: 80 3% 30%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 80 40% 96%;
+    --brand-hover: 80 3% 26%;
+    --brand-dark: 80 3% 24%;
+    --brand-darker: 80 0% 21%;
+    --brand-muted: 80 30% 68%;
+    --brand-border: 80 30% 80%;
+    --brand-border-light: 80 25% 90%;
+    --brand-gradient-to: 70 40% 96%;
+  }
+
+  /* PE Civil Transportation practice */
+  [data-theme="peciviltr"] {
+    --brand: 174 10% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 174 40% 96%;
+    --brand-hover: 174 10% 18%;
+    --brand-dark: 174 10% 16%;
+    --brand-darker: 174 5% 13%;
+    --brand-muted: 174 30% 68%;
+    --brand-border: 174 30% 80%;
+    --brand-border-light: 174 25% 90%;
+    --brand-gradient-to: 164 40% 96%;
+  }
+
+  /* PE Civil Water Resources and Environmental practice */
+  [data-theme="pecivilwr"] {
+    --brand: 325 15% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 325 40% 96%;
+    --brand-hover: 325 15% 18%;
+    --brand-dark: 325 15% 16%;
+    --brand-darker: 325 10% 13%;
+    --brand-muted: 325 30% 68%;
+    --brand-border: 325 30% 80%;
+    --brand-border-light: 325 25% 90%;
+    --brand-gradient-to: 315 40% 96%;
+  }
+
+  /* Løyveeksamen for drosje practice */
+  [data-theme="nold"] {
+    --brand: 37 10% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 37 40% 96%;
+    --brand-hover: 37 10% 20%;
+    --brand-dark: 37 10% 18%;
+    --brand-darker: 37 5% 15%;
+    --brand-muted: 37 30% 68%;
+    --brand-border: 37 30% 80%;
+    --brand-border-light: 37 25% 90%;
+    --brand-gradient-to: 27 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11237,6 +11293,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nold"] {
+    --brand: 37 10% 44.4%;
+    --brand-hover: 37 10% 36.4%;
+    --brand-light: 37 40% 13%;
+    --brand-gradient-to: 27 40% 11%;
+    --brand-border-light: 37 25% 24%;
+    --brand-border: 37 30% 34%;
+    --brand-muted: 37 30% 45%;
+    --brand-dark: 37 10% 65%;
+    --brand-darker: 37 5% 78%;
+  }
+
+  .dark [data-theme="pecivilwr"] {
+    --brand: 325 15% 49%;
+    --brand-hover: 325 15% 41%;
+    --brand-light: 325 40% 13%;
+    --brand-gradient-to: 315 40% 11%;
+    --brand-border-light: 325 25% 24%;
+    --brand-border: 325 30% 34%;
+    --brand-muted: 325 30% 45%;
+    --brand-dark: 325 15% 65%;
+    --brand-darker: 325 10% 78%;
+  }
+
+  .dark [data-theme="peciviltr"] {
+    --brand: 174 10% 43.3%;
+    --brand-hover: 174 10% 35.3%;
+    --brand-light: 174 40% 13%;
+    --brand-gradient-to: 164 40% 11%;
+    --brand-border-light: 174 25% 24%;
+    --brand-border: 174 30% 34%;
+    --brand-muted: 174 30% 45%;
+    --brand-dark: 174 10% 65%;
+    --brand-darker: 174 5% 78%;
+  }
+
+  .dark [data-theme="txmassage"] {
+    --brand: 80 3% 44.9%;
+    --brand-hover: 80 3% 36.9%;
+    --brand-light: 80 40% 13%;
+    --brand-gradient-to: 70 40% 11%;
+    --brand-border-light: 80 25% 24%;
+    --brand-border: 80 30% 34%;
+    --brand-muted: 80 30% 45%;
+    --brand-dark: 80 3% 65%;
+    --brand-darker: 80 0% 78%;
   }
 
   .dark [data-theme="pcap"] {

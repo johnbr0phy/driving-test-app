@@ -45,6 +45,57 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nold: {
+    answer:
+      "The taxi operator exam is one way to show professional competence when applying for a drosjeløyve from the county authority. Statens vegvesen sets 35 multiple-choice questions. You have 60 minutes and need 30 correct. Each practice test is longer, with a study target of 43 out of 50.",
+    rows: [
+      { label: "Set by", value: "Statens vegvesen" },
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "30 of 35" },
+      { label: "Language", value: "Norwegian" },
+    ],
+    basedOn: "Statens vegvesen exam page and June 2023 taxi operator topic list, checked 18 December 2026",
+    source: { name: "Statens vegvesen, taxi operator exam", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-drosje/" },
+  },
+  pecivilwr: {
+    answer:
+      "The PE Civil Water Resources and Environmental exam has 80 questions with eight hours of testing time in a nine-hour appointment. The official result is pass or fail. NCEES has no published passing score for this exam.",
+    rows: [
+      { label: "Discipline", value: "Water resources and environmental" },
+      { label: "Questions on exam", value: "80" },
+      { label: "Testing time", value: "8 hours" },
+      { label: "Appointment", value: "9 hours" },
+      { label: "Official result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES PE Civil Water Resources and Environmental examination specifications effective April 2024 and April 2027 and the November 2026 NCEES Examinee Guide. The state board link explains where the national exam fits into licensure",
+    source: { name: "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer", url: "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml" },
+  },
+  peciviltr: {
+    answer:
+      "The PE Civil Transportation exam has 80 questions with eight hours of testing time in a nine-hour appointment. The official result is pass or fail. NCEES has no published passing score for this exam.",
+    rows: [
+      { label: "Discipline", value: "Transportation" },
+      { label: "Questions on exam", value: "80" },
+      { label: "Testing time", value: "8 hours" },
+      { label: "Appointment", value: "9 hours" },
+      { label: "Official result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES PE Civil Transportation examination specifications effective April 2024 and April 2027 and the November 2026 NCEES Examinee Guide. The state board link explains where the national exam fits into licensure",
+    source: { name: "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer", url: "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml" },
+  },
+  txmassage: {
+    answer:
+      "The Texas state massage therapist exam includes state law and rules. Candidates who use the MBLEx route must also pass the Texas jurisprudence exam.",
+    rows: [
+      { label: "Texas state route", value: "Law and rules included" },
+      { label: "MBLEx route", value: "Separate Texas jurisprudence exam" },
+      { label: "Practice format", value: "Four sets of 50 original questions" },
+      { label: "Feedback", value: "Answer explanations and topic review" },
+    ],
+    basedOn: "the Texas Department of Licensing and Regulation exam guidance and Texas Occupations Code Chapter 455, accessed December 16, 2026. Neither the State of Texas nor any state agency endorses Tigertest or the information presented here",
+    source: { name: "Texas Department of Licensing and Regulation, Massage Therapy Examinations", url: "https://www.tdlr.texas.gov/mas/masexam.htm" },
+  },
   pcap: {
     answer:
       "The PCAP-31-04 exam has 42 questions in 65 minutes and a 72% pass mark. These 50-question practice tests use one correct answer per question. A score of 36 out of 50 meets the practice target.",

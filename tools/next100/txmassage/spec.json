@@ -1,0 +1,276 @@
+{
+  "id": "txmassage",
+  "stateCode": "TXMASSAGE",
+  "idBase": 1191600,
+  "slug": "/texas-massage-therapist",
+  "landingPath": "/texas-massage-therapist-practice-test",
+  "bankFile": "data/texas-massage-therapist-questions.json",
+  "sourcesDir": "tools/next100/txmassage",
+  "questionIdPrefix": "TXMASSAGE-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "txmassageTec",
+      "segment": "TEC",
+      "label": "Massage and Client Care",
+      "perTest": 22
+    },
+    {
+      "key": "txmassageAna",
+      "segment": "ANA",
+      "label": "Anatomy",
+      "perTest": 6
+    },
+    {
+      "key": "txmassagePhy",
+      "segment": "PHY",
+      "label": "Physiology",
+      "perTest": 3
+    },
+    {
+      "key": "txmassageMov",
+      "segment": "MOV",
+      "label": "Movement",
+      "perTest": 6
+    },
+    {
+      "key": "txmassagePat",
+      "segment": "PAT",
+      "label": "Pathology and Referral",
+      "perTest": 4
+    },
+    {
+      "key": "txmassageHyd",
+      "segment": "HYD",
+      "label": "Hydrotherapy",
+      "perTest": 2
+    },
+    {
+      "key": "txmassageHyg",
+      "segment": "HYG",
+      "label": "Health and Hygiene",
+      "perTest": 2
+    },
+    {
+      "key": "txmassageLaw",
+      "segment": "LAW",
+      "label": "Texas Law and Professional Duties",
+      "perTest": 5
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 80,
+    "saturation": 3,
+    "lightness": 30,
+    "comment": "Texas Massage Therapist practice"
+  },
+  "mascot": "mblex",
+  "name": "Texas Massage Therapist Practice Test",
+  "shortName": "Texas Massage",
+  "examLabel": "Texas massage therapist practice test",
+  "fullName": "Texas massage therapist state licensing route",
+  "blueprintComment": "Independent practice based on Texas Occupations Code 455.156(b)(1). Remove the 50 internship hours from the 500-hour course. Scale the remaining 450 hours to 50 questions, rounding across all eight subjects. These study counts are independent of the licensing examination.",
+  "trainingSets": [
+    {
+      "name": "Massage and Client Care",
+      "categories": [
+        "txmassageTec"
+      ]
+    },
+    {
+      "name": "Anatomy and Physiology",
+      "categories": [
+        "txmassageAna",
+        "txmassagePhy"
+      ]
+    },
+    {
+      "name": "Movement and Pathology",
+      "categories": [
+        "txmassageMov",
+        "txmassagePat"
+      ]
+    },
+    {
+      "name": "Hydrotherapy, Hygiene and Texas Law",
+      "categories": [
+        "txmassageHyd",
+        "txmassageHyg",
+        "txmassageLaw"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Texas Massage practice and pick up where you left off",
+    "trainingSub": "Start with a client request. Check which details matter for consent, scope and comfort.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Massage and Client Care.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent Texas study questions based on the state curriculum. You get a raw score for each set of 50. Neither Texas nor its licensing department endorses this practice."
+  },
+  "catalog": {
+    "blurb": "Practice client consultation, movement and Texas law for the state massage therapist licensing route.",
+    "org": "Texas Department of Licensing and Regulation",
+    "group": "Workplace & job certifications",
+    "aliases": "texas massage therapist tdlr tx massage therapy state lmt",
+    "searchCases": [
+      [
+        "texas massage therapist",
+        "US"
+      ],
+      [
+        "tdlr massage",
+        "US"
+      ],
+      [
+        "texas massage therapy",
+        "US"
+      ],
+      [
+        "Texas state massage exam",
+        "US"
+      ],
+      [
+        "Texas LMT",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Texas state massage therapist exam includes state law and rules. Candidates who use the MBLEx route must also pass the Texas jurisprudence exam.",
+    "rows": [
+      {
+        "label": "Texas state route",
+        "value": "Law and rules included"
+      },
+      {
+        "label": "MBLEx route",
+        "value": "Separate Texas jurisprudence exam"
+      },
+      {
+        "label": "Practice format",
+        "value": "Four sets of 50 original questions"
+      },
+      {
+        "label": "Feedback",
+        "value": "Answer explanations and topic review"
+      }
+    ],
+    "basedOn": "the Texas Department of Licensing and Regulation exam guidance and Texas Occupations Code Chapter 455, accessed December 16, 2026. Neither the State of Texas nor any state agency endorses Tigertest or the information presented here",
+    "source": {
+      "name": "Texas Department of Licensing and Regulation, Massage Therapy Examinations",
+      "url": "https://www.tdlr.texas.gov/mas/masexam.htm"
+    }
+  },
+  "landing": {
+    "title": "Free Texas Massage Therapist Practice Test 2026",
+    "metaDescription": "Try a free Texas massage therapist practice test. Review client care, anatomy and Texas rules with 200 original questions and explanations.",
+    "description": "Study for the Texas state massage therapist licensing route. Work through client requests, review anatomy and see how Texas rules affect a session.",
+    "keywords": "Texas Massage Therapist practice test, Texas massage therapist state licensing route",
+    "currency": "USD",
+    "subtitle": "A returning client asks for a change. Decide what you need to confirm before the session begins. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Four mixed tests with 50 questions each",
+      "Client consultation and scope decisions",
+      "Anatomy, movement and hygiene practice",
+      "Texas law and professional duties"
+    ],
+    "howTrain": "Start with Massage and Client Care. Before choosing, identify what the client agreed to and what has changed since the last visit. Read the explanation after each decision.",
+    "howTest": "Take one set of 50 without notes. Record which errors involved a Texas rule and which involved anatomy or movement. Review those topics before the next test.",
+    "blueprintHeading": "What does the Texas massage therapist practice test cover?",
+    "blueprintIntro": "These practice counts reflect the subjects in the Texas training curriculum. They show how Tigertest divides each set of 50. The licensing exam can use a different mix.",
+    "contentAreas": [
+      {
+        "name": "Massage and client care",
+        "weight": "22 questions"
+      },
+      {
+        "name": "Anatomy",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Physiology",
+        "weight": "3 questions"
+      },
+      {
+        "name": "Movement",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Pathology and referral",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Hydrotherapy",
+        "weight": "2 questions"
+      },
+      {
+        "name": "Health and hygiene",
+        "weight": "2 questions"
+      },
+      {
+        "name": "Texas law and professional duties",
+        "weight": "5 questions"
+      }
+    ],
+    "studyHeading": "How to study for Texas Massage",
+    "studyTips": [
+      {
+        "title": "Compare visits",
+        "body": "Look for a new goal, a change to the service or a request to exclude an area. Decide what the client and therapist still need to agree on."
+      },
+      {
+        "title": "Trace a movement",
+        "body": "Identify the joint involved and the direction of movement. Use those two details to narrow the possible muscle actions."
+      },
+      {
+        "title": "Check who decides",
+        "body": "Separate a client preference from a professional duty. Consent alone cannot expand a massage therapist's legal scope."
+      },
+      {
+        "title": "Keep a short error log",
+        "body": "For each missed question, write down the detail that changed your answer. Return to those notes before taking another mixed test."
+      }
+    ],
+    "faqHeading": "Texas Massage practice questions and answers",
+    "faqs": [
+      {
+        "q": "Does the Texas state exam include law?",
+        "a": "Yes. The Texas Department of Licensing and Regulation says the state exam includes law and rules. Candidates who take this route do not need a separate jurisprudence exam."
+      },
+      {
+        "q": "Can I use this for the MBLEx?",
+        "a": "These questions focus on the Texas state exam. For MBLEx preparation, choose the separate MBLEx practice test."
+      },
+      {
+        "q": "How many questions can I practice?",
+        "a": "There are 200 original questions. Review them by topic or take four mixed tests of 50 questions."
+      },
+      {
+        "q": "How should I use my score?",
+        "a": "Use it to find topics worth another look. The number correct on a practice set does not predict a licensing result."
+      },
+      {
+        "q": "Who wrote the questions?",
+        "a": "Tigertest wrote these practice materials independently. Neither the State of Texas nor any state agency endorses this site or its content."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can start the first training set and take the first mixed test without an account. Premium unlocks the rest of the training questions and practice tests."
+      }
+    ],
+    "ctaHeading": "Try your first Texas Massage question",
+    "ctaText": "Check your first client care decision and read the explanation."
+  }
+}

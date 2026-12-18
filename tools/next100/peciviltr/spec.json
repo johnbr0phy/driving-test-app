@@ -1,0 +1,294 @@
+{
+  "id": "peciviltr",
+  "stateCode": "PECIVILTR",
+  "idBase": 2477500,
+  "slug": "/pe-civil-transportation",
+  "landingPath": "/pe-civil-transportation-practice-test",
+  "bankFile": "data/pe-civil-transportation-questions.json",
+  "sourcesDir": "tools/next100/peciviltr",
+  "questionIdPrefix": "PECIVILTR-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "peciviltrMgt",
+      "segment": "MGT",
+      "label": "Management and economics",
+      "perTest": 4
+    },
+    {
+      "key": "peciviltrOps",
+      "segment": "OPS",
+      "label": "Operations, demand and safety",
+      "perTest": 7
+    },
+    {
+      "key": "peciviltrCrs",
+      "segment": "CRS",
+      "label": "Roadside and cross sections",
+      "perTest": 5
+    },
+    {
+      "key": "peciviltrHor",
+      "segment": "HOR",
+      "label": "Horizontal geometry",
+      "perTest": 6
+    },
+    {
+      "key": "peciviltrVer",
+      "segment": "VER",
+      "label": "Vertical geometry",
+      "perTest": 6
+    },
+    {
+      "key": "peciviltrJct",
+      "segment": "JCT",
+      "label": "Junctions and ramps",
+      "perTest": 5
+    },
+    {
+      "key": "peciviltrSig",
+      "segment": "SIG",
+      "label": "Signals",
+      "perTest": 4
+    },
+    {
+      "key": "peciviltrTrf",
+      "segment": "TRF",
+      "label": "Control devices and work zones",
+      "perTest": 4
+    },
+    {
+      "key": "peciviltrPav",
+      "segment": "PAV",
+      "label": "Subgrade and pavement",
+      "perTest": 4
+    },
+    {
+      "key": "peciviltrDrn",
+      "segment": "DRN",
+      "label": "Drainage",
+      "perTest": 5
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 174,
+    "saturation": 10,
+    "lightness": 22,
+    "comment": "PE Civil Transportation practice"
+  },
+  "mascot": "osha",
+  "name": "PE Civil Transportation Practice Test",
+  "shortName": "PE Transportation",
+  "examLabel": "PE Civil Transportation exam",
+  "fullName": "PE Civil Transportation discipline exam",
+  "blueprintComment": "Independent practice in applied methods. The PE Civil Transportation specifications effective April 2024 and April 2027 give topic ranges for 80 questions. Each set covers all 10 areas using 50 original cases and calculations. No fixed passing score is published.",
+  "trainingSets": [
+    {
+      "name": "Planning and Operations",
+      "categories": [
+        "peciviltrMgt",
+        "peciviltrOps"
+      ]
+    },
+    {
+      "name": "Horizontal and Vertical Alignment",
+      "categories": [
+        "peciviltrHor",
+        "peciviltrVer"
+      ]
+    },
+    {
+      "name": "Roadside, Junctions and Signals",
+      "categories": [
+        "peciviltrCrs",
+        "peciviltrJct",
+        "peciviltrSig"
+      ]
+    },
+    {
+      "name": "Traffic Control, Pavement and Drainage",
+      "categories": [
+        "peciviltrTrf",
+        "peciviltrPav",
+        "peciviltrDrn"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PE Transportation practice and pick up where you left off",
+    "trainingSub": "Check a curve layout, interpret a traffic count or choose a drainage detail for a roadway project.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Planning and Operations.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent practice using public engineering references. NCEES does not sponsor these questions. The four sets give raw scores and cover applied methods. Check the specifications for your exam date and use the listed design references for lookup practice."
+  },
+  "catalog": {
+    "blurb": "Work through traffic counts, road alignment, intersection layouts and drainage for the PE Civil Transportation exam.",
+    "org": "NCEES",
+    "group": "Workplace & job certifications",
+    "aliases": "pe civil transportation ncees transport highway engineering civil pe exam",
+    "searchCases": [
+      [
+        "PE Civil Transportation",
+        "US"
+      ],
+      [
+        "PE transportation",
+        "US"
+      ],
+      [
+        "NCEES PE Civil Transportation",
+        "US"
+      ],
+      [
+        "transportation PE exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The PE Civil Transportation exam has 80 questions with eight hours of testing time in a nine-hour appointment. The official result is pass or fail. NCEES has no published passing score for this exam.",
+    "rows": [
+      {
+        "label": "Discipline",
+        "value": "Transportation"
+      },
+      {
+        "label": "Questions on exam",
+        "value": "80"
+      },
+      {
+        "label": "Testing time",
+        "value": "8 hours"
+      },
+      {
+        "label": "Appointment",
+        "value": "9 hours"
+      },
+      {
+        "label": "Official result",
+        "value": "Pass or fail"
+      }
+    ],
+    "basedOn": "the NCEES PE Civil Transportation examination specifications effective April 2024 and April 2027 and the November 2026 NCEES Examinee Guide. The state board link explains where the national exam fits into licensure",
+    "source": {
+      "name": "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer",
+      "url": "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml"
+    }
+  },
+  "landing": {
+    "title": "Free PE Civil Transportation Practice Test 2026",
+    "metaDescription": "Try a free PE Civil Transportation practice test. Study with 200 original questions, four mixed sets and explanations for each answer.",
+    "description": "Work through traffic counts, road alignment, intersection layouts and drainage for the PE Civil Transportation exam. Each set has 50 questions, a raw score and a topic breakdown.",
+    "keywords": "PE Civil Transportation practice test, PE Civil Transportation discipline exam",
+    "currency": "USD",
+    "subtitle": "Check a curve layout, interpret a traffic count or choose a drainage detail for a roadway project. Free to start, no account needed.",
+    "featureList": [
+      "200 original engineering questions",
+      "Four mixed tests with 50 questions each",
+      "Practice across 10 subject areas",
+      "Answer explanations and topic review",
+      "Raw scores for independent practice"
+    ],
+    "howTrain": "Choose a subject and work with a pencil and calculator. Keep units beside the values you use. Check the explanation after each question.",
+    "howTest": "Use a mixed set to check your approach across subjects. Review the questions you missed before starting another set.",
+    "blueprintHeading": "What does the PE Civil Transportation exam cover?",
+    "blueprintIntro": "These are the counts in one 50-question practice set. The official exam samples topics within ranges. Practice focuses on methods and project decisions. Review the design publications listed for your exam date separately.",
+    "contentAreas": [
+      {
+        "name": "Management and economics",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Operations, demand and safety",
+        "weight": "7 questions"
+      },
+      {
+        "name": "Roadside and cross sections",
+        "weight": "5 questions"
+      },
+      {
+        "name": "Horizontal geometry",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Vertical geometry",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Junctions and ramps",
+        "weight": "5 questions"
+      },
+      {
+        "name": "Signals",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Control devices and work zones",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Subgrade and pavement",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Drainage",
+        "weight": "5 questions"
+      }
+    ],
+    "studyHeading": "How to study for PE Transportation",
+    "studyTips": [
+      {
+        "title": "Draw the route",
+        "body": "Mark the direction of travel, the station reference and the start of each curve before comparing distances."
+      },
+      {
+        "title": "Identify the time period",
+        "body": "Distinguish an hourly rate from a count collected in a shorter interval. Write the interval beside the count."
+      },
+      {
+        "title": "Read the site constraints",
+        "body": "Use the limits given for the project. A change in grade or available width can alter the choice."
+      },
+      {
+        "title": "Check the controlling case",
+        "body": "Calculate the requirement for each approach or movement. Identify which one sets the design limit before you round the result."
+      }
+    ],
+    "faqHeading": "PE Transportation practice questions and answers",
+    "faqs": [
+      {
+        "q": "Is this the full exam length?",
+        "a": "A practice set has 50 single-answer questions. The official exam has 80 questions and can also use other item formats."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "NCEES reports a pass or fail result and does not publish a fixed passing percentage. Use your practice score to choose what to review."
+      },
+      {
+        "q": "Do I need the official references?",
+        "a": "Yes. Study the handbook and the design standards listed for your exam date. The official test uses electronic references. These exercises do not reproduce those books or provide a searchable handbook."
+      },
+      {
+        "q": "Why does the exam date matter?",
+        "a": "The specifications change in April 2027. Check which reference editions apply when you schedule your exam. The questions here focus on methods common to both versions."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can start a training set and take a mixed practice test without creating an account."
+      }
+    ],
+    "ctaHeading": "Try your first PE Transportation question",
+    "ctaText": "Work through one engineering decision and check your reasoning against the explanation."
+  }
+}

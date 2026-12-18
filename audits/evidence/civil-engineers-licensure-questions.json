@@ -5377,14 +5377,35 @@
       }
     },
     "PHCE-APP-031": {
-      "author": "phce-source-collector",
+      "author": "phce-network-collector",
       "citations": [
         {
-          "edition": "WSDOT, Washington State Freight System Plan (2026), Appendix D",
-          "url": "https://wsdot.wa.gov/sites/default/files/2026-12/FSP-2026-Appx-D-Multimodal-Freight-System.pdf",
-          "locator": "7, Intermodal Connectivity, PDF page 124",
-          "claim": "An intermodal terminal transfers the same goods between the specified links.",
-          "quote": "Intermodal facilities are the transfer points that allow Washington’s freight system to function as an integrated network, linking truck, rail, maritime, air cargo, and pipeline movements."
+          "edition": "2.3 Networks",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Transportation/02%3A_Planning_Models/2.03%3A_Networks",
+          "locator": "Network representation, routes and paths",
+          "claim": "A path is a sequence of nodes along the route. The question specifies this sequence and rules out bypasses.",
+          "quote": "Routes, (paths) - indexed by a series of nodes from origin to destination."
+        },
+        {
+          "edition": "5.1 Queueing",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Transportation/05%3A_Traffic/5.01%3A_Queueing",
+          "locator": "A Schematic of a Queue System",
+          "claim": "At a section receiving more demand than its available capacity, a queue forms.",
+          "quote": "Queueing is the study of traffic behavior near a certain section where demand exceeds available capacity."
+        },
+        {
+          "edition": "5.1 Queueing",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Transportation/05%3A_Traffic/5.01%3A_Queueing",
+          "locator": "A Schematic of a Queue System",
+          "claim": "A bottleneck can occur at any flow constriction, including the stated terminal.",
+          "quote": "In transportation engineering, queueing can occur at red lights, stop signs, bottlenecks, or any design-based or traffic-based flow constriction."
+        },
+        {
+          "edition": "5.1 Queueing",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Transportation/05%3A_Traffic/5.01%3A_Queueing",
+          "locator": "Characterizing Queues, notation",
+          "claim": "Compare the arrival rate with the departure rate at each stage.",
+          "quote": "Arrival Rate = \\(\\lambda\\) Departure Rate = \\(\\mu\\)"
         },
         {
           "edition": "5.1 Queueing",
@@ -5415,9 +5436,9 @@
         }
       ],
       "review": {
-        "revision": "216f70048382428fb30ab47d9cd2d61b632ee19ade89db8230d08e7ca7012a68",
+        "revision": "17c5b33cf495e9b5cd58d33ab37eebdea2239baa8daa5fd2d06e0959d8e72af7",
         "reviewer": "civil-engineering-source-reviewer",
-        "reason": "All freight passes through the transfer point. The saturation test limits sustained throughput to the smallest stage capacity. Road only and rail plus road both leave 105 t/h. A split adds only 10 at the terminal, reaching 115. Adding 20 there gives 125, below both other capacities.",
+        "reason": "The network path has no bypass. The queueing saturation rule therefore limits sustained flow to the lowest stage capacity. Rail at 170 and road at 130 t/h already meet 125. Adding 125 − 105 = 20 t/h at the terminal alone reaches 125. The first two upgrades leave the terminal at 105 and the split adds only 10 there, giving 115 t/h.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -5427,7 +5448,7 @@
       },
       "verified_on": "2026-12-18",
       "documents": {
-        "https://wsdot.wa.gov/sites/default/files/2026-12/FSP-2026-Appx-D-Multimodal-Freight-System.pdf": "bd76513e182e2ceabb860c4eef12696d6a9cbfd8db3ecea256a157a707c899b5",
+        "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Transportation/02%3A_Planning_Models/2.03%3A_Networks": "b009902f07417640f6ab7734c101d43b6e72bc9bbc8e04c91652d3e454ce85dc",
         "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Transportation/05%3A_Traffic/5.01%3A_Queueing": "9398b662f7e00c13a595a4cdec113345bc3fa785b8a31d58ef75c7d33473951f"
       }
     },

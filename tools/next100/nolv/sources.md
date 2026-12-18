@@ -10,7 +10,7 @@ På trafikkstasjonen har du inntil 70 minutter på 35 flervalgsoppgaver. Én sva
 
 - [Statens vegvesen, løyveeksamen for varebil](https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/), fetched 2026-12-18.
 - [Statens vegvesen, temaliste for varebilløyve, juni 2025](https://www.vegvesen.no/globalassets/forerkort/ta-forerkort/temaliste-varebilloyve-2025.pdf?v=49eee9), fetched 2026-12-18.
-- [Statens vegvesen, nasjonalt løyve for varebil](https://www.vegvesen.no/kjoretoy/yrkestransport/transportloyver-og-tillatelser/for-transportorer/nasjonalt-varebilloyve/), fetched 2026-12-18.
+- [Statens vegvesen, nasjonalt løyve for varebil](https://www.vegvesen.no/kjoretoy/yrkestransport/transportloyver-og-tillatelser/for-transportorer/nasjonalt-varebil-loyve/), fetched 2026-12-18.
 
 Temalisten fra juni 2025 nevner kjøre- og hviletid over 3 500 kg, mens F100 og F107 er tilleggsoppgaver som viser grensen for internasjonal godstransport i EØS fra 1. juli 2026 og et unntak for egentransport. Utvidelsen til innenlands godstransport over 2 500 kg trer først i kraft 1. april 2027 og er ikke lagt til grunn for turer i 2026.
 
@@ -77,5 +77,5 @@ Regelverk fra [Lovdata](https://lovdata.no/) under [Norsk lisens for offentlige 
 - [Statens vegvesen, Kjøre- og hviletid, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/kjore-og-hviletid/), fetched 2026-12-18. F093, F114.
 - [Statens vegvesen, Arbeidsgivers ansvar, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/kjore-og-hviletid/arbeidsgivers-ansvar/), fetched 2026-12-18. F101, F115.
 - [Statens vegvesen, Hvem er omfattet?, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/kjore-og-hviletid/hvem-er-omfattet/), fetched 2026-12-18. F093, F100, F107, F114.
-- [Statens vegvesen, Nasjonalt løyve for varebil, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/transportloyver-og-tillatelser/for-transportorer/nasjonalt-varebilloyve/), fetched 2026-12-18. F002, F005, F007, F011, F014, F015, F017, F020, F023, F024, F025, F033, F034.
+- [Statens vegvesen, Nasjonalt løyve for varebil, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/transportloyver-og-tillatelser/for-transportorer/nasjonalt-varebil-loyve/), fetched 2026-12-18. F002, F005, F007, F011, F014, F015, F017, F020, F023, F024, F025, F033, F034.
 - [Statens vegvesen, Vilkår for å få og inneha fellesskapsløyver for gods og turvogn, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/transportloyver-og-tillatelser/hva-er-fellesskapsloyver-for-gods-og-turvogn/vilkar-for-a-fa-og-inneha-fellesskapsloyver-for-gods-og-turvogn/), fetched 2026-12-18. F015, F017, F024, F025, F033.

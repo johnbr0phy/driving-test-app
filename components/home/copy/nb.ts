@@ -61,6 +61,7 @@ export const nb: HomeCopy = {
 };
 
 export const countryNames: Record<string, string> = {
+  JP: "Japan",
   US: "USA", CA: "Canada", UK: "Storbritannia", IE: "Irland", AU: "Australia", NZ: "New Zealand", IN: "India",
   PH: "Filippinene", MY: "Malaysia", SG: "Singapore", HK: "Hongkong", AE: "De forente arabiske emirater", ZA: "Sør-Afrika",
   NG: "Nigeria", KE: "Kenya", PK: "Pakistan", SA: "Saudi-Arabia", ES: "Spania", PT: "Portugal", RO: "Romania", SE: "Sverige", GR: "Hellas",

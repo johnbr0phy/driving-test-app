@@ -155,8 +155,28 @@ def _connection(host):
     return conn
 
 
+def _pmc_text(parts, body, kind, charset, redirects):
+    """The NIH open data bucket serves versioned plain text as binary/octet-stream."""
+    match = re.fullmatch(r"/(PMC[1-9][0-9]*)\.([1-9][0-9]*)/\1\.\2\.txt", parts.path)
+    if (not match or redirects or parts.query or kind not in {"binary/octet-stream", "text/plain"}
+            or (charset and charset.lower() != "utf-8")):
+        raise ValueError("expected a direct, versioned PMC text file")
+    text = body.decode("utf-8")
+    if any(ord(char) < 32 and char not in "\n\r\t" for char in text):
+        raise ValueError("unexpected control character in PMC text")
+    # Check the article metadata block, never a mention in the bibliography.
+    journal, marker, article = text.lstrip().partition("\nARTICLE INFORMATION\n")
+    metadata = article.partition("\n\n")[0].splitlines()
+    if (not journal.startswith("JOURNAL INFORMATION\n") or not marker
+            or [s for s in metadata if s.startswith("PMCID:")] != ["PMCID: " + match[1]]
+            or [s for s in metadata if s.startswith("Article version:")] != ["Article version: " + match[2]]):
+        raise ValueError("PMC article or version does not match the URL")
+    return body, "text/plain", "utf-8"
+
+
 def _download(url):
     original = _target(url)
+    pmc = original.hostname == "pmc-oa-opendata.s3.amazonaws.com" and original.path.endswith(".txt")
     legislative = bwb.is_consolidation(original)
     judgment = rechtspraak.is_endpoint(original)
     deadline = time.monotonic() + 45
@@ -174,6 +194,8 @@ def _download(url):
             conn.request("GET", path, headers={"User-Agent": "Tigertest source verification/1.0"})
             with conn.getresponse() as response:
                 if response.status in (301, 302, 303, 307, 308):
+                    if pmc:
+                        raise ValueError("cite the PMC text URL directly")
                     if legislative:
                         raise ValueError("cite the dated legislative URL directly")
                     if judgment:
@@ -206,6 +228,8 @@ def _download(url):
                 if expected is not None and len(body) != expected:
                     raise ValueError("incomplete source body")
                 kind = "application/pdf" if body.startswith(b"%PDF-") else response.headers.get_content_type()
+                if parts.hostname == "pmc-oa-opendata.s3.amazonaws.com" and parts.path.endswith(".txt"):
+                    return _pmc_text(parts, body, kind, response.headers.get_content_charset(), redirects)
                 if judgment or rechtspraak.is_endpoint(parts):
                     if redirects or kind not in {"application/xml", "text/xml"}:
                         raise ValueError("expected a direct judgment XML document")

@@ -96,6 +96,7 @@ const AUTHORITY: Record<Exclude<Region, "US">, string> = {
   RO: "the DGPCI (formerly DRPCIV), the ARR, the Ministry of Health or the universities of medicine",
   SE: "Trafikverket, Transportstyrelsen, Naturvårdsverket or UHR",
   GR: "the Ministry of Infrastructure and Transport, any Transport Directorate, the General Secretariat for Citizenship or ΕΟΠΠΕΠ",
+  JP: "情報処理推進機構（IPA）",
   NO: "Statens vegvesen",
   DK: "Færdselsstyrelsen, SIRI or Naturstyrelsen",
   HU: "the KAV, the Hungarian Red Cross, the MNB or any Hungarian authority",
@@ -265,7 +266,7 @@ export async function HomePage({ region, lang: pickedLang }: { region: Region; l
       ? regionHeadline(region as Exclude<Region, "US">)
       : native
         ? { h1: home.title.replace(/\s*\|\s*Tigertest$/, ""), lead: home.testsSub }
-        : { h1: c.testsFor(inName), lead: c.countryLead(inName) };
+        : { h1: c.testsFor(inName), lead: region === "JP" ? "" : c.countryLead(inName) };
 
   return (
     <div className={`flex-1 bg-white dark:bg-gray-950`}>
@@ -292,7 +293,7 @@ export async function HomePage({ region, lang: pickedLang }: { region: Region; l
         <h2 className={`text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-50 text-center ${headline ? "mb-3" : "mb-6"}`}>
           {us ? c.everyTest : c.testsFor(inName)}
         </h2>
-        {headline && <p className="mx-auto mb-6 max-w-2xl text-center text-gray-600 dark:text-gray-300">{headline.lead}</p>}
+        {headline?.lead && <p className="mx-auto mb-6 max-w-2xl text-center text-gray-600 dark:text-gray-300">{headline.lead}</p>}
         {popular.length > 0 && (
           <div className="mb-12">
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{c.popularThisWeek}</h3>

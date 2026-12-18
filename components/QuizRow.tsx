@@ -59,7 +59,7 @@ export function QuizRow({
   expanded?: boolean;
   onToggleExpanded?: () => void;
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const [internalExpanded, setInternalExpanded] = useState(false);
   const expanded = controlledExpanded ?? internalExpanded;
   const initialPickedIndex = initialAnswer ? options.indexOf(initialAnswer) : -1;
@@ -180,10 +180,10 @@ export function QuizRow({
                     <span className="flex-1 min-w-0">{opt}</span>
                     {pickCount > 0 && (
                       <span className="shrink-0 text-xs font-semibold tabular-nums text-red-600 dark:text-red-400">
-                        {pickCount} picked
+                        {language === "ja" ? `${pickCount}人が選択` : `${pickCount} picked`}
                       </span>
                     )}
-                    {answered && <span className="sr-only">{isCorrect ? (picked !== null ? t("trainingCard.correct") : "Right answer") : isPicked ? t("trainingCard.incorrect") : ""}</span>}
+                    {answered && <span className="sr-only">{isCorrect ? (picked !== null ? t("trainingCard.correct") : language === "ja" ? "正解" : "Right answer") : isPicked ? t("trainingCard.incorrect") : ""}</span>}
                     {answered && isCorrect && (
                       <Check className="h-4 w-4 text-green-600 dark:text-green-400 shrink-0 mt-0.5" strokeWidth={3} aria-hidden="true" />
                     )}

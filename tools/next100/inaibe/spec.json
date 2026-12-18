@@ -1,0 +1,331 @@
+{
+  "id": "inaibe",
+  "stateCode": "INAIBE",
+  "idBase": 8158100,
+  "slug": "/all-india-bar-examination",
+  "landingPath": "/all-india-bar-examination-practice-test",
+  "bankFile": "data/all-india-bar-examination-questions.json",
+  "sourcesDir": "tools/next100/inaibe",
+  "questionIdPrefix": "INAIBE-",
+  "icon": "book",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "inaibeCon",
+      "segment": "CON",
+      "label": "Constitutional law",
+      "perTest": 5
+    },
+    {
+      "key": "inaibePen",
+      "segment": "PEN",
+      "label": "Penal law",
+      "perTest": 4
+    },
+    {
+      "key": "inaibeCrp",
+      "segment": "CRP",
+      "label": "Criminal procedure",
+      "perTest": 5
+    },
+    {
+      "key": "inaibeCiv",
+      "segment": "CIV",
+      "label": "Civil procedure",
+      "perTest": 5
+    },
+    {
+      "key": "inaibeEvi",
+      "segment": "EVI",
+      "label": "Evidence",
+      "perTest": 4
+    },
+    {
+      "key": "inaibeAdr",
+      "segment": "ADR",
+      "label": "Alternative dispute resolution",
+      "perTest": 2
+    },
+    {
+      "key": "inaibeFam",
+      "segment": "FAM",
+      "label": "Family law",
+      "perTest": 4
+    },
+    {
+      "key": "inaibePil",
+      "segment": "PIL",
+      "label": "Public interest litigation",
+      "perTest": 2
+    },
+    {
+      "key": "inaibeAdm",
+      "segment": "ADM",
+      "label": "Administrative law and torts",
+      "perTest": 4
+    },
+    {
+      "key": "inaibeEth",
+      "segment": "ETH",
+      "label": "Ethics and misconduct",
+      "perTest": 2
+    },
+    {
+      "key": "inaibeCom",
+      "segment": "COM",
+      "label": "Company law",
+      "perTest": 1
+    },
+    {
+      "key": "inaibeEnv",
+      "segment": "ENV",
+      "label": "Environmental law",
+      "perTest": 1
+    },
+    {
+      "key": "inaibeCyb",
+      "segment": "CYB",
+      "label": "Cyber law",
+      "perTest": 1
+    },
+    {
+      "key": "inaibeLab",
+      "segment": "LAB",
+      "label": "Labour law",
+      "perTest": 2
+    },
+    {
+      "key": "inaibeTax",
+      "segment": "TAX",
+      "label": "Tax law",
+      "perTest": 2
+    },
+    {
+      "key": "inaibePri",
+      "segment": "PRI",
+      "label": "Contracts and property",
+      "perTest": 4
+    },
+    {
+      "key": "inaibeLan",
+      "segment": "LAN",
+      "label": "Land acquisition",
+      "perTest": 1
+    },
+    {
+      "key": "inaibeInt",
+      "segment": "INT",
+      "label": "Intellectual property",
+      "perTest": 1
+    }
+  ],
+  "region": "IN",
+  "nonDriving": true,
+  "theme": {
+    "hue": 294,
+    "saturation": 31,
+    "lightness": 26,
+    "comment": "All India Bar Examination (AIBE) practice"
+  },
+  "mascot": "lsat",
+  "name": "All India Bar Examination (AIBE) Practice Test",
+  "shortName": "AIBE",
+  "examLabel": "AIBE",
+  "fullName": "All India Bar Examination (AIBE) for Indian law graduates",
+  "blueprintComment": "Bar Council of India Trust, AIBE XXII syllabus of 13 October 2026. Across four 50-question tests, each of 19 subjects appears at twice its official 100-question weight. The combined administrative law and tort area alternates between 2 plus 2 and 1 plus 3 questions. The old and new codes share the paired allocations. Raw practice scores.",
+  "trainingSets": [
+    {
+      "name": "Constitution and public law",
+      "categories": [
+        "inaibeCon",
+        "inaibePil",
+        "inaibeAdm",
+        "inaibeEth"
+      ]
+    },
+    {
+      "name": "Criminal law and procedure",
+      "categories": [
+        "inaibePen",
+        "inaibeCrp"
+      ]
+    },
+    {
+      "name": "Civil procedure and evidence",
+      "categories": [
+        "inaibeCiv",
+        "inaibeEvi",
+        "inaibeAdr"
+      ]
+    },
+    {
+      "name": "Family and private law",
+      "categories": [
+        "inaibeFam",
+        "inaibePri",
+        "inaibeLan",
+        "inaibeInt"
+      ]
+    },
+    {
+      "name": "Business, labour and tax",
+      "categories": [
+        "inaibeCom",
+        "inaibeEnv",
+        "inaibeCyb",
+        "inaibeLab",
+        "inaibeTax"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AIBE practice and pick up where you left off",
+    "trainingSub": "Choose a subject. Try a short legal problem and check which provision supports the answer.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Constitution and public law.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original questions based on the AIBE XXII syllabus and public Indian legal sources checked in December 2026. Independent of the Bar Council of India."
+  },
+  "catalog": {
+    "blurb": "Practise in English for the All India Bar Examination with 200 questions covering the 19 subjects in the AIBE XXII syllabus. Work through court procedure, professional ethics and the old and new criminal laws.",
+    "org": "Bar Council of India Trust",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "all india bar examination aibe xxii aibe 22 aibe mock test aibe practice questions bar council of india bci law graduate advocate certificate of practice bare acts",
+    "searchCases": [
+      [
+        "AIBE",
+        "IN"
+      ],
+      [
+        "all india bar examination",
+        "IN"
+      ],
+      [
+        "aibe xxii",
+        "IN"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The All India Bar Examination is a multiple-choice exam for law graduates. The AIBE XXII syllabus allocates 100 questions across 19 subjects. Each practice test has 50 questions and shows how many you answered correctly. Check your current examination notice for the qualifying marks and timing.",
+    "rows": [
+      {
+        "label": "Exam authority",
+        "value": "Bar Council of India Trust"
+      },
+      {
+        "label": "Questions",
+        "value": "100"
+      },
+      {
+        "label": "Subjects",
+        "value": "19"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice"
+      },
+      {
+        "label": "Practice language",
+        "value": "English"
+      }
+    ],
+    "basedOn": "Bar Council of India Trust, AIBE XXII syllabus and examination guidelines, checked 18 December 2026",
+    "source": {
+      "name": "Bar Council of India Trust, AIBE XXII syllabus",
+      "url": "https://www.allindiabarexamination.com/img/SyllabusAIBE-XXIIExam.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free All India Bar Examination (AIBE) Practice Test 2026",
+    "metaDescription": "Practise for AIBE XXII with 200 questions in English. Check the legal reasoning behind each answer across all 19 subjects, from procedure to professional ethics.",
+    "description": "Four 50-question practice tests for the All India Bar Examination, with legal explanations and training by subject.",
+    "keywords": "All India Bar Examination (AIBE) practice test, All India Bar Examination (AIBE) for Indian law graduates",
+    "currency": "INR",
+    "subtitle": "Which procedure applies to a pending case? Which duties does an advocate owe a client? Practise decisions like these in English. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions in English",
+      "Four mixed practice tests with 50 questions each",
+      "All 19 AIBE XXII subjects across the bank",
+      "Separate practice with the earlier and current criminal laws",
+      "An explanation after each training answer"
+    ],
+    "howTrain": "Pick a subject and decide which rule applies to the facts. Read the explanation before looking up the provision in your bare Act.",
+    "howTest": "Try 50 questions from the full syllabus. Check your score and revisit the subjects behind your mistakes.",
+    "blueprintHeading": "What does the AIBE cover?",
+    "blueprintIntro": "The AIBE XXII syllabus assigns 100 questions to 19 subjects. These five groups show how we distribute the same proportions across our 200 practice questions.",
+    "contentAreas": [
+      {
+        "name": "Constitution, PIL, administrative law, torts and ethics",
+        "weight": "52 of 200"
+      },
+      {
+        "name": "Penal law and criminal procedure",
+        "weight": "36 of 200"
+      },
+      {
+        "name": "Civil procedure, evidence and dispute resolution",
+        "weight": "44 of 200"
+      },
+      {
+        "name": "Family law, private law, land and intellectual property",
+        "weight": "40 of 200"
+      },
+      {
+        "name": "Company, environment, cyber, labour and tax laws",
+        "weight": "28 of 200"
+      }
+    ],
+    "studyHeading": "How to study for AIBE",
+    "studyTips": [
+      {
+        "title": "Identify the issue",
+        "body": "State what the client or court needs to decide. The same facts may raise separate questions about jurisdiction, proof and remedy."
+      },
+      {
+        "title": "Check the applicable Act",
+        "body": "Read the dates carefully. For a criminal matter, check when the conduct occurred and which proceedings were pending when the new law commenced."
+      },
+      {
+        "title": "Use the whole provision",
+        "body": "Read the provisos and exceptions after the main rule. Check whether any defined term changes the outcome."
+      },
+      {
+        "title": "Explain the closest alternative",
+        "body": "Take the answer you nearly chose and name the one fact that would have made it correct. Then check the explanation again."
+      }
+    ],
+    "faqHeading": "AIBE practice questions and answers",
+    "faqs": [
+      {
+        "q": "How long is each practice test?",
+        "a": "Each has 50 questions. The official syllabus lists 100 questions, so two practice tests give you that many decisions."
+      },
+      {
+        "q": "Does this cover the earlier criminal Acts?",
+        "a": "Yes. The syllabus pairs the IPC with the BNS, the CrPC with the BNSS and the Indian Evidence Act with the BSA. The questions identify which law or transition rule applies."
+      },
+      {
+        "q": "Can I use bare Acts?",
+        "a": "The published AIBE guidelines allow bare Acts without notes or comments. Check the instructions for your own sitting before choosing what to bring."
+      },
+      {
+        "q": "Will my practice score predict a pass?",
+        "a": "You see a count of correct answers. The Bar Council of India issues the qualifying rules for the examination. Use the practice score to find subjects to revisit."
+      },
+      {
+        "q": "Are these past examination papers?",
+        "a": "These are original problems written for independent practice. The Bar Council of India has no role in producing them."
+      }
+    ],
+    "ctaHeading": "Try your first AIBE question",
+    "ctaText": "Start with a public law problem, then check which fact decides the outcome."
+  }
+}

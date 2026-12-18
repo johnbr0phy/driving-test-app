@@ -40,7 +40,7 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const hydrated = useHydration();
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const completedTests = useStore((state) => state.completedTests);
   const selectedState = useStore((state) => state.selectedState);
   const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
@@ -126,7 +126,7 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
           <div className="flex items-center gap-4">
             <Image
               src={getTigerAsset(routes.id, 6)}
-              alt="Tiger mascot"
+              alt={language === "ja" ? "トラのマスコット" : "Tiger mascot"}
               width={48}
               height={48}
               className="w-12 h-12 flex-shrink-0"

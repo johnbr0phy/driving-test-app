@@ -45,6 +45,58 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  praxis5355: {
+    answer:
+      "Praxis Special Education Foundational Knowledge (5355) is a computer-delivered exam for prospective special education teachers. ETS lists 120 selected-response questions in two hours. Your state or licensing agency sets the required score. Each practice test here has 50 questions and gives you a raw score.",
+    rows: [
+      { label: "Test code", value: "5355" },
+      { label: "Questions", value: "120 selected response" },
+      { label: "Testing time", value: "2 hours" },
+      { label: "Score scale", value: "100 to 200" },
+      { label: "Required score", value: "Varies by licensing agency" },
+    ],
+    basedOn: "ETS Study Companion, test description and score guidance for Praxis 5355, checked 18 December 2026",
+    source: { name: "ETS, Special Education Foundational Knowledge (5355)", url: "https://praxis.ets.org/test/special-education-foundational-knowledge-5355.html" },
+  },
+  inaibe: {
+    answer:
+      "The All India Bar Examination is a multiple-choice exam for law graduates. The AIBE XXII syllabus allocates 100 questions across 19 subjects. Each practice test has 50 questions and shows how many you answered correctly. Check your current examination notice for the qualifying marks and timing.",
+    rows: [
+      { label: "Exam authority", value: "Bar Council of India Trust" },
+      { label: "Questions", value: "100" },
+      { label: "Subjects", value: "19" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Practice language", value: "English" },
+    ],
+    basedOn: "Bar Council of India Trust, AIBE XXII syllabus and examination guidelines, checked 18 December 2026",
+    source: { name: "Bar Council of India Trust, AIBE XXII syllabus", url: "https://www.allindiabarexamination.com/img/SyllabusAIBE-XXIIExam.pdf" },
+  },
+  jpip: {
+    answer:
+      "The Japanese IT Passport exam has 100 questions in 120 minutes. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",
+    rows: [
+      { label: "Set by", value: "IPA, Japan" },
+      { label: "Questions", value: "100, including 92 scored" },
+      { label: "Time", value: "120 minutes" },
+      { label: "Overall score needed", value: "600 of 1,000" },
+      { label: "Minimum in each field", value: "300 of 1,000" },
+    ],
+    basedOn: "IPA IT Passport examination outline and syllabus Ver.6.5, checked 18 December 2026",
+    source: { name: "IPA, IT Passport Examination", url: "https://www.ipa.go.jp/shiken/kubun/ip.html" },
+  },
+  nolv: {
+    answer:
+      "The transport manager can use this exam to demonstrate professional competence for a national van operator licence in Norway. Statens vegvesen gives you 70 minutes to answer 35 multiple-choice questions. You need 30 correct. Each practice test has 50 questions, with a study target of 43 correct.",
+    rows: [
+      { label: "Set by", value: "Statens vegvesen" },
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "70 minutes" },
+      { label: "Pass mark", value: "30 of 35" },
+      { label: "Language", value: "Norwegian Bokmål or Nynorsk" },
+    ],
+    basedOn: "Statens vegvesen exam page and June 2025 van operator topic list, checked 18 December 2026",
+    source: { name: "Statens vegvesen, van operator exam", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/" },
+  },
   okroof: {
     answer:
       "The Oklahoma commercial roofing trade exam is open book. You have 150 minutes for 50 scored questions. You need 35 correct answers (70%) to pass.",

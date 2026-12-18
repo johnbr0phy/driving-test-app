@@ -49,6 +49,13 @@ export const GUEST_PROMPT_COPY: Record<Language, GuestPromptCopy> = {
     saved: "用免费账户保存",
     later: "以后再说",
   },
+  ja: {
+    title: "間違えた問題をまとめて保存",
+    body: "アカウントを作ると、間違えた問題が一覧に残ります。試験前にどこを復習すればいいか、すぐにわかります。",
+    listTitle: "間違えた問題",
+    saved: "無料登録で保存",
+    later: "あとで",
+  },
   de: {
     title: "Behalte jede falsch beantwortete Frage im Blick.",
     body: "Dein Konto merkt sich, was dir schwerfiel. So weißt du genau, was du vor der echten Prüfung lernen musst.",

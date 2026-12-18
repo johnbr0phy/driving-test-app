@@ -129,6 +129,7 @@ export const sv: HomeCopy = {
 
 /** Every country's name in Swedish, for the country pills and "Övningsprov i <land>". */
 export const countryNames: Record<string, string> = {
+  JP: "Japan",
   NO: "Norge",
   US: "USA", CA: "Kanada", UK: "Storbritannien", IE: "Irland", AU: "Australien", NZ: "Nya Zeeland", IN: "Indien",
   PH: "Filippinerna", MY: "Malaysia", SG: "Singapore", HK: "Hongkong", AE: "Förenade Arabemiraten", ZA: "Sydafrika",

@@ -137,13 +137,12 @@ class Evidence:
         proofs = []
         for c in citations:
             fields = {"claim", "url", "edition", "locator", "quote"}
-            require(isinstance(c, dict) and set(c) - {"scan_page"} == fields
+            require(isinstance(c, dict) and set(c) == fields
                     and all(nonblank(c[k]) for k in fields), "need claim, url, edition, locator and quote")
-            require("scan_page" not in c or type(c["scan_page"]) is int, "expected integer scan_page")
             url = c["url"]
             self.allow(url)
             try:
-                fingerprint = self.live.verify(url, c["quote"], c.get("scan_page"))
+                fingerprint = self.live.verify(url, c["quote"])
             except ValueError as error:
                 raise ValueError(f"{error} ({urlsplit(url).hostname}, citation {len(proofs) + 1})") from error
             proofs.append({**c, "sha256": fingerprint})
@@ -162,17 +161,27 @@ def approve(packet, review):
     require(nonblank(review["reason"]), "missing support for the verdict")
 
 
+def _by_id(rows, visit):
+    """Preserve input order. The shared Sources object serializes each host."""
+    if len(rows) < 4:
+        return {qid: visit(qid) for qid in rows}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return dict(zip(rows, pool.map(visit, rows), strict=True))
+
+
 def make_packet(root, path, rows, dest):
     require(not dest.exists(), "use a new private packet path")
     evidence = Evidence(root, path, load(root, path))
-    out = {}
-    for qid, row in rows.items():
+
+    def prepare_one(qid):
         try:
-            payload = evidence.packet(qid, row)
+            payload = evidence.packet(qid, rows[qid])
         except ERRORS as error:
             raise ValueError(f"{qid}: {error}") from error
         review = dict(revision=digest(payload), reviewer="", reason="", math="", **dict.fromkeys(CRITERIA))
-        out[qid] = dict(evidence=payload, review=review)
+        return dict(evidence=payload, review=review)
+
+    out = _by_id(rows, prepare_one)
     write(dest, out)
     print(f"Checked passages for {len(out)} questions. Send {dest} to a fresh reader.")
 
@@ -182,16 +191,20 @@ def record(root, path, rows, packet):
     evidence = Evidence(root, path, book)
     responses = read(packet)
     require(set(responses) == set(rows), "missing or extra IDs in reader packet")
-    for qid, row in rows.items():
+
+    def validate_one(qid):
         try:
-            payload = evidence.packet(qid, row)
+            payload = evidence.packet(qid, rows[qid])
             response = responses[qid]
             require(response["evidence"] == payload, "changed question, document or evidence")
             approve(payload, response["review"])
-            book["items"][qid].update(review=response["review"], verified_on=str(date.today()),
-                                      documents={c["url"]: c["sha256"] for c in payload["citations"]})
+            return {c["url"]: c["sha256"] for c in payload["citations"]}
         except ERRORS as error:
             raise ValueError(f"{qid}: {error}") from error
+
+    for qid, documents in _by_id(rows, validate_one).items():
+        book["items"][qid].update(review=responses[qid]["review"], verified_on=str(date.today()),
+                                  documents=documents)
     write(ledger(root, path), book)
     print(f"Recorded {len(rows)} independent verdicts.")
 
@@ -220,12 +233,9 @@ def check(root, path, rows, *, full=True, live=None):
         except ERRORS as error:
             return f"blocked: {error}"
 
-    if len(book["items"]) < 4 or len(rows) < 4:
+    if len(book["items"]) < 4:
         return {qid: verify_one(qid) for qid in rows}
-    # Keep full-bank release checks practical across many source hosts. Map
-    # preserves row order and each reader still validates the entire packet.
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        return dict(zip(rows, pool.map(verify_one, rows), strict=True))
+    return _by_id(rows, verify_one)
 
 
 def summary(path, results):
@@ -318,7 +328,6 @@ def main():
     p = commands.add_parser("source")
     p.add_argument("bank")
     p.add_argument("--url", required=True)
-    p.add_argument("--scan-page", type=int, help="read a single scanned PDF page with OCR")
     p.add_argument("--out", required=True, type=Path)
     p = commands.add_parser("next")
     p.add_argument("--bank", help="limit this run to one data/ path")
@@ -358,7 +367,7 @@ def main():
     if args.action == "source":
         evidence = Evidence(ROOT, path, load(ROOT, path))
         evidence.allow(args.url)
-        text, _ = evidence.live.document(args.url, args.scan_page)
+        text, _ = evidence.live.document(args.url)
         with args.out.open("x", encoding="utf-8") as output:
             output.write(text)
     elif args.action == "prepare":

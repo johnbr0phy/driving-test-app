@@ -236,27 +236,6 @@ class PassagesTest(unittest.TestCase):
             passages.Sources().verify(URL + "0", QUOTE)
             self.assertEqual(self.get.call_count, 13)
 
-    @patch.object(subprocess, "run")
-    def test_scan_page_isolated_and_bound_to_pdf(self, run):
-        body = b"%PDF-scanned"
-        image = Mock(stdout=b"P5 pixels")
-        self.get.side_effect = [response(body), response(body), response(QUOTE.encode(), "text/plain")]
-        run.side_effect = [image, Mock(stdout=QUOTE.encode()), image, Mock(stdout=b"another page")]
-        digest = self.sources.verify(URL, QUOTE, 9)
-        self.assertEqual(digest, hashlib.sha256(body).hexdigest())
-        args = run.call_args_list[0].args[0]
-        self.assertEqual(args[args.index("-f") + 1], "9")
-        self.assertEqual(args[args.index("-l") + 1], "9")
-        self.assertEqual(run.call_args_list[1].kwargs["input"], image.stdout)
-        with self.assertRaisesRegex(ValueError, "absent"):
-            self.sources.verify(URL, QUOTE, 8)
-        with self.assertRaisesRegex(ValueError, "requires PDF"):
-            self.sources.verify(URL, QUOTE, 7)
-        for page in [0, True, "1", 10000, -1]:
-            with self.assertRaisesRegex(ValueError, "page number"):
-                self.sources.verify(URL, QUOTE, page)
-        self.assertEqual(self.get.call_count, 3)
-
     @patch("socket.getaddrinfo")
     def test_privacy(self, dns):
         for address in ("127.0.0.1", "192.168.0.2", "169.254.169.254", "::1", "::ffff:7f00:1",

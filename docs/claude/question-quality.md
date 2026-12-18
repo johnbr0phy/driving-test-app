@@ -12,10 +12,8 @@ lose their evidence. Untouched older rows remain eligible for a separate backfil
 A failed check defers publication. The review covers the rendered text, shared
 material, translations and figures. Use `verify-banks` for resumable batches.
 Record the exact printed number format and rounding rule for surveying,
-engineering and Dutch insurance calculations. For a scanned primary PDF, cite
-the page with `scan_page` and check it visually against the OCR. The guide lists
-the supported calculations and official Dutch XML sources. Poppler and
-Tesseract with English data are installed by the evidence setup action.
+engineering and Dutch insurance calculations. The guide lists the supported
+calculations and official Dutch XML sources.
 The read-only inventory command is `python3 -I tools/evidence/verify.py audit --out
 <private-report-dir>`. Missing evidence means unverified. Never count it as an
 inaccuracy or an approval. The recurring audit below still detects later problems.

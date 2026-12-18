@@ -1,8 +1,7 @@
 # Verify TigerTest questions against primary sources
 
 Use the same commands on a finished fast build and on an existing bank. Run from
-the repository root with Python 3.11+ and `pdftotext` from Poppler for PDFs.
-For scanned pages also install `pdftoppm` and Tesseract with English data. The
+the repository root with Python 3.11+ and `pdftotext` from Poppler for PDFs. The
 program makes public HTTPS requests and needs no model or database credentials.
 Reviewers run in separate agent sessions. The program never calls a paid model.
 
@@ -191,11 +190,6 @@ verified. Run `verify` without a selection for the final decision.
   new review. The document, citations, calculations, item including context, source list, author,
   bank path and applicable fact sheet and tag are bound to the review by SHA-256.
   Even a document edit away from the quotation can require a new review.
-- For a scanned English PDF page, add an integer `scan_page` to its citation.
-  Use the one-based PDF page number and pass `--scan-page N` to `source`.
-  This requires Poppler and Tesseract with English data. Inspect the original
-  page visually for recognition errors. The quote must match the OCR on that page,
-  and the review still binds the full PDF and the page selection.
 - Downloads require public HTTPS. The size limit is 40 MiB for PDFs with a PDF
   signature, 32 MiB for extracted text and other downloads. Dated Dutch
   legislation is supported directly from the official
@@ -211,7 +205,7 @@ verified. Run `verify` without a selection for the final decision.
   public address. A managed machine's HTTP CONNECT proxy, if configured, is trusted
   to resolve the public host safely. A failed fetch blocks verification.
   During one audit or change check, sibling banks can reuse the same live
-  download. Checks process up to four rows in parallel, with one download at
+  download. Packet creation, recording and checks process up to four rows in parallel, with one download at
   a time per host. The verifier caches up to 512 extracts (128 MiB of text) and remembers
   fetch failures for that run only. Every bank still gets its own quotation, item,
   calculation and verdict checks. The next invocation starts with an empty cache.

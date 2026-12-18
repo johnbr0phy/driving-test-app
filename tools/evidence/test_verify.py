@@ -85,19 +85,26 @@ class EvidenceTests(unittest.TestCase):
         self.download.side_effect = TimeoutError()
         self.assertIn("cannot verify", self.status()["one"])
 
-    def test_scan_page_is_part_of_review(self):
-        self.download.return_value = (b"%PDF-scanned", "application/pdf", None)
-        self.enterContext(patch("passages._scan", return_value=QUOTE))
+    def test_parallel_record_rechecks_live_sources_and_rejects_whole_incomplete_batch(self):
         book = v.read(self.log)
-        for entry in book["items"].values():
-            entry["citations"][0]["scan_page"] = 9
+        for qid in ("three", "four", "five"):
+            self.rows[qid] = dict(self.rows["one"], questionId=qid)
+            book["items"][qid] = book["items"]["one"]
         v.write(self.log, book)
-        self.complete()
-        book = v.read(self.log)
-        book["items"]["one"]["citations"][0]["scan_page"] = 8
-        v.write(self.log, book)
-        self.assertIn("stale", self.status()["one"])
-        self.assertEqual(self.status()["two"], "verified")
+        packet = self.reviews(self.rows)
+        self.assertEqual(list(packet), list(self.rows))
+        self.download.assert_called_once()
+        packet["five"]["review"]["answer"] = False
+        v.write(self.packet, packet)
+        with self.assertRaisesRegex(ValueError, "five"):
+            v.record(self.root, BANK, self.rows, self.packet)
+        self.assertEqual(v.read(self.log), book)
+        self.assertEqual(self.download.call_count, 2)
+        packet["five"]["review"]["answer"] = True
+        v.write(self.packet, packet)
+        v.record(self.root, BANK, self.rows, self.packet)
+        self.assertEqual(self.download.call_count, 3)
+        self.assertEqual(self.status(), dict.fromkeys(self.rows, "verified"))
 
     def test_parallel_verification_keeps_every_row_and_checks_shared_source_once(self):
         self.complete()

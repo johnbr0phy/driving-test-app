@@ -90,29 +90,6 @@ def _extract(body, kind, charset):
     return "".join(parser.parts)
 
 
-def _scan(body, page):
-    """Read one explicitly cited page of a scanned PDF. Never upload documents."""
-    if not body.startswith(b"%PDF-"):
-        raise ValueError("a scan must be a PDF")
-    try:
-        image = subprocess.run(
-            ["pdftoppm", "-scale-to", "2100", "-f", str(page), "-l", str(page),
-             "-singlefile", "-gray", "-"],
-            input=body, stdout=subprocess.PIPE, timeout=30, check=True,
-        ).stdout
-        if not image.startswith(b"P5") or len(image) > 5 * 1024 * 1024:
-            raise ValueError("expected a single grayscale page")
-        text = subprocess.run(
-            ["tesseract", "stdin", "stdout", "-l", "eng"],
-            input=image, stdout=subprocess.PIPE, timeout=30, check=True,
-        ).stdout
-        if len(text) > MAX_BYTES:
-            raise ValueError("scanned text too large")
-        return text.decode("utf-8")
-    except (OSError, subprocess.SubprocessError) as error:
-        raise ValueError("cannot read scan, check page number, Poppler and Tesseract") from error
-
-
 def _target(url):
     if not isinstance(url, str) or any(c.isspace() or ord(c) < 32 for c in url) or "\\" in url:
         raise ValueError("invalid source URL")
@@ -257,12 +234,9 @@ class Sources:
         self.host_locks = {}
         self.failures = {}
 
-    def document(self, url: str, scan_page=None) -> tuple[str, str]:
+    def document(self, url: str) -> tuple[str, str]:
         _target(url)
         url = urldefrag(url).url
-        if scan_page is not None and (type(scan_page) is not int or not 1 <= scan_page <= 9999):
-            raise ValueError("expected a positive PDF page number up to 9999")
-        key = (url, scan_page)
         # Fetch at most one document per authority at a time, including when
         # several rows cite the same source. Keep network I/O outside cache_lock.
         host = urlsplit(url).hostname
@@ -270,17 +244,13 @@ class Sources:
             host_lock = self.host_locks.setdefault(host, threading.Lock())
         with host_lock:
             with self.cache_lock:
-                if key in self.failures:
-                    raise ValueError(self.failures[key])
-                if key in self.docs:
-                    return self.docs[key]
+                if url in self.failures:
+                    raise ValueError(self.failures[url])
+                if url in self.docs:
+                    return self.docs[url]
             try:
                 body, kind, charset = _download(url)
-                if scan_page is not None:
-                    if kind != "application/pdf":
-                        raise ValueError("scan_page requires PDF")
-                    text = normalize(_scan(body, scan_page))
-                elif kind in {"application/xml", "text/xml"}:
+                if kind in {"application/xml", "text/xml"}:
                     parts = _target(url)
                     source = rechtspraak if rechtspraak.is_endpoint(parts) else bwb
                     text = normalize(source.extract(body, parts))
@@ -295,12 +265,12 @@ class Sources:
                 # Keep interleaved citations to many manuals affordable in one
                 # run. No documents or decisions are cached across runs.
                 with self.cache_lock:
-                    self._remember(key, text, fingerprint)
+                    self._remember(url, text, fingerprint)
                 return text, fingerprint
             except (OSError, http.client.HTTPException, ValueError, LookupError, AssertionError) as error:
                 message = f"cannot verify source on {host} ({error})"
                 with self.cache_lock:
-                    self.failures[key] = message
+                    self.failures[url] = message
                 raise ValueError(message) from error
 
     def _remember(self, key, text, fingerprint):
@@ -313,11 +283,11 @@ class Sources:
         self.docs[key] = text, fingerprint
         self.cache_bytes += size
 
-    def verify(self, url: str, quote: str, scan_page=None) -> str:
+    def verify(self, url: str, quote: str) -> str:
         quote = normalize(quote) if isinstance(quote, str) else ""
         if len(quote) < MIN_QUOTE:
             raise ValueError(f"quote at least {MIN_QUOTE} characters of source text")
-        text, digest = self.document(url, scan_page)
+        text, digest = self.document(url)
         if quote not in text:
             raise ValueError("quotation absent from source")
         return digest

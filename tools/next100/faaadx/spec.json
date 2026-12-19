@@ -1,0 +1,252 @@
+{
+  "id": "faaadx",
+  "stateCode": "FAAADX",
+  "idBase": 1013000,
+  "slug": "/faa-aircraft-dispatcher",
+  "landingPath": "/faa-aircraft-dispatcher-practice-test",
+  "bankFile": "data/faa-aircraft-dispatcher-questions.json",
+  "sourcesDir": "tools/next100/faaadx",
+  "questionIdPrefix": "FAAADX-",
+  "icon": "plane",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "faaadxOps",
+      "segment": "OPS",
+      "label": "Operational control",
+      "perTest": 12
+    },
+    {
+      "key": "faaadxMet",
+      "segment": "MET",
+      "label": "Weather and hazards",
+      "perTest": 7
+    },
+    {
+      "key": "faaadxWxr",
+      "segment": "WXR",
+      "label": "Reports and forecasts",
+      "perTest": 8
+    },
+    {
+      "key": "faaadxNav",
+      "segment": "NAV",
+      "label": "IFR navigation and ATC",
+      "perTest": 9
+    },
+    {
+      "key": "faaadxPfm",
+      "segment": "PFM",
+      "label": "Loading and performance",
+      "perTest": 9
+    },
+    {
+      "key": "faaadxCrm",
+      "segment": "CRM",
+      "label": "Dispatcher judgment",
+      "perTest": 5
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 334,
+    "saturation": 15,
+    "lightness": 22,
+    "comment": "FAA Aircraft Dispatcher (ADX) practice"
+  },
+  "mascot": "faapvt",
+  "name": "FAA Aircraft Dispatcher Practice Test",
+  "shortName": "FAA ADX",
+  "examLabel": "ADX",
+  "fullName": "FAA Aircraft Dispatcher (ADX) Knowledge Test",
+  "blueprintComment": "FAA ADX, knowledge testing matrix revised September 25, 2026. The published score is 70% on 80 scored questions with 210 minutes allowed. The allocation across six groups is editorial. Each practice form has 50 questions.",
+  "trainingSets": [
+    {
+      "name": "Operational control",
+      "categories": [
+        "faaadxOps"
+      ]
+    },
+    {
+      "name": "Weather and hazards",
+      "categories": [
+        "faaadxMet"
+      ]
+    },
+    {
+      "name": "Reports and forecasts",
+      "categories": [
+        "faaadxWxr"
+      ]
+    },
+    {
+      "name": "IFR navigation and ATC",
+      "categories": [
+        "faaadxNav"
+      ]
+    },
+    {
+      "name": "Loading and performance",
+      "categories": [
+        "faaadxPfm"
+      ]
+    },
+    {
+      "name": "Dispatcher judgment",
+      "categories": [
+        "faaadxCrm"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FAA ADX practice and pick up where you left off",
+    "trainingSub": "Pick a topic and check the assumptions and units before you answer.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Six training sets and four practice tests. Start with Operational control.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original exercises based on current FAA publications and federal aviation regulations. For knowledge test practice only."
+  },
+  "catalog": {
+    "blurb": "Practice for the FAA Aircraft Dispatcher knowledge test with 200 questions on operational control, weather, flight planning and loading.",
+    "org": "Federal Aviation Administration",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "FAA Aircraft Dispatcher ADX aircraft dispatch airline dispatch license flight dispatcher test operational control",
+    "searchCases": [
+      [
+        "FAA ADX",
+        "US"
+      ],
+      [
+        "FAA aircraft dispatcher",
+        "US"
+      ],
+      [
+        "aircraft dispatcher knowledge test",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The FAA Aircraft Dispatcher (ADX) knowledge test has 80 scored questions in 210 minutes. The FAA may add unscored questions. The passing score is 70%. In a 50-question practice test, that is 35 correct answers.",
+    "rows": [
+      {
+        "label": "Test code",
+        "value": "ADX"
+      },
+      {
+        "label": "Scored questions",
+        "value": "80"
+      },
+      {
+        "label": "Time",
+        "value": "210 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "FAA Airman Knowledge Testing Matrix, September 25, 2026. Checked December 2026.",
+    "source": {
+      "name": "FAA Airman Knowledge Testing Matrix",
+      "url": "https://www.faa.gov/training_testing/testing/testing_matrix"
+    }
+  },
+  "landing": {
+    "title": "Free FAA Aircraft Dispatcher Practice Test 2026",
+    "metaDescription": "Study for the FAA Aircraft Dispatcher (ADX) knowledge test with 200 original questions, four practice tests and explanations.",
+    "description": "Read a weather report, weigh the loading limits and identify who shares responsibility for a flight. Practice the decisions an aircraft dispatcher makes.",
+    "keywords": "FAA Aircraft Dispatcher practice test, FAA Aircraft Dispatcher (ADX) Knowledge Test",
+    "currency": "USD",
+    "subtitle": "Work through 200 questions with explanations for the FAA ADX knowledge test. Free to start, no account needed.",
+    "featureList": [
+      "Four practice tests of 50 questions",
+      "Six training sets",
+      "Scenarios based on FAA publications",
+      "Original calculation problems",
+      "An explanation for every question"
+    ],
+    "howTrain": "Choose one topic. Work each problem before you open the explanation. For calculations, keep the units beside the numbers.",
+    "howTest": "Allow about 131 minutes for 50 questions at the pace of the scored exam. Review each choice before checking your result.",
+    "blueprintHeading": "What does the ADX cover?",
+    "blueprintIntro": "Each practice test uses six study areas. The counts are our allocation for a 50-question set.",
+    "contentAreas": [
+      {
+        "name": "Operational control",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Weather and hazards",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Reports and forecasts",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "IFR navigation and ATC",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Loading and performance",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Dispatcher judgment",
+        "weight": "5 of 50"
+      }
+    ],
+    "studyHeading": "How to study for FAA ADX",
+    "studyTips": [
+      {
+        "title": "Start with the operation",
+        "body": "Identify the type of operation and the role of each person before applying a rule."
+      },
+      {
+        "title": "Read the times",
+        "body": "Check the report time, forecast period and planned arrival before choosing which information to use."
+      },
+      {
+        "title": "Track the units",
+        "body": "Keep distances, speeds and times consistent. Separate the weight of a load from its moment."
+      },
+      {
+        "title": "Identify the constraint",
+        "body": "Decide which condition limits the plan before comparing alternatives."
+      }
+    ],
+    "faqHeading": "FAA ADX practice questions and answers",
+    "faqs": [
+      {
+        "q": "What is the FAA test code?",
+        "a": "The Aircraft Dispatcher test code is ADX."
+      },
+      {
+        "q": "How many questions are on the exam?",
+        "a": "The FAA lists 80 scored questions. There may also be unscored validation items."
+      },
+      {
+        "q": "How much time is available?",
+        "a": "The official time allowance is 210 minutes."
+      },
+      {
+        "q": "What is the passing score?",
+        "a": "The FAA lists 70%. That corresponds to 35 correct answers on a 50-question practice test."
+      },
+      {
+        "q": "Are these FAA test questions?",
+        "a": "No. These are original study problems. Use current approved publications for actual operations and maintenance."
+      }
+    ],
+    "ctaHeading": "Try your first FAA ADX question",
+    "ctaText": "Choose a study topic and try the first question."
+  }
+}

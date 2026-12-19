@@ -1,0 +1,325 @@
+{
+  "id": "jpjdla",
+  "stateCode": "JPJDLA",
+  "idBase": 3652200,
+  "slug": "/jdla-g",
+  "landingPath": "/jp/jdla-g",
+  "bankFile": "data/jdla-g-questions.json",
+  "sourcesDir": "tools/next100/jpjdla",
+  "questionIdPrefix": "JPJDLA-",
+  "icon": "cpu",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "jpjdlaAim",
+      "segment": "AIM",
+      "label": "人工知能の基礎",
+      "perTest": 2,
+      "english": "Foundations of AI"
+    },
+    {
+      "key": "jpjdlaHis",
+      "segment": "HIS",
+      "label": "探索と知識表現",
+      "perTest": 3,
+      "english": "Search and knowledge representation"
+    },
+    {
+      "key": "jpjdlaMlg",
+      "segment": "MLG",
+      "label": "機械学習",
+      "perTest": 7,
+      "english": "Machine learning"
+    },
+    {
+      "key": "jpjdlaDpl",
+      "segment": "DPL",
+      "label": "深層学習の基礎",
+      "perTest": 6,
+      "english": "Deep learning basics",
+      "pool": 22
+    },
+    {
+      "key": "jpjdlaNet",
+      "segment": "NET",
+      "label": "深層学習の要素技術",
+      "perTest": 7,
+      "english": "Neural network components"
+    },
+    {
+      "key": "jpjdlaApp",
+      "segment": "APP",
+      "label": "深層学習の応用",
+      "perTest": 8,
+      "english": "Deep learning applications"
+    },
+    {
+      "key": "jpjdlaOps",
+      "segment": "OPS",
+      "label": "AIの社会実装",
+      "perTest": 3,
+      "english": "Deploying AI"
+    },
+    {
+      "key": "jpjdlaMat",
+      "segment": "MAT",
+      "label": "数理と統計",
+      "perTest": 3,
+      "english": "Mathematics and statistics"
+    },
+    {
+      "key": "jpjdlaLaw",
+      "segment": "LAW",
+      "label": "法律と契約",
+      "perTest": 5,
+      "english": "Law and contracts",
+      "pool": 19
+    },
+    {
+      "key": "jpjdlaGov",
+      "segment": "GOV",
+      "label": "倫理とガバナンス",
+      "perTest": 6,
+      "english": "Ethics and AI governance"
+    }
+  ],
+  "region": "JP",
+  "nonDriving": true,
+  "theme": {
+    "hue": 230,
+    "saturation": 49,
+    "lightness": 27,
+    "comment": "JDLA G検定 practice"
+  },
+  "mascot": "aws",
+  "language": "ja",
+  "locale": "ja-JP",
+  "english": {
+    "name": "JDLA G Test in Japanese",
+    "shortName": "JDLA G",
+    "fullName": "Japan Deep Learning Association G Test for AI generalists in Japanese"
+  },
+  "name": "G検定",
+  "fullName": "G検定（ジェネラリスト検定）の練習問題",
+  "shortName": "G検定",
+  "examLabel": "G検定",
+  "blueprintComment": "JDLA G syllabus 2024 version 1.4, 11 May 2026, checked against the January 2027 sitting notice. Approximately 145 questions in 100 minutes online or 120 minutes at a test centre. Practice counts reflect syllabus breadth and do not predict official scores.",
+  "trainingSets": [
+    {
+      "name": "人工知能と機械学習",
+      "categories": [
+        "jpjdlaAim",
+        "jpjdlaHis",
+        "jpjdlaMlg"
+      ]
+    },
+    {
+      "name": "深層学習の仕組み",
+      "categories": [
+        "jpjdlaDpl",
+        "jpjdlaNet"
+      ]
+    },
+    {
+      "name": "応用と社会実装",
+      "categories": [
+        "jpjdlaApp",
+        "jpjdlaOps"
+      ]
+    },
+    {
+      "name": "数理と統計",
+      "categories": [
+        "jpjdlaMat"
+      ]
+    },
+    {
+      "name": "法律とAI倫理",
+      "categories": [
+        "jpjdlaLaw",
+        "jpjdlaGov"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "学習記録を保存して、G検定の練習を続けましょう。",
+    "trainingHeading": "分野別の練習",
+    "trainingSub": "分野を選び、解説を読みながら考え方を確認しましょう。",
+    "testsHeading": "練習テストは全4回、各50問",
+    "heroSubs": [
+      "どんなデータがあれば、売上を予測できるでしょうか。",
+      "学習用と評価用のデータの違いを確かめましょう。",
+      "画像や音声を扱うモデルの仕組みを復習しましょう。",
+      "AIを使う前に確認したい法律や契約のポイントを学びましょう。",
+      "10分野から出題する練習テストに挑戦しましょう。"
+    ],
+    "sourceLine": "日本ディープラーニング協会のG検定シラバス2024第1.4版を参考に、Tigertestが独自に作成した練習問題です。",
+    "weightLabel": "練習テスト1回につき{total}問中{n}問"
+  },
+  "catalog": {
+    "blurb": "Practise for the JDLA G Test in Japanese. Choose a model, read evaluation results and reason about the legal and ethical consequences of using AI.",
+    "org": "Japan Deep Learning Association",
+    "group": "IT certifications",
+    "aliases": "G検定 Ｇ検定 ジェネラリスト検定 日本ディープラーニング協会 JDLA G Test AI generalist Japan Japanese deep learning",
+    "searchCases": [
+      [
+        "G検定",
+        "JP"
+      ],
+      [
+        "ジェネラリスト検定",
+        "JP"
+      ],
+      [
+        "JDLA G",
+        "US"
+      ]
+    ]
+  },
+  "shareCard": {
+    "title": "JDLA G practice in Japanese",
+    "description": "Study AI and deep learning in Japanese with 200 original questions and explanations."
+  },
+  "teacherLed": "a JDLA G Test preparation course in Japan",
+  "facts": {
+    "answer": "The JDLA G Test has about 145 questions. The online exam lasts 100 minutes and the test centre exam lasts 120 minutes. Each practice set contains 50 questions. Use the number correct to plan your revision.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "About 145"
+      },
+      {
+        "label": "Online",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Test centre",
+        "value": "120 minutes"
+      },
+      {
+        "label": "Language",
+        "value": "Japanese"
+      }
+    ],
+    "basedOn": "JDLA syllabus v1.4 and the January 2027 exam notice, checked December 2026.",
+    "source": {
+      "name": "JDLA G Test",
+      "url": "https://www.jdla.org/certificate/general/"
+    }
+  },
+  "landing": {
+    "metaTitle": "G検定の練習問題200問（2026年版）｜解説付き・無料で始める",
+    "metaDescription": "G検定のシラバス2024第1.4版に沿った練習問題です。機械学習、深層学習、法律、AI倫理などを分野別に学び、1回50問の練習テストで復習できます。",
+    "keywords": "G検定, ジェネラリスト検定, 練習問題, 模擬試験, ディープラーニング, JDLA",
+    "breadcrumb": {
+      "home": "ホーム",
+      "allTests": "試験一覧",
+      "current": "G検定"
+    },
+    "h1": "G検定の練習問題",
+    "subtitle": "モデルの選び方やAIを仕事で使うときの注意点を、解説付きの200問で学べます。無料で始められます。",
+    "facts": {
+      "h2": "G検定の問題数と試験時間",
+      "answer": "本試験は約145問です。試験時間はオンライン受験で100分、会場受験で120分です。",
+      "tigertest": "Tigertestでは1回50問の練習テストを4回分用意しています。正解数を復習の目安にしてください。",
+      "rows": [
+        {
+          "label": "問題数",
+          "value": "約145問"
+        },
+        {
+          "label": "オンライン受験",
+          "value": "100分"
+        },
+        {
+          "label": "会場受験",
+          "value": "120分"
+        },
+        {
+          "label": "練習テスト",
+          "value": "各50問、全4回"
+        }
+      ],
+      "footnote": "2026年12月に日本ディープラーニング協会の試験案内と2027年第1回の開催概要を確認しました。",
+      "source": {
+        "name": "日本ディープラーニング協会のG検定案内",
+        "url": "https://www.jdla.org/certificate/general/"
+      }
+    },
+    "howItWorks": {
+      "h2": "練習の進め方",
+      "cards": [
+        {
+          "h3": "分野を選んで練習する",
+          "p": "気になる分野の問題を解き、解説を読んで各選択肢の違いを確かめましょう。"
+        },
+        {
+          "h3": "練習テストに挑戦する",
+          "p": "各回50問のテストで、分野をまたいで知識を使えるか試してみましょう。"
+        }
+      ]
+    },
+    "topics": {
+      "h2": "練習テストの出題内容",
+      "p": "シラバスの範囲を10分野に分けました。各回の問題数は練習用に設定しています。",
+      "items": [
+        "人工知能の基礎（2問）",
+        "探索と知識表現（3問）",
+        "機械学習（7問）",
+        "深層学習の基礎（6問）",
+        "深層学習の要素技術（7問）",
+        "深層学習の応用（8問）",
+        "AIの社会実装（3問）",
+        "数理と統計（3問）",
+        "法律と契約（5問）",
+        "倫理とガバナンス（6問）"
+      ]
+    },
+    "howToPass": {
+      "h2": "復習のポイント",
+      "steps": [
+        {
+          "h3": "1. 目的を整理する",
+          "p": "モデルに渡す情報と、モデルから得たい結果を最初に書き出しましょう。"
+        },
+        {
+          "h3": "2. 数値の意味を考える",
+          "p": "評価指標の分母と分子を確認し、どの誤りを減らしたいのかを考えましょう。"
+        },
+        {
+          "h3": "3. 立場を区別する",
+          "p": "契約の問題では、データを提供する側と開発する側の役割を整理しましょう。"
+        }
+      ]
+    },
+    "faqTitle": "G検定の練習についてよくある質問",
+    "faqs": [
+      {
+        "q": "本試験と同じ問題数ですか？",
+        "a": "本試験は約145問です。練習テストは各回50問で、すべて四つの選択肢から一つを選びます。"
+      },
+      {
+        "q": "どのシラバスに対応していますか？",
+        "a": "2026年5月11日改訂のG検定シラバス2024第1.4版を参考にしています。"
+      },
+      {
+        "q": "本試験の合否を予測できますか？",
+        "a": "練習結果は正解数で表示します。合否の予測は行いません。間違えた分野を見直すために使ってください。"
+      },
+      {
+        "q": "公式の過去問ですか？",
+        "a": "いいえ。Tigertestが学習用に作成したオリジナル問題です。"
+      },
+      {
+        "q": "無料で試せますか？",
+        "a": "一部の分野別練習と練習テストは無料です。全問の利用にはPremiumが必要です。"
+      }
+    ],
+    "finalCta": {
+      "h2": "G検定の練習を始めましょう",
+      "p": "まずは人工知能の基礎から一問ずつ解いてみましょう。"
+    }
+  }
+}

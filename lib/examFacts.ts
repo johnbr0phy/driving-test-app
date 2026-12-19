@@ -45,6 +45,54 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  praxis5422: {
+    answer:
+      "The School Counselor 5422 assessment has 120 selected-response questions in two hours. Some questions may have more than one correct answer. Each practice question asks for a single best answer. Your licensing agency sets the required score.",
+    rows: [
+      { label: "Test code", value: "5422" },
+      { label: "Questions", value: "120" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "Set by your agency" },
+    ],
+    basedOn: "Exam format and content outline checked in December 2026.",
+    source: { name: "School Counselor 5422 exam information", url: "https://praxis.ets.org/test/school-counselor-5422.html" },
+  },
+  faaiar: {
+    answer:
+      "The FAA Inspection Authorization (IAR) knowledge test has 50 scored questions in 180 minutes. The FAA may add unscored questions. The passing score is 70%. In a 50-question practice test, that is 35 correct answers.",
+    rows: [
+      { label: "Test code", value: "IAR" },
+      { label: "Scored questions", value: "50" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "FAA Airman Knowledge Testing Matrix, September 25, 2026. Checked December 2026.",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
+  faaadx: {
+    answer:
+      "The FAA Aircraft Dispatcher (ADX) knowledge test has 80 scored questions in 210 minutes. The FAA may add unscored questions. The passing score is 70%. In a 50-question practice test, that is 35 correct answers.",
+    rows: [
+      { label: "Test code", value: "ADX" },
+      { label: "Scored questions", value: "80" },
+      { label: "Time", value: "210 minutes" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "FAA Airman Knowledge Testing Matrix, September 25, 2026. Checked December 2026.",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
+  jpjdla: {
+    answer:
+      "The JDLA G Test has about 145 questions. The online exam lasts 100 minutes and the test centre exam lasts 120 minutes. Each practice set contains 50 questions. Use the number correct to plan your revision.",
+    rows: [
+      { label: "Questions", value: "About 145" },
+      { label: "Online", value: "100 minutes" },
+      { label: "Test centre", value: "120 minutes" },
+      { label: "Language", value: "Japanese" },
+    ],
+    basedOn: "JDLA syllabus v1.4 and the January 2027 exam notice, checked December 2026.",
+    source: { name: "JDLA G Test", url: "https://www.jdla.org/certificate/general/" },
+  },
   nold: {
     answer:
       "The taxi operator exam is one way to show professional competence when applying for a drosjeløyve from the county authority. Statens vegvesen sets 35 multiple-choice questions. You have 60 minutes and need 30 correct. Each practice test is longer, with a study target of 43 out of 50.",

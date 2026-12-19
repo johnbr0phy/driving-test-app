@@ -208,8 +208,9 @@ export default function PrivacyPage() {
                 ID in your browser, and for each question how many people picked each answer (added up per question, with
                 no ID, so we can find questions whose answer key is wrong), and page view counts through Vercel Web Analytics
                 (which page, the site you came from, your country and device type; no cookies and no ID that follows you
-                between days or sites; links to classes and quizzes are recorded without their code). Turning off
-                analytics stops these too.
+                between days or sites; links to classes and quizzes are recorded without their code). For each new
+                Premium purchase we also send Vercel Web Analytics one event with the exam it was for, and no amount
+                or anything that identifies you. Turning off analytics stops these too.
               </li>
               <li>
                 <strong>Practice page layouts.</strong> Your browser remembers which layout to show. When we compare

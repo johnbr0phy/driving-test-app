@@ -1,0 +1,59 @@
+{
+  "PRAXIS5403-SYS-032": {
+    "evidence": {
+      "bank": "data/school-psychologist-5403-questions.json",
+      "id": "PRAXIS5403-SYS-032",
+      "item": {
+        "type": "PRAXIS5403",
+        "state": "ALL",
+        "questionId": "PRAXIS5403-SYS-032",
+        "category": "praxis5403Sys",
+        "question": "Suspensions fall, but families report that some referred students are never offered a restorative conference. Which measure should be compared across groups?",
+        "optionA": "Suspensions per enrolled student",
+        "optionB": "Attendance among invited students",
+        "optionC": "Satisfaction among participants",
+        "optionD": "Offer rates among referred students",
+        "correctAnswer": "D",
+        "correctIndex": 3,
+        "explanation": "The concern is who receives an offer, so comparing offer rates among referred students examines access directly. Attendance among invitees leaves out students who were never offered a conference."
+      },
+      "inputs": {
+        "sources": "tools/next100/praxis5403/sources.md",
+        "list_hash": "b30bc751c4c7dbb6923f0fb24b5d904a2ffd20388a41c16e79d8a9774d648b88",
+        "facts_hash": "3ae317fcc5e1fdf460859e67a12d866a086835e92025f649fb1e9c202f99fe04"
+      },
+      "fact": "F140 CDC Restorative Practices Equity in implementation",
+      "author": "praxis-school-guidance-collector",
+      "citations": [
+        {
+          "claim": "Every member of the school community should have access to restorative practices, so a gap in who is offered a conference is an access problem.",
+          "url": "https://resources.finalsite.net/images/v1692101675/ousdorg/mxzgprfq2ic2oq4ethyv/BTC-OUSD1-IG-08b-web.pdf",
+          "edition": "Oakland Unified School District, Restorative Justice Implementation Guide, A Whole School Approach, 2016 PDF",
+          "locator": "PDF p. 59, Printed p. 55, access to RJ practices",
+          "quote": "All members of the school community have access to RJ practices and avenues to participate in circles.",
+          "sha256": "f5be3f0e42d7757e5b95af97a2a7c47b60e7995269a7141f175a899873125e1c"
+        },
+        {
+          "claim": "Restorative practice planning compares data across student subgroups to find disparities.",
+          "url": "https://maec.org/wp-content/uploads/2021/05/MAEC-RestorativePractices-2021.pdf",
+          "edition": "Center for Education Equity at MAEC, Getting Started with Restorative Practices in Schools, 2021 PDF",
+          "locator": "Six Actions for School Leaders, Action #1: Assess the Need for Restorative Practice at Your School, step 1",
+          "quote": "Disparities in these data in student subgroups, including race, gender, and receipt of special education services",
+          "sha256": "72068c23f6bed4e1c28c7b860e6c2d1136230ab41c155ebce4c558af69878d76"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "eb3bf21b26034560e993bad2005979aac1ff9aeafa6260abdc346253d15180eb",
+      "reviewer": "praxis5403-reread-dec19b",
+      "reason": "Oakland's Tier I indicator that all members of the school community have access to RJ practices frames a gap in who is offered a conference as an access problem, and MAEC's Action #1 directs leaders to examine disparities across student subgroups, so comparing offer rates among referred students across groups (D) is the measure that tests access. Suspensions per enrolled student (A) have already fallen and do not show who is offered a conference, while attendance among invitees (B) and satisfaction among participants (C) are conditional on an offer and exclude the students never offered. Note: the fact tag says CDC, but neither cited source is from the CDC, and the 2016 year in the Oakland edition label is not printed in the fetched text.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  }
+}

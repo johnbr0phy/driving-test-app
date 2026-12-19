@@ -25,3 +25,7 @@ Q = [
     ('Adamで勾配とその二乗の指数移動平均をゼロで初期化した。更新幅を求める前に、どの移動平均の偏りを補正するか？', '勾配と二乗の両方', ['勾配の移動平均だけ', '二乗の移動平均だけ', '移動平均はどちらも補正しない'], 'Adamは勾配の移動平均と、勾配の二乗の移動平均をそれぞれ補正してから更新幅を決める。初期値による偏りは、勾配の移動平均だけを直しても二乗の側に残る。', 'F072 D2L Basics §5.2.2.1 p.269、D2L Advanced §9.5.1.2 p.51'),
 ]
 CHECKS = [(0.36*16/64, 0.09), (4*4+4*4, 32), (0*0+6*6, 36), (5*5+3*3, 34), (1*1+7*7, 50), ((8-2)/10, 0.6), (8*5/10, 4)]
+
+# Left out of the bank on 2026-12-19 (PR 1358). The D2L quotations hold math glyphs that the CI
+# Poppler extraction does not reproduce. Restore after re-quoting and a fresh review.
+DROPPED = {3, 24}

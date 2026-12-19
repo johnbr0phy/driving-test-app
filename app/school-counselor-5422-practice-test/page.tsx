@@ -18,7 +18,7 @@ const path = "/school-counselor-5422-practice-test";
 
 const title = "Free School Counselor 5422 Practice Test 2026";
 const metaDescription =
-  "Study for School Counselor 5422 with 200 original questions and explanations. Practice ethical decisions, student support and program evaluation.";
+  "Study for School Counselor 5422 with 195 original questions and explanations. Practice ethical decisions, student support and program evaluation.";
 const description =
   "What information can you share with a teacher? Which result would show that a school program is working? Practice decisions from the classroom to the school leadership team.";
 
@@ -62,7 +62,7 @@ const jsonLd = {
         "Six training sets",
         "Cases from elementary through high school",
         "A single best answer per question",
-        "Explanations for all 200 questions",
+        "Explanations for all 195 questions",
       ],
       publisher: { "@id": `${siteUrl}/#organization` },
     },
@@ -140,7 +140,7 @@ export default function Praxis5422LandingPage() {
           <ExamLandingHero
             dashboardHref="/school-counselor-5422/dashboard"
             shortName="Counselor 5422"
-            subtitle="Work through 200 original School Counselor 5422 questions with explanations. Free to start, no account needed."
+            subtitle="Work through 195 original School Counselor 5422 questions with explanations. Free to start, no account needed."
             shots={{ mobile: "/landing/praxis5422-mobile.png", desktop: "/landing/praxis5422-desktop.png" }}
           />
         </div>

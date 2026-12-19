@@ -26059,12 +26059,18 @@ const jpjdla: ExamConfig = {
     jpjdlaLaw: 5,
     jpjdlaGov: 6,
   },
+  // 3 questions were left out on 2026-12-19 (PR 1358) because their sources could not be verified
+  // in CI. Cycle the two short pools so each practice test still has 50 distinct questions.
+  cyclicTestPools: {
+    jpjdlaDpl: [[22, 6]],
+    jpjdlaLaw: [[19, 5]],
+  },
   trainingSets: [
     { setNumber: 1, id: 3652201, name: "人工知能と機械学習", categories: ["jpjdlaAim", "jpjdlaHis", "jpjdlaMlg"], size: 48, weightLabel: "練習テスト1回につき50問中12問" },
-    { setNumber: 2, id: 3652202, name: "深層学習の仕組み", categories: ["jpjdlaDpl", "jpjdlaNet"], size: 52, weightLabel: "練習テスト1回につき50問中13問" },
+    { setNumber: 2, id: 3652202, name: "深層学習の仕組み", categories: ["jpjdlaDpl", "jpjdlaNet"], size: 50, weightLabel: "練習テスト1回につき50問中13問" },
     { setNumber: 3, id: 3652203, name: "応用と社会実装", categories: ["jpjdlaApp", "jpjdlaOps"], size: 44, weightLabel: "練習テスト1回につき50問中11問" },
     { setNumber: 4, id: 3652204, name: "数理と統計", categories: ["jpjdlaMat"], size: 12, weightLabel: "練習テスト1回につき50問中3問" },
-    { setNumber: 5, id: 3652205, name: "法律とAI倫理", categories: ["jpjdlaLaw", "jpjdlaGov"], size: 44, weightLabel: "練習テスト1回につき50問中11問" },
+    { setNumber: 5, id: 3652205, name: "法律とAI倫理", categories: ["jpjdlaLaw", "jpjdlaGov"], size: 43, weightLabel: "練習テスト1回につき50問中11問" },
   ],
   categoryLabels: {
     jpjdlaAim: "人工知能の基礎",
@@ -26245,11 +26251,16 @@ const praxis5422: ExamConfig = {
     praxis5422Mgt: 10,
     praxis5422Eva: 7,
   },
+  // 5 Collaboration questions were left out on 2026-12-19 (PR 1358) because their source could not
+  // be verified in CI. Cycle the short pool so each practice test still has 50 distinct questions.
+  cyclicTestPools: {
+    praxis5422Col: [[27, 8]],
+  },
   trainingSets: [
     { setNumber: 1, id: 8969901, name: "Role and student development", categories: ["praxis5422Rol"], size: 24, weightLabel: "6 of 50 test questions" },
     { setNumber: 2, id: 8969902, name: "Ethics and student rights", categories: ["praxis5422Eth"], size: 28, weightLabel: "7 of 50 test questions" },
     { setNumber: 3, id: 8969903, name: "Direct services", categories: ["praxis5422Dir"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 4, id: 8969904, name: "Collaboration", categories: ["praxis5422Col"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 8969904, name: "Collaboration", categories: ["praxis5422Col"], size: 27, weightLabel: "8 of 50 test questions" },
     { setNumber: 5, id: 8969905, name: "Managing a program", categories: ["praxis5422Mgt"], size: 40, weightLabel: "10 of 50 test questions" },
     { setNumber: 6, id: 8969906, name: "Evaluating a program", categories: ["praxis5422Eva"], size: 28, weightLabel: "7 of 50 test questions" },
   ],

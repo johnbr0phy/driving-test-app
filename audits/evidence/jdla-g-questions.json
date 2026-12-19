@@ -1794,41 +1794,6 @@
         "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-basics-pytorch.pdf": "a024f0044c201f56a95ea5195be36c8bdaf8b328ab157fcf73af153fdbeabc63"
       }
     },
-    "JPJDLA-DPL-003": {
-      "author": "team-jpjdla-dec18",
-      "citations": [
-        {
-          "claim": "正解をワンホットベクトルで表すと、交差エントロピーは正解クラスの予測確率の負の対数になる。",
-          "url": "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-basics-pytorch.pdf",
-          "edition": "Alexander J Smola, Dive into Deep Learning, Basics, 2026.12.02, CC BY-SA 4.0",
-          "locator": "§3.1.4 p.149",
-          "quote": "Maximizing the categorical likelihood of one‑hot targets y yields the convex cross‑entropy loss 𝑙(y, y)̂ = − log 𝑦𝑦̂"
-        },
-        {
-          "claim": "正解クラスの確率がゼロに近づくと交差エントロピーは正の無限大に発散する。",
-          "url": "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-basics-pytorch.pdf",
-          "edition": "Alexander J Smola, Dive into Deep Learning, Basics, 2026.12.02, CC BY-SA 4.0",
-          "locator": "§3.1.2.1 p.146",
-          "quote": "It approaches 0 as 𝑦𝑦̂ → 1 and diverges to +∞ as 𝑦𝑦̂ → 0 (heavily penalizing confident mistakes)."
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "4bd0338c833b669f1cc0498ae7d9c66e7450b5c3e82984bcdd43e074eba1f28a",
-        "reviewer": "jpjdla-renewal-1",
-        "reason": "With a one-hot target D2L reduces the loss to minus the logarithm of the true-class probability. Approaching zero from above therefore sends loss to positive infinity (C), excluding a finite plateau, zero and divergence with the opposite sign.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-18",
-      "documents": {
-        "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-basics-pytorch.pdf": "a024f0044c201f56a95ea5195be36c8bdaf8b328ab157fcf73af153fdbeabc63"
-      }
-    },
     "JPJDLA-DPL-004": {
       "author": "team-jpjdla-dec18",
       "citations": [
@@ -2550,49 +2515,6 @@
       "documents": {
         "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-advanced-pytorch.pdf": "6973c56ec7051d5a5604b1c29ad0d0ca5df3fe7d8e23074caa40aa1e006cdcec",
         "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-basics-pytorch.pdf": "a024f0044c201f56a95ea5195be36c8bdaf8b328ab157fcf73af153fdbeabc63"
-      }
-    },
-    "JPJDLA-DPL-024": {
-      "author": "team-jpjdla-dec18",
-      "citations": [
-        {
-          "claim": "Adamは各パラメータの勾配とその二乗の指数移動平均を保持する。",
-          "url": "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-basics-pytorch.pdf",
-          "edition": "Alexander J Smola, Dive into Deep Learning, Basics, 2026.12.02, CC BY-SA 4.0",
-          "locator": "§5.2.2.1 p.269",
-          "quote": "Adam adds two fp32 tensors per parameter: exponential moving averages of the gradient and of the squared gradient."
-        },
-        {
-          "claim": "各パラメータの更新幅は、補正後の一次モーメントを勾配の二乗平均平方根に基づいて調整する。",
-          "url": "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-advanced-pytorch.pdf",
-          "edition": "Alexander J Smola, Rasool Fakoor, Dive into Deep Learning, Advanced, 2026.12.02, CC BY-SA 4.0",
-          "locator": "§9.5.1.2 p.51",
-          "quote": "The parameter update divides the bias‑corrected first moment by the coordinate RMS scale √v𝑡̂"
-        },
-        {
-          "claim": "Adamは二つの指数移動平均の偏りをそれぞれ補正する。",
-          "url": "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-advanced-pytorch.pdf",
-          "edition": "Alexander J Smola, Rasool Fakoor, Dive into Deep Learning, Advanced, 2026.12.02, CC BY-SA 4.0",
-          "locator": "§9.5.1.2 p.51",
-          "quote": "Adam (Kingma and Ba 2015) combines an EMA of the first moment (momentum, m𝑡 ) with an EMA of the uncentered second moment (v𝑡 ), and applies exact bias correction to both 𝑡 estimators."
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "25c738f7ee1e03b4410b2579b4c55b02bf2723f5d717ca981a420f6fc7da18fd",
-        "reviewer": "jpjdla-renewal-2",
-        "reason": "D2L equations 9.29–30 correct both zero-start moving averages before forming the Adam step (D). A leaves second-moment bias, B leaves first-moment bias and C leaves both.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-18",
-      "documents": {
-        "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-basics-pytorch.pdf": "a024f0044c201f56a95ea5195be36c8bdaf8b328ab157fcf73af153fdbeabc63",
-        "https://d2l.ai/pdf/parts/Dive-into-Deep-Learning-advanced-pytorch.pdf": "6973c56ec7051d5a5604b1c29ad0d0ca5df3fe7d8e23074caa40aa1e006cdcec"
       }
     },
     "JPJDLA-NET-001": {
@@ -5675,41 +5597,6 @@
       "verified_on": "2026-12-18",
       "documents": {
         "https://www.jdla.org/download/%e7%94%9f%e6%88%90ai%e9%96%8b%e7%99%ba%e5%a5%91%e7%b4%84%e3%82%ac%e3%82%a4%e3%83%89%e3%83%a9%e3%82%a4%e3%83%b3%e7%ac%ac1%e7%89%88-2025%e5%b9%b49%e6%9c%88%e5%85%ac%e9%96%8b/?wpdmdl=113041": "3fbf7fb87da17ca73281078e59a4d88be75ab743b370284e2f731d9981e0e5c0"
-      }
-    },
-    "JPJDLA-LAW-005": {
-      "author": "team-jpjdla-dec18",
-      "citations": [
-        {
-          "claim": "市場で強い地位にある事業者によるアクセス制限で競争者が代替先を確保しにくくなる場合がある。",
-          "edition": "公正取引委員会『生成AIに関する実態調査報告書 ver.1.0』概要、令和7年6月",
-          "locator": "4頁、1 アクセス制限・他社排除、独占禁止法上の考え方",
-          "quote": "計算資源（GPU等）、データ、専門人材などの市場において強固な地位を構築している事業者が、例えば前記に挙げた行為など アクセスを制限することにより、新規参入者や既存の競争者にとって、代替的な取引先を容易に確保することができなくなり",
-          "url": "https://www.jftc.go.jp/houdou/pressrelease/2025/jun/250606_generativeai03.pdf"
-        },
-        {
-          "claim": "市場閉鎖効果が生じる場合に独占禁止法上問題になるおそれがある。",
-          "edition": "公正取引委員会『生成AIに関する実態調査報告書 ver.1.0』概要、令和7年6月",
-          "locator": "4頁、1 アクセス制限・他社排除、独占禁止法上の考え方、結論",
-          "quote": "新規参入者や既存の競争者が排除される又 はこれらの取引機会が減少するような状態をもたらすおそれ（市場閉鎖効果）が生じるときには独占禁止法上問題となるおそれがある",
-          "url": "https://www.jftc.go.jp/houdou/pressrelease/2025/jun/250606_generativeai03.pdf"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "b95496487c9e5b2f175f87d8bd6c704a4427af2c89f2bd6524645d59aa6cdac1",
-        "reviewer": "jpjdla-renewal-3",
-        "reason": "The JFTC identifies potential foreclosure (A) when a strong supplier restricts GPU access and rivals lack alternatives, risking lost trade. No price alignment (B), user-base benefit (C) or customer switching barrier (D) is described.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-18",
-      "documents": {
-        "https://www.jftc.go.jp/houdou/pressrelease/2025/jun/250606_generativeai03.pdf": "818a26d807c376d9b678a4ecf46285f9135c1d4d6e55c1f84934bf860027c5ee"
       }
     },
     "JPJDLA-LAW-006": {

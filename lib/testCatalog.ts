@@ -60,7 +60,7 @@ const dmv: TestCatalogEntry = {
 };
 
 const EXAM_BLURBS: Record<string, string> = {
-  praxis5422: "Prepare for School Counselor 5422 with 200 questions. Weigh student needs, work with families and choose evidence to evaluate a counseling program.",
+  praxis5422: "Prepare for School Counselor 5422 with 195 questions. Weigh student needs, work with families and choose evidence to evaluate a counseling program.",
   faaiar: "Practice for the FAA Inspection Authorization knowledge test with 200 questions on aircraft records, inspection authority, approved data and airworthiness.",
   faaadx: "Practice for the FAA Aircraft Dispatcher knowledge test with 200 questions on operational control, weather, flight planning and loading.",
   jpjdla: "Practise for the JDLA G Test in Japanese. Choose a model, read evaluation results and reason about the legal and ethical consequences of using AI.",

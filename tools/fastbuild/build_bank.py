@@ -10,7 +10,9 @@ order. Each q file defines
 
 The fifth field names where the key comes from: a section of sources.md or a URL fragment, at
 least 6 characters ("HSE L74 para 81"). A missing or vague tag fails the build, so every key
-is traceable. Tags are written to <dir>/keysources.json, not to the bank. Optionally CHECKS = [(expression_value, expected), ...] for computed keys. The key goes in
+is traceable. Optionally DROPPED = {n, ...} lists 1-based items left out of the bank (for example a
+question whose source cannot be verified). The items stay in Q so later question IDs and key slots do
+not move. Set the category's "pool" in spec.json to the remaining count. Tags are written to <dir>/keysources.json, not to the bank. Optionally CHECKS = [(expression_value, expected), ...] for computed keys. The key goes in
 slot i % 4, so every letter is keyed 25% of the time with no shuffle. Writes spec["bankFile"]
 (the questionId is <prefix><SEGMENT>-NNN). Replaces a per-exam build.py.
 
@@ -45,9 +47,14 @@ for cat in spec["categories"]:
             errors.append(f"{path}: computed check {got!r} != {want!r}")
     # Pool per category: 4 tests' worth unless the spec has another testCount (or its own pool).
     want = cat.get("pool", cat["perTest"] * spec.get("testCount", 4))
-    if len(mod.Q) != want:
-        errors.append(f"{path}: {len(mod.Q)} items, needs {want}")
+    dropped = set(getattr(mod, "DROPPED", ()))
+    if not dropped <= set(range(1, len(mod.Q) + 1)):
+        errors.append(f"{path}: DROPPED names items outside Q")
+    if len(mod.Q) - len(dropped) != want:
+        errors.append(f"{path}: {len(mod.Q) - len(dropped)} items kept, needs {want}")
     for i, item in enumerate(mod.Q):
+        if i + 1 in dropped:
+            continue
         if len(item) != 5:
             errors.append(f"{path} item {i + 1}: needs 5 fields (stem, key, wrong, explanation, source tag)")
             continue

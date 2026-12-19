@@ -702,20 +702,6 @@
   {
     "type": "JPJDLA",
     "state": "ALL",
-    "questionId": "JPJDLA-DPL-003",
-    "category": "jpjdlaDpl",
-    "question": "ある商品の正解カテゴリは1つで、ラベルはワンホット表現である。正解の予測確率がゼロに近づくと交差エントロピーはどうなるか？",
-    "optionA": "正の一定値に収束する",
-    "optionB": "ゼロに近づく",
-    "optionC": "上限なく大きくなる",
-    "optionD": "負の無限大に発散する",
-    "correctAnswer": "C",
-    "correctIndex": 2,
-    "explanation": "この商品の損失は、正解カテゴリに与えた確率の対数に負号を付けた値である。確率がゼロに近づくほど損失は大きくなり、有限の値では頭打ちにならない。"
-  },
-  {
-    "type": "JPJDLA",
-    "state": "ALL",
     "questionId": "JPJDLA-DPL-004",
     "category": "jpjdlaDpl",
     "question": "各特徴量に係数が1つある回帰モデルで、寄与の小さい特徴量を除きたい。L1正則化では何に比例する罰則を加えるか？",
@@ -992,20 +978,6 @@
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "全体の向きを保つため、すべての成分に上限を元のノルムで割った比率を掛ける。この成分は、8×5÷10＝4。成分ごとに上限で切り詰める処理とは異なる。"
-  },
-  {
-    "type": "JPJDLA",
-    "state": "ALL",
-    "questionId": "JPJDLA-DPL-024",
-    "category": "jpjdlaDpl",
-    "question": "Adamで勾配とその二乗の指数移動平均をゼロで初期化した。更新幅を求める前に、どの移動平均の偏りを補正するか？",
-    "optionA": "勾配の移動平均だけ",
-    "optionB": "二乗の移動平均だけ",
-    "optionC": "移動平均はどちらも補正しない",
-    "optionD": "勾配と二乗の両方",
-    "correctAnswer": "D",
-    "correctIndex": 3,
-    "explanation": "Adamは勾配の移動平均と、勾配の二乗の移動平均をそれぞれ補正してから更新幅を決める。初期値による偏りは、勾配の移動平均だけを直しても二乗の側に残る。"
   },
   {
     "type": "JPJDLA",
@@ -2238,20 +2210,6 @@
     "correctAnswer": "D",
     "correctIndex": 3,
     "explanation": "外部サービスの契約者は開発会社なので、発注者は提供者との契約に条件を入れるよう開発会社に求められる。提供者が秘密を守っても、社内での学習を認めると入力情報の学習利用は防げない。"
-  },
-  {
-    "type": "JPJDLA",
-    "state": "ALL",
-    "questionId": "JPJDLA-LAW-005",
-    "category": "jpjdlaLaw",
-    "question": "計算資源市場で有力な企業がGPUの供給を絞り、代替先の乏しい競合の取引機会が減りそうだ。公取委が独占禁止法上懸念する効果は？",
-    "optionA": "競合を市場から締め出す市場閉鎖効果",
-    "optionB": "価格の横並びを促す価格維持効果",
-    "optionC": "利用者数に応じて価値が増すネットワーク効果",
-    "optionD": "顧客の乗換えを妨げるロックイン効果",
-    "correctAnswer": "A",
-    "correctIndex": 0,
-    "explanation": "競合が代わりの調達先を確保しにくく、取引機会を失うおそれがある点が市場閉鎖効果に当たる。価格が横並びになるかどうかが判断の軸ではない。"
   },
   {
     "type": "JPJDLA",

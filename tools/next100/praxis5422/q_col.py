@@ -32,3 +32,7 @@ Q = [
     ('Several elementary classes report problems after recess. How should staff break down playground incident counts to identify trouble spots?', 'By location and time', ['By class and grade level', 'By severity and response', 'By duration and group size'], 'Tracking frequency by time and place can reveal where problems arise during recess. Grouping counts by classroom tells the team who was involved without locating the trouble spots.', 'F131 IES NCEE 2008-012, pp. 21, 45-46, roadblock 1.4 and recommendation 5, steps 1-2'),
     ('An IEP team asks a counselor to contribute expertise and represent the district. Which role fits ASCA guidance?', 'Consultant on student needs', ['Local education agency representative', 'Administrative designee', 'Student case manager'], 'ASCA supports school counselors serving as IEP team collaborators and consultants when appropriate. District representation, administrative designation and case management fall outside those recommended assignments.', 'F132 ASCA Individualized Education Program Process (2026), p. 52, IEP team membership'),
 ]
+
+# Left out of the bank on 2026-12-19 (PR 1358). StopBullying.gov returns HTTP 403 to the GitHub
+# runner, so the evidence check cannot load the source. Restore with a source the runner can load.
+DROPPED = {1, 9, 10, 17, 25}

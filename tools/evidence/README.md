@@ -214,6 +214,12 @@ verified. Run `verify` without a selection for the final decision.
   can be backfilled incrementally. A changed bank must retain passing evidence for
   all previously covered rows still present. The release check compares with
   production so a later commit cannot silently skip a failed change.
+- `changed --allow-unreachable` passes rows whose source could not be fetched:
+  a timeout, a dropped connection, HTTP 403, 408, 425, 429 or 5xx, or the size or
+  time limit. These rows are not checked, so each one prints a warning. Checks
+  uses this flag on main only. Pull requests still need every source to load.
+  HTTP 404 and 410, an absent quotation, a stale review, changed hashes and
+  missing evidence always fail.
 - The program checks passage presence, revisions and declared calculations.
   The independent reader is responsible for completeness, source authority,
   applicability and meaning. Role names are attestations, not authenticated

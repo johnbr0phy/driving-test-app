@@ -99,15 +99,15 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-19",
       "documents": {
-        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo/causes": "9e34bd28d613c1b0977da1f081b2dafdddd147f9266de724736e10fb324cae22",
-        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo": "d8c2ad918e8464e7fc56694c7c80acc9d1041ab919ae0ab9e5baf8411812595e"
+        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo/causes": "49612128e3918386a9a7f627935035fbff8d521eb3e5d6bafce68fd228fc5359",
+        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo": "1ac5d592e3ce20644e09e24446bff249ce732e20bf5bbaedaebb4ae98bd4b434"
       },
       "review": {
-        "revision": "68922859c093a741e6ac2a043f1a1d34713a21cd12ba96bd756d6c9a3b5111a6",
-        "reviewer": "praxis5355-reread-1",
-        "reason": "NICHD associates prenatal cytomegalovirus exposure with potential vision and hearing effects, supporting a check of visual access (C) without establishing causation. Touch (A), taste (B) and smell (D) are senses but lack that specific association in the text.",
+        "revision": "9069da9d30947bb74f0bf8c0f8b8068b44ee51f72ad1fd5a7353c2cb2ddf4744",
+        "reviewer": "praxis5355-reread-dec19",
+        "reason": "NICHD's causes page says infants whose mothers had cytomegalovirus in pregnancy may have hearing, vision and neurological problems, and the About IDDs Sensory system section names eyesight and/or hearing for cytomegalovirus, so Vision (C) is the other flagged sense. Touch appears there only for people with ASDs, and taste and smell appear only in the generic list of senses, never tied to cytomegalovirus.",
         "math": "none",
         "official": true,
         "question": true,
@@ -129,21 +129,21 @@
         {
           "claim": "IDEA distinguishes general intellectual functioning from coexisting adaptive deficits.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/pdf/CFR-2025-title34-vol2-part300.pdf",
-          "edition": "34 CFR Part 300, Assistance to States for the Education of Children with Disabilities, GovInfo CFR 2025, vol. 2, revised 2024-07-01",
-          "locator": "34 CFR 300.8(c)(6), Intellectual disability, p. 13, left column",
+          "edition": "34 CFR Part 300, Assistance to States for the Education of Children with Disabilities, GovInfo CFR 2025, vol. 2, revised 2025-07-01",
+          "locator": "34 CFR 300.8(c)(6), Intellectual disability",
           "quote": "significantly subaverage general intellectual functioning, existing concurrently with deficits in adaptive behavior and manifested during the developmental period, that adversely affects a child’s educational performance."
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-19",
       "documents": {
-        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo": "d8c2ad918e8464e7fc56694c7c80acc9d1041ab919ae0ab9e5baf8411812595e",
+        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo": "1ac5d592e3ce20644e09e24446bff249ce732e20bf5bbaedaebb4ae98bd4b434",
         "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/pdf/CFR-2025-title34-vol2-part300.pdf": "5057ca950ca9d0930014946355d14f7b35036540a9e3b3463b4890c330997800"
       },
       "review": {
-        "revision": "3c4549d0ee2fc561d498905dcbf9b3508ff5966435d41297697265eeff8eb72e",
-        "reviewer": "praxis5355-reread-1",
-        "reason": "NICHD’s domains and § 300.8(c)(6) support D. Puzzle solving shows a relative reasoning strength and dressing requires everyday adaptive skills. A reverses the profile, B discounts puzzle success and C overlooks the dressing help.",
+        "revision": "cc2e28f6b9b93f18d50f14a84afbf7f1d2a7a2829ff81808866297a807f61bce",
+        "reviewer": "praxis5355-reread-dec19b",
+        "reason": "NICHD (What are IDDs?) puts the ability to reason and problem solve under intellectual functioning and everyday social and life skills under adaptive behavior, and 34 CFR 300.8(c)(6) (GovInfo CFR-2025-title34-vol2, quote matches the fetched text) treats intellectual functioning and adaptive behavior as distinct areas, so independent puzzle solving is a reasoning strength and needing help dressing is an adaptive need (D). A reverses the two areas, B ignores the observed independent puzzle solving, and C ignores the observed need for help dressing; the stem asks about the observations, not the diagnosis, so B is not defensible.",
         "math": "none",
         "official": true,
         "question": true,
@@ -360,14 +360,14 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-19",
       "documents": {
-        "https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs": "959df7db245a712d88794579f4c5b71444c6441c03bf0e610d8c9fc1d2041f6e"
+        "https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs": "9a7347646d5dd3bac1781dfdc4b60e1be5d3271cc3ee3a3d7c6c9edeea0a95dc"
       },
       "review": {
-        "revision": "491334649381a6efd121c764620023e72920c79e151eb2a60b2333944b128906",
-        "reviewer": "praxis5355-reread-1",
-        "reason": "NICHD flags letter–sound connections in dyslexia. The student already isolates the sound (A) but misses its printed counterpart (B). Neither writing a letter (C) nor combining sounds (D) is required.",
+        "revision": "a2fd313f74795156927443d98d4a8e06a17a7ca0a7729143147eb9d50e559af4",
+        "reviewer": "praxis5355-reread-dec19",
+        "reason": "NICHD's Dyslexia section opens with trouble making the connection between letters and sounds, which matches a student who isolates /m/ orally but cannot pick its letter, so letter-sound correspondence (B) is keyed. Initial phoneme isolation is already shown, letter formation concerns writing rather than selecting a letter, and blending is not tested by the scenario; the reading-rate citation is irrelevant but harmless.",
         "math": "none",
         "official": true,
         "question": true,
@@ -774,14 +774,14 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-19",
       "documents": {
-        "https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs": "959df7db245a712d88794579f4c5b71444c6441c03bf0e610d8c9fc1d2041f6e"
+        "https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs": "9a7347646d5dd3bac1781dfdc4b60e1be5d3271cc3ee3a3d7c6c9edeea0a95dc"
       },
       "review": {
-        "revision": "80ac4c80dc041e04aa5d4b567918c6396b9eb95950a41bcaeb4320c538bb3138",
-        "reviewer": "praxis5355-reread-1",
-        "reason": "The NICHD dysgraphia section specifically adds trouble organizing written thoughts (D) to pencil difficulties and unfinished words. Letter–sound recall (A), rapid reading (B) and word recognition (C) correspond to its dyslexia material.",
+        "revision": "33458b17ff5bc66fd8f2af6dde664d4557ff9553951138923454a591f0536b12",
+        "reviewer": "praxis5355-reread-dec19",
+        "reason": "NICHD's Dysgraphia section lists awkward pencil grip and unfinished words, and also lists trouble writing down thoughts in a logical sequence, which supports ordering ideas in a paragraph (D). Recalling letter sounds, reading speed and printed word recognition are listed under dyslexia, not dysgraphia, so A to C fail.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1328,14 +1328,14 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-19",
       "documents": {
-        "https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs": "959df7db245a712d88794579f4c5b71444c6441c03bf0e610d8c9fc1d2041f6e"
+        "https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs": "9a7347646d5dd3bac1781dfdc4b60e1be5d3271cc3ee3a3d7c6c9edeea0a95dc"
       },
       "review": {
-        "revision": "3d8418eef6c346a9f364598ae3d07a701bb177c1723444f7045b484567308886",
-        "reviewer": "praxis5355-reread-1",
-        "reason": "Making change (B) appears in NICHD’s dyscalculia list with fractions and number lines. Reading prices, writing lists and finding aisles (A, C and D) are absent. NICHD also warns that isolated signs cannot establish a disability.",
+        "revision": "30302589de61e11c1714ce04d3a32b85fd4f2254aa7cdc82e4ec865e411a88af",
+        "reviewer": "praxis5355-reread-dec19",
+        "reason": "NICHD's Dyscalculia section names fractions and number lines and lists trouble making change in cash transactions, so making change (B) is the store task in its examples. Reading prices, writing a list and finding an aisle do not appear among the dyscalculia signs; the explanation's caution matches the page's statement that these signs alone are not enough to determine a learning disability.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1566,14 +1566,14 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-19",
       "documents": {
-        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo": "d8c2ad918e8464e7fc56694c7c80acc9d1041ab919ae0ab9e5baf8411812595e"
+        "https://www.nichd.nih.gov/health/topics/idds/conditioninfo": "1ac5d592e3ce20644e09e24446bff249ce732e20bf5bbaedaebb4ae98bd4b434"
       },
       "review": {
-        "revision": "10eaf109ed5a1758984b044e26952a00d562a9facbb0f15e703f1cf1dccbbc6f",
-        "reviewer": "praxis5355-reread-1",
-        "reason": "NICHD describes typical early milestones followed by loss of abilities that may become apparent in adolescence. A matches that course. B describes a change of interest, while C and D address challenges with new learning without showing loss of an established ability.",
+        "revision": "201265bc625bedf9db1c36897c053370dc23c17de140d918f71f7a4352a45527",
+        "reviewer": "praxis5355-reread-dec19",
+        "reason": "NICHD's Degenerative passage says a child may meet milestones and then the disorder may not be detected until adolescence when the child starts to show symptoms or lose abilities, so loss of previously mastered skills (A) fits a ninth grader. Losing interest in a hobby, slower progress in new classes and difficulty learning a new routine describe interest or new learning, not loss of abilities already gained.",
         "math": "none",
         "official": true,
         "question": true,

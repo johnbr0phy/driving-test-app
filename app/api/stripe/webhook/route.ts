@@ -19,6 +19,7 @@ import { QuotaExhaustedError } from '@/lib/email-quota';
 import { CHECKOUT_RECOVERY_GAP_MS, CHECKOUT_RECOVERY_KEY, recoveryEligible, recoveryUrl } from '@/lib/checkoutRecovery';
 import { sendPurchaseReceipt } from '@/lib/server/purchaseReceipt';
 import { afterResponse, DeadlineError, withDeadline } from '@/lib/server/afterResponse';
+import { trackPremiumPurchase } from '@/lib/server/premiumEvent';
 
 // Stripe waits only a short time for an answer and retries for days, so a hung
 // step fails fast with a 503 (every write below is idempotent, so the retry is
@@ -225,8 +226,10 @@ export async function POST(request: NextRequest) {
       }
 
       // Create payment record for audit trail
+      // True only on the delivery that writes the row, so a retried event
+      // sends no second analytics event.
       const ledger = adminDb.runTransaction(async tx => {
-        if ((await tx.get(paymentRef)).exists) return;
+        if ((await tx.get(paymentRef)).exists) return false;
         const pendingRefundRef = paymentIntentId ? adminDb.collection('pendingStripeRefunds').doc(paymentIntentId) : null;
         const pendingRefund = pendingRefundRef ? (await tx.get(pendingRefundRef)).data() : undefined;
         const buyerEmail = session.metadata?.email || session.customer_email || session.customer_details?.email || null;
@@ -285,9 +288,11 @@ export async function POST(request: NextRequest) {
         createdAt: new Date().toISOString(),
         });
         if (pendingRefundRef && pendingRefund) tx.delete(pendingRefundRef);
+        return true;
       });
+      let ledgerWrote = false;
       try {
-        await withDeadline(ledger, LEDGER_DEADLINE_MS, 'payment record');
+        ledgerWrote = await withDeadline(ledger, LEDGER_DEADLINE_MS, 'payment record');
       } catch (err) {
         if (!(err instanceof DeadlineError)) throw err;
         // Premium is already on; the retry writes the row exactly once.
@@ -305,6 +310,12 @@ export async function POST(request: NextRequest) {
       // limit; one that did not go out is resent by the hourly backstop.
       const buyerId = userId;
       const receiptGuest = guestBuyer;
+      if (ledgerWrote) {
+        // One anonymous "premium" event with the exam id (lib/server/premiumEvent.ts).
+        const eventEmail = session.metadata?.email || session.customer_email || session.customer_details?.email || null;
+        const eventHeaders = request.headers;
+        await afterResponse(() => trackPremiumPurchase(checkoutExam, { livemode: session.livemode, email: eventEmail, headers: eventHeaders }));
+      }
       await afterResponse(async () => {
         try {
           await sendPurchaseReceipt(session, buyerId, receiptGuest);

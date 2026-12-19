@@ -25,6 +25,20 @@ MAX_BYTES = 32 * 1024 * 1024
 MAX_PDF_BYTES = 40 * 1024 * 1024
 MAX_CACHE_BYTES = 128 * 1024 * 1024
 MIN_QUOTE = 20
+# Failures on the source's side, never in the citation. HTTP 404 and 410 stay
+# hard failures, because a moved page needs a new citation.
+_TRANSIENT = re.compile(r"source timed out|source exceeds size or time limit|incomplete source body"
+                        r"|source returned HTTP (403|408|425|429|5\d\d)")
+
+
+class Unreachable(ValueError):
+    """The source could not be fetched. Nothing about the quote was checked."""
+
+
+def _transient(error):
+    if isinstance(error, (OSError, http.client.HTTPException)):
+        return True
+    return isinstance(error, ValueError) and _TRANSIENT.fullmatch(str(error)) is not None
 
 
 def normalize(text: str) -> str:
@@ -269,11 +283,14 @@ class Sources:
         with host_lock:
             with self.cache_lock:
                 if url in self.failures:
-                    raise ValueError(self.failures[url])
+                    kind, message = self.failures[url]
+                    raise kind(message)
                 if url in self.docs:
                     return self.docs[url]
+            fetching = True
             try:
                 body, kind, charset = _download(url)
+                fetching = False
                 if kind in {"application/xml", "text/xml"}:
                     parts = _target(url)
                     source = rechtspraak if rechtspraak.is_endpoint(parts) else bwb
@@ -293,9 +310,10 @@ class Sources:
                 return text, fingerprint
             except (OSError, http.client.HTTPException, ValueError, LookupError, AssertionError) as error:
                 message = f"cannot verify source on {host} ({error})"
+                kind = Unreachable if fetching and _transient(error) else ValueError
                 with self.cache_lock:
-                    self.failures[url] = message
-                raise ValueError(message) from error
+                    self.failures[url] = kind, message
+                raise kind(message) from error
 
     def _remember(self, key, text, fingerprint):
         size = sys.getsizeof(text)

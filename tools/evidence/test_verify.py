@@ -197,6 +197,22 @@ class EvidenceTests(unittest.TestCase):
         self.log.unlink()
         self.assertFalse(gate(self.root, "HEAD"))
 
+    def test_change_gate_can_warn_on_unreachable_sources_only(self):
+        self.git("add", "audits")
+        self.complete()
+        self.download.side_effect = ValueError("source returned HTTP 429")
+        self.assertFalse(gate(self.root, "HEAD"))
+        self.assertTrue(gate(self.root, "HEAD", allow_unreachable=True))
+        statuses = v.check(self.root, BANK, self.rows, unreachable=True).values()
+        self.assertTrue(all(r.startswith("unreachable: cannot verify source") for r in statuses))
+        self.download.side_effect = ValueError("source returned HTTP 404")
+        self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
+        self.download.side_effect = None
+        book = v.read(self.log)
+        book["items"]["one"]["review"]["revision"] = "stale"
+        v.write(self.log, book)
+        self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
+
     def test_shared_handbook_is_live_once_per_run_and_each_bank_is_checked(self):
         self.complete()
         sibling = "data/sibling-questions.json"

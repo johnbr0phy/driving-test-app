@@ -42,7 +42,7 @@ FACTS = [('F001', 'BAK', 'rule', 'Bij rechtstreeks sparen bij een bank met uitsl
  ('F042', 'BAK', 'number', 'Sinds 1 januari 2026 mogen de betrokken professionele handelaren in of vanuit Nederland geen contante goederenbetaling vanaf € 3.000 doen of aannemen.', 'M26 Wwft 1f + CashStart-stb-2025-362 enig artikel'),
  ('F043', 'BAK', 'number', 'Vanaf 1 januari 2024 is de uiterste toetredingsleeftijd voor de opbouw van ouderdomspensioen verlaagd naar achttien jaar.', 'M28 Pensioenwet 14(1), Wtp art. XV'),
  ('F044', 'BAK', 'sequence', 'De provisie-informatie aan de consument moet uiterlijk bij het advies worden verstrekt of bij uitsluitend bemiddelen vóór het sluiten van de schadeverzekering.', 'M06 BGfo 86i(3)'),
- ('F045', 'PAK', 'number', 'Voor contractjaar 2026 moesten zorgverzekeraars hun inkoopbeleid en procedure uiterlijk op 1 april 2025 publiceren.', 'NZa34 art. 4 lid 1 en 11'),
+ ('F045', 'PAK', 'number', 'Voor contractjaar 2026 moesten zorgverzekeraars hun inkoopbeleid en procedure uiterlijk op 1 april 2025 publiceren.', 'NZa34 art. 4 aanhef en 11'),
  ('F046', 'PAK', 'role', 'De brandweer raadt de eigenaar aan voor een thuisbatterij een gecertificeerde installateur met ervaring met zulke batterijen in te schakelen.', 'M38 Aanschaf en Plaatsing'),
  ('F047', 'PAK', 'rule', 'Een naturaverzekeraar mag voor ongecontracteerde zorg uitgaan van het gewogen gemiddelde van de door hem gecontracteerde tarieven.', 'HR1789 rov. 3.4.2 en 3.4.4'),
  ('F048', 'PAK', 'rule', 'Voor bijzondere bromfietsen die vanaf 1 juli 2025 nieuw in het verkeer kwamen, gold de kentekenplicht direct.', 'M40 Overgangstermijn van 1 jaar'),

@@ -1,14 +1,12 @@
 "use client";
 
-import { useIsPremium } from "@/hooks/useIsPremium";
-import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
+import { getBank } from "@/lib/v2/bank";
 
 /**
- * Whether this person has a v2 exam's Premium steps open: a Premium account,
- * or a student in a teacher's class for the exam (never locked, like v1).
+ * Browser routes wait for the server's bank decision. A stale subscription
+ * or local class record must never open a runner with only redacted slots.
  */
 export function useV2Premium(examId: string): { isPremium: boolean; ready: boolean } {
-  const { isPremium, ready } = useIsPremium();
-  const inClass = inClassFor(useClassMemberships(), examId);
-  return { isPremium: isPremium || inClass, ready };
+  const access = getBank(examId).fullAccess;
+  return { isPremium: access === true, ready: access !== undefined };
 }

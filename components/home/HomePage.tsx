@@ -7,6 +7,7 @@ import { TestCard } from "@/components/TestCard";
 import { TestCatalogStatic } from "@/components/TestCatalogStatic";
 import { getPopularTests } from "@/lib/server/popularTests";
 import { getTrendingSearches } from "@/lib/server/trendingSearches";
+import { catalogName } from "./catalogLabels";
 import { SearchHome } from "@/components/home/SearchHome";
 import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/siteSchema";
 import { EXAM_FACTS } from "@/lib/examFacts";
@@ -164,11 +165,6 @@ function aboutTest(t: TestCatalogEntry, lang: string): string | undefined {
   return landingContent(t.id, lang)?.facts.answer;
 }
 
-/** A test's name in the page's language: a native exam's own name on its country's page, else the English one. */
-function nameIn(t: TestCatalogEntry, lang: string): string {
-  return t.nativeName && t.language === lang ? t.nativeName : t.name;
-}
-
 function jsonLdFor(region: Region) {
   const faqs = faqsFor(region);
   const us = region === "US";
@@ -195,7 +191,7 @@ function jsonLdFor(region: Region) {
       itemListElement: listed.map((t, i) => ({
         "@type": "ListItem",
         position: i + 1,
-        name: nameIn(t, regionInfo(region).lang),
+        name: catalogName(t, regionInfo(region).lang),
         url: `${siteUrl}${landingIn(t, regionInfo(region).lang)}`,
       })),
     },
@@ -373,7 +369,7 @@ export async function HomePage({ region, lang: pickedLang }: { region: Region; l
                   {localTests.filter((t) => aboutTest(t, lang)).map((test) => (
                     <div key={test.id}>
                       <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-1">
-                        <Link href={landingIn(test, lang)} className="hover:text-brand-dark hover:underline">{nameIn(test, lang)}</Link>
+                        <Link href={landingIn(test, lang)} className="hover:text-brand-dark hover:underline">{catalogName(test, lang)}</Link>
                       </h3>
                       <p className="text-gray-600 dark:text-gray-300">{aboutTest(test, lang)}</p>
                     </div>
@@ -438,7 +434,7 @@ async function trendingFor(region: Region, ranked: { test: TestCatalogEntry; ans
   const trending = await getTrendingSearches(6, region === "US" ? undefined : region);
   for (const test of feed) {
     if (trending.length >= 6) break;
-    const name = nameIn(test, lang).toLowerCase();
+    const name = catalogName(test, lang).toLowerCase();
     if (!trending.includes(name)) trending.push(name);
   }
   return trending;

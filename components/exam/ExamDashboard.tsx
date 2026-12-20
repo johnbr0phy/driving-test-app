@@ -443,7 +443,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               <p className="text-sm font-bold text-green-900 dark:text-green-200">{t("dashboard.welcomePremium")}</p>
               <GiftPlacement examId={examFamilyId(exam)} />
             </div>
-            <button onClick={purchase.dismiss} aria-label={lang === "ja" ? "閉じる" : "Close"} className="text-green-700 dark:text-green-300 text-lg leading-none px-1">×</button>
+            <button onClick={purchase.dismiss} aria-label={lang === "ja" ? "閉じる" : lang === "hu" ? "Bezárás" : "Close"} className="text-green-700 dark:text-green-300 text-lg leading-none px-1">×</button>
           </div>
         )}
 
@@ -457,7 +457,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           <div className="flex items-center gap-4">
             <Image
               src={getTigerFace(completedSteps, totalSteps, exam.id)}
-              alt={lang === "ja" ? "トラのマスコット" : "Tiger mascot"}
+              alt={lang === "ja" ? "トラのマスコット" : lang === "hu" ? "A Tigertest tigrise" : "Tiger mascot"}
               width={48}
               height={48}
               className="w-12 h-12 flex-shrink-0"

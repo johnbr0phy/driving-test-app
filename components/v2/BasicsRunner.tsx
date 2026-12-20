@@ -21,7 +21,7 @@ import { useHydration } from "@/hooks/useHydration";
 import { useSound } from "@/hooks/useSound";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { useV2Premium } from "@/hooks/useV2Premium";
-import { hasDrillProgress, isDrillLocked } from "@/lib/v2/premium";
+import { isDrillLocked } from "@/lib/v2/premium";
 import { DrillLockScreen } from "./DrillLockScreen";
 import { Fireworks } from "@/components/Fireworks";
 import { trackBasics } from "@/lib/v2/basicsTracking";
@@ -46,7 +46,6 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
   const { playCorrectSound, playIncorrectSound } = useSound();
   const completeBasics = useV2Store((s) => s.completeBasics);
   const basicsMap = useV2Store((s) => s.basics);
-  const drillsMap = useV2Store((s) => s.drills);
   const { isPremium, ready: premiumReady } = useV2Premium(exam.id);
 
   const drill = exam.drills.find((d) => d.key === drillKeyParam);
@@ -108,9 +107,9 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
     if (turn > 0) promptRef.current?.focus({ preventScroll: true });
   }, [turn]);
 
-  // Basics of a Premium drill is gated like its questions, unless they are already in it.
+  // Basics uses the same access decision as the drill.
   const premiumDrill = !!drill && !!exam.premium?.lockedDrills.includes(drill.key);
-  const openable = hydrated && !!drill && !!skill && (!premiumDrill || premiumReady) && !(isDrillLocked(exam, drill.key, isPremium) && !hasDrillProgress(drillsMap, basicsMap, exam, drill));
+  const openable = hydrated && !!drill && !!skill && (!premiumDrill || premiumReady) && !isDrillLocked(exam, drill.key, isPremium);
   useEffect(() => {
     if (openable && drill && skill) trackBasics("skill_open", exam.id, drill.key, { skill: skill.id });
   }, [openable, exam.id, drill, skill]);
@@ -118,7 +117,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
     return <FocusMode className="v2-focus items-center justify-center text-gray-600 dark:text-gray-300">{ui.common.loading}</FocusMode>;
   }
   const overviewHref = routes.drill(drill.key);
-  if (isDrillLocked(exam, drill.key, isPremium) && !hasDrillProgress(drillsMap, basicsMap, exam, drill)) {
+  if (isDrillLocked(exam, drill.key, isPremium)) {
     return <DrillLockScreen exam={exam} drill={drill} detail={t.basicsLockDetail(skills.length)} backHref={overviewHref} />;
   }
 

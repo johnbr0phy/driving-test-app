@@ -6,10 +6,9 @@ import { useV2Store } from "@/store/useV2Store";
 import { useHydration } from "@/hooks/useHydration";
 import { examFamilyId, getExamForSetId, getExamForTestId } from "@/lib/exams";
 import { getCatalogEntry, TestCatalogEntry } from "@/lib/testCatalog";
-import { getBank } from "@/lib/v2/bank";
 import { drillTotalsForExam } from "@/lib/v2/drillTotals";
 import { EXAMS_V2 } from "@/lib/v2/registry";
-import type { QuestionV2 } from "@/lib/v2/types";
+import type { QuestionBank, QuestionV2 } from "@/lib/v2/types";
 
 export interface TestInProgress {
   test: TestCatalogEntry;
@@ -54,8 +53,12 @@ export function useTestsInProgress(): TestInProgress[] {
     let live = true;
     for (const { exam, totals } of drillTotals) {
       if (totals) continue;
-      import("@/lib/examBankLoader").then(({ loadExamBank }) => loadExamBank({ kind: "v2", exam })).then(() => {
-        if (live) setSplitBanks(banks => ({ ...banks, [exam.id]: getBank(exam.id).questions }));
+      // The free response includes drill metadata for every slot. Keep this
+      // background read separate from the active exam's account-scoped bank.
+      import("@/lib/fetchQuestionBank").then(({ fetchQuestionBank }) =>
+        fetchQuestionBank<QuestionBank>({ kind: "v2", id: exam.id })
+      ).then(({ bank }) => {
+        if (live) setSplitBanks(banks => ({ ...banks, [exam.id]: bank.questions }));
       }).catch(() => { /* Keep the started exam visible if its bank is offline. */ });
     }
     return () => { live = false; };

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { practiceLabel } from "@/lib/practiceLabel";
-import { TEST_CATALOG, relatedTests } from "@/lib/testCatalog";
+import { catalogName, catalogOrg } from "@/components/home/catalogLabels";
+import { TEST_CATALOG, landingIn, relatedTests } from "@/lib/testCatalog";
 import { CommunityUpsell } from "@/components/CommunityUpsell";
 import { regionHomePath, regionInfo, regionOfTest } from "@/lib/region";
 import { LANGUAGES, type Language } from "@/i18n";
@@ -240,11 +241,11 @@ export function ExamRelatedTests({ examId, lang = "en" }: { examId: string; lang
           <li key={test.id}>
             <Link
               prefetch={false}
-              href={test.href}
+              href={lang === "hu" ? landingIn(test, lang) : test.href}
               className="block h-full rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 hover:border-brand hover:shadow-sm transition-colors"
             >
-              <span className="block font-semibold text-gray-900 dark:text-gray-50">{test.nativeName && test.language === lang ? test.nativeName : test.name}</span>
-              <span className="block text-sm text-gray-500 dark:text-gray-400 mt-1">{test.org}</span>
+              <span className="block font-semibold text-gray-900 dark:text-gray-50">{catalogName(test, lang)}</span>
+              <span className="block text-sm text-gray-500 dark:text-gray-400 mt-1">{catalogOrg(test, lang)}</span>
             </Link>
           </li>
         ))}

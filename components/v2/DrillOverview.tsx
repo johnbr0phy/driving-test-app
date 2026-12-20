@@ -12,7 +12,7 @@ import { drillQuestions, drillStateFor } from "@/lib/v2/training";
 import { useV2Store } from "@/store/useV2Store";
 import { useHydration } from "@/hooks/useHydration";
 import { useV2Premium } from "@/hooks/useV2Premium";
-import { hasDrillProgress, isDrillLocked } from "@/lib/v2/premium";
+import { isDrillLocked } from "@/lib/v2/premium";
 import { DrillLockScreen } from "./DrillLockScreen";
 import { FocusMode } from "./FocusMode";
 import { FocusScroll } from "./FocusScroll";
@@ -22,8 +22,7 @@ import { useV2Ui } from "@/lib/v2/ui";
  * Front door of a drill's Basics: the skill list, with the exam-level
  * button taking over the bottom bar once every skill is learned. Anyone who
  * already knows the basics opens the exam level from the dashboard's own
- * step instead. Basics is free on every drill; only the exam
- * level of a Premium drill is gated, the same way DrillRunner gates it.
+ * step instead. Access to Basics follows the drill.
  */
 export function DrillOverview({ exam, drillKeyParam }: { exam: ExamV2Config; drillKeyParam: string | null }) {
   const router = useRouter();
@@ -53,12 +52,11 @@ export function DrillOverview({ exam, drillKeyParam }: { exam: ExamV2Config; dri
   const allLearned = learned === skills.length;
   const nextSkill = skills.find((s) => !basicsMap[basicsKey(exam.id, s.id)]?.done);
   const examHref = routes.drillQuestions(drill.key);
-  // A Premium drill, Basics included, stays open only for anyone already in it.
   const premiumDrill = !!exam.premium?.lockedDrills.includes(drill.key);
   if (premiumDrill && !premiumReady) {
     return <div className="v2-focus items-center justify-center text-gray-600 dark:text-gray-300">{allUi.common.loading}</div>;
   }
-  if (isDrillLocked(exam, drill.key, isPremium) && !hasDrillProgress(drillsMap, basicsMap, exam, drill)) {
+  if (isDrillLocked(exam, drill.key, isPremium)) {
     return <DrillLockScreen exam={exam} drill={drill} detail={ui.drillLockDetail(skills.length, questions.length)} />;
   }
 

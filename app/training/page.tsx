@@ -9,7 +9,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ShareButton } from "@/components/ShareButton";
 import { useStore } from "@/store/useStore";
-import { getTrainingQuestion, getNextTrainingSetQuestion, shuffleQuestionOptions } from "@/lib/testGenerator";
+import { useDmvBank } from "@/hooks/useDmvBank";
+import { DmvBankStatus } from "@/components/dmv/DmvBankStatus";
+import { getTrainingQuestion, nextDmvQuestion, dmvStepQuestions } from "@/lib/dmvQuestions";
+import { shuffleQuestionOptions } from "@/lib/shuffleOptions";
 import { Question } from "@/types";
 import { useAccountNavigation } from "@/hooks/useAccountNavigation";
 import { AccountLoadRetry } from "@/components/AccountLoadRetry";
@@ -115,8 +118,8 @@ function TrainingPageContent() {
   const setMasteredIds = setData?.masteredIds || [];
   const setWrongQueue = setData?.wrongQueue || [];
 
-  const accessLocked =
-    hydrated && isSetMode && setNumber !== null && !isTrainingSetUnlocked(setNumber);
+  const { bank, failed } = useDmvBank(selectedState, questionLanguage, inClass);
+  const accessLocked = hydrated && isSetMode && !isTrainingSetUnlocked(setNumber);
 
   // Redirect to onboarding if no state selected, or gate locked sets
   useEffect(() => {
@@ -127,13 +130,13 @@ function TrainingPageContent() {
 
   // Load first question on mount
   useEffect(() => {
-    if (hydrated && selectedState && !currentQuestion && !accessLocked) {
+    if (hydrated && selectedState && bank && !currentQuestion && !accessLocked) {
       loadNextQuestion();
     }
-  }, [hydrated, selectedState, currentQuestion, accessLocked]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [hydrated, selectedState, bank, currentQuestion, accessLocked]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const loadNextQuestion = () => {
-    if (!selectedState) return;
+    if (!selectedState || !bank || accessLocked) return;
 
     let question: Question | null = null;
 
@@ -142,15 +145,20 @@ function TrainingPageContent() {
       // Wrong questions are pushed to the back via wrongQueue
       // IMPORTANT: Get fresh state from store to ensure we have the latest wrongQueue
       // (the captured trainingSets variable may be stale after answering a question)
-      const freshTrainingSets = useStore.getState().trainingSets;
-      const currentSetData = freshTrainingSets[setNumber] || { masteredIds: [], wrongQueue: [] };
-      question = getNextTrainingSetQuestion(
-        setNumber,
-        selectedState,
+      const progress = useStore.getState();
+      const currentSetData = progress.trainingSets[setNumber] || { masteredIds: [], wrongQueue: [] };
+      const step = dmvStepQuestions(bank, setNumber, progress);
+      // Restore completed legacy sets without downloading locked questions.
+      // An incomplete set with only progress IDs cannot grant access.
+      if (!step.length && !progress.getTrainingSetProgress(setNumber).complete) {
+        setPaywallItem(`set_${setNumber}`);
+        return;
+      }
+      question = nextDmvQuestion(
+        step,
         currentSetData.masteredIds,
         currentSetData.wrongQueue,
-        currentQuestionIdRef.current,  // Use ref for reliable current question ID
-        questionLanguage
+        currentQuestionIdRef.current
       );
 
       // Restore the completion screen without replaying an earned moment.
@@ -172,16 +180,15 @@ function TrainingPageContent() {
       // IMPORTANT: Get fresh state from store to ensure we have the latest masteredQuestionIds
       const freshTraining = useStore.getState().training;
       question = getTrainingQuestion(
-        selectedState,
+        bank,
         freshTraining.masteredQuestionIds,
-        freshTraining.lastQuestionId,
-        questionLanguage
+        freshTraining.lastQuestionId
       );
 
       // If all questions are mastered, reset and start fresh
       if (!question) {
         resetMasteredQuestions();
-        question = getTrainingQuestion(selectedState, [], freshTraining.lastQuestionId, questionLanguage);
+        question = getTrainingQuestion(bank, [], freshTraining.lastQuestionId);
       }
       if (question) question = shuffleQuestionOptions(question);
     }
@@ -270,6 +277,8 @@ function TrainingPageContent() {
   if (!hydrated || !selectedState) {
     return null;
   }
+
+  if (!bank) return <DmvBankStatus failed={failed} />;
 
   const dashboardHref = `${DMV_ROUTES.dashboard}?completed=training:${setNumber}`;
   const celebrationCopies = {
@@ -477,6 +486,7 @@ function TrainingPageContent() {
           if (!open && paywallItem) {
             trackPaywallDismissed("training_set_4", paywallItem);
             setPaywallItem(null);
+            if (!showSetComplete && !currentQuestion) router.replace(DMV_ROUTES.dashboard);
           }
         }}
         feature="training_set_4"

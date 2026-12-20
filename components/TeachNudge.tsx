@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Check, Copy, GraduationCap, X } from "lucide-react";
+import { useTranslation } from "@/contexts/LanguageContext";
 import { useAuth } from "@/contexts/AuthContext";
 import { getMemberships } from "@/lib/classProgress";
 import { trackTeachNudge } from "@/lib/teachTracking";
@@ -362,6 +363,7 @@ function isTeacher(uid: string | undefined): boolean {
 
 export function TeachNudge({ dashboardKey, examId, done }: { dashboardKey: string; examId: string; done: number }) {
   const { user } = useAuth();
+  const hu = useTranslation().language === "hu";
   const [show, setShow] = useState(false);
   const [copied, setCopied] = useState(false);
   // The first view of a dashboard on this device only records where it stands:
@@ -423,8 +425,8 @@ export function TeachNudge({ dashboardKey, examId, done }: { dashboardKey: strin
       <GraduationCap className="w-5 h-5 flex-shrink-0 text-brand-dark mt-0.5 sm:mt-0" aria-hidden="true" />
       <div className="flex-1 min-w-0 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
         <p className="flex-1 min-w-0 text-gray-600 dark:text-gray-300 leading-snug">
-          <span className="font-semibold text-gray-900 dark:text-gray-50">Enjoying Tigertest?</span> Teachers can use it free with
-          their classes. Tell yours about{" "}
+          <span className="font-semibold text-gray-900 dark:text-gray-50">{hu ? "Tetszik a Tigertest?" : "Enjoying Tigertest?"}</span>{" "}
+          {hu ? "A tanárok ingyen használhatják az osztályukkal. Mutasd meg a tanárodnak ezt az oldalt:" : "Teachers can use it free with their classes. Tell yours about"}{" "}
           <Link href={LINK} onClick={tapLink} className="font-semibold text-brand-dark underline-offset-2 hover:underline">
             tigertest.io/teach
           </Link>
@@ -435,13 +437,13 @@ export function TeachNudge({ dashboardKey, examId, done }: { dashboardKey: strin
           className="self-start sm:self-auto flex-shrink-0 inline-flex items-center gap-1.5 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-2.5 py-1.5 text-xs font-semibold text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800"
         >
           {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
-          {copied ? "Copied" : "Copy link"}
+          {hu ? (copied ? "Másolva" : "Link másolása") : (copied ? "Copied" : "Copy link")}
         </button>
       </div>
       <button
         type="button"
         onClick={close}
-        aria-label="Close"
+        aria-label={hu ? "Bezárás" : "Close"}
         className="flex-shrink-0 -m-1 p-1 text-gray-500 dark:text-gray-400 hover:text-gray-600 dark:hover:text-gray-200"
       >
         <X className="w-4 h-4" aria-hidden="true" />

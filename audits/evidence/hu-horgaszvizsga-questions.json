@@ -1,0 +1,545 @@
+{
+  "bank": "data/hu-horgaszvizsga-questions.json",
+  "sources": "tools/next100/huhorgasz/sources.md",
+  "items": {
+    "HUHORG-HAL-001": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Common carp have one pair of barbels on the upper lip and another at the mouth corners.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.17 Ponty",
+          "quote": "Szája körül 2 pár bajuszszálat visel, az egyiket a felső ajakon, a másikat a szájszegletben."
+        },
+        {
+          "claim": "Both Prussian and crucian carp lack barbels.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.17 Ponty",
+          "quote": "Legjobban az ezüstkárász hasonlít hozzá, de annak nincs bajusza, továbbá összetéveszthető a nem fogható széles kárásszal is, de annak sincs bajusza"
+        },
+        {
+          "claim": "Tench have rounded fins, tiny mucus-covered scales, often green coloration and one barbel at each mouth corner.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.15 Compó",
+          "quote": "Úszói lekerekítettek. Apró pikkelyekkel fedett testét rendkívül vastag nyálkaréteg borítja. Színében a zöldes árnyalatok dominálnak, de fekete, sárga és piros színváltozata is előfordul. Szája csúcsba nyíló, szájszegletében egy-egy bajusz található."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bec73a5ba2a5582b55dcf454f2d2ee638d32a23e34bfcd5fcdc5c32079edcaa0",
+        "reviewer": "species-photo-reader",
+        "reason": "The arched back, large scales, long dorsal and visible mouth barbel in photo 01 match Ponty. Section 2.1.17 places one pair of barbels on the upper lip and one at the mouth corners. Ezüstkárász and Széles kárász lack barbels. Compó has just the corner pair, tiny scales and rounded fins.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-002": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Tench have rounded fins, tiny mucus-covered scales, often green coloration and one barbel at each mouth corner.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.15 Compó",
+          "quote": "Úszói lekerekítettek. Apró pikkelyekkel fedett testét rendkívül vastag nyálkaréteg borítja. Színében a zöldes árnyalatok dominálnak, de fekete, sárga és piros színváltozata is előfordul. Szája csúcsba nyíló, szájszegletében egy-egy bajusz található."
+        },
+        {
+          "claim": "Common carp have one pair of barbels on the upper lip and another at the mouth corners.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.17 Ponty",
+          "quote": "Szája körül 2 pár bajuszszálat visel, az egyiket a felső ajakon, a másikat a szájszegletben."
+        },
+        {
+          "claim": "Barbel have two pairs of barbels at their inferior mouth.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.16 Márna",
+          "quote": "Húsos szája alsó állású, melynek szögletében 2 pár bajuszszál található."
+        },
+        {
+          "claim": "Burbot have one barbel hanging from the lower jaw and a second dorsal fin extending to the tail.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.21 Menyhal",
+          "quote": "alsó állkapcsáról egyetlen bajuszszál csüng. Az első hátúszó nagyon kicsi, a második viszont a lekerekített farokúszóig ér."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc844d611622a03275eaeed9ab418421b859b1a3e7e711e694411280fb077648",
+        "reviewer": "species-photo-reader",
+        "reason": "The foreground fish in photo 02 has the olive-gold flanks, reddish eye, fine scales and rounded fins of Compó. Section 2.1.15 also confirms the thick mucus and one barbel at each mouth corner. Ponty has larger scales and an additional upper lip pair. Márna has two pairs beneath a projecting snout. Menyhal has a single chin barbel and a long second dorsal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-039": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Sterlet, crucian carp and Eurasian ruffe form the native non-protected, non-catchable group.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "1.9 Tilalmi idők és korlátozások",
+          "quote": "Vannak természetvédelmi oltalom alatt nem álló, de nem fogható halfajok is, ezek a következők: a kecsege, a széles kárász és a vágó durbincs."
+        },
+        {
+          "claim": "Temporary exemptions for sterlet and crucian carp require a fisheries authority decision.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "1.9 Tilalmi idők és korlátozások",
+          "quote": "A széles kárász és a kecsege fogási tilalma alól a halgazdálkodási hatóság a halgazdálkodásra jogosult kérelmére speciális esetekben időszakos felmentést adhat. (Felmentés március 1. és május 31. közötti időszakra nem adható, kecsege esetében legalább 50 cm-es, széles kárász esetében legalább 20 cm-es példányokra adható ki, továbbá a fenti halfajokra is érvényesek a napi darabszám-korlátozással védett őshonos halfajokra vonatkozó előírások)."
+        },
+        {
+          "claim": "Sterlet are native and ordinarily non-catchable without protected status.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.4 and 2.4.1 Kecsege",
+          "quote": "Nem fogható, illetve külön időszakos felmentéssel fogható őshonos fajok 2.4.1. Kecsege A leggyakoribb tokfélénk, egykor folyóink halászatában komoly jelentőséggel bírt, de az utóbbi időben állománya megritkult a természetes vizeinkben, ezért nem fogható, de nem védett halfaj."
+        },
+        {
+          "claim": "Sterlet have an elongated body, a long snout and bony scutes.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.4.1 Kecsege",
+          "quote": "A kecsege orsó alakú, megnyúlt testű hal, orra hosszú, fölfelé hajló. Hátán és hasán 12-18 csontvért található."
+        },
+        {
+          "claim": "Siberian sturgeon are catchable and non-native. Their barbels are smooth while sterlet barbels are fringed.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.5.2 Halak, tokfajok",
+          "quote": "A hazai vizekben leggyakrabban horogra kerülő – nem őshonos, fogható – tokféle a lénai tok. Ennek hosszú és sima bajuszszálai közelebb erednek az orrcsúcshoz, mint a nem túl nagy szájnyíláshoz, s hátrasimítva a felső ajkat elérik, az alsó ajak pedig középen megszakított. A hatósági jóváhagyással foghatóvá tehető kecsege bajuszszálai szintén elérik a felső ajkat, de a kecsege bajuszszálai rojtozottak."
+        },
+        {
+          "claim": "The handbook places burbot and Volga zander in the native catchable species section.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1, including 2.1.21 Menyhal and 2.1.24 Kősüllő",
+          "quote": "2.1. Őshonos, fogható halfajok"
+        },
+        {
+          "claim": "Burbot are listed in section 2.1.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.21 Menyhal",
+          "quote": "2.1.21. Menyhal A tőkehalfélék családjába tartozó egyetlen halfajunk."
+        },
+        {
+          "claim": "Volga zander are listed in section 2.1.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.24 Kősüllő",
+          "quote": "2.1.24. Kősüllő Elsősorban a folyók középső-alsó szakaszán, valamint a nagyobb állóvizek egy részében található meg."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1888a4546cd839509794855cf8304a66dcd0e06833e4f9bed5aeb61edd4ed8fe",
+        "reviewer": "species-photo-reader",
+        "reason": "Section 1.9 groups Kecsege with Széles kárász and Vágó durbincs as unprotected natives under a general catch ban. The question asks for that classification. For the first two species the authority can grant a temporary waiver on application outside 1 March through 31 May, subject to size and daily limits. No waiver is specified. The long snout, scute rows and longer upper tail lobe in photo 03 match the native sturgeon in 2.4.1. The native qualifier excludes the similar catchable non-native Lénai tok. Kősüllő and Menyhal are catchable species in 2.1 and neither has the sturgeon body shown.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-004": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Wels catfish have a broad head, two long upper barbels and four shorter lower ones.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.18 Harcsa",
+          "quote": "Feje nagy és széles, szeme kicsi. Nagy, félig fölső állású száján a felső ajakon, a szájszeglet közelében 2 hosszú, alul 4 rövidebb bajuszszálat találunk."
+        },
+        {
+          "claim": "The scaleless wels catfish has a short forward dorsal fin and a very long anal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.18 Harcsa",
+          "quote": "Teste teljesen pikkelytelen, oldalvonala végig jól látható. Színe a világosabb zöldesbarnától a feketéig terjedhet, rendszerint márványozott. Rövid hátúszója szokatlanul elöl helyezkedik el, és mindössze 2-4 osztott sugár található benne. Farokalatti úszója viszont nagyon hosszú, a végbélnyílástól egészen a farokúszó tövéig tart."
+        },
+        {
+          "claim": "Bullheads have four barbels on each jaw.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.3.3 Törpeharcsafajok",
+          "quote": "Felső és alsó állkapcsán egyaránt 4-4 bajuszszál foglal helyet."
+        },
+        {
+          "claim": "Burbot have one barbel hanging from the lower jaw and a second dorsal fin extending to the tail.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.21 Menyhal",
+          "quote": "alsó állkapcsáról egyetlen bajuszszál csüng. Az első hátúszó nagyon kicsi, a második viszont a lekerekített farokúszóig ér."
+        },
+        {
+          "claim": "Tench have rounded fins, tiny mucus-covered scales, often green coloration and one barbel at each mouth corner.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.15 Compó",
+          "quote": "Úszói lekerekítettek. Apró pikkelyekkel fedett testét rendkívül vastag nyálkaréteg borítja. Színében a zöldes árnyalatok dominálnak, de fekete, sárga és piros színváltozata is előfordul. Szája csúcsba nyíló, szájszegletében egy-egy bajusz található."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "783d383ea74810cb6317cd139dbf17e057be0b9a86d14efdff0ab53882d25692",
+        "reviewer": "species-photo-reader",
+        "reason": "Section 2.1.18 identifies the scaleless Harcsa by two long upper and four shorter lower barbels. The wide flat head, long whiskers, tiny forward dorsal and extended anal fin in photo 04 fit that species. Section 2.3.3 gives Törpeharcsa four barbels on each jaw. Menyhal has one chin barbel and a long second dorsal. Compó has scales and one pair of mouth corner barbels.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-053": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "The European bitterling is tiny, deep-bodied and laterally compressed. Juveniles and adults have the distinctive metallic blue-green band on the caudal peduncle.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.5.2 Halak, apró termetű halfajok",
+          "quote": "A szivárványos ökle egy magas testű, oldalról erősen lapított, igen apró termetű hal, amelynek mind a háta, mind a hasa erősen ívelt. Orra rövid és tompa, szája kicsi és csúcsba nyíló. A szeme nagy, átmérője körülbelül megegyezik az orr hosszával. Az ivadék és a felnőtt példányok faroknyelén egyaránt egy fémes csillogású kékeszöld sáv látható, ami igen jó megkülönböztető bélyeg."
+        },
+        {
+          "claim": "The list of protected fish in Hungary includes European bitterling.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "1.9 Tilalmi idők és korlátozások",
+          "quote": "Ezért a horgásznak feltétlenül tudnia kell, hogy Magyarországon természetvédelmi oltalom alatt állnak • körszájúak, azaz a hazai ingolák mindhárom faja • a halak közül - őshonos tokfajok (viza, sőregtok, vágótok, simatok) - a leánykoncér, a nyúldomolykó, a kismárna fajok, egy sor apró termetű halfaj: a lápi póc, a fürge cselle, a kurta baing, a sujtásos küsz, a szivárványos ökle"
+        },
+        {
+          "claim": "Schraetser have several narrow brown longitudinal stripes.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.5.2 Halak, selymes durbincs",
+          "quote": "Alapszíne zöldessárga, hátán és oldalán 3-4 sötétbarna, helyenként megszakadó, keskeny hosszanti csík húzódik"
+        },
+        {
+          "claim": "Sunbleak have a large, sharply upward-facing mouth and a short lateral line.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.5.2 Halak, kurta baing",
+          "quote": "Az apró kurta baing felső állású szája meglehetősen nagy, de mivel szájhasítéka meredeken felfelé irányul, szájszöglete nem éri el a szem vonalát. A faj egyik legjellemzőbb bélyege, hogy oldalvonala rövid, csupán az első 7-12 pikkelyen látható"
+        },
+        {
+          "claim": "Souffia have a blue-grey stripe running all the way from the snout to the caudal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.5.2 Halak, vaskos csabak",
+          "quote": "Narancsszínű oldalvonala fölött az orrtól a farokúszóig egy kékesszürke sáv húzódik."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c73110fe633f0e92e06d638a868373276a3962052ae8f1589709ad08d0916f8",
+        "reviewer": "species-photo-reader",
+        "reason": "Section 1.9 lists Szivárványos ökle as protected. Section 2.5.2.3 describes its metallic blue-green stripe on the tail stalk, visible on the deep silver fish in photo 05. Selymes durbincs has several dark lengthwise stripes. Kurta baing has a conspicuous upturned mouth and short lateral line. Vaskos csabak has a blue-grey band extending from the snout to the tail above an orange lateral line.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-031": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Adult pumpkinseed have a deep, flattened body, a connected dorsal fin and a black and red ear-like flap on the upper gill cover.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.3.5 Naphal",
+          "quote": "Teste zömök, igen magas, oldalról erősen lapított. Feje viszonylag nagy, orra rövid, alig hosszabb, mint a szem átmérője. A sügérfélékhez hasonlóan kettős hátúszója összenőtt, nem két külön egységből áll. A kifejlett példányok kopoltyúfedőjének felső részén egy fülszerű, fekete-piros folttal díszített bőrfüggelék van."
+        },
+        {
+          "claim": "European perch have a characteristic black spot at the end of the first dorsal fin and greenish black transverse bars.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.22 Sügér",
+          "quote": "Az első hátúszó végén egy nagyon jellemző fekete folt látható. Farokúszója enyhén bemetszett. Hasúszói a mellúszók alatt, de kissé hátrébb foglalnak helyet. Pikkelyei kicsik, de erősen ülnek. Oldalait zöldes-feketés harántsávok díszítik."
+        },
+        {
+          "claim": "Largemouth bass are elongated with a large upward-facing mouth and a much lower front dorsal section.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.2.3 Pisztrángsügér",
+          "quote": "Megnyúlt, közepesen magas, oldalról lapított testű hal. Feje nagy és vaskos, az orra mérsékelten hosszú, de jóval fölülmúlja aránylag kicsi szemének átmérőjét. Nagy szája fölső állású, hasítéka ferdén fölfelé irányul. Hátúszójának első része sokkal alacsonyabb, mint a hátulsó."
+        },
+        {
+          "claim": "Topmouth gudgeon have a low, conical head and steeply angled mouth.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.3.1 Razbóra",
+          "quote": "Feje alacsony és kúpos, orra rövid, a hossza alig nagyobb a szem átmérőjénél. Fölső állású szája kicsi, hasítéka meredeken fölfelé irányul."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0da53d2645db6bfaff59f76d9a32af4a4c9b12cb499ecc53821367b88f267ef3",
+        "reviewer": "species-photo-reader",
+        "reason": "The round body, wavy blue facial lines and dark red-edged ear flap in photo 06 fit Naphal. Section 2.3.5 places its black and red flap on the upper gill cover. Sügér bears its black spot at the end of the first dorsal. Pisztrángsügér has a much larger mouth and low front dorsal. Razbóra has a conical head with a small steeply upturned mouth.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-009": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Common bream have a deep, laterally compressed body, a distinctive break at the nape and a long anal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.9 Dévérkeszeg",
+          "quote": "Oldalról lapított, magas testű hal, a hát vonala gyengébben, a hasé erősen ívelt. A hátvonal ívében a nyakszirtnél egy jellegzetes törés figyelhető meg. A feje kicsi, orra legömbölyített, szeme közepes nagyságú. A száj félig alsó állású. Hátúszója magas, rövid, a farokalatti úszó hosszú."
+        },
+        {
+          "claim": "Scales shrink markedly towards the back. There are more scale rows above the lateral line than in white bream.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.9 Dévérkeszeg",
+          "quote": "Az oldalvonal és a hátúszó közötti hosszanti pikkelysorok száma 11-13, míg a karikakeszeg oldalvonala fölött csak 8–10 pikkelysor húzódik. A pikkelyek mérete az oldalvonaltól a hát íve felé haladva jelentősen csökken, a fölső sorokban már csak feleakkorák, mint az oldalvonal közelében."
+        },
+        {
+          "claim": "Blue bream have a lower back, pointed snout and conspicuously long anal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.10 Laposkeszeg",
+          "quote": "A dévérkeszegnél kevésbé magas hátú, de rendkívül lapított testű hal. Feje kicsi, orra rövid és hegyes. Kis szája félig fölső állású, pikkelyei aprók. Farokalatti úszója feltűnően hosszú."
+        },
+        {
+          "claim": "White-eye bream have a large eye and a longer anal fin than common bream.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.11 Bagolykeszeg",
+          "quote": "Feje kicsi, orra rövid és nagy ívben lekerekített, a szeme nagy „bagolyszem”. Kicsi, félig alsó állású szája van. Hosszú farokalatti úszója miatt hasonlít hozzá a laposkeszeg, de annak az orra hegyes, a szája fölső állású. Alakra és szájállásra nézve hasonlít hozzá a dévérkeszeg, de annak farokalatti úszója rövidebb."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2724d52ca1893bd3b20d98d3bc5836c5261ecf97e9c61b93277293c5dd81aa9c",
+        "reviewer": "species-photo-reader",
+        "reason": "The large central fish in photo 07 has a break behind the head, a deep flat body and a long anal fin. Section 2.1.9 assigns that nape profile and the marked decrease in scale size toward the back to Dévérkeszeg. Karikakeszeg has fewer scale rows above the lateral line with little size change. Laposkeszeg has a lower back and pointed snout. Bagolykeszeg has conspicuously large eyes and an even longer anal fin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-021": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Pike have an elongated body with a duck-bill snout and the dorsal fin far back, starting almost in line with the anal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.19 Csuka",
+          "quote": "Teste hosszúkás és erőteljes, a hát- és a hasvonal szinte párhuzamos. Feje hosszú, orra a kacsa csőrére emlékeztet. Szája nagyra nyitható, benne nagy, tűhegyes fogak helyezkednek el, amelyek a horog kivételekor könnyen megsérthetik a horgász kezét, de még a szájpadláson és a kopoltyúíveken is vannak fogai. Hátúszója a teste végén található, szinte a farokalatti úszóval egyvonalban kezdődik."
+        },
+        {
+          "claim": "Zander have an elongated, low-backed body and a large mouth with prominent canine teeth.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.23 Süllő",
+          "quote": "Teste erősen megnyúlt, oldalról enyhén lapított. Aránylag alacsony hátú hal. Nagy feje ugyancsak oldalról lapított. Csúcsba nyíló szája is nagy, szájában erős fogak ülnek, közülük a többi közül kiemelkedő, az alsó és felső állkapocs csúcsánál található, ún. ebfogak azok, amelyek a süllő és a kősüllő kifejlett példányait egymástól jól megkülönböztethetővé teszik."
+        },
+        {
+          "claim": "Asp have a slightly hooked lower jaw and a large dorsal fin with a long rigid first ray.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.6 Balin",
+          "quote": "Alsó állkapcsának csúcsa kissé felfelé hajló, enyhén kampós. Teste megnyúlt, mérsékelten magas, oldalról lapított. Színe, hátoldalon grafitszürke, oldalán ezüstösen csillogó, hasa fehér. Pikkelyei aprók, számuk az oldalvonalon 65-75. Úszói erőteljesek, nagyok, az alsó úszók a fiataloknál rózsaszínesek, az idősebbeknél vörhenyesek. Szeme nagy, szemgyűrűje citromsárga. A hátúszója nagy első sugara hosszú és kemény."
+        },
+        {
+          "claim": "The scaleless wels catfish has a short forward dorsal fin and a very long anal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.18 Harcsa",
+          "quote": "Teste teljesen pikkelytelen, oldalvonala végig jól látható. Színe a világosabb zöldesbarnától a feketéig terjedhet, rendszerint márványozott. Rövid hátúszója szokatlanul elöl helyezkedik el, és mindössze 2-4 osztott sugár található benne. Farokalatti úszója viszont nagyon hosszú, a végbélnyílástól egészen a farokúszó tövéig tart."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67339b318d07b93b0c2d1543e298747c8073afcf111c1ec4f4816f19a180fc5d",
+        "reviewer": "species-photo-reader",
+        "reason": "The pale spots, flattened duckbill snout and single dorsal close to the tail in photo 08 identify Csuka. Section 2.1.19 confirms the dorsal begins nearly opposite the anal fin. Süllő has two dorsals. Balin has a hooked lower jaw and a more central dorsal. Harcsa has a short forward dorsal over a body with a very long anal fin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-034": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "Grass carp have a broad forehead, thick lips, a semi-inferior mouth and large firmly set scales.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.2.1 Amur",
+          "quote": "Feje kicsi, homloka széles, orra hát-hasi irányban lapított, a két orrnyílás között húzódó barázda miatt egy kissé homorú. Szája félig alsó állású, ajkai vaskosak. Hátúszója, kicsivel előrébb kezdődik, mint a hasúszója. Pikkelyei nagyok, erősen ülnek."
+        },
+        {
+          "claim": "Grass carp tear off plant matter with thick lips.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.2.1 Amur",
+          "quote": "A növényi részeket erős és vaskos ajkaival tépdesi le."
+        },
+        {
+          "claim": "Silver and bighead carp have small scales, low-set eyes and filter plankton and detritus.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.3.4 Busák",
+          "quote": "A fej nagy, a homlok széles, a kicsi szemek a fej alsó részén helyezkednek el. A hátúszó a hasúszóknál hátrébb kezdődik. Pikkelyeik aprók, a halak színe ezüstös vagy márványozott. Táplálékukat főként plankton és szerves törmelék alkotja, amit a kopoltyúíveik belső oldalán kialakult készülék segítségével szűrnek ki a vízből."
+        },
+        {
+          "claim": "Common carp have one pair of barbels on the upper lip and another at the mouth corners.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.17 Ponty",
+          "quote": "Szája körül 2 pár bajuszszálat visel, az egyiket a felső ajakon, a másikat a szájszegletben."
+        },
+        {
+          "claim": "Common bream have a deep, laterally compressed body, a distinctive break at the nape and a long anal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.9 Dévérkeszeg",
+          "quote": "Oldalról lapított, magas testű hal, a hát vonala gyengébben, a hasé erősen ívelt. A hátvonal ívében a nyakszirtnél egy jellegzetes törés figyelhető meg. A feje kicsi, orra legömbölyített, szeme közepes nagyságú. A száj félig alsó állású. Hátúszója magas, rövid, a farokalatti úszó hosszú."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a722880e49ae180a796d1fcdef9c7e681c244a27831a1b9a4ccdee6231aa250",
+        "reviewer": "species-photo-reader",
+        "reason": "The broad forehead, cylindrical body, large dark-edged scales and short dorsal in photo 09 fit Amur. Section 2.2.1 confirms the firmly attached scales and partly downward mouth with thick lips used to tear aquatic plants. Busa has low eyes and fine scales and filters plankton. Ponty has two pairs of barbels and a long dorsal. Dévérkeszeg has a deep flat body with a distinct break at the nape.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    },
+    "HUHORG-HAL-020": {
+      "author": "hu-fish-evidence",
+      "citations": [
+        {
+          "claim": "European perch have a characteristic black spot at the end of the first dorsal fin and greenish black transverse bars.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.22 Sügér",
+          "quote": "Az első hátúszó végén egy nagyon jellemző fekete folt látható. Farokúszója enyhén bemetszett. Hasúszói a mellúszók alatt, de kissé hátrébb foglalnak helyet. Pikkelyei kicsik, de erősen ülnek. Oldalait zöldes-feketés harántsávok díszítik."
+        },
+        {
+          "claim": "Zander have an elongated, low-backed body and a large mouth with prominent canine teeth.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.23 Süllő",
+          "quote": "Teste erősen megnyúlt, oldalról enyhén lapított. Aránylag alacsony hátú hal. Nagy feje ugyancsak oldalról lapított. Csúcsba nyíló szája is nagy, szájában erős fogak ülnek, közülük a többi közül kiemelkedő, az alsó és felső állkapocs csúcsánál található, ún. ebfogak azok, amelyek a süllő és a kősüllő kifejlett példányait egymástól jól megkülönböztethetővé teszik."
+        },
+        {
+          "claim": "Volga zander are elongated, low-bodied fish with a long head.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.24 Kősüllő",
+          "quote": "Megnyúlt, aránylag alacsony, oldalról lapított testű ragadozóhal. Feje hosszú, a szeme nagy, szája csúcsba nyíló."
+        },
+        {
+          "claim": "Zander and Volga zander have spotted double dorsal fins.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.5.2 Halak, bucók",
+          "quote": "A süllőt és kősüllőt a csúcsba nyíló száj, a fogak, a foltozott kettős hátúszó"
+        },
+        {
+          "claim": "Pike have an elongated body with a duck-bill snout and the dorsal fin far back, starting almost in line with the anal fin.",
+          "url": "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p",
+          "edition": "MOHOSZ, Állami horgászvizsga felkészülést segítő jegyzet, javított, aktualizált kiadás 2023 (2023-01-30, 67 pages)",
+          "locator": "2.1.19 Csuka",
+          "quote": "Teste hosszúkás és erőteljes, a hát- és a hasvonal szinte párhuzamos. Feje hosszú, orra a kacsa csőrére emlékeztet. Szája nagyra nyitható, benne nagy, tűhegyes fogak helyezkednek el, amelyek a horog kivételekor könnyen megsérthetik a horgász kezét, de még a szájpadláson és a kopoltyúíveken is vannak fogai. Hátúszója a teste végén található, szinte a farokalatti úszóval egyvonalban kezdődik."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7b6ead131772f34ba35c685016760b2f96cafca079eff7b0d09fdfaad5da300",
+        "reviewer": "species-photo-reader",
+        "reason": "Photo 10 shows the black patch at the rear of the spiny first dorsal, greenish-black crossbars and reddish pelvic fins of Sügér. Section 2.1.22 confirms the patch and bars. Both Süllő and Kősüllő have more elongated bodies with patterned spots on their dorsal fins. Csuka has one dorsal near the tail and a flat duckbill snout.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://support.horinfo.hu/scripts/file.php?view=Y&file=wpeq53t8eztv8klddhellr8igl3x967p": "75e292900b0a085e83f74857f4e33f7a54aeea4ab8624879cb124718b72e572c"
+      }
+    }
+  }
+}

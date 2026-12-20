@@ -18,7 +18,7 @@ import { THEME_INIT_SCRIPT } from "@/contexts/ThemeContext";
 import { STALE_DEPLOY_RELOAD_SCRIPT } from "@/lib/staleDeployReload";
 import { SITE_JSON_LD } from "@/lib/siteSchema";
 import { SITE_URL } from "@/lib/siteUrl";
-import { URL_LANG_INIT_SCRIPT } from "@/lib/urlLanguage";
+import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ANALYTICS_INIT_SCRIPT, GA_ID } from "@/lib/privacyRegion";
 import { AnalyticsConsent } from "@/components/AnalyticsConsent";
 import { VercelPageAnalytics } from "@/components/VercelPageAnalytics";
@@ -107,7 +107,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <LanguageProvider documentRoot>
       <head>
         {/* Reloads once when a tab left open across a deploy fails to load
             an old code chunk (lib/staleDeployReload.ts). First, so it is
@@ -116,9 +116,6 @@ export default function RootLayout({
         {/* Applies the saved colour scheme before first paint so dark-mode
             readers never see a white flash. See contexts/ThemeContext.tsx. */}
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
-        {/* Sets <html lang> for pages written in another language before
-            first paint (lib/urlLanguage.ts). */}
-        <script dangerouslySetInnerHTML={{ __html: URL_LANG_INIT_SCRIPT }} />
         {/* Google Analytics stays off until it is allowed here: consent in
             the EEA/UK/CH, never on children's tests or for class members
             (lib/privacyRegion.ts). Must run before the gtag script below. */}
@@ -161,6 +158,6 @@ export default function RootLayout({
           `}
         </Script>
       </body>
-    </html>
+    </LanguageProvider>
   );
 }

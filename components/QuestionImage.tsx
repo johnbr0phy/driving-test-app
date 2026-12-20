@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import { getSignIdForQuestion, isFishPicture, signImagePath, SIGN_CREDITS, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 
@@ -8,6 +9,7 @@ interface QuestionImageProps {
 }
 
 export function QuestionImage({ questionId }: QuestionImageProps) {
+  const [failedImage, setFailedImage] = useState<string>();
   const signId = getSignIdForQuestion(questionId);
   if (!signId) return null;
 
@@ -28,17 +30,22 @@ export function QuestionImage({ questionId }: QuestionImageProps) {
 
   if (isFishPicture(signId)) {
     const credit = SIGN_CREDITS[signId];
+    const photo = signId.startsWith("hu/fish/photos/");
+    const description = SIGN_DESCRIPTIONS[signId] ?? "Hal oldalnézetből.";
+    if (failedImage === signId) {
+      return <p lang="hu" role="status" className="w-full md:w-80 text-sm">{description}</p>;
+    }
     return (
-      <figure className="w-full md:w-64 shrink-0">
-        <div className="relative w-full h-36 md:h-32 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 bg-white">
+      <figure className={photo ? "w-full md:w-80 shrink-0" : "w-full md:w-64 shrink-0"}>
+        <div className={`relative w-full ${photo ? "h-52" : "h-36 md:h-32"} rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 bg-white`}>
           <Image
             src={signImagePath(signId)}
             lang="hu"
-            alt={SIGN_DESCRIPTIONS[signId] ?? "Hal oldalnézetből."}
+            alt={description}
             fill
-            sizes="(min-width: 768px) 256px, 100vw"
+            sizes={photo ? "(min-width: 768px) 320px, 100vw" : "(min-width: 768px) 256px, 100vw"}
             className="object-contain p-1.5"
-            priority={false}
+            onError={() => setFailedImage(signId)}
           />
         </div>
         {credit && (
@@ -51,7 +58,7 @@ export function QuestionImage({ questionId }: QuestionImageProps) {
             <a href={credit.licenceUrl} target="_blank" rel="noopener noreferrer license" className="underline">
               {credit.licence}
             </a>
-            , kivágva
+            {credit.changes ? `. ${credit.changes}` : ", kivágva"}
           </figcaption>
         )}
       </figure>

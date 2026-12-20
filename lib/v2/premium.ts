@@ -3,7 +3,7 @@
  * as the DMV (users/{uid}.subscription.isPremium), covers every exam that
  * declares `premium` in its config. Exams without it are entirely free.
  *
- * Client-side gating, like the DMV: the banks ship with the page.
+ * bankAccess.ts filters the bank before it reaches the browser.
  */
 
 import { BasicsSkillState, DrillDef, DrillState, ExamV2Config } from "@/lib/v2/types";
@@ -20,7 +20,7 @@ export function isDrillLocked(exam: ExamV2Config, drillKey: string, isPremium: b
 }
 
 /**
- * A locked drill stays open for anyone already working in it: their own
+ * MCP honors prior work on a drill when resuming from the account: its own
  * saved exam-level state, or a Basics skill of it they have learned.
  */
 export function hasDrillProgress(drills: Record<string, DrillState>, basics: Record<string, BasicsSkillState>, exam: ExamV2Config, drill: DrillDef): boolean {

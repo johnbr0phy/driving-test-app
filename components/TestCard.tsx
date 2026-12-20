@@ -5,6 +5,7 @@ import { landingIn, type TestCatalogEntry } from "@/lib/testCatalog";
 import { CountUp } from "@/components/CountUp";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { LANGUAGES, type Language } from "@/i18n";
+import { catalogName, catalogOrg } from "@/components/home/catalogLabels";
 import { homeCopy } from "@/components/home/homeCopy";
 
 // No "use client": the homepage's Popular this week row renders it from the
@@ -21,7 +22,8 @@ import { homeCopy } from "@/components/home/homeCopy";
 export function TestCard({ test, answered, headingLevel = 3, lang = "en" }: { test: TestCatalogEntry; answered?: number | null; headingLevel?: 3 | 4; lang?: Language }) {
   const c = homeCopy(lang).card;
   // A native exam shows its own name on a page in its language (the German homepage).
-  const name = test.nativeName && test.language === lang ? test.nativeName : test.name;
+  const name = catalogName(test, lang);
+  const org = catalogOrg(test, lang);
   // Cards sit under a section or group heading, so their names are one level below it.
   const Heading = headingLevel === 4 ? "h4" : "h3";
   return (
@@ -46,11 +48,11 @@ export function TestCard({ test, answered, headingLevel = 3, lang = "en" }: { te
               {/* Two lines tall either way: a long org wraps into the second, a multilingual test puts its flags there. */}
               {test.languages.length > 1 ? (
                 <div className="min-h-[2.5rem] text-sm leading-5 text-gray-500 dark:text-gray-400">
-                  <p className="truncate">{test.org}</p>
+                  <p className="truncate">{org}</p>
                   <LanguageFlags languages={test.languages} lang={lang} />
                 </div>
               ) : (
-                <p className="line-clamp-2 min-h-[2.5rem] text-sm leading-5 text-gray-500 dark:text-gray-400">{test.org}</p>
+                <p className="line-clamp-2 min-h-[2.5rem] text-sm leading-5 text-gray-500 dark:text-gray-400">{org}</p>
               )}
             </div>
           </div>
@@ -61,7 +63,7 @@ export function TestCard({ test, answered, headingLevel = 3, lang = "en" }: { te
             </span>
             <span
               className="rounded-full bg-brand-light px-2.5 py-1 text-brand-dark"
-              title={test.pricing ? `Practice tests: ${test.pricing}` : undefined}
+              title={test.pricing ? (lang === "hu" ? c.freePlusPremium : `Practice tests: ${test.pricing}`) : undefined}
             >
               {test.pricing ? c.freePlusPremium : c.free}
             </span>

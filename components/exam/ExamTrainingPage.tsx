@@ -139,7 +139,7 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
 
   // Premium: the exam's last training steps (lib/examLocks.ts), unless this person already has
   // work in it. Decided once the account has loaded (locks.settled).
-  const locks = useExamLocks(source);
+  const locks = useExamLocks(source, true);
   const accessLocked = !!setDef && (!isSplit || !!part) && locks.partLocked({ set: setDef, part: part ?? 1 });
 
   // Registry exams only have set mode. The DMV free-practice mode (no set) writes to the

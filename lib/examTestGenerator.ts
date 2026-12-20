@@ -3,6 +3,7 @@ import { shuffleQuestionOptions } from "./shuffleOptions";
 import { ExamConfig, examTestTotal, isMockTest, statePaperAt, trainingPartOf } from "./exams";
 import { getExamQuestions } from "./examData";
 import type { Language } from "@/i18n";
+import { hasFishPhoto, photoIdentificationQuestion } from "./photoIdentification";
 import { mixTrainingOrder } from "./trainingOrder";
 
 function shuffle<T>(array: T[]): T[] {
@@ -75,7 +76,7 @@ export function examTestQuestions(exam: ExamConfig, testNumber: number, language
     const start = (testNumber - 1) * perTest;
     questions.push(...pool.slice(start, start + perTest));
   }
-  return questions;
+  return exam.mockExams?.photoCategory ? questions.map(photoIdentificationQuestion) : questions;
 }
 
 /**
@@ -84,10 +85,14 @@ export function examTestQuestions(exam: ExamConfig, testNumber: number, language
  * mixes old and new questions and two mocks never share one.
  */
 function mockQuestions(exam: ExamConfig, mock: number, language?: Language): Question[] {
-  const { count, blueprint } = exam.mockExams!;
+  const { count, blueprint, photoCategory } = exam.mockExams!;
   const questions: Question[] = [];
   for (const [category, per] of Object.entries(blueprint)) {
-    const pool = getCategoryQuestions(exam, category, language);
+    let pool = getCategoryQuestions(exam, category, language);
+    if (category === photoCategory) {
+      pool = pool.filter(hasFishPhoto).map(photoIdentificationQuestion);
+      if (pool.length < count * per) throw new Error(`Missing identification photos for ${exam.id}`);
+    }
     for (let j = 0; j < per; j++) {
       const q = pool[Math.floor(((j * count + mock - 1) * pool.length) / (count * per))];
       if (q) questions.push(q);

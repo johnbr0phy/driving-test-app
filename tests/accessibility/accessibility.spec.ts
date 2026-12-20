@@ -1,6 +1,7 @@
 import { test, expect, Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { build } from 'esbuild';
+const allowedPath = (path: string) => path === '/api/question-bank' || !path.startsWith('/api/');
 let fixtureJS: string;
 let css: string;
 test.beforeAll(async ({ browser }) => {
@@ -12,7 +13,7 @@ test.beforeAll(async ({ browser }) => {
     await page.close();
 });
 test.beforeEach(async ({ page }) => {
-    await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1' && !new URL(route.request().url()).pathname.startsWith('/api/') ? route.continue() : route.abort());
+    await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1' && allowedPath(new URL(route.request().url()).pathname) ? route.continue() : route.abort());
     await page.addInitScript(() => localStorage.setItem('driving-test-storage', JSON.stringify({ state: { isGuest: true, selectedState: 'CA' }, version: 2 })));
 });
 async function fixture(page: Page, mode: string) {
@@ -156,7 +157,7 @@ test('DMV practice test: repeated keyboard answers advance once and complete to 
 for (const width of [390, 320])
     test(`reflow ${width}px with mobile touch`, async ({ browser }) => {
         const context = await browser.newContext({ hasTouch: true, viewport: { width, height: 844 } });
-        await context.route('**/*', r => { const u = new URL(r.request().url()); return u.hostname === '127.0.0.1' && !u.pathname.startsWith('/api/') ? r.continue() : r.abort(); });
+        await context.route('**/*', r => { const u = new URL(r.request().url()); return u.hostname === '127.0.0.1' && allowedPath(u.pathname) ? r.continue() : r.abort(); });
         const page = await context.newPage();
         for (const route of ['/', '/tests', '/login', '/sat', '/nclex']) {
             await page.goto('http://127.0.0.1:3100' + route);

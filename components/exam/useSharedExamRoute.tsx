@@ -2,35 +2,63 @@
 
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
+import { useAuth } from "@/contexts/AuthContext";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { useIsPremium } from "@/hooks/useIsPremium";
+import { useClassMemberships } from "@/hooks/useClassMemberships";
 import { examForAppSlug, type ExamAppRoute } from "@/lib/examAppRoute";
-import { loadExamBank } from "@/lib/examBankLoader";
+import { fetchQuestionBank } from "@/lib/fetchQuestionBank";
+import { installExamBank, type ExamBankPayload } from "@/lib/examData";
+import { installV2Bank } from "@/lib/v2/bank";
+import type { QuestionBank } from "@/lib/v2/types";
 
-/**
- * The exam behind a shared app/[slug] page, and whether its question bank is
- * ready. The bank (one chunk per exam) loads on demand only when needsBank
- * says the page uses it; the per-exam pages used to import it statically.
- * route is undefined for an unknown slug (the shared layout 404s first).
- */
-export function useSharedExamRoute(needsBank: (route: ExamAppRoute) => boolean): { route: ExamAppRoute | undefined; ready: boolean } {
-  const params = useParams();
-  const route = examForAppSlug(String(params.slug ?? ""));
-  const wantsBank = !!route && needsBank(route);
-  const [ready, setReady] = useState(!wantsBank);
+// Re-fetch on sign-in/out, purchase, joining or leaving a class, or navigation.
+// The key controls UI freshness only. The server verifies every permission.
+export function useQuestionBank(route?: ExamAppRoute) {
+  const { user, loading } = useAuth();
+  const { isPremium } = useIsPremium();
+  const memberships = useClassMemberships();
+  const v1 = route?.kind === "v1" ? route.exam : undefined;
+  const v2 = route?.kind === "v2" ? route.exam : undefined;
+  const exam = v1 ?? v2;
+  const family = v1?.variantOf;
+  const proofs = memberships.filter(m => !m.kind && (m.examId === exam?.id || m.examId === family))
+    .map(m => [m.code, m.memberId]);
+  const key = JSON.stringify([exam?.id, user?.uid, isPremium, proofs]);
+  const [result, setResult] = useState<{ key: string; failed: boolean }>();
 
   useEffect(() => {
-    if (!route || !wantsBank) return;
+    if (!exam || loading) return;
     let live = true;
-    loadExamBank(route).then(() => live && setReady(true));
-    return () => {
-      live = false;
+    const load = async () => {
+      if (v1) {
+        const res = await fetchQuestionBank<ExamBankPayload>({ kind: "v1", id: v1.id, family });
+        if (live) installExamBank(v1.id, res.bank, res.fullAccess);
+      } else if (v2) {
+        const res = await fetchQuestionBank<QuestionBank>({ kind: "v2", id: v2.id });
+        if (live) await installV2Bank(v2, res.bank, res.fullAccess);
+      }
     };
-    // The route is fixed by the URL; reload only when the slug changes.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [params.slug, wantsBank]);
+    load().then(
+      () => { if (live) setResult({ key, failed: false }); },
+      () => { if (live) setResult({ key, failed: true }); },
+    );
+    return () => { live = false; };
+  }, [exam, family, key, v1, v2, loading]);
 
-  return { route, ready };
+  const current = !loading && result?.key === key;
+  return { ready: !exam || (current && !result.failed), failed: current && result.failed };
 }
 
-export function SharedExamLoading({ v2 }: { v2: boolean }) {
-  return <div className={v2 ? "v2-focus items-center justify-center text-gray-600 dark:text-gray-300" : "p-8 text-center text-gray-600 dark:text-gray-300"}>Loading...</div>;
+export function useSharedExamRoute(needsBank: (route: ExamAppRoute) => boolean) {
+  const route = examForAppSlug(String(useParams().slug ?? ""));
+  const status = useQuestionBank(route && needsBank(route) ? route : undefined);
+  return { route, ...status };
+}
+
+export function SharedExamLoading({ v2, failed }: { v2: boolean; failed: boolean }) {
+  const { t } = useTranslation();
+  return <div role="status" className={v2 ? "v2-focus items-center justify-center text-gray-600 dark:text-gray-300" : "p-8 text-center text-gray-600 dark:text-gray-300"}>
+    {failed ? <button className="underline" onClick={() => window.location.reload()}>{t("common.syncRetry")}</button> : t("common.loading")}
+  </div>;
 }

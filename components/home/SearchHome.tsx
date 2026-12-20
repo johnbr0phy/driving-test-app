@@ -16,6 +16,7 @@ import { TEST_CATALOG } from "@/lib/testCatalog";
 import { homeSeasonTiger } from "@/lib/giftOccasions";
 import { SeasonTiger } from "@/components/home/SeasonTiger";
 import { asNotifyEmail } from "@/lib/test-requests";
+import { catalogName, catalogOrg } from "@/components/home/catalogLabels";
 import { searchCopy, type SearchCopy } from "./searchCopy";
 
 const flagOf = (r: TestRegion) => (r === "GLOBAL" ? "🌐" : FLAGS[r]);
@@ -282,8 +283,8 @@ export function SearchHome({
                       {flagOf(hit.region)}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{hit.test.nativeName && hit.test.language === lang && hit.key === hit.test.id ? hit.test.nativeName : hit.title}</span>
-                      <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{hit.subtitle}</span>
+                      <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{hit.key === hit.test.id ? catalogName(hit.test, lang) : hit.title}</span>
+                      <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{hit.key === hit.test.id ? catalogOrg(hit.test, lang) : hit.subtitle}</span>
                     </span>
                     <ArrowUpRight className="w-5 h-5 shrink-0 text-gray-400" />
                   </button>
@@ -314,7 +315,7 @@ export function SearchHome({
                     >
                       <History className="w-5 h-5 shrink-0 text-gray-600 dark:text-gray-300" aria-hidden />
                       <span className="min-w-0 flex-1">
-                        <span className="block text-base font-medium text-gray-900 dark:text-gray-50 truncate">{test.name}</span>
+                        <span className="block text-base font-medium text-gray-900 dark:text-gray-50 truncate">{lang === "hu" ? catalogName(test, lang) : test.name}</span>
                         <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{progressLine(s, mastered, testsTaken)}</span>
                       </span>
                       <span className="text-xl leading-none shrink-0">{flagOf(regionOfTest(test.id))}</span>

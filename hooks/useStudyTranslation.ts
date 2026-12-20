@@ -4,12 +4,11 @@ import { useEffect, useState } from "react";
 import { membershipsForExam } from "@/lib/classProgress";
 import { MEMBERSHIPS_CHANGED } from "@/lib/classMembershipSync";
 import { isClassCode, isMemberId } from "@/lib/classes";
+import { getBank } from "@/lib/v2/bank";
 import {
-  loadStudyTranslation,
   studyLanguages,
   studyLanguageStorageKey,
   type StudyLanguage,
-  type TranslationMap,
 } from "@/lib/v2/studyTranslations";
 
 // Check once on entry, also covering students who joined before the teacher
@@ -65,9 +64,7 @@ export function useStudyTranslation(examId: string) {
   const guided = useGuidedSpanish(examId, language === "es");
   const [preferred, setPreferred] = useState(false);
   const [shown, setShown] = useState(false);
-  const [loaded, setLoaded] = useState<{ examId: string; map: TranslationMap } | null>(null);
-  const map = loaded?.examId === examId ? loaded.map : null;
-  const [failed, setFailed] = useState(false);
+  const map = language ? getBank(examId).translations?.[language] : null;
   const on = guided === null ? false : guided ? shown : preferred;
 
   useEffect(() => {
@@ -78,16 +75,6 @@ export function useStudyTranslation(examId: string) {
       setPreferred(false);
     }
   }, [examId, language]);
-
-  useEffect(() => {
-    if (!language || !on || map) return;
-    let live = true;
-    setFailed(false);
-    loadStudyTranslation(examId, language)
-      ?.then((m) => { if (live) setLoaded({ examId, map: m }); })
-      .catch(() => { if (live) setFailed(true); });
-    return () => { live = false; };
-  }, [examId, language, on, map]);
 
   const toggle = () => {
     if (!language || guided === null) return;
@@ -102,5 +89,5 @@ export function useStudyTranslation(examId: string) {
     }
   };
 
-  return { language, guided, setShown, on, toggle, map: on ? map : null, loading: on && !map && !failed, failed };
+  return { language, guided, setShown, on, toggle, map: on ? map : null };
 }

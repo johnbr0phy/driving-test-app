@@ -1,9 +1,8 @@
 "use client";
 
-import "@/lib/banks/pnc";
-import { ExamStatsPage } from "@/components/exam/ExamStatsPage";
+import { FamilyStatsPage } from "@/components/exam/StateVariantPage";
 import { getExamById } from "@/lib/exams";
 
 export default function PncStatsPage() {
-  return <ExamStatsPage exam={getExamById("pnc")!} />;
+  return <FamilyStatsPage exam={getExamById("pnc")!} />;
 }

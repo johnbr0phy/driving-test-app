@@ -14,7 +14,7 @@ test.beforeEach(async ({ page }) => {
   // Real routes and local guest state only. Do not contact external accounts or APIs.
   await page.route("**/*", route => {
     const url = new URL(route.request().url());
-    return url.hostname === "127.0.0.1" && !url.pathname.startsWith("/api/") ? route.continue() : route.abort();
+    return url.hostname === "127.0.0.1" && (url.pathname === "/api/question-bank" || !url.pathname.startsWith("/api/")) ? route.continue() : route.abort();
   });
   await page.setViewportSize({ width: 390, height: 844 });
 });

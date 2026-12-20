@@ -7,7 +7,7 @@ import { observeGuestStats } from "@/lib/guestStatsEntry";
 // that turn green, and the tiger calming down as steps complete. Built on the
 // same ProgressCard and tiger artwork as the v1 exam dashboards.
 
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { Suspense, useContext, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { BarChart3, ChevronRight, Smartphone, Monitor, Pencil, CheckCircle, Users } from "lucide-react";
@@ -28,9 +28,9 @@ import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { getTigerAsset, TigerExpression } from "@/lib/tigerAssets";
 import { useV2Premium } from "@/hooks/useV2Premium";
-import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
+import { DashboardPurchase } from "./DashboardPurchase";
 import { useCommunityAvailable } from "@/hooks/useCommunityStats";
-import { hasDrillProgress, isDrillLocked, isTestLocked } from "@/lib/v2/premium";
+import { isDrillLocked, isTestLocked } from "@/lib/v2/premium";
 import { useV2Paywall, V2Paywall } from "./V2Paywall";
 import { V1ProgressCarryOver } from "./V1ProgressCarryOver";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
@@ -97,9 +97,8 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
     const qs = drillQuestions(bank, d, exam);
     const st = hydrated ? drillStateFor(drills, exam.id, d, qs) : EMPTY_DRILL;
     const mastered = st.masteredIds.filter((id) => qs.some((q) => q.id === id)).length;
-    // Same rule as the drill page: open for anyone already working in it.
-    const locked = premiumReady && isDrillLocked(exam, d.key, isPremium) && !(hydrated && hasDrillProgress(drills, basics, exam, d));
-    // Basics: the free rule-card level in front of the questions (lib/v2/basics).
+    const locked = premiumReady && isDrillLocked(exam, d.key, isPremium);
+    // Basics: the rule-card level in front of the questions (lib/v2/basics).
     const skills = basicsFor(d);
     const learned = hydrated ? basicsDone(basics, exam.id, skills) : 0;
     return { def: d, total: qs.length, mastered, locked, seen: st.seen > 0, started: st.seen > 0 || learned > 0, complete: qs.length > 0 && mastered === qs.length, skills: skills.length, learned };
@@ -108,9 +107,8 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
     const attempts = history.filter((r) => r.testNumber === t.number);
     const best = attempts.length ? Math.max(...attempts.map((a) => a.composite)) : null;
     const session = hydrated ? sessions[sessionKey(exam.id, t.number)] : undefined;
-    // Locked only while there is nothing of theirs to show: an attempt they
-    // already made, or one in progress, stays reachable.
-    const locked = premiumReady && isTestLocked(exam, t.number, isPremium) && !session && attempts.length === 0;
+    // Keep past scores accessible. The runner checks access again on retake.
+    const locked = premiumReady && isTestLocked(exam, t.number, isPremium) && attempts.length === 0;
     return { def: t, attempts, best, session, locked, complete: best !== null && best >= goal };
   });
   // Phone steps: a Basics step in front of each drill that has one, then the
@@ -199,9 +197,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
       <div className="relative">
         <div className="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-brand-light to-transparent pointer-events-none" />
         <div className="relative container mx-auto px-4 sm:px-6 py-6 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl">
-          <Suspense fallback={null}>
-            <PurchaseBanner exam={exam} />
-          </Suspense>
+          <PurchaseBanner exam={exam} />
           <ClassBanner examId={exam.id} className="mb-4" />
           <Suspense fallback={null}>
             <CheckoutRetry dashboardExamId={exam.id}>
@@ -426,7 +422,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
 /** Thank-you strip after Stripe sends the buyer back here. */
 function PurchaseBanner({ exam }: { exam: ExamV2Config }) {
   const ui = useV2Ui().dashboard;
-  const { justPurchased, dismiss } = usePurchaseReturn();
+  const { justPurchased, dismiss } = useContext(DashboardPurchase);
   if (!justPurchased) return null;
   return (
     <div className="mb-4 flex items-center gap-3 rounded-xl border border-green-200 dark:border-green-800 bg-gradient-to-r from-green-50 dark:from-green-950 to-emerald-50 dark:to-emerald-950 p-4">

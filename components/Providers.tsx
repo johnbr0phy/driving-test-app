@@ -6,7 +6,6 @@ import { AccountLoadBoundary } from '@/components/AccountLoadBoundary';
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { AuthProvider, useAuth } from "@/contexts/AuthContext";
-import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import { useStore } from "@/store/useStore";
 import { trackFunnelStep, trackLayoutReturn } from "@/lib/funnel";
@@ -77,16 +76,14 @@ export function Providers({ children }: { children: React.ReactNode }) {
 
   return (
     <ThemeProvider>
-      <LanguageProvider>
-        <AuthProvider>
-          <AccountLoadBoundary>{children}</AccountLoadBoundary>
-          <ProgressSyncConflictNotice />
-          <PremiumTheme />
-          <FunnelVisit />
-          <LayoutReturn />
-          <SchoolReferral />
-        </AuthProvider>
-      </LanguageProvider>
+      <AuthProvider>
+        <AccountLoadBoundary>{children}</AccountLoadBoundary>
+        <ProgressSyncConflictNotice />
+        <PremiumTheme />
+        <FunnelVisit />
+        <LayoutReturn />
+        <SchoolReferral />
+      </AuthProvider>
     </ThemeProvider>
   );
 }

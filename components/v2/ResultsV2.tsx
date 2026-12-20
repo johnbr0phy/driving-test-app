@@ -69,7 +69,7 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
   const numbers = new Map<string, number>();
   const counters: Record<string, number> = {};
   for (const it of result.items) numbers.set(it.id, (counters[it.section] = (counters[it.section] ?? 0) + 1));
-  const items = result.items.filter((it) => (filter === "all" || !it.correct) && (sectionFilter === "all" || it.section === sectionFilter));
+  const items = result.items.filter((it) => byId.has(it.id) && (filter === "all" || !it.correct) && (sectionFilter === "all" || it.section === sectionFilter));
 
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-6 md:py-10">

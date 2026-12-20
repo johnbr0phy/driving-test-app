@@ -3,6 +3,8 @@
 import { useEffect } from "react";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
+import { fetchQuestionBank } from "@/lib/fetchQuestionBank";
+import { hasExamBank, installExamBank, type ExamBankPayload } from "@/lib/examData";
 import { ExamConfig } from "@/lib/exams";
 import { mayNeedTestSetMigration, migrateTestSets } from "@/lib/testSetMigration";
 
@@ -21,11 +23,16 @@ export function useTestSetMigration(exam: ExamConfig) {
   useEffect(() => {
     if (!needed) return;
     let cancelled = false;
-    import(`@/lib/banks/${exam.id}`).then(() => {
+    const migrate = async () => {
+      if (!hasExamBank(exam.id)) {
+        const res = await fetchQuestionBank<ExamBankPayload>({ kind: "v1", id: exam.id });
+        if (!cancelled && !hasExamBank(exam.id)) installExamBank(exam.id, res.bank, res.fullAccess);
+      }
       if (cancelled) return;
       const patch = migrateTestSets(exam, useStore.getState().trainingSets);
       if (patch) useStore.getState().patchTrainingSets(patch);
-    });
+    };
+    migrate().catch(() => { /* Leave saved progress intact until the next visit. */ });
     return () => {
       cancelled = true;
     };

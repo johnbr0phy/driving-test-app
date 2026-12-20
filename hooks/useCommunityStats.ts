@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useTranslation } from "@/contexts/LanguageContext";
 import type { ExamCommunityQuestion } from "@/lib/communityStats";
 
 export interface CommunityQuestion {
@@ -22,19 +21,17 @@ export interface CommunityStatsData {
 }
 
 export function useCommunityStats() {
-  const { language } = useTranslation();
-  const [data, setData] = useState<CommunityStatsData | null>(null);
+  const [data, setData] = useState<{ questions: ExamCommunityQuestion[]; totalUsers: number; updatedAt: string | null } | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     let cancelled = false;
     async function load() {
       try {
-        const url = language === "es" ? "/api/community-stats?lang=es" : "/api/community-stats";
-        const res = await fetch(url);
+        const res = await fetch("/api/community-stats");
         const json = await res.json();
         if (!cancelled && Array.isArray(json.questions) && json.questions.length > 0) {
-          setData(json as CommunityStatsData);
+          setData(json);
         }
       } catch (e) {
         console.error("Failed to load community stats:", e);
@@ -46,7 +43,7 @@ export function useCommunityStats() {
     return () => {
       cancelled = true;
     };
-  }, [language]);
+  }, []);
 
   return { data, loading };
 }

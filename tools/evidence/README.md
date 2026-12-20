@@ -212,7 +212,10 @@ verified. Run `verify` without a selection for the final decision.
 - `changed --base origin/main` checks tracked changes including staged files.
   Stage new files first. New or changed items need evidence. Unchanged legacy rows
   can be backfilled incrementally. A changed bank must retain passing evidence for
-  all previously covered rows still present. The release check compares with
+  all previously covered rows still present. A shared image or sign mapping edit
+  compares every bank's rendered items, including image paths, descriptions and
+  file hashes. Only banks with changed items or other affected inputs need live
+  source checks. The release check compares with
   production so a later commit cannot silently skip a failed change.
 - `changed --allow-unreachable` passes rows whose source could not be fetched:
   a timeout, a dropped connection, HTTP 403, 408, 425, 429 or 5xx, or the size or

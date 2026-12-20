@@ -35,13 +35,21 @@ const nextConfig: NextConfig = {
     webpackMemoryOptimizations: true,
     cpus: 2,
   },
-  // The question banks are about 47 MB of JSON, compiled for the server and
-  // as client chunks. In production webpack tracks every nested field of an
+  // The question banks are about 47 MB of JSON, compiled for the server
+  // only. In production webpack tracks every nested field of an
   // imported JSON file as its own export (json.exportsDepth = Infinity), which
   // for ~56,000 questions pushed the compile to 7.9 GB, past the 8 GB build
   // machine (Nov 4 2026). Banks are always used whole, so tracking only the
   // top level changes nothing at runtime.
-  webpack(config) {
+  webpack(config, { isServer, webpack }) {
+    if (!isServer) {
+      // Fail the build on a transitive client import, including a dynamic
+      // import. The shared Basics lesson library is intentionally public.
+      const banks = /[\\/]data[\\/](?:[^\\/]*questions[^\\/]*\.json$|v2-study[\\/]|v2[\\/](?!basics[\\/]))/;
+      config.plugins.push(new webpack.NormalModuleReplacementPlugin(banks, () => {
+        throw new Error("Question banks are server-only. Use fetchQuestionBank in browser code.");
+      }));
+    }
     config.module = config.module ?? {};
     config.module.parser = config.module.parser ?? {};
     config.module.parser.json = { ...(config.module.parser.json ?? {}), exportsDepth: 1 };

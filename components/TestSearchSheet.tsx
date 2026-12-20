@@ -6,6 +6,9 @@ import { useRouter } from "next/navigation";
 import { ArrowUpRight, ChevronRight, History, Search, X } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { FLAGS, readRegionCookie } from "@/components/CountryPills";
+import { catalogName, catalogOrg } from "@/components/home/catalogLabels";
+import { navigationCopy } from "@/i18n/navigation";
+import { useTranslation } from "@/contexts/LanguageContext";
 import { useAuth } from "@/contexts/AuthContext";
 import { useTestsInProgress } from "@/hooks/useTestsInProgress";
 import { useSearchTracking } from "@/hooks/useSearchTracking";
@@ -15,11 +18,11 @@ import { useStore } from "@/store/useStore";
 
 const flagOf = (r: TestRegion) => (r === "GLOBAL" ? "🌐" : FLAGS[r]);
 
-function progressLine(mastered: number, testsTaken: number): string {
+function progressLine(copy: ReturnType<typeof navigationCopy>, mastered: number, testsTaken: number): string {
   const parts = [];
-  if (mastered > 0) parts.push(`${mastered} mastered`);
-  if (testsTaken > 0) parts.push(`${testsTaken} test${testsTaken === 1 ? "" : "s"} taken`);
-  return parts.join(" · ") || "Started";
+  if (mastered > 0) parts.push(copy.mastered(mastered));
+  if (testsTaken > 0) parts.push(copy.testsTaken(testsTaken));
+  return parts.join(" · ") || copy.started;
 }
 
 /**
@@ -28,6 +31,9 @@ function progressLine(mastered: number, testsTaken: number): string {
  */
 export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const router = useRouter();
+  const { language } = useTranslation();
+  const copy = navigationCopy(language);
+  const lang = language === "hu" ? "hu" : "en";
   const { user } = useAuth();
   const storeRegion = useStore((s) => s.region);
   const [region, setRegion] = useState<Region>("US");
@@ -69,7 +75,7 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
         }}
         className="top-4 sm:top-16 translate-y-0 data-[state=closed]:slide-out-to-top-[2%] data-[state=open]:slide-in-from-top-[2%] flex flex-col w-[calc(100vw-24px)] max-w-xl max-h-[calc(100dvh-32px)] sm:max-h-[min(36rem,calc(100dvh-8rem))] overflow-hidden rounded-3xl sm:rounded-3xl p-3 gap-2 [&>button:last-child]:hidden"
       >
-        <DialogTitle className="sr-only">Find a test</DialogTitle>
+        <DialogTitle className="sr-only">{copy.findTest}</DialogTitle>
         <div className="relative shrink-0">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-500 dark:text-gray-400" aria-hidden />
           <input
@@ -96,14 +102,14 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
                 else tracking.submit(q, 0);
               }
             }}
-            placeholder="Search for your test"
-            aria-label="Search for a test"
+            placeholder={copy.placeholder}
+            aria-label={copy.search}
             className="search-pill w-full h-12 pl-12 pr-12 rounded-full bg-gray-100 dark:bg-gray-800 text-base text-gray-900 dark:text-gray-50 placeholder:text-gray-500 dark:placeholder:text-gray-400 outline-none focus:outline-none focus:ring-0 [&::-webkit-search-cancel-button]:hidden"
           />
           <button
             type="button"
             onClick={() => (query ? (setQuery(""), inputRef.current?.focus()) : onOpenChange(false))}
-            aria-label={query ? "Clear search" : "Close"}
+            aria-label={query ? copy.clear : copy.close}
             className="absolute right-1.5 top-1/2 -translate-y-1/2 p-2.5 rounded-full text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50"
           >
             <X className="h-5 w-5" />
@@ -116,10 +122,10 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
             <div>
               {(result.partial || result.fuzzy) && (
                 <p className="px-3 py-1 text-sm text-gray-500 dark:text-gray-400">
-                  {result.partial ? <>We don&apos;t have &ldquo;{query.trim()}&rdquo; yet, and we&apos;ve noted it. Closest matches:</> : "Closest matches:"}
+                  {result.partial ? copy.partial(query.trim()) : copy.closest}
                 </p>
               )}
-              <ul role="listbox" aria-label="Tests">
+              <ul role="listbox" aria-label={copy.results}>
                 {result.hits.map((hit, i) => (
                   <li key={hit.key} role="option" aria-selected={i === active}>
                     <button
@@ -130,8 +136,8 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
                     >
                       <span className="text-2xl leading-none shrink-0">{flagOf(hit.region)}</span>
                       <span className="min-w-0 flex-1">
-                        <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{hit.title}</span>
-                        <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{hit.subtitle}</span>
+                        <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{hit.key === hit.test.id ? catalogName(hit.test, lang) : hit.title}</span>
+                        <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{hit.key === hit.test.id ? catalogOrg(hit.test, lang) : hit.subtitle}</span>
                       </span>
                       <ArrowUpRight className="h-5 w-5 shrink-0 text-gray-400" />
                     </button>
@@ -141,14 +147,14 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
             </div>
           ) : (
             <div className="rounded-2xl bg-gray-100 dark:bg-gray-800 p-5 text-center">
-              <p className="font-semibold text-gray-900 dark:text-gray-50">We don&apos;t have &ldquo;{query.trim()}&rdquo; yet.</p>
-              <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">We&apos;ve noted it. The tests people search for most get built next.</p>
+              <p className="font-semibold text-gray-900 dark:text-gray-50">{copy.noResults(query.trim())}</p>
+              <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">{copy.noted}</p>
               <div className="mt-3 flex flex-col sm:flex-row gap-2 justify-center">
                 <Link href="/request-test?src=search&pick=other" onClick={() => onOpenChange(false)} className="rounded-full bg-black text-white dark:bg-white dark:text-black px-4 py-2 text-sm font-semibold">
-                  Tell us about this test
+                  {copy.request}
                 </Link>
                 <Link href="/create" onClick={() => onOpenChange(false)} className="rounded-full border border-gray-300 dark:border-gray-700 px-4 py-2 text-sm font-semibold text-gray-900 dark:text-gray-50">
-                  Make your own quiz
+                  {copy.quiz}
                 </Link>
               </div>
             </div>
@@ -157,7 +163,7 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
           <div>
             {started.length > 0 && (
               <>
-                <p className="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Your tests</p>
+                <p className="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{copy.yourTests}</p>
                 <ul>
                   {started.map(({ test, mastered, testsTaken }) => (
                     <li key={test.id}>
@@ -168,8 +174,8 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
                       >
                         <History className="h-5 w-5 shrink-0 text-gray-500 dark:text-gray-400" aria-hidden />
                         <span className="min-w-0 flex-1">
-                          <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{test.name}</span>
-                          <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{progressLine(mastered, testsTaken)}</span>
+                          <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{catalogName(test, lang)}</span>
+                          <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{progressLine(copy, mastered, testsTaken)}</span>
                         </span>
                         <span className="text-xl leading-none shrink-0">{flagOf(regionOfTest(test.id))}</span>
                       </button>
@@ -183,7 +189,7 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
               onClick={() => onOpenChange(false)}
               className="flex items-center gap-4 rounded-2xl px-3 py-3 text-gray-900 dark:text-gray-50 hover:bg-gray-100 dark:hover:bg-gray-800"
             >
-              <span className="flex-1 font-semibold">Browse every test</span>
+              <span className="flex-1 font-semibold">{copy.browse}</span>
               <ChevronRight className="h-5 w-5 text-gray-400" />
             </Link>
           </div>

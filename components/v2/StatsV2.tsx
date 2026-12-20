@@ -23,11 +23,10 @@ import { v2QuestionPerformance } from "@/lib/v2/questionStats";
 import { useV2Store } from "@/store/useV2Store";
 import { useAuth } from "@/contexts/AuthContext";
 import { useHydration } from "@/hooks/useHydration";
-import { useIsPremium } from "@/hooks/useIsPremium";
+import { useV2Premium } from "@/hooks/useV2Premium";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { useCommunityAvailable, useExamCommunityStats } from "@/hooks/useCommunityStats";
-import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { showsTestTakerCount } from "@/lib/communityStats";
@@ -77,9 +76,8 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   // V2Sync replaces a different account's copy asynchronously.
   const ownProgress = !syncedUid || syncedUid === user?.uid;
 
-  const { isPremium: paid, ready: premiumReady } = useIsPremium();
-  const inClass = inClassFor(useClassMemberships(), exam.id);
-  const unlocked = !exam.premium || paid || inClass;
+  const { isPremium, ready: premiumReady } = useV2Premium(exam.id);
+  const unlocked = !exam.premium || isPremium;
   const statsAccessReady = !exam.premium || premiumReady;
   const searchParams = useSearchParams();
   const communityOn = useCommunityAvailable(exam.id);
@@ -94,7 +92,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   const [sortField, setSortField] = useState<SortField>("wrong");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
 
-  const bank = useMemo(() => getBank(exam.id).questions, [exam.id]);
+  const bank = useMemo(() => getBank(exam.id).questions.filter((q) => !q.redacted), [exam.id]);
   const byId = useMemo(() => new Map(bank.map((q) => [q.id, q])), [bank]);
   const perf = useMemo(
     () => v2QuestionPerformance(ownProgress ? { results, drills, questionStats } : {}, exam.id),

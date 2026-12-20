@@ -31,7 +31,9 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
   const router = useRouter();
   const testId = useExamTestParam(routes, "test");
   const testNumber = routes.displayTestNumber(testId);
-  const title = routes.stateTestLabel?.(testId) ?? ui.examTestN(exam.shortName, testNumber);
+  const title = routes.stateTestLabel?.(testId) ?? (isMockTest(exam, testNumber)
+    ? ui.mockN(testNumber - exam.testCount)
+    : ui.examTestN(exam.shortName, testNumber));
   const hydrated = useHydration();
   const initialized = useRef(false);
   const { t } = useTranslation();
@@ -62,7 +64,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
 
   // Premium gate: decided once the account has loaded, and before a session
   // is started (a started or finished test is never locked).
-  const locks = useExamLocks(source);
+  const locks = useExamLocks(source, true);
   const locked = locks.testLocked(testId);
 
   // Reset when test changes
@@ -100,7 +102,13 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
           firstUnansweredIndex !== -1 ? firstUnansweredIndex : savedTest.questions.length - 1
         );
       } else {
-        const testQuestions = generateExamTest(exam, testNumber, lang).map(shuffleQuestionOptions);
+        // Previously completed tests can be retaken from their saved copy.
+        // A progress marker never grants access to new paid questions.
+        const generated = generateExamTest(exam, testNumber, lang);
+        const testQuestions = generated.some(q => !q.question)
+          ? useStore.getState().getTestSession(testId)?.questions
+          : generated.map(shuffleQuestionOptions);
+        if (!testQuestions?.length) throw new Error("Missing saved questions");
         setQuestions(testQuestions);
         startTest(testId, testQuestions);
         setStartedAt(Date.now());
@@ -198,6 +206,9 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
             <CardContent className="p-8 text-center">
               <div className="text-4xl mb-3" aria-hidden="true">⏱️</div>
               <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-3">{paper?.label ?? ui.mockStartTitle(exam.shortName, testNumber - exam.testCount)}</h1>
+              {exam.mockExams?.instructions && (
+                <p className="text-gray-600 dark:text-gray-300 mb-3">{exam.mockExams.instructions}</p>
+              )}
               <p className="text-gray-600 dark:text-gray-300 mb-6">{ui.mockStartBody(len, mockMinutes)}</p>
               <Button
                 className="w-full h-12 bg-brand hover:bg-brand-dark text-white font-semibold"
@@ -240,7 +251,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
       <FocusBar
         exitHref={routes.dashboard}
-        title={mock && !paper ? ui.mockN(testNumber - exam.testCount) : title}
+        title={title}
         subtitle={`${t("questionCard.questionOf")} ${currentQuestionIndex + 1} ${t("questionCard.of")} ${questions.length}`}
         progress={Object.keys(answers).length / questions.length}
         confirmExit

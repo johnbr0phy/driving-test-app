@@ -1,0 +1,78 @@
+require('tsx/cjs');
+require('tsx/esm/api').register();
+const assert = require('node:assert/strict');
+const { test } = require('node:test');
+const Module = require('node:module');
+
+// Use real route, entitlement checks, exam registries and question generators.
+// Only Firebase is replaced. An arbitrary submitted uid must never select a user.
+const member = 'a'.repeat(32);
+const docs = {
+  'users/subscriber': { subscription: { isPremium: true } },
+  'users/free': { subscription: { isPremium: false } },
+  'classes/ABCDE': { examId: 'huhorgasz' },
+  ['classes/ABCDE/members/' + member]: {},
+};
+const db = (path = '') => ({
+  collection: name => ({ doc: id => db(path + (path ? '/' : '') + name + '/' + id) }),
+  get: async () => ({ exists: !!docs[path], data: () => docs[path] }),
+});
+const original = Module._load;
+let POST;
+try {
+  Module._load = function (name, parent, main) {
+    if (name === '@/lib/firebase-admin') return {
+      getAdminDb: db,
+      getAdminAuth: () => ({ verifyIdToken: async (token, checkRevoked) => {
+        assert.equal(checkRevoked, true);
+        if (token === 'valid') return { uid: 'subscriber' };
+        if (token === 'free') return { uid: 'free' };
+        throw Error('Invalid token');
+      }}),
+    };
+    return original.call(this, name, parent, main);
+  };
+  ({ POST } = require('../app/api/question-bank/route.ts'));
+} finally { Module._load = original; }
+
+async function read(body, headers = {}, status = 200) {
+  const response = await POST(new Request('https://example.test/api/question-bank', {
+    method: 'POST', headers, body: JSON.stringify(body),
+  }));
+  assert.equal(response.status, status);
+  assert.equal(response.headers.get('cache-control'), 'private, no-store');
+  return response.json();
+}
+
+test('only a verified subscription or membership for the requested exam unlocks paid rows', async () => {
+  const request = { kind: 'v1', id: 'huhorgasz' };
+  const paid = await read(request, { authorization: 'Bearer valid' });
+  assert.ok(paid.fullAccess);
+  assert.equal(paid.bank.questions.length, 200);
+  const guest = await read({ ...request, uid: 'subscriber', fullAccess: true, isPremium: true, family: 'dmv', completedTests: [66704] });
+  assert.equal(guest.fullAccess, false);
+  const hidden = guest.bank.questions.filter(q => !q.question);
+  assert.ok(hidden.length && hidden.length < paid.bank.questions.length);
+  for (const q of hidden) assert.deepEqual(Object.keys(q).sort(), ['category','questionId','state','type']);
+  assert.deepEqual(await read(request, { authorization: 'Bearer free' }), guest);
+  const proof = { 'x-tigertest-classes': 'ABCDE:' + member };
+  assert.deepEqual(await read(request, proof), paid);
+  assert.deepEqual(await read(request, { 'x-tigertest-classes': 'ABCDE:' + 'b'.repeat(32) }), guest);
+  assert.equal((await read({ ...request, id: 'moto', family: 'huhorgasz' }, proof)).fullAccess, false);
+  assert.equal((await read({ ...request, id: 'realestate-ca' })).fullAccess, false);
+  await read(request, { authorization: 'Bearer invalid' }, 503);
+});
+
+test('validates registry ids and uses the same authorization across engines', async () => {
+  for (const body of [null, {}, { kind: 'v1', id: 'all' }, { kind: 'v2', id: '../banks/all' }, { kind: 'v2', id: 'huhorgasz' }]) {
+    await read(body, {}, 400);
+  }
+  const dmv = { kind: 'dmv', id: 'dmv', state: 'CA', language: 'en' };
+  assert.equal((await read(dmv)).bank.length, 100);
+  assert.equal((await read(dmv, { authorization: 'Bearer valid' })).bank.length, 200);
+  await read({ ...dmv, state: 'bogus' }, {}, 400);
+  const v2 = { kind: 'v2', id: 'awssaa' };
+  assert.ok((await read(v2)).bank.questions.some(q => q.redacted));
+  assert.ok((await read(v2, { authorization: 'Bearer valid' })).bank.questions.every(q => !q.redacted));
+  assert.ok((await read({ kind: 'v2', id: 'sat' })).fullAccess);
+});

@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useEffect, useMemo, useCallback, useState } from "react";
-import { usePathname, useRouter } from "next/navigation";
+import { useParams, usePathname, useRouter } from "next/navigation";
 import { Language, createT, type EnglishLocale } from "@/i18n";
 import { useStore } from "@/store/useStore";
 import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
@@ -9,6 +9,7 @@ import { countryLanguage, languageIsChosen, readLanguageCookie, writeLanguageCoo
 import { REGION_COOKIE, isRegion, type Region } from "@/lib/region";
 import { getExamByPath } from "@/lib/exams";
 import { urlLanguage } from "@/lib/urlLanguage";
+import { isHomeLanguage } from "@/lib/homeLanguages";
 
 interface LanguageContextType {
   /** The language this page shows its chrome in (lib/pageLanguage.ts). */
@@ -37,12 +38,19 @@ export function useTranslation() {
   return { t, language, englishLocale, preferredLanguage, setLanguage };
 }
 
-export function LanguageProvider({ children }: { children: React.ReactNode }) {
+export function LanguageProvider({ children, documentRoot = false }: {
+  children: React.ReactNode;
+  documentRoot?: boolean;
+}) {
   const storeLanguage = useStore((state) => state.language);
   const chosen = useStore((state) => languageIsChosen(state));
   const region = useStore((state) => state.region);
   const setStoreLanguage = useStore((state) => state.setLanguage);
   const pathname = usePathname();
+  // Middleware can serve /home-lang/[region]/[lang] at a country URL.
+  // The route params carry the language of that server-rendered homepage.
+  const params = useParams();
+  const homeLang = params?.region && isHomeLanguage(params.lang) ? params.lang : null;
   // Until the person picks a language their country's applies. It comes from
   // a cookie, so it is read after mount to keep the server HTML and the first
   // client render the same.
@@ -66,6 +74,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => setMounted(true), []);
   const pagePreferred = !mounted && pathname && isDmvLandingPath(pathname) ? "en" : preferredLanguage;
   const language =
+    homeLang ??
     testPageLanguage(pathname, preferredLanguage, testLanguages ?? {}, dmvState) ??
     pageLanguage(pathname, pagePreferred, chosen);
 
@@ -88,17 +97,15 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     [setStoreLanguage, router]
   );
 
-  // Update the html lang attribute when the page's language changes. A page
-  // written in another language (/es/..., /de/...) keeps its URL's language:
-  // its content is in it even when the header and footer follow the person's.
+  // Next pre-renders this provider, including on static pages. Render the
+  // document language here so it works without JS and follows navigation.
+  // A translated landing keeps its URL's language regardless of preferences.
   const urlLang = urlLanguage(pathname);
   const brazilian = language === "pt" && (
     pathname === "/br" || urlLang === "pt-BR" || getExamByPath(pathname)?.locale === "pt-BR"
   );
   const pageLang = urlLang ?? (brazilian ? "pt-BR" : language);
-  useEffect(() => {
-    document.documentElement.lang = pageLang === "en" ? englishLocale : pageLang;
-  }, [pageLang, englishLocale]);
+  const documentLang = pageLang === "en" ? englishLocale : pageLang;
 
   const locale = brazilian ? "pt-BR" : englishLocale;
   const t = useMemo(() => createT(language, locale), [language, locale]);
@@ -110,7 +117,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <LanguageContext.Provider value={value}>
-      {children}
+      {documentRoot ? <html lang={documentLang} suppressHydrationWarning>{children}</html> : children}
     </LanguageContext.Provider>
   );
 }

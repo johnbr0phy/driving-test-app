@@ -627,6 +627,17 @@ const fi: ExamUi = {
   dateLocale: "fi-FI",
 };
 
+const huMock: ExamUiMock = {
+  mockN: (n) => `⏱️ ${n}. időre mért próbavizsga`,
+  mockSub: (q, min) => `${q} kérdés · ${min} perc`,
+  mockStartTitle: (shortName, n) => `${shortName}, ${n}. időre mért próbavizsga`,
+  mockStartBody: (q, min) =>
+    `${min} perced van ${q} kérdésre. Az óra indítás után akkor is tovább jár, ha kilépsz. Ha lejár az idő, a megválaszolatlan kérdések hibának számítanak.`,
+  mockStart: "Próbavizsga indítása",
+  timeLeft: (clock) => `Hátralévő idő: ${clock}`,
+  timeUp: "Lejárt az idő. Értékeljük a válaszaidat.",
+};
+
 const hu: ExamUi = {
   heroTitle: (done, total) => {
     if (done === 0) return `Teljesítsd mind a(z) ${total} lépést`;
@@ -640,12 +651,12 @@ const hu: ExamUi = {
     return `${total} lépésből ${done} kész, majdnem megvan`;
   },
   questionsCount: (n) => `${n} kérdés`,
-  needToPass: (pct) => `A sikerhez ${pct}% kell`,
+  needToPass: (pct) => `A sikerhez ${pct.toLocaleString("hu-HU")}% kell`,
   rawPracticeScore: "Nyers gyakorlópontszám",
   fullLengthExam: "🎯 Teljes hosszúságú vizsga",
   testN: (n) => `🎯 ${n}. teszt`,
   examTestN: (shortName, n) => `${shortName}, ${n}. teszt`,
-  pctToPass: (pct) => `${pct}% a sikerhez`,
+  pctToPass: (pct) => `${pct.toLocaleString("hu-HU")}% a sikerhez`,
   yourStats: "Statisztikáid",
   yourStatsSub: "Minden kérdés, amit láttál, aszerint rendezve, amit a legtöbbször elrontasz",
   aboutThisTest: "Erről a gyakorló tesztről",
@@ -736,7 +747,7 @@ const el: ExamUi = {
 };
 
 const EXAM_UI: Partial<Record<Language, ExamUi>> = { en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
-const EXAM_UI_MOCK: Partial<Record<Language, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock };
+const EXAM_UI_MOCK: Partial<Record<Language, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock, hu: huMock };
 
 export function examUi(lang: Language, locale: "en-US" | "en-GB" | "pt-BR" = "en-US"): ExamUiFull {
   const mock = EXAM_UI_MOCK[lang] ?? enMock;

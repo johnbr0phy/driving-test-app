@@ -14,8 +14,8 @@
  *   A state version: the first short test and the original full-length
  *   exam stay free. Premium covers the later eligible steps.
  *
- * A step someone already has work in stays open, class students are never
- * locked (hooks/useExamLocks.ts), and gating is client-side like the DMV's.
+ * The server uses these rules for free bank delivery. Class students get
+ * full access after server verification. Saved tests can resume locally.
  * The DMV keeps its own rules in the store.
  *
  * v2 Premium exams lock half too (V2_LOCKED_SHARE, lib/v2/registry.ts).

@@ -17,9 +17,10 @@ Every question in this bank is original. No official practice question set, exam
 
 ## Format
 
-- Not confirmed from a document read in this run. "A horgászvizsgáztatás részletes szabályzata" (kiadva 2020-07-31), https://portal.nebih.gov.hu/documents/10182/808522/reszletes_vizsgaszabalyzat_horgaszvizsga_20200731_FIN.pdf/f56d19bb-3dc7-5edc-7a11-cf91ecdffc1d?t=1598332560954, and NÉBIH's "Horgászvizsgára való felkészülést segítő tankönyv" page timed out three times on 2026-12-10 (WebFetch and curl). The search listing of that rulebook gives 45 one-point questions (35 text, 10 fish pictures: 6 native catchable, 2 non-native catchable, 2 not catchable or protected) and 30 right to pass. passPct 67 (two thirds) uses that figure and must be rechecked against the rulebook before the landing states a question count; the landing and FAQ copy give no count.
+- NÉBIH-approved "A horgászvizsgáztatás részletes szabályzata" (issued 2020-07-31, effective 2020-08-01), https://portal.nebih.gov.hu/documents/10182/808522/reszletes_vizsgaszabalyzat_horgaszvizsga_20200731_FIN.pdf/f56d19bb-3dc7-5edc-7a11-cf91ecdffc1d?t=1598332560954, fetched 2026-12-20. "A horgászvizsga menete" and "Értékelés" specify 60 minutes, 35 text questions, 10 fish pictures and at least 30 correct of 45. Six pictures show native catchable fish, two show non-native catchable fish, and two show non-catchable or protected fish. The mock practices species recognition. The official test can also ask about the pictured species' characteristics, limits or closed seasons.
+- JEGYZET, MOHOSZ 2023 edition, https://horgaszjegy.hu/assets/pdf/allami_horgaszvizsga_tananyag.pdf, fetched again 2026-12-20 for the photo mix. The ten photo questions cite the 67-page HORINFO print of this edition linked above, checked again on 2026-12-20. Native catchable fish come from sections 2.1.9 (dévérkeszeg), 2.1.15 (compó), 2.1.17 (ponty), 2.1.18 (harcsa), 2.1.19 (csuka) and 2.1.22 (sügér). Sections 2.2.1 and 2.3.5 cover amur and naphal. Sections 2.4.1 and 2.5.2 cover kecsege and szivárványos ökle. The original photo sources and licences are in `public/signs/hu/fish/photos/credits.json`. No official exam pictures or questions were used.
 - VMR 20. § (6): the angling association sets and publishes the exam requirements and procedure. JEGYZET 1.6: electronic exam, free, at least one exam every two months per organiser. HORINFO (April 2026) says organisers publish dates at least 15 days ahead, JEGYZET says at least 3 days: no number used.
-- No official split of questions by topic is published. The split here (7, 10, 8, 14, 7, 4) is Tigertest's own, from the JEGYZET chapters.
+- The 50-question practice split (7, 10, 8, 14, 7, 4) and the distribution of the 35 text items within the timed mock are Tigertest's own, from the JEGYZET chapters.
 
 ## Conflicts and how they are settled
 
@@ -33,7 +34,6 @@ Every question in this bank is original. No official practice question set, exam
 - Fees (licence, card, catch log), fine amounts (halvédelmi bírság range), compensation values: change often.
 - Boat traffic rules and boat equipment (JEGYZET 6.2.1-6.2.3): the JEGYZET says they are not required exam knowledge.
 - Club rights and duties (JEGYZET 4.1-4.2), administration (5.7) and fish photography posture details: soft or not candidate-level.
-- Fish pictures: questions describe field marks in words.
 - Local rules of individual waters: vary by water.
 - Official practice tests in HORINFO and commercial question banks were not opened.
 

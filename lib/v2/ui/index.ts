@@ -3,8 +3,8 @@
 // The v2 engine's interface strings (buttons, timers, dashboard, results,
 // stats, drills) in every site language. English is the base and always
 // bundled; another language is registered by importing its module
-// (lib/v2/ui/<lang>.ts), which an exam's bank module does for its own
-// language, so a page only ships the strings it needs. A missing key falls
+// (lib/v2/ui/<lang>.ts) during installV2Bank, so a page only ships the
+// strings it needs. A missing key falls
 // back to English. The chrome runs in the exam's own language
 // (ExamV2Config.language, English when unset), like a v1 test's pages.
 //

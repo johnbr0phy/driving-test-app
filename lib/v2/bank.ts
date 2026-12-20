@@ -1,12 +1,20 @@
-import { QuestionBank, QuestionV2, Stimulus } from "./types";
+import type { ExamV2Config, QuestionBank, QuestionV2, Stimulus } from "./types";
 
-// Each exam's questions live in their own module under lib/v2/banks/ that
-// registers itself here, so a page bundles only its own exam's bank. Every
-// v2 page imports "@/lib/v2/banks/<exam>" for that side effect.
+// Only server code imports the modules under lib/v2/banks/. The browser
+// registers the response scoped to this account and exam instead.
 const BANKS: Record<string, QuestionBank> = {};
+const INDEX: Record<string, Map<string, QuestionV2>> = {};
 
 export function registerBank(examId: string, bank: QuestionBank) {
   BANKS[examId] = bank;
+  delete INDEX[examId];
+}
+
+export async function installV2Bank(exam: ExamV2Config, bank: QuestionBank, fullAccess: boolean) {
+  // Install synchronously so a superseded request cannot overwrite a later
+  // account's bank when the language module finishes loading.
+  registerBank(exam.id, { ...bank, fullAccess });
+  if (exam.language && exam.language !== "en") await import(`./ui/${exam.language}`);
 }
 
 /** Plain array banks: QuestionV2[] with any passage inline. */
@@ -24,14 +32,12 @@ export function withStimuli(files: SectionFile[]): QuestionBank {
 
 export function getBank(examId: string): QuestionBank {
   const bank = BANKS[examId];
-  if (!bank) throw new Error(`No v2 bank for ${examId}: import "@/lib/v2/banks/${examId}" in the page`);
+  if (!bank) throw new Error(`No v2 bank loaded for ${examId}`);
   return bank;
 }
 
-const INDEX: Record<string, Map<string, QuestionV2>> = {};
-
 export function getQuestionIndex(examId: string): Map<string, QuestionV2> {
-  if (!INDEX[examId]) INDEX[examId] = new Map(getBank(examId).questions.map((q) => [q.id, q]));
+  if (!INDEX[examId]) INDEX[examId] = new Map(getBank(examId).questions.filter((q) => !q.redacted).map((q) => [q.id, q]));
   return INDEX[examId];
 }
 

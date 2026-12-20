@@ -197,6 +197,57 @@ class EvidenceTests(unittest.TestCase):
         self.log.unlink()
         self.assertFalse(gate(self.root, "HEAD"))
 
+    def test_unrelated_image_does_not_refetch_or_mask_source_and_ledger_edits(self):
+        self.complete()
+        self.commit()
+        self.download.reset_mock()
+        image = self.root / "public/signs/other.svg"
+        image.parent.mkdir(parents=True)
+        image.write_text("unrelated")
+        self.git("add", "public")
+        self.assertTrue(gate(self.root, "HEAD"))
+        self.download.assert_not_called()
+
+        original = self.src.read_text()
+        self.src.write_text(original + "amended")
+        self.assertFalse(gate(self.root, "HEAD"))
+        self.src.write_text(original)
+        self.log.unlink()
+        self.assertFalse(gate(self.root, "HEAD"))
+
+    def test_new_sign_mapping_requires_evidence_for_a_legacy_question(self):
+        image = self.root / "public/signs/stop.svg"
+        image.parent.mkdir(parents=True)
+        image.write_text("original")
+        self.log.unlink()
+        self.commit()
+        mapping = self.root / "lib/signImages.ts"
+        mapping.parent.mkdir()
+        mapping.write_text('''export const SIGN_BY_QUESTION_ID: Record<string, string> = {
+  "one": "stop",
+};
+export const SIGN_DESCRIPTIONS: Record<string, string> = {
+  "stop": "Octagon",
+};
+''')
+        self.git("add", "lib")
+        self.assertFalse(gate(self.root, "HEAD"))
+
+    def test_image_only_edit_rechecks_the_entire_affected_ledger(self):
+        image = self.root / "public/figures/one.png"
+        image.parent.mkdir(parents=True)
+        image.write_bytes(b"original")
+        self.rows["one"]["figure"] = {"src": "/figures/one.png"}
+        v.write(self.bank, list(self.rows.values()))
+        self.rows = dict(v.banks.items(self.root, BANK))
+        self.complete()
+        self.commit()
+
+        image.write_bytes(b"replacement")
+        with patch("changes.check", wraps=v.check) as check:
+            self.assertFalse(gate(self.root, "HEAD"))
+            self.assertEqual(set(check.call_args.args[2]), {"one", "two"})
+
     def test_change_gate_can_warn_on_unreachable_sources_only(self):
         self.git("add", "audits")
         self.complete()

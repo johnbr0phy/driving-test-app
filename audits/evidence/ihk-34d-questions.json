@@ -1,0 +1,34 @@
+{
+  "bank": "data/ihk-34d-questions.json",
+  "sources": "tools/next100/de34d/sources.md",
+  "items": {
+    "DE34D-PRV-021": {
+      "author": "repair-de34d",
+      "citations": [
+        {
+          "claim": "Die Modellrechnung beruht auf fiktiven Annahmen. Nach § 154 Abs. 2 VVG begründet sie keine vertraglichen Ansprüche.",
+          "url": "https://www.gesetze-im-internet.de/vvg_2008/VVG.pdf",
+          "edition": "www.gesetze-im-internet.de primary text, accessed 2026-12-20",
+          "locator": "VVG § 154 Abs. 2",
+          "quote": "dass es sich bei der Modellrechnung nur um ein Rechenmodell handelt, dem fiktive Annahmen zu Grunde liegen, und dass der Versicherungsnehmer aus der Modellrechnung keine vertraglichen Ansprüche gegen den Versicherer ableiten kann."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "161c3bf89b141246580dd0de62cc5601c3043385c5b5d4ed4beb6766132f3fc5",
+        "reviewer": "independent-round1",
+        "reason": "VVG section 154(2) denies contractual claims from hypothetical projections. The illustration neither raises the minimum nor grants an average payout nor creates a contractual cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.gesetze-im-internet.de/vvg_2008/VVG.pdf": "4a4d8b6f5a866bcc8e0fb59f10860a072a6eaccfdf1817c333ef1c490e40d8d1"
+      }
+    }
+  }
+}

@@ -138,5 +138,3 @@ The first word in each fact's source tag identifies a publication below. The res
 - `cmpa_disclosure` [Disclosing harm from healthcare delivery: Open and honest communication with patients](https://www.cmpa-acpm.ca/en/advice-publications/handbooks/disclosing-harm-from-healthcare-delivery-open-and-honest-communication-with-patients) (March 2017), fetched 2026-12-16. Initial conversations after harm (F038).
 - `cmpa_follow` [Results and expectations: Test follow-up and the office-based family physician](https://www.cmpa-acpm.ca/en/advice-publications/browse-articles/2020/results-and-expectations-test-follow-up-and-the-office-based-family-physician) (December 2024), fetched 2026-12-16. Notification and escalation systems (F040).
 - `cmpa_virtual` [Protecting patient privacy when delivering care virtually](https://www.cmpa-acpm.ca/en/advice-publications/browse-articles/2013/protecting-patient-privacy-when-delivering-care-virtually) (November 2026), fetched 2026-12-16. Discussion and documentation of consent and limitations in virtual care (F072).
-
-Primary passages for the revised questions were checked on 2026-12-20.

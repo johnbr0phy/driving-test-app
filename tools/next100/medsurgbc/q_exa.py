@@ -23,12 +23,7 @@ Q = [
         "Managing money is an instrumental activity needed for independent living. Dressing is a basic self-care task.",
         "F044 Skills 2.8 Functional health",
     ),
-    (
-        "A patient's admission orders match the prescription list. Which question checks for a medication missing from both lists?",
-        "Which supplements do you take at home?", ["Which prescriptions use automatic refills?", "Which pills come in blister packs?", "Which doses are hardest to remember?"],
-        "Herbal and other nonprescription products can be absent from prescription lists. Reconciliation includes what the patient actually takes.",
-        "F045 Skills 2.6 Current and past medical history",
-    ),
+    ('A patient takes a daily vitamin and an occasional nonprescription pain reliever. Which belong on the medication list alongside prescriptions?', 'Both products', ['The vitamin alone', 'The pain reliever alone', 'Neither product'], 'A medication list should include vitamins and supplements as well as prescription and nonprescription medicines.', 'F045 Skills 2.6 Current and past medical history'),
     (
         "An adult recalls hives after oral penicillin for pharyngitis. Which pair captures the essential allergy history?",
         "Penicillin and hives", ["Penicillin and oral route", "Pharyngitis and hives", "Pharyngitis and oral route"],

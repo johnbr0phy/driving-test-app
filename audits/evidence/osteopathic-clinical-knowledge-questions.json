@@ -1,0 +1,258 @@
+{
+  "bank": "data/osteopathic-clinical-knowledge-questions.json",
+  "sources": "tools/next100/comlex2ce/sources.md",
+  "items": {
+    "COMLEX2CE-DEV-013": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "VA/DoD recommends periodic screening throughout pregnancy and the postpartum period, including after a negative initial screen.",
+          "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Provider-Summary_final_508.pdf",
+          "edition": "www.healthquality.va.gov primary text, accessed 2026-12-20",
+          "locator": "VAPREGG PDF p7 rec21",
+          "quote": "We recommend screening for depression periodically using a standardized tool, such as the Edinburgh Postnatal 21. Depression Scale or the 9-item Patient Health Questionnaire, during pregnancy and postpartum."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe446304c99c8374bb1d13c6559f0a86180e41931a20bfa23612a695a727a768",
+        "reviewer": "independent-legreview2",
+        "reason": "VA/DoD specifies periodic screening across pregnancy and postpartum. Postpartum alone omits pregnancy, stopping at delivery omits postpartum and waiting for symptoms abandons periodic screening.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Provider-Summary_final_508.pdf": "2a3f87c704ff9cee337a3f98c64f85dc3bed62bd911eccb0270230f41fe2f1bb"
+      }
+    },
+    "COMLEX2CE-MSK-021": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "The VA consent rule specifically requires advising patients when a proposed treatment is novel or unorthodox.",
+          "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-17/subject-group-ECFR8cadb005766bd82/section-17.32",
+          "edition": "www.ecfr.gov primary text, accessed 2026-12-20",
+          "locator": "VAPAT 38 CFR 17.32(c)(4)",
+          "quote": "The practitioner must advise the patient if the proposed treatment is novel or unorthodox."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0709badf5bdaf0ac0b4ac9a8628b0d077e08e3cfadbe4f768577bc4490f84ea",
+        "reviewer": "independent-legreview2",
+        "reason": "The rule concerns novelty or unconventionality of the treatment itself. A new practitioner, local introduction and a patient's first exposure do not establish clinical novelty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ecfr.gov/current/title-38/chapter-I/part-17/subject-group-ECFR8cadb005766bd82/section-17.32": "7cdd6acbfc4064743b52a049e6912cad740e40028ebb217e5094ce4755ab47f1"
+      }
+    },
+    "COMLEX2CE-MSK-027": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "Functional status is a critical outcome. The guideline classifies medication use, costs and pain interference as important outcomes for this question.",
+          "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGFinal508.pdf",
+          "edition": "www.healthquality.va.gov primary text, accessed 2026-12-20",
+          "locator": "LBP Appendix A p82 Outcomes, KQ3",
+          "quote": "KQ 3 ♦ Critical outcomes: Functional status; pain severity; QoL ♦ Important outcomes: Healthcare costs/utilization; pain medication use; pain interference; serious AEs"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a34eaff6a499f2b6409dcb92dbda7d6edce071349fdbb3fa3ea66a65d526e47",
+        "reviewer": "independent-legreview2",
+        "reason": "For KQ3 function joins pain severity among critical outcomes. Analgesic use, costs and pain interference are all assigned to the important tier.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGFinal508.pdf": "8a7ea79572a877d5cf4677bd529c0d69a9c456850f1d3dcb7e64c3247938804b"
+      }
+    },
+    "COMLEX2CE-NEU-020": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "For bipolar I or II disorder without acute mania, VA/DoD suggests psychotherapy as an adjunct to medication.",
+          "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/bd/VA-DOD-CPG-BD-Provider-SummaryFinal508.pdf",
+          "edition": "www.healthquality.va.gov primary text, accessed 2026-12-20",
+          "locator": "VABDG PDF p19 rec34",
+          "quote": "For individuals with bipolar 1 or bipolar 2 disorder who are not acutely manic, we suggest offering psychotherapy as an adjunct 34. to pharmacotherapy,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bebf3c312937c995fe3da45fc2e9888577cdfb317a5be758b2c236bb65597ca7",
+        "reviewer": "independent-legreview2",
+        "reason": "For stable bipolar II without acute mania VA/DoD suggests adjunctive psychotherapy. Replacement removes medication, reserving therapy for mania reverses the condition and prior medication failure is not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/bd/VA-DOD-CPG-BD-Provider-SummaryFinal508.pdf": "3ade45bea86976380417e1eebd485c8b0aa57ff012feaf84bdca37c90edc39af"
+      }
+    },
+    "COMLEX2CE-RSP-023": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "Fluid from tiny blood vessels crosses damaged alveolar walls and collects in the air sacs, limiting gas exchange.",
+          "url": "https://www.nhlbi.nih.gov/health/ards/causes",
+          "edition": "www.nhlbi.nih.gov primary text, accessed 2026-12-20",
+          "locator": "NHARDS What causes acute respiratory distress syndrome",
+          "quote": "Damage to the lung’s air sacs (called alveoli) causes ARDS. Fluid from tiny blood vessels leaks through the damaged walls of the air sacs and collects, limiting the lungs’ normal exchange of oxygen and carbon dioxide."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7db191d0a0da3de1b4c67e06aad25afe615dab55417b4c6eb94d708ab0d17a0a",
+        "reviewer": "independent-legreview2",
+        "reason": "NHLBI identifies the damaged air sacs as the collection site. Blood vessels supply the fluid, while neither the pleural space nor bronchioles are the specified gas-exchange compartment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nhlbi.nih.gov/health/ards/causes": "ad519e499d9cb75620a54714774126bbd473435e8819e5c00a7e45cb1f2943ab"
+      }
+    },
+    "COMLEX2CE-CVR-006": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "The guideline suggests pairing home monitoring with support such as education led by a nurse or pharmacist.",
+          "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Provider-Summary_final_20260824.pdf",
+          "edition": "www.healthquality.va.gov primary text, accessed 2026-12-20",
+          "locator": "VAHTNG PDF p5 rec3 and rec7",
+          "quote": "We suggest offering home blood pressure selfmonitoring with co-interventions (e.g., nurse or pharmacist-led educational interventions; or the use of various mobile apps) to improve adherence to therapy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "812560db2321888681c440d3883e3f71e2679f525362e6e56740ae9231e51d80",
+        "reviewer": "independent-legreview2",
+        "reason": "VA/DoD identifies nurse or pharmacist educational support for adherence. Calibration, periodic office comparisons and prescription audits are not the interventions cited in the recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Provider-Summary_final_20260824.pdf": "cfc45cb10f5e9c28d8ed6f0300e93ae0adb662b49a11ef4d58efdc67ec12361b"
+      }
+    },
+    "COMLEX2CE-MSK-006": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "The review found excellent prediction of work absence and acceptable prediction of disability. Prediction of pain at 3 to 12 months was poor.",
+          "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGFinal508.pdf",
+          "edition": "www.healthquality.va.gov primary text, accessed 2026-12-20",
+          "locator": "LBP rec4 discussion p31",
+          "quote": "An SR by Karran et al. (2017) suggested these instruments are excellent in predicting work absenteeism outcomes and acceptable for disability outcomes.(53) However, they are poor/non-informative at predicting pain outcomes at 3 – 12 months follow-up."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bcaf6889c44c1ab1d34609a118089813b9aecd79915a713b336d5e9fa513fa25",
+        "reviewer": "independent-legreview2",
+        "reason": "The review rates absenteeism prediction excellent versus acceptable disability prediction. Both three- and twelve-month pain endpoints fall in the poorly predicted interval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGFinal508.pdf": "8a7ea79572a877d5cf4677bd529c0d69a9c456850f1d3dcb7e64c3247938804b"
+      }
+    },
+    "COMLEX2CE-REN-012": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "Both lesions involve abnormal cells in breast lobules. LCIS has more abnormal cells in the lobule than atypical lobular hyperplasia.",
+          "url": "https://www.cancer.gov/types/breast/causes-risk-factors/benign-breast-lumps",
+          "edition": "www.cancer.gov primary text, accessed 2026-12-20",
+          "locator": "NCIBREAST Precancerous breast conditions, LCIS and ALH",
+          "quote": "Lobular carcinoma in situ (LCIS): A breast condition in which abnormal cells are found in the breast lobules. There are more abnormal cells in the breast lobule with LCIS than with ALH."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5b32de9937c750267584ed376034e368fbb4527e2120cde9846716bcbd2d269a",
+        "reviewer": "independent-legreview2",
+        "reason": "NCI distinguishes LCIS by more abnormal cells in lobules. Fewer favors ALH, ducts are the wrong location and more normal cells miss the required abnormality.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.cancer.gov/types/breast/causes-risk-factors/benign-breast-lumps": "6a188f5192d89e6879367ec7c6bdfce6d04e77a8304e8e14719c344cb56ff7c9"
+      }
+    },
+    "COMLEX2CE-REN-003": {
+      "author": "repair-comlex2ce",
+      "citations": [
+        {
+          "claim": "The extent of enlargement does not reliably predict the severity of urinary symptoms.",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia",
+          "edition": "www.niddk.nih.gov primary text, accessed 2026-12-20",
+          "locator": "NIDBPH Symptoms of benign prostatic hyperplasia",
+          "quote": "BPH symptoms or difficulty urinating may not be directly related to the size of your prostate. Sometimes, a large prostate may not affect urinating and cause few symptoms. Other times, a slightly enlarged prostate may interfere with urinating and cause more symptoms."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "570b8b02577bc3d50922ff30ff9b31b01d3e4ec2e2ac8310891727e8a04c8a05",
+        "reviewer": "independent-legreview2",
+        "reason": "NIDDK notes that slight enlargement can accompany major symptoms. Size alone cannot justify mild grading, excluding BPH or waiting for further enlargement to assess symptoms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia": "9024403119e23bfd37305364193a70d7c35c7deb1f2786e87d163614e1b34f24"
+      }
+    }
+  }
+}

@@ -101,3 +101,6 @@ The professional practice target is 60%. A conservative manual count identifies 
 ## Limits
 
 The practice is in English and does not simulate the full 110-question sitting, proctoring, a confidential passing grade or a CIRO decision. No provincial complaint deadline is generalized to Quebec. The scope excludes changing fee schedules, current yields and market values, proposed reforms, registration exceptions unique to one firm, CSC course assignments and detailed derivatives pricing. The forms sample topics in each element and do not claim to cover every learning outcome.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+CIRO IDPC Rules, fetched 2026-12-20 https://www.ciro.ca/media/16/download

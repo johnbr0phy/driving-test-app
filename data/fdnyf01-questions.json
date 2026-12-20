@@ -144,14 +144,14 @@
     "state": "ALL",
     "questionId": "F01-WAT-011",
     "category": "fdnyf01Watch",
-    "question": "Under the FDNY F-01 guide, whose signoffs must be obtained for approval of a partial sprinkler installation during construction?",
-    "optionA": "Fire Department operations division",
+    "question": "Partial sprinkler installation passes testing during construction. Whose signoff does the F-01 guide name in Appendix A?",
+    "optionA": "Department of Transportation",
     "optionB": "Department of Environmental Protection",
     "optionC": "Department of Buildings",
-    "optionD": "Office of Emergency Management",
+    "optionD": "Department of Health",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The F-01 guide includes all Department of Buildings signoffs among the approvals for both full and partial installations."
+    "explanation": "A partial installation can qualify once it has all required approvals, including building department signoffs. A pressure test alone is insufficient."
   },
   {
     "type": "FDNYF01",
@@ -340,14 +340,14 @@
     "state": "ALL",
     "questionId": "F01-PAT-005",
     "category": "fdnyf01Patrol",
-    "question": "What must a sign on a self-closing door identify under FDNY F-01 patrol guidance?",
-    "optionA": "Its operating action",
-    "optionB": "Its fire resistance rating",
-    "optionC": "Its inspection interval",
-    "optionD": "Its release temperature",
+    "question": "A guard checks a stair door that swings shut unaided. What must its sign indicate under the F-01 guide?",
+    "optionA": "Self-closing operation",
+    "optionB": "Direction of travel",
+    "optionC": "Panic hardware",
+    "optionD": "Stair number",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The sign must state that the door is self-closing. A fire rating describes resistance to fire without telling people how the door operates."
+    "explanation": "The sign must identify the door as self-closing. A maintenance date does not tell occupants how the door operates."
   },
   {
     "type": "FDNYF01",
@@ -438,14 +438,14 @@
     "state": "ALL",
     "questionId": "F01-PAT-012",
     "category": "fdnyf01Patrol",
-    "question": "Which personal identifier accompanies the fire guard's signature on the daily fire watch record?",
-    "optionA": "Employer payroll number",
-    "optionB": "Security guard license number",
-    "optionC": "Government photo ID number",
+    "question": "Which number beside the name and signature identifies a guard on the FDNY daily record?",
+    "optionA": "Fire protection permit number",
+    "optionB": "Contractor licence number",
+    "optionC": "Building registration number",
     "optionD": "Certificate of Fitness number",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The record identifies the inspecting guard by name, Certificate of Fitness number and signature."
+    "explanation": "The record ties the work to the guard's Certificate of Fitness. A payroll number only identifies the employee internally."
   },
   {
     "type": "FDNYF01",
@@ -550,14 +550,14 @@
     "state": "ALL",
     "questionId": "F01-PAT-020",
     "category": "fdnyf01Patrol",
-    "question": "Which items must be unobstructed on the sample fire watch record's standpipe and sprinkler checklist?",
-    "optionA": "Hydrants and hose cabinets",
-    "optionB": "FDNY connections and alarm boxes",
-    "optionC": "Hose cabinets and control valves",
+    "question": "Which pair must stay clear on the sample log's standpipe and sprinkler line?",
+    "optionA": "Hydrants and gas meters",
+    "optionB": "FDNY connections and lift doors",
+    "optionC": "Gas meters and lift doors",
     "optionD": "FDNY connections and hydrants",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The sample record calls for clear access to FDNY connections and fire hydrants."
+    "explanation": "The example log pairs the outside water points with the places where crews connect to building systems. Access to lifts belongs to other checks."
   },
   {
     "type": "FDNYF01",
@@ -648,14 +648,14 @@
     "state": "ALL",
     "questionId": "F01-ALM-007",
     "category": "fdnyf01Alarm",
-    "question": "For a single-floor alarm repair, what outage duration alone meets the F-01 notification rule in 24 hours?",
-    "optionA": "At least 8 hours",
-    "optionB": "More than 4 hours",
-    "optionC": "More than 8 hours",
-    "optionD": "At least 12 hours",
+    "question": "Which single-floor alarm outage alone meets the guide's duration rule within 24 hours?",
+    "optionA": "4 hours",
+    "optionB": "6 hours",
+    "optionC": "9 hours",
+    "optionD": "7 hours",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The alarm system must be out of service for more than eight hours in a 24-hour period to meet this duration test. Exactly eight hours falls short."
+    "explanation": "Nine hours exceeds the booklet's eight-hour figure. The Code also covers exactly eight hours, so never wait for a ninth hour to report a known extended outage."
   },
   {
     "type": "FDNYF01",
@@ -830,14 +830,14 @@
     "state": "ALL",
     "questionId": "F01-ALM-020",
     "category": "fdnyf01Alarm",
-    "question": "Which route describes the central station's role in reporting a building alarm under the F-01 guide?",
-    "optionA": "Central station to premises to FDNY",
-    "optionB": "Premises to fire guard to FDNY",
-    "optionC": "Central station to building manager to FDNY",
-    "optionD": "Premises to central station to FDNY",
+    "question": "Which destination completes the central station reporting path for a confirmed blaze under the booklet?",
+    "optionA": "Buildings Department",
+    "optionB": "Emergency Management",
+    "optionC": "Police Department",
+    "optionD": "Fire Department",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The central station receives the signal from the protected premises and reports it to the Fire Department."
+    "explanation": "The central station passes the alarm to the department. Resetting the building system is a separate task at the main panel."
   },
   {
     "type": "FDNYF01",

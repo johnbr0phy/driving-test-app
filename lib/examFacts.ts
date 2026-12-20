@@ -45,6 +45,41 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  awsscs: {
+    answer:
+      "The AWS Certified Security - Specialty exam (SCS-C03) gives you 170 minutes for 65 questions. AWS scores 50 of them and does not identify the 15 unscored questions. AWS requires a scaled score of 750 on a scale of 100 to 1,000. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",
+    rows: [
+      { label: "Questions", value: "65 total, 50 scored" },
+      { label: "Time", value: "170 minutes" },
+      { label: "Passing score", value: "750 on a scale of 100 to 1,000" },
+    ],
+    basedOn: "the AWS SCS-C03 exam guide and certification page, checked December 2026",
+    source: { name: "AWS Certified Security - Specialty exam guide", url: "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html" },
+  },
+  sfservice: {
+    answer:
+      "The Salesforce Certified Agentforce Service Consultant exam allows 105 minutes for 60 multiple-choice questions and up to five additional unscored questions. The English passing score is 78%. Salesforce requires the Platform Administrator certification.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice plus up to 5 unscored" },
+      { label: "Time", value: "105 minutes" },
+      { label: "English pass mark", value: "78%" },
+      { label: "Prerequisite", value: "Salesforce Platform Administrator" },
+    ],
+    basedOn: "the Salesforce Certified Agentforce Service Consultant Exam Guide, checked December 2026",
+    source: { name: "Salesforce Certified Agentforce Service Consultant Exam Guide", url: "https://help.salesforce.com/s/articleView?id=005298989&language=en_US&type=1" },
+  },
+  sfsales: {
+    answer:
+      "Salesforce Certified Agentforce Sales Consultant exam guide, Summer '25 release (checked 2026-12-20). The English exam has 60 scored multiple-choice questions plus up to five unscored, 105 minutes and a 73% pass mark.",
+    rows: [
+      { label: "Questions", value: "60 scored plus up to 5 unscored" },
+      { label: "Time", value: "105 minutes" },
+      { label: "Pass mark", value: "73% in English" },
+      { label: "Prerequisite", value: "Salesforce Administrator certification" },
+    ],
+    basedOn: "the Salesforce certification exam guide, checked December 2026",
+    source: { name: "Salesforce Certified Agentforce Sales Consultant Exam Guide", url: "https://help.salesforce.com/s/articleView?id=005298976&language=en_US&type=1" },
+  },
   md102: {
     answer:
       "MD-102 assesses how administrators use Intune to deploy, manage and protect endpoints. Microsoft allows 100 minutes and requires a scaled score of at least 700 out of 1,000.",

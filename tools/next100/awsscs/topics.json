@@ -1,0 +1,131 @@
+{
+  "_": "SCS-C03 defensive coverage by domain",
+  "topics": [
+    {
+      "name": "Audit trails",
+      "group": "DET",
+      "target": 10,
+      "min": 7,
+      "max": 13
+    },
+    {
+      "name": "Network telemetry",
+      "group": "DET",
+      "target": 10,
+      "min": 8,
+      "max": 13
+    },
+    {
+      "name": "Monitoring and notification",
+      "group": "DET",
+      "target": 12,
+      "min": 9,
+      "max": 14
+    },
+    {
+      "name": "Response automation",
+      "group": "IRP",
+      "target": 11,
+      "min": 8,
+      "max": 14
+    },
+    {
+      "name": "Finding triage",
+      "group": "IRP",
+      "target": 8,
+      "min": 6,
+      "max": 11
+    },
+    {
+      "name": "Containment and evidence",
+      "group": "IRP",
+      "target": 9,
+      "min": 6,
+      "max": 12
+    },
+    {
+      "name": "Perimeter controls",
+      "group": "INF",
+      "target": 11,
+      "min": 8,
+      "max": 14
+    },
+    {
+      "name": "Network paths",
+      "group": "INF",
+      "target": 13,
+      "min": 10,
+      "max": 16
+    },
+    {
+      "name": "Workload protection",
+      "group": "INF",
+      "target": 12,
+      "min": 9,
+      "max": 15
+    },
+    {
+      "name": "Federation and sessions",
+      "group": "IAM",
+      "target": 15,
+      "min": 12,
+      "max": 18
+    },
+    {
+      "name": "Authorization decisions",
+      "group": "IAM",
+      "target": 12,
+      "min": 9,
+      "max": 15
+    },
+    {
+      "name": "Access review",
+      "group": "IAM",
+      "target": 13,
+      "min": 10,
+      "max": 16
+    },
+    {
+      "name": "Transport protection",
+      "group": "DAT",
+      "target": 9,
+      "min": 7,
+      "max": 12
+    },
+    {
+      "name": "Key administration and storage",
+      "group": "DAT",
+      "target": 12,
+      "min": 9,
+      "max": 15
+    },
+    {
+      "name": "Secrets and confidential data",
+      "group": "DAT",
+      "target": 15,
+      "min": 12,
+      "max": 18
+    },
+    {
+      "name": "Organization guardrails",
+      "group": "GOV",
+      "target": 9,
+      "min": 6,
+      "max": 12
+    },
+    {
+      "name": "Account lifecycle",
+      "group": "GOV",
+      "target": 8,
+      "min": 5,
+      "max": 10
+    },
+    {
+      "name": "Configuration governance",
+      "group": "GOV",
+      "target": 11,
+      "min": 8,
+      "max": 14
+    }
+  ]
+}

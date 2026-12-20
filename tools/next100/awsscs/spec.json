@@ -1,0 +1,251 @@
+{
+  "id": "awsscs",
+  "stateCode": "AWSSCS",
+  "idBase": "auto",
+  "slug": "/aws-security-specialty",
+  "landingPath": "/aws-security-specialty-practice-test",
+  "bankFile": "data/aws-security-specialty-questions.json",
+  "sourcesDir": "tools/next100/awsscs",
+  "name": "AWS Security Specialty Practice Test",
+  "shortName": "AWS Security Specialty",
+  "examLabel": "AWS Certified Security - Specialty exam",
+  "fullName": "AWS Certified Security - Specialty (SCS-C03)",
+  "questionIdPrefix": "AWSSCS-",
+  "icon": "shield",
+  "passPct": 75,
+  "blueprintComment": "AWS SCS-C03 exam guide checked 2026-12-20. Detection 16%, Incident Response 14%, Infrastructure Security 18%, Identity and Access Management 20%, Data Protection 18%, Security Foundations and Governance 14%. These weights give 8, 7, 9, 10, 9 and 7 questions per 50. A 75% target is for practice only.",
+  "categories": [
+    {
+      "key": "awsscsDetection",
+      "label": "Detection",
+      "perTest": 8,
+      "segment": "DET"
+    },
+    {
+      "key": "awsscsResponse",
+      "label": "Incident Response",
+      "perTest": 7,
+      "segment": "IRP"
+    },
+    {
+      "key": "awsscsInfrastructure",
+      "label": "Infrastructure Security",
+      "perTest": 9,
+      "segment": "INF"
+    },
+    {
+      "key": "awsscsIdentity",
+      "label": "Identity and Access Management",
+      "perTest": 10,
+      "segment": "IAM"
+    },
+    {
+      "key": "awsscsData",
+      "label": "Data Protection",
+      "perTest": 9,
+      "segment": "DAT"
+    },
+    {
+      "key": "awsscsGovernance",
+      "label": "Security Foundations and Governance",
+      "perTest": 7,
+      "segment": "GOV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Detection",
+      "categories": [
+        "awsscsDetection"
+      ]
+    },
+    {
+      "name": "Incident Response",
+      "categories": [
+        "awsscsResponse"
+      ]
+    },
+    {
+      "name": "Infrastructure Security",
+      "categories": [
+        "awsscsInfrastructure"
+      ]
+    },
+    {
+      "name": "Identity and Access Management",
+      "categories": [
+        "awsscsIdentity"
+      ]
+    },
+    {
+      "name": "Data Protection",
+      "categories": [
+        "awsscsData"
+      ]
+    },
+    {
+      "name": "Security Foundations and Governance",
+      "categories": [
+        "awsscsGovernance"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AWS Security Specialty progress and review missed questions",
+    "trainingSub": "Start with Detection and work through all six SCS-C03 domains. Missed questions return for review.",
+    "testsHeading": "Practice tests · 50 questions each, weighted by SCS-C03 domain · 75% practice target",
+    "heroSubs": [
+      "Begin with Detection, the first of six training sets.",
+      "Try Incident Response after reviewing your detection decisions.",
+      "Check your progress across all six AWS security domains.",
+      "Review your missed questions and take another practice test.",
+      "All sets complete. Review any areas you want to revisit."
+    ],
+    "sourceLine": "Original questions based on the AWS SCS-C03 exam guide and AWS service documentation. Check AWS for changes to service behavior."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 71,
+    "saturation": 100,
+    "lightness": 10,
+    "comment": "AWS Security Specialty dark olive"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice AWS security decisions across six SCS-C03 domains. Investigate missing CloudTrail events, choose controls for a VPC, evaluate IAM access and verify S3 retention.",
+    "org": "Amazon Web Services (AWS) · SCS-C03 exam guide",
+    "group": "IT certifications",
+    "aliases": "aws security specialty scs-c03 scsc03 scs c03 certified security amazon web services security speciality",
+    "searchCases": [
+      [
+        "scs-c03",
+        "GLOBAL"
+      ],
+      [
+        "aws security specialty",
+        "US"
+      ]
+    ],
+    "related": [
+      "awssaa",
+      "aws",
+      "awsdva"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice AWS security decisions across six SCS-C03 domains. Investigate missing CloudTrail events, choose controls for a VPC, evaluate IAM access and verify S3 retention."
+  },
+  "facts": {
+    "answer": "The AWS Certified Security - Specialty exam (SCS-C03) gives you 170 minutes for 65 questions. AWS scores 50 of them and does not identify the 15 unscored questions. AWS requires a scaled score of 750 on a scale of 100 to 1,000. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "65 total, 50 scored"
+      },
+      {
+        "label": "Time",
+        "value": "170 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "750 on a scale of 100 to 1,000"
+      }
+    ],
+    "basedOn": "the AWS SCS-C03 exam guide and certification page, checked December 2026",
+    "source": {
+      "name": "AWS Certified Security - Specialty exam guide",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html"
+    }
+  },
+  "landing": {
+    "title": "Free AWS Security Specialty Practice Test 2026 - SCS-C03",
+    "metaDescription": "Try 200 original AWS Security Specialty questions. Study IAM, GuardDuty, CloudTrail, incident response and data protection. Start free.",
+    "description": "Practice AWS security decisions across six SCS-C03 domains. Investigate missing CloudTrail events, choose controls for a VPC, evaluate IAM access and verify S3 retention. Each practice test follows the weighting in the AWS Certified Security - Specialty exam guide. Review an explanation for every answer.",
+    "keywords": "AWS Security Specialty practice test, SCS-C03 practice questions, AWS Certified Security Specialty test, AWS security certification exam",
+    "currency": "USD",
+    "subtitle": "200 original SCS-C03 questions across six domains. Free to start, no account needed.",
+    "featureList": [
+      "200 AWS security questions",
+      "Six training sets",
+      "Four tests of 50 questions",
+      "An explanation for each answer"
+    ],
+    "howTrain": "Choose a domain and work through the scenarios. Review any missed items as they return.",
+    "howTest": "Take a 50-question test and compare your raw scores across four sets. Each item has one correct answer. Use 75% as a study goal only. AWS scores are scaled.",
+    "blueprintHeading": "The six SCS-C03 domains",
+    "blueprintIntro": "Each practice test uses the weights in the AWS exam guide. Identity and Access Management accounts for 10 questions out of 50.",
+    "contentAreas": [
+      {
+        "name": "Detection",
+        "weight": "16%"
+      },
+      {
+        "name": "Incident Response",
+        "weight": "14%"
+      },
+      {
+        "name": "Infrastructure Security",
+        "weight": "18%"
+      },
+      {
+        "name": "Identity and Access Management",
+        "weight": "20%"
+      },
+      {
+        "name": "Data Protection",
+        "weight": "18%"
+      },
+      {
+        "name": "Security Foundations and Governance",
+        "weight": "14%"
+      }
+    ],
+    "studyHeading": "How to prepare for AWS Security Specialty",
+    "studyTips": [
+      {
+        "title": "Trace the request",
+        "body": "Identify the principal, resource and account before evaluating the policies that govern access."
+      },
+      {
+        "title": "Check the scope of each log",
+        "body": "Distinguish management activity from data events and consider the account and Region under investigation."
+      },
+      {
+        "title": "Review each response decision",
+        "body": "Explain why a workflow should archive, escalate or resolve a finding. Compare your reasoning with the answer explanation."
+      },
+      {
+        "title": "Keep a record of missed questions",
+        "body": "For each miss, write down the detail that ruled out your choice. Try the question again later and explain the decision before reading the options."
+      }
+    ],
+    "faqHeading": "AWS Security Specialty practice questions",
+    "faqs": [
+      {
+        "q": "How long is the AWS Security Specialty exam?",
+        "a": "The AWS Certified Security - Specialty exam (SCS-C03) gives you 170 minutes for 65 questions. AWS scores 50 of them and does not identify the 15 unscored questions."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "AWS requires a scaled score of 750 on a scale of 100 to 1,000. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result."
+      },
+      {
+        "q": "Which formats can AWS use?",
+        "a": "The guide lists multiple choice, multiple response, ordering and matching. These practice questions use only single-answer multiple choice."
+      },
+      {
+        "q": "How do the tests cover IAM?",
+        "a": "Each test includes ten Identity and Access Management questions. Topics include federation, permissions boundaries and cross-account access."
+      },
+      {
+        "q": "Are these official AWS questions?",
+        "a": "Tigertest wrote the questions independently from public AWS documentation. Tigertest is not affiliated with AWS."
+      }
+    ],
+    "ctaHeading": "Ready to practice AWS security decisions?",
+    "ctaText": "Start your first training set for free. No account needed.",
+    "teachClass": "an AWS security class",
+    "teachWhat": "domains"
+  }
+}

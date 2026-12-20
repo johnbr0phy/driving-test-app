@@ -5648,9 +5648,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "26bc83c9f20d12b377d150f806611015be0dd4f0ff5a914b899a46091c8e5ad5",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "The audit source table explicitly assigns both third-party app usage and data-access requests to OAuth. SAML records app sign-ins, Admin covers console activity and User covers account activity. None of those three has the stated combined scope.",
+        "revision": "a3d8314ed797ae1c80e2f1803e02ef4e64f356d5bd2b63b40597a184d00a3b12",
+        "reviewer": "gcworkspace-evidence-3",
+        "reason": "The authorized search source for both third-party usage and data-access requests is OAuth. SAML logs cover SAML sign-ins, Admin logs cover console activity, and User logs cover account activity. Those descriptions lack the requested pair of events.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5660,7 +5660,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "dc1c163d4bdaa66d776a8342f0dc5c6463878dcfcedad98e669812fd07ac488c"
+        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "3139a9d5bc95997de49d72d4db5f3afc379282c0dc8245e406c4d0b382eea8ac"
       }
     },
     "GCWORKSPACE-SEC-006": {
@@ -6126,9 +6126,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "26a575c29036218ead94b23bcf21b048325a180a7157419cbfa9945a339a3ffc",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "The 100+ user checklist points to the Admin audit log for console tasks, administrator identity and sign-in IP. Admin log events cover that console activity. Groups, Profile and Calendar instead concern group changes, profiles and calendar events respectively.",
+        "revision": "7dab6917d2c1b1e7bab32f01fc3a6689edbe7b139a5753f9e540e2b7471a0a86",
+        "reviewer": "gcworkspace-evidence-fix3",
+        "reason": "A business with 300 users falls under the 100+ checklist. It specifies the Admin audit log for the console task, administrator, date and sign-in IP. Admin log events in D cover that activity. A tracks Google Groups changes, B covers user profiles and C tracks Calendar events.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6139,7 +6139,7 @@
       "verified_on": "2026-12-20",
       "documents": {
         "https://knowledge.workspace.google.com/admin/security/security-checklist-for-medium-and-large-businesses-100-users": "0513feb3f159815b6fed45f9254c856015f8b1f55fd630b1af8d5ebbf7f426c4",
-        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "dc1c163d4bdaa66d776a8342f0dc5c6463878dcfcedad98e669812fd07ac488c"
+        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "3139a9d5bc95997de49d72d4db5f3afc379282c0dc8245e406c4d0b382eea8ac"
       }
     },
     "GCWORKSPACE-SEC-017": {
@@ -6485,9 +6485,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ed23bb88bfceb865cc3b08abae9846caaf3475db3ad77f2a01fc4340cf9a1214",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Google maps console membership actions to Groups Enterprise and user changes in Google Groups to Groups log events. Membership additions and removals follow that distinction. Reversing the sources misclassifies both and either single source misses the other interface.",
+        "revision": "78714a2170f33f5e684222e592bde8f22e0140fb80c22f28f4c9905aa0708c42",
+        "reviewer": "gcworkspace-evidence-3",
+        "reason": "The source table assigns Admin console group membership actions to Groups Enterprise and changes by users in Google Groups to Groups. That distinction covers adding and removing members. Reversing the order misplaces both, and either single-source option misses one interface.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6497,7 +6497,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "dc1c163d4bdaa66d776a8342f0dc5c6463878dcfcedad98e669812fd07ac488c"
+        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "3139a9d5bc95997de49d72d4db5f3afc379282c0dc8245e406c4d0b382eea8ac"
       }
     },
     "GCWORKSPACE-SEC-026": {
@@ -8131,9 +8131,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "07ea6ec8f3184ad6a5b22d71e8f6c5aa05f9b4850c4c30d7f52966e0159836c0",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Calendar log events track edits and the audit lag table gives tens of minutes with possible delays of a couple of hours. A five-minute search can therefore miss an edit. Seconds is too short and both day-scale alternatives exceed the stated window.",
+        "revision": "7d1b2f23294686ae0e6018d188af665c6462719ede42976cc57eaee2f06009be",
+        "reviewer": "gcworkspace-evidence-4",
+        "reason": "The audit source tracks Calendar edits and the log lag table gives tens of minutes, sometimes a couple of hours. A five-minute absence leaves the outcome open. Seconds are too short for the usual delay, and both multi-day choices confuse log events with slower reports.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8144,7 +8144,7 @@
       "verified_on": "2026-12-20",
       "documents": {
         "https://knowledge.workspace.google.com/admin/reports/data-retention-and-lag-times": "fb989d017ea97ddd2401d688d431c9e5387923aa6433a5e71ad9d30230a04d64",
-        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "dc1c163d4bdaa66d776a8342f0dc5c6463878dcfcedad98e669812fd07ac488c"
+        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "3139a9d5bc95997de49d72d4db5f3afc379282c0dc8245e406c4d0b382eea8ac"
       }
     },
     "GCWORKSPACE-MON-002": {
@@ -8944,9 +8944,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ced531e2d0f3b0f68caeeb76f506751569d6c4dac69da4a97650177f01fcd6b3",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Google identifies group_email as the configuration group marker and prints the top unit in org_unit_name for such events. Neither the displayed top unit nor a child unit is the target. An access group grants service access and lacks this configuration-change designation.",
+        "revision": "73c20a1825cd9fb0c80aa373a1666d44492d78f9831271a575731e549bc92013",
+        "reviewer": "gcworkspace-evidence-4",
+        "reason": "The settings audit example pairs group_email with the top unit as org_unit_name for a configuration group. The top unit is a displayed value here. A direct top or child unit override would lack the group marker, and an access group controls service availability rather than this configuration override.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8957,7 +8957,7 @@
       "verified_on": "2026-12-20",
       "documents": {
         "https://knowledge.workspace.google.com/admin/users/advanced/customize-service-settings-using-configuration-groups": "db2ed78b46f5ae58aad88dcea135bb5eb55023164d247178c0c4d8f6b627d416",
-        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "dc1c163d4bdaa66d776a8342f0dc5c6463878dcfcedad98e669812fd07ac488c"
+        "https://knowledge.workspace.google.com/admin/reports/run-a-search-in-the-audit-and-investigation-tool": "3139a9d5bc95997de49d72d4db5f3afc379282c0dc8245e406c4d0b382eea8ac"
       }
     },
     "GCWORKSPACE-MON-023": {

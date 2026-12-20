@@ -82,7 +82,8 @@ test("photo captions credit the creator without naming the answer", () => {
     for (const q of examTestQuestions(exam, 5).filter(q => q.category === "hhHalfajok")) {
       const html = renderToStaticMarkup(React.createElement(QuestionImage, { questionId: q.questionId }));
       assert.match(html, /<img lang="hu" alt="[^"]+"/);
-      const visible = html.replace(/<[^>]*>/g, "");
+      // The link URL may name the species. Check only the text shown to the learner.
+      const visible = Array.from(html.matchAll(/>([^<>]+)</g), ([, text]) => text).join("");
       const file = path.basename(getSignIdForQuestion(q.questionId));
       const credit = credits[file];
       if (credit.licence !== "Közkincs") {

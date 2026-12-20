@@ -11373,6 +11373,20 @@
     --brand-gradient-to: 17 40% 96%;
   }
 
+  /* PCEP entry-level Python practice */
+  [data-theme="pcep"] {
+    --brand: 49 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 49 40% 96%;
+    --brand-hover: 49 100% 6%;
+    --brand-dark: 49 100% 5%;
+    --brand-darker: 49 95% 4%;
+    --brand-muted: 49 30% 68%;
+    --brand-border: 49 30% 80%;
+    --brand-border-light: 49 25% 90%;
+    --brand-gradient-to: 39 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11419,6 +11433,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="pcep"] {
+    --brand: 49 100% 27.5%;
+    --brand-hover: 49 100% 19.5%;
+    --brand-light: 49 40% 13%;
+    --brand-gradient-to: 39 40% 11%;
+    --brand-border-light: 49 25% 24%;
+    --brand-border: 49 30% 34%;
+    --brand-muted: 49 30% 45%;
+    --brand-dark: 49 100% 65%;
+    --brand-darker: 49 95% 78%;
   }
 
   .dark [data-theme="sacme1b"] {

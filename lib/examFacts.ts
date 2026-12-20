@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pcep: {
+    answer:
+      "The Python Institute PCEP-30-03 exam has 35 questions in 50 minutes. The passing score is 70%. Each Tigertest practice set has 50 single-answer questions. Aim for at least 35 correct.",
+    rows: [
+      { label: "Exam", value: "PCEP-30-03" },
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "50 minutes" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "Python Institute PCEP-30-03 exam information and syllabus, checked December 2026.",
+    source: { name: "Python Institute PCEP exam", url: "https://pythoninstitute.org/pcep" },
+  },
   sacme1b: {
     answer:
       "The Financial Academy offers CME-1B Saudi Capital Market Rules and Regulations (General) in Arabic and English. It allows 60 minutes and lists a passing grade of 35. The listing gives no maximum score or question count. The 50-question format here is for practice.",

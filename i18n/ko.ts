@@ -244,6 +244,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pcepFundamentals: "Python Fundamentals",
+    pcepControl: "Control Flow",
+    pcepCollections: "Collections and Strings",
+    pcepFunctions: "Functions and Exceptions",
+    pcepFiles: "Files and Imports",
     sacme1bMkt: "Saudi capital market",
     sacme1bBus: "Securities business",
     sacme1bLic: "Licensing",

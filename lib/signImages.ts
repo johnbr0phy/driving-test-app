@@ -1,5 +1,4 @@
 import fishPhotoCredits from "@/public/signs/hu/fish/photos/credits.json";
-import { FISH_PHOTOS } from "./photoIdentification";
 
 // Maps a questionId to a sign asset id (file at /public/signs/<id>.svg).
 // Add to this map as more sign images are sourced; questions not present here
@@ -558,7 +557,16 @@ export const SIGN_BY_QUESTION_ID: Record<string, string> = {
   "BEMOTO-SPD-004": "be/f1a",
   // End of sign pictures
   // Hungary state angling exam: photo ID on tests, field marks in training.
-  ...FISH_PHOTOS,
+  "HUHORG-HAL-001": "hu/fish/photos/01.webp",
+  "HUHORG-HAL-002": "hu/fish/photos/02.webp",
+  "HUHORG-HAL-039": "hu/fish/photos/03.webp",
+  "HUHORG-HAL-004": "hu/fish/photos/04.webp",
+  "HUHORG-HAL-053": "hu/fish/photos/05.webp",
+  "HUHORG-HAL-031": "hu/fish/photos/06.webp",
+  "HUHORG-HAL-009": "hu/fish/photos/07.webp",
+  "HUHORG-HAL-021": "hu/fish/photos/08.webp",
+  "HUHORG-HAL-034": "hu/fish/photos/09.webp",
+  "HUHORG-HAL-020": "hu/fish/photos/10.webp",
   // Public-domain art, sources in tools/practice/fishpics/sources.json. HAL-055 (vaskos csabak) has no free picture.
   "HUHORG-HAL-003": "hu/fish/marna.webp",
   "HUHORG-HAL-005": "hu/fish/menyhal.webp",

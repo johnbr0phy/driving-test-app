@@ -3,7 +3,7 @@ import { shuffleQuestionOptions } from "./shuffleOptions";
 import { ExamConfig, examTestTotal, isMockTest, statePaperAt, trainingPartOf } from "./exams";
 import { getExamQuestions } from "./examData";
 import type { Language } from "@/i18n";
-import { FISH_PHOTOS, photoIdentificationQuestion } from "./photoIdentification";
+import { hasFishPhoto, photoIdentificationQuestion } from "./photoIdentification";
 import { mixTrainingOrder } from "./trainingOrder";
 
 function shuffle<T>(array: T[]): T[] {
@@ -90,7 +90,7 @@ function mockQuestions(exam: ExamConfig, mock: number, language?: Language): Que
   for (const [category, per] of Object.entries(blueprint)) {
     let pool = getCategoryQuestions(exam, category, language);
     if (category === photoCategory) {
-      pool = pool.filter(q => FISH_PHOTOS[q.questionId]).map(photoIdentificationQuestion);
+      pool = pool.filter(hasFishPhoto).map(photoIdentificationQuestion);
       if (pool.length < count * per) throw new Error(`Missing identification photos for ${exam.id}`);
     }
     for (let j = 0; j < per; j++) {

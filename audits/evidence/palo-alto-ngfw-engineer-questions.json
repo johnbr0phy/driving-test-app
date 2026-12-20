@@ -1,0 +1,118 @@
+{
+  "bank": "data/palo-alto-ngfw-engineer-questions.json",
+  "sources": "tools/next100/pangfweng/sources.md",
+  "items": {
+    "NGFW-GPT-003": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "Auto discovery covers external gateways the app discovers automatically. Gateways configured as Manual have a separate option.",
+          "url": "https://docs.paloaltonetworks.com/ngfw/help/11-1/globalprotect/network-globalprotect-portals/globalprotect-portals-agent-configuration-tab/globalprotect-portals-agent-authentication-tab",
+          "edition": "docs.paloaltonetworks.com primary text, accessed 2026-12-20",
+          "locator": "GP-PORTAL-AUTH",
+          "quote": "External gateways-auto discovery Select this option to use dynamic passwords to connect to any remaining external gateways that the app can automatically discover (gateways which are not configured as Manual)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e3dc5e434b3974cbf57ff1108590885602ca4a03ccdd17bcb25198f7ad82fd4",
+        "reviewer": "independent-legreview3",
+        "reason": "Auto discovery covers remaining nonmanual external gateways. Manual selection is excluded, while both broad and portal/internal choices incorrectly include internal connections.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://docs.paloaltonetworks.com/ngfw/help/11-1/globalprotect/network-globalprotect-portals/globalprotect-portals-agent-configuration-tab/globalprotect-portals-agent-authentication-tab": "47a6d4a6683b90a35357d7dd2a86540be460ce5eb8727b3c477084d31959f485"
+      }
+    },
+    "NGFW-GPT-008": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "No allows fallback to the physical adapter's DNS server when the gateway DNS server cannot resolve the initial query.",
+          "url": "https://docs.paloaltonetworks.com/ngfw/help/12-1/globalprotect/network-globalprotect-portals/globalprotect-portals-agent-configuration-tab/globalprotect-portals-agent-app-tab",
+          "edition": "docs.paloaltonetworks.com primary text, accessed 2026-12-20",
+          "locator": "GP-APP",
+          "quote": "Select No to allow Windows endpoints to send DNS queries to the DNS server set on the physical adapter if the initial query to the DNS server configured on the gateway is not resolved."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67e2cb8bfd8539c0abf5fff9cd8489536b9ee6d9b34ac044eebc9aacefa63b16",
+        "reviewer": "independent-shift",
+        "reason": "Palo Alto's Windows setting permits physical-adapter DNS after the gateway fails to resolve the query. Tunnel-only retry, reconnecting first and forwarding to the portal do not describe that fallback.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://docs.paloaltonetworks.com/ngfw/help/12-1/globalprotect/network-globalprotect-portals/globalprotect-portals-agent-configuration-tab/globalprotect-portals-agent-app-tab": "2e31537a0a0d3227cb01fe0ce66f60f5acc7e0edbffd7bfeb78ee72720d94d1b"
+      }
+    },
+    "NGFW-LOG-004": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "Traffic must match a WildFire Analysis profile on the security rule. Session logging by itself does not satisfy that condition.",
+          "url": "https://docs.paloaltonetworks.com/panorama/administration/manage-log-collection/configure-log-forwarding-to-panorama",
+          "edition": "docs.paloaltonetworks.com primary text, accessed 2026-12-20",
+          "locator": "LOG-FWD",
+          "quote": "WildFire logs—Traffic must match a WildFire Analysis profile assigned to the rule."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5188bb06fd2fc742bc65c10351b88331e396bfb2340b2fa2f395281ac1ad8e98",
+        "reviewer": "independent-shift",
+        "reason": "Palo Alto requires a match to the rule's WildFire Analysis profile for file analysis. File blocking, antivirus and URL filtering are distinct profiles, and none substitutes for that match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://docs.paloaltonetworks.com/panorama/administration/manage-log-collection/configure-log-forwarding-to-panorama": "d351629ecfe48ec9818710308fc47c537fa3a2514fdf2b3476d7f1e131b88197"
+      }
+    },
+    "NGFW-GPT-011": {
+      "author": "repair-pangfweng",
+      "citations": [
+        {
+          "claim": "The gateway must retrieve the Framed-IP-Address attribute from the authentication server before the pool can be configured.",
+          "url": "https://docs.paloaltonetworks.com/ngfw/help/10-2/globalprotect/network-globalprotect-gateways/globalprotect-gateways-agent-tab/client-settings-tab",
+          "edition": "docs.paloaltonetworks.com primary text, accessed 2026-12-20",
+          "locator": "GP-GW-CLIENT",
+          "quote": "You can enable and configure Authentication Server IP Pool only if you enable Retrieve Framed-IP-Address attribute from authentication server."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "004acf461a775a04d0f32796a92eb9e30ee628e53b1e3d6db8084328e522ce96",
+        "reviewer": "independent-legreview3",
+        "reason": "Retrieving Framed-IP-Address is the explicit enablement condition. A netmask attribute, cookies and a local tunnel pool cannot replace it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://docs.paloaltonetworks.com/ngfw/help/10-2/globalprotect/network-globalprotect-gateways/globalprotect-gateways-agent-tab/client-settings-tab": "144a21d4608ad4cd730b5f47bd707452a4d3dd62afc1264ca2c29600fa6f67d6"
+      }
+    }
+  }
+}

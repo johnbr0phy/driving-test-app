@@ -310,3 +310,5 @@ proxy. XMLAPI, XMLAPI-EXPLORE, RESTAPI, BOOTSTRAP, CN-SERIES, CNGFW-AWS: automat
   Kubernetes plugin detail: no page read. Strata Logging Service onboarding detail (ports, regions).
 - Fees, voucher prices, model-by-model hardware limits, release-specific feature tables.
 - Format facts (pass point, retakes, validity) go in the landing and FAQ, never in questions.
+
+Primary passages for the revised questions were checked on 2026-12-20.

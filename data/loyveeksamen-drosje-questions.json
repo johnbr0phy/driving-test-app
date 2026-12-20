@@ -620,14 +620,14 @@
     "state": "ALL",
     "questionId": "NOLD-VEG-005",
     "category": "noldVeg",
-    "question": "Vest eier bilen. Nord disponerer den for Vest. Sør tar bestillinger. Øst utfører service. Hvem må hindre uforsvarlig bruk på eierens vegne?",
-    "optionA": "Nord",
-    "optionB": "Vest",
-    "optionC": "Sør",
-    "optionD": "Øst",
+    "question": "Hvem har etter vegtrafikkloven samme plikt som eieren til å hindre bruk av en uforsvarlig drosje?",
+    "optionA": "Driftsleder som disponerer bilen for eieren",
+    "optionB": "Operatør som formidler turbestillinger",
+    "optionC": "Mekaniker som utfører periodisk service",
+    "optionD": "Kundeansvarlig som inngår transportavtaler",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Plikten til å hindre bruk ligger hos eieren eller den som råder over bilen på eierens vegne. Sjåførens kontroll erstatter ikke dette ansvaret."
+    "explanation": "Plikten gjelder også den som har rådighet over bilen på eierens vegne. Det avgjørende er hvem som faktisk disponerer bilen."
   },
   {
     "type": "NOLD",
@@ -1026,14 +1026,14 @@
     "state": "ALL",
     "questionId": "NOLD-ARB-018",
     "category": "noldArb",
-    "question": "Sjåføren har varierende arbeidstid. Arbeidsavtalen angir vaktlengden. Hvilken regel i tariffavtalen kan angi når vaktene faller?",
-    "optionA": "Grensen for antall skift per uke",
-    "optionB": "Regelen om start og slutt per skift",
-    "optionC": "Regelen om lengden på pausene",
-    "optionD": "Grensen for antall timer per måned",
+    "question": "Arbeidstiden varierer. Hvilken tariffbestemmelse kan arbeidsavtalen vise til for å fastsette arbeidstidens plassering?",
+    "optionA": "Ukentlig timetall fordelt på skifttyper",
+    "optionB": "Turnus med klokkeslett for hvert skift",
+    "optionC": "Antall kveldsvakter per turnusperiode",
+    "optionD": "Minste hviletid mellom to skift",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Avtalen må opplyse om variasjonen og angi eller gi grunnlag for å beregne arbeidstidens plassering. Den kan vise til lov, forskrift eller tariffavtale som regulerer forholdet."
+    "explanation": "Sjåføren må kunne beregne når arbeidet skal utføres. En henvisning til tariffavtalens turnus kan gi både starttid og sluttid."
   },
   {
     "type": "NOLD",
@@ -1516,14 +1516,14 @@
     "state": "ALL",
     "questionId": "NOLD-HMS-005",
     "category": "noldHms",
-    "question": "Begge bedriftene må dokumentere et bestemt kompetansebevis. Én HMS-mappe har beviset, den andre bare et frivillig sertifikat. Hvilken mappe må suppleres?",
-    "optionA": "Mappen med sertifikatet",
-    "optionB": "Mappen med kompetansebeviset",
-    "optionC": "Begge mappene må suppleres",
-    "optionD": "Ingen av mappene må suppleres",
+    "question": "HMS-regelverket krever et kompetansebevis. Bedriften har også et frivillig sertifikat. Hva skal inngå i internkontrollen?",
+    "optionA": "Beviset må med, sertifikatet kan tas med",
+    "optionB": "Begge dokumentene må tas med",
+    "optionC": "Bedriften kan velge fritt mellom dokumentene",
+    "optionD": "Beviset må med, sertifikatet må utelates",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Et pålagt kompetansebevis skal inngå i dokumentasjonen av internkontrollen. Mappen som bare viser et frivillig sertifikat, må derfor også ha med kompetansebeviset."
+    "explanation": "Dokumentasjon som kreves etter HMS-regelverket, skal inngå i internkontrollen. Frivillige sertifikater kan tas med i tillegg."
   },
   {
     "type": "NOLD",
@@ -2258,14 +2258,14 @@
     "state": "ALL",
     "questionId": "NOLD-PRI-010",
     "category": "noldPri",
-    "question": "Et norsk drosjefirma har gitt en privatkunde et pristilbud og beregnet et tillegg. Kvitteringen viser bare tidspris, avstandspris og sluttbeløp. Hva mangler?",
-    "optionA": "Tilbudet og en gjennomsnittspris",
-    "optionB": "Tilbudet og det beregnede tillegget",
-    "optionC": "Fastprisen og det beregnede tillegget",
-    "optionD": "Fastprisen og en gjennomsnittspris",
+    "question": "En privatkunde fikk tilbud om drosjetur for 420 kr. Taksameteret viser 390 kr pluss 20 kr i tillegg. Hva må kvitteringen vise utover tidspris, avstandspris og sluttsum?",
+    "optionA": "Bare tilbudet på 420 kr",
+    "optionB": "Tilbudet på 420 kr og tillegget på 20 kr",
+    "optionC": "Bare tillegget på 20 kr",
+    "optionD": "Differansen på 10 kr og tillegget på 20 kr",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Etter turen skal forbrukeren få en kvittering som viser pristilbudet og hvordan parallelltaksten er beregnet. Tillegget må derfor vises særskilt."
+    "explanation": "Kvitteringen skal vise pristilbudet og hvordan parallelltaksten er beregnet. Tillegget må derfor oppgis selv om det inngår i sluttsummen."
   },
   {
     "type": "NOLD",

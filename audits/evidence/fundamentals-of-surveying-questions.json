@@ -572,9 +572,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d1aab70fa3ff0260aff38ffac6bda5cb56ce3c220992edfddb6c2d39fd4be371",
-        "reviewer": "survey-field-reader",
-        "reason": "CDOT 2.4.10 and 2.4.11 keep original electronic observations unedited while copies are processed. The initial instrument download retains the raw height. An adjustment, edit history or traverse worksheet is a later record.",
+        "revision": "8cb3cf65c68b4d4b92e2715559bcc01510b10e069905ab4a6bd0f3d47c0b0d62",
+        "reviewer": "independent-audit3",
+        "reason": "CDOT protects original collector observations from editing. A processing copy, reduced coordinates and adjusted report are derived materials rather than the unedited notes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -582,7 +582,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.codot.gov/business/manuals/survey/chapter-2-general-procedures.pdf": "de6696d5e488bf3e5f478ece5481816981cabea26a4e0b7a12d1a7516fa777cd"
       }
@@ -760,9 +760,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1dc9c75d8e1609d0ebd8d81fe644dd5fd8c18f295a3403f98583cf93e667f336",
-        "reviewer": "survey-field-reader",
-        "reason": "MnDOT requires both ends of the vertical face at the crossing. Only K and T supply the toe and cap at 48. M and R belong to 52 and either mixed pairing combines separate crossings.",
+        "revision": "23a4880915dc4811f5fd309cd11e00207697a30efa82d0937db55701e5aa4aae",
+        "reviewer": "independent-retry1",
+        "reason": "MnDOT requires both wall extremes. Substituting a next station loses the bottom, substituting a prior station loses the top and using surrounding stations misses both.",
         "math": "none",
         "official": true,
         "question": true,
@@ -770,7 +770,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.dot.state.mn.us/surveying/pdf/sm-manual-2007.pdf": "913640e6520571b94550c09a3239ce0252e73a1874b1b42e7d914e62e9dcaa2a"
       }
@@ -1213,9 +1213,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ea877060299f454fc1a058a9d26cd32a1bf3b47e5ad081b6ad3cbeeeb299b461",
-        "reviewer": "survey-field-reader",
-        "reason": "The ezdxf references show a horizontal lightweight polyline has one elevation and that 3D vertices store individual world coordinates. An origin shift, thickness or variable width leaves the missing individual heights unresolved.",
+        "revision": "c9bac0e47a17ae913bf987c020ee8c46b420cbc0b63d28ac5bd7715d66951ead",
+        "reviewer": "independent-retry1",
+        "reason": "ezdxf stores 3D POLYLINE vertices in WCS. A 2D polyline and both lightweight variations are planar, so neither elevation nor tilting can preserve noncoplanar locations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1223,7 +1223,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://ezdxf.readthedocs.io/en/stable/dxfentities/lwpolyline.html": "efd14f7742ac06125eaaffea82ee0c64b77cdc45e3ed95cbd2bd0d71d3568945",
         "https://ezdxf.readthedocs.io/en/stable/dxfentities/polyline.html": "7d5a50388e66a320a72fc703952e47bdaf7be28928260da33c4f8e145c632d44"
@@ -2486,9 +2486,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e60e555c822a01ae83a7c9f3951e57854b94967c51a3eb5ec41bdb016c956ad4",
-        "reviewer": "survey-field-reader",
-        "reason": "California BPC 8764(a)(4) calls for relationships along common lines with adjoining tracts and streets. Oak Street and Tract A share lines. Pine Street and Tract B have only point contacts, eliminating every other pair.",
+        "revision": "5131bca0069f9c3b01f2308f3ece4884e4d4d4173b7773c2c950eba100065929",
+        "reviewer": "independent-audit3",
+        "reason": "California requires common boundary lines. Oak and A share lines, while Pine and B make only point contacts, disqualifying each pair containing either.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2496,7 +2496,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.bpelsg.ca.gov/laws/pls_act.pdf": "037a2f9f691bd83fa2523ea450a8cf6d2aa2718a17fd8717a8633dc48cd1554b"
       }
@@ -6678,9 +6678,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2846f92114bad4d5d7ab5b7e9c0f7b0fe478b8da0dcfa2f10419af8046896a0e",
-        "reviewer": "survey-field-reader",
-        "reason": "BPC 8759(a)(4) requires a procedure for accommodating extra services. Original deliverables and payment terms address existing scope, while termination and liability disclosures address separate matters. None describes how new work is accommodated.",
+        "revision": "a81ae83e59ce706e163cafe02e24f79939ab77f76f091ce47392742164562314",
+        "reviewer": "independent-audit3",
+        "reason": "Section 8759 expressly requires the procedure for additional services. Payment terms do not prescribe invoice dispute resolution and neither replacing the surveyor nor extending delivery is the listed procedure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6688,7 +6688,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.bpelsg.ca.gov/laws/pls_act.pdf": "037a2f9f691bd83fa2523ea450a8cf6d2aa2718a17fd8717a8633dc48cd1554b"
       }

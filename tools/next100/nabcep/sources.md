@@ -78,3 +78,39 @@ The current task analysis controls the content. These forms use public reference
 - [NREL/TP-7A40-75804, Solar Photovoltaics in Severe Weather: Cost Considerations for Storm Hardening PV Systems for Resilience, June 2020](<https://docs.nlr.gov/docs/fy20osti/75804.pdf>), fetched 2026-12-18. Covers Equipment specifications, Structural considerations, Mounting hardware and roof attachments.
 - [DOE/GO-102018-5109, Solar Photovoltaic Systems in Hurricanes and Other Severe Weather, August 2018](<https://docs.nlr.gov/docs/fy18osti/72099.pdf>), fetched 2026-12-18. Covers Mounting hardware and roof attachments.
 - [NREL/SR-5D00-65050, Field Guide for Testing Existing Photovoltaic Systems for Ground Faults and Installing Equipment to Mitigate Fire Hazards, October 2015](<https://docs.nlr.gov/docs/fy16osti/65050.pdf>), fetched 2026-12-18. Covers Commissioning and handover, Maintenance and records, Test instruments, Output deviations and faults.
+
+## 29 CFR annual editions
+
+The cited passages in these US Government Publishing Office editions were compared with the current OSHA text linked above. The relevant rules agree.
+
+- [29 CFR 1910.1200, July 1, 2024 edition](<https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf>), fetched 2026-12-20.
+- [29 CFR 1910.333, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-333.pdf>), fetched 2026-12-20.
+- [29 CFR 1910.334, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-334.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.1053, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1053.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.251, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-251.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.302, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-302.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.403, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-403.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.404, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-404.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.405, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-405.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.417, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-417.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.441, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-441.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.501, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-501.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.502, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-502.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.651, July 1, 2025 edition](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-651.pdf>), fetched 2026-12-20.
+
+## Supporting publications
+
+The archived NIOSH handbook matches the CDC Stacks copy byte for byte. The California guide supports general contract examples. The mortgage example uses a named lender policy to illustrate a potential conflict with a senior lien.
+
+- [NIOSH, Fundamentals of Total Worker Health Approaches, DHHS (NIOSH) Publication 2017-112, December 2016](<https://web.archive.org/web/20241225225028id_/https://www.cdc.gov/niosh/docs/2017-112/pdfs/2017_112.pdf>), fetched 2026-12-20.
+- [29 CFR 1910.134, July 1, 2025 edition, US Government Publishing Office](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-134.pdf>), fetched 2026-12-20.
+- [29 CFR 1926.62, July 1, 2025 edition, US Government Publishing Office](<https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-62.pdf>), fetched 2026-12-20.
+- [Sandia National Laboratories, Water Pumping, The Solar Alternative, SAND87-0804](<https://www.osti.gov/servlets/purl/16241>), fetched 2026-12-20.
+- [NREL, Foundations of Off-Grid Solar in Haiti, module 1, NREL/PR-7A40-89244](<https://docs.nlr.gov/docs/fy24osti/89244.pdf>), fetched 2026-12-20.
+- [Oak Ridge National Laboratory, Understanding Your Utility Bills, Electricity, ORNL/SPR-2021/1839, 2021](<https://info.ornl.gov/sites/publications/Files/Pub152386.pdf>), fetched 2026-12-20.
+- [DOE Fundamentals Handbook, Electrical Science Vol. 4, DOE-HDBK-1011/4-92, June 1992](<https://www.osti.gov/servlets/purl/7295869>), fetched 2026-12-20.
+- [Federal Trade Commission, Guides for the Use of Environmental Marketing Claims, 16 CFR Part 260, 2026 edition](<https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec260-15.pdf>), fetched 2026-12-20.
+- [California Public Utilities Commission, California Solar Consumer Protection Guide, online text accessed December 20, 2026](<https://www.cpuc.ca.gov/solarguide>), fetched 2026-12-20.
+- [Fannie Mae Selling Guide, B5-3.4-01, Property Assessed Clean Energy Loans, October 8, 2025](<https://selling-guide.fanniemae.com/sel/b5-3.4-01/property-assessed-clean-energy-loans>), fetched 2026-12-20.
+- [DOE and NREL, A Consumer's Guide, Get Your Power from the Sun, DOE/GO-102003-1844, December 2003](<https://docs.nlr.gov/docs/fy04osti/35297.pdf>), fetched 2026-12-20.
+- [LBNL, Leasing Into the Sun, LBNL-1007003, January 2017](<https://www.osti.gov/servlets/purl/1342946>), fetched 2026-12-20.

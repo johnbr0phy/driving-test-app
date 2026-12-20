@@ -1,0 +1,245 @@
+{
+  "id": "ccm",
+  "stateCode": "CCM",
+  "idBase": 1213800,
+  "slug": "/certified-case-manager",
+  "landingPath": "/certified-case-manager-practice-test",
+  "bankFile": "data/certified-case-manager-questions.json",
+  "sourcesDir": "tools/next100/ccm",
+  "questionIdPrefix": "CCM-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "ccmMgt",
+      "segment": "MGT",
+      "label": "Care management",
+      "perTest": 15
+    },
+    {
+      "key": "ccmRei",
+      "segment": "REI",
+      "label": "Reimbursement methods",
+      "perTest": 6
+    },
+    {
+      "key": "ccmPsy",
+      "segment": "PSY",
+      "label": "Psychosocial support",
+      "perTest": 10
+    },
+    {
+      "key": "ccmQua",
+      "segment": "QUA",
+      "label": "Quality and outcomes",
+      "perTest": 5
+    },
+    {
+      "key": "ccmReh",
+      "segment": "REH",
+      "label": "Rehabilitation",
+      "perTest": 5
+    },
+    {
+      "key": "ccmEth",
+      "segment": "ETH",
+      "label": "Ethics and law",
+      "perTest": 9
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 298,
+    "saturation": 10,
+    "lightness": 18,
+    "comment": "Certified Case Manager (CCM) practice"
+  },
+  "mascot": "aswb",
+  "name": "Certified Case Manager (CCM) Practice Test",
+  "shortName": "CCM",
+  "examLabel": "CCM exam",
+  "fullName": "Certified Case Manager (CCM) examination",
+  "blueprintComment": "CCM Certification Guide, July 2026, section 9. The August 2025 outline assigns 30%, 12%, 20%, 10%, 10% and 18% to the six domains. Published counts of 45, 18, 30, 15, 15 and 27 scored questions can vary by two per domain. Dividing by three gives 15, 6, 10, 5, 5 and 9 questions per practice test. The exam has 150 scored questions and 30 unscored questions in three hours. Practice uses four choices throughout and reports raw scores without reproducing the scaled pass decision.",
+  "trainingSets": [
+    {
+      "name": "Care management",
+      "categories": [
+        "ccmMgt"
+      ]
+    },
+    {
+      "name": "Reimbursement and quality",
+      "categories": [
+        "ccmRei",
+        "ccmQua"
+      ]
+    },
+    {
+      "name": "Support and rehabilitation",
+      "categories": [
+        "ccmPsy",
+        "ccmReh"
+      ]
+    },
+    {
+      "name": "Ethics and practice standards",
+      "categories": [
+        "ccmEth"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CCM practice and pick up where you left off",
+    "trainingSub": "Choose a topic. Look for the client's goal and the decision the case manager needs to make.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Care management.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Original practice based on the CCM Certification Guide, the CCM Code of Professional Conduct and US program rules."
+  },
+  "catalog": {
+    "blurb": "Practice for the Certified Case Manager (CCM) exam with 200 questions on care planning, reimbursement, rehabilitation, outcomes and ethical decisions.",
+    "org": "The Commission (formerly CCMC)",
+    "group": "Healthcare certification exams",
+    "aliases": "CCMC Commission for Case Manager Certification board certified case manager",
+    "searchCases": [
+      [
+        "CCM",
+        "US"
+      ],
+      [
+        "Certified Case Manager",
+        "US"
+      ],
+      [
+        "CCMC case manager",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Certified Case Manager (CCM) exam has 180 multiple-choice questions across two sections. Of these, 150 count toward your score and 30 are unscored pretest questions. You have three hours of testing time within a three-and-a-half-hour appointment.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "180 total, 150 scored"
+      },
+      {
+        "label": "Testing time",
+        "value": "3 hours"
+      },
+      {
+        "label": "Scheduled break",
+        "value": "10 minutes after section 1"
+      },
+      {
+        "label": "Result",
+        "value": "Pass or no pass"
+      }
+    ],
+    "basedOn": "the August 2025 outline in the July 2026 CCM Certification Guide, checked in December 2026",
+    "source": {
+      "name": "The Commission",
+      "url": "https://yourcommission.org/sites/commish/files/docs/Updated%20Guides/CCM/CCM%20Certification%20Guide%2007.2026_FINAL.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Certified Case Manager (CCM) Practice Test 2026",
+    "metaDescription": "Study for the Certified Case Manager (CCM) exam with 200 questions and explanations on care plans, benefits, client support, rehabilitation and ethics.",
+    "description": "Work through care decisions from assessment to follow-up. Compare possible next steps, check how benefits affect the plan and decide which outcome would show progress.",
+    "keywords": "Certified Case Manager (CCM) practice test, Certified Case Manager (CCM) examination",
+    "currency": "USD",
+    "subtitle": "Practice case management decisions with 200 questions in English across the six CCM exam domains. Free to start, no account needed.",
+    "featureList": [
+      "Four topic training sets",
+      "Four 50-question practice tests",
+      "All six CCM domains in the published proportions",
+      "Four options per practice question",
+      "An explanation for each answer"
+    ],
+    "howTrain": "Start with care management. As you work through a case, write down what the client wants and what might prevent the plan from working.",
+    "howTest": "Allow 50 minutes for a 50-question practice test to match the average exam pace. Use your results to find a decision you would handle differently next time.",
+    "blueprintHeading": "What does the CCM exam cover?",
+    "blueprintIntro": "The percentages describe the 150 scored questions. The Commission allows a variation of two questions per domain. Each 50-question practice test uses the published weights exactly, with 15, 6, 10, 5, 5 and 9 questions in the order shown.",
+    "contentAreas": [
+      {
+        "name": "Care management",
+        "weight": "30%"
+      },
+      {
+        "name": "Reimbursement methods",
+        "weight": "12%"
+      },
+      {
+        "name": "Psychosocial concepts and support systems",
+        "weight": "20%"
+      },
+      {
+        "name": "Quality and outcomes evaluation and measurements",
+        "weight": "10%"
+      },
+      {
+        "name": "Rehabilitation concepts and strategies",
+        "weight": "10%"
+      },
+      {
+        "name": "Ethical, legal and practice standards",
+        "weight": "18%"
+      }
+    ],
+    "studyHeading": "How to study for CCM",
+    "studyTips": [
+      {
+        "title": "Start with the client",
+        "body": "Identify the outcome the client wants. Look for a concern about transport, work or help at home that could change the plan."
+      },
+      {
+        "title": "Separate the decisions",
+        "body": "First identify the care a client needs. Then check which benefit might cover it and what the client must do to qualify."
+      },
+      {
+        "title": "Test the outcome measure",
+        "body": "For a return-to-work goal, compare the number of referrals with the number of people who returned to work. Decide which figure answers the question."
+      },
+      {
+        "title": "Check who can act",
+        "body": "Before sharing a record, identify who requested it, what they need and what authority permits disclosure."
+      }
+    ],
+    "faqHeading": "CCM practice questions and answers",
+    "faqs": [
+      {
+        "q": "Who awards the CCM credential?",
+        "a": "The Commission awards the Certified Case Manager credential. It adopted its current public name in February 2026. Earlier materials use Commission for Case Manager Certification (CCMC)."
+      },
+      {
+        "q": "Does every question count?",
+        "a": "The Commission scores 150 of the 180 questions. The other 30 are pretest questions. Each of the 50 questions on a Tigertest practice test counts toward your practice result."
+      },
+      {
+        "q": "Is the break part of the three hours?",
+        "a": "The exam clock pauses for a designated 10-minute break after the first section. If you take it, you cannot return to earlier questions."
+      },
+      {
+        "q": "How many answer choices will I see?",
+        "a": "The official exam mixes questions with three and four choices. The English practice questions here each have four choices and one best answer."
+      },
+      {
+        "q": "What percentage do I need to pass?",
+        "a": "The Commission adjusts for differences in difficulty between exam forms and uses scaled scores. Its guide gives no fixed percentage of correct answers for a pass. Tigertest shows your raw practice score."
+      }
+    ],
+    "ctaHeading": "Try your first CCM question",
+    "ctaText": "Choose a care management question and compare your decision with the explanation.",
+    "teachClass": "a CCM review course",
+    "teachWhat": "case management topics"
+  },
+  "teacherLed": "a CCM review course"
+}

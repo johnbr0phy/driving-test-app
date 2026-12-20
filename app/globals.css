@@ -11303,6 +11303,62 @@
     --brand-gradient-to: 99 40% 96%;
   }
 
+  /* Associate Google Workspace Administrator practice */
+  [data-theme="gcworkspace"] {
+    --brand: 205 10% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 205 40% 96%;
+    --brand-hover: 205 10% 10%;
+    --brand-dark: 205 10% 8%;
+    --brand-darker: 205 5% 5%;
+    --brand-muted: 205 30% 68%;
+    --brand-border: 205 30% 80%;
+    --brand-border-light: 205 25% 90%;
+    --brand-gradient-to: 195 40% 96%;
+  }
+
+  /* Certified Case Manager (CCM) practice */
+  [data-theme="ccm"] {
+    --brand: 298 10% 18%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 298 40% 96%;
+    --brand-hover: 298 10% 14%;
+    --brand-dark: 298 10% 12%;
+    --brand-darker: 298 5% 9%;
+    --brand-muted: 298 30% 68%;
+    --brand-border: 298 30% 80%;
+    --brand-border-light: 298 25% 90%;
+    --brand-gradient-to: 288 40% 96%;
+  }
+
+  /* Mandatory Provident Fund Schemes Examination practice */
+  [data-theme="hkmpfe"] {
+    --brand: 80 10% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 80 40% 96%;
+    --brand-hover: 80 10% 18%;
+    --brand-dark: 80 10% 16%;
+    --brand-darker: 80 5% 13%;
+    --brand-muted: 80 30% 68%;
+    --brand-border: 80 30% 80%;
+    --brand-border-light: 80 25% 90%;
+    --brand-gradient-to: 70 40% 96%;
+  }
+
+  /* CME-1B Saudi Capital Market Rules and Regulations (General) practice */
+  [data-theme="sacme1b"] {
+    --brand: 130 10% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 130 40% 96%;
+    --brand-hover: 130 10% 12%;
+    --brand-dark: 130 10% 10%;
+    --brand-darker: 130 5% 7%;
+    --brand-muted: 130 30% 68%;
+    --brand-border: 130 30% 80%;
+    --brand-border-light: 130 25% 90%;
+    --brand-gradient-to: 120 40% 96%;
+  }
+
   /* NABCEP Photovoltaic Associate (PVA) practice */
   [data-theme="nabcep"] {
     --brand: 27 10% 20%;
@@ -11363,6 +11419,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="sacme1b"] {
+    --brand: 130 10% 43.7%;
+    --brand-hover: 130 10% 35.7%;
+    --brand-light: 130 40% 13%;
+    --brand-gradient-to: 120 40% 11%;
+    --brand-border-light: 130 25% 24%;
+    --brand-border: 130 30% 34%;
+    --brand-muted: 130 30% 45%;
+    --brand-dark: 130 10% 65%;
+    --brand-darker: 130 5% 78%;
+  }
+
+  .dark [data-theme="hkmpfe"] {
+    --brand: 80 10% 42.7%;
+    --brand-hover: 80 10% 34.7%;
+    --brand-light: 80 40% 13%;
+    --brand-gradient-to: 70 40% 11%;
+    --brand-border-light: 80 25% 24%;
+    --brand-border: 80 30% 34%;
+    --brand-muted: 80 30% 45%;
+    --brand-dark: 80 10% 65%;
+    --brand-darker: 80 5% 78%;
+  }
+
+  .dark [data-theme="ccm"] {
+    --brand: 298 10% 47.8%;
+    --brand-hover: 298 10% 39.8%;
+    --brand-light: 298 40% 13%;
+    --brand-gradient-to: 288 40% 11%;
+    --brand-border-light: 298 25% 24%;
+    --brand-border: 298 30% 34%;
+    --brand-muted: 298 30% 45%;
+    --brand-dark: 298 10% 65%;
+    --brand-darker: 298 5% 78%;
+  }
+
+  .dark [data-theme="gcworkspace"] {
+    --brand: 205 10% 45.9%;
+    --brand-hover: 205 10% 37.9%;
+    --brand-light: 205 40% 13%;
+    --brand-gradient-to: 195 40% 11%;
+    --brand-border-light: 205 25% 24%;
+    --brand-border: 205 30% 34%;
+    --brand-muted: 205 30% 45%;
+    --brand-dark: 205 10% 65%;
+    --brand-darker: 205 5% 78%;
   }
 
   .dark [data-theme="nabcep"] {

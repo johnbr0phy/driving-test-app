@@ -2,6 +2,8 @@
 
 Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code changes.
 
+Run the [blind difficulty review](../difficulty.md) for new questions. Require a fresh novice read, a plausible mistake for each wrong option and an independent investigation of unusually successful guesses. Commit the difficulty record with the bank. Expert agreement alone cannot establish difficulty.
+
 ### Source evidence before release and retrospective verification
 
 Both fast builds follow the [source verification guide](../../tools/evidence/README.md)

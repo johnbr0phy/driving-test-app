@@ -18,6 +18,8 @@ repository. They are the same rules Claude Code follows.
 4. **Before you open a PR, run `bash scripts/automerge-checks.sh`.** It is the same list of checks
    CI runs. Do not lower a threshold or add your bank to a baseline file to make a check pass.
 
+Run the [blind difficulty review](docs/difficulty.md) for new questions. Require a fresh novice read, a plausible mistake for each wrong option and an independent investigation of unusually successful guesses. Commit the difficulty record with the bank. Expert agreement alone cannot establish difficulty.
+
 ## Question writing: rules that were broken before
 
 - **Every question has its own four options.** Never generate questions in groups that share one

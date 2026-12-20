@@ -4,7 +4,7 @@ import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { isLanguage } from "@/i18n";
+import { supportedLanguage } from "@/lib/language";
 import { testRequest, testRequestLabels } from "@/i18n/testRequest";
 import {
   getTestRequestPick,
@@ -18,7 +18,7 @@ function RequestTestContent() {
   const params = useSearchParams();
   const { language } = useLanguage();
   const requested = params.get("lang");
-  const lang = isLanguage(requested) ? requested : language;
+  const lang = supportedLanguage(requested) ?? language;
   const copy = testRequest[lang];
   const labels = testRequestLabels(lang);
   const token = params.get("t") ?? "";

@@ -96,7 +96,9 @@ test('SAT guidance, stats access and paid content reflect the exam in each langu
     const nclex = emailPremiumBenefits(voiceFor('nclex'), lang);
     assert.ok(nclex.includes(t('testCard.test') + ' 2'));
     assert.equal(emailPremiumBenefits(voiceFor('asvab'), lang).length, 1, 'drills only');
-    const hostile = { ...voiceFor('ccma'), shortName: '<script>&' };
-    assert.doesNotMatch(emailPremiumBenefits(hostile, lang).join(' '), /<script>/);
+    const hostile = { ...voiceFor('ccma'), shortName: '<ScRiPt>&' };
+    const benefits = parse(emailPremiumBenefits(hostile, lang).join(' '));
+    assert.equal(benefits.querySelector('script'), null);
+    assert.ok(benefits.text.includes(hostile.shortName));
   }
 });

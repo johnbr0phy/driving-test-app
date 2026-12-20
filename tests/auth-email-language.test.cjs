@@ -31,7 +31,7 @@ test('interface language preserves deliberate choices and separates defaults fro
 test('email links can select the page language only on the intended destinations', () => {
   for (const path of ['/unsubscribe', '/request-test']) {
     for (const { code } of LANGUAGES) assert.equal(emailPageLanguage(path, '?lang=' + code), code);
-    for (const query of ['', '?lang=', '?lang=constructor', '?lang=xx']) assert.equal(emailPageLanguage(path, query), null);
+    for (const query of ['', '?lang=', '?lang=constructor', '?lang=__proto__', '?lang=toString', '?lang=xx']) assert.equal(emailPageLanguage(path, query), null);
   }
   for (const path of ['/login', '/signup', '/teach', '/hu', '/test/1']) {
     assert.equal(emailPageLanguage(path, '?lang=es'), null);

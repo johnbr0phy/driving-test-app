@@ -3,7 +3,7 @@
 import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { isLanguage } from "@/i18n";
+import { supportedLanguage } from "@/lib/language";
 import { unsubscribeCopy } from "@/i18n/unsubscribe";
 import { SITE_URL } from "@/lib/siteUrl";
 import { Button } from "@/components/ui/button";
@@ -15,7 +15,7 @@ function UnsubscribeContent() {
   const searchParams = useSearchParams();
   const { language } = useLanguage();
   const requested = searchParams.get("lang");
-  const lang = isLanguage(requested) ? requested : language;
+  const lang = supportedLanguage(requested) ?? language;
   const copy = unsubscribeCopy[lang];
   const token = searchParams.get("token");
   // /api/unsubscribe GET (the List-Unsubscribe URL) already did the work and

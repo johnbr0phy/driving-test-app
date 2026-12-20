@@ -3,7 +3,7 @@
 // useStore and mirrored to the tt-lang cookie, which middleware reads to serve
 // a homepage in it; until someone picks, pages use their country's language.
 
-import { isLanguage, type Language } from "@/i18n";
+import { LANGUAGES, type Language } from "@/i18n";
 import { isRegion, regionInfo, REGION_COOKIE, type Region } from "@/lib/region";
 
 import { LANG_COOKIE } from "@/lib/homeLanguages";
@@ -33,9 +33,14 @@ export function writeLanguageCookie(lang: Language) {
   document.cookie = `${LANG_COOKIE}=${lang}; path=/; max-age=${LANG_COOKIE_MAX_AGE}; samesite=lax`;
 }
 
+/** Only a code from the supported language list can select a translation
+ * function. Never use a value taken directly from a link or cookie as a key. */
+export function supportedLanguage(value: unknown): Language | null {
+  return LANGUAGES.find(({ code }) => code === value)?.code ?? null;
+}
+
 export function readLanguageCookie(): Language | null {
-  const v = readCookie(LANG_COOKIE);
-  return isLanguage(v) ? v : null;
+  return supportedLanguage(readCookie(LANG_COOKIE));
 }
 
 function browserRegion(storeRegion: Region | null): Region | null {
@@ -56,7 +61,8 @@ type Preference = { language: Language; languageChosen?: boolean; region: Region
 /** Resolve the site's language at the time of an action. A question bank may
  * use another language. Never save a country default as a permanent choice. */
 export function interfaceLanguageChoice(state: Preference) {
-  const pick = isLanguage(state.language) && languageIsChosen(state) ? state.language : readLanguageCookie();
+  const stored = supportedLanguage(state.language);
+  const pick = stored && languageIsChosen(state) ? stored : readLanguageCookie();
   return { language: pick ?? countryLanguage(state.region), languageChosen: !!pick };
 }
 
@@ -69,7 +75,7 @@ export function interfaceLanguage(state: Preference): Language {
 export function emailPageLanguage(pathname: string | null, search: string): Language | null {
   if (pathname !== "/unsubscribe" && pathname !== "/request-test") return null;
   const requested = new URLSearchParams(search).get("lang");
-  return isLanguage(requested) ? requested : null;
+  return supportedLanguage(requested);
 }
 
 /** Firebase's language codes for Simplified Chinese, Norwegian and Portuguese. */

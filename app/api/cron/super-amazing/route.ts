@@ -23,7 +23,8 @@ import {
   maxInactiveMs,
   notSentAndNotRecent,
 } from "@/lib/cron-email";
-import { EMAIL_INBOX } from "@/lib/email-inbox";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
+import { reminderInbox } from "@/lib/reminderEmailCopy";
 import { EMAIL_TEMPLATES } from "@/lib/email-templates";
 import { voiceFor } from "@/lib/email-voice";
 import { recentSuperAmazingUnlock } from "@/lib/super-amazing-email";
@@ -64,8 +65,8 @@ export async function GET(req: NextRequest) {
     const result = await processBatch({
       label: "super-amazing",
       emailKey: EMAIL_KEY,
-      subject: (u) => EMAIL_INBOX.superAmazingUnlocked(u.voice).subject,
-      template: (u) => EMAIL_TEMPLATES.superAmazingUnlocked(u.voice),
+      subject: (u) => reminderInbox(EMAIL_KEY, u.voice, emailLanguageForUser(u.raw)).subject,
+      template: (u) => EMAIL_TEMPLATES.superAmazingUnlocked(u.voice, emailLanguageForUser(u.raw)),
       users: eligible,
       retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: Math.min(u.lastActiveAt.getTime() + maxInactiveMs(u.voice), (recentSuperAmazingUnlock(u.raw, Date.now())?.unlockedAt.getTime() ?? 0) + 7 * 24 * 60 * 60_000) }),
       gapMs: GAP_MS,

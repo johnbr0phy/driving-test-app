@@ -17,6 +17,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { markUnsubscribed, uidFromToken } from "@/lib/unsubscribe";
 import { resolveUserExamId, voiceFor } from "@/lib/email-voice";
+import { isLanguage } from "@/i18n";
 
 /** "DMV test" / "citizenship test", so the page can ask the right question. */
 async function testNameFor(uid: string): Promise<string> {
@@ -32,6 +33,8 @@ export async function GET(request: NextRequest) {
   const token = request.nextUrl.searchParams.get("token");
   const uid = uidFromToken(token);
   const page = new URL("/unsubscribe", request.nextUrl.origin);
+  const lang = request.nextUrl.searchParams.get("lang");
+  if (isLanguage(lang)) page.searchParams.set("lang", lang);
 
   if (!uid || !token) {
     return NextResponse.redirect(page);

@@ -3,7 +3,7 @@
 // useStore and mirrored to the tt-lang cookie, which middleware reads to serve
 // a homepage in it; until someone picks, pages use their country's language.
 
-import { isLanguage, type Language } from "@/i18n";
+import { LANGUAGES, type Language } from "@/i18n";
 import { isRegion, regionInfo, REGION_COOKIE, type Region } from "@/lib/region";
 
 import { LANG_COOKIE } from "@/lib/homeLanguages";
@@ -19,8 +19,13 @@ export function languageIsChosen(s: { language: Language; languageChosen?: boole
 
 function readCookie(name: string): string | null {
   if (typeof document === "undefined") return null;
-  const m = document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`));
-  return m ? decodeURIComponent(m[1]) : null;
+  try {
+    const m = document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`));
+    return m ? decodeURIComponent(m[1]) : null;
+  } catch {
+    // Blocked cookies or malformed values must not prevent a password reset.
+    return null;
+  }
 }
 
 export function writeLanguageCookie(lang: Language) {
@@ -28,15 +33,56 @@ export function writeLanguageCookie(lang: Language) {
   document.cookie = `${LANG_COOKIE}=${lang}; path=/; max-age=${LANG_COOKIE_MAX_AGE}; samesite=lax`;
 }
 
+/** Only a code from the supported language list can select a translation
+ * function. Never use a value taken directly from a link or cookie as a key. */
+export function supportedLanguage(value: unknown): Language | null {
+  return LANGUAGES.find(({ code }) => code === value)?.code ?? null;
+}
+
 export function readLanguageCookie(): Language | null {
-  const v = readCookie(LANG_COOKIE);
-  return isLanguage(v) ? v : null;
+  return supportedLanguage(readCookie(LANG_COOKIE));
+}
+
+function browserRegion(storeRegion: Region | null): Region | null {
+  if (isRegion(storeRegion)) return storeRegion;
+  const cookie = readCookie(REGION_COOKIE);
+  return isRegion(cookie) ? cookie : null;
 }
 
 /** The language of this browser's country (the tt-region cookie or the
  *  account's pick), English when it has none. */
 export function countryLanguage(storeRegion: Region | null): Language {
-  const cookie = readCookie(REGION_COOKIE);
-  const region = storeRegion ?? (isRegion(cookie) ? cookie : null);
+  const region = browserRegion(storeRegion);
   return region ? regionInfo(region).lang : "en";
+}
+
+type Preference = { language: Language; languageChosen?: boolean; region: Region | null };
+
+/** Resolve the site's language at the time of an action. A question bank may
+ * use another language. Never save a country default as a permanent choice. */
+export function interfaceLanguageChoice(state: Preference) {
+  const stored = supportedLanguage(state.language);
+  const pick = stored && languageIsChosen(state) ? stored : readLanguageCookie();
+  return { language: pick ?? countryLanguage(state.region), languageChosen: !!pick };
+}
+
+export function interfaceLanguage(state: Preference): Language {
+  return interfaceLanguageChoice(state).language;
+}
+
+/** An email can be opened on another device. Scope its presentation language
+ * to the two landing pages, without writing a cookie or changing the account. */
+export function emailPageLanguage(pathname: string | null, search: string): Language | null {
+  if (pathname !== "/unsubscribe" && pathname !== "/request-test") return null;
+  const requested = new URLSearchParams(search).get("lang");
+  return supportedLanguage(requested);
+}
+
+/** Firebase's language codes for Simplified Chinese, Norwegian and Portuguese. */
+export function firebaseEmailLanguage(state: Preference): string {
+  const lang = interfaceLanguage(state);
+  if (lang === "zh") return "zh-CN";
+  if (lang === "nb") return "no";
+  if (lang === "pt") return browserRegion(state.region) === "BR" ? "pt-BR" : "pt-PT";
+  return lang;
 }

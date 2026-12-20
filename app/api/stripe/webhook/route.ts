@@ -1,7 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getStripe } from '@/lib/stripe';
 import { getAdminDb, getAdminAuth } from '@/lib/firebase-admin';
-import { EMAIL_INBOX } from '@/lib/email-inbox';
+import { isLanguage } from '@/i18n';
+import { recoveryInbox } from '@/lib/checkoutEmailCopy';
+import { emailLanguage, emailLanguageForUser } from '@/lib/emailLanguage';
 import { voiceFor, isKnownExamId } from '@/lib/email-voice';
 import Stripe from 'stripe';
 import { checkoutDimensions } from '@/lib/server/checkoutDimensions';
@@ -158,6 +160,8 @@ export async function POST(request: NextRequest) {
         }
         const receiptExam = checkoutExam ?? (isKnownExamId(data.firstSignupExamId) ? data.firstSignupExamId : null);
         tx.set(userRef, {
+          ...(guestBuyer?.createdForGuest && isLanguage(session.locale) && !isLanguage(data.emailLanguage)
+            ? { emailLanguage: session.locale } : {}),
           subscription: { isPremium: true, purchasedAt: new Date().toISOString(),
             stripeCustomerId: typeof session.customer === 'string' ? session.customer : null,
             stripePaymentId: typeof session.payment_intent === 'string' ? session.payment_intent : null },
@@ -370,17 +374,20 @@ export async function POST(request: NextRequest) {
         const email = (await getAdminAuth().getUser(userId)).email ?? null;
         if (!email || !recoveryEligible(user, email)) break;
         const voice = voiceFor(purchaseExam(session.metadata?.location));
+        const fallback = emailLanguage(session.locale);
+        const lang = emailLanguageForUser(user, fallback);
         const outcome = await sendCronEmail(
           userId,
           email,
-          EMAIL_INBOX.checkoutRecovery(voice).subject,
-          buildHtml(checkoutRecoveryEmail(voice, url), userId),
+          recoveryInbox(voice, lang).subject,
+          buildHtml(checkoutRecoveryEmail(voice, url, lang), userId),
           CHECKOUT_RECOVERY_KEY,
           { checkoutRecovery: { sessionId: session.id, examId: voice.id, at: new Date().toISOString() } },
           undefined,
           {
+            lang,
             gapMs: CHECKOUT_RECOVERY_GAP_MS,
-            eligible: (fresh) => recoveryEligible(fresh, email),
+            eligible: (fresh) => recoveryEligible(fresh, email) && emailLanguageForUser(fresh, fallback) === lang,
           }
         );
         console.log(`[webhook] checkout recovery for ${session.id}: ${outcome}`);

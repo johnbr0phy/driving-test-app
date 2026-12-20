@@ -29,6 +29,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { makeSnapshotRetryPolicy } from "@/lib/server/emailRetryPolicy";
 import {
   buildAuthMap,
+  type UserDoc,
   getEligibleUsers,
   processBatch,
   verifyCronSecret,
@@ -38,7 +39,8 @@ import {
   notSentAndNotRecent,
 } from "@/lib/cron-email";
 import { voiceFor } from "@/lib/email-voice";
-import { EMAIL_INBOX } from "@/lib/email-inbox";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
+import { localizedPaywallName, reminderInbox } from "@/lib/reminderEmailCopy";
 import { EMAIL_TEMPLATES } from "@/lib/email-templates";
 import { paywallExam, answersOn, classUnlocks } from "@/lib/paywallAbandon";
 
@@ -68,8 +70,9 @@ const ITEM_NAMES: Record<string, string> = {
   full_stats: "your full stats",
 };
 
-function paywallName(itemId: string, label: string): string {
-  return ITEM_NAMES[itemId] || label || "the locked section";
+function paywallName(user: UserDoc): string {
+  const { itemId, label } = user.lastPaywallHit!;
+  return localizedPaywallName(itemId, emailLanguageForUser(user.raw)) || ITEM_NAMES[itemId] || label || "the locked section";
 }
 
 /** The names contain "&", which must be escaped before going into the HTML. */
@@ -120,8 +123,8 @@ export async function GET(req: NextRequest) {
     const result = await processBatch({
       label: "paywall-abandon",
       emailKey: EMAIL_KEY,
-      subject: (u) => EMAIL_INBOX.paywallAbandon(u.voice, paywallName(u.lastPaywallHit!.itemId, u.lastPaywallHit!.label)).subject,
-      template: (u) => EMAIL_TEMPLATES.paywallAbandon(u.voice),
+      subject: (u) => reminderInbox(EMAIL_KEY, u.voice, emailLanguageForUser(u.raw), paywallName(u)).subject,
+      template: (u) => EMAIL_TEMPLATES.paywallAbandon(u.voice, emailLanguageForUser(u.raw)),
       users: eligible,
       retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: Math.min(u.lastActiveAt.getTime() + maxInactiveMs(u.voice), u.lastPaywallHit!.at.getTime() + MAX_AGE_MS) }),
       gapMs: GAP_MS,
@@ -137,7 +140,7 @@ export async function GET(req: NextRequest) {
           latest.location === user.lastPaywallHit.location && latest.itemId === user.lastPaywallHit.itemId;
       },
       extras: (u) => ({
-        paywallName: escapeHtml(paywallName(u.lastPaywallHit!.itemId, u.lastPaywallHit!.label)),
+        paywallName: escapeHtml(paywallName(u)),
         questionCount: u.questionsAnswered.toString(),
       }),
     });

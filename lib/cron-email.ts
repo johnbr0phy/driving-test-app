@@ -1,3 +1,5 @@
+import { emailLanguageForUser, johnSender } from "@/lib/emailLanguage";
+import type { Language } from "@/i18n";
 /**
  * Shared helpers for Vercel cron email routes.
  *
@@ -33,7 +35,7 @@ export interface Sender {
   replyTo: string;
 }
 export const JOHN_SENDER: Sender = {
-  from: "John from Tigertest <john@tigertest.io>",
+  from: johnSender(),
   replyTo: "john@tigertest.io",
 };
 
@@ -124,6 +126,8 @@ const LIGHT_FIELDS = [
   "emailsSent",
   "lastEmailSent",
   "language",
+  "languageChosen",
+  "emailLanguage",
   "region",
   "firstSignupExamId",
 ];
@@ -239,7 +243,7 @@ export async function getEligibleUsers(
       emailsSent: Array.isArray(d.emailsSent) ? d.emailsSent : [],
       lastEmailSent: toDate(d.lastEmailSent),
       lastUpdated,
-      language: typeof d.language === "string" ? d.language : null,
+      language: emailLanguageForUser(d),
       lastActiveAt: lightActiveAt,
       region: d.region,
       examId: resolveUserExamId(d),
@@ -422,7 +426,7 @@ export async function sendCronEmail(
   record: Record<string, unknown> = {},
   /** Overrides the default noreply@ sender and Reply-To. */
   sender?: Sender,
-  safeguards: { successTimestampPaths?: string[]; retryPolicy?: EmailRetryPolicy; gapMs?: number; eligible?: (data: Record<string, any>) => boolean } = {}
+  safeguards: { lang?: Language; successTimestampPaths?: string[]; retryPolicy?: EmailRetryPolicy; gapMs?: number; eligible?: (data: Record<string, any>) => boolean } = {}
 ): Promise<CronSendOutcome> {
   try {
     return await sendDurableEmail({
@@ -436,9 +440,9 @@ export async function sendCronEmail(
       eligible: safeguards.eligible,
       payload: {
         to: email, subject, html, kind: "campaign",
-        ...(sender ? { from: sender.from } : {}),
+        ...(sender ? { from: sender === JOHN_SENDER ? johnSender(safeguards.lang) : sender.from } : {}),
         replyTo: sender?.replyTo ?? CAMPAIGN_REPLY_TO,
-        headers: listUnsubscribeHeaders(uid),
+        headers: listUnsubscribeHeaders(uid, safeguards.lang),
       },
     });
   } catch (error) {
@@ -523,7 +527,14 @@ export async function processBatch(opts: BatchOptions): Promise<BatchResult> {
         const html = buildHtml(template, user.uid, opts.extras?.(user) ?? {});
         const subject =
           typeof opts.subject === "function" ? opts.subject(user) : opts.subject;
-        const outcome = await sendCronEmail(user.uid, user.email, subject, html, opts.emailKey, opts.record?.(user) ?? {}, opts.sender, { gapMs: opts.gapMs, successTimestampPaths: opts.successTimestampPaths?.(user), retryPolicy: opts.retryPolicy?.(user), eligible: opts.eligible ? (data) => opts.eligible!(data, user) : undefined });
+        const lang = emailLanguageForUser(user.raw);
+        const outcome = await sendCronEmail(user.uid, user.email, subject, html, opts.emailKey, opts.record?.(user) ?? {}, opts.sender, {
+          lang,
+          gapMs: opts.gapMs,
+          successTimestampPaths: opts.successTimestampPaths?.(user),
+          retryPolicy: opts.retryPolicy?.(user),
+          eligible: (data) => emailLanguageForUser(data) === lang && (!opts.eligible || opts.eligible(data, user)),
+        });
         if (outcome === "sent") sent++;
         else skipped++;
       } catch (err) {

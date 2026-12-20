@@ -42,6 +42,7 @@ import {
   DAY_MS, JOHN_SENDER, notSentAndNotRecent, type LightUser,
 } from "@/lib/cron-email";
 import { giftSeasonEmail, giftSeasonSubject } from "@/lib/email-templates";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
 import { giftCampaignKey, occasionWording, openCampaigns } from "@/lib/giftOccasions";
 import { giftDateLabel } from "@/lib/gift";
 import { isRegion, regionOfTest, type Region } from "@/lib/region";
@@ -135,12 +136,16 @@ export async function GET(req: NextRequest) {
         })
         .sort((a, b) => b.lastActiveAt.getTime() - a.lastActiveAt.getTime());
       if (budget <= 0) break;
-      const dateLabel = giftDateLabel(`${date}T12:00:00Z`, "UTC");
+      const wording = occasionWording(occasion);
       const result = await processBatch({
         label: `gift-occasions:${occasion.id}`,
         emailKey: key,
-        subject: giftSeasonSubject(occasionWording(occasion).forLabel),
-        template: (u) => giftSeasonEmail(u.voice, { id: occasion.id, dateLabel, ...occasionWording(occasion) }),
+        subject: (u) => giftSeasonSubject(wording.forLabel, emailLanguageForUser(u.raw), occasion.id),
+        template: (u) => {
+          const lang = emailLanguageForUser(u.raw);
+          const dateLabel = giftDateLabel(`${date}T12:00:00Z`, "UTC", lang);
+          return giftSeasonEmail(u.voice, { id: occasion.id, dateLabel, ...wording, lang });
+        },
         users: audience.slice(0, budget),
         maxBatch: budget,
         concurrency: 3,

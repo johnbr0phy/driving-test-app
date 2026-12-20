@@ -1,4 +1,5 @@
 import { after, NextRequest, NextResponse } from 'next/server';
+import { isLanguage } from '@/i18n';
 import { getStripe, getPremiumProductId, PREMIUM_PRICE_ID, PREMIUM_PRODUCT } from '@/lib/stripe';
 import { getAdminDb, getAdminAuth } from '@/lib/firebase-admin';
 import { isLockArm } from '@/lib/lockTestIds';
@@ -170,6 +171,9 @@ export async function POST(request: NextRequest) {
 
     const successUrl = `${baseUrl}${returnPath}${returnJoin}session_id={CHECKOUT_SESSION_ID}&success=true`;
     const session = await stripe.checkout.sessions.create({
+      // A guest may have no account preference. Stripe keeps this locale
+      // on the session for the receipt, including a later backstop attempt.
+      ...(isLanguage(body.language) && { locale: body.language }),
       ...(customerId ? { customer: customerId } : {
         // A wallet may be prepared without a purchase. Let Stripe make a new
         // Customer when the buyer pays and use an authenticated address only.

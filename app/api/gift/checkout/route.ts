@@ -13,6 +13,8 @@ import { requestIp } from '@/lib/server/answerRateLimit';
 import { SITE_URL } from '@/lib/siteUrl';
 import { parseGiftRequest } from '@/lib/gift';
 import { isGiftSource } from '@/lib/giftSource';
+import { isLanguage } from '@/i18n';
+import { giftEmailCopy } from '@/lib/giftEmailCopy';
 import { createGiftDraft, GIFTS, validTimeZone } from '@/lib/server/gifts';
 
 export async function POST(request: NextRequest) {
@@ -46,13 +48,19 @@ export async function POST(request: NextRequest) {
   }
 
   try {
-    const { giftId } = await createGiftDraft(parsed.gift, { timeZone: validTimeZone(body.timeZone), buyerUid, source: isGiftSource(body.source) ? body.source : 'other' });
+    const language = isLanguage(body.language) ? body.language : undefined;
+    const copy = giftEmailCopy(language);
+    const { giftId } = await createGiftDraft(parsed.gift, {
+      timeZone: validTimeZone(body.timeZone), language, buyerUid,
+      source: isGiftSource(body.source) ? body.source : 'other',
+    });
     const country = visitorCountry(request);
     const price = premiumPriceFor(country);
     const productId = await getPremiumProductId();
     const origin = request.nextUrl.origin === new URL(SITE_URL).origin ? SITE_URL : request.nextUrl.origin;
     const session = await getStripe().checkout.sessions.create({
       mode: 'payment',
+      ...(language && { locale: language }),
       customer_creation: 'always',
       ...(buyerEmail && { customer_email: buyerEmail }),
       line_items: [{
@@ -64,7 +72,7 @@ export async function POST(request: NextRequest) {
         quantity: 1,
       }],
       payment_intent_data: { description: `Tigertest Premium gift for ${parsed.gift.recipientEmail}` },
-      custom_text: { submit: { message: `A Tigertest Premium gift for ${parsed.gift.recipientEmail}. We email them a link to claim it.` } },
+      custom_text: { submit: { message: copy?.checkout(parsed.gift.recipientEmail) ?? `A Tigertest Premium gift for ${parsed.gift.recipientEmail}. We email them a link to claim it.` } },
       success_url: `${origin}/gift?sent=${parsed.gift.sendNow ? "now" : "date"}${parsed.gift.occasion ? `&occasion=${parsed.gift.occasion}` : ""}`,
       cancel_url: `${origin}/gift?canceled=1`,
       metadata: { gift: '1', giftId, ...(country && { country }), ...(buyerUid && { giftBuyerUid: buyerUid }) },

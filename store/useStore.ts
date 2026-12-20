@@ -17,7 +17,7 @@ import { applyLegacyIdMoves } from '@/lib/legacyIdMoves';
 import { queueAchievementCelebration } from '@/lib/achievementCelebration';
 import { dmvSetUnlocked, dmvTestUnlocked } from '@/lib/dmvAccess';
 import { isLanguage, type Language } from '@/i18n';
-import { languageIsChosen, writeLanguageCookie } from '@/lib/language';
+import { interfaceLanguage, languageIsChosen, writeLanguageCookie } from '@/lib/language';
 import { examAnalyticsKey, examFamilyId, examTestIds, examTestLength, getExamById, getExamByStateCode, getExamForQuestionId, getExamForSetId, getExamForTestId, getExamTrainingSetSize, isExamQuestionId } from '@/lib/exams';
 
 /**
@@ -1376,8 +1376,11 @@ export const useStore = create<AppState>()(
             trainingSets,
             trainingAnswerHistory,
             activeDates: updatedActiveDates,
-            language,
-            languageChosen: languageIsChosen({ language, languageChosen }),
+            // Keep country defaults available to email senders even on a
+            // missed welcome request. They cannot replace an account's pick.
+            ...(isLanguage(language) && languageIsChosen({ language, languageChosen })
+              ? { language, languageChosen: true }
+              : { emailLanguage: interfaceLanguage(snapshot) }),
             testLanguages,
             superAmazing,
             superAmazingUnlockedAt,

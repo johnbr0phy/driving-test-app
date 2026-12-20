@@ -5,7 +5,7 @@
  * opens a fresh copy of the same checkout. The webhook emails that link once.
  *
  * It is promotional mail, so it follows the campaign rules: marketing consent,
- * not unsubscribed, not internal, English readers only (the copy is English),
+ * not unsubscribed, not internal, a supported interface language,
  * and once ever per account. Opening checkout is the person's own action, so
  * this fits the rule that Premium is only emailed after something they did.
  * Guests are left out: their checkout ties sign-in to a cookie keyed by the
@@ -13,6 +13,7 @@
  *
  * Pure rules only; the webhook does the reads and the send.
  */
+import { isLanguage } from "@/i18n";
 
 export const CHECKOUT_RECOVERY_KEY = "checkoutRecovery";
 
@@ -44,7 +45,7 @@ export function recoveryEligible(user: Record<string, any> | undefined, email: s
   if (isInternalRecoveryEmail(email)) return false;
   if (user.emailConsent !== true || user.unsubscribed === true) return false;
   if (user.subscription?.isPremium === true) return false;
-  if (typeof user.language === "string" && user.language !== "en") return false;
+  if (typeof user.language === "string" && !isLanguage(user.language)) return false;
   const sent: unknown = user.emailsSent;
   if (Array.isArray(sent) && sent.includes(CHECKOUT_RECOVERY_KEY)) return false;
   return true;

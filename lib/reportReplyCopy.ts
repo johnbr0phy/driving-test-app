@@ -569,6 +569,6 @@ export const REPORT_REPLY_COPY: Record<Language, ReportReplyCopy> = {
 };
 
 export function reportReplyCopy(lang: string | null | undefined): { lang: Language; copy: ReportReplyCopy } {
-  const l = (lang && lang in REPORT_REPLY_COPY ? lang : "en") as Language;
+  const l = (typeof lang === "string" && Object.prototype.hasOwnProperty.call(REPORT_REPLY_COPY, lang) ? lang : "en") as Language;
   return { lang: l, copy: REPORT_REPLY_COPY[l] };
 }

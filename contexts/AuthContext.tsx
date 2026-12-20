@@ -20,6 +20,7 @@ import {
   sendEmailVerification,
 } from "firebase/auth";
 import { auth } from "@/lib/firebase";
+import { firebaseEmailLanguage, interfaceLanguageChoice } from "@/lib/language";
 import { flushPendingSaves, useStore } from "@/store/useStore";
 import { AccountConflictDialog } from "@/components/AccountConflictDialog";
 import { isInternalEmail, markInternalBrowser } from "@/lib/internal";
@@ -81,7 +82,10 @@ async function sendWelcomeEmail(userId: string) {
       // a moment later; sending it here lets the welcome go out at once
       // instead of waiting for that save (the route only uses it while the
       // account has no stored choice).
-      body: JSON.stringify({ userId, signupUrl: href, emailConsent: useStore.getState().emailConsent === true }),
+      body: JSON.stringify({
+        userId, signupUrl: href, emailConsent: useStore.getState().emailConsent === true,
+        ...interfaceLanguageChoice(useStore.getState()),
+      }),
     });
   } catch (err) {
     console.error("Failed to send welcome email:", err);
@@ -271,7 +275,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
     if (userCredential.user) {
       trackFunnelSignup();
-      // Send verification email
+      // Firebase supplies the verification and reset templates.
+      auth.languageCode = firebaseEmailLanguage(useStore.getState());
       sendEmailVerification(userCredential.user).catch(err => console.error('Failed to send verification email:', err));
       // Send welcome email via Resend
       sendWelcomeEmail(userCredential.user.uid);
@@ -316,6 +321,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   };
 
   const resetPassword = async (email: string) => {
+    auth.languageCode = firebaseEmailLanguage(useStore.getState());
     await sendPasswordResetEmail(auth, email);
   };
 

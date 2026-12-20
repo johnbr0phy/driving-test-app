@@ -12,6 +12,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { JOHN_SENDER, verifyCronSecret } from "@/lib/cron-email";
 import { classExamNameById } from "@/lib/classes";
+import { emailLanguageForUser, johnSender } from "@/lib/emailLanguage";
 import { isInternalEmail } from "@/lib/internal";
 import { sendDurableEmail } from "@/lib/server/durableEmail";
 import { makeSnapshotRetryPolicy } from "@/lib/server/emailRetryPolicy";
@@ -53,14 +54,18 @@ export async function GET(req: NextRequest) {
       due++;
       if (dry) continue;
 
-      const content = { name: cls.ownerName || cls.teacherName, examName: classExamNameById(cls.examId, cls.state), school: cls.school };
+      const lang = emailLanguageForUser(user);
+      const content = {
+        name: cls.ownerName || cls.teacherName, examName: classExamNameById(cls.examId, cls.state, lang),
+        school: cls.school, lang,
+      };
       const outcome = await sendDurableEmail({
         uid,
         dedupeKey: TEACHER_HELLO_KEY,
         emailKey: TEACHER_HELLO_KEY,
         payload: {
           to: account.email,
-          from: JOHN_SENDER.from,
+          from: johnSender(content.lang),
           replyTo: JOHN_SENDER.replyTo,
           subject: teacherHelloSubject(content),
           html: teacherHelloEmail(content),

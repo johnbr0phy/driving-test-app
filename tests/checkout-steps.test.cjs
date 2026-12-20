@@ -57,6 +57,13 @@ test('preserves the tapped RBT step and feature on dismissal, click and successf
   assert.equal(window.location.href, 'https://checkout.stripe.test/');
 });
 
+test('checkout sends the interface language independently of exam or analytics consent', async () => {
+  document.cookie = 'tt-lang=hu; tt-consent=denied';
+  await startCheckout(opts);
+  assert.equal(requests.at(-1).language, 'hu');
+  assert.equal(events.length, 0);
+});
+
 test('an unresolved paywall quote has no guessed value and checkout uses the Stripe session currency', async () => {
   const { trackViewItem } = require('../lib/analytics.ts');
   trackViewItem(opts.feature);

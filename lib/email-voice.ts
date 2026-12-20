@@ -11,12 +11,14 @@
  * Server and client safe: only imports the plain registry.
  */
 
+import type { Language } from "@/i18n";
 import { EXAMS_V2, getExamV2ByPath } from "@/lib/v2/registry";
 import type { ExamV2Config } from "@/lib/v2/types";
 import {
   ExamConfig,
   examTrainingParts,
   getExamById,
+  localizeExam,
   ALL_EXAMS,
   getExamByStateCode,
   examFamilyId,
@@ -192,6 +194,13 @@ export function voiceFor(id: string | null | undefined): EmailVoice {
   if (v2) return voiceForV2(v2);
   const exam = getExamById(id);
   return exam ? voiceForExam(exam) : NEUTRAL_VOICE;
+}
+
+/** Prefer a published translation of the exam name. Keep the original name
+ * when the registry has none. This never changes the exam or its links. */
+export function emailExamName(voice: Pick<EmailVoice, "id" | "shortName">, lang: Language): string {
+  const exam = lang === "en" ? undefined : getExamById(voice.id);
+  return exam?.translations?.[lang] ? localizeExam(exam, lang).shortName : voice.shortName;
 }
 
 /** Every known voice id, for validation. */

@@ -132,3 +132,23 @@ test('scheduled hourly and watched', () => {
   assert.ok(JSON.parse(read('vercel.json')).crons.some((c) => c.path === '/api/cron/teacher-hello'));
   assert.match(read('lib/server/ownerWatch.ts'), /globalStats\/teacherHello/);
 });
+
+test('personal notes use the class owner’s language and escape all names', async () => {
+  const { WELCOME_COPY } = require('../lib/welcomeEmailCopy.ts');
+  const { LANGUAGES } = require('../i18n/index.ts');
+  const { emailGreeting } = require('../lib/emailLanguage.ts');
+  for (const { code } of LANGUAGES.filter(l => l.code !== 'en')) {
+    users.doug.language = code;
+    classes = [cls({ school: 'A & <i>B school', teacherName: '' })];
+    await run();
+    const { subject, html } = sends.at(-1).payload;
+    assert.ok(subject.includes(WELCOME_COPY[code].helloSubject));
+    assert.match(subject, /CompTIA Tech\+/);
+    assert.ok(html.includes(`lang="${code}"`));
+    assert.ok(html.includes(emailGreeting(code)));
+    assert.ok(html.includes(WELCOME_COPY[code].thanks));
+    assert.match(html, /A &amp; &lt;i&gt;B school/);
+    assert.match(html, /CompTIA Tech\+/);
+    assert.doesNotMatch(html, /<i>|<a |<img |Hi there|I saw you set up|Thanks,/);
+  }
+});

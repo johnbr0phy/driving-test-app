@@ -12,6 +12,7 @@
 // gift instead of claiming it.
 
 import { giftOccasion } from "@/lib/giftOccasions";
+import type { Language } from "@/i18n";
 
 /** The /gift intro, also the season email's opening line. */
 export const GIFT_PITCH = "Give someone you care about extra help getting ready for the exam they're studying for.";
@@ -152,11 +153,13 @@ export function giftDue(gift: { status?: string; sendAt?: string; deliveredAt?: 
   return gift.status === "paid" && !gift.deliveredAt && typeof gift.sendAt === "string" && Date.parse(gift.sendAt) <= now;
 }
 
-/** "Thursday, December 25" in English, for emails and the form. */
-export function giftDateLabel(iso: string, timeZone?: string): string {
+/** Show the day the buyer picked in their time zone and language. */
+export function giftDateLabel(iso: string, timeZone?: string, lang: Language = "en"): string {
+  const locale = lang === "en" ? "en-US" : lang;
+  const options: Intl.DateTimeFormatOptions = { weekday: "long", month: "long", day: "numeric" };
   try {
-    return new Date(iso).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", ...(timeZone ? { timeZone } : {}) });
+    return new Date(iso).toLocaleDateString(locale, { ...options, timeZone });
   } catch {
-    return new Date(iso).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+    return new Date(iso).toLocaleDateString(locale, options);
   }
 }

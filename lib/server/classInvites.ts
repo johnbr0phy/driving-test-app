@@ -1,4 +1,4 @@
-import { classInviteCopy } from "./classInviteCopy";
+import { classInviteCopy, inviteAuthor } from "./classInviteCopy";
 import { randomBytes } from "crypto";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { sendEmail } from "@/lib/resend";
@@ -44,7 +44,7 @@ export async function createClassInvite(opts: {
 
   const token = randomBytes(16).toString("hex");
   const now = new Date();
-  const inviterName = opts.inviterName || "Your colleague";
+  const inviterName = inviteAuthor(opts.language, opts.inviterName);
   await db.collection("classInvites").doc(token).create({
     token,
     code,
@@ -56,7 +56,12 @@ export async function createClassInvite(opts: {
   });
 
   const url = `${SITE_URL}/teach/invite/${token}`;
-  const content = { translation: classInviteCopy(opts.language, inviterName, c.name), inviterName, className: c.name, examName: classExamNameById(c.examId, c.state), school: c.school ?? "", url };
+  const translation = classInviteCopy(opts.language, inviterName, c.name);
+  const content = {
+    translation, inviterName, className: c.name,
+    examName: classExamNameById(c.examId, c.state, translation?.language),
+    school: c.school ?? "", url,
+  };
   const sent = await sendEmail({
     to: email,
     subject: classInviteSubject(content),

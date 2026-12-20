@@ -1,5 +1,7 @@
 # Privacy and legal
 
+Email delivery uses the interface language and stores the browser default when no explicit choice exists. Gifts store the checkout and delivery languages so that retries keep the same content. The sender cannot see whether the recipient has an account.
+
 Tiger Time engagement (Nov 29 2026): signed-in, analytics-enabled stats viewers have temporary check/practice state on their existing `dailyRank/{day}/people/u_{uid}` record. The rank cleanup deletes it after three days and account deletion removes the engagement field. Only daily totals without account identifiers are kept in `tigerTimeEngagementDays`. No new processor, browser identifier or cross-day user history is added. See `daily-rank.md` for event definitions; `/privacy` describes the collection and retention.
 
 Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code changes.

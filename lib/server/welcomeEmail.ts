@@ -1,7 +1,8 @@
 import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
 import { makeWelcomeRetryPolicy } from '@/lib/server/emailRetryPolicy';
 import { EMAIL_TEMPLATES } from '@/lib/email-templates';
-import { EMAIL_INBOX } from '@/lib/email-inbox';
+import { emailGreeting, emailLanguageForUser } from '@/lib/emailLanguage';
+import { welcomeInbox } from '@/lib/welcomeEmailCopy';
 import { voiceFor } from '@/lib/email-voice';
 import { unsubscribeToken, listUnsubscribeHeaders } from '@/lib/unsubscribe';
 import { marketingAllowed, sendDurableEmail } from '@/lib/server/durableEmail';
@@ -20,18 +21,22 @@ export async function sendWelcomeEmail(uid: string): Promise<WelcomeResult> {
   const teacher = data.signupOrigin?.source === 'authenticated_signup' && data.signupOrigin?.teacher === true;
   const examId = data.firstSignupExamId;
   if (!teacher && !marketingAllowed(data)) return { ok: false, reason: 'ineligible' };
-  const firstName = record.displayName?.trim().split(/\s+/)[0]?.replace(/[<>&"]/g, '');
-  const html = EMAIL_TEMPLATES[teacher ? 'welcomeTeacher' : 'welcome'](voiceFor(examId))
-    .replace(/{{greeting}}/g, firstName ? `Hey ${firstName},` : 'Hey there,')
-    .replace(/{{unsubscribeToken}}/g, teacher ? '' : unsubscribeToken(uid));
+  const lang = emailLanguageForUser(data);
+  const voice = voiceFor(examId);
+  const { subject } = welcomeInbox(voice, lang, teacher);
+  const firstName = record.displayName?.trim().split(/\s+/)[0];
+  const html = EMAIL_TEMPLATES[teacher ? 'welcomeTeacher' : 'welcome'](voice, lang)
+    .replace(/{{unsubscribeToken}}/g, teacher ? '' : unsubscribeToken(uid))
+    .replace(/{{greeting}}/g, () => emailGreeting(lang, firstName));
   try {
     const outcome = await sendDurableEmail({ uid, dedupeKey: WELCOME_KEY, emailKey: WELCOME_KEY,
-      payload: { to: record.email, subject: teacher ? EMAIL_INBOX.welcomeTeacher().subject : EMAIL_INBOX.welcome(voiceFor(examId)).subject, html,
+      payload: { to: record.email, subject, html,
         replyTo: process.env.EMAIL_REPLY_TO ?? 'john@tigertest.io',
-        kind: teacher ? 'transactional' : 'campaign', ...(teacher ? {} : { headers: listUnsubscribeHeaders(uid) }) },
+        kind: teacher ? 'transactional' : 'campaign', ...(teacher ? {} : { headers: listUnsubscribeHeaders(uid, lang) }) },
       gapMs: 24 * 60 * 60_000,
       retryPolicy: makeWelcomeRetryPolicy(data, teacher, new Date(record.metadata.creationTime).getTime() + WELCOME_MAX_AGE_MS),
-      eligible: current => teacher ? current.signupOrigin?.teacher === true : current.firstSignupExamId === examId,
+      eligible: current => emailLanguageForUser(current) === lang &&
+        (teacher ? current.signupOrigin?.teacher === true : current.firstSignupExamId === examId),
     });
     if (outcome === 'sent') return { ok: true };
     return { ok: false, reason: outcome === 'already_sent' ? 'already_sent' : 'ineligible' };

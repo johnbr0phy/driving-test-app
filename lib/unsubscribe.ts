@@ -10,8 +10,8 @@
 
 import { createHmac, timingSafeEqual } from "crypto";
 import { getAdminDb } from "@/lib/firebase-admin";
-
-const SITE = "https://www.tigertest.io";
+import { isLanguage } from "@/i18n";
+import { SITE_URL } from "@/lib/siteUrl";
 
 export function unsubscribeToken(uid: string): string {
   const secret = process.env.EMAIL_UNSUBSCRIBE_SECRET;
@@ -53,8 +53,10 @@ export function uidFromToken(token: unknown): string | null {
  * grade bulk senders on having them. The POST target is /api/unsubscribe,
  * which accepts the token from the query string for exactly this case.
  */
-export function listUnsubscribeHeaders(uid: string): Record<string, string> {
-  const url = `${SITE}/api/unsubscribe?token=${encodeURIComponent(unsubscribeToken(uid))}`;
+export function listUnsubscribeHeaders(uid: string, lang?: string): Record<string, string> {
+  const url = new URL("/api/unsubscribe", SITE_URL);
+  url.searchParams.set("token", unsubscribeToken(uid));
+  if (isLanguage(lang)) url.searchParams.set("lang", lang);
   return {
     "List-Unsubscribe": `<${url}>`,
     "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",

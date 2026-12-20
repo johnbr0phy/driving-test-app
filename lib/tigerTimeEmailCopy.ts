@@ -289,6 +289,6 @@ export const TIGER_TIME_EMAIL_COPY: Record<Language, TigerTimeEmailCopy> = {
 };
 
 export function tigerTimeEmailCopy(lang: string | null | undefined): { lang: Language; copy: TigerTimeEmailCopy } {
-  const l = (lang && lang in TIGER_TIME_EMAIL_COPY ? lang : "en") as Language;
+  const l = (typeof lang === "string" && Object.prototype.hasOwnProperty.call(TIGER_TIME_EMAIL_COPY, lang) ? lang : "en") as Language;
   return { lang: l, copy: TIGER_TIME_EMAIL_COPY[l] };
 }

@@ -8664,9 +8664,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "79cbdb035e0facfadf97e0bbf5d5527875b521ec869e79bdd8ca9672af2cf11e",
-        "reviewer": "gcworkspace-evidence-4",
-        "reason": "Google lists default rejection for routing violations and directs admins without a custom message to logs showing triggered settings. Routing edits show configuration history, login events show authentication and Directory updates show group changes. None identifies which rule ran on that message.",
+        "revision": "8a0f55a73646e80d3c5b94af14c019943e6194e0e2ef9e21d88989634718a2e6",
+        "reviewer": "gcworkspace-evidence-12",
+        "reason": "For a default policy rejection Google directs the admin to logs showing the setting triggered by the message. Routing edits record configuration changes, login logs concern authentication, and group updates do not identify the rejection trigger.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8676,7 +8676,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/support/troubleshooting/message-bounced-due-to-a-policy-rule": "eb20d4653fb68ec2c603993d9f23cdb04b8d725a353185bf86967cdc088a94a2"
+        "https://knowledge.workspace.google.com/admin/support/troubleshooting/message-bounced-due-to-a-policy-rule": "d37231c9c4252df12b8ef5a368bc1f8a7d613e0c1bdbf9f5ced1529c731649a5"
       }
     },
     "GCWORKSPACE-MON-016": {

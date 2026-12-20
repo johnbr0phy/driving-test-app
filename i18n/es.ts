@@ -242,6 +242,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nabcepSaf: "Safety",
+    nabcepCor: "Core knowledge",
+    nabcepEco: "Sales and economics",
+    nabcepDes: "Design",
+    nabcepIns: "Installation",
+    nabcepOpm: "Operations and maintenance",
     praxis5422Rol: "Role and student development",
     praxis5422Eth: "Ethics and student rights",
     praxis5422Dir: "Direct services",

@@ -1,0 +1,250 @@
+{
+  "id": "nabcep",
+  "stateCode": "NABCEP",
+  "idBase": 6234600,
+  "slug": "/nabcep-photovoltaic-associate",
+  "landingPath": "/nabcep-photovoltaic-associate-practice-test",
+  "bankFile": "data/nabcep-photovoltaic-associate-questions.json",
+  "sourcesDir": "tools/next100/nabcep",
+  "questionIdPrefix": "NABCEP-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "nabcepSaf",
+      "segment": "SAF",
+      "label": "Safety",
+      "perTest": 10
+    },
+    {
+      "key": "nabcepCor",
+      "segment": "COR",
+      "label": "Core knowledge",
+      "perTest": 10
+    },
+    {
+      "key": "nabcepEco",
+      "segment": "ECO",
+      "label": "Sales and economics",
+      "perTest": 5
+    },
+    {
+      "key": "nabcepDes",
+      "segment": "DES",
+      "label": "Design",
+      "perTest": 9
+    },
+    {
+      "key": "nabcepIns",
+      "segment": "INS",
+      "label": "Installation",
+      "perTest": 9
+    },
+    {
+      "key": "nabcepOpm",
+      "segment": "OPM",
+      "label": "Operations and maintenance",
+      "perTest": 7
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 27,
+    "saturation": 10,
+    "lightness": 20,
+    "comment": "NABCEP Photovoltaic Associate (PVA) practice"
+  },
+  "mascot": "osha",
+  "name": "NABCEP Photovoltaic Associate (PVA) Practice Test",
+  "shortName": "NABCEP PVA",
+  "examLabel": "NABCEP PVA exam",
+  "fullName": "NABCEP Photovoltaic Associate (PVA) exam",
+  "blueprintComment": "NABCEP Photovoltaic Associate Job Task Analysis, cover version 2026.2, page 3, for the exam revised April 7, 2026. The six published weights of 20%, 20%, 10%, 18.3%, 18.3% and 13.3% total 99.9% after rounding. Using largest remainders gives 10, 10, 5, 9, 9 and 7 questions per practice test. The official exam allows up to two hours for 60 scored and 10 pilot questions. The passing scaled score is 65 on a 0 to 99 scale. Practice reports raw scores only.",
+  "trainingSets": [
+    {
+      "name": "Safety",
+      "categories": [
+        "nabcepSaf"
+      ]
+    },
+    {
+      "name": "Core PV knowledge",
+      "categories": [
+        "nabcepCor"
+      ]
+    },
+    {
+      "name": "Sales, economics and design",
+      "categories": [
+        "nabcepEco",
+        "nabcepDes"
+      ]
+    },
+    {
+      "name": "Installation",
+      "categories": [
+        "nabcepIns"
+      ]
+    },
+    {
+      "name": "Operations and maintenance",
+      "categories": [
+        "nabcepOpm"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NABCEP PVA practice and pick up where you left off",
+    "trainingSub": "Choose a topic. Check the system type and units before you compare the options.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Safety.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent practice based on the 2026 NABCEP Photovoltaic Associate Job Task Analysis."
+  },
+  "catalog": {
+    "blurb": "Prepare for the NABCEP Photovoltaic Associate exam with 200 questions on PV site safety, system components, costs, design, installation and maintenance.",
+    "org": "North American Board of Certified Energy Practitioners",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "NABCEP PV Associate PVA photovoltaic associate credential",
+    "searchCases": [
+      [
+        "NABCEP PVA",
+        "US"
+      ],
+      [
+        "NABCEP PV Associate",
+        "US"
+      ],
+      [
+        "Photovoltaic Associate",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The NABCEP Photovoltaic Associate (PVA) exam allows up to two hours for 70 multiple-choice questions in English. Each question has four choices. NABCEP scores 60 questions and includes 10 unscored pilot questions. The passing scaled score is 65 on a scale of 0 to 99.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "70 total, 60 scored"
+      },
+      {
+        "label": "Time",
+        "value": "Up to 2 hours"
+      },
+      {
+        "label": "Language",
+        "value": "English"
+      },
+      {
+        "label": "Passing score",
+        "value": "65 on a 0 to 99 scale"
+      }
+    ],
+    "basedOn": "NABCEP's six-domain Photovoltaic Associate Job Task Analysis for the April 2026 update",
+    "source": {
+      "name": "NABCEP",
+      "url": "https://www.nabcep.org/certifications/associate-program/"
+    }
+  },
+  "landing": {
+    "title": "Free NABCEP Photovoltaic Associate (PVA) Practice Test 2026",
+    "metaDescription": "Study for the NABCEP Photovoltaic Associate (PVA) exam with 200 original questions covering solar safety, equipment, design, installation and maintenance.",
+    "description": "Practice reading equipment ratings, estimating solar energy production and spotting site hazards. Each practice test includes all six domains of the updated PVA exam.",
+    "keywords": "NABCEP Photovoltaic Associate (PVA) practice test, NABCEP Photovoltaic Associate (PVA) exam",
+    "currency": "USD",
+    "subtitle": "Work through 200 questions in English on solar projects, from the first site assessment to routine maintenance. Free to start, no account needed.",
+    "featureList": [
+      "Five topic training sets",
+      "Four practice tests of 50 questions",
+      "Six domains from the April 2026 update",
+      "Four choices per question",
+      "An explanation for every practice question"
+    ],
+    "howTrain": "Start with safety, then review the job of each component. For a calculation, write down the units you expect in the answer before you work through the numbers.",
+    "howTest": "Allow about 86 minutes for 50 questions at the average pace of the official exam. Each question counts toward your practice score. Review the explanations for any equipment ratings or site conditions you overlooked.",
+    "blueprintHeading": "What does the NABCEP PVA exam cover?",
+    "blueprintIntro": "NABCEP's published percentages total 99.9% because of rounding. The numbers in parentheses show how many questions each domain contributes to a 50-question practice test.",
+    "contentAreas": [
+      {
+        "name": "Safety (10)",
+        "weight": "20%"
+      },
+      {
+        "name": "Core knowledge (10)",
+        "weight": "20%"
+      },
+      {
+        "name": "Sales and economics (5)",
+        "weight": "10%"
+      },
+      {
+        "name": "Design (9)",
+        "weight": "18.3%"
+      },
+      {
+        "name": "Installation (9)",
+        "weight": "18.3%"
+      },
+      {
+        "name": "Operations and maintenance (7)",
+        "weight": "13.3%"
+      }
+    ],
+    "studyHeading": "How to study for NABCEP PVA",
+    "studyTips": [
+      {
+        "title": "Identify the hazard",
+        "body": "Picture the task and its location. Decide whether the question concerns roof access, electrical hazards or the way materials are stored."
+      },
+      {
+        "title": "Trace the system",
+        "body": "Sketch a path from the modules to the load. Mark where the inverter fits and where the system uses direct or alternating current."
+      },
+      {
+        "title": "Keep the units visible",
+        "body": "Check whether the question asks for power in watts or energy in watt-hours. For an energy estimate, identify the time period first."
+      },
+      {
+        "title": "Compare like periods",
+        "body": "When output falls, compare the monitoring dates, available sunlight and shading before deciding what could explain the change."
+      }
+    ],
+    "faqHeading": "NABCEP PVA practice questions and answers",
+    "faqs": [
+      {
+        "q": "Which NABCEP credential does this cover?",
+        "a": "This is practice for the Photovoltaic Associate credential, which covers entry-level knowledge for supervised PV work. NABCEP offers a separate PV Installation Professional certification."
+      },
+      {
+        "q": "Does this follow the 2026 exam update?",
+        "a": "Yes. The practice tests follow the six domains in the updated Job Task Analysis. The revised PVA exam took effect on April 7, 2026."
+      },
+      {
+        "q": "How many questions count toward my score?",
+        "a": "NABCEP scores 60 of the 70 questions. The other 10 are pilot questions mixed throughout the exam without labels. All 50 questions on each shorter practice test count toward your practice result."
+      },
+      {
+        "q": "How does NABCEP set the passing score?",
+        "a": "NABCEP adjusts for differences in difficulty between forms and reports scores from 0 to 99. A scaled score of 65 is required. The raw number of correct answers needed can vary by form."
+      },
+      {
+        "q": "Where can I take the official exam?",
+        "a": "NABCEP offers computer-based testing at a test center and live remote proctoring. The exam is in English and allows up to two hours."
+      }
+    ],
+    "ctaHeading": "Try your first NABCEP PVA question",
+    "ctaText": "Try a solar safety question and check the reasoning behind the answer.",
+    "teachClass": "a photovoltaic training course",
+    "teachWhat": "solar topics"
+  },
+  "teacherLed": "a photovoltaic training course"
+}

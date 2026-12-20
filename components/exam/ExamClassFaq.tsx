@@ -13,6 +13,7 @@ export const TEACHES: Record<string, string> = {
   hkmpfe: "a Hong Kong MPF examination course",
   ccm: "a CCM review course",
   gcworkspace: "a Google Workspace administration course",
+  nabcep: "a photovoltaic training course",
   jpjdla: "a JDLA G Test preparation course in Japan",
   nold: "a Norwegian taxi operator licence course",
   jpip: "an IT Passport exam prep course in Japan",

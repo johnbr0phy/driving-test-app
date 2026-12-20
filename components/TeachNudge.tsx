@@ -22,6 +22,7 @@ const TEACHER_LED = new Set([
   "hkmpfe",
   "ccm",
   "gcworkspace",
+  "nabcep",
   "jpjdla",
   "nold",
   "jpip",

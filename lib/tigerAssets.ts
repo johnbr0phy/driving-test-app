@@ -77,6 +77,7 @@ const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
   hkmpfe: "series7",
   ccm: "aswb",
   gcworkspace: "aws",
+  nabcep: "osha",
   praxis5422: "lsat",
   faaiar: "faapvt",
   faaadx: "faapvt",

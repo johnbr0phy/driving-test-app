@@ -93,6 +93,18 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "Google Cloud's Associate Google Workspace Administrator exam guide, checked in December 2026",
     source: { name: "Google Cloud", url: "https://cloud.google.com/learn/certification/associate-google-workspace-administrator" },
   },
+  nabcep: {
+    answer:
+      "The NABCEP Photovoltaic Associate (PVA) exam allows up to two hours for 70 multiple-choice questions in English. Each question has four choices. NABCEP scores 60 questions and includes 10 unscored pilot questions. The passing scaled score is 65 on a scale of 0 to 99.",
+    rows: [
+      { label: "Questions", value: "70 total, 60 scored" },
+      { label: "Time", value: "Up to 2 hours" },
+      { label: "Language", value: "English" },
+      { label: "Passing score", value: "65 on a 0 to 99 scale" },
+    ],
+    basedOn: "NABCEP's six-domain Photovoltaic Associate Job Task Analysis for the April 2026 update",
+    source: { name: "NABCEP", url: "https://www.nabcep.org/certifications/associate-program/" },
+  },
   praxis5422: {
     answer:
       "The School Counselor 5422 assessment has 120 selected-response questions in two hours. Some questions may have more than one correct answer. Each practice question asks for a single best answer. Your licensing agency sets the required score.",

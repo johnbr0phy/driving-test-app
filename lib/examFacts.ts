@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ccm: {
+    answer:
+      "The Certified Case Manager (CCM) exam has 180 multiple-choice questions across two sections. Of these, 150 count toward your score and 30 are unscored pretest questions. You have three hours of testing time within a three-and-a-half-hour appointment.",
+    rows: [
+      { label: "Questions", value: "180 total, 150 scored" },
+      { label: "Testing time", value: "3 hours" },
+      { label: "Scheduled break", value: "10 minutes after section 1" },
+      { label: "Result", value: "Pass or no pass" },
+    ],
+    basedOn: "the August 2025 outline in the July 2026 CCM Certification Guide, checked in December 2026",
+    source: { name: "The Commission", url: "https://yourcommission.org/sites/commish/files/docs/Updated%20Guides/CCM/CCM%20Certification%20Guide%2007.2026_FINAL.pdf" },
+  },
   gcworkspace: {
     answer:
       "The standard Associate Google Workspace Administrator exam has 50 to 60 multiple-choice questions in two hours. You can take it in English or Japanese, online or at a test center. The exam page and guide give no numeric passing score.",

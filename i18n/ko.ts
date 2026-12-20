@@ -244,6 +244,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ccmMgt: "Care management",
+    ccmRei: "Reimbursement methods",
+    ccmPsy: "Psychosocial support",
+    ccmQua: "Quality and outcomes",
+    ccmReh: "Rehabilitation",
+    ccmEth: "Ethics and law",
     gcworkspaceUsr: "Accounts and domains",
     gcworkspaceApp: "Core services",
     gcworkspaceGov: "Governance and compliance",

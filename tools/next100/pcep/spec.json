@@ -1,0 +1,241 @@
+{
+  "id": "pcep",
+  "stateCode": "PCEP",
+  "idBase": 2159300,
+  "slug": "/pcep-python",
+  "landingPath": "/pcep-python-practice-test",
+  "bankFile": "data/pcep-python-questions.json",
+  "sourcesDir": "tools/next100/pcep",
+  "name": "PCEP Python Practice Test",
+  "shortName": "PCEP",
+  "examLabel": "PCEP-30-03",
+  "fullName": "PCEP Certified Entry-Level Python Programmer",
+  "questionIdPrefix": "PCEP-",
+  "icon": "cpu",
+  "passPct": 70,
+  "blueprintComment": "Python Institute PCEP-30-03 v1.5 (2 November 2026) sections 1 to 5 carry 17%, 23%, 26%, 20% and 14%. For 50 single-answer practice items, use 9, 11, 13, 10 and 7 respectively, rounding the first half item up and the second down.",
+  "categories": [
+    {
+      "key": "pcepFundamentals",
+      "label": "Python Fundamentals",
+      "perTest": 9,
+      "segment": "FUN"
+    },
+    {
+      "key": "pcepControl",
+      "label": "Control Flow",
+      "perTest": 11,
+      "segment": "CTL"
+    },
+    {
+      "key": "pcepCollections",
+      "label": "Collections and Strings",
+      "perTest": 13,
+      "segment": "COL"
+    },
+    {
+      "key": "pcepFunctions",
+      "label": "Functions and Exceptions",
+      "perTest": 10,
+      "segment": "DEF"
+    },
+    {
+      "key": "pcepFiles",
+      "label": "Files and Imports",
+      "perTest": 7,
+      "segment": "FIL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Python Fundamentals",
+      "categories": [
+        "pcepFundamentals"
+      ]
+    },
+    {
+      "name": "Control Flow",
+      "categories": [
+        "pcepControl"
+      ]
+    },
+    {
+      "name": "Collections and Strings",
+      "categories": [
+        "pcepCollections"
+      ]
+    },
+    {
+      "name": "Functions and Exceptions",
+      "categories": [
+        "pcepFunctions"
+      ]
+    },
+    {
+      "name": "Files and Imports",
+      "categories": [
+        "pcepFiles"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PCEP practice and return to the code you missed",
+    "trainingSub": "Choose a topic and predict the result before checking your answer.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Start with Python Fundamentals, then try a mixed test.",
+      "Trace a loop by writing down each value in turn.",
+      "Review the questions you missed and run the code yourself.",
+      "Try the remaining sets, then check your weakest topic.",
+      "All nine steps complete. Retake a test to check your progress."
+    ],
+    "sourceLine": "Independent practice based on the Python Institute PCEP-30-03 syllabus and Python 3.14 documentation."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 49,
+    "saturation": 100,
+    "lightness": 10,
+    "comment": "PCEP entry-level Python practice"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice Python for PCEP-30-03. Follow a loop, spot an exception and predict what a program reads from a CSV file.",
+    "org": "Python Institute",
+    "group": "IT certifications",
+    "aliases": "PCEP-30-03 Python Institute PCEP entry-level",
+    "searchCases": [
+      [
+        "PCEP-30-03",
+        "US"
+      ],
+      [
+        "PCEP Python",
+        "US"
+      ],
+      [
+        "PCEP",
+        "GB"
+      ]
+    ],
+    "related": [
+      "pcap",
+      "aplus",
+      "techplus"
+    ]
+  },
+  "facts": {
+    "answer": "The Python Institute PCEP-30-03 exam has 35 questions in 50 minutes. The passing score is 70%. Each Tigertest practice set has 50 single-answer questions. Aim for at least 35 correct.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "PCEP-30-03"
+      },
+      {
+        "label": "Questions",
+        "value": "35"
+      },
+      {
+        "label": "Time",
+        "value": "50 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "Python Institute PCEP-30-03 exam information and syllabus, checked December 2026.",
+    "source": {
+      "name": "Python Institute PCEP exam",
+      "url": "https://pythoninstitute.org/pcep"
+    }
+  },
+  "landing": {
+    "title": "Free PCEP Python Practice Test 2026",
+    "metaDescription": "Try four PCEP-30-03 Python practice tests. Work through 200 questions on control flow, collections, functions and files, with explanations for every answer.",
+    "description": "Practice for the Python Institute entry-level exam with short code problems. Check your reasoning one statement at a time.",
+    "keywords": "PCEP-30-03 practice test, Python Institute, Certified Entry-Level Python Programmer",
+    "currency": "USD",
+    "subtitle": "Trace Python code and check your answers across all five PCEP-30-03 sections. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions",
+      "Four mixed tests of 50 questions",
+      "Five topic sets",
+      "Explanations for every answer",
+      "Practice with CSV files and modules"
+    ],
+    "howTrain": "Pick a section and predict what each program does. Read the explanation before moving on.",
+    "howTest": "Try a mixed set of 50 questions. Check which topics cost you points and repeat those drills.",
+    "blueprintHeading": "What PCEP-30-03 covers",
+    "blueprintIntro": "The percentages are the official scoring weights. Each practice test follows them as closely as 50 equally weighted questions allow.",
+    "contentAreas": [
+      {
+        "name": "Python Fundamentals",
+        "weight": "17%"
+      },
+      {
+        "name": "Control Flow",
+        "weight": "23%"
+      },
+      {
+        "name": "Collections and Strings",
+        "weight": "26%"
+      },
+      {
+        "name": "Functions and Exceptions",
+        "weight": "20%"
+      },
+      {
+        "name": "Files and Imports",
+        "weight": "14%"
+      }
+    ],
+    "studyHeading": "How to study for PCEP",
+    "studyTips": [
+      {
+        "title": "Trace the loop",
+        "body": "Make a row for each iteration. Record the loop variable and the running result before and after the update."
+      },
+      {
+        "title": "Watch for shared lists",
+        "body": "Draw an arrow from each variable to its list. Check whether a slice made a copy before you predict the next change."
+      },
+      {
+        "title": "Separate output from returns",
+        "body": "Write down what a function prints and what it gives back to the caller in separate columns."
+      },
+      {
+        "title": "Test file operations safely",
+        "body": "Use a disposable text file. Compare its contents after writing a new line in append mode and in write mode."
+      }
+    ],
+    "faqHeading": "PCEP practice questions",
+    "faqs": [
+      {
+        "q": "How long is PCEP-30-03?",
+        "a": "The Python Institute allows 50 minutes for 35 questions."
+      },
+      {
+        "q": "How do the practice tests differ?",
+        "a": "Each Tigertest set has 50 single-answer items. The real exam also uses multiple-select and interactive tasks. These sets help you practice the concepts without reproducing the exam interface."
+      },
+      {
+        "q": "What score should I aim for?",
+        "a": "The official pass mark is 70%. On a practice set that means 35 correct answers out of 50. Your practice score is a guide."
+      },
+      {
+        "q": "Do I need another certificate first?",
+        "a": "The Python Institute lists no prerequisites for PCEP-30-03."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "Tigertest writes original exercises based on the published syllabus. Tigertest is independent of the Python Institute."
+      }
+    ],
+    "ctaHeading": "Try a Python practice set",
+    "ctaText": "Start with a short code problem and check your reasoning.",
+    "teachClass": "an introductory Python class",
+    "teachWhat": "Python skills"
+  }
+}

@@ -8664,9 +8664,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8a0f55a73646e80d3c5b94af14c019943e6194e0e2ef9e21d88989634718a2e6",
-        "reviewer": "gcworkspace-evidence-12",
-        "reason": "For a default policy rejection Google directs the admin to logs showing the setting triggered by the message. Routing edits record configuration changes, login logs concern authentication, and group updates do not identify the rejection trigger.",
+        "revision": "79cbdb035e0facfadf97e0bbf5d5527875b521ec869e79bdd8ca9672af2cf11e",
+        "reviewer": "workspace-routing-source-reader",
+        "reason": "Google lists routing violations among the causes of a default policy rejection. The rejection alone does not identify the rule. When there is no custom message, Google directs the admin to examine triggered settings and links to Email Log Search. That ties the investigation to the bounced message. Admin logs show routing edits, login logs show sender sign-ins, and Directory logs show group changes. None of those events identifies which setting applied to this message.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8676,7 +8676,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/support/troubleshooting/message-bounced-due-to-a-policy-rule": "d37231c9c4252df12b8ef5a368bc1f8a7d613e0c1bdbf9f5ced1529c731649a5"
+        "https://knowledge.workspace.google.com/admin/support/troubleshooting/message-bounced-due-to-a-policy-rule": "eb20d4653fb68ec2c603993d9f23cdb04b8d725a353185bf86967cdc088a94a2"
       }
     },
     "GCWORKSPACE-MON-016": {

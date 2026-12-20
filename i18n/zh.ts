@@ -244,6 +244,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gcworkspaceUsr: "Accounts and domains",
+    gcworkspaceApp: "Core services",
+    gcworkspaceGov: "Governance and compliance",
+    gcworkspaceSec: "Security and access",
+    gcworkspaceEnd: "Chrome and mobile devices",
+    gcworkspaceMon: "Monitoring and support",
     praxis5422Rol: "Role and student development",
     praxis5422Eth: "Ethics and student rights",
     praxis5422Dir: "Direct services",

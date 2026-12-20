@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gcworkspace: {
+    answer:
+      "The standard Associate Google Workspace Administrator exam has 50 to 60 multiple-choice questions in two hours. You can take it in English or Japanese, online or at a test center. The exam page and guide give no numeric passing score.",
+    rows: [
+      { label: "Questions", value: "50 to 60" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English or Japanese" },
+      { label: "Proctoring", value: "Online or onsite" },
+    ],
+    basedOn: "Google Cloud's Associate Google Workspace Administrator exam guide, checked in December 2026",
+    source: { name: "Google Cloud", url: "https://cloud.google.com/learn/certification/associate-google-workspace-administrator" },
+  },
   praxis5422: {
     answer:
       "The School Counselor 5422 assessment has 120 selected-response questions in two hours. Some questions may have more than one correct answer. Each practice question asks for a single best answer. Your licensing agency sets the required score.",

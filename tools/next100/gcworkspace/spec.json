@@ -1,0 +1,250 @@
+{
+  "id": "gcworkspace",
+  "stateCode": "GCWORKSPACE",
+  "idBase": 7475600,
+  "slug": "/associate-google-workspace-administrator",
+  "landingPath": "/associate-google-workspace-administrator-practice-test",
+  "bankFile": "data/associate-google-workspace-administrator-questions.json",
+  "sourcesDir": "tools/next100/gcworkspace",
+  "questionIdPrefix": "GCWORKSPACE-",
+  "icon": "cloud",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "gcworkspaceUsr",
+      "segment": "USR",
+      "label": "Accounts and domains",
+      "perTest": 10
+    },
+    {
+      "key": "gcworkspaceApp",
+      "segment": "APP",
+      "label": "Core services",
+      "perTest": 11
+    },
+    {
+      "key": "gcworkspaceGov",
+      "segment": "GOV",
+      "label": "Governance and compliance",
+      "perTest": 7
+    },
+    {
+      "key": "gcworkspaceSec",
+      "segment": "SEC",
+      "label": "Security and access",
+      "perTest": 10
+    },
+    {
+      "key": "gcworkspaceEnd",
+      "segment": "END",
+      "label": "Chrome and mobile devices",
+      "perTest": 5
+    },
+    {
+      "key": "gcworkspaceMon",
+      "segment": "MON",
+      "label": "Monitoring and support",
+      "perTest": 7
+    }
+  ],
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 205,
+    "saturation": 10,
+    "lightness": 14,
+    "comment": "Associate Google Workspace Administrator practice"
+  },
+  "mascot": "aws",
+  "name": "Associate Google Workspace Administrator Practice Test",
+  "shortName": "Google Workspace Admin",
+  "examLabel": "Associate Google Workspace Administrator exam",
+  "fullName": "Associate Google Workspace Administrator certification by Google Cloud",
+  "blueprintComment": "Associate Google Workspace Administrator exam guide from Google Cloud, checked December 18, 2026. The undated guide gives approximate weights of 20%, 23%, 15%, 20%, 10% and 13%. Normalizing the 101% total and using largest remainders gives 10, 11, 7, 10, 5 and 7 questions per practice test. The standard exam has 50 to 60 questions in two hours. The guide and exam page give no numeric passing score.",
+  "trainingSets": [
+    {
+      "name": "Accounts, domains and Directory",
+      "categories": [
+        "gcworkspaceUsr"
+      ]
+    },
+    {
+      "name": "Core Workspace services",
+      "categories": [
+        "gcworkspaceApp"
+      ]
+    },
+    {
+      "name": "Data governance and compliance",
+      "categories": [
+        "gcworkspaceGov"
+      ]
+    },
+    {
+      "name": "Security and access controls",
+      "categories": [
+        "gcworkspaceSec"
+      ]
+    },
+    {
+      "name": "Devices and troubleshooting",
+      "categories": [
+        "gcworkspaceEnd",
+        "gcworkspaceMon"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Google Workspace Admin practice and pick up where you left off",
+    "trainingSub": "Choose a topic. For each task, identify the users affected and the setting that controls access.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Accounts, domains and Directory.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent practice based on the Google Cloud exam guide and Google Workspace documentation."
+  },
+  "catalog": {
+    "blurb": "Prepare for the Associate Google Workspace Administrator exam. Practice managing accounts, choosing access policies and tracing mail delivery issues.",
+    "org": "Google Cloud",
+    "group": "IT certifications",
+    "aliases": "Google Workspace admin certification Google Workspace administration",
+    "searchCases": [
+      [
+        "Associate Google Workspace Administrator",
+        "US"
+      ],
+      [
+        "Google Workspace admin",
+        "US"
+      ],
+      [
+        "Google Workspace certification",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The standard Associate Google Workspace Administrator exam has 50 to 60 multiple-choice questions in two hours. You can take it in English or Japanese, online or at a test center. The exam page and guide give no numeric passing score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 to 60"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Languages",
+        "value": "English or Japanese"
+      },
+      {
+        "label": "Proctoring",
+        "value": "Online or onsite"
+      }
+    ],
+    "basedOn": "Google Cloud's Associate Google Workspace Administrator exam guide, checked in December 2026",
+    "source": {
+      "name": "Google Cloud",
+      "url": "https://cloud.google.com/learn/certification/associate-google-workspace-administrator"
+    }
+  },
+  "landing": {
+    "title": "Free Associate Google Workspace Administrator Practice Test 2026",
+    "metaDescription": "Study for the Associate Google Workspace Administrator exam with 200 original questions on accounts, Gmail, security and troubleshooting.",
+    "description": "Choose who can use a service, check an account setting or trace a missing message. Review the explanation after each task and practice across all six exam sections.",
+    "keywords": "Associate Google Workspace Administrator practice test, Associate Google Workspace Administrator certification by Google Cloud",
+    "currency": "USD",
+    "subtitle": "Practice Google Workspace administration with 200 questions in English, from user accounts to mail delivery. Free to start, no account needed.",
+    "featureList": [
+      "Five topic training sets",
+      "Four practice tests of 50 questions",
+      "All six sections of the Google Cloud guide",
+      "Single-answer questions in English",
+      "Explanations for all 200 questions"
+    ],
+    "howTrain": "Start with accounts and domains. When you miss a question, check whether the setting applies to a user, a group or an organizational unit.",
+    "howTest": "Each practice test mixes 50 questions across six sections. To practice for a 60-question exam at a steady pace, allow yourself 100 minutes for these 50.",
+    "blueprintHeading": "What does the Associate Google Workspace Administrator exam cover?",
+    "blueprintIntro": "Google's approximate section weights add up to 101%. We adjusted them to fit 50 questions. Each practice test has 10, 11, 7, 10, 5 and 7 questions in the order shown.",
+    "contentAreas": [
+      {
+        "name": "User accounts, domains and Directory",
+        "weight": "20%"
+      },
+      {
+        "name": "Core Workspace services",
+        "weight": "23%"
+      },
+      {
+        "name": "Data governance and compliance",
+        "weight": "15%"
+      },
+      {
+        "name": "Security policies and access controls",
+        "weight": "20%"
+      },
+      {
+        "name": "Browsers and endpoints",
+        "weight": "10%"
+      },
+      {
+        "name": "Monitoring and troubleshooting",
+        "weight": "13%"
+      }
+    ],
+    "studyHeading": "How to study for Google Workspace Admin",
+    "studyTips": [
+      {
+        "title": "Trace the change",
+        "body": "If a user changes teams, list the services they need and the access they should give up. Check each proposed change against both lists."
+      },
+      {
+        "title": "Check the edition",
+        "body": "Note which Workspace edition the organization uses. Check that the feature you want is available in that edition."
+      },
+      {
+        "title": "Match the role to the task",
+        "body": "List the actions a delegated administrator needs to take. Compare the privileges in each role with that list."
+      },
+      {
+        "title": "Follow a missing message",
+        "body": "Write down the sender, recipient and time. Decide what you would look for in Email Log Search before changing a mail rule."
+      }
+    ],
+    "faqHeading": "Google Workspace Admin practice questions and answers",
+    "faqs": [
+      {
+        "q": "Which Google certification does this cover?",
+        "a": "This practice covers the standard Associate Google Workspace Administrator exam for new candidates. Google also offers a separate renewal path through Google Skills."
+      },
+      {
+        "q": "Do I need experience to register?",
+        "a": "Google lists no prerequisites. It recommends six months as a Workspace Super Admin, hands-on experience with Business Plus and knowledge of Enterprise features."
+      },
+      {
+        "q": "How long is the certification exam?",
+        "a": "Google allows two hours for 50 to 60 multiple-choice questions. Every Tigertest practice test has 50 questions in English."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "Google gives no numeric cutoff on the exam page or in the guide. Your practice score shows how many of the 50 questions you answered correctly."
+      },
+      {
+        "q": "Can I take the exam remotely?",
+        "a": "Yes. Google offers an online proctored exam and an onsite option at a testing center."
+      }
+    ],
+    "ctaHeading": "Try your first Google Workspace Admin question",
+    "ctaText": "Start with accounts and domains, then check the reason behind your answer.",
+    "teachClass": "a Google Workspace administration course",
+    "teachWhat": "administration tasks"
+  },
+  "teacherLed": "a Google Workspace administration course"
+}

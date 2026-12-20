@@ -242,6 +242,14 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sacme1bMkt: "Saudi capital market",
+    sacme1bBus: "Securities business",
+    sacme1bLic: "Licensing",
+    sacme1bReg: "Regulatory requirements",
+    sacme1bAml: "Financial crime prevention",
+    sacme1bPro: "Prohibited conduct",
+    sacme1bCmi: "Market institutions",
+    sacme1bCtl: "Systems and controls",
     hkmpfeFnd: "Retirement and regulation",
     hkmpfeEmp: "Coverage and enrolment",
     hkmpfeSav: "Contributions and benefits",

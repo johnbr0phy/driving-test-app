@@ -11345,6 +11345,20 @@
     --brand-gradient-to: 70 40% 96%;
   }
 
+  /* CME-1B Saudi Capital Market Rules and Regulations (General) practice */
+  [data-theme="sacme1b"] {
+    --brand: 130 10% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 130 40% 96%;
+    --brand-hover: 130 10% 12%;
+    --brand-dark: 130 10% 10%;
+    --brand-darker: 130 5% 7%;
+    --brand-muted: 130 30% 68%;
+    --brand-border: 130 30% 80%;
+    --brand-border-light: 130 25% 90%;
+    --brand-gradient-to: 120 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11391,6 +11405,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="sacme1b"] {
+    --brand: 130 10% 43.7%;
+    --brand-hover: 130 10% 35.7%;
+    --brand-light: 130 40% 13%;
+    --brand-gradient-to: 120 40% 11%;
+    --brand-border-light: 130 25% 24%;
+    --brand-border: 130 30% 34%;
+    --brand-muted: 130 30% 45%;
+    --brand-dark: 130 10% 65%;
+    --brand-darker: 130 5% 78%;
   }
 
   .dark [data-theme="hkmpfe"] {

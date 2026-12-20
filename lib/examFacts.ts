@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sacme1b: {
+    answer:
+      "The Financial Academy offers CME-1B Saudi Capital Market Rules and Regulations (General) in Arabic and English. It allows 60 minutes and lists a passing grade of 35. The listing gives no maximum score or question count. The 50-question format here is for practice.",
+    rows: [
+      { label: "Exam code", value: "CME-1B" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Passing grade", value: "35" },
+      { label: "Languages", value: "Arabic or English" },
+    ],
+    basedOn: "the Financial Academy's eight CME-1B chapters and weights, checked in December 2026",
+    source: { name: "the Financial Academy", url: "https://fa.gov.sa/en/Services/ExamDetails/ed46c1eb-1262-4bd4-81a9-af0d00b0517b?page=1" },
+  },
   hkmpfe: {
     answer:
       "The PEAK Exam Centre of the Vocational Training Council (VTC) runs the Mandatory Provident Fund Schemes Examination in Hong Kong. You have two hours to answer all 80 multiple-choice questions. The paper and computer versions show English and Chinese together. The minimum passing score is 70%.",

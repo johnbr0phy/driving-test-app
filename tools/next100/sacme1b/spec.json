@@ -1,0 +1,267 @@
+{
+  "id": "sacme1b",
+  "stateCode": "SACME1B",
+  "idBase": 8432700,
+  "slug": "/saudi-cme-1b",
+  "landingPath": "/saudi-cme-1b-practice-test",
+  "bankFile": "data/saudi-cme-1b-questions.json",
+  "sourcesDir": "tools/next100/sacme1b",
+  "questionIdPrefix": "SACME1B-",
+  "icon": "building",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "sacme1bMkt",
+      "segment": "MKT",
+      "label": "Saudi capital market",
+      "perTest": 7
+    },
+    {
+      "key": "sacme1bBus",
+      "segment": "BUS",
+      "label": "Securities business",
+      "perTest": 6
+    },
+    {
+      "key": "sacme1bLic",
+      "segment": "LIC",
+      "label": "Licensing",
+      "perTest": 2
+    },
+    {
+      "key": "sacme1bReg",
+      "segment": "REG",
+      "label": "Regulatory requirements",
+      "perTest": 13
+    },
+    {
+      "key": "sacme1bAml",
+      "segment": "AML",
+      "label": "Financial crime prevention",
+      "perTest": 5
+    },
+    {
+      "key": "sacme1bPro",
+      "segment": "PRO",
+      "label": "Prohibited conduct",
+      "perTest": 7
+    },
+    {
+      "key": "sacme1bCmi",
+      "segment": "CMI",
+      "label": "Market institutions",
+      "perTest": 6
+    },
+    {
+      "key": "sacme1bCtl",
+      "segment": "CTL",
+      "label": "Systems and controls",
+      "perTest": 4
+    }
+  ],
+  "region": "SA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 130,
+    "saturation": 10,
+    "lightness": 16,
+    "comment": "CME-1B Saudi Capital Market Rules and Regulations (General) practice"
+  },
+  "mascot": "series7",
+  "name": "CME-1B Saudi Capital Market Rules Practice Test",
+  "shortName": "CME-1B",
+  "examLabel": "CME-1B exam",
+  "fullName": "CME-1B Saudi Capital Market Rules and Regulations (General)",
+  "blueprintComment": "Financial Academy CME-1B General chapter outline, checked December 18, 2026. The eight weights of 14%, 12%, 4%, 26%, 10%, 14%, 12% and 8% give 7, 6, 2, 13, 5, 7, 6 and 4 questions per 50-question practice test. The Academy lists 60 minutes and a passing grade of 35. The listing gives no maximum score or exam question count. Practice reports raw scores only and excludes CME-1A.",
+  "trainingSets": [
+    {
+      "name": "Market, business and licensing",
+      "categories": [
+        "sacme1bMkt",
+        "sacme1bBus",
+        "sacme1bLic"
+      ]
+    },
+    {
+      "name": "Regulatory requirements",
+      "categories": [
+        "sacme1bReg"
+      ]
+    },
+    {
+      "name": "Financial crime and market conduct",
+      "categories": [
+        "sacme1bAml",
+        "sacme1bPro"
+      ]
+    },
+    {
+      "name": "Institutions and controls",
+      "categories": [
+        "sacme1bCmi",
+        "sacme1bCtl"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CME-1B practice and pick up where you left off",
+    "trainingSub": "Choose a topic. Identify the firm, the activity and the rule that applies to the decision.",
+    "testsHeading": "Four mixed practice tests of 50 questions",
+    "heroSubs": [
+      "Four training sets and four practice tests. Start with Market, business and licensing.",
+      "Work through a topic, then try a mixed test.",
+      "Check the explanations for the questions you missed.",
+      "Finish the remaining sets and review your results.",
+      "All steps complete. Revisit any topic or retake a test."
+    ],
+    "sourceLine": "Independent CME-1B practice in English. The official Arabic text of the Saudi regulations governs."
+  },
+  "catalog": {
+    "blurb": "Study for CME-1B in English. Apply Saudi capital market rules to licensing, client duties, disclosure and prohibited conduct.",
+    "org": "Financial Academy / CISI",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "CME1B CME 1B CME-1B Saudi Capital Market Rules and Regulations General",
+    "searchCases": [
+      [
+        "CME-1B",
+        "SA"
+      ],
+      [
+        "CME1B",
+        "SA"
+      ],
+      [
+        "Saudi capital market rules and regulations",
+        "SA"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Financial Academy offers CME-1B Saudi Capital Market Rules and Regulations (General) in Arabic and English. It allows 60 minutes and lists a passing grade of 35. The listing gives no maximum score or question count. The 50-question format here is for practice.",
+    "rows": [
+      {
+        "label": "Exam code",
+        "value": "CME-1B"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Passing grade",
+        "value": "35"
+      },
+      {
+        "label": "Languages",
+        "value": "Arabic or English"
+      }
+    ],
+    "basedOn": "the Financial Academy's eight CME-1B chapters and weights, checked in December 2026",
+    "source": {
+      "name": "the Financial Academy",
+      "url": "https://fa.gov.sa/en/Services/ExamDetails/ed46c1eb-1262-4bd4-81a9-af0d00b0517b?page=1"
+    }
+  },
+  "landing": {
+    "title": "Free CME-1B Saudi Capital Market Rules Practice Test 2026",
+    "metaDescription": "Practice for CME-1B in English with 200 questions on Saudi capital market rules, licensing, disclosure, market conduct and internal controls.",
+    "description": "Study the Saudi rules for securities business. Identify the activity a firm carries out, check which duties apply and decide how to handle a conflict of interest.",
+    "keywords": "CME-1B Saudi Capital Market Rules practice test, CME-1B Saudi Capital Market Rules and Regulations (General)",
+    "currency": "SAR",
+    "subtitle": "Work through 200 questions in English on the eight chapters of Saudi Capital Market Rules and Regulations (General). Free to start, no account needed.",
+    "featureList": [
+      "English practice for CME-1B",
+      "Four training sets across eight chapters",
+      "Four practice tests of 50 questions",
+      "Chapter weights from the Financial Academy",
+      "Explanations for all 200 questions"
+    ],
+    "howTrain": "Start with the market and licensing set. For each situation, identify what the firm does for its client before you choose the rule that applies.",
+    "howTest": "Try a mixed practice test. Use the explanations to check the duties of the firm and the individual. Your result counts correct answers out of 50 for study purposes.",
+    "blueprintHeading": "What does the CME-1B exam cover?",
+    "blueprintIntro": "The Financial Academy assigns the largest share to regulatory requirements. Each practice test follows the eight chapter weights exactly, with 7, 6, 2, 13, 5, 7, 6 and 4 questions in the order shown.",
+    "contentAreas": [
+      {
+        "name": "Introduction to the Saudi capital market",
+        "weight": "14%"
+      },
+      {
+        "name": "Securities Business Regulations",
+        "weight": "12%"
+      },
+      {
+        "name": "Licensing",
+        "weight": "4%"
+      },
+      {
+        "name": "Regulatory requirements",
+        "weight": "26%"
+      },
+      {
+        "name": "Anti-money laundering and counter-terrorist financing laws",
+        "weight": "10%"
+      },
+      {
+        "name": "Prohibited conduct",
+        "weight": "14%"
+      },
+      {
+        "name": "Capital Market Institutions Regulations",
+        "weight": "12%"
+      },
+      {
+        "name": "Systems and controls",
+        "weight": "8%"
+      }
+    ],
+    "studyHeading": "How to study for CME-1B",
+    "studyTips": [
+      {
+        "title": "Name the activity",
+        "body": "Describe what the firm does in one sentence. Check whether it deals in securities, arranges a transaction or advises a client."
+      },
+      {
+        "title": "Identify who owes the duty",
+        "body": "Keep the issuer, the capital market institution and the registered person separate. Ask which one must act under the rule."
+      },
+      {
+        "title": "Follow the information",
+        "body": "For a disclosure question, note who learned the information, when they learned it and whether it was public at that point."
+      },
+      {
+        "title": "Check the control",
+        "body": "For a conflict of interest, identify whose interests compete. Then check who must address the conflict and what the firm must record."
+      }
+    ],
+    "faqHeading": "CME-1B practice questions and answers",
+    "faqs": [
+      {
+        "q": "Does this cover CME-1A as well?",
+        "a": "This practice covers CME-1B only. CME-1A is the separate introduction to securities and investment. The Financial Academy lists both exams for the CME 1 qualification."
+      },
+      {
+        "q": "Can I take CME-1B in English?",
+        "a": "Yes. The Financial Academy offers Arabic and English. The questions and explanations here are in English. The official Arabic text governs the Saudi regulations."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "The Financial Academy allows 60 minutes. It lists eight chapter weights without specifying an exam question count. Each Tigertest practice test contains 50 questions."
+      },
+      {
+        "q": "What does the passing grade of 35 mean?",
+        "a": "The Financial Academy lists 35 without stating the maximum score. That leaves the passing percentage unknown. Use your practice result to choose chapters to review."
+      },
+      {
+        "q": "Do I need a course before I register?",
+        "a": "The Financial Academy lists no prerequisite training program or prior certificate for CME-1B registration."
+      }
+    ],
+    "ctaHeading": "Try your first CME-1B question",
+    "ctaText": "Try a question on the Saudi capital market and check which rule applies.",
+    "teachClass": "a CME-1B preparation course",
+    "teachWhat": "regulatory topics"
+  },
+  "teacherLed": "a CME-1B preparation course"
+}

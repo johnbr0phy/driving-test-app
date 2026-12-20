@@ -61,6 +61,8 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 
 ## Rules that apply everywhere
 
+Run the [blind difficulty review](docs/difficulty.md) for new questions. Require a fresh novice read, a plausible mistake for each wrong option and an independent investigation of unusually successful guesses. Commit the difficulty record with the bank. Expert agreement alone cannot establish difficulty.
+
 **Writing and copy**
 - No em dashes anywhere in copy, code comments, commits or PRs.
 - Plain apostrophes in metadata and JSON-LD strings; `&apos;` only in JSX text.

@@ -39,6 +39,18 @@ jobs:
           if [ -z "$PR_BASE" ]; then lenient="--allow-unreachable"; fi
           python3 -I tools/evidence/verify.py changed --base FETCH_HEAD $lenient
 
+      - name: Blind difficulty review
+        env:
+          BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          # Reuse the evidence base. Until production has this gate, check the
+          # incoming push without imposing it retroactively on old merges.
+          if [ -z "$PR_BASE" ] && ! git cat-file -e FETCH_HEAD:tools/evidence/difficulty.py; then
+            git fetch --no-tags --depth=1 origin "${BEFORE:-$GITHUB_SHA}"
+          fi
+          python3 -I tools/evidence/difficulty.py changed --base FETCH_HEAD
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22

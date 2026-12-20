@@ -3,6 +3,9 @@
 // Edit a quiz you own: the same editor as /create, plus the share link, the
 // report count and Delete. Anyone else is sent to the play page.
 
+import { useTranslation } from "@/contexts/LanguageContext";
+import { quizEditorCopy } from "@/i18n/quizEditor";
+import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
@@ -18,6 +21,9 @@ import { normalizeQuizCode, quizLink, quizPath, quizUrl, type QuizPublic } from 
 import { useQuizStore } from "@/store/useQuizStore";
 
 export default function EditQuizPage() {
+  const { language } = useTranslation();
+  const c = quizEditorCopy[language];
+  const teach = useTeachCopy();
   const params = useParams<{ code: string }>();
   const code = normalizeQuizCode(String(params?.code ?? ""));
   const { user, loading } = useAuth();
@@ -26,13 +32,13 @@ export default function EditQuizPage() {
   const forgetQuiz = useQuizStore((s) => s.forgetQuiz);
   const [quiz, setQuiz] = useState<QuizPublic | null>(null);
   const [state, setState] = useState<"loading" | "ready" | "missing" | "error">("loading");
-  const [message, setMessage] = useState("");
+  const [deleteError, setDeleteError] = useState(false);
   const [copied, setCopied] = useState(false);
   const [confirming, setConfirming] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [featured, setFeatured] = useState(false);
   const [featuredBusy, setFeaturedBusy] = useState(false);
-  const [featuredError, setFeaturedError] = useState("");
+  const [featuredError, setFeaturedError] = useState(false);
 
   useEffect(() => {
     if (loading) return;
@@ -50,9 +56,8 @@ export default function EditQuizPage() {
         setFeatured(!!q.featured);
         setState("ready");
       })
-      .catch((e) => {
+      .catch(() => {
         if (cancelled) return;
-        setMessage(e instanceof Error ? e.message : "Couldn't load the quiz.");
         setState("error");
       });
     return () => {
@@ -66,7 +71,7 @@ export default function EditQuizPage() {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      window.prompt("Copy this link", quizUrl(code));
+      window.prompt(teach.copyLink, quizUrl(code));
     }
   };
 
@@ -74,14 +79,14 @@ export default function EditQuizPage() {
   const toggleFeatured = async (next: boolean) => {
     if (!user || featuredBusy) return;
     setFeaturedBusy(true);
-    setFeaturedError("");
+    setFeaturedError(false);
     setFeatured(next);
     try {
       const updated = await quizFetch<QuizPublic>(user, `/api/quizzes/${code}`, { method: "PATCH", body: JSON.stringify({ featured: next }) });
       setFeatured(!!updated.featured);
-    } catch (e) {
+    } catch {
       setFeatured(!next);
-      setFeaturedError(e instanceof Error ? e.message : "Couldn't update the featured flag.");
+      setFeaturedError(true);
     } finally {
       setFeaturedBusy(false);
     }
@@ -89,15 +94,15 @@ export default function EditQuizPage() {
 
   const destroy = async () => {
     if (!user || deleting) return;
+    setDeleteError(false);
     setDeleting(true);
     try {
       await quizFetch(user, `/api/quizzes/${code}`, { method: "DELETE" });
       forgetQuiz(code);
       router.push("/create");
-    } catch (e) {
-      setMessage(e instanceof Error ? e.message : "Couldn't delete the quiz.");
+    } catch {
+      setDeleteError(true);
       setDeleting(false);
-      setConfirming(false);
     }
   };
 
@@ -107,10 +112,10 @@ export default function EditQuizPage() {
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950">
         <div className="container mx-auto px-4 sm:px-6 py-16 max-w-2xl text-center">
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-50">{state === "missing" ? "No such quiz" : "Couldn't load the quiz"}</h1>
-          <p className="mt-2 text-gray-600 dark:text-gray-300">{state === "missing" ? "It may have been deleted." : message}</p>
+          <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-50">{state === "missing" ? c.notFound : c.loadError}</h1>
+          <p className="mt-2 text-gray-600 dark:text-gray-300">{state === "missing" ? c.deleted : c.retry}</p>
           <Link href="/create" className="inline-block mt-6 underline text-gray-700 dark:text-gray-200">
-            Your quizzes
+            {teach.yourQuizzes}
           </Link>
         </div>
       </div>
@@ -124,7 +129,7 @@ export default function EditQuizPage() {
       <QuizSync />
       <div className="container mx-auto px-4 sm:px-6 py-8 sm:py-10 max-w-3xl">
         <Link href="/create" className="text-sm text-gray-600 dark:text-gray-300 underline">
-          Your quizzes
+          {teach.yourQuizzes}
         </Link>
         <div className="mt-3">
           <QuizEditor
@@ -149,11 +154,11 @@ export default function EditQuizPage() {
                       onChange={(e) => toggleFeatured(e.target.checked)}
                       className="h-4 w-4 accent-green-600"
                     />
-                    Feature in the library (admin)
+                    {c.feature}
                   </label>
                   {featuredError && (
                     <p role="alert" className="mt-1 text-xs text-red-600 dark:text-red-400">
-                      {featuredError}
+                      {c.featureError}
                     </p>
                   )}
                 </div>
@@ -162,28 +167,28 @@ export default function EditQuizPage() {
           >
             <div className="rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-4 sm:p-5 mb-6 space-y-3 text-sm">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                <span className="text-gray-600 dark:text-gray-300">Share:</span>
+                <span className="text-gray-600 dark:text-gray-300">{c.share}</span>
                 <Link href={quizPath(code)} className="font-mono text-gray-900 dark:text-gray-50 underline break-all">
                   {quizLink(code)}
                 </Link>
                 <button type="button" onClick={copy} className="inline-flex items-center gap-1 underline text-gray-700 dark:text-gray-200">
                   {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
-                  {copied ? "Copied" : "Copy"}
+                  {copied ? teach.copied : teach.copyLink}
                 </button>
               </div>
               <p className="text-gray-600 dark:text-gray-300">
-                {quiz.plays} {quiz.plays === 1 ? "play" : "plays"} · {quiz.memberCount} {quiz.memberCount === 1 ? "player" : "players"} ·{" "}
+                {c.plays}: {quiz.plays} · {teach.players(quiz.memberCount)} ·{" "}
                 <Link href={`${quizPath(code)}/report`} className="underline">
-                  Who played
+                  {c.whoPlayed}
                 </Link>
               </p>
               {reports > 0 && (
                 <p className="text-amber-700 dark:text-amber-300">
                   <Flag className="inline w-3.5 h-3.5 mr-1 -mt-0.5" aria-hidden="true" />
                   <Link href={`${quizPath(code)}/report`} className="underline">
-                    {reports} {reports === 1 ? "report" : "reports"} from players
+                    {c.reports}: {reports}
                   </Link>{" "}
-                  that a question is wrong or unclear.
+                  {c.reportsHint}
                 </p>
               )}
               <div className="pt-1">
@@ -191,10 +196,10 @@ export default function EditQuizPage() {
                   type="button"
                   variant="outline"
                   size="sm"
-                  onClick={() => setConfirming(true)}
-                  className="text-red-600 dark:text-red-400 border-red-200 dark:border-red-900 hover:bg-red-50 dark:hover:bg-red-950"
+                  onClick={() => { setDeleteError(false); setConfirming(true); }}
+                  className="h-auto whitespace-normal text-red-600 dark:text-red-400 border-red-200 dark:border-red-900 hover:bg-red-50 dark:hover:bg-red-950"
                 >
-                  <Trash2 className="w-4 h-4" aria-hidden="true" /> Delete quiz
+                  <Trash2 className="w-4 h-4" aria-hidden="true" /> {c.deleteQuiz}
                 </Button>
               </div>
             </div>
@@ -205,22 +210,22 @@ export default function EditQuizPage() {
       <Dialog open={confirming} onOpenChange={(open) => !deleting && setConfirming(open)}>
         <DialogContent className="bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800">
           <DialogHeader>
-            <DialogTitle className="text-gray-900 dark:text-gray-50">Delete &quot;{quiz.title}&quot;?</DialogTitle>
+            <DialogTitle className="text-gray-900 dark:text-gray-50">{c.confirmDelete(quiz.title)}</DialogTitle>
             <DialogDescription className="text-gray-600 dark:text-gray-300">
-              The link stops working for everyone who has it, and the players&apos; results go with it. This cannot be undone.
+              {c.deleteHint}
             </DialogDescription>
           </DialogHeader>
-          {message && (
+          {deleteError && (
             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
-              {message}
+              {c.deleteError}
             </p>
           )}
           <DialogFooter className="gap-2">
             <Button type="button" variant="outline" onClick={() => setConfirming(false)} disabled={deleting}>
-              Keep it
+              {teach.cancel}
             </Button>
-            <Button type="button" onClick={destroy} disabled={deleting} className="bg-red-600 hover:bg-red-700 text-white">
-              {deleting ? "Deleting..." : "Delete quiz"}
+            <Button type="button" onClick={destroy} disabled={deleting} className="h-auto whitespace-normal bg-red-600 hover:bg-red-700 text-white">
+              {deleting ? teach.deleting : c.deleteQuiz}
             </Button>
           </DialogFooter>
         </DialogContent>

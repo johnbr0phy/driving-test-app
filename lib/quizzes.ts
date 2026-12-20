@@ -1,3 +1,4 @@
+import type { TeachCopy } from "@/components/teach/teachCopy";
 import type { Question, QuestionCategory } from "@/types";
 import { CLASS_CODE_ALPHABET, cleanName } from "@/lib/classes";
 
@@ -197,23 +198,27 @@ export function cleanOwnerName(value: unknown): string {
   return cleanName(value);
 }
 
+export type QuizQuestionError = "emptyQuestion" | "invalidOptions" | "duplicateOptions" | "missingAnswer";
+
 /**
- * Validate one question from a form, an import or an MCP call. Returns the
- * cleaned question or a readable reason it was rejected.
+ * Validate one question from a form, an import or an MCP call. Keep the
+ * readable error for API callers, plus a stable key for the localized editor.
  */
-export function validateQuizQuestion(raw: unknown): { ok: true; question: QuizQuestionInput } | { ok: false; error: string } {
+export function validateQuizQuestion(raw: unknown):
+  | { ok: true; question: QuizQuestionInput }
+  | { ok: false; reason: QuizQuestionError; error: string } {
   const x = (raw ?? {}) as Record<string, unknown>;
   const question = cleanText(x.question, QUIZ_MAX_QUESTION_TEXT);
-  if (!question) return { ok: false, error: "A question has no text" };
+  if (!question) return { ok: false, reason: "emptyQuestion", error: "A question has no text" };
   const options = Array.isArray(x.options) ? x.options.map((o) => cleanText(o, QUIZ_MAX_OPTION_TEXT)) : [];
-  if (options.length !== QUIZ_OPTION_COUNT) return { ok: false, error: `"${question.slice(0, 40)}" needs exactly ${QUIZ_OPTION_COUNT} options` };
-  if (options.some((o) => !o)) return { ok: false, error: `"${question.slice(0, 40)}" has an empty option` };
+  if (options.length !== QUIZ_OPTION_COUNT) return { ok: false, reason: "invalidOptions", error: `"${question.slice(0, 40)}" needs exactly ${QUIZ_OPTION_COUNT} options` };
+  if (options.some((o) => !o)) return { ok: false, reason: "invalidOptions", error: `"${question.slice(0, 40)}" has an empty option` };
   if (new Set(options.map((o) => o.toLowerCase())).size !== options.length) {
-    return { ok: false, error: `"${question.slice(0, 40)}" has two options that are the same` };
+    return { ok: false, reason: "duplicateOptions", error: `"${question.slice(0, 40)}" has two options that are the same` };
   }
   const correctIndex = Number(x.correctIndex);
   if (!Number.isInteger(correctIndex) || correctIndex < 0 || correctIndex >= QUIZ_OPTION_COUNT) {
-    return { ok: false, error: `"${question.slice(0, 40)}" needs a correct answer` };
+    return { ok: false, reason: "missingAnswer", error: `"${question.slice(0, 40)}" needs a correct answer` };
   }
   const explanation = cleanText(x.explanation, QUIZ_MAX_EXPLANATION);
   const topic = cleanText(x.topic, QUIZ_MAX_TOPIC);
@@ -263,7 +268,10 @@ const PRACTICE_SET_MIN_TOPIC = 4;
  * topic when the topics make sensible sets (2 to 10 of them, none tiny),
  * otherwise even slices of about 25. Questions without a topic join "More".
  */
-export function quizPracticeSets(questions: Pick<QuizQuestion, "id" | "topic">[]): QuizPracticeSet[] {
+export function quizPracticeSets(
+  questions: Pick<QuizQuestion, "id" | "topic">[],
+  labels?: { practice: string; general: string; setLabel: (n: number) => string }
+): QuizPracticeSet[] {
   const byTopic = new Map<string, string[]>();
   for (const q of questions) {
     const key = q.topic || "More";
@@ -271,13 +279,19 @@ export function quizPracticeSets(questions: Pick<QuizQuestion, "id" | "topic">[]
   }
   const groups = [...byTopic.entries()];
   if (groups.length >= 2 && groups.length <= PRACTICE_SET_MAX_TOPICS && groups.every(([, ids]) => ids.length >= PRACTICE_SET_MIN_TOPIC)) {
-    return groups.map(([name, ids], i) => ({ n: i + 1, name, ids }));
+    // Translate only the generated "More" group, never a topic named by the creator.
+    const hasMoreTopic = questions.some((q) => q.topic === "More");
+    return groups.map(([name, ids], i) => ({
+      n: i + 1,
+      name: labels && name === "More" && !hasMoreTopic ? labels.general : name,
+      ids,
+    }));
   }
   const count = Math.max(1, Math.ceil(questions.length / PRACTICE_SET_TARGET));
   const size = Math.ceil(questions.length / count);
   return Array.from({ length: count }, (_, i) => ({
     n: i + 1,
-    name: count === 1 ? "Practice" : `Set ${i + 1}`,
+    name: count === 1 ? labels?.practice ?? "Practice" : labels?.setLabel(i + 1) ?? `Set ${i + 1}`,
     ids: questions.slice(i * size, (i + 1) * size).map((q) => q.id),
   }));
 }
@@ -325,11 +339,14 @@ function quizClassFields(doc: QuizDoc): { classCode?: string; className?: string
 }
 
 /** "Everyone", "Only me" or "Period 3 Biology only", for lists and the share box. */
-export function quizAudienceLabel(q: Pick<QuizSummary, "visibility" | "className">): string {
-  if (q.visibility === "private") return "Only me";
-  if (q.visibility === "class") return q.className ? `${q.className} only` : "My class only";
-  if (q.visibility === "public") return "Everyone, in the library";
-  return "Anyone with the link";
+export function quizAudienceLabel(
+  q: Pick<QuizSummary, "visibility" | "className">,
+  c: Pick<TeachCopy, "audOnlyMe" | "audClassOnly" | "audMyClass" | "audPublic" | "audLink">,
+): string {
+  if (q.visibility === "private") return c.audOnlyMe;
+  if (q.visibility === "class") return q.className ? c.audClassOnly(q.className) : c.audMyClass;
+  if (q.visibility === "public") return c.audPublic;
+  return c.audLink;
 }
 
 // ─── Playing: a quiz question as the v1 engine's Question ───────────────────
@@ -342,7 +359,7 @@ export function quizQuestionId(code: string, id: string): string {
   return `${code}-${id}`;
 }
 
-export function toEngineQuestion(code: string, q: QuizQuestion): Question {
+export function toEngineQuestion(code: string, q: QuizQuestion, answerLabel?: string): Question {
   return {
     type: "Universal",
     state: QUIZ_STATE_CODE,
@@ -356,12 +373,12 @@ export function toEngineQuestion(code: string, q: QuizQuestion): Question {
     optionD: q.options[3],
     correctAnswer: LETTERS[q.correctIndex],
     correctIndex: q.correctIndex,
-    explanation: q.explanation || `The answer is ${q.options[q.correctIndex]}.`,
+    explanation: q.explanation || (answerLabel ? `${answerLabel}: ${q.options[q.correctIndex]}` : `The answer is ${q.options[q.correctIndex]}.`),
   };
 }
 
-export function quizEngineQuestions(quiz: Pick<QuizPublic, "code" | "questions">): Question[] {
-  return quiz.questions.map((q) => toEngineQuestion(quiz.code, q));
+export function quizEngineQuestions(quiz: Pick<QuizPublic, "code" | "questions">, answerLabel?: string): Question[] {
+  return quiz.questions.map((q) => toEngineQuestion(quiz.code, q, answerLabel));
 }
 
 // ─── Links ──────────────────────────────────────────────────────────────────

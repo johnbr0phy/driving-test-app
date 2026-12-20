@@ -3,6 +3,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const Module = require('node:module');
 const React = require('react');
+const { createT } = require('../i18n/index.ts');
 global.React = React;
 
 let read;
@@ -36,6 +37,7 @@ try {
       useSyncExternalStore: (_subscribe, getSnapshot) => getSnapshot(),
     };
     if (request === '@/contexts/AuthContext') return { useAuth: () => authState };
+    if (request === '@/contexts/LanguageContext') return { useTranslation: () => ({ language: 'en', t: createT('en') }) };
     if (request === '@/store/useStore') return {
       useStore: Object.assign((select) => select(useStore.getState()), { getState: useStore.getState }),
     };
@@ -141,7 +143,7 @@ test('Sign out on the load notice uses the account logout', async (t) => {
 });
 
 test('pages with an inline retry still render the shared retry screen', () => {
-  assert.equal(button(AccountLoadRetry({ uid: 'inline' })).props.children, 'Try again');
+  assert.equal(button(AccountLoadRetry({ uid: 'inline' })).props.children, 'Try Again');
 });
 
 test('normal loads and immediate failures settle without waiting for the deadline', async (t) => {

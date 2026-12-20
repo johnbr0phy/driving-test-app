@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { ExamClassFaqContent } from "./ExamClassFaqContent";
 import { regionOfTest } from "@/lib/region";
 import { teachPathFor } from "@/lib/teachPages";
 
@@ -582,28 +582,27 @@ function answerRest(examId: string): string {
     : ANSWER_REST;
 }
 
+function englishClassFaq(examId: string) {
+  return {
+    question: question(examId),
+    intro: "Yes, for free.",
+    link: "Make a class at tigertest.io/teach",
+    rest: answerRest(examId),
+  };
+}
+
 export function classFaqJsonLd(examId: string) {
+  const c = englishClassFaq(examId);
   return {
     "@type": "Question",
-    name: question(examId),
+    name: c.question,
     acceptedAnswer: {
       "@type": "Answer",
-      text: `Yes, for free. Make a class at tigertest.io/teach${answerRest(examId)}`,
+      text: `${c.intro} ${c.link}${c.rest}`,
     },
   };
 }
 
 export function ExamClassFaq({ examId }: { examId: string }) {
-  return (
-    <div>
-      <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">{question(examId)}</h3>
-      <p className="text-gray-600 dark:text-gray-300">
-        Yes, for free.{" "}
-        <Link href={teachPathFor(examId) ?? "/teach"} className="text-brand-dark hover:text-brand-darker underline">
-          Make a class at tigertest.io/teach
-        </Link>
-        {answerRest(examId)}
-      </p>
-    </div>
-  );
+  return <ExamClassFaqContent href={teachPathFor(examId) ?? "/teach"} english={englishClassFaq(examId)} />;
 }

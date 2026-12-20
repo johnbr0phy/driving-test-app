@@ -54,6 +54,6 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
   });
 
   if ("gone" in result) return GONE();
-  if ("full" in result) return NextResponse.json({ error: `This class already has ${MAX_CO_TEACHERS} co-teachers.` }, { status: 400 });
+  if ("full" in result) return NextResponse.json({ issue: "teacherLimit", error: `This class already has ${MAX_CO_TEACHERS} co-teachers.` }, { status: 400 });
   return NextResponse.json({ code: result.code });
 }

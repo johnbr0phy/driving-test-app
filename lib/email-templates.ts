@@ -757,6 +757,7 @@ export function checkoutRecoveryEmail(v: EmailVoice, recoveryUrl: string): strin
 // A class owner invited this address to co-teach. Transactional: no unsubscribe link.
 
 export interface ClassInviteContent {
+  translation?: ReturnType<typeof import("./server/classInviteCopy").classInviteCopy>;
   inviterName: string;
   className: string;
   examName: string;
@@ -765,12 +766,31 @@ export interface ClassInviteContent {
   url: string;
 }
 
-export function classInviteSubject(c: Pick<ClassInviteContent, "inviterName" | "className">): string {
-  return `${c.inviterName} invited you to co-teach ${c.className} on Tigertest`;
+export function classInviteSubject(c: Pick<ClassInviteContent, "inviterName" | "className" | "translation">): string {
+  return c.translation?.subject ?? `${c.inviterName} invited you to co-teach ${c.className} on Tigertest`;
 }
 
 export function classInviteEmail(c: ClassInviteContent): string {
   const where = [c.examName, c.school].filter(Boolean).map(esc).join(", ");
+  const tr = c.translation;
+  if (tr) {
+    return emailShell({
+      lang: tr.language,
+      eyebrow: tr.heading,
+      title: tr.subject,
+      preheader: tr.body,
+      heading: esc(tr.subject),
+      unsubscribe: false,
+      footerNote: tr.footer,
+      privacyLabel: tr.privacy,
+      body: [
+        where ? p(where) : "",
+        p(esc(tr.body)),
+        cta(`${c.url}?${utm("class_invite")}`, esc(tr.accept)),
+        p(esc(tr.expiry)),
+      ].join("\n"),
+    });
+  }
   return emailShell({
     eyebrow: "CO-TEACHER INVITE",
     title: classInviteSubject(c),

@@ -350,7 +350,7 @@ function TabLink({ href, active, children }: { href: string; active: boolean; ch
 }
 
 function AccountMenu() {
-  const copy = navigationCopy(useTranslation().language);
+  const copy = navigationCopy(useTranslation().language, usePathname());
   const { user, logout } = useAuth();
   const router = useRouter();
   const photoURL = useStore((s) => s.photoURL);

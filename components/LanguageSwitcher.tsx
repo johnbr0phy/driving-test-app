@@ -6,6 +6,7 @@ import * as PopoverPrimitive from "@radix-ui/react-popover";
 import { Check, ChevronDown, Globe } from "lucide-react";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { useTranslation } from "@/contexts/LanguageContext";
+import { footerLabels } from "@/i18n/footerLabels";
 import { LANGUAGES, type Language } from "@/i18n";
 
 /**
@@ -102,7 +103,7 @@ export function LanguageSwitcher({
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
-        aria-label={language === "hu" ? `Nyelvváltás, jelenlegi nyelv: ${current.label}` : `Change language, current: ${current.label}${current.label === current.englishName ? "" : ` (${current.englishName})`}`}
+        aria-label={footerLabels[language].language(current.label, current.englishName)}
         className={`flex items-center gap-1.5 rounded-full bg-gray-100 dark:bg-gray-800 px-2.5 py-1.5 text-sm text-gray-700 dark:text-gray-200 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 ${className}`}
       >
         <Globe className="hidden sm:block h-4 w-4 text-gray-500 dark:text-gray-400" aria-hidden="true" />

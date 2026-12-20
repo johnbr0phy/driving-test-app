@@ -66,11 +66,12 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
     code,
     classData: c,
     email,
+    language: body.language,
     inviterUid: owner.uid,
     inviterName: classOwnerName(c) || owner.name || "",
     replyTo: owner.email ?? undefined,
   });
-  if (!result.ok) return NextResponse.json({ error: result.error }, { status: result.status });
+  if (!result.ok) return NextResponse.json({ error: result.error, issue: result.issue }, { status: result.status });
   return NextResponse.json({ token: result.token, url: result.url, emailed: result.emailed });
 }
 

@@ -1,5 +1,8 @@
 "use client";
 
+import { useTranslation } from "@/contexts/LanguageContext";
+import { quizEditorCopy } from "@/i18n/quizEditor";
+import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import { ArrowDown, ArrowUp, Copy, Trash2 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import {
@@ -47,6 +50,9 @@ interface Props {
 }
 
 export function QuizQuestionCard({ index, total, draft, error, onChange, onMove, onDuplicate, onDelete }: Props) {
+  const { language, t } = useTranslation();
+  const c = quizEditorCopy[language];
+  const teach = useTeachCopy();
   const set = (patch: Partial<DraftQuestion>) => onChange({ ...draft, ...patch });
   const setOption = (i: number, value: string) => {
     const options = [...draft.options];
@@ -63,27 +69,27 @@ export function QuizQuestionCard({ index, total, draft, error, onChange, onMove,
       }`}
     >
       <div className="flex items-center justify-between gap-2 mb-3">
-        <p className="text-sm font-semibold text-gray-900 dark:text-gray-50">Question {index + 1}</p>
+        <p className="text-sm font-semibold text-gray-900 dark:text-gray-50">{c.questionNumber(index + 1)}</p>
         <div className="flex items-center gap-0.5">
-          <button type="button" onClick={() => onMove(-1)} disabled={index === 0} aria-label={`Move question ${index + 1} up`} className={iconButtonClass}>
+          <button type="button" onClick={() => onMove(-1)} disabled={index === 0} aria-label={c.moveUp(index + 1)} className={iconButtonClass}>
             <ArrowUp className="w-4 h-4" aria-hidden="true" />
           </button>
           <button
             type="button"
             onClick={() => onMove(1)}
             disabled={index === total - 1}
-            aria-label={`Move question ${index + 1} down`}
+            aria-label={c.moveDown(index + 1)}
             className={iconButtonClass}
           >
             <ArrowDown className="w-4 h-4" aria-hidden="true" />
           </button>
-          <button type="button" onClick={onDuplicate} aria-label={`Duplicate question ${index + 1}`} className={iconButtonClass}>
+          <button type="button" onClick={onDuplicate} aria-label={c.duplicate(index + 1)} className={iconButtonClass}>
             <Copy className="w-4 h-4" aria-hidden="true" />
           </button>
           <button
             type="button"
             onClick={onDelete}
-            aria-label={`Delete question ${index + 1}`}
+            aria-label={c.remove(index + 1)}
             className={`${iconButtonClass} hover:text-red-600 dark:hover:text-red-400`}
           >
             <Trash2 className="w-4 h-4" aria-hidden="true" />
@@ -93,19 +99,19 @@ export function QuizQuestionCard({ index, total, draft, error, onChange, onMove,
 
       <div className="space-y-3">
         <div>
-          <label htmlFor={`${domId}-text`} className={labelClass}>Question</label>
+          <label htmlFor={`${domId}-text`} className={labelClass}>{t("questionCard.questionOf")}</label>
           <textarea
             id={`${domId}-text`}
             value={draft.question}
             onChange={(e) => set({ question: e.target.value.slice(0, QUIZ_MAX_QUESTION_TEXT) })}
             rows={2}
-            placeholder="What does the mitochondria do?"
+            placeholder={c.example}
             className={textareaClass}
           />
         </div>
 
         <fieldset>
-          <legend className={labelClass}>Options (pick the right one)</legend>
+          <legend className={labelClass}>{c.options}</legend>
           <div className="space-y-2">
             {draft.options.map((opt, i) => {
               const checked = draft.correctIndex === i;
@@ -116,7 +122,7 @@ export function QuizQuestionCard({ index, total, draft, error, onChange, onMove,
                     name={`${domId}-correct`}
                     checked={checked}
                     onChange={() => set({ correctIndex: i })}
-                    aria-label={`Option ${LETTERS[i]} is the right answer`}
+                    aria-label={c.correctOption(LETTERS[i])}
                     className="h-4 w-4 flex-shrink-0 accent-green-600"
                   />
                   <span className="w-4 text-xs font-semibold text-gray-500 dark:text-gray-400" aria-hidden="true">
@@ -125,8 +131,8 @@ export function QuizQuestionCard({ index, total, draft, error, onChange, onMove,
                   <Input
                     value={opt}
                     onChange={(e) => setOption(i, e.target.value.slice(0, QUIZ_MAX_OPTION_TEXT))}
-                    placeholder={`Option ${LETTERS[i]}`}
-                    aria-label={`Option ${LETTERS[i]}`}
+                    placeholder={c.option(LETTERS[i])}
+                    aria-label={c.option(LETTERS[i])}
                     className={checked ? "border-green-500 dark:border-green-500 bg-green-50 dark:bg-green-950" : ""}
                   />
                 </div>
@@ -137,28 +143,28 @@ export function QuizQuestionCard({ index, total, draft, error, onChange, onMove,
 
         <div>
           <label htmlFor={`${domId}-explanation`} className={labelClass}>
-            Explanation <span className="font-normal text-gray-500 dark:text-gray-400">(optional, shown after answering)</span>
+            {c.explanation} <span className="font-normal text-gray-500 dark:text-gray-400">{c.afterAnswer}</span>
           </label>
           <textarea
             id={`${domId}-explanation`}
             value={draft.explanation}
             onChange={(e) => set({ explanation: e.target.value.slice(0, QUIZ_MAX_EXPLANATION) })}
             rows={2}
-            placeholder="Why that answer is right, in a sentence or two."
+            placeholder={c.why}
             className={textareaClass}
           />
         </div>
 
         <div className="sm:max-w-xs">
           <label htmlFor={`${domId}-topic`} className={labelClass}>
-            Topic <span className="font-normal text-gray-500 dark:text-gray-400">(optional)</span>
+            {c.topic} <span className="font-normal text-gray-500 dark:text-gray-400">{teach.optional}</span>
           </label>
           <Input
             id={`${domId}-topic`}
             value={draft.topic}
             onChange={(e) => set({ topic: e.target.value.slice(0, QUIZ_MAX_TOPIC) })}
             list={TOPIC_LIST_ID}
-            placeholder="Cell biology"
+            placeholder={c.topicExample}
             autoComplete="off"
           />
         </div>

@@ -3,6 +3,9 @@
 // every test on the site, FAQ, final call to action.
 
 import Link from "next/link";
+import { catalogShortName } from "@/components/home/catalogLabels";
+import { teachOutreach } from "@/i18n/teachOutreach";
+import { teachGroupTitle } from "@/i18n/teachGroups";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import { GB_GROUP_TITLES } from "@/components/teach/teachCopy";
@@ -27,7 +30,7 @@ const ctaClass =
   "inline-flex items-center justify-center bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-4 text-lg font-medium rounded-full";
 
 export function TeachLanding({ signedIn }: { signedIn: boolean }) {
-  const { englishLocale } = useTranslation();
+  const { language, englishLocale } = useTranslation();
   const c = useTeachCopy();
   const groupTitles: Record<string, string> = englishLocale === "en-GB" && c.locale === "en-GB" ? GB_GROUP_TITLES : {};
   const faq = c.faq;
@@ -180,7 +183,7 @@ export function TeachLanding({ signedIn }: { signedIn: boolean }) {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {TEST_GROUPS.map((g) => (
               <div key={g.title} className="rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-5">
-                <h3 className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-3">{groupTitles[g.title] ?? g.title}</h3>
+                <h3 className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-3">{groupTitles[g.title] ?? teachGroupTitle(g.title, language)}</h3>
                 <div className="flex flex-wrap gap-2">
                   {g.tests.map((t) => (
                     <Link
@@ -188,7 +191,7 @@ export function TeachLanding({ signedIn }: { signedIn: boolean }) {
                       href={newClass(t.id)}
                       className="rounded-full border border-gray-200 dark:border-gray-800 px-3 py-1 text-sm text-gray-700 dark:text-gray-200 hover:border-gray-900 dark:hover:border-gray-50 hover:text-gray-900 dark:hover:text-gray-50"
                     >
-                      {t.shortName}
+                      {catalogShortName(t, language)}
                     </Link>
                   ))}
                 </div>
@@ -206,7 +209,7 @@ export function TeachLanding({ signedIn }: { signedIn: boolean }) {
               </p>
             </div>
             <a
-              href="mailto:john@tigertest.io?subject=Please%20build%20a%20test%20for%20my%20class"
+              href={`mailto:john@tigertest.io?subject=${encodeURIComponent(teachOutreach[language].requestTest)}`}
               className="inline-flex items-center justify-center gap-1.5 flex-shrink-0 rounded-full border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-gray-50 hover:border-gray-900 dark:hover:border-gray-50 px-6 py-3 font-medium"
             >
               <Mail className="w-4 h-4" aria-hidden="true" /> {c.contactMe}

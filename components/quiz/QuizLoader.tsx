@@ -1,5 +1,9 @@
 "use client";
 
+import { quizOwnerName } from "@/i18n/quizOwner";
+import { useQuizPlay } from "./useQuizPlay";
+import { quizJoinError } from "@/i18n/quizPlay";
+
 // Shared by every /q/<code> play page: load the quiz for the signed-in
 // account (or a guest) and render the loading, missing, private and
 // class-only states the same way everywhere.
@@ -20,7 +24,6 @@ export type QuizLoadStatus = "loading" | "ready" | "missing" | "private" | "clas
 export interface QuizLoadState {
   quiz: QuizPublic | null;
   status: QuizLoadStatus;
-  error?: string;
   /** status "class": who the quiz is for. */
   locked?: QuizClassLocked;
   /** Fetch again (after joining the class). */
@@ -58,7 +61,7 @@ export function useQuiz(code: string, initial: QuizPublic | null = null): QuizLo
         if (!alive) return;
         if (initial) return; // keep what the server gave us
         if (e.classLocked) return setState({ quiz: null, status: "class", locked: e.classLocked });
-        setState({ quiz: null, status: e.private ? "private" : "error", error: e.message });
+        setState({ quiz: null, status: e.private ? "private" : "error" });
       });
     return () => {
       alive = false;
@@ -73,10 +76,11 @@ const card = "mx-auto w-full max-w-lg rounded-2xl bg-white dark:bg-gray-900 bord
 
 /** What a play page shows until the quiz is ready: a loading line, or why it cannot be shown. */
 export function QuizStates({ code, state }: { code: string; state: QuizLoadState }) {
+  const { c, t } = useQuizPlay();
   if (state.status === "loading") {
     return (
       <div className={shell}>
-        <p className="text-center text-sm text-gray-500 dark:text-gray-400">Loading the quiz...</p>
+        <p className="text-center text-sm text-gray-500 dark:text-gray-400">{t("common.loading")}</p>
       </div>
     );
   }
@@ -84,13 +88,13 @@ export function QuizStates({ code, state }: { code: string; state: QuizLoadState
     return (
       <div className={shell}>
         <div className={card}>
-          <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">This quiz is private</h1>
-          <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">Only the person who made it can open it. If that is you, sign in.</p>
+          <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">{c.private}</h1>
+          <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">{c.privateHint}</p>
           <Link
             href={`/login?redirect=${encodeURIComponent(`/q/${code}`)}`}
             className="inline-flex items-center justify-center rounded-lg bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-4 py-2 text-sm font-semibold"
           >
-            Sign in
+            {t("common.signIn")}
           </Link>
         </div>
       </div>
@@ -103,9 +107,8 @@ export function QuizStates({ code, state }: { code: string; state: QuizLoadState
     return (
       <div className={shell}>
         <div className={card}>
-          <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">Couldn&apos;t load this quiz</h1>
-          <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">{state.error ?? "Something went wrong. Try again."}</p>
-          <Link href={`/q/${code}`} className="text-sm underline text-gray-900 dark:text-gray-50">Try again</Link>
+          <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">{c.loadFailed}</h1>
+          <Link href={`/q/${code}`} className="text-sm underline text-gray-900 dark:text-gray-50">{t("common.syncRetry")}</Link>
         </div>
       </div>
     );
@@ -113,13 +116,13 @@ export function QuizStates({ code, state }: { code: string; state: QuizLoadState
   return (
     <div className={shell}>
       <div className={card}>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">No quiz with code {code}</h1>
+        <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">{c.missing(code)}</h1>
         <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">
-          Check the link with whoever shared it. The code is the 6 letters and numbers after /q/.
+          {c.checkLink}
         </p>
         <div className="flex flex-wrap gap-4 text-sm">
-          <Link href="/quizzes" className="underline text-gray-900 dark:text-gray-50">Browse quizzes</Link>
-          <Link href="/create" className="underline text-gray-900 dark:text-gray-50">Make your own</Link>
+          <Link href="/quizzes" className="underline text-gray-900 dark:text-gray-50">{c.browse}</Link>
+          <Link href="/create" className="underline text-gray-900 dark:text-gray-50">{t("footer.makeAQuiz")}</Link>
         </div>
       </div>
     </div>
@@ -132,6 +135,7 @@ export function QuizStates({ code, state }: { code: string; state: QuizLoadState
  * never shown here; the teacher gives it out).
  */
 function ClassQuizGate({ code, locked, onJoined }: { code: string; locked: QuizClassLocked; onJoined: () => void }) {
+  const { c, t, language } = useQuizPlay();
   const [classCode, setClassCode] = useState("");
   const [name, setName] = useState("");
   const [error, setError] = useState("");
@@ -141,14 +145,14 @@ function ClassQuizGate({ code, locked, onJoined }: { code: string; locked: QuizC
     e.preventDefault();
     if (busy) return;
     setError("");
-    if (!classCode.trim()) return setError("Enter the class code your teacher gave you");
-    if (!name.trim()) return setError("Enter your name");
+    if (!classCode.trim()) return setError(c.needCode);
+    if (!name.trim()) return setError(c.needName);
     setBusy(true);
     try {
       await joinQuizClass(code, classCode, name);
       onJoined();
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Couldn't join. Try again.");
+      setError(quizJoinError(err, c, code));
       setBusy(false);
     }
   };
@@ -161,11 +165,11 @@ function ClassQuizGate({ code, locked, onJoined }: { code: string; locked: QuizC
         </div>
         <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-1 break-words">{locked.title}</h1>
         <p className="text-sm text-gray-600 dark:text-gray-300 mb-5">
-          This quiz is for {locked.teacherName}&apos;s class. Enter the class code from your teacher and your name to start. No account needed.
+          {c.classIntro(quizOwnerName(locked.teacherName, language))}
         </p>
         <form onSubmit={join} className="space-y-3" noValidate>
           <div>
-            <label htmlFor="quiz-class-code" className="block text-sm font-medium text-gray-800 dark:text-gray-100 mb-1.5">Class code</label>
+            <label htmlFor="quiz-class-code" className="block text-sm font-medium text-gray-800 dark:text-gray-100 mb-1.5">{c.classCode}</label>
             <Input
               id="quiz-class-code"
               value={classCode}
@@ -178,12 +182,12 @@ function ClassQuizGate({ code, locked, onJoined }: { code: string; locked: QuizC
             />
           </div>
           <div>
-            <label htmlFor="quiz-class-name" className="block text-sm font-medium text-gray-800 dark:text-gray-100 mb-1.5">Your name <span className="font-normal text-gray-500 dark:text-gray-400">(as your teacher knows you)</span></label>
+            <label htmlFor="quiz-class-name" className="block text-sm font-medium text-gray-800 dark:text-gray-100 mb-1.5">{c.yourName} <span className="font-normal text-gray-500 dark:text-gray-400">({c.knownAs})</span></label>
             <Input
               id="quiz-class-name"
               value={name}
               onChange={(e) => setName(e.target.value.slice(0, 40))}
-              placeholder="Barney B."
+              placeholder={c.yourName}
               autoComplete="name"
             />
           </div>
@@ -193,13 +197,13 @@ function ClassQuizGate({ code, locked, onJoined }: { code: string; locked: QuizC
             </p>
           )}
           <Button type="submit" disabled={busy} className="w-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200">
-            {busy ? "Joining..." : "Join and start"}
+            {busy ? c.busy : c.join}
           </Button>
         </form>
         <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
-          Made this quiz?{" "}
+          {c.madeThis}{" "}
           <Link href={`/login?redirect=${encodeURIComponent(`/q/${code}`)}`} className="underline">
-            Sign in
+            {t("common.signIn")}
           </Link>
         </p>
       </div>

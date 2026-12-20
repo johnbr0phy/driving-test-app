@@ -3,13 +3,14 @@
 // "Your quizzes" on /create: the signed-in account's quizzes from
 // GET /api/quizzes, each with Play, Edit and Who played, plus the plan line.
 
+import { useTranslation } from "@/contexts/LanguageContext";
+import { quizEditorCopy } from "@/i18n/quizEditor";
+import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/contexts/AuthContext";
 import { quizFetch } from "@/lib/quizClient";
 import { QUIZ_LIMITS, quizAudienceLabel, quizPath, type QuizSummary } from "@/lib/quizzes";
-
-
 
 interface MyQuizzesResponse {
   quizzes: QuizSummary[];
@@ -18,19 +19,23 @@ interface MyQuizzesResponse {
 }
 
 export function MyQuizzes({ refreshKey = 0 }: { refreshKey?: number }) {
+  const { language } = useTranslation();
+  const c = quizEditorCopy[language];
+  const teach = useTeachCopy();
   const { user } = useAuth();
   const [data, setData] = useState<MyQuizzesResponse | null>(null);
-  const [error, setError] = useState("");
+  const [error, setError] = useState(false);
 
   useEffect(() => {
     if (!user) return;
     let cancelled = false;
+    setError(false);
     quizFetch<MyQuizzesResponse>(user, "/api/quizzes")
       .then((d) => {
         if (!cancelled) setData(d);
       })
-      .catch((e) => {
-        if (!cancelled) setError(e instanceof Error ? e.message : "Couldn't load your quizzes.");
+      .catch(() => {
+        if (!cancelled) setError(true);
       });
     return () => {
       cancelled = true;
@@ -47,16 +52,16 @@ export function MyQuizzes({ refreshKey = 0 }: { refreshKey?: number }) {
   return (
     <section aria-labelledby="my-quizzes-heading">
       <h2 id="my-quizzes-heading" className="text-lg font-bold text-gray-900 dark:text-gray-50 mb-3">
-        Your quizzes
+        {teach.yourQuizzes}
       </h2>
       {error && (
         <p role="alert" className="text-sm text-red-600 dark:text-red-400 mb-3">
-          {error}
+          {c.loadListError}
         </p>
       )}
       {data && quizzes.length === 0 && (
         <p className="text-sm text-gray-600 dark:text-gray-300 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-4">
-          Nothing yet. Your first quiz shows up here with its link, its plays and who played it.
+          {c.emptyList}
         </p>
       )}
       {quizzes.length > 0 && (
@@ -69,12 +74,11 @@ export function MyQuizzes({ refreshKey = 0 }: { refreshKey?: number }) {
                     {q.title}
                   </Link>
                   <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                    {q.questionCount} {q.questionCount === 1 ? "question" : "questions"} · {quizAudienceLabel(q)} · {q.plays}{" "}
-                    {q.plays === 1 ? "play" : "plays"} · {q.memberCount} {q.memberCount === 1 ? "player" : "players"}
+                    {teach.quizQuestions(q.questionCount)} · {quizAudienceLabel(q, teach)} · {c.plays}: {q.plays} · {teach.players(q.memberCount)}
                     {q.reports > 0 && (
                       <>
                         {" "}
-                        · <span className="text-amber-700 dark:text-amber-300">{q.reports} {q.reports === 1 ? "report" : "reports"}</span>
+                        · <span className="text-amber-700 dark:text-amber-300">{c.reports}: {q.reports}</span>
                       </>
                     )}
                   </p>
@@ -82,13 +86,13 @@ export function MyQuizzes({ refreshKey = 0 }: { refreshKey?: number }) {
               </div>
               <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
                 <Link href={quizPath(q.code)} className="underline text-gray-700 dark:text-gray-200">
-                  Play
+                  {c.play}
                 </Link>
                 <Link href={`${quizPath(q.code)}/edit`} className="underline text-gray-700 dark:text-gray-200">
-                  Edit
+                  {c.edit}
                 </Link>
                 <Link href={`${quizPath(q.code)}/report`} className="underline text-gray-700 dark:text-gray-200">
-                  Who played
+                  {c.whoPlayed}
                 </Link>
               </div>
             </li>
@@ -97,15 +101,13 @@ export function MyQuizzes({ refreshKey = 0 }: { refreshKey?: number }) {
       )}
       {data && (
         <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">
-          {quizzes.length} of {limit} {isPremium ? "" : "free "}
-          {limit === 1 ? "quiz" : "quizzes"} used.
+          {isPremium ? "Premium" : c.free} · {c.quizzesUsed}: {quizzes.length}/{limit}
           {!isPremium && atLimit && (
             <>
               {" "}
               <Link href="/upgrade" className="underline font-medium text-gray-900 dark:text-gray-50">
-                Get Premium
-              </Link>{" "}
-              for up to {QUIZ_LIMITS.premium.quizzes}.
+                {c.premiumOffer(QUIZ_LIMITS.premium.quizzes)}
+              </Link>
             </>
           )}
         </p>

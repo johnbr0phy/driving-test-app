@@ -100,7 +100,12 @@ export function SampleQuestionsV2({ examId, count = 6 }: { examId: string; count
 }
 
 /** Printed v2 questions with the answer marked and explained. */
-export function SampleCardsV2({ examId, sample, headingLevel = 3 }: { examId: string; sample: QuestionV2[]; headingLevel?: 2 | 3 }) {
+export function SampleCardsV2({ examId, sample, headingLevel = 3, answerLabel }: {
+  examId: string;
+  sample: QuestionV2[];
+  headingLevel?: 2 | 3;
+  answerLabel?: React.ReactNode;
+}) {
   const exam = getExamV2(examId);
   const copy = SAMPLE_COPY[exam.language ?? "en"] ?? SAMPLE_COPY.en!;
   return (
@@ -138,7 +143,7 @@ export function SampleCardsV2({ examId, sample, headingLevel = 3 }: { examId: st
             </ul>
             <div className="text-gray-600 dark:text-gray-300">
               <strong className="text-gray-900 dark:text-gray-50">
-                {copy.answer}: {LETTERS[q.correct![0]]}.
+                {answerLabel ?? copy.answer}: {LETTERS[q.correct![0]]}.
               </strong>{" "}
               <RichText text={q.explanation} />
             </div>

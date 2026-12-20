@@ -34,6 +34,7 @@ export function usPriceSplit(): boolean {
 const OR_WORD: Record<string, string> = {
   en: "or", de: "oder", es: "o", pt: "ou", fr: "ou", it: "o",
   nl: "of", pl: "lub", vi: "hoặc", ko: "또는", zh: "或",
+  sv: "eller", da: "eller", ja: "または", nb: "eller", fi: "tai", hu: "vagy", ro: "sau", el: "ή",
 };
 
 /** "$9.99", or "$9.99 or $16.99" during the US price split, in the copy's language. */

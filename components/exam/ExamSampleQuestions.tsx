@@ -399,8 +399,10 @@ export function SampleQuestionCards({
   sample,
   note,
   headingLevel = 2,
+  answerLabel = "Answer",
 }: {
   sample: Question[];
+  answerLabel?: React.ReactNode;
   note?: (q: Question) => string | undefined;
   /** 3 when the cards sit under a section heading of their own (teacher pages). */
   headingLevel?: 2 | 3;
@@ -432,7 +434,7 @@ export function SampleQuestionCards({
             ))}
           </ul>
           <p className="text-gray-700 dark:text-gray-200">
-            <strong className="text-gray-900 dark:text-gray-50">Answer: {LETTERS[key(q)]}.</strong> {q.explanation}
+            <strong className="text-gray-900 dark:text-gray-50">{answerLabel}: {LETTERS[key(q)]}.</strong> {q.explanation}
           </p>
         </li>
       ))}

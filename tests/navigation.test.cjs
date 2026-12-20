@@ -25,10 +25,18 @@ mock("../hooks/useThemePath", { useThemePath: () => path });
 mock("../hooks/useIsPremium", { useIsPremium: () => ({ isPremium: false }) });
 mock("../components/TeachLink", {
   useTeaches: () => role === "teacher",
+  useTeacherClasses: () => [{ code: "K7M2P", name: "A&B", memberCount: 3 }],
   useStudentClass: () => role === "student" ? { examId: "dmv" } : null,
 });
 mock("../components/DailyRank", { useRankChipVisible: () => false });
 mock("../components/AdminLink", { AdminLink: () => null });
+
+// Show the teacher menus without a DOM or a Radix portal.
+const popover = require("../components/ui/popover");
+mock("../components/ui/popover", {
+  ...popover,
+  PopoverContent: props => path.startsWith("/teach/classes/") ? props.children : React.createElement(popover.PopoverContent, props),
+});
 
 // Render open sheets inline so their labels are testable without a browser portal.
 mock("../components/ui/dialog", {
@@ -143,5 +151,20 @@ test("a localized trending query finds its own exam first, including KRESZ B and
     const result = searchAllTests(query, "HU");
     assert.equal(result.hits[0]?.key, exam.id, query);
     assert.ok(!result.partial, query);
+  }
+});
+
+test("both menus on a teacher's class page use the interface language", () => {
+  const { navigationCopy } = require("../i18n/navigation.ts");
+  for (const { code } of LANGUAGES) {
+    const c = navigationCopy(code);
+    const html = header("/teach/classes/K7M2P", code, "teacher");
+    assert.ok(html.includes(c.switchClass("A&amp;B")), code);
+    assert.match(html, /href="\/teach\/new"/);
+    for (const key of ["allClasses", "newClass", "yourClasses", "settings", "signOut"]) {
+      assert.ok(html.includes(c[key]), code + " " + key);
+      if (code !== "en") assert.notEqual(c[key], navigationCopy("en")[key], code + " " + key);
+    }
+    if (code !== "en") assert.doesNotMatch(html, /Switch class, currently|Your account|Your classes/);
   }
 });

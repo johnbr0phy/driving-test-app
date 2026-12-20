@@ -8,6 +8,7 @@ import { FLAGS, readRegionCookie, saveRegion } from "@/components/CountryPills";
 import { REGIONS, Region, regionHomePath, regionInfo } from "@/lib/region";
 import { useStore } from "@/store/useStore";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { footerLabels } from "@/i18n/footerLabels";
 import { COUNTRY_NAMES, homeCopy } from "@/components/home/homeCopy";
 
 /**
@@ -44,7 +45,7 @@ export function CountrySwitcher() {
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
         aria-controls={open ? "footer-country-options" : undefined}
-        aria-label={language === "hu" ? `Országváltás, jelenlegi ország: ${nameOf(region)}` : `Change country, currently ${nameOf(region)}`}
+        aria-label={footerLabels[language].country(nameOf(region))}
         className="flex items-center gap-1.5 whitespace-nowrap hover:text-brand"
       >
         <span aria-hidden="true" className="text-base leading-none">{FLAGS[region]}</span>

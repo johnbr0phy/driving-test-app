@@ -1,5 +1,7 @@
 "use client";
 
+import { useQuizPlay } from "./useQuizPlay";
+
 // A test on a quiz: up to QUIZ_TEST_MAX_QUESTIONS of its questions in a random
 // order, options shuffled, one at a time with no feedback until the end. The
 // sitting (order and option orders) is kept in the quiz store so a reload
@@ -70,6 +72,7 @@ function resumeQuestions(quiz: QuizPublic, current: NonNullable<ReturnType<typeo
 }
 
 export function QuizTest({ code }: { code: string }) {
+  const { c, t } = useQuizPlay();
   const state = useQuiz(code);
   const quiz = state.quiz;
   const router = useRouter();
@@ -159,8 +162,8 @@ export function QuizTest({ code }: { code: string }) {
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-center justify-center">
         <div className="text-center">
-          <div className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-2">Setting up your test</div>
-          <div className="text-gray-600 dark:text-gray-300">Shuffling the questions...</div>
+          <div className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-2">{t("testPage.loadingTest")}</div>
+          <div className="text-gray-600 dark:text-gray-300">{t("testPage.preparingQuestions")}</div>
         </div>
       </div>
     );
@@ -171,11 +174,11 @@ export function QuizTest({ code }: { code: string }) {
       <FocusBar
         exitHref={quizDashboardPath(code)}
         title={quiz.title}
-        subtitle={`Question ${index + 1} of ${total}`}
+        subtitle={`${t("stats.question")} ${index + 1}/${total}`}
         progress={Object.keys(answers).length / total}
         confirmExit
         right={
-          <span className="inline-flex items-center gap-1.5 text-sm tabular-nums text-gray-700 dark:text-gray-200" aria-label="Time elapsed">
+          <span className="inline-flex items-center gap-1.5 text-sm tabular-nums text-gray-700 dark:text-gray-200" aria-label={c.time}>
             <Clock className="w-4 h-4" aria-hidden="true" />
             {startedAt ? elapsed(startedAt, now) : "00:00"}
           </span>
@@ -187,7 +190,7 @@ export function QuizTest({ code }: { code: string }) {
         </div>
 
         <div className="mt-8">
-          <div className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-3">Progress</div>
+          <div className="text-sm font-semibold text-gray-900 dark:text-gray-50 mb-3">{t("testPage.progress")}</div>
           <div className="grid grid-cols-10 gap-1">
             {questions.map((q, i) => (
               <div
@@ -204,7 +207,7 @@ export function QuizTest({ code }: { code: string }) {
               </div>
             ))}
           </div>
-          <div className="text-xs text-gray-500 dark:text-gray-400 mt-2 text-center">Pick an answer to move on. You cannot go back.</div>
+          <div className="text-xs text-gray-500 dark:text-gray-400 mt-2 text-center">{c.noBack}</div>
         </div>
       </div>
     </div>

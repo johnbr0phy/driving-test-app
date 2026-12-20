@@ -11,11 +11,14 @@ import { Check, Copy, UserPlus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { teachFetch } from "@/lib/teachClient";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { classErrorMessage } from "@/i18n/classErrors";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
-import type { ClassTeachersInfo } from "@/lib/classes";
+import { cleanEmail, type ClassTeachersInfo } from "@/lib/classes";
 
 export function ClassTeachers({ user, code }: { user: User; code: string }) {
   const c = useTeachCopy();
+  const { language } = useTranslation();
   const router = useRouter();
   const [info, setInfo] = useState<ClassTeachersInfo | null>(null);
   const [email, setEmail] = useState("");
@@ -38,19 +41,19 @@ export function ClassTeachers({ user, code }: { user: User; code: string }) {
 
   const invite = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!email.trim()) return setError(c.errInviteEmail);
+    if (!cleanEmail(email)) return setError(c.errInviteEmail);
     setBusy(true);
     setError("");
     try {
       const res = await teachFetch<{ url: string; emailed: boolean }>(user, `/api/classes/${code}/teachers`, {
         method: "POST",
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, language }),
       });
       setSent({ email: email.trim(), ...res });
       setEmail("");
       await load();
     } catch (err) {
-      setError(err instanceof Error ? err.message : c.errInviteEmail);
+      setError(classErrorMessage(err, language, c.errSave));
     } finally {
       setBusy(false);
     }
@@ -63,7 +66,7 @@ export function ClassTeachers({ user, code }: { user: User; code: string }) {
       if (body.uid === user.uid) router.push("/teach");
       else await load();
     } catch (err) {
-      setError(err instanceof Error ? err.message : "");
+      setError(classErrorMessage(err, language, c.errSave));
     }
   };
 

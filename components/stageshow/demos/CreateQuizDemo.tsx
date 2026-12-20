@@ -13,22 +13,17 @@
 // Real strings: the request, the file, the tool, the answer, the quiz card,
 // the quiz URL, its question and options. Everything else is a bar.
 
+import type { QuizDemoCopy } from "@/i18n/quizCreate";
 import { ChevronLeft, FileText, Lock } from "lucide-react";
 import { Bar, Check, Collapse, Expand, Phone, Stage, Stream, type Act, type Rect } from "@/components/stageshow/kit";
 import "./create-quiz-demo.css";
 
-const ASK = "Make a 20-question quiz";
-const ANSWER = "Done. I wrote 20 questions on cell structure and saved them to your Tigertest account.";
-const WORDS = ANSWER.split(" ").length;
-const QUIZ = "Cell Biology: Chapter 4";
 const LINK = "tigertest.io/q/K7RM2Q";
-const QUESTION = "Which organelle makes most of the cell's ATP?";
-const OPTIONS = ["Ribosome", "Mitochondrion", "Golgi apparatus", "Lysosome"];
 const RIGHT = 1;
 
 type S = {
   tool: "idle" | "running" | "done";
-  words: number;
+  progress: number;
   card: boolean;
   open: boolean;
   pick: number | null;
@@ -37,8 +32,8 @@ type S = {
   from: Rect | null;
 };
 
-const initial: S = { tool: "idle", words: 0, card: false, open: false, pick: null, from: null };
-const poster: S = { tool: "done", words: WORDS, card: true, open: true, pick: RIGHT, from: null };
+const initial: S = { tool: "idle", progress: 0, card: false, open: false, pick: null, from: null };
+const poster: S = { tool: "done", progress: 1, card: true, open: true, pick: RIGHT, from: null };
 
 // Where the finger rests between taps, in stage pixels: low on the screen,
 // over empty thread, near the card it will tap
@@ -52,8 +47,8 @@ async function script(a: Act<S>) {
   a.put({ tool: "done" });
   await a.wait(350);
   a.mark("stream");
-  for (let i = 1; i <= WORDS; i++) {
-    a.put({ words: i });
+  for (let i = 1; i <= 15; i++) {
+    a.put({ progress: i / 15 });
     await a.wait(55);
   }
   await a.wait(250);
@@ -73,27 +68,27 @@ async function script(a: Act<S>) {
   await a.wait(2400);
 }
 
-function QuizCard({ playTarget }: { playTarget?: boolean }) {
+function QuizCard({ demo, playTarget }: { demo: QuizDemoCopy; playTarget?: boolean }) {
   return (
     <div className="cq-card">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/tiger_face_03.png" alt="" className="cq-card__tiger" />
       <div className="cq-card__text">
-        <div className="cq-card__title">{QUIZ}</div>
-        <div className="cq-card__meta">20 questions · {LINK}</div>
+        <div className="cq-card__title">{demo.title}</div>
+        <div className="cq-card__meta">{demo.count} · {LINK}</div>
       </div>
       <span className="cq-card__play" data-target={playTarget ? "play" : undefined}>
-        Play
+        {demo.play}
       </span>
     </div>
   );
 }
 
-function QuizScreen({ pick }: { pick: number | null }) {
+function QuizScreen({ demo, pick }: { demo: QuizDemoCopy; pick: number | null }) {
   return (
     <div className="cq-quiz">
       <div className="cq-safari">
-        <span className="cq-safari__done">Done</span>
+        <span className="cq-safari__done">{demo.done}</span>
         <span className="cq-safari__url">
           <Lock size={11} strokeWidth={2.5} aria-hidden />
           {LINK}
@@ -103,17 +98,17 @@ function QuizScreen({ pick }: { pick: number | null }) {
         <div className="cq-quiz__head">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/tiger_face_03.png" alt="" className="cq-quiz__tiger" />
-          <div className="cq-quiz__title">{QUIZ}</div>
+          <div className="cq-quiz__title">{demo.title}</div>
         </div>
         <div className="cq-quiz__progress">
-          <span>Question 1 of 20</span>
+          <span>{demo.position}</span>
           <span className="cq-quiz__track">
             <span className="cq-quiz__fill" data-on={pick !== null || undefined} />
           </span>
         </div>
-        <div className="cq-quiz__question">{QUESTION}</div>
+        <div className="cq-quiz__question">{demo.question}</div>
         <div className="cq-quiz__options">
-          {OPTIONS.map((o, i) => (
+          {demo.options.map((o, i) => (
             <div
               key={o}
               className="cq-option"
@@ -132,7 +127,8 @@ function QuizScreen({ pick }: { pick: number | null }) {
   );
 }
 
-export default function CreateQuizDemo() {
+export default function CreateQuizDemo({ demo }: { demo: QuizDemoCopy }) {
+  const words = demo.answer.split(" ").length;
   return (
     <Stage<S>
       width={400}
@@ -171,28 +167,28 @@ export default function CreateQuizDemo() {
                       <FileText size={18} strokeWidth={2} aria-hidden />
                     </span>
                     <span className="cq-file__text">
-                      <span className="cq-file__name">bio-chapter-4.pdf</span>
+                      <span className="cq-file__name">bio-4.pdf</span>
                       <span className="cq-file__meta">PDF</span>
                     </span>
                   </div>
-                  <div className="cq-bubble">{ASK}</div>
+                  <div className="cq-bubble">{demo.ask}</div>
                 </div>
 
                 <Collapse open={s.tool !== "idle"} reveal="drop">
                   <div className="cq-tool">
                     <Check on={s.tool === "done"} pending={s.tool === "running"} size={16} className="cq-tool__check" />
                     <span className="cq-tool__name">Tigertest</span>
-                    <span className="cq-tool__fn">create quiz</span>
+                    <span className="cq-tool__fn">{demo.tool}</span>
                   </div>
                 </Collapse>
 
-                <Collapse open={s.words > 0}>
-                  <Stream className="cq-answer" text={ANSWER} count={s.words} />
+                <Collapse open={s.progress > 0}>
+                  <Stream className="cq-answer" text={demo.answer} count={Math.ceil(s.progress * words)} />
                 </Collapse>
 
                 <Collapse open={s.card} reveal="drop">
                   <div data-target="card" className="cq-card-slot">
-                    <QuizCard playTarget />
+                    <QuizCard demo={demo} playTarget />
                   </div>
                 </Collapse>
               </div>
@@ -202,8 +198,8 @@ export default function CreateQuizDemo() {
                 the page its link opens. Hidden until the launch, since a
                 closed Expand still draws its face at the card */}
             <div className="cq-launch" data-on={s.open || undefined}>
-              <Expand open={s.open} from={s.from ?? rect("card")} radius={18} duration={640} face={<QuizCard />}>
-                <QuizScreen pick={s.pick} />
+              <Expand open={s.open} from={s.from ?? rect("card")} radius={18} duration={640} face={<QuizCard demo={demo} />}>
+                <QuizScreen demo={demo} pick={s.pick} />
               </Expand>
             </div>
           </Phone>

@@ -13,6 +13,8 @@ import { DMV_EXAM_ID, classExamHome, normalizeClassCode, type ClassPublicInfo } 
 import { getMembership, joinClass } from "@/lib/classProgress";
 import { MEMBERSHIPS_CHANGED } from "@/lib/classMembershipSync";
 import { trackClassJoinView } from "@/lib/teachTracking";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { classJoinCopy, classJoinError } from "@/i18n/classJoin";
 import { useAuth } from "@/contexts/AuthContext";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
@@ -28,7 +30,9 @@ export default function JoinClassPage() {
   const [missing, setMissing] = useState(false);
   const [name, setName] = useState("");
   const [joined, setJoined] = useState(false);
-  const [error, setError] = useState("");
+  const [error, setError] = useState<ReturnType<typeof classJoinError> | null>(null);
+  const { language, englishLocale } = useTranslation();
+  const c = classJoinCopy(language, englishLocale);
   const [busy, setBusy] = useState(false);
   const { user } = useAuth();
   const hydrated = useHydration();
@@ -80,11 +84,11 @@ export default function JoinClassPage() {
     e.preventDefault();
     if (!info) return;
     if (!name.trim()) {
-      setError("Enter your name");
+      setError("enterName");
       return;
     }
     setBusy(true);
-    setError("");
+    setError(null);
     try {
       await joinClass(info, name);
       if (dmvState) {
@@ -93,57 +97,57 @@ export default function JoinClassPage() {
       }
       router.push(classExamHome(info.examId));
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Couldn't join. Try again.");
+      setError(classJoinError(err));
       setBusy(false);
     }
   };
 
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-start justify-center px-4 py-12">
-      <div className="w-full max-w-sm rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-6">
+      <div className="w-full max-w-sm min-w-0 [overflow-wrap:anywhere] rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-6">
         {missing ? (
           <>
-            <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">No class with code {code}</h1>
-            <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">Check the link with your instructor. The code is the 5 letters and numbers after /c/.</p>
-            <Link href="/tests" className="text-sm underline text-gray-900 dark:text-gray-50">Browse all practice tests</Link>
+            <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">{c.missing(code)}</h1>
+            <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">{c.checkLink}</p>
+            <Link href="/tests" className="text-sm underline text-gray-900 dark:text-gray-50">{c.browse}</Link>
           </>
         ) : !info ? (
-          <p className="text-sm text-gray-500 dark:text-gray-400">Finding your class…</p>
+          <p role="status" className="text-sm text-gray-500 dark:text-gray-400">{c.finding}</p>
         ) : (
           <form onSubmit={submit}>
             <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 mb-1">
               <Users className="w-4 h-4" aria-hidden="true" />
               <span>{[info.school, info.teacherName].filter(Boolean).join(" · ")}</span>
             </div>
-            <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50">{joined ? "You're in this class" : "Join your class"}</h1>
+            <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50">{joined ? c.joined : c.join}</h1>
             <p className="text-sm text-gray-600 dark:text-gray-300 mt-1 mb-5">
-              {info.name}: {info.examName} practice
+              {info.name} · {c.practice(info.examName)}
             </p>
             <label htmlFor="student-name" className="block text-sm text-gray-700 dark:text-gray-200 mb-1.5">
-              Your first name (and last initial), as your instructor knows it
+              {c.name}
             </label>
             <Input
               id="student-name"
               value={name}
               onChange={(e) => {
                 setName(e.target.value);
-                setError("");
+                setError(null);
               }}
-              placeholder="Barney B."
+              placeholder={c.placeholder}
               maxLength={40}
               autoComplete="off"
               autoFocus={!joined}
               aria-invalid={error ? true : undefined}
               aria-describedby={error ? "student-name-error" : undefined}
             />
-            {error && <p id="student-name-error" role="alert" className="text-sm text-red-600 dark:text-red-400 mt-2">{error}</p>}
+            {error && <p id="student-name-error" role="alert" className="text-sm text-red-600 dark:text-red-400 mt-2">{error === "missing" ? c.missing(code) : c[error]}</p>}
             {otherState && (
               <p className="text-sm text-amber-800 dark:text-amber-200 bg-amber-50 dark:bg-amber-950 rounded-lg px-3 py-2 mt-4">
-                This class practices for {stateName(dmvState)}. You&apos;re set up for {stateName(otherState)}; switching resets your {stateName(otherState)} DMV progress on this device.
+                {c.stateWarning(stateName(dmvState), stateName(otherState))}
               </p>
             )}
-            <Button type="submit" disabled={busy} className="w-full mt-4 bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200">
-              {busy ? "Joining…" : otherState ? `Switch to ${stateName(dmvState)} and start` : joined ? "Continue practicing" : "Start practicing"}
+            <Button type="submit" disabled={busy} className="w-full mt-4 h-auto min-h-10 whitespace-normal bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200">
+              {busy ? c.joining : otherState ? c.switchState(stateName(dmvState)) : joined ? c.resume : c.start}
             </Button>
             {otherState && (
               <button
@@ -152,12 +156,12 @@ export default function JoinClassPage() {
                 onClick={(e) => void submit(e as unknown as React.FormEvent, false)}
                 className="w-full mt-2 text-sm underline text-gray-700 dark:text-gray-200"
               >
-                Keep practicing {stateName(otherState)}
+                {c.keepState(stateName(otherState))}
               </button>
             )}
             <p className="text-xs text-gray-500 dark:text-gray-400 mt-3">
-              {info.teacherName} will see your practice scores on this exam: questions answered, accuracy and test scores. Free, no account needed.{" "}
-              <Link href="/privacy" className="underline">Privacy</Link>
+              {c.sharing(info.teacherName)}{" "}
+              <Link href="/privacy" className="underline">{c.privacy}</Link>
             </p>
           </form>
         )}

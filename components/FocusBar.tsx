@@ -9,8 +9,19 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { DailyRankChip, rankStatsHref, useRankChipVisible } from "@/components/DailyRank";
 import type { Language } from "@/i18n";
 
-// The leave-a-test question in the languages a test can run in; others read English.
-const COPY: Partial<Record<Language, { leave: string; title: string; body: string; keep: string }>> = {
+// A shared quiz can run in any interface language.
+const COPY: Record<Language, { leave: string; title: string; body: string; keep: string }> = {
+  de: { leave: "Verlassen", title: "Test verlassen?", body: "Deine Antworten sind gespeichert. Du kannst den Test in der Übersicht fortsetzen.", keep: "Weiter" },
+  fr: { leave: "Quitter", title: "Quitter le test ?", body: "Tes réponses sont enregistrées. Tu peux reprendre depuis ton tableau de bord.", keep: "Continuer" },
+  it: { leave: "Esci", title: "Vuoi uscire dal test?", body: "Le risposte sono salvate. Puoi continuare dal pannello.", keep: "Continua" },
+  pl: { leave: "Wyjdź", title: "Wyjść z testu?", body: "Odpowiedzi zapisano. Możesz dokończyć test z poziomu panelu.", keep: "Kontynuuj" },
+  nl: { leave: "Verlaten", title: "Toets verlaten?", body: "Je antwoorden zijn opgeslagen. Je kunt doorgaan via je dashboard.", keep: "Doorgaan" },
+  pt: { leave: "Sair", title: "Sair do teste?", body: "Guardámos as tuas respostas. Podes continuar a partir do painel.", keep: "Continuar" },
+  sv: { leave: "Lämna", title: "Lämna provet?", body: "Svaren har sparats. Du kan fortsätta i översikten.", keep: "Fortsätt" },
+  da: { leave: "Forlad", title: "Forlad prøven?", body: "Dine svar er gemt. Du kan fortsætte fra oversigten.", keep: "Fortsæt" },
+  fi: { leave: "Poistu", title: "Poistutaanko kokeesta?", body: "Vastauksesi on tallennettu. Voit jatkaa yleisnäkymästä.", keep: "Jatka" },
+  ro: { leave: "Ieși", title: "Ieși din test?", body: "Răspunsurile au fost salvate. Poți continua din panoul tău.", keep: "Continuă" },
+  el: { leave: "Έξοδος", title: "Έξοδος από το τεστ;", body: "Οι απαντήσεις σου αποθηκεύτηκαν. Μπορείς να συνεχίσεις από τον πίνακα.", keep: "Συνέχεια" },
   en: { leave: "Leave", title: "Leave the test?", body: "Your answers so far are saved. You can finish it from your dashboard.", keep: "Keep going" },
   hu: { leave: "Kilépés", title: "Kilépsz a tesztből?", body: "Eddigi válaszaidat elmentettük. Az áttekintő oldalon folytathatod a tesztet.", keep: "Folytatás" },
   nb: { leave: "Avslutt", title: "Avslutte prøven?", body: "Svarene dine er lagret. Du kan fortsette fra oversikten.", keep: "Fortsett prøven" },
@@ -62,7 +73,7 @@ export function FocusBar({ exitHref, title, subtitle, progress, right, confirmEx
   const slot = rankShown && rank === "replace" ? null : right;
   const router = useRouter();
   const { language } = useTranslation();
-  const copy = COPY[language] ?? COPY.en!;
+  const copy = COPY[language];
   const [asking, setAsking] = useState(false);
   const exitClass =
     "-ml-1.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-100 hover:text-gray-900 dark:hover:bg-gray-800 dark:hover:text-gray-50";

@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
+import { useTranslation } from '@/contexts/LanguageContext';
+import { accountLoadCopy } from '@/i18n/accountLoad';
 import { useStore } from '@/store/useStore';
 
 /**
@@ -69,6 +71,8 @@ function AutoRetry({ uid }: { uid: string }) {
 
 export function AccountLoadNotice({ uid }: { uid: string }) {
   const { logout } = useAuth();
+  const { language, t } = useTranslation();
+  const c = accountLoadCopy[language];
   const [busy, setBusy] = useState(false);
 
   return (
@@ -77,8 +81,8 @@ export function AccountLoadNotice({ uid }: { uid: string }) {
       className="fixed top-4 left-4 right-4 z-50 mx-auto flex max-w-md flex-wrap items-center gap-3 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900 shadow-lg dark:border-amber-700 dark:bg-amber-950 dark:text-amber-100"
     >
       <AutoRetry uid={uid} />
-      <p className="min-w-0 flex-1">We couldn&apos;t load your saved progress. Saving to your account is paused.</p>
-      <div className="flex shrink-0 gap-2">
+      <p className="min-w-0 flex-[1_1_12rem]">{c.error} {c.paused}</p>
+      <div className="flex flex-wrap gap-2">
         <button
           type="button"
           disabled={busy}
@@ -88,7 +92,7 @@ export function AccountLoadNotice({ uid }: { uid: string }) {
           }}
           className="rounded-lg bg-black px-3 py-1.5 font-semibold text-white disabled:opacity-60 dark:bg-white dark:text-gray-900"
         >
-          {busy ? 'Loading…' : 'Try again'}
+          {busy ? t('common.loading') : t('results.tryAgain')}
         </button>
         <button
           type="button"
@@ -99,7 +103,7 @@ export function AccountLoadNotice({ uid }: { uid: string }) {
           }}
           className="rounded-lg border border-amber-400 px-3 py-1.5 font-semibold disabled:opacity-60 dark:border-amber-600"
         >
-          Sign out
+          {t('common.logOut')}
         </button>
       </div>
     </div>

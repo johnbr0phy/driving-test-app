@@ -8,6 +8,8 @@ import type { User } from "firebase/auth";
 import { Input } from "@/components/ui/input";
 import { teachFetch } from "@/lib/teachClient";
 import { MAX_NAME_LENGTH } from "@/lib/classes";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { classErrorMessage } from "@/i18n/classErrors";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
 
 export interface ClassDetails {
@@ -31,6 +33,7 @@ export function ClassDetailsForm({
   onCancel: () => void;
 }) {
   const c = useTeachCopy();
+  const { language } = useTranslation();
   const [name, setName] = useState(details.name);
   const [teacherName, setTeacherName] = useState(details.teacherName);
   const [school, setSchool] = useState(details.school);
@@ -53,7 +56,7 @@ export function ClassDetailsForm({
       const res = await teachFetch<Partial<ClassDetails>>(user, `/api/classes/${code}`, { method: "PATCH", body: JSON.stringify(changed) });
       onSaved({ ...details, ...res });
     } catch (err) {
-      setError(err instanceof Error ? err.message : c.errSave);
+      setError(classErrorMessage(err, language, c.errSave));
     } finally {
       setSaving(false);
     }

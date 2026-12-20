@@ -8,11 +8,14 @@ import { useRouter } from "next/navigation";
 import type { User } from "firebase/auth";
 import { Trash2 } from "lucide-react";
 import { teachFetch } from "@/lib/teachClient";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { classErrorMessage } from "@/i18n/classErrors";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
 
 export function DeleteClassButton({ user, code, className, memberCount }: { user: User; code: string; className: string; memberCount: number }) {
   const router = useRouter();
   const c = useTeachCopy();
+  const { language } = useTranslation();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -25,7 +28,7 @@ export function DeleteClassButton({ user, code, className, memberCount }: { user
       await teachFetch<{ ok: boolean }>(user, `/api/classes/${code}`, { method: "DELETE" });
       router.replace("/teach");
     } catch (err) {
-      setError(err instanceof Error ? err.message : c.errDelete);
+      setError(classErrorMessage(err, language, c.errDelete));
       setBusy(false);
     }
   };

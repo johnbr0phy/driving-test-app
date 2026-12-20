@@ -7863,6 +7863,58 @@
         "Photovoltaic Associate"
       ],
       "notDuplicate": "NABCEP's Photovoltaic Associate is an entry-level credential for supervised solar work. It is separate from the PV Installation Professional credential, electrical trade licenses and general workplace safety exams."
+    },
+    {
+      "id": "sfsales",
+      "name": "Salesforce Certified Agentforce Sales Consultant",
+      "owner": "Salesforce",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "sfadmin",
+        "sfappbuilder"
+      ],
+      "sells": 1.0,
+      "search": [
+        "agentforce sales consultant",
+        "sales cloud consultant"
+      ],
+      "notDuplicate": "This consultant exam tests Sales Cloud solution design and implementation. Platform Administrator and Platform App Builder have separate credentials and do not cover the full sales consulting blueprint."
+    },
+    {
+      "id": "sfservice",
+      "name": "Salesforce Certified Agentforce Service Consultant",
+      "owner": "Salesforce",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "sfadmin",
+        "sfappbuilder"
+      ],
+      "sells": 1.0,
+      "search": [
+        "agentforce service consultant",
+        "service cloud consultant"
+      ],
+      "notDuplicate": "This credential focuses on service implementation, case management and support channels. It has a separate blueprint from Sales Consultant and Platform Administrator."
+    },
+    {
+      "id": "awsscs",
+      "name": "AWS Certified Security - Specialty (SCS-C03)",
+      "owner": "AWS",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "aws",
+        "awssaa",
+        "awssoa"
+      ],
+      "sells": 1.0,
+      "search": [
+        "scs-c03",
+        "aws security specialty"
+      ],
+      "notDuplicate": "SCS-C03 covers defensive controls for AWS workloads. The Australian Security Licence Course (ausecurity) is for physical security personnel. AWS Cloud Practitioner and Solutions Architect are distinct credentials."
     }
   ]
 }

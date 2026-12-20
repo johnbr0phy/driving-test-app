@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hkmpfe: {
+    answer:
+      "The PEAK Exam Centre of the Vocational Training Council (VTC) runs the Mandatory Provident Fund Schemes Examination in Hong Kong. You have two hours to answer all 80 multiple-choice questions. The paper and computer versions show English and Chinese together. The minimum passing score is 70%.",
+    rows: [
+      { label: "Compulsory questions", value: "80" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the June 2026 MPFA syllabus for exams from 1 October 2026 to 5 February 2027",
+    source: { name: "the PEAK Exam Centre's handbook", url: "https://www.peak.edu.hk/exam/en/doc/MPF_Handbook_Eng_202609.pdf" },
+  },
   ccm: {
     answer:
       "The Certified Case Manager (CCM) exam has 180 multiple-choice questions across two sections. Of these, 150 count toward your score and 30 are unscored pretest questions. You have three hours of testing time within a three-and-a-half-hour appointment.",

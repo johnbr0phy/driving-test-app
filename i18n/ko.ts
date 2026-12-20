@@ -244,6 +244,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    hkmpfeFnd: "Retirement and regulation",
+    hkmpfeEmp: "Coverage and enrolment",
+    hkmpfeSav: "Contributions and benefits",
+    hkmpfeFee: "Trustees and scheme investment",
+    hkmpfeOrs: "ORSO and MPF",
+    hkmpfeAdv: "Intermediary conduct",
+    hkmpfeDgt: "eMPF and ESG",
     ccmMgt: "Care management",
     ccmRei: "Reimbursement methods",
     ccmPsy: "Psychosocial support",

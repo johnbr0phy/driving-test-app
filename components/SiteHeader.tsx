@@ -60,7 +60,7 @@ export function isRunnerPath(path: string | null | undefined): boolean {
 
 const iconLink =
   "flex h-9 w-9 items-center justify-center rounded-full transition-colors hover:bg-gray-100 hover:text-gray-900 dark:hover:bg-gray-800 dark:hover:text-gray-50";
-const pill = "rounded-full px-3 sm:px-4 py-2 text-sm font-semibold whitespace-nowrap transition-colors";
+const pill = "rounded-full px-2 min-[380px]:px-3 sm:px-4 py-2 text-xs min-[380px]:text-sm font-semibold whitespace-nowrap transition-colors";
 
 /**
  * The one header on every page that is not a test runner: full width, the
@@ -197,7 +197,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
     }
     if (show) {
       signIn = (
-        <Link href={href} prefetch={false} className={`${pill} ml-1 ${pageLanguage === "hu" ? "max-[380px]:px-2 max-[380px]:text-xs" : ""} bg-gray-900 text-white hover:bg-gray-700 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-200`}>
+        <Link href={href} prefetch={false} className={`${pill} ml-1 bg-gray-900 text-white hover:bg-gray-700 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-200`}>
           {label}
         </Link>
       );
@@ -231,7 +231,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
         <BrandLockup landing={landing && path !== "/"} />
 
         {!chipTest && !classPill && (
-          <nav aria-label={copy.site} className={`ml-1 flex self-stretch items-stretch ${rankChip ? "gap-3" : "gap-5"} sm:gap-6 text-sm font-semibold tracking-wide ${pageLanguage === "hu" ? "max-[380px]:gap-2 max-[380px]:text-xs max-[380px]:tracking-normal" : ""}`}>
+          <nav aria-label={copy.site} className={`ml-1 flex self-stretch items-stretch gap-2 ${rankChip ? "min-[380px]:gap-3" : "min-[380px]:gap-5"} sm:gap-6 whitespace-nowrap text-xs min-[380px]:text-sm font-semibold min-[380px]:tracking-wide`}>
             <TabLink href="/" active={!onTeach}>{copy.tests}</TabLink>
             <TabLink href={teachHref} active={onTeach}>{classesTab ? copy.classes : copy.teach}</TabLink>
           </nav>

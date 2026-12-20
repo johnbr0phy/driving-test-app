@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const { test } = require("node:test");
 const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
-const { createT } = require("../i18n/index.ts");
+const { createT, LANGUAGES } = require("../i18n/index.ts");
 const { pageLanguage, testPageLanguage } = require("../lib/pageLanguage.ts");
 const { TEST_CATALOG, getCatalogEntry } = require("../lib/testCatalog.ts");
 const { regionOfTest } = require("../lib/region.ts");
@@ -11,7 +11,7 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 const { catalogName, catalogOrg } = require("../components/home/catalogLabels.ts");
 
 global.React = React;
-let path, language, teacher;
+let path, language, role;
 function mock(name, exports) {
   const filename = require.resolve(name);
   require.cache[filename] = { filename, id: filename, loaded: true, exports };
@@ -20,10 +20,13 @@ mock("next/navigation", { useRouter: () => ({}), usePathname: () => path });
 mock("../contexts/LanguageContext", {
   useTranslation: () => ({ language, preferredLanguage: language, t: createT(language) }),
 });
-mock("../contexts/AuthContext", { useAuth: () => ({ user: teacher ? { uid: "teacher" } : null }) });
+mock("../contexts/AuthContext", { useAuth: () => ({ user: role === "teacher" ? { uid: "teacher" } : null }) });
 mock("../hooks/useThemePath", { useThemePath: () => path });
 mock("../hooks/useIsPremium", { useIsPremium: () => ({ isPremium: false }) });
-mock("../components/TeachLink", { useTeaches: () => teacher, useStudentClass: () => null });
+mock("../components/TeachLink", {
+  useTeaches: () => role === "teacher",
+  useStudentClass: () => role === "student" ? { examId: "dmv" } : null,
+});
 mock("../components/DailyRank", { useRankChipVisible: () => false });
 mock("../components/AdminLink", { AdminLink: () => null });
 
@@ -42,13 +45,55 @@ const { TestSearchSheet } = require("../components/TestSearchSheet.tsx");
 const { FocusBar } = require("../components/FocusBar.tsx");
 const { TestCatalogStatic } = require("../components/TestCatalogStatic.tsx");
 
-function header(url, preferred, teaches = false) {
+function header(url, preferred, viewer = "guest") {
   path = url;
   language = testPageLanguage(url, preferred ?? "en", {}, null) ??
     pageLanguage(url, preferred ?? "en", !!preferred);
-  teacher = teaches;
+  role = viewer;
   return renderToStaticMarkup(React.createElement(SiteHeader));
 }
+
+function tabs(...args) {
+  const nav = header(...args).match(/<nav [^>]*>(.*?)<\/nav>/)[1];
+  return Array.from(nav.matchAll(/<a [^>]*href="([^"]+)"[^>]*>([^<]+)/g), ([, href, text]) => [href, text]);
+}
+
+test("every interface language has guest, teacher and student tabs with the right destinations", () => {
+  const labels = {
+    en: ["TESTS", "TEACH", "CLASSES"],
+    es: ["EXÁMENES", "ENSEÑAR", "CLASES"],
+    vi: ["BÀI THI", "DẠY HỌC", "LỚP HỌC"],
+    ko: ["시험", "가르치기", "내 반"],
+    zh: ["考试", "教学", "班级"],
+    de: ["TESTS", "UNTERRICHTEN", "KLASSEN"],
+    fr: ["TESTS", "ENSEIGNER", "CLASSES"],
+    it: ["TEST", "INSEGNA", "CLASSI"],
+    pl: ["TESTY", "UCZ", "KLASY"],
+    nl: ["TOETSEN", "LESGEVEN", "KLASSEN"],
+    pt: ["TESTES", "ENSINAR", "TURMAS"],
+    sv: ["PROV", "UNDERVISA", "KLASSER"],
+    da: ["PRØVER", "UNDERVIS", "KLASSER"],
+    ja: ["試験", "教える", "クラス"],
+    nb: ["PRØVER", "UNDERVIS", "KLASSER"],
+    fi: ["KOKEET", "OPETA", "LUOKAT"],
+    hu: ["TESZTEK", "TANÍTÁS", "OSZTÁLYOK"],
+    ro: ["TESTE", "PREDĂ", "CLASE"],
+    el: ["ΤΕΣΤ", "ΔΙΔΑΞΕ", "ΤΑΞΕΙΣ"],
+  };
+  for (const { code } of LANGUAGES) {
+    const [tests, teach, classes] = labels[code];
+    assert.deepEqual(tabs("/tests", code), [["/", tests], ["/teach", teach]], code);
+    assert.deepEqual(tabs("/teach", code, "teacher"), [["/", tests], ["/teach", classes]], code);
+    assert.deepEqual(tabs("/tests", code, "student"), [["/", tests], ["/dmv/dashboard", classes]], code);
+  }
+});
+
+test("Portuguese uses local test names and respects a different language choice", () => {
+  assert.deepEqual(tabs("/br"), [["/", "PROVAS"], ["/teach", "ENSINAR"]]);
+  assert.deepEqual(tabs("/br", "pt", "teacher"), [["/", "PROVAS"], ["/teach", "TURMAS"]]);
+  assert.deepEqual(tabs("/pt"), [["/", "TESTES"], ["/teach", "ENSINAR"]]);
+  assert.deepEqual(tabs("/br", "es"), [["/", "EXÁMENES"], ["/teach", "ENSEÑAR"]]);
+});
 
 test("Hungarian tabs and labels render in the initial header, including the classes variant", () => {
   const home = header("/hu");
@@ -57,12 +102,11 @@ test("Hungarian tabs and labels render in the initial header, including the clas
   assert.match(home, /Bejelentkezés/);
   assert.match(home, /Tigertest kezdőlap/);
   assert.doesNotMatch(home, /TESTS|TEACH|Sign in/);
-  const classes = header("/hu", "hu", true);
+  const classes = header("/hu", "hu", "teacher");
   assert.match(classes, /OSZTÁLYOK/);
   assert.match(classes, /Fiókod/);
   assert.doesNotMatch(classes, /CLASSES|Your account/);
   assert.match(header("/hu", "en"), /TESTS/);
-  assert.match(header("/br"), /ENSINAR/);
 });
 
 test("Hungarian translated and native exam pages use the right name even with an English preference", () => {

@@ -47,3 +47,5 @@ FDNY gives no topic weights in these materials. Tigertest uses four 25-question 
 - Distinguish routine panel checks at the booth from licensed testing of the storage system. Do not treat all detection inspections and tests as having one frequency.
 - The small surface spill exemption applies to the state hotline. It does not cancel local emergency duties. For spills from leaking underground components, Part 613-2.4(e)(2)(v) adds prompt repair or replacement. Do not apply the ordinary surface spill checklist to such a leak. Do not transfer the confirmed release deadline to an unexplained inventory discrepancy.
 - Omit incident statistics, anecdotal case details, penalties, fees, tag colors by year, claims about cell phones causing ignition, engineering specifications, neighboring certificates' technical work and disputed battery firefighting advice. Use the guide by name for its battery recommendations and product color chart.
+
+Primary passages for the revised questions were checked on 2026-12-20.

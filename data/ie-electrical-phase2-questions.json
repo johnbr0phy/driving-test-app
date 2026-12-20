@@ -1054,14 +1054,14 @@
     "state": "ALL",
     "questionId": "IEE2-SAF-016",
     "category": "iee2Safety",
-    "question": "Under Irish workplace rules, which pair of DC supplies are both classed as higher voltage?",
-    "optionA": "1,600 V and 1,400 V",
-    "optionB": "1,200 V and 1,800 V",
-    "optionC": "1,200 V and 1,400 V",
-    "optionD": "1,600 V and 1,800 V",
+    "question": "Two DC supplies operate at 1,500 V and 1,600 V. Which count as higher voltage under Irish workplace rules?",
+    "optionA": "Both supplies",
+    "optionB": "1,500 V only",
+    "optionC": "Neither supply",
+    "optionD": "1,600 V only",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The DC supply must exceed 1,500 V. Applying the lower AC threshold would wrongly include 1,200 V DC and 1,400 V DC."
+    "explanation": "The DC voltage must exceed 1,500 V. A supply exactly at that value is outside the higher voltage definition."
   },
   {
     "type": "IEELECT2",

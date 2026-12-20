@@ -78,3 +78,5 @@ Item 3.6.14.4 excludes legislation taking effect after 21 September 2026 and sub
 - LRF, Lei Complementar 101/2000, Lei de Responsabilidade Fiscal, fetched 2026-12-16. Fiscal planning. <https://www2.camara.leg.br/legin/fed/leicom/2000/leicomplementar-101-4-maio-2000-351480-normaatualizada-pl.html>
 - Lei 8.213/1991, Planos de Benefícios da Previdência Social, fetched 2026-12-16. Dependants, insured status and benefits. <https://www2.camara.leg.br/legin/fed/lei/1991/lei-8213-24-julho-1991-363650-normaatualizada-pl.html>
 - Lei 9.504/1997, Lei das Eleições, fetched 2026-12-16. Electoral rules and qualifications. <https://www2.camara.leg.br/legin/fed/lei/1997/lei-9504-30-setembro-1997-365408-normaatualizada-pl.html>
+
+Primary passages for the revised questions were checked on 2026-12-20.

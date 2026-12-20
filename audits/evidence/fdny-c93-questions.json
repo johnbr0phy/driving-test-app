@@ -1,0 +1,34 @@
+{
+  "bank": "data/fdny-c93-questions.json",
+  "sources": "tools/next100/fdnyc93/sources.md",
+  "items": {
+    "FDNYC93-RES-020": {
+      "author": "repair-fdnyc93",
+      "citations": [
+        {
+          "claim": "The record must cover all extinguishers inspected and identify those needing corrective action. A filed inspection checklist is an accepted format.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "FC 906.2.1.1 Monthly inspection",
+          "quote": "The person conducting such inspections shall keep records of all portable fire extinguishers inspected, including the date the inspection was performed, the person performing the inspection, and those portable fire extinguishers found to require corrective action. Such 32 recordkeeping shall be either kept on a tag or label securely attached to the portable fire extinguisher, on an inspection checklist maintained on file or by an approved electronic method that provides a permanent record."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0faad3c6f521cfb90636d72d37027885fc129447118ed9a91fe37c48c4af1bc7",
+        "reviewer": "independent-legreview1",
+        "reason": "FC 906.2.1.1 accepts a filed checklist and requires identifying extinguishers needing correction. Hydrostatic schedules, contractor names and replacement costs do not meet that requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    }
+  }
+}

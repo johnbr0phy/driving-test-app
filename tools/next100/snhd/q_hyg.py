@@ -88,13 +88,7 @@ Q = [
         "F011 SNHD p. 5 Employee Health Policy, diagnosis list",
     ),
 
-    (
-        "A worker has a minor hand cut that allows washing. When should a fresh bandage go on?",
-        "After handwashing and before gloving",
-        ["Before washing and drying the hands", "Over the glove after handwashing", "Between the wash and rinse steps"],
-        "First wash the hands. Cover the cut with a clean bandage before putting on gloves.",
-        "F004 SNHD p. 4 Proper Handwashing Technique, cut on hand",
-    ),
+    ('A food handler can wash despite a minor cut. Which sequence follows SNHD guidance?', 'Wash, bandage, then glove', ['Bandage, wash, then glove', 'Wash, then double-glove', 'Bandage, then double-glove'], 'Wash hands first, cover the cut with a clean bandage and then put on gloves.', 'F004 SNHD p. 4 Proper Handwashing Technique, cut on hand'),
     (
         "A cook wears a plain band ring and a thin bracelet. Which must come off under SNHD rules?",
         "Bracelet alone",

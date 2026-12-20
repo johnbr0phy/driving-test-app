@@ -319,3 +319,5 @@ Fact wording checked against the source pages on 2026-12-13 after a review of th
 
 - COA-PUP-007. CEHJ's RAPD guide covers optic neuritis and simple refractive error. The options now use myopia. Firth, Pupillary responses in amblyopia, https://bjo.bmj.com/content/74/11/676, abstract fetched 2026-12-13, reports relative afferent pupillary defects in some patients with amblyopia, so an absolute exclusion would be misleading.
 - COA-TON-013 and COA-TON-014. CDC, Preventing Epidemic Keratoconjunctivitis, https://www.cdc.gov/conjunctivitis/hcp/infection-control-ekc/index.html, fetched 2026-12-13. Check compatibility and manufacturer approval, clean before the 5 to 10 minute soak, then rinse thoroughly in water and air dry before use.
+
+Primary passages for the revised questions were checked on 2026-12-20.

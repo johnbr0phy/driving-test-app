@@ -33,3 +33,5 @@ The credential page links no newer subject outline and the guide supplies no num
 ## Conditions and exclusions
 
 A covered beverage system in the fact sheet uses more than 100 pounds of low-pressure liquid CO2. Apply the specific rules only in that context. The 400-pound threshold for an installer affidavit on a new or altered system serves a different purpose. Page 12 gives a general 4,500 SCF permit threshold, while current FC Table 105.6(1) lists 3,500 SCF for low-pressure beverage systems and 4,500 SCF for other CO2. Omit permit quantity questions. Exclude inconsistent fill-pressure gauge location and piping material guidance. Keep code exceptions to alarm coverage, distinguish typical notification patterns from legal requirements, and distinguish the posted warning about suspected leaks from the response to an actual emergency. The focus is hazard recognition and safe work, excluding technical pressure manipulation and rescue procedures.
+
+Primary passages for the revised questions were checked on 2026-12-20.

@@ -237,3 +237,5 @@ The sibling `adjuster` bank (tools/next100/adjuster) uses some of the same sourc
 902, New York 3404, the NFIP Dwelling Form, HO-3, CP 00 10). When questions are written, compare
 stems and keys with data/adjuster-questions.json, data/texas-adjuster-questions.json,
 data/florida-adjuster-questions.json and data/property-casualty-questions.json.
+
+Primary passages for the revised questions were checked on 2026-12-20.

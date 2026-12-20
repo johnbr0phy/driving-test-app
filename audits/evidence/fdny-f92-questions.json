@@ -1,0 +1,62 @@
+{
+  "bank": "data/fdny-f92-questions.json",
+  "sources": "tools/next100/fdnyf92/sources.md",
+  "items": {
+    "FDNYF92-PAT-006": {
+      "author": "repair-fdnyf92",
+      "citations": [
+        {
+          "claim": "The guard must carry a unit or know where readily accessible extinguishers are in the assigned area.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "FC 901.7.2.1(4)",
+          "quote": "be trained in the use of portable fire extinguishers and equipped with a portable fire extinguisher, or made aware of the location of readily accessible portable fire extinguishers in the area to which such person has been assigned to maintain a fire watch;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb396c4c6c08a084429c10767975d8c40e622a69dd51bf278ae3259afba3894d",
+        "reviewer": "independent-legreview2",
+        "reason": "The code accepts knowledge of accessible units or carrying one. Each trained guard satisfies a different route, ruling out either guard alone and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "FDNYF92-WRK-018": {
+      "author": "repair-fdnyf92",
+      "citations": [
+        {
+          "claim": "The NYC Fire Code limits travel distance to 30 feet from both the work location and the guard's position.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "NYC Fire Code 3504.2.6",
+          "quote": "A minimum of one portable fire extinguisher complying with the requirements of FC 906 and with a minimum 2-A:20-B:C rating shall be provided and readily accessible within a 30 feet (9144 mm) travel distance of the location where hot work is performed and where the fire guards are positioned."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9bed9821e3bbab066f82f992d86246e13daa4dbb8e778397b54b57d2e93a23dc",
+        "reviewer": "independent-legreview2",
+        "reason": "The same 30-foot travel limit applies at the work and guard positions. The 35-foot entries exceed it, and a 25-foot distance is not the requested maximum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    }
+  }
+}

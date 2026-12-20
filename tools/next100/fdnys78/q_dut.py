@@ -51,10 +51,7 @@ Q = [
      "Building owner", ["Fire alarm supervisor", "Detector cleaner", "Monitoring supervisor"],
      "The Fire Code makes the owner the impairment coordinator when no one else has been designated.",
      "F018 FC 901.7.1"),
-    ("Which credential combination permits a contracted smoke detector cleaner to complete a service visit under company supervision?",
-     "Current S-78, current company certificate", ["Current S-78, expired company certificate", "Expired S-78, current company certificate", "Expired S-78, expired company certificate"],
-     "Contract work requires current company certification as well as individual qualifications. The employee's valid S-78 does not extend the company's authority.",
-     "F001 S-78 p.11, FC 901.6.3.4, R907-01(e)(3)"),
+    ('An FDNY-certified contractor sends a technician to clean smoke detectors citywide. Which personal credential applies?', 'S-78', ['F-78', 'S-95', 'S-97'], 'A certified smoke detector company employs an S-78 holder for this work. The F-78 applies to an employee of the owner or operator.', 'F001 S-78 p.11, FC 901.6.3.4, R907-01(e)(3)'),
 
     ("Who selects the central station's contact for status notices about a protected site?",
      "System subscriber", ["Station operator", "System installer", "Impairment coordinator"],

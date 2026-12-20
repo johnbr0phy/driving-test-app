@@ -1,0 +1,713 @@
+{
+  "bank": "data/ftce-professional-education-questions.json",
+  "sources": "tools/next100/ftceprof/sources.md",
+  "items": {
+    "FTCEPROF-ASM-006": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "A monitoring plan sets separate schedules for collecting and reviewing data. Weekly probes alone do not establish when the team evaluates progress.",
+          "url": "https://intensiveintervention.org/data-based-individualization/progress-monitoring",
+          "edition": "intensiveintervention.org primary text, accessed 2026-12-20",
+          "locator": "Monitoring Step 2",
+          "quote": "intervention teams should develop a progress monitoring plan that outlines the progress monitoring tool, student goal, and frequency of data collection and review"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e802aa4aabc139e076827c31316944bd2929b63c6e3ab7954bf89cf345fa3b6a",
+        "reviewer": "independent-legreview0",
+        "reason": "NCII specifies collection and review. Both staff schedules and both intervention combinations omit at least one required data schedule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://intensiveintervention.org/data-based-individualization/progress-monitoring": "7597b3d40a764f957104ac512deb754bc144e9f0b660c505e64d8d8cc7757a2f"
+      }
+    },
+    "FTCEPROF-ASM-010": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Florida expects testing accommodations to match or closely resemble those the student needs and uses in classroom instruction and assessment.",
+          "url": "https://flfast.org/content/contentresources/en/2026-2027_Fa-Wi_FL_Accomm_Guide_Final_071726.pdf",
+          "edition": "flfast.org primary text, accessed 2026-12-20",
+          "locator": "Testing / Accommodations must be the same or nearly the sa",
+          "quote": "Accommodations must be the same or nearly the same as those needed and used by the student in completing classroom instruction and assessment activities"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90abeccf4e50977d2a5a3d2af014528997ed9d6d3ce2d8bdcf1273a7549bba7e",
+        "reviewer": "independent-legreview0",
+        "reason": "Florida requires comparable use in instruction and assessment. Home use, a rehearsal alone and parental request do not document both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://flfast.org/content/contentresources/en/2026-2027_Fa-Wi_FL_Accomm_Guide_Final_071726.pdf": "7375e3f92f70fe10e306cb977b4915d51c0a1f0ae31d9a086e0df082640b0559"
+      }
+    },
+    "FTCEPROF-DEV-003": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Facilitators should model how to interpret data in light of learning goals. This helps teachers explain what changes in scores suggest about learning.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/dddm_pg_092909.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Data R4 / model data use and interpretation, tying example",
+          "quote": "model data use and interpretation, tying examples to the school’s vision for data use and its learning goals"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a43eb3db40e71562c231d7101afb4f739248a2f999a4c18b9e36ba146dbd85e6",
+        "reviewer": "independent-round3",
+        "reason": "The WWC recommendation links interpretation to learning goals. Comparing growth leaders, class size benchmarks or distribution widths does not establish progress against those goals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/dddm_pg_092909.pdf": "c6031bc95b96193f5aa00f34ae67e27f9c8ac948311177bc6e585a121538c0a4"
+      }
+    },
+    "FTCEPROF-DEV-008": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "A useful hypothesis links an instructional change to the observed learning need. Counting claims supported by data directly measures the intended improvement.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/dddm_pg_092909.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Data R1 / teachers should interpret the data and develop h",
+          "quote": "teachers should interpret the data and develop hypotheses about factors contributing to students’ performance and the specific actions they can take to meet students’ needs. Teachers then should test these hypotheses by implementing changes to their instructional practice."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35a9a370039f3973674ea23ec456ca1f648f7c3d350e28d66da8675dd6e9195b",
+        "reviewer": "independent-round2",
+        "reason": "Guided practice changes instruction and later rubric results test performance. Rescoring old work and comparing unchanged lessons introduce no new practice, while a preference survey cannot establish improved use of evidence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/dddm_pg_092909.pdf": "c6031bc95b96193f5aa00f34ae67e27f9c8ac948311177bc6e585a121538c0a4"
+      }
+    },
+    "FTCEPROF-DEV-022": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Florida calls for participants to design and try strategies. Rehearsal lets teachers test the questions they wrote.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/1012.98",
+          "edition": "www.flsenate.gov primary text, accessed 2026-12-20",
+          "locator": "FL 1012.98(3)(e)",
+          "quote": "Utilize active learning and engage participants directly in designing and trying out strategies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca1cb2a022663bdca9d1e048d32246aa58cc996f182e1d6aaa9bc8ef4dca7eba",
+        "reviewer": "independent-legreview0",
+        "reason": "Florida requires design and trial. Ranking or revising skips trial, while watching and rating omits both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/1012.98": "01ba9389f8e85cb32bd4e0d586abb00f6f5e5b996986b8a01e51222854aa96c3"
+      }
+    },
+    "FTCEPROF-ENV-001": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Students should know what the expected behavior looks like. A teacher can check whether each tool is in its labeled bin.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Behavior R1 / Define observable and measurable goals. Students",
+          "quote": "Define observable and measurable goals. Students need to have a clear definition of what each behavior looks like in their classroom."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a36f343d8cb1d5d84bddadefc4d4026639100a8d60ec1553d7418f83d277fbe1",
+        "reviewer": "independent-legreview0",
+        "reason": "Observable expectations require a verifiable standard. Labels identify the destination, whereas suitable, neat and ready depend on observer judgment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf": "f0c638725665bbbd29f62b23157c8eeac25dbc3c0c0e20ed7fe0ea0226850483"
+      }
+    },
+    "FTCEPROF-ENV-005": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "A precorrection reminds students of the expected behavior before the transition. Giving it as the group prepares to move connects the cue to the upcoming task.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Behavior R2 / Remind all students of the expectations before t",
+          "quote": "Remind all students of the expectations before they transition to the activity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba1c6bdcbd4a1e354ca2312921a818ff79f83d9865004d32ac38ed0b6b1b975d",
+        "reviewer": "independent-legreview0",
+        "reason": "The recommended reminder comes just before transition. Attendance and a previous review are remote, while the first turn occurs after the risk begins.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf": "f0c638725665bbbd29f62b23157c8eeac25dbc3c0c0e20ed7fe0ea0226850483"
+      }
+    },
+    "FTCEPROF-ENV-007": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "A reward can let a student avoid an unwanted sensory experience. The quiet room removes the noise rather than adding a preferred activity.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Behavior R3 / Rewards may include activities, items, or sensor",
+          "quote": "Rewards may include activities, items, or sensory experiences students might like to earn or avoid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad94d251c906cdcb9b9a2daecc49a98013a52f10aff68d62e6ca902007cd3c83",
+        "reviewer": "independent-round2",
+        "reason": "IES allows earned avoidance of an unwanted sensory experience. The quiet room limits exposure to the aversive volume, whereas song choice, drum playing and leading singing grant activities rather than relief from noise.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf": "f0c638725665bbbd29f62b23157c8eeac25dbc3c0c0e20ed7fe0ea0226850483"
+      }
+    },
+    "FTCEPROF-ETH-013": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "The school official exception requires direct school control over how the contractor uses and maintains education records.",
+          "url": "https://studentprivacy.ed.gov/ferpa",
+          "edition": "studentprivacy.ed.gov primary text, accessed 2026-12-20",
+          "locator": "FERPA 99.31(a)(1)(i)(B) and 99.33(a)",
+          "quote": "Is under the direct control of the agency or institution with respect to the use and maintenance of education records"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "47ee9a6a7972fa8c56972931e92974a81df323349df8df79545a8ee3e0f42420",
+        "reviewer": "independent-legreview0",
+        "reason": "FERPA requires direct control of use and maintenance. Equipment ownership, format approval and possession of original paper records are different conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://studentprivacy.ed.gov/ferpa": "bc22740b39298c2da214d32c0f4c75b19baef990a9ad7ff7fd6846441f54f220"
+      }
+    },
+    "FTCEPROF-INS-014": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "First establish how the correct strategy works. Clearly label the incorrect example so beginners know which reasoning to question.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC_Algebra_PG_Revised_02022018.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Algebra R1 / Give students correct solved problems to study a",
+          "quote": "Give students correct solved problems to study and discuss. • Once students have an understanding of correct strategies and problems, present an incorrect solved problem to students. • Display the incorrect solved problem by itself or side-by-side with a correct version of the same problem. • Clearly label that the problem is solved incorrectly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58d582eeed5b4ae1ed03cc749b6935aef898f1f55b1afd3967073ded94c3a53e",
+        "reviewer": "independent-legreview0",
+        "reason": "Algebra guidance establishes correct reasoning before a labeled error. Delayed identification and voting leave errors unlabeled, and labeling first reverses instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC_Algebra_PG_Revised_02022018.pdf": "83f6f973eb79caa2170f2818034d533322258708d38a777620862b95a9cbc730"
+      }
+    },
+    "FTCEPROF-INS-023": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Synthesis combines information from multiple sources into a coherent account. Separate summaries can show comprehension without connecting the sources.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/508_WWCPG_SecondaryWriting_122719.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Writing R3 / texts on the same topic, students can learn to e",
+          "quote": "texts on the same topic, students can learn to evaluate and synthesize information into a cohesive summary"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "294d5f8afa7f5c059140f43ed3342999aa35ca4687bcc5347c4ed6ab861c51e5",
+        "reviewer": "independent-legreview0",
+        "reason": "A cause-effect account unifies both texts. Separate notes, comparing structure and chronological outlines do not synthesize the reported evidence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/508_WWCPG_SecondaryWriting_122719.pdf": "d98f2bd3843ebfaa49eabbc653878581906d706be1658c97e254e62fa7dec80e"
+      }
+    },
+    "FTCEPROF-INS-025": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Learning goals focus on acquiring a skill. Identifying the central idea targets the student's summarizing ability directly.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/adlit_pg_082608.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Adolescent R4 / learning goals—for example, the goal of enjoying",
+          "quote": "learning goals—for example, the goal of enjoying explorations and challenges or acquiring new skills and knowledge"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f029f5461b17540860f7cb8460f26ccae0760e29b8985aff3015d099edfe3912",
+        "reviewer": "independent-legreview0",
+        "reason": "Distinguishing central ideas targets a new skill. Item counts, score increases and submission format set output or compliance targets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/adlit_pg_082608.pdf": "893db948fe7bf4add870a2729da1cfb41c738de4b232e28da6cf116962a16bc0"
+      }
+    },
+    "FTCEPROF-INS-028": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Error analysis examines the step that produced the mistake. The student multiplied only the first term inside the parentheses.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC_Algebra_PG_Revised_02022018.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Algebra R1 / Engage in discussion of the error and what steps",
+          "quote": "Engage in discussion of the error and what steps led to the incorrect answer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e259c32ecdab2922d72828b8526e3a37354dd71ac8d461d148056118f1cca06",
+        "reviewer": "independent-legreview0",
+        "reason": "Discussing which terms receive the factor addresses the visible omission. Coefficient placement, order and like terms cannot explain the missing distribution.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC_Algebra_PG_Revised_02022018.pdf": "83f6f973eb79caa2170f2818034d533322258708d38a777620862b95a9cbc730"
+      }
+    },
+    "FTCEPROF-INS-035": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "An interpretive question allows several defensible readings. Students can use the hero's actions to argue for different motives.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/adlit_pg_082608.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Adolescent R3 / they ask a real question that may be open to mul",
+          "quote": "they ask a real question that may be open to multiple points of view"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50d89e6fe2c9f6f07d797440fecc10115b1d746d3766f5ae2600a3a77c2bb368",
+        "reviewer": "independent-legreview0",
+        "reason": "Multiple interpretations can explain motives behind the linked acts. The object given, item refused and sequence are explicit recall facts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/adlit_pg_082608.pdf": "893db948fe7bf4add870a2729da1cfb41c738de4b232e28da6cf116962a16bc0"
+      }
+    },
+    "FTCEPROF-PLN-011": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Simultaneous narration pairs each spoken explanation with the movement it describes. Students can keep watching the animation.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Study R3 / students who heard the verbal narration at the s",
+          "quote": "students who heard the verbal narration at the same time as they watched the visualization of the bicycle tire pump outperformed students on the problem-solving task completed after they watched the visualization."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3cc52560f4aaa8f52958d5010abb8f4e0c6742928765fb67d8ec9276db13a923",
+        "reviewer": "independent-legreview0",
+        "reason": "IES supports simultaneous narration and viewing. Earlier or later narration separates the events, and longer captions retain the competing reading task.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf": "5e6a7602f80c3856875e5461aab1b1d20404dcf8dd761d34b9cd8698b9196154"
+      }
+    },
+    "FTCEPROF-PLN-012": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "A partly completed concept map connects prior knowledge to new ideas. The links students add reveal which feeding relationships they already understand.",
+          "url": "https://udlguidelines.cast.org/representation/building-knowledge/transfer-generalization/",
+          "edition": "udlguidelines.cast.org primary text, accessed 2026-12-20",
+          "locator": "UDL 3.4",
+          "quote": "Use scaffolds that connect new information to prior knowledge (e.g., word webs, half-full concept maps)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f90255ef7fd61fa51d6b67ea4e7e540d38361251d4e952cda4b0c3b6d1808866",
+        "reviewer": "independent-legreview0",
+        "reason": "CAST recommends partial maps connecting prior knowledge. Completing from memory requires retrieval, while a key, finished paths or a supplied chart gives the relationships.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://udlguidelines.cast.org/representation/building-knowledge/transfer-generalization/": "a4724b8d05a1301ecc8297d7ed123a258ef12d4b96c9bef9c1ee38115044b20d"
+      }
+    },
+    "FTCEPROF-PLN-025": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Models that reach the same outcome through different approaches let students compare strategies directly.",
+          "url": "https://udlguidelines.cast.org/action-expression/expression-communication/fluencies-practice-performance/",
+          "edition": "udlguidelines.cast.org primary text, accessed 2026-12-20",
+          "locator": "UDL 5.3",
+          "quote": "Use differentiated models to emulate (e.g., models that demonstrate the same outcomes but use differing approaches, strategies, skills, etc.)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e26cef848aeba45a45658a6f1a601cc623d2f7be8ff9bcd4f263ebf9cd01f84e",
+        "reviewer": "independent-round3",
+        "reason": "CAST varies methods while holding the outcome fixed. Both different-result pairs abandon that common outcome, and repeating one method supplies no differentiated model.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://udlguidelines.cast.org/action-expression/expression-communication/fluencies-practice-performance/": "31afcb31b7d86ab95f0603c6c1bedbd788def918275b9b7568e4b3bb3a88df40"
+      }
+    },
+    "FTCEPROF-PLN-035": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Mastery checks guide the decision to advance or reteach. Reading unfamiliar words independently shows that the skill transfers beyond a memorized list.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/rti_reading_pg_021809.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "RtI R5 / After each mastery test, tutors were directed to",
+          "quote": "After each mastery test, tutors were directed to proceed to the next lesson or to repeat lessons based on number of correct responses"
+        },
+        {
+          "claim": "Mastery checks guide the decision to advance or reteach. Reading unfamiliar words independently shows that the skill transfers beyond a memorized list.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/rti_reading_pg_021809.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "RtI R5 / with other skills to provide students practice a",
+          "quote": "with other skills to provide students practice and to build generalization"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90f7511cf9f2b5601de34d2db59acf69b99d2b2ae618942813fb1e63eaf7ee17",
+        "reviewer": "independent-legreview0",
+        "reason": "Generalization requires applying the blend independently to unfamiliar material. Rereading and picture matching use familiar words and repetition follows a model.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/rti_reading_pg_021809.pdf": "839fb65cf8ebf52278922de69d0e195238cd25f8b368cd9f670d8603950e42f0"
+      }
+    },
+    "FTCEPROF-ENV-004": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Word prediction lets the writer select a suggested word after typing part of it, reducing the number of keystrokes.",
+          "url": "https://cdn.fldoe.org/core/fileparse.php/7690/urlt/0070069-accomm-educator.pdf",
+          "edition": "cdn.fldoe.org primary text, accessed 2026-12-20",
+          "locator": "Access / Word prediction software provides a list of choi",
+          "quote": "Word prediction software provides a list of choices based on words previously typed. The predictions are based on spelling, syntax, and frequent and recent use. This enables students to use proper spelling, grammar and vocabulary with fewer keystrokes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ef5739148b4bc261ce6735bfa6dd93360b3fdd597b855065a7b51f08103ab37",
+        "reviewer": "independent-legreview0",
+        "reason": "Florida identifies fewer keystrokes with prediction. Modifier handling, repeated-key delay and target size do not complete words for the writer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://cdn.fldoe.org/core/fileparse.php/7690/urlt/0070069-accomm-educator.pdf": "7e83b87c4c74b4d541131f5e3c3909feb71023a1a42b31354d69cde71311780c"
+      }
+    },
+    "FTCEPROF-ENV-032": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "A brief vibration confirms that the device accepted the keystroke. Locating a key and confirming its activation are different tasks.",
+          "url": "https://cdn.fldoe.org/core/fileparse.php/7690/urlt/0070069-accomm-educator.pdf",
+          "edition": "cdn.fldoe.org primary text, accessed 2026-12-20",
+          "locator": "Access / haptic feedback may involve the use of touch in ",
+          "quote": "haptic feedback may involve the use of touch in a user interface design of a computer, tablet or smartphone. Vibrations are activated to denote that a touchscreen button has been pressed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd1f963422c4ba9b47d85ade79333f6e8d48ab9d8e029f4d893669caeb3b5d94",
+        "reviewer": "independent-legreview0",
+        "reason": "The guide links touch feedback to vibration on activation. Both tones use hearing, and a keyboard-open vibration misses the key event.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://cdn.fldoe.org/core/fileparse.php/7690/urlt/0070069-accomm-educator.pdf": "7e83b87c4c74b4d541131f5e3c3909feb71023a1a42b31354d69cde71311780c"
+      }
+    },
+    "FTCEPROF-INS-029": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "A what-if question asks students to explain how changing one factor might change the outcome. Removing roots creates a new condition to reason about.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Study R7 / questions that prompt deep explanations are why,",
+          "quote": "questions that prompt deep explanations are why, why-not, how, what-if, how does X compare to Y, and what is the evidence for X?"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9b8424b4b0532900a728881ceacf04dc353154bfb6785736aeb4fcac5fefb39",
+        "reviewer": "independent-legreview0",
+        "reason": "Heavier rainfall supplies the what-if condition and requests justification. The other prompts concern observed differences, runoff evidence or roots within the trial.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf": "5e6a7602f80c3856875e5461aab1b1d20404dcf8dd761d34b9cd8698b9196154"
+      }
+    },
+    "FTCEPROF-LIT-006": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "The appeal aims to persuade readers to act. Comparing it with an informational report highlights how different authors approach the same event.",
+          "url": "https://cdn.fldoe.org/file/7539/elabeststandardsfinal.pdf",
+          "edition": "cdn.fldoe.org primary text, accessed 2026-12-20",
+          "locator": "ELA 6.R.2.3",
+          "quote": "ELA.6.R.2.3: Analyze authors’ purpose(s) in multiple accounts of the same event or topic"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "468de4deef0cdac5647a17e97772314642c44041c79774f976e0823585312c8b",
+        "reviewer": "independent-legreview0",
+        "reason": "The resident seeks action while the mayor informs. An engineering explanation, timeline and damage account each retain an informational purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://cdn.fldoe.org/file/7539/elabeststandardsfinal.pdf": "27c1ee5138c07d8185bfc959b762b1c975f9667c23fbbd56aa507489f6e5332a"
+      }
+    },
+    "FTCEPROF-PLN-029": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Graphics should direct attention to the process being explained. Arrows let students follow the movement through the pump as the teacher describes it.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Study R3 / Such visual representations should be integrated",
+          "quote": "Such visual representations should be integrated with verbal descriptions that help students focus on where to look and on what is being illustrated"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62848ecae7cf00455bf0bf6b2a2e20fc9cacd4ad81b5c987590818383530695c",
+        "reviewer": "independent-legreview0",
+        "reason": "Pointing while explaining aligns visual attention with verbal function. Either sequential approach separates them and naming parts during tracing omits functions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf": "5e6a7602f80c3856875e5461aab1b1d20404dcf8dd761d34b9cd8698b9196154"
+      }
+    },
+    "FTCEPROF-ELL-008": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Translanguaging lets learners move between languages to make meaning. Amal develops the causal account in Arabic and draws on it when composing in English.",
+          "url": "https://udlguidelines.cast.org/representation/language-symbols/languages-dialects/",
+          "edition": "udlguidelines.cast.org primary text, accessed 2026-12-20",
+          "locator": "UDL 2.3",
+          "quote": "Support translanguaging, the ability to move fluidly between languages"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75d6e57cba516468df1588b1f1c120a7122e93ce2bf3d0cbeeeb58146ebe002d",
+        "reviewer": "independent-legreview0",
+        "reason": "Building the English account from Arabic discussion applies fluid cross-language use. Glossary study, matching terms and separate scripts leave meaning development disconnected from that draft.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://udlguidelines.cast.org/representation/language-symbols/languages-dialects/": "d8c36e38ecf9e46d62e2884787ee2915a3ae7de6692f27bd5243cb2031f0cbf5"
+      }
+    },
+    "FTCEPROF-ENV-009": {
+      "author": "repair-ftceprof",
+      "citations": [
+        {
+          "claim": "Modeling shows students what the routine looks like. Guided rehearsal gives them a chance to practice it at the desk.",
+          "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf",
+          "edition": "ies.ed.gov primary text, accessed 2026-12-20",
+          "locator": "Behavior R1 / Model expectations. Model clear behavior expecta",
+          "quote": "Model expectations. Model clear behavior expectations by explicitly acknowledging when and how students are demonstrating classroom expectations. Restate expectations/prompt students to practice."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd2382fdebeb14140dba9a0b0c975588b021cd81d8908ded707b13e097629393",
+        "reviewer": "independent-legreview0",
+        "reason": "IES specifies modeling and prompted practice. Agreement substitutes words for performance, and posting in either remaining pair omits modeling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/behavioral-interventions-practice-guide_v3a_508a%20-%20WWC%202025001rev.pdf": "f0c638725665bbbd29f62b23157c8eeac25dbc3c0c0e20ed7fe0ea0226850483"
+      }
+    }
+  }
+}

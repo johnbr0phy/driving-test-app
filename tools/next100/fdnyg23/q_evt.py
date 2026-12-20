@@ -71,10 +71,7 @@ Q = [
      "The baffle spans the full depth of the longer appliance. The fryer sets the required depth here.",
      "F039 G-23 p.50, FC 609.4.1.1.1(2)"),
 
-    ("Beyond checking cooking equipment, which part of a fair booth belongs in the holder's daily LPG inspection?",
-     "Spare cylinder area", ["Customer queue area", "Food preparation counter", "Refuse collection area"],
-     "The daily inspection includes storage connected with the operation, even when the spare containers are separate from the appliances.",
-     "F026 G-23 p.49, R6109-01(j)(9)(E)"),
+    ('Under FDNY G-23 guidance for a festival, when must the Certificate of Fitness holder supervising LPG use inspect equipment and incidental storage?', 'Before first use each day', ['Before each cylinder delivery', 'Once before the festival opens', 'At the close of each shift'], 'The supervising certificate holder must inspect both the equipment and incidental storage before operations begin each day.', 'F026 G-23 p.49, R6109-01(j)(9)(E)'),
     ("At a festival, connected LPG cylinders sit 42 inches apart. How much more separation do they need?",
      "18 inches", ["6 inches", "12 inches", "24 inches"],
      "The 5-foot rule means 60 inches. Subtract 42 inches to find the 18-inch shortfall.",

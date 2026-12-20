@@ -17,3 +17,5 @@ All 100 questions are original. No sample, past or commercial questions were use
 ## Limits
 
 PSI page 32 cites section 155A.275, marked repealed in the 2026 statutes, and rule 2105.0310 subpart 1a, also repealed. The off-site material uses the nursing home and homebound provisions in 2105.0410 subparts 1 and 3. The status of the older special event permit provisions was not confirmed, so they are omitted. The practice material also excludes future provisions, fees, fine amounts and the separate operator, instructor and school manager exams.
+
+Primary passages for the revised questions were checked on 2026-12-20.

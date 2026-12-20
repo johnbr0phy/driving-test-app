@@ -1,0 +1,62 @@
+{
+  "bank": "data/fdny-f60-questions.json",
+  "sources": "tools/next100/fdnyf60/sources.md",
+  "items": {
+    "FDNYF60-EMR-006": {
+      "author": "repair-fdnyf60",
+      "citations": [
+        {
+          "claim": "Roofing with an ignition source requires at least one extinguisher rated 3-A:40-B:C. A higher rating in one class cannot offset a shortfall in another.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f60-noe-study-materials.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "F-60 roofing exception",
+          "quote": "There must be at least one multipurpose portable fire extinguisher with a minimum 3-A 40-B:C rating for roofing operations utilizing heat-producing systems or other ignition sources."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "72927fa92192f182886384c283ede95ffbb1e5bbd19cfffa1ea063792a4b7ec7",
+        "reviewer": "independent-legreview2",
+        "reason": "The roofing minimum is 3-A:40-B:C. The 4-A:20-B:C model lacks B capacity, 2-A:60-B:C lacks A capacity and 4-A:80-B:C exceeds the requested minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f60-noe-study-materials.pdf": "8dfc10c33f2f7613e4af6532e1a8e366c3aa4f05081ebc6b47e0032c80e06dd7"
+      }
+    },
+    "FDNYF60-HAZ-011": {
+      "author": "repair-fdnyf60",
+      "citations": [
+        {
+          "claim": "NYC permits a fire-resistant metal guard or a curtain that prevents sparks or slag from passing through the opening.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "FC 3504.1.2",
+          "quote": "Openings or cracks in walls, floors, ducts or shafts within 35 feet (10 668 mm) of the hot work area shall be tightly covered to prevent the passage of sparks to adjacent combustible areas, or shielded by metal fire-resistant guards, or provided with curtains to prevent passage of sparks or slag."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4cf145a991c284eeecd5091d0c5e32f06ef97427965361b23bd6adaf209631e",
+        "reviewer": "independent-legreview2",
+        "reason": "Metal fire-resistant guards and spark-blocking curtains are the listed alternatives. Wire screen, open grille and perforated panel lack the specified barrier protection, disqualifying every pair containing them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    }
+  }
+}

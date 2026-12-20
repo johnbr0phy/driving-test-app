@@ -1,0 +1,34 @@
+{
+  "bank": "data/fltlsae-questions.json",
+  "sources": "tools/next100/fltlsae/sources.md",
+  "items": {
+    "FLTLS-ALC-017": {
+      "author": "repair-fltlsae",
+      "citations": [
+        {
+          "claim": "Alcohol can impair judgment and driving skills well before physical signs of intoxication appear.",
+          "url": "https://www.collegedrinkingprevention.gov/special-features/alcohol-myths",
+          "edition": "www.collegedrinkingprevention.gov primary text, accessed 2026-12-20",
+          "locator": "NIAAA MYTHS 1 and 7",
+          "quote": "critical decision-making abilities and driving-related skills are already diminished long before a person shows physical signs of intoxication"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ab8a9e8227f3bdc0e7616feacee858c434003c510a3aba88996a0a44fb3f575",
+        "reviewer": "independent-legreview0",
+        "reason": "NIAAA places impaired judgment well before physical signs. Simultaneous onset, physical signs first and coordination loss first conflict with that order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.collegedrinkingprevention.gov/special-features/alcohol-myths": "3ee375ca29bf8b70f5e2c583dde2cc24839b7af8440ee0dea4276bb6954fd084"
+      }
+    }
+  }
+}

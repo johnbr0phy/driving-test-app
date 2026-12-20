@@ -63,10 +63,7 @@ Q = [
      "3 feet", ["1 foot", "2 feet", "4 feet"],
      "Complete devices need at least 3 feet between them. Removable batteries have separate spacing rules.",
      "F086 FC 309.3.3(2)"),
-    ("Which walking distances to an extinguisher comply for authorized hot work and the guard's position, respectively?",
-     "24 feet and 28 feet", ["24 feet and 34 feet", "36 feet and 28 feet", "36 feet and 34 feet"],
-     "Both walks must be 30 feet or less. A 24-foot route from the work and a 28-foot route from the guard both qualify.",
-     "F080 FC 3504.2.6 and 3604.3"),
+    ("Under the NYC Fire Code, what are the maximum extinguisher travel distances from ordinary hot work and from the fire guard's position, respectively?", '30 feet and 30 feet', ['35 feet and 30 feet', '30 feet and 25 feet', '25 feet and 35 feet'], 'The extinguisher must be within 30 feet (9,144 mm) of the hot work and within 30 feet of the fire guard.', 'F080 FC 3504.2.6 and 3604.3'),
 
     ('At a designated marina station, which coatings does F-92 forbid removing from a boat with an open flame?', 'Both paint and varnish', ['Paint alone', 'Varnish alone', 'Neither coating'], 'The guide prohibits open flames or torches for stripping paint or varnish from boats. A designated station does not create an exception.', 'F073 F-92 pp.20-21, Fire Safety Precautions'),
     ('A wall crack and combustible stock are each 28 feet from hot work excluding cutting and welding. Which falls inside its specified NYC protection distance?', 'Crack alone', ['Stock alone', 'Both crack and stock', 'Neither crack nor stock'], 'NYC requires protection of the crack within 35 feet. The stock is beyond the 25-foot separation for this work. Check all actual fire exposures as well.', 'F076 FC 3504.1.2, 3504.1.1 and 3604.3'),

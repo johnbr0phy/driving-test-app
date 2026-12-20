@@ -126,3 +126,6 @@ Source tags in the fact sheet identify the documents below and give the relevant
 - `mibprivacy` Motor Insurers' Bureau, Your data and privacy, fetched 2026-12-13. Claims history and the Claims Underwriting Exchange. https://www.mib.org.uk/about-mib/your-data-and-privacy/
 - `mibrec` Motor Insurers' Bureau, Data recipients, fetched 2026-12-13. Current vehicle salvage and theft data in Navigate. https://www.mib.org.uk/for-professionals/data-recipients/
 - `art` Art Loss Register, fetched 2026-12-13. Searches for stolen art, antiques and collectables. https://www.artloss.com/
+
+Primary passages for the revised questions were checked on 2026-12-20.
+UK National Cyber Security Centre, Understanding cyber insurance policies, services frequently included in policies, fetched 2026-12-20. https://www.ncsc.gov.uk/collection/cyber-insurance-what-you-need-to-know/understanding-cyber-insurance-policies

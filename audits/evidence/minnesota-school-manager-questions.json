@@ -1,0 +1,34 @@
+{
+  "bank": "data/minnesota-school-manager-questions.json",
+  "sources": "tools/next100/mnschoolmgr/sources.md",
+  "items": {
+    "MNSCHOOLMGR-ADM-023": {
+      "author": "repair-mnschoolmgr",
+      "citations": [
+        {
+          "claim": "The contract must identify the days and hours of class. A weekly total alone does not tell the student when to attend.",
+          "url": "https://www.revisor.mn.gov/rules/2110/full",
+          "edition": "www.revisor.mn.gov primary text, accessed 2026-12-20",
+          "locator": "Minn. R. 2110.0640(A)-(B)",
+          "quote": "The contract must include the class schedule of days and hours for the course"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "590d76eef1aaea8ac60feac0bb28448ca784e28f84f65af8cfc93330c3887483",
+        "reviewer": "independent-legreview0",
+        "reason": "Minnesota requires days and hours together. Credits, course length and class location each replace a required scheduling element.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.revisor.mn.gov/rules/2110/full": "1a154ad02a059d79b85730080e4c1ef3d8467a345a69dac40d7baf52db6114b7"
+      }
+    }
+  }
+}

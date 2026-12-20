@@ -1,0 +1,34 @@
+{
+  "bank": "data/saskatchewan-heavy-trailer-questions.json",
+  "sources": "tools/next100/casktrailer/sources.md",
+  "items": {
+    "CASKTRAILER-BRK-017": {
+      "author": "repair-casktrailer",
+      "citations": [
+        {
+          "claim": "The system releases pressure only at the wheel starting to lock. The other wheels retain their braking pressure.",
+          "url": "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7",
+          "edition": "sgi.sk.ca primary text, accessed 2026-12-20",
+          "locator": "SGI Professional p33 Antilock brake system",
+          "quote": "detects a wheel locking up during a brake application, the system releases brake pressure to that wheel only."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14989e14f374e151c18b47722b6882bcb3aceaba404cfed71f97012112cc381e",
+        "reviewer": "independent-legreview0",
+        "reason": "SGI describes releasing pressure to the locking wheel alone. Axle, side and whole-trailer release each extends beyond that wheel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7": "8dc18e9f7b1f790d6a5c681cccff9b1b2d51b8c82d467dcc631b0a7cb5b72c0a"
+      }
+    }
+  }
+}

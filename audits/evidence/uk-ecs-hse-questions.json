@@ -1,0 +1,265 @@
+{
+  "bank": "data/uk-ecs-hse-questions.json",
+  "sources": "tools/next100/ukecs/sources.md",
+  "items": {
+    "UKECS-ENV-002": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "The waste table lists linear fluorescent tubes as hazardous, non-POPs. Compact fluorescent lamps are hazardous and also classed as POPs waste.",
+          "url": "https://www.gov.uk/guidance/waste-electrical-and-electronic-equipment-weee-how-to-classify",
+          "edition": "www.gov.uk primary text, accessed 2026-12-20",
+          "locator": "GOV.UK WEEE how to classify",
+          "quote": "Linear fluorescent tubes Hazardous, non-POPs 20 01 21* 16 02 13* Compact fluorescent lamps and other non-linear gas discharge lamps Hazardous and POPs"
+        },
+        {
+          "claim": "The waste table lists linear fluorescent tubes as hazardous, non-POPs. Compact fluorescent lamps are hazardous and also classed as POPs waste.",
+          "url": "https://www.gov.uk/guidance/waste-electrical-and-electronic-equipment-weee-how-to-classify",
+          "edition": "www.gov.uk primary text, accessed 2026-12-20",
+          "locator": "GOV.UK WEEE how to classify",
+          "quote": "all halogen and incandescent lamps not containing hazardous substances Non-hazardous, non-POPs"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4501d1bce393dd509013dff63e2ed0fa03f022f8bae4ae15058516d940c00480",
+        "reviewer": "independent-round3",
+        "reason": "The Agency assigns non-POPs status to linear tubes and POPs status to compact lamps despite both being hazardous. Reversal and both uniform classifications contradict at least one entry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.gov.uk/guidance/waste-electrical-and-electronic-equipment-weee-how-to-classify": "cb2680468668b528a9c26ba4705776a9a8b402c6e6b028ce7075d9156521e244"
+      }
+    },
+    "UKECS-GEN-011": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "An appeal does not automatically suspend an immediate prohibition notice. The tribunal would have to direct a suspension.",
+          "url": "https://www.hse.gov.uk/foi/internalops/og/ogprocedures/notices/noticetype.htm",
+          "edition": "www.hse.gov.uk primary text, accessed 2026-12-20",
+          "locator": "HSE enforcement guide types of notice",
+          "quote": "Prohibition (immediate) Not necessary Risk of serious personal injury or activities subject to the relevant statutory provisions likely to be carried out and ,if so, there will be risk of serious personal injury (see definition of personal injury in s.53) Immediately No suspension of notice unless the Industrial Tribunal rules accordingly"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "316f77beb15219ba8539127dc62d38868b2d1773c40c3db0ad9ba5ff0fbfd34d",
+        "reviewer": "independent-legreview0",
+        "reason": "HSE requires a tribunal direction for suspension. Filing, registration and a first hearing do not automatically lift the immediate prohibition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.hse.gov.uk/foi/internalops/og/ogprocedures/notices/noticetype.htm": "832d5543d9c8c23092c4d4755a226c9da14ca7bed9366fbf817a76cd7d32f9eb"
+      }
+    },
+    "UKECS-GEN-026": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "The threshold is strictly above 5 metres. The rule covers substantial partial collapses as well as complete collapses.",
+          "url": "https://www.hse.gov.uk/riddor/dangerous-occurences.htm",
+          "edition": "www.hse.gov.uk primary text, accessed 2026-12-20",
+          "locator": "RIDDOR 2013 Sch 2 para 18; HSE dangerous occurrences",
+          "quote": "Collapse of scaffolding (paragraph 18) You must report the complete or partial collapse (including falling, buckling, or overturning) of: a substantial part of any scaffold more than 5 metres high"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b97a2ea3cdd907205769e67a30dddf60fd61f388bc711676824623c004bc306f",
+        "reviewer": "independent-legreview0",
+        "reason": "HSE requires more than five metres. Including exactly five, using two or waiting until ten changes that threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.hse.gov.uk/riddor/dangerous-occurences.htm": "a423c52b5f513e7b8a05f5d4d754679e9195c263197c3f8fdebde2dc2ad5ac59"
+      }
+    },
+    "UKECS-ENV-004": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "The Environment Agency lists halogen lamps containing no hazardous substances as non-hazardous waste without persistent organic pollutants.",
+          "url": "https://www.gov.uk/guidance/waste-electrical-and-electronic-equipment-weee-how-to-classify",
+          "edition": "www.gov.uk primary text, accessed 2026-12-20",
+          "locator": "GOV.UK WEEE how to classify",
+          "quote": "all halogen and incandescent lamps not containing hazardous substances Non-hazardous, non-POPs"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84d027c08ec03572d9a9bffd9aba0352c9c673df25f8986f0d38b9835b99521b",
+        "reviewer": "independent-round2",
+        "reason": "The Environment Agency table places halogen lamps without hazardous substances in the non-hazardous, non-POPs class. Either hazardous designation contradicts the row and the remaining POPs designation also fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.gov.uk/guidance/waste-electrical-and-electronic-equipment-weee-how-to-classify": "cb2680468668b528a9c26ba4705776a9a8b402c6e6b028ce7075d9156521e244"
+      }
+    },
+    "UKECS-FIR-021": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "The recommended adult compression depth ranges from 5 to 6 cm. Six centimetres is the upper limit.",
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+          "edition": "www.resus.org.uk primary text, accessed 2026-12-20",
+          "locator": "RCUK 2025 adult BLS",
+          "quote": "Compress to a depth of at least 5 cm, but not more than 6 cm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "68601013899713e3ececc7a0b589d267b2f685b1dd160e65f519d1b2c9d92a47",
+        "reviewer": "independent-legreview0",
+        "reason": "RCUK specifies six centimetres as the cap. Five is the lower limit, four is below it and seven exceeds the cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines": "6b7068dd83e785c36185a3b7a8ebec5a721dc7508e47eb58e9cea15fbf148159"
+      }
+    },
+    "UKECS-WAH-020": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "HSE identifies winds above 23 mph as a risk to balance on a roof.",
+          "url": "https://www.hse.gov.uk/construction/faq-height.htm",
+          "edition": "www.hse.gov.uk primary text, accessed 2026-12-20",
+          "locator": "HSE construction work at height FAQs",
+          "quote": "Winds in excess of 23mph (Force 5) will affect a persons balance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e50ad5dad2b78eacd4a5e774bceb4618274d549049437d92a58a8bace2814fe3",
+        "reviewer": "independent-legreview0",
+        "reason": "HSE names winds exceeding 23 mph. Seventeen lowers the boundary, and 28 or 35 delay it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.hse.gov.uk/construction/faq-height.htm": "531f7f5e87c594bc1019f47cf1e7e4f4f4fe3c87e89513c55f4a739e740292aa"
+      }
+    },
+    "UKECS-HYG-011": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "HSE advises avoiding unnecessary force when gripping a tool or workpiece. Use the grip needed for control.",
+          "url": "https://www.hse.gov.uk/pubns/indg296.pdf",
+          "edition": "www.hse.gov.uk primary text, accessed 2026-12-20",
+          "locator": "HSE INDG296, Hand-arm vibration, p. 2",
+          "quote": "avoid gripping or forcing a tool or workpiece more than you have to"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8da303d11c55057b0d35ae7723fc38b21491366b40fe213a99144ff08aaddf5f",
+        "reviewer": "independent-legreview0",
+        "reason": "HSE minimizes unnecessary force on both dimensions. Constant firm grip, extra feed and increasing both each depart from that principle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.hse.gov.uk/pubns/indg296.pdf": "43daf324440c17c8201cd9b4e3da7b8290d68d4d216c0dbb9b4c4f70b1c193ef"
+      }
+    },
+    "UKECS-SSH-009": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "The area must be enclosed or largely enclosed and present a reasonably foreseeable specified risk. Restricted access alone is insufficient.",
+          "url": "https://www.hse.gov.uk/confinedspace/introduction.htm",
+          "edition": "www.hse.gov.uk primary text, accessed 2026-12-20",
+          "locator": "HSE, Introduction to working in confined spaces",
+          "quote": "A confined space is one which is both enclosed or largely enclosed and has a reasonably foreseeable specified risk to workers"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb9e7a2410ca4bc39ab5af0d1c604675ab881da3b9dab2086fca5d6e9321127e",
+        "reviewer": "independent-legreview0",
+        "reason": "HSE requires enclosure plus foreseeable specified risk. Headroom, a single hatch and limited working space do not establish such a risk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.hse.gov.uk/confinedspace/introduction.htm": "b5577afdbe7db26cdcfd5653331963ad3c18831b643f6fdb573ab1b67d76d119"
+      }
+    },
+    "UKECS-FIR-027": {
+      "author": "repair-ukecs",
+      "citations": [
+        {
+          "claim": "HSE advises staying in the cab and informing the distribution network operator immediately. Warn others away and try to drive clear.",
+          "url": "https://www.hse.gov.uk/electricity/information/overhead.htm",
+          "edition": "www.hse.gov.uk primary text, accessed 2026-12-20",
+          "locator": "HSE overhead power lines (electricity)",
+          "quote": "If part of a vehicle or load is in contact with an OHPL, you should remain in the cab and inform the Distribution Network Operator (DNO) immediately (stick the number in a visible place in the cab and keep it on your mobile phone). Warn others to stay away. Try to drive clear"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "438d4499323ef2717d016047180963715382aed882739421b353f7ab990cdfd0",
+        "reviewer": "independent-legreview0",
+        "reason": "HSE names the distribution network operator for immediate notice. Recovery, highways and maintenance personnel do not replace the operator.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.hse.gov.uk/electricity/information/overhead.htm": "3e2d8cee0e495fd82a6fd8c831e9f31803a8ae4705e848220d1b74b85da72cbb"
+      }
+    }
+  }
+}

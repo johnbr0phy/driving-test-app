@@ -224,3 +224,5 @@ Florida Statutes 2026, reached through the Florida Senate title index, fetched 2
 - [Florida Statutes 468.431(2)](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0468/Sections/0468.431.html) requires more than 10 units or a budget exceeding $100,000.
 - [Florida Statutes 553.899(3) and (11)](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0553/Sections/0553.899.html) distinguishes the default inspection age from local exceptions and measures the 365-day repair limit from local agency receipt.
 - [Florida Statutes 718.1265(1)(h)](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0718/Sections/0718.1265.html) limits evacuation immunity to injuries arising from failure or refusal to evacuate under the board requirement during a local evacuation order.
+
+Primary passages for the revised questions were checked on 2026-12-20.

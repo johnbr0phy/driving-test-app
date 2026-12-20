@@ -30,3 +30,5 @@ All sources below were checked on 2026-12-16. Page numbers are the ones printed 
   - Under (f)(4)(D), subsequent supervisory signals from the same building following an alarm also go to FDNY. Keep routine supervisory cases separate from this circumstance and from combination alarms. Cover the default CO sequence only when the emergency response agency has given no other instructions.
   - Part (f)(6) separates loss of monitoring, reportable outages of mandatory systems, and the distinct log provisions for fire protection or alarm systems and protective signaling systems. Never infer that shorter outages require no notice. Leave out company filing deadlines and engineering installation exceptions.
   - Use F40 p 24 for dispatch group labels. Avoid treating them as universal building design classifications. Omit overlapping battery capacity ranges on p 34, administrative test questions and numerical claims from other editions.
+
+Primary passages for the revised questions were checked on 2026-12-20.

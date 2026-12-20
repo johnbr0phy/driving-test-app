@@ -11429,6 +11429,48 @@
     --brand-gradient-to: 111 40% 96%;
   }
 
+  /* Agentforce Sales Consultant, deep green */
+  [data-theme="sfsales"] {
+    --brand: 112 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 112 40% 96%;
+    --brand-hover: 112 100% 6%;
+    --brand-dark: 112 100% 5%;
+    --brand-darker: 112 95% 4%;
+    --brand-muted: 112 30% 68%;
+    --brand-border: 112 30% 80%;
+    --brand-border-light: 112 25% 90%;
+    --brand-gradient-to: 102 40% 96%;
+  }
+
+  /* Salesforce Service Consultant deep green */
+  [data-theme="sfservice"] {
+    --brand: 103 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 103 40% 96%;
+    --brand-hover: 103 100% 6%;
+    --brand-dark: 103 100% 5%;
+    --brand-darker: 103 95% 4%;
+    --brand-muted: 103 30% 68%;
+    --brand-border: 103 30% 80%;
+    --brand-border-light: 103 25% 90%;
+    --brand-gradient-to: 93 40% 96%;
+  }
+
+  /* AWS Security Specialty dark olive */
+  [data-theme="awsscs"] {
+    --brand: 71 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 71 40% 96%;
+    --brand-hover: 71 100% 6%;
+    --brand-dark: 71 100% 5%;
+    --brand-darker: 71 95% 4%;
+    --brand-muted: 71 30% 68%;
+    --brand-border: 71 30% 80%;
+    --brand-border-light: 71 25% 90%;
+    --brand-gradient-to: 61 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11475,6 +11517,42 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="awsscs"] {
+    --brand: 71 100% 24.7%;
+    --brand-hover: 71 100% 16.7%;
+    --brand-light: 71 40% 13%;
+    --brand-gradient-to: 61 40% 11%;
+    --brand-border-light: 71 25% 24%;
+    --brand-border: 71 30% 34%;
+    --brand-muted: 71 30% 45%;
+    --brand-dark: 71 100% 65%;
+    --brand-darker: 71 95% 78%;
+  }
+
+  .dark [data-theme="sfservice"] {
+    --brand: 103 100% 26.5%;
+    --brand-hover: 103 100% 18.5%;
+    --brand-light: 103 40% 13%;
+    --brand-gradient-to: 93 40% 11%;
+    --brand-border-light: 103 25% 24%;
+    --brand-border: 103 30% 34%;
+    --brand-muted: 103 30% 45%;
+    --brand-dark: 103 100% 65%;
+    --brand-darker: 103 95% 78%;
+  }
+
+  .dark [data-theme="sfsales"] {
+    --brand: 112 100% 26.7%;
+    --brand-hover: 112 100% 18.7%;
+    --brand-light: 112 40% 13%;
+    --brand-gradient-to: 102 40% 11%;
+    --brand-border-light: 112 25% 24%;
+    --brand-border: 112 30% 34%;
+    --brand-muted: 112 30% 45%;
+    --brand-dark: 112 100% 65%;
+    --brand-darker: 112 95% 78%;
   }
 
   .dark [data-theme="md102"] {

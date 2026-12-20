@@ -326,14 +326,14 @@
     "state": "ALL",
     "questionId": "PCAP-MOD-024",
     "category": "pcapMod",
-    "question": "Of three installed packages, studio requires brush and brush requires tone. Nothing requires studio. Which appear in pip list --not-required?",
-    "optionA": "tone alone",
+    "question": "Only studio, brush, tone and viewer are installed. Studio requires brush, brush requires tone and viewer requires brush. What does pip list --not-required show?",
+    "optionA": "brush and tone",
     "optionB": "studio and brush",
-    "optionC": "brush and tone",
-    "optionD": "studio alone",
+    "optionC": "viewer and tone",
+    "optionD": "studio and viewer",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The filter keeps packages that no installed package depends on. Studio requires brush and brush requires tone, so the filter removes both dependencies from the listing."
+    "explanation": "The filter lists packages that no installed package requires. Both studio and viewer require brush, and brush requires tone."
   },
   {
     "type": "PCAP",
@@ -2664,14 +2664,14 @@
     "state": "ALL",
     "questionId": "PCAP-DEV-019",
     "category": "pcapDev",
-    "question": "Copilot Chat proposed a file format. A large parser depends on it and extensive tests need the parser. Which follow-up plan applies GitHub's task-splitting advice?",
-    "optionA": "Ask for parser and tests together for that format",
-    "optionB": "Ask for the format, parser and tests in one reply",
-    "optionC": "Request the parser, then tests using its reply",
-    "optionD": "Start fresh chats for parser and tests without the format",
+    "question": "Copilot Chat has proposed a data format. Which sequence follows GitHub's guidance on dividing complex work and using earlier replies?",
+    "optionA": "Request the parser and tests together, then review the returned code",
+    "optionB": "Request a parser for that format, then test a separately assumed interface",
+    "optionC": "Request a parser for that format, then ask for tests of the returned code",
+    "optionD": "Request a parser and test suite together, then compare them with the format",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "GitHub recommends splitting complex work into smaller requests. Referring to the previous response carries the proposed format into the parser task and the parser into the test task."
+    "explanation": "GitHub recommends breaking complex tasks into small requests. Referring to the previous reply lets each step build on the work already returned."
   },
   {
     "type": "PCAP",

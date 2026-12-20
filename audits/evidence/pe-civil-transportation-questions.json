@@ -774,16 +774,29 @@
           "quote": "once traffic flow has broken down on a free-flow facility, the queue discharge flow rate from the bottleneck is less than the capacity of the freeway."
         }
       ],
-      "calculations": [],
-      "verified_on": "2026-12-18",
+      "calculations": [
+        {
+          "expression": "1950*0.5",
+          "result": "975",
+          "unit": "vehicles",
+          "target": "answer"
+        },
+        {
+          "expression": "1950*0.5",
+          "result": "975",
+          "unit": "vehicles",
+          "target": "explanation"
+        }
+      ],
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.oregon.gov/odot/Planning/Documents/APMv2_Ch9.pdf": "d87481add335c10341871f41cd172d35551386805224380cfd3d1a8492f92ebc"
       },
       "review": {
-        "revision": "d4c6eb9054f8066ab9f9f3dea79bea72d98e6bfe8f3f2e5651b91bd0a6c14486",
-        "reviewer": "peciviltr-reread-1",
-        "reason": "ODOT 9-17 describes throughput after freeway breakdown as queue discharge (A), which can fall below B’s prebreakdown maximum even with excess demand. C measures inflow to the queue and D represents demand upstream. Neither determines departures while the queue persists.",
-        "math": "none",
+        "revision": "938b690b8e2cfd9e93a6f0caefd4524514741efea458c04840698ba4b8fa84a7",
+        "reviewer": "independent-retry0",
+        "reason": "Continued breakdown uses discharge flow. 1950 vehicles per hour times 0.5 hour gives 975 vehicles in both fields. Capacity gives 1100, demand 1200 and 1950 assumes a full hour.",
+        "math": "checked",
         "official": true,
         "question": true,
         "answer": true,
@@ -1140,14 +1153,14 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.oregon.gov/odot/Planning/Documents/APMv2_Ch9.pdf": "d87481add335c10341871f41cd172d35551386805224380cfd3d1a8492f92ebc"
       },
       "review": {
-        "revision": "0002c0a36b15a6d07dd2ae1fe6c7aafaf5b2d240442516930eab9e877b842b86",
-        "reviewer": "peciviltr-reread-1",
-        "reason": "ODOT 9-25 defines spillback as a queue reaching an upstream location and potentially reducing capacity. Exhausted link storage explains the blockage (B). A contradicts the demand premise, C supplies arrival gaps without blocking the exit and D contradicts the storage limit.",
+        "revision": "11ebf1758818684290795ed9ec9ddbc94a638c74855e0ba46c5855f04deffd91",
+        "reviewer": "independent-temp1",
+        "reason": "ODOT defines spillback as a downstream queue reaching an upstream location. The green is blocked by a standing queue, not platoon spreading, delay starting to move or lack of downstream arrivals.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4561,14 +4574,14 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://wsdot.wa.gov/publications/manuals/fulltext/M22-01/1310.pdf": "147f4c0cfa54482564118b79c70667d2195ba1ebff035f7c34f5b75a1b07e4a5"
       },
       "review": {
-        "revision": "c46076cbc4007a0e03a07501396ca7e9922329f1f7530d80160ff47d950cd2ee",
-        "reviewer": "peciviltr-reread-3",
-        "reason": "WSDOT 1310.02(5) allows encroachment when accommodating a vehicle and calls for turning simulation. Test the full truck across both available lanes to evaluate the tighter corner and shorter pedestrian crossing. A one-lane check denies the allowance, upstream width misses the turn, and the front-wheel trace omits the rest of the sweep.",
+        "revision": "3d43caf47ec37b92a24332b9fdfc6f46e4d9f75389d4e6ffea7af3869e1c7ca3",
+        "reviewer": "independent-temp1",
+        "reason": "WSDOT's design vehicle needs no encroachment and an accommodated vehicle may encroach. The bus qualifies for design, the truck does not, so reversing them or designing for both fails. Permitted encroachment rules out unsuitability.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5716,16 +5729,23 @@
           "quote": "if the intersection geometry cannot accommodate the truck turning templates from opposing left turns concurrently, then the left turning phases must be separated from each other (either by split phasing - see section 3.3.8, or by lead-lagging the left turn phases and maintaining separation between them)."
         }
       ],
-      "calculations": [],
-      "verified_on": "2026-12-18",
+      "calculations": [
+        {
+          "expression": "30-25",
+          "result": "5",
+          "unit": "seconds",
+          "target": "explanation"
+        }
+      ],
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.oregon.gov/odot/Engineering/Documents_TrafficStandards/Signal-Design-2026-03.pdf": "8de2a787b70a2de7b1e092f89c94911ea4a1e7806372e0e695dd4730b0dd5056"
       },
       "review": {
-        "revision": "6ead2f03c172afd8aa04c6fdd22a83095e8c9ce1a50f00f072a1f3e6563e49f4",
-        "reviewer": "peciviltr-reread-3",
-        "reason": "ODOT 3.3.9 requires separation if opposing truck templates cannot be served concurrently. Lead-lag with disjoint arrows supplies that separation. An overlapping lead-lag explicitly fails it, dual leads still share a start, and dual lags with staggered starts still allow simultaneous service.",
-        "math": "none",
+        "revision": "ad7bb20f82d8f7d62ed1ccca80ac87b1602ce2f1d1d9e29e5363bb31216881ed",
+        "reviewer": "independent-retry0",
+        "reason": "ODOT requires separate phases for conflicting turns. 30 minus 25 leaves five seconds, while starts at 5, 15 and 20 each overlap seconds 10 through 25.",
+        "math": "checked",
         "official": true,
         "question": true,
         "answer": true,
@@ -7674,15 +7694,15 @@
         }
       ],
       "calculations": [],
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.epa.gov/system/files/documents/2021-11/bmp-check-dams.pdf": "c31073f1260685e6d91a96294fe89b7d1410d450e4b873b81c4c937cd1404f41",
         "https://www.epa.gov/system/files/documents/2021-11/bmp-sediment-basins-and-rock-dams.pdf": "542b9b9e24774ff19324f5df84d97ef44b8f573234d65d45534ee652a275fdb1"
       },
       "review": {
-        "revision": "fef01f2633df6474dba3766752087c68456b208db8ee25f78161db41130d42ea",
-        "reviewer": "peciviltr-reread-4",
-        "reason": "EPA identifies limited settling behind check dams and a dedicated settling pool in a sediment basin (C). Another row (A) mainly slows channel flow, and stone lining (B) or outlet armoring (D) protects surfaces without providing the requested storage.",
+        "revision": "d17a15057ea3d5f6f07b05b2e902751203fc0d473cdae37f3f544b9552eb1c34",
+        "reviewer": "independent-temp1",
+        "reason": "EPA identifies velocity control as the primary dam function and settling as the basin function. Reversal assigns both incorrectly, settling for both overstates dam performance, and velocity control for both omits basin storage.",
         "math": "none",
         "official": true,
         "question": true,

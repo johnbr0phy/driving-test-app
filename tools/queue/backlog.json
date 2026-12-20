@@ -1402,13 +1402,13 @@
     },
     {
       "id": "md102",
-      "name": "Microsoft Endpoint Administrator MD-102",
+      "name": "Microsoft MD-102 Managing and Securing Microsoft 365 Endpoints by using Intune",
       "owner": "Microsoft",
       "region": "GLOBAL",
-      "engine": "v2",
+      "engine": "v1",
       "siblings": [
-        "aplus",
-        "az900"
+        "sc900",
+        "az104"
       ],
       "sells": 1.0,
       "search": [
@@ -1957,18 +1957,19 @@
     },
     {
       "id": "pcep",
-      "name": "Python Institute PCEP",
+      "name": "Python Institute PCEP-30-03",
       "owner": "Python Institute",
       "region": "GLOBAL",
-      "engine": "v2",
+      "engine": "v1",
       "siblings": [
-        "aplus"
+        "pcap"
       ],
       "sells": 0.5,
       "search": [
         "pcep",
         "python"
-      ]
+      ],
+      "notDuplicate": "PCEP is the entry-level Python programming exam. PCAP is a separate associate-level credential with a different syllabus."
     },
     {
       "id": "istqb",
@@ -7863,6 +7864,42 @@
         "Photovoltaic Associate"
       ],
       "notDuplicate": "NABCEP's Photovoltaic Associate is an entry-level credential for supervised solar work. It is separate from the PV Installation Professional credential, electrical trade licenses and general workplace safety exams."
+    },
+    {
+      "id": "sc300",
+      "name": "Microsoft SC-300 Identity and Access Administrator",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "sc900",
+        "sc200"
+      ],
+      "sells": 1.0,
+      "search": [
+        "sc-300",
+        "sc300",
+        "identity and access administrator"
+      ],
+      "notDuplicate": "SC-300 assesses identity and access management in Entra. PL-300 covers Power BI analytics, SC-900 covers fundamentals and SC-200 covers security operations."
+    },
+    {
+      "id": "ab650",
+      "name": "Microsoft AB-650 Administering Microsoft 365 and AI Services",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "sc900",
+        "ai901"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ab-650",
+        "ab650",
+        "microsoft 365 ai services administrator"
+      ],
+      "notDuplicate": "AB-650 covers Microsoft 365 tenant and AI service administration. It replaces retired MS-102 as a study path and differs from Azure AI fundamentals and endpoint management."
     }
   ]
 }

@@ -69,7 +69,7 @@ FACTS = [
     ('F068', 'CHA', 'sequence', 'Verify the support routing address before copying the forwarding destination in guided setup.', 'Salesforce Trailhead ch / Set Up Email and Web Case Channels for Support'),
     ('F069', 'CHA', 'rule', 'Guided Email-to-Case setup can supply initial case values such as priority.', 'Salesforce Trailhead ch / Set Up Email and Web Case Channels for Support'),
     ('F070', 'CHA', 'number', 'Web-to-Case supports up to 5,000 new cases per day under the standard limit.', 'Salesforce Trailhead ch / Set Up Email and Web Case Channels for Support'),
-    ('F071', 'CHA', 'rule', 'Web-to-Case can acknowledge creation using a response template while withholding record details.', 'Salesforce Trailhead ch / Set Up Email and Web Case Channels for Support'),
+    ('F071', 'CHA', 'rule', 'A Web-to-Case response template acknowledges a created case. Hide Record Information omits case details from the failure email if creation fails.', 'Salesforce Trailhead ch / Set Up Email and Web Case Channels for Support'),
     ('F072', 'CHA', 'rule', 'The URL specified during form generation controls where customers land after submission.', 'Salesforce Trailhead ch / Set Up Email and Web Case Channels for Support'),
     ('F073', 'CHA', 'rule', 'Incoming customer messages surface in the Omni-Channel widget in the Service Console.', 'Salesforce Trailhead msg1 / Engage Customers with Service Cloud Messaging Channels'),
     ('F074', 'CHA', 'rule', 'In enhanced WhatsApp, marking a session inactive frees capacity and a later customer reply before expiry triggers routing to the next available rep.', 'Salesforce Trailhead chat4 / Help Customers with WhatsApp Messaging in Service Console'),

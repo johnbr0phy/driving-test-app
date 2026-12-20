@@ -27,7 +27,7 @@ FACTS = [
     ('F029', 'IRP', 'rule', 'The EventBridge pattern builder offers a sample GuardDuty finding to inspect event structure.', 'event / Processing GuardDuty findings with Amazon EventBridge'),
     ('F030', 'IRP', 'role', 'A GuardDuty administrator controls repeat notification frequency for member accounts.', 'event / Processing GuardDuty findings with Amazon EventBridge'),
     ('F031', 'IRP', 'condition', 'Security Hub CSPM automation evaluates findings newly imported or updated after rule creation.', 'auto / Understanding automation rules in Security Hub CSPM'),
-    ('F032', 'IRP', 'condition', 'When applicable Security Hub CSPM rules update the same field without a terminal action the highest numerical order wins.', 'auto / Understanding automation rules in Security Hub CSPM'),
+    ('F032', 'IRP', 'condition', 'When both Security Hub CSPM rules run and update the same field, the higher numerical order wins.', 'auto / Understanding automation rules in Security Hub CSPM'),
     ('F033', 'IRP', 'role', 'Security Hub CSPM uses NOTIFIED for findings escalated to a resource owner for intervention.', 'res / Setting the workflow status of findings in Security Hub CSPM'),
     ('F034', 'IRP', 'condition', 'A resolved finding resets to NEW when compliance changes from PASSED to FAILED.', 'res / Setting the workflow status of findings in Security Hub CSPM'),
     ('F035', 'IRP', 'condition', 'A suppressed finding stays suppressed when its record becomes active again.', 'res / Setting the workflow status of findings in Security Hub CSPM'),

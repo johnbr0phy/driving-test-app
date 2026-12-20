@@ -1,0 +1,34 @@
+{
+  "bank": "data/nsw-rider-knowledge-questions.json",
+  "sources": "tools/next100/aumotonsw/sources.md",
+  "items": {
+    "AUMOTONSW-VEH-025": {
+      "author": "repair-aumotonsw",
+      "citations": [
+        {
+          "claim": "The marker is required when the towline is longer than 2 m. The separate limit of 2.5 m concerns the distance between vehicles.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-05/motorcycle-riders-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "Rider p 67 Towing and being towed",
+          "quote": "the distance between the two vehicles must not exceed 2.5m. If the towline is longer than 2m, a white or brightly coloured flag, piece of cloth or other similar material must be attached to the line as a warning."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9783329ccef15481f0dea3c23edc82eb302c079ab8a1244c9defb75a7737a52",
+        "reviewer": "independent-legreview1",
+        "reason": "NSW requires a marker beyond 2 m. Exactly 2 and the 1.5 threshold start prematurely, while 2.5 concerns maximum vehicle spacing and would delay marking.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-05/motorcycle-riders-handbook.pdf": "013d1ef82b20cbbd02153373fc560cd12c12a6476956fd3b76a6a73ff6829dcc"
+      }
+    }
+  }
+}

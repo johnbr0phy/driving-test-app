@@ -1,0 +1,272 @@
+{
+  "bank": "data/opra-questions.json",
+  "sources": "tools/next100/auopra/sources.md",
+  "items": {
+    "AUOPRA-THR-023": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "Limit disclosure to what is reasonably necessary for care. Drug names and doses support administration without revealing unrelated history.",
+          "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity",
+          "edition": "www.oaic.gov.au primary text, accessed 2026-12-20",
+          "locator": "S93 Limiting disclosure, medication requirements",
+          "quote": "This means the disclosure would likely need to be limited to information about the prescribed medications, including drug names and dosages."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b898908c2404175ce2589adec73c3860e512a228e8ea3d4a7e4023272763940",
+        "reviewer": "independent-legreview3",
+        "reason": "Administration calls for medication names and doses. Procedures, diagnostic histories and referral materials exceed the stated purpose, and names alone omit dose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity": "ab4e1c074accab1a8d43ab72e745a5c27dd6c942d445159ea6dfb81382608db2"
+      }
+    },
+    "AUOPRA-THR-044": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "For intermittent loss of capacity, assess whether the patient can give or withhold consent at the time information would be shared.",
+          "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity",
+          "edition": "www.oaic.gov.au primary text, accessed 2026-12-20",
+          "locator": "S93 Incapacity, intermittent loss",
+          "quote": "Some patients may intermittently lose their capacity to give consent, or their capacity may gradually deteriorate because of illness. In such cases, you need to determine if the patient has sufficient capacity to indicate or withhold consent at the time of disclosure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "244dd40ff87d4f4f582ee3b8ca6055e6fff3d45ccabb507b136a150c1f88cbb2",
+        "reviewer": "independent-legreview3",
+        "reason": "Intermittent capacity requires a determination when sharing is proposed. Prescription review, initial enquiry and treatment initiation each provide only a past assessment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity": "ab4e1c074accab1a8d43ab72e745a5c27dd6c942d445159ea6dfb81382608db2"
+      }
+    },
+    "AUOPRA-THR-048": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "Non-dipping means the usual fall during sleep is absent. Ambulatory monitoring records pressure across daytime activity and sleep.",
+          "url": "https://australianprescriber.tg.org.au/articles/measuring-blood-pressure-accurately.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S63 Ambulatory and home blood pressure measurement",
+          "quote": "Ambulatory blood pressure monitoring Provides a 24-hour blood pressure profile during daily activities and sleep"
+        },
+        {
+          "claim": "Non-dipping means the usual fall during sleep is absent. Ambulatory monitoring records pressure across daytime activity and sleep.",
+          "url": "https://australianprescriber.tg.org.au/articles/measuring-blood-pressure-accurately.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S63 Ambulatory and home blood pressure measurement",
+          "quote": "nocturnal or 'non-dipping' hypertension (absence of a nocturnal 'dip' in blood pressure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a66ea5d77961e113e853f1f5228900e28405ca4a3b1463c8b9a23c7d3e32f855",
+        "reviewer": "independent-legreview3",
+        "reason": "A full ambulatory profile includes daytime and sleep. Morning measurements, bedtime readings and postural pairs cannot show the overnight pattern.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://australianprescriber.tg.org.au/articles/measuring-blood-pressure-accurately.html": "a7879734b553215ff2dcd7cb27dfd4fab32de3d29e5d7adaee55e5d1b2c6e232"
+      }
+    },
+    "AUOPRA-THR-049": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "Real-time transmission supplies readings. Configurable alerts notify the patient when glucose crosses the target range.",
+          "url": "https://australianprescriber.tg.org.au/articles/blood-glucose-monitoring-devices-current-considerations.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S67 Types of continuous glucose monitors and Table 4",
+          "quote": "real-time monitoring—blood glucose data are transmitted to the user’s device every"
+        },
+        {
+          "claim": "Real-time transmission supplies readings. Configurable alerts notify the patient when glucose crosses the target range.",
+          "url": "https://australianprescriber.tg.org.au/articles/blood-glucose-monitoring-devices-current-considerations.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S67 Types of continuous glucose monitors and Table 4",
+          "quote": "Alerts (specific changes that prompt an alert to the patient) blood glucose above or below customisable target range"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c308cb7f75dd8a797ba63717f49d5bbd95a83b975d79c1b306f830a02d35345f",
+        "reviewer": "independent-round1",
+        "reason": "The cited alert requires glucose above or below the range. Crossing the upper limit qualifies, touching either boundary stays within the limits, and a rapid rise within range misses this specific criterion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://australianprescriber.tg.org.au/articles/blood-glucose-monitoring-devices-current-considerations.html": "127d536da3ca24483b58716659ef92e3f0359cf02cf9f8fae6a6ae3a6e8ea4d7"
+      }
+    },
+    "AUOPRA-THR-067": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "Prescribing and dispensing records may omit a later dose adjustment or an instruction to stop treatment.",
+          "url": "https://australianprescriber.tg.org.au/articles/reducing-medication-errors-at-transitions-of-care-is-everyones-business.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S85 Personal electronic health records, incomplete information",
+          "quote": "medicines that have been stopped, or doses changed, may not be reflected in prescription or dispensing records."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a139cdcdd93ef9c0271e5b23f61d2de83f8eee6d7103c3020239392d7d10d5a",
+        "reviewer": "independent-legreview3",
+        "reason": "The source identifies cessation and dose adjustments as instructions potentially missing despite ongoing supply. Each alternative instead pairs dispensing transaction details such as date, product, strength or quantity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://australianprescriber.tg.org.au/articles/reducing-medication-errors-at-transitions-of-care-is-everyones-business.html": "8eeb6319a792f59dd03ec722210845de1cab43a198b882f9b3bcea56ed30fc51"
+      }
+    },
+    "AUOPRA-THR-075": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "The definition covers new thyrotoxicosis, hypothyroidism or both in the year following delivery in women without prior clinical thyroid disease.",
+          "url": "https://australianprescriber.tg.org.au/articles/thyroid-disorders-in-pregnancy-and-postpartum.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S76 Postpartum thyroiditis",
+          "quote": "Postpartum thyroiditis is defined as the development of hypothyroidism, thyrotoxicosis or both in the year following delivery, in any woman who did not have clinical evidence of thyroid disease before pregnancy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7661f30d94a4978baf21be62b0f56452243db58f6ee7c4b6fc47a02bc6b6e5de",
+        "reviewer": "independent-legreview3",
+        "reason": "The definition covers the first postpartum year without previous clinical disease. Three and six months truncate that window while 24 months extends it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://australianprescriber.tg.org.au/articles/thyroid-disorders-in-pregnancy-and-postpartum.html": "0db9ed5125b220ef503412d80d8e90f334766c2aa421b3e52448d683e4f4c196"
+      }
+    },
+    "AUOPRA-THR-022": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "Removing a medicine from its original packaging can compromise its stability. Suitability for a dosing aid therefore depends on the medicine.",
+          "url": "https://australianprescriber.tg.org.au/articles/encouraging-adherence-to-long-term-medication.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S84 Patient reminders, stability",
+          "quote": "The stability of some drugs may be compromised by repackaging."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46100355cb304bd78d3f9ffbea454ff5933b8b597ee72e63e684b7381f43ed4f",
+        "reviewer": "independent-legreview3",
+        "reason": "Repackaging can compromise stability. Bioavailability, clinical duration and elimination describe post-administration processes rather than storage suitability.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://australianprescriber.tg.org.au/articles/encouraging-adherence-to-long-term-medication.html": "06c38265c0ff36d4fd90cf0334a6f01bd72c91cf703365b0d71befbc9eea02db"
+      }
+    },
+    "AUOPRA-THR-080": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "When reviewing blood pressure medicines in older people, balance prevention of cardiovascular events against harms such as dizziness and falls.",
+          "url": "https://australianprescriber.tg.org.au/articles/deprescribing-in-older-people.html",
+          "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
+          "locator": "S83 Reappearance of the original disease or symptoms, antihypertensives",
+          "quote": "Many older people are prescribed antihypertensives to reduce their risk of cardiovascular events. This needs to be carefully balanced with the potential for harms (e.g. dizziness, falls)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a082c183be1e709dd33eaa3e919e9d7f12d7ebdf19f3d8c814691af92b3cf9bf",
+        "reviewer": "independent-legreview3",
+        "reason": "Falls accompany dizziness among cited treatment harms. Rebound and withdrawal concern stopping therapy and fluid retention is not the cited postural safety concern.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://australianprescriber.tg.org.au/articles/deprescribing-in-older-people.html": "07d474091e367719411f169cf0ca91117ee2c0e360ff80086ba58bed8493f2a8"
+      }
+    },
+    "AUOPRA-THR-085": {
+      "author": "repair-auopra",
+      "citations": [
+        {
+          "claim": "Treatment and information handling involve distinct consent decisions. They may occur together, but agreement to treatment alone does not establish the scope of information consent.",
+          "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/introduction-and-key-concepts",
+          "edition": "www.oaic.gov.au primary text, accessed 2026-12-20",
+          "locator": "S92 Consent, information handling versus treatment",
+          "quote": "consent to the handling of health information and consent to treatment often occur at the same time, though they are distinct authorities by a patient to different things."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "036cefd0ffda907f42f47db6e70adf7df94e6d058791feae707a25297f506598",
+        "reviewer": "independent-legreview3",
+        "reason": "The authorities remain distinct even when concurrent. Separate visits are unnecessary and neither the same visit nor the same clinician combines the authorizations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/introduction-and-key-concepts": "d3ff42e3d8dbe4a5da9f1834987aa7a73ac51ba4242fe438369f428969301fa8"
+      }
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "bank": "data/waterdist-questions.json",
+  "sources": "tools/next100/waterdist/sources.md",
+  "items": {
+    "WDIST-HYD-022": {
+      "author": "repair-waterdist",
+      "citations": [
+        {
+          "claim": "A sudden change in flow velocity produces a pressure wave. The spike can occur as moving water comes to a stop.",
+          "url": "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf",
+          "edition": "files.dep.state.pa.us primary text, accessed 2026-12-20",
+          "locator": "DEP 8 2-26, 2-27",
+          "quote": "Water hammer is the momentary increase in pressure inside a pipe caused by a sudden change of direction or velocity of the liquid in the pipe. Basically, water rushing through a pipe comes to an abrupt stop. The sudden stop creates a shock wave."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8081ca855cd10898c17f89f14c87635ec0515682f57811c7d137a1c3893535f",
+        "reviewer": "independent-legreview1",
+        "reason": "DEP describes a shock wave from sudden velocity change. Gradual head rise and steady friction changes lack the abrupt event, and wall thinning does not describe the pump trip.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf": "5cc081279837ef30d7ad38b416086ad98d76fef5887cce6f0b5697239f6c5c4a"
+      }
+    },
+    "WDIST-OPS-052": {
+      "author": "repair-waterdist",
+      "citations": [
+        {
+          "claim": "Run-hour meters and cycle counters show how duty is shared between pumps. Electrical readings alone do not show the history of starts.",
+          "url": "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/331-351.pdf",
+          "edition": "doh.wa.gov primary text, accessed 2026-12-20",
+          "locator": "WA 331-351 5",
+          "quote": "Many water systems use a pump alternator or lead/lag pump controllers. You can use the pump-run hour meter and pump cycle counter to verify these control systems are working properly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ccaecf071458762e15e94d9ec6044fd28e6440e0e5532bde4d24a33bf59828a",
+        "reviewer": "independent-legreview1",
+        "reason": "Washington identifies hours and cycle counts as alternator checks. Electrical measurements, tank settings and flow or head readings do not directly record each pump's starts and accumulated duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/331-351.pdf": "cdaf32375e5e0c0ef3f408d10a6ab808bba6cb1a7d1861e6fe5336dc1493ae12"
+      }
+    },
+    "WDIST-SAF-013": {
+      "author": "repair-waterdist",
+      "citations": [
+        {
+          "claim": "A correlator uses acoustic information to help locate a leak. Zone flow measurements help narrow the search area.",
+          "url": "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf",
+          "edition": "files.dep.state.pa.us primary text, accessed 2026-12-20",
+          "locator": "DEP 8 2-31",
+          "quote": "Use of acoustic equipment e.g. geophones, devices using amplifiers to boost sound such as ground mikes, and other listening devices, and correlators to help pinpoint leaks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5985cf5c39216b70fe3d3cf2af11bbb15d181d129554cd88cbbcba52527a6b84",
+        "reviewer": "independent-legreview1",
+        "reason": "DEP identifies acoustic correlators for pinpointing and district inflows for area detection. Pressure histories and pump cycle totals likewise lack the acoustic location measurement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf": "5cc081279837ef30d7ad38b416086ad98d76fef5887cce6f0b5697239f6c5c4a"
+      }
+    },
+    "WDIST-SAF-009": {
+      "author": "repair-waterdist",
+      "citations": [
+        {
+          "claim": "OSHA defines oxygen deficiency as less than 19.5% by volume. The threshold itself is excluded.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146",
+          "edition": "www.osha.gov primary text, accessed 2026-12-20",
+          "locator": "OSHA 1910.146(b)",
+          "quote": "Oxygen deficient atmosphere means an atmosphere containing less than 19.5 percent oxygen by volume."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9de3403cb0edf671342200c6114237debf7728853a34d567014c640ae865ee93",
+        "reviewer": "independent-legreview1",
+        "reason": "OSHA uses strictly less than 19.5 percent by volume. 18.5 misses deficient readings, while 20.5 and 21 wrongly include higher concentrations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146": "50b65bc55e57851fb6899c58b731b82e9f2bb8660ce513fcdb4d1fa2b695feea"
+      }
+    },
+    "WDIST-SAF-019": {
+      "author": "repair-waterdist",
+      "citations": [
+        {
+          "claim": "Verification continues while hazardous energy can reaccumulate during servicing. A zero reading proves only the pressure at that instant.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+          "edition": "www.osha.gov primary text, accessed 2026-12-20",
+          "locator": "OSHA 1910.147(d)(5)(ii)",
+          "quote": "If there is a possibility of reaccumulation of stored energy to a hazardous level, verification of isolation shall be continued until the servicing or maintenance is completed, or until the possibility of such accumulation no longer exists."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f14e91b1fe39094bf2059a1d7f96e05da67309b205dbb834d9751ceed0cd74c7",
+        "reviewer": "independent-legreview1",
+        "reason": "OSHA continues verification until work finishes or dangerous buildup becomes impossible. A second zero reading and checking the lock cannot replace either endpoint, invalidating every alternative.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147": "254791a38682a3bd31ca9c56cb6d258e5170b39cd07b399e6121c1f5176c0d18"
+      }
+    },
+    "WDIST-SAF-034": {
+      "author": "repair-waterdist",
+      "citations": [
+        {
+          "claim": "Utilities should test switchover controls as well as the generator. A faulty automatic transfer switch can prevent takeover despite successful manual starting.",
+          "url": "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/331-351.pdf",
+          "edition": "doh.wa.gov primary text, accessed 2026-12-20",
+          "locator": "WA 331-351 9",
+          "quote": "You should test your emergency power generators and switchover controls periodically to ensure they are in proper operating condition."
+        },
+        {
+          "claim": "Utilities should test switchover controls as well as the generator. A faulty automatic transfer switch can prevent takeover despite successful manual starting.",
+          "url": "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/331-351.pdf",
+          "edition": "doh.wa.gov primary text, accessed 2026-12-20",
+          "locator": "WA troubleshooting, auxiliary power system",
+          "quote": "Automatic transfer switch (ATS) is not functioning. Manually start the auxiliary power system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67e8df59ed58e67e76f7d90fcaba5780c7c2e783bfa273e8a2ed3f1605b3343b",
+        "reviewer": "independent-round0",
+        "reason": "Washington identifies transfer failure and manual operation in its troubleshooting guide. Successful starting and manual load service point away from starting relay, voltage control and speed regulation and toward the switchover controls.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/331-351.pdf": "cdaf32375e5e0c0ef3f408d10a6ab808bba6cb1a7d1861e6fe5336dc1493ae12"
+      }
+    },
+    "WDIST-SAF-036": {
+      "author": "repair-waterdist",
+      "citations": [
+        {
+          "claim": "The enriched-atmosphere definition applies above 23.5% oxygen by volume. A reading of exactly 23.5% is at the threshold.",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146",
+          "edition": "www.osha.gov primary text, accessed 2026-12-20",
+          "locator": "OSHA 1910.146(b)",
+          "quote": "Oxygen enriched atmosphere means an atmosphere containing more than 23.5 percent oxygen by volume."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7558c73875d2041c5851d837317713b5308143caccaf98d03296232e8fcd3e1",
+        "reviewer": "independent-legreview1",
+        "reason": "OSHA uses above 23.5 percent oxygen. 21.5 and 22.5 trigger too early, while 24.5 misses part of the enriched range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146": "50b65bc55e57851fb6899c58b731b82e9f2bb8660ce513fcdb4d1fa2b695feea"
+      }
+    }
+  }
+}

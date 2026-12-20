@@ -616,3 +616,6 @@ Three web searches; every page below was returned by a search in this session.
 ## Correction check, 2026-12-14
 
 [MIT 15.433, lecture 23, pp. 11-12](https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf) explains why a strengthening basis helps the short hedger selling a crop and hurts the long hedger buying it. ALT-006 and ALT-007 now specify the futures position.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+CFA Institute Standard V(A), fetched 2026-12-20 https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a

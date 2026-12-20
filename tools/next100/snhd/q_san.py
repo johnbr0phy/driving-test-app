@@ -29,13 +29,7 @@ Q = [
         "Small black specks on walls or floors can indicate cockroach droppings. This is a sign to look for during pest checks.",
         "F066 SNHD p. 11 Pest Control, signs of infestation",
     ),
-    (
-        "Which two readings both meet SNHD's limits for storing utensils in standing water?",
-        "40°F and 136°F",
-        ["44°F and 136°F", "40°F and 132°F", "44°F and 132°F"],
-        "Standing water must be at or below 41°F or at or above 135°F. Both 40°F and 136°F meet those limits.",
-        "F054 SNHD p. 11 Other Sources of Contamination, Utensil Storage",
-    ),
+    ("What are SNHD's cold maximum and hot minimum for storing utensils in standing water?", '41°F and 135°F', ['40°F and 140°F', '45°F and 135°F', '41°F and 130°F'], 'Store utensils in standing water at 41°F or colder or 135°F or hotter.', 'F054 SNHD p. 11 Other Sources of Contamination, Utensil Storage'),
 
     (
         "Where does SNHD direct a cook to keep a wiping cloth between uses during prep?",

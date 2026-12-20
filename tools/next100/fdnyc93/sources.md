@@ -47,3 +47,5 @@ C93 pp III, V. At FDNY headquarters in Brooklyn candidates use a touchscreen com
 - C93's cover calls this certificate citywide. The FDNY and NYC Business pages describe a person and location. Avoid the geographic validity question, prices and application procedures. The premises permit is a separate issue.
 - The Class I prohibition covers dry cleaning systems. Use the stated limits for the narrow spotting allowance and exclude Type V operations. The table on p 10 says between for some flash points. Use the precise lower and upper bounds from pp 3-5 and FC 2103.1.
 - Limit DF 2000 and SB 32 facts to the C-93 profiles. No claim about current formulations, medical treatment or first aid. Do not use dated tag colors or assume that an inspection record must be on a physical tag. Focus on facility-specific risks and equipment checks. Omit the general battery supplement. Leave out engineering specifications and thresholds for altered sites.
+
+Primary passages for the revised questions were checked on 2026-12-20.

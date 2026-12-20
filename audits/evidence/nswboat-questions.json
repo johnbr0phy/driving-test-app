@@ -1,0 +1,433 @@
+{
+  "bank": "data/nswboat-questions.json",
+  "sources": "tools/next100/nswboat/sources.md",
+  "items": {
+    "NSWBT-KIT-032": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "The rule includes boats exactly 6 m long. A second means of propulsion provides an exception.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p54,57",
+          "quote": "Paddles or oars with rowlocks must be carried on boats up to 6m long, unless the boat has a second means of propulsion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b3267b483b66657deac967d7c44c8bbe3f9d5294c1e83c07fc46093db1c999c",
+        "reviewer": "independent-legreview1",
+        "reason": "The handbook includes vessels up to 6 m without alternate propulsion. Under 6 omits the endpoint, 4.8 cuts off too early and under 8 adds longer boats.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-LAW-003": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "A recreational driver aged 18 or above must stay below 0.05. The lower 0.02 threshold applies to adults driving commercial vessels.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p94",
+          "quote": "Age and vessel BAC limit Aged under 18 (all vessels) 0.00 Aged 18 and over (recreational vessel) Under 0.05 Aged 18 and over (commercial vessel) Under 0.02"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6bc2f148db484040dc4121cf72ac64b805c03fdeff65cea989ac02ad40741b29",
+        "reviewer": "independent-legreview1",
+        "reason": "The NSW adult recreational band is strictly below 0.05. Equality is excluded, 0.02 belongs to adult commercial operators and zero to minors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-SOS-039": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "Listen without transmitting at first. If no shore station responds, try to relay the message and assist the vessel.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p150",
+          "quote": "If you hear a mayday call, you should not transmit, but continue to monitor the radio. If a shore station – such as the local Marine Rescue NSW unit – does not respond to the call, try to relay the message and help the vessel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7ff9d894a773f99f499a0e8babce2e4b34319fe90e5d1a55330ab03edddfe79",
+        "reviewer": "independent-legreview1",
+        "reason": "NSW calls for silent monitoring first and relay if shore fails to answer. Immediate repetition and immediate acknowledgment transmit prematurely, while waiting for a shore request misses the no-response case.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-WAT-019": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "Transport for NSW boating maps mark the regulated boundaries. Open waters can begin well inside a harbour entrance.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p129",
+          "quote": "Marine Safety Regulation 2016 Schedule 2 and Schedule 3 list boundaries for open waters. They are also marked on Transport for NSW (Maritime) boating maps"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a87c27374bc1fd903bd8d85163c3b181c6ca94a75c6b87d288596e334890579e",
+        "reviewer": "independent-legreview1",
+        "reason": "The handbook's open waters section identifies Transport for NSW boating maps and discusses boundaries inside harbour entrances. Berth, flooding and weather charts are not the stated boundary maps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-KIT-004": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "The open-area rule includes 4.8 m but stops short of 8 m. On shorter vessels children under 12 must wear lifejackets at all times.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p42",
+          "quote": "children aged under 12 years must wear a lifejacket: • Level 50S or above on enclosed waters • Level 100 or above on open waters. The rules about when children must wear a lifejacket depend on their age. • at all times on vessels less than 4.8m in length, or • whilst in open areas of vessels 4.8m to less than 8m in length, while the vessel is underway."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1cc27ebdcf917b12e15462594a09b9c9de07a85ecf3d21861f2a3ca10ad9deb2",
+        "reviewer": "independent-legreview1",
+        "reason": "The underway open-area band includes 4.8 m but excludes 8 m. The other ranges omit the lower endpoint, add the upper endpoint or do both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-KIT-008": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "A battery is a separate trigger for carrying an extinguisher. Its use for lighting rather than starting the engine makes no difference.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p51,57",
+          "quote": "You must carry a fire extinguisher if your boat has any of the following: Purchase fire extinguishers (and other safety equipment such as fire blankets) from a trusted or authorised dealer. Your fire extinguisher must meet the current Australian Standard AS 1841. • An engine that starts with a key or button (electric start) • A battery • Gas bottles or gas pipes (gas installation) Looking after your extinguisher: • A fuel-powered stove"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "54558bdc8d8b616f973913c082ccca830f400aea08269bacca3f9d8a2dd2e02d",
+        "reviewer": "independent-legreview1",
+        "reason": "A battery independently triggers carriage even for lighting. A fuel tank, spare starter cord and hand pump are absent from the extinguisher trigger list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-KIT-021": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "The all-times rule applies below 4.8 m. At exactly 4.8 m the rule for open areas while underway applies instead.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p42",
+          "quote": "children aged under 12 years must wear a lifejacket: • Level 50S or above on enclosed waters • Level 100 or above on open waters. The rules about when children must wear a lifejacket depend on their age. • at all times on vessels less than 4.8m in length, or • whilst in open areas of vessels 4.8m to less than 8m in length, while the vessel is underway."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14eea33de61da1e79e352411a0520832dd840f56489efd3d6211e0304ef9dff1",
+        "reviewer": "independent-legreview1",
+        "reason": "Only vessels strictly shorter than 4.8 m have this all-times child rule. Each alternative wrongly includes 4.8 m or extends the rule farther to 6 or 8 m.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-KIT-028": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "Both children are under 12 on a vessel shorter than 4.8 m. The adult also counts as alone because neither child has turned 12.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p34",
+          "quote": "Under 4.8m long Everyone must wear a lifejacket: Enclosed waters Alpine waters Open waters and crossing coastal bars At night (between sunset and sunrise) Or When alone on your boat (including when you have children aged under 12 on your boat)"
+        },
+        {
+          "claim": "Both children are under 12 on a vessel shorter than 4.8 m. The adult also counts as alone because neither child has turned 12.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p34",
+          "quote": "children aged under 12 years must wear a lifejacket: • Level 50S or above on enclosed waters • Level 100 or above on open waters. The rules about when children must wear a lifejacket depend on their age. • at all times on vessels less than 4.8m in length, or • whilst in open areas of vessels 4.8m to less than 8m in length, while the vessel is underway."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f04b1ae0e82e95b4238fd7bff56f7d1caf75aafa3749b15e6c28430bff60b98",
+        "reviewer": "independent-legreview1",
+        "reason": "Both children fall under the all-times rule and neither ends the adult's solo status. Children alone excludes the adult, adult plus younger excludes the ten-year-old, and younger alone excludes both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-KIT-040": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "The solo rule still applies with only children under 12 aboard. A passenger aged 12 meets the threshold.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p34",
+          "quote": "Under 4.8m long Everyone must wear a lifejacket: Enclosed waters Alpine waters Open waters and crossing coastal bars At night (between sunset and sunrise) Or When alone on your boat (including when you have children aged under 12 on your boat)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a56c20359e1e008ff78a0cf09d8575588ea50fbb0e57164571e92cb91a690ffd",
+        "reviewer": "independent-legreview1",
+        "reason": "Children below 12 do not break solo status. Ten is too young and both 14 and 16 exceed the minimum age of 12.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-LAW-008": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "Drivers under 18 must have a BAC of zero on all vessels. The recreational threshold of 0.05 applies from age 18.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p94",
+          "quote": "Age and vessel BAC limit Aged under 18 (all vessels) 0.00 Aged 18 and over (recreational vessel) Under 0.05 Aged 18 and over (commercial vessel) Under 0.02"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b251d7975e3d19b4e50b9bafbcd0275bc0119bb14c604d1ca2f1e6d79f13910d",
+        "reviewer": "independent-legreview1",
+        "reason": "Age 17 falls under the all-vessel zero rule. Both 0.05 choices and the commercial 0.02 threshold would wrongly permit positive readings.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-LAW-016": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "A driver under 16 needs a licensed person aged at least 16 aboard to exceed 10 knots.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p20",
+          "quote": "If you’re aged under 16, you must not drive a powered vessel: • in any race, display, regatta, exhibition or similar operation. • faster than 10 knots unless there’s a person aged 16 or over on board who has a boat or PWC licence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "658de6ec1c831cbdc571c9c8d5765dc3ac79af0f9aadf3e8f20bb82a75bb8e65",
+        "reviewer": "independent-legreview1",
+        "reason": "Alone at 15, the driver lacks the licensed older companion needed above 10 knots. Six is below the maximum, while 12 and 15 exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-LAW-022": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "At 6 knots or more the minimum clearance from structures such as jetties is 30 m.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p90",
+          "quote": "Powered vessels – including PWC – travelling at a speed of 6 knots or more must keep a minimum distance of 30m from: • other vessels – including when these vessels are moored or at anchor • structures – including jetties, bridges and navigation markers • the shore."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34ceffe1b7071759677589f07bf1058b4df9541b4d5dcad7acf93760bce5ff37",
+        "reviewer": "independent-legreview1",
+        "reason": "Nine knots activates the 30 m structure rule. Fifteen falls short, while 50 and 60 exceed the specified minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-SOS-004": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "The damage must exceed $5,000 for this reporting trigger to apply. Damage of exactly $5,000 falls outside it.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p152",
+          "quote": "You do not need to submit a report if you gave these details to authorised officers at the incident. The skipper of each vessel involved must submit a Vessel Incident Report if: Incident investigations • a person is killed or injured • there’s more than $5000 worth of damage to a vessel or other property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bf880f5fc5e5e7288ee66eb32178d9b33c6fd33be6f65728403317bae0a5ebbf",
+        "reviewer": "independent-legreview1",
+        "reason": "With no officer exception the property trigger is strictly above $5,000. Inclusive $5,000 wrongly includes equality, $2,500 starts early and $10,000 starts late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-LAW-023": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "An observer under 16 must hold either a boat licence or a PWC licence. The skipper's age does not remove this condition.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p102",
+          "quote": "As the observer, you must: • have a PWC licence • have a boat licence or PWC licence if you’re aged under 16"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d03febce3a544ccfb8d7c340e3856f7c22a78dcd3e7d65ec4cf8cc043d251dd4",
+        "reviewer": "independent-legreview1",
+        "reason": "The handbook's observer provision accepts either licence under 16. The adjoining PWC-only requirement concerns the driver, a boat licence is not additionally required, and an adult skipper supplies no exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    },
+    "NSWBT-SOS-030": {
+      "author": "repair-nswboat",
+      "citations": [
+        {
+          "claim": "Some propellers keep turning in neutral. NSW guidance advises switching off the engine near people in the water.",
+          "url": "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf",
+          "edition": "www.nsw.gov.au primary text, accessed 2026-12-20",
+          "locator": "NSW Boating Handbook 2026 p157,164",
+          "quote": "Always turn the engine off when you’re near people in the water. Some propellers can continue to spin even in neutral."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e3b27a95be956878511f20dd063663afefbb819379513dfb99fc35abab0bb325",
+        "reviewer": "independent-legreview1",
+        "reason": "NSW directs shutdown near swimmers because neutral may leave the propeller spinning. Jo shuts down, Lee idles, ruling out Lee alone, both and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2021-03/boating-handbook.pdf": "1456e01d4c445cb9aecf193b614d62b2150b4d5d77f79665514632bf64573578"
+      }
+    }
+  }
+}

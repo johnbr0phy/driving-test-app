@@ -95,3 +95,5 @@ The official standard sets scope. Technical sources include the Canadian Centre 
 - N20. [Enerpac, Safety Handbook For Hydraulic Cylinders](https://www.enerpac.com/en-US/resources/education/safety-handbook-for-hydraulic-cylinders), fetched 2026-12-16. Supports F158.
 - N23. [Enerpac, Safety Handbook For Couplers](https://www.enerpac.com/en-US/resources/education/safety-handbook-for-couplers), fetched 2026-12-16. Supports F162.
 - N1. [Enerpac, two-speed hydraulic hand pump specifications](https://www.enerpac.com/en-us/lightweight-hand-pumps/hand-pump-two-speed/P392), fetched 2026-12-16. Supports F166.
+
+Primary passages for the revised questions were checked on 2026-12-20.

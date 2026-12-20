@@ -92,3 +92,5 @@ AIA Contract Documents references below apply to the stated editions with unmodi
 - **G203I** AIA Contract Documents, Instructions for G203-2022, BIM Execution Plan (fetched 2026-12-16). The plan documents model coordination and authorized use. <https://help.aiacontracts.com/hc/en-us/articles/7356618493075-instructions-g203-2022-bim-execution-plan>
 - **G701I** AIA Contract Documents, Instructions for G701-2017, Change Order (fetched 2026-12-16). The instructions identify approvals and effects on the contract sum and time. <https://help.aiacontracts.com/hc/en-us/articles/1500009322061-instructions-g701-2017-change-order>
 - **G709S** AIA Contract Documents, Summary of G709-2018, Proposal Request (fetched 2026-12-16). The request solicits pricing and time information for a possible change. <https://help.aiacontracts.com/hc/en-us/articles/1500009447221-summary-g709-2018-proposal-request>
+
+Primary passages for the revised questions were checked on 2026-12-20.

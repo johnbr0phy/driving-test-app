@@ -1,0 +1,90 @@
+{
+  "bank": "data/fdny-g23-questions.json",
+  "sources": "tools/next100/fdnyg23/sources.md",
+  "items": {
+    "FDNYG23-EVT-019": {
+      "author": "repair-fdnyg23",
+      "citations": [
+        {
+          "claim": "The supervising certificate holder must inspect both the equipment and incidental storage before operations begin each day.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "G-23 p.49, R6109-01(j)(9)(E)",
+          "quote": "The certificate of fitness holder supervising LPG storage, handling and use in connection with the event shall inspect each device, equipment or system and incidental storage area prior to commencement of use each day to confirm that all such devices, equipment and systems are in good working order and that all necessary and appropriate fire safety precautions have been taken."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5ad8f68cb540b8c125b306c253f976177b38aafb753cd6a453ac477afc1a35e",
+        "reviewer": "independent-legreview1",
+        "reason": "FDNY requires a daily inspection before use. Deliveries are not the trigger, opening alone misses later days, and shift end is too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "FDNYG23-FIR-015": {
+      "author": "repair-fdnyg23",
+      "citations": [
+        {
+          "claim": "Test each time a connection is made and whenever a leak is suspected. A previous test does not rule out a later leak.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "R6109-01(f)(12), G-23 p.24",
+          "quote": "Each time a connection is made to a LPG container, or a leak is suspected, the connection shall be tested by the application of a soap solution or its equivalent to joints, valves and fittings."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "53ef650a5cd8713344c59f40a2f50d42e733fbcdc65717efa78c0ca4d4499acf",
+        "reviewer": "independent-legreview1",
+        "reason": "The rule triggers at every connection and suspected leak. Either single test misses the other event, and scheduled startup defers both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "FDNYG23-GAS-027": {
+      "author": "repair-fdnyg23",
+      "citations": [
+        {
+          "claim": "The container must be designed for this handling method. A rated sling by itself does not establish that the cylinder is suitable.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g23-noe-study-materials.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "G-23 p.14, FC 5305.10.2",
+          "quote": "Ropes, chains, or slings must not be used to suspend compressed gas containers. The containers have to be designed for such handling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d9b1fd2328d9e15b00a9dee15b5ab364b4df5dc93331aac104ba7ddd577cfd5",
+        "reviewer": "independent-legreview1",
+        "reason": "G-23 and FC 5305.10.2 require a container designed for suspension. Valve protection, a threaded cap and upright securing do not establish that design.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g23-noe-study-materials.pdf": "8540db1d68812744d3b7bd39d19344acdb9e4e8cbf2e3e2e8e9535c1b3931dc6"
+      }
+    }
+  }
+}

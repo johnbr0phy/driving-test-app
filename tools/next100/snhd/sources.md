@@ -34,3 +34,5 @@ SNHD Environmental Health Division, [Food Handler Training Book, English](https:
 Use SNHD's rules for first-time applicants in the Las Vegas and Clark County area. Other jurisdictions may use different figures. Exclude renewal testing, manager certification, fees, retest dates, appointment details as test items, and specialized operations covered only by videos.
 
 On page 6 the cold receiving chart labels 41°F "or below" while the text says "below 41°F". It labels hot deliveries at 135°F and describes them as "above 135°F". Do not base an acceptance decision on a delivery at either endpoint. The holding chart on pages 7 and 8 separately labels 41°F for cold holding and 135°F for hot holding. The shellfish tag rule gives 90 days without saying which event starts the count. Do not infer a start event. For symptom reporting, the 24-hour period is a required minimum and does not establish clearance after a specific diagnosis.
+
+Primary passages for the revised questions were checked on 2026-12-20.

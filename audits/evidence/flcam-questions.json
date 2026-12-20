@@ -1,0 +1,97 @@
+{
+  "bank": "data/flcam-questions.json",
+  "sources": "tools/next100/flcam/sources.md",
+  "items": {
+    "FLCAM-INS-011": {
+      "author": "repair-flcam",
+      "citations": [
+        {
+          "claim": "An owner-installed improvement serving one unit and outside the standard construction falls outside the association's statutory reconstruction duty.",
+          "url": "https://flsenate.gov/Laws/Statutes/2025/Chapter718/All",
+          "edition": "flsenate.gov primary text, accessed 2026-12-20",
+          "locator": "718 s. 718.111(11)(n)",
+          "quote": "The association is not obligated to pay for any reconstruction or repair expenses due to property loss to any improvements installed by a current or former owner of the unit or by the developer if the improvement benefits only the unit for which it was installed and is not part of the standard improvements installed by the developer on all units as part of original construction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "03ab379ab77424ece62a96fd2ea3ad63b63247ed0640c4b46b9dcf2c1ab66744",
+        "reviewer": "independent-legreview3",
+        "reason": "The one-unit owner upgrade is outside original standard improvements, also under 2026 wording. No reconstruction obligation means no full, half or deductible-based share.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://flsenate.gov/Laws/Statutes/2025/Chapter718/All": "a0f63a57ea6fc749f90f36e449724d4a3a2f764e4adb9bc9b146222f486354a9"
+      }
+    },
+    "FLCAM-INS-003": {
+      "author": "repair-flcam",
+      "citations": [
+        {
+          "claim": "The statutory exclusion expressly includes countertops located within the unit and serving it alone.",
+          "url": "https://flsenate.gov/Laws/Statutes/2025/Chapter718/All",
+          "edition": "flsenate.gov primary text, accessed 2026-12-20",
+          "locator": "718 s. 718.111(11)(f)3",
+          "quote": "The coverage must exclude all personal property within the unit or limited common elements, and floor, wall, and ceiling coverings, electrical fixtures, appliances, water heaters, water filters, built-in cabinets and countertops,"
+        },
+        {
+          "claim": "The statutory exclusion expressly includes countertops located within the unit and serving it alone.",
+          "url": "https://flsenate.gov/Laws/Statutes/2025/Chapter718/All",
+          "edition": "flsenate.gov primary text, accessed 2026-12-20",
+          "locator": "718 s. 718.111(11)(f)3",
+          "quote": "window treatment components, or replacements of any of the foregoing which are located within the boundaries of the unit and serve only such unit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4db761066c0462053b02c5b040797fc4283fcc76d2aab0e4460591b5384d2052",
+        "reviewer": "independent-legreview3",
+        "reason": "The exclusion expressly covers countertops serving one unit, as confirmed in the 2026 text. Framing, slabs and beams are structural components rather than excluded coverings or fixtures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://flsenate.gov/Laws/Statutes/2025/Chapter718/All": "a0f63a57ea6fc749f90f36e449724d4a3a2f764e4adb9bc9b146222f486354a9"
+      }
+    },
+    "FLCAM-LAW-008": {
+      "author": "repair-flcam",
+      "citations": [
+        {
+          "claim": "The account identifies associations the CAM serves as onsite manager. A new onsite assignment changes that list.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter468/All",
+          "edition": "www.flsenate.gov primary text, accessed 2026-12-20",
+          "locator": "468 s. 468.432(3)",
+          "quote": "identify each community association for which he or she is the designated onsite community association manager. A licensee must update his or her online licensure account with this information within 30 days after any change to the required information."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f12143ea306aae9b1645cd10372cca9636526cb5cf6b548a240b7b611babad1",
+        "reviewer": "independent-legreview3",
+        "reason": "Designated onsite associations must be kept current. Staff supervision, inspection hours and moving within one property do not change the identified association.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/Chapter468/All": "48ef6f0a19fb6b77a2a0edf34fa36aa9b053a8d2db130db0230201d7d385ae6a"
+      }
+    }
+  }
+}

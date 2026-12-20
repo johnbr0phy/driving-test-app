@@ -1,0 +1,419 @@
+{
+  "bank": "data/carsmill-questions.json",
+  "sources": "tools/next100/carsmill/sources.md",
+  "items": {
+    "RSMILL-FLU-004": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Less gas escapes from internal surfaces after repeated evacuation. A steady leak would give more uniform times for the same pressure rise.",
+          "url": "https://www.leybold.com/en/knowledge/vacuum-fundamentals/leak-detection/pressure-rise-and-drop-tests",
+          "edition": "www.leybold.com primary text, accessed 2026-12-20",
+          "locator": "L4 Pressure rise test",
+          "quote": "If the time for the pressure rise Δp increases, this effect is most likely caused by a reduced gas liberation on the inside of the apparatus."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b701b9429ddee1cf1512b2c1155f851e94bad2158ca57bd89bfaeb1750513378",
+        "reviewer": "independent-legreview2",
+        "reason": "Leybold links increasing intervals for the same rise to declining internal gas release. Constant flange and pinhole flows predict stable intervals and a growing leak would shorten them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.leybold.com/en/knowledge/vacuum-fundamentals/leak-detection/pressure-rise-and-drop-tests": "9a9dba09928b51939697e769ad501667e86535a18f567baafd576a3337f29019"
+      }
+    },
+    "RSMILL-FLU-032": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Partial engagement can leave the checks closed. Engage the threads fully by hand to allow oil flow.",
+          "url": "https://www.enerpac.com/en-US/resources/education/safety-handbook-for-couplers",
+          "edition": "www.enerpac.com primary text, accessed 2026-12-20",
+          "locator": "N23 Couplers, thread engagement",
+          "quote": "Tighten couplers hand tight only; do not use wrenches. The threads must be fully engaged to allow for proper oil flow."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5eb362da6c4cbb239d6948598cebbd044a1fe0f2fc027aaffb0b9aeed3715c24",
+        "reviewer": "independent-legreview2",
+        "reason": "Enerpac requires full hand engagement for oil flow and describes partial connection with closed checks. Wrench preload is prohibited, flats do not establish engagement and a gap is no substitute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.enerpac.com/en-US/resources/education/safety-handbook-for-couplers": "c43ab081d6cd13499fb61b0ab9bb78ddb9bcec2a268dce9907a281cdd06700ed"
+      }
+    },
+    "RSMILL-MNT-010": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "A spectrum shows peaks at individual frequencies. This lets the mechanic distinguish shaft speed from its multiples.",
+          "url": "https://www.fluke.com/en-us/learn/blog/alignment/understanding-vibration-monitoring-overall-vibration-part-3",
+          "edition": "www.fluke.com primary text, accessed 2026-12-20",
+          "locator": "F6 Overall vibration analysis",
+          "quote": "Analyzing Spectrum Data from Rotating Machines—3 Simple Steps It takes years for someone to get trained to be a good vibration analyst but we only need to look at the high points to review the data such as that shown in Figure 1 below: Analyzing that data is a three-step process: Identify vibration peaks as they relate to a source component on the machine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06573bad3a620e2894a07a397397273205869e13951717e8efc38fa2e17bd271",
+        "reviewer": "independent-legreview2",
+        "reason": "Fluke's spectrum discussion shows the 1X shaft peak and harmonics at multiples. Overall velocity and peak-to-peak trends collapse frequencies, while an orbit shows motion rather than frequency-separated peaks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.fluke.com/en-us/learn/blog/alignment/understanding-vibration-monitoring-overall-vibration-part-3": "ea4a1b49fae6cea7d322882deb5d70f78291e94d6642859bdb33be7e6633f34e"
+      }
+    },
+    "RSMILL-PRO-007": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Grout distributes load beneath the conveyor support and helps limit vibration.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS D-20.01.09P",
+          "quote": "D-20.01.09P grout conveying system conveying system is grouted to distribute load and minimize vibration"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3597e9955bf147b8daef9dec17118ee174c60408b7d7c786375603dfe0fb2817",
+        "reviewer": "independent-legreview2",
+        "reason": "Grout distributes support load and limits vibration. It does not establish belt tension, relocate anchor spacing or reposition supports and shafts after alignment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf": "efd98365ebefb381aa78e5415d6e8a864941bb71ba40d691b589682bb4346512"
+      }
+    },
+    "RSMILL-PRO-014": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Stroking the actuator checks valve movement. A control signal or supply pressure alone does not demonstrate travel.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS D-19.05.06P",
+          "quote": "D-19.05.06P verify operation of valves operation of valves is verified by stroking the actuator"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "482121577bb2595dd2fc99b4a7a8ecde97173b04e091c28c083d31b4a8260aeb",
+        "reviewer": "independent-legreview2",
+        "reason": "Actuator stroking directly verifies valve operation. Supply pressure and controller output show inputs, while a limit switch check verifies an indication rather than travel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf": "efd98365ebefb381aa78e5415d6e8a864941bb71ba40d691b589682bb4346512"
+      }
+    },
+    "RSMILL-PRO-023": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Buildup changes the effective circumference at one end of the roller, which can disturb tracking.",
+          "url": "https://foundations.martin-eng.com/knowledge/causes-of-conveyor-belt-mistracking",
+          "edition": "foundations.martin-eng.com primary text, accessed 2026-12-20",
+          "locator": "D2 Rotating components",
+          "quote": "Rotating components that have become frozen or inoperative due to material buildup or those with material accumulations that alter their circumference can be major contributors to erratic belt tracking."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d91935a78c077067d3fbb71d1cba24395abc77d4f818022ef557e0245cd1898",
+        "reviewer": "independent-legreview2",
+        "reason": "Material buildup changes circumference asymmetrically, the cited tracking mechanism. Deposit thickness does not imply altered bearing clearance, shaft spacing or axial play.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://foundations.martin-eng.com/knowledge/causes-of-conveyor-belt-mistracking": "1906a352b9683a4b793c0edc6d075360eac6fcb743e721d6f1a9ed5c78336ef8"
+      }
+    },
+    "RSMILL-MNT-016": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Washing removes or redistributes lubricant. Record its condition and location before cleaning.",
+          "url": "https://www.timken.com/resources/timken-bearing-damage-analysis-with-lubrication-reference-guide/",
+          "edition": "www.timken.com primary text, accessed 2026-12-20",
+          "locator": "M5 Bearing inspection, step 10",
+          "quote": "Following removal, but before cleaning, record observations of lubricant distribution and condition."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac640daeb5ccc81d96d2816eb37aa8fd28d3c81b0124562c465dc27e561120ea",
+        "reviewer": "independent-legreview2",
+        "reason": "Timken specifies lubricant location and condition before cleaning. Pitting, cage clearances and roller scoring describe solid surfaces rather than the lubricant record lost during washing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.timken.com/resources/timken-bearing-damage-analysis-with-lubrication-reference-guide/": "d2270f8505d25464f8f6cec3cae8a2b9fc3c74fee94a29d3f46f1c580c7b5f74"
+      }
+    },
+    "RSMILL-MNT-019": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Run-in monitoring includes adjusting packing and retorquing bolts. It also includes checking alignment and fluid levels.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS F-24.01.07P and range p 231",
+          "quote": "monitoring activities include: packing adjustments, re-torque bolts, alignments, fluid levels, temperature, vibration"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9bfc646e988646826140ce8c8fe14a0ec59f8f5403796ad915241fe345c63c0e",
+        "reviewer": "independent-legreview2",
+        "reason": "Red Seal lists packing adjustment and bolt retorque, also alignment and fluids. Seal and relief settings, valve timing and preload, and gear mesh and end play are not its listed run-in pairs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf": "efd98365ebefb381aa78e5415d6e8a864941bb71ba40d691b589682bb4346512"
+      }
+    },
+    "RSMILL-PRO-003": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Vapour can form when local pressure reaches or falls below vapour pressure. Both 24 and 28 kPa meet that condition.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf",
+          "edition": "www.energy.gov primary text, accessed 2026-12-20",
+          "locator": "G2 Common pumping system problems, cavitation",
+          "quote": "This drop can lower the fluid pressure to the fluid’s vapor pressure or below. At this point, the fluid “boils,” changing from a liquid to a vapor. Known as cavitation,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c26e844b90f413076fe5fb2f2db8fe266867c5a31c5739ba63f3c75a19edc4ad",
+        "reviewer": "independent-legreview2",
+        "reason": "Cavitation can begin at or below 28 kPa absolute, covering 24 and 28. The mixed pairs each include a pressure above threshold and the pair of 30 and 32 exceeds it twice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf": "e8975ae00a5d74bfb9f1512f8b2cd85a56359f61d8109bbb18bfdc6d3eb52eb4"
+      }
+    },
+    "RSMILL-TRN-002": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Debris rolling between the raceway and rolling elements can leave bruises and pits on both surfaces.",
+          "url": "https://www.timken.com/resources/timken-bearing-damage-analysis-with-lubrication-reference-guide/",
+          "edition": "www.timken.com primary text, accessed 2026-12-20",
+          "locator": "M5 Pitting and bruising p 7",
+          "quote": "External debris contamination rolling through the bearing may cause pitting and bruising of the rolling elements and races."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e360b06891b5849bd766b84649ee8ce1a7f6f8420b37179cf29d88f3d6fe9e4",
+        "reviewer": "independent-legreview2",
+        "reason": "Timken links pitting and bruising on both contact surfaces to rolling debris. Seal sliding acts elsewhere, while uniform expansion and housing movement do not account for scattered contact bruises.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.timken.com/resources/timken-bearing-damage-analysis-with-lubrication-reference-guide/": "d2270f8505d25464f8f6cec3cae8a2b9fc3c74fee94a29d3f46f1c580c7b5f74"
+      }
+    },
+    "RSMILL-MNT-002": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "The overall reading summarizes vibration energy. Identifying individual peaks requires spectral data.",
+          "url": "https://www.fluke.com/en-us/learn/blog/alignment/understanding-vibration-monitoring-overall-vibration-part-3",
+          "edition": "www.fluke.com primary text, accessed 2026-12-20",
+          "locator": "F6 Overall vibration analysis",
+          "quote": "The time domain data is used to calculate one single overall vibration value, which represents the average energy of the vibration sample."
+        },
+        {
+          "claim": "The overall reading summarizes vibration energy. Identifying individual peaks requires spectral data.",
+          "url": "https://www.fluke.com/en-us/learn/blog/alignment/understanding-vibration-monitoring-overall-vibration-part-3",
+          "edition": "www.fluke.com primary text, accessed 2026-12-20",
+          "locator": "F6 Overall vibration analysis",
+          "quote": "Identify vibration peaks as they relate to a source component on the machine. The largest peak typically comes from the shaft."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5f9625e407b8212061e8aa3d6d6a4ba7a6097121b275a01db39ffa77cf41dcb",
+        "reviewer": "independent-legreview2",
+        "reason": "Fluke defines the overall value as average energy across the sample. The largest peak, shaft component and highest frequency each isolate one contribution instead.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.fluke.com/en-us/learn/blog/alignment/understanding-vibration-monitoring-overall-vibration-part-3": "ea4a1b49fae6cea7d322882deb5d70f78291e94d6642859bdb33be7e6633f34e"
+      }
+    },
+    "RSMILL-MNT-008": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Composition and material thickness are component characteristics used to select a method for detecting defects.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS F-23.04.02P and range p 225",
+          "quote": "F-23.04.02P select NDT method based on component characteristics NDT method is selected based on component characteristics to detect defects according to site and manufacturers’ specifications, and jurisdictional regulations RANGE OF VARIABLES component characteristics include: ferrous, non-ferrous, hardness, ductility, composition, malleability, material thickness"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dfa1535180afcd045a6d5a6292a9091c63cc8751b184377e2034962def045c10",
+        "reviewer": "independent-legreview2",
+        "reason": "Red Seal specifically lists material composition and thickness. Bore and length, joint spacing and bend radius, and colour and diameter do not appear as listed pairs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/indust-mech-mill/previous/rsos.pdf": "efd98365ebefb381aa78e5415d6e8a864941bb71ba40d691b589682bb4346512"
+      }
+    },
+    "RSMILL-MNT-022": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "Grease provides less cooling than lubricating oil. The resulting temperature rise can be a problem under continuous heavy loads.",
+          "url": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/lubrication-of-gears.html",
+          "edition": "khkgears.net primary text, accessed 2026-12-20",
+          "locator": "K4 Grease lubrication",
+          "quote": "The cooling effect of grease is not as good as lubricating oil. So it may become a problem with temperature rise under high load"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "710e5c238564a78b283f08aab8c8851cd93bf9728ab5908dadee2facad41704c",
+        "reviewer": "independent-legreview2",
+        "reason": "KHK states grease cools less effectively and heat can accumulate under load. Seal leakage and increased circulation are different mechanisms and faster dissipation reverses the cited effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://khkgears.net/new/gear_knowledge/gear_technical_reference/lubrication-of-gears.html": "efb9683ab3f50af2c8fbdbb0d559a163cd9ca833b5d9508e69a75736bd43f59d"
+      }
+    },
+    "RSMILL-PRO-004": {
+      "author": "repair-carsmill",
+      "citations": [
+        {
+          "claim": "The belt allows the motor to sit outside the airstream. A direct drive axial fan exposes the motor to the moving gas.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "www.energy.gov primary text, accessed 2026-12-20",
+          "locator": "G1 Airstream Characteristics, particulate content and the fan drive train",
+          "quote": "In direct drive axial fans, the motor is exposed to the airstream."
+        },
+        {
+          "claim": "The belt allows the motor to sit outside the airstream. A direct drive axial fan exposes the motor to the moving gas.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "www.energy.gov primary text, accessed 2026-12-20",
+          "locator": "G1 Airstream Characteristics, particulate content and the fan drive train",
+          "quote": "In axial fans, belt drives offer an advantage by removing the motor from the airstream."
+        },
+        {
+          "claim": "The belt allows the motor to sit outside the airstream. A direct drive axial fan exposes the motor to the moving gas.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "www.energy.gov primary text, accessed 2026-12-20",
+          "locator": "G1 Belt drives",
+          "quote": "In axial fans, belt drives keep the motor out of the airstream, which can be an advantage in high temperature applications, or in dirty or corrosive environments."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91213c73e3bb765c6d66e565cb75a8996e78a5c7a0c9118c75052e4e730aa99a",
+        "reviewer": "independent-round1",
+        "reason": "DOE states the belt keeps the motor outside while direct axial drive exposes it. Direct alone and both wrongly include direct drive, and neither overlooks the belt advantage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/fan_sourcebook.pdf": "a64f052a7caf3bf3a038a9b2da912a1335a2e46ebc7773044fdeeb0890bf8c28"
+      }
+    }
+  }
+}

@@ -71,11 +71,7 @@ Q = [
      ["An enclosed stair tower", "A temporary access ramp", "A mobile work platform"],
      "Where this access rule applies, the NYC Building Code allows either an elevator or a qualifying hoist. A stair tower cannot substitute for required lifting equipment.",
      "F040 BC 3303.12.2, S60 p20 Elevator in readiness"),
-    ("On a dry construction standpipe, what can trigger the air alarm?",
-     "Loss of required pressure",
-     ["Rise in water temperature", "Low level in the roof tank", "Flow through a sprinkler"],
-     "The system signals when it cannot hold the required air pressure. That signal alone does not establish that a fire has started.",
-     "F032 S60 p14 Standpipe system and alarm system"),
+    ("Under FDNY's automatic air pressure alarm rule, a dry standpipe has a supervisory pressure of 18 psig. Which pair of readings must both activate the alarm?", '17 and 26 psig', ['18 and 25 psig', '17 and 24 psig', '19 and 26 psig'], 'The rule requires activation below 18 psig or above 25 psig. Thus 17 and 26 psig trigger the alarm, while 18 and 25 psig are the boundaries.', 'F032 S60 p14 Standpipe system and alarm system'),
 
     ("The standpipe inlet is lit at night. What else must that light illuminate?",
      "Connection sign",

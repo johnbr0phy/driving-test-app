@@ -1,0 +1,209 @@
+{
+  "bank": "data/ukif2-questions.json",
+  "sources": "tools/next100/ukif2/sources.md",
+  "items": {
+    "UKIF2-CSR-002": {
+      "author": "repair-ukif2",
+      "citations": [
+        {
+          "claim": "DISP 1.5 requires a prompt written summary resolution communication when the complaint is resolved within this period.",
+          "url": "https://api-handbook.fca.org.uk/files/sourcebook/DISP.pdf",
+          "edition": "api-handbook.fca.org.uk primary text, accessed 2026-12-20",
+          "locator": "fdisp DISP 1.5.1, 1.5.2A and 1.5.4",
+          "quote": "resolved by a respondent by close of business on the third business day following the day on which it is received:"
+        },
+        {
+          "claim": "DISP 1.5 requires a prompt written summary resolution communication when the complaint is resolved within this period.",
+          "url": "https://api-handbook.fca.org.uk/files/sourcebook/DISP.pdf",
+          "edition": "api-handbook.fca.org.uk primary text, accessed 2026-12-20",
+          "locator": "fdisp DISP 1.5.1, 1.5.2A and 1.5.4",
+          "quote": "Where the respondent considers a complaint to be resolved under this section, the respondent must promptly send the complainant a ‘summary resolution communication’, being a written communication"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8e6decb764d701a2984fd5274615aade528736aa81e518b697b29c1d98791e0",
+        "reviewer": "independent-legreview3",
+        "reason": "The three-business-day resolution provision calls for prompt written summary communication. A final letter, referral and holding reply are different complaint procedures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://api-handbook.fca.org.uk/files/sourcebook/DISP.pdf": "9c9f0bcbb987a1a40fda46b875d894fad7df49056570f2b4b4e3ae8a67d5d8ef"
+      }
+    },
+    "UKIF2-PER-012": {
+      "author": "repair-ukif2",
+      "citations": [
+        {
+          "claim": "Protection terms vary by insurer. The Ombudsman checks whether the insurer applied the policy and bonus conditions fairly.",
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/motor-insurance/fault-claims-no-claims-bonuses",
+          "edition": "www.financial-ombudsman.org.uk primary text, accessed 2026-12-20",
+          "locator": "fcar No-claims bonus, fncb Protected no-claims bonus",
+          "quote": "The rules about how the protection applies vary between insurers, so there can often be confusion about how no-claims bonuses actually work. We’ll check the terms and conditions of the policy and the no-claims bonus to make sure that you’ve applied them fairly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "610da9472a1ee7dc46062d9fb0271a0404ee24e2bc1b643879599d0ea31f0bd1",
+        "reviewer": "independent-legreview3",
+        "reason": "The Ombudsman checks fairness against the applicable protection terms. Protection alone does not require reinstating the premium, deleting a claim or refunding increases.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/motor-insurance/fault-claims-no-claims-bonuses": "32756c23a396323342fddf2e7e1fea3242f5a2246460c318e0449bdc18713ae8"
+      }
+    },
+    "UKIF2-PER-014": {
+      "author": "repair-ukif2",
+      "citations": [
+        {
+          "claim": "The Ombudsman considers specialist evidence on whether the claimant retains reasonable use of the affected part.",
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/medical-insurance/personal-accident-insurance",
+          "edition": "www.financial-ombudsman.org.uk primary text, accessed 2026-12-20",
+          "locator": "fpa Loss or loss of use",
+          "quote": "we’ll look at any specialist medical opinion on the extent of the customer’s injury. We'll think about whether you should pay the claim because the extent of the injury means it could reasonably be classed as a 'total' loss – or whether the body part still retains a reasonable level of use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd8e05b3b2c53a4dbc930678e2c568f28a23a5125f806be2ab08e05539be902a",
+        "reviewer": "independent-legreview3",
+        "reason": "Specialist evidence addresses reasonable residual hand use. Amputation and surgery are not required tests, and time off work measures a different consequence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/medical-insurance/personal-accident-insurance": "6be4f5fba1a6a5e456169a178288a94ec43042e4b71eaf163f1022c676f880ac"
+      }
+    },
+    "UKIF2-PER-028": {
+      "author": "repair-ukif2",
+      "citations": [
+        {
+          "claim": "An unforeseen, unintentional event can cause functional damage without visible breakage. Inability to focus means the lens can no longer perform its task.",
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/home-buildings-insurance/accidental-damage",
+          "edition": "www.financial-ombudsman.org.uk primary text, accessed 2026-12-20",
+          "locator": "facc Definition of accidental damage",
+          "quote": "unforeseen unintentional not only physical damage to an item, but also something that resulted in a loss of function so something can't perform the task it was designed to do"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ac25720f8f8b425dbfd8c8bb508f435a4675480d70544fdf68866665eb9730a",
+        "reviewer": "independent-legreview3",
+        "reason": "Lost focusing ability can be functional damage after an accidental drop. Visible breakage, reduced resale value and warranty cancellation are not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/home-buildings-insurance/accidental-damage": "b901d2a37ee551f2d51f3de31b16520784e6794d7a277f9b6163a0b9313b5072"
+      }
+    },
+    "UKIF2-PER-019": {
+      "author": "repair-ukif2",
+      "citations": [
+        {
+          "claim": "Recognition normally means the insurer meets fees up to the policy benefit limits. Recognition alone does not guarantee payment of every charge.",
+          "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/medical-insurance/private-medical-insurance-claims",
+          "edition": "www.financial-ombudsman.org.uk primary text, accessed 2026-12-20",
+          "locator": "fpmi Recognised consultants and hospitals",
+          "quote": "Private medical insurers usually have a list of ‘recognised’ consultants and hospitals whose fees your prepared to meet up to the policy benefit limits."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4f57c5f66657e029acc9640742da952985eb53d3561b7b48c9b93e3012bca6d",
+        "reviewer": "independent-legreview3",
+        "reason": "Recognition covers fees up to the benefit cap. Neither the full bill, an unrelated room tariff nor the local average displaces that cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/insurance/medical-insurance/private-medical-insurance-claims": "ddd91b423ab4e19c5c16c13563d9659b2277b9742f2bdf94ac5aa6ddf487162a"
+      }
+    },
+    "UKIF2-PRO-005": {
+      "author": "repair-ukif2",
+      "citations": [
+        {
+          "claim": "An extension can cover event cash kept at the home of a nominated or senior individual of the charity.",
+          "url": "https://www.gov.uk/government/publications/charities-and-insurance-cc49/charities-and-insurance",
+          "edition": "www.gov.uk primary text, accessed 2026-12-20",
+          "locator": "char 4.2 and 5.1, fundraising appeals",
+          "quote": "It could also be extended to cover loss of cash raised at an event when being carried or kept at the home of a nominated or senior individual of the charity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de7a21100041e69c8c34fdf8bbacaac58734cad0f7c8aef3499f724857e39037",
+        "reviewer": "independent-legreview3",
+        "reason": "A nominated collector can qualify as a designated charity individual. Attendance, volunteering alone and being a supplier do not meet the stated nomination or seniority condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.gov.uk/government/publications/charities-and-insurance-cc49/charities-and-insurance": "ed7289a5577fe5479f482a43ce777d951303aef5373f6e90befc116bd77aa120"
+      }
+    },
+    "UKIF2-BUS-024": {
+      "author": "repair-ukif2",
+      "citations": [
+        {
+          "claim": "Monitoring can alert businesses to security issues so they can act before an incident causes serious harm.",
+          "url": "https://www.ncsc.gov.uk/collection/cyber-insurance-what-you-need-to-know/understanding-cyber-insurance-policies",
+          "edition": "www.ncsc.gov.uk primary text, accessed 2026-12-20",
+          "locator": "NCSC, Understanding cyber insurance policies, services frequently included in policies",
+          "quote": "Insurers can conduct IT vulnerability assessments and threat monitoring services, which send security alerts so businesses address issues before they lead to serious impacts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f9343cdda843d17e345f73d1b1f878c62477d88897c9a08cb2e072e7cce6b8d",
+        "reviewer": "independent-legreview3",
+        "reason": "NCSC describes alerts for the business to act on. Monitoring does not itself patch devices, certify controls or administer permissions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ncsc.gov.uk/collection/cyber-insurance-what-you-need-to-know/understanding-cyber-insurance-policies": "2cabfb0582d513c87e868fb62105d8f64cc51053dc71381d352eca24fc7e51a4"
+      }
+    }
+  }
+}

@@ -97,10 +97,7 @@ Q = [
      "At the factory", ["At first delivery", "At installation", "At each refill"],
      "The manufacturer sets the regulator's discharge rate at the factory. Leave that setting unchanged.",
      "F065 G-23 p.19, Regulator"),
-    ("A rated sling fits two cylinders. A is designed for suspension and B for cart handling alone. Which may the sling support?",
-     "Cylinder A alone", ["Cylinder B alone", "Both cylinders", "Neither cylinder"],
-     "Cylinder A has the required design for suspension. The sling's rating does not qualify cylinder B for that handling.",
-     "F058 G-23 p.14, FC 5305.10.2"),
+    ('A crew wants to suspend an LPG cylinder in a rated sling. What must they verify?', 'Cylinder design allows suspension', ['Valve guard covers the outlet', 'Protective cap is threaded on', 'Cylinder is secured upright'], 'The container must be designed for this handling method. A rated sling by itself does not establish that the cylinder is suitable.', 'F058 G-23 p.14, FC 5305.10.2'),
     ("A testing lab meeting NYC's recognition rules approves an LPG fryer and lists an LPG grill. Which meet the appliance rule?", 'Both appliances', ['Fryer alone', 'Grill alone', 'Neither appliance'], 'A nationally recognized testing laboratory may approve or list an appliance. Both the approved fryer and the listed grill meet this rule.', 'F064 G-23 p.22, R6109-01(f)(2)'),
 ]
 CHECKS = [((3 + 2) * 20, 100), (36 / 2, 18), (24 / 2, 12)]

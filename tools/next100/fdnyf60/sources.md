@@ -37,3 +37,5 @@ FDNY gives no numerical topic weights. Tigertest assigns five questions to permi
 ## Boundaries
 
 The guard's role is to watch for fire and check safety precautions. Operator procedures and unrelated watchperson duties are excluded. Apply the multiple-torch coverage exception only to non-roof construction questions. Apply the specific construction gas rules to LPG and CNG rooftop staffing. Use the higher roofing extinguisher requirement in the F-60 guide. The ordinary 30-minute minimum watch does not cancel the additional gas inspection schedule. The example 48-hour period for the signed inspection report on p. 21 differs from the required retention for the authorization and pre-work check report. For spacing on p. 33, apply FC 309.3.3 item 3 to removable packs in one fire area without special approval. The two-foot minimum applies through 20 kWh. Whole devices have a separate rule. No general authority to impair a sprinkler system or to fight a spreading fire is implied.
+
+Primary passages for the revised questions were checked on 2026-12-20.

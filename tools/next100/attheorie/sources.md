@@ -114,3 +114,5 @@ JUSLINE reprints the RIS consolidated federal law (Bundesrecht konsolidiert) wor
 - StVO § 52 lit. a Z 5, RIS (same link as above), re-read 2026-12-13: the sign says only that the driver in the direction of the red arrow waits when there is oncoming traffic; no walking pace and no alternating passage. ATTH-VOR-010 lost its mirror option; the new distractor (walking pace into the narrow section) is false under this text.
 - StVO § 16 Abs. 2 lit. c, JUSLINE reprint (https://www.jusline.at/gesetz/stvo/paragraf/16), fetched 2026-12-13: the ban covers "mehrspurige Fahrzeuge" at crossings not regulated by arm or light signals, except on the Vorrangstraße or when overtaking on the right. ATTH-UEB-009 now gives the key a reason and adds a strict wrong option (no vehicles at all at crossings), false because single-track vehicles are not covered.
 - StVO § 29a, JUSLINE reprint, re-read 2026-12-13: Abs. 2 unchanged. ATTH-TAU-011 options reworded so only the key opens with "Auf der Fahrbahn"; waiting between two groups delays the crossing and walking along the carriageway is not covered.
+
+Primary passages for the revised questions were checked on 2026-12-20.

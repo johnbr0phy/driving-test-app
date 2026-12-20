@@ -18,3 +18,5 @@ All 120 questions are original. No sample, past or commercial questions were use
 ## Reference checks and limits
 
 The published outline repeats instructor renewal. It is counted once. Some references on page 33 are blank or point to a different subject. The topic names govern coverage. Advertising is in 2110.0110, preenrollment disclosures in 2110.0730, supplies in 2110.0410, instructors in 2110.0630, prohibited uses in 2105.0377 through 2110.0740(A) and inspections in 2110.0125. The school rules control the specific school setting. The separate salon manager and instructor tests, other training programs, fees, fine amounts and future provisions such as the 2028 instructor renewal change are excluded.
+
+Primary passages for the revised questions were checked on 2026-12-20.

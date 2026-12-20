@@ -1,0 +1,62 @@
+{
+  "bank": "data/public-adjuster-questions.json",
+  "sources": "tools/next100/publicadjuster/sources.md",
+  "items": {
+    "PUBADJ-ROL-028": {
+      "author": "repair-publicadjuster",
+      "citations": [
+        {
+          "claim": "The adjuster may offer an inspection without suggesting that damage already exists. Model 228 bars inferring damage before inspection.",
+          "url": "https://content.naic.org/sites/default/files/model-law-228.pdf",
+          "edition": "content.naic.org primary text, accessed 2026-12-20",
+          "locator": "M228 standards of conduct",
+          "quote": "A public adjuster shall not advertise or infer damage unless an inspection of the property has been completed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca4aa4937a26f7a9a39746119e46ec9dc389883bde8eded1eeda2ca4526eee8d",
+        "reviewer": "independent-legreview3",
+        "reason": "A completed property inspection is the prerequisite. A neighborhood survey, appointment or hail exposure does not establish that inspection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://content.naic.org/sites/default/files/model-law-228.pdf": "9d317f813d94b58570ffcf2396dbbf9040c5a8b594e06b29e389fb98303c2b28"
+      }
+    },
+    "PUBADJ-ROL-021": {
+      "author": "repair-publicadjuster",
+      "citations": [
+        {
+          "claim": "Model 228 limits apprentice compensation to a salary or an hourly wage.",
+          "url": "https://content.naic.org/sites/default/files/model-law-228.pdf",
+          "edition": "content.naic.org primary text, accessed 2026-12-20",
+          "locator": "M228 apprentice public adjuster",
+          "quote": "Compensation of an apprentice public adjuster shall be on a salaried or hourly basis only;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1612a258c18461ef237761fc5745889c8dc451c24db108d443b6f4b008a5d137",
+        "reviewer": "independent-legreview3",
+        "reason": "The model limits apprentices to salary or hourly pay. Every alternative includes a claim commission, per-file compensation or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://content.naic.org/sites/default/files/model-law-228.pdf": "9d317f813d94b58570ffcf2396dbbf9040c5a8b594e06b29e389fb98303c2b28"
+      }
+    }
+  }
+}

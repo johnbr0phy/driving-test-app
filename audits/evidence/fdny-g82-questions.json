@@ -1,0 +1,62 @@
+{
+  "bank": "data/fdny-g82-questions.json",
+  "sources": "tools/next100/fdnyg82/sources.md",
+  "items": {
+    "FDNYG82-ALM-004": {
+      "author": "repair-fdnyg82",
+      "citations": [
+        {
+          "claim": "Inlet pressure should closely match source pressure. A large difference can indicate a leak between the source and container.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "G-82 pp. 23-24, 5.4.1",
+          "quote": "very similar to the pressures observed at the appropriate gas source. If there is a significant difference, there may be a leak in the lines between the gas source and the gas container."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2657fdbc77fc95945039b0784f5cf091e554b3439487614fc297222182aff5e5",
+        "reviewer": "independent-legreview3",
+        "reason": "A substantial inlet-to-source disparity suggests a line leak rather than ordinary equalization. Excess liquid and syrup pump faults are not the cited interpretation of this comparison.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf": "15aaddeeebc49840cafc22f53687dcbddb999153355602aa74ae19b5000c69e6"
+      }
+    },
+    "FDNYG82-SYS-003": {
+      "author": "repair-fdnyg82",
+      "citations": [
+        {
+          "claim": "FDNY requires both a site diagram and photographs showing the proposed location and nearby features.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "G-82 p. 35, 10.1.2 and 3 RCNY 5304-01(c)(3)",
+          "quote": "Carbon dioxide storage containers for carbon dioxide beverage dispensing systems may be installed outdoors with prior Fire Department approval. Application for approval of the installation shall be made to the Technology Management Unit of the Bureau of Fire Prevention, and shall include a site diagram and photographs showing the proposed location of the installation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2fa3ef44c23678604d5d9b3a026ceb67dcb6a87516863d62cc46495e6297f01e",
+        "reviewer": "independent-legreview3",
+        "reason": "The outdoor application requires diagram and photographs, with surrounding features confirmed in the full passage. Every competing pair substitutes a schedule or invoice for at least one required item.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g82-noe-study-materials.pdf": "15aaddeeebc49840cafc22f53687dcbddb999153355602aa74ae19b5000c69e6"
+      }
+    }
+  }
+}

@@ -526,3 +526,8 @@ Searches this run: 2. Pages read, all fetched 2026-12-13:
   the two apart). The HSE enforcement guide entry above already gives that a prohibition notice can
   take effect immediately or be deferred (fact F015 corrected). The HSE ladders page gives 30
   minutes as a guide, not a limit (WAH-006 wording).
+
+Primary passages for the revised questions were checked on 2026-12-20.
+- HSE, Dangerous occurrences, paragraph 18, collapse of scaffolding (accessed 2026-12-20). https://www.hse.gov.uk/riddor/dangerous-occurences.htm
+- HSE, Notice type, prohibition notices (accessed 2026-12-20). https://www.hse.gov.uk/foi/internalops/og/ogprocedures/notices/noticetype.htm
+- HSE, Hand-arm vibration, a guide for employees (accessed 2026-12-20). https://www.hse.gov.uk/pubns/indg296.pdf

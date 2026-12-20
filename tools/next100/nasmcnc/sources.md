@@ -48,3 +48,6 @@ Every question in this bank is original. No NASM course quiz, practice exam or f
 - Carbohydrates and fats (chapters 7 and 8) are covered by intake ranges, Daily Values, label rules and diet evidence, not by digestion, fiber types, glycemic index or fatty acid classes.
 - Fees, bundle prices, recertification fees and CEU rules; NASM course quizzes and exam items; state licensure rules for dietitians (vary by state); the 2025-2030 Dietary Guidelines (not read); food allergen lists (source out of date); single-study figures quoted inside the JISSN review; caffeine and creatine facts that differ between ODS and ISSN.
 - SAMHSA TIP 35 is written for substance use counseling. Only its general motivational interviewing and stages of change content is used, worded for any behavior change.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+- University of Hawaii, Human Nutrition, Types of Scientific Studies (accessed 2026-12-20). https://pressbooks.oer.hawaii.edu/humannutrition2/chapter/1-types-of-scientific-studies/

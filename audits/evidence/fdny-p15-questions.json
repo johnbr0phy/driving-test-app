@@ -1,0 +1,34 @@
+{
+  "bank": "data/fdny-p15-questions.json",
+  "sources": "tools/next100/fdnyp15/sources.md",
+  "items": {
+    "FDNYP15-REC-012": {
+      "author": "repair-fdnyp15",
+      "citations": [
+        {
+          "claim": "Petroleum vapors outside the tank system trigger suspected leak reporting. The two-hour deadline runs from discovery.",
+          "url": "https://dec.ny.gov/sites/default/files/2024-01/part613.pdf",
+          "edition": "dec.ny.gov primary text, accessed 2026-12-20",
+          "locator": "6 NYCRR 613-2.4(b)(1)(i)",
+          "quote": "Suspected leaks must be reported to the Department’s Spill Hotline (800-4577362) within two hours after discovery and the procedures in subdivision (d) of this section must be followed for any of the following conditions: (i) the discovery of petroleum outside of a UST system at the facility or in the surrounding area (e.g., the presence of free product or vapors in soils, basements, sewer and utility lines, and nearby surface water);"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52f544611df2b604fbcbf8140819aaf79c63579b5c09cb8380e2da0de24a3573",
+        "reviewer": "independent-legreview2",
+        "reason": "Soil vapors outside the tank constitute a suspected leak on discovery. Confirmation, a future monitoring cycle and completion of testing are not reporting triggers that permit delaying the two-hour clock.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://dec.ny.gov/sites/default/files/2024-01/part613.pdf": "152d51eff247f0dd24a49b70950f59696d59a3f6e4c26c270d370f88bd85e438"
+      }
+    }
+  }
+}

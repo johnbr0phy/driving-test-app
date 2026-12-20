@@ -1,0 +1,419 @@
+{
+  "bank": "data/speech-language-pathology-questions.json",
+  "sources": "tools/next100/praxis5331/sources.md",
+  "items": {
+    "PRAXIS5331-ASM-013": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Added pauses can slow speech. Comparing clarity on the same narrative keeps the task constant while testing the effect on listeners.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA FLUENCY, Comprehensive Assessment, stimulability",
+          "quote": "stimulability testing (e.g., a person is asked to increase pausing and/or decrease speech rate in some other way)"
+        },
+        {
+          "claim": "Added pauses can slow speech. Comparing clarity on the same narrative keeps the task constant while testing the effect on listeners.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA FLUENCY, Comprehensive Assessment, stimulability",
+          "quote": "Speech rate strategies (e.g., increased pausing), which are used to increase speech fluency and intelligibility for those who clutter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28ca946e65fbbf04b3390140f3c8a79c705b723ed4c7739655e86c2d61291cc6",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA supports pausing for intelligibility. Repeating the story preserves the task, while both syllable counts miss clarity and new reading changes the task.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/": "5d3f6e808126341a1b82c11f0e17b6206e595b97e11a537be0813450b6345d44"
+      }
+    },
+    "PRAXIS5331-INT-032": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "A slower-flow nipple can help the infant coordinate sucking and swallowing with breathing.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA FEEDING, Flow Rate Modifications",
+          "quote": "Using a slower flow nipple can support and regulate suck–swallow–breathe coordination"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d7301d2b2e5ce18a578eb2561cd016b68666e963a2acf021ec6cd7b0ffcd9e7",
+        "reviewer": "independent-legreview0",
+        "reason": "Slower flow supports coordination and observing breaths with swallows measures it. Faster flow reverses the recommendation and total duration misses synchronization.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/": "1a2c68cd7b6ec8f7ba548c04dc001e7b96739c6b824d808abe782af1a4396ca3"
+      }
+    },
+    "PRAXIS5331-MGT-013": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "The clinician needs to know how sharply the person sees and whether part of the visual field is missing before choosing a strategy.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA BRAIN, Left-Sided Neglect",
+          "quote": "It is important to understand the person’s visual acuity (i.e., how sharp someone's vision is at a distance), and the presence of a visual field cut (i.e., missing a part of the area a person can typically see) before selecting treatment strategies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b28c5789aba1c52df829f6b43fb99712b785dbbfa2620ec483c9eb5c76d1cd6b",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA names acuity and field cuts. Both depth pairs and the dominance pair omit at least one required preliminary finding.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/": "fc9cbd541c3de12930571e0eed367a7dac6d36b8225e0b6fe09cd09831e5ae01"
+      }
+    },
+    "PRAXIS5331-MGT-016": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "The IEP must describe how progress will be measured and when periodic reports will be provided.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/documentation-in-schools/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA DOC-SCHOOLS, IEP, measurement and reporting",
+          "quote": "A description of how the student’s progress toward meeting the annual goals described in Title 34, Section 300.320(a)(2) of the Code of Federal Regulations [34 C.F.R. § 300.320(a)(2)] will be measured; when periodic reports on the student’s progress toward meeting their annual IEP goals (e.g., by using quarterly or other periodic reports, concurrent with the issuance of report cards) will be provided"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9cef04e735cc4d084d697908399e9bf9733af5b8d672ed60a1d7ae3644f19ba7",
+        "reviewer": "independent-legreview0",
+        "reason": "Progress provisions require measurement method and reporting time. Baselines do not replace measurement method, while service location and frequency cannot replace reporting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/professional-issues/documentation-in-schools/": "2ed8e1f14780c76a21b13cbb88a3bc5a877acb6e8432697d964bbd511f9efae7"
+      }
+    },
+    "PRAXIS5331-MGT-019": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Difficulty understanding requests suggests a receptive delay as well as an expressive delay. This combination carries greater risk than expressive delay with typical comprehension.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA LATE, Prognosis, mixed delays",
+          "quote": "Children with LLE who have receptive and expressive delays are at greater risk for poor outcomes than children with LLE whose comprehension skills are in the normal range"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7a2ab24516f25a983951fc4dd992c1e0761683d829c9c59af7015f2e9b3df53",
+        "reviewer": "independent-legreview0",
+        "reason": "Understanding requests adds receptive impairment, which ASHA links to worse outcomes. Combinations, verbs and plurals measure only expressive performance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/": "af833c3cf1280cbc1a6a79f35b7c366417b8c8b0f32c16b9a3a0edeff4675a27"
+      }
+    },
+    "PRAXIS5331-MGT-032": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "ASHA lists functional status, the reason for discharge and follow-up recommendations among the usual contents. Treatment history alone leaves gaps for the next clinician.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/documentation-in-health-care/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA DOC-HEALTH, Discharge Summary",
+          "quote": "Discharge summary notes are prepared at the conclusion of treatment and typically include dates of treatment, goals and progress toward goals, the treatment provided, objective measures (e.g., pre- and posttreatment evaluation results, outcome measures), functional status (see the link for the ICF framework above), patient/caregiver education provided, the reason for discharge, and recommendations for follow-up"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "32022d848b89974932affcbb6d78e716a6c5ff0869f524a44e9af7771a9aabc6",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA lists functional status, discharge reason and follow-up. Insurance approval, billing status and referral authorization each displace at least one listed element.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/professional-issues/documentation-in-health-care/": "fde3e755a1e4d6ae027684f1c02247add4c6eda15bba4c1e489aa1089b147a4e"
+      }
+    },
+    "PRAXIS5331-PRF-009": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Diagnosis requires the clinician's professional judgment. ASHA prohibits delegating tasks that require that judgment to assistants.",
+          "url": "https://www.asha.org/code-of-ethics/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA ETHICS, Principle I, delegation to assistants",
+          "quote": "shall not delegate tasks that require the unique skills, knowledge, judgment, or credentials that are within the scope of their profession to aides, assistants"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f8e90d417a633b64c21c8b0e4daaa4020ce96fc46a146ff496225c6a18f461c",
+        "reviewer": "independent-round2",
+        "reason": "ASHA prohibits delegating the professional judgment itself. A checklist, subsequent review and their combination each leave the assistant performing a task requiring the SLP's unique judgment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/code-of-ethics/": "16f0dab18f075b55254fa7eefae0598d30c7a9cd393468fded4bd4119612676a"
+      }
+    },
+    "PRAXIS5331-PRF-020": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Planning delivery modes in the briefing lets the interpreter prepare for each task before the clinical encounter.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/collaborating-with-interpreters/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA INTERPRET, Before the Clinical Interaction",
+          "quote": "Clinicians meet with the interpreter or transliterator in advance to allow for adequate preparation time"
+        },
+        {
+          "claim": "Planning delivery modes in the briefing lets the interpreter prepare for each task before the clinical encounter.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/collaborating-with-interpreters/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA INTERPRET, Before the Clinical Interaction",
+          "quote": "Determine whether the interpretation will be consecutive or simultaneous"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "99bd676150599836702e5e539b40d5e5c9c2f4f252457b45c4377c209211d2fa",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA puts mode selection in advance preparation. The opening interview, first completed task and review all occur after preparation should conclude.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/professional-issues/collaborating-with-interpreters/": "6e14fff4f533d146118c73e57bfc92079adc0a5d5f886ecdcb80e503bd214ba2"
+      }
+    },
+    "PRAXIS5331-PRF-029": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Pair measurable results with the assistance provided. Separate counts show exactly how many correct responses required a cue.",
+          "url": "https://www.asha.org/practice-portal/professional-issues/documentation-in-health-care/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA DOC-HEALTH, Treatment Note, objective",
+          "quote": "as well as measurable statements and the level of assistance/cueing or other methods of intervention provided during the session"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a4fb3c0e57b191269c5339e8a13ed3e52c31850f2c6af5932920199eb61c5db",
+        "reviewer": "independent-legreview0",
+        "reason": "The independent and cued breakdown attributes each successful response. Error counts, cue presentations alone and second attempts leave successful assistance unclear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/professional-issues/documentation-in-health-care/": "fde3e755a1e4d6ae027684f1c02247add4c6eda15bba4c1e489aa1089b147a4e"
+      }
+    },
+    "PRAXIS5331-ASM-023": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Literacy assessment depends on developmental stage. Identifying print samples print awareness before a child can read words.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA LANGUAGE, Literacy Assessment",
+          "quote": "Components of a literacy assessment will vary, depending on the child’s age and stage of language development, and can include preliteracy, early literacy, and advanced literacy skills"
+        },
+        {
+          "claim": "Literacy assessment depends on developmental stage. Identifying print samples print awareness before a child can read words.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA LANGUAGE, Literacy Assessment",
+          "quote": "Building emergent literacy skills, including print awareness, book awareness"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8a13a30dace8fd2f34bff6eb636f55e25d9a61b773466ac39b9904a9f51768d",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA identifies print awareness as emergent literacy. Word repetition, object naming and following oral directions can be completed without identifying print.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/": "0bcd9af0b63116416cbdb75f361a8276b5038c33859a46d80ff39494ba0e7e80"
+      }
+    },
+    "PRAXIS5331-ASM-024": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "A quiet assessment can conceal difficulty selecting relevant information. Competing voices expose the need to focus on task cues.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/executive-function-deficits/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA EXECUTIVE, Assessment, interconnected skills",
+          "quote": "when testing occurs without time pressures and in a quiet, one-on-one setting, a person may not exhibit breakdowns in selective attention or working memory"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0931a14d1d7f36939cbf43bc930a65ba1bb29768d4cfa9b3e8ff475af91660d4",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA notes selective attention failures may disappear in quiet. Distraction by voices indicates competing inputs without evidence of motor, lexical or spatial deficits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/executive-function-deficits/": "c5bac51bb10c9d0f49a301058e90ea86124f57a6da24d8036b46e14a0a46378b"
+      }
+    },
+    "PRAXIS5331-FND-032": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Avoidance can conceal stuttering. A low frequency of audible events may miss the student's efforts to hide blocks.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA FLUENCY, Overt and covert stuttering",
+          "quote": "Covert stuttering occurs when a person hides, or attempts to hide, their stuttering by using avoidance and escape behaviors"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84b332b0bb619aa7f719df8f1a750723678ae92672042be731ada147b23e2be2",
+        "reviewer": "independent-round3",
+        "reason": "Deliberate substitution to avoid revealing a block fits ASHA's covert avoidance pattern. Overt symptoms would be manifested, and neither cluttering nor ordinary disfluency explains the deliberate concealment described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/": "5d3f6e808126341a1b82c11f0e17b6206e595b97e11a537be0813450b6345d44"
+      }
+    },
+    "PRAXIS5331-MGT-005": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "Executive functioning can vary with fatigue. Pairing ratings with performance at each observation lets the clinician compare them as energy changes.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/executive-function-deficits/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA EXECUTIVE, Other Effects on Treatment",
+          "quote": "There is also natural variation in any individual’s EF capacity due to factors such as fatigue, stress, sleep, nutrition, and interest in the activity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd13a2e3b69e79e20f8ae6425dd3ecd2319459375be8cf4a7135caec57254882",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA links executive capacity to fatigue. Repeated paired observations permit within-day comparison, unlike separated times, weekly totals or one rating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/executive-function-deficits/": "c5bac51bb10c9d0f49a301058e90ea86124f57a6da24d8036b46e14a0a46378b"
+      }
+    },
+    "PRAXIS5331-DIA-032": {
+      "author": "repair-praxis5331",
+      "citations": [
+        {
+          "claim": "ASHA lists radiation and chemoradiation for head and neck cancer among causes of dysphagia. The pharynx lies in that treatment area.",
+          "url": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+          "edition": "www.asha.org primary text, accessed 2026-12-20",
+          "locator": "ASHA DYSPHAGIA, Causes, head and neck disorders",
+          "quote": "radiation and/or chemoradiation for head and neck cancer treatment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc69d46cdb2dc1b40a6bdd46b6d8906001c6bac700691ea166a837a6c2e6f349",
+        "reviewer": "independent-legreview0",
+        "reason": "ASHA identifies therapeutic radiation and chemoradiation. Diagnostic scans, imaging contrast and monitoring ultrasound are outside the named treatment exposure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/": "9b7423c083436f1927013f1491f2ad25b67b23834b2d49451343ba043ab606ed"
+      }
+    }
+  }
+}

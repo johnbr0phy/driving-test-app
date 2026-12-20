@@ -95,3 +95,5 @@ Apply ordinary Texas prompt payment periods only to covered first-party claims o
 - TIC961. Texas Legislature, Texas Insurance Code Chapter 961. Nonprofit Legal Services Corporations. https://tcss.legis.texas.gov/resources/IN/htm/IN.961.htm (fetched 2026-12-16). 961.001(2), (5), 961.253, 961.254, 961.301.
 
 Limited authority follows the exact designation. The calendar-year thresholds exempt the writer from Section 4051.101 only. Section 911.251 separately governs farm mutual crop agents, who cannot be appointed under the exclusive growing crop route. Job protection applies to the enumerated transport occupations. Use the specified county mutual industrial fire writer. Chapter 1153 credit examples assume a regular debtor-funded short consumer installment plan, excluding transactions over ten years, qualifying commercial real estate first liens and isolated non-plan sales. Chapter 961 facts address nonprofit legal services contracts only.
+
+Primary passages for the revised questions were checked on 2026-12-20.

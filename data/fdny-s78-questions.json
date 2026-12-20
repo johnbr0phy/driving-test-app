@@ -200,14 +200,14 @@
     "state": "ALL",
     "questionId": "FDNYS78-DUT-015",
     "category": "fdnys78Duties",
-    "question": "Which credential combination permits a contracted smoke detector cleaner to complete a service visit under company supervision?",
-    "optionA": "Current S-78, expired company certificate",
-    "optionB": "Expired S-78, current company certificate",
-    "optionC": "Current S-78, current company certificate",
-    "optionD": "Expired S-78, expired company certificate",
+    "question": "An FDNY-certified contractor sends a technician to clean smoke detectors citywide. Which personal credential applies?",
+    "optionA": "F-78",
+    "optionB": "S-95",
+    "optionC": "S-78",
+    "optionD": "S-97",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Contract work requires current company certification as well as individual qualifications. The employee's valid S-78 does not extend the company's authority."
+    "explanation": "A certified smoke detector company employs an S-78 holder for this work. The F-78 applies to an employee of the owner or operator."
   },
   {
     "type": "FDNYS78",
@@ -900,14 +900,14 @@
     "state": "ALL",
     "questionId": "FDNYS78-TST-017",
     "category": "fdnys78Testing",
-    "question": "To check detector sensitivity with control equipment, what qualification does the NYC Fire Code require of that equipment?",
-    "optionA": "Listed, set up for sensitivity checks",
-    "optionB": "Listed, set up for alarm checks only",
-    "optionC": "Unlisted, set up for sensitivity checks",
-    "optionD": "Unlisted, set up for alarm checks only",
+    "question": "Under NYC Fire Code 907.20.4(3), unit A is listed for alarm transmission alone. Unit B is configured for detector sensitivity checks but unlisted. Which qualifies for a sensitivity check?",
+    "optionA": "Neither unit",
+    "optionB": "Unit A alone",
+    "optionC": "Unit B alone",
+    "optionD": "Both units",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Listed control equipment must be arranged for sensitivity testing to serve as this method of verification."
+    "explanation": "The control equipment must be listed and arranged for sensitivity testing. Unit A lacks the specified setup and unit B lacks listing."
   },
   {
     "type": "FDNYS78",

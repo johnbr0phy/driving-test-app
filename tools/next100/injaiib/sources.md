@@ -146,3 +146,5 @@ The source codes in facts.py identify the documents below. References point to p
 The public 2026 IIBF booklet directs candidates to regulator publications alongside its separately sold courseware. The courseware was unavailable for this review. ICAI technical chapters supply accounting rules, statutory extracts and formulas. Use their principles with independent figures. The selections span all four papers without claiming full coverage of every module topic. Exclude personal tax slabs, changing policy rates, transient market figures and future capital rules. The RBI securities primer supports enduring features and calculations only.
 
 This review reflects information available on 16 December 2026, including RBI updates after June. IIBF uses the preceding 30 June for September to February papers and the preceding 31 December for March to August papers. Recheck subsequent notices, directions through 31 December 2026 and any replacement syllabus before claiming coverage of a 2027 sitting.
+
+Primary passages for the revised questions were checked on 2026-12-20.

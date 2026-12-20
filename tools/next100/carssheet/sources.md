@@ -56,3 +56,5 @@ Identify the 2025 national model code and the relevant application in each code 
 ## Limits
 
 The Justice Laws site did not serve the full Hazardous Products Regulations during this check. WHMIS content stays within the passages Health Canada reproduces. Avoid unverified manufacturer settings, local trade rules and values from inaccessible external standards. Use clear formulas and state units explicitly. The 1.08 heat formula assumes cfm and a temperature difference in degrees Fahrenheit for Btu/h. Omit ambiguous speed and static pressure transcriptions. Retain full precision until the final result and state rounding in the question.
+
+Primary passages for the revised questions were checked on 2026-12-20.

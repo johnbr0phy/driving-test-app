@@ -143,3 +143,5 @@ Scope and omissions. These methods illustrate specific clinical principles. The 
 - ASHA DOC-HEALTH, Documentation in Health Care, https://www.asha.org/practice-portal/professional-issues/documentation-in-health-care/ (fetched 2026-12-16). Progress Note. Discharge Summary.
 
 Scope and omissions. Recommendations are setting-specific. Individual care decisions remain subject to clinical examination. No payer-specific coverage guarantees or local discharge rules are assumed.
+
+Primary passages for the revised questions were checked on 2026-12-20.

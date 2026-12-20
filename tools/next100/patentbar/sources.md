@@ -48,3 +48,11 @@ The four practice sets each have 50 scored questions with four choices. The 70% 
 - USPTO, Patent Prosecution Highway, fetched 2026-12-16. https://www.uspto.gov/patents/basics/international-protection/patent-prosecution-highway-pph-fast-track confirms the continuing program and explains changes to application scheduling.
 
 OED does not establish a single cutoff for all later changes in the publications reviewed. Practice material avoids outcomes that depend on a conflict between the named exam references and later guidance. Exclusions include fee amounts, superseded filing platforms, partner lists, changing pilot deadlines, discretionary institution policy, proposed rules, exam administration and contested changes to legal practice. The design and plant material addresses legal rights and application formalities only.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+USPTO MPEP 2128, fetched 2026-12-20 https://www.uspto.gov/web/offices/pac/mpep/s2128.html
+USPTO MPEP 2111, fetched 2026-12-20 https://www.uspto.gov/web/offices/pac/mpep/s2111.html
+USPTO MPEP 2141, fetched 2026-12-20 https://www.uspto.gov/web/offices/pac/mpep/s2141.html
+USPTO MPEP 201, fetched 2026-12-20 https://www.uspto.gov/web/offices/pac/mpep/s201.html
+USPTO MPEP 2131, fetched 2026-12-20 https://www.uspto.gov/web/offices/pac/mpep/s2131.html
+USPTO MPEP 716, fetched 2026-12-20 https://www.uspto.gov/web/offices/pac/mpep/s716.html

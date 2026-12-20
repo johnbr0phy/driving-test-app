@@ -1,0 +1,258 @@
+{
+  "id": "sfservice",
+  "stateCode": "SFSERVICE",
+  "idBase": "auto",
+  "slug": "/salesforce-service-consultant",
+  "landingPath": "/salesforce-service-consultant-practice-test",
+  "bankFile": "data/salesforce-service-consultant-questions.json",
+  "sourcesDir": "tools/next100/sfservice",
+  "name": "Salesforce Agentforce Service Consultant Practice Test",
+  "shortName": "Salesforce Service Consultant",
+  "examLabel": "Agentforce Service Consultant exam",
+  "fullName": "Salesforce Certified Agentforce Service Consultant",
+  "questionIdPrefix": "SFSERVICE-",
+  "icon": "cloud",
+  "passPct": 78,
+  "blueprintComment": "Salesforce lists eight domains at 12%, 12%, 15%, 12%, 13%, 13%, 13% and 10% in its Summer 2025 exam guide. Largest remainders with ties in outline order yield 6, 6, 8, 6, 7, 6, 6 and 5 questions per practice test.",
+  "categories": [
+    {
+      "key": "sfserviceInd",
+      "label": "Industry Knowledge",
+      "segment": "IND",
+      "perTest": 6
+    },
+    {
+      "key": "sfserviceImp",
+      "label": "Implementation Strategies",
+      "segment": "IMP",
+      "perTest": 6
+    },
+    {
+      "key": "sfserviceDes",
+      "label": "Agentforce Service Solution Design",
+      "segment": "DES",
+      "perTest": 8
+    },
+    {
+      "key": "sfserviceKno",
+      "label": "Knowledge Management",
+      "segment": "KNO",
+      "perTest": 6
+    },
+    {
+      "key": "sfserviceCha",
+      "label": "Intake and Interaction Channels",
+      "segment": "CHA",
+      "perTest": 7
+    },
+    {
+      "key": "sfserviceCas",
+      "label": "Case Management",
+      "segment": "CAS",
+      "perTest": 6
+    },
+    {
+      "key": "sfserviceAna",
+      "label": "Contact Center Analytics",
+      "segment": "ANA",
+      "perTest": 6
+    },
+    {
+      "key": "sfserviceInt",
+      "label": "Integrations",
+      "segment": "INT",
+      "perTest": 5
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Service Metrics and Implementation",
+      "categories": [
+        "sfserviceInd",
+        "sfserviceImp"
+      ]
+    },
+    {
+      "name": "Solution Design and Knowledge",
+      "categories": [
+        "sfserviceDes",
+        "sfserviceKno"
+      ]
+    },
+    {
+      "name": "Channels and Case Management",
+      "categories": [
+        "sfserviceCha",
+        "sfserviceCas"
+      ]
+    },
+    {
+      "name": "Analytics and Integrations",
+      "categories": [
+        "sfserviceAna",
+        "sfserviceInt"
+      ]
+    }
+  ],
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 103,
+    "saturation": 100,
+    "lightness": 10,
+    "comment": "Salesforce Service Consultant deep green"
+  },
+  "mascot": "aws",
+  "copy": {
+    "guestPrompt": "to save your Service Consultant practice scores and review missed questions",
+    "trainingSub": "Work through four sets from contact center metrics to service integrations. Review missed questions as you go.",
+    "testsHeading": "Four 50-question practice tests with a 78% pass mark",
+    "heroSubs": [
+      "Start with Service Metrics and Implementation.",
+      "Try another service scenario and check your reasoning.",
+      "Use the next practice test to spot gaps in your setup decisions.",
+      "Review missed items before your next attempt.",
+      "All four sets and tests complete. Review your service consulting decisions."
+    ],
+    "sourceLine": "Original practice based on the Salesforce exam guide and Trailhead service training. Independent of Salesforce."
+  },
+  "catalog": {
+    "blurb": "Design a service console, route customer requests, measure response times and plan integrations in 200 Agentforce Service Consultant practice questions.",
+    "org": "Salesforce",
+    "group": "IT certifications",
+    "aliases": "salesforce service cloud consultant agentforce service consultant service cloud consultant exam",
+    "searchCases": [
+      [
+        "salesforce service consultant",
+        "GLOBAL"
+      ],
+      [
+        "service cloud consultant",
+        "GLOBAL"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Salesforce Certified Agentforce Service Consultant exam allows 105 minutes for 60 multiple-choice questions and up to five additional unscored questions. The English passing score is 78%. Salesforce requires the Platform Administrator certification.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "60 multiple choice plus up to 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "105 minutes"
+      },
+      {
+        "label": "English pass mark",
+        "value": "78%"
+      },
+      {
+        "label": "Prerequisite",
+        "value": "Salesforce Platform Administrator"
+      }
+    ],
+    "basedOn": "the Salesforce Certified Agentforce Service Consultant Exam Guide, checked December 2026",
+    "source": {
+      "name": "Salesforce Certified Agentforce Service Consultant Exam Guide",
+      "url": "https://help.salesforce.com/s/articleView?id=005298989&language=en_US&type=1"
+    }
+  },
+  "landing": {
+    "title": "Free Salesforce Agentforce Service Consultant Practice Test 2026 - Service Cloud",
+    "metaDescription": "Prepare for Salesforce Agentforce Service Consultant with 200 questions on case routing, Knowledge, service analytics and integrations. Start free.",
+    "description": "Choose a routing model, design an escalation process and check a customer support dashboard. These 200 original questions cover all eight Salesforce Agentforce Service Consultant domains in four shorter practice tests with explanations.",
+    "keywords": "Salesforce Service Cloud Consultant practice test, Agentforce Service Consultant exam, Salesforce service certification, case management, Omni-Channel",
+    "currency": "USD",
+    "subtitle": "200 service consulting questions in four practice tests. Free to start, no account needed.",
+    "featureList": [
+      "200 original Salesforce service scenarios and questions",
+      "Four tests of 50 questions each",
+      "Eight exam domains in approximate official proportions",
+      "Four topic sets for targeted review",
+      "Explanations for every correct answer"
+    ],
+    "howTrain": "Start with service objectives and implementation planning. Then work through solution design, Knowledge, channels, cases, reporting and integrations. Revisit the decisions you missed.",
+    "howTest": "Answer 50 single-answer questions per test. A score of 39 out of 50 meets the 78% practice target. Check the explanations before your next attempt.",
+    "blueprintHeading": "Salesforce Service Consultant exam domains",
+    "blueprintIntro": "Solution design carries the largest weight. Each practice test rounds the official domain proportions to whole questions, with eight questions on design and five on integrations.",
+    "contentAreas": [
+      {
+        "name": "Industry Knowledge",
+        "weight": "12%"
+      },
+      {
+        "name": "Implementation Strategies",
+        "weight": "12%"
+      },
+      {
+        "name": "Agentforce Service Solution Design",
+        "weight": "15%"
+      },
+      {
+        "name": "Knowledge Management",
+        "weight": "12%"
+      },
+      {
+        "name": "Intake and Interaction Channels",
+        "weight": "13%"
+      },
+      {
+        "name": "Case Management",
+        "weight": "13%"
+      },
+      {
+        "name": "Contact Center Analytics",
+        "weight": "13%"
+      },
+      {
+        "name": "Integrations",
+        "weight": "10%"
+      }
+    ],
+    "studyHeading": "How to prepare for the Service Consultant exam",
+    "studyTips": [
+      {
+        "title": "Start with the customer outcome",
+        "body": "Distinguish the time a caller waits from the time it takes to resolve the issue. Choose a measure that captures the requested change."
+      },
+      {
+        "title": "Trace a case through the console",
+        "body": "Follow a request from intake through assignment, escalation and resolution. Identify which step sets ownership and which tracks a deadline."
+      },
+      {
+        "title": "Compare routing models",
+        "body": "Give two reps different capacity limits. Test whether the rep doing the least work also has the most room for another case."
+      },
+      {
+        "title": "Test access as a rep",
+        "body": "Check whether a proposed report reveals a restricted field. Review field permissions alongside record access."
+      }
+    ],
+    "faqHeading": "Salesforce Service Consultant exam questions",
+    "faqs": [
+      {
+        "q": "What is the Salesforce Service Consultant exam format?",
+        "a": "The Salesforce Certified Agentforce Service Consultant exam allows 105 minutes for 60 multiple-choice questions and up to five additional unscored questions. The English passing score is 78%. Salesforce requires the Platform Administrator certification."
+      },
+      {
+        "q": "How many answers do I need on a practice test?",
+        "a": "39 correct answers out of 50 reach 78%. The official exam is longer and may include unscored questions."
+      },
+      {
+        "q": "Which topics should I study?",
+        "a": "Review contact center metrics, project planning, solution design, Knowledge, intake channels, case management, analytics and integrations."
+      },
+      {
+        "q": "Can I practice one topic at a time?",
+        "a": "Yes. Four training sets pair related exam domains. Use them to review areas where you missed questions."
+      },
+      {
+        "q": "Are these official Salesforce exam questions?",
+        "a": "No. Tigertest creates original practice questions using the exam outline and public Trailhead guidance. Salesforce does not sponsor or endorse this practice test."
+      }
+    ],
+    "ctaHeading": "Ready to practice service consulting?",
+    "ctaText": "Start with a contact center scenario and see why the answer fits."
+  }
+}

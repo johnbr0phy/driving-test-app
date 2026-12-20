@@ -1,0 +1,227 @@
+{
+  "id": "sfsales",
+  "stateCode": "SFSALES",
+  "idBase": "auto",
+  "slug": "/salesforce-sales-consultant",
+  "landingPath": "/salesforce-sales-consultant-practice-test",
+  "bankFile": "data/salesforce-sales-consultant-questions.json",
+  "sourcesDir": "tools/next100/sfsales",
+  "name": "Salesforce Agentforce Sales Consultant Practice Test",
+  "shortName": "Agentforce Sales Consultant",
+  "examLabel": "Agentforce Sales Consultant exam",
+  "fullName": "Salesforce Certified Agentforce Sales Consultant exam",
+  "questionIdPrefix": "SFSALES-",
+  "icon": "shield",
+  "passPct": 73,
+  "blueprintComment": "Salesforce Certified Agentforce Sales Consultant exam guide, Summer '25 release (checked 2026-12-20). The English exam has 60 scored multiple-choice questions plus up to five unscored, 105 minutes and a 73% pass mark. Sales Lifecycle 20%, Consulting and Implementation Strategies 25%, Practical Application of Agentforce Sales Expertise 24%, Data Management 18%, Predictive and Generative AI 13%. Each shorter practice test uses 10, 13, 12, 9 and 6 questions respectively, rounding a half-question tie toward consulting.",
+  "categories": [
+    {
+      "key": "sfSalesLife",
+      "label": "Sales lifecycle",
+      "perTest": 10,
+      "segment": "LIF"
+    },
+    {
+      "key": "sfSalesConsult",
+      "label": "Consulting and implementation",
+      "perTest": 13,
+      "segment": "IMP"
+    },
+    {
+      "key": "sfSalesDesign",
+      "label": "Sales solution design",
+      "perTest": 12,
+      "segment": "APP"
+    },
+    {
+      "key": "sfSalesData",
+      "label": "Data management",
+      "perTest": 9,
+      "segment": "DAT"
+    },
+    {
+      "key": "sfSalesAI",
+      "label": "Predictive and generative AI",
+      "perTest": 6,
+      "segment": "AIX"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Sales lifecycle",
+      "categories": [
+        "sfSalesLife"
+      ]
+    },
+    {
+      "name": "Consulting and implementation",
+      "categories": [
+        "sfSalesConsult"
+      ]
+    },
+    {
+      "name": "Sales solution design",
+      "categories": [
+        "sfSalesDesign"
+      ]
+    },
+    {
+      "name": "Data and AI",
+      "categories": [
+        "sfSalesData",
+        "sfSalesAI"
+      ]
+    }
+  ],
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 112,
+    "saturation": 100,
+    "lightness": 10,
+    "comment": "Agentforce Sales Consultant, deep green"
+  },
+  "mascot": "aws",
+  "teacherLed": "a Salesforce sales implementation course",
+  "copy": {
+    "guestPrompt": "to save your Sales Consultant progress and track missed questions",
+    "trainingSub": "Work through four sets on selling, implementation, solution design, data and AI. Missed questions come back for review.",
+    "testsHeading": "Four 50-question practice tests with a 73% pass mark",
+    "heroSubs": [
+      "Start with Sales lifecycle, the first of four training sets.",
+      "Follow a sale from lead qualification to a signed quote.",
+      "Check your progress on a mixed practice test.",
+      "Revisit missed questions before you retake a test.",
+      "Training complete. Review the exam guide before you book."
+    ],
+    "sourceLine": "Original questions based on the Salesforce Certified Agentforce Sales Consultant Exam Guide and Salesforce Trailhead."
+  },
+  "catalog": {
+    "blurb": "Practice sales consulting decisions across all five Salesforce Agentforce Sales Consultant domains. Plan rollouts, model opportunity teams, troubleshoot forecasts and choose AI tools for sellers.",
+    "org": "Salesforce",
+    "group": "IT certifications",
+    "aliases": "salesforce certified agentforce sales consultant sales cloud consultant certification salesforce consultant crm sales engagement sales cloud einstein forecast",
+    "searchCases": [
+      [
+        "sales cloud consultant",
+        "US"
+      ],
+      [
+        "agentforce sales consultant",
+        "GB"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "Salesforce Certified Agentforce Sales Consultant exam guide, Summer '25 release (checked 2026-12-20). The English exam has 60 scored multiple-choice questions plus up to five unscored, 105 minutes and a 73% pass mark.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "60 scored plus up to 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "105 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "73% in English"
+      },
+      {
+        "label": "Prerequisite",
+        "value": "Salesforce Administrator certification"
+      }
+    ],
+    "basedOn": "the Salesforce certification exam guide, checked December 2026",
+    "source": {
+      "name": "Salesforce Certified Agentforce Sales Consultant Exam Guide",
+      "url": "https://help.salesforce.com/s/articleView?id=005298976&language=en_US&type=1"
+    }
+  },
+  "landing": {
+    "title": "Free Salesforce Agentforce Sales Consultant Practice Test 2026",
+    "metaDescription": "Prepare for Salesforce Agentforce Sales Consultant with 200 original questions on forecasts, sales processes, data and AI. Start free.",
+    "description": "Practice for the Salesforce Certified Agentforce Sales Consultant exam with 200 original questions. Choose how to qualify leads, organize sales teams and preserve data quality during a rollout. Each answer comes with an explanation.",
+    "keywords": "Salesforce Sales Cloud Consultant practice test, Agentforce Sales Consultant certification, Salesforce sales consultant exam prep, sales cloud practice questions",
+    "currency": "USD",
+    "subtitle": "Practice 200 sales consulting questions across all five exam domains. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Four practice tests of 50 questions",
+      "Four training sets",
+      "A 73% practice pass mark"
+    ],
+    "howTrain": "Start with lead qualification and forecasts. Move through consulting, sales solution design, data management and AI. Review missed questions as they return.",
+    "howTest": "Answer 50 single-answer questions on each test. Check your result against the 73% threshold and read the explanations before your next attempt.",
+    "blueprintHeading": "Five areas from the Salesforce exam guide",
+    "blueprintIntro": "The guide lists these percentages for the full exam. A shorter test has 10 questions on the sales lifecycle, 13 on consulting, 12 on solution design, 9 on data and 6 on AI.",
+    "contentAreas": [
+      {
+        "name": "Sales Lifecycle",
+        "weight": "20%"
+      },
+      {
+        "name": "Consulting and Implementation Strategies",
+        "weight": "25%"
+      },
+      {
+        "name": "Practical Application of Agentforce Sales Expertise",
+        "weight": "24%"
+      },
+      {
+        "name": "Data Management",
+        "weight": "18%"
+      },
+      {
+        "name": "Predictive and Generative AI",
+        "weight": "13%"
+      }
+    ],
+    "studyHeading": "How to prepare for the Sales Consultant exam",
+    "studyTips": [
+      {
+        "title": "Trace a single sale",
+        "body": "Follow a qualified lead into an existing account. Sketch where buyer roles, product prices and quotes belong as the deal changes."
+      },
+      {
+        "title": "Check the forecast",
+        "body": "Place a few deals in different stages. Compare what a manager sees under single and cumulative rollups."
+      },
+      {
+        "title": "Plan a rollout",
+        "body": "Write acceptance criteria for a rep and a manager. Decide how to test each change and which usage metrics to review after launch."
+      },
+      {
+        "title": "Separate prediction from generation",
+        "body": "Compare estimating a win with drafting a sales email. For each task, identify the data that the seller needs and who can access it."
+      }
+    ],
+    "faqHeading": "Salesforce Sales Consultant exam questions",
+    "faqs": [
+      {
+        "q": "How long is the Salesforce Agentforce Sales Consultant exam?",
+        "a": "Salesforce allows 105 minutes for 60 scored multiple-choice questions and up to five additional unscored questions."
+      },
+      {
+        "q": "What is the passing score?",
+        "a": "The guide lists 73% for the English exam. Each practice test uses that percentage over 50 questions."
+      },
+      {
+        "q": "Is a prerequisite required?",
+        "a": "Yes. Salesforce lists its Administrator certification as a prerequisite for the Sales Consultant exam."
+      },
+      {
+        "q": "Which area has the most weight?",
+        "a": "Consulting and Implementation Strategies carries 25%. Practical Application of Agentforce Sales Expertise follows at 24%. Together they represent nearly half the outline."
+      },
+      {
+        "q": "Are these official Salesforce questions?",
+        "a": "No. Tigertest wrote these independent practice questions from the published outline and Trailhead training. They use one answer per question and do not reproduce live exam content."
+      }
+    ],
+    "ctaHeading": "Practice your next sales implementation",
+    "ctaText": "Start for free with a sales scenario. No account needed.",
+    "teachClass": "a Salesforce consulting class",
+    "teachWhat": "sales implementation skills"
+  }
+}

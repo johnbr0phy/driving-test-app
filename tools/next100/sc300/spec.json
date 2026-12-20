@@ -1,0 +1,219 @@
+{
+  "id": "sc300",
+  "stateCode": "SC300",
+  "idBase": 2601600,
+  "slug": "/microsoft-sc-300",
+  "landingPath": "/microsoft-sc-300-practice-test",
+  "bankFile": "data/microsoft-sc-300-questions.json",
+  "sourcesDir": "tools/next100/sc300",
+  "name": "Microsoft SC-300 Identity and Access Administrator Practice Test",
+  "shortName": "Microsoft SC-300",
+  "examLabel": "SC-300 exam",
+  "fullName": "Microsoft SC-300 Identity and Access Administrator",
+  "questionIdPrefix": "SC300-",
+  "icon": "shield",
+  "passPct": null,
+  "blueprintComment": "Microsoft SC-300 Skills at a glance, October 28, 2026. The midpoints of 20-25%, 25-30%, 20-25% and 20-25% scale to 12, 14, 12 and 12 by largest remainder. The detailed authentication heading differs from the overview. Practice reports raw scores because the official pass mark of 700 is scaled.",
+  "categories": [
+    {
+      "key": "sc300Usr",
+      "label": "Manage user identities",
+      "perTest": 12,
+      "segment": "USR"
+    },
+    {
+      "key": "sc300Aut",
+      "label": "Authentication and access",
+      "perTest": 14,
+      "segment": "AUT"
+    },
+    {
+      "key": "sc300App",
+      "label": "Workload identities",
+      "perTest": 12,
+      "segment": "APP"
+    },
+    {
+      "key": "sc300Gov",
+      "label": "Identity governance",
+      "perTest": 12,
+      "segment": "GOV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Manage user identities",
+      "categories": [
+        "sc300Usr"
+      ]
+    },
+    {
+      "name": "Authentication and access",
+      "categories": [
+        "sc300Aut"
+      ]
+    },
+    {
+      "name": "Workload identities",
+      "categories": [
+        "sc300App"
+      ]
+    },
+    {
+      "name": "Identity governance",
+      "categories": [
+        "sc300Gov"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your SC-300 progress and revisit mistakes",
+    "trainingSub": "Work through four Microsoft Entra topics. Missed questions return until you master them.",
+    "testsHeading": "SC-300 practice tests · 50 questions each · raw scores",
+    "heroSubs": [
+      "Start with Manage user identities, then try a mixed test.",
+      "Check who needs access before choosing a control.",
+      "Review the difference between app and user permissions.",
+      "Revisit your missed scenarios before the next test.",
+      "All four topics and tests complete. Review your results."
+    ],
+    "sourceLine": "Original practice questions based on the October 2026 Microsoft SC-300 study guide."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 291,
+    "saturation": 100,
+    "lightness": 11,
+    "comment": "Deep violet for identity and access"
+  },
+  "mascot": "secplus",
+  "catalog": {
+    "blurb": "Practice Microsoft SC-300 with 200 Microsoft Entra questions on user identities, Conditional Access, app permissions and privileged access.",
+    "org": "Microsoft",
+    "group": "IT certifications",
+    "aliases": "sc-300 sc300 sc 300 microsoft sc300 microsoft identity and access administrator associate",
+    "searchCases": [
+      [
+        "sc-300",
+        "US"
+      ],
+      [
+        "sc300",
+        "GB"
+      ]
+    ],
+    "related": [
+      "sc900",
+      "sc200",
+      "az104"
+    ]
+  },
+  "facts": {
+    "answer": "Microsoft SC-300 tests how you manage identities and control access with Microsoft Entra. The assessment lasts 100 minutes and requires a scaled score of 700 or higher.",
+    "rows": [
+      {
+        "label": "Time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on a scale of 1 to 1,000"
+      },
+      {
+        "label": "Practice",
+        "value": "Four sets of 50 single-answer questions"
+      }
+    ],
+    "basedOn": "the October 28, 2026 Microsoft SC-300 study guide, assessment page and scoring guide",
+    "source": {
+      "name": "Microsoft Learn SC-300 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300"
+    }
+  },
+  "landing": {
+    "title": "Free Microsoft SC-300 Practice Test 2026 - Microsoft Entra",
+    "metaDescription": "Prepare for Microsoft SC-300 with 200 questions on Microsoft Entra ID, Conditional Access and governance. Get feedback on each answer. Start free.",
+    "description": "Choose the right identity, check which controls apply and trace what happens after a policy change. Four mixed tests cover the Microsoft SC-300 domains.",
+    "keywords": "SC-300 practice test, Microsoft Identity and Access Administrator, Microsoft Entra ID practice exam, SC300 exam prep",
+    "currency": "USD",
+    "subtitle": "Practice Microsoft Entra decisions across all four SC-300 domains. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Four 50-question practice tests",
+      "Four topic sets",
+      "Microsoft Entra access scenarios",
+      "Review of missed questions"
+    ],
+    "howTrain": "Start with identities, then work through authentication, workloads and governance. Missed questions come back for review.",
+    "howTest": "Each test mixes 12 identity questions, 14 authentication questions, 12 workload questions and 12 governance questions. Track your raw score by topic.",
+    "blueprintHeading": "What does SC-300 cover?",
+    "blueprintIntro": "The practice tests follow the October 2026 Skills at a glance table. Authentication and access management gets the largest share.",
+    "contentAreas": [
+      {
+        "name": "Implement and manage user identities",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Implement authentication and access management",
+        "weight": "25-30%"
+      },
+      {
+        "name": "Plan and implement workload identities",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Plan and automate identity governance",
+        "weight": "20-25%"
+      }
+    ],
+    "studyHeading": "How to work through an access problem",
+    "studyTips": [
+      {
+        "title": "Find the tenant",
+        "body": "For a guest, identify which tenant owns the account and which holds the resource."
+      },
+      {
+        "title": "List the controls",
+        "body": "Write down each policy that applies before deciding whether a sign-in succeeds."
+      },
+      {
+        "title": "Check who calls the API",
+        "body": "Look for a signed-in user before choosing between delegated and application permissions."
+      },
+      {
+        "title": "Trace the assignment",
+        "body": "Check whether access comes directly from a role, a group or an access package."
+      }
+    ],
+    "faqHeading": "SC-300 practice questions",
+    "faqs": [
+      {
+        "q": "How long is SC-300?",
+        "a": "Microsoft allows 100 minutes for the assessment."
+      },
+      {
+        "q": "Does Microsoft require 70% correct?",
+        "a": "Microsoft requires a scaled score of 700 on a scale of 1 to 1,000. The raw percentage can vary. Tigertest reports your raw score."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "No. Tigertest writes original questions from Microsoft documentation."
+      },
+      {
+        "q": "Are labs included?",
+        "a": "No. Practice uses single-answer questions. The Microsoft assessment may include interactive tasks."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. Start without an account. Premium unlocks the full question bank."
+      },
+      {
+        "q": "Which study guide is used?",
+        "a": "The practice sets follow the skills listed for October 28, 2026."
+      }
+    ],
+    "ctaHeading": "Try an SC-300 scenario",
+    "ctaText": "Choose a topic or start a 50-question practice test."
+  }
+}

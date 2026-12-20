@@ -43,7 +43,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
+export type ExamId = "ab650" | "sc300" | "md102" | "pcep" | "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -26619,6 +26619,236 @@ const nabcep: ExamConfig = {
 // IDs: tests 6234601-6234604, sets 6234601-6234605 (fast build 2026-12-20).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
+const pcep: ExamConfig = {
+  id: "pcep",
+  stateCode: "PCEP",
+  idBase: 2159300,
+  slug: "/pcep-python",
+  landingPath: "/pcep-python-practice-test",
+  name: "PCEP Python Practice Test",
+  shortName: "PCEP",
+  examLabel: "PCEP-30-03",
+  fullName: "PCEP Certified Entry-Level Python Programmer",
+  questionIdPrefix: "PCEP-",
+  icon: "cpu",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Python Institute PCEP-30-03 v1.5 (2 November 2026) sections 1 to 5 carry 17%, 23%, 26%, 20% and
+  // 14%. For 50 single-answer practice items, use 9, 11, 13, 10 and 7 respectively, rounding the
+  // first half item up and the second down.
+  blueprint: {
+    pcepFundamentals: 9,
+    pcepControl: 11,
+    pcepCollections: 13,
+    pcepFunctions: 10,
+    pcepFiles: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2159301, name: "Python Fundamentals", categories: ["pcepFundamentals"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 2159302, name: "Control Flow", categories: ["pcepControl"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 2159303, name: "Collections and Strings", categories: ["pcepCollections"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 2159304, name: "Functions and Exceptions", categories: ["pcepFunctions"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 2159305, name: "Files and Imports", categories: ["pcepFiles"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pcepFundamentals: "Python Fundamentals",
+    pcepControl: "Control Flow",
+    pcepCollections: "Collections and Strings",
+    pcepFunctions: "Functions and Exceptions",
+    pcepFiles: "Files and Imports",
+  },
+  copy: {
+    guestPrompt: "to save your PCEP practice and return to the code you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a topic and predict the result before checking your answer.",
+    testsHeading: "Four mixed practice tests of 50 questions",
+    heroSubs: [
+      "Start with Python Fundamentals, then try a mixed test.",
+      "Trace a loop by writing down each value in turn.",
+      "Review the questions you missed and run the code yourself.",
+      "Try the remaining sets, then check your weakest topic.",
+      "All nine steps complete. Retake a test to check your progress.",
+    ],
+    sourceLine: "Independent practice based on the Python Institute PCEP-30-03 syllabus and Python 3.14 documentation.",
+    analyticsKey: "pcep",
+  },
+};
+// IDs: tests 2159301-2159304, sets 2159301-2159305 (fast build 2026-12-20).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const md102: ExamConfig = {
+  id: "md102",
+  stateCode: "MD102",
+  idBase: 8788500,
+  slug: "/md-102",
+  landingPath: "/microsoft-md-102-practice-test",
+  name: "Microsoft MD-102 Practice Test",
+  shortName: "Microsoft MD-102",
+  examLabel: "MD-102 exam",
+  fullName: "MD-102 Managing and Securing Microsoft 365 Endpoints by using Intune",
+  questionIdPrefix: "MD102-",
+  icon: "cpu",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Microsoft Learn MD-102, October 27, 2026. The five ranges of 20-25%, 25-30%, 15-20%, 15-20% and
+  // 10-15% map to 12, 14, 9, 9 and 6 of 50. Practice reports raw scores because the official pass
+  // mark of 700 is scaled.
+  blueprint: {
+    md102Infrastructure: 12,
+    md102Devices: 14,
+    md102Protection: 9,
+    md102Applications: 9,
+    md102Operations: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8788501, name: "Identity and enrollment", categories: ["md102Infrastructure"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 8788502, name: "Device management", categories: ["md102Devices"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 8788503, name: "Endpoint security and updates", categories: ["md102Protection"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 8788504, name: "App deployment and protection", categories: ["md102Applications"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 8788505, name: "Automation and monitoring", categories: ["md102Operations"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    md102Infrastructure: "Identity and enrollment",
+    md102Devices: "Device management",
+    md102Protection: "Endpoint security and updates",
+    md102Applications: "App deployment and protection",
+    md102Operations: "Automation and monitoring",
+  },
+  copy: {
+    guestPrompt: "to save your MD-102 results and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice Intune decisions by topic. Revisit mistakes before moving on to the next set.",
+    testsHeading: "MD-102 practice tests · 50 questions each · raw scores",
+    heroSubs: [
+      "Start with Identity and enrollment, then work through the other four sets.",
+      "Try a test after you finish a topic.",
+      "Review the Intune policies you mixed up.",
+      "Practice your weakest topic before the next test.",
+      "All sets complete. Review missed questions before exam day.",
+    ],
+    sourceLine: "Original questions based on the Microsoft Learn MD-102 skills outline dated October 27, 2026. Microsoft uses a scaled score.",
+    analyticsKey: "md102",
+  },
+};
+// IDs: tests 8788501-8788504, sets 8788501-8788505 (fast build 2026-12-20).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const sc300: ExamConfig = {
+  id: "sc300",
+  stateCode: "SC300",
+  idBase: 2601600,
+  slug: "/microsoft-sc-300",
+  landingPath: "/microsoft-sc-300-practice-test",
+  name: "Microsoft SC-300 Identity and Access Administrator Practice Test",
+  shortName: "Microsoft SC-300",
+  examLabel: "SC-300 exam",
+  fullName: "Microsoft SC-300 Identity and Access Administrator",
+  questionIdPrefix: "SC300-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Microsoft SC-300 Skills at a glance, October 28, 2026. The midpoints of 20-25%, 25-30%, 20-25%
+  // and 20-25% scale to 12, 14, 12 and 12 by largest remainder. The detailed authentication heading
+  // differs from the overview. Practice reports raw scores because the official pass mark of 700 is
+  // scaled.
+  blueprint: {
+    sc300Usr: 12,
+    sc300Aut: 14,
+    sc300App: 12,
+    sc300Gov: 12,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2601601, name: "Manage user identities", categories: ["sc300Usr"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 2601602, name: "Authentication and access", categories: ["sc300Aut"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 2601603, name: "Workload identities", categories: ["sc300App"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 2601604, name: "Identity governance", categories: ["sc300Gov"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    sc300Usr: "Manage user identities",
+    sc300Aut: "Authentication and access",
+    sc300App: "Workload identities",
+    sc300Gov: "Identity governance",
+  },
+  copy: {
+    guestPrompt: "to save your SC-300 progress and revisit mistakes",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four Microsoft Entra topics. Missed questions return until you master them.",
+    testsHeading: "SC-300 practice tests · 50 questions each · raw scores",
+    heroSubs: [
+      "Start with Manage user identities, then try a mixed test.",
+      "Check who needs access before choosing a control.",
+      "Review the difference between app and user permissions.",
+      "Revisit your missed scenarios before the next test.",
+      "All four topics and tests complete. Review your results.",
+    ],
+    sourceLine: "Original practice questions based on the October 2026 Microsoft SC-300 study guide.",
+    analyticsKey: "sc300",
+  },
+};
+// IDs: tests 2601601-2601604, sets 2601601-2601604 (fast build 2026-12-20).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ab650: ExamConfig = {
+  id: "ab650",
+  stateCode: "AB650",
+  idBase: 5514500,
+  slug: "/ab-650",
+  landingPath: "/ab-650-practice-test",
+  name: "Microsoft AB-650 Practice Test",
+  shortName: "Microsoft AB-650",
+  examLabel: "Microsoft AB-650 exam",
+  fullName: "Microsoft AB-650: Administering Microsoft 365 and AI Services",
+  questionIdPrefix: "AB650-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Microsoft AB-650 guide checked December 20, 2026. Assign 11 questions to configuration (20-25%),
+  // 21 to governance (40-45%) and 18 to AI services (35-40%). Microsoft uses a scaled 700 pass mark,
+  // so practice reports raw scores.
+  blueprint: {
+    ab650Ten: 11,
+    ab650Iam: 11,
+    ab650Def: 10,
+    ab650Cop: 9,
+    ab650Agt: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5514501, name: "Tenants and workloads", categories: ["ab650Ten"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 5514502, name: "Identity and access", categories: ["ab650Iam"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 5514503, name: "Threat and data protection", categories: ["ab650Def"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 5514504, name: "Copilot administration", categories: ["ab650Cop"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 5514505, name: "Agent governance", categories: ["ab650Agt"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ab650Ten: "Tenants and workloads",
+    ab650Iam: "Identity and access",
+    ab650Def: "Threat and data protection",
+    ab650Cop: "Copilot administration",
+    ab650Agt: "Agent governance",
+  },
+  copy: {
+    guestPrompt: "to save your AB-650 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise with a tenant, a user or an agent in mind. Check which setting applies before you pick a control.",
+    testsHeading: "Four practice tests with 50 questions each",
+    heroSubs: [
+      "Start with Tenants and workloads, then take a practice test.",
+      "Review how tenant policies affect individual users.",
+      "Check missed answers before the next test.",
+      "Try another set and revisit the settings you mixed up.",
+      "Review any missed decisions before your exam.",
+    ],
+    sourceLine: "Original questions based on the Microsoft AB-650 study guide and Microsoft Learn documentation.",
+    analyticsKey: "ab650",
+  },
+};
+// IDs: tests 5514501-5514504, sets 5514501-5514505 (fast build 2026-12-20).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -43846,7 +44076,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
+export const EXAMS: ExamConfig[] = [ab650, sc300, md102, pcep, sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
   adjuster,
   caribo,
   kcsa,

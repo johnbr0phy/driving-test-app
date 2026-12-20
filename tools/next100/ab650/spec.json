@@ -1,0 +1,219 @@
+{
+  "id": "ab650",
+  "stateCode": "AB650",
+  "idBase": 5514500,
+  "slug": "/ab-650",
+  "landingPath": "/ab-650-practice-test",
+  "bankFile": "data/ab-650-questions.json",
+  "sourcesDir": "tools/next100/ab650",
+  "name": "Microsoft AB-650 Practice Test",
+  "shortName": "Microsoft AB-650",
+  "examLabel": "Microsoft AB-650 exam",
+  "fullName": "Microsoft AB-650: Administering Microsoft 365 and AI Services",
+  "questionIdPrefix": "AB650-",
+  "icon": "shield",
+  "passPct": null,
+  "blueprintComment": "Microsoft AB-650 guide checked December 20, 2026. Assign 11 questions to configuration (20-25%), 21 to governance (40-45%) and 18 to AI services (35-40%). Microsoft uses a scaled 700 pass mark, so practice reports raw scores.",
+  "categories": [
+    {
+      "key": "ab650Ten",
+      "segment": "TEN",
+      "label": "Tenants and workloads",
+      "perTest": 11
+    },
+    {
+      "key": "ab650Iam",
+      "segment": "IAM",
+      "label": "Identity and access",
+      "perTest": 11
+    },
+    {
+      "key": "ab650Def",
+      "segment": "DEF",
+      "label": "Threat and data protection",
+      "perTest": 10
+    },
+    {
+      "key": "ab650Cop",
+      "segment": "COP",
+      "label": "Copilot administration",
+      "perTest": 9
+    },
+    {
+      "key": "ab650Agt",
+      "segment": "AGT",
+      "label": "Agent governance",
+      "perTest": 9
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Tenants and workloads",
+      "categories": [
+        "ab650Ten"
+      ]
+    },
+    {
+      "name": "Identity and access",
+      "categories": [
+        "ab650Iam"
+      ]
+    },
+    {
+      "name": "Threat and data protection",
+      "categories": [
+        "ab650Def"
+      ]
+    },
+    {
+      "name": "Copilot administration",
+      "categories": [
+        "ab650Cop"
+      ]
+    },
+    {
+      "name": "Agent governance",
+      "categories": [
+        "ab650Agt"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AB-650 progress and review missed questions",
+    "trainingSub": "Practise with a tenant, a user or an agent in mind. Check which setting applies before you pick a control.",
+    "testsHeading": "Four practice tests with 50 questions each",
+    "heroSubs": [
+      "Start with Tenants and workloads, then take a practice test.",
+      "Review how tenant policies affect individual users.",
+      "Check missed answers before the next test.",
+      "Try another set and revisit the settings you mixed up.",
+      "Review any missed decisions before your exam."
+    ],
+    "sourceLine": "Original questions based on the Microsoft AB-650 study guide and Microsoft Learn documentation."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 335,
+    "saturation": 100,
+    "lightness": 10,
+    "comment": "Microsoft 365 and AI services, deep berry"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Prepare for Microsoft AB-650 with tenant, identity and Copilot administration cases. Decide how to set sharing policies, check sign-ins and govern agent access.",
+    "org": "Microsoft",
+    "group": "IT certifications",
+    "aliases": "ab650 ab 650 ab-650 microsoft 365 and ai services administrator associate administering microsoft 365 copilot agents",
+    "searchCases": [
+      [
+        "ab-650",
+        "US"
+      ],
+      [
+        "ab650",
+        "GB"
+      ]
+    ]
+  },
+  "teacherLed": "a Microsoft 365 administration course",
+  "facts": {
+    "answer": "AB-650 tests how you administer Microsoft 365 and its AI services. Microsoft allows 100 minutes and requires a scaled score of at least 700 out of 1,000.",
+    "rows": [
+      {
+        "label": "Time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on a scale of 1 to 1,000"
+      },
+      {
+        "label": "Practice format",
+        "value": "Four sets of 50 single-answer questions"
+      }
+    ],
+    "basedOn": "Microsoft Learn AB-650 study guide and certification page, checked December 20, 2026.",
+    "source": {
+      "name": "Microsoft Learn AB-650 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650"
+    }
+  },
+  "landing": {
+    "title": "Free Microsoft AB-650 Practice Test 2026 - Microsoft 365 and AI Services",
+    "metaDescription": "Practise AB-650 with 200 original questions on Microsoft 365 tenants, Entra, Defender, Purview, Copilot and agents. Start free with explanations.",
+    "description": "Choose the right control for tenant setup, user access, threat protection and Copilot governance.",
+    "keywords": "AB-650 practice test, Microsoft 365 and AI Services Administrator Associate, AB650",
+    "currency": "USD",
+    "subtitle": "Practise Microsoft 365 and AI administration with four tests and five topic sets. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions",
+      "Four 50-question tests",
+      "Five topic sets",
+      "Explanations for each answer",
+      "Practice scores by topic"
+    ],
+    "howTrain": "Pick a topic and review each decision. Look for the difference between granting access and making a resource easier to find.",
+    "howTest": "Take a set of 50 single-answer questions. Each set follows the published weight ranges. Compare your raw results by topic.",
+    "blueprintHeading": "What AB-650 covers",
+    "blueprintIntro": "Each practice test includes 11 questions on configuration, 21 on governance and 18 on AI services.",
+    "contentAreas": [
+      {
+        "name": "Configure Microsoft 365 tenants and workloads",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Govern and secure tenants and workloads",
+        "weight": "40-45%"
+      },
+      {
+        "name": "Manage and secure AI services",
+        "weight": "35-40%"
+      }
+    ],
+    "studyHeading": "How to prepare for AB-650",
+    "studyTips": [
+      {
+        "title": "Identify the account",
+        "body": "Check whether a user, an agent identity or a service is asking for access."
+      },
+      {
+        "title": "Check the scope",
+        "body": "Separate tenant controls from settings for a group or site."
+      },
+      {
+        "title": "Follow the data",
+        "body": "Trace how a file is shared, found in search and used in a Copilot response."
+      },
+      {
+        "title": "Investigate the result",
+        "body": "Use logs and usage reports to distinguish an applied policy from a simulated one."
+      }
+    ],
+    "faqHeading": "Microsoft AB-650 questions",
+    "faqs": [
+      {
+        "q": "What is AB-650?",
+        "a": "It is the exam for Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "Microsoft allows 100 minutes for the assessment. Practice sets use 50 questions each."
+      },
+      {
+        "q": "Does 70% mean I passed?",
+        "a": "Microsoft uses a scaled score of 700 out of 1,000. There is no direct conversion from your practice percentage."
+      },
+      {
+        "q": "Does this include interactive labs?",
+        "a": "The practice questions have one correct choice each. They do not simulate a live tenant or interactive lab."
+      },
+      {
+        "q": "Where do I start?",
+        "a": "Try the first training set or practice test for free. Premium unlocks the rest of the bank."
+      }
+    ],
+    "ctaHeading": "Try an AB-650 question",
+    "ctaText": "Start with a tenant decision and check the explanation."
+  }
+}

@@ -179,6 +179,53 @@ test("the December gift season is worded as the holidays, never Christmas", () =
   for (const html of [season, t.giftRecipientEmail(gift), t.giftReceiptEmail(gift)]) assert.doesNotMatch(html, /Christmas/);
 });
 
+test("gift subjects, receipts, delivery, refunds and campaigns respect every interface language", () => {
+  const { LANGUAGES } = require("../i18n/index.ts");
+  const { giftDateLabel } = require("../lib/gift.ts");
+  const { giftEmailCopy } = require("../lib/giftEmailCopy.ts");
+  const t = require("../lib/email-templates.ts");
+  const { parse } = require("next/dist/compiled/node-html-parser");
+  for (const { code: lang } of LANGUAGES) {
+    const copy = giftEmailCopy(lang);
+    const sendDateLabel = giftDateLabel("2026-12-24T23:05:00Z", "Europe/Budapest", lang);
+    if (lang === "hu") assert.match(sendDateLabel, /december 25/);
+    const c = { lang, fromName: "M & N", recipientName: "A", recipientEmail: "a@example.com",
+      message: "A < B\n& C", claimUrl: "https://www.tigertest.io/g#K7QM-9XPD-RT3W", code: "K7QM9XPDRT3W", sendDateLabel };
+    const check = (html, subject, marketing = false) => {
+      const doc = parse(html);
+      assert.equal(doc.querySelector("html").getAttribute("lang"), lang);
+      assert.equal(doc.querySelector("title").text, subject);
+      assert.equal(html.includes("{{unsubscribeToken}}"), marketing);
+      if (lang !== "en") assert.doesNotMatch(doc.text, /gift code|your gift|claim your|already had|unsubscribe|privacy policy|what premium unlocks|your next study step/i);
+    };
+    const receipt = t.giftReceiptEmail(c);
+    check(receipt, t.giftReceiptSubject(c));
+    check(t.giftRefundedEmail(c), t.giftRefundedSubject(lang));
+    assert.ok(receipt.includes(sendDateLabel));
+    assert.ok(receipt.includes("A &lt; B<br>&amp; C"));
+    assert.ok(receipt.includes("K7QM-9XPD-RT3W"));
+    if (copy) assert.ok(t.giftReceiptEmail({ ...c, sendDateLabel: null }).includes(copy.now));
+    for (const o of occ.GIFT_OCCASIONS) {
+      const gift = { ...c, occasion: o.id };
+      const html = t.giftRecipientEmail(gift);
+      check(html, t.giftRecipientSubject(gift));
+      assert.ok(html.includes("A &lt; B<br>&amp; C"));
+      assert.ok(html.includes("utm_campaign=gift#K7QM-9XPD-RT3W"));
+      if (copy) {
+        assert.ok(copy.greeting[o.id]);
+        assert.ok(html.includes(copy.greeting[o.id]));
+        assert.ok(html.includes(copy.claim));
+      }
+      if (!o.markets.length) continue;
+      const campaign = { ...occ.occasionWording(o), lang, id: o.id, dateLabel: sendDateLabel };
+      const season = t.giftSeasonEmail({ id: "dmv", shortName: "DMV" }, campaign);
+      check(season, t.giftSeasonSubject(campaign.forLabel, lang, o.id), true);
+      assert.ok(season.includes(`/gift?occasion=${o.id}&utm_source=`));
+      if (copy) assert.ok(season.includes(copy.send));
+    }
+  }
+});
+
 test("the homepage tiger links to /gift only in a market's gift season", () => {
   const at = (r, d) => occ.homeSeasonTiger(r, d);
   assert.strictEqual(at("US", "2026-11-24"), null);

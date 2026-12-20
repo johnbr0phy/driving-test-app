@@ -19,8 +19,13 @@ export function languageIsChosen(s: { language: Language; languageChosen?: boole
 
 function readCookie(name: string): string | null {
   if (typeof document === "undefined") return null;
-  const m = document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`));
-  return m ? decodeURIComponent(m[1]) : null;
+  try {
+    const m = document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`));
+    return m ? decodeURIComponent(m[1]) : null;
+  } catch {
+    // Blocked cookies or malformed values must not prevent a password reset.
+    return null;
+  }
 }
 
 export function writeLanguageCookie(lang: Language) {
@@ -33,10 +38,45 @@ export function readLanguageCookie(): Language | null {
   return isLanguage(v) ? v : null;
 }
 
+function browserRegion(storeRegion: Region | null): Region | null {
+  if (isRegion(storeRegion)) return storeRegion;
+  const cookie = readCookie(REGION_COOKIE);
+  return isRegion(cookie) ? cookie : null;
+}
+
 /** The language of this browser's country (the tt-region cookie or the
  *  account's pick), English when it has none. */
 export function countryLanguage(storeRegion: Region | null): Language {
-  const cookie = readCookie(REGION_COOKIE);
-  const region = storeRegion ?? (isRegion(cookie) ? cookie : null);
+  const region = browserRegion(storeRegion);
   return region ? regionInfo(region).lang : "en";
+}
+
+type Preference = { language: Language; languageChosen?: boolean; region: Region | null };
+
+/** Resolve the site's language at the time of an action. A question bank may
+ * use another language. Never save a country default as a permanent choice. */
+export function interfaceLanguageChoice(state: Preference) {
+  const pick = isLanguage(state.language) && languageIsChosen(state) ? state.language : readLanguageCookie();
+  return { language: pick ?? countryLanguage(state.region), languageChosen: !!pick };
+}
+
+export function interfaceLanguage(state: Preference): Language {
+  return interfaceLanguageChoice(state).language;
+}
+
+/** An email can be opened on another device. Scope its presentation language
+ * to the two landing pages, without writing a cookie or changing the account. */
+export function emailPageLanguage(pathname: string | null, search: string): Language | null {
+  if (pathname !== "/unsubscribe" && pathname !== "/request-test") return null;
+  const requested = new URLSearchParams(search).get("lang");
+  return isLanguage(requested) ? requested : null;
+}
+
+/** Firebase's language codes for Simplified Chinese, Norwegian and Portuguese. */
+export function firebaseEmailLanguage(state: Preference): string {
+  const lang = interfaceLanguage(state);
+  if (lang === "zh") return "zh-CN";
+  if (lang === "nb") return "no";
+  if (lang === "pt") return browserRegion(state.region) === "BR" ? "pt-BR" : "pt-PT";
+  return lang;
 }

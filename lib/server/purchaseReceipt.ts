@@ -15,7 +15,9 @@ import { getAdminDb, getAdminAuth } from '@/lib/firebase-admin';
 import { getStripe } from '@/lib/stripe';
 import { sendDurableEmail } from '@/lib/server/durableEmail';
 import { makePurchaseRetryPolicy } from '@/lib/server/emailRetryPolicy';
-import { EMAIL_INBOX } from '@/lib/email-inbox';
+import { isLanguage } from '@/i18n';
+import { purchaseInbox } from '@/lib/checkoutEmailCopy';
+import { emailLanguageForUser } from '@/lib/emailLanguage';
 import { purchaseWelcomeHtml } from '@/lib/email-templates';
 import { voiceFor } from '@/lib/email-voice';
 import { guestSignInLink, isGuestSession, resolveGuestBuyer, type GuestBuyer } from '@/lib/server/guestCheckout';
@@ -38,16 +40,19 @@ export async function sendPurchaseReceipt(session: Stripe.Checkout.Session, user
   const buyer = await getAdminAuth().getUser(userId);
   if (!buyer.email) throw new Error('Buyer account has no email');
   const fulfillment = (await checkoutRef.get()).data();
+  const account = (await userRef.get()).data();
+  const lang = isLanguage(session.locale) ? session.locale : emailLanguageForUser(account);
+  const voice = voiceFor(fulfillment?.examId);
   const outcome = await sendDurableEmail({
     uid: userId, dedupeKey: `purchase/${session.id}`, emailKey: receiptEmailKey(session.id),
-    payload: { to: buyer.email, subject: EMAIL_INBOX.purchaseWelcome(voiceFor(fulfillment?.examId)).subject,
+    payload: { to: buyer.email, subject: purchaseInbox(voice, lang).subject,
       replyTo: process.env.EMAIL_REPLY_TO ?? 'john@tigertest.io',
-      html: purchaseWelcomeHtml(voiceFor(fulfillment?.examId), guestBuyer ? { guest: {
+      html: purchaseWelcomeHtml(voice, { lang, guest: guestBuyer ? {
         ...guestBuyer,
         // One-tap sign-in on another device, for accounts made here.
         signInLink: guestBuyer.createdForGuest ? await guestSignInLink(session.id, guestBuyer, SITE_URL) : undefined,
-      } } : undefined), kind: 'transactional' },
-    retryPolicy: makePurchaseRetryPolicy((await userRef.get()).data()?.subscription),
+      } : undefined }), kind: 'transactional' },
+    retryPolicy: makePurchaseRetryPolicy(account?.subscription),
     eligible: data => data.subscription?.isPremium === true,
   });
   if (!['sent', 'already_sent'].includes(outcome)) {

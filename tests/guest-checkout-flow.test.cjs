@@ -70,7 +70,7 @@ const stripe = {
       const id = `cs_test_${created.length}`;
       const price = params.line_items[0].price_data;
       const total = { currency: price?.currency ?? 'usd', amount_total: price?.unit_amount ?? 999 };
-      sessions.set(id, { id, created: Math.floor(Date.now() / 1000), metadata: params.metadata, payment_status: 'unpaid', ...total, payment_intent: `pi_${id}` });
+      sessions.set(id, { id, created: Math.floor(Date.now() / 1000), locale: params.locale ?? 'auto', metadata: params.metadata, payment_status: 'unpaid', ...total, payment_intent: `pi_${id}` });
       return params.ui_mode === 'custom' ? { id, ...total, client_secret: `${id}_secret_test`, url: null } : { id, ...total, url: `https://checkout.stripe.test/${id}` };
     },
     retrieve: async id => { const s = sessions.get(id); if (!s) throw new Error('No such checkout.session'); return s; },
@@ -87,6 +87,7 @@ let afterResponse = [];
 const flushAfterResponse = () => Promise.all(afterResponse.splice(0).map(task => task()));
 const oldLoad = Module._load;
 const browserAuth = { currentUser: null };
+let giftCheckout, deliverGift;
 let checkout, webhook, guestSession, verify, purchaseReceipt, previewExposure, reportConfirmedPurchase;
 try {
   Module._load = function (request, parent, main) {
@@ -108,6 +109,8 @@ try {
   };
   process.env.STRIPE_SECRET_KEY = 'sk_test';
   checkout = require('../app/api/stripe/checkout/route.ts').POST;
+  giftCheckout = require('../app/api/gift/checkout/route.ts').POST;
+  ({ deliverGift } = require('../lib/server/gifts.ts'));
   previewExposure = require('../app/api/analytics/paywall-preview/route.ts').POST;
   webhook = require('../app/api/stripe/webhook/route.ts').POST;
   guestSession = require('../app/api/stripe/guest-session/route.ts').POST;
@@ -284,6 +287,72 @@ async function startSignedIn(u, body = {}) {
   assert.equal(r.status, 200, JSON.stringify(r.body));
   return [...sessions.keys()].pop();
 }
+
+test('a guest receipt and sign-in instructions use the checkout language, also on a retry', async () => {
+  const id = await startGuest({ language: 'hu' });
+  assert.equal(created[0].locale, 'hu');
+  pay(id, 'guest@example.com');
+  await fireWebhook(id);
+  const account = rows.get(`users/${receipts[0].uid}`);
+  assert.equal(account.emailLanguage, 'hu');
+  assert.equal(account.emailConsent, false);
+  assert.match(receipts[0].payload.subject, /vásárlás/);
+  assert.match(receipts[0].payload.html, /<html lang="hu">/);
+  assert.match(receipts[0].payload.html, /7 napban/);
+  assert.ok(linkOf(receipts[0].payload.html));
+  account.language = 'de';
+  await fireWebhook(id);
+  assert.deepEqual(receipts[0].payload, receipts[1].payload);
+});
+
+test('signed-in wallet uses the chosen language and old checkouts fall back to the account', async () => {
+  const u = addUser('signedin@example.com');
+  rows.set(`users/${u.uid}`, { language: 'pl', unsubscribed: true });
+  const id = await startSignedIn(u, { checkoutMode: 'wallet', language: 'es' });
+  assert.equal(created[0].locale, 'es');
+  pay(id, u.email);
+  await fireWebhook(id);
+  assert.match(receipts[0].payload.html, /<html lang="es">/);
+  assert.equal(rows.get(`users/${u.uid}`).language, 'pl');
+
+  const old = addUser('older@example.com');
+  rows.set(`users/${old.uid}`, { language: 'pl' });
+  const legacy = await startSignedIn(old, { language: '__proto__' });
+  assert.equal(created[1].locale, undefined);
+  pay(legacy, old.email);
+  await fireWebhook(legacy);
+  assert.match(receipts[1].payload.html, /<html lang="pl">/);
+});
+
+test('expiry uses current language for recovery and unsubscribe and still checks consent', async () => {
+  const oldSecret = process.env.EMAIL_UNSUBSCRIBE_SECRET;
+  process.env.EMAIL_UNSUBSCRIBE_SECRET = 'test-only';
+  try {
+    const u = addUser('recovery@example.com');
+    const id = await startSignedIn(u, { language: 'de' });
+    sessions.get(id).after_expiration = { recovery: { url: 'https://buy.stripe.com/r/example' } };
+    rows.set(`users/${u.uid}`, { language: 'hu', emailConsent: false });
+    await fireWebhook(id, 'checkout.session.expired');
+    assert.equal(receipts.length, 0);
+    rows.set(`users/${u.uid}`, { language: 'hu', emailConsent: true });
+    await fireWebhook(id, 'checkout.session.expired');
+    assert.equal(receipts.length, 1);
+    const { payload } = receipts[0];
+    assert.equal(payload.kind, 'campaign');
+    assert.match(payload.subject, /Folytathatod/);
+    assert.match(payload.html, /<html lang="hu">/);
+    assert.match(payload.html, /Vásárlás befejezése/);
+    assert.match(payload.headers['List-Unsubscribe'], /&lang=hu>/);
+    assert.match(payload.html, /&amp;lang=hu/);
+    assert.doesNotMatch(payload.html, /\{\{unsubscribeToken\}\}/);
+    assert.equal(receipts[0].eligible({ language: 'hu', emailConsent: true, unsubscribed: true }), false);
+    assert.equal(receipts[0].eligible({ language: 'it', emailConsent: true }), false);
+    assert.equal(receipts[0].eligible({ language: 'hu', emailConsent: true }), true);
+  } finally {
+    if (oldSecret === undefined) delete process.env.EMAIL_UNSUBSCRIBE_SECRET;
+    else process.env.EMAIL_UNSUBSCRIBE_SECRET = oldSecret;
+  }
+});
 
 test('signed-in first purchase is granted and never refunded', async () => {
   const u = addUser('first@example.com');
@@ -873,6 +942,47 @@ test('ineligible or malformed landing links never block checkout or reach Stripe
   }
   await flushAfterResponse();
   assert.ok(![...rows.keys()].some(key => key.startsWith(LANDING_CHECKOUTS + '/')));
+});
+
+test('gift delivery uses the recipient preference at delivery, then keeps that language on retry', async () => {
+  const recipientEmail = 'recipient@example.com';
+  const sendAt = new Date(Date.now() + 86400000).toISOString();
+  const response = await post(giftCheckout, '/api/gift/checkout', {
+    recipientEmail, fromName: 'Ana', language: 'hu', occasion: 'birthday',
+    sendNow: false, sendAt, timeZone: 'Europe/Budapest',
+  });
+  assert.equal(response.status, 200);
+  assert.equal(created[0].locale, 'hu');
+  const id = [...sessions.keys()][0];
+  const { giftId } = created[0].metadata;
+  const key = 'gifts/' + giftId;
+  pay(id, 'buyer@example.com');
+  assert.equal((await fireWebhook(id)).status, 200);
+  assert.equal(receipts.length, 1);
+  assert.match(receipts[0].html, /<html lang="hu">/);
+  assert.match(receipts[0].subject, /ajándék/);
+  assert.equal(rows.get(key).recipientLanguage, undefined);
+  assert.equal(users.size, 0);
+  const user = addUser(recipientEmail);
+  rows.set('users/' + user.uid, { language: 'es' });
+  rows.get(key).sendAt = new Date(0).toISOString();
+  assert.equal(await deliverGift(giftId), 'sent');
+  assert.match(receipts[1].html, /<html lang="es">/);
+  assert.match(receipts[1].subject, /¡Feliz cumpleaños!/);
+  rows.get(key).deliveredAt = null; // Uncertain delivery. Keep the idempotency key and payload paired.
+  rows.set('users/' + user.uid, { language: 'ko' });
+  assert.equal(await deliverGift(giftId), 'sent');
+  assert.deepEqual(receipts[1], receipts[2]);
+});
+
+test('immediate gifts use checkout language for a guest recipient without creating an account', async () => {
+  await post(giftCheckout, '/api/gift/checkout', { recipientEmail: 'friend@example.com', fromName: 'Ana', language: 'ja' });
+  const id = [...sessions.keys()][0];
+  pay(id, 'buyer@example.com');
+  assert.equal((await fireWebhook(id)).status, 200);
+  assert.equal(receipts.length, 2);
+  for (const msg of receipts) assert.match(msg.html, /<html lang="ja">/);
+  assert.equal(users.size, 0);
 });
 
 for (const amount of [400, 999]) {

@@ -24,7 +24,7 @@ import { TIGER_WINNERS, deleteOldDays, topOfDay } from '@/lib/server/dailyRank';
 import { sendEmail } from '@/lib/resend';
 import { tigerTimeEmail, tigerTimeSubject } from '@/lib/email-templates';
 import { voiceFor } from '@/lib/email-voice';
-import { isLanguage } from '@/i18n';
+import { emailLanguageForUser, johnSender } from '@/lib/emailLanguage';
 import { SITE_URL } from '@/lib/siteUrl';
 
 type Flag = { uid: string | null; correct: number; reason: string; perMinute: number | null };
@@ -57,10 +57,10 @@ async function emailWinner(db: FirebaseFirestore.Firestore, day: string, uid: st
   const record = await getAdminAuth().getUser(uid);
   if (!record.email) return false;
   // The account's interface language (the same field the other emails read).
-  const lang = typeof user.language === 'string' && isLanguage(user.language) ? user.language : 'en';
+  const lang = emailLanguageForUser(user);
   const sent = await sendEmail({
     to: record.email,
-    from: 'John from Tigertest <john@tigertest.io>',
+    from: johnSender(lang),
     subject: tigerTimeSubject(lang),
     html: tigerTimeEmail(voiceFor(typeof user.primaryExam === 'string' ? user.primaryExam : undefined), {
       firstName: record.displayName?.trim().split(/\s+/)[0] || null,

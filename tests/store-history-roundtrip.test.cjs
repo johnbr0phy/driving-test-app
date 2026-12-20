@@ -69,6 +69,26 @@ const plain = (v) => JSON.parse(JSON.stringify(v));
 const UID = 'user-1';
 const PATH = `users/${UID}`;
 
+test('a signup save records a country email default without replacing an explicit language choice', async t => {
+  docs.clear();
+  t.after(() => { delete global.document; docs.clear(); });
+  const { useStore, flushPendingSaves } = await signIn();
+  global.document = { cookie: 'tt-region=HU' };
+  await useStore.getState().saveToFirestore();
+  await flushPendingSaves(10000);
+  assert.equal(docs.get(PATH).emailLanguage, 'hu');
+  assert.ok(!docs.get(PATH).languageChosen);
+  useStore.getState().setLanguage('en');
+  assert.equal(docs.get(PATH).language, 'en');
+  assert.equal(docs.get(PATH).languageChosen, true);
+  global.document.cookie = 'tt-region=HU';
+  const next = await signIn();
+  assert.equal(next.useStore.getState().language, 'en');
+  assert.equal(next.useStore.getState().languageChosen, true);
+  next.useStore.getState().setLanguage('it');
+  assert.equal(docs.get(PATH).language, 'it');
+});
+
 async function signIn() {
   const mod = freshStore();
   await mod.useStore.getState().loadUserData(UID);

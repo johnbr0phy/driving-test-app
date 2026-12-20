@@ -1,5 +1,7 @@
 # Zustand store details
 
+An explicit interface language is saved as `language` with `languageChosen`. Otherwise the account save merges only the current default into `emailLanguage` so it cannot replace a saved pick. See `email.md`.
+
 Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code changes.
 
 ### Zustand Store Structure

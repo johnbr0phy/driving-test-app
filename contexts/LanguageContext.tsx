@@ -5,7 +5,7 @@ import { useParams, usePathname, useRouter } from "next/navigation";
 import { Language, createT, type EnglishLocale } from "@/i18n";
 import { useStore } from "@/store/useStore";
 import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
-import { countryLanguage, languageIsChosen, readLanguageCookie, writeLanguageCookie } from "@/lib/language";
+import { interfaceLanguageChoice, emailPageLanguage, languageIsChosen, readLanguageCookie, writeLanguageCookie } from "@/lib/language";
 import { REGION_COOKIE, isRegion, type Region } from "@/lib/region";
 import { getExamByPath } from "@/lib/exams";
 import { urlLanguage } from "@/lib/urlLanguage";
@@ -43,7 +43,7 @@ export function LanguageProvider({ children, documentRoot = false }: {
   documentRoot?: boolean;
 }) {
   const storeLanguage = useStore((state) => state.language);
-  const chosen = useStore((state) => languageIsChosen(state));
+  const storeChosen = useStore((state) => languageIsChosen(state));
   const region = useStore((state) => state.region);
   const setStoreLanguage = useStore((state) => state.setLanguage);
   const pathname = usePathname();
@@ -51,17 +51,18 @@ export function LanguageProvider({ children, documentRoot = false }: {
   // The route params carry the language of that server-rendered homepage.
   const params = useParams();
   const homeLang = params?.region && isHomeLanguage(params.lang) ? params.lang : null;
-  // Until the person picks a language their country's applies. It comes from
-  // a cookie, so it is read after mount to keep the server HTML and the first
-  // client render the same.
-  const [countryLang, setCountryLang] = useState<Language>("en");
-  useEffect(() => setCountryLang(countryLanguage(region)), [region]);
-  const preferredLanguage = chosen ? storeLanguage : countryLang;
+  // A browser can still have an explicit cookie after its local store is
+  // cleared. Use the same choice for the page and any email it triggers.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const browser = mounted && !storeChosen ? interfaceLanguageChoice({ language: storeLanguage, region }) : null;
+  const chosen = storeChosen || browser?.languageChosen === true;
+  const preferredLanguage = browser?.language ?? storeLanguage;
   // Keep middleware's copy of the pick in step (a pick from another device,
   // or one saved before the cookie existed).
   useEffect(() => {
-    if (chosen && readLanguageCookie() !== storeLanguage) writeLanguageCookie(storeLanguage);
-  }, [chosen, storeLanguage]);
+    if (storeChosen && readLanguageCookie() !== storeLanguage) writeLanguageCookie(storeLanguage);
+  }, [storeChosen, storeLanguage]);
   // Landing pages keep the language of their URL; a country homepage shows in
   // its own language until the person picks one (lib/pageLanguage.ts).
   // A test's own pages run in the test's language (lib/pageLanguage.ts).
@@ -70,10 +71,12 @@ export function LanguageProvider({ children, documentRoot = false }: {
   // The DMV landing and state pages are static English HTML; the saved pick
   // (es, vi, ko, zh) comes from localStorage, so it applies after mount to
   // keep the first client render the same as the server's.
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
   const pagePreferred = !mounted && pathname && isDmvLandingPath(pathname) ? "en" : preferredLanguage;
+  // Keep email links' language on the header, footer and document too.
+  // Read after mount so the root layout still supports static rendering.
+  const emailLang = mounted ? emailPageLanguage(pathname, window.location.search) : null;
   const language =
+    emailLang ??
     homeLang ??
     testPageLanguage(pathname, preferredLanguage, testLanguages ?? {}, dmvState) ??
     pageLanguage(pathname, pagePreferred, chosen);

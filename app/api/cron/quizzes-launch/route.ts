@@ -36,11 +36,11 @@ import {
   JOHN_SENDER,
   notSentAndNotRecent,
 } from "@/lib/cron-email";
-import { EMAIL_INBOX } from "@/lib/email-inbox";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
+import { announcementInbox } from "@/lib/announcementEmailCopy";
 import { EMAIL_TEMPLATES } from "@/lib/email-templates";
 
 const EMAIL_KEY = "quizzesLaunch2026";
-const SUBJECT = EMAIL_INBOX.quizzesLaunch().subject;
 const INCLUDE_LEGACY = process.env.INCLUDE_LEGACY_CONSENT === "true";
 const MIN_ACCOUNT_AGE_MS = 7 * DAY_MS;
 const MAX_STALE_MS = 365 * DAY_MS;
@@ -82,8 +82,8 @@ export async function GET(req: NextRequest) {
     const result = await processBatch({
       label: "quizzes-launch",
       emailKey: EMAIL_KEY,
-      subject: SUBJECT,
-      template: (u) => EMAIL_TEMPLATES.quizzesLaunch(u.voice),
+      subject: (u) => announcementInbox("quizzesLaunch", emailLanguageForUser(u.raw)).subject,
+      template: (u) => EMAIL_TEMPLATES.quizzesLaunch(u.voice, emailLanguageForUser(u.raw)),
       users: eligible,
       retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: u.lastActiveAt.getTime() + MAX_STALE_MS, campaignGate: "QUIZZES_CAMPAIGN" }),
       sender: JOHN_SENDER,

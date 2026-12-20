@@ -18,6 +18,7 @@
  * count once. Anonymous answers (no token) get their own doc each.
  */
 
+import { isLanguage } from "@/i18n";
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { uidFromToken } from "@/lib/unsubscribe";
@@ -78,6 +79,8 @@ export async function GET(request: NextRequest) {
   const source = asTestRequestSource(params.get("src"));
 
   const next = new URL("/request-test", request.nextUrl.origin);
+  const lang = params.get("lang");
+  if (isLanguage(lang)) next.searchParams.set("lang", lang);
   if (pick) next.searchParams.set("pick", pick.id);
   if (uid) next.searchParams.set("t", token);
   next.searchParams.set("src", source);

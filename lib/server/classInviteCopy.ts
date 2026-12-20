@@ -78,6 +78,17 @@ const copy: Record<Exclude<Language, "en">, { heading: string; expiry: string }>
   },
 };
 
+const colleague: Record<Language, string> = {
+  en: "Your colleague", es: "Tu colega", vi: "Đồng nghiệp của bạn", ko: "동료 교사", zh: "你的同事",
+  de: "Eine Lehrkraft", fr: "Votre collègue", it: "Un collega", pl: "Inny nauczyciel", nl: "Je collega",
+  pt: "Um colega", sv: "Din kollega", da: "Din kollega", ja: "同僚の先生", nb: "Kollegaen din",
+  fi: "Kollegasi", hu: "Egy kollégád", ro: "Un coleg", el: "Ένας συνάδελφος",
+};
+
+export function inviteAuthor(language: unknown, name: string): string {
+  return name || colleague[isLanguage(language) ? language : "en"];
+}
+
 // The invitee may not have a Tigertest account. Use the language the teacher
 // was using when they sent the invitation. Older clients get the English mail.
 export function classInviteCopy(language: unknown, inviter: string, className: string) {

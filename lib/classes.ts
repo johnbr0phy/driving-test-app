@@ -1,4 +1,5 @@
-import { ALL_EXAMS, EXAM_VARIANTS, getExamById, type ExamConfig } from "@/lib/exams";
+import type { Language } from "@/i18n";
+import { ALL_EXAMS, EXAM_VARIANTS, getExamById, localizeExam, type ExamConfig } from "@/lib/exams";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 import { TEST_GROUPS } from "@/lib/testCatalog";
 import { states } from "@/data/states";
@@ -114,7 +115,12 @@ export function classExamName(exam: ExamConfig | undefined): string {
   return exam ? exam.name.replace(/ Practice Test$/, "") : "";
 }
 
-export function classExamNameById(id: string, state?: string | null): string {
+export function classExamNameById(id: string, state?: string | null, lang: Language = "en"): string {
+  if (lang !== "en") {
+    if (id === DMV_EXAM_ID) return isDmvState(state) ? `DMV (${state})` : "DMV";
+    const exam = getExamById(id);
+    if (exam?.translations?.[lang]) return classExamName(localizeExam(exam, lang));
+  }
   return classExamInfo(id, state)?.name ?? id;
 }
 

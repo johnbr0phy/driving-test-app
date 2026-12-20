@@ -49,7 +49,7 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <strong>Study data:</strong> the tests you start, your answers, scores and progress, your chosen state or
-                country, language and settings.
+                country, language and settings. We use your language to choose the language of your emails.
               </li>
               <li>
                 <strong>Classes and quizzes:</strong> if you join a teacher&apos;s class or play a quiz under a name, the name
@@ -108,7 +108,9 @@ export default function PrivacyPage() {
               <li>
                 <strong>Gifts.</strong> If you buy Premium as a gift, we keep the recipient&apos;s email address and
                 name, your name, your note, the delivery date and your time zone so we can email them the gift on
-                that day, and your email (from Stripe) for your receipt. We use the recipient&apos;s address only for
+                that day, and your email (from Stripe) for your receipt. We save the language of each message.
+                We use the recipient&apos;s account language if available, otherwise the language used at checkout.
+                We use the recipient&apos;s address only for
                 the gift email, never for marketing. When the recipient claims the gift we record which account it
                 went to. If you received a gift and don&apos;t want it, ignore the email or ask us to delete it. If you agreed to emails from Tigertest, we may tell you before a gift season in your country (Christmas, Diwali, Eid and others) that you can send Premium as a gift; we use the country you picked on Tigertest, or the country of the test you study, to choose which.
               </li>

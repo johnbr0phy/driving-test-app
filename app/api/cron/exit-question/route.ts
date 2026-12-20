@@ -5,12 +5,12 @@
  * Someone who stopped studying right after a question (the "question" exits
  * on the /admin Exit questions card, lib/exitQuestions.ts) and has been quiet
  * for EXIT_EMAIL_MIN_DAYS to EXIT_EMAIL_MAX_DAYS gets that question back, with
- * the answer, the explanation and a joke, once ever.
+ * the answer and the explanation, once ever.
  *
  * Skipped: anyone who passed a practice test on that exam (they're done), whose
  * last act was finishing a test, who answered fewer than EXIT_MIN_ANSWERS
- * questions, who reads in another language (the copy and bank text are
- * English), or who was emailed in the last 24 hours. DMV and v1 exams only:
+ * questions, whose selected bank does not match their email language,
+ * or who was emailed in the last 24 hours. DMV and v1 exams only:
  * v2 exams keep no per-answer times.
  *
  * Paused unless EXIT_QUESTION_CAMPAIGN=send. Paused schedules skip the scan.
@@ -29,10 +29,14 @@ import {
   notSentAndNotRecent,
 } from "@/lib/cron-email";
 import { exitQuestionEmail, exitQuestionSubject, type ExitQuestionContent } from "@/lib/email-templates";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
 import { voiceFor } from "@/lib/email-voice";
 import { findAccountExit, type AccountExit } from "@/lib/exitQuestions";
 import { getQuestionsData } from "@/lib/testGenerator";
-import { ALL_EXAMS, getExamByStateCode } from "@/lib/exams";
+import { ALL_EXAMS, examLanguages, getExamById, getExamByStateCode } from "@/lib/exams";
+import { dmvLanguagesFor, testLanguageFor } from "@/lib/testLanguage";
+import type { Language } from "@/i18n";
+import { getSignIdForQuestion } from "@/lib/signImages";
 import { states as STATES } from "@/data/states";
 import { COMMUNITY_DMV_KEY } from "@/lib/communityStats";
 import { classQuestionLookup } from "@/lib/server/classQuestions";
@@ -49,6 +53,18 @@ const EXIT_EMAIL_MIN_DAYS = 3;
 /** And no longer than this: past it, most have sat the test already. */
 const EXIT_EMAIL_MAX_DAYS = 10;
 
+// classQuestionLookup falls back to the base bank on unsupported languages.
+// Only quote a question if the test itself uses the reader's email language.
+function reviewLanguage(raw: FirebaseFirestore.DocumentData, examId: string): Language | null {
+  const lang = emailLanguageForUser(raw);
+  const exam = getExamById(examId);
+  const offered = examId === COMMUNITY_DMV_KEY
+    ? dmvLanguagesFor(raw.selectedState)
+    : exam ? examLanguages(exam) : [];
+  if (!offered.includes(lang)) return null;
+  return testLanguageFor(raw.testLanguages?.[examId], offered, lang, offered[0]) === lang ? lang : null;
+}
+
 export async function GET(req: NextRequest) {
   if (!verifyCronSecret(req)) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
@@ -61,7 +77,7 @@ export async function GET(req: NextRequest) {
   try {
     const now = Date.now();
 
-    const dmvIds = new Set(getQuestionsData("en").map((q) => q.questionId));
+    const dmvQuestions = new Map(getQuestionsData("en").map((q) => [q.questionId, q]));
     const prefixes = ALL_EXAMS.map((e) => ({ id: e.id, prefix: e.questionIdPrefix }))
       .filter((e) => !!e.prefix)
       .sort((a, b) => b.prefix.length - a.prefix.length);
@@ -70,7 +86,7 @@ export async function GET(req: NextRequest) {
     const examCache = new Map<string, string | undefined>();
     const examOf = (id: string) => {
       if (examCache.has(id)) return examCache.get(id);
-      const exam = dmvIds.has(id) ? COMMUNITY_DMV_KEY : prefixes.find((e) => id.startsWith(e.prefix))?.id;
+      const exam = dmvQuestions.has(id) ? COMMUNITY_DMV_KEY : prefixes.find((e) => id.startsWith(e.prefix))?.id;
       examCache.set(id, exam);
       return exam;
     };
@@ -79,9 +95,10 @@ export async function GET(req: NextRequest) {
       examId === COMMUNITY_DMV_KEY ? dmvPassPct.get(state ?? "") ?? 80 : (getExamByStateCode(state) ? getExamByStateCode(state)!.passPct : 80);
 
     const lookups = new Map<string, ReturnType<typeof classQuestionLookup>>();
-    const lookup = (examId: string) => {
-      let l = lookups.get(examId);
-      if (!l) lookups.set(examId, (l = classQuestionLookup(examId)));
+    const lookup = (examId: string, lang: Language) => {
+      const key = `${examId}:${lang}`;
+      let l = lookups.get(key);
+      if (!l) lookups.set(key, (l = classQuestionLookup(examId, lang)));
       return l;
     };
 
@@ -98,15 +115,13 @@ export async function GET(req: NextRequest) {
       return quiet >= EXIT_EMAIL_MIN_DAYS * DAY_MS && quiet <= EXIT_EMAIL_MAX_DAYS * DAY_MS;
     };
     const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, true, (u) =>
-      notSentAndNotRecent(EMAIL_KEY)(u) && (u.language === null || u.language === "en") && inQuietWindow(u));
+      notSentAndNotRecent(EMAIL_KEY)(u) && inQuietWindow(u));
 
     const exits = new Map<string, { exit: AccountExit; content: ExitQuestionContent }>();
     const eligible = users.filter((u) => {
       if (u.emailsSent.includes(EMAIL_KEY)) return false;
       if (emailedRecently(u, now)) return false;
       if (isInternalEmail(u.email)) return false;
-      const lang = u.raw.language;
-      if (typeof lang === "string" && lang !== "en") return false;
       // Nothing saved since: a later save means they came back some other way.
       if (now - u.lastActiveAt.getTime() < EXIT_EMAIL_MIN_DAYS * DAY_MS) return false;
 
@@ -119,11 +134,16 @@ export async function GET(req: NextRequest) {
       const quiet = now - exit.at;
       if (quiet < EXIT_EMAIL_MIN_DAYS * DAY_MS || quiet > EXIT_EMAIL_MAX_DAYS * DAY_MS) return false;
 
-      const q = lookup(exit.examId)(exit.questionId);
+      const lang = reviewLanguage(u.raw, exit.examId);
+      // The review card has no pictures. Do not ask people to identify a
+      // missing road sign or fish, or send an English fallback DMV row.
+      if (!lang || getSignIdForQuestion(exit.questionId)) return false;
+      const q = lookup(exit.examId, lang)(exit.questionId);
       if (!q || !q.question || !q.answer) return false;
+      if (lang !== "en" && dmvQuestions.get(exit.questionId)?.question === q.question) return false;
       exits.set(u.uid, {
         exit,
-        content: { question: q.question, options: q.options, answer: q.answer, explanation: q.explanation, isCorrect: exit.isCorrect },
+        content: { lang, question: q.question, options: q.options, answer: q.answer, explanation: q.explanation, isCorrect: exit.isCorrect },
       });
       return true;
     });
@@ -150,8 +170,9 @@ export async function GET(req: NextRequest) {
       users: eligible,
       retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: exits.get(u.uid)!.exit.at + EXIT_EMAIL_MAX_DAYS * DAY_MS, campaignGate: "EXIT_QUESTION_CAMPAIGN" }),
       eligible: (fresh, user) => {
-        const expected = exits.get(user.uid)?.exit;
-        if (!expected || (typeof fresh.language === "string" && fresh.language !== "en")) return false;
+        const review = exits.get(user.uid);
+        if (!review || reviewLanguage(fresh, review.exit.examId) !== review.content.lang) return false;
+        const expected = review.exit;
         const current = findAccountExit(fresh, { examOf, passPctOf });
         if (!current || current.examId !== expected.examId || current.questionId !== expected.questionId ||
           current.at !== expected.at || current.isCorrect !== expected.isCorrect) return false;

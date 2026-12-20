@@ -26,7 +26,8 @@ import {
 } from "@/lib/cron-email";
 import { withStudyContext } from "@/lib/email-lifecycle";
 import { EXAMS_V2 } from "@/lib/v2/registry";
-import { EMAIL_INBOX } from "@/lib/email-inbox";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
+import { reminderInbox } from "@/lib/reminderEmailCopy";
 import { EMAIL_TEMPLATES } from "@/lib/email-templates";
 
 const EMAIL_KEY = "secondTestNudge";
@@ -67,8 +68,8 @@ export async function GET(req: NextRequest) {
     const result = await processBatch({
       label: "second-test-nudge",
       emailKey: EMAIL_KEY,
-      subject: (u) => EMAIL_INBOX.secondTestNudge(u.voice).subject,
-      template: (u) => EMAIL_TEMPLATES.secondTestNudge(u.voice),
+      subject: (u) => reminderInbox(EMAIL_KEY, u.voice, emailLanguageForUser(u.raw)).subject,
+      template: (u) => EMAIL_TEMPLATES.secondTestNudge(u.voice, emailLanguageForUser(u.raw)),
       users: eligible,
       retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: Math.min(u.lastActiveAt.getTime() + maxInactiveMs(u.voice), new Date(u.completedTests[0].completedAt).getTime() + 48 * 60 * 60_000) }),
       eligible: (fresh, user) => {

@@ -117,32 +117,31 @@ test('sender routes use shared subject definitions and recorded question exam', 
   };
   for (const [route, key] of Object.entries(sources)) {
     const source = fs.readFileSync(`app/api/cron/${route}/route.ts`, 'utf8');
-    assert.ok(source.includes(`subject: (u) => EMAIL_INBOX.${key}(u.voice).subject`), route);
+    assert.ok(source.includes(`const EMAIL_KEY = "${key}"`), route);
+    assert.ok(source.includes('subject: (u) => reminderInbox(EMAIL_KEY, u.voice, emailLanguageForUser(u.raw)).subject'), route);
+    assert.ok(source.includes(`template: (u) => EMAIL_TEMPLATES.${key}(u.voice, emailLanguageForUser(u.raw))`), route);
   }
   assert.match(fs.readFileSync('app/api/cron/exit-question/route.ts', 'utf8'), /subject: .*voiceFor\(exits.get\(u.uid\)!\.exit.examId\)/);
-  assert.match(fs.readFileSync('lib/server/purchaseReceipt.ts', 'utf8'), /subject: EMAIL_INBOX.purchaseWelcome\(voiceFor\(fulfillment\?\.examId\)\).subject/);
+  const receipt = fs.readFileSync('lib/server/purchaseReceipt.ts', 'utf8');
+  assert.match(receipt, /const voice = voiceFor\(fulfillment\?\.examId\)/);
+  assert.match(receipt, /subject: purchaseInbox\(voice, lang\).subject/);
 });
 
-// Render the actual local template functions without loading route dependencies
-// or executing a Firestore/provider call. Next routes cannot export helper APIs.
-test('legacy service templates escape hostile names and emails without adding links', () => {
-  const ts = require('typescript');
-  const paths = [
-    ['app/api/schools/[schoolId]/students/route.ts', 'buildInviteEmail', 1],
-    ['app/api/schools/[schoolId]/students/[uid]/progress/route.ts', 'buildPassEmail', 3],
-  ];
-  const hostile = '<a href="https://bad.example/">Name</a><img src=x onerror="bad">';
-  for (const [path, name, count] of paths) {
-    const source = fs.readFileSync(path, 'utf8');
-    const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
-    const helper = compiled.match(new RegExp('function ' + name + '\\([\\s\\S]*?\\n}'))?.[0];
-    assert.ok(helper, name);
-    const render = new Function('email_inbox_1', helper + '\nreturn ' + name + ';')({ SERVICE_INBOX, emailPreheader, emailText });
-    const html = render(...Array(count).fill(hostile));
-    assert.ok(html.includes('&lt;a href=&quot;https://bad.example/'), name);
-    assert.doesNotMatch(html, /<a href="https:\/\/bad\.example|<img src=x/);
-    for (const match of html.matchAll(/href="([^\"]+)"/g)) assert.equal(new URL(match[1]).hostname, 'www.tigertest.io');
-    assert.doesNotMatch(html, /tracked automatically|View Dashboard|ready for the real DMV exam|cover everything/);
+test('school emails escape hostile names and emails in every language without adding links', () => {
+  const { LANGUAGES } = require('../i18n/index.ts');
+  const { schoolInviteEmail, schoolProgressEmail } = require('../lib/schoolEmail.ts');
+  const hostile = '<a href="https://bad.example/">Name</a><img src=x onerror="bad">\r\nX-Test: 1';
+  for (const { code } of LANGUAGES) {
+    const messages = [schoolInviteEmail(hostile, code), schoolProgressEmail(hostile, hostile, hostile, code)];
+    for (const { subject, html } of messages) {
+      assert.doesNotMatch(subject, /[\r\n]/);
+      assert.ok(html.includes(`<html lang="${code}">`));
+      assert.ok(html.includes(emailText(hostile)));
+      assert.doesNotMatch(html, /<a href="https:\/\/bad\.example|<img src=x/);
+      for (const match of html.matchAll(/href="([^"]+)"/g)) assert.equal(new URL(match[1]).hostname, 'www.tigertest.io');
+      assert.doesNotMatch(html, /tracked automatically|View Dashboard|ready for the real DMV exam|cover everything|unsubscribeToken/);
+      if (code !== 'en') assert.doesNotMatch(html, /Your instructor|practice sections|Privacy Policy|service message/);
+    }
   }
 });
 

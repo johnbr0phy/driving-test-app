@@ -21,7 +21,8 @@ import {
 } from "@/lib/cron-email";
 import { withStudyContext } from "@/lib/email-lifecycle";
 import { EXAMS_V2 } from "@/lib/v2/registry";
-import { EMAIL_INBOX } from "@/lib/email-inbox";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
+import { reminderInbox } from "@/lib/reminderEmailCopy";
 import { EMAIL_TEMPLATES } from "@/lib/email-templates";
 
 const EMAIL_KEY = "inactiveShareRequest";
@@ -81,8 +82,8 @@ export async function GET(req: NextRequest) {
     const result = await processBatch({
       label: "inactive-share-request",
       emailKey: EMAIL_KEY,
-      subject: (u) => EMAIL_INBOX.inactiveShareRequest(u.voice).subject,
-      template: (u) => EMAIL_TEMPLATES.inactiveShareRequest(u.voice),
+      subject: (u) => reminderInbox(EMAIL_KEY, u.voice, emailLanguageForUser(u.raw)).subject,
+      template: (u) => EMAIL_TEMPLATES.inactiveShareRequest(u.voice, emailLanguageForUser(u.raw)),
       users: eligible,
       retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: Math.max(u.lastActiveAt.getTime(), u.lastUpdated?.getTime() ?? 0, ...u.completedTests.map(t => new Date(t.completedAt).getTime())) + MAX_STALE_MS }),
       eligible: (fresh, user) => {

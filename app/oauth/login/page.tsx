@@ -19,6 +19,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { defaultEmailConsent } from '@/lib/privacyRegion';
+import { interfaceLanguageChoice } from '@/lib/language';
+import { useStore } from '@/store/useStore';
 
 // The welcome email for an account made on this page. keepalive lets it
 // finish while the page redirects back to the assistant; anything still
@@ -28,7 +30,10 @@ async function sendWelcome(userId: string) {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${await getAuth(firebaseApp).currentUser?.getIdToken()}` },
     keepalive: true,
-    body: JSON.stringify({ userId, signupUrl: window.location.href, emailConsent: defaultEmailConsent() }),
+    body: JSON.stringify({
+      userId, signupUrl: window.location.href, emailConsent: defaultEmailConsent(),
+      ...interfaceLanguageChoice(useStore.getState()),
+    }),
   }).catch(() => {});
 }
 

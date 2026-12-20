@@ -34,12 +34,13 @@ const links = html => [...html.replaceAll('{{unsubscribeToken}}', encodeURICompo
 
 test('all feedback choices reach the requested category with token and tracking intact, without real writes', async () => {
   let count = 0;
-  for (const url of links(testRequestButtons('cta_review'))) {
+  for (const url of links(testRequestButtons('cta_review', 'hu'))) {
     const response = await feedback.GET(new NextRequest(url));
     assert.equal(response.status, 307);
     const dest = new URL(response.headers.get('location'));
     assert.equal(dest.pathname, '/request-test');
-    for (const key of ['pick', 't', 'src', 'utm_source', 'utm_medium', 'utm_campaign']) assert.equal(dest.searchParams.get(key), url.searchParams.get(key), key);
+    assert.equal(dest.searchParams.get('lang'), 'hu');
+    for (const key of ['pick', 't', 'src', 'lang', 'utm_source', 'utm_medium', 'utm_campaign']) assert.equal(dest.searchParams.get(key), url.searchParams.get(key), key);
     count++;
   }
   assert.equal(count, 9);
@@ -80,6 +81,36 @@ test('signed list unsubscribe works through one-click and browser flows against 
 
 test('unsubscribe completion sends every exam back to the neutral test directory', () => {
   const page = readFileSync('app/unsubscribe/page.tsx', 'utf8');
-  assert.match(page, /<Link href="\/tests">\s*Back to Tigertest/);
+  assert.match(page, /<Link href="\/tests">\s*\{copy\.back\}/);
+  assert.equal(require('../i18n/unsubscribe.ts').unsubscribeCopy.en.back, 'Back to Tigertest');
   assert.doesNotMatch(page, /href="\/dmv\/dashboard"/);
+});
+
+test('localized unsubscribe links keep the signed token, one-click semantics and browser language', async () => {
+  const { LANGUAGES } = require('../i18n/index.ts');
+  const { unsubscribeCopy } = require('../i18n/unsubscribe.ts');
+  for (const { code } of LANGUAGES) {
+    const copy = unsubscribeCopy[code];
+    for (const [key, english] of Object.entries(unsubscribeCopy.en)) {
+      assert.ok(copy[key]?.trim(), `${code} ${key}`);
+      if (code !== 'en') {
+        assert.notEqual(copy[key], english, `${code} ${key}`);
+        assert.doesNotMatch(copy[key], /\{test\}/);
+      }
+    }
+    const headers = headersFor(uid, code);
+    assert.equal(headers['List-Unsubscribe-Post'], 'List-Unsubscribe=One-Click');
+    const url = new URL(headers['List-Unsubscribe'].slice(1, -1));
+    assert.equal(url.searchParams.get('token'), token);
+    const result = await unsubscribe.GET(new NextRequest(url));
+    const target = new URL(result.headers.get('location'));
+    assert.equal(target.searchParams.get('lang'), code);
+    assert.equal(target.searchParams.get('done'), '1');
+    assert.equal(target.searchParams.get('token'), token);
+  }
+  const url = new URL(headersFor(uid, 'constructor')['List-Unsubscribe'].slice(1, -1));
+  assert.equal(url.searchParams.has('lang'), false);
+  url.searchParams.set('lang', 'constructor');
+  const result = await unsubscribe.GET(new NextRequest(url));
+  assert.equal(new URL(result.headers.get('location')).searchParams.has('lang'), false);
 });

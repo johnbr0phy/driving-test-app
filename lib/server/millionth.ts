@@ -9,7 +9,9 @@
 import type { Firestore } from 'firebase-admin/firestore';
 import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
 import { sendEmail } from '@/lib/resend';
-import { MILLIONTH_SUBJECT, millionthEmail } from '@/lib/email-templates';
+import { millionthSubject, millionthEmail } from '@/lib/email-templates';
+import { emailLanguageForUser, johnSender } from '@/lib/emailLanguage';
+import type { Language } from '@/i18n';
 import { voiceFor } from '@/lib/email-voice';
 
 export const MILLIONTH_TARGET = 1_000_000;
@@ -82,7 +84,7 @@ export async function advanceMillionth(
 }
 
 /** Premium on the account, marked as a prize so /admin never counts it as revenue. */
-async function grantPremium(uid: string, at: string): Promise<{ already: boolean; examId: string | undefined }> {
+async function grantPremium(uid: string, at: string): Promise<{ already: boolean; examId: string | undefined; lang: Language }> {
   const db = getAdminDb();
   const ref = db.collection('users').doc(uid);
   return db.runTransaction(async (tx) => {
@@ -97,13 +99,13 @@ async function grantPremium(uid: string, at: string): Promise<{ already: boolean
       },
       { merge: true }
     );
-    return { already, examId: typeof data.primaryExam === 'string' ? data.primaryExam : undefined };
+    return { already, examId: typeof data.primaryExam === 'string' ? data.primaryExam : undefined, lang: emailLanguageForUser(data) };
   });
 }
 
 /** Give the winner the prize and the email. */
 export async function awardMillionth(uid: string, winner: MillionthWinner): Promise<void> {
-  const { already: alreadyPremium, examId } = await grantPremium(uid, winner.at);
+  const { already: alreadyPremium, examId, lang } = await grantPremium(uid, winner.at);
   let email: string | undefined;
   let name: string | null = null;
   try {
@@ -116,9 +118,9 @@ export async function awardMillionth(uid: string, winner: MillionthWinner): Prom
   if (email) {
     await sendEmail({
       to: email,
-      from: 'John from Tigertest <john@tigertest.io>',
-      subject: MILLIONTH_SUBJECT,
-      html: millionthEmail(voiceFor(examId), { firstName: name, alreadyPremium }),
+      from: johnSender(lang),
+      subject: millionthSubject(lang),
+      html: millionthEmail(voiceFor(examId), { firstName: name, alreadyPremium, lang }),
       replyTo: OWNER,
       kind: 'transactional',
       idempotencyKey: `millionth-${uid}`,

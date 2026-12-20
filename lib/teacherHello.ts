@@ -1,4 +1,7 @@
 import { emailText, inboxLabel } from "@/lib/email-inbox";
+import type { Language } from "@/i18n";
+import { emailGreeting, emailLanguage } from "@/lib/emailLanguage";
+import { WELCOME_COPY } from "@/lib/welcomeEmailCopy";
 
 // John's personal hello to a teacher who made their first class
 // (/api/cron/teacher-hello, docs/claude/email.md). Reads like a note he typed:
@@ -66,21 +69,31 @@ export interface TeacherHelloContent {
   name: string | undefined;
   examName: string;
   school: string | undefined;
+  lang?: Language;
 }
 
 export function teacherHelloSubject(c: TeacherHelloContent): string {
+  const lang = emailLanguage(c.lang);
+  if (lang !== "en") {
+    const title = WELCOME_COPY[lang].helloSubject;
+    return `${title} · ${inboxLabel(c.examName, "Tigertest", 67 - [...title].length)}`;
+  }
   return `Your ${inboxLabel(c.examName, "new")} class on Tigertest`;
 }
 
 export function teacherHelloEmail(c: TeacherHelloContent): string {
+  const lang = emailLanguage(c.lang);
+  const copy = lang === "en" ? undefined : WELCOME_COPY[lang];
+  const name = helloName(c.name);
   const school = inboxLabel(c.school, "");
-  const forSchool = letters(school) >= 3 ? ` for ${school}` : "";
-  const paragraphs = [
-    `Hi ${helloName(c.name)},`,
-    `I'm John, and I built Tigertest. I saw you set up ${withArticle(c.examName)} class${forSchool}. Thank you for giving it a try!`,
+  const forSchool = letters(school) >= 3 ? school : "";
+  const greeting = emailGreeting(lang, name === "there" ? undefined : name);
+  const paragraphs = copy ? [copy.hello(c.examName, forSchool), copy.help, copy.feedback] : [
+    `I'm John, and I built Tigertest. I saw you set up ${withArticle(c.examName)} class${forSchool ? ` for ${forSchool}` : ""}. Thank you for giving it a try!`,
     "Just a quick courtesy hello. If you'd like a hand getting set up, I'm happy to help. That could be getting the class link out to your students, walking through what the class page shows you, or adding more practice on a topic your students find hard.",
     "I'd also love to hear how it goes, and if anything feels confusing or missing.",
   ];
-  return `<div dir="ltr">${paragraphs.map((t) => `<p style="margin: 0 0 16px;">${emailText(t)}</p>`).join("\n")}
-<p style="margin: 0;">Thanks,<br>John</p></div>`;
+  const language = lang === "en" ? "" : ` lang="${lang}"`;
+  return `<div dir="ltr"${language}>${[greeting, ...paragraphs.map(emailText)].map((t) => `<p style="margin: 0 0 16px;">${t}</p>`).join("\n")}
+<p style="margin: 0;">${emailText(copy?.thanks ?? "Thanks,")}<br>John</p></div>`;
 }

@@ -16,7 +16,7 @@
  * Paused unless NEW_TESTS_CAMPAIGN=send. Paused schedules skip the audience
  * scan. Use ?dry=1 to preview the counts without sending, even when enabled.
  *
- * DMV readers are split across the variants in lib/email-launch (one per
+ * English-speaking DMV readers are split across the variants in lib/email-launch (one per
  * user, stable by uid, recorded as emailVariants.newTests2026 on send);
  * everyone else gets the short "what should we build next?" version and is
  * not part of the test. Results are on the /admin Growth tab.
@@ -29,6 +29,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { makeSnapshotRetryPolicy } from "@/lib/server/emailRetryPolicy";
 import {
+  type UserDoc,
   buildAuthMap,
   getEligibleUsers,
   processBatch,
@@ -38,10 +39,13 @@ import {
   JOHN_SENDER,
   notSentAndNotRecent,
 } from "@/lib/cron-email";
-import { EMAIL_INBOX } from "@/lib/email-inbox";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
+import { announcementInbox } from "@/lib/announcementEmailCopy";
 import { EMAIL_TEMPLATES } from "@/lib/email-templates";
 import { LAUNCH_EXPERIMENT, SENDING_VARIANTS, pickLaunchVariant } from "@/lib/email-launch";
 
+// The historical subject experiment compares specific English copy.
+const inExperiment = (u: UserDoc) => u.voice.id === "dmv" && emailLanguageForUser(u.raw) === "en";
 const EMAIL_KEY = LAUNCH_EXPERIMENT;
 const INCLUDE_LEGACY = process.env.INCLUDE_LEGACY_CONSENT === "true";
 const MIN_ACCOUNT_AGE_MS = 7 * DAY_MS;
@@ -74,7 +78,7 @@ export async function GET(req: NextRequest) {
       .sort((a, b) => b.lastActiveAt.getTime() - a.lastActiveAt.getTime());
 
     if (dry) {
-      const dmvUsers = eligible.filter((u) => u.voice.id === "dmv");
+      const dmvUsers = eligible.filter((u) => inExperiment(u));
       const byVariant = Object.fromEntries(SENDING_VARIANTS.map((v) => [v.id, 0]));
       for (const u of dmvUsers) byVariant[pickLaunchVariant(u.uid).id]++;
       const summary = { paused: true, eligible: eligible.length, dmv: dmvUsers.length, other: eligible.length - dmvUsers.length, byVariant };
@@ -86,16 +90,16 @@ export async function GET(req: NextRequest) {
       label: "new-tests",
       emailKey: EMAIL_KEY,
       subject: (u) =>
-        u.voice.id === "dmv"
+        inExperiment(u)
           ? pickLaunchVariant(u.uid).subject
-          : EMAIL_INBOX.newTests().subject,
+          : announcementInbox("newTests", emailLanguageForUser(u.raw)).subject,
       template: (u) =>
-        u.voice.id === "dmv" ? pickLaunchVariant(u.uid).html() : EMAIL_TEMPLATES.newTests(u.voice),
+        inExperiment(u) ? pickLaunchVariant(u.uid).html() : EMAIL_TEMPLATES.newTests(u.voice, emailLanguageForUser(u.raw)),
       record: (u) =>
-        u.voice.id === "dmv"
+        inExperiment(u)
           ? { emailVariants: { [LAUNCH_EXPERIMENT]: { variant: pickLaunchVariant(u.uid).id } } }
           : {},
-      successTimestampPaths: (u) => u.voice.id === "dmv" ? [`emailVariants.${LAUNCH_EXPERIMENT}.sentAt`] : [],
+      successTimestampPaths: (u) => inExperiment(u) ? [`emailVariants.${LAUNCH_EXPERIMENT}.sentAt`] : [],
       users: eligible,
       retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: u.lastActiveAt.getTime() + MAX_STALE_MS, campaignGate: "NEW_TESTS_CAMPAIGN" }),
       sender: JOHN_SENDER,

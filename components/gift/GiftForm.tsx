@@ -10,6 +10,8 @@ import Link from "next/link";
 import { Check, ChevronDown } from "lucide-react";
 import { useSearchParams } from "next/navigation";
 import { auth } from "@/lib/firebase";
+import { interfaceLanguage } from "@/lib/language";
+import { useStore } from "@/store/useStore";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { giftTigerSrc } from "@/lib/giftOccasions";
 import { isInternalBrowser } from "@/lib/internal";
@@ -119,6 +121,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
         body: JSON.stringify({
           occasion: occasion || null, recipientEmail, recipientName, fromName, message,
           sendNow: when === "now", sendAt,
+          language: interfaceLanguage(useStore.getState()),
           timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
           source,
         }),

@@ -5,10 +5,10 @@
  * The people closest to paying: they have answered more questions than most
  * people on Tigertest, they opened a paywall, and they did not buy. Each gets
  * one email, once ever, with their own numbers ("more than 92% of people who
- * practise on Tigertest") and a button that opens the unlock on the dashboard
+ * practise on Tigertest") and a button that opens the dashboard
  * of the test whose paywall they saw.
  *
- * Who: not Premium, reads in English, answered TOP_PREPPER_MIN_ANSWERS or
+ * Who: not Premium, answered TOP_PREPPER_MIN_ANSWERS or
  * more and more than TOP_PREPPER_MIN_PCT percent of accounts with any answer,
  * last paywall view 36 hours to 14 days ago (the paywall-abandon email owns
  * the first 36 hours), active in the last 14 days, no email in 24 hours, not
@@ -38,8 +38,9 @@ import {
   type UserDoc,
   notSentAndNotRecent,
 } from "@/lib/cron-email";
-import { topPrepperEmail } from "@/lib/email-templates";
-import { topPrepperInbox } from "@/lib/email-inbox";
+import { topPrepperEmail, topPrepperSubject } from "@/lib/email-templates";
+import { emailLanguageForUser } from "@/lib/emailLanguage";
+import type { Language } from "@/i18n";
 import { voiceFor } from "@/lib/email-voice";
 import { hasClassStatsAccess } from "@/lib/email-lifecycle";
 import { isInternalEmail } from "@/lib/internal";
@@ -70,7 +71,7 @@ function paywallExam(hit: { location: string; itemId: string }): string | null {
   return EXAMS_V2.some((e) => e.id === id) ? null : id;
 }
 
-interface Pick { examId: string; answers: number; pct: number }
+interface Pick { examId: string; answers: number; pct: number; lang: Language }
 
 export async function GET(req: NextRequest) {
   if (!verifyCronSecret(req)) {
@@ -95,7 +96,7 @@ export async function GET(req: NextRequest) {
     const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, false, {
       fields: ["paywallHits", "topPrepper"],
       matches: (u, data) => {
-        if (!canEmail(u) || data.topPrepper || (u.language !== null && u.language !== "en")) return false;
+        if (!canEmail(u) || data.topPrepper) return false;
         // A hit can cross the minimum age during the run. Check that on the full record.
         const hit = latestPaywallHit(data.paywallHits);
         return !!hit && now - hit.at.getTime() <= MAX_AGE_MS;
@@ -105,7 +106,6 @@ export async function GET(req: NextRequest) {
     const picks = new Map<string, Pick>();
     const pickFor = (raw: Record<string, any>): Pick | null => {
       if (raw.subscription?.isPremium === true) return null;
-      if (typeof raw.language === "string" && raw.language !== "en") return null;
       const hit = latestPaywallHit(raw.paywallHits);
       if (!hit) return null;
       const age = Date.now() - hit.at.getTime();
@@ -116,7 +116,7 @@ export async function GET(req: NextRequest) {
       const answers = answersOf(raw);
       const pct = topPrepperPct(population, answers);
       if (pct === null) return null;
-      return { examId, answers, pct };
+      return { examId, answers, pct, lang: emailLanguageForUser(raw) };
     };
 
     const eligible = users
@@ -147,7 +147,7 @@ export async function GET(req: NextRequest) {
     const result = await processBatch({
       label: "top-prepper",
       emailKey: EMAIL_KEY,
-      subject: (u) => topPrepperInbox(picks.get(u.uid)!.pct).subject,
+      subject: (u) => topPrepperSubject(picks.get(u.uid)!),
       template: (u) => {
         const k = picks.get(u.uid)!;
         return topPrepperEmail(voiceFor(k.examId), k);
@@ -157,7 +157,8 @@ export async function GET(req: NextRequest) {
       eligible: (fresh, user) => {
         if (fresh.topPrepper) return false;
         const k = pickFor(fresh);
-        return !!k && k.examId === picks.get(user.uid)!.examId;
+        const expected = picks.get(user.uid)!;
+        return !!k && k.examId === expected.examId && k.lang === expected.lang;
       },
       record: (u) => {
         const k = picks.get(u.uid)!;

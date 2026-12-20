@@ -8,6 +8,9 @@ import { getAdminDb } from '@/lib/firebase-admin';
 import { getStripe } from '@/lib/stripe';
 import { sendEmail } from '@/lib/resend';
 import { SITE_URL } from '@/lib/siteUrl';
+import { isLanguage, type Language } from '@/i18n';
+import { emailLanguage } from '@/lib/emailLanguage';
+import { recipientEmailLanguage } from '@/lib/server/recipientEmailLanguage';
 import { GIFT_CODE_ALPHABET, GIFT_CODE_LENGTH, giftClaimUrl, giftDateLabel, giftDue, normalizeGiftCode, type GiftRequest, type GiftStatus } from '@/lib/gift';
 import {
   giftReceiptEmail, giftReceiptSubject, giftRecipientEmail, giftRecipientSubject,
@@ -23,6 +26,9 @@ export interface GiftRecord extends GiftRequest {
   code: string;
   /** The buyer's IANA time zone, for the date in their receipt. */
   timeZone: string | null;
+  /** Checkout language for the buyer, plus the recipient's language at first delivery. */
+  buyerLanguage?: Language;
+  recipientLanguage?: Language;
   /** Where the buyer came to /gift from (lib/giftSource.ts); missing on gifts before Dec 7 2026. */
   source?: GiftSource;
   /** Signed in when buying (optional). */
@@ -63,8 +69,26 @@ export function isGiftSession(session: Stripe.Checkout.Session): boolean {
   return session.metadata?.gift === '1' && typeof session.metadata?.giftId === 'string';
 }
 
-function emailContent(g: GiftRecord): GiftEmailContent {
+// Keep retries identical even when someone changes their site language. Never
+// look up a recipient on the public checkout path or expose a match to the buyer.
+async function withGiftLanguage(ref: FirebaseFirestore.DocumentReference, g: GiftRecord, field: 'buyerLanguage' | 'recipientLanguage'): Promise<GiftRecord> {
+  if (isLanguage(g[field])) return g;
+  const address = field === 'buyerLanguage' ? g.buyerEmail : g.recipientEmail;
+  const fallback = emailLanguage(g.buyerLanguage);
+  if (!address) return g;
+  const language = await recipientEmailLanguage(address, fallback);
+  return getAdminDb().runTransaction(async (tx) => {
+    const current = (await tx.get(ref)).data() as GiftRecord | undefined;
+    if (!current) throw new Error('Gift no longer available');
+    if (isLanguage(current[field]) || (field === 'recipientLanguage' && !giftDue(current))) return current;
+    tx.set(ref, { [field]: language }, { merge: true });
+    return { ...current, [field]: language };
+  });
+}
+
+function emailContent(g: GiftRecord, lang: Language = 'en'): GiftEmailContent {
   return {
+    lang,
     fromName: g.fromName,
     recipientName: g.recipientName,
     recipientEmail: g.recipientEmail,
@@ -72,7 +96,7 @@ function emailContent(g: GiftRecord): GiftEmailContent {
     occasion: g.occasion ?? null,
     claimUrl: giftClaimUrl(SITE_URL, g.code),
     code: g.code,
-    sendDateLabel: g.sendNow ? null : giftDateLabel(g.sendAt, g.timeZone ?? undefined),
+    sendDateLabel: g.sendNow ? null : giftDateLabel(g.sendAt, g.timeZone ?? undefined, lang),
   };
 }
 
@@ -131,7 +155,8 @@ export async function fulfillGift(session: Stripe.Checkout.Session, amountUsdCen
 
   const g = (await ref.get()).data() as GiftRecord;
   if (!g.receiptSentAt && g.buyerEmail) {
-    const c = emailContent(g);
+    const { buyerLanguage } = await withGiftLanguage(ref, g, 'buyerLanguage');
+    const c = emailContent(g, buyerLanguage);
     const r = await sendEmail({
       to: g.buyerEmail, subject: giftReceiptSubject(c), html: giftReceiptEmail(c), replyTo: REPLY_TO,
       kind: 'transactional', idempotencyKey: `gift-receipt-${giftId}`,
@@ -145,9 +170,12 @@ export async function fulfillGift(session: Stripe.Checkout.Session, amountUsdCen
 /** Sends the recipient's email for a paid, due gift. Returns whether it went. */
 export async function deliverGift(giftId: string): Promise<'sent' | 'not_due' | 'failed'> {
   const ref = getAdminDb().collection(GIFTS).doc(giftId);
-  const g = (await ref.get()).data() as GiftRecord | undefined;
-  if (!g || !giftDue(g)) return 'not_due';
-  const c = emailContent(g);
+  const gift = (await ref.get()).data() as GiftRecord | undefined;
+  if (!gift || !giftDue(gift)) return 'not_due';
+  const g = await withGiftLanguage(ref, gift, 'recipientLanguage');
+  // The buyer may have handed over the code while we looked up the language.
+  if (!giftDue(g)) return 'not_due';
+  const c = emailContent(g, g.recipientLanguage);
   const r = await sendEmail({
     to: g.recipientEmail, subject: giftRecipientSubject(c), html: giftRecipientEmail(c), replyTo: REPLY_TO,
     kind: 'transactional', idempotencyKey: `gift-recipient-${giftId}`,
@@ -251,8 +279,9 @@ export async function refundGift(uid: string, code: string): Promise<'refunded' 
     }
   }
   if (gift.buyerEmail) {
+    const { buyerLanguage: lang } = await withGiftLanguage(found.ref, gift, 'buyerLanguage');
     const r = await sendEmail({
-      to: gift.buyerEmail, subject: giftRefundedSubject(), html: giftRefundedEmail(gift), replyTo: REPLY_TO,
+      to: gift.buyerEmail, subject: giftRefundedSubject(lang), html: giftRefundedEmail({ recipientEmail: gift.recipientEmail, lang }), replyTo: REPLY_TO,
       kind: 'transactional', idempotencyKey: `gift-refunded-${giftId}`,
     });
     if (!r.ok) console.error(`[gift] refund email ${giftId} not sent: ${r.error}`);
@@ -261,13 +290,14 @@ export async function refundGift(uid: string, code: string): Promise<'refunded' 
 }
 
 /** A new, unpaid gift from the /gift form. */
-export async function createGiftDraft(req: GiftRequest, opts: { timeZone: string | null; buyerUid: string | null; source?: GiftSource }): Promise<{ giftId: string }> {
+export async function createGiftDraft(req: GiftRequest, opts: { timeZone: string | null; language?: unknown; buyerUid: string | null; source?: GiftSource }): Promise<{ giftId: string }> {
   const giftId = newGiftId();
   const record: GiftRecord = {
     ...req,
     status: 'pending',
     code: newGiftCode(),
     timeZone: opts.timeZone,
+    ...(isLanguage(opts.language) && { buyerLanguage: opts.language }),
     buyerUid: opts.buyerUid,
     source: opts.source ?? 'other',
     buyerEmail: null,

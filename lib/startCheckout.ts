@@ -12,6 +12,8 @@ import { getBrowserId } from "@/lib/enrollment";
 import { isNativeApp } from "@/lib/native-app";
 import { childPreviewContext } from "@/lib/paywallPreviewContext";
 import { checkoutMeasurementAllowed } from "@/lib/checkoutEligibility";
+import { interfaceLanguage } from "@/lib/language";
+import { useStore } from "@/store/useStore";
 
 export interface CheckoutOptions {
   location: string;
@@ -41,6 +43,7 @@ function requestSession(opts: CheckoutOptions, token: string | null, email: stri
     headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
     body: JSON.stringify({
       email: email ?? undefined,
+      language: interfaceLanguage(useStore.getState()),
       returnUrl: window.location.origin,
       ...checkoutAttribution(),
       ...priceCheckoutFields(opts.originExamId),

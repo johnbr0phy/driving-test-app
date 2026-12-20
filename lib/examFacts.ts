@@ -45,6 +45,54 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sacme1b: {
+    answer:
+      "The Financial Academy offers CME-1B Saudi Capital Market Rules and Regulations (General) in Arabic and English. It allows 60 minutes and lists a passing grade of 35. The listing gives no maximum score or question count. The 50-question format here is for practice.",
+    rows: [
+      { label: "Exam code", value: "CME-1B" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Passing grade", value: "35" },
+      { label: "Languages", value: "Arabic or English" },
+    ],
+    basedOn: "the Financial Academy's eight CME-1B chapters and weights, checked in December 2026",
+    source: { name: "the Financial Academy", url: "https://fa.gov.sa/en/Services/ExamDetails/ed46c1eb-1262-4bd4-81a9-af0d00b0517b?page=1" },
+  },
+  hkmpfe: {
+    answer:
+      "The PEAK Exam Centre of the Vocational Training Council (VTC) runs the Mandatory Provident Fund Schemes Examination in Hong Kong. You have two hours to answer all 80 multiple-choice questions. The paper and computer versions show English and Chinese together. The minimum passing score is 70%.",
+    rows: [
+      { label: "Compulsory questions", value: "80" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the June 2026 MPFA syllabus for exams from 1 October 2026 to 5 February 2027",
+    source: { name: "the PEAK Exam Centre's handbook", url: "https://www.peak.edu.hk/exam/en/doc/MPF_Handbook_Eng_202609.pdf" },
+  },
+  ccm: {
+    answer:
+      "The Certified Case Manager (CCM) exam has 180 multiple-choice questions across two sections. Of these, 150 count toward your score and 30 are unscored pretest questions. You have three hours of testing time within a three-and-a-half-hour appointment.",
+    rows: [
+      { label: "Questions", value: "180 total, 150 scored" },
+      { label: "Testing time", value: "3 hours" },
+      { label: "Scheduled break", value: "10 minutes after section 1" },
+      { label: "Result", value: "Pass or no pass" },
+    ],
+    basedOn: "the August 2025 outline in the July 2026 CCM Certification Guide, checked in December 2026",
+    source: { name: "The Commission", url: "https://yourcommission.org/sites/commish/files/docs/Updated%20Guides/CCM/CCM%20Certification%20Guide%2007.2026_FINAL.pdf" },
+  },
+  gcworkspace: {
+    answer:
+      "The standard Associate Google Workspace Administrator exam has 50 to 60 multiple-choice questions in two hours. You can take it in English or Japanese, online or at a test center. The exam page and guide give no numeric passing score.",
+    rows: [
+      { label: "Questions", value: "50 to 60" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English or Japanese" },
+      { label: "Proctoring", value: "Online or onsite" },
+    ],
+    basedOn: "Google Cloud's Associate Google Workspace Administrator exam guide, checked in December 2026",
+    source: { name: "Google Cloud", url: "https://cloud.google.com/learn/certification/associate-google-workspace-administrator" },
+  },
   praxis5422: {
     answer:
       "The School Counselor 5422 assessment has 120 selected-response questions in two hours. Some questions may have more than one correct answer. Each practice question asks for a single best answer. Your licensing agency sets the required score.",

@@ -58,7 +58,3 @@ Each entry identifies the rule and the numbered facts that rely on it.
 ## Scope and exclusions
 
 The outline targets entry-level traders. The bank samples decisions in each numbered task. Cboe-specific order instructions are identified in the question. No universal exchange cutoff is inferred. The questions skip fees, live quotation data, temporary overnight TRF relief and the changing NMS tick regime at or above one dollar. No later content outline was identified on FINRA's exam page. The practice result is a raw score and does not model FINRA's equating process.
-
-Primary passages for the revised questions were checked on 2026-12-20.
-SEC Regulation NMS, fetched 2026-12-20 https://www.ecfr.gov/current/title-17/chapter-II/part-242/section-242.611
-SEC Large trader rule, fetched 2026-12-20 https://www.ecfr.gov/current/title-17/chapter-II/part-240/section-240.13h-1

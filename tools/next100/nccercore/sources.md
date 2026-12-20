@@ -152,5 +152,3 @@ Power Tools 10, Drawings 11, Communication 9, Employability 8, Materials Handlin
 - Fees, state rules, the 3-year forklift evaluation and other employer duties, claimed shares
   (time spent listening, "90% non-verbal"), and British Columbia law.
 - Web search budget (10) was used up; a later pass with more searches can fill the gaps above.
-
-Primary passages for the revised questions were checked on 2026-12-20.

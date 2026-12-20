@@ -70,9 +70,3 @@ Each row in `facts.py` adds a clause, heading or page to the source key. The lin
 - `d1637` [California Department of Industrial Relations, Title 8, 1637, scaffolds](https://www.dir.ca.gov/title8/1637.html). Fetched 2026-12-13.
 - `d3276` [California Department of Industrial Relations, Title 8, 3276, portable ladders](https://www.dir.ca.gov/title8/3276.html). Fetched 2026-12-13.
 - `d3395` [California Department of Industrial Relations, Title 8, 3395, outdoor heat](https://www.dir.ca.gov/title8/3395.html). Fetched 2026-12-13.
-
-Primary passages for the revised questions were checked on 2026-12-20.
-EPA renovation rule, fetched 2026-12-20 https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-E/section-745.85
-EPA renovation rule, fetched 2026-12-20 https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-85.pdf
-EPA RRP, fetched 2026-12-20 https://www.epa.gov/lead/renovation-repair-and-painting-program-work-practices
-EPA RRP rule, fetched 2026-12-20 https://www.govinfo.gov/content/pkg/CFR-2024-title40-vol34/pdf/CFR-2024-title40-vol34-sec745-85.pdf

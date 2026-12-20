@@ -1460,14 +1460,14 @@
     "state": "ALL",
     "questionId": "NCCERCORE-PWR-001",
     "category": "nccercorePowerTools",
-    "question": "When should a portable circular saw's lower guard automatically cover the exposed teeth again?",
-    "optionA": "As the saw leaves the work",
-    "optionB": "As the blade stops turning",
-    "optionC": "When the trigger is released",
-    "optionD": "When the saw rests on its base",
+    "question": "On a portable circular saw, what must the lower guard do when the saw is lifted from the work?",
+    "optionA": "Return by itself to cover the teeth",
+    "optionB": "Stay drawn back until reset",
+    "optionC": "Lock open for the next cut",
+    "optionD": "Swing up above the upper guard",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The lower guard must return automatically when the tool is withdrawn from the material. Blade speed does not determine when coverage resumes."
+    "explanation": "The lower guard draws back for the cut and must return by itself to cover the teeth when the saw is lifted from the work."
   },
   {
     "type": "NCCERCORE",
@@ -1530,14 +1530,14 @@
     "state": "ALL",
     "questionId": "NCCERCORE-PWR-006",
     "category": "nccercorePowerTools",
-    "question": "Which observation marks the stopping point when tightening an abrasive wheel's spindle nut?",
-    "optionA": "The nut first contacts the outer flange",
-    "optionB": "The flanges first hold the wheel firmly",
-    "optionC": "The spindle first resists rotation",
-    "optionD": "The flange edge first begins to deflect",
+    "question": "How tight is the spindle nut on an abrasive wheel?",
+    "optionA": "As tight as the wrench allows",
+    "optionB": "Just enough to hold the wheel",
+    "optionC": "Finger tight, then backed off",
+    "optionD": "Until the flange bends slightly",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Tighten just enough for the flanges to secure the wheel without distortion. Further tightening can crack the wheel."
+    "explanation": "The spindle nut is tightened only enough to hold the wheel without distorting the flange."
   },
   {
     "type": "NCCERCORE",
@@ -2314,14 +2314,14 @@
     "state": "ALL",
     "questionId": "NCCERCORE-COM-010",
     "category": "nccercoreCommunication",
-    "question": "A foreman explains a material list. When should a listener restate the instructions in their own words?",
-    "optionA": "At the first pause between items",
-    "optionB": "Once the foreman finishes speaking",
-    "optionC": "After placing the materials order",
-    "optionD": "As each item is being described",
+    "question": "When does a listener paraphrase what was said?",
+    "optionA": "While the speaker is talking",
+    "optionB": "Once the speaker has finished",
+    "optionC": "Before the speaker starts",
+    "optionD": "Only when the speaker asks",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Paraphrasing after the speaker finishes lets the listener confirm the message before acting. A brief pause need not mean the explanation is complete."
+    "explanation": "The listener repeats the message in their own words once the speaker has finished."
   },
   {
     "type": "NCCERCORE",
@@ -2342,14 +2342,14 @@
     "state": "ALL",
     "questionId": "NCCERCORE-COM-012",
     "category": "nccercoreCommunication",
-    "question": "A client adds a wall to a signed building contract. Which document can adjust cost and completion date?",
-    "optionA": "Request for information",
-    "optionB": "Progress payment application",
-    "optionC": "Daily work report",
-    "optionD": "Change order",
+    "question": "Besides the scope of work, what may a change order alter?",
+    "optionA": "Site address or lot number",
+    "optionB": "Trade licenses of the crew",
+    "optionC": "Safety rules on the site",
+    "optionD": "Contract price or completion date",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A change order records an addition or deletion to the agreed work. It can also alter the contract amount or completion date."
+    "explanation": "A change order may change the contract price or the completion date."
   },
   {
     "type": "NCCERCORE",

@@ -178,5 +178,3 @@ The House Code pages below report laws in effect through Public Law 119-154 of D
 - [Milkovich v. Lorain Journal Co., 497 US 1, 18-21, verifiable statements](https://www.law.cornell.edu/supremecourt/text/497/1), fetched 2026-12-16. F191.
 - [Lazar v. Superior Court, 12 Cal 4th 631, 638-39, deceit and promises](https://law.justia.com/cases/california/supreme-court/4th/12/631.html), fetched 2026-12-16. F192, F200.
 - [California Civil Code 1709-1710, deceit and intent to perform](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=3.&chapter=&part=3.&lawCode=CIV&title=), fetched 2026-12-16. F192, F200.
-
-Primary passages for the revised questions were checked on 2026-12-20.

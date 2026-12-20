@@ -65,7 +65,12 @@ Q = [
         "The facility directory provision allows clergy to receive religious affiliation without asking by name. Ordinary directory callers have more limited access.",
         "F171 HHS Facility Directories",
     ),
-    ('A patient verbally permits a friend to help with dressing changes. Under HIPAA, which wound care details may the nurse share on that basis?', 'Cleaning instructions but no billing details', ['Billing details but no cleaning instructions', 'Both cleaning instructions and billing details', 'Neither cleaning instructions nor billing details'], "Informal permission covers information directly relevant to the friend's role. Cleaning instructions support dressing changes, while billing details concern payment.", 'F172 HHS For Notification and Other Purposes'),
+    (
+        "A capable inpatient verbally permits disclosure to a friend helping solely with home dressing changes. What does HIPAA allow the nurse to share?",
+        "Instructions for cleaning the wound", ["Instructions for monitoring blood pressure", "Results of a prior sleep study", "Details of scheduled hearing tests"],
+        "Informal permission can allow sharing information directly relevant to the friend's role. Assistance with dressings does not justify broader disclosure.",
+        "F172 HHS For Notification and Other Purposes",
+    ),
     (
         "A therapist stores analyses of private counseling conversations separately from ordinary mental health records. Which material falls outside HIPAA's general access right?",
         "Psychotherapy notes", ["Psychiatric medication record", "Diagnostic assessment summary", "Mental health treatment plan"],
@@ -228,5 +233,10 @@ Q = [
         "Directions specify what data to collect, the method and the time frame for reporting results. Evaluation of the care plan is a separate nursing responsibility.",
         "F199 NCSBN and ANA Right directions and communication",
     ),
-    ('A nurse delegates repositioning for incisional pain. Which finding best evaluates relief in an alert, communicative patient?', "Patient's pain rating after repositioning", ["Aide's observation during the turn", "Patient's pain rating before the turn", 'Number of completed position changes'], "The nurse remains responsible for evaluating the outcome. Comparing the patient's current pain rating with the goal assesses relief after the turn.", 'F200 NCSBN and ANA Right supervision and evaluation'),
+    (
+        "A nurse delegates repositioning for incisional discomfort and confirms completion. Under NCSBN and ANA guidance, which outcome measures that goal?",
+        "Patient-reported pain intensity", ["Assistance needed to turn", "Skin color over the sacrum", "Range of motion at the hip"],
+        "The delegating nurse must evaluate the patient outcome after confirming completion. Comparing pain ratings before and after repositioning shows whether the intervention relieved discomfort.",
+        "F200 NCSBN and ANA Right supervision and evaluation",
+    ),
 ]

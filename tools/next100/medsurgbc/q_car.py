@@ -77,7 +77,12 @@ Q = [
         "PAINAD uses behavioral indicators, including distress sounds and the response to comfort. A pulse measurement is outside these scoring items.",
         "F133 Fundamentals 11.3 PAINAD",
     ),
-    ('A surgical patient plans to walk to the nurses’ station. Which question best establishes a comfort-function goal?', 'What level of pain would let you complete that walk?', ['What was your highest pain score while walking yesterday?', 'What is your pain score now with your legs supported?', 'How much did your pain decrease after your last walk?'], 'A comfort-function goal connects tolerable pain with an activity the patient wants to perform. A past or resting score describes symptoms without setting that target.', 'F134 Fundamentals 11.3 Comfort-function goals'),
+    (
+        "A patient can tolerate pain up to 3/10 to walk to the bathroom. Which entry captures this comfort-function goal?",
+        "Pain at most 3/10 during the walk", ["Pain at most 3/10 before the walk", "Pain at most 5/10 during the walk", "Pain at most 5/10 before the walk"],
+        "The goal combines the acceptable pain limit with performance of the activity. A comfortable rating before walking cannot establish how the patient feels while walking.",
+        "F134 Fundamentals 11.3 Comfort-function goals",
+    ),
     (
         "A patient's PCA pump records more requests than delivered doses despite normal operation. Which setting could explain the difference?",
         "Minimum interval between boluses", ["Threshold for a refill warning", "Pressure limit for occlusion alarms", "Interval for displaying pump history"],

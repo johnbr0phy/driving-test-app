@@ -122,5 +122,3 @@ Four-option multiple-choice items have a single correct answer. From January 202
 APC excludes jurisdiction-specific laws and practice standards. This selection uses clinical principles, without local legal requirements, laboratory procedures, infectious agents, hazardous materials, overdose protocols or treatment regimens. Clinical examples are for professional education. Product-specific facts apply to the named formulation. Historical clinical literature is limited to established scientific principles.
 
 APC specifies Australian approved names, metric units and national medicines terminology. The national terminology document and individual TGA database entries could not be independently retrieved. The references above support the names used. No question tests national abbreviation rules.
-
-Primary passages for the revised questions were checked on 2026-12-20.

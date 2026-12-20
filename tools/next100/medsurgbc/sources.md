@@ -47,8 +47,3 @@ Open Resources for Nursing (Open RN), edited by Ernstmeyer and Christman, provid
 ## Scope limits
 
 Excluded site-specific standing orders, state-specific delegation permissions, individualized prescribing, variable laboratory reference cutoffs and disputed reaction time windows. Full proprietary textbooks on the reference list were unavailable. No clinical fact relies on a book title or an exam outline alone. These exercises address exam preparation and do not replace an individual care plan.
-
-Primary passages for the revised questions were checked on 2026-12-20.
-- OpenStax, Fundamentals of Nursing, 30.4 Pain Assessment (accessed 2026-12-20). https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment
-- Open RN, Nursing Fundamentals, 11.3 Pain Assessment Methods, Comfort-Function Goals (accessed 2026-12-20). https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_%28OpenRN%29/11%3A_Comfort/11.03%3A_Pain_Assessment_Methods
-- US Food and Drug Administration, Create and Keep a Medication List for Your Health (accessed 2026-12-20). https://www.fda.gov/consumers/consumer-updates/create-and-keep-medication-list-your-health

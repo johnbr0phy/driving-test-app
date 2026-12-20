@@ -53,6 +53,7 @@ test('quiz setup, example, copy control and FAQ schema render in every interface
   require('tsx/cjs');
   const React = global.React = require('react');
   const { renderToStaticMarkup } = require('react-dom/server');
+  const { parse } = require('next/dist/compiled/node-html-parser');
   const { LANGUAGES } = require('../i18n/index.ts');
   const { quizCreate } = require('../i18n/quizCreate.ts');
   const { usPremiumPriceText } = require('../lib/pricing.ts');
@@ -69,8 +70,10 @@ test('quiz setup, example, copy control and FAQ schema render in every interface
   for (const { code } of LANGUAGES) {
     language = code;
     const c = quizCreate[code];
-    const html = renderToStaticMarkup(React.createElement(CreatePage));
-    const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];
+    const page = parse(renderToStaticMarkup(React.createElement(CreatePage)));
+    const schema = page.querySelector('script[type="application/ld+json"]');
+    const graph = JSON.parse(schema.rawText)['@graph'];
+    schema.remove();
     const faq = graph.find(item => item['@type'] === 'FAQPage').mainEntity;
     assert.equal(faq.length, 5, code);
     assert.deepEqual(faq.map(item => [item.name, item.acceptedAnswer.text]), c.faqs, code);
@@ -79,7 +82,7 @@ test('quiz setup, example, copy control and FAQ schema render in every interface
     assert.equal(c.chatgpt.steps.length, 4, code);
     assert.equal(c.groups.flatMap(group => group.prompts).length, 6, code);
     assert.equal(new Set(c.demo.options).size, 4, code);
-    const visible = html.replace(/<script[^>]*>.*?<\/script>/g, '').replace(/<[^>]*>/g, '').replaceAll('&#x27;', "'");
+    const visible = page.textContent;
     for (const label of [c.hero.join(''), c.claude.title, c.chatgpt.title, c.clipboard.copy, c.demo.ask, c.demo.question, c.faqs[0][0]]) {
       assert.ok(visible.includes(label), code + ': ' + label);
     }

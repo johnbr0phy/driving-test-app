@@ -4,6 +4,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 global.React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
+const { parse } = require("next/dist/compiled/node-html-parser");
 const { LANGUAGES, createT } = require("../i18n/index.ts");
 const { teachExamCopy } = require("../i18n/teachExam.ts");
 
@@ -29,15 +30,17 @@ for (const exam of ["cna", "ged"]) {
     const tree = await page({ params: Promise.resolve({ exam }) });
     for (const { code } of LANGUAGES) {
       language = code;
-      const html = renderToStaticMarkup(tree);
-      const schema = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])["@graph"];
-      const body = html.replace(/<script.*?<\/script>/s, "").replaceAll("&#x27;", "'");
+      const root = parse(renderToStaticMarkup(tree));
+      const jsonLd = root.querySelector('script[type="application/ld+json"]');
+      const schema = JSON.parse(jsonLd.rawText)["@graph"];
+      jsonLd.remove();
+      const body = root.textContent;
       const name = exam.toUpperCase();
-      assert.match(body, /id="class-questions"/, code);
+      assert.ok(root.querySelector("#class-questions"), code);
       assert.ok(body.includes(code === "en" ? "Answer:" : createT(code)("stats.correctAnswer") + ":"), code);
-      assert.equal(body.split(`href="/teach/new?exam=${exam}"`).length, 3, code);
-      assert.ok(body.includes(`href="/${exam}-practice-test"`), code);
-      assert.match(body, new RegExp(`<h1[^>]*>[^<]*${name}`), code);
+      assert.equal(root.querySelectorAll(`a[href="/teach/new?exam=${exam}"]`).length, 2, code);
+      assert.ok(root.querySelector(`a[href="/${exam}-practice-test"]`), code);
+      assert.ok(root.querySelector("h1").textContent.includes(name), code);
       assert.doesNotMatch(body, /undefined|NaN|\[object Object\]/, code);
       if (code === "en") {
         for (const f of schema.find(item => item["@type"] === "FAQPage").mainEntity) {
@@ -53,12 +56,12 @@ for (const exam of ["cna", "ged"]) {
 test("the exam landing FAQ keeps its teacher link and the English structured answer", () => {
   for (const { code } of LANGUAGES) {
     language = code;
-    const html = renderToStaticMarkup(React.createElement(ExamClassFaq, { examId: "cna" }));
-    assert.match(html, /href="\/teach\/cna"/);
+    const faq = parse(renderToStaticMarkup(React.createElement(ExamClassFaq, { examId: "cna" })));
+    assert.ok(faq.querySelector('a[href="/teach/cna"]'), code);
     if (code === "en") {
-      assert.ok(html.replace(/<[^>]*>/g, "").includes(classFaqJsonLd("cna").acceptedAnswer.text));
+      assert.ok(faq.textContent.includes(classFaqJsonLd("cna").acceptedAnswer.text));
     } else {
-      assert.doesNotMatch(html, /I teach|Yes, for free|Make a class at/);
+      assert.doesNotMatch(faq.textContent, /I teach|Yes, for free|Make a class at/);
     }
   }
 });

@@ -1670,7 +1670,7 @@
     "state": "ALL",
     "questionId": "OKROOF-MOI-004",
     "category": "okroofMoi",
-    "question": "Lower insulation joints follow grid lines B and 4. Which upper layout complies with UFGS?",
+    "question": "Bottom insulation seams run on lines B and 4. Which upper seams meet the UFGS rule against joint alignment?",
     "optionA": "Line B and row 5",
     "optionB": "Line C and row 4",
     "optionC": "Line B and row 4",
@@ -1978,14 +1978,14 @@
     "state": "ALL",
     "questionId": "OKROOF-REP-002",
     "category": "okroofRep",
-    "question": "Which UFC moisture survey method can assess 100% of the roof surface in a typical survey?",
+    "question": "Which UFC moisture survey can cover the full surface when capacitance and nuclear readings use 10-foot grids?",
     "optionA": "Electrical capacitance",
     "optionB": "Infrared thermography",
     "optionC": "Nuclear detection",
-    "optionD": "Selective core sampling",
+    "optionD": "Roof core testing",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Infrared thermography can cover the entire surface. Capacitance and nuclear methods sample about 2% on a typical 10-foot grid."
+    "explanation": "Infrared thermography can scan the full surface. Capacitance and nuclear readings taken on a grid cover a fraction of the roof, leaving areas between readings."
   },
   {
     "type": "OKROOF",
@@ -2398,14 +2398,14 @@
     "state": "ALL",
     "questionId": "OKROOF-REP-032",
     "category": "okroofRep",
-    "question": "During the UFGS guarantee period for painted metal roofing, inspection confirms fading on one panel and a minor scratch on another. Which panels require replacement?",
-    "optionA": "Scratched panel only",
+    "question": "One painted panel has a minor scratch. Another has verified fading during the UFGS color guarantee. Which needs replacement?",
+    "optionA": "Scratched panel",
     "optionB": "Both panels",
     "optionC": "Neither panel",
-    "optionD": "Faded panel only",
+    "optionD": "Faded panel",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Visible fading requires replacement during the guarantee period. A minor scratch can be touched up with the manufacturer's paint system."
+    "explanation": "A minor scratch can receive matching touch-up paint supplied by the manufacturer. Visually confirmed fading during the specified guarantee requires a new panel. Repainting that panel would fall short."
   },
   {
     "type": "OKROOF",

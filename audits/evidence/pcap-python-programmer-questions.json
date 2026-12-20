@@ -776,9 +776,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d0470f13cd2d2f5a8fd017d195960b12ea90137855bcb36c60456be90a9ac509",
-        "reviewer": "independent-temp1",
-        "reason": "Pip lists installed packages with no incoming dependency. Studio and viewer have none, brush is needed by both and tone by brush, so the other pairs each include at least one dependency.",
+        "revision": "011ae4cf4681f2651ff284325ad449f51e5a1071268db8f32990a7d65cd09f9f",
+        "reviewer": "pcap-evidence-1",
+        "reason": "The filter asks which installed packages nobody requires. Studio requires brush and brush requires tone, excluding brush in B and C and tone in A and C. Studio alone has no dependent and remains in D.",
         "math": "none",
         "official": true,
         "question": true,
@@ -786,7 +786,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://pip.pypa.io/en/stable/cli/pip_list/": "bdaaa2ad9c6df70fcb094c868d9a0b3bd2382382c431b348efe7732175be46bd"
       }
@@ -6584,9 +6584,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "69606b747ab04e825d671137f370a4ce06f909a694dd7dce64d0efc3805ab8fd",
-        "reviewer": "independent-temp1",
-        "reason": "GitHub supports small linked requests. Parser then tests of the returned code follows both principles. Both bundled requests combine tasks, while testing an assumed interface ignores the returned parser.",
+        "revision": "bb9523dea955cdb1c4b3389db525aa840d0d8fc449a2b7003cb4d8a3b83bf3f8",
+        "reviewer": "pcap-evidence-4",
+        "reason": "GitHub recommends smaller successive requests and allows references to a preceding reply. C builds the parser from the existing format, then bases tests on that parser. A combines both large tasks, B also bundles the format, and D discards needed context.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6594,7 +6594,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://docs.github.com/en/copilot/concepts/prompting/prompt-engineering": "3032c7efa3bfe0026ac3004a472ab0c11cdbf091ce74c83aa1a51da8b27db045"
       }

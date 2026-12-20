@@ -2286,14 +2286,14 @@
     "state": "ALL",
     "questionId": "FEEE-NET-004",
     "category": "feeeNet",
-    "question": "A firewall tracks two established TCP sessions, A:7100 to B:443 and A:7101 to C:444. Which reply matches either session?",
-    "optionA": "B:444 to A:7101",
-    "optionB": "C:443 to A:7101",
-    "optionC": "C:444 to A:7100",
-    "optionD": "B:443 to A:7100",
+    "question": "A stateful firewall permits TCP replies to port 7100 but blocks 7101. Which reply satisfies both policy and the established-connection check?",
+    "optionA": "7101 with a matching established entry",
+    "optionB": "7100 with an expired entry",
+    "optionC": "7101 with an expired entry",
+    "optionD": "7100 with a matching established entry",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A reply to the first session goes from B:443 to A:7100. A reply to the second goes from C:444 to A:7101, since both addresses and ports must match the same session."
+    "explanation": "The reply must satisfy policy and match an established connection in the state table. A table match cannot override the rule blocking 7101, and an expired entry no longer establishes a connection."
   },
   {
     "type": "FEEE",
@@ -2622,14 +2622,14 @@
     "state": "ALL",
     "questionId": "FEEE-CMP-004",
     "category": "feeeCmp",
-    "question": "Which refresh schedule preserves data in a powered DRAM bank during an extended idle period?",
-    "optionA": "Refresh each row once at idle entry",
-    "optionB": "Refresh recently accessed rows repeatedly",
-    "optionC": "Refresh all rows once before idle ends",
-    "optionD": "Cycle through all rows repeatedly",
+    "question": "A powered DRAM bank sits idle between acquisitions. How should it preserve data in its capacitor cells?",
+    "optionA": "Refresh cells on the next write",
+    "optionB": "Refresh cells on the next read",
+    "optionC": "Refresh cells on address changes",
+    "optionD": "Refresh cells periodically",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Charge leaks from DRAM capacitors even while the bank is idle. Repeated refresh cycles restore charge throughout the array."
+    "explanation": "Stored charge leaks away even while the chip has power. Refresh periodically reads the cells and replaces lost charge as needed, so waiting for the next write leaves idle data at risk."
   },
   {
     "type": "FEEE",

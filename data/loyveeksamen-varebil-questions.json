@@ -1166,14 +1166,14 @@
     "state": "ALL",
     "questionId": "NOLV-ARB-032",
     "category": "nolvArb",
-    "question": "En sjåfør har brutt arbeidsavtalen. Hvilken terskel gjelder for avskjed med øyeblikkelig fratreden?",
-    "optionA": "Gjentatt pliktbrudd etter skriftlig advarsel",
-    "optionB": "Pliktbrudd som medfører økonomisk tap",
-    "optionC": "Forsettlig pliktbrudd etter muntlig advarsel",
-    "optionD": "Grovt pliktbrudd eller annet vesentlig mislighold",
+    "question": "En sjåfør har fått en advarsel. Hva kan i seg selv begrunne avskjed med øyeblikkelig fratreden?",
+    "optionA": "Brudd på et internt resultatmål",
+    "optionB": "Uenighet om arbeidsplanen",
+    "optionC": "Forsinket levering etter trafikkstans",
+    "optionD": "Vesentlig brudd på arbeidsavtalen",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Avskjed krever grovt pliktbrudd eller annet vesentlig mislighold av arbeidsavtalen. Det er alvorligheten av bruddet som er avgjørende."
+    "explanation": "Avskjed med straksvirkning krever et grovt pliktbrudd eller et annet vesentlig mislighold av arbeidsavtalen. En advarsel sier i seg selv ikke hvor alvorlig bruddet er."
   },
   {
     "type": "NOLV",
@@ -1754,14 +1754,14 @@
     "state": "ALL",
     "questionId": "NOLV-HMS-010",
     "category": "nolvHms",
-    "question": "Bedriften har gjort gjeldende HMS-lover og forskrifter tilgjengelige. Hva skal den også ha oversikt over etter dette kravet til internkontroll?",
-    "optionA": "Endringer i regelverket det siste året",
-    "optionB": "Krav av særlig betydning for virksomheten",
-    "optionC": "Tilsynsmyndighetenes prioriterte kontrollområder",
-    "optionD": "Bransjens anbefalte rutiner for etterlevelse",
+    "question": "Alle gjeldende HMS-lover og forskrifter er tilgjengelige. Bedriftens oversikt mangler et særlig viktig krav. Hva må utbedres?",
+    "optionA": "Bare tilgangen til regelverket",
+    "optionB": "Bare oversikten",
+    "optionC": "Både tilgangen og oversikten",
+    "optionD": "Ingen av delene",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Bedriften skal ha oversikt over krav som er særlig viktige for egen virksomhet. En oversikt over lovendringer viser bare hva som er endret."
+    "explanation": "Bedriften har sørget for tilgang til regelverket som gjelder for virksomheten. Den må i tillegg ha oversikt over de særlig viktige kravene, så det manglende kravet må tas med."
   },
   {
     "type": "NOLV",
@@ -2496,14 +2496,14 @@
     "state": "ALL",
     "questionId": "NOLV-SKA-011",
     "category": "nolvSka",
-    "question": "Fraktfakturaen sendes etter oppdraget. Hvilke opplysninger om leveringen kreves normalt utover ytelsens art og omfang?",
-    "optionA": "Avsendelsestidspunkt og leveringssted",
-    "optionB": "Leveringstidspunkt og avsendelsessted",
-    "optionC": "Leveringstidspunkt og leveringssted",
-    "optionD": "Bestillingstidspunkt og hentested",
+    "question": "Fakturaen sendes etter oppdraget og beskriver fraktens art og omfang. Hvilke leveringsopplysninger kreves normalt i tillegg?",
+    "optionA": "Tidspunkt og betalingsfrist",
+    "optionB": "Sted og betalingsfrist",
+    "optionC": "Tidspunkt og sted",
+    "optionD": "Bestillingsdato og sted",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Salgsdokumentet skal normalt angi når og hvor ytelsen ble levert. Unntaket for dokumenter som følger forsendelsen gjelder ikke her."
+    "explanation": "Salgsdokumentasjonen må vise hvor og når tjenesten ble levert. Unntaket for visse dokumenter som følger forsendelsen, gjelder ikke når fakturaen ettersendes."
   },
   {
     "type": "NOLV",

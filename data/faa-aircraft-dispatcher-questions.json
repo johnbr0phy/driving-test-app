@@ -284,14 +284,14 @@
     "state": "ALL",
     "questionId": "FAAADX-OPS-021",
     "category": "faaadxOps",
-    "question": "A non-ETOPS flight has 300 NM of regulatory fuel range. Alternate minima are 800 ft and 2 SM. Which alternate qualifies at ETA?",
-    "optionA": "N at 295 NM, 800 ft, 2 SM",
-    "optionB": "M at 280 NM, 700 ft, 3 SM",
-    "optionC": "P at 310 NM, 900 ft, 3 SM",
-    "optionD": "R at 270 NM, 900 ft, 1 SM",
+    "question": "The sole non-ETOPS alternate is forecast below alternate minima at arrival. Only M and N are in fuel range. Only N and P meet alternate minima. Which replacement qualifies en route?",
+    "optionA": "Airport N",
+    "optionB": "Airport M",
+    "optionC": "Airport P",
+    "optionD": "Airport R",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "N is within range and a forecast equal to both minima qualifies. M falls short on ceiling, R on visibility and P on fuel range."
+    "explanation": "N lies within the regulatory fuel range and meets the required forecast minima. M fails the weather test, while P lies beyond range."
   },
   {
     "type": "FAAADX",
@@ -2678,28 +2678,28 @@
     "state": "ALL",
     "questionId": "FAAADX-CRM-012",
     "category": "faaadxCrm",
-    "question": "Crew L reads revised FMS entries aloud and gets verbal confirmation. Crew M silently verifies revisions on both displays. Who meets AC 120-51E?",
+    "question": "Crew L reads FMS changes aloud and receives acknowledgment. Crew M confirms only the original route verbally. Who follows AC 120-51E on revised entries?",
     "optionA": "Crew M only",
     "optionB": "Both crews",
     "optionC": "Neither crew",
     "optionD": "Crew L only",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Changed entries should be spoken and acknowledged. Comparing two displays silently omits that exchange."
+    "explanation": "Changed entries require verbalization and acknowledgment too. The second crew's initial exchange does not cover later edits."
   },
   {
     "type": "FAAADX",
     "state": "ALL",
     "questionId": "FAAADX-CRM-013",
     "category": "faaadxCrm",
-    "question": "On approach, both pilots monitor flight path and systems. The captain also checks the first officer's selections. The first officer relies on the captain to verify the captain's own selections. Who must expand monitoring?",
+    "question": "On approach, the captain checks the first officer's actions. The first officer checks instruments but assumes the captain needs no review. Who missed a cross-check?",
     "optionA": "The first officer",
     "optionB": "The captain",
     "optionC": "Both pilots",
     "optionD": "Neither pilot",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Each pilot must actively cross-check the other's actions as well as monitor flight path and systems. The first officer's instrument checks cover only part of that duty."
+    "explanation": "Each flight crewmember should cross-check the other's actions. The captain does so here. The first officer watches the displays but overlooks the other pilot's actions."
   },
   {
     "type": "FAAADX",

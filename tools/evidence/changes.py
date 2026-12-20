@@ -17,13 +17,14 @@ def gate(root, base, allow_unreachable=False):
     prior = set(git("ls-tree", "-rz", "--name-only", base, "--", "data", str(LEDGERS)).split("\0"))
     paths = set(banks.discover(root))
     affected = paths & changed
+    images_changed = False
     # A sibling can supply a shared table, or the base row behind a study translation.
     for name in changed:
         if name.startswith("data/v2/"):
             exam = name.split("/")[2]
             affected.update(p for p in paths if p.startswith((f"data/v2/{exam}/", f"data/v2-study/{exam}.")))
         elif name.startswith(("public/figures/", "public/signs/")) or name == "lib/signImages.ts":
-            affected.update(paths)
+            images_changed = True
         elif name.startswith(f"{LEDGERS}/"):
             bank = "data/" + name.removeprefix(f"{LEDGERS}/")
             require(bank in paths or not (root / name).exists(), f"orphan evidence: {name}")
@@ -40,13 +41,18 @@ def gate(root, base, allow_unreachable=False):
 
     passed = True
     live = Sources()
-    for path in sorted(affected):
+    for path in sorted(paths if images_changed else affected):
         rows = dict(banks.items(root, path))
         existed = path in prior
         if existed and path == "data/v2/basics/gcse.json":
             existed = git("cat-file", "blob", f"{base}:{path}").strip() != "[]"
         before = dict(banks.items(root, path, base)) if existed else {}
         needed = {qid for qid, row in rows.items() if digest(row) != digest(before.get(qid))}
+        # A shared image edit requires comparing every bank, including the
+        # resolved image paths, descriptions and file hashes. Only unchanged,
+        # unrelated banks can skip the live source downloads.
+        if path not in affected and not needed:
+            continue
         log = ledger(root, path)
         rel = log.relative_to(root).as_posix()
         if rel in prior:

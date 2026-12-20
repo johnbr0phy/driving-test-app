@@ -3,7 +3,7 @@
  * Schedule: daily at 03:00 UTC (vercel.json)
  *
  * Reads all real users' answers (in parallel parts, see below) and writes these docs:
- * - globalStats/wrongQuestions — top 50 most-missed universal questions (stats page)
+ * - globalStats/wrongQuestions — IDs and rates for the top 50 most-missed universal questions
  * - globalStats/questionDifficulty — per-question attempt count + error rate for
  *   every question (universal and state-specific) with enough attempts (FastPass)
  * - globalStats/examWrongQuestions — the same most-missed list for every
@@ -172,23 +172,9 @@ export async function GET(req: NextRequest) {
       .filter((q) => q.total >= MIN_ATTEMPTS)
       .sort((a, b) => b.wrong - a.wrong)
       .slice(0, TOP_N)
-      .map((q) => {
-        const question = qMap[q.questionId];
-        const options = question
-          ? [question.optionA, question.optionB, question.optionC, question.optionD]
-          : [];
-        const correctAnswer = question ? options[question.correctIndex] : "";
-        return {
-          questionId: q.questionId,
-          question: question?.question || "",
-          options: question ? [question.optionA, question.optionB, question.optionC, question.optionD] : [],
-          correctAnswer,
-          explanation: question?.explanation || "",
-          wrong: q.wrong,
-          total: q.total,
-          errorRate: Math.round(q.errorRate * 100), // store as integer percent
-        };
-      });
+      .map(({ questionId, wrong, total, errorRate }) => ({
+        questionId, wrong, total, errorRate: Math.round(errorRate * 100),
+      }));
 
     // Full difficulty table for FastPass: every question (universal + state-specific)
     // with enough attempts to be meaningful. State-specific questions get far less

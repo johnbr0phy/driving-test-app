@@ -1,5 +1,6 @@
 "use client";
 
+import type { Question } from "@/types";
 import { Lock } from "lucide-react";
 import { QuizRow } from "@/components/QuizRow";
 import { useTranslation } from "@/contexts/LanguageContext";
@@ -16,9 +17,22 @@ interface Props {
   onUpgradeClick: () => void;
 }
 
-export function CommunityWrongQuestions(props: Props) {
+export function CommunityWrongQuestions({ bank, ...props }: Props & { bank: Question[] }) {
   const { data, loading } = useCommunityStats();
-  return <CommunityWrongQuestionsList {...props} data={data} loading={loading} />;
+  const byId = new Map(bank.map(q => [q.questionId, q]));
+  const questions = data?.questions.flatMap(rate => {
+    const q = byId.get(rate.questionId);
+    if (!q) return [];
+    const options = [q.optionA, q.optionB, q.optionC, q.optionD];
+    return [{
+      ...rate,
+      question: q.question,
+      options,
+      correctAnswer: options["ABCD".indexOf(q.correctAnswer)],
+      explanation: q.explanation ?? "",
+    }];
+  });
+  return <CommunityWrongQuestionsList {...props} data={data && questions ? { ...data, questions } : null} loading={loading} />;
 }
 
 /** The list itself, for any test's most-missed questions (registry exams pass

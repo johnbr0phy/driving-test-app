@@ -5,9 +5,7 @@ import Link from "next/link";
 import { Lock } from "lucide-react";
 import { ExamV2Config } from "@/lib/v2/types";
 import { v2Routes } from "@/lib/v2/registry";
-import { sessionKey } from "@/lib/v2/session";
 import { isTestLocked } from "@/lib/v2/premium";
-import { useV2Store, resultsForExam } from "@/store/useV2Store";
 import { useHydration } from "@/hooks/useHydration";
 import { useV2Premium } from "@/hooks/useV2Premium";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
@@ -17,11 +15,7 @@ import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { useV2Ui } from "@/lib/v2/ui";
 
-/**
- * Stands in front of ExamRunner for a Premium test. A test the person
- * already started, or already sat, stays open: the lock is for starting
- * fresh, never for taking away work they have.
- */
+/** Local sessions and results retain scores but cannot grant bank access. */
 export function V2TestGate({
   exam,
   testNumber,
@@ -37,8 +31,6 @@ export function V2TestGate({
   const ui = allUi.dashboard;
   const hydrated = useHydration();
   const { isPremium, ready } = useV2Premium(exam.id);
-  const session = useV2Store((s) => s.sessions[sessionKey(exam.id, testNumber)]);
-  const sat = useV2Store((s) => resultsForExam(s.results, exam.id).some((r) => r.testNumber === testNumber));
   const paywall = useV2Paywall(exam, "test");
   const isNative = useIsNativeApp();
   const routes = v2Routes(exam);
@@ -47,7 +39,6 @@ export function V2TestGate({
   if (!hydrated || !ready) {
     return <div className="v2-focus items-center justify-center text-gray-600 dark:text-gray-300">{allUi.common.loading}</div>;
   }
-  if (session || sat) return <>{children}</>;
 
   const test = exam.tests.find((t) => t.number === testNumber);
   const testName = test?.name ?? ui.practiceTestN(testNumber);

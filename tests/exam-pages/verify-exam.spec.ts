@@ -47,6 +47,7 @@ test.beforeEach(async ({ page }) => {
   await page.route("**/*", (route) => {
     const url = new URL(route.request().url());
     if (url.hostname !== "127.0.0.1") return route.abort();
+    if (url.pathname === "/api/question-bank") return route.continue();
     if (url.pathname.startsWith("/api/")) return route.fulfill({ json: {} });
     return route.continue();
   });

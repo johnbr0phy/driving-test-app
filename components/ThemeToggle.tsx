@@ -35,6 +35,7 @@ export function ThemeToggle({ className = "" }: { className?: string }) {
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
+        aria-controls={open ? "footer-theme-options" : undefined}
         aria-label={`${t("theme.appearance")}: ${labels[theme]}`}
         title={t("theme.appearance")}
         className={`flex h-9 w-9 items-center justify-center rounded-full text-gray-600 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-gray-50 ${className}`}
@@ -42,7 +43,7 @@ export function ThemeToggle({ className = "" }: { className?: string }) {
         <Icon className="h-5 w-5" aria-hidden="true" />
       </PopoverTrigger>
 
-      <PopoverContent align="end" className="w-44 p-1">
+      <PopoverContent id="footer-theme-options" align="end" className="w-44 p-1">
         <ul role="group" aria-label={t("theme.appearance")}>
           {OPTIONS.map(({ value, Icon: OptionIcon }) => {
             const isActive = theme === value;

@@ -1,9 +1,8 @@
 "use client";
 
-import "@/lib/banks/esthetician";
-import { ExamStatsPage } from "@/components/exam/ExamStatsPage";
+import { FamilyStatsPage } from "@/components/exam/StateVariantPage";
 import { getExamById } from "@/lib/exams";
 
 export default function EstheticianStatsPage() {
-  return <ExamStatsPage exam={getExamById("esthetician")!} />;
+  return <FamilyStatsPage exam={getExamById("esthetician")!} />;
 }

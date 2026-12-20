@@ -1,9 +1,8 @@
 "use client";
 
-import "@/lib/banks/nailtech";
-import { ExamStatsPage } from "@/components/exam/ExamStatsPage";
+import { FamilyStatsPage } from "@/components/exam/StateVariantPage";
 import { getExamById } from "@/lib/exams";
 
 export default function ManicuristStatsPage() {
-  return <ExamStatsPage exam={getExamById("nailtech")!} />;
+  return <FamilyStatsPage exam={getExamById("nailtech")!} />;
 }

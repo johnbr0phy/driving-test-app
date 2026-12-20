@@ -20,7 +20,8 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { PaywallModal } from "@/components/PaywallModal";
 import { Question } from "@/types";
-import { getQuestionsData } from "@/lib/testGenerator";
+import { useDmvBank } from "@/hooks/useDmvBank";
+import { DmvBankStatus } from "@/components/dmv/DmvBankStatus";
 import { getExamForQuestionId } from "@/lib/exams";
 import { CommunityWrongQuestions } from "@/components/CommunityWrongQuestions";
 import { QuizRow } from "@/components/QuizRow";
@@ -61,28 +62,21 @@ function StatsContent() {
     searchParams.get("tab") === "community" ? "community" : "yours"
   );
 
-  // Get all questions for the current state
-  const stateQuestions = useMemo(() => {
-    if (!selectedState) return [];
-    const allQuestions = getQuestionsData(language);
-    return allQuestions.filter(
-      (q) => q.state === "ALL" || q.state === selectedState
-    );
-  }, [selectedState, language]);
+  const { bank, failed } = useDmvBank(selectedState, language, inClass);
 
   const wantsCommunity = activeTab === "community";
   const { user, guest, loadFailed, showPersonal, isPremium, preview, rows: questionsWithPerformance } =
-    usePersonalStats(stateQuestions, selectedState ?? undefined, inClass, wantsCommunity, signupDestination);
+    usePersonalStats(bank ?? [], selectedState ?? undefined, inClass, wantsCommunity, signupDestination);
 
   // Signed-in learners with no answers still default to the community tab.
   const autoTabbed = useRef(false);
   useEffect(() => {
-    if (!showPersonal || !user || !selectedState || autoTabbed.current) return;
+    if (!showPersonal || !user || !selectedState || !bank || autoTabbed.current) return;
     autoTabbed.current = true;
     if (!searchParams.get("tab") && !questionsWithPerformance.some(row => row.timesAnswered)) {
       setActiveTab("community");
     }
-  }, [showPersonal, user, selectedState, searchParams, questionsWithPerformance]);
+  }, [showPersonal, user, selectedState, bank, searchParams, questionsWithPerformance]);
 
   const [sortField, setSortField] = useState<SortField>("wrong");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
@@ -210,6 +204,7 @@ function StatsContent() {
     <h1 className="mb-4 text-xl font-semibold">{t("settings.chooseState")}</h1>
     <DmvStatePrompt />
   </div>;
+  if (!bank) return <DmvBankStatus failed={failed} />;
 
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
@@ -262,6 +257,7 @@ function StatsContent() {
         {/* Community Tab */}
         {activeTab === "community" && (
           <CommunityWrongQuestions
+            bank={bank}
             isPremium={isPremium}
             onUpgradeClick={() => openStatsPaywall("community_wrong_questions", "Community Wrong Questions")}
           />

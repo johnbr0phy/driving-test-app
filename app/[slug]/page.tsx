@@ -29,6 +29,7 @@ import { dmvStateTryQuestion } from "@/lib/dmvLandingTryQuestion";
 import { DmvStateTry } from "@/components/DmvStateTry";
 import { DMV_FREE_COUNTS } from "@/lib/examFreeCounts";
 import dmvQuestions from "@/data/questions.json";
+import { getDmvBank } from "@/lib/server/dmvBank";
 import type { Question } from "@/types";
 import { examRedirectSlugs, examRedirectTarget } from "@/lib/examAppRoute";
 
@@ -160,7 +161,7 @@ export default async function StateDMVPracticeTestPage({
 
   const tryQuestion = dmvStateTryQuestion(state.code);
   // The try card in the hero asks one of these; the sample block below shows others.
-  const stateQuestions = (dmvQuestions as Question[]).filter((q) => q.state === state.code && q.questionId !== tryQuestion?.questionId);
+  const stateQuestions = getDmvBank(state.code, "en", false).filter((q) => q.state === state.code && q.questionId !== tryQuestion?.questionId);
   const missed = await stateMostMissed(stateQuestions.map((q) => q.questionId), 6);
 
   const rawPassing = state.passCount;

@@ -22,6 +22,8 @@ import { useExamStarted } from "@/hooks/useExamStarted";
 import { useHydration } from "@/hooks/useHydration";
 import { useThemePath } from "@/hooks/useThemePath";
 import { states } from "@/data/states";
+import { navigationCopy } from "@/i18n/navigation";
+import { catalogShortName } from "@/components/home/catalogLabels";
 import { createT, DMV_LANGUAGES, type Language } from "@/i18n";
 import { examBaseLanguage, examLandingPath, examLanguages, getExamByPath, getExamVariants } from "@/lib/exams";
 import { useTestLanguage } from "@/hooks/useTestLanguage";
@@ -120,9 +122,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   // current test's header but keeps the page's language.
   const onExamPage = !!exam && getExamByPath(path)?.id === exam.id;
   const t = onExamPage ? createT(landingLang ?? testLang, exam?.locale === "pt-BR" ? "pt-BR" : undefined) : pageT;
-  const brazilHome = path === "/br" && pageLanguage === "pt";
-  const teachLabel = brazilHome ? "ENSINAR" : "TEACH";
-  const classesLabel = brazilHome ? "TURMAS" : "CLASSES";
+  const copy = navigationCopy(pageLanguage, path);
   const searchHome = SEARCH_HOMES.has(path);
   const onTeach = path === "/teach" || path.startsWith("/teach/");
 
@@ -156,7 +156,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   const stateName = states.find((s) => s.code === selectedState)?.name;
   // A native exam (German, Swedish...) is named in its own language while its pages run in it.
   const chipLang = exam ? (landingLang ?? testLang) : pageLanguage;
-  const chipShort = chipTest?.language && chipTest.nativeShortName && chipLang === chipTest.language ? chipTest.nativeShortName : chipTest?.shortName ?? "";
+  const chipShort = chipTest ? catalogShortName(chipTest, chipLang) : "";
   const chipLabel = chipTest ? (chipTest.id === "dmv" && stateName ? `DMV · ${stateName}` : chipShort) : "";
 
   // Your Stats for the test on screen.
@@ -197,7 +197,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
     }
     if (show) {
       signIn = (
-        <Link href={href} prefetch={false} className={`${pill} ml-1 bg-gray-900 text-white hover:bg-gray-700 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-200`}>
+        <Link href={href} prefetch={false} className={`${pill} ml-1 ${pageLanguage === "hu" ? "max-[380px]:px-2 max-[380px]:text-xs" : ""} bg-gray-900 text-white hover:bg-gray-700 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-200`}>
           {label}
         </Link>
       );
@@ -231,9 +231,9 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
         <BrandLockup landing={landing && path !== "/"} />
 
         {!chipTest && !classPill && (
-          <nav aria-label="Site" className={`ml-1 flex self-stretch items-stretch ${rankChip ? "gap-3" : "gap-5"} sm:gap-6 text-sm font-semibold tracking-wide`}>
-            <TabLink href="/" active={!onTeach}>{brazilHome ? "PROVAS" : "TESTS"}</TabLink>
-            <TabLink href={teachHref} active={onTeach}>{classesTab ? classesLabel : teachLabel}</TabLink>
+          <nav aria-label={copy.site} className={`ml-1 flex self-stretch items-stretch ${rankChip ? "gap-3" : "gap-5"} sm:gap-6 text-sm font-semibold tracking-wide ${pageLanguage === "hu" ? "max-[380px]:gap-2 max-[380px]:text-xs max-[380px]:tracking-normal" : ""}`}>
+            <TabLink href="/" active={!onTeach}>{copy.tests}</TabLink>
+            <TabLink href={teachHref} active={onTeach}>{classesTab ? copy.classes : copy.teach}</TabLink>
           </nav>
         )}
 
@@ -243,7 +243,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
           <button
             type="button"
             onClick={() => setSearchOpen(true)}
-            aria-label={`Switch test, currently ${chipLabel}`}
+            aria-label={copy.switchTest(chipLabel)}
             className="ml-0.5 sm:ml-1 flex h-9 min-w-0 max-w-[16rem] items-center gap-1.5 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 pl-3 pr-2 text-sm font-semibold text-gray-900 dark:text-gray-50 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800"
           >
             <span className="truncate">{chipLabel}</span>
@@ -284,6 +284,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
 }
 
 function ClassPill({ code }: { code: string }) {
+  const copy = navigationCopy(useTranslation().language);
   const [open, setOpen] = useState(false);
   const { user } = useAuth();
   const uid = user?.uid;
@@ -301,7 +302,7 @@ function ClassPill({ code }: { code: string }) {
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
-        aria-label={`Switch class, currently ${name}`}
+        aria-label={copy.switchClass(name)}
         className="ml-1 flex h-9 min-w-0 max-w-[16rem] items-center gap-1.5 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 pl-3 pr-2 text-sm font-semibold text-gray-900 dark:text-gray-50 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800"
       >
         <Users className="h-4 w-4 shrink-0 text-gray-500 dark:text-gray-400" aria-hidden />
@@ -323,11 +324,11 @@ function ClassPill({ code }: { code: string }) {
         ))}
         <div className={classes?.length ? "mt-1 border-t border-gray-100 dark:border-gray-800 pt-1" : ""}>
           <Link href="/teach" onClick={() => setOpen(false)} className={item}>
-            All classes
+            {copy.allClasses}
           </Link>
           <Link href="/teach/new" onClick={() => setOpen(false)} className={item}>
             <Plus className="h-4 w-4 text-gray-500 dark:text-gray-400" aria-hidden />
-            New class
+            {copy.newClass}
           </Link>
         </div>
       </PopoverContent>
@@ -349,6 +350,7 @@ function TabLink({ href, active, children }: { href: string; active: boolean; ch
 }
 
 function AccountMenu() {
+  const copy = navigationCopy(useTranslation().language);
   const { user, logout } = useAuth();
   const router = useRouter();
   const photoURL = useStore((s) => s.photoURL);
@@ -359,7 +361,7 @@ function AccountMenu() {
 
   return (
     <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger aria-label="Your account" className="ml-1 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-gray-400">
+      <PopoverTrigger aria-label={copy.account} className="ml-1 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-gray-400">
         <Avatar className="h-9 w-9 cursor-pointer hover:opacity-80 transition-opacity">
           <AvatarImage src={photo || undefined} alt="" />
           <AvatarFallback className="text-lg">😊</AvatarFallback>
@@ -367,16 +369,16 @@ function AccountMenu() {
       </PopoverTrigger>
       <PopoverContent align="end" collisionPadding={12} className="w-60 rounded-2xl p-1.5">
         <div className="px-3 pb-2 pt-1.5 text-sm">
-          <p className="truncate font-semibold text-gray-900 dark:text-gray-50">{user?.displayName || "Your account"}</p>
+          <p className="truncate font-semibold text-gray-900 dark:text-gray-50">{user?.displayName || copy.account}</p>
           {user?.email && <p className="truncate text-gray-500 dark:text-gray-400">{user.email}</p>}
         </div>
         <div className="border-t border-gray-100 dark:border-gray-800 pt-1">
           <Link href="/settings" onClick={() => setOpen(false)} className={item}>
-            Settings
+            {copy.settings}
           </Link>
           {teaches && (
             <Link href="/teach" onClick={() => setOpen(false)} className={item}>
-              Your classes
+              {copy.yourClasses}
             </Link>
           )}
           <button
@@ -388,7 +390,7 @@ function AccountMenu() {
               router.push("/");
             }}
           >
-            Sign out
+            {copy.signOut}
           </button>
         </div>
       </PopoverContent>

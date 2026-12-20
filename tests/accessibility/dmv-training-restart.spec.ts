@@ -9,6 +9,7 @@ async function openCompletedSet(page: Page, setId: number) {
     const url = new URL(route.request().url());
     if (url.origin !== "http://127.0.0.1:3100") return route.abort();
     if (url.pathname === "/api/geo") return route.fulfill({ json: { country: "US" } });
+    if (url.pathname === "/api/question-bank") return route.continue();
     if (url.pathname.startsWith("/api/")) return route.fulfill({ json: {} });
     return route.continue();
   });

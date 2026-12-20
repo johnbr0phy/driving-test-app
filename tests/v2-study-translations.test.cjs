@@ -17,7 +17,7 @@ const FIELDS = ['stem', 'options', 'rows', 'columns', 'explanation', 'passage'];
 test('every study translation file is wired, and every wired one exists', () => {
   for (const f of files) {
     const [exam, lang] = f.replace(/\.json$/, '').split('.');
-    assert.ok(studyLanguages(exam).includes(lang), `${f} is not in LOADERS`);
+    assert.ok(studyLanguages(exam).includes(lang), `${f} is not in LANGUAGES`);
   }
   for (const exam of ['techplus', 'aplus', 'netplus', 'secplus']) {
     assert.deepEqual(studyLanguages(exam), ['es'], exam);

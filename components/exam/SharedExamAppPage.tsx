@@ -23,10 +23,10 @@ export type SharedExamPageKind = "test" | "results" | "practice";
 export function SharedExamAppPage({ kind }: { kind: SharedExamPageKind }) {
   const params = useParams();
   // v1 results read stored answers only, so they need no bank.
-  const { route, ready } = useSharedExamRoute((r) => !(r.kind === "v1" && kind === "results"));
+  const { route, ready, failed } = useSharedExamRoute((r) => !(r.kind === "v1" && kind === "results"));
 
   if (!route) notFound();
-  if (!ready) return <Loading v2={route.kind === "v2"} />;
+  if (!ready) return <Loading failed={failed} v2={route.kind === "v2"} />;
 
   if (route.kind === "v1") {
     if (kind === "test") return <ExamTestPage exam={route.exam} />;
@@ -45,7 +45,7 @@ export function SharedExamAppPage({ kind }: { kind: SharedExamPageKind }) {
   }
   if (kind === "results") return <ResultsV2 exam={exam} testNumber={testNumber} />;
   return (
-    <Suspense fallback={<Loading v2={false} />}>
+    <Suspense fallback={<Loading failed={false} v2={false} />}>
       <TrainPage exam={exam} />
     </Suspense>
   );

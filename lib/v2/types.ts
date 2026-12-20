@@ -1,4 +1,5 @@
 import type { Language } from "@/i18n";
+import type { StudyLanguage, TranslationMap } from "./studyTranslations";
 /**
  * Tigertest v2: question model and exam configuration for sectioned, timed,
  * navigable exams (SAT, ACT, AP, ASVAB, GED). Lives beside the v1 flow and
@@ -29,6 +30,8 @@ export interface NumericAnswer {
 }
 
 export interface QuestionV2 {
+  /** A slot for drill sizing and progress only. Never render or grade it. */
+  redacted?: true;
   id: string;
   section: string;
   test: number;
@@ -81,6 +84,9 @@ export interface Stimulus {
 export interface QuestionBank {
   questions: QuestionV2[];
   stimuli: Record<string, Stimulus>;
+  translations?: Partial<Record<StudyLanguage, TranslationMap>>;
+  /** Set by the browser loader from the server's decision for this request. */
+  fullAccess?: boolean;
 }
 
 /**
@@ -158,7 +164,7 @@ export interface DrillDef {
   /**
    * Basics skill ids (data/v2/basics/skills.json) this drill opens with:
    * short rule cards and one-line questions before the exam-level items.
-   * Free on every drill, Premium or not.
+   * Follows the parent drill’s access settings.
    */
   basics?: string[];
   /** Localise shared introductory lessons without changing their IDs or US copy. */

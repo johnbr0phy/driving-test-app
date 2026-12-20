@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { groupAnchor, landingIn, searchTestGroups } from "@/lib/testCatalog";
+import { catalogName } from "@/components/home/catalogLabels";
+import { groupTitlesHU } from "@/components/home/copy/hu";
 import { groupTitlesBR } from "@/components/home/copy/ptBR";
 import { CountryPills } from "@/components/CountryPills";
 import { Region, orderGroupsForRegion, regionOfTest } from "@/lib/region";
@@ -28,6 +30,7 @@ export function TestCatalogStatic({
   popularity?: Record<string, number>;
 }) {
   const brazilian = region === "BR" && lang === "pt";
+  const headings = lang === "hu" ? groupTitlesHU : brazilian ? groupTitlesBR : undefined;
   const local = (t: { id: string }) => regionOfTest(t.id) === region || regionOfTest(t.id) === "GLOBAL";
   const groups = orderGroupsForRegion(
     searchTestGroups("")
@@ -45,7 +48,7 @@ export function TestCatalogStatic({
           const tests = [...group.tests].sort((a, b) => (popularity[b.id] ?? 0) - (popularity[a.id] ?? 0));
           const heading = lang === "ja" && group.title === "IT certifications"
             ? "IT資格"
-            : brazilian ? groupTitlesBR[group.title] ?? group.title : group.title;
+            : headings?.[group.title] ?? group.title;
           const shown = tests.slice(0, PER_GROUP);
           const more = tests.length - shown.length;
           return (
@@ -59,14 +62,14 @@ export function TestCatalogStatic({
                       href={landingIn(t, lang)}
                       className="text-gray-900 dark:text-gray-50 hover:text-brand-dark hover:underline"
                     >
-                      {t.nativeName && t.language === lang ? t.nativeName : t.name}
+                      {catalogName(t, lang)}
                     </Link>
                   </li>
                 ))}
                 {more > 0 && (
                   <li>
                     <Link prefetch={false} href={`/tests#${groupAnchor(group.title)}`} className="text-sm font-medium text-brand-dark hover:underline">
-                      {lang === "ja" ? `ほか${more}件` : brazilian ? `Ver mais ${more}` : `+${more} more`}
+                      {lang === "ja" ? `ほか${more}件` : brazilian ? `Ver mais ${more}` : lang === "hu" ? `További ${more} teszt` : `+${more} more`}
                     </Link>
                   </li>
                 )}

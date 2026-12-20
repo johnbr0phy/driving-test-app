@@ -1,9 +1,8 @@
 "use client";
 
-import "@/lib/banks/insurance";
-import { ExamStatsPage } from "@/components/exam/ExamStatsPage";
+import { FamilyStatsPage } from "@/components/exam/StateVariantPage";
 import { getExamById } from "@/lib/exams";
 
 export default function InsuranceStatsPage() {
-  return <ExamStatsPage exam={getExamById("insurance")!} />;
+  return <FamilyStatsPage exam={getExamById("insurance")!} />;
 }

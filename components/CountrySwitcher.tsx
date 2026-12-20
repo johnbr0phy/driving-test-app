@@ -43,14 +43,15 @@ export function CountrySwitcher() {
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
-        aria-label={`Change country, currently ${nameOf(region)}`}
+        aria-controls={open ? "footer-country-options" : undefined}
+        aria-label={language === "hu" ? `Országváltás, jelenlegi ország: ${nameOf(region)}` : `Change country, currently ${nameOf(region)}`}
         className="flex items-center gap-1.5 whitespace-nowrap hover:text-brand"
       >
         <span aria-hidden="true" className="text-base leading-none">{FLAGS[region]}</span>
         <span className="sm:hidden">{names ? nameOf(region) : regionInfo(region).short}</span>
         <span className="hidden sm:inline">{nameOf(region)}</span>
       </PopoverTrigger>
-      <PopoverContent align="end" side="top" className="w-52 p-1">
+      <PopoverContent id="footer-country-options" align="end" side="top" className="w-52 p-1">
         <p className="px-2 pb-1 pt-1.5 text-[11px] font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{pills.showTestsFor}</p>
         <ul className="max-h-[min(24rem,60vh)] overflow-y-auto">
           {REGIONS.map((r) => {

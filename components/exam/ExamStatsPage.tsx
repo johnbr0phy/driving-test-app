@@ -84,7 +84,8 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   const openStatsPaywall = (item: string, label: string) => upgrade.openPaywall(paywallLocation, item, label);
 
   const wantsCommunity = activeTab === "community";
-  const examQuestions = useMemo(() => getExamQuestions(exam.id, lang), [exam.id, lang]);
+  const bank = getExamQuestions(exam.id, lang);
+  const examQuestions = useMemo(() => bank.filter(q => q.question), [bank]);
   const { user, guest, loadFailed, showPersonal, isPremium, preview, rows: questionsWithPerformance } =
     usePersonalStats(examQuestions, exam.stateCode, inClass, wantsCommunity, signupDestination);
 
@@ -201,7 +202,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
             feature="full_stats"
             onUpgrade={upgrade.handleUpgrade}
             prepareApplePay={upgrade.prepareApplePay}
-            benefits={examPaywallCopy(lang).stats(examQuestions.length, exam.shortName)}
+            benefits={examPaywallCopy(lang).stats(bank.length, exam.shortName)}
             isGuest={guest}
             onSignUp={() => router.push(signupDestination)}
             hideSocialProof

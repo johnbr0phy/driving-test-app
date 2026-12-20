@@ -124,7 +124,14 @@ export interface ExamConfig {
    *  pool, so they reuse practice-test questions). A dress rehearsal, not new
    *  content. They are the dashboard's last tests and count as tests
    *  everywhere a test ID is read. */
-  mockExams?: { count: number; minutes: number; blueprint: Record<string, number> };
+  mockExams?: {
+    count: number;
+    minutes: number;
+    blueprint: Record<string, number>;
+    /** Only draw photo identification items for this category in a mock. */
+    photoCategory?: string;
+    instructions?: string;
+  };
   /** English paywall bullets saying what Premium adds, in place of the
    *  generic ones (lib/examPaywallCopy.ts examPremiumBullets). Say plainly
    *  what Premium adds (more questions, more tests, timed mocks); never
@@ -17880,7 +17887,8 @@ const huhorgasz: ExamConfig = {
   icon: "sailboat",
   testCount: 4,
   questionsPerTest: 50,
-  passPct: 67,
+  // The engine rounds the required count up. Two thirds is 30/45 and 34/50.
+  passPct: 66.66,
   language: "hu",
   locale: "hu-HU",
   english: {
@@ -17889,16 +17897,20 @@ const huhorgasz: ExamConfig = {
     fullName: "Hungarian state angling exam (állami horgászvizsga) for the state fishing licence, in Hungarian",
   },
   review: { hu: "model" },
-  // Real exam: the electronic state angling exam taken in MOHOSZ's HORINFO system before a board of
-  // at least three (133/2013 VM rendelet 20. §), compulsory from age 15 for the youth or adult state
-  // angling licence (HORINFO help page, April 2026). The detailed exam rules (A horgászvizsgáztatás
-  // részletes szabályzata, 2020) were not reachable; search listings give 45 one-point questions, 35
-  // text and 10 fish pictures, with 30 right needed (two thirds), so passPct 67 is used and should
-  // be rechecked. No official split by topic is published. Per test 7 licences and catch log, 10
-  // closed seasons, sizes and limits, 8 angling rules and banned methods, 14 fish identification
-  // (the picture part plus species status), 7 handling and methods, 4 wardens and sanctions:
-  // Tigertest's own spread over the chapters of the MOHOSZ study text (2023) and the Országos
-  // Horgászrend 2026. Rules as in the VM rendelet text in force from 2025-01-01.
+  // Official rules, "A horgászvizsga menete": 35 text questions, 10 fish
+  // pictures, 60 minutes. The text-topic split is Tigertest's own.
+  mockExams: {
+    count: 1,
+    minutes: 60,
+    blueprint: { hhJogszabaly: 7, hhTilalom: 9, hhHorgaszrend: 8, hhBanasmod: 7, hhHalorzes: 4, hhHalfajok: 10 },
+    photoCategory: "hhHalfajok",
+    instructions: "35 szöveges kérdésre válaszolsz, és 10 halat fényképről azonosítasz. A sikerhez legalább 30 helyes válasz kell.",
+  },
+  premiumBenefits: [
+    "Training sets 3 and 4 and practice tests 3 and 4",
+    "One 60-minute mock with 35 text questions and 10 fish photos",
+    "Full stats on the questions you miss across all Tigertest exams",
+  ],
   blueprint: {
     hhJogszabaly: 7,
     hhTilalom: 10,
@@ -17925,9 +17937,9 @@ const huhorgasz: ExamConfig = {
     guestPrompt: "hogy elmentsd a horgászvizsga-felkészülésed, és lásd, melyik kérdést rontottad el",
     trainingHeading: "Gyakorló témakörök",
     trainingSub: "Négy témakör követi a MOHOSZ horgászvizsga-jegyzetét: okmányok és halőrzés, horgászrend és bánásmód, halfajok, tilalmi idők és méretek. Azonnal látod a helyes választ, a rontott kérdések pedig visszatérnek, amíg meg nem tanulod őket.",
-    testsHeading: "Próbavizsgák · 50 kérdés",
+    testsHeading: "Gyakorlótesztek és időre mért próbavizsga",
     heroSubs: [
-      "Négy témakör, négy próbavizsga. Kezdd az Okmányok, halőrök és szankciók témakörrel.",
+      "Négy témakör és négy gyakorlóteszt után egy 45 kérdéses próbavizsga vár rád, 10 halfotóval.",
       "Tanulj egyszerre egy témát, aztán teszteld magad.",
       "Folytasd. Egy próbavizsga megmutatja, melyik témát kell még gyakorolnod.",
       "Nézd át a hibáidat, és ismételd meg a próbavizsgát, amelyik még nem sikerült.",
@@ -17937,8 +17949,8 @@ const huhorgasz: ExamConfig = {
     analyticsKey: "huhorgasz",
   },
 };
-// IDs: tests 66701-66704, sets 66701-66704 (fast build 2026-12-10).
-// Dashboard: 4 sets + 4 tests = 8 steps.
+// IDs: tests 66701-66704, timed mock 66705, sets 66701-66704 (fast build 2026-12-10).
+// Dashboard: 4 sets + 4 tests + 1 mock = 9 steps.
 
 const cpo: ExamConfig = {
   id: "cpo",

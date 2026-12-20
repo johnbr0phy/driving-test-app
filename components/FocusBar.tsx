@@ -12,6 +12,7 @@ import type { Language } from "@/i18n";
 // The leave-a-test question in the languages a test can run in; others read English.
 const COPY: Partial<Record<Language, { leave: string; title: string; body: string; keep: string }>> = {
   en: { leave: "Leave", title: "Leave the test?", body: "Your answers so far are saved. You can finish it from your dashboard.", keep: "Keep going" },
+  hu: { leave: "Kilépés", title: "Kilépsz a tesztből?", body: "Eddigi válaszaidat elmentettük. Az áttekintő oldalon folytathatod a tesztet.", keep: "Folytatás" },
   nb: { leave: "Avslutt", title: "Avslutte prøven?", body: "Svarene dine er lagret. Du kan fortsette fra oversikten.", keep: "Fortsett prøven" },
   es: { leave: "Salir", title: "¿Salir del examen?", body: "Tus respuestas se guardan. Puedes terminarlo desde tu panel.", keep: "Seguir" },
   vi: { leave: "Rời đi", title: "Rời bài thi?", body: "Câu trả lời của bạn đã được lưu. Bạn có thể làm tiếp từ bảng điều khiển.", keep: "Tiếp tục làm" },

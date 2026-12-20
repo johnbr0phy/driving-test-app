@@ -25,7 +25,7 @@ import { useSound } from "@/hooks/useSound";
 import { useIsPremium } from "@/hooks/useIsPremium";
 import { useV2Premium } from "@/hooks/useV2Premium";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
-import { hasDrillProgress, isDrillLocked } from "@/lib/v2/premium";
+import { isDrillLocked } from "@/lib/v2/premium";
 import { matchBasicsSkill } from "@/lib/v2/skillMatch";
 import { hasExplainer } from "@/lib/v2/explainer";
 import { BasicsRuleSheet } from "./BasicsRuleSheet";
@@ -71,13 +71,9 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
 
   const allQuestions = useMemo(() => (drill ? drillQuestions(getBank(exam.id).questions, drill, exam) : []), [exam, drill]);
   const questions = allQuestions;
-  // A Premium drill stays open for anyone already working in it (their own
-  // saved progress, not progress carried over from a retired drill).
   const { isPremium, ready: premiumReady } = useV2Premium(exam.id);
   const { isPremium: paidAccount } = useIsPremium();
-  const basicsMap = useV2Store((s) => s.basics);
-  const locked = !!drill && premiumReady && isDrillLocked(exam, drill.key, isPremium) && !hasDrillProgress(drillsMap, basicsMap, exam, drill);
-  // Free drills never wait on auth: only a Premium drill needs to know who's signed in.
+  const locked = !!drill && premiumReady && isDrillLocked(exam, drill.key, isPremium);
   const gateReady = !drill || !exam.premium?.lockedDrills.includes(drill.key) || premiumReady;
   // Own progress, or what carried over from the drill this one was split from.
   const state = drill ? drillStateFor(drillsMap, exam.id, drill, allQuestions) : EMPTY_DRILL;
@@ -266,8 +262,6 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
                     <br /><span lang="es">Elige en inglés y compara en español antes de confirmar.</span>
                   </p>
                 )}
-                {study.on && study.failed && <span role="alert" lang="es">No se pudo cargar. Oculta y vuelve a mostrar el español.</span>}
-                {study.loading && <span role="status" className="text-xs text-gray-500 dark:text-gray-400">{STUDY_LANGUAGE_LABELS[study.language].loading}</span>}
                 <button
                   type="button"
                   onClick={study.toggle}

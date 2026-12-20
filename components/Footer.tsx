@@ -13,7 +13,8 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { examLandingPath, getExamByPath } from "@/lib/exams";
 import { isTestPagePath } from "@/lib/pageLanguage";
-import { getCatalogEntry, relatedTests } from "@/lib/testCatalog";
+import { catalogShortName } from "@/components/home/catalogLabels";
+import { getCatalogEntry, landingIn, relatedTests } from "@/lib/testCatalog";
 import { hubByPath, hubOfExam } from "@/lib/examHubs";
 import { getExamV2ByPath } from "@/lib/v2/registry";
 
@@ -120,8 +121,8 @@ export function Footer() {
           <nav aria-label={t("footer.practiceTests")} className="flex flex-wrap justify-center md:justify-start items-center gap-x-3 gap-y-1">
             <span className="font-medium text-gray-700 dark:text-gray-200">{t("footer.practiceTests")}:</span>
             {relatedTests(exam.id, 8).map((test) => (
-              <Link key={test.id} href={test.href} className={link}>
-                {test.shortName}
+              <Link key={test.id} href={language === "hu" ? landingIn(test, language) : test.href} className={link}>
+                {language === "hu" ? catalogShortName(test, language) : test.shortName}
               </Link>
             ))}
             {examHub && (
@@ -137,8 +138,8 @@ export function Footer() {
             {onHub.rows.map((row) => {
               const test = getCatalogEntry(row.examId);
               return test ? (
-                <Link key={test.id} href={test.href} className={link}>
-                  {test.shortName}
+                <Link key={test.id} href={language === "hu" ? landingIn(test, language) : test.href} className={link}>
+                  {language === "hu" ? catalogShortName(test, language) : test.shortName}
                 </Link>
               ) : null;
             })}
@@ -147,7 +148,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
           <p className="text-center md:text-left text-gray-600 dark:text-gray-300">
             {t("footer.madeWith")}{" "}
-            <span className="text-red-500 dark:text-red-400" role="img" aria-label="love">
+            <span className="text-red-500 dark:text-red-400" role="img" aria-label={language === "hu" ? "szeretettel" : "love"}>
               ❤️
             </span>{" "}
             {t("footer.by")}{" "}

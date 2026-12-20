@@ -1,3 +1,6 @@
+import fishPhotoCredits from "@/public/signs/hu/fish/photos/credits.json";
+import { FISH_PHOTOS } from "./photoIdentification";
+
 // Maps a questionId to a sign asset id (file at /public/signs/<id>.svg).
 // Add to this map as more sign images are sourced; questions not present here
 // render normally without an image.
@@ -554,32 +557,24 @@ export const SIGN_BY_QUESTION_ID: Record<string, string> = {
   "BEMOTO-SGN-024": "be/d10",
   "BEMOTO-SPD-004": "be/f1a",
   // End of sign pictures
-  // Hungary state angling exam (huhorgasz): each fish beside the question that describes it.
+  // Hungary state angling exam: photo ID on tests, field marks in training.
+  ...FISH_PHOTOS,
   // Public-domain art, sources in tools/practice/fishpics/sources.json. HAL-055 (vaskos csabak) has no free picture.
-  "HUHORG-HAL-001": "hu/fish/ponty.webp",
-  "HUHORG-HAL-002": "hu/fish/compo.webp",
   "HUHORG-HAL-003": "hu/fish/marna.webp",
-  "HUHORG-HAL-004": "hu/fish/harcsa.webp",
   "HUHORG-HAL-005": "hu/fish/menyhal.webp",
   "HUHORG-HAL-007": "hu/fish/voroszarnyu-keszeg.webp",
-  "HUHORG-HAL-009": "hu/fish/deverkeszeg.webp",
   "HUHORG-HAL-011": "hu/fish/bagolykeszeg.webp",
   "HUHORG-HAL-012": "hu/fish/szilvaorru-keszeg.webp",
   "HUHORG-HAL-013": "hu/fish/paduc.webp",
   "HUHORG-HAL-014": "hu/fish/garda.webp",
   "HUHORG-HAL-016": "hu/fish/balin.webp",
   "HUHORG-HAL-019": "hu/fish/kosullo.webp",
-  "HUHORG-HAL-020": "hu/fish/suger.webp",
-  "HUHORG-HAL-021": "hu/fish/csuka.webp",
   "HUHORG-HAL-024": "hu/fish/angolna.webp",
   "HUHORG-HAL-026": "hu/fish/jaszkeszeg.webp",
-  "HUHORG-HAL-031": "hu/fish/naphal.webp",
   "HUHORG-HAL-032": "hu/fish/razbora.webp",
-  "HUHORG-HAL-034": "hu/fish/amur.webp",
   "HUHORG-HAL-046": "hu/fish/kullo.webp",
   "HUHORG-HAL-050": "hu/fish/kolonte.webp",
   "HUHORG-HAL-052": "hu/fish/selymes-durbincs.webp",
-  "HUHORG-HAL-053": "hu/fish/szivarvanyos-okle.webp",
   "HUHORG-HAL-054": "hu/fish/kurta-baing.webp",
   "HUHORG-HAL-056": "hu/fish/buco.webp",
 };
@@ -603,15 +598,20 @@ export function isFishPicture(signId: string): boolean {
 // Credit lines for pictures whose licence asks for attribution (CC BY, CC BY-SA).
 // Public-domain pictures need none and are left out. Each entry is shown under
 // the picture with links to the source page and the licence. Sources and the
-// changes made are recorded in tools/practice/fishpics/sources.json.
+// changes are recorded in tools/practice/fishpics/sources.json and in the
+// photo directory's credits.json.
 export interface SignCredit {
   author: string;
   licence: string;
   licenceUrl: string;
   sourceUrl: string;
+  changes?: string;
 }
 
 export const SIGN_CREDITS: Record<string, SignCredit> = {
+  ...Object.fromEntries(Object.entries(fishPhotoCredits)
+    .filter(([, credit]) => credit.licence !== "Közkincs")
+    .map(([file, credit]) => [`hu/fish/photos/${file}`, credit])),
   "hu/fish/razbora.webp": {
     author: "Seotaro, szerk. Lycaon",
     licence: "CC BY-SA 3.0",
@@ -623,12 +623,22 @@ export const SIGN_CREDITS: Record<string, SignCredit> = {
 // One-line credit for clients that only get the picture URL (the MCP tools).
 export function signCreditText(signId: string): string | null {
   const c = SIGN_CREDITS[signId];
-  return c ? `Photo: ${c.author}, ${c.licence} (${c.licenceUrl}), cropped. Source: ${c.sourceUrl}` : null;
+  return c ? `Photo: ${c.author}, ${c.licence} (${c.licenceUrl}), ${c.changes ? "resized and converted to WebP" : "cropped"}. Source: ${c.sourceUrl}` : null;
 }
 
 // Describe only visible shapes, symbols and printed words. Do not supply the
 // meaning or required driving action: those are what the question assesses.
 export const SIGN_DESCRIPTIONS: Record<string, string> = {
+  "hu/fish/photos/01.webp": "Nagy pikkelyű, ívelt hátú hal. Hosszú a hátúszója, a szája mellett rövid bajuszszálak látszanak.",
+  "hu/fish/photos/02.webp": "Az előtérben olajzöld, aranyló oldalú hal, apró pikkelyekkel, lekerekített úszókkal és vöröses szemmel.",
+  "hu/fish/photos/03.webp": "Hosszú, hegyes orrú hal. Hátán és oldalán világos vértpajzsok sorakoznak, farokúszójának felső ága hosszabb.",
+  "hu/fish/photos/04.webp": "Széles, lapos fejű hal, hosszú bajuszszálakkal, apró hátúszóval és nagyon hosszú farokalatti úszóval.",
+  "hu/fish/photos/05.webp": "Kis, magas testű, ezüstös hal. A faroknyelén fémesen csillogó zöldeskék sáv húzódik.",
+  "hu/fish/photos/06.webp": "Kerekded hal kékeszöld foltokkal, a fején hullámos csíkokkal, a kopoltyúfedője szélén sötét folttal.",
+  "hu/fish/photos/07.webp": "A középső hal magas, lapos testű. A feje mögött megtörik a hátvonala, farokalatti úszója hosszú.",
+  "hu/fish/photos/08.webp": "Hosszúkás, világos pettyes hal lapos, csőrszerű orral. A hátúszója közel van a farkához.",
+  "hu/fish/photos/09.webp": "Nyúlánk, hengeres testű hal, széles homlokkal, nagy, sötét szegélyű pikkelyekkel és rövid hátúszóval.",
+  "hu/fish/photos/10.webp": "Sötét harántsávos, vöröses hasúszójú hal. Első hátúszója tüskés, a végén fekete folt van.",
   // Original engineering and surveying diagrams. The questions supply all values in text.
   "engineering/partial-load": "A 12 m beam has a downward load of 9 kN/m between 2 m and 6 m from support A. Support B is at the right end.",
   "engineering/axial-step": "Equal end pulls tension a tie. Its left section is 800 mm² at 30 MPa. The right section is 500 mm².",

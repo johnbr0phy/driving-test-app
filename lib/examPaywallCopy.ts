@@ -290,8 +290,15 @@ export function examPaywallCopy(lang: Language): ExamPaywallCopy {
  * `premiumBenefits` (English only) lists them, then the generic last line
  * ("One payment, yours forever").
  */
-export function examPremiumBullets(exam: { shortName: string; premiumBenefits?: string[] }, lang: Language): string[] {
+export function examPremiumBullets(exam: { id?: string; shortName: string; premiumBenefits?: string[] }, lang: Language): string[] {
   const bullets = examPaywallCopy(lang).premium(exam.shortName);
+  if (lang === "hu" && exam.id === "huhorgasz") {
+    return [
+      "A 3. és 4. témakör, valamint a 3. és 4. gyakorlóteszt",
+      "60 perces próbavizsga 35 szöveges kérdéssel és 10 halfotóval",
+      ...bullets.slice(1),
+    ];
+  }
   if (lang === "en" && exam.premiumBenefits?.length) return [...exam.premiumBenefits, bullets[bullets.length - 1]];
   return bullets;
 }

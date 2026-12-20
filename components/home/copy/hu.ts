@@ -137,3 +137,16 @@ export const countryNames: Record<string, string> = {
   NG: "Nigéria", KE: "Kenya", PK: "Pakisztán", SA: "Szaúd-Arábia", ES: "Spanyolország", PT: "Portugália", RO: "Románia", SE: "Svédország", GR: "Görögország",
   DK: "Dánia", HU: "Magyarország", BE: "Belgium", FI: "Finnország", MT: "Málta", DE: "Németország", IT: "Olaszország", FR: "Franciaország", PL: "Lengyelország", NL: "Hollandia", AT: "Ausztria",
 };
+
+// Translate headings only. Links to /tests use the original group anchors.
+export const groupTitlesHU: Record<string, string> = {
+  "European driving theory tests": "Európai közlekedési elméleti vizsgák",
+  "Hungary licences and professional exams": "Magyarországi engedélyek és szakmai vizsgák",
+  "Workplace & job certifications": "Szakmai képesítések",
+  "Accounting, CPA and finance exams": "Számviteli, CPA- és pénzügyi vizsgák",
+  "Graduate school admissions": "Felvételi vizsgák mesterképzésre",
+  "English language tests": "Angol nyelvvizsgák",
+  "IT certifications": "Informatikai minősítések",
+  "Business and project management": "Üzleti és projektmenedzsment",
+  "International doctor, nurse and pharmacist licensing exams": "Nemzetközi vizsgák orvosoknak, ápolóknak és gyógyszerészeknek",
+};

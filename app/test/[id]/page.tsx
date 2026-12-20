@@ -9,7 +9,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Link from "next/link";
 import { FocusBar } from "@/components/FocusBar";
-import { generateTest, shuffleQuestionOptions } from "@/lib/testGenerator";
+import { useDmvBank } from "@/hooks/useDmvBank";
+import { DmvBankStatus } from "@/components/dmv/DmvBankStatus";
+import { dmvStepQuestions, shuffleDmvTest } from "@/lib/dmvQuestions";
+import { shuffleQuestionOptions } from "@/lib/shuffleOptions";
 import { Question } from "@/types";
 import { useStore } from "@/store/useStore";
 import { useAccountNavigation } from "@/hooks/useAccountNavigation";
@@ -55,6 +58,9 @@ export default function TestPage() {
   const completeTest = useStore((state) => state.completeTest);
   const isTestUnlocked = useStore((state) => state.isTestUnlocked);
 
+  const saved = useStore(state => state.currentTests[testId]);
+  const { bank, failed } = useDmvBank(saved?.questions?.length ? null : selectedState || "CA", questionLanguage, inClass);
+
   const [questions, setQuestions] = useState<Question[]>([]);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [pageAnswers, setAnswers] = useState<{ [key: number]: string }>({});
@@ -91,8 +97,6 @@ export default function TestPage() {
     }
 
     try {
-      const state = selectedState || "CA";
-
       // Check if we have a saved test session for this test
       const savedTest = getCurrentTest(testId);
       if (savedTest?.questions?.length) {
@@ -113,8 +117,13 @@ export default function TestPage() {
           setCurrentQuestionIndex(savedTest.questions.length - 1);
         }
       } else {
-        // Generate new test
-        const testQuestions = generateTest(testId, state, questionLanguage).map(shuffleQuestionOptions);
+        if (!bank) return;
+        const step = dmvStepQuestions(bank, testId, useStore.getState());
+        if (!step.length) {
+          router.replace(DMV_ROUTES.dashboard);
+          return;
+        }
+        const testQuestions = shuffleDmvTest(step).map(shuffleQuestionOptions);
         setQuestions(testQuestions);
         startTest(testId, testQuestions);
       }
@@ -125,7 +134,7 @@ export default function TestPage() {
       console.error("Error loading questions:", error);
       setLoading(false);
     }
-  }, [accountReady, testId, selectedState, questionLanguage, getCurrentTest, startTest, isTestUnlocked, router]);
+  }, [accountReady, testId, selectedState, bank, getCurrentTest, startTest, isTestUnlocked, router]);
 
   const currentQuestion = questions[currentQuestionIndex];
   const totalQuestions = questions.length;
@@ -179,6 +188,7 @@ export default function TestPage() {
   };
 
   if (loadFailed && user) return <AccountLoadRetry uid={user.uid} />;
+  if (loading && failed) return <DmvBankStatus failed />;
   if (loading || !accountReady) {
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950 flex items-center justify-center">

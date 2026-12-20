@@ -634,14 +634,14 @@
     "state": "ALL",
     "questionId": "FAAIAR-REC-010",
     "category": "faaiarRec",
-    "question": "An AD extends an incorporated bulletin's 200-hour repeat interval to 300 hours. Which interval controls subsequent checks?",
-    "optionA": "200 hours for each repeat",
-    "optionB": "300 hours for each repeat",
-    "optionC": "200 hours once, then 300 hours",
-    "optionD": "300 hours once, then 200 hours",
+    "question": "An AD specifies 300 hours between inspections. Its incorporated bulletin specifies 200 hours. What repeat interval governs?",
+    "optionA": "200 hours",
+    "optionB": "300 hours",
+    "optionC": "250 hours",
+    "optionD": "100 hours",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The directive controls a conflict with incorporated service material. Its express interval replaces the bulletin's original interval for AD compliance."
+    "explanation": "When the incorporated document and the directive conflict, the directive controls. Its 300-hour interval applies."
   },
   {
     "type": "FAAIAR",
@@ -886,14 +886,14 @@
     "state": "ALL",
     "questionId": "FAAIAR-REC-028",
     "category": "faaiarRec",
-    "question": "Part 91 records give total airframe time. May brought a program inspection, June a repair, July an unscheduled check and August an alteration. Which event starts the current inspection interval?",
-    "optionA": "The June event",
-    "optionB": "The July event",
-    "optionC": "The August event",
-    "optionD": "The May event",
+    "question": "A Part 91 aircraft logs required program inspections at 600 and 700 hours, then a repair at 725. At 760 hours, what time since inspection is recorded?",
+    "optionA": "35 hours",
+    "optionB": "160 hours",
+    "optionC": "100 hours",
+    "optionD": "60 hours",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Inspection status includes the time since the last inspection required by the applicable program. Total time in service answers a separate record requirement."
+    "explanation": "Current inspection status uses the last inspection required by the program. Subtracting 700 from 760 gives 60 hours."
   },
   {
     "type": "FAAIAR",
@@ -1096,14 +1096,14 @@
     "state": "ALL",
     "questionId": "FAAIAR-DAT-011",
     "category": "faaiarDat",
-    "question": "A current field approval names only serial 810 for a major alteration. How far does that approval extend?",
-    "optionA": "To later serials of that model",
-    "optionB": "To the entire model series",
-    "optionC": "To the aircraft identified",
-    "optionD": "To the same production lot",
+    "question": "An operator has identical aircraft. Which may use a field approval issued for serial 810 without further approval?",
+    "optionA": "All aircraft of that model",
+    "optionB": "All aircraft on that type certificate",
+    "optionC": "Serial 810 alone",
+    "optionD": "Any aircraft with the same modification",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "This field approval covers data for one identified aircraft. Similar equipment, production dates or serial numbers cannot extend its scope."
+    "explanation": "A field approval covers technical data for a major repair or alteration on a single aircraft."
   },
   {
     "type": "FAAIAR",
@@ -1194,14 +1194,14 @@
     "state": "ALL",
     "questionId": "FAAIAR-DAT-018",
     "category": "faaiarDat",
-    "question": "Primary wing repairs reinforce ribs numbered consecutively from the root. Which group meets Part 43's adjacent-rib threshold?",
-    "optionA": "Ribs 2, 3, 5 and 6",
+    "question": "Which reinforcement meets Part 43's major repair threshold based on adjacent wing ribs alone?",
+    "optionA": "Ribs 6 and 7",
     "optionB": "Ribs 6, 7 and 8",
-    "optionC": "Ribs 3, 5, 7 and 9",
-    "optionD": "Ribs 1, 4 and 5",
+    "optionC": "Ribs 6, 7 and 9",
+    "optionD": "Ribs 5, 6, 8 and 9",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "This airframe major repair provision requires at least three adjacent ribs. Two separated pairs do not make a continuous group of three."
+    "explanation": "The threshold is three or more adjacent ribs. Separate pairs do not form a continuous group of three."
   },
   {
     "type": "FAAIAR",
@@ -1348,14 +1348,14 @@
     "state": "ALL",
     "questionId": "FAAIAR-DAT-029",
     "category": "faaiarDat",
-    "question": "An appliance manufacturer's manual covers a major repair. What precludes its use as approved data under AC 43-210A?",
-    "optionA": "FAA disapproval of those instructions",
-    "optionB": "FAA approval of a different method",
-    "optionC": "Omission from the aircraft's TCDS notes",
-    "optionD": "Lack of an individual approval stamp",
+    "question": "Under AC 43-210A, when may an appliance manufacturer's manual serve as approved data for a major repair?",
+    "optionA": "Unless the FAA specifically excludes the instructions",
+    "optionB": "Only if the FAA stamps each applicable page",
+    "optionC": "Only if an AD incorporates the procedure",
+    "optionD": "After a field approval for each appliance",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The circular allows the appliance manufacturer's applicable instructions to serve as approved data for major repairs unless the FAA specifically excludes them. An absent stamp does not mean the FAA has disapproved them."
+    "explanation": "Appliance manufacturer instructions may serve as approved data for major repairs unless the FAA specifically identifies them as unapproved."
   },
   {
     "type": "FAAIAR",

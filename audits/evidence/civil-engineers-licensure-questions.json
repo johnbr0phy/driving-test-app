@@ -1183,9 +1183,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e0b753610675f8f145c1f4ba322dfe7a96e1fbcf2262e32ecc3702a61d160d4b",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Caltrans defines balance by simultaneous attainment of steel yield and the concrete compression limit. Both first-to-limit choices impose a sequence, and an uncracked elastic state does not describe these limits.",
+        "revision": "617eb354ce98921b7e02c84009cba5f63a1b0ad1ad187fd59856bcc78ed1edec",
+        "reviewer": "independent-temp1",
+        "reason": "Caltrans defines simultaneous steel yield and concrete strain 0.003 as balanced. Under-reinforcement reaches steel yield earlier, over-reinforcement later, and an elastic section cannot describe this limiting state.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1193,7 +1193,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/bridge-design-practices/202406bdpchapter51concretedesigntheorya11y.pdf": "0e29578b44843c832bcfa2c949730449162cdbb527b66c666f71b00b93296bcb"
       }
@@ -1670,17 +1670,17 @@
           "target": "explanation"
         },
         {
-          "expression": "80/200+95/150",
-          "result": "1.033",
+          "expression": "60/200+115/150",
+          "result": "1.067",
           "unit": "",
           "places": 3,
           "target": "explanation"
         }
       ],
       "review": {
-        "revision": "82f7cd3afc5f8280c153fccd14bb4fe922933055a319c99168ef2c8e35fd6146",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Evaluating the stipulated biaxial interaction expression gives 1.233, 0.967, 1.033 and 1.167 in option order. Only the 80 and 85 pair fits, even though each individual component is below its intercept.",
+        "revision": "44b80f86495c5fd2d9d5c62ec2ae66777a1b83513cff7553eb62daeacd406793",
+        "reviewer": "independent-temp1",
+        "reason": "Dividing each moment by its same-axis capacity cancels kN·m. The four sums are 1.06667, 0.96667, 1.03333 and 1.06667. Only 80 and 85 pass, and the two stated three-place roundings are correct.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1688,7 +1688,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/bridge-design-practices/202210bdpchapter57concretecolumna11y.pdf": "c46c9010e94b48c038de69a65752dc09db04cd82c38752edf1d0caa09003ecff"
       }
@@ -5486,9 +5486,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7282b155782133675fa1320f108288d78f19a48fcd475635a721bce4118a4115",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "WSDOT requires the same baseline and elevation datum for repeated excavation measurements. Chainage already agrees and changing drawing scale resolves neither mismatch. Pairing datum with scale omits the lateral reference, and baseline with chainage omits height.",
+        "revision": "4ecd9c76a88f189e30adbc2be0fc30580b8a3395c2c19cb0c0b4390732507e8e",
+        "reviewer": "independent-temp1",
+        "reason": "WSDOT requires the same baseline and elevation datum. Scale plus interval supplies neither, datum plus scale lacks a lateral origin, and baseline plus interval lacks a vertical reference.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5496,7 +5496,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter13.pdf": "d26f7818ba21046a56ebc317c2aca217d93743cfb9ec9d857e2adbb484749423",
         "https://wsdot.wa.gov/publications/manuals/fulltext/M41-01/Chapter10.pdf": "191d20a1bad8a8a10e07ef2accd6f3aaca78fff4cd91b635060323bf95d714a8",
@@ -5820,9 +5820,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "443d38ed61a1afeec6ee41dce607cecf8b5550ea1ffba1b4036f1a6061497c0c",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "NIST defines conditioning by sensitivity to perturbations. A high condition number permits amplified observation errors. The matrix is invertible, so it has a unique solution, sufficient independent equations and an elimination order with nonzero pivots.",
+        "revision": "b5120f2c94eace94342fdb031f4036222005211dc7240e22a75c71a9edad2db6",
+        "reviewer": "independent-temp1",
+        "reason": "NIST identifies sensitivity to perturbations as the condition-number risk. A nonsingular system remains unique, and neither rounding toward zero nor uniformly low estimates follows from sensitivity.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5830,7 +5830,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://dlmf.nist.gov/3.2": "b39cd95541bd31a4f0608a2395e77a787aac06932214cb34c33acd7dd9a489d2"
       }
@@ -7979,35 +7979,21 @@
       }
     },
     "PHCE-HYD-011": {
-      "author": "phce-source-collector",
+      "author": "difficulty-repair-phce",
       "citations": [
         {
-          "edition": "University of Newcastle, Fundamentals of Foundation Engineering, 4.4 Components of settlement due to structural loading",
-          "url": "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/",
-          "locator": "4.4",
-          "claim": "For saturated fine-grained soil, immediate undrained settlement may occur through shear deformation even before volume decreases during primary consolidation.",
-          "quote": "Shear distortion due to the application of the pressure e.g., from a shallow footing takes place without volume change ΔV = 0 under undrained conditions (Figure 4.9)."
-        },
-        {
-          "edition": "University of Newcastle, Fundamentals of Foundation Engineering, 4.4 Components of settlement due to structural loading",
-          "url": "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/",
-          "locator": "4.4",
-          "claim": "Unrestricted lateral strains permit heave around a settling footing.",
-          "quote": "Rather, in 3-D conditions below a shallow footing lateral strains are not restricted, and immediate settlement will indeed develop, but will be combined with heave of soil around the footing (Figure 4.9)."
-        },
-        {
-          "edition": "University of Newcastle, Fundamentals of Foundation Engineering, 4.4 Components of settlement due to structural loading",
-          "url": "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/",
-          "locator": "4.4",
-          "claim": "Consolidation involves gradual dissipation of excess pore pressure.",
-          "quote": "As time passes, the excess pore water pressure that developed due to the application of the pressure dissipates gradually, at a rate which depends on the permeability of soil."
+          "claim": "At three inches of uniform bridge settlement, the design must tolerate movement. Special approval is required above four inches of total settlement.",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M46-03/Chapter8.pdf",
+          "edition": "WSDOT Geotechnical Design Manual M 46-03.09, December 2013",
+          "locator": "8.6.5.1, Table 8-4, page 8-15",
+          "quote": "Settlement at Pier or Abutment Differential Settlement Over 100 Feet within Pier or Abutment, and Differential Settlement Between Piers Action ΔH ≤ 1 in ΔH100 ≤ 0.75 in Design and Construct 1 in < ΔH ≤ 4 in 0.75 in < ΔH100 ≤ 3 in Ensure structure can tolerate settlement ΔH100 > 3 in Obtain Approval1 prior to proceeding with design and Construction ΔH > 4 in 1Approval of WSDOT State Geotechnical Engineer and WSDOT Bridge Design Engineer required. Settlement Criteria for Bridges Table 8-4"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "0548cf87aaf0aaadb285e4763d80285014ce28efcb0ea8b4c47f84ea5b5e5ec5",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Figure 4.9 and the adjacent text show lateral distortion giving heave and immediate settlement at constant volume. Both water escape and elastic compression of drained pores conflict with the specified undrained state. Secondary compression after drainage also misses the timing.",
+        "revision": "6380693969174094e4b8693035782f62ca93fcc628064eac6f2670415c657bae",
+        "reviewer": "independent-temp1",
+        "reason": "WSDOT includes both 3 and exactly 4 inches in its structural tolerance band, with no differential trigger here. Approval at either value is premature and routine treatment at 3 exceeds the 1-inch limit.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8015,9 +8001,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
-        "https://newcastle.pressbooks.pub/fundamentals-of-foundation-engineering/chapter/4-4-components-of-settlement-due-to-structural-loading/": "ad785f82a744250b89d3644cfdf19a362e203b5e030004dc3c4e937db557d61f"
+        "https://wsdot.wa.gov/publications/manuals/fulltext/M46-03/Chapter8.pdf": "9b5290487a34092cbe751a728109ec90a6376dcb54d14e4000fe66e22b018eee"
       }
     },
     "PHCE-HYD-012": {

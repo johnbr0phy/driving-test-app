@@ -8951,9 +8951,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "366e44423f92428f5e5ecf996d749dcf997f012342e6a6285287f6d082bfc55d",
-        "reviewer": "independent-retry0",
-        "reason": "Stateful inspection tracks endpoints together. B443 returns to A7100. B444 and C443 use incorrect remote ports, while C444 requires A7101.",
+        "revision": "b6263cc7ddc98b54a4c2c9cb519c2708b01c8bd97c7cc49374c5da3f9b0ea575",
+        "reviewer": "feee-evidence-4",
+        "reason": "NIST SP 800-41 Rev. 1 §2.1.2 distinguishes firewall permission from a match to established TCP state. Only D meets both tests with port 7100 and a matching established entry. A fails policy on 7101, B has an expired entry and C fails both tests.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8961,7 +8961,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf": "06642409a8f0dcc9de8725f2d76d6feedea2d4d1faa860c2ee18488863dd1f4f"
       }
@@ -10023,9 +10023,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f70bd5a81a3167a6cb7a85a0066b2faa3d523efaf67d895253145300875e7151",
-        "reviewer": "independent-temp2",
-        "reason": "The cited DRAM description links capacitor leakage to periodic refresh of all cells. A single refresh at entry leaves a long interval unprotected, one at the end may be too late and refreshing only recent rows neglects the remaining cells.",
+        "revision": "99d7e8f370b5f254764f7b430636a0b9ad666c81befb3dad54437ccf213cc646",
+        "reviewer": "feee-evidence-4",
+        "reason": "Digital §15.3 describes the charged capacitor and its leakage. Periodic refresh senses and restores the stored data, D. A write in A, a read in B and an address change in C can all occur too late during an idle interval.",
         "math": "none",
         "official": true,
         "question": true,
@@ -10033,7 +10033,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-18",
       "documents": {
         "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI.pdf": "4a75a1f85a2d1396e8ad0cb806474435661c7c01457f9852cb75df92412fd247"
       }

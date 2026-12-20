@@ -1,5 +1,7 @@
 "use client";
 
+import { useQuizPlay } from "./useQuizPlay";
+
 import { DailyRankCard } from "@/components/DailyRank";
 // Results of a quiz test: the score against the quiz's pass line, how each
 // topic went, every missed question with its answer, and the way back into
@@ -23,9 +25,9 @@ function pct(correct: number, total: number): number {
   return total ? Math.round((correct / total) * 100) : 0;
 }
 
-function when(iso: string): string {
+function when(iso: string, locale: string): string {
   const d = new Date(iso);
-  return Number.isNaN(d.getTime()) ? "" : d.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  return Number.isNaN(d.getTime()) ? "" : d.toLocaleString(locale, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 }
 
 /** Quiz questions of an attempt, in the attempt's order, with each one's quiz id. */
@@ -38,6 +40,7 @@ function attemptQuestions(quiz: QuizPublic, attempt: QuizTestAttempt): { id: str
 }
 
 export function QuizResults({ code }: { code: string }) {
+  const { c, t, locale } = useQuizPlay();
   const state = useQuiz(code);
   const quiz = state.quiz;
   const router = useRouter();
@@ -65,10 +68,10 @@ export function QuizResults({ code }: { code: string }) {
     return (
       <div className="flex-1 bg-gray-50 dark:bg-gray-950">
         <div className="container mx-auto px-4 py-12 max-w-lg text-center">
-          <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">No test yet</h1>
-          <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">Take the test and your score will show here.</p>
+          <h1 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-2">{c.noTest}</h1>
+          <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">{c.noTestHint}</p>
           <Button asChild className="bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200">
-            <Link href={`${quizPath(code)}/test`}>Take the test</Link>
+            <Link href={`${quizPath(code)}/test`}>{c.take}</Link>
           </Button>
         </div>
       </div>
@@ -83,7 +86,7 @@ export function QuizResults({ code }: { code: string }) {
 
   const topics = new Map<string, { correct: number; answered: number }>();
   for (const r of rows) {
-    const key = r.q.topic ?? "General";
+    const key = r.q.topic ?? c.general;
     const t = topics.get(key) ?? { correct: 0, answered: 0 };
     t.answered += 1;
     if (!missedSet.has(r.engineId)) t.correct += 1;
@@ -98,8 +101,8 @@ export function QuizResults({ code }: { code: string }) {
 
   const previous = [...tests].filter((t) => t.at !== attempt.at).reverse();
   const tone = passed
-    ? { ring: "border-green-200 dark:border-green-800 bg-green-50 dark:bg-green-950", big: "text-green-600 dark:text-green-400", label: "Passed" }
-    : { ring: "border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-950", big: "text-red-600 dark:text-red-400", label: "Not yet" };
+    ? { ring: "border-green-200 dark:border-green-800 bg-green-50 dark:bg-green-950", big: "text-green-600 dark:text-green-400", label: t("testCard.passed") }
+    : { ring: "border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-950", big: "text-red-600 dark:text-red-400", label: t("results.notYetBadge") };
 
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
@@ -110,34 +113,34 @@ export function QuizResults({ code }: { code: string }) {
           <div className={`text-6xl md:text-7xl font-black leading-none ${tone.big}`}>{percentage}%</div>
           <p className={`mt-3 text-lg font-bold ${tone.big}`}>{tone.label}</p>
           <p className="text-gray-700 dark:text-gray-200 mt-1">
-            {attempt.correct} of {attempt.total} right · pass line {quiz.passPct}%
+            {t("stats.correctLabel")} {attempt.correct}/{attempt.total} · {c.passLine} {quiz.passPct}%
           </p>
-          <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">{when(attempt.at)}</p>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">{when(attempt.at, locale)}</p>
         </div>
 
         <DailyRankCard />
 
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
           {missedQuizIds.length > 0 && (
-            <Button asChild className="bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 sm:col-span-3">
+            <Button asChild className="bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 sm:col-span-3 h-auto whitespace-normal">
               <Link href={`${quizPath(code)}/practice?ids=${encodeURIComponent(missedQuizIds.join(","))}`}>
-                <Target className="w-4 h-4 mr-2" aria-hidden="true" /> Practice what you missed ({missedQuizIds.length})
+                <Target className="w-4 h-4 mr-2" aria-hidden="true" /> {c.drill} ({missedQuizIds.length})
               </Link>
             </Button>
           )}
           <Button type="button" variant="outline" onClick={takeAgain} className="border-gray-300 dark:border-gray-700 sm:col-span-2">
-            <RotateCcw className="w-4 h-4 mr-2" aria-hidden="true" /> Take it again
+            <RotateCcw className="w-4 h-4 mr-2" aria-hidden="true" /> {t("results.retakeTest")}
           </Button>
-          <Button asChild variant="ghost">
+          <Button asChild variant="ghost" className="h-auto whitespace-normal">
             <Link href={home}>
-              <ArrowLeft className="w-4 h-4 mr-2" aria-hidden="true" /> Back to quiz
+              <ArrowLeft className="w-4 h-4 mr-2" aria-hidden="true" /> {c.back}
             </Link>
           </Button>
         </div>
 
         {topicRows.length > 1 && (
           <div className={`${card} p-5`}>
-            <h2 className="font-semibold text-gray-900 dark:text-gray-50 mb-3">By topic</h2>
+            <h2 className="font-semibold text-gray-900 dark:text-gray-50 mb-3">{c.byTopic}</h2>
             <div className="space-y-2.5">
               {topicRows.map(([label, t]) => {
                 const p = pct(t.correct, t.answered);
@@ -162,17 +165,17 @@ export function QuizResults({ code }: { code: string }) {
 
         <div>
           <h2 className="font-semibold text-gray-900 dark:text-gray-50 mb-3">
-            {missed.length === 0 ? "Nothing missed" : `Missed ${missed.length === 1 ? "question" : "questions"} (${missed.length})`}
+            {missed.length === 0 ? c.noMisses : `${c.missed} (${missed.length})`}
           </h2>
           {missed.length === 0 ? (
-            <p className="text-sm text-gray-600 dark:text-gray-300">Every answer was right. Try the practice mode to keep it that way.</p>
+            <p className="text-sm text-gray-600 dark:text-gray-300">{c.perfect}</p>
           ) : (
             <div className="space-y-2">
               {missed.map((r) => (
                 <QuizRow
                   key={r.engineId}
                   chipValue={`${rows.findIndex((x) => x.engineId === r.engineId) + 1}`}
-                  chipLabel="question"
+                  chipLabel={t("stats.question")}
                   chipColorClass="text-red-600 dark:text-red-400"
                   question={r.q.question}
                   subtitle={r.q.topic}
@@ -190,14 +193,14 @@ export function QuizResults({ code }: { code: string }) {
 
         {previous.length > 0 && (
           <div className={`${card} p-5`}>
-            <h2 className="font-semibold text-gray-900 dark:text-gray-50 mb-2">Previous attempts</h2>
+            <h2 className="font-semibold text-gray-900 dark:text-gray-50 mb-2">{c.attempts}</h2>
             <ul className="divide-y divide-gray-100 dark:divide-gray-800">
               {previous.map((t) => {
                 const p = pct(t.correct, t.total);
                 return (
                   <li key={t.at} className="flex items-center justify-between py-2 text-sm">
                     <Link href={`${quizPath(code)}/test/results?at=${encodeURIComponent(t.at)}`} className="underline text-gray-700 dark:text-gray-200">
-                      {when(t.at)}
+                      {when(t.at, locale)}
                     </Link>
                     <span className={`font-semibold tabular-nums ${p >= quiz.passPct ? "text-green-600 dark:text-green-400" : "text-red-600 dark:text-red-400"}`}>
                       {p}% · {t.correct}/{t.total}

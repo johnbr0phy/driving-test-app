@@ -6,7 +6,8 @@ const assert = require('node:assert/strict');
 const {test} = require('node:test');
 const {readFileSync} = require('node:fs');
 
-const create = readFileSync('app/create/page.tsx', 'utf8');
+const createFiles = ['app/create/page.tsx', 'app/create/CreateContent.tsx', 'i18n/quizCreate.ts'];
+const create = createFiles.map(file => readFileSync(file, 'utf8')).join('\n');
 
 test('/connect permanently redirects to /create', () => {
   const config = readFileSync('next.config.ts', 'utf8');
@@ -30,7 +31,7 @@ test('creation offers only the two assistant setup paths and keeps owner editing
 });
 
 test('product help and email no longer offer the assistant copy/paste round trip', () => {
-  for (const file of ['app/create/page.tsx', 'lib/email-templates.ts', 'lib/llmsTxt.ts', 'lib/quizWritingGuide.ts', 'lib/quizzes.ts']) {
+  for (const file of [...createFiles, 'lib/email-templates.ts', 'lib/llmsTxt.ts', 'lib/quizWritingGuide.ts', 'lib/quizzes.ts']) {
     const text = readFileSync(file, 'utf8');
     assert.doesNotMatch(text, /quizAssistantPrompt|parseAssistantQuiz|paste the reply back|copied prompt|Copy our question-writing prompt/i, file);
   }
@@ -46,4 +47,42 @@ test('in-progress guidance and canonical setup survive the merge', () => {
   assert.match(create, /components\/connect\/CopyUrl/);
   assert.match(create, /\/og\/connect/);
   assert.doesNotMatch(create, /Get quizzed on the DMV test/);
+});
+
+test('quiz setup, example, copy control and FAQ schema render in every interface language', () => {
+  require('tsx/cjs');
+  const React = global.React = require('react');
+  const { renderToStaticMarkup } = require('react-dom/server');
+  const { LANGUAGES } = require('../i18n/index.ts');
+  const { quizCreate } = require('../i18n/quizCreate.ts');
+  const { usPremiumPriceText } = require('../lib/pricing.ts');
+
+  let language;
+  require.extensions['.css'] = () => {};
+  function mock(name, exports) {
+    const filename = require.resolve(name);
+    require.cache[filename] = { filename, id: filename, loaded: true, exports };
+  }
+  mock('../contexts/LanguageContext', { useTranslation: () => ({ language }) });
+  mock('../components/quiz/create/CreateYourQuizzes', { CreateYourQuizzes: () => null });
+  const CreatePage = require('../app/create/page.tsx').default;
+  for (const { code } of LANGUAGES) {
+    language = code;
+    const c = quizCreate[code];
+    const html = renderToStaticMarkup(React.createElement(CreatePage));
+    const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];
+    const faq = graph.find(item => item['@type'] === 'FAQPage').mainEntity;
+    assert.equal(faq.length, 5, code);
+    assert.deepEqual(faq.map(item => [item.name, item.acceptedAnswer.text]), c.faqs, code);
+    assert.ok(c.faqs[1][1].includes(usPremiumPriceText(code)), code);
+    assert.equal(c.claude.steps.length, 5, code);
+    assert.equal(c.chatgpt.steps.length, 4, code);
+    assert.equal(c.groups.flatMap(group => group.prompts).length, 6, code);
+    assert.equal(new Set(c.demo.options).size, 4, code);
+    const visible = html.replace(/<script[^>]*>.*?<\/script>/g, '').replace(/<[^>]*>/g, '').replaceAll('&#x27;', "'");
+    for (const label of [c.hero.join(''), c.claude.title, c.chatgpt.title, c.clipboard.copy, c.demo.ask, c.demo.question, c.faqs[0][0]]) {
+      assert.ok(visible.includes(label), code + ': ' + label);
+    }
+    if (code !== 'en') assert.doesNotMatch(visible, /Turn any chat into|Add it to Claude|Make a 20-question quiz/);
+  }
 });

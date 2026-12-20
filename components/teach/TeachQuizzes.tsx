@@ -6,23 +6,14 @@
 
 import Link from "next/link";
 import { ChevronRight, FileText, Plus, Sparkles } from "lucide-react";
-import { quizPath, type QuizSummary } from "@/lib/quizzes";
-import type { TeachCopy } from "@/components/teach/teachCopy";
+import { quizAudienceLabel, quizPath, type QuizSummary } from "@/lib/quizzes";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
-
-// lib/quizzes.ts quizAudienceLabel, in the page's language.
-function audience(q: QuizSummary, c: TeachCopy): string {
-  if (q.visibility === "private") return c.audOnlyMe;
-  if (q.visibility === "class") return q.className ? c.audClassOnly(q.className) : c.audMyClass;
-  if (q.visibility === "public") return c.audPublic;
-  return c.audLink;
-}
 
 export function TeachQuizzes({ quizzes }: { quizzes: QuizSummary[] }) {
   const c = useTeachCopy();
   return (
     <section aria-labelledby="teach-quizzes-heading" className="mt-10">
-      <div className="flex items-center justify-between gap-4 mb-4">
+      <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
         <h2 id="teach-quizzes-heading" className="text-xl font-bold text-gray-900 dark:text-gray-50">
           {c.yourQuizzes}
         </h2>
@@ -57,10 +48,10 @@ export function TeachQuizzes({ quizzes }: { quizzes: QuizSummary[] }) {
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold text-gray-900 dark:text-gray-50 truncate">{q.title}</p>
                   <p className="text-sm text-gray-600 dark:text-gray-300 truncate">
-                    {c.quizQuestions(q.questionCount)} · {audience(q, c)}
+                    {c.quizQuestions(q.questionCount)} · {quizAudienceLabel(q, c)}
                   </p>
                 </div>
-                <span className="text-sm text-gray-600 dark:text-gray-300 flex-shrink-0">
+                <span className="max-w-[35%] break-words text-sm text-gray-600 dark:text-gray-300">
                   {c.players(q.memberCount)}
                 </span>
                 <ChevronRight className="w-4 h-4 text-gray-400 flex-shrink-0" aria-hidden="true" />

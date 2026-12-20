@@ -1,3 +1,4 @@
+import { classInviteCopy } from "./classInviteCopy";
 import { randomBytes } from "crypto";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { sendEmail } from "@/lib/resend";
@@ -17,7 +18,7 @@ export function classOwnerName(c: FirebaseFirestore.DocumentData): string {
   return c.ownerName || c.teacherName || "";
 }
 
-export type InviteResult = { ok: true; token: string; url: string; emailed: boolean } | { ok: false; error: string; status: number };
+export type InviteResult = { ok: true; token: string; url: string; emailed: boolean } | { ok: false; error: string; status: number; issue?: "ownerEmail" | "teacherLimit" };
 
 export async function createClassInvite(opts: {
   code: string;
@@ -27,13 +28,14 @@ export async function createClassInvite(opts: {
   inviterUid: string;
   inviterName: string;
   replyTo?: string;
+  language?: unknown;
 }): Promise<InviteResult> {
   const { code, classData: c, email } = opts;
   if (email === String(c.teacherEmail ?? "").toLowerCase()) {
-    return { ok: false, error: "That's the class owner's own email", status: 400 };
+    return { ok: false, issue: "ownerEmail", error: "That's the class owner's own email", status: 400 };
   }
   if (((c.coTeacherUids ?? []) as string[]).length >= MAX_CO_TEACHERS) {
-    return { ok: false, error: `A class can have up to ${MAX_CO_TEACHERS} co-teachers`, status: 400 };
+    return { ok: false, issue: "teacherLimit", error: `A class can have up to ${MAX_CO_TEACHERS} co-teachers`, status: 400 };
   }
   const db = getAdminDb();
   const dayAgo = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
@@ -54,7 +56,7 @@ export async function createClassInvite(opts: {
   });
 
   const url = `${SITE_URL}/teach/invite/${token}`;
-  const content = { inviterName, className: c.name, examName: classExamNameById(c.examId, c.state), school: c.school ?? "", url };
+  const content = { translation: classInviteCopy(opts.language, inviterName, c.name), inviterName, className: c.name, examName: classExamNameById(c.examId, c.state), school: c.school ?? "", url };
   const sent = await sendEmail({
     to: email,
     subject: classInviteSubject(content),

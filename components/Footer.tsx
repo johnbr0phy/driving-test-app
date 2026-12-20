@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useThemePath } from "@/hooks/useThemePath";
 import { useTranslation } from "@/contexts/LanguageContext";
+import { footerLabels } from "@/i18n/footerLabels";
 import { states } from "@/data/states";
 import { isViState } from "@/data/viStates";
 import { isKoState } from "@/data/koStates";
@@ -148,7 +149,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
           <p className="text-center md:text-left text-gray-600 dark:text-gray-300">
             {t("footer.madeWith")}{" "}
-            <span className="text-red-500 dark:text-red-400" role="img" aria-label={language === "hu" ? "szeretettel" : "love"}>
+            <span className="text-red-500 dark:text-red-400" role="img" aria-label={footerLabels[language].heart}>
               ❤️
             </span>{" "}
             {t("footer.by")}{" "}

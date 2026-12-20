@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { useAuth } from "@/contexts/AuthContext";
 import { useTranslation } from "@/contexts/LanguageContext";
+import { accountCopy, accountError, isTeachOrQuizDestination, type AccountError } from "@/i18n/account";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -56,7 +57,7 @@ function SignupPageContent() {
   // Unticked in the EEA, UK, Switzerland and Canada (lib/privacyRegion.ts).
   const [emailConsent, setEmailConsent] = useState(false);
   useEffect(() => setEmailConsent(defaultEmailConsent()), []);
-  const [error, setError] = useState("");
+  const [error, setError] = useState<AccountError | "signup.passwordsDontMatch" | "signup.passwordTooShort" | "">("");
   const [loading, setLoading] = useState(false);
 
   const { signup, loginWithGoogle, user, loading: authLoading } = useAuth();
@@ -64,7 +65,8 @@ function SignupPageContent() {
   const { ready: accountReady, loadFailed } = useAccountNavigation();
   const [pendingDestination, setPendingDestination] = useState<string | null>(null);
   const searchParams = useSearchParams();
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
+  const c = accountCopy[language];
   const isNative = useIsNativeApp();
   const setStoreState = useStore((state) => state.setSelectedState);
   const storeSelectedState = useStore((state) => state.selectedState);
@@ -80,7 +82,6 @@ function SignupPageContent() {
 
   // Check for redirect param (e.g. /signup?redirect=/schools/create)
   const redirectTo = safeAuthDestination(searchParams.get("redirect"), "") || null;
-  // Exam pages are English-only, so their copy is not in i18n
   const redirectExamName = examNameForPath(redirectTo);
 
   // The state is chosen on the DMV dashboard, not here; an old ?state= link
@@ -204,8 +205,8 @@ function SignupPageContent() {
       await useStore.getState().saveToFirestore();
 
       await handlePostSignup(uid, userEmail);
-    } catch (err: any) {
-      setError(err.message || "Failed to sign in with Google");
+    } catch (err) {
+      setError(accountError(err, "googleError"));
     } finally {
       setLoading(false);
     }
@@ -216,11 +217,11 @@ function SignupPageContent() {
     setError("");
 
     if (password !== confirmPassword) {
-      return setError(t("signup.passwordsDontMatch"));
+      return setError("signup.passwordsDontMatch");
     }
 
     if (password.length < 6) {
-      return setError(t("signup.passwordTooShort"));
+      return setError("signup.passwordTooShort");
     }
 
     setLoading(true);
@@ -254,8 +255,8 @@ function SignupPageContent() {
       await useStore.getState().saveToFirestore();
 
       await handlePostSignup(uid, email);
-    } catch (err: any) {
-      setError(err.message || "Failed to create account");
+    } catch (err) {
+      setError(accountError(err, "signupError"));
       setLoading(false);
     }
   };
@@ -263,7 +264,7 @@ function SignupPageContent() {
   // School-context banner shown on the credentials step
   const schoolBanner = schoolSlug ? (
     <div className="bg-blue-50 dark:bg-blue-950 border border-blue-200 dark:border-blue-800 text-blue-800 dark:text-blue-300 px-4 py-3 rounded-lg mb-4 text-sm">
-      🏫 You&apos;re joining a school on Tigertest. Create a free account to get started.
+      🏫 {c.school}
     </div>
   ) : null;
 
@@ -281,8 +282,8 @@ function SignupPageContent() {
             {guestHasState
               ? t("signup.createFreeAccountCloud")
               : redirectExamName
-                ? `Sign up free to save your progress on the ${redirectExamName}`
-                : t("signup.signUpToStart")}
+                ? c.examSignup(redirectExamName)
+                : isTeachOrQuizDestination(redirectTo) ? c.signup : t("signup.signUpToStart")}
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -290,7 +291,7 @@ function SignupPageContent() {
 
           {error && (
             <div id="auth-error" role="alert" className="bg-red-50 dark:bg-red-950 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 px-4 py-3 rounded mb-4">
-              {error}
+              {error === "signup.passwordsDontMatch" || error === "signup.passwordTooShort" ? t(error) : c[error]}
             </div>
           )}
 
@@ -325,7 +326,7 @@ function SignupPageContent() {
                 aria-describedby={error ? "auth-error" : undefined}
                 autoComplete="email"
                     type="email"
-                    placeholder="your@email.com"
+                    placeholder={t("common.email")}
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
@@ -371,23 +372,23 @@ function SignupPageContent() {
                     disabled={loading}
                   />
                   <span>
-                    I agree to receive helpful emails from Tigertest about my test preparation.{" "}
+                    {c.consent}{" "}
                     <Link href="/privacy" className="text-brand-dark underline" target="_blank">
-                      Privacy Policy
+                      {t("footer.privacyPolicy")}
                     </Link>
                   </span>
                 </label>
 
-                <div className="flex gap-3">
+                <div className="flex flex-col gap-3 sm:flex-row">
                   <Button
                     type="button"
                     onClick={() => guestHasState ? router.push("/dmv/dashboard") : router.back()}
                     disabled={loading}
-                    className="w-full bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 border-2 border-gray-300 dark:border-gray-700"
+                    className="h-auto min-h-10 w-full whitespace-normal bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 border-2 border-gray-300 dark:border-gray-700"
                   >
                     {guestHasState ? t("signup.continueAsGuest") : t("common.back")}
                   </Button>
-                  <Button type="submit" className="w-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200" disabled={loading}>
+                  <Button type="submit" className="h-auto min-h-10 w-full whitespace-normal bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200" disabled={loading}>
                     {loading ? t("signup.creatingAccount") : guestHasState ? t("signup.saveProgress") : t("common.createAccount")}
                   </Button>
                 </div>
@@ -401,10 +402,10 @@ function SignupPageContent() {
             </div>
 
             <p className="text-center text-xs text-gray-500 dark:text-gray-400">
-              By creating an account you agree to the{" "}
-              <Link href="/terms" className="underline">Terms</Link> and{" "}
-              <Link href="/privacy" className="underline">Privacy Policy</Link> and confirm you are 13 or older (16 in
-              the EU and UK, unless a parent agrees).
+              {c.agreement(
+                <Link key="terms" href="/terms" className="underline">{c.terms}</Link>,
+                <Link key="privacy" href="/privacy" className="underline">{t("footer.privacyPolicy")}</Link>,
+              )}
             </p>
           </div>
         </CardContent>
@@ -414,10 +415,11 @@ function SignupPageContent() {
 }
 
 export default function SignupPage() {
+  const { t } = useTranslation();
   return (
     <Suspense fallback={
       <div className="bg-white dark:bg-gray-900 relative min-h-[80vh] flex items-center justify-center">
-        <div className="animate-pulse text-gray-500 dark:text-gray-400">Loading...</div>
+        <div className="animate-pulse text-gray-500 dark:text-gray-400">{t("common.loading")}</div>
       </div>
     }>
       <SignupPageContent />

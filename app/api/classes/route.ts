@@ -78,7 +78,7 @@ export async function POST(request: NextRequest) {
   const db = getAdminDb();
   const mine = await db.collection("classes").where("teacherUid", "==", caller.uid).count().get();
   if (mine.data().count + inputs.length > MAX_CLASSES_PER_TEACHER) {
-    return NextResponse.json({ error: `You can have up to ${MAX_CLASSES_PER_TEACHER} classes` }, { status: 400 });
+    return NextResponse.json({ issue: "classLimit", error: `You can have up to ${MAX_CLASSES_PER_TEACHER} classes` }, { status: 400 });
   }
 
   const codes: string[] = [];
@@ -110,6 +110,7 @@ export async function POST(request: NextRequest) {
             code,
             classData: doc,
             email: input.inviteEmail,
+            language: body.language,
             inviterUid: caller.uid,
             inviterName: teacherName,
             replyTo: caller.email ?? undefined,

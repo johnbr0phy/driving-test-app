@@ -1,5 +1,8 @@
 "use client";
 
+import { quizOwnerName } from "@/i18n/quizOwner";
+import { useQuizPlay } from "./useQuizPlay";
+
 // Practice a quiz the way a training set works: every question until it is
 // mastered, misses queued to come back, options reshuffled on the way back.
 // ?set=N narrows it to one dashboard practice set (quizPracticeSets) and
@@ -47,8 +50,8 @@ export function nextPracticeQuestion(questions: Question[], masteredIds: string[
 }
 
 /** The questions ?ids= (or else ?set=) names, as engine questions, keeping only ones the quiz has. */
-function scopedQuestions(quiz: QuizPublic, idsParam: string | null, setParam: string | null): Question[] {
-  const all = quizEngineQuestions(quiz);
+function scopedQuestions(quiz: QuizPublic, idsParam: string | null, setParam: string | null, answerLabel: string): Question[] {
+  const all = quizEngineQuestions(quiz, answerLabel);
   const ids = idsParam
     ? idsParam.split(",").map((id) => id.trim())
     : setParam
@@ -61,6 +64,7 @@ function scopedQuestions(quiz: QuizPublic, idsParam: string | null, setParam: st
 }
 
 export function QuizPractice({ code }: { code: string }) {
+  const { c, t, language } = useQuizPlay();
   const state = useQuiz(code);
   const quiz = state.quiz;
   const searchParams = useSearchParams();
@@ -82,7 +86,7 @@ export function QuizPractice({ code }: { code: string }) {
   const [resetConfirm, setResetConfirm] = useState(false);
   const currentIdRef = useRef<string | null>(null);
 
-  const questions = quiz ? scopedQuestions(quiz, idsParam, setParam) : [];
+  const questions = quiz ? scopedQuestions(quiz, idsParam, setParam, t("stats.correctAnswer")) : [];
   const scopedIds = questions.map((q) => q.questionId);
   const mastered = progress.masteredIds.filter((id) => scopedIds.includes(id)).length;
 
@@ -144,6 +148,7 @@ export function QuizPractice({ code }: { code: string }) {
 
   const home = quizDashboardPath(code);
   const total = questions.length;
+  const title = idsParam ? c.cleared : setParam ? t("trainingPage.setComplete") : c.masteredAll;
 
   return (
     <div className="flex-1 bg-gradient-to-br from-brand-light to-brand-gradient-to">
@@ -151,7 +156,7 @@ export function QuizPractice({ code }: { code: string }) {
 
       {complete && (
         <AccessibleOverlay
-          aria-label={idsParam ? "Misses cleared" : setParam ? "Set mastered" : "Every question mastered"}
+          aria-label={title}
           onClose={() => router.push(home)}
           className="fixed inset-0 z-50 overflow-y-auto animate-in fade-in duration-300"
         >
@@ -160,49 +165,49 @@ export function QuizPractice({ code }: { code: string }) {
               <Button asChild variant="ghost" className="text-gray-400 hover:text-white hover:bg-white/10 -ml-2">
                 <Link href={home}>
                   <ArrowLeft className="h-4 w-4 mr-2" aria-hidden="true" />
-                  Back
+                  {t("common.back")}
                 </Link>
               </Button>
             </div>
             <div className="relative text-center px-6 pt-4 pb-10 max-w-lg mx-auto">
               <div className="mb-6">
                 <div className="text-gray-300 text-lg font-bold tracking-widest">tigertest.io</div>
-                <div className="text-gray-400 text-xs uppercase tracking-widest mt-1">Quiz practice</div>
+                <div className="text-gray-400 text-xs uppercase tracking-widest mt-1">{t("stats.practice")}</div>
               </div>
               <div className="flex justify-center mb-5">
-                <Image src="/tiger_face_01.png" alt="Tiger mascot" width={160} height={160} className="w-[120px] h-[120px] md:w-[160px] md:h-[160px]" />
+                <Image src="/tiger_face_01.png" alt="" width={160} height={160} className="w-[120px] h-[120px] md:w-[160px] md:h-[160px]" />
               </div>
               <div className="text-base md:text-lg font-extrabold uppercase tracking-widest mb-4 text-green-300">
-                {idsParam ? "Misses cleared" : setParam ? "Set mastered" : "Every question mastered"}
+                {title}
               </div>
               <div className="text-7xl md:text-8xl font-black mb-3 leading-none text-green-500 dark:text-green-400">100%</div>
               <div className="text-xl md:text-2xl text-gray-400 mb-5">
-                {total} out of {total} mastered
+                {total}/{total} {t("mastery.masteredSuffix")}
               </div>
-              <Badge className="text-lg px-6 py-2 mb-5 bg-green-600 hover:bg-green-700">Mastered</Badge>
+              <Badge className="text-lg px-6 py-2 mb-5 bg-green-600 hover:bg-green-700">{t("testCard.mastered")}</Badge>
               <div className="text-gray-400 text-base mb-2">{quiz.title}</div>
-              <div className="text-gray-400 text-sm tracking-wider mb-8">by {quiz.ownerName}</div>
-              <div className="flex gap-3 max-w-xs mx-auto">
-                <Button asChild className="flex-1 bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 font-bold uppercase tracking-wide h-12 text-base">
-                  <Link href={home}>Back to quiz</Link>
+              <div className="text-gray-400 text-sm tracking-wider mb-8">{c.author(quizOwnerName(quiz.ownerName, language))}</div>
+              <div className="flex flex-col sm:flex-row gap-3 max-w-sm mx-auto">
+                <Button asChild className="flex-1 bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 font-bold uppercase tracking-wide min-h-12 h-auto whitespace-normal text-sm">
+                  <Link href={home}>{c.back}</Link>
                 </Button>
                 <Button
                   type="button"
                   onClick={() => setResetConfirm(true)}
-                  className="flex-1 bg-transparent text-white hover:bg-white/10 border border-white/30 font-bold uppercase tracking-wide h-12 text-base"
+                  className="flex-1 bg-transparent text-white hover:bg-white/10 border border-white/30 font-bold uppercase tracking-wide min-h-12 h-auto whitespace-normal text-sm"
                 >
-                  Practice again
+                  {t("trainingPage.practiceAgain")}
                 </Button>
               </div>
               {resetConfirm && (
                 <div className="mt-4 bg-white/10 backdrop-blur-sm rounded-xl p-4 max-w-xs mx-auto animate-in fade-in duration-200">
-                  <p className="text-gray-200 text-sm mb-3">Start these {total} questions over from zero?</p>
+                  <p className="text-gray-200 text-sm mb-3">{c.count(total)} · {c.resetPrompt}</p>
                   <div className="flex gap-2">
-                    <Button className="flex-1 bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 font-semibold h-10 text-sm" onClick={practiceAgain}>
-                      Yes, start over
+                    <Button className="flex-1 bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 font-semibold min-h-10 h-auto whitespace-normal text-sm" onClick={practiceAgain}>
+                      {c.reset}
                     </Button>
-                    <Button className="flex-1 bg-transparent text-white hover:bg-white/10 border border-white/30 font-semibold h-10 text-sm" onClick={() => setResetConfirm(false)}>
-                      Cancel
+                    <Button className="flex-1 bg-transparent text-white hover:bg-white/10 border border-white/30 font-semibold min-h-10 h-auto whitespace-normal text-sm" onClick={() => setResetConfirm(false)}>
+                      {t("common.cancel")}
                     </Button>
                   </div>
                 </div>
@@ -218,7 +223,7 @@ export function QuizPractice({ code }: { code: string }) {
           <TrainingCard key={current.questionId} question={current} selectedAnswer={selected} onAnswerSelect={answer} onNext={loadNext} />
         ) : (
           <Card className="w-full">
-            <CardContent className="p-8 text-center text-sm text-gray-500 dark:text-gray-400">Loading...</CardContent>
+            <CardContent className="p-8 text-center text-sm text-gray-500 dark:text-gray-400">{t("common.loading")}</CardContent>
           </Card>
         )}
 
@@ -226,14 +231,14 @@ export function QuizPractice({ code }: { code: string }) {
           <div className="flex items-center justify-center gap-1 text-sm md:text-lg text-gray-700 dark:text-gray-200">
             <span className="font-bold text-xl md:text-2xl text-brand-dark">{hydrated ? mastered : 0}</span>
             <span className="text-gray-500 dark:text-gray-400">/{total}</span>
-            <span className="text-gray-500 dark:text-gray-400 text-xs md:text-base ml-1">mastered</span>
+            <span className="text-gray-500 dark:text-gray-400 text-xs md:text-base ml-1">{t("mastery.masteredSuffix")}</span>
           </div>
           <div className="w-full bg-brand-border-light rounded-full h-2 mt-2 max-w-md mx-auto">
             <div className="bg-brand h-2 rounded-full transition-all" style={{ width: `${total ? (mastered / total) * 100 : 0}%` }} />
           </div>
           {scope && total < quiz.questions.length && (
             <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">
-              Practicing {total} of {quiz.questions.length}. <Link href={`${quizPath(code)}/practice`} className="underline">Practice the whole quiz</Link>
+              {t("stats.practice")} {total}/{quiz.questions.length} · <Link href={`${quizPath(code)}/practice`} className="underline">{c.whole}</Link>
             </p>
           )}
         </div>
@@ -246,15 +251,16 @@ export function QuizPractice({ code }: { code: string }) {
   );
 }
 
-const REASONS: { value: string; label: string }[] = [
-  { value: "wrong_answer", label: "The marked answer is wrong" },
-  { value: "unclear", label: "The question is unclear" },
-  { value: "typo", label: "There is a typo" },
-  { value: "other", label: "Something else" },
-];
+const REASONS = [
+  { value: "wrong_answer", label: "wrong" },
+  { value: "unclear", label: "unclear" },
+  { value: "typo", label: "typo" },
+  { value: "other", label: "other" },
+] as const;
 
 /** "Report this question": a tiny inline form that tells the creator a question looks wrong. */
 export function ReportQuestion({ code, questionId }: { code: string; questionId: string }) {
+  const { c, t } = useQuizPlay();
   const [open, setOpen] = useState(false);
   const [reason, setReason] = useState("wrong_answer");
   const [note, setNote] = useState("");
@@ -270,24 +276,24 @@ export function ReportQuestion({ code, questionId }: { code: string; questionId:
       await reportQuizQuestion(code, questionId, reason, note);
       setSent(true);
     } catch {
-      setError("Could not send the report. Please try again.");
+      setError(c.sendFailed);
     } finally {
       setBusy(false);
     }
   };
 
-  if (sent) return <p className="mt-6 text-center text-xs text-gray-500 dark:text-gray-400">Thanks, the creator will see this.</p>;
+  if (sent) return <p className="mt-6 text-center text-xs text-gray-500 dark:text-gray-400">{c.thanks}</p>;
 
   return (
     <div className="mt-6 text-center">
       {!open ? (
         <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400 underline">
-          <Flag className="w-3 h-3" aria-hidden="true" /> Report this question
+          <Flag className="w-3 h-3" aria-hidden="true" /> {c.flag}
         </button>
       ) : (
         <form onSubmit={send} className="mx-auto max-w-sm rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-4 text-left space-y-3">
           <label className="block text-xs text-gray-600 dark:text-gray-300">
-            What is wrong?
+            {c.problem}
             <select
               value={reason}
               onChange={(e) => setReason(e.target.value)}
@@ -295,13 +301,13 @@ export function ReportQuestion({ code, questionId }: { code: string; questionId:
             >
               {REASONS.map((r) => (
                 <option key={r.value} value={r.value}>
-                  {r.label}
+                  {c[r.label]}
                 </option>
               ))}
             </select>
           </label>
           <label className="block text-xs text-gray-600 dark:text-gray-300">
-            Note (optional)
+            {c.note}
             <input
               value={note}
               onChange={(e) => setNote(e.target.value)}
@@ -312,10 +318,10 @@ export function ReportQuestion({ code, questionId }: { code: string; questionId:
           {error && <p role="alert" className="text-xs text-red-600 dark:text-red-400">{error}</p>}
           <div className="flex gap-2">
             <Button type="submit" size="sm" disabled={busy} className="bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200">
-              {busy ? "Sending..." : "Send"}
+              {busy ? t("login.sending") : c.send}
             </Button>
             <Button type="button" size="sm" variant="ghost" onClick={() => setOpen(false)}>
-              Cancel
+              {t("common.cancel")}
             </Button>
           </div>
         </form>

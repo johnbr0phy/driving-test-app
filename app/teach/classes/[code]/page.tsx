@@ -9,6 +9,8 @@ import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { ChevronRight, Loader2, Pencil, RefreshCw } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { classErrorMessage } from "@/i18n/classErrors";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import type { TeachCopy } from "@/components/teach/teachCopy";
 import { classLink, teachFetch } from "@/lib/teachClient";
@@ -42,6 +44,7 @@ export default function ClassPage() {
   const code = normalizeClassCode(String(params.code ?? ""));
   const { user, loading } = useAuth();
   const c = useTeachCopy();
+  const { language } = useTranslation();
   const [report, setReport] = useState<ClassReport | null>(null);
   const [error, setError] = useState("");
   const [refreshing, setRefreshing] = useState(false);
@@ -56,11 +59,11 @@ export default function ClassPage() {
       setReport(await teachFetch<ClassReport>(user, `/api/classes/${code}/report`));
       setError("");
     } catch (e) {
-      setError(e instanceof Error ? e.message : c.errLoad);
+      setError(classErrorMessage(e, language, c.errLoad));
     } finally {
       setRefreshing(false);
     }
-  }, [user, code, c]);
+  }, [user, code, c, language]);
 
   useEffect(() => {
     if (!loading && !user) router.replace(`/login?redirect=/teach/classes/${code}`);
@@ -242,4 +245,3 @@ export default function ClassPage() {
     </div>
   );
 }
-

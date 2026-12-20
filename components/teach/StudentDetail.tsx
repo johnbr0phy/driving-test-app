@@ -14,6 +14,7 @@ import {
 } from "@/lib/classes";
 import { scoreBar, scoreChip, scoreLevel, scoreText, scoreTrack } from "@/components/teach/scoreColors";
 import { topWrongPick, untrackedNote } from "@/components/teach/ClassQuestions";
+import type { QuizReportCopy } from "@/i18n/quizReport";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
 
 // One student, opened from the class page's Students table: what they need
@@ -30,26 +31,25 @@ export function StudentDetail({
   student,
   report,
   onClose,
-  audience = "class",
+  quiz,
 }: {
   student: ClassStudentRow | null;
   report: ClassReport;
   onClose: () => void;
-  /** A class (in the page's language), or a quiz's players (English, like the rest of the quiz report). */
-  audience?: "class" | "quiz";
+  quiz?: QuizReportCopy;
 }) {
   return (
     <Dialog open={!!student} onOpenChange={(open) => !open && onClose()}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto bg-white dark:bg-gray-900">
-        {student && <Body key={student.name + student.joinedAt} student={student} report={report} quiz={audience === "quiz"} />}
+        {student && <Body key={student.name + student.joinedAt} student={student} report={report} quiz={quiz} />}
       </DialogContent>
     </Dialog>
   );
 }
 
-function Body({ student, report, quiz }: { student: ClassStudentRow; report: ClassReport; quiz: boolean }) {
-  const c = useTeachCopy(quiz);
-  const groupName = quiz ? "Players" : c.classGroup;
+function Body({ student, report, quiz }: { student: ClassStudentRow; report: ClassReport; quiz?: QuizReportCopy }) {
+  const c = useTeachCopy();
+  const groupName = quiz?.players ?? c.classGroup;
   const [showAll, setShowAll] = useState(false);
   const { detail } = student;
   const pass = report.passPct;
@@ -63,7 +63,7 @@ function Body({ student, report, quiz }: { student: ClassStudentRow; report: Cla
   const repeat = missed.filter((m) => m.missed >= 2).length;
   const shown = showAll ? missed : missed.slice(0, MISSED_SHOWN);
   const enough = student.answered >= STUDENT_MIN_ANSWERS;
-  const labelOf = (key: string) => detail.topics.find((t) => t.key === key)?.label ?? key;
+  const labelOf = (topic: { key: string; label: string }) => quiz && topic.key === "general" ? quiz.general : topic.label;
   const section = "text-sm font-semibold text-gray-900 dark:text-gray-50 mb-2";
 
   return (
@@ -87,7 +87,7 @@ function Body({ student, report, quiz }: { student: ClassStudentRow; report: Cla
               const t = detail.topics.find((x) => x.key === key)!;
               return (
                 <span key={key} className={`rounded-sm px-2 py-1 text-sm font-medium ${scoreChip(scoreLevel(pct(t.correct, t.answered), pass))}`}>
-                  {labelOf(key)} · {pct(t.correct, t.answered)}%
+                  {labelOf(t)} · {pct(t.correct, t.answered)}%
                 </span>
               );
             })}
@@ -110,9 +110,10 @@ function Body({ student, report, quiz }: { student: ClassStudentRow; report: Cla
           <div className="space-y-2.5">
             {detail.topics.map((t) => {
               const p = pct(t.correct, t.answered);
+              const label = labelOf(t);
               return (
                 <div key={t.key} className="grid grid-cols-[minmax(0,9rem)_1fr_5.5rem] sm:grid-cols-[minmax(0,13rem)_1fr_7rem] items-center gap-3 text-sm">
-                  <span className="truncate text-gray-800 dark:text-gray-100" title={t.label}>{t.label}</span>
+                  <span className="truncate text-gray-800 dark:text-gray-100" title={label}>{label}</span>
                   {t.judged ? (
                     <div className={`h-2.5 rounded-sm ${scoreTrack}`} title={c.rightOfAnswered(t.correct, t.answered)}>
                       <div className={`h-2.5 rounded-sm ${scoreBar(scoreLevel(p, pass))}`} style={{ width: `${p}%` }} />
@@ -122,7 +123,7 @@ function Body({ student, report, quiz }: { student: ClassStudentRow; report: Cla
                   )}
                   <span className="text-right tabular-nums text-gray-800 dark:text-gray-100">
                     {t.judged ? `${p}%` : "-"}
-                    {t.othersPct !== null && <span className="text-xs text-gray-500 dark:text-gray-400"> · {c.classPct(t.othersPct)}</span>}
+                    {t.othersPct !== null && <span className="text-xs text-gray-500 dark:text-gray-400"> · {quiz ? `${quiz.others} ${t.othersPct}%` : c.classPct(t.othersPct)}</span>}
                   </span>
                 </div>
               );

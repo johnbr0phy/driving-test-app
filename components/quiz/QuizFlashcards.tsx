@@ -1,5 +1,7 @@
 "use client";
 
+import { useQuizPlay } from "./useQuizPlay";
+
 // Flashcards on a quiz, phone first: the question on the front, the answer
 // and explanation on the back, "Got it" or "Still learning" under it. Cards
 // marked known stay out of later passes until "Start over".
@@ -25,6 +27,7 @@ function shuffled<T>(items: T[]): T[] {
 }
 
 export function QuizFlashcards({ code }: { code: string }) {
+  const { c } = useQuizPlay();
   const state = useQuiz(code);
   const quiz = state.quiz;
   const hydrated = useHydration();
@@ -117,7 +120,7 @@ export function QuizFlashcards({ code }: { code: string }) {
                 : "border-gray-300 dark:border-gray-700 text-gray-800 dark:text-gray-100"
             }`}
           >
-            <Shuffle className="w-4 h-4" aria-hidden="true" /> Shuffle
+            <Shuffle className="w-4 h-4" aria-hidden="true" /> {c.shuffle}
           </button>
         }
       />
@@ -125,7 +128,7 @@ export function QuizFlashcards({ code }: { code: string }) {
         <div className="flex items-baseline justify-between mb-3">
           <p className="text-sm text-gray-600 dark:text-gray-300 truncate">{quiz.title}</p>
           <p className="text-sm tabular-nums text-gray-600 dark:text-gray-300 shrink-0">
-            <span className="font-bold text-brand-dark">{knownCount}</span>/{total} known
+            {c.known} <span className="font-bold text-brand-dark">{knownCount}</span>/{total}
           </p>
         </div>
         <div className="w-full bg-brand-border-light rounded-full h-1.5 mb-5">
@@ -139,14 +142,14 @@ export function QuizFlashcards({ code }: { code: string }) {
                 type="button"
                 onClick={flip}
                 aria-pressed={flipped}
-                aria-label={flipped ? "Showing the answer. Flip back to the question." : "Showing the question. Flip to see the answer."}
-                className={`relative block w-full min-h-[18rem] md:min-h-[22rem] text-left rounded-2xl transition-transform duration-500 motion-reduce:transition-none [transform-style:preserve-3d] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand ${
+                aria-label={flipped ? c.showQuestion : c.showAnswer}
+                className={`relative grid w-full min-h-[18rem] md:min-h-[22rem] text-left rounded-2xl transition-transform duration-500 motion-reduce:transition-none [transform-style:preserve-3d] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand ${
                   flipped ? "[transform:rotateY(180deg)]" : ""
                 }`}
               >
                 <div
                   aria-hidden={flipped}
-                  className="absolute inset-0 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-6 flex flex-col [backface-visibility:hidden]"
+                  className="col-start-1 row-start-1 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-6 flex flex-col [backface-visibility:hidden]"
                 >
                   <div className="flex items-center justify-between gap-3 mb-4">
                     {card.topic ? (
@@ -155,30 +158,30 @@ export function QuizFlashcards({ code }: { code: string }) {
                       <span />
                     )}
                     <span className="text-xs text-gray-500 dark:text-gray-400 tabular-nums">
-                      {index + 1} of {total}
+                      {index + 1}/{total}
                     </span>
                   </div>
                   <p className="text-lg md:text-2xl font-semibold text-gray-900 dark:text-gray-50 flex-1">{card.question}</p>
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-4">Tap to see the answer</p>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-4">{c.showAnswer}</p>
                 </div>
                 <div
                   aria-hidden={!flipped}
-                  className="absolute inset-0 rounded-2xl bg-white dark:bg-gray-900 border border-brand p-6 flex flex-col [backface-visibility:hidden] [transform:rotateY(180deg)]"
+                  className="col-start-1 row-start-1 rounded-2xl bg-white dark:bg-gray-900 border border-brand p-6 flex flex-col [backface-visibility:hidden] [transform:rotateY(180deg)]"
                 >
-                  <p className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2">Answer</p>
+                  <p className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2">{c.answer}</p>
                   <p className="text-lg md:text-2xl font-bold text-gray-900 dark:text-gray-50">{card.options[card.correctIndex]}</p>
                   {card.explanation && <p className="text-sm md:text-base text-gray-600 dark:text-gray-300 mt-3 flex-1">{card.explanation}</p>}
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-4">Tap to flip back</p>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-4">{c.showQuestion}</p>
                 </div>
               </button>
             </div>
 
             <div className="grid grid-cols-2 gap-3 mt-5">
-              <Button type="button" variant="outline" onClick={() => mark(false)} className="h-12 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-gray-50">
-                <RotateCcw className="w-4 h-4 mr-2" aria-hidden="true" /> Still learning
+              <Button type="button" variant="outline" onClick={() => mark(false)} className="min-h-12 h-auto whitespace-normal border-gray-300 dark:border-gray-700 text-gray-900 dark:text-gray-50">
+                <RotateCcw className="w-4 h-4 mr-2" aria-hidden="true" /> {c.learning}
               </Button>
-              <Button type="button" onClick={() => mark(true)} className="h-12 bg-green-600 hover:bg-green-700 text-white">
-                <Check className="w-4 h-4 mr-2" aria-hidden="true" /> Got it
+              <Button type="button" onClick={() => mark(true)} className="min-h-12 h-auto whitespace-normal bg-green-600 hover:bg-green-700 text-white">
+                <Check className="w-4 h-4 mr-2" aria-hidden="true" /> {c.gotIt}
               </Button>
             </div>
           </>
@@ -187,14 +190,14 @@ export function QuizFlashcards({ code }: { code: string }) {
             <div className="w-12 h-12 rounded-full bg-green-100 dark:bg-green-950 text-green-700 dark:text-green-300 flex items-center justify-center mx-auto mb-4">
               <Check className="w-6 h-6" aria-hidden="true" />
             </div>
-            <h2 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-1">You know all {total}</h2>
-            <p className="text-sm text-gray-600 dark:text-gray-300 mb-5">Every card is marked known. Start over to run through them again.</p>
+            <h2 className="text-xl font-bold text-gray-900 dark:text-gray-50 mb-1">{c.allKnown} ({total}/{total})</h2>
+            <p className="text-sm text-gray-600 dark:text-gray-300 mb-5">{c.again}</p>
             <div className="flex flex-col sm:flex-row gap-2 justify-center">
               <Button type="button" onClick={startOver} className="bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200">
-                Start over
+                {c.reset}
               </Button>
               <Button asChild variant="outline" className="border-gray-300 dark:border-gray-700">
-                <Link href={home}>Back to quiz</Link>
+                <Link href={home}>{c.back}</Link>
               </Button>
             </div>
           </div>

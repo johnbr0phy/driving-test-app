@@ -7,6 +7,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { useAuth } from "@/contexts/AuthContext";
 import { useTranslation } from "@/contexts/LanguageContext";
+import { accountCopy, accountError, isTeachOrQuizDestination, type AccountError } from "@/i18n/account";
 import { useAccountNavigation } from "@/hooks/useAccountNavigation";
 import { safeAuthDestination } from "@/lib/authDestination";
 import { AccountLoadRetry } from "@/components/AccountLoadRetry";
@@ -19,10 +20,11 @@ import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { examNameForPath } from "@/hooks/useThemePath";
 
 export default function LoginPage() {
+  const { t } = useTranslation();
   return (
     <Suspense fallback={
       <div className="bg-white dark:bg-gray-900 relative min-h-[80vh] flex items-center justify-center">
-        <div className="animate-pulse text-gray-500 dark:text-gray-400">Loading...</div>
+        <div className="animate-pulse text-gray-500 dark:text-gray-400">{t("common.loading")}</div>
       </div>
     }>
       <LoginPageContent />
@@ -33,8 +35,8 @@ export default function LoginPage() {
 function LoginPageContent() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [error, setError] = useState("");
-  const [success, setSuccess] = useState("");
+  const [error, setError] = useState<AccountError | "login.noAccountFound" | "">("");
+  const [success, setSuccess] = useState(false);
   const [loading, setLoading] = useState(false);
   const [showResetPassword, setShowResetPassword] = useState(false);
 
@@ -42,11 +44,12 @@ function LoginPageContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const { ready: accountReady, loadFailed } = useAccountNavigation();
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
+  const c = accountCopy[language];
+  const errorMessage = error === "login.noAccountFound" ? t(error) : error && c[error];
   const isNative = useIsNativeApp();
 
   const redirectTo = safeAuthDestination(searchParams.get("redirect"), "") || null;
-  // Exam pages are English-only, so their copy is not in i18n
   const redirectExamName = examNameForPath(redirectTo);
 
   // Route signed-in users onward. This is what completes the mobile
@@ -69,18 +72,18 @@ function LoginPageContent() {
   const handleResetPassword = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
-    setSuccess("");
+    setSuccess(false);
     setLoading(true);
 
     try {
       await resetPassword(email);
-      setSuccess(t("login.passwordResetSent"));
+      setSuccess(true);
       setShowResetPassword(false);
     } catch (err: any) {
-      if (err.code === "auth/user-not-found") {
-        setError(t("login.noAccountFound"));
+      if (err?.code === "auth/user-not-found") {
+        setError("login.noAccountFound");
       } else {
-        setError(err.message || "Failed to send reset email");
+        setError(accountError(err, "resetError"));
       }
     } finally {
       setLoading(false);
@@ -90,15 +93,15 @@ function LoginPageContent() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
-    setSuccess("");
+    setSuccess(false);
     setLoading(true);
 
     try {
       await login(email, password);
       // Navigation happens in the effect above once Firestore data has
       // loaded; keep the button in its loading state until then.
-    } catch (err: any) {
-      setError(err.message || "Failed to log in");
+    } catch (err) {
+      setError(accountError(err, "loginError"));
       setLoading(false);
     }
   };
@@ -111,8 +114,8 @@ function LoginPageContent() {
       await loginWithGoogle();
       // Navigation happens in the effect above once Firestore data has
       // loaded; keep the button in its loading state until then.
-    } catch (err: any) {
-      setError(err.message || "Failed to sign in with Google");
+    } catch (err) {
+      setError(accountError(err, "googleError"));
       setLoading(false);
     }
   };
@@ -126,20 +129,20 @@ function LoginPageContent() {
         <CardHeader className="space-y-1">
           <CardTitle className="text-2xl font-bold text-center">{t("login.welcomeBack")}</CardTitle>
           <CardDescription className="text-center">
-            {redirectExamName ? `Log in to continue the ${redirectExamName}` : t("login.logInToContinue")}
+            {redirectExamName ? c.examLogin(redirectExamName) : isTeachOrQuizDestination(redirectTo) ? c.login : t("login.logInToContinue")}
           </CardDescription>
         </CardHeader>
         <CardContent>
           <div className="space-y-4">
             {error && (
               <div id="auth-error" role="alert" className="bg-red-50 dark:bg-red-950 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 px-4 py-3 rounded">
-                {error}
+                {errorMessage}
               </div>
             )}
 
             {success && (
               <div role="status" className="bg-green-50 dark:bg-green-950 border border-green-200 dark:border-green-800 text-green-700 dark:text-green-300 px-4 py-3 rounded">
-                {success}
+                {t("login.passwordResetSent")}
               </div>
             )}
 
@@ -173,7 +176,7 @@ function LoginPageContent() {
                 aria-describedby={error ? "auth-error" : undefined}
                 autoComplete="email"
                 type="email"
-                placeholder="your@email.com"
+                placeholder={t("common.email")}
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
@@ -205,7 +208,7 @@ function LoginPageContent() {
               />
             </div>
 
-            <Button type="submit" className="w-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200" disabled={loading}>
+            <Button type="submit" className="h-auto min-h-10 w-full whitespace-normal bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200" disabled={loading}>
               {loading ? t("login.loggingIn") : t("login.logIn")}
             </Button>
 
@@ -226,31 +229,31 @@ function LoginPageContent() {
                     {t("login.resetPasswordDesc")}
                   </p>
                   <form onSubmit={handleResetPassword} className="space-y-4">
-                    {error && <p id="reset-error" role="alert" className="text-sm text-red-700 dark:text-red-300">{error}</p>}
+                    {error && <p id="reset-error" role="alert" className="text-sm text-red-700 dark:text-red-300">{errorMessage}</p>}
                     <Input
                       aria-label={t("common.email")}
                       aria-describedby={error ? "reset-error" : undefined}
                       autoComplete="email"
                       type="email"
-                      placeholder="your@email.com"
+                      placeholder={t("common.email")}
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       required
                       disabled={loading}
                     />
-                    <div className="flex gap-3">
+                    <div className="flex flex-col gap-3 sm:flex-row">
                       <Button
                         type="button"
                         onClick={() => setShowResetPassword(false)}
                         disabled={loading}
-                        className="w-full bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 border-2 border-gray-300 dark:border-gray-700"
+                        className="h-auto min-h-10 w-full whitespace-normal bg-white dark:bg-gray-900 text-black dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 border-2 border-gray-300 dark:border-gray-700"
                       >
                         {t("common.cancel")}
                       </Button>
                       <Button
                         type="submit"
                         disabled={loading || !email}
-                        className="w-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200"
+                        className="h-auto min-h-10 w-full whitespace-normal bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200"
                       >
                         {loading ? t("login.sending") : t("login.sendResetLink")}
                       </Button>

@@ -1,8 +1,32 @@
 "use client";
+import type { Language } from "@/i18n";
 import { useTranslation } from "@/contexts/LanguageContext";
 
 import { useState } from "react";
 import { Check, ChevronDown, X } from "lucide-react";
+
+// Counts are attached to individual options in the teacher's answer breakdown.
+const pickedCount: Record<Language, (n: number) => string> = {
+  en: (n) => `${n} picked`,
+  es: (n) => `Selecciones: ${n}`,
+  vi: (n) => `${n} lượt chọn`,
+  ko: (n) => `${n}명 선택`,
+  zh: (n) => `${n} 人选择`,
+  de: (n) => `${n} Mal gewählt`,
+  fr: (n) => `Choisie ${n} fois`,
+  it: (n) => `Scelte: ${n}`,
+  pl: (n) => `Wybrano: ${n}`,
+  nl: (n) => `${n}× gekozen`,
+  pt: (n) => `Escolhas: ${n}`,
+  sv: (n) => `${n} valde`,
+  da: (n) => `${n} valgte`,
+  ja: (n) => `${n}人が選択`,
+  nb: (n) => `${n} valgte`,
+  fi: (n) => `Valintoja: ${n}`,
+  hu: (n) => `Választások: ${n}`,
+  ro: (n) => `Alegeri: ${n}`,
+  el: (n) => `Επιλογές: ${n}`,
+};
 
 export interface QuizRowFooterState {
   // true once the user has picked an option (or immediately when the
@@ -179,11 +203,11 @@ export function QuizRow({
                     </span>
                     <span className="flex-1 min-w-0">{opt}</span>
                     {pickCount > 0 && (
-                      <span className="shrink-0 text-xs font-semibold tabular-nums text-red-600 dark:text-red-400">
-                        {language === "ja" ? `${pickCount}人が選択` : `${pickCount} picked`}
+                      <span className="max-w-[40%] break-words text-xs font-semibold tabular-nums text-red-600 dark:text-red-400">
+                        {pickedCount[language](pickCount)}
                       </span>
                     )}
-                    {answered && <span className="sr-only">{isCorrect ? (picked !== null ? t("trainingCard.correct") : language === "ja" ? "正解" : "Right answer") : isPicked ? t("trainingCard.incorrect") : ""}</span>}
+                    {answered && <span className="sr-only">{isCorrect ? (picked !== null ? t("trainingCard.correct") : t("stats.correctAnswer")) : isPicked ? t("trainingCard.incorrect") : ""}</span>}
                     {answered && isCorrect && (
                       <Check className="h-4 w-4 text-green-600 dark:text-green-400 shrink-0 mt-0.5" strokeWidth={3} aria-hidden="true" />
                     )}

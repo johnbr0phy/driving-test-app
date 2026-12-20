@@ -1,5 +1,9 @@
 "use client";
 
+import { quizOwnerName } from "@/i18n/quizOwner";
+import { useQuizPlay } from "./useQuizPlay";
+import { quizJoinError } from "@/i18n/quizPlay";
+
 // A quiz's dashboard (/q/<code>/dashboard), laid out like an exam dashboard
 // (components/exam/ExamDashboard.tsx): the tiger hero with an N/M step count,
 // numbered practice sets (quizPracticeSets: one per topic, or about 25
@@ -31,15 +35,6 @@ type Stamp = { label: string; color: "green" | "amber" | "red" };
 const card = "rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800";
 const anonKey = (code: string) => `tigertest-quiz-anon-${code}`;
 
-/** The quiz's own hero lines by stage (lib/heroCopy.ts adds the shared ones). */
-const QUIZ_HERO_SUBS = [
-  "Start with step 1. Questions you miss come back until you get them right.",
-  "Good start. Keep working down the list.",
-  "Keep going. You are getting there.",
-  "Nearly there. Pass the practice test to finish.",
-  "Every step done. You know this quiz.",
-];
-
 function getTigerFace(complete: number, total: number): string {
   const pct = Math.round((complete / total) * 100);
   if (pct >= 100) return getSiteTigerAsset(1);
@@ -50,6 +45,7 @@ function getTigerFace(complete: number, total: number): string {
 }
 
 export function QuizHome({ code, initial }: { code: string; initial: QuizPublic | null }) {
+  const { c, t, language } = useQuizPlay();
   useTrackDashboardView();
   const heroVariant = useHeroVariant();
   const state = useQuiz(code, initial);
@@ -94,6 +90,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
 
   if (!quiz) return <QuizStates code={code} state={state} />;
 
+  const owner = quizOwnerName(quiz.ownerName, language);
   const total = quiz.questions.length;
   const mastered = hydrated ? progress.masteredIds.length : 0;
   const known = hydrated ? progress.known.length : 0;
@@ -113,7 +110,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
 
   const share = async () => {
     try {
-      await navigator.share({ title: quiz.title, text: `${quiz.title}: ${total} practice questions on Tigertest`, url: quizUrl(code) });
+      await navigator.share({ title: quiz.title, text: `${quiz.title} · ${c.count(total)} · Tigertest`, url: quizUrl(code) });
     } catch {
       // Cancelled or unsupported: nothing to do.
     }
@@ -122,7 +119,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
   const join = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim()) {
-      setJoinError("Enter your name");
+      setJoinError(c.needName);
       return;
     }
     setJoining(true);
@@ -130,7 +127,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
     try {
       setMembership(await joinQuiz(quiz, name));
     } catch (err) {
-      setJoinError(err instanceof Error ? err.message : "Couldn't join. Try again.");
+      setJoinError(quizJoinError(err, c, code));
     } finally {
       setJoining(false);
     }
@@ -150,7 +147,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
     setMembership(undefined);
   };
 
-  const sets = quizPracticeSets(quiz.questions);
+  const sets = quizPracticeSets(quiz.questions, { practice: t("stats.practice"), general: c.general, setLabel: c.setLabel });
   const setProgress = sets.map((set) => {
     const ids = set.ids.map((id) => quizQuestionId(code, id));
     const correct = hydrated ? ids.filter((id) => progress.masteredIds.includes(id)).length : 0;
@@ -163,17 +160,18 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
   const totalSteps = sets.length + 1;
   const anyProgress = mastered > 0 || progress.tests.length > 0 || inProgress;
 
-  let testSubtitle = `${testSize} questions, ${quiz.passPct}% to pass`;
-  if (inProgress) testSubtitle = `${answered}/${progress.current?.questionIds.length ?? testSize} answered`;
-  else if (best !== null) testSubtitle = testPassed ? `Best score: ${best}%` : `Best score: ${best}%. You need ${quiz.passPct}% to pass`;
+  const passMark = `${c.passLine} ${quiz.passPct}%`;
+  let testSubtitle = `${c.count(testSize)} · ${passMark}`;
+  if (inProgress) testSubtitle = `${t("stats.answered")} ${answered}/${progress.current?.questionIds.length ?? testSize}`;
+  else if (best !== null) testSubtitle = `${t("results.bestScore")} ${best}%${testPassed ? "" : ` · ${passMark}`}`;
   let testStamp: Stamp | undefined;
-  if (inProgress) testStamp = { label: "Continue", color: "amber" };
-  else if (best === 100) testStamp = { label: "Mastered", color: "green" };
-  else if (testPassed) testStamp = { label: "Passed", color: "green" };
-  else if (best !== null) testStamp = { label: "Keep going", color: "amber" };
+  if (inProgress) testStamp = { label: t("common.continue"), color: "amber" };
+  else if (best === 100) testStamp = { label: t("testCard.mastered"), color: "green" };
+  else if (testPassed) testStamp = { label: t("testCard.passed"), color: "green" };
+  else if (best !== null) testStamp = { label: t("dashboard.stampContinue"), color: "amber" };
 
   const playerLine = mine && (quiz.plays > 0 || quiz.memberCount > 0)
-    ? ` · ${quiz.memberCount} ${quiz.memberCount === 1 ? "player" : "players"}`
+    ? ` · ${c.players} ${quiz.memberCount}`
     : "";
 
   return (
@@ -189,22 +187,22 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
                 <div className="flex items-center gap-2 min-w-0">
                   <Users className="w-4 h-4 text-gray-500 dark:text-gray-400 shrink-0" aria-hidden="true" />
                   <p className="text-sm text-gray-900 dark:text-gray-50 truncate">
-                    Playing as <span className="font-semibold">{membership.name}</span>
+                    {c.playingAs} <span className="font-semibold">{membership.name}</span>
                   </p>
                 </div>
                 {/* A class quiz's students are its players by being in the class. */}
                 {quiz.visibility !== "class" && (
                   <button type="button" onClick={leave} className="text-sm underline text-gray-600 dark:text-gray-300 shrink-0">
-                    Leave
+                    {c.leave}
                   </button>
                 )}
               </div>
             ) : (
               <form onSubmit={join}>
                 <label htmlFor="quiz-player-name" className="block text-sm text-gray-700 dark:text-gray-200 mb-1.5">
-                  Your name (so {quiz.ownerName} can see how you did)
+                  {c.yourName} ({c.playerHint(owner)})
                 </label>
-                <div className="flex gap-2">
+                <div className="flex flex-col sm:flex-row gap-2">
                   <Input
                     id="quiz-player-name"
                     value={name}
@@ -212,14 +210,14 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
                       setName(e.target.value);
                       setJoinError("");
                     }}
-                    placeholder="Barney B."
+                    placeholder={c.yourName}
                     maxLength={40}
                     autoComplete="name"
                     aria-invalid={joinError ? true : undefined}
                     aria-describedby={joinError ? "quiz-player-name-error" : undefined}
                   />
                   <Button type="submit" disabled={joining} className="bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 shrink-0">
-                    {joining ? "Joining..." : "Play with my name"}
+                    {joining ? c.busy : c.named}
                   </Button>
                 </div>
                 {joinError && (
@@ -228,7 +226,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
                   </p>
                 )}
                 <button type="button" onClick={playAnonymously} className="mt-3 text-sm underline text-gray-600 dark:text-gray-300">
-                  Play anonymously
+                  {c.anonymous}
                 </button>
               </form>
             )}
@@ -240,22 +238,22 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
           <div className="flex items-center gap-4">
             <Image
               src={getTigerFace(completedSteps, totalSteps)}
-              alt="Tiger mascot"
+              alt=""
               width={48}
               height={48}
               className="w-12 h-12 flex-shrink-0"
             />
             <div className="flex-1 min-w-0">
               <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{quiz.title}</h1>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{heroLine(QUIZ_HERO_SUBS, completedSteps, totalSteps, heroVariant)}</p>
+              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{heroLine(c.heroSubs, completedSteps, totalSteps, heroVariant, language)}</p>
             </div>
             <div className="flex-shrink-0 text-right">
               <div className="text-2xl font-bold tabular-nums text-gray-900 dark:text-gray-50">{completedSteps}/{totalSteps}</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">complete</div>
+              <div className="text-xs text-gray-500 dark:text-gray-400">{t("common.complete")}</div>
             </div>
           </div>
           <p className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 text-xs text-gray-500 dark:text-gray-400">
-            {mine ? "Your quiz" : `By ${quiz.ownerName}`} · {total} {total === 1 ? "question" : "questions"}{playerLine}
+            {mine ? c.yourQuiz : c.author(owner)} · {c.count(total)}{playerLine}
           </p>
           {mine && (
             <div className="mt-3 flex flex-wrap gap-2">
@@ -263,13 +261,13 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
                 href={`${quizPath(code)}/report`}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-black dark:bg-white text-white dark:text-gray-900 font-bold text-sm px-3 py-2 hover:bg-gray-800 dark:hover:bg-gray-200 transition-colors"
               >
-                <BarChart3 className="w-4 h-4" aria-hidden="true" /> See who played
+                <BarChart3 className="w-4 h-4" aria-hidden="true" /> {c.report}
               </Link>
               <Link
                 href={`${quizPath(code)}/edit`}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 text-gray-800 dark:text-gray-100 font-bold text-sm px-3 py-2 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
               >
-                <Pencil className="w-4 h-4" aria-hidden="true" /> Edit quiz
+                <Pencil className="w-4 h-4" aria-hidden="true" /> {c.edit}
               </Link>
             </div>
           )}
@@ -277,7 +275,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
 
         {/* Practice sets, one per topic (or about 25 questions) */}
         <p className="text-[11px] font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-2">
-          {sets.length === 1 ? "Practice" : "Practice sets"}
+          {sets.length === 1 ? t("stats.practice") : c.practiceSets}
         </p>
         <div className="mb-6 space-y-1.5">
           {sets.map((set, i) => {
@@ -286,16 +284,16 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
               <ProgressCard
                 key={set.n}
                 title={set.name}
-                subtitle={`${p.correct}/${p.total} mastered`}
+                subtitle={`${p.correct}/${p.total} ${t("mastery.masteredSuffix")}`}
                 completed={p.complete}
                 stepNumber={i + 1}
                 stamp={
                   p.complete
-                    ? { label: "Complete", color: "green" }
+                    ? { label: t("common.complete"), color: "green" }
                     : i === 0 && !anyProgress
-                      ? { label: "Start here", color: "amber" }
+                      ? { label: t("dashboard.stampStartHere"), color: "amber" }
                       : p.correct > 0
-                        ? { label: "Continue", color: "amber" }
+                        ? { label: t("common.continue"), color: "amber" }
                         : undefined
                 }
                 href={sets.length === 1 ? `${quizPath(code)}/practice` : `${quizPath(code)}/practice?set=${set.n}`}
@@ -305,10 +303,10 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
         </div>
 
         {/* The practice test */}
-        <p className="text-[11px] font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-2">Practice test</p>
+        <p className="text-[11px] font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-2">{c.mock}</p>
         <div className="mb-6">
           <ProgressCard
-            title="Practice test"
+            title={c.mock}
             subtitle={testSubtitle}
             completed={testPassed}
             stepNumber={totalSteps}
@@ -324,37 +322,38 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
               <Layers className="h-4 w-4 text-brand-dark" aria-hidden="true" />
             </div>
             <div className="flex-1 min-w-0">
-              <h2 className="font-semibold text-sm text-gray-900 dark:text-gray-50">Flashcards</h2>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{known}/{total} known. Flip, then mark what you know.</p>
+              <h2 className="font-semibold text-sm text-gray-900 dark:text-gray-50">{c.cards}</h2>
+              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{c.known} {known}/{total}. {c.flipHint}</p>
             </div>
             <ChevronRight className="h-5 w-5 text-gray-300 flex-shrink-0" aria-hidden="true" />
           </div>
         </Link>
 
         {/* Share */}
-        <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex items-center gap-3">
+        <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex flex-wrap items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-brand-light flex items-center justify-center flex-shrink-0">
             <Share2 className="h-4 w-4 text-brand-dark" aria-hidden="true" />
           </div>
-          <div className="flex-1 min-w-0">
+          <div className="flex-1 min-w-32">
             <h2 className="font-semibold text-sm text-gray-900 dark:text-gray-50">
-              {quiz.visibility === "private" ? "Private quiz" : quiz.visibility === "class" ? `Shared with ${quiz.className || "your class"}` : "Share this quiz"}
+              {quiz.visibility === "private" ? c.private : quiz.visibility === "class" ? c.shared : c.share}
+              {quiz.visibility === "class" && quiz.className && <> · {quiz.className}</>}
             </h2>
             <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5 font-mono truncate">{quizLink(code)}</p>
             {mine && quiz.visibility === "class" && quiz.classCode && (
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-                New students type the class code <span className="font-mono font-semibold">{quiz.classCode}</span> on the link.
+                {c.classHelp} <span className="font-mono font-semibold">{quiz.classCode}</span>
               </p>
             )}
           </div>
-          <div className="flex gap-1.5 flex-shrink-0">
+          <div className="flex flex-wrap gap-1.5">
             <button
               type="button"
               onClick={copy}
               className="inline-flex items-center gap-1.5 rounded-lg border border-gray-200 dark:border-gray-800 px-2.5 py-1.5 text-xs font-bold text-gray-800 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
             >
               {copied ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Copy className="w-3.5 h-3.5" aria-hidden="true" />}
-              <span aria-live="polite">{copied ? "Copied" : "Copy"}</span>
+              <span aria-live="polite">{copied ? t("results.linkCopied") : t("results.copyLink")}</span>
             </button>
             {canShare && quiz.visibility !== "private" && (
               <button
@@ -362,17 +361,17 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
                 onClick={share}
                 className="inline-flex items-center gap-1.5 rounded-lg border border-gray-200 dark:border-gray-800 px-2.5 py-1.5 text-xs font-bold text-gray-800 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
               >
-                Share
+                {t("results.share")}
               </button>
             )}
           </div>
         </div>
 
         <p className="mt-6 text-center text-[11px] text-gray-500 dark:text-gray-400">
-          {mine ? "Made" : `Made by ${quiz.ownerName}`} with Tigertest.{" "}
-          <Link href={quizPath(code)} className="underline hover:text-gray-600 dark:hover:text-gray-300">About this quiz</Link>
+          {c.author(owner)} ·{" "}
+          <Link href={quizPath(code)} className="underline hover:text-gray-600 dark:hover:text-gray-300">{c.about}</Link>
           {" · "}
-          <Link href="/create" className="underline hover:text-gray-600 dark:hover:text-gray-300">Make your own quiz</Link>
+          <Link href="/create" className="underline hover:text-gray-600 dark:hover:text-gray-300">{t("footer.makeAQuiz")}</Link>
         </p>
       </div>
       </div>

@@ -12,6 +12,8 @@ import { Button } from "@/components/ui/button";
 import { useAuth } from "@/contexts/AuthContext";
 import { teachFetch } from "@/lib/teachClient";
 import { markTeacher } from "@/components/TeachLink";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { classErrorMessage } from "@/i18n/classErrors";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import type { ClassInvitePreview } from "@/lib/classes";
 
@@ -20,6 +22,7 @@ export default function InvitePage() {
   const { user, loading } = useAuth();
   const router = useRouter();
   const c = useTeachCopy();
+  const { language } = useTranslation();
   const [preview, setPreview] = useState<ClassInvitePreview | null | "gone">(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -39,7 +42,7 @@ export default function InvitePage() {
       markTeacher(user.uid, true);
       router.push(`/teach/classes/${code}`);
     } catch (err) {
-      setError(err instanceof Error ? err.message : c.inviteInvalid);
+      setError(classErrorMessage(err, language, c.inviteInvalid));
       setBusy(false);
     }
   };

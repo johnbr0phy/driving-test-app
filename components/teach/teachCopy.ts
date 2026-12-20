@@ -2,8 +2,8 @@
 // a class page and its pieces), in the person's interface language. English
 // and British English live here; the other languages are in
 // components/teach/copy/<lang>.ts (machine-translated, final). A language
-// without a file reads English. Test names and catalog group titles stay as
-// the catalog has them (lib/testCatalog.ts), like the homepage.
+// without a file reads English. The catalog uses available native test names
+// and localized headings from i18n/teachGroups.ts.
 
 import type { EnglishLocale, Language } from "@/i18n";
 
@@ -220,7 +220,7 @@ export interface TeachCopy {
   questions: string;
   mostMissed: string;
   lowestAccuracy: string;
-  /** "12 answered by your class"; who is yourClass, or "players" on an English quiz report. */
+  /** Class question count, e.g. "12 answered by your class". */
   answeredBy: (n: number, who: string) => string;
   yourClass: string;
   /** The rest of the group in a student's per-question line. */

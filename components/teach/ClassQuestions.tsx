@@ -7,6 +7,7 @@ import { getSignIdForQuestion } from "@/lib/signImages";
 import type { ClassQuestionRow } from "@/lib/classes";
 import { scoreText } from "@/components/teach/scoreColors";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
+import type { QuizReportCopy } from "@/i18n/quizReport";
 import type { TeachCopy } from "@/components/teach/teachCopy";
 
 function pct(correct: number, answered: number): number {
@@ -35,15 +36,13 @@ const QUESTIONS_SHOWN = 10;
 export function ClassQuestions({
   questions,
   headingLevel = 2,
-  audience = "class",
+  quiz,
 }: {
   questions: ClassQuestionRow[];
   headingLevel?: 2 | 3;
-  /** Who answered them: a class (in the page's language), or a quiz's players (English, like the rest of the quiz report). */
-  audience?: "class" | "quiz";
+  quiz?: QuizReportCopy;
 }) {
-  const quiz = audience === "quiz";
-  const c = useTeachCopy(quiz);
+  const c = useTeachCopy();
   const Heading = headingLevel === 3 ? "h3" : "h2";
   const [sort, setSort] = useState<"missed" | "accuracy">("missed");
   const [showAll, setShowAll] = useState(false);
@@ -73,7 +72,7 @@ export function ClassQuestions({
             {label}
           </button>
         ))}
-        <span className="ml-auto text-xs text-gray-500 dark:text-gray-400">{c.answeredBy(questions.length, quiz ? "players" : c.yourClass)}</span>
+        <span className="ml-auto text-xs text-gray-500 dark:text-gray-400">{quiz ? quiz.answeredByPlayers(questions.length) : c.answeredBy(questions.length, c.yourClass)}</span>
       </div>
       <div className="space-y-2">
         {shown.map((q) => {
@@ -97,7 +96,7 @@ export function ClassQuestions({
               optionPicks={q.picks}
               renderFooter={() => (
                 <div className="pt-1 px-1 space-y-1.5">
-                  <div className="flex items-center gap-4 text-xs text-gray-500 dark:text-gray-400">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-500 dark:text-gray-400">
                     <span>{c.answeredLabel} <span className="font-semibold text-gray-700 dark:text-gray-200">{q.answered}</span></span>
                     <span>{c.rightLabel} <span className={`font-semibold ${scoreText("good")}`}>{q.answered - q.missed}</span></span>
                     <span>{c.missedLabel} <span className={`font-semibold ${scoreText("low")}`}>{q.missed}</span></span>

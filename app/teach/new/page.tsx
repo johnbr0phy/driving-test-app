@@ -25,9 +25,13 @@ import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { teachFetch } from "@/lib/teachClient";
 import { markTeacher } from "@/components/TeachLink";
 import { trackTeachStep } from "@/lib/teachTracking";
+import { useTranslation } from "@/contexts/LanguageContext";
+import { classErrorMessage } from "@/i18n/classErrors";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
 import { TeacherGate, confirmTeacherRole, knownTeacher } from "@/components/teach/TeacherGate";
-import { DMV_EXAM_ID, MAX_CLASSES_PER_CREATE, classExamGroups, cleanEmail, type ClassExamChoice } from "@/lib/classes";
+import { classPickerGroups, pickerExamIds } from "@/components/teach/classPicker";
+import { teachGroupTitle } from "@/i18n/teachGroups";
+import { DMV_EXAM_ID, MAX_CLASSES_PER_CREATE, cleanEmail, type ClassExamChoice } from "@/lib/classes";
 
 const DRAFT_KEY = "tigertest-teach-draft";
 
@@ -84,9 +88,10 @@ const pillOff = "border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 
 function NewClassForm() {
   const { user, loading } = useAuth();
   const c = useTeachCopy();
+  const { language } = useTranslation();
   const router = useRouter();
   const params = useSearchParams();
-  const groups = useMemo(() => classExamGroups(), []);
+  const groups = useMemo(() => classPickerGroups(language), [language]);
   const all = useMemo(() => groups.flatMap((g) => g.exams), [groups]);
   const [query, setQuery] = useState("");
   const byId = useMemo(() => new Map(all.map((e) => [e.id, e])), [all]);
@@ -117,7 +122,7 @@ function NewClassForm() {
   // Bring back a draft left before a sign-in detour (or a reload).
   useEffect(() => {
     const d = readDraft();
-    const saved = (d.items ?? (d.exam ? [{ exam: d.exam, stateKey: d.stateKey ?? "", name: d.name ?? "" }] : [])).filter((i) => byId.has(i.exam));
+    const saved = (d.items ?? (d.exam ? [{ exam: d.exam, stateKey: d.stateKey ?? "", name: d.name ?? "" }] : [])).filter((i) => pickerExamIds.has(i.exam));
     if (saved.length && !params.get("exam")) {
       setItems((cur) => (cur.length ? cur : saved));
       setPicking(false);
@@ -127,7 +132,7 @@ function NewClassForm() {
     // Someone part-way through a class (a draft) has already said they teach.
     if (!saved.length && !d.pending && !knownTeacher()) setGate(true);
     setRestored(true);
-  }, [byId, params]);
+  }, [params]);
 
   // An account that owns a class never sees the question.
   useEffect(() => {
@@ -149,7 +154,7 @@ function NewClassForm() {
 
   const q = query.trim().toLowerCase();
   const filtered = groups
-    .map((g) => ({ ...g, exams: g.exams.filter((e) => !q || `${e.name} ${e.org}`.toLowerCase().includes(q)) }))
+    .map((g) => ({ ...g, exams: g.exams.filter((e) => !q || e.search.includes(q)) }))
     .filter((g) => g.exams.length);
 
   const matchCount = filtered.reduce((n, g) => n + g.exams.length, 0);
@@ -236,14 +241,14 @@ function NewClassForm() {
       } else {
         const { codes, invites } = await teachFetch<{ codes: string[]; invites: unknown[] }>(user, "/api/classes", {
           method: "POST",
-          body: JSON.stringify({ classes: items.map(toClass), teacherName, school }),
+          body: JSON.stringify({ classes: items.map(toClass), teacherName, school, language }),
         });
         markTeacher(user.uid, true);
         writeDraft(null);
         router.push(codes.length === 1 ? `/teach/classes/${codes[0]}` : `/teach?created=${codes.length}&invited=${invites.length}`);
       }
     } catch (err) {
-      setError(err instanceof Error ? err.message : c.errCreate);
+      setError(classErrorMessage(err, language, c.errCreate));
       setBusy(false);
     }
   };
@@ -420,7 +425,7 @@ function NewClassForm() {
                       {filtered.length === 0 && <p className="text-sm text-gray-500 dark:text-gray-400 p-3">{c.noTestMatches(query)}</p>}
                       {filtered.map((g) => (
                         <div key={g.title} className="mb-2">
-                          <p className="px-2 pt-2 pb-1 text-[11px] font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400">{g.title}</p>
+                          <p className="px-2 pt-2 pb-1 text-[11px] font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400">{teachGroupTitle(g.title, language)}</p>
                           {g.exams.map((e) => (
                             <button
                               key={e.id}

@@ -1,12 +1,12 @@
 "use client";
 
-// The connector URL on /connect with a one-tap copy button, so nobody has to
+// The connector URL on /create with a one-tap copy button, so nobody has to
 // select a long URL on a phone.
 
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
 
-export function CopyUrl({ url }: { url: string }) {
+export function CopyUrl({ url, labels }: { url: string; labels: { copy: string; copied: string; aria: string } }) {
   const [copied, setCopied] = useState(false);
 
   const copy = async () => {
@@ -26,10 +26,10 @@ export function CopyUrl({ url }: { url: string }) {
         type="button"
         onClick={copy}
         className="flex-shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-700 dark:hover:bg-gray-200 px-3 py-1.5 text-sm font-medium"
-        aria-label={copied ? "Copied" : "Copy server URL"}
+        aria-label={copied ? labels.copied : labels.aria}
       >
         {copied ? <Check className="w-4 h-4" aria-hidden="true" /> : <Copy className="w-4 h-4" aria-hidden="true" />}
-        {copied ? "Copied" : "Copy"}
+        {copied ? labels.copied : labels.copy}
       </button>
     </div>
   );

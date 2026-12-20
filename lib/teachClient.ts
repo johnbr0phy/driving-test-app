@@ -1,5 +1,11 @@
 import type { User } from "firebase/auth";
 
+export class ClassRequestError extends Error {
+  constructor(readonly status: number, readonly issue: unknown, message: string) {
+    super(message);
+  }
+}
+
 /** Fetch an /api/classes route as the signed-in teacher. Throws a readable message. */
 export async function teachFetch<T>(user: User, path: string, init: RequestInit = {}): Promise<T> {
   const token = await user.getIdToken();
@@ -8,7 +14,7 @@ export async function teachFetch<T>(user: User, path: string, init: RequestInit 
     headers: { ...(init.headers ?? {}), "Content-Type": "application/json", Authorization: `Bearer ${token}` },
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.error ?? "Something went wrong. Try again.");
+  if (!res.ok) throw new ClassRequestError(res.status, data.issue, data.error ?? "Something went wrong. Try again.");
   return data as T;
 }
 

@@ -1,0 +1,90 @@
+{
+  "bank": "data/jaiib-questions.json",
+  "sources": "tools/next100/injaiib/sources.md",
+  "items": {
+    "INJAIIB-PPB-021": {
+      "author": "repair-injaiib",
+      "citations": [
+        {
+          "claim": "RBI treats loan sanction as a decision the bank must retain. Processing an application and approving credit are separate tasks.",
+          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
+          "edition": "www.rbi.org.in primary text, accessed 2026-12-20",
+          "locator": "st para 15",
+          "quote": "A bank which chooses to outsource financial services shall however not outsource core management functions including Internal Audit, compliance function, and decision-making functions like determining compliance with KYC norms for opening deposit accounts, giving sanction for loans (including retail loans), and management of investment portfolio."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f3df7347d0b70f5103b2e3b3981882632c64476e7754bb59e91500891df0f196",
+        "reviewer": "independent-legreview1",
+        "reason": "RBI reserves the sanction decision. Summarizing credit, compiling repayment history and calculating documented income are preparatory tasks without loan approval authority.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139": "5a29cb097883877a1a7b1f49a1abd2bfac0cf6c630d62651c1aafd59fe80cde9"
+      }
+    },
+    "INJAIIB-IEF-001": {
+      "author": "repair-injaiib",
+      "citations": [
+        {
+          "claim": "Investment in plant and machinery or equipment must not exceed ₹2.5 crore and turnover must not exceed ₹10 crore. Both ceilings are inclusive.",
+          "url": "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=966",
+          "edition": "www.rbi.org.in primary text, accessed 2026-12-20",
+          "locator": "msme Q1",
+          "quote": "a micro enterprise, where the investment in plant and machinery or equipment does not exceed ₹2.5 crore and turnover does not exceed ₹10 crore;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38db921d4d2f791a8c037f6de3b50cf398c2760be0d29fa782b40a94ee829c35",
+        "reviewer": "independent-legreview1",
+        "reason": "RBI's 2025 Q1 gives inclusive 2.5 and 10 crore ceilings. The other pairs inflate turnover to 25, investment to 5 or reduce both to 1 and 5.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=966": "ff93536bf85fa067fe39908b6a02b1945dc6d80c4a35bef4e2caa950ec39f5cd"
+      }
+    },
+    "INJAIIB-PPB-001": {
+      "author": "repair-injaiib",
+      "citations": [
+        {
+          "claim": "The controlling ownership test requires more than 10% of profits. Raj is exactly at the threshold, so only Meena qualifies on this basis.",
+          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141",
+          "edition": "www.rbi.org.in primary text, accessed 2026-12-20",
+          "locator": "kyc para 5(1)(iv)(a)",
+          "quote": "‘Controlling ownership interest’ means ownership of / entitlement to more than 10 percent of the shares or capital or profits of the company."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1d9639f3c2f1bb09fa003f13406f1d79aeb9a240ca032b5426d863348e548eb",
+        "reviewer": "independent-legreview1",
+        "reason": "Controlling profit entitlement must exceed 10 percent. Meena qualifies at 11, Raj at equality and Ali below it do not, eliminating the pair, all and none.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141": "b3d7ed2f3562ec2d7feb3ca39ea27f1eb4240cb48838369b5c42b91211d8907b"
+      }
+    }
+  }
+}

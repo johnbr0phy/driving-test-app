@@ -102,7 +102,7 @@ FACTS = [
     ('F101', 'SEC', 'rule', 'Expedite policies accelerate a specific critical or security update for targeted devices.', 'Microsoft update / How quality update policies support different deployment scenarios'),
     ('F102', 'SEC', 'rule', 'Delivery Optimization group mode allows peers in one group to share downloads across internal subnets.', 'Microsoft do / Download Mode'),
     ('F103', 'SEC', 'rule', 'Simple mode downloads without Delivery Optimization cloud services or peer caching.', 'Microsoft do / Download Mode'),
-    ('F104', 'SEC', 'rule', 'The Apple declarative update target OS version takes precedence over an incompatible build number.', 'Microsoft ios / Configuration'),
+    ('F104', 'SEC', 'rule', 'In an Apple declarative update policy, Software Update Details URL links users to a page with information about the release.', 'Microsoft ios / Configuration'),
     ('F105', 'SEC', 'number', 'Apple devices powered off at an enforced update deadline get an hour of grace after powering on.', 'Microsoft ios / Configuration'),
     ('F106', 'SEC', 'rule', 'Apple update enforcement overrides automatic software update actions.', 'Microsoft ios / Configuration'),
     ('F107', 'APP', 'role', 'The Intune management extension deploys Win32 apps.', 'Microsoft apps / In this article'),

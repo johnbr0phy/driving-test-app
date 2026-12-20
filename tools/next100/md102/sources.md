@@ -8,7 +8,7 @@ All practice questions are original. No Microsoft assessment or practice items a
 - Microsoft 365 Certified: Endpoint Administrator Associate - Certifications (cert), fetched 2026-12-20. 100 minutes and possible interactive components. https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/
 - Exam scoring and score reports (score), fetched 2026-12-20. Passing score and scale. https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports
 
-The official domains receive 12, 14, 9, 9 and 6 places per practice form, respectively. All five shares fall within the October ranges. Microsoft reports technical exam scores on a 1 to 1,000 scale. The practice target of 70% follows the site convention of 700 divided by 1,000. It does not predict the scaled score or imply a raw passing percentage. Microsoft does not specify a fixed item count for this sitting. The practice sets use single answers and omit interactive tasks, score scaling and labs. Legacy WIP is covered only as a troubleshooting case.
+The official domains receive 12, 14, 9, 9 and 6 places per practice form, respectively. All five shares fall within the October ranges. Microsoft reports technical exam scores on a 1 to 1,000 scale. Practice shows raw scores. Microsoft requires a scaled 700, which does not imply a fixed raw passing percentage. Microsoft does not specify a fixed item count for this sitting. The practice sets use single answers and omit interactive tasks, score scaling and labs. Legacy WIP is covered only as a troubleshooting case.
 
 ## Microsoft technical documentation
 

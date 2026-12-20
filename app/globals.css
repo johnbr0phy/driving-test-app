@@ -11387,6 +11387,48 @@
     --brand-gradient-to: 39 40% 96%;
   }
 
+  /* Microsoft 365 and AI services, deep berry */
+  [data-theme="ab650"] {
+    --brand: 335 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 335 40% 96%;
+    --brand-hover: 335 100% 6%;
+    --brand-dark: 335 100% 5%;
+    --brand-darker: 335 95% 4%;
+    --brand-muted: 335 30% 68%;
+    --brand-border: 335 30% 80%;
+    --brand-border-light: 335 25% 90%;
+    --brand-gradient-to: 325 40% 96%;
+  }
+
+  /* Deep violet for identity and access */
+  [data-theme="sc300"] {
+    --brand: 291 100% 11%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 291 40% 96%;
+    --brand-hover: 291 100% 7%;
+    --brand-dark: 291 100% 5%;
+    --brand-darker: 291 95% 4%;
+    --brand-muted: 291 30% 68%;
+    --brand-border: 291 30% 80%;
+    --brand-border-light: 291 25% 90%;
+    --brand-gradient-to: 281 40% 96%;
+  }
+
+  /* Microsoft MD-102 forest green */
+  [data-theme="md102"] {
+    --brand: 121 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 121 40% 96%;
+    --brand-hover: 121 100% 6%;
+    --brand-dark: 121 100% 5%;
+    --brand-darker: 121 95% 4%;
+    --brand-muted: 121 30% 68%;
+    --brand-border: 121 30% 80%;
+    --brand-border-light: 121 25% 90%;
+    --brand-gradient-to: 111 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11433,6 +11475,42 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="md102"] {
+    --brand: 121 100% 26.8%;
+    --brand-hover: 121 100% 18.8%;
+    --brand-light: 121 40% 13%;
+    --brand-gradient-to: 111 40% 11%;
+    --brand-border-light: 121 25% 24%;
+    --brand-border: 121 30% 34%;
+    --brand-muted: 121 30% 45%;
+    --brand-dark: 121 100% 65%;
+    --brand-darker: 121 95% 78%;
+  }
+
+  .dark [data-theme="sc300"] {
+    --brand: 291 100% 45.6%;
+    --brand-hover: 291 100% 37.6%;
+    --brand-light: 291 40% 13%;
+    --brand-gradient-to: 281 40% 11%;
+    --brand-border-light: 291 25% 24%;
+    --brand-border: 291 30% 34%;
+    --brand-muted: 291 30% 45%;
+    --brand-dark: 291 100% 65%;
+    --brand-darker: 291 95% 78%;
+  }
+
+  .dark [data-theme="ab650"] {
+    --brand: 335 100% 45.2%;
+    --brand-hover: 335 100% 37.2%;
+    --brand-light: 335 40% 13%;
+    --brand-gradient-to: 325 40% 11%;
+    --brand-border-light: 335 25% 24%;
+    --brand-border: 335 30% 34%;
+    --brand-muted: 335 30% 45%;
+    --brand-dark: 335 100% 65%;
+    --brand-darker: 335 95% 78%;
   }
 
   .dark [data-theme="pcep"] {

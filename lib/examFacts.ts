@@ -45,6 +45,39 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  md102: {
+    answer:
+      "MD-102 assesses how administrators use Intune to deploy, manage and protect endpoints. Microsoft allows 100 minutes and requires a scaled score of at least 700 out of 1,000.",
+    rows: [
+      { label: "Exam", value: "Microsoft MD-102" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft Learn MD-102 study guide, certification page and scoring guide, checked December 2026",
+    source: { name: "Microsoft Learn MD-102 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102" },
+  },
+  sc300: {
+    answer:
+      "Microsoft SC-300 tests how you manage identities and control access with Microsoft Entra. The assessment lasts 100 minutes and requires a scaled score of 700 or higher.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Practice", value: "Four sets of 50 single-answer questions" },
+    ],
+    basedOn: "the October 28, 2026 Microsoft SC-300 study guide, assessment page and scoring guide",
+    source: { name: "Microsoft Learn SC-300 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300" },
+  },
+  ab650: {
+    answer:
+      "AB-650 tests how you administer Microsoft 365 and its AI services. Microsoft allows 100 minutes and requires a scaled score of at least 700 out of 1,000.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Practice format", value: "Four sets of 50 single-answer questions" },
+    ],
+    basedOn: "Microsoft Learn AB-650 study guide and certification page, checked December 20, 2026.",
+    source: { name: "Microsoft Learn AB-650 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650" },
+  },
   pcep: {
     answer:
       "The Python Institute PCEP-30-03 exam has 35 questions in 50 minutes. The passing score is 70%. Each Tigertest practice set has 50 single-answer questions. Aim for at least 35 correct.",

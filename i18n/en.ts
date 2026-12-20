@@ -242,6 +242,20 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    md102Infrastructure: "Identity and enrollment",
+    md102Devices: "Device management",
+    md102Protection: "Endpoint security and updates",
+    md102Applications: "App deployment and protection",
+    md102Operations: "Automation and monitoring",
+    sc300Usr: "Manage user identities",
+    sc300Aut: "Authentication and access",
+    sc300App: "Workload identities",
+    sc300Gov: "Identity governance",
+    ab650Ten: "Tenants and workloads",
+    ab650Iam: "Identity and access",
+    ab650Def: "Threat and data protection",
+    ab650Cop: "Copilot administration",
+    ab650Agt: "Agent governance",
     pcepFundamentals: "Python Fundamentals",
     pcepControl: "Control Flow",
     pcepCollections: "Collections and Strings",

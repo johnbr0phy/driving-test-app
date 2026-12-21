@@ -73,6 +73,38 @@ test('Firebase breakdown separates services, preserves credits and rounds after 
   assert.equal(out.skipped, 1);
 });
 
+test('Firebase compares the previous two full seven-day windows without the latest two dates', () => {
+  const dates = C.lastDays(31, new Date('2027-01-06T15:00:00Z'));
+  const firebase = { '2026-12-22': 210, '2026-12-28': 30, '2026-12-29': 305, '2027-01-04': 40,
+    '2027-01-05': 1500, '2027-01-06': 500 };
+  const days = C.costDays(dates, { vercel: {}, stripe: {}, firebase, claude: {}, openai: {} });
+  const skus = [
+    { service: 'Storage', sku: 'Reads', cents: 999, byDay: { '2026-12-22': 50, '2027-01-04': 20 } },
+    { service: 'Firestore', sku: 'Reads', cents: 999, byDay: { '2026-12-28': 30, '2026-12-29': 170 } },
+    { service: 'Storage', sku: 'Egress', cents: 999, byDay: { '2027-01-04': 20, '2027-01-05': 1500 } },
+    { service: 'Firestore', sku: 'Credit', cents: 999, byDay: { '2026-12-29': -25 } },
+    { service: 'Storage', sku: 'Writes', cents: 999, byDay: { '2026-12-22': 160, '2026-12-29': 160 } },
+    { service: 'Storage', sku: 'Late', cents: 500, byDay: { '2027-01-06': 500 } },
+  ];
+  const out = C.firebaseWeekChanges(skus, days);
+  assert.deepStrictEqual(out.previous, { from: '2026-12-22', to: '2026-12-28', cents: 240 });
+  assert.deepStrictEqual(out.recent, { from: '2026-12-29', to: '2027-01-04', cents: 345 });
+  assert.deepStrictEqual(out.changes.map(r => [r.service, r.sku, r.delta]), [
+    ['Firestore', 'Reads', 140], ['Storage', 'Egress', 20],
+    ['Firestore', 'Credit', -25], ['Storage', 'Reads', -30],
+  ]);
+  assert.equal(C.firebaseWeekChanges(skus, days.slice(-15)), null);
+  assert.equal(C.firebaseWeekChanges(skus, days.filter(d => d.day !== '2026-12-28')), null);
+});
+
+test('Firebase week totals use daily charges even if the SKU amounts round to zero', () => {
+  const dates = C.lastDays(16, new Date('2026-12-20T00:00:00Z'));
+  const days = C.costDays(dates, { vercel: {}, stripe: {}, firebase: { '2026-12-18': 1 }, claude: {}, openai: {} });
+  const out = C.firebaseWeekChanges([{service: 'Storage', sku: 'Writes', cents: 0, byDay: {}}], days);
+  assert.equal(out.recent.cents, 1);
+  assert.deepStrictEqual(out.changes, []);
+});
+
 test('Firebase costs come from the billing export with the service account, never a key in the code', () => {
   const server = read('lib/server/costsAdmin.ts');
   assert.match(server, /gcp_billing_export_v1_/);

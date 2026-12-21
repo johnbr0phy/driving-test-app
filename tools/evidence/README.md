@@ -219,7 +219,8 @@ verified. Run `verify` without a selection for the final decision.
   production so a later commit cannot silently skip a failed change.
 - `changed --allow-unreachable` passes rows whose source could not be fetched:
   a timeout, a dropped connection, HTTP 403, 408, 425, 429 or 5xx, or the size or
-  time limit. These rows are not checked, so each one prints a warning. Checks
+  time limit, or a short bot-check page ("request is being verified") served in
+  place of the document. These rows are not checked, so each one prints a warning. Checks
   uses this flag on main only. Pull requests still need every source to load.
   HTTP 404 and 410, an absent quotation, a stale review, changed hashes and
   missing evidence always fail.

@@ -2710,7 +2710,7 @@
     "optionA": "On the parent schema",
     "optionB": "On the external location covering the path",
     "optionC": "On the parent catalog",
-    "optionD": "On the storage credential",
+    "optionD": "On the table being created",
     "correctAnswer": "B",
     "correctIndex": 1,
     "explanation": "CREATE EXTERNAL TABLE belongs on the external location that covers the data path. The parent schema and catalog require separate privileges."

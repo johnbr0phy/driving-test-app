@@ -92,7 +92,7 @@ Q = [
  "Dropping an external table removes only its metadata. The data files stay in cloud storage.", T("F524")),
 ('An engineer has USE CATALOG, USE SCHEMA and CREATE TABLE. Where must CREATE EXTERNAL TABLE be granted?',
  'On the external location covering the path',
- ['On the parent schema', 'On the parent catalog', 'On the storage credential'],
+ ['On the parent schema', 'On the parent catalog', 'On the table being created'],
  'CREATE EXTERNAL TABLE belongs on the external location that covers the data path. The parent schema and catalog require separate privileges.', T("F525")),
 ("Which command converts an external Delta table into a Unity Catalog managed table?",
  "ALTER TABLE ... SET MANAGED",

@@ -86,9 +86,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b4394316a5d0cebf190dfd47d490d3d498fb65fca32a51913d05f31b8aae2c16",
-        "reviewer": "independent-g3-review",
-        "reason": "The prerequisite names the external location covering the path. Catalog and schema take separate use and table permissions, and a storage credential is not the required grant scope.",
+        "revision": "8b00540542f6a83ee5a24f22e4c3068997fec7491db1ae8e6a282a972a7e9b41",
+        "reviewer": "dbde-reread-dec21b",
+        "reason": "The Prerequisites section of the Databricks external tables page lists the CREATE EXTERNAL TABLE privilege on an external location that grants access to the table's LOCATION, so B is the key. The page lists only USE CATALOG on the catalog and USE SCHEMA and CREATE TABLE on the schema, so A and C fail. D fails because a table that does not exist yet cannot receive a grant, and the privilege goes on the storage securable, not on the table.",
         "math": "none",
         "official": true,
         "question": true,
@@ -98,7 +98,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://docs.databricks.com/aws/en/tables/external": "231956d242adad54a2db4350f23315d201ca99551f20c75625e7fc0ebd7a1309"
+        "https://docs.databricks.com/aws/en/tables/external": "b9bf000533f8d60ef18c678ced9cd679ab977d26a396d43cf24c433963ffef4f"
       }
     },
     "DBDE-ING-008": {

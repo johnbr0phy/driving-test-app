@@ -90,7 +90,7 @@ export function LandingLayoutCard({ report, hybrid = false }: { report: LayoutRe
     <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-900 dark:text-gray-50`}>
       <h2 className="text-base font-semibold">{hybrid ? "Does going to the dashboard after one answer help people finish a set?" : "Does leading with the question get more first answers?"}</h2>
       <p className="mt-1 text-gray-600 dark:text-gray-300">
-        A puts the start button first. {hybrid ? "C opens with a question. Continue takes learners to the dashboard with step 1 complete." : "B puts the same question first."} Each eligible signed-out browser counts once,
+        A puts the start button first. {hybrid ? "C opens with a question. “Keep going” opens the dashboard with step 1 complete." : "B puts the same question first."} Each eligible signed-out browser counts once,
         even if the visitor never scrolls to the choices.
         {report.since && ` Counting since ${report.since.slice(0, 10)}.`}
       </p>

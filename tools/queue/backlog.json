@@ -7953,5 +7953,42 @@
       ],
       "notDuplicate": "SCS-C03 covers defensive controls for AWS workloads. The Australian Security Licence Course (ausecurity) is for physical security personnel. AWS Cloud Practitioner and Solutions Architect are distinct credentials."
     }
-  ]
+,
+  {
+   "id": "fortianalyzer",
+   "name": "Fortinet NSE 5 FortiAnalyzer Analyst",
+   "owner": "Fortinet",
+   "region": "GLOBAL",
+   "engine": "v1",
+   "siblings": [
+    "fortigate",
+    "fortinse"
+   ],
+   "sells": 1.0,
+   "search": [
+    "fortianalyzer",
+    "nse 5 fortianalyzer"
+   ],
+   "note": "Build the FortiAnalyzer 7.6 Analyst version. Confirm it is still on the owner's exam list: Fortinet announced a separate NSE 6 FortiAnalyzer 7.6 Administrator exam for late 2026.",
+   "notDuplicate": "FortiAnalyzer Analyst tests log analysis, incidents, reports and playbooks on FortiAnalyzer. FortiGate Administrator tests firewall administration and the FCF tests general security basics. Each is a separate Fortinet exam with its own description."
+  },
+  {
+   "id": "cfer",
+   "name": "CBSPD CFER Certified Flexible Endoscope Reprocessor",
+   "owner": "CBSPD",
+   "region": "US",
+   "engine": "v1",
+   "siblings": [
+    "hspacer",
+    "cbspd",
+    "crcst"
+   ],
+   "sells": 1.0,
+   "search": [
+    "cfer",
+    "flexible endoscope reprocessor"
+   ],
+   "notDuplicate": "CFER is the CBSPD's own exam with its own candidate bulletin and outline. The CER (hspacer) is a different certification from HSPA with a different outline, and cbspd covers the CBSPD's sterile processing technician exam."
+  }
+ ]
 }

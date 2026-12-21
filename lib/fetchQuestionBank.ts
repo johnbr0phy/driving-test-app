@@ -1,3 +1,4 @@
+import { createBankWindow, type BankReply } from "./bankWindow";
 import { auth } from "@/lib/firebase";
 import { getMemberships } from "@/lib/classProgress";
 import { CLASS_PROOF_HEADER } from "@/lib/quizzes";
@@ -6,17 +7,26 @@ type BankRequest =
   | { kind: "v1" | "v2"; id: string; family?: string }
   | { kind: "dmv"; id: "dmv"; state: string; language: string };
 
-export async function fetchQuestionBank<T>(request: BankRequest): Promise<{ bank: T; fullAccess: boolean }> {
-  const headers = new Headers({ "Content-Type": "application/json" });
-  const token = await auth.currentUser?.getIdToken();
-  if (token) headers.set("Authorization", "Bearer " + token);
+const recent = createBankWindow();
+if (typeof window !== "undefined") window.addEventListener("pagehide", recent.clear);
+
+export async function fetchQuestionBank<T>(request: BankRequest, premium = false): Promise<BankReply<T>> {
+  const viewer = auth.currentUser;
   const proofs = getMemberships()
     .filter(m => m.kind !== "quiz" && (m.examId === request.id || ("family" in request && m.examId === request.family)))
-    .map(m => m.code + ":" + m.memberId);
-  if (proofs.length) headers.set(CLASS_PROOF_HEADER, proofs.join(","));
-  const response = await fetch("/api/question-bank", {
-    method: "POST", headers, body: JSON.stringify(request), cache: "no-store",
+    .map(m => m.code + ":" + m.memberId).sort();
+  const key = JSON.stringify([request, viewer?.uid, premium, proofs]);
+  const result = await recent.read<T>(key, async revision => {
+    const headers = new Headers({ "Content-Type": "application/json" });
+    const token = await viewer?.getIdToken();
+    if (token) headers.set("Authorization", "Bearer " + token);
+    if (proofs.length) headers.set(CLASS_PROOF_HEADER, proofs.join(","));
+    const response = await fetch("/api/question-bank", {
+      method: "POST", headers, body: JSON.stringify({ ...request, revision }), cache: "no-store",
+    });
+    if (!response.ok) throw new Error("Unable to load questions");
+    return response.json();
   });
-  if (!response.ok) throw new Error("Unable to load questions");
-  return response.json();
+  if (viewer !== auth.currentUser) throw new Error("Account changed");
+  return result;
 }

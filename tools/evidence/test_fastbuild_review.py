@@ -178,6 +178,23 @@ class ReviewTests(unittest.TestCase):
         again = r.score(self.exam, 2, ["opts", "novice", "blind"])
         self.assertEqual((again["cues"], len(again["giveaways"])), (["D-001"], N))
 
+    def test_scouts_add_cues_to_fix_but_do_not_move_the_gate(self):
+        r.packets(self.exam, 1, True)
+        self.answer(1)
+        folder = self.exam.round(1)
+        before = r.score(self.exam, 1, ["opts"])
+        private = verify.read(folder / "private.json")["opts"]
+        views = self.exam.views()
+        scout = {t: dict(pick=next(c for c, k in m["options"].items() if (k == views[m["id"]]["key"]) == (m["id"] != "D-002")),
+                         why="S" if m["id"] in ("D-001", "D-002") else "K") for t, m in private.items()}
+        verify.write(folder / "opts/scout-1.json", scout)
+        self.assertEqual(r.score(self.exam, 1, ["opts"])["confirm"], ["D-001"])  # D-002 was a miss
+        verify.write(folder / "opts/confirm.json", {"D-001": dict(cue=True, why="longest")})
+        after = r.score(self.exam, 1, ["opts"])
+        self.assertEqual(after["cues"], ["D-001"])
+        for field in ("pass", "overall", "verdict"):
+            self.assertEqual(after[field], before[field])
+
     def test_a_ledger_from_an_earlier_run_is_not_trusted_for_changed_questions(self):
         path = self.root / "audits/evidence/demo-questions.json"
         old = dict(claim="old", url=URL, edition="2020", locator="p1", quote="an old passage about something else")

@@ -18,8 +18,11 @@ packets  Write the three readers' files for the bank as it stands. Without --all
            opts/blind.json            options only     -> opts/answers.json
            novice/questions.json      no key           -> novice/answers.json
            blind/rev/questions.json   no key           -> blind/rev/answers.json
+         Two scouts also read opts/blind.json    -> opts/scout-1.json, opts/scout-2.json
 score    Read the answers and print one JSON object. "complete" is false when a named read is
          missing or unfinished. "confirm" lists surface hits that need opts/confirm.json.
+         Surface hits of the scouts are confirmed and listed in "cues" too, so they get fixed, but
+         "pass", "overall" and "verdict" come from answers.json alone.
          "cues" and "giveaways" cover the whole bank: an item left unchanged stays listed.
 seed     Fill audits/evidence/<bank> from EVIDENCE through each question's fact id. Prints what the
          collector still has to add by hand.
@@ -93,8 +96,8 @@ class Exam:
         return check_facts.load(self.dir / "facts.py", "facts")
 
 
-def _answers(folder, name):
-    path = folder / READS[name]
+def _answers(folder, name, path=None):
+    path = path or folder / READS[name]
     if not path.exists():
         return {}
     try:
@@ -112,13 +115,13 @@ def _valid(name, a, options):
     return a.get("pick") in options and (name == "blind" or a.get("why") in ("K", "S", "G"))
 
 
-def reads(folder, name):
+def reads(folder, name, path=None):
     """Finished answers of one read, by question id. Each carries the revision it was given for."""
     private = folder / "private.json"
     if not private.exists():
         return {}, 0
     private = read(private)[name]
-    answers = _answers(folder, name)
+    answers = _answers(folder, name, path)
     out = {}
     for token, meta in private.items():
         a = answers.get(token)
@@ -142,6 +145,10 @@ def latest(exam, name, views):
                     a["cue"] = bool(confirm.get(qid, {}).get("cue"))
                 out[qid] = a
     return out
+
+
+def surface_hits(answers, views):
+    return {q for q, a in answers.items() if a["pick"] == views[q]["key"] and a["why"] == "S"}
 
 
 def packets(exam, n, everything=False):
@@ -209,7 +216,12 @@ def score(exam, n, names):
     if "opts" in names:
         answers = got["opts"][0]
         right = {q for q, a in answers.items() if a["pick"] == views[q]["key"]}
-        hits = sorted(q for q in right if answers[q]["why"] == "S")
+        # One reader notices only part of the giveaways. Dec 21 2026: all 47 new cues of rounds 2
+        # and 3 (fortianalyzer, cfer) sat on questions that had not changed since the round before.
+        hits = surface_hits(answers, views)
+        for scout in folder.glob("opts/scout-*.json"):
+            hits |= surface_hits(reads(folder, "opts", scout)[0], views)
+        hits = sorted(hits)
         path = folder / "opts/confirm.json"
         confirm = read(path) if path.exists() else {}
         out["confirm"] = [q for q in hits if type(confirm.get(q, {}).get("cue")) is not bool]

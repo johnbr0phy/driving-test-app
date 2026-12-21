@@ -8,12 +8,12 @@ const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 const run = new AsyncFunction("args", "phase", "log", "agent", "pipeline", "parallel",
   readFileSync(".claude/workflows/fast-build-tests.js", "utf8").replace(/^export /, ""));
 
-async function scenario({ absent, partial, objections = 0, checks = [], fixed = 1, parts = 2, ids, resume, added = "" } = {}) {
+async function scenario({ absent, partial, objections = 0, checks = [], fixed = 1, parts = 2, ids, resume, factsReady, added = "" } = {}) {
   const calls = [];
   const prompts = {};
   const models = {};
   const clean = { complete: true, pass: true, overall: "120/200 (60%)", agreement: 1, cues: [], giveaways: [], disagreements: [], reread: [], flagged: [] };
-  const picks = ids ? { ids, resume } : { prebuilt: ["demo"] };
+  const picks = ids ? { ids, resume, factsReady } : { prebuilt: ["demo"] };
   const result = await run({ branch: "trial", ...picks }, () => {}, () => {},
     async (prompt, { label, model }) => {
       const step = label.split(":")[0];
@@ -36,7 +36,7 @@ async function scenario({ absent, partial, objections = 0, checks = [], fixed = 
     async (items, build) => Promise.all(items.map(build)), async jobs => Promise.all(jobs.map(job => job())));
   return { calls, prompts, models, ...result };
 }
-const reads = calls => calls.filter(c => /^(evidence|opts|novice|blind|read)-/.test(c));
+const reads = calls => calls.filter(c => c !== "opts-scout" && /^(evidence|opts|novice|blind|read)-/.test(c));
 const REREAD = ["opts-read", "novice-read", "blind-read", "read-check"];
 
 test("even prebuilt exams need the collector, reader and whole-bank verdict", async () => {
@@ -118,8 +118,21 @@ test("a resumed exam gates only its new facts, keeps its questions and skips no 
   assert.match(one.prompts.write[0], /keep them/);
   const none = await scenario({ ids: ["demo"], resume: ["demo"] });
   assert.ok(!none.calls.includes("fact-gate"));
-  for (const r of [one, none]) {
+  const ready = await scenario({ ids: ["demo"], resume: ["demo"], factsReady: ["demo"] });
+  assert.ok(!ready.calls.includes("research"));
+  assert.ok((await scenario({ ids: ["demo"], factsReady: ["demo"] })).calls.includes("research"));
+  for (const r of [one, none, ready]) {
     assert.equal(r.ready.length, 1);
     assert.deepEqual(reads(r.calls), reads(fresh.calls));
   }
+});
+
+test("two scouts look for giveaways in every options-only round, the pass comes from the scored read", async () => {
+  const found = { pass: false, verdict: "FAIL", cues: ["D-1"] };
+  const run = await scenario({ ids: ["demo"], checks: [found, {}] });
+  assert.equal(run.ready.length, 1);
+  assert.equal(run.calls.filter(c => c === "opts-scout").length, 4);
+  assert.ok(run.prompts["read-check"].every(p => !/--reads [^ ]*scout/.test(p)));
+  const stuck = await scenario({ ids: ["demo"], checks: [found, found, found] });
+  assert.match(stuck.failed[0].notes, /after 3 rounds: FAIL; confirmed giveaways to rewrite: D-1/);
 });

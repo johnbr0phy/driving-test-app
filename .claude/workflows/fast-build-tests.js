@@ -39,6 +39,8 @@ const DRAFT_IDS = A.draftIds || []
 // (Dec 21 2026, cfer: one fact short in one topic). They keep the approved facts and question
 // files, only facts added or changed now go through the fact gate, and they skip no later gate.
 const RESUME = A.resume || []
+// The resumed exams whose facts need no more work (deferred by a gate on the questions).
+const FACTS_READY = (A.factsReady || []).filter((id) => RESUME.includes(id))
 if ((!IDS.length && !PREBUILT.length) || !BRANCH) throw new Error('args: {ids: ["bcba", ...], branch: "claude/...", prebuilt?: [...]}')
 // 64 since Dec 7 2026 (John asked for 50 overnight). The runtime runs about ten agents at a time
 // and queues the rest; integration is done eight exams at a time, with a push after each group.
@@ -160,9 +162,17 @@ if (!BUILD_IDS.length && !PREBUILT.length) return { ready: [], failed: DROPPED }
 
 // One set of reads on the packets of a round. The options-only read also serves as the choices
 // read of the difficulty record (docs/difficulty.md), so nobody reads the options twice.
+const optsReader = (id, n, file, label) => agent(`Options-only review. Read ONLY ${WORK(id, n)}/opts/blind.json (never private-key.json or any other file). Do not use web tools. For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${WORK(id, n)}/opts/${file}.json as {"X001": {"pick": "C", "why": "K"}}, one entry per item. Return "done".`,
+  { label: `${label}:${id}:${n}`, phase: 'Options-only gate', model: SURFACE_MODEL })
+// One reader notices only part of the giveaways, so each round of the gate used to turn up new ones
+// on questions nobody had touched (Dec 21 2026: 47 of 47, fortianalyzer and cfer, both deferred).
+// Two scouts read the same options. What they find is confirmed and fixed like the rest; the
+// gate's pass or fail still comes from the opts read alone, on the same limits.
+const SCOUTS = ['scout-1', 'scout-2']
 const READERS = {
-  opts: (id, n) => agent(`Options-only review. Read ONLY ${WORK(id, n)}/opts/blind.json (never private-key.json or any other file). Do not use web tools. For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${WORK(id, n)}/opts/answers.json as {"X001": {"pick": "C", "why": "K"}}, one entry per item. Return "done".`,
-    { label: `opts-read:${id}:${n}`, phase: 'Options-only gate', model: SURFACE_MODEL }),
+  opts: (id, n) => optsReader(id, n, 'answers', 'opts-read'),
+  'scout-1': (id, n) => optsReader(id, n, 'scout-1', 'opts-scout'),
+  'scout-2': (id, n) => optsReader(id, n, 'scout-2', 'opts-scout'),
   novice: (id, n) => agent(`Read ONLY ${WORK(id, n)}/novice/questions.json; open no other file. Do not use web tools. You are reading as a test-wise beginner who has not studied this subject. For each question ask whether that beginner could pick the right choice without the knowledge it tests: by paraphrasing the stem, spotting the only relevant choice, ruling out three unreasonable ones or the order of the values. Judge one item at a time; most sound recall questions are "knowledge". Write ${WORK(id, n)}/novice/answers.json as {"N001": {"novice": "giveaway|ambiguous|knowledge", "rule": "the exact shortcut, the exact ambiguity, or the specific thing one has to know"}}, one entry per item, each rule written for that item. Return "done".`,
     { label: `novice-read:${id}:${n}`, phase: 'Reads', model: SURFACE_MODEL }),
   blind: (id, n) => agent(`Answer a multiple-choice exam. Read ONLY ${WORK(id, n)}/blind/rev/questions.json; open no other file. Do not use web tools. For each item pick the best option from subject knowledge and write ${WORK(id, n)}/blind/rev/answers.json as {"Q001": {"pick": "B", "conf": "high|med|low", "read": "ok|reread", "note": "why, if the item looks flawed, has two defensible answers or needed a reread"}}, one entry per item. Recompute every number. Set read to "reread" when the stem or an option made you read it twice. Return "done".`,
@@ -170,7 +180,7 @@ const READERS = {
 }
 // `need`: the reads to run now. `have`: reads of the same packets that an earlier step finished.
 async function readRound(id, bankFile, n, need, have = []) {
-  const all = [...have, ...need]
+  const all = [...have, ...need].filter((k) => !SCOUTS.includes(k))
   await parallel(need.map((k) => () => READERS[k](id, n)))
   // Surface tags are noisy: on Dec 4 2026 one reader flagged 10 ukpts items and the next flagged
   // 29 mostly different ones on a nearly unchanged bank. The checker confirms every flag.
@@ -197,10 +207,10 @@ const FIX_BANK = (id) => `Then python3 -I tools/fastbuild/check_bank.py tools/ne
 // bank-wide share. Returns the passing round.
 async function optionsGate(id, bankFile, kinds) {
   for (let n = 1; ; n++) {
-    const s = await readRound(id, bankFile, n, ['opts'])
+    const s = await readRound(id, bankFile, n, ['opts', ...SCOUTS])
     if (!s) return { fail: 'options-only: no complete read, twice' }
     if (s.pass) return { n, s }
-    if (n >= GATE.optsRounds) return { fail: `options-only still failing after ${n} rounds: ${s.verdict}` }
+    if (n >= GATE.optsRounds) return { fail: `options-only still failing after ${n} rounds: ${s.verdict}; confirmed giveaways to rewrite: ${(s.cues || []).join(', ')}` }
     const fx = await agent(`${COMMON} ${ONLY(id)}
 Exam "${id}" fails the options-only gate: ${s.verdict} (overall ${s.overall}).
 ${s.overCeiling ? `Over the ceiling: a reader who never saw the stems recognised the key in too many items. These were right by recognition: ${JSON.stringify(s.knownRight || [])}. For each whose key is the common-sense, safe or obviously true answer, change the item to test another approved fact from facts.py (same questionId and category), with wrong options that are the neighbouring facts. Rewriting only the wrong options did not fix this on Dec 4 2026.` : ''}
@@ -263,7 +273,7 @@ const results = await pipeline(BUILD_IDS, async (id) => {
   const kinds = []
 
   // Research and the fact sheet. No questions yet.
-  const r = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.research)}
+  const r = FACTS_READY.includes(id) ? { status: 'ok', notes: '' } : await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.research)}
 Save as you go: write sources.md as soon as the first source is read and add to it after each one, so a stopped run keeps the research (Dec 7 2026: five exams had read their sources and saved nothing when the disk filled).
 Your first search is for the owner's own page for this exam: if the owner says it is retired, no longer offered, or replaced within three months, stop and return failed with reason "retired: <date> <replacement, if any>" (Dec 4 2026, az204; Dec 7 2026, nbrctmc).
 ${DRAFT_IDS.includes(id) ? `An unfinished draft of this exam is in ${DRAFTS}/${id}/ (read only): its sources.md, question rows, spec and review notes. Read the sources and review notes first. Re-open each official source you rely on, check it is current, and record it with today's date; a draft's word for a fact is not a source. Take facts from the draft's questions where a source confirms them and they pass the level test, drop the rest, and fix what its review notes say went wrong.\n` : ''}Build the research and fact sheet for the practice exam with id "${id}". Its entry (name, owner, region, siblings, notes) is in tools/queue/backlog.json.
@@ -327,7 +337,7 @@ Remove these facts from tools/next100/${id}/facts.py and add nothing (also from 
 
   // Questions from approved facts only.
   const w = await agent(`${COMMON} ${ONLY(id)}
-Write the questions for exam "${id}": tools/fastbuild/BUILDER.md sections 4 and 5. The fact sheet tools/next100/${id}/facts.py is approved: every key is one of its facts and every source tag starts with that fact id. Do not add facts. ${RESUME.includes(id) ? 'The q_*.py files there hold this exam\'s questions from the earlier run, written from the same sheet: keep them, and change only what check_bank.py needs to pass, using the facts added since. ' : ''}Before handing off, read each category's options with the stems covered and rewrite any item whose key you can pick from form alone.
+Write the questions for exam "${id}": tools/fastbuild/BUILDER.md sections 4 and 5. The fact sheet tools/next100/${id}/facts.py is approved: every key is one of its facts and every source tag starts with that fact id. Do not add facts. ${RESUME.includes(id) ? 'The q_*.py files there hold this exam\'s questions from the earlier run, written from the same sheet: keep them, and change only what check_bank.py needs to pass, using the facts added since, and the options of every question DEFERRED.md lists as a giveaway (BUILDER.md section 4, "Giveaway shapes"). ' : ''}Before handing off, read each category's options with the stems covered and rewrite any item whose key you can pick from form alone.
 ${DRAFT_IDS.includes(id) ? `The old draft's questions are in ${DRAFTS}/${id}/ (read only). Reuse one only when its key is an approved fact and it meets every rule in section 4, usually after rewriting its wrong options; write the rest new. If its review notes say the options gave the key away, do not carry those option sets over.\n` : ''}Lessons from earlier runs (Dec 2026): prefix every category key with the exam id; a US display name must not start with "New"; keep options that open with The/A/An under 25% of the bank; never add a search alias that opens your exam for another exam's name (check with tests/test-search-aliases.test.cjs); the stem states every condition the key depends on (the Act, the jurisdiction, the version, the deciding detail of the case); an explanation claims no more than the fact and its source say.
 Finish when python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts prints ALL PASS. ${PACKETS(id, 1, true)}. Return ok with the bank file path in notes, or failed with the reason.`,
     { label: `write:${id}`, phase: 'Write', schema: STEP, model: BUILD_MODEL })

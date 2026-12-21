@@ -7005,11 +7005,11 @@
       "author": "phce-publication-collector",
       "citations": [
         {
-          "edition": "US Energy Information Administration, Glossary, Passenger-miles traveled",
-          "url": "https://www.eia.gov/tools/glossary/index.php?id=P",
-          "locator": "Passenger-miles traveled",
-          "claim": "At the same distance, multiplying each vehicle count by its occupancy gives the corresponding count of people.",
-          "quote": "Passenger-miles traveled: The total distance traveled by all passengers. It is calculated as the product of the occupancy rate in vehicles and the vehicle miles traveled."
+          "edition": "US Department of Transportation, Benefit-Cost Analysis Guidance for Discretionary Grant Programs, 2026 update",
+          "url": "https://www.transportation.gov/sites/dot.gov/files/2025-12/Benefit%20Cost%20Analysis%20Guidance%202026%20Update%20%28Final%29.pdf",
+          "locator": "Travel Time Savings, Vehicle Occupancy",
+          "claim": "Vehicle occupancy factors convert vehicle counts to people for a common period. Use corridor-specific occupancies when available.",
+          "quote": "However, many travel time estimates available as inputs to a BCA are based on vehicle-hours, and thus require additional assumptions about vehicle occupancy to estimate person-hours of travel time. Assumptions about vehicle occupancy factors should be based on localized data or analysis that is specific to the corridor being improved where at all possible, and those sources and values should be documented in the BCA."
         }
       ],
       "calculations": [
@@ -7041,9 +7041,9 @@
         }
       ],
       "review": {
-        "revision": "1968b43d7bec6760a559b310be6d0bc89021d2e3ff475c4479838421780845de",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "Applying the occupancy factor to counts across the same corridor gives 1,260 people per hour in cars and 1,400 in buses, hence 140 more by bus. The difference of 865 counts vehicles, and neither option favoring cars has the right sign.",
+        "revision": "7ec5450bf57a5c39e6b433d8e9c61efe2a59e436d87d02a053366a37541143ae",
+        "reviewer": "reader-engineering-81",
+        "reason": "Section 5.2 of the DOT 2026 update, dated December 2025, uses corridor occupancy factors for cars and buses. Applying people per vehicle to the same hourly count gives 900 times 1.4 = 1,260 people by car and 35 times 40 = 1,400 by bus. The exact difference is 140 people per hour in favour of buses. Cars by 140 reverses the comparison. Both 865 choices use the difference in vehicle counts, 900 minus 35.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -7051,9 +7051,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.eia.gov/tools/glossary/index.php?id=P": "db0e2aa103d62e0c5baf2c057db0e95efbf3c16b52b5391490d5eb3f52867a14"
+        "https://www.transportation.gov/sites/dot.gov/files/2025-12/Benefit%20Cost%20Analysis%20Guidance%202026%20Update%20%28Final%29.pdf": "e0a557c8112320b6d81889d2d508373064eaed7ddd3e6dcc97ece3b5e63fffaf"
       }
     },
     "PHCE-APP-067": {
@@ -7351,11 +7351,11 @@
           "quote": "Cost when fully loaded = (215 bhp) x (0.746) x (6800 hrs) x ($0.05/kWh) x (0.85) x (1.0) .95 = $48,792 Cost when unloaded = (215 bhp) x (0.746) x (6800 hrs) x ($0.05/kWh) x (0.15) x (0.25) = $2,272 .90"
         },
         {
-          "edition": "US Energy Information Administration, Measuring Electricity",
-          "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
-          "locator": "Measuring electricity, kilowatthours",
-          "claim": "Multiply power in kilowatts by operating hours to obtain kilowatthours.",
-          "quote": "One kWh is one kilowatt generated for one hour."
+          "edition": "US Department of Energy, Compressed Air Tip Sheet 1 (2004)",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf",
+          "locator": "Determine the Cost of Compressed Air for Your Plant, cost formula, PDF page 1",
+          "claim": "The state cost is the input power in kW multiplied by operating hours at that load and the cost per kWh. When electrical input is given, no motor efficiency conversion is necessary.",
+          "quote": "Cost ($) = (bhp) x (0.746) x (# of operating hours) x ($/kWh) x (% time) x (% full-load bhp) Motor Efficiency"
         }
       ],
       "calculations": [
@@ -7387,9 +7387,9 @@
         }
       ],
       "review": {
-        "revision": "1e9c552e2e23109b662096884ef8f05976fe0c6b34abfdfcb6818555dce80f68",
-        "reviewer": "civil-engineering-source-reviewer",
-        "reason": "DOE separates loaded and unloaded operation. The inputs already give electrical kW, so the two intervals use 108 and 10 kWh. At ₱11/kWh, 118 kWh costs ₱1,298. ₱1,188 omits the idle draw, ₱1,584 assumes eight loaded hours and ₱1,012 buys only 92 kWh.",
+        "revision": "1007dca2c12b9cfdbfe41b8ab49be4c89b77aadb263952de7d19dc5073c40565",
+        "reviewer": "reader-engineering-81",
+        "reason": "The August 2004 DOE example on page 1 charges both operating states. The stated draws already give electrical input in kW, so the horsepower and efficiency conversions are unnecessary. Six hours at 18 kW give 108 kWh and two at 5 kW add 10 kWh. At ₱11 per kWh the 118 kWh cost exactly ₱1,298. ₱1,188 omits unloaded use, ₱1,584 charges all eight hours at full load, and ₱1,012 buys only 92 kWh, below loaded use alone.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -7397,10 +7397,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf": "0578f6355ea4a070fdb1bbd7c952a109cac7b18219f462c3776da6eaf340aaec",
-        "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php": "64a7f9a6ec692cd6308345864d8179311f809a886e2ace29eda460bd855fc667"
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air1.pdf": "0578f6355ea4a070fdb1bbd7c952a109cac7b18219f462c3776da6eaf340aaec"
       }
     },
     "PHCE-HYD-001": {

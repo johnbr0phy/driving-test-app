@@ -1,0 +1,252 @@
+{
+  "bank": "data/wset-level-3-wines-questions.json",
+  "sources": "tools/next100/wset3/sources.md",
+  "items": {
+    "WSET3-FRA-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.bordeaux.com/en/grape-varieties/cabernet-sauvignon/",
+          "edition": "Conseil Interprofessionnel du Vin de Bordeaux, Cabernet Sauvignon",
+          "locator": "Good to know and Where does Cabernet Sauvignon grow?",
+          "quote": "Because it ripens late, it tends to produce wines with moderate alcohol levels. Often used in blends, it brings structure, depth, and power. Its superpower: tannins that make it one of the great cépages for long-ageing wines. Where Does cabernet sauvignon grow? Almost everywhere in Bordeaux. But it thrives above all on the warm, gravelly soils of the Left Bank, especially in the Médoc and Graves.",
+          "claim": "Cabernet Sauvignon ripens late and is particularly suited to the warm gravel of the Left Bank, including the Médoc."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "184c3ec88fa004f29df15ae635820dd4961ce43c23362ba994a3986fc33cf3c9",
+        "reviewer": "independent-4-evidence",
+        "reason": "Bordeaux’s wine industry source specifies warm gravel in the Médoc and late ripening. Cold gravel, clay or limestone alters one of those stated site characteristics.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.bordeaux.com/en/grape-varieties/cabernet-sauvignon/": "441f16120a20bf5bb728ba5085d3e8da6857dc6ad3ad441370bc70d2753c5c8f"
+      }
+    },
+    "WSET3-IBE-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf",
+          "edition": "DOCa Rioja, Pliego de condiciones",
+          "locator": "p. 15, physical factors",
+          "quote": "la Rioja Oriental posee un clima más seco y cálido debido a la influencia mediterránea",
+          "claim": "Mediterranean influence makes Rioja Oriental warmer and drier than the other zones."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e03253b755f4193f829648522bce6429972dbb20f033cb88a3a7603c81264ee7",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Rioja document expressly attributes the drier, warmer climate to Mediterranean influence in Rioja Oriental, distinguishing it from the other named areas.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf": "885d09f52de6cc68bb5cbf61db1ea0e14ac4b400a625528e19d0a104ac985351"
+      }
+    },
+    "WSET3-SPK-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/",
+          "edition": "Consorzio Tutela Prosecco DOC, A journey into Prosecco DOC",
+          "locator": "Production method",
+          "quote": "the method that is used to produce Prosecco involves the use of autoclaves and is called Charmat-Martinotti.",
+          "claim": "In the Charmat method, the second fermentation takes place in a closed tank. The wine is bottled under pressure."
+        },
+        {
+          "url": "https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/",
+          "edition": "Consorzio Tutela Prosecco DOC, A journey into Prosecco DOC",
+          "locator": "Second fermentation",
+          "quote": "in a sealed and pressurised stainless-steel tank, also known as “autoclave”.",
+          "claim": "In the Charmat method, the second fermentation takes place in a closed tank. The wine is bottled under pressure."
+        },
+        {
+          "url": "https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf",
+          "edition": "OIV International Code of Oenological Practices, 2026/01",
+          "locator": "4.3.1, II.4.3-1",
+          "quote": "Secondary fermentation procedure in hermetically closed tanks. Objective: To produce sparkling wines in tanks in a discontinuous manner. Prescriptions: This process comprises the following operations: a) Preparation of the base wine or cuvee, b) Preparation of the tirage liqueur, c) Inoculation with yeasts, d) Addition of clarifying agents, e) Tirage in a closed tank, f) Storage in a closed tank, g) Clarification of the sparkling wine, h) Cooling, i) Addition of the dosage, j) Isobaric bottling.",
+          "claim": "In the Charmat method, the second fermentation takes place in a closed tank. The wine is bottled under pressure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65455802b42f7ec19f9db5c5fed187f744143b6a664c5c88f9ad277fa7349f31",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Prosecco consortium identifies the Charmat autoclave, and OIV confirms second fermentation in a closed tank followed by isobaric bottling. Neither bottle process nor an open vat qualifies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/": "0102ab290edd859d0b6624f418c12240f1f393f9d0457c2f1b8c54064a24ea88",
+        "https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf": "8c00dda6390077eff2745b406f5ebaa8ee62eaeb70211ecfd5f222636bb098d8"
+      }
+    },
+    "WSET3-SRV-006": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/",
+          "edition": "Australian Wine Research Institute, wine faults",
+          "locator": "Oxidation",
+          "quote": "red wines can withstand significant oxidation during handling due to the higher content of phenolic compounds, which are natural antioxidants.",
+          "claim": "Red wines contain higher levels of phenolic compounds, which act as natural antioxidants."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dae620e477f7801f01f22ded771c2224fe11638f35d2f9de41321c6f77c4055",
+        "reviewer": "independent-4-evidence",
+        "reason": "AWRI expressly credits red wine phenolic compounds as natural antioxidants during handling. The other constituents are not the cited source of protection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/": "ca6546e8457471d242fe47b55cb9c4337f17096d672737583d677e993a642ecd"
+      }
+    },
+    "WSET3-SRV-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/",
+          "edition": "Australian Wine Research Institute, wine faults",
+          "locator": "Acetic acid",
+          "quote": "generally of the genus Acetobacter). These bacteria convert alcohol to acetic acid in the presence of oxygen.",
+          "claim": "Acetobacter can turn alcohol into acetic acid when oxygen is present."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da4d7d9c98f9497e8dc3b15a1b322e72fd12bb9602ffa37ba5eef79e4fefa388",
+        "reviewer": "independent-4-evidence",
+        "reason": "AWRI conditions conversion by Acetobacter on oxygen. Nitrogen, carbon dioxide and sulfur dioxide cannot substitute for that stated requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/": "ca6546e8457471d242fe47b55cb9c4337f17096d672737583d677e993a642ecd"
+      }
+    },
+    "WSET3-VIN-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ipm.ucanr.edu/agriculture/grape/powdery-mildew/",
+          "edition": "UC IPM, Grape powdery mildew",
+          "locator": "Symptoms and signs",
+          "quote": "Initial symptoms of powdery mildew appear on leaves as chlorotic spots on the upper leaf surface. Signs of the pathogen appear a short time later as white, webby mycelium on the lower leaf surface.",
+          "claim": "Look for pale spots on the upper surface first. White fungal growth appears on the lower surface shortly afterwards."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4091894254f1a93f9910b1c9ebc9cde2aea745c8e9bfabf11101cc7da32659c",
+        "reviewer": "independent-4-evidence",
+        "reason": "UC IPM places initial chlorotic spots on upper leaf surfaces and later white growth below. Neither the stalk nor shoot tips are the stated first location.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ipm.ucanr.edu/agriculture/grape/powdery-mildew/": "5a5208d1ac371c2135d5c9f9247fc0847e9b79a12426d95f983eb5c6be166f66"
+      }
+    },
+    "WSET3-VIN-015": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.boe.es/doue/2021/435/L00262-00314.pdf",
+          "edition": "Regulation (EU) 2021/2117, Spanish Official Journal text",
+          "locator": "OJ L 435/283, amendment 20, Art 93(1)(a)(v)",
+          "quote": "iii) que se produce a partir de uvas procedentes exclusivamente de dicha zona geográfica; iv) cuya elaboración tiene lugar en esa zona geográfica, y v) que se obtiene de variedades de vid de la especie Vitis vinifera o de un cruce entre esta especie y otras especies del género Vitis;",
+          "claim": "The amended EU definitions allow such crosses for both PDO and PGI wines. The species rule is the same for both designations."
+        },
+        {
+          "url": "https://www.boe.es/doue/2021/435/L00262-00314.pdf",
+          "edition": "Regulation (EU) 2021/2117, Spanish Official Journal text",
+          "locator": "OJ L 435/283, amendment 20, Art 93(1)(b)(v)",
+          "quote": "iii) en el que al menos el 85 % de la uva utilizada en su elaboración procede exclusivamente de esa zona geográfica; iv) cuya elaboración tiene lugar en esa zona geográfica, y v) que se obtiene de variedades de vid de la especie Vitis vinifera o de un cruce entre esta especie y otras especies del género Vitis.»",
+          "claim": "The amended EU definitions allow such crosses for both PDO and PGI wines. The species rule is the same for both designations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f70f21e1b0aae78e0d0c41b5acc6a33f0f4d52c17a521c5bbf81c087e667ed5",
+        "reviewer": "independent-4-evidence",
+        "reason": "Both paragraph (a)(v) and (b)(v) allow the cross. The later 2024 EU amendment retains that language for the PGI, excluding either designation alone or neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.boe.es/doue/2021/435/L00262-00314.pdf": "0b742ad66e294cfd138d8cdf5cf02406feb8cd3634befc8a06435ca8ff8be378"
+      }
+    },
+    "WSET3-WIN-015": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf",
+          "edition": "OIV International Code of Oenological Practices, 2026/01",
+          "locator": "3.1.2.2, II.3.1-17",
+          "quote": "Reduction of the acidity and the actual acidity (increase of the pH) by addition of neutral potassium tartrate, potassium hydrogen carbonate or calcium carbonate",
+          "claim": "Calcium carbonate is a chemical deacidifying agent. It reduces acidity and raises the pH of the wine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fddf11ba6b8da02b040e641c9d2ae9a47241eb1f9f8d7a6b7cd76c044bcbf68",
+        "reviewer": "independent-4-evidence",
+        "reason": "OIV lists calcium carbonate among deacidifying agents and states that pH increases. The other proposed salts do not appear in that treatment provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf": "8c00dda6390077eff2745b406f5ebaa8ee62eaeb70211ecfd5f222636bb098d8"
+      }
+    }
+  }
+}

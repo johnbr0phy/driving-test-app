@@ -4,14 +4,14 @@
     "state": "ALL",
     "questionId": "MLA-DAT-001",
     "category": "awsmlaData",
-    "question": "A team defines a SageMaker Feature Store feature group with a customer_id identifier and no timestamp. What must it add?",
+    "question": "Every record in a Feature Store group includes a customer identifier. Which other feature must each record supply?",
     "optionA": "Event time feature",
     "optionB": "Partition key feature",
     "optionC": "Target label feature",
     "optionD": "Row version feature",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A feature group must name a record identifier feature, and every record must carry an event time. A partition key or label is not required."
+    "explanation": "Every record needs an event time in addition to the record identifier. Together they identify a particular observation."
   },
   {
     "type": "AWSMLA",
@@ -88,28 +88,28 @@
     "state": "ALL",
     "questionId": "MLA-DAT-007",
     "category": "awsmlaData",
-    "question": "Which Feature Store API does a real-time inference service call to read a customer's latest features?",
-    "optionA": "PutRecord",
-    "optionB": "DescribeFeatureGroup",
-    "optionC": "GetRecord",
-    "optionD": "ListFeatureGroups",
+    "question": "A customer exists only in the Feature Store offline store. What does a valid GetRecord call return for that customer?",
+    "optionA": "A record with null features",
+    "optionB": "The latest offline record",
+    "optionC": "An empty result",
+    "optionD": "A record-not-found error",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Real-time inference reads the latest record from the online store with GetRecord. PutRecord writes records."
+    "explanation": "GetRecord looks only in the online store. If the identifier has no match there, it returns an empty result."
   },
   {
     "type": "AWSMLA",
     "state": "ALL",
     "questionId": "MLA-DAT-008",
     "category": "awsmlaData",
-    "question": "Which API is usually used to ingest records into a SageMaker Feature Store feature group?",
-    "optionA": "GetRecord",
-    "optionB": "UpdateFeatureGroup",
-    "optionC": "CreateFeatureGroup",
-    "optionD": "PutRecord",
+    "question": "A Feature Store group has both stores enabled. Which destinations does PutRecord support?",
+    "optionA": "Only the online store",
+    "optionB": "Only the offline store",
+    "optionC": "Both stores together only",
+    "optionD": "Either store or both",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Records are usually ingested with the PutRecord API. GetRecord reads the latest record from the online store."
+    "explanation": "The TargetStores parameter lets a caller direct ingestion to the online store, the offline store or both."
   },
   {
     "type": "AWSMLA",
@@ -424,14 +424,14 @@
     "state": "ALL",
     "questionId": "MLA-DAT-031",
     "category": "awsmlaData",
-    "question": "How does similarity encoding treat two near-identical strings such as NY and N.Y.?",
-    "optionA": "Maps both to one integer",
-    "optionB": "Gives each its own column",
-    "optionC": "Gives them similar vectors",
-    "optionD": "Drops the rarer spelling",
+    "question": "Which Data Wrangler encoder is designed for a high-cardinality merchant field with frequent spelling errors?",
+    "optionA": "Ordinal encoding",
+    "optionB": "One-hot encoding",
+    "optionC": "Similarity encoding",
+    "optionD": "Count encoding",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Similarity encoding turns similar strings into similar vectors, which helps with noisy categorical values."
+    "explanation": "Similarity encoding embeds strings as vectors with similar values for nearby spellings. That helps with noisy categories."
   },
   {
     "type": "AWSMLA",
@@ -634,14 +634,14 @@
     "state": "ALL",
     "questionId": "MLA-DAT-046",
     "category": "awsmlaData",
-    "question": "Which bias metric looks for outcome disparity within subgroups of the data?",
+    "question": "Which SageMaker Clarify metric compares acceptance and rejection proportions across facets while accounting for subgroups?",
     "optionA": "Total variation distance",
     "optionB": "Conditional Demographic Disparity",
     "optionC": "Kolmogorov-Smirnov distance",
     "optionD": "Kullback-Leibler divergence",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Conditional Demographic Disparity (CDD) measures outcome disparity within subgroups and ranges from -1 to +1."
+    "explanation": "Conditional Demographic Disparity (CDD) compares outcomes across facets and within subgroups. Its range is -1 to +1."
   },
   {
     "type": "AWSMLA",
@@ -690,14 +690,14 @@
     "state": "ALL",
     "questionId": "MLA-DAT-050",
     "category": "awsmlaData",
-    "question": "With fixed-size chunking in Bedrock Knowledge Bases, how do you make consecutive chunks share some text?",
-    "optionA": "Raise the maximum tokens",
-    "optionB": "Set an overlap percentage",
-    "optionC": "Set a larger buffer size",
-    "optionD": "Lower the breakpoint threshold",
+    "question": "In Bedrock fixed-size chunking, which pair of units applies to the chunk limit and the shared portion, respectively?",
+    "optionA": "Characters and percent",
+    "optionB": "Tokens and percent",
+    "optionC": "Tokens and tokens",
+    "optionD": "Characters and tokens",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Fixed-size chunking lets you set an overlap percentage between consecutive chunks."
+    "explanation": "MaxTokens caps a chunk in tokens. OverlapPercentage expresses the overlap between adjacent chunks as a percentage."
   },
   {
     "type": "AWSMLA",
@@ -1446,14 +1446,14 @@
     "state": "ALL",
     "questionId": "MLA-MOD-048",
     "category": "awsmlaModel",
-    "question": "Workers in a Bedrock human evaluation must rate each response on a 5-point agreement scale. Which method fits?",
-    "optionA": "Thumbs up or down",
-    "optionB": "Ordinal ranking",
-    "optionC": "Pairwise win rate",
-    "optionD": "Likert scale",
+    "question": "A Bedrock human evaluation metric already has a name. Which other fields does HumanEvaluationCustomMetric require?",
+    "optionA": "Description only",
+    "optionB": "Rating method and description",
+    "optionC": "Neither field",
+    "optionD": "Rating method only",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A Likert scale is one of the Bedrock human rating methods, along with thumbs up or down, choice buttons and ordinal ranking."
+    "explanation": "A custom metric requires a name and a rating method, such as ThumbsUpDown. The description is optional."
   },
   {
     "type": "AWSMLA",
@@ -1572,14 +1572,14 @@
     "state": "ALL",
     "questionId": "MLA-DEP-009",
     "category": "awsmlaDeploy",
-    "question": "How can an application be told that a SageMaker AI asynchronous inference request has finished?",
-    "optionA": "Amazon SNS notification",
-    "optionB": "SQS dead-letter queue",
-    "optionC": "CloudWatch Logs Insights",
-    "optionD": "EventBridge Scheduler rule",
+    "question": "Which service can SageMaker AI asynchronous inference use directly for success and error messages?",
+    "optionA": "Amazon SNS",
+    "optionB": "Amazon SQS",
+    "optionC": "Amazon EventBridge",
+    "optionD": "Amazon Kinesis Data Streams",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The result is written to Amazon S3, with optional Amazon SNS success or error notifications."
+    "explanation": "SageMaker AI writes the inference result to Amazon S3 and can send success or error notifications through Amazon SNS."
   },
   {
     "type": "AWSMLA",
@@ -1656,14 +1656,14 @@
     "state": "ALL",
     "questionId": "MLA-DEP-015",
     "category": "awsmlaDeploy",
-    "question": "A serverless endpoint has a maximum concurrency of 20. Which Provisioned Concurrency value is allowed?",
-    "optionA": "25",
-    "optionB": "40",
-    "optionC": "15",
-    "optionD": "200",
+    "question": "A serverless endpoint has maximum concurrency 20 and enough quota. Which Provisioned Concurrency values among 19, 20 and 21 are allowed?",
+    "optionA": "19 only",
+    "optionB": "20 and 21",
+    "optionC": "19 and 20",
+    "optionD": "All three",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Provisioned Concurrency must be no more than the endpoint's maximum concurrency, so 15 is allowed and 25 is not."
+    "explanation": "Provisioned Concurrency may equal the endpoint maximum. Here 19 and 20 qualify, but 21 exceeds the maximum."
   },
   {
     "type": "AWSMLA",
@@ -1880,14 +1880,14 @@
     "state": "ALL",
     "questionId": "MLA-DEP-031",
     "category": "awsmlaDeploy",
-    "question": "How do you change SageMaker AI variant weights without deploying a new endpoint configuration?",
+    "question": "Which SageMaker AI call shifts the default traffic split between two production variants without deploying a new endpoint configuration?",
     "optionA": "UpdateEndpoint",
-    "optionB": "CreateEndpointConfig, then UpdateEndpoint",
+    "optionB": "InvokeEndpoint with TargetVariant",
     "optionC": "UpdateEndpointWeightsAndCapacities",
-    "optionD": "InvokeEndpoint with TargetVariant",
+    "optionD": "CreateEndpointConfig",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "UpdateEndpointWeightsAndCapacities changes variant weights without deploying a new endpoint configuration."
+    "explanation": "UpdateEndpointWeightsAndCapacities changes the traffic split in place. TargetVariant selects a variant for one invocation."
   },
   {
     "type": "AWSMLA",
@@ -2062,14 +2062,14 @@
     "state": "ALL",
     "questionId": "MLA-DEP-044",
     "category": "awsmlaDeploy",
-    "question": "How can a client call one container of a SageMaker AI multi-container endpoint on its own?",
-    "optionA": "TargetVariant set in the request header",
-    "optionB": "Running the containers as a serial pipeline",
-    "optionC": "Shadow testing of that one container",
-    "optionD": "Direct invocation of that container",
+    "question": "A client sets TargetContainerHostname on InvokeEndpoint. Which mode must the SageMaker AI multi-container endpoint use?",
+    "optionA": "Serial inference",
+    "optionB": "Shadow testing",
+    "optionC": "Variant routing",
+    "optionD": "Direct invocation",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A multi-container endpoint runs its containers in sequence or invokes one container at a time."
+    "explanation": "Direct invocation allows the client to select one container by host name. A serial pipeline runs the containers in sequence."
   },
   {
     "type": "AWSMLA",
@@ -2384,14 +2384,14 @@
     "state": "ALL",
     "questionId": "MLA-OPS-019",
     "category": "awsmlaOps",
-    "question": "A team wants to screen text from a model hosted outside Amazon Bedrock. Which API checks it against a guardrail?",
-    "optionA": "InvokeModel",
-    "optionB": "Converse",
+    "question": "A team already has response text from an external model. Which Bedrock operation returns a safety assessment for that text?",
+    "optionA": "GetGuardrail",
+    "optionB": "CreateGuardrailVersion",
     "optionC": "ApplyGuardrail",
-    "optionD": "CreateGuardrailVersion",
+    "optionD": "ListGuardrails",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The ApplyGuardrail API evaluates text against a guardrail without invoking a foundation model."
+    "explanation": "ApplyGuardrail takes the supplied content, guardrail identifier, version and source. Its response includes the action taken and assessment details."
   },
   {
     "type": "AWSMLA",
@@ -2692,14 +2692,14 @@
     "state": "ALL",
     "questionId": "MLA-OPS-041",
     "category": "awsmlaOps",
-    "question": "A SageMaker AI job in a VPC with no internet must call CloudWatch Logs, which has an interface endpoint. What connects it?",
+    "question": "A SageMaker AI training job has no internet access. How can it call CloudWatch Logs privately from its VPC?",
     "optionA": "Interface VPC endpoint",
     "optionB": "Gateway VPC endpoint",
-    "optionC": "VPC peering connection",
-    "optionD": "Network isolation mode",
+    "optionC": "Gateway Load Balancer endpoint",
+    "optionD": "VPC peering connection",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "From a VPC with no internet access, jobs reach AWS services through interface VPC endpoints (AWS PrivateLink)."
+    "explanation": "Create an interface VPC endpoint for CloudWatch Logs. It provides a private route to the service without internet access."
   },
   {
     "type": "AWSMLA",

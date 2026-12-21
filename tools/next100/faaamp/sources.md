@@ -130,3 +130,19 @@ facts added to fill Engine Electrical Systems (F165, F166) come from a US Navy t
   battery voltage; voltage regulator coil is many turns of fine wire shunted across the
   generator; current regulator coil is a few turns of heavy wire in series with the output.
   Tags read "USN ASE manual p6-27 <section>".
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/11_amtp_ch9.pdf
+  FAAAMP-FIR-006, FAAAMP-FIR-008
+
+- FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf
+  FAAAMP-IST-011, FAAAMP-IST-016, FAAAMP-TRB-010
+
+- FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/08_amtp_ch6.pdf
+  FAAAMP-LUB-005
+
+- FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/03_amtp_ch1.pdf
+  FAAAMP-TAS-011

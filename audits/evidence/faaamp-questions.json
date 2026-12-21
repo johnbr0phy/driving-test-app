@@ -1,0 +1,202 @@
+{
+  "bank": "data/faaamp-questions.json",
+  "sources": "tools/next100/faaamp/sources.md",
+  "items": {
+    "FAAAMP-FIR-006": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/11_amtp_ch9.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 9-7",
+          "quote": "Noncorrosive, Halon 1301 does not affect the material it contacts and requires no clean-up when discharged.",
+          "claim": "Halon 1301 is noncorrosive and the agent itself requires no cleanup after discharge."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3079725258f9b38bb5e58e3ff8a7145b7857858eb776a5a202a543dde440f52e",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 9-7 says the discharged agent is noncorrosive and needs no surface cleanup, ruling out a water rinse, alkaline neutralization and solvent wiping.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/11_amtp_ch9.pdf": "cb7a9913de9bdad5b5ded383119e93e63ccda354aed0b1a5dae2f4139c61f864"
+      }
+    },
+    "FAAAMP-FIR-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/11_amtp_ch9.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 9-2",
+          "quote": "A thermocouple depends on the rate of temperature rise and does not give a warning when an engine slowly overheats or a short circuit develops.",
+          "claim": "A thermocouple system responds to how quickly the temperature rises. A slow overheat can escape detection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3abf14aef8d1ae05c3fbbb883c65a0ba3a0d3faf0375b5a4403458e36bbc5ec2",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 9-2 describes a rate-of-rise detector. A slow overheat can go undetected despite a high peak, sustained time above a threshold or large accumulated heat exposure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/11_amtp_ch9.pdf": "cb7a9913de9bdad5b5ded383119e93e63ccda354aed0b1a5dae2f4139c61f864"
+      }
+    },
+    "FAAAMP-IST-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 10-23",
+          "quote": "Cylinder head temperatures are indicated by a gauge connected to a thermocouple attached to the cylinder, that tests show to be the hottest on an engine in a particular installation. The thermocouple may be placed in a special gasket located under a rear spark plug, or in a special well in the top or rear of the cylinder head. The temperature recorded at either of these points is merely a reference or control temperature",
+          "claim": "Engine tests identify the hottest cylinder for that installation. Its temperature serves as a reference."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "017bbf5c93e105dc51c2937ed1ce6bc21f4dfa5f56c523289ee35abe4fce4d13",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 10-23 uses the cylinder that ran hottest in tests of this installation as the reference. Intake position, firing order and compression do not establish that result.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf": "55964e589d96f657812938d932280d0502d9055c387ea07707cbc9777d3cfec8"
+      }
+    },
+    "FAAAMP-IST-016": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 10-55",
+          "quote": "Exhaust gas temperature (EGT), turbine inlet temperature, (TIT), turbine gas temperature (TGT), interstage turbine temperature (ITT), and turbine outlet temperature (TOT) are all relative temperatures used to monitor the temperature of the exhaust gases entering the first stage turbine inlet guide vanes. Even though these temperatures are taken at different locations on the engine (each engine having one location), they are all relative to the temperature of the gases entering the first stage turbine inlet guide vanes.",
+          "claim": "Each reading relates to the temperature at the first-stage turbine inlet guide vanes. The probes can be at different points in the gas path."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91da37d060f5c550998bd696cb50197708c07fb4ef5a1fdcfeb52defe35e87f0",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 10-55 relates the different sensing points to gas entering the first turbine guide vanes. Compressor inlet or outlet air and combustor inlet gas are upstream of that reference.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf": "55964e589d96f657812938d932280d0502d9055c387ea07707cbc9777d3cfec8"
+      }
+    },
+    "FAAAMP-LUB-005": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_amtp_ch6.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 6-7",
+          "quote": "The oil filter bypass valve, located between the pressure side of the oil pump and the oil filter, permits unfiltered oil to bypass the filter and enter the engine if the oil filter is clogged or during cold weather if congealed oil is blocking the filter during engine start.",
+          "claim": "The bypass maintains flow to the engine even though the oil cannot pass through the filter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9982a212d79e35f9a2d44a7d59be5ec4e4e2f292394207c332b9b96a8103eff",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 6-7 routes pressure-side oil around the obstruction straight into the engine unfiltered, excluding a return to the tank or pump inlet and a second filter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/08_amtp_ch6.pdf": "75f275d7ce07032eb3cd154c4406d71140b2d0ffc82b52319cfac05f4a96e8de"
+      }
+    },
+    "FAAAMP-TAS-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/03_amtp_ch1.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 1-38",
+          "quote": "The vortex dissipater supplies a high-velocity stream of compressor bleed air blown from a nozzle into an area where vortices are likely to form. Vortex dissipaters destroy the vortices that would otherwise suck debris from the ground into engines mounted in pods that are low to the ground.",
+          "claim": "A nozzle directs compressor bleed air at the area where vortices could draw debris into the engine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1195f497eca43c32b5c3296e31a9c032ad61ba6bd5c2c082851141ebe63c7e3f",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 1-38 describes a bleed-air jet disrupting ground vortices that could carry debris into low engines. Inlet icing, cruise flow distortion and overspeed are different hazards.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/03_amtp_ch1.pdf": "2feea07de5e5658386f74c8b284640b8c6115712eed664028c78fe3623a99314"
+      }
+    },
+    "FAAAMP-TRB-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 10-57",
+          "quote": "If the engine does not light up, meaning that fuel starts to burn inside of the engine within a prescribed period of time, or if the exhaust gas starting temperature limit is exceeded, a hot start, the starting procedure should be aborted.",
+          "claim": "Exceeding the exhaust gas temperature limit during starting defines a hot start. The start must be aborted."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62bf789ee1aaf71c2f44f479165b1489fb58ff99623f4e7b7ff49938dfef78f4",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 10-57 calls an excessive starting exhaust gas temperature a hot start requiring abort. Compressor inlet air, gearbox oil and fuel inlet temperatures do not define that event.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf": "55964e589d96f657812938d932280d0502d9055c387ea07707cbc9777d3cfec8"
+      }
+    }
+  }
+}

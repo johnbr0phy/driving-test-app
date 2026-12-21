@@ -355,3 +355,38 @@ sample, past or commercial questions were used, in whole or reworded.
   diagnose-performance pages above; no separate troubleshooting page was read.
 - Joins, unions and column functions: taught through MERGE, AUTO CDC and pipeline dataset choice;
   generic Spark API syntax not tested.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://docs.databricks.com/aws/en/sql/language-manual/functions/is_account_group_member
+
+https://docs.databricks.com/aws/en/dev-tools/databricks-utils
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/dev-tools/bundles/settings
+  DBDE-CIC-005
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/sql/language-manual/functions/is_account_group_member
+  DBDE-GOV-015
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/manually-apply
+  DBDE-GOV-015
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/tables/external
+  DBDE-GOV-022
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/schema
+  DBDE-ING-008
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/ingestion/variant
+  DBDE-ING-037
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/jobs/scheduled
+  DBDE-JOB-015
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/dev-tools/databricks-utils
+  DBDE-JOB-032
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/delta/merge
+  DBDE-TRN-020, DBDE-TRN-022

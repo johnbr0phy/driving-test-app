@@ -2398,14 +2398,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-INS-004",
     "category": "faaamgIns",
-    "question": "Broad patches of dye remain visible after rinsing a smooth panel. What is the most likely cause?",
-    "optionA": "Excessive rinse pressure",
-    "optionB": "Insufficient dwell time",
-    "optionC": "Too little dye applied",
-    "optionD": "Incomplete surface washing",
+    "question": "How does excess surface penetrant affect the inspection after development?",
+    "optionA": "Sharpens the edges of fine indications",
+    "optionB": "Increases contrast at deep cracks",
+    "optionC": "Narrows the visible width of cracks",
+    "optionD": "Reduces contrast with the background",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Poor rinsing leaves broad areas of background dye. A real discontinuity usually produces a more sharply defined pattern."
+    "explanation": "Residual dye on the surface makes it harder to distinguish indications from the background."
   },
   {
     "type": "FAAAMG",
@@ -2538,14 +2538,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-INS-014",
     "category": "faaamgIns",
-    "question": "A magnetic particle indication disappears after degreasing and retesting the same way. What likely caused it?",
-    "optionA": "Particles at a forging seam",
-    "optionB": "Particles trapped by oil",
-    "optionC": "Flux leakage at a crack",
-    "optionD": "Flux leakage at a lap",
+    "question": "Which feature can produce a nonrelevant magnetic particle indication through local field distortion?",
+    "optionA": "A forging lap",
+    "optionB": "A machined keyway",
+    "optionC": "A fatigue crack",
+    "optionD": "A weld fracture",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Grease or dirt can hold particles even without a defect. Cleaning removes that source of nonrelevant indications."
+    "explanation": "An intentional feature such as a keyway can distort the field without constituting a defect. The other examples describe actual damage or flaws."
   },
   {
     "type": "FAAAMG",
@@ -2650,14 +2650,14 @@
     "state": "ALL",
     "questionId": "FAAAMG-HUM-006",
     "category": "faaamgHum",
-    "question": "Which SHEL issue involves a mismatch between the technician and the hardware?",
-    "optionA": "Ambiguous checklist notation",
-    "optionB": "Connector hidden beyond reach",
-    "optionC": "Glare from hangar lights",
-    "optionD": "Unclear handover between crews",
+    "question": "A technician cannot reach a connector in its installed position. Which interface does this example illustrate in the FAA SHELL model?",
+    "optionA": "Fit between the worker and the procedure",
+    "optionB": "Fit between the worker and the equipment",
+    "optionC": "Fit between the worker and the surroundings",
+    "optionD": "Fit between members of the maintenance crew",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Hardware includes the physical location and accessibility of components. A poorly written instruction falls under Software."
+    "explanation": "SHELL considers how people interact with the rest of the system. Here the mismatch is between the technician and the hardware."
   },
   {
     "type": "FAAAMG",

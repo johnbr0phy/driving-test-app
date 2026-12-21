@@ -189,3 +189,31 @@ Checked 2026-12-04.
 ## Left out on purpose
 - Questions about the exam itself, any single state's privacy law, and anything from ISC2's paid
   official materials or third-party question banks.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- NIST SP 800-88 Rev. 2, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf
+  CCSP-CON-018
+
+- NIST SP 800-57 Part 1 Rev. 5, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf
+  CCSP-DAT-007, CCSP-DAT-011
+
+- NIST SP 800-188, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-188.pdf
+  CCSP-DAT-013
+
+- NIST AI 100-2e2025, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf
+  CCSP-DAT-034
+
+- NIST SP 800-144, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf
+  CCSP-LEG-022, CCSP-LEG-024, CCSP-PLT-018
+
+- NIST SP 800-128, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-128.pdf
+  CCSP-OPS-001
+
+- NIST SP 800-115, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf
+  CCSP-OPS-015
+
+- NIST SP 800-34 Rev. 1, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf
+  CCSP-PLT-007

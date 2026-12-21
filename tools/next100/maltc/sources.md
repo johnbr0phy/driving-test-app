@@ -150,3 +150,24 @@ types and childproofing come from the guide and the State Police FAQ.
   roster, dealer licensing, and the statistics in the suicide prevention module beyond its
   headline points.
 - Federal law, and any other state's law.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121
+
+- Massachusetts General Laws, Chapter 140, read 2026-12-21. https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121
+  MALTC-CAR-003, MALTC-LIC-028
+
+- Massachusetts District Court Model Jury Instructions, read 2026-12-21. https://www.mass.gov/doc/9262-self-defense-use-of-deadly-force/download
+  MALTC-DIS-005, MALTC-FRC-012
+
+- Massachusetts District Court Model Jury Instructions, read 2026-12-21. https://www.mass.gov/doc/9260-introduction-to-self-defense/download
+  MALTC-FRC-028
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  MALTC-SAF-020, MALTC-STO-019
+
+- Massachusetts State Police, FAQs Covering Suicide Prevention in Firearm Classes, read 2026-12-21. https://www.mass.gov/doc/faqs-covering-suicide-prevention-in-firearm-classes/download
+  MALTC-SUI-005

@@ -140,3 +140,23 @@ and each stem or explanation names the one it rests on. No law is taken from the
   firearms; assault weapon and magazine rules (720 ILCS 5/24-1.9 and 24-1.10); FOID application
   and appeal procedure; rest areas and other places whose status has been litigated.
 - Tactics, drawing technique and shooting on the move, which the course teaches on the range.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.illinoiscourts.gov/Resources/cc48f662-c29b-48dd-a1b4-041ec83de527/2060384.pdf
+
+https://isp.illinois.gov/StaticFiles/docs/Foid/Gun%20Storage%20English%20Flyer.pdf
+
+- Illinois Appellate Court, People v. Chatman, 2008, read 2026-12-21. https://www.illinoiscourts.gov/Resources/cc48f662-c29b-48dd-a1b4-041ec83de527/2060384.pdf
+  ILCCL-FRC-018
+
+- Wisconsin DOJ, Firearm Safety Course, January 2017, read 2026-12-21. https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf
+  ILCCL-HND-014, ILCCL-SAF-013, ILCCL-SAF-014
+
+- Illinois State Police, Gun Storage flyer, read 2026-12-21. https://isp.illinois.gov/StaticFiles/docs/Foid/Gun%20Storage%20English%20Flyer.pdf
+  ILCCL-SAF-022
+
+- California DOJ Firearm Safety Certificate Study Guide, read 2026-12-21. https://oag.ca.gov/sites/all/files/agweb/pdfs/firearms/forms/hscsg.pdf
+  ILCCL-SAF-030

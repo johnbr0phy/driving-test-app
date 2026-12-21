@@ -1,0 +1,181 @@
+{
+  "bank": "data/illinois-ccl-questions.json",
+  "sources": "tools/next100/ilccl/sources.md",
+  "items": {
+    "ILCCL-FRC-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.illinoiscourts.gov/Resources/cc48f662-c29b-48dd-a1b4-041ec83de527/2060384.pdf",
+          "edition": "Illinois Appellate Court, People v. Chatman, 2008",
+          "locator": "p. 11, statutory classification",
+          "quote": "Self-defense is an affirmative defense (720 ILCS 5/7--14 (West 2002))",
+          "claim": "Illinois treats self-defense as an affirmative defense under section 7-14."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e3584778ecf3e0782ee4516e90ddf2a3d0d891713fd2cd6736b434722038e2ac",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Illinois court identifies self-defense under section 7-14 as an affirmative defense. Current statutory text confirms that classification, excluding immunity, presumption and mitigation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.illinoiscourts.gov/Resources/cc48f662-c29b-48dd-a1b4-041ec83de527/2060384.pdf": "a5f5684765d7c9863ddf8b127819e4f2deea7f8bcf4707aafcc6c0d41d0580da"
+      }
+    },
+    "ILCCL-HND-014": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf",
+          "edition": "Wisconsin DOJ, Firearm Safety Course, January 2017",
+          "locator": "p. 25",
+          "quote": "What is the benefit of sharing this with casual acquaintances? Once that information is common knowledge it is impossible to limit its spread. Burglars have targeted the homes of law enforcement officers, because those homes might contain a handgun.",
+          "claim": "Once the information spreads, the owner cannot control who hears it. The guide cites burglary of homes thought to contain a handgun."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23f1f1ac6fc073464fb017d02657324feb979ed1990d7ac19c3b649f1ac31639",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guide connects uncontrolled information sharing to targeted burglary, rather than requests for loans, protection or lessons.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf": "e215293761775f2a528a1c06d54dbccb1c99afeca87f123161810af9aeecfc28"
+      }
+    },
+    "ILCCL-SAF-013": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf",
+          "edition": "Wisconsin DOJ, Firearm Safety Course, January 2017",
+          "locator": "p. 17",
+          "quote": "Children can easily find a handgun hidden in the nightstand. Putting a gun “out of reach” on a high shelf does not keep it away from a child—it just makes the child pull over a chair so he can reach high enough.",
+          "claim": "Children can find a handgun in a nightstand or climb to a high shelf. Keep firearms locked and inaccessible to children."
+        },
+        {
+          "url": "https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf",
+          "edition": "Wisconsin DOJ, Firearm Safety Course, January 2017",
+          "locator": "p. 15",
+          "quote": "The most secure way to store a handgun is unloaded, locked up, with ammunition locked in a separate location.",
+          "claim": "Children can find a handgun in a nightstand or climb to a high shelf. Keep firearms locked and inaccessible to children."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3d5e14d8c12aa04ddc83c1d566ff721294c318a68184da212cc53d080df767e9",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Wisconsin examples pair a nightstand with a high shelf. The guide also calls for locked storage, and neither coat pocket nor closet forms the cited pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf": "e215293761775f2a528a1c06d54dbccb1c99afeca87f123161810af9aeecfc28"
+      }
+    },
+    "ILCCL-SAF-014": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf",
+          "edition": "Wisconsin DOJ, Firearm Safety Course, January 2017",
+          "locator": "p. 16",
+          "quote": "Keep the keys with you to ensure the weapon cannot be accessed. There are several ways to securely store an unloaded revolver. If you are using a commercial gun lock, follow the manufacturer’s instructions.",
+          "claim": "The manufacturer’s instructions govern use of the commercial lock. Keep the keys with you to prevent access."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63ec0f805a3e45cb69fa3ccfd6d149634b71ee29449f7820cbec06dbf44168cc",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guidance directs users to the manufacturer for a commercial lock and advises keeping the keys. It names no state sequence, dealer checklist or insurer diagram.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.wisdoj.gov/Law%20Enforcement%20Services/student_manual.pdf": "e215293761775f2a528a1c06d54dbccb1c99afeca87f123161810af9aeecfc28"
+      }
+    },
+    "ILCCL-SAF-022": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://isp.illinois.gov/StaticFiles/docs/Foid/Gun%20Storage%20English%20Flyer.pdf",
+          "edition": "Illinois State Police, Gun Storage flyer",
+          "locator": "p. 1, storage guidance",
+          "quote": "Make sure to lock up your guns if kids younger than 18 years, or anyone who is prohibited from having a firearm or is at-risk of harming themselves or others is around.",
+          "claim": "The guidance uses at-risk for someone who may harm themselves or others. It lists people legally barred from firearm possession separately."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1cad483131e5344ae1b63753c8bb04a3bb627cbecde85789224e9bffac8f3dc9",
+        "reviewer": "independent-4-evidence",
+        "reason": "The State Police separate risk of harm to self or others from a possession prohibition. Neither licensing status nor training is its test for risk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://isp.illinois.gov/StaticFiles/docs/Foid/Gun%20Storage%20English%20Flyer.pdf": "c336acb3a2c82cbd6e7eb131929a94b60c8240bbcc2f628df7dd6670dae77336"
+      }
+    },
+    "ILCCL-SAF-030": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/firearms/forms/hscsg.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide",
+          "locator": "Chapter 1, Additional safety points",
+          "quote": "Avoid handling and using your firearm when you are taking medications that cause drowsiness or include a warning to not operate machinery while taking the drug.",
+          "claim": "Avoid handling firearms while taking medication that causes drowsiness or carries a warning against operating machinery."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f72e043464e3612918c7cbdb95e46a9ec82ccca37fea81c6e3b978c06405b882",
+        "reviewer": "independent-4-evidence",
+        "reason": "The California guidance singles out a machinery warning alongside drowsiness. It does not mention exercise, caffeine or blood pressure in that instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/sites/all/files/agweb/pdfs/firearms/forms/hscsg.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    }
+  }
+}

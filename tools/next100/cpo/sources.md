@@ -49,3 +49,12 @@ The handbook text is not publicly readable, and state and local pool codes diffe
 ## Build
 
 `python3 -I tools/fastbuild/check_facts.py tools/next100/cpo`
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf
+
+- CDC Model Aquatic Health Code, 5th edition, 2024, read 2026-12-21. https://cms3.revize.com/revize/summitcoco/5th-Ed-MAHC-Code-508.pdf
+  CPO-RWI-022, CPO-SAF-029, CPO-SAF-030

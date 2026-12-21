@@ -122,3 +122,35 @@ Mental health and mental health resources:
   Certificate test (`cafsc`).
 - Paragraph (13) of 26230(a) (state parks and wildlife land) because of its hunting-area
   exceptions.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=246.3
+
+https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26200
+
+https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26202
+
+https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=18100
+
+https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26230
+
+- California Penal Code, read 2026-12-21. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=246.3
+  CACCW-FRC-035
+
+- California Penal Code, read 2026-12-21. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26200
+  CACCW-LIC-007
+
+- California Penal Code, read 2026-12-21. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26202
+  CACCW-LIC-023
+
+- California Penal Code, read 2026-12-21. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=18100
+  CACCW-MEN-008
+
+- California Penal Code, read 2026-12-21. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=26230
+  CACCW-PLC-011
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  CACCW-SAF-004

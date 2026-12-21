@@ -1,0 +1,132 @@
+{
+  "bank": "data/norway-boating-licence-questions.json",
+  "sources": "tools/next100/nobat/sources.md",
+  "items": {
+    "NOBAT-LOV-051": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.sdir.no/fritidsbat/ce-merking/om-ce-merking/",
+          "edition": "Sjøfartsdirektoratet, Om CE-merking",
+          "locator": "Produsentskilt",
+          "quote": "Største last, inkludert eventuelt utenbordsmotor (kg)",
+          "claim": "Påhengsmotoren regnes med i største last. Trekk 90 kg fra 450 kg, så gjenstår 360 kg."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "450-90",
+          "result": "360",
+          "unit": "kg",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "32f7b4087beac6869f4736494048c79906c1e8d33c5554eaf8592c397ef17e11",
+        "reviewer": "independent-jb-review",
+        "reason": "The Norwegian authority counts the outboard as part of the maximum load. Subtracting 90 from 450 leaves 360 kg rather than adding, omitting or halving its weight.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sdir.no/fritidsbat/ce-merking/om-ce-merking/": "ea61877c1887859af8266495b7d731d388fbf9900d907e845027c371b53eb223"
+      }
+    },
+    "NOBAT-SJO-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.sdir.no/fritidsbat/vis-sjovett/bat-og-utstyr/",
+          "edition": "Sjøfartsdirektoratet, Båt og utstyr",
+          "locator": "50 N, flyteplagg",
+          "quote": "50 N: Flyteplagg (-genser, -jakke, -vest) Disse flyteplaggene gir personen en loddrett flytestilling.",
+          "claim": "En flytevest på 50 N gir en loddrett flytestilling. Kragen og flyteelementene på en redningsvest på 100 N bidrar til å snu personen på ryggen, men klær og sjøgang kan redusere effekten."
+        },
+        {
+          "url": "https://www.sdir.no/fritidsbat/vis-sjovett/bat-og-utstyr/",
+          "edition": "Sjøfartsdirektoratet, Båt og utstyr",
+          "locator": "100 N, redningsvest",
+          "quote": "100 N: Redningsvest Dette er den tradisjonelle oransje redningsvesten med krage. I utgangspunktet skal kragen og flyteelementene foran på vesten bidra til å snu en bevisstløs person over på ryggen og gi en flytestilling på ryggen med ansiktet over vann. Du kan imidlertid ikke være sikker på at det skjer: Påkledning og sjøgang vil redusere vestens egenskaper.",
+          "claim": "En flytevest på 50 N gir en loddrett flytestilling. Kragen og flyteelementene på en redningsvest på 100 N bidrar til å snu personen på ryggen, men klær og sjøgang kan redusere effekten."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b3d9af5596a0043423104090c8d65b953da587d93ae91b57ab5c4416d016d642",
+        "reviewer": "independent-jb-review",
+        "reason": "The maritime authority describes the 50 N aid as supporting an upright position. Only the 100 N jacket here is designed to aid turning onto the back, subject to clothing and sea state.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sdir.no/fritidsbat/vis-sjovett/bat-og-utstyr/": "e8a2f90374d990caf7dbe78f33f3c2963e971d18b1514ee218db2135356b8afa"
+      }
+    },
+    "NOBAT-SJO-031": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://rs.no/content/uploads/2023/02/Loggen_Fritid18Medlem_2023_web.pdf",
+          "edition": "Redningsselskapet, Loggen Fritid 18, 2023",
+          "locator": "s. 10, Praktiske båttips, punkt 2",
+          "quote": "Er dødmannsknappen satt på plass? Dette kan være feilen dersom starteren går rundt, men motoren ikke tenner.",
+          "claim": "Starteren kan gå rundt, men en manglende dødmannsknapp kan hindre motoren i å tenne."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a2363b5794f255b2a1fd0f2afb5783023aa48fafbc021b9ef76a853d880fe2b5",
+        "reviewer": "independent-jb-review",
+        "reason": "The rescue service identifies cranking without ignition as a possible missing cutoff symptom. The other three choices entail ignition and operation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://rs.no/content/uploads/2023/02/Loggen_Fritid18Medlem_2023_web.pdf": "943b5d76a6ee3b2573ce9bb3cef19a2f0538fc5fdb5b0363614d346e77c77d25"
+      }
+    },
+    "NOBAT-SJO-036": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1064135/2022-SD1-SafetyDigest.pdf",
+          "edition": "Marine Accident Investigation Branch, Safety Digest 1/2022",
+          "locator": "PDF p. 26, case 19, The price of FAME?",
+          "quote": "A service engineer’s investigation found that the engine failure was caused by clogged engine fuel filters, serious damage to the engine fuel system and contamination within the fuel tank, which resulted in extensive engine repairs and complete fuel system cleaning. Figure: Fuel filter clogged with diesel bugs",
+          "claim": "Dieseldyr kan tette drivstoffilteret og føre til motorstans."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fb136d065ad23e4f7a4d469bf0e43642c5347c3f3dfe02ccd2d2dcef37d8568",
+        "reviewer": "independent-jb-review",
+        "reason": "The accident report and case 19 photo identify a fuel filter clogged by diesel bugs. A seawater filter, vent or filler pipe is outside the documented fuel filtration failure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1064135/2022-SD1-SafetyDigest.pdf": "37df4a95df48812be19891e44d919efd423880635617c5aa102358621e25955f"
+      }
+    }
+  }
+}

@@ -242,14 +242,14 @@
     "state": "ALL",
     "questionId": "RYDS-SEA-018",
     "category": "rydayskipSeamanship",
-    "question": "Why does HM Coastguard advise linking a DSC radio to the GPS?",
-    "optionA": "To use less battery power",
-    "optionB": "To send your position",
-    "optionC": "To call other boats",
-    "optionD": "To tune to Channel 16",
+    "question": "What information does a linked GPS supply for a DSC distress alert?",
+    "optionA": "Predicted position after drift",
+    "optionB": "Position of the vessel in distress",
+    "optionC": "Bearing of the nearest coastguard station",
+    "optionD": "Range to the nearest harbour",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "If GPS is linked to the DSC radio, the distress alert will give your distress position."
+    "explanation": "The link supplies the distress position at the time of the alert."
   },
   {
     "type": "RYDAYSKIP",
@@ -438,14 +438,14 @@
     "state": "ALL",
     "questionId": "RYDS-SEA-032",
     "category": "rydayskipSeamanship",
-    "question": "What is the Float to Live advice for someone suddenly in the water?",
-    "optionA": "Swim hard for the nearest boat",
-    "optionB": "Tread water with arms raised",
-    "optionC": "Take off heavy clothing at once",
-    "optionD": "Head back, ears under, float",
+    "question": "When floating on your back after falling overboard, what head position does HM Coastguard recommend?",
+    "optionA": "Chin tucked, ears submerged",
+    "optionB": "Head raised, ears clear",
+    "optionC": "Head turned, one ear clear",
+    "optionD": "Head tilted back, ears submerged",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Relax and float by tilting your head back with your ears submerged until the cold shock passes."
+    "explanation": "Relax and tilt your head back so that your ears are under water."
   },
   {
     "type": "RYDAYSKIP",
@@ -466,14 +466,14 @@
     "state": "ALL",
     "questionId": "RYDS-SEA-034",
     "category": "rydayskipSeamanship",
-    "question": "Which is NOT listed in COLREG Rule 6 as a factor for safe speed?",
-    "optionA": "The state of visibility",
-    "optionB": "The boat's port of registry",
-    "optionC": "The traffic density",
-    "optionD": "Draught against depth",
+    "question": "Which factor appears in COLREG Rule 6(b) rather than the general list in Rule 6(a)?",
+    "optionA": "Background light at night",
+    "optionB": "Limits of the chosen range scale",
+    "optionC": "Draught against available depth",
+    "optionD": "Density of nearby traffic",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Rule 6 lists visibility, traffic density, manoeuvrability, background light, wind, sea and current, hazards, and draught against depth. Where a boat is registered is not a factor."
+    "explanation": "Limits of the radar range scale are an additional factor. Background light, traffic density and draught against depth are general factors."
   },
   {
     "type": "RYDAYSKIP",
@@ -914,14 +914,14 @@
     "state": "ALL",
     "questionId": "RYDS-POS-010",
     "category": "rydayskipPosition",
-    "question": "Where on an Admiralty chart do you find tidal stream rates for planning a course to steer?",
-    "optionA": "Compass rose",
-    "optionB": "Tidal diamonds",
-    "optionC": "Chart title block",
-    "optionD": "Source data diagram",
+    "question": "Which Admiralty chart for the area should you use to find local stream data where available?",
+    "optionA": "Smallest scale chart",
+    "optionB": "Largest scale chart",
+    "optionC": "Ocean planning chart",
+    "optionD": "Routeing chart",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Tidal stream data is on the largest scale Admiralty charts as tidal diamonds referring to a table of rates and directions."
+    "explanation": "The largest scale chart carries the available stream data, usually with a diamond referring to a table."
   },
   {
     "type": "RYDAYSKIP",
@@ -1082,14 +1082,14 @@
     "state": "ALL",
     "questionId": "RYDS-ELC-002",
     "category": "rydayskipElectronic",
-    "question": "Which accident cause does MGN 379 link to electronic aids?",
-    "optionA": "Too many paper charts aboard",
-    "optionB": "Over-reliance on one aid",
-    "optionC": "Using radar in clear weather",
-    "optionD": "Updating charts too often",
+    "question": "Which practice does the introduction to MGN 379 identify as a primary cause of accidents?",
+    "optionA": "Plotting radar targets at irregular intervals",
+    "optionB": "Relying on electronics instead of a visual lookout",
+    "optionC": "Using an outdated chart correction list",
+    "optionD": "Entering waypoints in the wrong datum",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Accidents have occurred where the main cause was over-reliance on a single electronic aid in place of a proper visual look-out."
+    "explanation": "MGN 379 identifies excessive reliance on electronic aids in place of an effective visual lookout."
   },
   {
     "type": "RYDAYSKIP",
@@ -1152,14 +1152,14 @@
     "state": "ALL",
     "questionId": "RYDS-ELC-007",
     "category": "rydayskipElectronic",
-    "question": "Under COLREG Rule 7, what must you NOT base a risk of collision decision on?",
-    "optionA": "Compass bearings of a ship",
-    "optionB": "Systematic radar plotting",
-    "optionC": "Scanty radar information",
-    "optionD": "Visual watch on deck",
+    "question": "Under COLREG Rule 7, what can take the place of plotting radar contacts when assessing collision risk?",
+    "optionA": "Regular plotting of own position",
+    "optionB": "Occasional checks on short range",
+    "optionC": "Equivalent systematic observation",
+    "optionD": "Repeated adjustment of the range scale",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Rule 7(c) says assumptions shall not be made on scanty information, especially scanty radar information."
+    "explanation": "Rule 7 requires plotting or equivalent systematic observation. Do not make assumptions from scanty radar information."
   },
   {
     "type": "RYDAYSKIP",
@@ -1686,12 +1686,12 @@
     "category": "rydayskipTides",
     "question": "Why do two successive high waters at one port often differ in height?",
     "optionA": "The moon's declination",
-    "optionB": "The day of the week",
-    "optionC": "Compass deviation",
-    "optionD": "Changes in chart datum",
+    "optionB": "The phase of the moon",
+    "optionC": "The distance to the moon",
+    "optionD": "The longitude of the port",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The difference is the diurnal inequality, caused by the moon's declination on that day."
+    "explanation": "This difference is called diurnal inequality. It reflects the declination of the moon on that day."
   },
   {
     "type": "RYDAYSKIP",
@@ -1782,14 +1782,14 @@
     "state": "ALL",
     "questionId": "RYDS-TID-016",
     "category": "rydayskipTides",
-    "question": "Which publication shows tidal stream rates and directions over a wide area hour by hour?",
-    "optionA": "Admiralty List of Lights",
-    "optionB": "Pilot book",
-    "optionC": "Deviation card",
+    "question": "Which UKHO publication uses flow diagrams to show rates and directions across the north-west European shelf?",
+    "optionA": "Admiralty Tide Tables",
+    "optionB": "Admiralty Sailing Directions",
+    "optionC": "Admiralty List of Radio Signals",
     "optionD": "Tidal stream atlas",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "UKHO publishes tidal stream atlases showing rates and directions for the north west European shelf."
+    "explanation": "The tidal stream atlases show observed rates and directions on schematic flow diagrams."
   },
   {
     "type": "RYDAYSKIP",
@@ -2608,14 +2608,14 @@
     "state": "ALL",
     "questionId": "RYDS-LTS-003",
     "category": "rydayskipLights",
-    "question": "At night you see only a white light from a boat ahead and slightly to one side. What does it tell you?",
-    "optionA": "She is coming straight at you",
-    "optionB": "She is a sailing vessel",
-    "optionC": "You are seeing her sternlight",
-    "optionD": "She is crossing to port",
+    "question": "You are gaining on a vessel at night. You see her sternlight but neither sidelight. What is your relative position?",
+    "optionA": "Within 22.5 degrees of her bow",
+    "optionB": "Exactly on her beam",
+    "optionC": "More than 22.5 degrees abaft her beam",
+    "optionD": "Within 22.5 degrees abaft her beam",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Seeing only the sternlight and neither sidelight puts you more than 22.5 degrees abaft her beam: you would be overtaking her."
+    "explanation": "Rule 13 places you in the overtaking sector, more than 22.5 degrees abaft her beam."
   },
   {
     "type": "RYDAYSKIP",

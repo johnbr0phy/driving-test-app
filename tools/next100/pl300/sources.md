@@ -450,3 +450,44 @@ questions tagged with it.
 ## Score interpretation checked 2026-12-14
 
 [Microsoft exam scoring](https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://learn.microsoft.com/en-us/dax/removefilters-function-dax
+
+https://learn.microsoft.com/en-us/dax/allexcept-function-dax
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/dax/calculate-function-dax
+  PL300-DAX-001, PL300-DAX-003
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/dax/removefilters-function-dax
+  PL300-DAX-003
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/dax/allexcept-function-dax
+  PL300-DAX-005
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-query/data-privacy-firewall
+  PL300-GET-019
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-query/power-query-query-parameters
+  PL300-GET-022
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-roles-new-workspaces
+  PL300-MNG-006
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security
+  PL300-MNG-028
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes
+  PL300-RPT-003
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough
+  PL300-USE-006
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-tooltips
+  PL300-USE-009
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers
+  PL300-USE-012

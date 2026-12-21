@@ -1,0 +1,196 @@
+{
+  "bank": "data/ihs-ile-questions.json",
+  "sources": "tools/next100/ihsile/sources.md",
+  "items": {
+    "ILE-CON-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.uwo.ca/nca/pdfs/clinical_protocols/IHP_Amplification%20Protocol_2019.01.pdf",
+          "edition": "Ontario Infant Hearing Program, Protocol for the Provision of Amplification, 2019",
+          "locator": "Appendix E, PDF p. 35",
+          "quote": "Place selected hearing aid in the test box coupled to the HA-2 or HA-4 coupler. 2. In the simulated (test box) real-ear section of the system, choose a calibrated speech stimulus. Select a level of 65 dB SPL and measure a simulated real-ear aided response. 3. Adjust the aid to provide a close match to the average speech targets for 65 dB SPL and store the curve.",
+          "claim": "The Ontario protocol calls for storing the measured response curves from the test system. Aided sound-field thresholds do not establish verification."
+        },
+        {
+          "url": "https://www.uwo.ca/nca/pdfs/clinical_protocols/IHP_Amplification%20Protocol_2019.01.pdf",
+          "edition": "Ontario Infant Hearing Program, Protocol for the Provision of Amplification, 2019",
+          "locator": "Appendix E, PDF p. 35",
+          "quote": "Save the final settings to the hearing aid(s) and record the verification data from the real-ear and hearing aid test system and the hearing aid fitting software for the patient’s chart.",
+          "claim": "The Ontario protocol calls for storing the measured response curves from the test system. Aided sound-field thresholds do not establish verification."
+        },
+        {
+          "url": "https://www.uwo.ca/nca/pdfs/clinical_protocols/IHP_Amplification%20Protocol_2019.01.pdf",
+          "edition": "Ontario Infant Hearing Program, Protocol for the Provision of Amplification, 2019",
+          "locator": "Appendix E, PDF p. 35",
+          "quote": "Aided soundfield measurements should not form the basis for the verification of the infant’s hearing aid(s).",
+          "claim": "The Ontario protocol calls for storing the measured response curves from the test system. Aided sound-field thresholds do not establish verification."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43d416046a4bbee464ae2b922814b34f064897c98db1930706788dffebd70a06",
+        "reviewer": "independent-source-reader",
+        "reason": "Ontario Appendix E stores the measured test-box response after fitting. A software prediction is unmeasured and sound-field thresholds or speech recognition measure listener performance instead of the instrument's output.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uwo.ca/nca/pdfs/clinical_protocols/IHP_Amplification%20Protocol_2019.01.pdf": "bca0dd948e59c4d0da9c2180e44dc9a85b52e95256478d2464b7ca382753f402"
+      }
+    },
+    "ILE-CON-029": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://myhome.ihsinfo.org/common/uploaded%20files/position%20statements/practice%20profile.pdf",
+          "edition": "IHS Professional Practice Profile for Hearing Health Professionals",
+          "locator": "Malfunctioning hearing aid, PDF p. 6",
+          "quote": "In the event the patient returns with a malfunctioning hearing aid, conduct in-office internal inspection of earmold and instrument and take appropriate corrective action (suctioning wax and debris from receiver and microphone ports, cleaning corrosion from battery contacts, replacing earmold tubing, etc.). Conduct electric current drain measurement of hearing aid.",
+          "claim": "Current drain measures the current the aid draws from its battery. Test systems can use it to estimate battery life."
+        },
+        {
+          "url": "https://docs.audioscan.com/userguides/archive/Verifit2UsersGuide_4.18.pdf",
+          "edition": "Audioscan Verifit User Guide, version 4.18, 2019",
+          "locator": "Battery drain test, PDF p. 128",
+          "quote": "The battery drain test automatically measures the battery current when there is no input signal (quiescent), when the input signal is a 1 kHz tone at 65 dB SPL and the average of the currents when the input signal is 90 dB SPL at the HFA or SPA frequencies (Avg @ 90 dB). Battery life is estimated assuming 80% quiescent and 20% Avg @ 90 dB use.",
+          "claim": "Current drain measures the current the aid draws from its battery. Test systems can use it to estimate battery life."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f317d79fd6d2849b9b5234c11c2883c73025795be628184d0804129f8bb1d99",
+        "reviewer": "independent-source-reader",
+        "reason": "IHS specifies measuring the aid's current drain, and the Verifit manual uses this to estimate battery life. Voltage, contact resistance and remaining cell charge do not measure the device's current draw.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://myhome.ihsinfo.org/common/uploaded%20files/position%20statements/practice%20profile.pdf": "9ce28cd0a27a438f404d62d682f40818dc3e7d033eaa2bc607470c5b52f0e69b",
+        "https://docs.audioscan.com/userguides/archive/Verifit2UsersGuide_4.18.pdf": "a2851d08fde949701033ac6d8d3973f45b775c1681321785ea652a9461966d23"
+      }
+    },
+    "ILE-FIT-002": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.asha.org/Practice-Portal/Professional-Issues/Hearing-Aids-For-Adults/",
+          "edition": "ASHA Hearing Aids for Adults",
+          "locator": "International Speech Test Signal",
+          "quote": "the International Speech Test Signal (ISTS) was developed. It incorporates spectral and temporal features from six different languages (Holube et al., 2010). The ISTS stimulus has been used in hearing aid verification procedures as it mimics the sound of speech",
+          "claim": "The International Speech Test Signal uses spectral and timing features from six languages to approximate speech."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "486fa5f4ea4b047dd076717a646b9bd56e21322f87a8cd20becc75206cd20e5b",
+        "reviewer": "independent-source-reader",
+        "reason": "ASHA describes speech-like spectra and timing from six languages. Neither warble tones nor swept pure tones or steady noise reproduce these combined speech patterns.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.asha.org/Practice-Portal/Professional-Issues/Hearing-Aids-For-Adults/": "40d97a379f94496915beb1347abdd4e93fe91f3e53991b19a9235cfff694b576"
+      }
+    },
+    "ILE-FIT-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://docs.audioscan.com/userguides/archive/Verifit2UsersGuide_4.18.pdf",
+          "edition": "Audioscan Verifit User Guide, version 4.18, 2019",
+          "locator": "On-ear directional testing, PDF p. 89",
+          "quote": "the thick curve is the response from the front speaker and the thin curve the response to the back speaker signal.",
+          "claim": "The test compares aided responses to signals from the front and rear speakers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "74b016c39ed131a43b9ae4fbd0884148a65f91994e188c3b6a3f9c64207d47f4",
+        "reviewer": "independent-source-reader",
+        "reason": "The Verifit manual identifies the thick and thin response curves with front and back speakers respectively. Each other pair includes a lateral speaker absent from this test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.audioscan.com/userguides/archive/Verifit2UsersGuide_4.18.pdf": "a2851d08fde949701033ac6d8d3973f45b775c1681321785ea652a9461966d23"
+      }
+    },
+    "ILE-FIT-019": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.audiologyonline.com/articles/verifit-directional-mic-test-evaluating-15371",
+          "edition": "Dave Smriga, The Verifit Directional Mic Test, 2015",
+          "locator": "BTE microphone position",
+          "quote": "When it comes to BTE or RIC products, the horizontal positioning of the front and rear microphone ports is, to some extent, under your control. For instance, in the case of a conventional BTE, the length of the tubing that you use on the ear mold will influence how that hearing instrument sits behind that patient’s ear and whether or not that final resting place is creating the horizontal microphone port positioning that you desire.",
+          "claim": "Tubing length affects how the aid sits on the ear. Check that the two microphone ports lie in a horizontal plane."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fc22a53b77d2916f479e5794fcda10699d19ab880c7dc5f7ebe0829538faf2e1",
+        "reviewer": "independent-source-reader",
+        "reason": "Smriga connects tubing length to how the aid sits and whether front and rear microphone ports are horizontal. Vent, receiver and earhook assembly alignments are different features.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.audiologyonline.com/articles/verifit-directional-mic-test-evaluating-15371": "2d5fe70dbc03ba6350641ad5137c1e1521753813dcb607af0980e1e3452fbd02"
+      }
+    },
+    "ILE-INT-035": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.asha.org/practice-portal/clinical-topics/hearing-loss/",
+          "edition": "ASHA Hearing Loss",
+          "locator": "Cochlear synaptopathy and hidden hearing loss",
+          "quote": "Cochlear synaptopathy, also known as hidden hearing loss, refers to a loss of or damage to nerve connections (i.e., synapses) between the cochlea and the vestibulocochlear nerve/CN VIII. This type of hearing loss is referred to as “hidden” because it is not identified using a standard pure-tone audiometric examination (Barbee et al., 2018). It often results in an individual having trouble understanding speech in noisy environments.",
+          "claim": "Cochlear synaptopathy can impair hearing in noise without changing standard pure-tone results. It involves damage to connections between the cochlea and the eighth nerve."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6371007bbd2dd6beac66d81e758fe0752cf9a9a96ac10f959cb91d87c034143",
+        "reviewer": "independent-source-reader",
+        "reason": "ASHA links damage to cochlear nerve synapses with speech-in-noise difficulty hidden on standard threshold testing. Presbycusis and conductive or mixed threshold losses lack this specific hidden-loss definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.asha.org/practice-portal/clinical-topics/hearing-loss/": "f67daae7cf09db8a751473261f007faa7134d3e648564b8b5a2a24c552e785ce"
+      }
+    }
+  }
+}

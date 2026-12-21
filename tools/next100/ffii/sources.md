@@ -266,3 +266,66 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
 - Low, medium and high expansion foam types other than as NWCG defines the ranges; foam
   percentages for particular brands (they vary, so questions say "as marked on the container").
 - Fees, retest limits and question counts by state: they vary and are kept out of questions.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-LPS73419/pdf/GOVPUB-L35-PURL-LPS73419.pdf
+
+https://training.fema.gov/emiweb/is/icsresource/assets/ICS%20Review%20Document.pdf
+
+https://www.ecfr.gov/current/title-29/section-1910.146
+
+https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf
+
+https://www.nist.gov/glossary-term/29381
+
+https://www.usfa.fema.gov/downloads/pdf/nfirs_q494/nfirs_module_4_civilian_fire_casualty.pdf
+
+- Washington State Patrol Firefighter II, June 2024, read 2026-12-21. https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf
+  FFII-ATK-005, FFII-MNT-010, FFII-PRE-005, FFII-RPT-015
+
+- OSHA Fire Service Features of Buildings and Fire Protection Systems, 2006, read 2026-12-21. https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-LPS73419/pdf/GOVPUB-L35-PURL-LPS73419.pdf
+  FFII-ATK-011
+
+- UL FSRI Coordinated Fire Attack study, read 2026-12-21. https://fsri.org/research/study-coordinated-fire-attack-utilizing-acquired-structures
+  FFII-ATK-023
+
+- FEMA ICS Review Document, March 2018, read 2026-12-21. https://training.fema.gov/emiweb/is/icsresource/assets/ICS%20Review%20Document.pdf
+  FFII-COM-008, FFII-COM-010
+
+- NHTSA Interim Guidance for Electric and Hybrid-Electric Vehicles, DOT HS 811 575, read 2026-12-21. https://www.nhtsa.gov/sites/nhtsa.gov/files/811575-interimguidehev-hv-batt_lawenforce-ems-firedept-v2.pdf
+  FFII-EXT-012
+
+- 29 CFR 1910.146, eCFR, read 2026-12-21. https://www.ecfr.gov/current/title-29/section-1910.146
+  FFII-EXT-026
+
+- NWCG Foam vs Fire primer, October 1992, read 2026-12-21. https://www.fs.usda.gov/eng/pubs/pdf/92511209.pdf
+  FFII-FOM-004
+
+- OSHA Using Portable Generators Safely, read 2026-12-21. https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf
+  FFII-MNT-004
+
+- NIST OSAC Lexicon, read 2026-12-21. https://www.nist.gov/glossary-term/29381
+  FFII-ORG-001
+
+- NIJ Fire and Arson Scene Evidence, 2000, read 2026-12-21. https://www.ojp.gov/pdffiles1/nij/181584.pdf
+  FFII-ORG-002, FFII-ORG-011, FFII-ORG-015
+
+- Oregon DPSST Firefighter II Task Book, NFPA 1010, read 2026-12-21. https://www.oregon.gov/dpsst/FirePrograms/FireForms/NFPA%201010%20Firefighter%20II%20Task%20Book.pdf
+  FFII-PRE-003, FFII-TIC-005
+
+- US Fire Administration Smoke Alarms, read 2026-12-21. https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+  FFII-PRV-007
+
+- USFA NFIRS 5.0 Civilian Fire Casualty Module, read 2026-12-21. https://www.usfa.fema.gov/downloads/pdf/nfirs_q494/nfirs_module_4_civilian_fire_casualty.pdf
+  FFII-RPT-012
+
+- NSW RFS Thermal Imaging Cameras, volume 37 no. 2, read 2026-12-21. https://www.rfs.nsw.gov.au/__data/assets/pdf_file/0014/33125/Vol-37-No-2-Liftout-Thermal-Imaging-cameras-for-website.pdf
+  FFII-TIC-006, FFII-TIC-007
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf
+  FFII-EXT-026

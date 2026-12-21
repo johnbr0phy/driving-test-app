@@ -1,0 +1,484 @@
+{
+  "bank": "data/series-79-questions.json",
+  "sources": "tools/next100/series79/sources.md",
+  "items": {
+    "SERIES79-DDG-017": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/uscode/text/15/77k",
+          "edition": "Securities Act of 1933, Section 11",
+          "locator": "15 USC 77k(a)",
+          "quote": "when such part became effective, contained an untrue statement of a material fact or omitted to state a material fact required to be stated therein or necessary to make the statements therein not misleading",
+          "claim": "Section 11 addresses material omissions needed to keep statements accurate. Leaving out the cancellation can mislead investors about the supply arrangement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a1d4a7f2cf0bdce26efb30ebaa2256ec8e92593dc1ee9303131d4ebad872d9e",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 11 tests omissions of material facts needed to avoid misleading statements at effectiveness. A material cancellation undermines the supply disclosure, without changing the filing deadline, requiring separate registration or creating an exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/uscode/text/15/77k": "d72e0d63c55d7870b368fba5cb62add646635864018dbdff6d4ea4fcc3afa6da"
+      }
+    },
+    "SERIES79-DDG-023": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.finra.org/sites/default/files/NoticeDocument/p121304.pdf",
+          "edition": "FINRA Regulatory Notice 10-22",
+          "locator": "C. Issuer assets",
+          "quote": "Visiting and inspecting a sample of the issuer’s assets and facilities to determine whether the value of assets reflected in the financial statements is reasonable and that management’s assertions concerning the condition of the issuer",
+          "claim": "FINRA identifies visits and inspections as ways to test management's claims about the condition and value of facilities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b54a699c6f7574548369548517a1cecb9b98ddbef8b737976453baefe50fd42e",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "FINRA expressly uses inspections to test assertions about plant condition. Supplier lists, margins and planned spending do not directly establish the present condition of facilities.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.finra.org/sites/default/files/NoticeDocument/p121304.pdf": "4a032d3daaf9fe9e7b69436301836df55027dfc49c51922da45bdca081b185fe"
+      }
+    },
+    "SERIES79-EXM-002": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/17/230.506",
+          "edition": "Code of Federal Regulations, Title 17",
+          "locator": "230.506(c)(2)",
+          "quote": "All purchasers of securities sold in any offering under paragraph (c) of this section are accredited investors. (ii) Verification of accredited investor status. The issuer shall take reasonable steps to verify that purchasers of securities sold in any offering under paragraph (c) of this section are accredited investors.",
+          "claim": "Rule 506(c) allows public solicitation. All purchasers must be accredited, and the issuer must take reasonable steps to verify that status."
+        },
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/17/230.502",
+          "edition": "Code of Federal Regulations, Title 17",
+          "locator": "230.502(c)",
+          "quote": "Except as provided in § 230.504(b)(1) or § 230.506(c), neither the issuer nor any person acting on its behalf shall offer or sell the securities by any form of general solicitation or general advertising",
+          "claim": "Rule 506(c) allows public solicitation. All purchasers must be accredited, and the issuer must take reasonable steps to verify that status."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75feef4753f76b28169850e85b81386ee1167cb6cee1adc23848c96522115b63",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Rules 502(c) and 506(c) allow general solicitation but retain accredited status and reasonable verification for all purchasers. Sophistication, the 35-purchaser limit and an institutional-only restriction fail that test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/17/230.506": "781346dbccccf4cea3fdd6de6ab9be913f1e6e96e5391817e60f919fb2e0923f",
+        "https://www.law.cornell.edu/cfr/text/17/230.502": "02d7a045f48e3f37694114a1ed19d58c9bc367de3059ca591453a69d8eeaac91"
+      }
+    },
+    "SERIES79-FIN-041": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://pages.stern.nyu.edu/adamodar/pdfiles/eqnotes/packet2bshort.pdf",
+          "edition": "Aswath Damodaran, NYU Stern, Relative Valuation",
+          "locator": "Slide 9, variants of the PE ratio",
+          "quote": "Price per Share / Earnings per Share There are a number of variants on the basic PE ratio in use. They are based upon how the price and the earnings are defined.  Price: is usually the current price is sometimes the average price for the year  EPS: earnings per share in most recent financial year earnings per share in trailing 12 months (Trailing PE) forecasted earnings per share next year (Forward PE)",
+          "claim": "This version of P/E compares price per share with the earnings forecast for each share next year. Trailing P/E uses reported earnings."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5ff16b8eb9ff488e988b10368115390c650de77cb9e0d22bbee76a4773928f5",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The valuation slide assigns next-year forecast EPS to forward P/E. Cash flow and book value define other multiples, while historical EPS measures a past period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pages.stern.nyu.edu/adamodar/pdfiles/eqnotes/packet2bshort.pdf": "631b68caff0c4e6633985c1dab2630f3348dae4676b28bedc71ca58940786b6b"
+      }
+    },
+    "SERIES79-FIN-044": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/cfovhds/cfpacket1spr24.pdf",
+          "edition": "Aswath Damodaran, NYU Stern, Corporate Finance, Spring 2024",
+          "locator": "Slide 253, NPV and IRR",
+          "quote": "NPV = Sum of the present values of all cash flows on the project, including the initial investment, with the cash flows being discounted at the appropriate hurdle rate (cost of capital, if cash flow is cash flow to the firm, and cost of equity, if cash flow is to equity investors) ¤ Decision Rule: Accept if NPV > 0 ¨ Internal Rate of Return (IRR): The internal rate of return is the discount rate that makes the net present value equal zero.",
+          "claim": "At the IRR, NPV is zero. Discounting the future inflows at a lower rate raises their present value while the initial outflow stays fixed, making NPV positive."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8c606f0dcab2849d6cf57848ad3e5a69438699b5424cc0bf52fc484229a88fc",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "At IRR discounted inflows just offset the initial cost. With all later amounts positive, the lower hurdle rate raises each present value. NPV is therefore determinately positive, excluding zero and negative outcomes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/cfovhds/cfpacket1spr24.pdf": "992c939d0686b05949c2542767ba05867ab647cb30f64fb683712f9465a3a29d"
+      }
+    },
+    "SERIES79-MNA-004": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/821616/000095013508002868/b69071prprem14a.htm",
+          "edition": "Bentley Pharmaceuticals, preliminary merger proxy, 2008",
+          "locator": "Background of the merger, February 4",
+          "quote": "Deutsche Bank distributed a final bid process letter to the six remaining bidders, instructing them to prepare a final proposal for the purchase of 100% of the outstanding equity of Bentley. Bidders were advised that final bids would be due February 22, 2008, and would need to include, among other things",
+          "claim": "The seller's adviser communicates bid instructions and deadlines in a process letter. The Bentley sale process illustrates this use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8250397f65b216f8eb4cf670a4400ce823c94b5a96781884340b14ba0b3b3452",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The Bentley proxy identifies the bid process letter as the source of both due date and required proposal items. Confidentiality, investment description and advisory appointment documents serve different purposes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sec.gov/Archives/edgar/data/821616/000095013508002868/b69071prprem14a.htm": "98c9dcdedac4f154fba868a4c71ea9dada436141280a2acaa450a7fb77f45ec1"
+      }
+    },
+    "SERIES79-MNA-008": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/40570/000114036110043322/ex2_1.htm",
+          "edition": "DMCC Staffing asset purchase agreement, SEC Exhibit 2.1",
+          "locator": "Purchased and excluded assets",
+          "quote": "not purchase from Sellers, any assets, properties and rights that are not included among the Purchased Assets (collectively, the “Excluded Assets”). (a) Excluded Assets. The Excluded Assets shall include, without limitation, the following: (i) This Agreement. Any rights of Sellers under this Agreement (including any proceeds of this Agreement). (ii) Accounts Receivable.",
+          "claim": "An asset purchase agreement can identify what transfers and exclude other property, such as accounts receivable. The buyer takes the specified property directly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4af7e94405ec18b1d3bd57109a5f9d1e8c5de06b68a3b4672f86e5809fae3150",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The purchase agreement distinguishes acquired assets from excluded receivables. The direct asset transfer and retained shareholder interests exclude stock purchase, statutory combination and shareholder tender.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sec.gov/Archives/edgar/data/40570/000114036110043322/ex2_1.htm": "f005ed70be5872848d8be4dde14f8fd11f098cdc0e22910f075646132732bfe2"
+      }
+    },
+    "SERIES79-MNA-010": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/887637/000095014406010962/g04403exv2w8.htm",
+          "edition": "RailAmerica merger agreement, SEC Exhibit 2.8, 2006",
+          "locator": "Section 5.3",
+          "quote": "reasonably designate any competitively sensitive material provided to the other under this Section 5.3 as “Antitrust Counsel Only Material.” Such materials and the information contained therein shall be given only to the 21 Antitrust Law outside counsel of the recipient and will not be disclosed by outside counsel to employees, officers, directors or consultants of the recipient or any of its Affiliates unless express permission is obtained in advance from the source of the materials",
+          "claim": "The agreement restricted designated information to the recipient's outside antitrust counsel. Sharing it with employees or consultants required permission."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52e64d874118f958414ead443010941768768167afacb1cba5f8bfe19736d2ad",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 5.3 confines designated material to outside antitrust counsel absent further permission. In-house lawyers, integration officers and consultants lack that outside-counsel status.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sec.gov/Archives/edgar/data/887637/000095014406010962/g04403exv2w8.htm": "d0ddba0f3428b33760ba60a69ecd489bf1d2a8e0a76f1b0e169577d39398c505"
+      }
+    },
+    "SERIES79-MNA-015": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150",
+          "edition": "FINRA Rule 5150",
+          "locator": "5150(a)(1)",
+          "quote": "will be provided or described to the company's public shareholders, the member must disclose in the fairness opinion: (1) if the member has acted as a financial advisor to any party to the transaction that is the subject of the fairness opinion, and, if applicable, that it will receive compensation that is contingent upon the successful completion of the transaction, for rendering the fairness opinion and/or serving as an advisor;",
+          "claim": "The rule requires disclosure of compensation contingent on successful completion of the transaction for advisory or opinion work."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "050fe978e783846b4a01de776ec50964f1f993929ef795a716ff819eb92d63af",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Rule 5150(a)(1) names successful deal completion as the compensation contingency requiring disclosure. Signing, delivery and completing analysis can occur without a successful transaction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150": "c2cf69f4fdc989cad386cfe248a576182496a4dc964104662c5e6a334eb8ee70"
+      }
+    },
+    "SERIES79-MNA-017": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150",
+          "edition": "FINRA Rule 5150",
+          "locator": "5150(a)",
+          "quote": "will be provided or described to the company's public shareholders, the member must disclose in the fairness opinion:",
+          "claim": "The opinion must disclose whether a fairness committee approved or issued it. The rule asks for that disclosure even if no such approval occurred."
+        },
+        {
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150",
+          "edition": "FINRA Rule 5150",
+          "locator": "5150(a)(5)",
+          "quote": "whether or not the fairness opinion was approved or issued by a fairness committee",
+          "claim": "The opinion must disclose whether a fairness committee approved or issued it. The rule asks for that disclosure even if no such approval occurred."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c550374409e38db275a13db46e3cd82282973f06c8c38a9313aaf9cc87ff975",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Rule 5150(a)(5) requires disclosure of whether a fairness committee acted. Compensation, underwriting and audit committees are absent from this approval or issuance requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150": "c2cf69f4fdc989cad386cfe248a576182496a4dc964104662c5e6a334eb8ee70"
+      }
+    },
+    "SERIES79-MNA-025": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/945764/000094576423000102/den-20230713.pdf",
+          "edition": "Denbury merger agreement, Form 8-K/A, July 2023",
+          "locator": "Conditions to the merger, HSR Act",
+          "quote": "consummate the Merger are subject to the satisfaction of the following conditions: (a) no injunction or other order issued by a court of competent jurisdiction or Applicable Law or legal prohibition shall prohibit or make illegal the consummation of the Merger; (b) the adoption and approval of this Agreement and the transactions contemplated hereby, including the Merger, by the Requisite Company Vote shall have been obtained; (c) any applicable waiting period under the HSR Act (including any extension thereof) shall have expired or been terminated;",
+          "claim": "Expiry or termination of the required waiting period is a condition to completing the merger. The Denbury agreement illustrates this provision."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "917299daf6b170254eecbd88411ef6f25523d411c747cf009219b5ca6dc8ff72",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The merger conditions explicitly include waiting-period expiration or termination. This regulatory contingency is separate from pricing, funding duration and bid solicitation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sec.gov/Archives/edgar/data/945764/000094576423000102/den-20230713.pdf": "7db8972efeee0ecdd042bfa13c8c1e31f95db2ce63b3938d9bf0dc102e508d0f"
+      }
+    },
+    "SERIES79-MNA-026": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch25.pdf",
+          "edition": "Aswath Damodaran, Investment Valuation, chapter 25",
+          "locator": "Classifying acquisitions",
+          "quote": "After this transaction, the acquired firm can cease to exist as a publicly traded firm and become a private business. These acquisitions are called management buyouts, if managers are involved, and leveraged buyouts, if the funds for the tender offer come predominantly from debt.",
+          "claim": "A leveraged buyout uses debt for most of the purchase funding. The analysis models the acquisition on that financing basis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d426001127196ca88e7a4d1473b89bed42c0f666f287b789331dc1b1956fa96f",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Predominantly debt-funded privatization is the LBO structure in the cited acquisition classification. Comparables, prior deals and dividend forecasts are valuation benchmarks rather than models of this financing structure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch25.pdf": "5c9a23d634aadd52f3362bee81f14d6117b35e9c00ac08ff6385771f79e97dde"
+      }
+    },
+    "SERIES79-PUB-001": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/17/230.430",
+          "edition": "Code of Federal Regulations, Title 17",
+          "locator": "230.430(a)",
+          "quote": "A form of prospectus filed as a part of the registration statement shall be deemed to meet the requirements of section 10 of the Act for the purpose of section 5(b)(1) thereof prior to the effective date of the registration statement, provided such form of prospectus contains substantially the information required by the Act",
+          "claim": "Rule 430 permits a preliminary prospectus meeting its conditions before effectiveness. Section 5 bars completing a sale until the registration statement takes effect."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77e.htm",
+          "edition": "Securities Act of 1933, Section 5",
+          "locator": "15 USC 77e(a)",
+          "quote": "Unless a registration statement is in effect as to a security, it shall be unlawful for any person, directly or indirectly— (1) to make use of any means or instruments of transportation or communication in interstate commerce or of the mails to sell such security through the use or medium of any prospectus or otherwise;",
+          "claim": "Rule 430 permits a preliminary prospectus meeting its conditions before effectiveness. Section 5 bars completing a sale until the registration statement takes effect."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "170537726c2ee2cf47cab4289d9869999b6b41679149cdcc57350c0e7510d797",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Rule 430 provides a pre-effectiveness prospectus route under stated conditions. Section 5 bars completed sales, including by telephone, binding sale commitments and delivery after sale in this interstate offering.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/17/230.430": "370fd66571119cc63e45d86c1d2a910d2c1e720b95d2a9b23e908bcde3d074c5",
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77e.htm": "ddb0c03ae69acf0f86c30787a53d3601757b38377ab2ea68a4b7cd143ec396de"
+      }
+    },
+    "SERIES79-PUB-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/17/230.134",
+          "edition": "Code of Federal Regulations, Title 17",
+          "locator": "230.134(a)(4)",
+          "quote": "The price of the security, or if the price is not known, the method of its determination or the bona fide estimate of the price range as specified by the issuer or the managing underwriter or underwriters;",
+          "claim": "Rule 134 allows a bona fide estimate of the offering range specified by the issuer or managing underwriter. It does not invite predictions about later trading prices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bfd4e007862251a70fc7d28f0c577def30f621abef73846dde6e309a06edacc9",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Rule 134(a)(4) permits a bona fide estimate of the offering range specified by the issuer or managing underwriter. Analyst forecasts, trading targets and broker estimates of closing prices address secondary trading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/17/230.134": "28863f1cd2c814d1bfc56c02c19f359cee077678719018b7d69b7b337d375e82"
+      }
+    },
+    "SERIES79-SYN-016": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5141",
+          "edition": "FINRA Rule 5141",
+          "locator": "5141(a)",
+          "quote": "participates in a selling syndicate or selling group or that acts as the single underwriter in connection with a fixed price offering shall offer or grant, directly or indirectly, to any person or account that is not a member of the selling syndicate or selling group or that is a person or account other than the single underwriter any securities in the offering at a price below the stated public offering price",
+          "claim": "Rule 5141 covers direct and indirect price reductions. A linked advisory fee rebate counts even if the stated share price stays fixed."
+        },
+        {
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5141",
+          "edition": "FINRA Rule 5141",
+          "locator": "5141.01",
+          "quote": "any selling concession, discount or other allowance, credit, rebate, reduction of any fee (including any advisory or service fee)",
+          "claim": "Rule 5141 covers direct and indirect price reductions. A linked advisory fee rebate counts even if the stated share price stays fixed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5533ca748a64b1a6f8ed72eab01879db13a73e53bf2ab5be44e4327b7ac09ea9",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Rule 5141(a) covers direct and indirect reductions, and 5141.01 expressly includes an advisory rebate. Both concessions fall within the restriction regardless of who solicited them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5141": "37bbaf0fbd7379c8a5c9b7b5a548f592a7b22972cdee36165e47db1f4759bfd9"
+      }
+    },
+    "SERIES79-TND-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/17/240.14e-2",
+          "edition": "Code of Federal Regulations, Title 17",
+          "locator": "240.14e-2(a)",
+          "quote": "statement disclosing that the subject company: (1) Recommends acceptance or rejection of the bidder's tender offer; (2) Expresses no opinion and is remaining neutral toward the bidder's tender offer; or (3) Is unable to take a position with respect to the bidder's tender offer. Such statement shall also include the reason(s) for the position (including the inability to take a position) disclosed therein.",
+          "claim": "The target may report that it cannot take a position. It must explain why, just as it must explain a recommendation or a neutral stance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91db8108cda76d3e91d06abde9961115315ea555bb9c00702aa220eff5fead7b",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Rule 14e-2 permits an inability statement with reasons. Neutrality is a separate response that also needs reasons, while automatic rejection and extension requests are not the stated position.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/17/240.14e-2": "459a41b0874a932545e811c54cfcd55aaffe574ba7ba66c1db40f47bdf212fd1"
+      }
+    }
+  }
+}

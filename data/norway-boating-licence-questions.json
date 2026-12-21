@@ -60,14 +60,14 @@
     "state": "ALL",
     "questionId": "NOBAT-SJO-005",
     "category": "nobatSjomannskap",
-    "question": "En person med seilervest uten krage blir bevisstløs i sjøen og ligger på magen. Hva er faren med denne vesten?",
-    "optionA": "Den snur ikke personen over på ryggen",
-    "optionB": "Den mister oppdriften når den blir våt",
-    "optionC": "Den glir av når armene er slappe",
-    "optionD": "Den løfter beina høyere enn hodet i vannet",
+    "question": "Hvilke av disse vestene er laget for å hjelpe en bevisstløs person over på ryggen i vannet?",
+    "optionA": "Bare redningsvesten på 100 N",
+    "optionB": "Bare flytevesten på 50 N",
+    "optionC": "Både flytevesten på 50 N og redningsvesten på 100 N",
+    "optionD": "Verken flytevesten på 50 N eller redningsvesten på 100 N",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "En flytevest uten krage snur ikke en bevisstløs person fra mage til rygg. Det er redningsvesten med krage som er laget for det."
+    "explanation": "En flytevest på 50 N gir en loddrett flytestilling. Kragen og flyteelementene på en redningsvest på 100 N bidrar til å snu personen på ryggen, men klær og sjøgang kan redusere effekten."
   },
   {
     "type": "NOBAT",
@@ -424,14 +424,14 @@
     "state": "ALL",
     "questionId": "NOBAT-SJO-031",
     "category": "nobatSjomannskap",
-    "question": "Starteren på påhengsmotoren går rundt som normalt, men motoren tenner ikke. Hva kan være årsaken?",
-    "optionA": "Startbatteriet er helt utladet",
-    "optionB": "Hovedstrømbryteren er slått av",
-    "optionC": "Dødmannsknappen er ikke på plass",
-    "optionD": "Startmotoren har brent seg fast",
+    "question": "Hva kan du oppleve på en påhengsmotor når dødmannsknappen er fjernet?",
+    "optionA": "Motoren går bare på tomgang",
+    "optionB": "Motoren tenner når du setter den i gir",
+    "optionC": "Starteren går uten at motoren tenner",
+    "optionD": "Motoren går bare med choke",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Når starteren går rundt, men motoren ikke tenner, kan årsaken være at dødmannsknappen ikke er satt på plass."
+    "explanation": "Starteren kan gå rundt, men en manglende dødmannsknapp kan hindre motoren i å tenne."
   },
   {
     "type": "NOBAT",
@@ -494,14 +494,14 @@
     "state": "ALL",
     "questionId": "NOBAT-SJO-036",
     "category": "nobatSjomannskap",
-    "question": "Båten har fått dieseldyr. Hva kan de føre til?",
-    "optionA": "Utladet startbatteri",
-    "optionB": "Rust på propellakselen",
-    "optionC": "For høyt oljetrykk i motoren",
-    "optionD": "Tett drivstoffilter",
+    "question": "En båt får motorstans etter at det har kommet dieseldyr i tanken. Hvor kan dieseldyrene ha ført til en tilstopping?",
+    "optionA": "I luftingen på tanken",
+    "optionB": "I sjøvannsfilteret",
+    "optionC": "I påfyllingsrøret",
+    "optionD": "I drivstoffilteret",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Dieseldyr kan tette drivstoffilteret."
+    "explanation": "Dieseldyr kan tette drivstoffilteret og føre til motorstans."
   },
   {
     "type": "NOBAT",
@@ -1376,14 +1376,14 @@
     "state": "ALL",
     "questionId": "NOBAT-LOV-051",
     "category": "nobatLover",
-    "question": "Produsentskiltet oppgir største last for en båt med påhengsmotor. Hva er regnet med i tallet?",
-    "optionA": "Vekten av tomt skrog",
-    "optionB": "Vekten av båthengeren",
-    "optionC": "Vekten av motoren",
-    "optionD": "Vekten av fortøyningsbøyen",
+    "question": "Produsentskiltet viser 450 kg største last. Påhengsmotoren veier 90 kg. Hvor mye gjenstår til annen last?",
+    "optionA": "450 kg",
+    "optionB": "540 kg",
+    "optionC": "360 kg",
+    "optionD": "405 kg",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Største last på produsentskiltet omfatter også vekten av påhengsmotoren."
+    "explanation": "Påhengsmotoren regnes med i største last. Trekk 90 kg fra 450 kg, så gjenstår 360 kg."
   },
   {
     "type": "NOBAT",

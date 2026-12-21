@@ -1,0 +1,357 @@
+{
+  "bank": "data/pl-300-questions.json",
+  "sources": "tools/next100/pl300/sources.md",
+  "items": {
+    "PL300-DAX-001": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dax/calculate-function-dax",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "CALCULATE, Boolean filter expressions",
+          "quote": "It can reference columns from a single table. It can't reference measures.",
+          "claim": "The comparison between Price and Cost uses columns from one table. A Boolean filter argument cannot reference the Margin measure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a671d5e19c4bc3ebfad16c7200208524f0f0176d385f022d0016e2e37be3f1f",
+        "reviewer": "independent-g3-review",
+        "reason": "Price and Cost are same-table columns. Each competing predicate references Margin, violating the explicit Boolean filter prohibition on measures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/calculate-function-dax": "b728a30debd9ed379e906173b2a53958193ba832fd377478c69091b3300d79d5"
+      }
+    },
+    "PL300-DAX-003": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dax/calculate-function-dax",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "CALCULATE, Filter modifier functions",
+          "quote": "The ALL function and its variants behave as both filter modifiers and as functions that return table objects. If your tool supports the REMOVEFILTERS function, use it to remove filters.",
+          "claim": "REMOVEFILTERS clears filters without returning a table. ALL and its variants also return table objects."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dax/removefilters-function-dax",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "REMOVEFILTERS, Remarks",
+          "quote": "REMOVEFILTERS can only be used to clear filters but not to return a table.",
+          "claim": "REMOVEFILTERS clears filters without returning a table. ALL and its variants also return table objects."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d582fa340a8adae3dee49578d334f4520f2cf9a96f93a4e9cd3d71e5805cc848",
+        "reviewer": "independent-g3-review",
+        "reason": "REMOVEFILTERS only clears filters. ALL, ALLEXCEPT and ALLNOBLANKROW belong to the ALL family that can also produce tables.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/calculate-function-dax": "b728a30debd9ed379e906173b2a53958193ba832fd377478c69091b3300d79d5",
+        "https://learn.microsoft.com/en-us/dax/removefilters-function-dax": "8969525ca54208c5fc499d1801aa5adb64bfe9d718053dde4c9aa569539df4a8"
+      }
+    },
+    "PL300-DAX-005": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dax/allexcept-function-dax",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "ALLEXCEPT, syntax and parameters",
+          "quote": "Removes all context filters in the table except filters that have been applied to the specified columns. Syntax ALLEXCEPT(<table>,<column>[,<column>[,…]])",
+          "claim": "ALLEXCEPT keeps the filter on the named Country column and clears other filters on Customer, including City."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff201c39609550a69b7cfcee059dbd018307e26340dcb6be9fe11a02d49be38e",
+        "reviewer": "independent-g3-review",
+        "reason": "ALLEXCEPT retains the named Country filter and clears City from that table. Reversing them, keeping both or clearing both contradicts the exception list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/allexcept-function-dax": "570bb8f2887266e5142cb4c682e29bcdb00062f27b76f23cff527fd4b4794a5a"
+      }
+    },
+    "PL300-GET-019": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-query/data-privacy-firewall",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Data Privacy Firewall, workaround",
+          "quote": "One option is to disable the Firewall altogether (via the Privacy option labeled Ignore the Privacy Levels and potentially improve performance).",
+          "claim": "Ignoring privacy levels disables the Data Privacy Firewall. Query folding can then embed CSV values in the SQL statement for the join."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-query/data-privacy-firewall",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Data Privacy Firewall, folding example",
+          "quote": "Power Query to inline the CSV data into a SQL statement and ask the SQL database to perform the join. This is how unintentional data leakage can happen.",
+          "claim": "Ignoring privacy levels disables the Data Privacy Firewall. Query folding can then embed CSV values in the SQL statement for the join."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-query/data-privacy-firewall",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Privacy levels and partitions",
+          "quote": "If both sources are marked Private, or one is marked Public and one is marked Organizational, or they're marked using some other combination of privacy levels, then bidirectional sharing isn't allowed. It's not safe for them to both be evaluated in the same partition.",
+          "claim": "Ignoring privacy levels disables the Data Privacy Firewall. Query folding can then embed CSV values in the SQL statement for the join."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dfdecb4be902dc50bdded7e5747587866ecc6d9112283b5b75b9ea8c6474b43e",
+        "reviewer": "independent-g3-review",
+        "reason": "Private sources cannot share the folding partition while privacy rules apply. Folding plus ignored privacy permits inlining the CSV in SQL, while disabling folding removes that optimization.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-query/data-privacy-firewall": "5ad605e6f40180167877bec8ce305ea297dfef4d4640bdc6e1353bcb74d79a3a"
+      }
+    },
+    "PL300-GET-022": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-query/power-query-query-parameters",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Parameters, Suggested values",
+          "quote": "Query: Uses a list query (a query whose output is a list) to provide the list of suggested values that you can later select for the Current Value.",
+          "claim": "The Query setting expects a list. A table with a single column is still a table."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4607da48f49a555d9136fab0f30127ee8affd6909f2a8b7846b9743eebd7e605",
+        "reviewer": "independent-g3-review",
+        "reason": "The Query option expressly consumes a list query. Single-column tables, records and comma-separated scalar text retain incompatible output types.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-query/power-query-query-parameters": "133005ad2c7a1ae9b08b8e01d4595e07e3b787f7eabde29371dd06a92be6b9e5"
+      }
+    },
+    "PL300-MNG-006": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-roles-new-workspaces",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Workspace roles, Analyze in Excel",
+          "quote": "To allow users with the Viewer role to Analyze in Excel or export underlying data from the semantic models in the workspace, give them Build permission on the appropriate semantic model",
+          "claim": "Grant Build on the semantic model to a Viewer who needs to analyze it in Excel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "66168f974709ab88fd912fa428824a15bee2a2f11d0b66332a41ed1e532470f2",
+        "reviewer": "independent-g3-review",
+        "reason": "Microsoft specifies Build as the additional model grant for a Viewer using Analyze in Excel. Read, Write and Reshare are not this named permission.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-roles-new-workspaces": "1f298e69cad19b93be19371599a3c849ef2c1410416ecc43982ca59f42ef2b21"
+      }
+    },
+    "PL300-MNG-028": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Bi-directional cross-filtering with RLS",
+          "quote": "By default, row-level security filtering uses single-directional filters, whether the relationships are set to single direction or bi-directional. You can manually enable bi-directional cross-filtering with row-level security by selecting the relationship and checking the Apply security filter in both directions checkbox.",
+          "claim": "RLS filters travel in one direction by default. Bidirectional RLS requires the separate Apply security filter in both directions setting."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe93e259aa07667cb38740c3336c370dced5c39caea60be90e5ad91499433c2b",
+        "reviewer": "independent-g3-review",
+        "reason": "RLS defaults to one-way propagation even on a bidirectional relationship. Dual security flow requires its own setting, and no visual choice governs this propagation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security": "8e967c30bcb689e64c6a5f1136a7896e0abbdd0a9a0d7c1f0ad02265430cdfd1"
+      }
+    },
+    "PL300-RPT-003": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Report themes, Design ribbon",
+          "quote": "Import theme lets you select a report theme file to use in the report. Download theme exports the current theme",
+          "claim": "Choose Import theme on the Design ribbon to apply the JSON file. Download theme exports the current report theme."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Import a custom theme",
+          "quote": "To import a custom theme JSON file in Power BI Desktop, use either option: On the Design ribbon, select Import theme, and then choose the JSON file.",
+          "claim": "Choose Import theme on the Design ribbon to apply the JSON file. Download theme exports the current report theme."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a056a6278cd297b2e6f01672d7b306d29ec6a2dffa3d74f45b622c13f7da845",
+        "reviewer": "independent-g3-review",
+        "reason": "Current Microsoft guidance identifies Design > Import theme for an existing JSON file. Download exports, Home is the wrong tab and data import does not apply a theme.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes": "b0cbd55040cbc83917e34ee19f98fc4d9d4fba4b4a45b2eb72818a82b06ae85a"
+      }
+    },
+    "PL300-USE-006": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Drillthrough page missing from the context menu",
+          "quote": "Verify that the drillthrough filter field is present in the Drillthrough filters well on the target page. Make sure the field used in the source visual matches the field in the drillthrough filter.",
+          "claim": "The detail page needs the field from the source visual in its Drillthrough filters well. Power BI adds the Back button when you add the field."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Create a drillthrough page",
+          "quote": "After you add the field, Power BI automatically adds a back button to the page.",
+          "claim": "The detail page needs the field from the source visual in its Drillthrough filters well. Power BI adds the Back button when you add the field."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ac61c38b793b4563f748648ba7ecfa2606724d1fe4f69692c09e67e91f2b48d",
+        "reviewer": "independent-g3-review",
+        "reason": "The target page needs the matching source field in its dedicated drillthrough well. Summary filters and ordinary page filters do not register the destination.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough": "f08a8511b8e2262ed7b44ed6bbcdb82bdef31f0e13aa74382ef7571cf8789dc2"
+      }
+    },
+    "PL300-USE-009": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-tooltips",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Configure your tooltip report page",
+          "quote": "Turn the Tooltip slider to On in the Page Information card to make the page a tooltip.",
+          "claim": "Turn on Tooltip in Page Information. The Tooltip canvas template adjusts dimensions, but any page size can work."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-tooltips",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Create a report tooltip page",
+          "quote": "This template provides a canvas size optimized for tooltips. Your tooltip can be any size",
+          "claim": "Turn on Tooltip in Page Information. The Tooltip canvas template adjusts dimensions, but any page size can work."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0798cca605f3ae72f65a9006c9a91d6d2756ef9baa4ee97edb958445ea14238",
+        "reviewer": "independent-g3-review",
+        "reason": "Page Information activates the tooltip. The template only changes dimensions and other sizes work, excluding template-only, both-required and neither-required choices.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-tooltips": "6a8026e8750bb91841abec5b27964053d244fc933deb30dd1958adcd982ca8cd"
+      }
+    },
+    "PL300-USE-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Sync slicers across pages",
+          "quote": "If you sync a slicer to a page but don't make it visible on that page, slicer selections made on other pages still filter the data on that page.",
+          "claim": "Sync controls which pages receive the selection. A hidden synced slicer still filters page 3."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dc1cfeab7df97bf99b0b01a3d786ec4a83474a69160b65ae1390ceb49e6ade0",
+        "reviewer": "independent-g3-review",
+        "reason": "The synchronization setting still applies selections when the slicer is hidden. West therefore filters page 3 and the slicer stays unseen, unlike the visible or unchanged alternatives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers": "9f6b90fe9ba25fb1b52c7bc4f85561b3b80421ec4ca94a8491528c76daa5981c"
+      }
+    }
+  }
+}

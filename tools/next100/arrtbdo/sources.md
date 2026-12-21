@@ -57,3 +57,20 @@ These are text practice items. Omit proprietary console commands, patient images
 ## Content review, 2026-12-13
 
 Rechecked both practice forms against the January 2027 ARRT outline and Attachment A. The December 2026 allocation remains distinct. Sources for the revised cases include the BHOF sections on aging and calcium supplements, IAEA sections 3.6.3 (pregnancy) and 4.5 (fan beam magnification), the DXA practice guideline on positioning, artifacts and repeat scans, and ISCD's adult positions on precision, spine exclusions, monitoring and TBS. Recomputed dose conversions, historical height loss, areal BMD and change against local precision.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://pure.rug.nl/ws/portalfiles/portal/1235591254/s00259-024-06912-6_1_.pdf
+
+https://medlineplus.gov/lab-tests/bone-density-scan/
+
+- International Working Group on DXA Best Practices, updated practice guideline, EJNMMI 2025, read 2026-12-21. https://pure.rug.nl/ws/portalfiles/portal/1235591254/s00259-024-06912-6_1_.pdf
+  ARRTBDO-FLW-001, ARRTBDO-FLW-002
+
+- IAEA Human Health Series 15, 2013 edition, read 2026-12-21. https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1479_web.pdf
+  ARRTBDO-FLW-002, ARRTBDO-QUA-014
+
+- MedlinePlus Bone Density Scan, read 2026-12-21. https://medlineplus.gov/lab-tests/bone-density-scan/
+  ARRTBDO-QUA-014

@@ -138,3 +138,35 @@ above (read 2026-12-07).
 - HZW-HAZ-008, HZW-DRM-015 and HZW-PPE-009 were reworded in plain words, same fact and key.
 - Kept as keyed, source confirmed: HZW-REG-005, HZW-HAZ-022, HZW-SIT-019, HZW-MON-007,
   HZW-DRM-004, HZW-PPE-016, HZW-DEC-001, HZW-DEC-010, HZW-DEC-014, HZW-MED-006, HZW-MED-014.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.labor.nc.gov/osh/osh-enforcement-procedures/cpl-02-02-071-technical-enforcement-and-assistance-guidelines-hazardous-waste-site-and-rcra/open
+
+https://www.ecfr.gov/current/title-29/section-1910.120
+
+https://portal.ct.gov/-/media/cfpc/files/new-items-2019/uploaded-files/instructor-lesson-plans/uploaded-files/unit-hm/hm-311-ch-15--air-montoring-ppt-instructor-notes.pdf
+
+https://www.ecfr.gov/current/title-29/section-1910.134
+
+- OSHA CPL 02-02-071, November 2003, read 2026-12-21. https://www.labor.nc.gov/osh/osh-enforcement-procedures/cpl-02-02-071-technical-enforcement-and-assistance-guidelines-hazardous-waste-site-and-rcra/open
+  HZW-DEC-003, HZW-PPE-016, HZW-SIT-014
+
+- 29 CFR 1910.120, eCFR, read 2026-12-21. https://www.ecfr.gov/current/title-29/section-1910.120
+  HZW-DRM-012, HZW-EMR-019, HZW-MON-003, HZW-MON-016, HZW-REG-013, HZW-REG-019
+
+- Connecticut Fire Academy HM 3.1.1, Air Monitoring, read 2026-12-21. https://portal.ct.gov/-/media/cfpc/files/new-items-2019/uploaded-files/instructor-lesson-plans/uploaded-files/unit-hm/hm-311-ch-15--air-montoring-ppt-instructor-notes.pdf
+  HZW-MON-009
+
+- 29 CFR 1910.134, eCFR, read 2026-12-21. https://www.ecfr.gov/current/title-29/section-1910.134
+  HZW-RSP-011
+
+Federal regulations checked against the printed CFR on 2026-12-21.
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf
+  HZW-DRM-012, HZW-EMR-019, HZW-MON-003, HZW-MON-016, HZW-REG-013, HZW-REG-019
+
+- https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-134.pdf
+  HZW-RSP-011

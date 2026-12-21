@@ -1,0 +1,302 @@
+{
+  "bank": "data/asa-101-keelboat-sailing-questions.json",
+  "sources": "tools/next100/asa101/sources.md",
+  "items": {
+    "ASA101-PRT-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf",
+          "edition": "MIT, Sailing booklet, Spring 2007",
+          "locator": "Section 13",
+          "quote": "Larger boats, such as MIT’s Rhodes 19’s, have a ﬁxed keel in place of the centerboard. This heavy keel gives the boat the additional advantage of much more stability and makes it diﬃcult to capsize. It has the disadvantage of making the boats diﬃcult to take out of the water.",
+          "claim": "The heavy keel acts as ballast, increasing stability and making capsize harder. It also makes hauling the boat out harder."
+        },
+        {
+          "url": "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf",
+          "edition": "New York Naval Militia, MEBS Seamanship Manual",
+          "locator": "Glossary, Ballast",
+          "quote": "Ballast: Weight placed in a vessel to maintain its stability.",
+          "claim": "The heavy keel acts as ballast, increasing stability and making capsize harder. It also makes hauling the boat out harder."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "817b463c0b84f8e225cd40666ae6d50e0fc51215f89791e725bca511abf93ea6",
+        "reviewer": "independent-4-evidence",
+        "reason": "MIT describes greater stability and harder haul-out with the heavy fixed keel. The ballast definition supports the mechanism, unlike claims about easier launching or reduced weight.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf": "5f2ed6df09fd4a5bce5b95c0845545552a87c9b15a82d7c4ab1a2caf9f9450bb",
+        "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf": "4d0431920dbcff3c99b34e830eb800d5c5397133f31ff27800fc5bbea3d4bb05"
+      }
+    },
+    "ASA101-PTS-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf",
+          "edition": "MIT, Sailing booklet, Spring 2007",
+          "locator": "Section 9",
+          "quote": "If you are going from a beam reach in one direction to a beam reach in the opposite direction, a 180◦ turn will be required.",
+          "claim": "Going from a beam reach one way to a beam reach the other way is a full reversal of course, a 180-degree turn."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9afa928e7e9c441895086663f53bb0417f3d084b0bbc8801361dc620f3441e43",
+        "reviewer": "independent-4-evidence",
+        "reason": "MIT directly gives 180 degrees for the opposite beam reaches. These are reciprocal headings, excluding quarter turns or turns beyond a reversal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf": "5f2ed6df09fd4a5bce5b95c0845545552a87c9b15a82d7c4ab1a2caf9f9450bb"
+      }
+    },
+    "ASA101-PTS-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf",
+          "edition": "MIT, Sailing booklet, Spring 2007",
+          "locator": "Section 15, position 1",
+          "quote": "Starting with the No. 1 position, the boat is shown headed into the wind with the sail luﬃng as it would be when at the mooring.",
+          "claim": "At a mooring in these conditions the boat normally lies head to wind, with the sail luffing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cbffff0d98cf99e10613a21a20cd2717baa82f64d58e085c2d5b96d13ccc53d7",
+        "reviewer": "independent-4-evidence",
+        "reason": "The mooring example in section 15 has the sail luffing with the bow into the wind. None of the other sailing angles is that position.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf": "5f2ed6df09fd4a5bce5b95c0845545552a87c9b15a82d7c4ab1a2caf9f9450bb"
+      }
+    },
+    "ASA101-SAF-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf",
+          "edition": "USCG, A Boater’s Guide to the Federal Requirements for Recreational Boats, 2023",
+          "locator": "Child Life Jacket Requirements, p. 14",
+          "quote": "Child-size PFDs are often approved for specific weight ranges. Check the “User Weight” on the label and for an approval statement that will read something like: “approved for use on recreational boats and uninspected commercial vessels not carrying passengers for hire by persons weighing “less than 30, lbs.,” “30 to 50 lbs.,” “less than 50 lbs.,” or “50 to 90 lbs.” Caution: When trying to decide on the right size PFD, the fit, snug but not tight, is the most important characteristic.",
+          "claim": "Check that the child falls in the approved weight range as well as checking for a snug fit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa6ed9c072a9a3743003fd87c1f8c6192380ae5c191f6b2eacf2da33446e9d51",
+        "reviewer": "independent-4-evidence",
+        "reason": "The USCG label examples specify user weight ranges for child sizes. Height, age and torso length do not replace checking that approval range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf": "8379d7ad2af3f2f997a621f76bd31609c3da1e872163c52ee6c2bcdc43865a4b"
+      }
+    },
+    "ASA101-SAI-020": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.northsails.com/en-us/blogs/north-sails-blog/j105-tuning-guide",
+          "edition": "North Sails, J/105 Tuning Guide",
+          "locator": "Part 3, Mainsail Angle of Attack",
+          "quote": "The traveler controls the boom angle to the centerline of the boat, which is described as the angle of attack to the wind.",
+          "claim": "Moving the traveler changes the boom angle relative to the centerline, adjusting the angle of attack."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6b862aa06853b29e27eaf4bf6d95d71045dafb80a72891091792f00a596d5be7",
+        "reviewer": "independent-4-evidence",
+        "reason": "The J/105 guide identifies boom angle relative to the centerline as the traveler adjustment. Sail foot tension, rake and head height involve other controls.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.northsails.com/en-us/blogs/north-sails-blog/j105-tuning-guide": "ce4ce6f4071bff4f30ed1fef61504a4a0dd086c8beee8c601b64d17fe62be974"
+      }
+    },
+    "ASA101-SAI-024": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://edept.cgaux.org/pdf/Chapter_4%20_Rigging_and_Boat_Handling.pdf",
+          "edition": "US Coast Guard Auxiliary, Sailing course",
+          "locator": "Chapter 4, slide 12",
+          "quote": "Slide 12: Roller Furling Headsails • Commonly used on cruising boats • Easy to furl and unfurl • Very large genoas accommodated easily • Allows partial sail exposure Retract partially in very heavy winds",
+          "claim": "Partial furling leaves less sail exposed in heavy wind."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f81f93d0793dc427377430d64d475364f6871f3da8ebfb230d9bb5a9d288b8e",
+        "reviewer": "independent-4-evidence",
+        "reason": "Slide 12 explicitly permits partial exposure by furling on a cruising boat. It does not describe moving the tack, altering stay length or moving the lead.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://edept.cgaux.org/pdf/Chapter_4%20_Rigging_and_Boat_Handling.pdf": "8ce00ed7f8d61f0101b03fc21d380212328be1325f2a007cdfbca811c193ad0a"
+      }
+    },
+    "ASA101-SAI-027": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://edept.cgaux.org/pdf/Chapter_11_More_on_Sail_Trim_and_Boat_Handling.pdf",
+          "edition": "US Coast Guard Auxiliary, Sailing course",
+          "locator": "Chapter 11, slide 16",
+          "quote": "Most boats employ a rail allowing a jib block to be adjustable fore and aft, -- called a “jib car” Jib block are adjusted to make sail fuller or flatter to match wind conditions",
+          "claim": "Moving the sheet block fore or aft lets the crew make the sail fuller or flatter to suit the wind."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1bfb48a7333c6829ba86eabeff64b3ece677cd250a71a6895c7ec353e99924d9",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Auxiliary describes shifting the sheet block on its track to vary fullness. The adjustment is not a change to stay length, luff length or tack height.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://edept.cgaux.org/pdf/Chapter_11_More_on_Sail_Trim_and_Boat_Handling.pdf": "8dced16c0d9c6746f096046b2f9c13872b411ececb1c9595ca427d6e625d1021"
+      }
+    },
+    "ASA101-SEA-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf",
+          "edition": "New York Naval Militia, MEBS Seamanship Manual",
+          "locator": "Chapter 2, p. 31",
+          "quote": "Reef knots are primarily used to join two lines of equal size and similar material. Caution should be used if the line is going to be under heavy strain since the reef knot can jam badly and become difficult to untie afterwards. Reef knots are best used to finish securing laces (canvas cover, awning, sail to a gaff, etc.), temporary whippings, and other small stuff.",
+          "claim": "A reef knot suits light work such as finishing cover laces. It can jam under heavy strain."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "893828bcc1596791a342e4e9e4d1ee764c15fa1087aca4a66fb4a150335ab782",
+        "reviewer": "independent-4-evidence",
+        "reason": "The manual recommends the reef knot for finishing cover laces and explicitly warns of jamming under high strain. None of the other knots is its choice in this example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf": "4d0431920dbcff3c99b34e830eb800d5c5397133f31ff27800fc5bbea3d4bb05"
+      }
+    },
+    "ASA101-SEA-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://edept.cgaux.org/pdf/Chapter_14_Lines_and_Knots_for_Your_Boat.pdf",
+          "edition": "US Coast Guard Auxiliary, Sailing course",
+          "locator": "Chapter 14, slide 14",
+          "quote": "Slide 14: Clove Hitch Instructor: (click to show bullets) Student: Explain that this hitch is used to tie a line to a piling or fender rail.",
+          "claim": "A clove hitch attaches the line to a rail or piling. An added half hitch helps keep it from working loose."
+        },
+        {
+          "url": "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf",
+          "edition": "New York Naval Militia, MEBS Seamanship Manual",
+          "locator": "Chapter 2, pp. 26-27",
+          "quote": "A clove hitch is the best all-around knot for securing a line to a ring or spar. Correctly tied, a clove hitch will not jam or loosen. However, if it is not tied tight enough, it may work itself out. Reinforcing it with a half hitch will prevent this from happening.",
+          "claim": "A clove hitch attaches the line to a rail or piling. An added half hitch helps keep it from working loose."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ddfc2c5aef2f3c1d02c9c70cf8779e02184853ba1483b3e48eeaf398c03313c",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Auxiliary identifies the clove hitch for the named attachment. The second manual supports a reinforcing half hitch if looseness is a concern.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://edept.cgaux.org/pdf/Chapter_14_Lines_and_Knots_for_Your_Boat.pdf": "73715ec53ab99f5b2bed07205022f5b05dae1de7dce184a9bfb3c82e3539c0ce",
+        "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf": "4d0431920dbcff3c99b34e830eb800d5c5397133f31ff27800fc5bbea3d4bb05"
+      }
+    },
+    "ASA101-SEA-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf",
+          "edition": "New York Naval Militia, MEBS Seamanship Manual",
+          "locator": "Chapter 5, p. 88",
+          "quote": "The Type IV PFD is a Coast Guard-approved device that is thrown to a person-in-the-water and is grasped by the user until rescued. The most common Type IV devices are buoyant cushions and ring buoys.",
+          "claim": "The traditional Type IV designation covers throwable devices such as ring buoys and buoyant cushions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "443920c311e4a641b8b132c712277c71f010764f5404e90e6ec34379994a34d5",
+        "reviewer": "independent-4-evidence",
+        "reason": "The seamanship manual groups both ring buoys and cushions in throwable Type IV. The other traditional PFD numbers do not cover that pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://dmna.ny.gov/forms/naval/NYNMINST_3120_2_MEBS_Seamanship_Manual.pdf": "4d0431920dbcff3c99b34e830eb800d5c5397133f31ff27800fc5bbea3d4bb05"
+      }
+    }
+  }
+}

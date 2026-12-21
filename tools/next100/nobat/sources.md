@@ -55,3 +55,21 @@ PDFs (1, 2, 7, 8, 13, 16, 18, 20) were read as extracted text. Web pages and Lov
 - Lights and shapes for fishing, anchored and grounded vessels, and the signals in rules 34 c to e and 35 b to h: outside the rules the syllabus lists.
 - Chart exercises on the four exam charts (Tjøme, Flåvær, Nærøysundet, Tjeldsundet) are not modelled. Calculations of speed, distance, depth and variation are.
 - Computed from a source, not quoted: adding easterly variation to a magnetic course (from the definition in INT 1), metres per second from knots and distance in six minutes (from 1 nautical mile = 1852 m).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1064135/2022-SD1-SafetyDigest.pdf
+
+- Sjøfartsdirektoratet, Om CE-merking, read 2026-12-21. https://www.sdir.no/fritidsbat/ce-merking/om-ce-merking/
+  NOBAT-LOV-051
+
+- Sjøfartsdirektoratet, Båt og utstyr, read 2026-12-21. https://www.sdir.no/fritidsbat/vis-sjovett/bat-og-utstyr/
+  NOBAT-SJO-005
+
+- Redningsselskapet, Loggen Fritid 18, 2023, read 2026-12-21. https://rs.no/content/uploads/2023/02/Loggen_Fritid18Medlem_2023_web.pdf
+  NOBAT-SJO-031
+
+- Marine Accident Investigation Branch, Safety Digest 1/2022, read 2026-12-21. https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1064135/2022-SD1-SafetyDigest.pdf
+  NOBAT-SJO-036

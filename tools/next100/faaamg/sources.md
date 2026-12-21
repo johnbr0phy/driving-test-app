@@ -27,3 +27,17 @@ Rechecked the General subjects against FAA-S-ACS-1 Area I and the sources above.
 - Materials and ground operations use FAA-H-8083-30B pp. 7-19 to 7-20 for normalizing versus furnace cooling in full annealing, and p. 1-19 items 3 and 10 for monitoring brakes during a tow and applying them only on a tow team member's command in an emergency.
 - Checked maintenance records, inspections and test equipment against 14 CFR Part 43. Checked written permission to use another holder's supplemental type certificate against 14 CFR 91.403(d) and the 100-hour inspection allowance against 91.409(b).
 - Replaced repeated exercises with applications including drawing revisions and tolerances (pp. 4-8 to 4-9), tubing and hose limits (pp. 9-3 and 9-21), eddy current calibration (p. 10-21), micrometer readings (p. 11-22), job task analysis, shift turnover and interruption recovery (pp. 14-10 and 14-14 to 14-16).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.faa.gov/media/80661
+
+https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_CHG_1_Ed_Upd_FAA.pdf
+
+- FAA Safety Risk Management Guidance, version 1.0, June 2024, read 2026-12-21. https://www.faa.gov/media/80661
+  FAAAMG-HUM-006
+
+- FAA AC 43.13-1B Change 1, editorial update, read 2026-12-21. https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_CHG_1_Ed_Upd_FAA.pdf
+  FAAAMG-INS-004, FAAAMG-INS-014

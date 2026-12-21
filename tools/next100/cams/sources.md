@@ -54,3 +54,38 @@ All 200 questions are original. No ACAMS study guide, flashcards, exam simulator
 - US Corporate Transparency Act reporting (changed in 2025 and still moving), proposed CTR threshold changes and other pending reforms.
 - EU AMLR and AMLA details, UK MLR details and other single-country rules beyond the US rules listed above (rules vary by country; only the international standard is asked).
 - Fines and penalty amounts from enforcement cases.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.law.cornell.edu/cfr/text/31/1020.320
+
+https://www.law.cornell.edu/uscode/text/31/5332
+
+- FATF Recommendations, 2025, read 2026-12-21. https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf
+  CAMS-FRM-006, CAMS-FRM-009, CAMS-FRM-012, CAMS-FRM-014, CAMS-FRM-015, CAMS-FRM-019, CAMS-FRM-026, CAMS-PRG-003, CAMS-PRG-006, CAMS-PRG-013, CAMS-PRG-016, CAMS-RSK-011, CAMS-RSK-012, CAMS-RSK-046, CAMS-RSK-052
+
+- Wolfsberg Frequently Asked Questions on Risk Assessments, 2015, read 2026-12-21. https://db.wolfsberg-group.org/assets/3deb66d7-6aca-490c-bcd9-c1a3d34a807b/17.%20Wolfsberg-Risk-Assessment-FAQs-2015.pdf
+  CAMS-FRM-048, CAMS-PRG-039
+
+- Code of Federal Regulations, Title 31, read 2026-12-21. https://www.law.cornell.edu/cfr/text/31/1020.320
+  CAMS-PRG-047
+
+- UNODC, Overview of money laundering and terrorist financing, read 2026-12-21. https://www.unodc.org/unodc/en/money-laundering/overview.html
+  CAMS-RSK-001, CAMS-RSK-008
+
+- US Treasury, 2024 National Money Laundering Risk Assessment, read 2026-12-21. https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf
+  CAMS-RSK-019, CAMS-RSK-020, CAMS-RSK-024, CAMS-RSK-036, CAMS-TLS-046
+
+- US Code, Title 31, read 2026-12-21. https://www.law.cornell.edu/uscode/text/31/5332
+  CAMS-RSK-025
+
+- FATF and Egmont Group, Trade-Based Money Laundering, 2020, read 2026-12-21. https://isomer-user-content.by.gov.sg/473/fe127fe9-e189-42ac-aabd-e3c4bf665658/Trade-Based-Money-Laundering-Trends-and-Developments.pdf
+  CAMS-RSK-029
+
+- Wolfsberg Guidance on Sanctions Screening, 2019, read 2026-12-21. https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf
+  CAMS-TLS-005, CAMS-TLS-007, CAMS-TLS-008, CAMS-TLS-012, CAMS-TLS-014, CAMS-TLS-022
+
+- Wolfsberg Statement on Monitoring for Suspicious Activity, 2024, read 2026-12-21. https://db.wolfsberg-group.org/assets/e3d83d2f-fad9-46d2-b5a9-3cf4e932f53f/Wolfsberg%20Group%20Statement%20on%20Effective%20Monitoring%20for%20Suspicious%20Activity.pdf
+  CAMS-TLS-029

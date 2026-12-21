@@ -75,8 +75,8 @@ Q = [
  "Account at a reportable level", ["Discretionary account of any size", "Account with a foreign controller", "An account carried omnibus at an FCM"],
  "A special account is any account that has a reportable position as defined in Part 15, and FCMs must report such accounts to the CFTC.",
  "S3 Reportable Positions"),
-("What does a speculative position limit restrict?",
- "Net long or short position size", ["The number of orders placed per day", "Daily price movement allowed", "Margin required per contract"],
- "A speculative position limit is the maximum net long or net short position one person may hold or control, as set by the CFTC or an exchange.",
+('For one futures month, what does a speculative position limit normally measure for a trader with no exemption?',
+ 'Net contracts held or controlled on either side', ['Total contracts traded during the session', 'Open buy and sell orders awaiting execution', 'Total purchases before offsetting sales'],
+ 'The cap applies to the net long or net short position a person holds or controls. Daily volume counts trades even if they offset.',
  "S2 CFTC glossary: Speculative Position Limit; S7 17 CFR 150.2"),
 ]

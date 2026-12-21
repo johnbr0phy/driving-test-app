@@ -217,3 +217,34 @@ Reread the Jerez pliego on 2026-12-04: the ageing zone now covers the whole prod
 Fino item now asks that directly. Reread WeinG 20 (no enrichment for any Prädikatswein; Auslese from
 fully ripe or noble-rotten grapes), the Austrian DAC page and the UK CMO guidance (14 units over
 three or more days) on the same date while rewriting wrong options for parallel form.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.bordeaux.com/en/grape-varieties/cabernet-sauvignon/
+
+https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/
+
+https://www.boe.es/doue/2021/435/L00262-00314.pdf
+
+- Conseil Interprofessionnel du Vin de Bordeaux, Cabernet Sauvignon, read 2026-12-21. https://www.bordeaux.com/en/grape-varieties/cabernet-sauvignon/
+  WSET3-FRA-002
+
+- DOCa Rioja, Pliego de condiciones, read 2026-12-21. https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf
+  WSET3-IBE-004
+
+- Consorzio Tutela Prosecco DOC, A journey into Prosecco DOC, read 2026-12-21. https://www.prosecco.wine/en/un-viaggio-nella-nostra-adorata-bollicina-il-prosecco-doc/
+  WSET3-SPK-018
+
+- OIV International Code of Oenological Practices, 2026/01, read 2026-12-21. https://www.oiv.int/sites/default/files/publication/2026-11/OIV_CODE_2026_EN.pdf
+  WSET3-SPK-018, WSET3-WIN-015
+
+- Australian Wine Research Institute, wine faults, read 2026-12-21. https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/
+  WSET3-SRV-006, WSET3-SRV-007
+
+- UC IPM, Grape powdery mildew, read 2026-12-21. https://ipm.ucanr.edu/agriculture/grape/powdery-mildew/
+  WSET3-VIN-012
+
+- Regulation (EU) 2021/2117, Spanish Official Journal text, read 2026-12-21. https://www.boe.es/doue/2021/435/L00262-00314.pdf
+  WSET3-VIN-015

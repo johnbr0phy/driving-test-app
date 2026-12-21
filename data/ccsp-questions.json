@@ -242,14 +242,14 @@
     "state": "ALL",
     "questionId": "CCSP-CON-018",
     "category": "ccspConcepts",
-    "question": "Under NIST SP 800-88 Rev. 2, which purge method may be the only option for cloud storage?",
-    "optionA": "Degaussing the drives",
+    "question": "Which technique does NIST SP 800-88 Rev. 2 identify as a possible purge option for logical cloud storage?",
+    "optionA": "Deleting all object versions",
     "optionB": "Cryptographic erase",
-    "optionC": "Physical shredding",
-    "optionD": "Incineration on site",
+    "optionC": "Reformatting the virtual disk",
+    "optionD": "Removing the storage account",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Cloud storage is logical, so the data owner usually cannot reach the physical media. Cryptographic erase may be the only viable purge, and destroy does not apply."
+    "explanation": "Cryptographic erase may be the only viable purge for logical storage. The customer typically lacks direct access to the physical media."
   },
   {
     "type": "CCSP",
@@ -592,11 +592,11 @@
     "state": "ALL",
     "questionId": "CCSP-DAT-007",
     "category": "ccspData",
-    "question": "What does NIST SP 800-57 call a key used to encrypt and decrypt other keys?",
-    "optionA": "Data-encryption key",
-    "optionB": "Session key",
-    "optionC": "Key-encrypting key",
-    "optionD": "Root certificate",
+    "question": "A cloud service uses a KEK and a DEK. Under NIST terminology, what does the KEK protect directly?",
+    "optionA": "Application data",
+    "optionB": "User sessions",
+    "optionC": "Other cryptographic keys",
+    "optionD": "Software signatures",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "A key-encrypting key protects other keys. A data-encryption key protects data other than keys."
@@ -648,14 +648,14 @@
     "state": "ALL",
     "questionId": "CCSP-DAT-011",
     "category": "ccspData",
-    "question": "Under NIST SP 800-57, why do you keep a backup copy of a key?",
-    "optionA": "Making the key valid longer",
-    "optionB": "Skipping regular key changes",
-    "optionC": "Recovering keys in use",
-    "optionD": "Giving auditors a key copy",
+    "question": "NIST SP 800-57 defines a key backup by when recovery is needed. Which interval applies?",
+    "optionA": "During post-expiry archival",
+    "optionB": "After revocation and replacement",
+    "optionC": "During the key's cryptoperiod",
+    "optionD": "At the end of the retention period",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A backup is a copy of key information kept so a lost key can be recovered while it is still in its cryptoperiod. A backup does not extend the cryptoperiod or replace key changes."
+    "explanation": "A backup is a copy of key information for recovery during its cryptoperiod, the time the key is authorized for use."
   },
   {
     "type": "CCSP",
@@ -676,14 +676,14 @@
     "state": "ALL",
     "questionId": "CCSP-DAT-013",
     "category": "ccspData",
-    "question": "What does pseudonymization keep possible that other de-identification may remove, per NIST SP 800-188?",
-    "optionA": "Later re-identification",
-    "optionB": "Recovery of erased records",
-    "optionC": "Encryption without any key",
-    "optionD": "Zero re-identification risk",
+    "question": "A research team uses pseudonyms to link records over time. What does NIST say may still be possible?",
+    "optionA": "Re-identifying a participant",
+    "optionB": "Reconstructing deleted observations",
+    "optionC": "Checking whether a participant gave consent",
+    "optionD": "Verifying the source of each observation",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Pseudonyms let records be matched over time and re-identified later, usually with a protected mapping. The pseudonyms can still carry risk."
+    "explanation": "Pseudonyms can link observations and allow later re-identification when policy permits. Protecting the mapping is important."
   },
   {
     "type": "CCSP",
@@ -970,14 +970,14 @@
     "state": "ALL",
     "questionId": "CCSP-DAT-034",
     "category": "ccspData",
-    "question": "What does a model extraction attack try to recover?",
-    "optionA": "Labels for one user's records",
-    "optionB": "Model parameters or design",
-    "optionC": "Hidden trigger patterns",
-    "optionD": "Rows of the training set",
+    "question": "An AI privacy assessment finds that a service exposed its neural network architecture and parameter values. Which NIST category describes this?",
+    "optionA": "Membership inference",
+    "optionB": "Model extraction",
+    "optionC": "Data reconstruction",
+    "optionD": "Property inference",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Model extraction recovers information about the model itself. Recovering training data is data reconstruction."
+    "explanation": "NIST classifies disclosure of the model architecture or parameters as model extraction. The protected information here concerns the model itself."
   },
   {
     "type": "CCSP",
@@ -1152,14 +1152,14 @@
     "state": "ALL",
     "questionId": "CCSP-PLT-007",
     "category": "ccspPlatform",
-    "question": "Which alternate site offers real-time data mirroring and near 100% availability?",
+    "question": "Which alternate site does NIST SP 800-34 describe as technically identical to the primary facility with nearly 100% availability?",
     "optionA": "Hot site",
     "optionB": "Mobile site",
     "optionC": "Mirrored site",
     "optionD": "Warm site",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A mirrored site is fully redundant with automated real-time mirroring, and is the most expensive option."
+    "explanation": "A mirrored site maintains a fully redundant copy in real time. In the NIST comparison it offers virtually 100 percent availability."
   },
   {
     "type": "CCSP",
@@ -1306,14 +1306,14 @@
     "state": "ALL",
     "questionId": "CCSP-PLT-018",
     "category": "ccspPlatform",
-    "question": "Why do undisclosed redundant storage sites complicate compliance, per NIST SP 800-144?",
-    "optionA": "Backups cannot be encrypted",
-    "optionB": "Data location is unknown",
-    "optionC": "Logs are not kept long enough",
-    "optionD": "Hypervisors cannot be patched",
+    "question": "NIST SP 800-144 illustrates the risk of undisclosed cloud replica sites with a federal records example. Which distance matters?",
+    "optionA": "Distance from another replica",
+    "optionB": "Distance from a floodplain",
+    "optionC": "Distance from an agency office",
+    "optionD": "Distance from a national border",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Providers often store data redundantly in locations they do not disclose, which complicates legal and facility requirements."
+    "explanation": "The NIST example concerns height above and distance from a floodplain. Undisclosed replica locations make these site requirements hard to check."
   },
   {
     "type": "CCSP",
@@ -2020,14 +2020,14 @@
     "state": "ALL",
     "questionId": "CCSP-OPS-001",
     "category": "ccspOps",
-    "question": "Under NIST SP 800-128, how can a baseline configuration be changed?",
-    "optionA": "Through change control procedures",
-    "optionB": "Through automated drift correction",
-    "optionC": "Through the next patch cycle",
-    "optionD": "Through the incident response process",
+    "question": "A team deploys an updated configuration. What must happen for it to replace the agreed baseline under NIST SP 800-128?",
+    "optionA": "Complete the change control process",
+    "optionB": "Record the deployment in the asset inventory",
+    "optionC": "Pass a configuration compliance scan",
+    "optionD": "Complete the next scheduled patch cycle",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A baseline is a formally agreed set of specifications that can be changed only through change control procedures."
+    "explanation": "The baseline consists of formally agreed specifications. Replacing it requires change control, even after a successful deployment."
   },
   {
     "type": "CCSP",
@@ -2216,14 +2216,14 @@
     "state": "ALL",
     "questionId": "CCSP-OPS-015",
     "category": "ccspOps",
-    "question": "Which NIST SP 800-115 technique category includes log review and ruleset review?",
-    "optionA": "Target identification",
-    "optionB": "Vulnerability validation",
+    "question": "A security assessor examines existing logs and firewall rules. Which NIST SP 800-115 category covers that work?",
+    "optionA": "Target identification techniques",
+    "optionB": "Vulnerability validation techniques",
     "optionC": "Review techniques",
     "optionD": "Penetration testing",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Review techniques are generally manual and passive, such as log, ruleset and file integrity review."
+    "explanation": "Log and ruleset checks are passive review techniques. The assessor examines existing information without actively testing the system."
   },
   {
     "type": "CCSP",
@@ -2762,14 +2762,14 @@
     "state": "ALL",
     "questionId": "CCSP-LEG-022",
     "category": "ccspLegal",
-    "question": "Why can provider archive tools be risky in eDiscovery, per NIST SP 800-144?",
-    "optionA": "They erase all legal holds",
-    "optionB": "They may drop metadata",
-    "optionC": "They encrypt every export",
-    "optionD": "They block court access",
+    "question": "What eDiscovery risk does NIST SP 800-144 specifically identify in a cloud provider's archiving process?",
+    "optionA": "Delayed archive indexing",
+    "optionB": "Loss of original metadata",
+    "optionC": "Duplicate copies in search results",
+    "optionD": "Inconsistent retention schedules",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Provider archival and discovery tools may not preserve metadata, which risks spoliation."
+    "explanation": "A provider archive may lose the original metadata. That loss can compromise evidence and lead to spoliation."
   },
   {
     "type": "CCSP",
@@ -2790,13 +2790,13 @@
     "state": "ALL",
     "questionId": "CCSP-LEG-024",
     "category": "ccspLegal",
-    "question": "Why do transborder data flows raise legal questions, per NIST SP 800-144?",
-    "optionA": "Encryption is banned abroad",
-    "optionB": "Backups cannot cross borders",
-    "optionC": "Providers lose data ownership",
-    "optionD": "Applicable laws may change",
+    "question": "A provider transfers personal data abroad. Which jurisdictions does NIST SP 800-144 specifically identify for the transfer assessment?",
+    "optionA": "Customer headquarters and provider headquarters",
+    "optionB": "Place of collection and contract signing",
+    "optionC": "Provider incorporation and destination",
+    "optionD": "Place of collection and destination",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Moving data across borders raises the question of which laws apply before and after the transfer."
+    "explanation": "Check whether the collection jurisdiction permits the transfer, whether its rules still apply, and what risks arise under the destination laws."
   }
 ]

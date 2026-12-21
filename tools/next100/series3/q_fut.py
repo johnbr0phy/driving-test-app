@@ -1,7 +1,7 @@
 Q = [
-("Which entity clears transactions between the members of a designated contract market?",
- "Clearing organization", ["Carrying introducing broker", "Exchange's floor trader", "Trading advisor"],
- "A clearing organization acts as the medium for clearing and settling transactions between exchange members. An introducing broker only solicits or accepts orders.",
+('Which entity acts as the settlement intermediary for futures transactions between members of a designated contract market?',
+ "Clearing organization", ['Introducing broker', 'Commodity trading advisor', 'Floor broker'],
+ 'A clearing organization handles settlement between market members under 17 CFR 15.00(c).',
  "S7 17 CFR 15.00(c)"),
 ("A mill and a grain elevator privately agree on quantity, grade and a delivery date. What is this contract?",
  "Forward contract", ["Futures contract", "Exchange-traded option", "Cleared swap"],

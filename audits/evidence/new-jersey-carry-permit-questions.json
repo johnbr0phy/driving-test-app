@@ -1,0 +1,230 @@
+{
+  "bank": "data/new-jersey-carry-permit-questions.json",
+  "sources": "tools/next100/njcarry/sources.md",
+  "items": {
+    "NJCARRY-CRY-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF",
+          "edition": "New Jersey P.L.2022, Chapter 131",
+          "locator": "PDF p. 14, 2C:58-4(g)(1)",
+          "quote": "training, developed or approved in conjunction with the Police Training Commission, on justification in the use of deadly force under State law.",
+          "claim": "New Jersey requires development or approval of that instruction in conjunction with the Police Training Commission."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4e7c2951c56694c8551aa35832ca76065bf210830956f3924e42acbe7589084",
+        "reviewer": "independent-4-evidence",
+        "reason": "The enacted training provision names the Police Training Commission for the justification instruction. Neither education nor the other commissions have that named role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF": "b5f74cccccf2cf594a31909587b57f40ebe55c9e1aa2657a95d975f1c9973728"
+      }
+    },
+    "NJCARRY-CRY-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF",
+          "edition": "New Jersey P.L.2022, Chapter 131",
+          "locator": "PDF p. 15, 2C:58-4.4(a)",
+          "quote": "(3) carry a handgun in public outside of a holster or carry a handgun in public in a holster that does not meet the requirements of subsection h. of N.J.S.2C:58-4; (4) carry more than two firearms under the permittee’s control at one time; or (5) engage in an unjustified display of a handgun. A violation of this subsection shall be a crime of the fourth degree",
+          "claim": "Using a noncompliant holster in public violates subsection (a)(3). A violation of subsection (a) is a fourth-degree crime."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ced0e3a07dc49247ae871323fdb10ead9141e56f24e7738f5b4204d00744edd",
+        "reviewer": "independent-4-evidence",
+        "reason": "Paragraph (a)(3) includes the nonconforming public holster and the penalty immediately following (a)(5) fixes fourth degree for all of subsection (a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF": "b5f74cccccf2cf594a31909587b57f40ebe55c9e1aa2657a95d975f1c9973728"
+      }
+    },
+    "NJCARRY-DEF-016": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 5, Resident’s protection against intruders",
+          "quote": "an intruder who is unlawfully in a dwelling",
+          "claim": "The rule is specific to unlawful presence in a dwelling. Crossing the property line alone does not satisfy that requirement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ca1c42908e29f472b50c627cfb3c2fd7b0dd60da60626600c1407ecf0fa6fec",
+        "reviewer": "independent-4-evidence",
+        "reason": "The cited resident provision locates the unlawful presence inside the dwelling. The property boundary, yard and driveway extend beyond that condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-FRC-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 2, Introduction",
+          "quote": "Unlike an active duty law enforcement officer, private citizens have no responsibilities to protect the public. When you obtain a concealed weapons permit, you are authorized to carry a firearm for personal protection. New Jersey law authorizes a private citizen to carry a firearm if the private citizen meets certain criteria. See N.J.S.A. 2C:58-4. However, it is important for you to understand your status. A private citizen is not required by law to act to protect others unless there is a legal duty to protect that third party.",
+          "claim": "The training distinguishes active-duty officers from private citizens. A private citizen may owe a specific duty but has no general responsibility to protect the public."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "04ffe77a6fa471a9c4b91f281300552891f143ee3b82e54b9313a83a88cecc32",
+        "reviewer": "independent-4-evidence",
+        "reason": "The training contrasts private citizens with active-duty law enforcement, while reserving any independent specific duty. Other permit holders and instructors remain private citizens here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-FRC-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 3, I, Reasonable Belief",
+          "quote": "Reasonable belief is defined as an objective assessment based upon an evaluation of how a reasonable person with comparable training and experience would react to, or draw inferences from, the facts and circumstances confronting and known by the person at the scene.",
+          "claim": "The objective comparison is to a reasonable person with similar training and experience facing the facts known at the scene."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0bfd6598399390cdf4a1782c002014c0b6e47201355fd706a56fc09e728f412",
+        "reviewer": "independent-4-evidence",
+        "reason": "The objective comparison uses similar training and experience with the facts known at the scene. Physical traits, occupation and local familiarity are not the stated pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-FRC-032": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 2, Introduction",
+          "quote": "When you obtain a concealed weapons permit, you are authorized to carry a firearm for personal protection. New Jersey law authorizes a private citizen to carry a firearm if the private citizen meets certain criteria. See N.J.S.A. 2C:58-4. However, it is important for you to understand your status. A private citizen is not required by law to act to protect others unless there is a legal duty to protect that third party. Often times, being a good witness is the best course of action. A private citizen is not vested with any of the special privileges or immunities of an active law enforcement officer. A private citizen is justified to use force in very limited circumstances, which will be explained below.",
+          "claim": "The permit authorizes carrying for personal protection. It adds no duty to intervene and does not restrict the holder to acting as a witness."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9f5b691f934aacbb34ee2fd84f33afa4bae6d81d27b120fc5fab5c6a8d9cdbd",
+        "reviewer": "independent-4-evidence",
+        "reason": "The permit supports carrying for personal protection. A stranger’s robbery by itself creates no duty under the permit, and good-witness advice is not an exclusive legal role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-SAF-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "Chapter 1, rule 2",
+          "quote": "Always be aware of where the firearm is pointing. A “safe direction” is one where an accidental discharge of the firearm will not cause injury or damage.",
+          "claim": "A safe direction is one where an accidental discharge would cause neither injury nor property damage. Always check where the firearm is pointed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5bbde8504699c4808e75fd05269558799070a52d36522a9ea6b2a15789adaab5",
+        "reviewer": "independent-4-evidence",
+        "reason": "The handbook bars any injury and damage in its safe-direction definition. Each competing pair relaxes one or both conditions with a severity threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "NJCARRY-STO-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf",
+          "edition": "NJ Office of the Attorney General, Safe Firearm Storage",
+          "locator": "Practical Steps for Families",
+          "quote": "In addition to keeping the firearm locked and inaccessible, it is also a good idea to: ■ Store ammunition in a separate locked location.",
+          "claim": "The guidance recommends a separate locked place for ammunition and keeping the firearm locked and inaccessible to children."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d9b6c539e25a81ed052702b9abae32f8c0f20d80af3ab1a01310ae23b895b63",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Attorney General recommends separate locked storage for ammunition. Shared containers and high shelves do not supply both features.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf": "e53063cece4082a2ef1e1f83b004dcb841063a19951ab5459369f7315b4ca0d2"
+      }
+    }
+  }
+}

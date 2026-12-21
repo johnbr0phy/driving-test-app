@@ -107,9 +107,9 @@ Q = [
      "One hour", ["24 hours", "30 days", "7 days"],
      "Kubernetes events last only one hour. Store them with Container insights to look further back.",
      "F056 AKS events 2025-07-01"),
-    ("Pods fail to pull from an attached registry. Which command checks whether the cluster can reach it?",
-     "az aks check-acr", ["az aks get-credentials", "az acr build", "az aks update --attach-acr"],
-     "az aks check-acr checks that an AKS cluster can reach an attached registry. --attach-acr grants the role but does not test it.",
+    ('Which value should you pass to --acr when testing registry access with az aks check-acr?',
+     'Registry hostname', ['Registry resource ID', 'Registry resource name only', 'Repository and image tag'],
+     'The check runs from the AKS cluster. Supply the fully qualified registry host name, such as demo.azurecr.io.',
      "F058 AKS ACR 2026-09-15"),
 ]
 CHECKS = [(-(-23 // 5), 5), (-(-41 // 10), 5)]

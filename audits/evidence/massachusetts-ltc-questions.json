@@ -1,0 +1,230 @@
+{
+  "bank": "data/massachusetts-ltc-questions.json",
+  "sources": "tools/next100/maltc/sources.md",
+  "items": {
+    "MALTC-CAR-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121",
+          "edition": "Massachusetts General Laws, Chapter 140",
+          "locator": "Section 121, definitions",
+          "quote": "including in an unoccupied motor vehicle, a locked trunk not accessible from the passenger compartment, a locked console or locked glovebox",
+          "claim": "Section 121 includes a locked trunk if it cannot be accessed from the passenger compartment. It also lists locked consoles and gloveboxes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7dabf492745bc8b01d9132bd9a91522d8f49cc7e71968784c19ef07674f77d1b",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 121 requires a locked trunk to be inaccessible from the passenger compartment of an unoccupied car. It imposes none of the proposed extra lock or alarm conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121": "a800cfbc068c9e71dfff4233c83486b3f771cb5d3a34d7f07ab4fe747261563e"
+      }
+    },
+    "MALTC-DIS-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.mass.gov/doc/9262-self-defense-use-of-deadly-force/download",
+          "edition": "Massachusetts District Court Model Jury Instructions",
+          "locator": "9.262, p. 7",
+          "quote": "whether the defendant used all reasonable means to avoid physical combat before resorting to the use of deadly force depends on all the circumstances, including the relative physical capabilities of the combatants, the weapons used, the availability of room to maneuver or escape from the area, and the location of the assault.",
+          "claim": "Jurors consider the room available to maneuver or escape along with the location, the people’s physical abilities and any weapons used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "650b7b786b5ea9358a501ebf3622de9d38d0284e981708780b7244fc6472b46f",
+        "reviewer": "independent-4-evidence",
+        "reason": "Page 7 names room for escape, the participants’ physical abilities, weapons and location. The proposed mediation, length and volume details are outside that express list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.mass.gov/doc/9262-self-defense-use-of-deadly-force/download": "660490ef0e51a8373de7fbebb1b5986c3778034dc0c3940ac3da152e1a63bb63"
+      }
+    },
+    "MALTC-FRC-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.mass.gov/doc/9262-self-defense-use-of-deadly-force/download",
+          "edition": "Massachusetts District Court Model Jury Instructions",
+          "locator": "9.262, p. 10",
+          "quote": "consider evidence of the relative physical capabilities of the combatants, the number of persons who were involved on each side,",
+          "claim": "The instructions list relative physical capabilities and the number of people involved on each side as relevant circumstances."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c99a4a229168b7bcfae3aaed7c610656022d0152bc01241a3b03f46e2dcfbf14",
+        "reviewer": "independent-4-evidence",
+        "reason": "The deadly-force reasonableness instruction expressly compares physical capabilities and numbers on each side. It does not specify comparisons of warnings, distance moved or time at the scene.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.mass.gov/doc/9262-self-defense-use-of-deadly-force/download": "660490ef0e51a8373de7fbebb1b5986c3778034dc0c3940ac3da152e1a63bb63"
+      }
+    },
+    "MALTC-FRC-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.mass.gov/doc/9260-introduction-to-self-defense/download",
+          "edition": "Massachusetts District Court Model Jury Instructions",
+          "locator": "9.260, p. 2",
+          "quote": "The law does not permit retaliation or revenge. The lawful exercise of self-defense arises from necessity and ends when the necessity ends.",
+          "claim": "The right to defend oneself depends on necessity. Once that need ends, the law does not permit retaliation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "627993dd58968901838cc9f8cdde52f9157b93a8c35cd0b3d454491b1fe60d1a",
+        "reviewer": "independent-4-evidence",
+        "reason": "Instruction 9.260 ends the right when necessity ends. Elapsed time, initial injury and who struck first cannot individually establish an ongoing need.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.mass.gov/doc/9260-introduction-to-self-defense/download": "813d53ef063b60ccc7951c1ee358cbc0e16d0c6cd7c18b2557e0dbc872fcc518"
+      }
+    },
+    "MALTC-LIC-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121",
+          "edition": "Massachusetts General Laws, Chapter 140",
+          "locator": "Section 121, definitions",
+          "quote": "a firearm that has not been serialized or a firearm whose serial or other identification number has been removed, defaced, altered, obliterated or mutilated in any manner.",
+          "claim": "Section 121 covers a firearm that lacks a serial number or has had its serial or other identification number removed, altered or defaced."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f09f2b1d95e55cccf90c9979b4dfb55b78162e47bc98b3edd5cbb726809ac889",
+        "reviewer": "independent-4-evidence",
+        "reason": "Removal of the serial identifier fits the statutory definition. An error or omission in purchase, registration or transfer records does not itself change the marking.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121": "a800cfbc068c9e71dfff4233c83486b3f771cb5d3a34d7f07ab4fe747261563e"
+      }
+    },
+    "MALTC-SAF-020": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 29",
+          "quote": "To avoid accidental ingestion of lead particles, never handle food or drink without first washing your hands.",
+          "claim": "Wash your hands before handling food or drink to prevent accidental ingestion of lead particles."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81334ffe566651491e0ea3acbd3136fb2b45d7783fc5768e67c9a65104021d30",
+        "reviewer": "independent-4-evidence",
+        "reason": "The DOJ passage links washing before food handling to preventing ingestion of lead. It does not name the other proposed contaminants.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-STO-019": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 10",
+          "quote": "Child safety precautions still apply even if you have no children or if your children have grown to adulthood and left home. A nephew, niece, neighbor’s child or a grandchild may come to visit. Always practice firearm safety. To prevent injury or death caused by improper storage of firearms in a home where children are likely to be present, you should store all firearms unloaded and securely stored. Ammunition should be stored in a location separate from the firearm.",
+          "claim": "Child safety precautions apply even if children only visit. Store firearms unloaded and secured, with ammunition in a separate location."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58bf8497523d00c37d5ac21ac8999d1be7a9cbcc3526c53494858a47e3d6f3a6",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guide expressly includes visitors and combines unloaded, secured storage with separate ammunition. Concealment or a high shelf does not secure the firearm, and the loaded option conflicts with the guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-SUI-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.mass.gov/doc/faqs-covering-suicide-prevention-in-firearm-classes/download",
+          "edition": "Massachusetts State Police, FAQs Covering Suicide Prevention in Firearm Classes",
+          "locator": "p. 1, questions 1 and 2",
+          "quote": "Gun owners and their families have higher suicide rates than non-owners even though they are no more likely than non-owners to have a mental health problem or to attempt suicide. The higher rate appears to be because owners’ attempts are more likely to be with a gun and therefore prove fatal. Some simple steps can help reduce that risk. 2. The training advises storing guns away from home",
+          "claim": "The FAQ reports that gun owners and their families are no more likely to attempt suicide, yet their suicide mortality is higher. Safe storage is an important part of prevention."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4b145ef2a5c17a4b36b6776e8bd879e7ace5332d9ae1c6ce4fb48c6f037e060",
+        "reviewer": "independent-4-evidence",
+        "reason": "The state FAQ pairs higher mortality with no greater likelihood of an attempt and links protection to storage. The other pairs alter one or both findings.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.mass.gov/doc/faqs-covering-suicide-prevention-in-firearm-classes/download": "50f77a991a17b5431d40d08e1a72e8cf293aefc8c7962080c9e831526b7c8206"
+      }
+    }
+  }
+}

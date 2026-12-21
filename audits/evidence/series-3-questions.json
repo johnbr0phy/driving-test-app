@@ -1,0 +1,482 @@
+{
+  "bank": "data/series-3-questions.json",
+  "sources": "tools/next100/series3/sources.md",
+  "items": {
+    "SERIES3-ACC-001": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/17/1.55",
+          "edition": "Code of Federal Regulations, Title 17",
+          "locator": "1.55(a)(1)(ii)",
+          "quote": "Receives from the customer an acknowledgment signed and dated by the customer that he received and understood the disclosure statement.",
+          "claim": "The acknowledgment must confirm both receipt and understanding of the risk disclosure. Acknowledging fees or margin terms alone would leave out that confirmation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62988df0567b753af22c5f74d589cea358ac1b27124ade7deefc1d976f3af393",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 1.55(a)(1)(ii) specifies signed, dated acknowledgment of receipt and understanding of the disclosure. Margin, strategy and commission acknowledgments cover different matters.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/17/1.55": "d998d81c5d7c578e5aefe10acd4c39f111540f597bbaae7e03c240d9d19cfda4"
+      }
+    },
+    "SERIES3-CPO-015": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.nfa.futures.org/members/member-resources/files/cpo-disclosure-documents.pdf",
+          "edition": "NFA General Disclosure Document Guidelines",
+          "locator": "Rule 2-35, plain English",
+          "quote": "NFA Compliance Rule 2-35 also requires that disclosure documents for commodity pools be written using plain English principles. In particular, disclosure documents should be written: • In the active voice; • Using short sentences and paragraphs",
+          "claim": "The active sentence names the operator as the person doing the calculation. Rule 2-35 calls for plain English, including active voice and short sentences."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5f73734fbb3d491a9f969b05af55e8d368a163e46c7dfc1dc13584adcff2d4d",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The operator is the grammatical subject performing the calculation only in C. The other constructions use passive verbs or nominalization, contrary to the cited NFA guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nfa.futures.org/members/member-resources/files/cpo-disclosure-documents.pdf": "8ade94e9ca2b3a83d868d1818585c8ab1d34d9e29fbb435d8fea2fcf1918845a"
+      }
+    },
+    "SERIES3-FCM-020": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Speculative Position Limit",
+          "quote": "Speculative Position Limit The maximum position, either net long or net short, in one commodity future (or option) or in all futures (or options) of one commodity combined that may be held or controlled by one person (other than a person eligible for a hedge exemption) as prescribed by an exchange and/or by the CFTC.",
+          "claim": "The cap applies to the net long or net short position a person holds or controls. Daily volume counts trades even if they offset."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "400e1c4a1fcc3d72149b1edc2bc734b277b54663df5808ac607e30d1d6f3eba7",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The CFTC caps net long or short positions held or controlled. Gross purchases, total trading volume and unexecuted orders do not measure that open exposure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-FUT-001": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/cfr/text/17/15.00",
+          "edition": "Code of Federal Regulations, Title 17",
+          "locator": "15.00(c)",
+          "quote": "(c) Clearing organization means the person or organization which acts as a medium for clearing transactions in commodities for future delivery or commodity option transactions, or for effecting settlements of contracts for future delivery or commodity option transactions, for and between members of any designated contract market",
+          "claim": "A clearing organization handles settlement between market members under 17 CFR 15.00(c)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61e06e5d1f8add00c790d4fc807458b15ec184534c5d3a088617eb51ff21b206",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 15.00(c) gives the between-member settlement function to a clearing organization. Neither an introducing or floor broker nor a commodity trading advisor fills that defined role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/cfr/text/17/15.00": "8aab3323e55b579d74402476c703068d5f6928c21d1a96e9f720a609468864a6"
+      }
+    },
+    "SERIES3-HED-006": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Buying Hedge",
+          "quote": "Buying Hedge (or Long Hedge) Hedging transaction in which futures contracts are bought to protect against possible increases in the cost of commodities.",
+          "claim": "A long hedge protects against a price increase on a purchase whose cost is still open. Holding wheat for sale exposes the mill to a price decline."
+        },
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Selling Hedge",
+          "quote": "Selling Hedge (or Short Hedge) Selling futures contracts to protect against possible decreased prices of commodities.",
+          "claim": "A long hedge protects against a price increase on a purchase whose cost is still open. Holding wheat for sale exposes the mill to a price decline."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38f20b72c0eae1f90badb78063bef02f80dc2d4f6b1d8090ad332b0854b49b28",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Buying futures hedges an unfixed purchase price against a rise. Fixed-price purchases lack that exposure and both inventories awaiting sale and future sales face downside risk.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-HED-011": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Basis",
+          "quote": "Basis The difference between the spot or cash price of a commodity and the price of the nearest futures contract for the same or a related commodity (typically calculated as cash minus futures).",
+          "claim": "Basis is the difference between the cash and futures prices. Unequal moves can change that difference unexpectedly while the hedge is open."
+        },
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Basis Risk",
+          "quote": "Basis Risk The risk associated with an unexpected widening or narrowing of the basis between the time a hedge position is established and the time that it is lifted.",
+          "claim": "Basis is the difference between the cash and futures prices. Unequal moves can change that difference unexpectedly while the hedge is open."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ef3d57f25652fcf7b43107edb07c0eac905b7913b38cd0ca42a6ef8b5adb457",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Cash less nearby futures is the basis. Unequal increases alter it, while equal falls preserve it. Margin and fee changes concern funding or costs rather than that price relationship.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-MAR-009": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Locked Limit",
+          "quote": "Locked Limit A price that has advanced or declined the permissible limit during one trading session, as fixed by the rules of an exchange. Also called Limit Move.",
+          "claim": "The exchange sets a daily price limit. With buyers waiting and no sellers at the upper limit, the market is locked there."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "000e5b877156afbc23bb49a2e6c3629a91304fd90ee714f3592733dd59a1f172",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The price has reached the session limit, with queued demand and no offers. This fits a locked limit, distinct from a formal halt, carry pricing or a spot premium.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-MAR-011": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "First Notice Day",
+          "quote": "First Notice Day The first day on which notices of intent to deliver actual commodities against futures market positions can be received. First notice day may vary with each commodity and exchange.",
+          "claim": "First notice day marks when a long can begin receiving delivery notices. The date can vary by commodity and exchange."
+        },
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Long",
+          "quote": "Long (1) One who has bought a futures contract to establish a market position; (2) a market position that obligates the holder to take delivery",
+          "claim": "First notice day marks when a long can begin receiving delivery notices. The date can vary by commodity and exchange."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ec0230ed4973f24f3a11fd463de24f93e5a96cebe87e7a003278874245e0aec",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CFTC definitions connect long delivery obligations with the first possible receipt of delivery notices. Margin, another delivery month and option exercise are not the triggering events.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-ORD-009": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Market-on-Close",
+          "quote": "Market-on-Close An order to buy or sell at the end of the trading session at a price within the closing range of prices.",
+          "claim": "A market-on-close order calls for execution within the closing range. It does not specify an exact closing benchmark."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ce4059d5b13601afc00e38683786aa8b97180d3796f5ab17125e72966a80b9f2",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The CFTC definition requires a price in the closing range at session end. It prescribes no single trade, settlement or bid-offer midpoint as the sole execution price.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-ORD-010": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Price Banding",
+          "quote": "Price Banding: A CME Group and ICE-instituted mechanism to ensure a fair and orderly market on an electronic trading platform. This mechanism subjects all incoming orders to price verification and rejects all orders with clearly erroneous prices.",
+          "claim": "Price banding checks incoming orders and rejects clearly erroneous prices. It does not change the submitted price."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e01c54ef4be5f6d8836a0355e3a294ff5779cd2543e0026e64548cd167eb8aad",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The CFTC describes rejection upon a failed incoming price check. Repricing, queuing and conversion all preserve or execute an order that the mechanism rejects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-ORD-011": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Stop Logic Functionality",
+          "quote": "Stop Logic Functionality introduces a momentary pause in matching (Reserved State) when triggered stops would cause the market to trade outside predefined values. The momentary pause provides an opportunity for additional bids or offers to be posted.",
+          "claim": "The system pauses matching briefly. That gives participants time to enter more bids or offers before trading resumes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8673d7b75523ea4e42771239acd01286ffd68f12937562782e2df3b0c39a00e6",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Stop Logic temporarily pauses matching to allow new bids and offers. It neither cancels every resting order, raises the daily limit nor redefines the order type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-PRO-004": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.nfa.futures.org/members/member-resources/files/promo-material-guide.pdf",
+          "edition": "NFA Guide to Promotional Material",
+          "locator": "General standards, appropriateness of trading",
+          "quote": "May not say or imply that commodity interest trading, which includes forex trading, is appropriate for everyone.",
+          "claim": "Equating trading with everyday shopping implies that almost anyone can trade. NFA standards bar statements suggesting universal suitability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f618a624f1974d87a57b1fdf8ba554926ffd2ded55f50a06ff53b6c651f2fba",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "NFA prohibits an implication of universal suitability. Equating trading qualification with everyday shopping makes that implication. Education, comparison and consideration of personal fit do not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nfa.futures.org/members/member-resources/files/promo-material-guide.pdf": "9dd37951c952c263eba33c4b0f50729db1add282b7cab1f7e604fd623e7e4e60"
+      }
+    },
+    "SERIES3-REG-004": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Commodity Pool Operator",
+          "quote": "Commodity Pool Operator (CPO) A person engaged in a business similar to an investment trust or a syndicate and who solicits or accepts funds, securities, or property for the purpose of trading commodity futures contracts or commodity options.",
+          "claim": "A commodity pool operator solicits or accepts assets for a collective trading venture such as a syndicate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6538d3bac91cb03a04dec3b482de878a2d5a9e0aec82dca78497df04aff66a43",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CFTC defines a syndicate accepting pooled assets to trade commodity futures as the CPO role. Advising, introducing and clearing alone do not describe that collective venture.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-REG-005": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Commodity Trading Advisor",
+          "quote": "Commodity Trading Advisor (CTA) A person who, for pay, regularly engages in the business of advising others as to the value of commodity futures or options or the advisability of trading in commodity futures or options, or issues analyses or reports concerning commodity futures or options.",
+          "claim": "A commodity trading advisor regularly provides compensated analysis or recommendations about futures or options."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efb5f7045d87174f7e162bb3472cc6d4789452e66ff1a56df99524dced788ff2",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Regular paid futures recommendations match the CTA definition. No solicitation of capital into a pool, introduction of orders or handling of customer margin is described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "SERIES3-REG-009": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.nfa.futures.org/registration-membership/how-to-register/proficiency-requirements.html",
+          "edition": "NFA Proficiency Requirements",
+          "locator": "National Commodity Futures Examination",
+          "quote": "Registration Rule 401 requires each individual who is applying for NFA membership as a futures commission merchant (FCM), retail foreign exchange dealer (RFED), introducing broker (IB), commodity pool operator (CPO), or commodity trading advisor (CTA), or as an associated person (AP) of these entities, to satisfy proficiency requirements. In most cases, an individual seeking NFA membership or registration as an AP is required to pass the National Commodity Futures Examination",
+          "claim": "NFA Registration Rule 401 sets proficiency requirements for associated persons. Most applicants meet them by passing the Series 3."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f94971ca5c975d26c96bcebf2118b24545b8b73d2a25b24dad432df7ba4e9ba",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The NFA proficiency page expressly identifies Registration Rule 401 and the usual Series 3 exam requirement. Rules 402 to 404 are not the cited source for this requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nfa.futures.org/registration-membership/how-to-register/proficiency-requirements.html": "36a5a4119a20ea11210b3a05924aa263607a0b1dfaeb9099a968fe1a5793ad6c"
+      }
+    },
+    "SERIES3-SPR-007": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Bull Spread",
+          "quote": "In agricultural commodities, this is accomplished by buying the nearby delivery and selling the deferred.",
+          "claim": "The trader gains when December outperforms March. That narrows the premium of the later contract over the earlier one."
+        },
+        {
+          "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+          "edition": "CFTC Glossary",
+          "locator": "Calendar Spread",
+          "quote": "Calendar Spread (1) The purchase of one delivery month of a given futures contract and simultaneous sale of a different delivery month of the same futures contract;",
+          "claim": "The trader gains when December outperforms March. That narrows the premium of the later contract over the earlier one."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7f7c605d2fe1d0f262626823c9f63ccabae14f698228f8788c5005224bc0af6",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The cited agricultural bull spread buys the nearer month and sells the deferred. December must outperform March, narrowing its premium. A widening loses and equal price changes cancel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    }
+  }
+}

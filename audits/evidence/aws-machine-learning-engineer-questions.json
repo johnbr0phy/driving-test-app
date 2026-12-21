@@ -1,0 +1,400 @@
+{
+  "bank": "data/aws-machine-learning-engineer-questions.json",
+  "sources": "tools/next100/awsmla/sources.md",
+  "items": {
+    "MLA-DAT-001": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/feature-store-concepts.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Feature Store concepts, Event time",
+          "quote": "Event time: Timestamp that you provide corresponding to when the record event occurred. All records in a feature group must have a corresponding event time.",
+          "claim": "Every record needs an event time in addition to the record identifier. Together they identify a particular observation."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/feature-store-concepts.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Feature Store concepts, Record",
+          "quote": "A combination of record identifier and event time values uniquely identify a record within a feature group.",
+          "claim": "Every record needs an event time in addition to the record identifier. Together they identify a particular observation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4aca7a72eda36368218a6319d3b0d2808e47b6bd896b82a08998e5080e44df3f",
+        "reviewer": "independent-g3-review",
+        "reason": "Each record must supply event time together with its identifier. No separate partition, label or row version field defines the observation in Feature Store.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/feature-store-concepts.html": "ae572d760f80566e5b06226b5b35935cd1bc2763bbc488eaee3c67a8ba5fb5d6"
+      }
+    },
+    "MLA-DAT-007": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_GetRecord.go",
+          "edition": "AWS SDK for Go v2",
+          "locator": "GetRecord, operation description",
+          "quote": "Use for OnlineStore serving from a FeatureStore . Only the latest records stored // in the OnlineStore can be retrieved. If no Record with RecordIdentifierValue is // found, then an empty result is returned.",
+          "claim": "GetRecord looks only in the online store. If the identifier has no match there, it returns an empty result."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a25ae0e125b229f9ac70ee4e284e3e276d585a87b38d155943c09414fa9f5978",
+        "reviewer": "independent-g3-review",
+        "reason": "The GetRecord contract is online-only and produces an empty result on a missing identifier. It neither reaches offline history nor fabricates nulls or raises the listed exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_GetRecord.go": "ac9b02240e6c1f9ae9859de679bcd58ea6a0228cc6c2c0c3bf52ff3637524976"
+      }
+    },
+    "MLA-DAT-008": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_PutRecord.go",
+          "edition": "AWS SDK for Go v2",
+          "locator": "PutRecord, ingestion destinations",
+          "quote": "You can specify the ingestion to be applied to the OnlineStore , OfflineStore , // or both by using the TargetStores request parameter.",
+          "claim": "The TargetStores parameter lets a caller direct ingestion to the online store, the offline store or both."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eca5be57731735c98abfa1c3fa540064e6a7a945107e8c66f42f9e84df012fd8",
+        "reviewer": "independent-g3-review",
+        "reason": "With both stores enabled, TargetStores can send data to one or both. Each competing option incorrectly restricts which combination is valid.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_PutRecord.go": "16334c409d292866a20c80cf4522d2ecee20dde3c5497dc03e877a34133127aa"
+      }
+    },
+    "MLA-DAT-031": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/data-wrangler-transform.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Data Wrangler, Similarity encode",
+          "quote": "The similarity encoder creates embeddings for columns with categorical data. An embedding is a mapping of discrete objects, such as words, to vectors of real numbers. It encodes similar strings to vectors containing similar values.",
+          "claim": "Similarity encoding embeds strings as vectors with similar values for nearby spellings. That helps with noisy categories."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4feaf980b84f8e504532b7d3c3e7d407fa38ae25e5bcb032961851ab0669639b",
+        "reviewer": "independent-g3-review",
+        "reason": "The similarity embedding maps close spellings to nearby values for noisy categories. Ordinal positions, frequency counts and isolated one-hot labels lack that relation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/data-wrangler-transform.html": "929b7857c15af7317c253008217ef10a019e15153437bc559e13596ad860c9f1"
+      }
+    },
+    "MLA-DAT-046": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/clarify-measure-data-bias.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Clarify, Conditional Demographic Disparity",
+          "quote": "Conditional Demographic Disparity (CDD) Measures the disparity of outcomes between different facets as a whole, but also by subgroups. Do some groups have a larger proportion of rejections for college admission outcomes than their proportion of acceptances? Range of CDD: [-1, +1]",
+          "claim": "Conditional Demographic Disparity (CDD) compares outcomes across facets and within subgroups. Its range is -1 to +1."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "32ebce2b7390f9cd36a0b891a65027e714b32df7a0359f178f14d7decb76212d",
+        "reviewer": "independent-g3-review",
+        "reason": "CDD explicitly compares outcomes for facets as a whole and within subgroups, with the documented signed range. The listed distribution distances do not implement this subgroup criterion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/clarify-measure-data-bias.html": "ae3362e4450013c1b515d022bfb886ae2b47e20723a25822aa8ac6d7edcc79e8"
+      }
+    },
+    "MLA-DAT-050": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/TemplateReference/aws-properties-bedrock-datasource-fixedsizechunkingconfiguration.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "FixedSizeChunkingConfiguration, properties",
+          "quote": "MaxTokens The maximum number of tokens to include in a chunk. Required: Yes Type: Integer Minimum: 1 Update requires: Replacement OverlapPercentage The percentage of overlap between adjacent chunks of a data source.",
+          "claim": "MaxTokens caps a chunk in tokens. OverlapPercentage expresses the overlap between adjacent chunks as a percentage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21b33b0da8f5ab7fb863f32a8daba530258017ac43415f27ad2cde08d67abdcf",
+        "reviewer": "independent-g3-review",
+        "reason": "MaxTokens sets a token limit and OverlapPercentage uses a percentage. Neither character counts nor overlap expressed directly in tokens matches these fields.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/TemplateReference/aws-properties-bedrock-datasource-fixedsizechunkingconfiguration.html": "e39b07f380152af5ea99091d4f7cd9384f41608b605a53cb39608d759425f617"
+      }
+    },
+    "MLA-DEP-009": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/async-inference.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Asynchronous inference, request processing",
+          "quote": "Upon processing, SageMaker AI places the result in the Amazon S3 location. You can optionally choose to receive success or error notifications with Amazon SNS.",
+          "claim": "SageMaker AI writes the inference result to Amazon S3 and can send success or error notifications through Amazon SNS."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "460ed2b1bb04c1c66159472a31a71e004d695f8ece7b9f95e30f9d07a46841c8",
+        "reviewer": "independent-g3-review",
+        "reason": "The asynchronous inference guide pairs S3 results with optional SNS outcome notifications. The queue, event bus and stream are not the named direct mechanism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/async-inference.html": "ca35eb731093dfd733f30f4f573241292626f669a14955f9ad64a8077b6d0ae5"
+      }
+    },
+    "MLA-DEP-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/serverless-endpoints.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Serverless, maximum concurrency",
+          "quote": "Provisioned Concurrency that you assign to a serverless endpoint should always be less than or equal to the maximum concurrency that you assigned to that endpoint.",
+          "claim": "Provisioned Concurrency may equal the endpoint maximum. Here 19 and 20 qualify, but 21 exceeds the maximum."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b8431e6e289952cf3ee1b8b6feb180704f0afee2fa90b3fb229134c5e8ebe6c",
+        "reviewer": "independent-g3-review",
+        "reason": "Provisioning can equal the maximum. Nineteen and twenty are allowed while twenty-one exceeds it, ruling out both restrictive and excessive sets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/serverless-endpoints.html": "42c744fd63dcba6888b542cb9b32d2d67cdd2c7b44f95faa0ff2702fc68ee57d"
+      }
+    },
+    "MLA-DEP-031": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/model-ab-testing.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "A/B testing, Increase traffic to the best model",
+          "quote": "We can continue to use TargetVariant to invoke a specific model variant, but a simpler approach is to update the weights assigned to each variant by calling UpdateEndpointWeightsAndCapacities. This changes the traffic distribution to your production variants without requiring updates to your endpoint.",
+          "claim": "UpdateEndpointWeightsAndCapacities changes the traffic split in place. TargetVariant selects a variant for one invocation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4fde7ecb05d69c53b24e25e879ce3be400c6fbd8be253e6b168984fd5d14a26f",
+        "reviewer": "independent-g3-review",
+        "reason": "The weight update adjusts subsequent variant traffic without redeployment. Per-request targeting and configuration creation or replacement answer different needs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/model-ab-testing.html": "e1bb44e14a45e3bcdb81562b625f8e0e78c4a21ae215936688dcc18d9388df98"
+      }
+    },
+    "MLA-DEP-044": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerruntime/api_op_InvokeEndpoint.go",
+          "edition": "AWS SDK for Go v2",
+          "locator": "InvokeEndpointInput, TargetContainerHostname and TargetModel",
+          "quote": "is configured to use direct // invocation, this parameter specifies the host name of the container to invoke. TargetContainerHostname *string // The model to request for inference when invoking a multi-model endpoint. TargetModel *string",
+          "claim": "Direct invocation allows the client to select one container by host name. A serial pipeline runs the containers in sequence."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/multi-container-endpoints.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Multi-container endpoints, container execution",
+          "quote": "The containers can be run in a sequence as an inference pipeline, or each container can be accessed individually by using direct invocation to improve endpoint utilization and optimize costs.",
+          "claim": "Direct invocation allows the client to select one container by host name. A serial pipeline runs the containers in sequence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dade22bc2dc2b9541a41e61576d495effa8f56869dd86068f7ff860eb7308df9",
+        "reviewer": "independent-g3-review",
+        "reason": "InvokeEndpoint ties the target host name to direct invocation. A serial pipeline visits each container, while testing and variant distribution are not individual host-selection modes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerruntime/api_op_InvokeEndpoint.go": "ec1dedbee19b9a65d3ba0ebfbda46ebec9ffe7d9287cafd7ae2cb9453e3dd9f9",
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/multi-container-endpoints.html": "35f56662d8ce9857611aabe934616dee7cea995416ce873561e1b69b60a84907"
+      }
+    },
+    "MLA-MOD-048": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrock/types/types.go",
+          "edition": "AWS SDK for Go v2",
+          "locator": "Human evaluation metric, RatingMethod",
+          "quote": "type HumanEvaluationCustomMetric struct { // The name of the metric. Your human evaluators will see this name in the // evaluation UI. // // This member is required. Name *string // Choose how you want your human workers to evaluation your model. Valid values // for rating methods are ThumbsUpDown , IndividualLikertScale , // ComparisonLikertScale , ComparisonChoice , and ComparisonRank // // This member is required. RatingMethod *string // An optional description of the metric. Use this parameter to provide more // details about the metric. Description *string",
+          "claim": "A custom metric requires a name and a rating method, such as ThumbsUpDown. The description is optional."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c41e3502a69bf5b4ebcd76621c569970f96955ab2143ee0162ce239b2b10979",
+        "reviewer": "independent-g3-review",
+        "reason": "The SDK marks Name and RatingMethod as required and explicitly calls Description optional. With Name supplied, the rating method is the sole remaining mandatory field.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrock/types/types.go": "46dc39c6f5d7211f8b8c7338133557f275bbdfadec000b1238327da10d822e50"
+      }
+    },
+    "MLA-OPS-019": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrockruntime/api_op_ApplyGuardrail.go",
+          "edition": "AWS SDK for Go v2",
+          "locator": "ApplyGuardrailInput, required fields",
+          "quote": "type ApplyGuardrailInput struct { // The content details used in the request to apply the guardrail. // // This member is required. Content []types.GuardrailContentBlock // The guardrail identifier used in the request to apply the guardrail. // // This member is required. GuardrailIdentifier *string // The guardrail version used in the request to apply the guardrail. // // This member is required. GuardrailVersion *string // The source of data used in the request to apply the guardrail. // // This member is required. Source types.GuardrailContentSource",
+          "claim": "ApplyGuardrail takes the supplied content, guardrail identifier, version and source. Its response includes the action taken and assessment details."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrockruntime/api_op_ApplyGuardrail.go",
+          "edition": "AWS SDK for Go v2",
+          "locator": "ApplyGuardrailOutput, action and assessments",
+          "quote": "type ApplyGuardrailOutput struct { // The action taken in the response from the guardrail. // // This member is required. Action types.GuardrailAction // The assessment details in the response from the guardrail.",
+          "claim": "ApplyGuardrail takes the supplied content, guardrail identifier, version and source. Its response includes the action taken and assessment details."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b42dacda541d95cffa6994b7afb57cc4ade8d89428d9ff958148d405f8585b81",
+        "reviewer": "independent-g3-review",
+        "reason": "Only ApplyGuardrail accepts the existing content for evaluation and returns action and assessments. The other operations concern guardrail definitions and versions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrockruntime/api_op_ApplyGuardrail.go": "5137ad1a6a4d91f8c056f5e8ddcdefe1a91bccdb8dcb82c638c5cd111a015537"
+      }
+    },
+    "MLA-OPS-041": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/train-vpc.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Training in a VPC, access to services",
+          "quote": "If your training job needs access to an Amazon service that supports interface VPC endpoints, create an endpoint to connect to that service.",
+          "claim": "Create an interface VPC endpoint for CloudWatch Logs. It provides a private route to the service without internet access."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and-interface-VPC.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Using CloudWatch Logs with interface VPC endpoints",
+          "quote": "To connect your VPC to CloudWatch Logs, you define an interface VPC endpoint for CloudWatch Logs.",
+          "claim": "Create an interface VPC endpoint for CloudWatch Logs. It provides a private route to the service without internet access."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e6354e532679683df30413a8f0808f9f6e50d6d2606345860b2ad56ce3005155",
+        "reviewer": "independent-g3-review",
+        "reason": "The isolated VPC needs an interface endpoint for CloudWatch Logs as explicitly documented. Gateway, load balancer and peering options cannot substitute for that service endpoint.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/train-vpc.html": "4d5cc13f46c3316e68453263c18007c6f55431d81e3d46681b5040812fdeb46c",
+        "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and-interface-VPC.html": "0a089e5e69562f534c1e5e86b41f704cc486a6cc32b221af31b7dbb16e562398"
+      }
+    }
+  }
+}

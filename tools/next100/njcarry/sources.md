@@ -92,3 +92,23 @@ in N.J.S.A. 2C:58-4(g), and the State Police publish the interim curriculum as t
 - CCARE round counts, distances and the pass mark as questions (format facts).
 - Retired police officer permits, purchase permits and the firearms purchaser ID card.
 - Federal law and other states' rules.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+
+https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf
+
+- New Jersey P.L.2022, Chapter 131, read 2026-12-21. https://pub.njleg.gov/Bills/2022/PL22/131_.PDF
+  NJCARRY-CRY-004, NJCARRY-CRY-005
+
+- NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry, read 2026-12-21. https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf
+  NJCARRY-DEF-016, NJCARRY-FRC-002, NJCARRY-FRC-010, NJCARRY-FRC-032
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  NJCARRY-SAF-010
+
+- NJ Office of the Attorney General, Safe Firearm Storage, read 2026-12-21. https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf
+  NJCARRY-STO-005

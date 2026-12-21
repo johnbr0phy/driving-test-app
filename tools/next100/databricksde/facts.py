@@ -28,7 +28,7 @@ FACTS = [
     ("F103", "ING", "rule", "Auto Loader stores the inferred schema in a _schemas directory under the path set by cloudFiles.schemaLocation.", "Auto Loader schema 2026-12-12"),
     ("F104", "ING", "sequence", "In addNewColumns mode, an Auto Loader stream that meets a new column stops with an UnknownFieldException, and the new column is in the schema once the stream is restarted.", "Auto Loader schema 2026-12-12"),
     ("F105", "ING", "condition", "Auto Loader's default schema evolution mode is addNewColumns when no schema is provided and none when a schema is provided.", "Auto Loader schema 2026-12-12"),
-    ("F106", "ING", "condition", "In rescue mode, Auto Loader never evolves the schema or fails the stream; new columns are written to the rescued data column.", "Auto Loader schema 2026-12-12"),
+    ("F106", "ING", "condition", "In rescue mode, Auto Loader keeps the schema, continues streaming when new columns appear and records them in the rescued data column.", "Auto Loader schema 2026-12-12"),
     ("F107", "ING", "condition", "In failOnNewColumns mode, an Auto Loader stream fails on a new column and does not restart until the schema is updated or the file is removed.", "Auto Loader schema 2026-12-12"),
     ("F108", "ING", "rule", "When Auto Loader infers the schema it adds a _rescued_data column by default; it holds values that did not fit the schema: type mismatches, columns missing from the schema and columns whose case does not match.", "Auto Loader schema 2026-12-12"),
     ("F109", "ING", "condition", "Auto Loader schema hints override inferred types for the named columns and are used only when you do not supply a full schema.", "Auto Loader schema 2026-12-12"),
@@ -129,7 +129,7 @@ FACTS = [
     ("F328", "JOB", "rule", "Task values are set with dbutils.jobs.taskValues.set() and read with dbutils.jobs.taskValues.get() in Python notebooks.", "Jobs task values 2026-12-12"),
     ("F329", "JOB", "number", "A task value must be JSON-serializable and at most 48 KiB in its JSON form.", "Jobs task values 2026-12-12"),
     ("F330", "JOB", "rule", "A later task's settings refer to a task value as {{tasks.<task_name>.values.<key>}}.", "Jobs task values 2026-12-12"),
-    ("F331", "JOB", "condition", "When a notebook runs outside a job, dbutils.jobs.taskValues.get() returns its debugValue instead of a task value.", "Jobs task values 2026-12-12"),
+    ("F331", "JOB", "condition", "Outside a job, dbutils.jobs.taskValues.get() returns debugValue when supplied and raises TypeError by default.", "Jobs task values 2026-12-12"),
 
     # ---- OPT: run history, repair, Spark UI, clustering, predictive optimization, failures ----
     ("F401", "OPT", "rule", "Repair run re-runs the unsuccessful tasks of a job run and the tasks that depend on them; successful tasks are not re-run unless you add them.", "Jobs repair 2026-12-12"),

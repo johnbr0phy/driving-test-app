@@ -147,7 +147,7 @@ FACTS = [
     ("F186", "USE", "rule", "A field in the Drillthrough filters well of the target page sets up drillthrough, and Power BI adds a Back button automatically.", "Drillthrough 2026-03-02"),
     ("F187", "USE", "condition", "Drillthrough is offered only when the drillthrough field is in the source visual.", "Drillthrough 2026-03-02"),
     ("F188", "USE", "condition", "Cross-report drillthrough needs both reports in the same workspace and the option turned on in the target report, and works only in the service.", "Drillthrough 2026-03-02"),
-    ("F189", "USE", "rule", "A report page tooltip uses the Tooltip page size and has the Tooltip toggle on in Page information.", "Report tooltips 2026-07-30"),
+    ("F189", "USE", "rule", "A report page tooltip has the Tooltip toggle on in Page information. The Tooltip page size is optional.", "Report tooltips 2026-07-30"),
     ("F190", "USE", "condition", "Report page tooltips are not interactive, so content that needs slicers or scrolling belongs on a drillthrough page.", "Report tooltips 2026-07-30"),
     ("F191", "USE", "rule", "In the Sync slicers pane, the Sync column sets where selections apply and the Visible column sets where the slicer appears.", "Slicers 2026-10-19"),
     ("F193", "USE", "rule", "Separate slicers stay in sync when they share the same group name under Advanced options.", "Slicers 2026-10-19"),

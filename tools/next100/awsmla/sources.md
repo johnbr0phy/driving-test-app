@@ -434,3 +434,82 @@ fetch date; recheck the page before editing a fact or a question that rests on i
 ## Score interpretation checked 2026-12-14
 
 [AWS exam scoring](https://aws.amazon.com/blogs/training-and-certification/demystifying-your-aws-certification-exam-score/) explains why a scaled score cannot be read as a percentage correct. The practice target belongs to Tigertest.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/feature-store-concepts.html
+
+https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_GetRecord.go
+
+https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_PutRecord.go
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/data-wrangler-transform.html
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/clarify-measure-data-bias.html
+
+https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/TemplateReference/aws-properties-bedrock-datasource-fixedsizechunkingconfiguration.html
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/async-inference.html
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/serverless-endpoints.html
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/model-ab-testing.html
+
+https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerruntime/api_op_InvokeEndpoint.go
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/multi-container-endpoints.html
+
+https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrock/types/types.go
+
+https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrockruntime/api_op_ApplyGuardrail.go
+
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/train-vpc.html
+
+https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and-interface-VPC.html
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/feature-store-concepts.html
+  MLA-DAT-001
+
+- AWS SDK for Go v2, read 2026-12-21. https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_GetRecord.go
+  MLA-DAT-007
+
+- AWS SDK for Go v2, read 2026-12-21. https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerfeaturestoreruntime/api_op_PutRecord.go
+  MLA-DAT-008
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/data-wrangler-transform.html
+  MLA-DAT-031
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/clarify-measure-data-bias.html
+  MLA-DAT-046
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/TemplateReference/aws-properties-bedrock-datasource-fixedsizechunkingconfiguration.html
+  MLA-DAT-050
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/async-inference.html
+  MLA-DEP-009
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/serverless-endpoints.html
+  MLA-DEP-015
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/model-ab-testing.html
+  MLA-DEP-031
+
+- AWS SDK for Go v2, read 2026-12-21. https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/sagemakerruntime/api_op_InvokeEndpoint.go
+  MLA-DEP-044
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/multi-container-endpoints.html
+  MLA-DEP-044
+
+- AWS SDK for Go v2, read 2026-12-21. https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrock/types/types.go
+  MLA-MOD-048
+
+- AWS SDK for Go v2, read 2026-12-21. https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/bedrockruntime/api_op_ApplyGuardrail.go
+  MLA-OPS-019
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/train-vpc.html
+  MLA-OPS-041
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and-interface-VPC.html
+  MLA-OPS-041

@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9451ed2e799441d544940a38690e07ce8ea1fd07577a384b4176c8aea43aff00",
-        "reviewer": "independent-reader-77",
-        "reason": "Open RN's postoperative example asks what level of comfort enables the activity. Asking the patient which pain level would allow the planned walk sets a functional target. Yesterday's peak and the decrease after a previous walk describe past pain, while today's resting rating does not address the planned activity.",
+        "revision": "8436c02cdf15c1cdc8a458dae78ada07dfb1dd8d1d984a3354905ef72c5a210d",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "Open RN 11.3 uses postoperative walking to illustrate that the patient sets the pain level tolerable for a specific activity. Asking what would allow completion of this walk sets that target. Yesterday’s peak pain and the change after a previous walk describe past experience. A current resting score measures pain in another position. None establishes the patient’s goal for the planned walk.",
         "math": "none",
         "official": true,
         "question": true,
@@ -64,9 +64,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7cb6aed5b1a5ed32dd98ebe4e92b85df65ac0403e0f6234ea58c7903e749d1f7",
-        "reviewer": "independent-reader-77",
-        "reason": "45 CFR 164.510 allows oral agreement and limits the disclosure to information directly relevant to the person's involvement. Dressing assistance makes cleaning instructions relevant, so sharing nothing is too restrictive. No payment role was given to the friend, which excludes billing details both alone and with the instructions.",
+        "revision": "ac1e594f49993c58391b0923f5fbc3c101ef0a2043bfd8721893c6cc7ede138d",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "45 CFR 164.510 permits oral agreement. Under (b)(1)(i) and (b)(2)(i), the patient’s stated permission to involve this friend in dressing changes permits sharing directly relevant cleaning instructions. Withholding both would overlook that permission. The patient gave the friend no payment role, so neither billing alone nor billing together with cleaning instructions is within its scope.",
         "math": "none",
         "official": true,
         "question": true,
@@ -106,9 +106,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "069e850fb96a3a3e13d9ac979b60adddf16d462ac7723e2de57afed5a02dc625",
-        "reviewer": "independent-reader-77",
-        "reason": "Page 3 of the NCSBN and ANA delegation guidelines leaves outcome evaluation with the licensed nurse. OpenStax explains the subjective nature of pain and evaluation against the comfort-function goal. The patient's post-turn rating permits that comparison. The pre-turn rating gives only a baseline, the aide's observation during the turn is indirect, and counting turns only tells the nurse how often repositioning occurred.",
+        "revision": "5d311fdd77aac0e1282b1d03b504ef2c611d337e6b8d7436e0509061e6073059",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "The 2019 NCSBN and ANA guidelines retain outcome evaluation with the delegating nurse. OpenStax 30.4 describes subjective pain and the patient’s goal as a measure of effectiveness. The alert patient’s rating after the turn lets the nurse assess the result against that goal. The earlier score supplies only a baseline. The aide’s observation during movement may miss subjective pain, and counting turns measures completion alone.",
         "math": "none",
         "official": true,
         "question": true,
@@ -123,21 +123,28 @@
       }
     },
     "MSBC-EXA-005": {
-      "author": "gather-msbc-sources",
+      "author": "gather-medication-history",
       "citations": [
         {
-          "claim": "All prescription drugs, nonprescription medicines, vitamins and dietary supplements belong on the medication list.",
-          "url": "https://order.nia.nih.gov/sites/default/files/2023-03/tips-take-medicines-safely.pdf",
-          "edition": "NIH National Institute on Aging, Tips for Taking Medicines Safely as You Age, NIH Publication No. 23-AG-7348, December 2022",
-          "locator": "Keep Track of Your Medicines",
-          "quote": "Make a list of all prescription medicines, over-the-counter drugs, vitamins, and dietary supplements you take."
+          "claim": "The medication history includes a list of the medicines the patient currently takes.",
+          "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-6-current-and-past-medical-history/",
+          "edition": "Open RN, Nursing Skills, second edition, WisTech Open, 2023",
+          "locator": "2.6 Current and Past Medical History, medication reconciliation",
+          "quote": "Medication reconciliation is a comparison of a list of current medications with a previous list and is completed at every hospitalization and clinic visit."
+        },
+        {
+          "claim": "The current medication list includes prescriptions, over-the-counter medicines, vitamins and supplements. Both the vitamin and the occasional pain reliever belong on it.",
+          "url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-6-current-and-past-medical-history/",
+          "edition": "Open RN, Nursing Skills, second edition, WisTech Open, 2023",
+          "locator": "Table 2.6, Sample Focused Questions for Current and Past Health History, Medications",
+          "quote": "What are your current medications, including prescriptions, over-the-counter medications, vitamins, and herbal supplements and why are you taking them (to establish the patient’s understanding of their medications)?"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "8f591c6a28c03be103895662974de41565ecd06d51895a58e361ff68ee7e3b67",
-        "reviewer": "independent-reader-77",
-        "reason": "NIA's medication list includes vitamins, dietary supplements and all over-the-counter drugs as well as prescription medicines. An occasional nonprescription pain reliever still falls within that list. Each single-product choice omits a listed category, and omitting both would exclude two relevant products.",
+        "revision": "4c0eb49c478dd1475965dd76ed87ad4532d8128ae776155dada2894970e4c6f4",
+        "reviewer": "independent-medical-surgical-practice-reader",
+        "reason": "Open RN Nursing Skills 2e section 2.6 reconciles current medications with the prior list. Table 2.6 includes prescriptions, over-the-counter drugs, vitamins and herbal supplements. The daily vitamin and occasional nonprescription analgesic are both current products. Recording only the vitamin omits the over-the-counter drug, recording only the analgesic omits the vitamin, and recording neither omits two named categories.",
         "math": "none",
         "official": true,
         "question": true,
@@ -147,7 +154,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://order.nia.nih.gov/sites/default/files/2023-03/tips-take-medicines-safely.pdf": "de17d56c62a4dd8f0f3a84ba15cf6138b5e153533a796914fe8ee401627acd6c"
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/2-6-current-and-past-medical-history/": "ce7c1d0f1ab91657eb3958dc3fcfbb29eaf083e1170101d3808c4d71d3ed6916"
       }
     }
   }

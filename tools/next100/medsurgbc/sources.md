@@ -51,5 +51,5 @@ Excluded site-specific standing orders, state-specific delegation permissions, i
 Primary passages for the revised questions were checked on 2026-12-20.
 - OpenStax, Fundamentals of Nursing, 30.4 Pain Assessment (accessed 2026-12-20). https://openstax.org/books/fundamentals-nursing/pages/30-4-pain-assessment
 - Open RN, Nursing Fundamentals, 11.3 Pain Assessment Methods, Comfort-Function Goals (accessed 2026-12-20). https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_%28OpenRN%29/11%3A_Comfort/11.03%3A_Pain_Assessment_Methods
-- NIH National Institute on Aging, Tips for Taking Medicines Safely as You Age, NIH Publication No. 23-AG-7348, Keep Track of Your Medicines (accessed 2026-12-20). https://order.nia.nih.gov/sites/default/files/2023-03/tips-take-medicines-safely.pdf
+- Open RN, Nursing Skills, second edition, WisTech Open, 2023, 2.6 Current and Past Medical History, medication reconciliation and Table 2.6, Medications (accessed 2026-12-21). https://wtcs.pressbooks.pub/nursingskills/chapter/2-6-current-and-past-medical-history/
 - HHS, 45 CFR 164.510, opening paragraph and (b)(1)(i), (b)(2)(i), oral agreement and sharing relevant information with a friend involved in care (accessed 2026-12-20). https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-510.pdf

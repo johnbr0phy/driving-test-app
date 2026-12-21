@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bdb2fe0751c8c4183aa5a8291c938f4c9adac3306e981fa78ca8615ed2d072d9",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "Recommendation 21 in the 2023 VA/DoD pregnancy summary calls for periodic standardized depression screening during pregnancy and postpartum without a condition on the initial result. A negative first screen leaves that schedule in place. A single postpartum repeat omits antenatal reassessment, screening only to delivery omits postpartum care, and waiting for symptoms abandons periodic screening.",
+        "revision": "46720090b73ccc9325c1993d3399a1146dcc95dd6b88078feb44872943179d03",
+        "reviewer": "reader-clinical-77",
+        "reason": "Pregnancy recommendation 21 calls for periodic standardized depression screening during both pregnancy and postpartum without an exception for a negative first screen. A single postpartum repeat omits prenatal follow-up. Screening only until delivery omits postpartum care. Waiting for mood symptoms would replace routine screening with a symptom trigger.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,7 +25,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Provider-Summary_final_508.pdf": "2a3f87c704ff9cee337a3f98c64f85dc3bed62bd911eccb0270230f41fe2f1bb"
       }
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1a48e6c5653c33159f427432aa90ba9a57c87704bbcd91468b61e581f3640783",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "Under the VA informed consent rule at 38 CFR 17.32(c)(4), the practitioner must advise the patient when the proposed treatment itself is novel or unorthodox. A new practitioner, recent local availability and a patient's first exposure can each occur with established treatment and therefore do not by themselves trigger this particular notice.",
+        "revision": "4c9794538b8cf06f3d66b6c766c9392b0f2d5b0b3d73784d57762e3dadd615b5",
+        "reviewer": "reader-clinical-77",
+        "reason": "The 2025 CFR and current eCFR agree in 38 CFR 17.32(c)(4). Novelty or unorthodoxy of the proposed treatment triggers this specific warning. A practitioner newly hired, a facility newly offering the procedure and a patient receiving it for the first time can each involve customary treatment.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,7 +53,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec17-32.pdf": "fdf89e6df5309568b060f636d678f2d6134e9987ea7e076a83863567f64778da"
       }
@@ -71,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0b71f7e547d14a199208c02c2745de4748414a61236f1234702c6527df614dce",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "Appendix A of the 2022 VA/DoD low back pain guideline lists functional status, pain severity and quality of life as critical for key question 3. The same entry puts pain medication use, health care costs or utilization, and pain interference in the important category. Only functional status among these options shares the critical rating.",
+        "revision": "80dece3e924994e8e36576d9d64eebef357c1873f6623f2b50c51a5e639a0ee2",
+        "reviewer": "reader-clinical-77",
+        "reason": "Appendix A, page 82, places functional status, pain severity and quality of life in the critical group for KQ 3. It separately classifies analgesic use, health care costs and pain interference as important. Pain interference is distinct from severity in that list.",
         "math": "none",
         "official": true,
         "question": true,
@@ -81,7 +81,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGFinal508.pdf": "8a7ea79572a877d5cf4677bd529c0d69a9c456850f1d3dcb7e64c3247938804b"
       }
@@ -99,9 +99,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "aa7adee2637284bc373fde6c7339952e80f747189781b61309384e25d2a91ed5",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "VA/DoD bipolar guideline recommendation 34 suggests adjunctive psychotherapy for bipolar I or II when the patient is not acutely manic. A stable patient with bipolar II on medication fits that group. Adjunctive therapy continues medication, requires no prior drug failure and applies outside acute mania, excluding replacement, deferral and a mania-only restriction.",
+        "revision": "c64d1d535c944011e5dce8e677049fccb8c7c37440648b0f48894547927c053d",
+        "reviewer": "reader-clinical-77",
+        "reason": "Recommendation 34 suggests adding psychotherapy to medication for bipolar I or II when the patient is not acutely manic. The stable patient fits that group. Replacing medication would remove the treatment to which psychotherapy is added. Reserving it for acute mania reverses the criterion, and the recommendation requires no prior medication failure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -109,7 +109,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/bd/VA-DOD-CPG-BD-Provider-SummaryFinal508.pdf": "3ade45bea86976380417e1eebd485c8b0aa57ff012feaf84bdca37c90edc39af"
       }
@@ -118,18 +118,25 @@
       "author": "repair-comlex2ce",
       "citations": [
         {
-          "claim": "Fluid from tiny blood vessels crosses damaged alveolar walls and collects in the air sacs, limiting gas exchange.",
-          "url": "https://www.nhlbi.nih.gov/health/ards/causes",
-          "edition": "www.nhlbi.nih.gov primary text, accessed 2026-12-20",
-          "locator": "NHARDS What causes acute respiratory distress syndrome",
-          "quote": "Damage to the lung’s air sacs (called alveoli) causes ARDS. Fluid from tiny blood vessels leaks through the damaged walls of the air sacs and collects, limiting the lungs’ normal exchange of oxygen and carbon dioxide."
+          "claim": "In ARDS, fluid from leaking tiny vessels can fill alveoli and interfere with oxygen transfer into the blood.",
+          "url": "https://www.thoracic.org/patients/patient-resources/resources/acute-respiratory-distress-syndrome.pdf",
+          "edition": "American Thoracic Society, What is Acute Respiratory Distress Syndrome?, Patient Education Series, April 2020 update",
+          "locator": "PDF p. 1, opening paragraph",
+          "quote": "Swelling throughout the lungs cause tiny blood vessels to leak fluid and the air sacs (alveoli) collapse or fill with fluid, preventing the lungs from working well. Patients with ARDS have problems getting enough oxygen into their blood so they must be given extra oxygen and will usually need a ventilator to breathe."
+        },
+        {
+          "claim": "Lung injury makes the pulmonary blood vessels and the walls of the alveoli more permeable, allowing fluid to collect.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10870872.1/PMC10870872.1.txt",
+          "edition": "Matthay et al., A New Global Definition of Acute Respiratory Distress Syndrome, Am J Respir Crit Care Med 209 (2024), 37-47, PMC10870872 version 1",
+          "locator": "Conceptual Model, first paragraph",
+          "quote": "The resulting injury leads to pulmonary edema from an increase in pulmonary vascular and alveolar epithelial permeability."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d0b88d9b1412255a18d9c35b03772676a0a11eca1ac8a7948adb1fb538c02de4",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "NHLBI identifies the damaged air sacs as alveoli and explains that fluid leaking through their walls impairs oxygen and carbon dioxide exchange. Venules are vascular structures on the source side of the leak. Neither the pleural space nor the bronchioles are the air sacs where the fluid collects in this mechanism.",
+        "revision": "cdc8745a50a5be3ea95f43a6b0898a64ed05da0a7d6dd5d5e6b3739d9e4488c6",
+        "reviewer": "reader-clinical-77",
+        "reason": "Matthay and colleagues connect lung injury to increased pulmonary vascular and alveolar epithelial permeability. The American Thoracic Society identifies the air sacs as the site where leaked fluid impairs oxygen transfer. Venules are vascular structures, bronchioles are airways and fluid in the pleural cavity would describe an effusion. None is the affected alveolar air space.",
         "math": "none",
         "official": true,
         "question": true,
@@ -137,9 +144,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.nhlbi.nih.gov/health/ards/causes": "dc912bcdc60a4dab3b1aac38c91e09652c70c390eb39caba1b9be3cfcf007091"
+        "https://www.thoracic.org/patients/patient-resources/resources/acute-respiratory-distress-syndrome.pdf": "3b0010c5c45f17f02964dc96573e6c35c8edaeb750a8e5eb2c921c04f860fb8a",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10870872.1/PMC10870872.1.txt": "971ed85c2ce2104deb7116ed6413cbdcbcc4e48ff2c16a7d84af1ffdba369989"
       }
     },
     "COMLEX2CE-CVR-006": {
@@ -155,9 +163,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7dfef41ee39df3c155fb0f7f8114f1b6318222aa8d99f63ca1fb18da8d3d61b4",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "The 2026 VA/DoD hypertension summary's recommendation 3 names nurse- or pharmacist-led education with home monitoring to improve adherence. Sidebar 5 on page 12 includes medication adherence in that education. Technician calibration is a device check, and neither monthly office comparisons nor quarterly prescription audits are the adherence intervention cited in the recommendation.",
+        "revision": "288904a309fb3016859db0d59d4df24667c8a2c4df68fc55c889272eb08156f7",
+        "reviewer": "reader-clinical-77",
+        "reason": "The August 2026 VA/DoD summary on page 5 names nurse or pharmacist education in recommendation 3 as support for home monitoring to improve adherence. Calibration concerns the device, office comparisons concern measurement, and prescription audits concern review. None of those three is the cited educational support. Recommendation 7 addresses pharmacist-led medication management separately.",
         "math": "none",
         "official": true,
         "question": true,
@@ -165,7 +173,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Provider-Summary_final_20260824.pdf": "cfc45cb10f5e9c28d8ed6f0300e93ae0adb662b49a11ef4d58efdc67ec12361b"
       }
@@ -183,9 +191,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "87e1b8d6e9fdeb898f33c362ccd68c2638d9d52ec2414014091734bebfe258f0",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "In the discussion of recommendation 4, VA/DoD identifies the screening instruments on page 30 and summarizes the Karran review on page 31. Prediction was excellent for work absenteeism and only acceptable for disability. Pain prediction was poor across the three- to twelve-month follow-up interval, excluding both pain endpoints.",
+        "revision": "7cb646995d1de01fc077e621dc0b407148fa96a2092fa8e60f99f5ffa37976cf",
+        "reviewer": "reader-clinical-77",
+        "reason": "The discussion of recommendation 4 reports the Karran review's best prediction for work absenteeism, rated excellent. Disability prediction was only acceptable. Both three-month and twelve-month pain outcomes fall within the follow-up interval for which prediction was poor or uninformative.",
         "math": "none",
         "official": true,
         "question": true,
@@ -193,7 +201,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGFinal508.pdf": "8a7ea79572a877d5cf4677bd529c0d69a9c456850f1d3dcb7e64c3247938804b"
       }
@@ -211,9 +219,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4fdc5bbd6fd312509e2bc8016b0e4a8efb7dbf295bb155fc55ea87d1acf99283",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "NCI describes ALH and LCIS as abnormal lobular cells and distinguishes LCIS by a greater number within the lobule. Fewer would favor ALH in this comparison. Cells confined to ducts have the wrong location, and increased normal cells lack the abnormality common to both lesions. NCI discusses pleomorphic LCIS separately.",
+        "revision": "ed2abf5729786187a80c3f09318b6006b793b13b6c9df985d9e57c96dcba3df1",
+        "reviewer": "reader-clinical-77",
+        "reason": "NCI describes atypical lobular hyperplasia and classic lobular carcinoma in situ as abnormal cells in lobules, with more such cells in LCIS. Fewer abnormal cells reverses the distinction. A duct-only finding has the wrong site, and an increase in normal cells lacks the abnormality shared by both lesions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -221,7 +229,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.cancer.gov/types/breast/causes-risk-factors/benign-breast-lumps": "6a188f5192d89e6879367ec7c6bdfce6d04e77a8304e8e14719c344cb56ff7c9"
       }
@@ -239,9 +247,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "42c1c35093780e599f2df6b3ef12ac66e1b98fa100aed2826a13d7ca50e42645",
-        "reviewer": "independent-us-rules-and-guidelines-reader",
-        "reason": "NIDDK lists trouble starting a stream among BPH symptoms and explains that even slight enlargement can interfere with urination while a larger gland can cause few symptoms. Current symptom severity therefore needs its own assessment. Mild enlargement neither establishes mild symptoms nor rules out BPH as a possible cause, and there is no need to await further growth to assess symptoms.",
+        "revision": "f5a506113c0c8328086ab53e5a62ba047a282cbaade7e045af5db943d4ab34de",
+        "reviewer": "reader-clinical-77",
+        "reason": "NIDDK includes trouble starting urination among BPH symptoms and explains that slight enlargement can cause considerable urinary difficulty. Symptoms merit assessment independently of gland size. Small size alone neither makes severe hesitancy mild nor excludes BPH, and no further enlargement is needed to assess symptoms now.",
         "math": "none",
         "official": true,
         "question": true,
@@ -249,7 +257,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia": "9024403119e23bfd37305364193a70d7c35c7deb1f2786e87d163614e1b34f24"
       }

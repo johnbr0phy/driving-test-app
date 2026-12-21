@@ -13,13 +13,13 @@ import { useStartedTests } from "@/hooks/useStartedTests";
 import { recordClassAnswer, recordClassAnswerById } from "@/lib/classProgress";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
 import { answerFirstCopy, landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
-import { createT, type Language } from "@/i18n";
+import type { Language } from "@/i18n";
 import type { Question } from "@/types";
 
 // The playable question in a landing hero (lib/landingTryQuestion.ts). The
 // answer is a real training answer: it starts a guest session like the
-// Start button. Record the first answer in its actual free set or drill,
-// then open that same step on "Keep going".
+// Start button. Record the first answer in its actual free set or drill.
+// "Keep going" opens the dashboard in C and the same practice step elsewhere.
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"] as const;
 
@@ -269,7 +269,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
               onClick={() => lang && switchLanguage && setLanguage(lang)}
               className={`inline-flex items-center rounded-full bg-gray-900 dark:bg-white px-6 py-3 text-base font-medium text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 ${continueHref ? "w-full justify-center" : ""}`}
             >
-              {continueHref ? createT(lang ?? "en")("common.continue") : copy.next}
+              {copy.next}
             </Link>
             {recorded && !continueHref && <span className="text-xs text-gray-500 dark:text-gray-400">{savedLabel ?? copy.saved}</span>}
           </div>

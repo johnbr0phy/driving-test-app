@@ -74,14 +74,14 @@
     "state": "ALL",
     "questionId": "CAAB3-LOD-006",
     "category": "caab3Loads",
-    "question": "Which small-car assignment falls outside Class 3 because it counts as passenger service for hire?",
-    "optionA": "Occasional private rides for parking costs",
-    "optionB": "Regular public rides for a set fare",
-    "optionC": "Regular parcel deliveries for a set fee",
-    "optionD": "Occasional meal deliveries for a tip",
+    "question": "An Alberta Class 3 driver occasionally carries passengers in a private car. One trip reimburses fuel and tolls at cost. Another adds a fee for driving time. Which trips fall outside Class 3 privileges?",
+    "optionA": "The cost-reimbursement trip alone",
+    "optionB": "The trip with a driving fee alone",
+    "optionC": "Both trips",
+    "optionD": "Neither trip",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A regular fare-paying passenger service needs more than Class 3. Straight repayment of parking expenses on an occasional private trip can qualify for an exception."
+    "explanation": "Occasional rides reimbursed at direct out-of-pocket cost are excepted. Payment for driving time makes the second trip passenger service for hire, which Class 3 excludes."
   },
   {
     "type": "CAAB3",
@@ -1614,14 +1614,14 @@
     "state": "ALL",
     "questionId": "CAAB3-RDS-020",
     "category": "caab3Road",
-    "question": "Highway scale lights flash. Which truck and trailer pair must report under Alberta's commercial guide, based on actual weights?",
-    "optionA": "3,500 kg and 900 kg",
-    "optionB": "3,800 kg and 700 kg",
-    "optionC": "3,500 kg and 700 kg",
-    "optionD": "3,800 kg and 900 kg",
+    "question": "When Alberta inspection lights flash, a commercial truck and trailer must report above what combined weight?",
+    "optionA": "4,000 kg",
+    "optionB": "4,600 kg",
+    "optionC": "5,000 kg",
+    "optionD": "4,500 kg",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Add the weights of the truck and trailer. Only 3,800 plus 900 exceeds the 4,500 kg threshold, at 4,700 kg."
+    "explanation": "The guide sets the threshold at more than 4,500 kg for the combination. Count the truck and trailer together."
   },
   {
     "type": "CAAB3",

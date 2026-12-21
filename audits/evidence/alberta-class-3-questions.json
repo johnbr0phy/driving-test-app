@@ -1,0 +1,76 @@
+{
+  "bank": "data/alberta-class-3-questions.json",
+  "sources": "tools/next100/caab3/sources.md",
+  "items": {
+    "CAAB3-LOD-006": {
+      "author": "repair-caab3",
+      "citations": [
+        {
+          "claim": "Class 3 excludes passenger service for hire. Occasional private rides reimbursed only for direct expenses such as fuel, tolls or parking fall within an exception.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2002_320.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "OLVC ss 1(j)(ii), 23(2)(b), CDG pp. 11, 109",
+          "quote": "“for hire” with respect to a vehicle, means that the vehicle owner or operator, or the operator’s employer, is being paid for the service that the vehicle is being used to provide, but for the purposes of sections 23 and 25, a motor vehicle is not “for hire” when the operator drives a private passenger vehicle for the transportation of passengers on an incidental or occasional basis"
+        },
+        {
+          "claim": "Class 3 excludes passenger service for hire. Occasional private rides reimbursed only for direct expenses such as fuel, tolls or parking fall within an exception.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2002_320.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "OLVC ss 1(j)(ii), 23(2)(b), CDG pp. 11, 109",
+          "quote": "as straight reimbursement for out-of-pocket expenses directly related to the transportation, including, without limitation, gas, parking, gate passes and tolls"
+        },
+        {
+          "claim": "Class 3 excludes passenger service for hire. Occasional private rides reimbursed only for direct expenses such as fuel, tolls or parking fall within an exception.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2002_320.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "OLVC ss 1(j)(ii), 23(2)(b), CDG pp. 11, 109",
+          "quote": "a holder of a Class 3 operator’s licence shall not drive a motor vehicle (a) that has a seating capacity of more than 15 when the vehicle is transporting a passenger, or (b) that is transporting passengers for hire"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7bbe2a873e71cc6fadbf9394aa724e294539cb2454fbb64ed03c97a57f8fd9a",
+        "reviewer": "independent-legreview0",
+        "reason": "Direct occasional fuel and toll reimbursement is excepted. Time compensation makes only the fee trip for hire, excluding cost-only, both and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Regs/2002_320.pdf": "c8835a792c4c6e1ff986c2253484bc4f4ad31ef284346109a8a3824d32ca6001"
+      }
+    },
+    "CAAB3-RDS-020": {
+      "author": "repair-caab3",
+      "citations": [
+        {
+          "claim": "The guide sets the threshold at more than 4,500 kg for the combination. Count the truck and trailer together.",
+          "url": "https://open.alberta.ca/dataset/2cf070f5-f71a-4c39-8538-be1bb7b63a4c/resource/9ca1933f-b14a-4b68-b10e-c3bf2d1f4bc4/download/tec-commercial-drivers-guide.pdf",
+          "edition": "open.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "CDG p. 38, Reporting to a vehicle inspection station",
+          "quote": "all commercial vehicles or combinations weighing over 4,500 kg are required to report to inspection stations when the highway lights are flashing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2112f0b651f99aaa66500db1cc48adec774fbbd6d9cd2681bf1e0041359dcb64",
+        "reviewer": "independent-legreview0",
+        "reason": "Alberta applies the combined weight boundary above 4,500 kg with flashing lights. Four thousand lowers it, while 4,600 and 5,000 raise it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://open.alberta.ca/dataset/2cf070f5-f71a-4c39-8538-be1bb7b63a4c/resource/9ca1933f-b14a-4b68-b10e-c3bf2d1f4bc4/download/tec-commercial-drivers-guide.pdf": "9bc07d7038bd9e339b2ecaf141890d302deececc6dc94e4daf1d2c591f392926"
+      }
+    }
+  }
+}

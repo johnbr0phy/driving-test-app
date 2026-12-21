@@ -1,0 +1,118 @@
+{
+  "bank": "data/series26-questions.json",
+  "sources": "tools/next100/series26/sources.md",
+  "items": {
+    "FN26-OUT-003": {
+      "author": "repair-series26",
+      "citations": [
+        {
+          "claim": "Rule 3280 requires notice of selling compensation the rep has received or may receive in connection with the deal.",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3280",
+          "edition": "www.finra.org primary text, accessed 2026-12-20",
+          "locator": "FINRA 3280(b)",
+          "quote": "an associated person shall provide written notice to the member with which he is associated describing in detail the proposed transaction and the person's proposed role therein and stating whether he has received or may receive selling compensation in connection with the transaction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c071ea25d7370171fcad109ed71436ae4b3bf34b179f9eeea97bdabfb0a8cbff",
+        "reviewer": "independent-legreview0",
+        "reason": "Rule 3280 covers actual or potential sale-related compensation. Already paid and written guarantees narrow it, while all outside work extends beyond the transaction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3280": "40b5e34e7791b9666c62eb9d2ae9fe5d6de6c8f15428026ffc68b64d07e36cfe"
+      }
+    },
+    "FN26-PER-021": {
+      "author": "repair-series26",
+      "citations": [
+        {
+          "claim": "Rule 1240 permits trail or residual commissions on transactions completed before inactivity unless the firm prohibits them. A June proposal alone is insufficient.",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240",
+          "edition": "www.finra.org primary text, accessed 2026-12-20",
+          "locator": "FINRA 1240(a)(2)",
+          "quote": "such covered person may receive trail or residual commissions resulting from transactions completed before the inactive status, unless the member with which such covered person is associated has a policy prohibiting such trail or residual commissions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b36f54a01304351c37dccf19bbabbe0fd0cb9678b4e9fa96ba55d78e2157deeb",
+        "reviewer": "independent-legreview0",
+        "reason": "FINRA permits residual compensation for a completed pre-inactivity sale. Both July completions are late and August solicitation is new work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240": "fd55fcfea841900e211cc9e954fe2631476fc551e40ff387fbff1a2caab25767"
+      }
+    },
+    "FN26-RPT-006": {
+      "author": "repair-series26",
+      "citations": [
+        {
+          "claim": "For an associated person, the settlement must exceed $15,000. A settlement for exactly that amount does not cross the threshold.",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530",
+          "edition": "www.finra.org primary text, accessed 2026-12-20",
+          "locator": "FINRA 4530(a)(1)(G)",
+          "quote": "such civil litigation, arbitration or claim for damages has been disposed of by judgment, award or settlement for an amount exceeding $15,000"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1dce81d1374ac4a8665282d601f03ca7498d7fa73b91f7ab47b2fa84d9d30a9e",
+        "reviewer": "independent-legreview0",
+        "reason": "Rule 4530 specifies more than $15,000 for the individual case. $10,000 understates the boundary, $20,000 overstates it and $25,000 concerns member cases.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530": "9d05f8dd9253dfc0bc93cf828c8d08d52ca9e02a540b329f69c8292a03170083"
+      }
+    },
+    "FN26-RPT-007": {
+      "author": "repair-series26",
+      "citations": [
+        {
+          "claim": "The fine must exceed $2,500 to trigger reporting on its own. A fine of exactly $2,500 falls short.",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530",
+          "edition": "www.finra.org primary text, accessed 2026-12-20",
+          "locator": "FINRA 4530(a)(2)",
+          "quote": "the imposition of fines in excess of $2,500"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "99ae804ea7938d8ff6ed22c53e7f3c783df5126690c77e824b1cb7f735350923",
+        "reviewer": "independent-legreview0",
+        "reason": "FINRA requires fines over $2,500. A $1,000 boundary captures smaller fines and $5,000 or $10,000 misses reportable fines.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530": "9d05f8dd9253dfc0bc93cf828c8d08d52ca9e02a540b329f69c8292a03170083"
+      }
+    }
+  }
+}

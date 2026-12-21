@@ -24,3 +24,5 @@ Every question is original. No official test items, sample questions or third-pa
 ## Practice choices
 
 No official time limit or topic counts were confirmed. The editorial allocation is 8 questions on truck scope and loads, 8 on inspections and records, 8 on handling and 6 on road rules. Four tests of 30 share the same 120 questions as the four training sets. The integer setting of 83 gives a threshold of 25 because the app rounds 30 times 83 divided by 100 upward. Alberta requires 25 of 30 and stops at six wrong answers. Practice allows all 30. Omitted topics include the practical road test, Class 1 coupling, separate Q course procedures, passenger-service techniques, changing fees and fines, hazardous material handling and any time limit. Dangerous goods content concerns driver paperwork and marking responsibilities only.
+
+Primary passages for the revised questions were checked on 2026-12-20.

@@ -1,0 +1,90 @@
+{
+  "bank": "data/snhd-food-handler-questions.json",
+  "sources": "tools/next100/snhd/sources.md",
+  "items": {
+    "SNHD-HYG-013": {
+      "author": "repair-snhd",
+      "citations": [
+        {
+          "claim": "Wash hands first, cover the cut with a clean bandage and then put on gloves.",
+          "url": "https://media.southernnevadahealthdistrict.org/download/food-handler-training/SNHD-2023_FoodHandlerTrainingBook_English.pdf",
+          "edition": "media.southernnevadahealthdistrict.org primary text, accessed 2026-12-20",
+          "locator": "SNHD p. 4 Proper Handwashing Technique, cut on hand",
+          "quote": "If you have a cut on your hand, wash your hands, put on a clean bandage, and wear gloves."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ca04e5371cf87dabc28081c4c788379868d838adb213303c925b783309879dc",
+        "reviewer": "independent-legreview3",
+        "reason": "SNHD requires washing, clean bandaging and gloving in order. Bandaging first reverses preparation, and double gloves replace neither dressing nor washing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://media.southernnevadahealthdistrict.org/download/food-handler-training/SNHD-2023_FoodHandlerTrainingBook_English.pdf": "091a1afb5729491897d3a7d72b47403df04a20b3d7eda519938f6c92dc8f77c3"
+      }
+    },
+    "SNHD-REC-015": {
+      "author": "repair-snhd",
+      "citations": [
+        {
+          "claim": "The cold receiving chart marks 41°F for ordinary chilled food. The 45°F allowance applies to eggs and live shellstock.",
+          "url": "https://media.southernnevadahealthdistrict.org/download/food-handler-training/SNHD-2023_FoodHandlerTrainingBook_English.pdf",
+          "edition": "media.southernnevadahealthdistrict.org primary text, accessed 2026-12-20",
+          "locator": "SNHD p. 6 Temperatures for Receiving TCS Food and p. 14 Glossary, TCS",
+          "quote": "It is acceptable to receive eggs and live shellstock at 45°F 41°F Cold foods cold (below 41°F)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d41f66d4a74af974958da70b47cb24dbe429a4a09af3a71b81c96a00e61e3aa",
+        "reviewer": "independent-legreview3",
+        "reason": "The cold chart marks 41°F. The 45°F exception is for eggs and live shellstock, while 38°F understates and 43°F exceeds the meat threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://media.southernnevadahealthdistrict.org/download/food-handler-training/SNHD-2023_FoodHandlerTrainingBook_English.pdf": "091a1afb5729491897d3a7d72b47403df04a20b3d7eda519938f6c92dc8f77c3"
+      }
+    },
+    "SNHD-SAN-005": {
+      "author": "repair-snhd",
+      "citations": [
+        {
+          "claim": "Store utensils in standing water at 41°F or colder or 135°F or hotter.",
+          "url": "https://media.southernnevadahealthdistrict.org/download/food-handler-training/SNHD-2023_FoodHandlerTrainingBook_English.pdf",
+          "edition": "media.southernnevadahealthdistrict.org primary text, accessed 2026-12-20",
+          "locator": "SNHD p. 11 Other Sources of Contamination, Utensil Storage",
+          "quote": "In water that is 41°F or below, 135°F or above"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cc0e5260c73f50c3fea2b5811a01f70af665270b5163790f873c6875e4702d9",
+        "reviewer": "independent-legreview3",
+        "reason": "The stated boundaries are 41°F cold and 135°F hot. The stricter 40/140 pair misstates both limits, while 45 cold and 130 hot exceed the permitted ranges.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://media.southernnevadahealthdistrict.org/download/food-handler-training/SNHD-2023_FoodHandlerTrainingBook_English.pdf": "091a1afb5729491897d3a7d72b47403df04a20b3d7eda519938f6c92dc8f77c3"
+      }
+    }
+  }
+}

@@ -48,3 +48,5 @@ All practice questions are original. No official sample, past paper or commercia
 No official per-domain counts were found. Tigertest uses 6 patrol and emergency, 6 systems, 7 dock and storage and 6 work and battery questions on each of four forms. The same pools give four training sets of 24, 24, 28 and 24 questions. Practice covers the written test, without simulating FDNY's computer or enforcing the time limit.
 
 The booklet still includes older rules. Omit the blanket six-month extinguisher recharge language, alarm box dimensions, borough telephone numbers and servicing details that conflict with current provisions. Use current FC 3605.2.3 for extinguisher coverage, FC 3604.5.3-4 for sealed display stock, FC 901.7 for outages and FC 3504.1.1 to distinguish cutting and welding from other hot work. Keep the guard's role separate from the fuel attendant, alarm technician and hot work operator. No questions on other credentials' technical operations.
+
+Primary passages for the revised questions were checked on 2026-12-20.

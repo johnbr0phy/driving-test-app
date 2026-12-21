@@ -1,0 +1,34 @@
+{
+  "bank": "data/coa-ophthalmic-assistant-questions.json",
+  "sources": "tools/next100/coa/sources.md",
+  "items": {
+    "COA-REF-010": {
+      "author": "repair-coa",
+      "citations": [
+        {
+          "claim": "Vertex distance measures the lens-to-eye separation. Changing that distance can change the effective correction.",
+          "url": "https://webeye.ophth.uiowa.edu/eyeforum/video/Refraction/pdfs/Optics-Review.pdf",
+          "edition": "webeye.ophth.uiowa.edu primary text, accessed 2026-12-20",
+          "locator": "Iowa Optics Review (Wilkinson, Shahid)",
+          "quote": "Lens effectivity is the change in vergence of light that occurs at different points along its path. This is related to vertex distance. Formula: Fnew = Fcurrent/(1–dFcurrent) where F is in Diopters and d is in meters. When providing a “distance correction”, the principle focal point F 2 of the correcting lens must coincide with the far point of the eye. The lens power depends on its location in front of the eye."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8eade915ce42195410ace0eb8ce2d966d867c9de2d9fc7a0e532e1f76c32e109",
+        "reviewer": "independent-legreview2",
+        "reason": "Iowa links effective correction to the lens position before the eye, measured by vertex distance. Pupil distance and optical center height address lateral and vertical placement, and tilt describes angle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://webeye.ophth.uiowa.edu/eyeforum/video/Refraction/pdfs/Optics-Review.pdf": "12ac96bf71ac14a14fd37a778acb992ea0022f4c4ac85a3582b1f3cc376c70ea"
+      }
+    }
+  }
+}

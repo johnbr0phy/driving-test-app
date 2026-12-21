@@ -252,3 +252,6 @@ Six web searches; every page below was returned by a search in this run and then
 
 - Fines and fees of every kind, survey and crash statistics, rules for drivers under 18 (DETS,
   graduated licence), commercial and boating rules, enforcement-camera point exceptions.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+- NIAAA College Drinking Prevention, Alcohol Myths, myths 1 and 7 (accessed 2026-12-20). https://www.collegedrinkingprevention.gov/special-features/alcohol-myths

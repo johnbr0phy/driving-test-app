@@ -39,3 +39,5 @@ S60 cover and Notice of Examination pp 1-2, and About the Test p 6. The exam use
 - Use the general new-building standpipe threshold only for buildings requiring a standpipe and outside special Type IV rules. Omit the disputed connection sign wording, blanket elevator height threshold, staffing calculations, contractor procedures and the booklet's alarm-only basis for a possible reduction in watchpersons.
 - Cover the watchperson's visual checks and reporting duties. Leave out powder-actuated tools and loads, other certificates' technical procedures, and the distinction between overlapping battery capacity bands on p 29.
 - Page 23 gives a general five-foot extinguisher mounting limit. FC 906.9 restricts this to units up to 40 pounds gross and sets 3.5 feet for heavier hand-held units. Keep that weight distinction. Monthly checks refer to units without electronic monitoring. The code permits record methods beyond the examples on p 25.
+
+Primary passages for the revised questions were checked on 2026-12-20.

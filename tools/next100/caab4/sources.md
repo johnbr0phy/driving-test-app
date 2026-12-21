@@ -37,3 +37,5 @@ All 120 questions are original Tigertest practice items based on Government of A
   - Sections 115 to 115.4 cover access to controls and restrictions on distractions. Preserve the employment conditions for two-way radio use. Permission for a dispatch display does not imply safe typing in traffic.
 
 Railway crossing items assume a rural crossing outside a city, with no traffic signal or officer or flagperson directing otherwise. A city bylaw may exempt crossings under Road s 42(7). Hours and inspections concern non-exempt commercial passenger buses subject to safety fitness requirements. Provincial shifts use standard limits without special relief unless stated.
+
+Primary passages for the revised questions were checked on 2026-12-20.

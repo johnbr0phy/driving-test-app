@@ -1,0 +1,34 @@
+{
+  "bank": "data/ie-electrical-phase2-questions.json",
+  "sources": "tools/next100/ieelect2/sources.md",
+  "items": {
+    "IEE2-SAF-016": {
+      "author": "repair-ieelect2",
+      "citations": [
+        {
+          "claim": "The DC voltage must exceed 1,500 V. A supply exactly at that value is outside the higher voltage definition.",
+          "url": "https://www.hsa.ie/media/nfcd00ni/gen_apps_electricity.pdf",
+          "edition": "www.hsa.ie primary text, accessed 2026-12-20",
+          "locator": "HSA Part 3, reg 74, higher voltage",
+          "quote": "“higher voltage” means any voltage exceeding – (a) 1000 volts alternating current, or 7 Electricity:Layout 1 30/11/2007 12:10 Page 8 Guide to the Safety, Health and Welfare at Work (General Application) (b) 1500 volts direct current;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a478bef89c31cc64b96695341afc596a781562cb189f9650c965480a6872c83",
+        "reviewer": "independent-legreview1",
+        "reason": "Ireland's DC criterion is strictly above 1,500 V. Only 1,600 qualifies, so including the boundary in either combination or excluding both fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.hsa.ie/media/nfcd00ni/gen_apps_electricity.pdf": "6acd5203ff00ccc3b7b38612fc903610ea8249e1179aef2858754d8fa295eddf"
+      }
+    }
+  }
+}

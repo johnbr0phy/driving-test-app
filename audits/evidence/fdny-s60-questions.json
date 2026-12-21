@@ -1,0 +1,34 @@
+{
+  "bank": "data/fdny-s60-questions.json",
+  "sources": "tools/next100/fdnys60/sources.md",
+  "items": {
+    "FDNYS60-SYS-015": {
+      "author": "repair-fdnys60",
+      "citations": [
+        {
+          "claim": "The alarm activates below the supervisory pressure or above 25 psig. At this site both 17 and 26 psig fall outside those limits.",
+          "url": "https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter33_Con_DemoSafetyWBwm.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "Air pressurized alarm system, 4.2",
+          "quote": "4.2. Automatic air pressurized alarm activation. The alarm shall be automatically activated when the pressure drops below the supervisory pressure or rises above the maximum pressure of 25 psig (172 kPag)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f65511d0e3756692701631664d7c7a3f00d6b31afd7a3debea0955d633e3c423",
+        "reviewer": "independent-legreview1",
+        "reason": "The alarm thresholds are strictly below 18 or above 25. Only 17 and 26 both qualify, the endpoints do not and the pairs containing 24 or 19 include an interior pressure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter33_Con_DemoSafetyWBwm.pdf": "d7d4e9d4403d0cca91f67f811cefa355ef2888e62c26b1898e0dc16cfbe165fe"
+      }
+    }
+  }
+}

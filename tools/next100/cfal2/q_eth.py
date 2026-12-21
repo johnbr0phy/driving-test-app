@@ -97,10 +97,7 @@ Q = [
      "No, the parts must be tested together", ["Yes, as each component was tested", "Yes, if the parts use the same data", "No, it needs a year of live trading"],
      "Testing each component of a multi-part strategy separately does not meet Standard V(A). The combined strategy must also be tested.",
      "F259 CFAI SOP guidance page V(A)"),
-    ("A man must choose a subadviser for a client mandate. Which selection basis meets Standard V(A)?",
-     "Set criteria on ethics, controls and returns", ["Fees and three-year returns, by score", "Returns, firm size and the fee level", "The client's referral and the lowest fee"],
-     "Choosing an adviser on the lowest fee or on returns alone breaches Standard V(A). Advisers are reviewed with consistent criteria such as their code of ethics, controls, return data and adherence to strategy.",
-     "F260 CFAI SOP guidance page V(A)"),
+    ('Which subadviser review best supports a reasonable basis for selection under Standard V(A)?', 'Assess conduct, internal controls and performance', ['Assess fees, recent returns and fund size', 'Compare portfolio turnover, fees and benchmarks', 'Compare mandates, asset growth and market share'], 'Consistent selection criteria should address ethical practices and controls alongside investment performance.', 'F260 CFAI SOP guidance page V(A)'),
 ]
 CHECKS = [
     (5000 * 3000 // 10000, 1500),

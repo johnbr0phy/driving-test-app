@@ -19,10 +19,7 @@ Q = [
      "50,000 square feet", ["25,000 square feet", "40,000 square feet", "75,000 square feet"],
      "One guard's assigned area cannot exceed 50,000 square feet. FDNY can require a smaller area if conditions warrant it.",
      "F019 FC 901.7.2.3"),
-    ("A trained impairment guard carries no extinguisher. Which arrangement in the assigned area satisfies the NYC rule?",
-     "Known location, ready access", ["Known location, delayed access", "Unknown location, ready access", "Unknown location, delayed access"],
-     "A trained guard may rely on readily accessible units in the assigned area if the guard knows their locations.",
-     "F021 FC 901.7.2.1(4)"),
+    ('A trained NYC impairment guard knows the locations of readily accessible extinguishers in the assigned area. A second trained guard carries one. Who meets the extinguisher requirement?', 'Both guards', ['The first guard only', 'The second guard only', 'Neither guard'], 'A trained guard may carry an extinguisher or know where readily accessible units are located in the assigned area.', 'F021 FC 901.7.2.1(4)'),
 
     ("How often does the F-92 general checklist require a guard to examine alarm components?",
      "Once a day", ["Once a week", "Once a month", "Twice a year"],

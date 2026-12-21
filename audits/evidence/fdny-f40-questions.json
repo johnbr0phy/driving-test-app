@@ -1,0 +1,90 @@
+{
+  "bank": "data/fdny-f40-questions.json",
+  "sources": "tools/next100/fdnyf40/sources.md",
+  "items": {
+    "FDNYF40-SIG-006": {
+      "author": "repair-fdnyf40",
+      "citations": [
+        {
+          "claim": "Visual notification appliances alert occupants to act. A text display giving evacuation instructions serves that purpose.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "F40 p22 Notification Appliances and Remote On-Site Annunciator Panel",
+          "quote": "Notification appliances are used to alert persons of the need to take action, usually to evacuate. The appliances include bells, horns, speakers, strobes, text displays or a combination of these devices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9367e6da76ac873ef151ef32147387e36aec72474abfa0d63c47dc61761bfc55",
+        "reviewer": "independent-legreview2",
+        "reason": "The evacuation display gives occupants actionable instructions and is a listed appliance. Alarm location, valve status and line faults display system information rather than direct occupant action.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf": "068318d765bb61402df3dc8dc7dafad7b8f80275d9da98e71be7e5d0e604e8e3"
+      }
+    },
+    "FDNYF40-STA-015": {
+      "author": "repair-fdnyf40",
+      "citations": [
+        {
+          "claim": "Runner service excludes operators needed to maintain the required monitoring staff. Both standby runners are outside that count.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "F-40 Runner Service definition",
+          "quote": "The dispatching to the protected premises of individuals designated by a central station company, other than the required number of operators on duty to monitor signals, to silence, reset and otherwise restore the protected signaling system to normal service."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "001f3f7044af1512a9de666e8c2ec242e4599f11c1d6f4d1bb5c0f7cfb201752",
+        "reviewer": "independent-legreview2",
+        "reason": "Both standby runners are designated outside the required console count. Either console operator, the senior one and unrestricted selection among all four could each deplete required staffing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf": "068318d765bb61402df3dc8dc7dafad7b8f80275d9da98e71be7e5d0e604e8e3"
+      }
+    },
+    "FDNYF40-STA-014": {
+      "author": "repair-fdnyf40",
+      "citations": [
+        {
+          "claim": "Monitoring and retransmitting signals are part of the console assignment. The operator cannot take on a separate responsibility at the same time.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "F40 p25 Central Stations Operation",
+          "quote": "The Certificate of Fitness holder’s immediate responsibility is to monitor and retransmit the system signals and must not be tasked with any other responsibility at the same time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c6a3b08e045f371f3d1b86b9f84c2d8eb53015efd50aff7a170b3dae34bdd3f2",
+        "reviewer": "independent-legreview2",
+        "reason": "F-40 prohibits any simultaneous responsibility during monitoring. Subscriber work and staffing each independently violate that restriction, and performing both also conflicts regardless of signal volume.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f40-noe-study-materials.pdf": "068318d765bb61402df3dc8dc7dafad7b8f80275d9da98e71be7e5d0e604e8e3"
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bank": "data/oab-primeira-fase-questions.json",
+  "sources": "tools/next100/brordem/sources.md",
+  "items": {
+    "BRORDEM-CDC-003": {
+      "author": "repair-brordem",
+      "citations": [
+        {
+          "claim": "O art. 35 do CDC permite ao consumidor escolher o cumprimento forçado da oferta ou outra das alternativas legais.",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html",
+          "edition": "www2.camara.leg.br primary text, accessed 2026-12-20",
+          "locator": "CDC art. 35 I e II",
+          "quote": "Art. 35. Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha: I - exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade; II - aceitar outro produto ou prestação de serviço equivalente;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e6e95fdd317cd41ae7a3582f3ad8c63e107c0ce18309f5ec2352d75bed660f6",
+        "reviewer": "independent-legreview2",
+        "reason": "Article 35 assigns the alternatives to the consumer. Neither retailer stock, manufacturer availability nor a judge's preference transfers that election away from the buyer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html": "8e26f6b3f92944b5247df1024fe2b7c33421b2b3bc7df07e3bc58674882f7b27"
+      }
+    },
+    "BRORDEM-ADM-009": {
+      "author": "repair-brordem",
+      "citations": [
+        {
+          "claim": "O art. 74 prevê inexigibilidade quando a competição é inviável, como na aquisição de equipamento de fornecedor exclusivo.",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html",
+          "edition": "www2.camara.leg.br primary text, accessed 2026-12-20",
+          "locator": "Lei 14.133/2021 art. 74, I e § 1º",
+          "quote": "Art. 74. É inexigível a licitação quando inviável a competição, em especial nos casos de: I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1f9830d8aa0579c4fea4bb585e22ef1b4807bcbb1584843e8573aa5a2aa04ec",
+        "reviewer": "independent-legreview2",
+        "reason": "Article 74 treats demonstrated exclusivity as infeasible competition and thus inexigibilidade. Dispensa is the wrong classification, brand preference is not exclusivity and standardisation is not the stated ground.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html": "7e983c69f07c3add070af77c76e5ae07c1968b3fe0964dfbd76c3658926a48f5"
+      }
+    },
+    "BRORDEM-FIL-002": {
+      "author": "repair-brordem",
+      "citations": [
+        {
+          "claim": "O art. 489, § 2º, exige que o juiz exponha por que a ponderação autoriza interferir na norma afastada.",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
+          "edition": "www2.camara.leg.br primary text, accessed 2026-12-20",
+          "locator": "CPC art. 489, § 2º",
+          "quote": "§ 2º No caso de colisão entre normas, o juiz deve justificar o objeto e os critérios gerais da ponderação efetuada, enunciando as razões que autorizam a interferência na norma afastada e as premissas fáticas que fundamentam a conclusão."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ca027fff342bc25a333b9aa25df3ddb402b02f9b22224a77f67c91332cfec7d",
+        "reviewer": "independent-legreview2",
+        "reason": "CPC article 489 requires reasons for interference with the displaced norm in addition to the listed factors. Legislative history, case lists and a hierarchy opinion do not supply that justification.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html": "2bfec0d1b52f2596703b452ceba09662659a41ccaaae4fb1db7880eb2f0bcb8c"
+      }
+    },
+    "BRORDEM-CIV-016": {
+      "author": "repair-brordem",
+      "citations": [
+        {
+          "claim": "O comprador pode pedir abatimento do preço em vez de rejeitar o bem por vício oculto.",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+          "edition": "www2.camara.leg.br primary text, accessed 2026-12-20",
+          "locator": "CC arts. 441 e 442",
+          "quote": "Art. 441. A coisa recebida em virtude de contrato comutativo pode ser enjeitada por vícios ou defeitos ocultos, que a tornem imprópria ao uso a que é destinada, ou lhe diminuam o valor. Parágrafo único. É aplicável a disposição deste artigo às doações onerosas. Art. 442. Em vez de rejeitar a coisa, redibindo o contrato (art. 441), pode o adquirente reclamar abatimento no preço."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4cb4e7f539698b19561782bc8351a027cfc6409a60f3a78306590bc6ede52d58",
+        "reviewer": "independent-legreview2",
+        "reason": "Article 442 allows a price reduction while retaining the piano. Redhibition rejects it, and neither seller incapacity nor failure to deliver is established by the latent defect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html": "4ac83cf835671b77f1bce288d5b2bf8f19b89dbedd3c86669e3d1b8f609d07ec"
+      }
+    }
+  }
+}

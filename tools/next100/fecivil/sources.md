@@ -124,3 +124,5 @@ Scope excludes local agency design mandates, country-specific field corrections,
 - GAO Cost, US Government Accountability Office, GAO-20-195G, Cost Estimating and Assessment Guide. https://www.gao.gov/assets/gao-20-195g.pdf (fetched 2026-12-16). Tables 22 and 23, earned value schedule variance and cost performance index.
 - GAO Schedule, US Government Accountability Office, GAO-16-89G, Schedule Assessment Guide. https://www.gao.gov/assets/gao-16-89g.pdf (fetched 2026-12-16). Best Practices 2 and 7. Finish-to-start and start-to-start logic, lag and float. No externally constrained completion dates.
 - PMC 5, Project Management for Construction (and Deconstruction), Cost Estimation, eCampusOntario. https://ecampusontario.pressbooks.pub/projectmanagementforconstructionanddeconstruction/chapter/cost-estimation/ (fetched 2026-12-16). Sections 5.4, 5.8 and 5.9, screening estimates by capacity and price escalation for comparable scopes. No regional adjustments.
+
+Primary passages for the revised questions were checked on 2026-12-20.

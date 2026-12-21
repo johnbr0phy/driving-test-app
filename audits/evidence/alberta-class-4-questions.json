@@ -1,0 +1,104 @@
+{
+  "bank": "data/alberta-class-4-questions.json",
+  "sources": "tools/next100/caab4/sources.md",
+  "items": {
+    "CAAB4-INS-018": {
+      "author": "repair-caab4",
+      "citations": [
+        {
+          "claim": "The driver must produce the applicable inspection schedule and trip inspection report when requested.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2009_121.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Commercial p 28 and Safety ss 10(11), 12(6)",
+          "quote": "A driver shall, on the request of a peace officer, produce to the peace officer for inspection the Schedule required under subsection (9) to be located in the vehicle."
+        },
+        {
+          "claim": "The driver must produce the applicable inspection schedule and trip inspection report when requested.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2009_121.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Commercial p 28 and Safety ss 10(11), 12(6)",
+          "quote": "A driver shall, on the request of a peace officer, produce to the peace officer for inspection the trip inspection report prepared under this section"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18a6c34604b960de2cc58c4caa086a0f330ff945aa3505d3d9db8d7310c0420c",
+        "reviewer": "independent-legreview3",
+        "reason": "Officers can request both the applicable schedule and trip inspection report. Repair logs, maintenance histories and route manifests cannot substitute for either document.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Regs/2009_121.pdf": "447f17c086ebb5a918f2d878d17771e8a8371659cdc19961c15b55054357d253"
+      }
+    },
+    "CAAB4-LIC-025": {
+      "author": "repair-caab4",
+      "citations": [
+        {
+          "claim": "Move as far from the centre as practicable to leave the largest direct passage for the emergency vehicle.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2002_304.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Road s 65(1)(b)",
+          "quote": "if that other vehicle is in an intersection and it is not safe or possible to clear the intersection, the person driving that other vehicle shall (i) forthwith position the vehicle as far as practicable from the centre of the intersection"
+        },
+        {
+          "claim": "Move as far from the centre as practicable to leave the largest direct passage for the emergency vehicle.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2002_304.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Road s 65(1)(b)",
+          "quote": "largest direct passage possible in the circumstances for the emergency vehicle to pass"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "624d9326ae5422c32232ef4a3cc62f2d2ddb071c64b53def6288992bbb05fb54",
+        "reviewer": "independent-legreview3",
+        "reason": "When clearing is unsafe the driver must maximize direct passage away from centre. The centre, a fixed spot and a lane-edge rule do not meet that controlling test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Regs/2002_304.pdf": "3fb1e9a8e5b5981f5968599181a64dce8f5d38410ea0028642ff3db41cea51d4"
+      }
+    },
+    "CAAB4-DRV-002": {
+      "author": "repair-caab4",
+      "citations": [
+        {
+          "claim": "A driver may use voice activation while driving. Manual programming must take place before driving begins.",
+          "url": "https://open.alberta.ca/dataset/2cf070f5-f71a-4c39-8538-be1bb7b63a4c/resource/9ca1933f-b14a-4b68-b10e-c3bf2d1f4bc4/download/tec-commercial-drivers-guide.pdf",
+          "edition": "open.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Commercial p 55 and Act s 115.3",
+          "quote": "programmed before you begin driving or the system is voice activated. You cannot hold the unit or manually enter information while driving."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4ac23cf3cd2aacc9dde1310f9934169570dc502587dc5d7f6ef50834e3095be",
+        "reviewer": "independent-legreview3",
+        "reason": "Voice operation remains available while manual entry must precede driving. Both typing options violate the manual restriction and neither ignores the voice exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://open.alberta.ca/dataset/2cf070f5-f71a-4c39-8538-be1bb7b63a4c/resource/9ca1933f-b14a-4b68-b10e-c3bf2d1f4bc4/download/tec-commercial-drivers-guide.pdf": "9bc07d7038bd9e339b2ecaf141890d302deececc6dc94e4daf1d2c591f392926"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "bank": "data/saskatchewan-air-brake-questions.json",
+  "sources": "tools/next100/caskair/sources.md",
+  "items": {
+    "CASKAIR-CHK-009": {
+      "author": "repair-caskair",
+      "citations": [
+        {
+          "claim": "SGI recommends less than two minutes at 600 to 800 rpm. Exactly 120 seconds misses that target.",
+          "url": "https://sgi.sk.ca/documents/37148/138037/airbrake_manual.pdf/1601c666-44bf-4078-a1ae-97d436440885?t=1768331100584",
+          "edition": "sgi.sk.ca primary text, accessed 2026-12-20",
+          "locator": "SGI Air Brake Manual ch. 7 p. 59 Single unit step 10",
+          "quote": "Run the engine between 600 and 800 rpm and observe the time needed for air pressure to rise from 85 to 100 psi (586 to 690 kPa). It should be less than two minutes."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*60",
+          "result": "120",
+          "unit": "seconds",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "253fcb040846574f941259c376ec6fbaddceef3ec59b63b830601209eda3e6ef",
+        "reviewer": "independent-round2",
+        "reason": "The 700 rpm speed and 85 to 100 psi interval match SGI. Two minutes times 60 seconds per minute equals 120 seconds exactly, missing the strict less-than requirement. Inclusive two and three minutes are too permissive and under one minute is too strict.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sgi.sk.ca/documents/37148/138037/airbrake_manual.pdf/1601c666-44bf-4078-a1ae-97d436440885?t=1768331100584": "6e8cd6a90de524c996d3b582f22a0e2eca10852cbb007eef07d2788ff6951ad0"
+      }
+    }
+  }
+}

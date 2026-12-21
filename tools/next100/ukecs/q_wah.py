@@ -79,9 +79,6 @@ Q = [
      "23 mph (Force 5)", ["12 mph (Force 3)", "17 mph (Force 4)", "35 mph (Force 7)"],
      "HSE says winds above 23 mph, Force 5, can affect a worker's balance on a roof.",
      "F616 HSE construction work at height FAQs"),
-    ("Per HSE guidance, which of these wind speeds is strong enough to affect a roof worker's balance?",
-     "25 mph", ["15 mph", "10 mph", "20 mph"],
-     "HSE says winds above 23 mph can affect balance on a roof, so 25 mph is over that figure.",
-     "F616 HSE construction work at height FAQs"),
+    ("Above what wind speed does HSE warn that a roof worker's balance will be affected?", '23 mph', ['17 mph', '28 mph', '35 mph'], 'HSE identifies winds above 23 mph as a risk to balance on a roof.', 'F616 HSE construction work at height FAQs'),
 ]
 CHECKS = [(4 / 4, 1)]

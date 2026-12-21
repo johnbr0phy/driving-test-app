@@ -45,7 +45,5 @@ Q = [
     ("A stylist downloads her active status 2 weeks after licensure. When did the temporary posting period start?",
      "Date of issuance", ["Date of download", "First working day", "First salon booking"],
      "The posting period starts when the board issues the license. Downloading the record later does not reset it.", "F088 Minn. R. 2105.0190 subp. 4(C)"),
-    ("A manager contests an ordinary revocation. Which written request received by the board meets the hearing rules?",
-     "Day 25 after service, with reasons", ["Day 25 after service, without reasons", "Day 35 after service, with reasons", "Day 35 after service, without reasons"],
-     "The board must receive a written request explaining the reason for the hearing within 30 days of service. Both timing and content matter.", "F077 Minn. Stat. 155A.33 subd. 4(e)"),
+    ('After an ordinary Minnesota salon manager license revocation, when must the Board of Cosmetology receive a written hearing request and what must it state?', 'Within 30 days of service, with reasons', ['Within 30 days of service, with witnesses', 'Within 15 days of service, with reasons', 'Within 15 days of service, with witnesses'], 'The board must receive the request within 30 days after service. The manager must explain why a hearing is requested.', 'F077 Minn. Stat. 155A.33 subd. 4(e)'),
 ]

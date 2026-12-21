@@ -36,3 +36,5 @@ SGI, News, fetched 2026-12-16
 https://sgi.sk.ca/news
 
 The news index did not confirm a replacement outline. The professional handbook carries a May 2024 accuracy notice despite its 2026-27 edition label. This is handbook practice for Saskatchewan. It omits changing fees, eligibility paperwork, permit procedures, out-of-province rules, tractor-only coupling, converter dollies, disputed downhill gear comparisons and practical test scoring. It uses four options per practice question as an editorial choice.
+
+Primary passages for the revised questions were checked on 2026-12-20.

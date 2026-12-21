@@ -23,3 +23,5 @@ These Safe Transport Victoria pages summarise state rules and, where relevant, t
 - PWC. [Jet skis](https://safetransport.vic.gov.au/on-the-water/jet-skis/), fetched 2026-12-16. Cross-check of shared rules, registration, endorsement and local speed exceptions.
 
 Questions on general speeds require ordinary recreational use, no special local rule, no access lane, exclusive event or approved competition. Do not apply Victorian figures on the NSW side of the border. Skip fees, fines, expiry dates, conditional exemptions not covered in the stem and the precise age-21 alcohol boundary.
+
+Primary passages for the revised questions were checked on 2026-12-20.

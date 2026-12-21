@@ -1,0 +1,69 @@
+{
+  "bank": "data/minnesota-salon-manager-questions.json",
+  "sources": "tools/next100/mnsalonmgr/sources.md",
+  "items": {
+    "MNSALONMGR-ENF-016": {
+      "author": "repair-mnsalonmgr",
+      "citations": [
+        {
+          "claim": "The board must receive the request within 30 days after service. The manager must explain why a hearing is requested.",
+          "url": "https://www.revisor.mn.gov/statutes/cite/155A/full",
+          "edition": "www.revisor.mn.gov primary text, accessed 2026-12-20",
+          "locator": "Minn. Stat. 155A.33 subd. 4(e)",
+          "quote": "If a person's written request for a hearing is not received within 30 days of the date of service of the order, the order becomes a final order and is not subject to review by any court or agency"
+        },
+        {
+          "claim": "The board must receive the request within 30 days after service. The manager must explain why a hearing is requested.",
+          "url": "https://www.revisor.mn.gov/statutes/cite/155A/full",
+          "edition": "www.revisor.mn.gov primary text, accessed 2026-12-20",
+          "locator": "Minn. Stat. 155A.33 subd. 4(e)",
+          "quote": "The request for a hearing under this paragraph must: (1) be in writing; (2) provide the reason for the person's request for a hearing; and (3) be mailed or delivered to the board within 30 days of service"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f874642eeaf8e13cc951025eea0b5907915f47a9b1c3333a1d5de5454846eba",
+        "reviewer": "independent-legreview0",
+        "reason": "The statute requires receipt within 30 days and reasons. Both 15-day choices shorten the deadline and witness identification cannot replace reasons.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.revisor.mn.gov/statutes/cite/155A/full": "1e596e877356cf2b8d9012480301004caba63ce58fa3141858e7b92a4b6736e8"
+      }
+    },
+    "MNSALONMGR-PRC-003": {
+      "author": "repair-mnsalonmgr",
+      "citations": [
+        {
+          "claim": "The rub must contain at least 60% alcohol. Hands must be free of lotion, ointment, product and visible soil.",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "www.revisor.mn.gov primary text, accessed 2026-12-20",
+          "locator": "Minn. R. 2105.0375 subps. 2 and 7(O)",
+          "quote": "An alcohol-based hand rub with a minimum of 60 percent alcohol may be used in lieu of hand washing only when the hands are free of lotions, ointments, product, or visible soil"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79c3cf0c7c8ec276d4cb1b7d7e967be63a29e43dc2b95c00893a7bdf93fedef1",
+        "reviewer": "independent-legreview0",
+        "reason": "Minnesota requires at least 60 percent and product-free clean hands. Fifty fails strength and the two higher concentrations cannot override lotion or soil.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.revisor.mn.gov/rules/2105/full": "b0f37915f1b2ff71cf0bedf1d72c112fbe0cb0983fe481b77e26c8fe4bcb7707"
+      }
+    }
+  }
+}

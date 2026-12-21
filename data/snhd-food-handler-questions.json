@@ -172,14 +172,14 @@
     "state": "ALL",
     "questionId": "SNHD-HYG-013",
     "category": "snhdHygiene",
-    "question": "A worker has a minor hand cut that allows washing. When should a fresh bandage go on?",
-    "optionA": "After handwashing and before gloving",
-    "optionB": "Before washing and drying the hands",
-    "optionC": "Over the glove after handwashing",
-    "optionD": "Between the wash and rinse steps",
+    "question": "A food handler can wash despite a minor cut. Which sequence follows SNHD guidance?",
+    "optionA": "Wash, bandage, then glove",
+    "optionB": "Bandage, wash, then glove",
+    "optionC": "Wash, then double-glove",
+    "optionD": "Bandage, then double-glove",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "First wash the hands. Cover the cut with a clean bandage before putting on gloves."
+    "explanation": "Wash hands first, cover the cut with a clean bandage and then put on gloves."
   },
   {
     "type": "SNHD",
@@ -424,14 +424,14 @@
     "state": "ALL",
     "questionId": "SNHD-REC-015",
     "category": "snhdReceiving",
-    "question": "Chilled meat cases arrive at 38°F to 44°F. Which pair meets SNHD's rule for both cases?",
-    "optionA": "39°F and 42°F",
-    "optionB": "43°F and 40°F",
-    "optionC": "38°F and 40°F",
-    "optionD": "42°F and 44°F",
+    "question": "Which temperature marks SNHD's cold receiving limit for chilled meat, in degrees Fahrenheit?",
+    "optionA": "38°F",
+    "optionB": "43°F",
+    "optionC": "41°F",
+    "optionD": "45°F",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Check each case against the 41°F cold receiving line. Both 38°F and 40°F fall below it."
+    "explanation": "The cold receiving chart marks 41°F for ordinary chilled food. The 45°F allowance applies to eggs and live shellstock."
   },
   {
     "type": "SNHD",
@@ -900,14 +900,14 @@
     "state": "ALL",
     "questionId": "SNHD-SAN-005",
     "category": "snhdContamination",
-    "question": "Which two readings both meet SNHD's limits for storing utensils in standing water?",
-    "optionA": "40°F and 136°F",
-    "optionB": "44°F and 136°F",
-    "optionC": "40°F and 132°F",
-    "optionD": "44°F and 132°F",
+    "question": "What are SNHD's cold maximum and hot minimum for storing utensils in standing water?",
+    "optionA": "41°F and 135°F",
+    "optionB": "40°F and 140°F",
+    "optionC": "45°F and 135°F",
+    "optionD": "41°F and 130°F",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Standing water must be at or below 41°F or at or above 135°F. Both 40°F and 136°F meet those limits."
+    "explanation": "Store utensils in standing water at 41°F or colder or 135°F or hotter."
   },
   {
     "type": "SNHD",

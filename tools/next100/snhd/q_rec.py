@@ -101,13 +101,7 @@ Q = [
         "The chart puts stuffed foods on the bottom level with raw poultry. Stuffing changes the placement for a pork chop.",
         "F029 SNHD p. 12 Refrigerated Storage, bottom level",
     ),
-    (
-        "Chilled meat cases arrive at 38°F to 44°F. Which pair meets SNHD's rule for both cases?",
-        "38°F and 40°F",
-        ["39°F and 42°F", "43°F and 40°F", "42°F and 44°F"],
-        "Check each case against the 41°F cold receiving line. Both 38°F and 40°F fall below it.",
-        "F015 SNHD p. 6 Temperatures for Receiving TCS Food and p. 14 Glossary, TCS",
-    ),
+    ("Which temperature marks SNHD's cold receiving limit for chilled meat, in degrees Fahrenheit?", '41°F', ['38°F', '43°F', '45°F'], 'The cold receiving chart marks 41°F for ordinary chilled food. The 45°F allowance applies to eggs and live shellstock.', 'F015 SNHD p. 6 Temperatures for Receiving TCS Food and p. 14 Glossary, TCS'),
 
     (
         "What cutoff does SNHD use when a caterer receives hot TCS food from a supplier?",

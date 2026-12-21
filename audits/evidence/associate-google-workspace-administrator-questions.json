@@ -1720,9 +1720,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "44db9e5e9fe8e2a336d6b4086d70e163e618cf86ff2b2262b7bc82f94f7ce4b9",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Both rules are in Routing and conflict over one primary route. The local setting wins on specificity, excluding the inherited route. Google resolves the conflict to one action, and organization-specific routing also outranks the default.",
+        "revision": "057d7aac3f5d45affb378462347ab207083ec175736eca2ec9df303323d3f377",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Gmail treats competing primary route changes as a conflict. These two rules are in the same Routing section, so specificity resolves it in favor of the local setting. The inherited rule loses priority, both changes cannot govern a single primary route, and the organization-specific settings take precedence over default routing.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1730,9 +1730,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "d5c375561dbb6c6d1a9cff7df4120511516baac8eb87a51a927ebb5336d38a94",
+        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "a19bf4504a12aebbe7a38abc9491b353f7936a44d6146382295ff4281891d591",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions": "db9069a2dc96295e5ce5b7d7d7a02ded8966b73e5fdc1515ff671bdee4ffe9fb",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
@@ -2042,9 +2042,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5ac64cd4787dfac5d0327d4194dbe62dd728321581de58140378a78eabfe581c",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Meet safety settings let a Meet admin set the host-first default for the Finance organizational unit. Restricted access governs admission separately from host arrival, so neither restricted setting suffices. A domain-wide host requirement also affects other departments.",
+        "revision": "142b896152bffcac2be8119a9a69e6456d476d66a6ed0c3128fa32fd20fbb1f2",
+        "reviewer": "independent-temp1",
+        "reason": "Google requires the Meet privilege and organizational unit targeting. Individual calendars do not set a departmental default, and both Mobile Device Management choices use the wrong privilege.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2239,9 +2239,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8d7036594e9448b725b7cd7421c6be730748fb6b7ad72a283d426a59d1087296",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "SMTP relay routes non-Gmail outbound messages through Gmail for spam and virus filtering. The setting is top-level only, ruling out a Sales relay. Gateways at either scope send outgoing mail through another server instead of bringing non-Gmail mail through Google for filtering.",
+        "revision": "11ca29d2ba01f8f106244e649cb2e6f6f8470255102c5bc5c36981795636a0d8",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Google's routing guide specifies SMTP relay for filtering mail from a non-Gmail server through Gmail before external delivery. Its Admin settings page permits that service only at the top level, ruling out Sales-only relay. An outbound gateway sends domain mail through another server and is itself top-level only. Neither gateway choice supplies the requested relay path.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2249,10 +2249,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://knowledge.workspace.google.com/admin/gmail/advanced/email-routing-and-delivery-options-for-google-workspace": "c5b87c5dddb174efca7ee093d49112d88286561d257099ada86fee09de9c1f49",
-        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "d5c375561dbb6c6d1a9cff7df4120511516baac8eb87a51a927ebb5336d38a94",
+        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "a19bf4504a12aebbe7a38abc9491b353f7936a44d6146382295ff4281891d591",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions": "db9069a2dc96295e5ce5b7d7d7a02ded8966b73e5fdc1515ff671bdee4ffe9fb",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
@@ -2298,9 +2298,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e7e427097a224b817690508d1208fa6255e28c7cfe69197edb5cb97adff79d09",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "The distinct footer actions fall under the exception that applies both settings and gives the child action first priority. Either single-rule answer drops a required footer and parent-first reverses that priority.",
+        "revision": "5487b97c3b54048df4347e19ede47cade36254677f6fe9fd6ed43364f4a107f0",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Google's Business edition table confirms that domain verification satisfies the Gmail service condition. Under Gmail's Add footer exception, differing footer actions both apply and the child organization has ordering precedence. Parent first reverses that order, while child alone and parent alone each omit one of the required footers.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2308,9 +2308,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "d5c375561dbb6c6d1a9cff7df4120511516baac8eb87a51a927ebb5336d38a94",
+        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "a19bf4504a12aebbe7a38abc9491b353f7936a44d6146382295ff4281891d591",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions": "db9069a2dc96295e5ce5b7d7d7a02ded8966b73e5fdc1515ff671bdee4ffe9fb",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
@@ -2852,9 +2852,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c862f03344166a04a2e00e2963cab129758c78a9257de322be6529c79234b830",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Gmail directs Sales to use Add Another for the inherited configuration. Edit is local only, eliminating either sequence that starts with Edit. The second task revises an existing local setting, requiring Edit rather than another new entry.",
+        "revision": "42da97ad7a6a24d8336c85e4a21fec8919f0e209d90ad58c6ca762eb07d0f1aa",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Gmail's controls section directs a child unit to use Add Another to customize an inherited configuration and reserves Edit for revising a local configuration. Both sequences starting with Edit fail on the inherited setting. Add Another is available locally to add options but does not revise the existing local configuration, eliminating the repeated Add Another choice.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2862,9 +2862,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "d5c375561dbb6c6d1a9cff7df4120511516baac8eb87a51a927ebb5336d38a94",
+        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "a19bf4504a12aebbe7a38abc9491b353f7936a44d6146382295ff4281891d591",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions": "db9069a2dc96295e5ce5b7d7d7a02ded8966b73e5fdc1515ff671bdee4ffe9fb",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
@@ -3342,9 +3342,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6f7c396ffe11e5e47b52589d2d067921ed8a518d59f3885aac6ffb94ec49b0fa",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Google recommends comprehensive mail storage for Vault with a non-Gmail mailbox and covers both mail received there and mail sent via SMTP relay. The invoice and reply therefore each reach Gmail storage, excluding either single-message choice and neither.",
+        "revision": "e38c6339b8ed96cb6ec553be725f8295afe3b545c80d06189494255a6c963457",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "The Vault overview confirms coverage for a licensed user. Gmail's comprehensive mail storage explicitly includes messages received by non-Gmail mailboxes and messages sent through SMTP relay, and Google recommends it for Vault with a non-Gmail mailbox. Invoice alone omits the relayed reply, reply alone omits the incoming invoice and neither would exclude both covered messages.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3352,9 +3352,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "d5c375561dbb6c6d1a9cff7df4120511516baac8eb87a51a927ebb5336d38a94",
+        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "a19bf4504a12aebbe7a38abc9491b353f7936a44d6146382295ff4281891d591",
         "https://knowledge.workspace.google.com/vault/getting-started/vault-overview": "7eb99575a9717c7af0855fb0791e6a667747ce8acbecde548cdb09f6d1579bae",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions": "db9069a2dc96295e5ce5b7d7d7a02ded8966b73e5fdc1515ff671bdee4ffe9fb",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
@@ -3401,9 +3401,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f5d143f8b8d8f4b0c51d4a724f1c0deaf667a0d6ee8e57e12d5f04ab882fdf91",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "A rejection anywhere in the consequence list blocks delivery to the original recipients and suppresses the additional-recipient action. Original-only, additional-only and combined delivery each require a delivery Google excludes.",
+        "revision": "56676bca486f4c99e96548a9fdf3dc757c3e7eb0e3dcbe97663e9d3fed5cf9ae",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Gmail compiles matching consequences, then rejects the message and ignores other consequences whenever any reject action appears. Rejection prevents original delivery and suppresses the Add more recipients action. Sending just to the originals, just to the extra recipients or to both would preserve a delivery that rejection prevents.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3411,9 +3411,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "d5c375561dbb6c6d1a9cff7df4120511516baac8eb87a51a927ebb5336d38a94",
+        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "a19bf4504a12aebbe7a38abc9491b353f7936a44d6146382295ff4281891d591",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions": "db9069a2dc96295e5ce5b7d7d7a02ded8966b73e5fdc1515ff671bdee4ffe9fb",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
@@ -3459,9 +3459,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "81e28ddfb7081659cc45a4346613cd256989c19e821ca4464e31d63993af9e2e",
-        "reviewer": "gcworkspace-evidence-fix9",
-        "reason": "Google identifies an envelope-recipient change nested under Add more recipients as Bcc, which hides the copy. Forwarding is the standalone case, visible copying conflicts with Bcc and route replacement has its own Change route action.",
+        "revision": "d59904b898c15ad31c5b5877b225f15216e0689a033eb18b288fb51d62185d8c",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Google explicitly describes Change envelope recipient within Add more recipients as Bcc, meaning a blind copy. Forwarding is the behavior of the standalone envelope change. A visible copy contradicts Bcc and replacing the delivery route belongs to the separate Change route action.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3469,9 +3469,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "d5c375561dbb6c6d1a9cff7df4120511516baac8eb87a51a927ebb5336d38a94",
+        "https://knowledge.workspace.google.com/admin/gmail/advanced/working-with-gmail-admin-settings-in-google-workspace": "a19bf4504a12aebbe7a38abc9491b353f7936a44d6146382295ff4281891d591",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions": "db9069a2dc96295e5ce5b7d7d7a02ded8966b73e5fdc1515ff671bdee4ffe9fb",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
@@ -4058,9 +4058,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b978032efe6a20506108daccdec4b2b543955a83d9583cb9cfd60b01db328310",
-        "reviewer": "gcworkspace-evidence-fix3",
-        "reason": "Enterprise Standard supports Gmail DLP. The asynchronous scan inspects delivery headers after mailbox departure and before organizational exit, giving C. Synchronous scanning cannot see these later headers, excluding A and D. B places the asynchronous scan too late.",
+        "revision": "ec82c9100cdca175e92fa8bc6a9dd94c8f3b2b3b27cf1d0a44bbbd83ebb0586f",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Google supports this Gmail DLP feature in Enterprise Standard and specifies that asynchronous scanning inspects delivery headers after mailbox departure but before organizational exit. Both synchronous choices fail because those checks cannot inspect a later-added delivery header. The asynchronous choice after organizational exit falls outside the documented interval.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4068,9 +4068,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "03816b3e3d3dc0be43b504f977fea8a0247604c20b74c24d73779d755abe41f4",
+        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "dad694f8b99dc6bca81fcd8026c24d6732f153a66e1c7cd856f2f91873cfe797",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
     },
@@ -4402,9 +4402,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "280bf992b74d6d730df99da2e83c03f5e4eb0fbc6bddd7ce7856918e8fb97dcb",
-        "reviewer": "gcworkspace-evidence-3",
-        "reason": "Vault requires the held user's own license throughout the downgrade. Assigning that user's add-on afterward risks a gap and immediate purge. Licensing only the investigator, before or after, leaves the custodian uncovered.",
+        "revision": "4bd9f5190d34b6536fd693549c097245972839072c303f4770744efe756654b9",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Google's Vault holds guide directs administrators to assign an add-on to the held user before a downgrade removes the user's automatic entitlement. Waiting until afterward risks an interruption and immediate purging. Licensing an investigator controls that person's access, so neither licensing the investigator before the change nor doing it afterward maintains the user's coverage.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4412,9 +4412,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/vault/holds/get-started-with-holds-in-google-vault": "48b47a2c0a80745f43d8a3c59448354c4d526585fbcdc1d90f0f350893ada689",
+        "https://knowledge.workspace.google.com/vault/holds/get-started-with-holds-in-google-vault": "4fd01ece4454036ee782364a703914d3505c4e7043698be01089afd1973d435e",
         "https://knowledge.workspace.google.com/vault/getting-started/vault-overview": "7eb99575a9717c7af0855fb0791e6a667747ce8acbecde548cdb09f6d1579bae",
         "https://knowledge.workspace.google.com/vault/getting-started/get-started-with-vault-search-and-export": "27cedfa2ddc767e4ac3369a8d17987998fdacba399588ccd69469ad58b312114"
       }
@@ -4453,9 +4453,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dce93976138e7a1a70143e1794b476607683efb48c07a536599b46fe7a602bab",
-        "reviewer": "gcworkspace-evidence-3",
-        "reason": "Gmail's synchronous compose scan on the web removes the automatic label when the sole triggering attachment is removed. This occurs during composition with no conversion to a manual label, replacement prompt or wait for submission.",
+        "revision": "cb5d34179caa0ec6c15a6412041da92d1816f4d67e22a449a04ee34279456609",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Enterprise Standard supports Gmail automatic labeling. The web compose guidance says the auto-applied label is removed when its triggering content or attachment leaves the draft. The sole trigger is gone, so removal occurs during composition without waiting for submission. The rule neither converts the label to a manual one nor requires the author to choose a replacement.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4463,9 +4463,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "03816b3e3d3dc0be43b504f977fea8a0247604c20b74c24d73779d755abe41f4",
+        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "dad694f8b99dc6bca81fcd8026c24d6732f153a66e1c7cd856f2f91873cfe797",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
     },
@@ -4838,9 +4838,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c75199d0204f8ce9cbee9166af48532d822229b313766e3e27083479a0537ab4",
-        "reviewer": "gcworkspace-fix11",
-        "reason": "Google lists Enterprise Standard for classification labels and for DLP in both Gmail and Drive. Step 5 permits badged fields and explicitly directs the administrator to choose an action for each app when the same rule detects the label on a Drive file or Gmail message. This supports A. A label field (B) specifies what to match, a business unit (C) can define whose data the rule covers, and a detector type (D) specifies what content to recognize. None of these determines how the single rule assigns separate enforcement actions.",
+        "revision": "ebaf76a6b0436b2b8b10994e7ac9f62263feb415a959191efde4e90644914031",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "The edition guidance confirms Enterprise Standard supports labels and DLP in Gmail and Drive. Google's label setup guide accepts a badged field and says a rule covering both services selects the action for each application. Label fields and detector types describe matching criteria, and a business unit concerns scope. None of those is the action selection for the two services.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4848,10 +4848,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://knowledge.workspace.google.com/admin/security/create-classification-labels-for-your-organization": "84a235fec0d03440f392f35f7fe67451b237305a8ba76a6e63a5dfc347512129",
-        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "03816b3e3d3dc0be43b504f977fea8a0247604c20b74c24d73779d755abe41f4",
+        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "dad694f8b99dc6bca81fcd8026c24d6732f153a66e1c7cd856f2f91873cfe797",
         "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-enterprise-editions": "8d43274fb9c867c449f8274dcbffc54c75f89fe299a2e3f271db801e6a4842ef",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
@@ -5148,9 +5148,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "05ddfe5bd45c06ed5877e2aed7064b1b554065ec3137f0b7af7f7e25de43b568",
-        "reviewer": "gcworkspace-evidence-3",
-        "reason": "Under the additive Gmail hold example, removing one hold leaves every match of the remaining hold protected. Renewals include renewal invoices. Excluding those overlaps is wrong, and either invoice-based choice would preserve invoice-only messages on an ended hold.",
+        "revision": "71d7f41b15c5a7c5359813d8213f8ae426b7285d761201c1d79917c2a9f992c5",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "Google's two-hold Gmail example confirms that the remaining hold continues to preserve every message matching it. All renewals therefore stay held, including renewal invoices. Excluding the overlap would wrongly release matches to the continuing hold. Each invoice-based choice would retain invoice-only messages under a released hold and omit renewals that are not invoices.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5158,9 +5158,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/vault/holds/get-started-with-holds-in-google-vault": "48b47a2c0a80745f43d8a3c59448354c4d526585fbcdc1d90f0f350893ada689",
+        "https://knowledge.workspace.google.com/vault/holds/get-started-with-holds-in-google-vault": "4fd01ece4454036ee782364a703914d3505c4e7043698be01089afd1973d435e",
         "https://knowledge.workspace.google.com/vault/getting-started/vault-overview": "7eb99575a9717c7af0855fb0791e6a667747ce8acbecde548cdb09f6d1579bae",
         "https://knowledge.workspace.google.com/vault/getting-started/get-started-with-vault-search-and-export": "27cedfa2ddc767e4ac3369a8d17987998fdacba399588ccd69469ad58b312114"
       }
@@ -5263,9 +5263,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cef516e4b90babdf1a639805833cc41d818c6848c12b3cb8c324714f5ce67ab0",
-        "reviewer": "gcworkspace-evidence-fix3",
-        "reason": "With Allow, the user’s updated value takes precedence when Gmail sends the message, excluding B and D. Removing an automatic label from a matching message triggers an alert and reapplication even under Allow, excluding B and C. Only A preserves the correct edit.",
+        "revision": "3630cb4833e0f91431d72c5b43a76faad4a55c1ef50802a991597609ff5d0c0b",
+        "reviewer": "independent-workspace-administration-reader",
+        "reason": "For Enterprise Standard Gmail, Allow preserves the sender's edited label value when sending. Removing an automatically applied label while its content still matches instead prompts an alert and reapplication. Removal alone and both edits would incorrectly permit deletion, while neither would incorrectly discard the permitted value change.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5273,9 +5273,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "03816b3e3d3dc0be43b504f977fea8a0247604c20b74c24d73779d755abe41f4",
+        "https://knowledge.workspace.google.com/admin/security/gmail-dlp-and-automatic-classification-labels": "dad694f8b99dc6bca81fcd8026c24d6732f153a66e1c7cd856f2f91873cfe797",
         "https://knowledge.workspace.google.com/admin/users/about-administrator-roles": "cd2404f831c4b893a514d9d9b8d838d3f7f6c7bdd18c51077191843cb8f7537b"
       }
     },
@@ -5606,9 +5606,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "098dcd13c637b606a6fdcb416389adc31346b9ab9af23f589bcd3ffa573956f9",
-        "reviewer": "gcworkspace-evidence-3",
-        "reason": "Enterprise Standard supports Google sign-in controls for OAuth apps using device security and location. Requiring both means a single condition combining the attributes with AND. OR allows a single match, as do separate conditions in either order.",
+        "revision": "d0176faa4e69d3f130480f72e1b02a8af786dbcfa2180ee5bd0be5d25134fd19",
+        "reviewer": "independent-temp1",
+        "reason": "Separate conditions are ORed by Google, so two single-attribute conditions admit partial matches. Explicit OR and two either-attribute conditions have the same flaw. One AND condition enforces both tests.",
         "math": "none",
         "official": true,
         "question": true,
@@ -7209,9 +7209,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9a6d51c6602d20b9612631b694681f1760878106f4ff1b4702c60b6495500752",
-        "reviewer": "gcworkspace-evidence-4",
-        "reason": "Android 13 company phones with advanced management meet the lock screen requirements. With the main switch on, allowing Notifications while clearing Notification details preserves alerts and conceals text. Turning off Notifications suppresses alerts and details together, defeating A and C. D permits the text.",
+        "revision": "ca8d822054a5c36cc75db8bd72858959aab63aabb6da41a72599ac0023fb6e50",
+        "reviewer": "independent-temp1",
+        "reason": "Android 13 company devices are within scope. Lock screen features and Notifications both gate details. Passcode rules plus Notifications lacks the first, lock screen plus camera lacks the second, and passcode plus camera lacks both.",
         "math": "none",
         "official": true,
         "question": true,
@@ -8040,9 +8040,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "48372b9fcb61d8f7af9c4832ef398370b2526bd90fa3361585c12d13480937d0",
-        "reviewer": "gcworkspace-evidence-4",
-        "reason": "Enterprise Plus supports the live Chrome browsers search with the Security center administrator privilege. Registration time After selects later enrollments and Chrome version supplies the release. A reverses the cutoff. B supplies identity only, and D both reverses the cutoff and checks identity.",
+        "revision": "d8c753c691b26d7cdf4791b9c09cbb7fc81d8add9d6f794133b1ffca31f49523",
+        "reviewer": "independent-temp1",
+        "reason": "Registration time identifies newly managed browsers and Chrome version gives the build. Update time fails as either enrollment or build, and activity plus registration never identifies the installed version.",
         "math": "none",
         "official": true,
         "question": true,

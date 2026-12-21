@@ -572,9 +572,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d1aab70fa3ff0260aff38ffac6bda5cb56ce3c220992edfddb6c2d39fd4be371",
-        "reviewer": "survey-field-reader",
-        "reason": "CDOT 2.4.10 and 2.4.11 keep original electronic observations unedited while copies are processed. The initial instrument download retains the raw height. An adjustment, edit history or traverse worksheet is a later record.",
+        "revision": "8cb3cf65c68b4d4b92e2715559bcc01510b10e069905ab4a6bd0f3d47c0b0d62",
+        "reviewer": "independent-audit3",
+        "reason": "CDOT protects original collector observations from editing. A processing copy, reduced coordinates and adjusted report are derived materials rather than the unedited notes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -582,7 +582,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.codot.gov/business/manuals/survey/chapter-2-general-procedures.pdf": "de6696d5e488bf3e5f478ece5481816981cabea26a4e0b7a12d1a7516fa777cd"
       }
@@ -760,9 +760,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1dc9c75d8e1609d0ebd8d81fe644dd5fd8c18f295a3403f98583cf93e667f336",
-        "reviewer": "survey-field-reader",
-        "reason": "MnDOT requires both ends of the vertical face at the crossing. Only K and T supply the toe and cap at 48. M and R belong to 52 and either mixed pairing combines separate crossings.",
+        "revision": "23a4880915dc4811f5fd309cd11e00207697a30efa82d0937db55701e5aa4aae",
+        "reviewer": "independent-retry1",
+        "reason": "MnDOT requires both wall extremes. Substituting a next station loses the bottom, substituting a prior station loses the top and using surrounding stations misses both.",
         "math": "none",
         "official": true,
         "question": true,
@@ -770,7 +770,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.dot.state.mn.us/surveying/pdf/sm-manual-2007.pdf": "913640e6520571b94550c09a3239ce0252e73a1874b1b42e7d914e62e9dcaa2a"
       }
@@ -1213,9 +1213,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ea877060299f454fc1a058a9d26cd32a1bf3b47e5ad081b6ad3cbeeeb299b461",
-        "reviewer": "survey-field-reader",
-        "reason": "The ezdxf references show a horizontal lightweight polyline has one elevation and that 3D vertices store individual world coordinates. An origin shift, thickness or variable width leaves the missing individual heights unresolved.",
+        "revision": "c9bac0e47a17ae913bf987c020ee8c46b420cbc0b63d28ac5bd7715d66951ead",
+        "reviewer": "independent-retry1",
+        "reason": "ezdxf stores 3D POLYLINE vertices in WCS. A 2D polyline and both lightweight variations are planar, so neither elevation nor tilting can preserve noncoplanar locations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1223,7 +1223,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://ezdxf.readthedocs.io/en/stable/dxfentities/lwpolyline.html": "efd14f7742ac06125eaaffea82ee0c64b77cdc45e3ed95cbd2bd0d71d3568945",
         "https://ezdxf.readthedocs.io/en/stable/dxfentities/polyline.html": "7d5a50388e66a320a72fc703952e47bdaf7be28928260da33c4f8e145c632d44"
@@ -2173,16 +2173,16 @@
         {
           "claim": "Under California's adverse possession rule a continuous five-year claim also requires timely payment of all taxes levied and assessed on the claimed land for those years.",
           "url": "https://california.public.law/codes/code_of_civil_procedure_section_325",
-          "edition": "California Code of Civil Procedure, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Code of Civil Procedure, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California CCP 325(b)",
           "quote": "(b) In no case shall adverse possession be considered established under the provision of any section of this code, unless it shall be shown that the land has been occupied and claimed for the period of five years continuously, and the party or persons, their predecessors and grantors, have timely paid all state, county, or municipal taxes that have been levied and assessed upon the land for the period of five years during which the land has been occupied and claimed. Payment of those taxes by the party or persons, their predecessors and grantors shall be established by certified records of the county tax collector."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "feb994f8a41f3e813fcaa81a270aa32737ce17959933aa2bc721f92fda66701a",
-        "reviewer": "independent-survey-recheck",
-        "reason": "California CCP 325(b) requires five continuous years and timely payment of every assessed land tax. The period is complete, but a year remains unpaid. Subsection (a) recognizes occupation without written title, and recording a claim cannot cure missing taxes.",
+        "revision": "0bddd36d8203e15d689c2f3dfda9a5a99c0a0ad99ec63f0f2ec716fbbed4ddf7",
+        "reviewer": "reader-survey-law-81",
+        "reason": "California CCP 325(b) requires timely payment of all taxes levied and assessed over the five years of continuous occupation and claim. The stated period is complete, but a year's taxes remain unpaid. Subdivision (a) permits claims without a written instrument, and neither subdivision requires recording the claim.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2190,9 +2190,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/code_of_civil_procedure_section_325": "cfbcc82de2639d5346c41a8225d84f26d8287ed1ea46272ba441370d926a9f07"
+        "https://california.public.law/codes/code_of_civil_procedure_section_325": "35fac9c6b8a53689a4796dc03966a38b49c15520e6b757768630e7f124968c7d"
       }
     },
     "NCEESFS-BND-003": {
@@ -2201,16 +2201,16 @@
         {
           "claim": "Under California law the terms of an express grant set the extent of a granted servitude, while the acquired use sets the scope of a servitude gained by enjoyment.",
           "url": "https://california.public.law/codes/civil_code_section_806",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 806",
           "quote": "The extent of a servitude is determined by the terms of the grant, or the nature of the enjoyment by which it was acquired."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "62a610a57e3cb3d0c920dabc0fc5bf366b3b3d50f63734d96e93d307a5a820d3",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Civil Code 806 measures an express servitude by the grant. Its farm use controls the original right. Changed zoning, lane capacity and proposed retail use cannot rewrite that grant.",
+        "revision": "280e1e5fd19551295fcd6bc091669726fd3934780afea931e86c14973c1d6da7",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 806 measures a granted servitude by the grant's terms. The express farm access language therefore controls the original right. A zoning change, available road capacity and the owner's proposed retail use each fail to establish a broader grant.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2218,9 +2218,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_806": "147d077e5009d018d6bef0009cf3ddf11298fc70d1a5312e17b35b52604128ad"
+        "https://california.public.law/codes/civil_code_section_806": "c2a2bcdc47aec8c41466bbd146f225eada7d4fe85497e97b7f9d85712fab57e5"
       }
     },
     "NCEESFS-BND-004": {
@@ -2416,16 +2416,16 @@
         {
           "claim": "With equal competing equities and no special priority rule, California ranks real estate liens on the same property by creation date.",
           "url": "https://california.public.law/codes/civil_code_section_2897",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 2897",
           "quote": "Other things being equal, different liens upon the same property have priority according to the time of their creation, except in cases of bottomry and respondentia."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "1c9964c6c920547c9d58fac933344194d00a0f3888e82194dfd025bc70487ec3",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 2897 ranks otherwise equal liens by creation. No special priority is given here. Debt maturity, a missed payment and enforcement demand concern later events outside that ordering rule.",
+        "revision": "598628c5d903385b29ab3b8f03197c57560b3b58d54cd8651193aaaa24b86602",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 2897 ranks otherwise equal liens on the same property by creation time. The land parcel and absence of special priority take this case outside the listed maritime exceptions. Debt maturity, a missed instalment and a collection demand are all separate events that do not establish priority.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2433,9 +2433,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_2897": "0f7dee02fb5c7d341159cca7d5fb5102d3ee44f4c842ece501368f5f8036465f"
+        "https://california.public.law/codes/civil_code_section_2897": "a38ee17a6d893ac8d3af19b00246ed1185371eeed82c5e5cc7864e24fad3602e"
       }
     },
     "NCEESFS-BND-010": {
@@ -2444,16 +2444,16 @@
         {
           "claim": "A California fee-simple grant made by proper instrument can transmit title that the grantor acquires later without a second conveyance.",
           "url": "https://california.public.law/codes/civil_code_section_1106",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1106",
           "quote": "Where a person purports by proper instrument to grant real property in fee simple, and subsequently acquires any title, or claim of title thereto, the same passes by operation of law to the grantee, or his successors."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a6533e058c09c85bbafe253a81f1bb0698e5b5c23aa8f7b365088e9c23447ec7",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Civil Code 1106 passes after-acquired title automatically to the grantee under the proper fee grant. Neither a second deed nor a decree must intervene, and recording is no basis for interim joint ownership.",
+        "revision": "ca678ae00a271f5eb88475c1ffbe0ecb6889ccdbfad88eabd3995e657e054312",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 1106 passes later-acquired title by operation of law to the grantee or a successor when the original instrument purported to grant a fee simple. No successor is stated. The grantor therefore retains no title pending either a new deed or a court order. The section creates no joint ownership pending recording.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2461,9 +2461,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1106": "30777bb6d9f5e87d6290d42d4523ef5170c80913d82be2870cea91d19b9611bb"
+        "https://california.public.law/codes/civil_code_section_1106": "550656054ba92b4b8ba5304ff11f261e8a9a78275b3d57c390863c62e2604037"
       }
     },
     "NCEESFS-BND-011": {
@@ -2486,9 +2486,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e60e555c822a01ae83a7c9f3951e57854b94967c51a3eb5ec41bdb016c956ad4",
-        "reviewer": "survey-field-reader",
-        "reason": "California BPC 8764(a)(4) calls for relationships along common lines with adjoining tracts and streets. Oak Street and Tract A share lines. Pine Street and Tract B have only point contacts, eliminating every other pair.",
+        "revision": "5131bca0069f9c3b01f2308f3ece4884e4d4d4173b7773c2c950eba100065929",
+        "reviewer": "independent-audit3",
+        "reason": "California requires common boundary lines. Oak and A share lines, while Pine and B make only point contacts, disqualifying each pair containing either.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2496,7 +2496,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.bpelsg.ca.gov/laws/pls_act.pdf": "037a2f9f691bd83fa2523ea450a8cf6d2aa2718a17fd8717a8633dc48cd1554b"
       }
@@ -2507,16 +2507,16 @@
         {
           "claim": "Without a written title instrument, judgment or decree, California's occupation test accepts substantial enclosure or usual cultivation or improvement, subject to other possession requirements.",
           "url": "https://california.public.law/codes/code_of_civil_procedure_section_325",
-          "edition": "California Code of Civil Procedure, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Code of Civil Procedure, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California CCP 325(a) and (b)",
           "quote": "(a) For the purpose of constituting an adverse possession by a person claiming title, not founded upon a written instrument, judgment, or decree, land is deemed to have been possessed and occupied in the following cases only: (1) Where it has been protected by a substantial enclosure. (2) Where it has been usually cultivated or improved. (b) In no case shall adverse possession be considered established under the provision of any section of this code, unless it shall be shown that the land has been occupied and claimed for the period of five years continuously, and the party or persons, their predecessors and grantors, have timely paid all state, county, or municipal taxes that have been levied and assessed upon the land for the period of five years during which the land has been occupied and claimed."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "50699cd361a80c8595010ede8bbf2e701d0e470d659a441a95faf21254c0d3a7",
-        "reviewer": "independent-survey-recheck",
-        "reason": "CCP 325(a) lists usual cultivation separately from substantial enclosure for this claim. No fence, enclosing building or recorded claim need accompany cultivation to meet that occupation test. Subsection (b) independently retains duration and tax conditions.",
+        "revision": "63df46b535cd3b990ca688bb6d999f9eeb76b3d620121603ad5087a0fba04b1e",
+        "reviewer": "reader-survey-law-81",
+        "reason": "With no written instrument, judgment or decree, CCP 325(a)(2) allows usual cultivation to establish occupation. Substantial enclosure is an alternative, so neither a fence nor an enclosing building is compulsory. Recording a claim is absent from this test. The independent duration and tax requirements in subdivision (b) still apply.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2524,9 +2524,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/code_of_civil_procedure_section_325": "cfbcc82de2639d5346c41a8225d84f26d8287ed1ea46272ba441370d926a9f07"
+        "https://california.public.law/codes/code_of_civil_procedure_section_325": "35fac9c6b8a53689a4796dc03966a38b49c15520e6b757768630e7f124968c7d"
       }
     },
     "NCEESFS-BND-013": {
@@ -2535,16 +2535,16 @@
         {
           "claim": "After a division of the dominant parcel in California, splitting the easement use among the new parcels cannot increase the burden on the servient property.",
           "url": "https://california.public.law/codes/civil_code_section_807",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 807",
           "quote": "In case of partition of the dominant tenement the burden must be apportioned according to the division of the dominant tenement, but not in such a way as to increase the burden upon the servient tenement."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6db4f43f58f1337b7ee2bbd3d259828a93d96812ae158f56bd3e1963ce83da6a",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 807 allows apportionment upon partition while preserving the burden on the servient property. Neither parcel count nor frontage determines an increased entitlement, and even an equal division cannot legitimize expanded aggregate use.",
+        "revision": "006f0536fc03986a0a075bd10026a29b92b7f5137bcb66652eaeba9a500e090d",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 807 apportions the burden when the dominant property is divided and bars any increase on the servient land. Parcel count cannot multiply access rights. Equal division of an expanded use still increases the burden, and frontage length supplies no alternative limit on combined use.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2552,9 +2552,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_807": "899a118bbf18b0b03a25964227c9cf254f3fda3bde20a2bd4379117f553e1836"
+        "https://california.public.law/codes/civil_code_section_807": "5a4b83a10878fecc4ac3e8ece1479c1923f34ea80227be367c50413468f1e0aa"
       }
     },
     "NCEESFS-BND-014": {
@@ -2563,16 +2563,16 @@
         {
           "claim": "For sequential California deeds to the same land, a later good-faith purchaser for value who records first can prevail over an earlier unrecorded deed.",
           "url": "https://california.public.law/codes/civil_code_section_1214",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1214",
           "quote": "Every conveyance of real property or an estate for years therein, other than a lease for a term not exceeding one year, is void as against any subsequent purchaser or mortgagee of the same property, or any part thereof, in good faith and for a valuable consideration, whose conveyance is first duly recorded, and as against any judgment affecting the title, unless the conveyance shall have been duly recorded prior to the record of notice of action."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ce7d74a41d55ede8e78e1c72d5edb6df87a4d361a69dd7d5b1df5b1bdb42c8ae",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 1214 protects Lee as a later good-faith purchaser for value recording first. Pat’s earlier date cannot prevail here, priority is not split, and the statute does not rank acknowledgments.",
+        "revision": "565d61a82e036c5ae1161aec49b8bb98fd6f714a487a1cfe74cc4ed41c4337a7",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 1214 protects a later good-faith purchaser for value who records first. Lee has no notice, pays value and wins priority by recording first. Pat's earlier deed cannot prevail against Lee, the statute makes no equal division, and the order of acknowledgment does not decide the recording race.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2580,9 +2580,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1214": "ea339c154cf04705985abd7fc2d4053bc40eed2a086f26e6b86c4c53d855ab2c"
+        "https://california.public.law/codes/civil_code_section_1214": "251a93f75aaa7d4039b0ccb824055bf9931379d0941f21f0ed5fa75943e3ec01"
       }
     },
     "NCEESFS-BND-015": {
@@ -2717,16 +2717,16 @@
         {
           "claim": "A California mortgage alone gives no automatic possessory right when the instrument is silent and the parties make no later agreement about possession.",
           "url": "https://california.public.law/codes/civil_code_section_2927",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 2927",
           "quote": "A mortgage does not entitle the mortgagee to the possession of the property, unless authorized by the express terms of the mortgage; but after the execution of the mortgage the mortgagor may agree to such change of possession without a new consideration."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ab7543f17743073c395d0539775dbf0668e16cb04fed05940d8cf04609f98975",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Civil Code 2927 gives possession to the lender only by express authorization or later agreement, both absent. Neither execution nor recording changes possession or creates interim joint occupancy. The owner retains possession.",
+        "revision": "7682e01bb1dc44a503b4c7c30289bcd84282dcdad4f4877e525d78770559f9fd",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 2927 gives the mortgagee no possessory entitlement absent express mortgage terms or a later agreement. Neither exists, leaving the owner as mortgagor in possession. Execution and recording alone cannot transfer possession to the lender or create shared possession until payoff.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2734,9 +2734,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_2927": "d21b5b971ade2c088c500ab88cd11b6ae92436e427a71476935cd93f8408ef4d"
+        "https://california.public.law/codes/civil_code_section_2927": "0974f850ae7deeec4cbdfe6a2ea5265b28f4fe276517d0cba6a087760621456d"
       }
     },
     "NCEESFS-BND-020": {
@@ -2745,16 +2745,16 @@
         {
           "claim": "Between the parties and against people with notice, an otherwise valid California conveyance can have effect before recordation.",
           "url": "https://california.public.law/codes/civil_code_section_1217",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1217",
           "quote": "An unrecorded instrument is valid as between the parties thereto and those who have notice thereof."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b41bb5b66b1103b64d9dd493b1d16e97ec22f80241792f505c61152781183deb",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 1217 recognizes the unrecorded instrument between the parties and against people with notice. Either group alone omits the other, and the alternative limited to uninformed future buyers reverses the notice condition.",
+        "revision": "72f1e06eb3d73167182473191ccd16f63d68765396b5e711e633c985cee10ad9",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 1217 expressly preserves the unrecorded instrument between the original parties and against anyone with notice. The informed buyer is included. Each single-group answer omits another protected relationship. Restricting effectiveness to future buyers without notice excludes both groups that the provision identifies.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2762,9 +2762,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1217": "72617bb461a262bd83feeefce6ec60f4274791388dc3f95193b6adff2ba4f01a"
+        "https://california.public.law/codes/civil_code_section_1217": "a3da9cfa19fa845e842a9fc1ed620318f45e419fdea759f6c2579cf23cbb1750"
       }
     },
     "NCEESFS-BND-021": {
@@ -2773,16 +2773,16 @@
         {
           "claim": "A California conveyance acknowledged or proved, certified and recorded as required gives constructive notice to later buyers and mortgagees from its filing for record.",
           "url": "https://california.public.law/codes/civil_code_section_1213",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1213",
           "quote": "Every conveyance of real property or an estate for years therein acknowledged or proved and certified and recorded as prescribed by law from the time it is filed with the recorder for record is constructive notice of the contents thereof to subsequent purchasers and mortgagees;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "233af7e7299287dd5286112582dc418861e0ce7856bcccc8c76b8dcb2dbac1b8",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 1213 assigns constructive notice of the qualifying deed to filing with the recorder. Signing, acknowledgment and delivery are separate acts, none of which fixes that statutory time.",
+        "revision": "073de65a5b9199475841747434c3b8a062a2622206448b390bb87291bb48a0aa",
+        "reviewer": "reader-survey-law-81",
+        "reason": "For a qualifying recorded conveyance, Civil Code 1213 dates constructive notice to later purchasers and mortgagees from filing with the recorder. Signing, acknowledgment and delivery can all take place before filing. None of those events alone supplies record notice.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2790,9 +2790,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1213": "408085e2655caf1857da3268d4c5156615f6f91099dc1fb1f7b788cd98f48803"
+        "https://california.public.law/codes/civil_code_section_1213": "ca003813a210dac8c13dbf8b95ce19c623180a428ef5ff550d45f2f258fda2fd"
       }
     },
     "NCEESFS-BND-022": {
@@ -2836,16 +2836,16 @@
         {
           "claim": "A California transfer carries attached easements and can imply a right over retained land from an obvious permanent use benefiting the transferred parcel at severance.",
           "url": "https://california.public.law/codes/civil_code_section_1104",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1104",
           "quote": "A transfer of real property passes all easements attached thereto, and creates in favor thereof an easement to use other real property of the person whose estate is transferred in the same manner and to the same extent as such property was obviously and permanently used by the person whose estate is transferred, for the benefit thereof, at the time when the transfer was agreed upon or completed."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7f552090a9c0b96f105620519fe8337d92df82750f4af3f85cd76aef9d34ada1",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 1104 creates an easement for the obvious permanent use at transfer in its existing manner and extent. That supports the prior drain only. Future expansion, general passage and unilateral relocation exceed those facts.",
+        "revision": "87a2738987a875698877d0034ef464c187eb0e3a0c6a9698c2cd6abe2f4afb85",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 1104 preserves the manner and extent of obvious permanent use of retained land benefiting the transferred parcel. The existing drain meets that description. Drainage for a future subdivision would expand the extent, general access would change the purpose, and unrestricted relocation would change the manner of use.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2853,9 +2853,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1104": "bea30f6d8b5f1e2adafa1ac64d11d992c6e8e81a7045de0de3443740fe482fb4"
+        "https://california.public.law/codes/civil_code_section_1104": "7f035c41e5abf7b40fd2b50dd9c35fdca86badcc0960d51ba994821ff0003ec2"
       }
     },
     "NCEESFS-BND-024": {
@@ -3038,23 +3038,23 @@
         {
           "claim": "Both the affected and the benefited land must be identified.",
           "url": "https://california.public.law/codes/civil_code_section_1468",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1468(a)",
           "quote": "(a) The land of the covenantor which is to be affected by such covenants, and the land of covenantee to be benefited, are particularly described in the instrument containing such covenants;"
         },
         {
           "claim": "For a California land covenant under the statutory approach to binding successors, the instrument must be recorded in each county containing any of the affected lands.",
           "url": "https://california.public.law/codes/civil_code_section_1468",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1468(d)",
           "quote": "(d) The instrument containing such covenants is recorded in the office of the recorder of each county in which such land or some part thereof is situated."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "8ce42b2ce07e23e856ebb8fa01205ac255f60b37e6df78aa7d821a0f30bc206d",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Sections 1468(a) and (d) identify both benefited and burdened lands and require recording in each county containing any part. Kern alone and Inyo alone each omit land. Execution location does not govern.",
+        "revision": "387f4cf91fbf865a434e0d75ff83de255175bb528457963ef60d63b69fac6e28",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 1468(a) identifies both the affected and benefited land, and subdivision (d) requires recording in each county where any of that land lies. Kern alone omits the burdened parcel. Inyo alone omits the benefited parcel. The place of execution does not control, so both counties are required.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3062,9 +3062,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1468": "5dfc47d27d11d261572c3e0b47854845d8afdfd3c2fb25d80d30e46f7e204ecc"
+        "https://california.public.law/codes/civil_code_section_1468": "54e34140c9f1fe8d55308688f1732c60e9e509ca213fa559c4ee4fda80a03327"
       }
     },
     "NCEESFS-BND-030": {
@@ -3073,16 +3073,16 @@
         {
           "claim": "An ordinary voluntary California fee transfer by an agent requires a written instrument and the agent's written authority under the general statutory rule.",
           "url": "https://california.public.law/codes/civil_code_section_1091",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1091",
           "quote": "An estate in real property, other than an estate at will or for a term not exceeding one year, can be transferred only by operation of law, or by an instrument in writing, subscribed by the party disposing of the same, or by his agent thereunto authorized by writing."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f8e58dfb6a1391446650b9efdcf00751c386e14c0585296a687a8ac37c1a8f0d",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 1091 requires the disposing owner to authorize the deed agent in writing. Buyer approval comes from the wrong party, witnesses leave consent oral and a signed appraisal gives no authority to convey.",
+        "revision": "6a7ff020719fbc1b1559a40bda18539412f802511d9501af11d5323fa2ad13b9",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Under Civil Code 1091 a voluntary fee conveyance signed by an agent requires both the transfer instrument and written authority from the disposing owner. The buyer cannot supply that authority. Two witnesses to oral permission leave it unwritten, and a signed valuation does not authorise the agent to convey.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3090,9 +3090,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1091": "100fc0ea4048aba85b0b769dd591434a9f5e2743494d943cecfa555673db7802"
+        "https://california.public.law/codes/civil_code_section_1091": "3ec3d327e29ace4a2751b0101a27d2be9168a0a6e966c4ddcc0fac967beccd2e"
       }
     },
     "NCEESFS-BND-031": {
@@ -3188,18 +3188,25 @@
       "author": "survey-statutes-collector",
       "citations": [
         {
-          "claim": "Under the California merger rule, vesting the servitude right and the right to the servient estate in the same person extinguishes the servitude.",
+          "claim": "California lists grounds for extinguishing a servitude.",
           "url": "https://california.public.law/codes/civil_code_section_811",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 811(1)",
-          "quote": "A servitude is extinguished: 1.By the vesting of the right to the servitude and the right to the servient tenement in the same person;"
+          "quote": "A servitude is extinguished:"
+        },
+        {
+          "claim": "The servitude is extinguished when the rights in the servitude and the servient tenement vest in the same person.",
+          "url": "https://california.public.law/codes/civil_code_section_811",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
+          "locator": "California Civil Code 811(1)",
+          "quote": "By the vesting of the right to the servitude and the right to the servient tenement in the same person;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a70b168c3efaeef9c2a9efd1e0c0a6035ce67515dbb7498d04d401ebf2dc5351",
-        "reviewer": "independent-survey-recheck",
-        "reason": "The same owner now holds both rights specified in Civil Code 811(1), extinguishing the servitude. It neither becomes a lien or lease nor survives in suspension until resale.",
+        "revision": "ce4ff0c35ec020c1d06297ebb68885f235cf4660d384213b6da0eb94aeccdea5",
+        "reviewer": "reader-survey-law-81",
+        "reason": "The first ground in Civil Code 811 extinguishes the servitude when its right and the right to the servient land vest in the same person. The full unity described satisfies that ground. It creates neither a lien nor a lease, and a mere suspension until resale would preserve a right that has ended.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3207,9 +3214,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_811": "8577278f6fedf41cc57c2a8e1edf414f0774c00d7571d57fb0368b6c90484252"
+        "https://california.public.law/codes/civil_code_section_811": "db1337475aced419e20875602b1fa990e27c7bb68ecb51ae48e290fab0acfeef"
       }
     },
     "NCEESFS-BND-034": {
@@ -3379,16 +3386,16 @@
         {
           "claim": "California's statutory term for encumbrances includes property taxes and assessments in addition to real estate liens.",
           "url": "https://california.public.law/codes/civil_code_section_1114",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1114",
           "quote": "Section Eleven Hundred and Fourteen. The term “incumbrances” includes taxes, assessments, and all liens upon real property."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4bd13ef2d86619fc69b3096d978bd937468a2811989815eb6c6447d1c5add5bd",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Section 1114 expressly includes taxes and assessments as encumbrances. Either alone omits an outstanding charge. The mortgage release removes the lien in that alternative without discharging the other two charges.",
+        "revision": "2474bfe456e6c8faaf04c9f16532b395f9843b6e7880f6054a0b819dccca11a3",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 1114 lists taxes and assessments independently of liens when defining incumbrances. Each single-charge choice therefore omits an outstanding encumbrance. Releasing the mortgage removes that security, so its former debt cannot replace the two remaining charges on the land.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3396,27 +3403,34 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1114": "461bd038bf5b30238bd9ba91d1d72689ad3aef9e898751a0ee55133e8c05d931"
+        "https://california.public.law/codes/civil_code_section_1114": "73cfd3ac3913af769adb5415a4712e99ad731f3063b2802a195dbd8661e0cb31"
       }
     },
     "NCEESFS-BND-040": {
       "author": "survey-statutes-collector",
       "citations": [
         {
-          "claim": "Absent express limits, the word grant in a California fee conveyance implies a covenant against the grantor's prior conveyance of the same estate or an interest in it to anyone except that grantee.",
+          "claim": "A grant of a California fee implies covenants unless the deed expressly limits them.",
           "url": "https://california.public.law/codes/civil_code_section_1113",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 1113(1)",
-          "quote": "From the use of the word “grant” in any conveyance by which an estate of inheritance or fee simple is to be passed, the following covenants, and none other, on the part of the grantor for himself and his heirs to the grantee, his heirs, and assigns, are implied, unless restrained by express terms contained in such conveyance: 1.That previous to the time of the execution of such conveyance, the grantor has not conveyed the same estate, or any right, title, or interest therein, to any person other than the grantee;"
+          "quote": "From the use of the word “grant” in any conveyance by which an estate of inheritance or fee simple is to be passed, the following covenants, and none other, on the part of the grantor for himself and his heirs to the grantee, his heirs, and assigns, are implied, unless restrained by express terms contained in such conveyance:"
+        },
+        {
+          "claim": "The first implied covenant excludes a prior conveyance of all or part of the estate to another person.",
+          "url": "https://california.public.law/codes/civil_code_section_1113",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
+          "locator": "California Civil Code 1113(1)",
+          "quote": "That previous to the time of the execution of such conveyance, the grantor has not conveyed the same estate, or any right, title, or interest therein, to any person other than the grantee;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "720e58a34f65e14d418532ec37251078e1457e9806e6b44285625d1b6213b972",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Under section 1113(1), the unrestricted grant implies no prior transfer of the same estate or interest to a different grantee. A Lot 6 transfer to Cruz meets both conditions. Li is the same grantee, and both Lot 7 transfers concern different property.",
+        "revision": "2324624d994d40ce1bf86075e76b908cdf4a9f7ec4b70a8d3b0490128778e61d",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 1113 implies the first covenant from the unrestricted use of grant in a fee deed. A previous Lot 6 interest to Cruz concerns the same estate and a different grantee. An earlier interest to Li lacks the different recipient. Both Lot 7 transfers concern other property regardless of recipient.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3424,9 +3438,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_1113": "05081b191851b01418da15818041f6e8a27d62dc3d9b85738a45348c4c418970"
+        "https://california.public.law/codes/civil_code_section_1113": "2db44a7b89b88cd2651f82bf6d410e32bf94402bcea291cbe3fb8c5b6d5f2b2a"
       }
     },
     "NCEESFS-GEO-001": {
@@ -6643,16 +6657,16 @@
         {
           "claim": "Under California agency law, a principal who freely selected an agent bears responsibility to third parties for the agent's negligence while transacting the agency's business.",
           "url": "https://california.public.law/codes/civil_code_section_2338",
-          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-18",
+          "edition": "California Civil Code, Public.Law reprint checked against the California Legislature on 2026-12-21",
           "locator": "California Civil Code 2338",
           "quote": "Unless required by or under the authority of law to employ that particular agent, a principal is responsible to third persons for the negligence of his agent in the transaction of the business of the agency, including wrongful acts committed by such agent in and as a part of the transaction of such business, and for his willful omission to fulfill the obligations of the principal."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "3595bf0a6a350a8bac9f0573b1f7559ef4e0f2491777f83d15877a48539f64f2",
-        "reviewer": "independent-survey-recheck",
-        "reason": "Civil Code 2338 assigns third-party responsibility to the appointing principal for negligent agency work. The voluntary appointment excludes the compulsory-agent exception. The practice appointed the agent, while coordination, commissioning and county review establish no such relationship.",
+        "revision": "22e9f2a620417b0387868effc97bd5c97c6adbee0f4b51c7669e3045328a20d6",
+        "reviewer": "reader-survey-law-81",
+        "reason": "Civil Code 2338 makes the freely appointing principal responsible to third persons for the agent's negligence in the agency's business. The practice selected the agent and assigned this work, so the compulsory appointment exception cannot apply. Coordinating access, commissioning the project and reviewing the map do not establish that the contractor, owner or county appointed this agent.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6660,9 +6674,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://california.public.law/codes/civil_code_section_2338": "0800a17a85bc974b721f36f27d56eca29eddd0ee255f0834fd63056b3c39c138"
+        "https://california.public.law/codes/civil_code_section_2338": "dc360be8744be825d2319a9b7f1bdcf7e75cf05e2154f689c90798609f2e1456"
       }
     },
     "NCEESFS-BUS-013": {
@@ -6678,9 +6692,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2846f92114bad4d5d7ab5b7e9c0f7b0fe478b8da0dcfa2f10419af8046896a0e",
-        "reviewer": "survey-field-reader",
-        "reason": "BPC 8759(a)(4) requires a procedure for accommodating extra services. Original deliverables and payment terms address existing scope, while termination and liability disclosures address separate matters. None describes how new work is accommodated.",
+        "revision": "a81ae83e59ce706e163cafe02e24f79939ab77f76f091ce47392742164562314",
+        "reviewer": "independent-audit3",
+        "reason": "Section 8759 expressly requires the procedure for additional services. Payment terms do not prescribe invoice dispute resolution and neither replacing the surveyor nor extending delivery is the listed procedure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6688,7 +6702,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.bpelsg.ca.gov/laws/pls_act.pdf": "037a2f9f691bd83fa2523ea450a8cf6d2aa2718a17fd8717a8633dc48cd1554b"
       }

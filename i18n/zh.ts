@@ -244,6 +244,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    dp700Manage: "Workspace Settings & Lifecycle",
+    dp700Security: "Security & Governance",
+    dp700Orchestrate: "Orchestration",
+    dp700Ingest: "Loading Patterns & Batch Ingestion",
+    dp700Transform: "Batch Transformation",
+    dp700Streaming: "Streaming Data",
+    dp700Monitor: "Monitoring & Alerts",
+    dp700Errors: "Identify & Resolve Errors",
+    dp700Optimize: "Performance Optimization",
     faaatpReg: "Air carrier and federal regulations",
     faaatpFdt: "Flight time, duty and rest",
     faaatpWxr: "Weather and weather services",

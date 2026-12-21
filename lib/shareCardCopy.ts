@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  dp700: { description: "Original DP-700 practice questions on Fabric workspaces, deployment pipelines, OneLake security, pipelines, shortcuts, mirroring, eventstreams, KQL, monitoring and performance tuning, weighted like the three skill areas." },
   faaatp: { description: "Practice for the FAA Airline Transport Pilot knowledge test: Part 121 and 117 rules, weather, high-altitude aerodynamics and air carrier operations." },
   awsscs: { description: "Practice AWS security decisions across six SCS-C03 domains. Investigate missing CloudTrail events, choose controls for a VPC, evaluate IAM access and verify S3 retention." },
   jpjdla: { title: "JDLA G practice in Japanese", description: "Study AI and deep learning in Japanese with 200 original questions and explanations." },

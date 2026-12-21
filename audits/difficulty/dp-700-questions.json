@@ -1,0 +1,2608 @@
+{
+  "author": "builder-dp700",
+  "novice": "novice-dp700",
+  "choices": "choices-dp700",
+  "reviewer": "reader-dp700",
+  "items": {
+    "DP700-MGT-001": {
+      "revision": "0a6d9ea597495a33a42bce5a98bdc711b8da6f334d875b7a17f629cf9f026e38",
+      "novice": "knowledge",
+      "rule": "Must know that the Spark maximum job lifetime setting covers notebook runs but maybe not table maintenance jobs, and which of these it ends.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Reverses the rule, thinking background maintenance is the runaway work the guardrail targets",
+        "2": "Assumes the limit applies to every Spark job in the workspace regardless of who started it",
+        "3": "Thinks the limit only blocks new submissions and never ends a job already running"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-002": {
+      "revision": "3f3fa34f07123959d95b546a25f527d8f5759abd7699a2153ca0f85692b4c642",
+      "novice": "knowledge",
+      "rule": "Must know the default notebook limit of a high concurrency session.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Underestimates the limit, recalling the three-workers-per-node Airflow figure",
+        "2": "Confuses it with the 10-stage or 10-shortcut limits found elsewhere in Fabric",
+        "3": "Gives the raised maximum of 50 that needs spark.highConcurrency.max set explicitly"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-003": {
+      "revision": "bee1b1bf56cb4e70a6d2e717705718628fa001abad6d2ea8f86431ea0ae34a01",
+      "novice": "knowledge",
+      "rule": "Must know the diagnostics destination lakehouse has to be on the same capacity.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes governance features are scoped by domain",
+        "1": "Thinks diagnostic logs must be stored inside the workspace they describe",
+        "3": "Believes the lakehouse must be synced through the workspace's Git connection to receive events"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-004": {
+      "revision": "304a188bba5c0a17fb5da8905bc4dbb3084686504d28db8a8f60c1577daa73f4",
+      "novice": "knowledge",
+      "rule": "Must know the minimum workspace role for Branch out.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes branching out is read-only cloning that a Viewer may do",
+        "1": "Thinks creating another workspace needs at least Member",
+        "2": "Confuses Branch out with Checkout new branch, which needs workspace admin"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-005": {
+      "revision": "910bb3f1c3849851b5786a79521e34e92919ba72dff0382181db0cc5c34c5938",
+      "novice": "knowledge",
+      "rule": "Must know that unpaired items with matching name, type and folder are not overwritten and a duplicate is created.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes matching name and type is what pairs items, so the target is overwritten",
+        "2": "Expects the pipeline to stop and ask for the conflict to be resolved",
+        "3": "Thinks the pipeline leaves an existing same-named item untouched and moves on"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-006": {
+      "revision": "4d1a85aadcaa51489e17a2720c345c1829b9bc854329dcd48497cdb07377f3fb",
+      "novice": "knowledge",
+      "rule": "Must know that a deployment rule takes effect only at the next deployment to that stage.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the rule is read at run time, so the next notebook run picks it up",
+        "2": "Assumes saving a rule immediately rebinds the deployed item",
+        "3": "Invents an approval step by the item owner"
+      },
+      "defence": "The options vary both the lakehouse and the trigger; the reader must know rules are applied by a deployment, not at save time or at the next run."
+    },
+    "DP700-MGT-007": {
+      "revision": "53363384e64e696e4c176e19bc5a93df79cdcb994fd78b0379c1e66c0ce20639",
+      "novice": "knowledge",
+      "rule": "Must know the default Spark session expiry.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses session expiry with the 2-minute default autopause of a custom Spark pool",
+        "1": "Guesses a shorter idle timeout, halving the real figure from a vague memory",
+        "3": "Assumes an hour-long idle timeout as in other notebook services"
+      },
+      "defence": "The four options are plain durations with no cue; choosing 20 over 2 needs knowing that 2 minutes is pool autopause while session expiry is 20 minutes."
+    },
+    "DP700-MGT-008": {
+      "revision": "575dd792e144aae3a548c8accf9f7de6fd994a524383a282af8421cbc000d2d9",
+      "novice": "knowledge",
+      "rule": "Must know which admin enables Customized workspace pools.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes tenant-level Fabric admins own every Spark setting, not the capacity admin",
+        "1": "Thinks the starter pool must be disabled before a custom pool can exist",
+        "2": "Gets both the role and the setting wrong, treating it as a tenant switch on starter pools"
+      },
+      "defence": "Options form a two-by-two grid of role and setting, so each half is repeated equally; the reader must know both that the capacity admin acts and that the setting is Customized workspace pools."
+    },
+    "DP700-MGT-009": {
+      "revision": "3176f03a30d3c0a3d6264dc5ff25224d5ae8885f8822449fc37b53642367fd01",
+      "novice": "knowledge",
+      "rule": "Must know the default autopause idle time of a custom pool.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Remembers 'a couple of minutes' loosely and picks the smallest value shown",
+        "2": "Assumes a round 5-minute idle window as in Synapse-style autopause habits",
+        "3": "Mixes up pool autopause with the 20-minute interactive session expiry"
+      },
+      "defence": "All four are short idle times; telling 2 from 20 needs the distinction between pool autopause and session expiry, which the options do not reveal."
+    },
+    "DP700-MGT-010": {
+      "revision": "f8b9abf3ee39c0fcdcc40a7ce107b305a3b1a67e1438ab4b4112e16b7191c4f5",
+      "novice": "knowledge",
+      "rule": "Must know the maximum node count of a custom Spark pool in Fabric (200).",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the node limit with the 50-notebook ceiling of a high concurrency session",
+        "2": "Assumes a round 100-node cap from memory of older pool limits",
+        "3": "Thinks large capacities lift the cap well beyond the documented figure"
+      },
+      "defence": "The options are bare numbers; nothing but recall of the documented 200-node maximum separates them."
+    },
+    "DP700-MGT-011": {
+      "revision": "0a39586b30cddc1727a2c6e660a4b5fcb06294f48981300604c053cf64ac5c75",
+      "novice": "knowledge",
+      "rule": "One has to know that Fabric starter pools use Medium nodes. 'Starter' could just as easily suggest Small, and the four sizes give no cue.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a pool built for fast, cheap startup must use the smallest node, the 4 vCore Small size meant for light development work.",
+        "1": "Thinks Spark defaults should be generous for big data jobs and so picks Large, mixing up the default with what a team might pick for memory-heavy custom pools.",
+        "3": "Confuses the high node counts a large capacity allows a starter pool with a large node size, and picks the biggest size offered."
+      },
+      "defence": "All four options are real Fabric node sizes of the same kind and length, so nothing in the wording marks one out. Picking Medium needs the product fact that starter pools are fixed at that size; a guesser choosing a middle value has two middle options (Medium, Large) and no way to tell them apart without that fact."
+    },
+    "DP700-MGT-012": {
+      "revision": "421283db0f1d02b7bc22a0155b896a8ea68b9185f5c9b4bc856f4c2d0ac5c47e",
+      "novice": "knowledge",
+      "rule": "Must know high concurrency sharing also requires the same default lakehouse.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a shared Spark session can only serve notebooks in one language",
+        "1": "Assumes notebooks must sit in the same workspace folder to share compute",
+        "2": "Believes differing sensitivity labels force separate sessions for isolation"
+      },
+      "defence": "Every option is a notebook property that could plausibly gate sharing; the reader has to know the documented third condition is the default lakehouse."
+    },
+    "DP700-MGT-013": {
+      "revision": "b688a7583b6cb4b6feaebc12fba4c9ac023f00429f68d192579b757fd3132e8f",
+      "novice": "knowledge",
+      "rule": "Must know the Airflow starter pool idle shutdown time.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Takes the 'up to 5 minutes' resume latency in the same table for the idle shutdown",
+        "2": "Rounds to a half-hour idle window by guess",
+        "3": "Assumes a long two-hour window because Airflow schedulers run continuously"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-014": {
+      "revision": "50a6d30ecd28564633fd971e1e3102f44abdc3816b13404db096b2a1f2528fb6",
+      "novice": "knowledge",
+      "rule": "Must know how many Airflow workers one extra node provides.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes one node equals one worker",
+        "2": "Guesses a scheduler-plus-worker pair per node",
+        "3": "Mixes in the 5-minute resume latency figure or assumes a larger node packs five workers"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-015": {
+      "revision": "628f1e4703eb110e097719b95eb1158979c13108f5186b74925c90b7f3fd6c91",
+      "novice": "knowledge",
+      "rule": "Must know renaming a domain and adding domain admins is reserved to Fabric admins, against the intuitive domain admin.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes a domain admin has full control of the domain, including its name and admin list",
+        "1": "Mistakes the contributor role, which only assigns own workspaces, for a management role",
+        "3": "Thinks domains hang off capacities so the capacity admin governs them"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-016": {
+      "revision": "1311fa2c786fc8f90915d5d4a04ada25ef335482f2066c6b69805cd99e912b7b",
+      "novice": "knowledge",
+      "rule": "One has to know that a default domain picks up the user's unassigned workspaces and new ones but does not override existing domain assignments, and that unassigned existing ones are included.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the default domain only acts going forward and never scans existing workspaces",
+        "1": "Recalls the scan of existing workspaces but forgets later-created ones are also assigned",
+        "2": "Believes the default domain overrides current domain assignments"
+      },
+      "defence": "Options differ only in which mix of existing, unassigned and new workspaces is covered; picking the right mix needs the rule that existing assignments are preserved while new workspaces are included."
+    },
+    "DP700-MGT-017": {
+      "revision": "73de139671b92f646a99c6889639eb18d090c1565f07b7c7c144fe23ddcd8b0d",
+      "novice": "knowledge",
+      "rule": "Must know Fabric's rule on who administers a subdomain.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes each subdomain gets its own admin role like a top-level domain",
+        "2": "Confuses domain contributors, who assign workspaces, with managers of the subdomain",
+        "3": "Thinks governance is federated down to the admins of the member workspaces"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-018": {
+      "revision": "4705ad123601825074ac7f5e871584630c925df59edd14ab38f5e1152690e10c",
+      "novice": "knowledge",
+      "rule": "Must know that connecting a workspace to Git is reserved for the workspace Admin.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes Members share most admin rights, as they do for adding users",
+        "2": "Extends the contributor right to commit and branch out to connecting the repo",
+        "3": "Thinks repo-side permission is what governs the connection, not the workspace role"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-019": {
+      "revision": "7f83ac5f67d9523dfd3a98cc1c9197eb9d792a998284efdf8fec2c6a4dec2470",
+      "novice": "knowledge",
+      "rule": "Must know Git Update applies the whole branch at its latest commit, with no item or commit selection.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks Update lets you roll the workspace to any earlier commit",
+        "1": "Carries over the item selection that commit and undo allow",
+        "3": "Combines both wrong ideas: selective items and a chosen commit"
+      },
+      "defence": "Options are a two-by-two of scope and commit, so no half is cued; the reader must know Update differs from commit and undo by taking the whole branch at the latest commit."
+    },
+    "DP700-MGT-020": {
+      "revision": "6720c9959b10b1a573b2e927844f2799604730f4f777727bba2257f6fdd672c5",
+      "novice": "knowledge",
+      "rule": "Must know switching branches overrides workspace items instead of merging or keeping them.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Expects Git merge semantics when changing branch",
+        "1": "Thinks the workspace keeps current items and adds the branch's items next to them",
+        "2": "Confuses Switch branch with Branch out to another workspace"
+      },
+      "defence": "Each option is a plausible outcome of changing branches; only knowledge that Switch branch overrides workspace content, and that moving to a new workspace is Branch out, picks the key."
+    },
+    "DP700-MGT-021": {
+      "revision": "fe3dc82fe92ff49de4086632df7211fcff1a066498d8a2575a7eb44e6e76b3bb",
+      "novice": "knowledge",
+      "rule": "Must know a template app installation blocks Git connection.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks domain governance settings conflict with source control",
+        "2": "Assumes custom compute settings cannot be represented in Git so the connection is blocked",
+        "3": "Believes deployment pipelines and Git integration are mutually exclusive"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-022": {
+      "revision": "693655a6e0ef3b7bf674c327e5daac43f448c31ebd7b42ce5c511802e9d8bcca",
+      "novice": "knowledge",
+      "rule": "Must know the stage count range of a deployment pipeline.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Gets the minimum right but doubles the maximum",
+        "2": "Takes the default of three stages for the minimum",
+        "3": "Uses the default three as the minimum and overstates the maximum"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-023": {
+      "revision": "62e333b9783e8a83440415adf76125ef84193f887b7a2e5e9dc8e3ba386cffbc",
+      "novice": "knowledge",
+      "rule": "Must know that Microsoft's page says stage names can be changed after creation but the number of stages cannot.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes renaming is a harmless edit that stays possible",
+        "1": "Thinks stages can be added later while their names are fixed",
+        "3": "Recalls that stages can be added, deleted or renamed, which applies only when creating the pipeline"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-024": {
+      "revision": "926c99d379c3803bc35c3891da25c97debd9a5f68d714b43b909e99fdb4833c6",
+      "novice": "knowledge",
+      "rule": "Must know that deployment pipelines copy a semantic model's definition and leave the data behind.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a deployment clones the item completely, data included",
+        "1": "Reverses it, thinking the data moves and the model is rebuilt in the target",
+        "2": "Thinks the target stage holds a reference like a shortcut to the dev model"
+      },
+      "defence": "The options cover all combinations of definition, data and link; the reader needs the rule that deployment copies metadata only, which explains the refresh afterwards."
+    },
+    "DP700-MGT-025": {
+      "revision": "2c0cb39bc8b2bc56eb3f50953b244a2d59214bc59a0585561730e829eee188b8",
+      "novice": "knowledge",
+      "rule": "Must know the per-deployment item limit.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Recalls the 100-connection limit for external shortcuts or guesses a lower round number",
+        "2": "Recalls the 500-member or 500-permission limits of OneLake security roles",
+        "3": "Confuses it with the 1,000-item limit of a Git-connected workspace"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-026": {
+      "revision": "3a85793ed5234c784d6f1f7e90540fa85cb2c4f1d33483e9199fa4cced481687",
+      "novice": "knowledge",
+      "rule": "Must know deployment fails on a missing dependency rather than adding or skipping it.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the pipeline deploys what it can and skips the broken item",
+        "2": "Believes the Select related behaviour is applied automatically",
+        "3": "Imagines an approval gate for incomplete deployments"
+      },
+      "defence": ""
+    },
+    "DP700-MGT-027": {
+      "revision": "2618aa4196e2ca09c4cba4909040fb2bee1bdbabc28dd952046cb5291910ad3f",
+      "novice": "knowledge",
+      "rule": "Must know notebook deployment rules set the default lakehouse and not pool, environment or schedule.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the attached environment is the stage-specific setting a rule rewires",
+        "1": "Thinks compute sizing per stage is set through deployment rules",
+        "3": "Expects schedules to differ per stage and so be rule-driven"
+      },
+      "defence": "All four are real notebook settings that vary by stage; only the documented rule table shows that default lakehouse is the one a rule can set."
+    },
+    "DP700-MGT-028": {
+      "revision": "600bd9ccd5359a1e6c0aa8be87b643714338701c3558aee2bb2c0cacdd3c8993",
+      "novice": "knowledge",
+      "rule": "Must know unassigning a workspace discards deployment history and rules.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Fears unassigning deletes the content of the workspace",
+        "1": "Thinks the pipeline owns the workspace's Git connection",
+        "2": "Confuses pipeline access with workspace role assignments"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-001": {
+      "revision": "1bd02aedc149ab7aee18d85675effcf2bd5993dd4af310ea245198d1662fe65e",
+      "novice": "knowledge",
+      "rule": "Must know Viewers read lakehouse data through T-SQL on the SQL endpoint, not Spark or OneLake APIs.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes read access to a lakehouse implies reading it from a notebook",
+        "2": "Thinks Viewer read rights extend to direct file access in OneLake",
+        "3": "Does not link a Spark job definition to the Spark path that Viewers lack"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-002": {
+      "revision": "3142d54326747b971028e1ce9bbdba5bd2aa6b4edb95d5b7152f3ff03d181d66",
+      "novice": "knowledge",
+      "rule": "Must know a filter predicate applies to the table owner too.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes ownership bypasses row-level security",
+        "2": "Thinks the policy blocks anyone not named in it, owner included",
+        "3": "Confuses row-level security with dynamic data masking"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-003": {
+      "revision": "b3b62200a438532eaffab96a35aebefd3c188bf73d7f33787d92219ae02490c4",
+      "novice": "knowledge",
+      "rule": "Must know partial() takes prefix length, padding and suffix length, and apply it with a zero suffix.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Swaps prefix and suffix arguments, showing the last digit",
+        "1": "Reads both numeric arguments as 1 and keeps a trailing digit too",
+        "3": "Thinks the first argument counts a three-digit group, not one character"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-004": {
+      "revision": "4c5daff8a033191ffac781aae7ed1d2bda9706555cbe8feb48818e3206fa2674",
+      "novice": "knowledge",
+      "rule": "Must know multiple OneLake security roles combine as a union.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the within-role intersection rule across roles",
+        "1": "Invents a precedence by creation order, oldest first",
+        "2": "Invents a last-writer-wins precedence"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-005": {
+      "revision": "cb02fbed8fb940b356edb8bd89448d1b6c4be9e06b59c38440b476c3b08fbe97",
+      "novice": "knowledge",
+      "rule": "Must know the propagation time for OneLake role definition changes.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes security changes are near-instant",
+        "2": "Confuses it with the two-hour delay for a revoked item permission",
+        "3": "Assumes a daily propagation cycle"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-006": {
+      "revision": "26ca766c9a55dabb0dcce74cdd0d9094c0b06b2346dc26e91f3f30e93b0a961f",
+      "novice": "knowledge",
+      "rule": "Must know certification is limited to users authorised by a Fabric administrator.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses certifying with promoting, which write permission allows",
+        "2": "Thinks workspace Member role carries certification rights",
+        "3": "Thinks the owner can certify their own item"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-007": {
+      "revision": "316366d0475066ea66b948dfe05c92dc5b0ad7ebf75d42e7ef297e272d160892",
+      "novice": "knowledge",
+      "rule": "Must know that both Admins and Members can add users with the Member role.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks all access management is reserved for the Admin role",
+        "1": "Assumes Contributors, who can create content, can also add people",
+        "3": "Believes anyone in a workspace, even a Viewer, can add others"
+      },
+      "defence": "The options are nested sets of roles; choosing the right cut-off needs knowing a Member may add members while a Contributor may not."
+    },
+    "DP700-SEC-008": {
+      "revision": "44793f921e7784d94dd07a7c64408a8b3445e5426162cb50f456ed0fd1d13a2a",
+      "novice": "knowledge",
+      "rule": "Must know Fabric applies the highest of multiple group roles.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies a least-privilege, most restrictive rule",
+        "1": "Thinks the latest assignment replaces earlier ones",
+        "2": "Invents a majority-style rule based on group size"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-009": {
+      "revision": "edece66006be0bce64e97ab61bb383b4d122defeb42dd9f19e99ff38e8d80aed",
+      "novice": "knowledge",
+      "rule": "One has to know that plain Read lets a user find and connect to the item but grants no data access through SQL (needs ReadData) or OneLake (needs ReadAll).",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Recalls that Read lets a user connect to the SQL endpoint and takes that for reading data",
+        "2": "Thinks item Read means reading the files in OneLake",
+        "3": "Assumes sharing a lakehouse shares its data everywhere"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-010": {
+      "revision": "9ad1a197f34790c7de23911560425f45277ea2a63c281364b2f9efa36bbc3728",
+      "novice": "knowledge",
+      "rule": "Must know the propagation delay for revoked item permissions.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes a short token refresh window",
+        "2": "Recalls the roughly one hour OneLake needs for user group changes in a security role",
+        "3": "Assumes a daily sync of permissions"
+      },
+      "defence": "The options are plain durations; picking two hours needs the documented figure and not the 5-minute or 1-hour OneLake security latencies."
+    },
+    "DP700-SEC-011": {
+      "revision": "e554b46c8ae7ac1810e8c67966bbcc17fc5f8c19413808ccb4cd2ad4f9f24adf",
+      "novice": "knowledge",
+      "rule": "One has to know which of the four workspace roles may cancel a pipeline run and which may view its output; all four number pairs are plausible.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks only Admin and Member may cancel runs",
+        "1": "Thinks a Viewer cannot see run output either",
+        "3": "Restricts cancelling to Admin and Member and also denies Viewers the output"
+      },
+      "defence": "Counts are close and all plausible; the reader must know Contributors can run and cancel pipelines and that Viewers can still view output."
+    },
+    "DP700-SEC-012": {
+      "revision": "a3705f544a6f9fc0438d6ab091c16c8aad869f7a87cd12408abe64967dc2dfb8",
+      "novice": "knowledge",
+      "rule": "Must know whether SQL endpoint row-level security forces Direct Lake to fall back to DirectQuery.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks Direct Lake enforces SQL endpoint security natively",
+        "1": "Confuses the fallback mode with Import",
+        "2": "Assumes the conflict produces an error until security is removed"
+      },
+      "defence": "Three options name storage modes that all sound possible; the reader needs to know SQL endpoint security forces the DirectQuery fallback specifically."
+    },
+    "DP700-SEC-013": {
+      "revision": "3cfcc211cb3d294f3d87d926ccb329221127cfa99fee7449b9e9e950b4d422b2",
+      "novice": "knowledge",
+      "rule": "Must know SCHEMABINDING = OFF requires users to hold SELECT or EXECUTE on the predicate function.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Confuses rights needed to manage a policy with rights needed to query under it",
+        "2": "Thinks seeing the function's definition is what is required",
+        "3": "Confuses row-level security with the UNMASK permission of data masking"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-014": {
+      "revision": "eeb72839dfd84e3bc8fa9ff64805159358037b606ed514b92f4ad4199d0c582b",
+      "novice": "knowledge",
+      "rule": "Must know the SQL analytics endpoint cannot create tables while it still allows schemas, functions and security policies.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the endpoint is fully read-only so even schemas cannot be created",
+        "2": "Assumes programmability objects are blocked on an endpoint over Delta tables",
+        "3": "Assumes security policies belong only to a warehouse"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-015": {
+      "revision": "953d8eb5f0746f91b9e8f125f1fd62bd7e63f8b7fcb0a04415340a70966313dd",
+      "novice": "knowledge",
+      "rule": "Must know column-level security is done with GRANT SELECT on a column list, not masking or a security policy.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses column-level security with the row-level filter policy",
+        "1": "Confuses restricting columns with masking their values",
+        "3": "Thinks roles themselves carry a column list in their definition"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-016": {
+      "revision": "e5d4875ad860bfa0b4320bf0d2ff408a759088b4a30a75d89d57b0167017680c",
+      "novice": "knowledge",
+      "rule": "Must know Contributors hold CONTROL on the warehouse, which implies unmasking.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Takes the permission to manage masks for the permission to see through them",
+        "1": "Thinks seeing metadata reveals the data behind the mask",
+        "2": "Believes ordinary SELECT returns unmasked values"
+      },
+      "defence": "UNMASK, the obvious answer, is absent, so the reader must know that CONTROL includes UNMASK and is what these roles hold; SELECT and ALTER ANY MASK are real permissions that tempt."
+    },
+    "DP700-SEC-017": {
+      "revision": "ecca77fb8306c207582a91db8e845197b2df7dabd825909dd8c8ee8a3174315f",
+      "novice": "knowledge",
+      "rule": "Must know email() keeps the first letter and always ends in .com.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the real top-level domain is kept",
+        "2": "Thinks only the user name is hidden and the domain is shown",
+        "3": "Thinks the domain name is kept and only the suffix is fixed"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-018": {
+      "revision": "1e0d066c26ca17bf10605da72c6120bfeb8241d30146225fd0c53a7fb0a50513",
+      "novice": "knowledge",
+      "rule": "Must know random() applies only to numeric types, which makes int the eligible column.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks random text can replace a string value",
+        "2": "Thinks a random date within a range is supported",
+        "3": "Associates 'random' with GUID generation"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-019": {
+      "revision": "ed8cea7bbf2fc9eab732ae0fc2cc467588c73d8bc107b059a5b86e9da38f205f",
+      "novice": "knowledge",
+      "rule": "Must know the default() mask value for dates.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the Unix epoch is the default date",
+        "1": "Assumes the minimum date value of the type is used",
+        "3": "Applies the string mask to every data type"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-020": {
+      "revision": "a0e3fdc45adaca1200c792efa7b60cc2aecb6e9ad9b122ee84c7d4a14517ab33",
+      "novice": "knowledge",
+      "rule": "Must know dynamic data masking leaves predicates evaluating the real stored values.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes masking is applied before the query filters rows",
+        "1": "Thinks a masked column is treated as inaccessible in predicates",
+        "2": "Extends the random() mask idea to query evaluation"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-021": {
+      "revision": "e0f1fd424f5040871b231d02059e88472b0af8a0c340e59e2c0f29d1515dde95",
+      "novice": "knowledge",
+      "rule": "Must know OneLake security supports only grant roles.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Reads 'deny-by-default' as meaning the roles themselves are deny roles",
+        "2": "Assumes grant and deny both exist as in SQL permissions",
+        "3": "Confuses role types with the default role names such as DefaultReader"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-022": {
+      "revision": "3b63a2771ad6504571580adca2caad723261009c138a458c80d17e0b0c94a7a6",
+      "novice": "knowledge",
+      "rule": "Must know OneLake ReadWrite roles cannot carry row-level security.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks write access must be granted to individual users only",
+        "2": "Thinks write roles apply to tables only, not to the Files area",
+        "3": "Thinks a write role is limited to a single table"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-023": {
+      "revision": "7ffe3f333137c3e93d931110ee8f02608daab390122a3110d635f9357263ed93",
+      "novice": "knowledge",
+      "rule": "Must know DefaultReader membership is tied to the ReadAll permission, not Read or ReadData.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes the role name Reader means everyone with item Read",
+        "1": "Confuses ReadData, the SQL endpoint permission, with ReadAll",
+        "3": "Thinks the default role follows the right to reshare the item"
+      },
+      "defence": "All four are real Fabric item permissions with similar names; the reader must know the DefaultReader membership is virtualised from ReadAll, not Read or ReadData."
+    },
+    "DP700-SEC-024": {
+      "revision": "e2ed9f26babc80faa4383e30c87a26cc7694e66ceb407b8e3701df9e5d4f82e9",
+      "novice": "knowledge",
+      "rule": "Must know OneLake-to-OneLake shortcuts default to passing through the caller's identity.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the creator's access is baked into the shortcut",
+        "1": "Assumes the workspace identity makes the call",
+        "2": "Confuses internal shortcuts with delegated connections used for external sources"
+      },
+      "defence": "Each option is an identity a shortcut could plausibly use; the reader must know internal shortcuts default to passthrough while only external ones use stored connection credentials."
+    },
+    "DP700-SEC-025": {
+      "revision": "88ad342143e81e78c735db719ee9c78e49c01710e13062f063228c48e158294b",
+      "novice": "knowledge",
+      "rule": "Must know which item types accept the Master data badge; a lakehouse is guessable as a data holder but the eligibility rule is what is tested.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies the rule for Promoted and Certified, which any Fabric item can receive",
+        "2": "Thinks a notebook counts as a data item because it produces data",
+        "3": "Thinks any item type can be endorsed in every way"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-026": {
+      "revision": "01682d0215a1466bc345a8c336ae6e1fb36bd4916960aeee13a7ecd1f916f351",
+      "novice": "knowledge",
+      "rule": "Must know audit log search is done in the Microsoft Purview portal.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Expects all tenant auditing to be in the Fabric admin portal",
+        "2": "Confuses audit logs with the run history in Monitor hub",
+        "3": "Thinks of Azure activity logs"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-027": {
+      "revision": "30b9c31ccec4014be4e1dee0d88e2b5b335905a8170a109baa67b89bd6d35937",
+      "novice": "knowledge",
+      "rule": "Must know that mandatory labeling blocks unlabeled saves only for Power BI items; 'any type' is just as tempting to a beginner.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks data stores are the items that labelling policies protect first",
+        "1": "Thinks code items are covered because default labelling reaches them",
+        "3": "Assumes a tenant setting applies to every item type"
+      },
+      "defence": ""
+    },
+    "DP700-SEC-028": {
+      "revision": "1dc33a753343bc46d2626175559a100d43fe6aaed05ca4a9eb9f9094877fbb97",
+      "novice": "knowledge",
+      "rule": "Must know which cross-product direction of label inheritance is unsupported.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks labels cannot cross from Fabric items into Power BI",
+        "1": "Thinks inheritance exists only among Power BI items",
+        "2": "Misreads the question and names a supported direction as the oldest, simplest case"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-001": {
+      "revision": "e504b280362dbfb8bcbc277a2d491c82a60beb36e2a417d6c055370d0ba1142e",
+      "novice": "knowledge",
+      "rule": "Must know unmatched schedule parameters are ignored at runtime.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Expects validation to fail the run on an unknown parameter",
+        "2": "Thinks a bad schedule is disabled automatically",
+        "3": "Thinks parameters are created on the fly"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-002": {
+      "revision": "073c927781f5936982364903d9762f4c536a2ad9022c11e7b5853b01442b458a",
+      "novice": "knowledge",
+      "rule": "Must know @@ escapes to a single literal @.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Does not know the doubled sign is an escape",
+        "2": "Thinks the expression evaluates to nothing",
+        "3": "Thinks an empty expression yields null"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-003": {
+      "revision": "71b226d97b9738d138989e1668d26695c4699a1e328d3bd58cefff05f279b425",
+      "novice": "knowledge",
+      "rule": "Must know Copy job is the low-code tool with built-in full-then-CDC incremental loading in the guide.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the Copy activity handles incremental loads itself, without a watermark pattern",
+        "1": "Associates low code with Dataflow Gen2",
+        "3": "Associates change data capture with mirroring's continuous replication"
+      },
+      "defence": "All four are low-code Fabric data movement tools; choosing needs the fact that Copy job, not Copy activity or mirroring, is the guide's pick for a full load that switches to CDC-based increments."
+    },
+    "DP700-ORC-004": {
+      "revision": "2014fca6ee83bb5667e79d15dedb79df8e8f532d7bfa0a8f3b7dbbb50bf40323",
+      "novice": "knowledge",
+      "rule": "Must know Dataflow Gen2 is the Power Query tool that offers multiple destinations in the guide.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a copy tool also covers data cleaning",
+        "1": "Assumes any transformation work needs Spark",
+        "2": "Confuses batch cleaning with stream processing"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-005": {
+      "revision": "eb0e71e5270a1ecf7b0db3c8fe73a3a1ccab2bcfff9dedb8f104c6953b53b0ef",
+      "novice": "knowledge",
+      "rule": "Must know the legacy invoke activity reaches only Fabric pipelines in the same workspace.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Gives the cross-workspace reach of the new Invoke pipeline activity",
+        "2": "Thinks 'legacy' refers to Azure Data Factory pipelines",
+        "3": "Thinks 'legacy' means ADF support without limits"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-006": {
+      "revision": "34b2f303ed21f1934f1c32234d538de104a9f4d6e45bf77f4bfb86707f36b233",
+      "novice": "knowledge",
+      "rule": "Must know whether a pipeline schedule requires an end date.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes an open-ended schedule as in most schedulers",
+        "2": "Thinks the start defaults to now so only the end is asked for",
+        "3": "Thinks a recurrence alone is enough"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-007": {
+      "revision": "21fec04ecd4bd2f282cb7198216d15de921461815b8e8513ae688a0ebc472cef",
+      "novice": "knowledge",
+      "rule": "Must know the schedule limit per pipeline.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Guesses a low cap similar to the five-notebook session limit",
+        "1": "Confuses it with the 10-stage or 10-shortcut limits",
+        "3": "Recalls the 50-bucket or 50-notebook figures"
+      },
+      "defence": "The options are bare counts; only recall of the documented 20-schedule limit separates them."
+    },
+    "DP700-ORC-008": {
+      "revision": "4011ca64d021b0b5ddc7ff1235de62aca3a62c1ab16ddff57fc3e74697014fe7",
+      "novice": "knowledge",
+      "rule": "Must know whether failure notifications cover scheduled runs only or on-demand runs too.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the person who starts a manual run is the one notified",
+        "1": "Assumes any failed run sends the email",
+        "2": "Treats a cancelled run as a failure"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-009": {
+      "revision": "60505c6671f3df1cda702fa3180eee421627ef16dc322054f8559a42db972297",
+      "novice": "knowledge",
+      "rule": "Must know storage event triggers are saved as Reflex items.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks trigger settings live in an Environment item",
+        "2": "Associates event handling with Real-Time Intelligence query items",
+        "3": "Thinks the trigger runs as a Spark job"
+      },
+      "defence": "Eventstream, the tempting item, is left out, so the reader must know the trigger itself is an Activator (Reflex) item; the other options are real workspace item types."
+    },
+    "DP700-ORC-010": {
+      "revision": "b4c68aa506d9fd7a066688c59e9747347bffc2ba2febe8004a975e40d890b2db",
+      "novice": "knowledge",
+      "rule": "Must know pipeline parameters arrive in a cell injected beneath the parameters cell.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the values must be defined before the defaults run",
+        "2": "Thinks the parameters cell itself is rewritten",
+        "3": "Thinks parameters travel as environment variables"
+      },
+      "defence": ""
+    },
+    "DP700-ORC-011": {
+      "revision": "8b821b24bd6bf4498b0aa0df5c3d4dc92258857254f56e81de7a78a720853053",
+      "novice": "knowledge",
+      "rule": "Must know notebook.exit is the call that hands a value back to the pipeline, as distinct from run or session.stop.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses returning a value with calling another notebook",
+        "1": "Thinks stopping the session returns output",
+        "3": "Thinks the runtime context is writable output"
+      },
+      "defence": "All four are real mssparkutils calls; the reader must know that exit, not run or session.stop, hands a value back to the caller."
+    },
+    "DP700-ORC-012": {
+      "revision": "0dc293767ab9e638a8a75dd9862188e9abebcc580a47965ee157ce89981dd28d",
+      "novice": "knowledge",
+      "rule": "Must know the time format and time zone of pipeline trigger system variables.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks trigger times follow the time zone chosen for the schedule",
+        "1": "Thinks timestamps are epoch numbers",
+        "2": "Combines epoch format with the schedule time zone"
+      },
+      "defence": "Options are a two-by-two of format and time zone; the reader must know both ISO 8601 and UTC, as the schedule time zone is a real setting that tempts."
+    },
+    "DP700-ING-001": {
+      "revision": "ce29fe4f47d2d4adb9963f86d09a742c84c0555686fb989fe274d7ada6540677",
+      "novice": "knowledge",
+      "rule": "Must know which activity the watermark tutorial uses to write the new watermark; Script and Stored procedure are both credible.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the Lookup that reads the watermark also writes it",
+        "2": "Thinks a pipeline variable persists between runs",
+        "3": "Picks another activity that can run SQL but is not the one the tutorial uses"
+      },
+      "defence": ""
+    },
+    "DP700-ING-002": {
+      "revision": "6ff23a00bb7921d1327237393b4be3ad1b89fe04887117aed92ab08c2fecc4b2",
+      "novice": "knowledge",
+      "rule": "Must know the bucket limit of Dataflow Gen2 incremental refresh.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls the 10-stage or 10-shortcut limits",
+        "2": "Gives the limit for the whole dataflow",
+        "3": "Recalls the 300-item deployment limit"
+      },
+      "defence": "The options are bare counts including the real whole-dataflow limit of 150; the reader must know which figure applies to one query."
+    },
+    "DP700-ING-003": {
+      "revision": "8efbfcc749d9d6fcb80d713e55f72ea94801919aa7ab4ef4f3c89bed917d2644",
+      "novice": "knowledge",
+      "rule": "Must know the OneLake limit on direct shortcut-to-shortcut links (5).",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only one extra hop is allowed",
+        "1": "Gives the number of shortcuts a single path supports",
+        "3": "Recalls the 20-schedule limit or doubles the path figure"
+      },
+      "defence": "The neighbouring limit of 10 is among the options, so the reader must know which of the two figures applies to chained shortcuts."
+    },
+    "DP700-ING-004": {
+      "revision": "7a294d4102c1d14e4f34134dd6c47072827515c3bf527f97e65bb745fc8f56e2",
+      "novice": "knowledge",
+      "rule": "Must know that dropping a source table under selected-table mirroring decides both whether the mirrored table remains and whether monitoring reports an error.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a drop is not replicated at all, so nothing is reported",
+        "1": "Assumes the drop is replicated and reported",
+        "2": "Applies what happens when all data is mirrored"
+      },
+      "defence": ""
+    },
+    "DP700-ING-005": {
+      "revision": "5ae8964c784c4004e327dc547531653d8b5c0041cebc8844f4e882e7cc7404f5",
+      "novice": "knowledge",
+      "rule": "Must know COPY INTO without a credential uses the executing user's Entra identity.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks workspace identity is used automatically, though it needs the IDENTITY clause",
+        "2": "Thinks the owner's rights are used, as with ownership chaining",
+        "3": "Thinks a storage secret is always needed"
+      },
+      "defence": ""
+    },
+    "DP700-ING-006": {
+      "revision": "1dbdb25583ea85efc098055cc06782e2267c10bd352745dd48c388bf0923a966",
+      "novice": "knowledge",
+      "rule": "Must know the CSV size threshold at which fast copy engages.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls the 4 MB warehouse file guidance",
+        "2": "Recalls the 1 GB shortcut caching limit",
+        "3": "Assumes fast copy is only for very large files"
+      },
+      "defence": ""
+    },
+    "DP700-ING-007": {
+      "revision": "69cc330c7764ba90eaac54930023b4e0e4db9fa922857aa79d37d6653476f702",
+      "novice": "knowledge",
+      "rule": "Must know change detection compares the maximum of the chosen column per bucket.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the earliest value shows whether older rows changed",
+        "1": "Thinks a row count comparison is used",
+        "3": "Assumes row-level change detection"
+      },
+      "defence": ""
+    },
+    "DP700-ING-008": {
+      "revision": "c633713f0ae2f4b81f95018e428d7783a39223da203bf22d59405001f3f22fa2",
+      "novice": "knowledge",
+      "rule": "Must know a changed bucket is replaced by deleting its rows and inserting.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Expects an upsert on keys as in a MERGE",
+        "1": "Expects an append of only new rows",
+        "2": "Thinks replace means the entire table is reloaded"
+      },
+      "defence": "Each option is a standard load pattern; the reader must know replace works per bucket, which rules out both merge and whole-table truncate."
+    },
+    "DP700-ING-009": {
+      "revision": "ab82ed36525ee0f711a4403cae21339dad94d57cc4e1f807c018fa5ac82b2a79",
+      "novice": "knowledge",
+      "rule": "Must know incremental refresh requires the destination to have a fixed schema.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks schema drift support is required for incremental loads",
+        "2": "Thinks replace needs a key to match rows",
+        "3": "Thinks buckets need a physical partition column"
+      },
+      "defence": ""
+    },
+    "DP700-ING-010": {
+      "revision": "d854946c07d6056fdf442481372ecc640a8448b003d89804215cf95e3689a6a4",
+      "novice": "knowledge",
+      "rule": "Must know that incremental refresh leaves destination rows outside the bucket range untouched.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Treats the bucket range as a retention window, as Power BI incremental refresh does",
+        "2": "Thinks every refresh re-reads history",
+        "3": "Invents an archive step for old rows"
+      },
+      "defence": "Deleting out-of-range rows is what Power BI's rolling window does, so the options do not settle it; the reader must know Dataflow Gen2 leaves data outside the buckets untouched."
+    },
+    "DP700-ING-011": {
+      "revision": "b985e53b0ac5202b083963377ca9e91f920f373fdfbaf27d724b25e93d879d66",
+      "novice": "knowledge",
+      "rule": "Must know the second criterion in Microsoft's guide is the need for multi-table transactions.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks size decides between warehouse and lakehouse",
+        "1": "Thinks streaming need separates the two stores",
+        "3": "Thinks storage cost differs between them"
+      },
+      "defence": ""
+    },
+    "DP700-ING-012": {
+      "revision": "cd2227fae4eeae0bdb8c98861ce8f5f47bb0a758870e13064adfd8d3a561770e",
+      "novice": "knowledge",
+      "rule": "Must know the guide sends PySpark teams with read-only T-SQL needs to the lakehouse.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Sees T-SQL skills and picks the warehouse, missing that those users only read",
+        "1": "Confuses analytical storage with the event store",
+        "2": "Picks the operational database for SQL users"
+      },
+      "defence": ""
+    },
+    "DP700-ING-013": {
+      "revision": "4f481d1653ae0aa0e5178eec6524a762c81a1f81c5a8b11e8083bb0fa6a7dd5c",
+      "novice": "knowledge",
+      "rule": "Must know which store requires opting in to OneLake availability.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks warehouse tables are in a proprietary format",
+        "2": "Misreads which store is the exception",
+        "3": "Thinks mirrored data needs a setting to land as Delta"
+      },
+      "defence": ""
+    },
+    "DP700-ING-014": {
+      "revision": "69f28623b589d78b3ba780d65e55fe20ff9625cf89fd1af406f48454645dd96d",
+      "novice": "knowledge",
+      "rule": "Must know table shortcuts are allowed only at the top level of Tables.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks shortcuts must sit under a parent folder below Tables",
+        "2": "Applies the Files folder rule, where any depth is allowed",
+        "3": "Thinks a shortcut can add data inside an existing table"
+      },
+      "defence": "Any depth is true for the Files folder, so the options do not give it away; the reader must know the Tables folder restricts shortcuts to the top level."
+    },
+    "DP700-ING-015": {
+      "revision": "a9e5bebbfc09c251f377f7f45f2e7b6b435790286ed7b8f4e888a1ecac8f1b7d",
+      "novice": "knowledge",
+      "rule": "Must know a space in a shortcut name under Tables stops Delta table recognition.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the name is validated at creation",
+        "1": "Thinks the name is sanitised automatically",
+        "3": "Thinks the shortcut is moved to the Files section"
+      },
+      "defence": "All four are plausible reactions to a bad name; the reader must know creation succeeds but the lakehouse simply fails to recognise the table."
+    },
+    "DP700-ING-016": {
+      "revision": "753b303022933639e8a87f7c6899a40fa3ceda503ead4187e529e28b3445627d",
+      "novice": "knowledge",
+      "rule": "Must know a KQL database exposes OneLake shortcuts as external tables.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the shortcut is materialised",
+        "1": "Thinks it becomes a regular table",
+        "2": "Confuses the external_table function with a stored function"
+      },
+      "defence": ""
+    },
+    "DP700-ING-017": {
+      "revision": "141d4cbe33d7afd498c701c9eabb307caf7cfb17f86799194b459644cfcf777b",
+      "novice": "knowledge",
+      "rule": "Must know the maximum shortcut cache retention.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes a one-week cache",
+        "2": "Doubles the real limit to eight weeks",
+        "3": "Assumes a quarter-long retention"
+      },
+      "defence": ""
+    },
+    "DP700-ING-018": {
+      "revision": "da1edf073e1e14bb3696e2efbc3b485f1404bfb1ca59d286aeb2b04146d2b083",
+      "novice": "knowledge",
+      "rule": "Must know the single-file size ceiling of shortcut caching.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls the 100 MB fast copy threshold",
+        "2": "Guesses a larger file cap",
+        "3": "Assumes only very large files are skipped"
+      },
+      "defence": "The options are bare sizes, one of them the 100 MB fast copy figure; only recall of the documented 1 GB limit picks the key."
+    },
+    "DP700-ING-019": {
+      "revision": "39834c66983412b6ed182e40b9b8245970c34d39bab931417f823f18f3391d2a",
+      "novice": "knowledge",
+      "rule": "Must know the shortcut limit per OneLake path.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Gives the shortcut-to-shortcut link limit",
+        "1": "Recalls the 20-schedule limit",
+        "3": "Recalls the 100 unique connections limit for external shortcuts"
+      },
+      "defence": ""
+    },
+    "DP700-ING-020": {
+      "revision": "c96104a9838f2a9e88e36864789b0dc902520f770be960875a0607dbaf769515",
+      "novice": "knowledge",
+      "rule": "Must know that a Delta shortcut placed under Files is shown as a folder and no table is discovered, unlike under Tables.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks discovery is merely delayed until a metadata sync",
+        "1": "Applies the Tables folder behaviour to Files",
+        "2": "Thinks shortcut tables are recognised but read-only"
+      },
+      "defence": "Automatic discovery is true in the Tables folder, so the options do not reveal the answer; the reader must know discovery never runs under Files."
+    },
+    "DP700-ING-021": {
+      "revision": "30d280ee35fabd0c57658e8e67cf745fb4f4c3461d06fadcb5c94d582b698540",
+      "novice": "knowledge",
+      "rule": "Must know mirroring needs a running capacity yet its background replication consumes no capacity units.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes all compute on a capacity is charged to it",
+        "2": "Thinks free replication means no capacity is needed",
+        "3": "Combines both errors, which contradicts itself in practice"
+      },
+      "defence": "The options are a two-by-two of yes and no answers; the reader must know both facts, as 'needed but free' is not the intuitive pairing."
+    },
+    "DP700-ING-022": {
+      "revision": "e16b2727b94f629a37fe500146d4ffdf0c50493d7fdb199ac6feb7a338fdcc01",
+      "novice": "knowledge",
+      "rule": "Must know which event causes mirroring storage under the free limit to be billed (a paused capacity).",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a size change resets the free allowance",
+        "2": "Confuses pausing replication with pausing the capacity",
+        "3": "Thinks a restart re-snapshots data and is billed"
+      },
+      "defence": ""
+    },
+    "DP700-ING-023": {
+      "revision": "4179db1dcabdcc01cfcf16eb7a9af5b963639723e5d983ddfd821776b71b1ee6",
+      "novice": "knowledge",
+      "rule": "Must know mirroring replicates regular tables only, excluding views including indexed ones.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the rule",
+        "1": "Thinks everything queryable is replicated",
+        "3": "Thinks materialised (indexed) views count as tables"
+      },
+      "defence": ""
+    },
+    "DP700-ING-024": {
+      "revision": "3f812e16faebbe6b2f6e4f61efbecae3dfdc679a8cce08a510df057bd0e8c1d8",
+      "novice": "knowledge",
+      "rule": "Must know a copy cannot span two gateways and is staged through a cloud store with two activities.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks source and destination can each use their own gateway",
+        "1": "Thinks a gateway cluster bridges two gateways",
+        "2": "Thinks a further gateway can act as the hop"
+      },
+      "defence": ""
+    },
+    "DP700-ING-025": {
+      "revision": "306215a937ee1e1fbc19b78ff8bc2051b817a20f5ca6367a5070e5a20dbe2ea7",
+      "novice": "knowledge",
+      "rule": "Must know the workspace staging timeout in Copy activity.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes a short staging window",
+        "2": "Guesses half the real figure",
+        "3": "Recalls the two-hour permission latency or a long-job limit"
+      },
+      "defence": "The options are bare durations; only the documented 60-minute timeout picks the key."
+    },
+    "DP700-ING-026": {
+      "revision": "69437e7234ad6e48d51d6c026e436ae99e509dae5fbbb0cc412026ab97b978da",
+      "novice": "knowledge",
+      "rule": "Must know T-SQL ingestion sources must sit in the same workspace.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks capacity is the boundary, as for OneLake diagnostics",
+        "2": "Thinks domain is the boundary",
+        "3": "Extends three-part naming across workspaces"
+      },
+      "defence": "Capacity, workspace, domain and tenant are all real Fabric scopes; the reader must know cross-database T-SQL reaches only within one workspace."
+    },
+    "DP700-ING-027": {
+      "revision": "25ca427624a35fa662972accd6dad5c848e0577b90408c44127b0cd4b070ddc6",
+      "novice": "knowledge",
+      "rule": "Must know the recommended minimum file size for warehouse ingestion from external files.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls the 1 MB mirroring row limit",
+        "1": "Thinks of block sizes in big-data storage",
+        "3": "Thinks of the larger file sizes used when compacting Delta files"
+      },
+      "defence": "The options are bare sizes with nearby real figures (1 MB elsewhere in the sources); only the documented 4 MB guidance picks the key."
+    },
+    "DP700-ING-028": {
+      "revision": "b5dc4d5b5ba9a47222aef26538cc2da516a4c6b93a66c3013464ea10a157c00f",
+      "novice": "knowledge",
+      "rule": "Must know fast copy to non-lakehouse destinations needs staging then a second referencing query.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks staging must be off for fast copy to write direct",
+        "1": "Confuses the workaround with partitioned copying",
+        "2": "Thinks a gateway works around the destination limit"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-001": {
+      "revision": "467989ce54c82eb7702ef93daa69c237100774b23189d5ba3323a47a300c68eb",
+      "novice": "knowledge",
+      "rule": "Must know fact rows store the surrogate key of the current dimension version.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks facts should stay tied to the original version of the member so history never moves",
+        "2": "Knows the current version is wanted but forgets the fact table stores surrogate keys, not business keys",
+        "3": "Mixes up the lookup input (natural key from the source) with the key that is retrieved and stored"
+      },
+      "defence": "The options pair surrogate/natural with current/first evenly; picking A needs knowing that fact rows store surrogate keys and that type 2 lookups target the current version."
+    },
+    "DP700-TRN-002": {
+      "revision": "48814003174197b6b17a6a8a560704d03c0dd06a8171884c137b5bcf46958d6b",
+      "novice": "knowledge",
+      "rule": "Must know that arg_max(Timestamp, *) by Key maximizes its first argument and returns that row's columns, while max plus take_any can mix in an arbitrary row.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes max() by Key brings the rest of the row along as it would look in a result grid",
+        "2": "Swaps the argument to maximise with the grouping column",
+        "3": "Thinks take_any(*) returns the row belonging to the max rather than an arbitrary row of the group"
+      },
+      "defence": "All four are syntactically plausible summarize forms; the choice needs knowing arg_max's argument order and that take_any picks an arbitrary row."
+    },
+    "DP700-TRN-003": {
+      "revision": "fd187b16ea81584ba86a41a95055b250eec4e284e06be78ebf49009a96a1c97f",
+      "novice": "knowledge",
+      "rule": "Must know an inferred member is updated in place and its flag cleared, not versioned.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Updates in place correctly but forgets the flag must be cleared once details are known",
+        "1": "Treats the arrival of details as a type 2 change that needs a new version",
+        "3": "Treats it as a type 2 change and also overlooks clearing the flag"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-004": {
+      "revision": "b70aa0b812c465de3d7373958868777d08e68597a7c5e4261b0a53e427832056",
+      "novice": "knowledge",
+      "rule": "Must know SCD type 2 expires the current row and inserts a new one.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Describes a type 1 change",
+        "1": "Describes a type 3 change",
+        "2": "Thinks history is rebuilt by reloading the row"
+      },
+      "defence": "The other options are accurate descriptions of type 1 and type 3, so the reader must know which behaviour belongs to which SCD type."
+    },
+    "DP700-TRN-005": {
+      "revision": "a8f64f9f1ea96b9bfaf394f390cad74cad1dc63e9b1bc3b97a704e82b14d5527",
+      "novice": "knowledge",
+      "rule": "Must know SCD type 2 versions share the natural key while surrogate keys differ.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the surrogate key identifies the member, not the version",
+        "2": "Thinks versions share their validity start",
+        "3": "Thinks every version carries the same flag value"
+      },
+      "defence": "All four are columns of a type 2 dimension; the reader must know the surrogate key, dates and flag differ per version and only the natural key repeats."
+    },
+    "DP700-TRN-006": {
+      "revision": "a09998e8476955e32b5792ae2aecd24cb258e448e2852cde5042210ede37fc2f",
+      "novice": "knowledge",
+      "rule": "Must know reloading a dimension with generated surrogate keys would break fact references.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks natural-key tables are the fragile ones",
+        "2": "Thinks size decides whether a reload is safe",
+        "3": "Thinks load frequency decides it"
+      },
+      "defence": "Each option is a property of a dimension table; the reader must know regenerated surrogate keys break fact table references, which is not readable from the options."
+    },
+    "DP700-TRN-007": {
+      "revision": "391572db2ddd1947706a9026c1ef7c9566a51f510fcba0b77b661812cc401091",
+      "novice": "knowledge",
+      "rule": "Must know SCD type 3 is the limited-history-in-columns type.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks any overwrite is type 1, missing the extra attribute",
+        "1": "Thinks all history tracking is type 2",
+        "3": "Recalls type 6 as the hybrid that adds columns, though it also adds rows"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-008": {
+      "revision": "e38fab839b1b98e3acf27b5ef6df293e2118fe1f798e84e2af403816b1dc3952",
+      "novice": "knowledge",
+      "rule": "Must know the term semi-additive: stock levels add across product and store but not across days.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Sees a plain quantity and assumes every quantity can be summed across all dimensions, including days",
+        "1": "Knows the balance cannot be added over days and overgeneralises to no summing at all",
+        "2": "Thinks stock on hand is calculated from receipts and sales rather than stored as a snapshot"
+      },
+      "defence": "Needs the rule that snapshot balances add across product and store but not across days; the term semi-additive is one of three standard additivity classes offered, so it is not given away."
+    },
+    "DP700-TRN-009": {
+      "revision": "2868b582882ceb51ba3c646f791aa488c1c0b2b878d1fb7fae3d80dd918ed47a",
+      "novice": "knowledge",
+      "rule": "Must know KQL's default join flavour is innerunique.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Carries over the SQL habit that a bare JOIN is a plain inner join",
+        "2": "Assumes KQL keeps all left rows by default the way a lookup would",
+        "3": "Assumes an unspecified join keeps rows from both sides to avoid data loss"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-010": {
+      "revision": "13cce349cce847bf3322c5176e1492c01a60c7f151fc429cff74c34fa708df3e",
+      "novice": "knowledge",
+      "rule": "Must know dcount() is an estimate, not an exact distinct count.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a function named distinct count must be exact, as COUNT(DISTINCT) is in SQL",
+        "2": "Confuses dcount with count of non-null values such as countif or count(col) in SQL",
+        "3": "Reads the d as duplicates rather than distinct"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-011": {
+      "revision": "16f8f7e69a745870170c5b7baf98886ccfe30dadcac34d59dc2f0bf5822f69b8",
+      "novice": "knowledge",
+      "rule": "Must know avg() ignores nulls, giving 15 rather than 10.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Divides the sum 30 by all three rows, counting the null row in the denominator",
+        "1": "Returns the sum of the non-null values and forgets to divide",
+        "3": "Assumes any null in the input makes the aggregate null"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-012": {
+      "revision": "e5fefc6ef755255e4631865789843da1107949a6fcb735fe0200853fd30d044f",
+      "novice": "knowledge",
+      "rule": "Must know count() counts all rows including the one with a null price.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes count() skips the row whose Price is null, as avg and sum do",
+        "1": "Counts only the null row, misreading what is being counted",
+        "2": "Adds the prices 7+9+12 instead of counting rows"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-013": {
+      "revision": "7e00e97802660b7a0bfa40ca6666b15bf9e71473377cda0474e6f823e18b6a0b",
+      "novice": "knowledge",
+      "rule": "Must know Fabric Warehouse UNIQUE constraints must be NOT ENFORCED.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Recalls WITH CHECK from SQL Server constraint validation and assumes Fabric needs it",
+        "2": "Assumes key constraints are clustered by default as in SQL Server",
+        "3": "Recalls a real SQL Server constraint option and assumes it carries over"
+      },
+      "defence": "All four are real T-SQL constraint keywords; picking NOT ENFORCED needs knowing that Fabric Warehouse constraints are informational only."
+    },
+    "DP700-TRN-014": {
+      "revision": "4c7fc164453268b17054a5bac3ed155fe480b1f37b2b04ce8df5cb8d96e107bb",
+      "novice": "knowledge",
+      "rule": "Must know whether unknown attributes of an inferred member are NULL or a literal Unknown.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes missing attributes are simply left NULL as in an operational table",
+        "2": "Thinks blanks are used so reports show nothing for the member",
+        "3": "Thinks the key is repeated in the name attribute so the row is identifiable"
+      },
+      "defence": "NULL and empty string are natural defaults for missing data; choosing Unknown needs the dimensional-modeling convention for inferred members."
+    },
+    "DP700-TRN-015": {
+      "revision": "f324785739127c6b6190e57c376ce88d2f171aedf0936d1b4b703af082cde6ab",
+      "novice": "knowledge",
+      "rule": "Must know late-arriving dimension handling re-keys facts that pointed at the Unknown member.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks fact rows are never updated in place so they must be reloaded",
+        "1": "Applies the accounting-style correction pattern of reversing entries",
+        "3": "Thinks rows that failed a lookup are quarantined instead of loaded"
+      },
+      "defence": ""
+    },
+    "DP700-TRN-016": {
+      "revision": "7e10a3ca1f7b9f72957238acf36c1cf01c9b68f6b0b8a9e083affe224e1e54bd",
+      "novice": "knowledge",
+      "rule": "Must know that KQL's default join is innerunique, which deduplicates the left side and returns 3 rows rather than the intuitive 6.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks deduplication is applied to both sides, leaving one row on each",
+        "1": "Counts the left table's rows, assuming each left row returns once",
+        "2": "Applies SQL inner join semantics and multiplies 2 by 3 without left deduplication"
+      },
+      "defence": "The numbers 1, 2, 3 and 6 are all reachable from the two row counts; choosing 3 needs knowing the default flavor is innerunique and that it deduplicates only the left side."
+    },
+    "DP700-STR-001": {
+      "revision": "637d3a1d98dd42df5b2b2e20dce9a472014459dedf352b3b7c05fa23da57d31f",
+      "novice": "knowledge",
+      "rule": "Must know that the eventstream takes the new table's schema from the first record rather than a batch or sample.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes schema inference samples a number of rows as file import wizards do",
+        "2": "Assumes the schema is the union of columns in the first batch written",
+        "3": "Assumes the newest record of the first batch wins"
+      },
+      "defence": ""
+    },
+    "DP700-STR-002": {
+      "revision": "af26e0046425e9531e024611d2a71dd3694564811b3a287e2885a64c96b80c2f",
+      "novice": "knowledge",
+      "rule": "Must know the maximum eventstream retention setting.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls the common 7-day Event Hubs standard retention",
+        "2": "Assumes a one-month cap like many monitoring retentions",
+        "3": "Assumes retention can reach a full year"
+      },
+      "defence": ""
+    },
+    "DP700-STR-003": {
+      "revision": "6ab581c9f4b8e1ff24b5b11d56404f93967af08593ba606823f74482f96f2d03",
+      "novice": "knowledge",
+      "rule": "Must know coalesce() only reduces partitions and avoids a full shuffle.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows repartition changes the count but forgets it shuffles fully and can also raise it",
+        "1": "Confuses in-memory partition count with on-disk partition columns",
+        "3": "Confuses bucketing of output files with reducing DataFrame partitions"
+      },
+      "defence": ""
+    },
+    "DP700-STR-004": {
+      "revision": "e30c0d9ba284022576fa7271deb17e5640776dbd11d00b8e1a8d1083b9495f0e",
+      "novice": "knowledge",
+      "rule": "Must know join in an update policy conflicts with streaming ingestion.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks batching settings conflict with joins in the policy query",
+        "1": "Thinks joins need data out of the hot cache",
+        "2": "Thinks retention on the source blocks the join"
+      },
+      "defence": ""
+    },
+    "DP700-STR-005": {
+      "revision": "51ba8daad334a74c148cb5ca1ddeb2474b563af765a535e050825781659f7025",
+      "novice": "knowledge",
+      "rule": "Must know HoppingWindow arguments are (unit, window size, hop), so 5 is the start interval.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Divides the window size by the hop size, 10/5",
+        "2": "Reads the window size as the start interval, as for a tumbling window",
+        "3": "Adds the window size and hop size together"
+      },
+      "defence": ""
+    },
+    "DP700-STR-006": {
+      "revision": "ddd482d97dbf7d2b8fa7f56a7691012bd9ebe6d3ab49cb5c58b9a149a81e9054",
+      "novice": "knowledge",
+      "rule": "One has to know the Eventhouse destination's two mode names, Direct ingestion and Event processing before ingestion; Streaming and Queued are equally plausible ingestion terms.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Pairs Direct with Kusto's queued ingestion, mixing eventstream modes with Kusto ingestion types",
+        "2": "Uses the two Kusto ingestion methods instead of the eventstream destination modes",
+        "3": "Remembers the processing mode but swaps Direct for Kusto's streaming ingestion"
+      },
+      "defence": "Every option combines real ingestion terms; the choice needs knowing the eventstream destination's own mode names rather than Kusto's queued and streaming ingestion."
+    },
+    "DP700-STR-007": {
+      "revision": "3aa56fb1b924801fa27a95d61f45b1b9495ab80fc5df8e8a2b527f55b6069d15",
+      "novice": "knowledge",
+      "rule": "Must know the operator output is routed to a derived stream.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks processed events flow back into the default stream that holds the source events",
+        "1": "Borrows the Dataflow Gen2 staging idea for eventstreams",
+        "3": "Thinks a custom endpoint is the generic catch-all destination for operator output"
+      },
+      "defence": ""
+    },
+    "DP700-STR-008": {
+      "revision": "844cf95457a8c1e34c9e95c2bb7535d2bb917bdb46ee64a6f6c81e9ea823e515",
+      "novice": "knowledge",
+      "rule": "Must know the maximum Minimum rows per file setting.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Underestimates the ceiling, taking a typical default-size figure as the cap",
+        "1": "Remembers millions but drops to the round one million",
+        "2": "Overestimates by a factor of five, reading the limit as ten million"
+      },
+      "defence": ""
+    },
+    "DP700-STR-009": {
+      "revision": "3c6c6353597d12b9af38a873d60d2974ca937f232c29ee09326bfc41c0b79b03",
+      "novice": "knowledge",
+      "rule": "Must know eventstream events leave only through retention expiry.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes an admin purge command exists as it does for KQL tables",
+        "2": "Thinks an eventstream is a queue that deletes messages once consumed",
+        "3": "Thinks publishing a new version resets the stream's stored events"
+      },
+      "defence": ""
+    },
+    "DP700-STR-010": {
+      "revision": "6fe3076bd5c7f55cae3b7f1444cedbf999619224d3209b2f00059fbeff559853",
+      "novice": "knowledge",
+      "rule": "Must know which eventstream destination Microsoft advises against for CDC streams with changing schemas.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks an Eventhouse table's fixed schema makes it the risky target for changing schemas",
+        "2": "Thinks Activator cannot handle CDC change records",
+        "3": "Thinks custom endpoints are discouraged because the consumer owns schema handling"
+      },
+      "defence": ""
+    },
+    "DP700-STR-011": {
+      "revision": "4a97b3199e8ca3b89cb30530e40be0704a4665dc9c7c77497754089123ca88c6",
+      "novice": "knowledge",
+      "rule": "Must know which authoring action (adding a source or something else) creates the default stream.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a stream only exists once there is somewhere to send it",
+        "1": "Confuses the default stream with a derived stream, which follows operators",
+        "3": "Thinks nothing is created until the eventstream is published"
+      },
+      "defence": ""
+    },
+    "DP700-STR-012": {
+      "revision": "397157428490587a05e0b464974f8714907b454760f79982a4ae067192eb0806",
+      "novice": "knowledge",
+      "rule": "Must know the query acceleration policy is defined as a number of days.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the policy selects which columns are cached, like a projection",
+        "1": "Thinks the cache is sized by a count of Parquet files",
+        "2": "Thinks the cache holds the latest N rows"
+      },
+      "defence": "Columns, files and rows are all plausible cache units; choosing days needs knowing the policy is a time-based hot window over the Delta table."
+    },
+    "DP700-STR-013": {
+      "revision": "b7bee9f308248a06d392747f9121616ea58839c342c329189f4e30d5984fa576",
+      "novice": "knowledge",
+      "rule": "Must know plain shortcuts lack the indexes that ingested data gets.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks external Delta data is schemaless and must be inferred at query time",
+        "2": "Thinks the lack of a retention policy means more data is scanned",
+        "3": "Thinks the external data cannot be partitioned so everything is scanned"
+      },
+      "defence": ""
+    },
+    "DP700-STR-014": {
+      "revision": "31fe3fe886f37c83529f1a45ff39d8fab1dd68224fa8a60497dcc623ec5240fc",
+      "novice": "knowledge",
+      "rule": "Must know the column limit for query acceleration.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Picks a smaller round figure, underestimating the limit",
+        "2": "Guesses a mid-range limit near other Fabric column caps",
+        "3": "Confuses it with wide-table column limits from other engines"
+      },
+      "defence": ""
+    },
+    "DP700-STR-015": {
+      "revision": "8279f4b69dc7267fa6ae7224795bb49b34167f270545731b8765be2963156fdc",
+      "novice": "knowledge",
+      "rule": "Must know OneLake availability blocks table renaming.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks streaming ingestion locks the table schema and name",
+        "1": "Thinks query acceleration applies to native tables and pins their names",
+        "3": "Thinks the caching policy pins the table's identity"
+      },
+      "defence": ""
+    },
+    "DP700-STR-016": {
+      "revision": "10cff3c5d7d3ddf81289f5ab68c3432edf2d67c2d8d0a27d5ff95d9eb1723c54",
+      "novice": "knowledge",
+      "rule": "Must know the default structured streaming trigger starts the next batch when the previous one ends.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks streaming is file-event driven, firing on each arriving file",
+        "1": "Assumes a built-in short default interval",
+        "2": "Assumes a one-minute default as in many schedulers"
+      },
+      "defence": "Two options are fixed intervals and one is event-driven, all credible defaults; the choice needs the specific Spark default of back-to-back microbatches."
+    },
+    "DP700-STR-017": {
+      "revision": "80013f202788f1cfc24b058cd5bd957092f56f10b7a71029606cdb009b8889fd",
+      "novice": "knowledge",
+      "rule": "Must know Microsoft recommends a Spark job definition with a retry policy over notebooks or schedules for continuous streaming.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Picks the right item but thinks a daily schedule keeps a streaming job alive",
+        "2": "Thinks rerunning a notebook every minute approximates continuous streaming",
+        "3": "Thinks session sharing in a notebook gives production resilience"
+      },
+      "defence": ""
+    },
+    "DP700-STR-018": {
+      "revision": "91932d6f9ce2e36aab1fd01dcf71e8c888d8b1a3dcaa0abcd3b4f30fefe129af",
+      "novice": "knowledge",
+      "rule": "Must know a non-transactional update policy still commits the source table when its query fails.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses which table receives data when the policy query fails",
+        "2": "Thinks the failure of the policy query does not stop the target write",
+        "3": "Assumes the default is transactional, which rolls back both"
+      },
+      "defence": "The four options cover every source/target combination; choosing B needs knowing both that the default is non-transactional and what that mode does on failure."
+    },
+    "DP700-STR-019": {
+      "revision": "dc8f9eff49db27437a04cb2be444c827972f9100d2171fdc3e6d4d3512cf1e8e",
+      "novice": "knowledge",
+      "rule": "Must know the zero soft-delete goes on the source table and whether the update policy should be transactional.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Puts the zero retention on the right table but leaves the policy non-transactional, risking data loss on failure",
+        "1": "Zeros the retention of the table that should keep the data",
+        "3": "Zeros the wrong table and also leaves the policy non-transactional"
+      },
+      "defence": ""
+    },
+    "DP700-STR-020": {
+      "revision": "cb1fc53a6de63a801e9cae4b3530ea521473b52472f999feec473a35a1128729",
+      "novice": "knowledge",
+      "rule": "Must know materialized_view() reads only the materialized part and so omits newest records.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the materialized part drops old data first",
+        "1": "Thinks aggregation by key discards null-keyed rows",
+        "2": "Thinks the function reads only cold storage"
+      },
+      "defence": "Needs the split between the materialized part and the delta of unprocessed records; nothing in the options says the function skips the delta."
+    },
+    "DP700-STR-021": {
+      "revision": "9ca30717d9627ab94f70824ce66a345b591b6ffbf80a59cf650d50530023dab5",
+      "novice": "knowledge",
+      "rule": "Must know hop equal to size turns a hopping window into a tumbling one.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks any moving window with equal sizes is called sliding",
+        "2": "Thinks equal sizes close the window like a session",
+        "3": "Confuses the non-overlapping case with the point-in-time snapshot window"
+      },
+      "defence": ""
+    },
+    "DP700-STR-022": {
+      "revision": "202fd57dabc6197222ba17a8d04b702aee2d7ff9876fbcf14d3cb12730d2872a",
+      "novice": "knowledge",
+      "rule": "Must know sliding windows emit only when their content changes.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Gives the hopping window's behaviour because both windows overlap",
+        "2": "Gives the tumbling window's behaviour of one output per period",
+        "3": "Gives the session window's timeout behaviour"
+      },
+      "defence": "Each wrong option is the true trigger of another window type, so the reader must know which behaviour belongs to sliding rather than hopping, tumbling or session."
+    },
+    "DP700-STR-023": {
+      "revision": "65cd09c84b77a29437a69d40196f898aeb087fc96f72e3b99d317732049e289b",
+      "novice": "knowledge",
+      "rule": "Must know session windows are the ones defined by timeout, maximum duration and partition key.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the fixed-size window also needs a timeout",
+        "1": "Confuses hop size with a timeout parameter",
+        "3": "Thinks the sliding window's duration is a maximum duration with timeout"
+      },
+      "defence": "All four are real window types; matching the timeout and maximum duration pair to session windows is recall of that type's parameters."
+    },
+    "DP700-STR-024": {
+      "revision": "0ee373777722b610abb759a42a840cbc733ae52eebd4a96909607f295d70c9ff",
+      "novice": "knowledge",
+      "rule": "Must know a snapshot window groups events with an identical timestamp.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks snapshot means one group per partition key",
+        "1": "Thinks the grouping is by which input the events came from",
+        "2": "Carries the hopping window's hop over to snapshot windows"
+      },
+      "defence": ""
+    },
+    "DP700-MON-001": {
+      "revision": "26d94a5e5296de13c23ae19ece54dcda994eeeeddb0e7ad87e17698522b4e80c",
+      "novice": "knowledge",
+      "rule": "Must know the default monitoring data retention.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Picks a one-week window typical of short diagnostic logs",
+        "2": "Picks two weeks, recalling other 14-day Fabric limits",
+        "3": "Confuses with the 90-day maximum seen in other retention settings"
+      },
+      "defence": ""
+    },
+    "DP700-MON-002": {
+      "revision": "dc4b7b81b4545d417987c4f0c18dc4a4b42c9701b4d34f2b95c7c677c7737f23",
+      "novice": "knowledge",
+      "rule": "Must know the default refresh type of the Semantic model refresh activity.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the activity honours incremental policies by default",
+        "2": "Thinks it only refreshes metadata unless told otherwise",
+        "3": "Thinks a table must be chosen for each run"
+      },
+      "defence": "All four are real refresh scopes; the choice needs the activity's documented default rather than what the model's own schedule might do."
+    },
+    "DP700-MON-003": {
+      "revision": "73f27cd8abbc15889305210d5fc7bb17ee67b12a0e93c7901d92086e4d586df0",
+      "novice": "knowledge",
+      "rule": "One has to know that a stateful Activator rule fires only when the condition changes from false to true (here at 6 and at 7), not on every reading above 5 (which would give 4).",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes a stateful rule alerts only the first time the threshold is crossed and stays silent afterwards, missing that dropping to 3 resets the state so 7 is a fresh entry.",
+        "1": "Counts every increase between readings (4 to 6, 6 to 8, 3 to 7) as if the rule were INCREASES, or counts the fall to 3 as a firing state change alongside the two entries.",
+        "3": "Treats the rule as a stateless filter that fires on each event above 5, counting 6, 8, 8 and 7 separately."
+      },
+      "defence": "The options are four bare counts with no wording cue; choosing 2 still requires knowing that an Activator stateful rule fires on entry into the state rather than per event or per rise, and applying that to this reading sequence, including the re-entry after 3."
+    },
+    "DP700-MON-004": {
+      "revision": "ccc08721b59ebf5548faacee9144a1cafb221b9915f06b81426010d65a61588c",
+      "novice": "knowledge",
+      "rule": "Must know the Monitor hub scope is items the user can view.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the hub is a personal run history only",
+        "1": "Thinks visibility needs the workspace Admin role",
+        "2": "Thinks the hub is a capacity-wide operations view"
+      },
+      "defence": ""
+    },
+    "DP700-MON-005": {
+      "revision": "c7060c5ff0b824f903056cbc1e9391a271f25f1bf2a548576c6696d804457d8f",
+      "novice": "knowledge",
+      "rule": "Must know workspace monitoring, not OneLake diagnostics or query insights, writes pipeline logs to an eventhouse.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks OneLake diagnostics covers every item's logs",
+        "2": "Confuses the warehouse's T-SQL query insights views with pipeline logging",
+        "3": "Thinks the Capacity Metrics app holds run-level logs"
+      },
+      "defence": "All four are real Fabric monitoring features; the choice needs knowing which one writes pipeline logs to an eventhouse rather than to a lakehouse, warehouse views or a Power BI app."
+    },
+    "DP700-MON-006": {
+      "revision": "160ca1f562e95128e9ab55cc3701ca089fbcb2b27f277d066ed6ea9ba3ae0b07",
+      "novice": "knowledge",
+      "rule": "Must know a workspace allows a single Monitoring item collecting telemetry.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a primary and a backup item are allowed",
+        "2": "Assumes a small quota of several items",
+        "3": "Assumes a generous round quota per workspace"
+      },
+      "defence": "Small integers are all plausible quotas; choosing 1 needs the specific limit that telemetry collection is exclusive to one Monitoring item."
+    },
+    "DP700-MON-007": {
+      "revision": "260c996b723ee460efb61c3d84f8f2e86d06715cc4689e5f849f147852ad8943",
+      "novice": "knowledge",
+      "rule": "After setting aside the two admins with no workspace role, one must still know whether Viewer is enough to query the monitoring database or Contributor is needed.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks read-only querying is a Viewer right",
+        "1": "Thinks capacity administration implies data access in every workspace",
+        "3": "Thinks domain administration grants access to workspace items"
+      },
+      "defence": "Needs the exact minimum role; a Viewer is the natural guess for read-only querying and the two admin roles sound more powerful than Contributor."
+    },
+    "DP700-MON-008": {
+      "revision": "89b8dded2e9275d1574e22e29fe67fcc29eb143cf038ba40440411c6fd2a7bde",
+      "novice": "knowledge",
+      "rule": "Must know the refresh history page caps the number of entries shown.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls a small page of recent runs",
+        "1": "Confuses the count with a number of days in the month",
+        "2": "Assumes all refreshes inside six months are listed, ignoring the count cap"
+      },
+      "defence": "The stem's 80 is itself an option, so the reader must know a count cap exists and that it is 50."
+    },
+    "DP700-MON-009": {
+      "revision": "e128968938de14d714a0c956b2a45f70bc43559b411e1410053e1e8496ed45e5",
+      "novice": "knowledge",
+      "rule": "Must know refresh history is kept for up to six months.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes a 30-day history like other monitoring views",
+        "2": "Assumes a quarter of history",
+        "3": "Counts back 50 weekly refreshes, about a year, ignoring the time cap"
+      },
+      "defence": ""
+    },
+    "DP700-MON-010": {
+      "revision": "eed325495774934eed9ca8e48ef5e86804c908b287740f9a3678e233affde055",
+      "novice": "knowledge",
+      "rule": "Must know the retention period of detailed Dataflow Gen2 refresh logs.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls the 14-day figure used for other Fabric retentions",
+        "2": "Rounds 28 days to a calendar month",
+        "3": "Assumes a two-month window"
+      },
+      "defence": ""
+    },
+    "DP700-MON-011": {
+      "revision": "17c50bae4c1f86a777b13784c6f928f322243ac1cdc2c49e627512970979e92b",
+      "novice": "knowledge",
+      "rule": "Must know the query insights retention window.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks only the last day of queries is kept",
+        "1": "Thinks the history is one week",
+        "3": "Confuses with six-month history figures from other tools"
+      },
+      "defence": ""
+    },
+    "DP700-MON-012": {
+      "revision": "7cc1dfc1e592dfbef604eec15416fb47d90c36144d85fba2d5973efa52d22ef7",
+      "novice": "knowledge",
+      "rule": "Must know the query insights ingestion delay.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a near-real-time lag of a few minutes",
+        "1": "Assumes an hourly load of the views",
+        "2": "Assumes a daily batch update"
+      },
+      "defence": ""
+    },
+    "DP700-MON-013": {
+      "revision": "eb71a6a19d08985c087077f6ca89079d518b06e469f33a755704e5b043a72bb6",
+      "novice": "knowledge",
+      "rule": "Must know which query category query insights excludes (system queries).",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks only successful queries are logged",
+        "2": "Thinks a duration threshold filters out short queries",
+        "3": "Thinks only queries typed in the SQL editor are user queries"
+      },
+      "defence": ""
+    },
+    "DP700-MON-014": {
+      "revision": "30299d995071ab415bd01c0a937ad89cd0cbf808b4a132594b21874c74a9bb96",
+      "novice": "knowledge",
+      "rule": "One has to know whether Wait on completion is already on by default in the Semantic model refresh activity; a beginner would be drawn to turning it on.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the setting is off by default and must be enabled",
+        "2": "Thinks a fixed delay is how to wait for the refresh",
+        "3": "Thinks polling in a loop is needed to detect completion"
+      },
+      "defence": ""
+    },
+    "DP700-MON-015": {
+      "revision": "58a0b498f8b44976a7b11be92f1e1c6012cc5396692fa684b60c09ae44421ad4",
+      "novice": "knowledge",
+      "rule": "Must know the refresh activity is limited to a particular set of models and which one.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes workspace scope is the only boundary",
+        "1": "Assumes Build permission is enough",
+        "3": "Assumes capacity is the limiting factor"
+      },
+      "defence": ""
+    },
+    "DP700-MON-016": {
+      "revision": "bae9bdf2d4d867a052c9b250d98308b57126ea1abecbd6720a34257cbde1802e",
+      "novice": "knowledge",
+      "rule": "One has to know that workspace monitoring keeps its logs in a Fabric Eventhouse (KQL database) and that alerts on that data are built with a Fabric Activator, not with Azure Monitor objects. 'A metric alert' and 'An action group' sound just as plausible to a beginner from the word 'alerted', and 'activator' does not give itself away.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Carries over the Azure habit of creating a metric alert rule on a resource, not seeing that these are log rows in a Fabric Eventhouse, not Azure Monitor metrics.",
+        "1": "Mistakes the notification target for the alert itself: an action group only lists who gets told in Azure Monitor and detects nothing.",
+        "2": "Thinks logs must first be routed with a diagnostic setting as for Azure resources, though workspace monitoring already collects them and a setting raises no alert."
+      },
+      "defence": ""
+    },
+    "DP700-ERR-001": {
+      "revision": "76a2316bd76ccb3b3793fc8d1294ba558ed2a7eb7282d586ef8743a677273a1e",
+      "novice": "knowledge",
+      "rule": "Must know Fabric returns HTTP 430 for Spark capacity exhaustion rather than the familiar 429.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a busy capacity returns a conflict status",
+        "2": "Assumes the standard Too Many Requests status code",
+        "3": "Assumes a generic service unavailable response"
+      },
+      "defence": "429 is the standard too-many-requests code and the obvious guess; picking 430 needs the Fabric Spark-specific code."
+    },
+    "DP700-ERR-002": {
+      "revision": "052c8fac5a0e5f12c264128082dae0fc5df40f78446351cdb00ea146de795833",
+      "novice": "knowledge",
+      "rule": "Must know warehouse snapshot isolation resolves conflicts in favour of the first committer.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the earlier-started transaction has priority",
+        "2": "Thinks last writer wins as in non-snapshot systems",
+        "3": "Thinks the engine keeps the smaller change"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-003": {
+      "revision": "53a30f1f1b4a60764885db750c1dd34d11156428264fe947cca30ab639d8134e",
+      "novice": "knowledge",
+      "rule": "Must know the staged-data read over the SQL endpoint uses TCP 1433.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes all Fabric traffic is HTTPS, which is true only of the writes",
+        "1": "Confuses with the SMB file share port",
+        "3": "Confuses with the remote desktop port"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-004": {
+      "revision": "7b899830d17026c9ffb9ec6b84dce3028dff9e517278e3ffaebfc70ed714c4e6",
+      "novice": "knowledge",
+      "rule": "Must know that rows already written to the destination are not rolled back when a Dataflow Gen2 refresh is canceled.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a refresh is one transaction that undoes on cancel",
+        "1": "Thinks partial output is parked in staging",
+        "2": "Thinks cleanup is deferred to the next run"
+      },
+      "defence": "Rollback is the default expectation for a cancelled load; choosing D needs knowing Dataflow Gen2 destination writes are not undone."
+    },
+    "DP700-ERR-005": {
+      "revision": "17643469cbe31bf7641ab37fe673ed5657efc27cb5ffeb19e3dafba0c9b8196b",
+      "novice": "knowledge",
+      "rule": "Must know that renaming the columns, not bracket quoting or a feature toggle, is the documented fix.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks acceleration changes how column names are read",
+        "2": "Confuses the outbound OneLake availability feature with inbound shortcuts",
+        "3": "Thinks KQL bracket quoting gets around the creation limit"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-006": {
+      "revision": "95d98686cbf6da07317adcbf02c93a126da5946a0ad6b7537c252dc0d4ceb499",
+      "novice": "knowledge",
+      "rule": "Must know that scheduler-triggered notebook runs are queued at full capacity while public API runs are rejected.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the rule, thinking API calls are the automated ones that queue",
+        "2": "Thinks every non-interactive submission is queued",
+        "3": "Thinks a full capacity rejects everything"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-007": {
+      "revision": "803e747c53abfe3aaf5c75b8bc5a07ba9cdfd5000c7da623c64851da7d5374a9",
+      "novice": "knowledge",
+      "rule": "Must know the queued Spark job expiry time.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a short queue timeout of a couple of hours",
+        "1": "Assumes a half-day timeout",
+        "3": "Assumes a multi-day queue window"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-008": {
+      "revision": "e8d4230f96b56000f80b3a74b0f9773574b4af1c00f67b4c7699b2959e82d433",
+      "novice": "knowledge",
+      "rule": "Must know how Fabric throttling treats a new pipeline Spark job.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the normal queueing rule for pipeline jobs, missing the throttled exception",
+        "1": "Mixes the 24-hour queue expiry into the throttled case",
+        "2": "Thinks bursting still supplies cores under throttling"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-009": {
+      "revision": "2e93909708ed18bf2113d5b1ac8eff351fbe3177904d8c2056ae55a7d740cba3",
+      "novice": "knowledge",
+      "rule": "Must know the lakehouse column name length limit (128 characters).",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Recalls a shorter identifier limit from other systems",
+        "2": "Recalls a longer limit used for paths and names",
+        "3": "Confuses with path length limits around a thousand characters"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-010": {
+      "revision": "4f9e3dd8a35a2ab5313e140abbb3ca1c4ccf74618952512c87aa7782b48e7fb2",
+      "novice": "knowledge",
+      "rule": "Must know the ReadAll error arises with lakehouse access and not the other stores.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks ReadAll is a warehouse permission checked by Spark",
+        "2": "Thinks KQL database access raises this artifact error",
+        "3": "Associates ReadAll with semantic model Build or Read permissions"
+      },
+      "defence": "ReadAll could sound like a permission on any Fabric item; the choice needs knowing it is the lakehouse OneLake access permission Spark needs."
+    },
+    "DP700-ERR-011": {
+      "revision": "7dea03ca3318fd3b58fdd9d720dff4a748a2d791fcac90f21345dbe210e4b8dc",
+      "novice": "knowledge",
+      "rule": "Must know how Fabric Warehouse conflict detection treats an insert-only MERGE alongside a concurrent change to the same table.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Reasons that appends never conflict, as plain INSERTs do not",
+        "1": "Assumes pessimistic locking as in SQL Server",
+        "3": "Thinks MERGE resolves conflicts row by row"
+      },
+      "defence": "The plain-INSERT option is what the general rule about appends would predict; choosing the conflict needs the specific MERGE exception."
+    },
+    "DP700-ERR-012": {
+      "revision": "c11f042b66fab8b1712378d513e8c9faa285eb438bfc3a90a6d6edef0b400896",
+      "novice": "knowledge",
+      "rule": "Must know that tables created inside an explicit warehouse transaction are undone with it, since DDL is transactional there.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks only work after the first statement is undone",
+        "1": "Thinks DDL auto-commits and is not transactional, as in some databases",
+        "2": "Thinks DDL persists while data changes are undone"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-013": {
+      "revision": "dc6ecae24240c3120dfa45042193b710ef94d7839d5b2da174b4523b811913f8",
+      "novice": "knowledge",
+      "rule": "Must know triggers are unsupported in Fabric Warehouse while procedures, functions and views are not.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks views are unsupported because the warehouse is Delta-backed",
+        "2": "Thinks procedural T-SQL is unsupported in a lake-based warehouse",
+        "3": "Thinks user-defined functions are unsupported"
+      },
+      "defence": "All four are ordinary CREATE statements; the choice needs knowing which object type Fabric Warehouse lacks."
+    },
+    "DP700-ERR-014": {
+      "revision": "ef3bc9133c26330a105fb6d9e60249116885a2ae5cbf103c1b295783bd3ca217",
+      "novice": "knowledge",
+      "rule": "Must know the fix for gateway staging failures is splitting into a gateway load and a cloud-only dataflow.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the gateway itself is faulty and another one avoids the block",
+        "2": "Thinks fast copy bypasses staging reads, when the page says to disable it",
+        "3": "Thinks splitting queries helps, the opposite of combining them"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-015": {
+      "revision": "e3e1591aa7fe31b2cbec1f01e1d1053a4cdd5c437230d3fde573f174a41f0baa",
+      "novice": "knowledge",
+      "rule": "Must know whether a gateway used by 2 queries pulls all 6 queries' data movement through it or only those 2.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Counts only the queries whose own connection is set to the gateway",
+        "1": "Assumes half of the queries are routed through the gateway",
+        "3": "Subtracts the gateway queries from the total instead of counting all"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-016": {
+      "revision": "c25f9a2b02663194b5f4790e5c9d5686e2cb0f986b957e7f287b7da2553c10f2",
+      "novice": "knowledge",
+      "rule": "Must know the per-query evaluation time limit.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a short per-query timeout",
+        "1": "Gives the limit for a whole refresh instead of one query evaluation",
+        "2": "Assumes a multi-day limit"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-017": {
+      "revision": "6b3ef03261ede874407126b554443c867e9d8ebbe766a695087fbf3a6c79c9a0",
+      "novice": "knowledge",
+      "rule": "Must know the combined limit on staged and destination queries in one dataflow.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Underestimates with a small round limit",
+        "2": "Doubles the real limit",
+        "3": "Assumes a very large limit"
+      },
+      "defence": "The numbers are all plausible quotas with no pattern pointing to 50; the choice is recall of the documented limit."
+    },
+    "DP700-ERR-018": {
+      "revision": "e47aa761c31300095dd587a2924b84de9ea91367085cead1465db27742bda142",
+      "novice": "knowledge",
+      "rule": "Must know the Web activity output size limit behind error 2001.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls a small payload limit of a few hundred kilobytes",
+        "2": "Guesses a larger power-of-two limit",
+        "3": "Assumes a generous output limit"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-019": {
+      "revision": "4d1a34c5415ef7c4ab57a41326b8014c32d3202072fdabe1e9309ffed13b16c2",
+      "novice": "knowledge",
+      "rule": "Must know deflate is the zip compression Copy activity supports, as opposed to deflate64.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Picks the algorithm that caused the failure",
+        "1": "Picks another common archive algorithm",
+        "3": "Assumes a stronger algorithm is what is required"
+      },
+      "defence": "Deflate64 sits beside deflate and looks like the newer choice; the reader must know which of the two the library supports."
+    },
+    "DP700-ERR-020": {
+      "revision": "cd00b4ea80ef0cb2bd5eb3ce692bf5e539919dbcb04c540ed1cfc9e99307b8c7",
+      "novice": "knowledge",
+      "rule": "Must know how long ingestion failure records are retained.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes a short diagnostic window",
+        "1": "Assumes three weeks",
+        "2": "Confuses with long retention settings elsewhere"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-021": {
+      "revision": "3c9a030b3640cf11c83b304b2b8fa2615f179ac3860b74ee814e03c0e31c8b87",
+      "novice": "knowledge",
+      "rule": "Must know .show ingestion failures reports ingestion failures and which stages or commands it omits.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Takes the command name at face value as covering all ingestion",
+        "2": "Thinks it reports failed queries against the table",
+        "3": "Confuses ingestion with export operations"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-022": {
+      "revision": "18e0214591c84a4845faf20b3207ac607d95a0c8fe515db45c9516c2c1fc5969",
+      "novice": "knowledge",
+      "rule": "Must know the number of consecutive failing days after which an update policy on an external Delta table is disabled.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a permanent error disables the policy after one day",
+        "2": "Assumes a three-day grace period",
+        "3": "Confuses with the 14-day figures used for other Kusto retentions"
+      },
+      "defence": "The day counts are all plausible grace periods; picking 7 is recall of the documented threshold."
+    },
+    "DP700-ERR-023": {
+      "revision": "92d15af779007a8cc023fba9100781c603df94623b3b626cb9bce3ae0150cd7a",
+      "novice": "knowledge",
+      "rule": "Must know delegated mode handling of a OneLake RLS-protected source (blocked, filtered or unfiltered).",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks delegated mode applies the source's row filter",
+        "1": "Thinks delegated mode ignores OneLake security and returns all rows",
+        "3": "Thinks the query succeeds with no rows instead of failing"
+      },
+      "defence": ""
+    },
+    "DP700-ERR-024": {
+      "revision": "63adf577560bd08d089f6b93c087fd3b318a6b7f4c68f30e90ab2e7b99d88fcb",
+      "novice": "knowledge",
+      "rule": "Must know the two characters banned in shortcut names (% and +).",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks URL fragment and query separators are the banned pair",
+        "1": "Thinks query-string characters are the banned pair",
+        "2": "Thinks general special characters are banned"
+      },
+      "defence": "Each pair is made of URL-significant characters; picking % and + needs the specific documented restriction."
+    },
+    "DP700-OPT-001": {
+      "revision": "9835e49a3235a0edd355e9a8fcfe05b50353ff2c7bce1e001c37e097dadc25a7",
+      "novice": "knowledge",
+      "rule": "Must know the bursting multiplier (three times purchased VCores).",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses a 1.5x burst factor",
+        "2": "Uses a 2x burst factor",
+        "3": "Uses a 4x burst factor"
+      },
+      "defence": "The options are 1.5, 2, 3 and 4 times the base; the choice needs the documented burst factor of 3."
+    },
+    "DP700-OPT-002": {
+      "revision": "dcef8f3628f182127b085f4df221d8a9f95ccb98910f18ecc1ca111766b1b392",
+      "novice": "knowledge",
+      "rule": "Must know soft-delete period sets what is queryable and hot cache only affects speed.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Halves the hot cache period",
+        "2": "Thinks only hot-cache data can be queried",
+        "3": "Adds the two policy values, 56 + 28"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-003": {
+      "revision": "e01594fa857c6e35064c89c432d4d1e69d209ea90d4e83c89d76cabaae1acd95",
+      "novice": "knowledge",
+      "rule": "Must know VACUUM under the default retention check rejects periods below seven days.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks VACUUM honours whatever interval is asked for",
+        "1": "Thinks the request is silently raised to the 7-day default",
+        "3": "Confuses VACUUM with OPTIMIZE"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-004": {
+      "revision": "13ccdbaee6395d041eb4b604c34d0f8205c868beee78f00eb4a4566a59f98b34",
+      "novice": "knowledge",
+      "rule": "Must know the meaning of the result_cache_hit codes.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Reads 0 as a flag meaning nothing was computed",
+        "1": "Reads the column as a boolean where 1 means hit",
+        "2": "Assumes a higher code beyond the documented three values"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-005": {
+      "revision": "0d66e07b9005be24ccee5a5491168c25b1d6ce695e5f551d52ec6bdd38d974c8",
+      "novice": "knowledge",
+      "rule": "Must know the column limit of CLUSTER BY in Fabric Warehouse.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes a single clustering column, like a single partition key",
+        "2": "Assumes a larger limit of eight",
+        "3": "Confuses with index key column limits"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-006": {
+      "revision": "53e7793782ed15822ce023852761e9ce318d7cc7397651619be496d90aa44146",
+      "novice": "knowledge",
+      "rule": "Must know high concurrency sessions bill only the initiating notebook.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the heaviest user of the session carries the cost",
+        "2": "Thinks the cost is settled when the session closes",
+        "3": "Assumes usage is split across the notebooks"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-007": {
+      "revision": "ff193cf7d67f74405469af9be5744c5254cf1b07a375a7f028ad7d0632e76310",
+      "novice": "knowledge",
+      "rule": "Must know one capacity unit equals two Spark VCores.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Halves instead of doubling the capacity units",
+        "1": "Assumes one VCore per capacity unit",
+        "3": "Applies the 3x burst factor to the capacity units directly"
+      },
+      "defence": "Each option is 64 times a simple factor; the reader must know the CU to VCore ratio is 2 and that bursting is excluded."
+    },
+    "DP700-OPT-008": {
+      "revision": "3d8be3eea23b87370577796d9c009a130f05f5677104b5ff62b98e0e58b0064b",
+      "novice": "knowledge",
+      "rule": "Must know that the job-level bursting switch only stops a single job from taking the burst cores, while concurrent jobs together can still use them, so one job stays within base capacity.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks burst use depends on the queue being empty",
+        "1": "Thinks disabling job-level bursting turns bursting off for the capacity",
+        "2": "Thinks the setting shrinks the capacity's cores"
+      },
+      "defence": "Two options say no and two say yes with different conditions; the choice needs knowing the control caps a single job, not the capacity total."
+    },
+    "DP700-OPT-009": {
+      "revision": "d19f15dc3106f8b50645b11b65c63add80ba60aa773c621ebcff32bacbae6ee8",
+      "novice": "knowledge",
+      "rule": "Must know Autotune is enabled at environment or session scope.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks Spark settings are admin-level workspace or capacity switches",
+        "2": "Thinks a preview feature is enabled by tenant or capacity admins",
+        "3": "Thinks tuning is switched on per table or per query"
+      },
+      "defence": "Spark properties exist at several scopes in Fabric; the choice needs knowing autotune is set in an environment or in session code."
+    },
+    "DP700-OPT-010": {
+      "revision": "825e62b14460202eca5906e04d25b8964b32b0a32465e919cf806df9e7828e6d",
+      "novice": "knowledge",
+      "rule": "Must know Autotune targets Spark SQL API queries running over 15 seconds.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Right API but thinks short queries gain most",
+        "2": "Right duration but thinks low-level RDD code is tuned",
+        "3": "Wrong on both the API and the duration"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-011": {
+      "revision": "e2074cf13b9cc4937e43d1524ca5e3333b61f7c41b56310b4e3a3515f6f1dd7b",
+      "novice": "knowledge",
+      "rule": "Must know the default intelligent cache size percentage.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes a small default share",
+        "1": "Assumes a quarter of the disk",
+        "3": "Assumes most of the disk is used"
+      },
+      "defence": "The percentages are all plausible defaults; picking 50% is recall of the documented value."
+    },
+    "DP700-OPT-012": {
+      "revision": "f6fd87a0e2d7ecc39dd1c01efe3d4dd020e3198d07fccc8d8d52482e65ec6c54",
+      "novice": "knowledge",
+      "rule": "Must know the default time boundary of the ingestion batching policy.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a very short default delay",
+        "1": "Doubles the real default",
+        "2": "Gives the policy's 30-minute maximum instead of the default"
+      },
+      "defence": "The stem supplies the item and size limits but not the time; 30 minutes is the real maximum, so the reader must know the default."
+    },
+    "DP700-OPT-013": {
+      "revision": "f3bad98f2c233516b703f3ff99c8d728b03e9c041529fcb514b9d418b9968590",
+      "novice": "knowledge",
+      "rule": "Three options are batching policy limits (time, item count, size). A beginner can drop the sharding row count and guess that 'delay' points to the time boundary, but must know that queued ingestion seals a batch when any of time, items or size is reached, and that the time limit is what bounds latency. The word 'delay' matching 'time boundary' is the obvious cue.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks fewer items per batch seals batches sooner for slow streams",
+        "2": "Thinks smaller batch size is the latency control",
+        "3": "Confuses extent sharding with ingestion batching"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-014": {
+      "revision": "3f52a4448b5e6216706e095cbb556f74da6486d644f57ac14f48a216d116a8f1",
+      "novice": "knowledge",
+      "rule": "Must know the soft-delete recoverability window.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a one-day undo window",
+        "2": "Assumes a one-week window",
+        "3": "Reuses a soft-delete period figure from the caching example"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-015": {
+      "revision": "31bbed9a3194f66bc9090ad6edf48c771774be6c4d199b6b03c6fc68e600b105",
+      "novice": "knowledge",
+      "rule": "Must know active pausable nodes must be deactivated before changing throughput level.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the nodes must be removed and re-added",
+        "1": "Thinks publishing applies the throughput change",
+        "3": "Thinks throughput is tied to the capacity SKU"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-016": {
+      "revision": "0a50c13d75e41ffaeb3e493c05335241625b486d1dca42f01cf78534ab90600d",
+      "novice": "knowledge",
+      "rule": "Must know V-Order is off by default in new workspaces and that this favours writes.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Right state but reverses which workload the default favours",
+        "1": "Thinks V-Order is still on by default and thinks it helps writes",
+        "2": "Thinks V-Order is still on by default as it once was"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-017": {
+      "revision": "673da1a3cb82367e7889972ae6a902d7765230891b67d0c3a15f4e2d2662ada2",
+      "novice": "knowledge",
+      "rule": "Must know the adaptive target file size for tables under 10 GB.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes a smaller block-sized target",
+        "2": "Assumes a larger mid-size target",
+        "3": "Gives the target for the largest tables"
+      },
+      "defence": "1 GB is the real upper end of the same scale, so the reader must know which end applies to small tables."
+    },
+    "DP700-OPT-018": {
+      "revision": "74994e19a4f025551a5ba964facaeafc737b0891e67c6a0ce78abeed7eea2f49",
+      "novice": "knowledge",
+      "rule": "Must know that Microsoft lists optimize write as beneficial for partitioned tables, frequent small inserts and operations touching many files such as MERGE, UPDATE and DELETE, not single bulk loads, large appends or full overwrites of unpartitioned tables.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks large writes need the extra shuffle to size files",
+        "2": "Thinks a full rewrite benefits from pre-write bin packing",
+        "3": "Thinks sorted bulk data needs the shuffle"
+      },
+      "defence": "Needs the idea that optimize write helps where writes scatter into many small files; the three wrong options are all single large writes that a learner may think need optimising most."
+    },
+    "DP700-OPT-019": {
+      "revision": "d26eebec4225fe30b30947b3ab6f512664f72055bd0a67100ee4853007a6beb1",
+      "novice": "knowledge",
+      "rule": "Must know which manual statistics Fabric Warehouse supports.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks multi-column statistics can be created as in SQL Server",
+        "1": "Thinks filtered statistics are supported",
+        "3": "Thinks both multi-column and filtered statistics carry over"
+      },
+      "defence": "The options cross single/multi-column with histogram/filtered; both dimensions must be known to pick C."
+    },
+    "DP700-OPT-020": {
+      "revision": "356b475e459574b781d91545de357a2f52311d2cd45a1cabcc5ba89f7e71b5c2",
+      "novice": "knowledge",
+      "rule": "Must know result set caching's default state and the level at which it is configured.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Right scope but assumes an opt-in feature",
+        "1": "Right default but thinks it is a workspace setting",
+        "2": "Wrong on both the default and the scope"
+      },
+      "defence": "The options cross on/off with item/workspace; both the default and the scope must be known."
+    },
+    "DP700-OPT-021": {
+      "revision": "c027b41b209de1b7e7385645b1d5a1584d4d13771ffcacec93dfd2a968c4bf4a",
+      "novice": "knowledge",
+      "rule": "Must know the idle expiry of cached warehouse result sets.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes a short cache lifetime",
+        "2": "Assumes a half-day lifetime",
+        "3": "Assumes a week-long lifetime"
+      },
+      "defence": ""
+    },
+    "DP700-OPT-022": {
+      "revision": "e66576d94eda6922e466dc310c3f37839869729b7fd8081019b64420497943ce",
+      "novice": "knowledge",
+      "rule": "Must know that data clustering mainly helps WHERE filters through file skipping, not ORDER BY or GROUP BY on the clustered column.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks clustered data is returned pre-sorted so ORDER BY gains",
+        "2": "Thinks grouping on the clustered column avoids a scan",
+        "3": "Thinks distinct counts read only file metadata"
+      },
+      "defence": "Every option uses OrderDate, so the column gives nothing away; the choice needs knowing clustering works by file skipping on filters."
+    },
+    "DP700-OPT-023": {
+      "revision": "9827208ef64d77b341387615a9eb5a9559dca51ff4c67eae3b18e80bc05e4341",
+      "novice": "knowledge",
+      "rule": "One has to know that Degree of copy parallelism caps the parallel threads inside one Copy activity, as distinct from maximum concurrent connections or capacity units.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Equates each thread with a data store connection limit",
+        "1": "Confuses it with intelligent throughput optimization",
+        "3": "Confuses it with pipeline or ForEach concurrency"
+      },
+      "defence": "All four are things a copy setting could cap; the choice needs the documented meaning of this property rather than of throughput optimization or pipeline concurrency."
+    },
+    "DP700-OPT-024": {
+      "revision": "ecebcb999a3245480df7d9af6f756982ef1c2b1e09cbc14466b52d09964021a6",
+      "novice": "knowledge",
+      "rule": "Must know that the service sets copy parallelism dynamically from the source-destination pair and data pattern, not from gateway or capacity resources.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the setting scales with spare capacity",
+        "1": "Thinks it learns from the previous run",
+        "2": "Thinks gateway hardware decides it"
+      },
+      "defence": "Capacity, run history and gateway hardware are all credible bases for an automatic setting; the choice needs the documented basis."
+    }
+  }
+}

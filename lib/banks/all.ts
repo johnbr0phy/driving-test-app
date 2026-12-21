@@ -671,3 +671,4 @@ import "./sfsales";
 import "./sfservice";
 import "./awsscs";
 import "./faaatp";
+import "./dp700";

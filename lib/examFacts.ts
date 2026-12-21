@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  dp700: {
+    answer:
+      "Microsoft Exam DP-700, Implementing Data Engineering Solutions Using Microsoft Fabric, earns the Microsoft Certified: Fabric Data Engineer Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers implementing and managing an analytics solution, ingesting and transforming data, and monitoring and optimizing the solution, using SQL, PySpark and KQL. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First retake 24 hours after a failed attempt" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft DP-700 study guide (skills measured as of October 19, 2026) and the Fabric Data Engineer Associate certification page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam DP-700", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700" },
+  },
   faaatp: {
     answer:
       "The FAA Airline Transport Pilot Multiengine Airplane knowledge test (test code ATM) has 125 questions, a time limit of 3.5 hours and a passing score of 70%. Applicants must be at least 18 and present a graduation certificate from an ATP Certification Training Program. A passed ATM test is valid for 60 calendar months.",

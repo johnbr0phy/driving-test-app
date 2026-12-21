@@ -129,8 +129,8 @@ Q = [
  "Before liquidation", ["Before release", "Within 10 days of entry", "With any protest"],
  "The importer must certify before liquidation whether it was reimbursed.",
  "F134 19 CFR 351.402(f)"),
-('An importer omits the certificate required by 19 CFR 351.402(f)(2). What may Commerce presume about antidumping duties?',
- 'Exporter or producer covered them', ['Importer absorbed the full amount', 'Purchaser repaid the importer', 'Importer and exporter split them'],
- 'Commerce may presume that the exporter or producer paid or reimbursed the duties if the importer fails to file the certificate.',
+("If the importer does not file the reimbursement certificate, what may Commerce presume?",
+ "Exporter reimbursed them", ["Importer owes no duties", "Goods are outside the scope", "Surety paid the duties"],
+ "Under 19 CFR 351.402(f), Commerce may presume the exporter paid or reimbursed the antidumping or countervailing duties.",
  "F135 19 CFR 351.402(f)"),
 ]

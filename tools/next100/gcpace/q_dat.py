@@ -66,9 +66,9 @@ Q = [
      "When every object has aged out", ["When the lock is removed", "At any time, by an Owner", "After 30 days"],
      "A bucket with a locked retention policy cannot be deleted until every object in it has met the retention period.",
      "F219 GCS-LOCK retention and Bucket Lock"),
-    ('An object uploaded on day 0 has an event-based hold until day 20. When does its 30-day bucket retention period expire?',
-     "On day 50", ['On day 30', 'On day 40', 'On day 20'],
-     'Retention starts when the event-based hold is released. The 30 days run from day 20 through to the same time on day 50.',
+    ("A bucket has a 30-day retention policy. An object is replaced on day 20. When can the new object be deleted?",
+     "On day 50", ["On day 30", "On day 40", "Right away"],
+     "Replacing an object in a bucket with a retention policy restarts that object's age for the retention period, so the new object must wait 30 days from day 20, until day 50.",
      "F220 GCS-LOCK retention and Bucket Lock"),
 
     # databases and BigQuery

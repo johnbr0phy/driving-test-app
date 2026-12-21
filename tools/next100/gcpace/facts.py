@@ -83,7 +83,7 @@ _ROWS = [
     ("F216", "DAT", "rule", "Managed folders and IAM Conditions on a bucket need uniform bucket-level access turned on.", "GCS-UBLA uniform bucket-level access", "bucket access and retention"),
     ("F218", "DAT", "rule", "Once a retention policy is locked, it can be lengthened but never shortened or removed.", "GCS-LOCK retention and Bucket Lock", "bucket access and retention"),
     ("F219", "DAT", "condition", "A bucket with a locked retention policy cannot be deleted until every object in it has met the retention period.", "GCS-LOCK retention and Bucket Lock", "bucket access and retention"),
-    ("F220", "DAT", "condition", "When an event-based hold is released, the object's bucket retention period starts at release.", "GCS-LOCK retention and Bucket Lock", "bucket access and retention"),
+    ("F220", "DAT", "condition", "Replacing an object in a bucket with a retention policy restarts that object's age for the retention period.", "GCS-LOCK retention and Bucket Lock", "bucket access and retention"),
     ("F221", "DAT", "number", "Autoclass moves an object of 128 KiB or more that is not accessed for 30 days to Nearline, and with Archive as terminal class to Coldline after 90 days and Archive after 365 days.", "GCS-AUTO autoclass", "storage classes and lifecycle"),
     ("F222", "DAT", "condition", "Under Autoclass, reading an object's data moves it back to Standard, but reading only its metadata does not.", "GCS-AUTO autoclass", "storage classes and lifecycle"),
     ("F223", "DAT", "number", "Under Autoclass, objects smaller than 128 KiB always stay in Standard.", "GCS-AUTO autoclass", "storage classes and lifecycle"),

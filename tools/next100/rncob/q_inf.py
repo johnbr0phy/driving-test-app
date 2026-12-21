@@ -33,7 +33,7 @@ Q = [
  ('First-trimester lithium exposure carries a risk of which fetal problem?',
   'Heart malformations', ['Neural tube defects', 'Cleft lip and palate', 'Limb reduction only'],
   'Women should know first-trimester lithium carries a risk of fetal heart malformations, size uncertain.', 'CG192 rec on lithium'),
- ('Which self-report tool does NICE name for monitoring symptoms in perinatal mental health care?',
-  'EPDS', ['BDI-II', 'CES-D', 'HADS'],
-  'NICE names the Edinburgh Postnatal Depression Scale (EPDS) alongside the PHQ-9 and GAD-7.', 'CG192 rec on monitoring symptoms'),
+ ('Which tool is a validated self-report questionnaire for monitoring perinatal depression?',
+  'Edinburgh Postnatal Depression Scale', ['Apgar scale', 'Bishop score', 'Braden scale'],
+  'Validated self-report questionnaires such as the EPDS or PHQ-9 can be used to monitor symptoms.', 'CG192 rec on monitoring symptoms'),
 ]

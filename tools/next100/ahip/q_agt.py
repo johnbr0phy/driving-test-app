@@ -35,9 +35,9 @@ Q = [
      ["AHIP", "The Social Security Administration", "The agent's other carriers"],
      "Plans must report to CMS all for-cause terminations of agents or brokers and all enrollments made by unlicensed agents.",
      "42 CFR 422.2274(c)(3)"),
-    ('Which question about specialists must a Medicare Advantage agent discuss before enrollment?',
-     'Are her current specialists in the network?',
-     ['How many specialists left the plan last year?', 'Which specialists have the lowest wait times?', 'How often does the plan update its directory?'],
-     "CMS requires discussion of whether the client's current primary care providers and specialists belong to the network.",
+    ("Before enrolling a client, which topic must an agent be sure to discuss?",
+     "Whether her current doctors are in the network",
+     ["Whether she holds any life insurance", "How much she has saved for retirement", "Which plan pays the highest commission"],
+     "Before an enrollment, the required questions and topics must be fully discussed, including whether the beneficiary's current providers and pharmacies are in the plan's network.",
      "42 CFR 422.2274(c)(12)"),
 ]

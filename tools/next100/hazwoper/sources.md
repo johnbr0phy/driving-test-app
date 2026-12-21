@@ -166,7 +166,7 @@ https://www.ecfr.gov/current/title-29/section-1910.134
 Federal regulations checked against the printed CFR on 2026-12-21.
 
 - https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf
-  HZW-DRM-012, HZW-EMR-019, HZW-MON-003, HZW-MON-016, HZW-REG-013, HZW-REG-019
+  HZW-DRM-012, HZW-EMR-019, HZW-MON-003, HZW-MON-016, HZW-REG-013, HZW-REG-014, HZW-REG-019
 
 - https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-134.pdf
   HZW-RSP-011

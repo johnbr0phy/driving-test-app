@@ -153,7 +153,7 @@ Rechecked the following items against the primary sources listed below.
   RYDS-ELC-002
 
 - MCA, MSN 1781, COLREGs, read 2026-12-21. https://assets.publishing.service.gov.uk/media/5a7ca25340f0b65b3de0a2bc/msn1781.pdf
-  RYDS-ELC-007, RYDS-LTS-003, RYDS-SEA-034
+  RYDS-ELC-007, RYDS-LTS-003, RYDS-SEA-034, RYDS-SEA-036
 
 - UK Hydrographic Office, EasyTide FAQ, read 2026-12-21. https://easytide.admiralty.co.uk/FAQs
   RYDS-POS-010, RYDS-TID-009, RYDS-TID-016
@@ -163,3 +163,12 @@ Rechecked the following items against the primary sources listed below.
 
 - HM Coastguard, Sea safety, read 2026-12-21. https://hmcoastguard.uk/sea
   RYDS-SEA-032
+
+- NOAA National Ocean Service, What is the difference between a nautical mile and a knot?, read 2026-12-21. https://oceanservice.noaa.gov/facts/nauticalmile_knot.html
+  RYDS-CHT-009
+
+- Maritime and Coastguard Agency, SOLAS V For Pleasure Craft, read 2026-12-21. https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/437161/74531_Solas_V_MCA098_100714_Ver1.pdf
+  RYDS-SEA-009, RYDS-SEA-036
+
+- HM Coastguard, Onboard safety, read 2026-12-21. https://hmcoastguard.uk/onboard
+  RYDS-SEA-028

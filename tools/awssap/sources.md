@@ -689,6 +689,10 @@ Consulted the English AWS guides and API references for the individual behaviour
 
 - SAP-T2-053, SAP-T2-053 https://docs.amazonaws.cn/en_us/servicequotas/latest/userguide/automatic-management.html
 
-- SAP-T2-066, SAP-T2-066 https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html
+- SAP-T2-066, SAP-T2-066, SAP-T1-074, SAP-T1-074 https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html
 
 - SAP-T2-073, SAP-T2-073 https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html
+
+- SAP-T2-031, SAP-T2-031 https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html
+
+- SAP-T1-074, SAP-T1-074 https://docs.amazonaws.cn/en_us/ebs/latest/userguide/snapshot-lock-concepts.html

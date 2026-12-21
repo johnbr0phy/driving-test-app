@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3079725258f9b38bb5e58e3ff8a7145b7857858eb776a5a202a543dde440f52e",
+        "revision": "fe6c894e834e9fb97e3f1a0fa3d6af8c2fec50d82b3334b0f6b323afd2207582",
         "reviewer": "independent-source-reader",
-        "reason": "FAA 9-7 says the discharged agent is noncorrosive and needs no surface cleanup, ruling out a water rinse, alkaline neutralization and solvent wiping.",
+        "reason": "FAA page 9-7 describes Halon 1301 as noncorrosive and requiring no cleanup of the agent. Water rinsing, alkali neutralization and solvent wiping would all add unsupported treatments.",
         "math": "none",
         "official": true,
         "question": true,
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3abf14aef8d1ae05c3fbbb883c65a0ba3a0d3faf0375b5a4403458e36bbc5ec2",
+        "revision": "5c56cc99e6ea81bd1424e1aaa55e220397d8e3466d5e2b71a32539c5ab743e6b",
         "reviewer": "independent-source-reader",
-        "reason": "FAA 9-2 describes a rate-of-rise detector. A slow overheat can go undetected despite a high peak, sustained time above a threshold or large accumulated heat exposure.",
+        "reason": "Page 9-2 identifies rate of temperature rise as the thermocouple trigger and notes that slow overheating can escape warning. Peak value, time above a limit and cumulative heat are different measurements.",
         "math": "none",
         "official": true,
         "question": true,
@@ -71,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "017bbf5c93e105dc51c2937ed1ce6bc21f4dfa5f56c523289ee35abe4fce4d13",
+        "revision": "e78e1be99a8c26ba0f72d933af519fcdbb83d977c62a6c54967ff2b24657f2d5",
         "reviewer": "independent-source-reader",
-        "reason": "FAA 10-23 uses the cylinder that ran hottest in tests of this installation as the reference. Intake position, firing order and compression do not establish that result.",
+        "reason": "FAA page 10-23 selects the hottest cylinder in the specific installation's tests as the reference. Cooling inlet distance, firing order and compression are not its selection criteria.",
         "math": "none",
         "official": true,
         "question": true,
@@ -99,9 +99,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "91da37d060f5c550998bd696cb50197708c07fb4ef5a1fdcfeb52defe35e87f0",
+        "revision": "79fd8c3b0b3364487d59b1dd19bfdf632bc95e6ff65cdeee264363628c0925dc",
         "reviewer": "independent-source-reader",
-        "reason": "FAA 10-55 relates the different sensing points to gas entering the first turbine guide vanes. Compressor inlet or outlet air and combustor inlet gas are upstream of that reference.",
+        "reason": "FAA page 10-55 relates these differently located readings to gases entering the first turbine-stage guide vanes. The compressor sections and combustor inlet are upstream of that common reference.",
         "math": "none",
         "official": true,
         "question": true,
@@ -127,9 +127,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e9982a212d79e35f9a2d44a7d59be5ec4e4e2f292394207c332b9b96a8103eff",
+        "revision": "5fad58bcdc80d9c81f63ffca1bfcdaf0fde4dd82e348977fb4c71acaf3746626",
         "reviewer": "independent-source-reader",
-        "reason": "FAA 6-7 routes pressure-side oil around the obstruction straight into the engine unfiltered, excluding a return to the tank or pump inlet and a second filter.",
+        "reason": "The filter bypass on page 6-7 admits unfiltered oil to the engine during a cold blockage. Returning oil to tank or pump, or routing it through another filter, conflicts with the described path.",
         "math": "none",
         "official": true,
         "question": true,
@@ -155,9 +155,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1195f497eca43c32b5c3296e31a9c032ad61ba6bd5c2c082851141ebe63c7e3f",
+        "revision": "ef9198e8ddf42082307436f72b0abe9a0a0d09b0e5a17924b187d0eb2d770dc2",
         "reviewer": "independent-source-reader",
-        "reason": "FAA 1-38 describes a bleed-air jet disrupting ground vortices that could carry debris into low engines. Inlet icing, cruise flow distortion and overspeed are different hazards.",
+        "reason": "FAA page 1-38 directs bleed air at ground vortices to prevent debris ingestion. Inlet icing, cruise flow distribution and compressor speed are outside the dissipater's stated function.",
         "math": "none",
         "official": true,
         "question": true,
@@ -183,9 +183,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "62bf789ee1aaf71c2f44f479165b1489fb58ff99623f4e7b7ff49938dfef78f4",
+        "revision": "e07c1a574681abe828f48a6b000d197ba3ac689c32a2f782b971cac0a9f82921",
         "reviewer": "independent-source-reader",
-        "reason": "FAA 10-57 calls an excessive starting exhaust gas temperature a hot start requiring abort. Compressor inlet air, gearbox oil and fuel inlet temperatures do not define that event.",
+        "reason": "FAA page 10-57 identifies an exceeded exhaust gas temperature limit at start as a hot start requiring an abort. Compressor air, gearbox oil and inlet fuel temperatures do not define that event.",
         "math": "none",
         "official": true,
         "question": true,
@@ -196,6 +196,34 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.faa.gov/sites/faa.gov/files/12_amtp_ch10_0.pdf": "55964e589d96f657812938d932280d0502d9055c387ea07707cbc9777d3cfec8"
+      }
+    },
+    "FAAAMP-IND-005": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/05_amtp_ch3.pdf",
+          "edition": "FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B",
+          "locator": "p. 3-4, induction system icing",
+          "quote": "To prevent damage to the heater valves in the case of backfire, carburetor heat should not be used while starting the engine. Also, during ground operation only enough carburetor heat should be used to give smooth engine operation.",
+          "claim": "During ground operation use only enough carburetor heat for smooth engine operation. The handbook gives no fixed control position or RPM target for this purpose."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65444ef80cf3b2a2a50bc60dd5a15e82c1b40cf11ef50370fe7263a6f2ecdfee",
+        "reviewer": "independent-source-reader",
+        "reason": "The FAA distinguishes starting from subsequent ground operation on page 3-4 and specifies enough heat for smooth running on the ground. Full heat, half heat and a set rpm reduction each add a fixed requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/05_amtp_ch3.pdf": "64e7992a65210c11b1bf46bd53e0b4206435ca726322ab786aa0dbb059aa8381"
       }
     }
   }

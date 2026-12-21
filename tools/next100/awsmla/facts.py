@@ -90,7 +90,7 @@ FACTS = [
     ("F211", "DEP", "condition", "SageMaker AI deployment guardrails work only with real-time and asynchronous endpoints.", "SM guardrails"),
     ("F212", "DEP", "rule", "A canary blue/green deployment shifts a small portion of traffic to the new fleet, then the rest, in two steps.", "SM blue/green"),
     ("F213", "DEP", "rule", "A linear blue/green deployment shifts a fixed portion of traffic in several equally spaced steps.", "SM blue/green"),
-    ("F214", "DEP", "rule", "If a CloudWatch alarm trips during any baking period of a blue/green deployment, SageMaker AI shifts all traffic back to the blue fleet.", "SM blue/green"),
+    ("F214", "DEP", "rule", "A configured CloudWatch alarm during any baking period sends traffic back to the blue fleet. SageMaker AI retires that fleet after the green fleet completes evaluation successfully.", "SM blue/green"),
     ("F215", "DEP", "rule", "A blue/green deployment bills both fleets during the update, while a rolling deployment replaces instances batch by batch and needs less extra capacity.", "SM blue/green; SM rolling"),
     ("F216", "DEP", "number", "A rolling deployment uses a batch size of 5% to 50% of the fleet's capacity.", "SM rolling"),
     ("F217", "DEP", "condition", "Rolling deployments are recommended for large models or large endpoints, but do not support serverless or multi-variant endpoints.", "SM rolling; SM guardrail exclusions"),

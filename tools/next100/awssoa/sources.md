@@ -204,6 +204,16 @@ https://docs.amazonaws.cn/en_us/AmazonRDS/latest/UserGuide/USER_RebootInstance.h
 
 https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html
 
+https://docs.amazonaws.cn/en_us/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html
+
+https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-gateway.html
+
+https://docs.amazonaws.cn/en_us/vpc/latest/userguide/flow-log-records.html
+
+https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html
+
+https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html
+
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-stack-drift.html
   SOA-DEP-006
 
@@ -263,3 +273,18 @@ https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoint
 
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html
   SOA-REL-029
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html
+  SOA-MON-026
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-gateway.html
+  SOA-NET-011
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/vpc/latest/userguide/flow-log-records.html
+  SOA-NET-021
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html
+  SOA-MON-003
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html
+  SOA-DEP-012

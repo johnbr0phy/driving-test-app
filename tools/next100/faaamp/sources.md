@@ -146,3 +146,8 @@ Rechecked the following items against the primary sources listed below.
 
 - FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B, read 2026-12-21. https://www.faa.gov/sites/faa.gov/files/03_amtp_ch1.pdf
   FAAAMP-TAS-011
+
+## Further checks, 2026-12-21
+
+- FAA Aviation Maintenance Technician Handbook, Powerplant, FAA-H-8083-32B. https://www.faa.gov/sites/faa.gov/files/05_amtp_ch3.pdf
+  FAAAMP-IND-005

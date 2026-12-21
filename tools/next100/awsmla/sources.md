@@ -469,6 +469,8 @@ https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/train-vpc.html
 
 https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and-interface-VPC.html
 
+https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/deployment-guardrails-blue-green.html
+
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/feature-store-concepts.html
   MLA-DAT-001
 
@@ -479,7 +481,7 @@ https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and
   MLA-DAT-008
 
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/data-wrangler-transform.html
-  MLA-DAT-031
+  MLA-DAT-031, MLA-DAT-041
 
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/clarify-measure-data-bias.html
   MLA-DAT-046
@@ -513,3 +515,6 @@ https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and
 
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and-interface-VPC.html
   MLA-OPS-041
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/deployment-guardrails-blue-green.html
+  MLA-DEP-020, MLA-DEP-021

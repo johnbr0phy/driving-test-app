@@ -2650,14 +2650,14 @@
     "state": "ALL",
     "questionId": "AI200-MON-014",
     "category": "ai200Monitor",
-    "question": "How does Azure Monitor aggregate an OpenTelemetry histogram?",
-    "optionA": "Sum only, the same as a counter",
-    "optionB": "Min, max, avg, sum, count",
-    "optionC": "Last value only",
-    "optionD": "Count and average only",
+    "question": "Azure Monitor reports the minimum, maximum and average for an OpenTelemetry histogram. Which two aggregations complete the set?",
+    "optionA": "Sum and median",
+    "optionB": "Sum and count",
+    "optionC": "Count and variance",
+    "optionD": "Median and variance",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A histogram is stored as min, max, average, sum and count. A counter is aggregated as a sum."
+    "explanation": "Azure Monitor flattens a histogram into five aggregates. Sum and count accompany the minimum, maximum and average."
   },
   {
     "type": "AI200",

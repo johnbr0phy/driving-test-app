@@ -22,7 +22,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3e26f420c28073223716fc0127fe2cf50c10e409cfdc79cae5b7623d1847ec9f",
+        "revision": "3d4b156c9e30b7c462da444835b6cc5d96fd4d7706bdb5021594cef8e1c124a2",
         "reviewer": "independent-source-reader",
         "reason": "A failure tolerance of one permits the first failed account and stops on the second in the Region. Two would permit the second and both concurrency limits govern simultaneous work.",
         "math": "none",
@@ -51,7 +51,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "236afca35d21b9995392b7ca1f7f77f28b5e16d9f7f577265d4272f4a2fb527d",
+        "revision": "16f42c3b3075a0666d93e2e8237f0b3c042e5c8e00a2a3832694c521d977b771",
         "reviewer": "independent-source-reader",
         "reason": "EventBridge adds replay-name on replay, so the documented exists-false test keeps live events. Requiring the field inverts the condition, and archive-name cannot identify replays.",
         "math": "none",
@@ -86,7 +86,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "52200b03649ef38f95fa0607f21599cd6f7868bffe9870b6d2f4c3e84406f817",
+        "revision": "dbefcd2ca34051c8f4c820c0f1cd913bacc5453ca480d617a54277a83b35b908",
         "reviewer": "independent-source-reader",
         "reason": "The documented Pipe uses the SQS source, API enrichment and state machine destination. A template only transforms input, a filter only selects it, and an HTTP destination displaces the state machine.",
         "math": "none",
@@ -114,7 +114,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f0b8601736a7f4428e60eb67e57da03ec8656cc0cdb32e3d47dd1eadd0531011",
+        "revision": "036fc835b034386f3c25f2d4e3be4f0e982c356716c702a7d9be82672b2d8840",
         "reviewer": "independent-source-reader",
         "reason": "The Active Directory identity source accepts the existing on-premises directory directly. SAML introduces a new provider and either built-in or newly hosted directory changes the configured source.",
         "math": "none",
@@ -149,7 +149,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "33cb4454e59731912698994c2e0c847a274ebf1d8b9d144967ab1541b24ebcca",
+        "revision": "83abf523ebc0b9a843072add25df40a4ee37ede9c7b9f0bbf421946a78b1a991",
         "reviewer": "independent-source-reader",
         "reason": "Equal call totals make successful calls divided by total calls lower on the day with more failures. Equal bad minutes leave the period ratio unchanged and both mixed-unit options fall outside the SLO definitions.",
         "math": "none",
@@ -177,7 +177,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "37739b96871279803914b70668907869b8a5be8a7a05b2b5543b8f7183471dc3",
+        "revision": "ca1f756f7ae970ff009b0aec52729836348b6ba1a1e2b9d4ad82a3097679d1ac",
         "reviewer": "independent-source-reader",
         "reason": "The KMS guide describes generation inside the customer's dedicated CloudHSM cluster. Neither standard store enables that hardware custody model, and an external store would put key creation outside KMS.",
         "math": "none",
@@ -205,7 +205,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6eea541a6b80af6145b4ea1ff32c580d16e7c4ffcc3da048f6845100594e1e36",
+        "revision": "8674211e443baa1e25a0e9d2a2a732c89f9d1ec4ef9e9a799cb581f48e789c2f",
         "reviewer": "independent-source-reader",
         "reason": "The organization unused access analyzer covers both dormant roles and unused actions by active identities. Internal and external access analyzers inspect who can access resources, and the account choice also has the wrong scope.",
         "math": "none",
@@ -247,7 +247,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0777dbaf304dd03be4f9bd5a3939dfa9d08d7b6f66a30d2ca2e5a6a0b967f2d2",
+        "revision": "7f6d03029b87c57d16a7febab5546a36c02cfd5de1ea9deccb8ab2f2b5ab4302",
         "reviewer": "independent-source-reader",
         "reason": "Continuous backups support second-level recovery for up to 35 days and monthly snapshots support the required years. Annual images miss months, seven years exceeds the continuous maximum and hourly images miss intermediate seconds.",
         "math": "none",
@@ -290,7 +290,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "92423e2f2298571aa15ce52337e3f5b1b80715275b6cade22682efdefb4f3306",
+        "revision": "fee7a7579de8a7e664a650c0131f93cd1d18716c435f1a972c52441fb4c8652b",
         "reviewer": "independent-source-reader",
         "reason": "Two hours of default task protection covers a 90-minute job until the worker clears it. The reverse schedule protects idle workers, while service minimums and suspensions cannot distinguish individual busy workers.",
         "math": "none",
@@ -325,7 +325,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d55f229215f4f4d3249684830cba15c8cee4a69777c24806ecfe7b8a39f7ecbf",
+        "revision": "822590d48b50996eac0988db1821c1edd9ee7a2342ac2e21ee8f6bd5499380bb",
         "reviewer": "independent-source-reader",
         "reason": "Both resending the explicit ID and content-based detection by unchanged body absent an explicit ID work within five minutes. Group ID sets sequence, visibility concerns received messages and a fresh ID breaks equivalence.",
         "math": "none",
@@ -361,7 +361,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4beabd0bb877f2abf7377feabd88232e7a05eb520e80fda13b6d9b041eea43ae",
+        "revision": "5dad75f3d2fa637364a68765b0b738fb84b0b9607206316f7acaa195628b7e38",
         "reviewer": "independent-source-reader",
         "reason": "PrincipalOrgID in the bucket policy checks the caller, and ResourceOrgID in the identity policy checks resource ownership. Reversing their roles tests the wrong party, and a direct user request lacks service-source context.",
         "math": "none",
@@ -389,7 +389,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f8905d556d22cae29521c245cd7330a6029188e39e1dc1259ea800798b98cc39",
+        "revision": "4adf375afda308f20c557703a50691e0ade94e6c9eb5702c1d3b079c400987c6",
         "reviewer": "independent-source-reader",
         "reason": "ECS tests green while blue serves users and monitors alarms during bake time before possible termination. Late validation, testing the old revision and immediate termination each bypass one of those safeguards.",
         "math": "none",
@@ -417,7 +417,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "21560de64c09494d8de912b33497d937bdd5440cddc3136f382d117fdccd058a",
+        "revision": "964db8a48246c656b9ed6ffa5debf770a3969aa80d9230bd02d7827a9b5a59ea",
         "reviewer": "independent-source-reader",
         "reason": "DMS supports a custom CDC start timestamp on an already loaded target. Starting now misses intervening writes and both full-load choices unnecessarily repeat the completed export.",
         "math": "none",
@@ -452,7 +452,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f6b70cd9d9f8d8ec15c03d1b929ba28e42286d832984f62b3ef1028bee44dcc8",
+        "revision": "dc87b694b5624dc8df4f151dd6c179fab104075b443b3d09b9dd629b74592db8",
         "reviewer": "independent-source-reader",
         "reason": "ECS applies weights only after placing the base. Two regular Fargate tasks must form the base, then only Spot has positive weight. A Spot base, no regular base and a positive regular weight each violate the placement rule.",
         "math": "none",
@@ -480,7 +480,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2235485bd212989913033efb8a845f944131cdc2bb73948cfc012619c26beaa3",
+        "revision": "2122a122a0ca1eca68e3258cca16f5f4146b0f12d043cd401681e111b3798116",
         "reviewer": "independent-source-reader",
         "reason": "The regional linked-account feature explicitly supports all three signals. Log subscriptions and metric dashboards offer narrower scopes, and alarm actions do not provide multichannel queries.",
         "math": "none",
@@ -522,7 +522,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f5b1f1c3cbde2ae380a1ec034bb58cb17d7cb9993ec722278a7361b96f7d0bbc",
+        "revision": "afb9cd095b8e1de52385955c043f141fb394b8004f0adc0fbe97fae3b8f50e2e",
         "reviewer": "independent-source-reader",
         "reason": "Same-Region replication works across accounts in eu-west-1, and live replication handles new objects automatically. CRR is for different Regions and the two Batch alternatives require on-demand jobs.",
         "math": "none",
@@ -557,7 +557,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5efa659a1a2656878db70b10599d90a002ee5221b79703a7202f69a979b8b250",
+        "revision": "6fc763ab6dee9e1f9b2a7c44800b8d1e8cdcf14a2b03da63115c4ad1fdf77053",
         "reviewer": "independent-source-reader",
         "reason": "ECR pull through cache supports Docker Hub and rechecks the tag on continued pulls. Templates supply initial settings and neither a replication rule nor a lifecycle policy polls the upstream tag.",
         "math": "none",
@@ -592,7 +592,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "aef4cfcc64fabb25a4a150e0ad9b0e47ed8f70420c3925c30da154dae24fa4b5",
+        "revision": "59fb7bb2316700853d2450f3f8cf04d4facb79ec9793566cccc2bcab5ec4c8b1",
         "reviewer": "independent-source-reader",
         "reason": "KMS keeps the same logical key and sets the automatic interval minimum to 90 days. Sixty falls below the range, 180 is longer and 365 is the default.",
         "math": "none",
@@ -635,7 +635,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "020f7b51546c497e76fc31ea690fd78cd34c4a42172770c9bd1297a92391693f",
+        "revision": "af34b7cef41a17dbe39d7eedae8554b995d75dc856588f7d02921128b6b424da",
         "reviewer": "independent-source-reader",
         "reason": "ECS requires breaker logic for health-threshold detection and the rollback flag to restore the last completed deployment. Either disabled-breaker choice prevents detection, and disabling only rollback prevents recovery.",
         "math": "none",
@@ -664,7 +664,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0b696b8a8c7a5f93b791e9e7ff50fbbee1697dc435725b4728556710c9f190fe",
+        "revision": "efa3a6c39689cdbfb84c49431a59c5cd63a2120ce70626a7d21e62942e81fd03",
         "reviewer": "independent-source-reader",
         "reason": "IAM demonstrates tagging roles and resources by project then comparing their values in a reusable policy. Mere presence and a universal constant lose isolation, while individual policy constants defeat reuse.",
         "math": "none",
@@ -692,7 +692,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3a1b49deca39d88aee4c9738d0596d1ef24c1a130737b0336cad5221deef469a",
+        "revision": "b1d4c4a9bfcaf9e4c2157f2aec2c716265711988ee558e086124f1828601cdfa",
         "reviewer": "independent-source-reader",
         "reason": "Semantic Tool Selection finds relevant tools from context. Prefix matching assumes naming knowledge, while authentication and schema conversion do not rank the catalog by task.",
         "math": "none",
@@ -727,7 +727,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5f7d3c18a44874401d59c4fd96e93da81c4068d7b75066658b03291b5752e853",
+        "revision": "2f673c2c1724d5a448ab3ea48f64f48dc85e01e96d1e1f4324a13e4d712aab98",
         "reviewer": "independent-source-reader",
         "reason": "The ECR guide ties managed signature generation to the push. First pull, tag immutability and scan completion are separate events outside the stated trigger.",
         "math": "none",
@@ -762,7 +762,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6bc5134f6105801af087f9b2166704a8dffd914025e8affdb0209a8cae464101",
+        "revision": "a9048fea76b97a987cbc08f0b6314cd1f5dcc157e3a70e501c7cd79d96dc4f6f",
         "reviewer": "independent-source-reader",
         "reason": "Auto-adjust requests are evaluated automatically and can be declined without a support case. No manual confirmation or agent is required and no increase precedes evaluation.",
         "math": "none",
@@ -797,7 +797,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1e7319722b80410a47e4cde04f5b04ebd69eba75a8e0c8e7d515b1ed68808a41",
+        "revision": "35e09d749ad0a412e07b5b5ecf06ad3730aa8b48d028b3cfc012529745e29198",
         "reviewer": "independent-source-reader",
         "reason": "A version-level legal hold remains until removed and never sets an expiry date. Both fixed retention modes specify dates, while releasing an event hold sets a deferred date.",
         "math": "none",
@@ -832,7 +832,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "45c9a1c8dedffbeef676f8e60c2f9697998adbadf1191502785fd6be2a73a141",
+        "revision": "99f01276a4fd7320edff25e771c7224280a5a88cca85dc267a09dc9ed2265042",
         "reviewer": "independent-source-reader",
         "reason": "Aurora keeps billing storage while the paused instance contributes zero capacity charges. That excludes billing both, neither or capacity alone.",
         "math": "none",
@@ -845,6 +845,91 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html": "d7b5301ddcee401a3226a3ae6e74cd010b43aea393229f1216ba066ad4ff1347"
+      }
+    },
+    "SAP-T2-031": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Performing managed failovers",
+          "quote": "This approach is intended for business continuity in the event of a true Regional disaster or complete service-level outage. During a managed failover, the secondary cluster in your chosen secondary Region becomes the new primary cluster. The chosen secondary cluster promotes one of its read-only nodes to full writer status. This step allows the cluster to assume the role of primary cluster. Your database is unavailable for a short time while this cluster is assuming its new role. As soon as that old primary Region is healthy and available again, Aurora automatically adds it back to the global cluster as a secondary Region. Thus, your Aurora global database's existing replication topology is maintained.",
+          "claim": "Managed failover promotes a secondary during an outage and rejoins the recovered Region as a secondary. Switchover needs healthy clusters. Detaching or restoring requires rebuilding the links."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Performing switchovers",
+          "quote": "Use this approach for controlled scenarios, such as operational maintenance and other planned operational procedures where all the Aurora clusters and other services they interact with are in a healthy state.",
+          "claim": "Managed failover promotes a secondary during an outage and rejoins the recovered Region as a secondary. Switchover needs healthy clusters. Detaching or restoring requires rebuilding the links."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fc7f811cbfe2bfc96c9284f17b9473c798dab22e449fd547f4a9b4c6474355c0",
+        "reviewer": "independent-source-reader",
+        "reason": "Aurora managed failover promotes the secondary during an outage and automatically rejoins the old primary once healthy. Switchover needs healthy clusters, and neither detaching a cluster nor restoring a snapshot preserves these links.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html": "6bc16e365ebf815f0026b4b4e1d32e47d92f4d09c8f2346b40a754826be9186d"
+      }
+    },
+    "SAP-T1-074": {
+      "author": "aws-architecture-author",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Compliance mode",
+          "quote": "In compliance mode, a protected object version can't be overwritten or deleted by any user, including the root user in your Amazon Web Services account.",
+          "claim": "Compliance retention protects an S3 version even from root. An EBS compliance lock prevents early unlocking after its cooling-off period. An authorized administrator can undo governance protection or unlock a snapshot during cooling-off."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Governance mode",
+          "quote": "In governance mode, users can't overwrite or delete an object version or alter its lock settings unless they have special permissions.",
+          "claim": "Compliance retention protects an S3 version even from root. An EBS compliance lock prevents early unlocking after its cooling-off period. An authorized administrator can undo governance protection or unlock a snapshot during cooling-off."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/ebs/latest/userguide/snapshot-lock-concepts.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Governance mode",
+          "quote": "Governance mode After a snapshot is locked, users with appropriate IAM permissions can unlock the snapshot and modify the lock mode and lock duration or expiry date at any time.",
+          "claim": "Compliance retention protects an S3 version even from root. An EBS compliance lock prevents early unlocking after its cooling-off period. An authorized administrator can undo governance protection or unlock a snapshot during cooling-off."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/ebs/latest/userguide/snapshot-lock-concepts.html",
+          "edition": "AWS documentation, English edition, read December 2026",
+          "locator": "Compliance mode",
+          "quote": "Compliance mode When you lock a snapshot in compliance mode, you can optionally specify a cooling-off period that starts immediately after you lock the snapshot. During the cooling-off period, users with appropriate permissions can unlock the snapshot, change the lock mode, increase or decrease the cooling-off period, and increase or decrease the lock duration or expiry date. After the cooling-off period expires, you can't unlock the snapshot, change the lock mode, or decrease the lock duration or expire date; you can only increase the lock duration or expiry date.",
+          "claim": "Compliance retention protects an S3 version even from root. An EBS compliance lock prevents early unlocking after its cooling-off period. An authorized administrator can undo governance protection or unlock a snapshot during cooling-off."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9c4b42ceb77efd4930de8d18d0051e4f4291f40769fca42be12ff32a7c19579",
+        "reviewer": "independent-source-reader",
+        "reason": "AWS protects both the S3 compliance version and the EBS compliance snapshot past cooling-off through expiry. Users with the right permissions can bypass S3 governance or unlock EBS under governance or during cooling-off.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonS3/latest/userguide/object-lock.html": "9c9bfa6b64398c4a606da586abb2f8d3da2850f5722110ef947c675b2d5cff1f",
+        "https://docs.amazonaws.cn/en_us/ebs/latest/userguide/snapshot-lock-concepts.html": "4c08939bcfa1501bf0008afb0db42cba6c18037a178054e04429735e2df9802e"
       }
     }
   }

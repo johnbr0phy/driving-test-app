@@ -830,14 +830,14 @@
     "state": "ALL",
     "questionId": "PL300-MOD-004",
     "category": "pl300Model",
-    "question": "Sales relates to one Date table through OrderDate (active) and ShipDate (inactive). What is a drawback of this design?",
-    "optionA": "ShipDate measures cannot use the Date table",
-    "optionB": "Refresh fails for the inactive relationship",
-    "optionC": "Date table loads twice at each refresh",
-    "optionD": "No visual can filter by both dates at once",
+    "question": "Date filters Sales through OrderDate (active) and also relates to ShipDate (inactive). If a slicer on Date selects April, which rows does COUNTROWS(Sales) count?",
+    "optionA": "Orders shipped in April",
+    "optionB": "Orders placed and shipped in April",
+    "optionC": "Orders placed or shipped in April",
+    "optionD": "Orders placed in April",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A role-playing date table with inactive relationships cannot filter by two date roles in one visual, and each inactive role needs its own measure."
+    "explanation": "The slicer filters OrderDate through the active relationship. This measure leaves ShipDate unfiltered, so it includes April orders shipped later."
   },
   {
     "type": "PL300",
@@ -1348,14 +1348,14 @@
     "state": "ALL",
     "questionId": "PL300-DAX-013",
     "category": "pl300Dax",
-    "question": "A survey sampled 500 customers. Which DAX function gives the standard deviation of their scores as a sample?",
+    "question": "A survey records scores for 500 randomly chosen customers out of 8,000. Which DAX function estimates the standard deviation from the score column?",
     "optionA": "STDEV.S",
     "optionB": "STDEV.P",
-    "optionC": "VAR.P",
-    "optionD": "STDEVX.P",
+    "optionC": "VAR.S",
+    "optionD": "VAR.P",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "STDEV.S returns the standard deviation of a sample. STDEV.P returns it for the entire population."
+    "explanation": "The responses cover a sample of customers, so use STDEV.S. STDEV.P assumes the entire population, and the VAR functions return variance."
   },
   {
     "type": "PL300",
@@ -1390,14 +1390,14 @@
     "state": "ALL",
     "questionId": "PL300-DAX-016",
     "category": "pl300Dax",
-    "question": "A company's fiscal year ends on June 30. Which year-end argument do you pass to TOTALYTD?",
-    "optionA": "6",
-    "optionB": "\"Q2\"",
-    "optionC": "\"FY06\"",
+    "question": "In an en-US model, TOTALYTD uses a date column. The fiscal year starts on July 1. Which year_end_date argument fits?",
+    "optionA": "\"7/1\"",
+    "optionB": "\"6/1\"",
+    "optionC": "\"12/31\"",
     "optionD": "\"6/30\"",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "TOTALYTD takes the year-end date as a date string, so a June 30 fiscal year end is passed as \"6/30\". A month number such as 6 is how CALENDARAUTO takes its fiscal year-end month."
+    "explanation": "The fiscal year ends on June 30. TOTALYTD accepts a date string in the client locale, so \"6/30\" works for US English."
   },
   {
     "type": "PL300",
@@ -1726,14 +1726,14 @@
     "state": "ALL",
     "questionId": "PL300-RPT-012",
     "category": "pl300Reports",
-    "question": "You drill down in a column chart, but the other visuals on the page do not change. Which setting changes that?",
-    "optionA": "Edit interactions set to Filter for each",
-    "optionB": "Drillthrough on a target page",
-    "optionC": "Sync slicers across the page",
-    "optionD": "Apply drill down filters to Entire page",
+    "question": "A designer sets Apply drill down filters to Entire page for a chart in Power BI Desktop. Which actions update the other visuals as the user explores its hierarchy?",
+    "optionA": "Drill down only",
+    "optionB": "Drill up only",
+    "optionC": "Neither drill down nor drill up",
+    "optionD": "Drill down and drill up",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Drilling down in a visual does not filter the other visuals unless Apply drill down filters to is set to Entire page."
+    "explanation": "With Entire page selected, other visuals reflect the current level and selection as the user drills in either direction."
   },
   {
     "type": "PL300",
@@ -2146,14 +2146,14 @@
     "state": "ALL",
     "questionId": "PL300-USE-010",
     "category": "pl300Storytelling",
-    "question": "A report page tooltip would need a slicer that users can click. What should you use instead?",
-    "optionA": "Larger tooltip page size",
+    "question": "Users want to right-click a product in a chart and open details filtered to that product, with slicers they can adjust. What should the report author create?",
+    "optionA": "Report page tooltip",
     "optionB": "Drillthrough page",
-    "optionC": "Tooltip with Keep layers on",
-    "optionD": "Visual header tooltip",
+    "optionC": "Report bookmark",
+    "optionD": "Page navigator",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Report page tooltips are not interactive, so content that needs slicers or scrolling belongs on a drillthrough page."
+    "explanation": "A drillthrough page receives the selected product as a filter and supports interactive slicers. A report page tooltip cannot accept slicer selections."
   },
   {
     "type": "PL300",

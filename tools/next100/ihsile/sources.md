@@ -141,6 +141,9 @@ https://docs.audioscan.com/userguides/archive/Verifit2UsersGuide_4.18.pdf
 
 https://www.audiologyonline.com/articles/verifit-directional-mic-test-evaluating-15371
 
+- ASHA Hearing Aids for Adults, read 2026-12-21. https://www.asha.org/Practice-Portal/Professional-Issues/Hearing-Aids-For-Adults/
+  ILE-INT-036, ILE-FIT-002
+
 - Ontario Infant Hearing Program, Protocol for the Provision of Amplification, 2019, read 2026-12-21. https://www.uwo.ca/nca/pdfs/clinical_protocols/IHP_Amplification%20Protocol_2019.01.pdf
   ILE-CON-015
 
@@ -149,9 +152,6 @@ https://www.audiologyonline.com/articles/verifit-directional-mic-test-evaluating
 
 - Audioscan Verifit User Guide, version 4.18, 2019, read 2026-12-21. https://docs.audioscan.com/userguides/archive/Verifit2UsersGuide_4.18.pdf
   ILE-CON-029, ILE-FIT-011
-
-- ASHA Hearing Aids for Adults, read 2026-12-21. https://www.asha.org/Practice-Portal/Professional-Issues/Hearing-Aids-For-Adults/
-  ILE-FIT-002
 
 - Dave Smriga, The Verifit Directional Mic Test, 2015, read 2026-12-21. https://www.audiologyonline.com/articles/verifit-directional-mic-test-evaluating-15371
   ILE-FIT-019

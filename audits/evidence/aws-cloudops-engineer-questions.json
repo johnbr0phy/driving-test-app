@@ -22,7 +22,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "64f6327c9916f211bae96c3c6fc42930a65b1dcfe2fca1beb0ace43e8a4ff959",
+        "revision": "42c542478c083e201d5ea7f396c6751ad8216de52f03f00e2d3ec19b08f6138e",
         "reviewer": "independent-g3-review",
         "reason": "A missing checked resource specifically receives DELETED, and one such drift sets the stack to DRIFTED. MODIFIED, unchecked and synchronized states do not describe that pair.",
         "math": "none",
@@ -50,7 +50,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bffa98eeae5d47de69aae32a41f9aedbbba115ea4b411d1d4462b75c3ce30728",
+        "revision": "f6216a94aff70fbaf39932fc5613a537156d41cf66c1c15df6419ffbbc3600fb",
         "reviewer": "independent-g3-review",
         "reason": "DeleteStack accepts logical identifiers of the retained resources in DELETE_FAILED. A bucket name or ARN is physical identification, while the stack identifier targets the wrong object.",
         "math": "none",
@@ -78,7 +78,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9296a0dcbc7ca56ade2311607d4b3b58ef954cf06d78f8d59f95ad49ea5d1215",
+        "revision": "b7a719351101ccbde7e09b401a36910fe4aa1b6d98bbd81e77345da78b4b1213",
         "reviewer": "independent-g3-review",
         "reason": "The limit is a maximum per Region. One failure in each reaches but does not exceed either limit, with neither a global sum nor a per-account test.",
         "math": "none",
@@ -106,7 +106,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "190ba05e62b8f14ffefc23ea353e7292088e150b4e68cad0f379eb0b9edb4925",
+        "revision": "6519458687d30e98e8aec25b321508b468ff7f298e1f9bc7fe029f9ab20a9c38",
         "reviewer": "independent-g3-review",
         "reason": "PatchRule measures approval days from the matching release date. Scanning, baseline setup and installation attempts do not start that clock.",
         "math": "none",
@@ -134,7 +134,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7c8a04c6a173f799729a74c62542c45195885fad3fd055d7505066aadcd037a5",
+        "revision": "31af70595cc421107d89642ee8fb3a4d11ef4365c6490319aee7a627903589b5",
         "reviewer": "independent-g3-review",
         "reason": "Scan reports the compliance state. The documented operation neither installs nor schedules patches and does not prompt a reboot.",
         "math": "none",
@@ -162,7 +162,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1b7860991515a9fad74ca97b06ac06faa0a79d60811b684e69414c5ffa510389",
+        "revision": "b598eb42902bb113ad695add51b045637eedecc75fcc2da599fd1a54c56c1178",
         "reviewer": "independent-g3-review",
         "reason": "Access Analyzer derives actions and services from dated CloudTrail activity. Resource snapshots, usage counters and network flow records do not supply this policy-generation history.",
         "math": "none",
@@ -190,7 +190,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cddc28fbf51eda875a9dfc9a8af058c460e406446fb7e4e96cdfffac1d06dd27",
+        "revision": "934ff77fd67abb227005ec0fd9231e438776682cc5098d982715f20d29f12e99",
         "reviewer": "independent-g3-review",
         "reason": "Config remediation is expressly defined in managed or custom Automation documents. A command, policy or session document does not fulfill that remediation contract.",
         "math": "none",
@@ -225,7 +225,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3ce18d6633809c8e16e233144b7ffb645176e2e58ff0f21847286db3e81f360a",
+        "revision": "e80c5b9f773c3d2083cfc30dcfb827fa053d9eced870f5c585feb811969485bd",
         "reviewer": "independent-g3-review",
         "reason": "Only EBS-root instances support stopping. An instance-store root permits termination with protection off, excluding stopping, both and neither.",
         "math": "none",
@@ -253,7 +253,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "188252ed67d398b1c3b0d9c73b3a2fe96bef6350a6a5078b9353954cee20a806",
+        "revision": "53748b2ac84022b93782f764e6e5a4e9b73f1cd6cbc75c63cf38357616aebf8b",
         "reviewer": "independent-g3-review",
         "reason": "Each published custom dimension combination is distinct. Only the exact two-dimensional pair was published, so individual dimensions and the empty set cannot retrieve those statistics.",
         "math": "none",
@@ -281,7 +281,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b6a6c13fbad68de776c440082399bafea17a4fd967cb33b0f56ebd0c9e7ac9f1",
+        "revision": "06a7ed3b73cfd712eda22c609702f547e26140cc5f56c5ac96d132d6b91c5bf0",
         "reviewer": "independent-g3-review",
         "reason": "The CloudWatch percentile example directly gives the upper tail at p95 as approximately five percent. Ninety-five is the opposite tail, and neither the median nor decile describes this cutoff.",
         "math": "none",
@@ -309,7 +309,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "be28d123d6703f176108cea40d0389f10776e6c1eae6bce6f9dac2df736fc439",
+        "revision": "d20c8ba844d43f3ff1f091428ca6b64f7e96ef0c51094647b1343458cfac328c",
         "reviewer": "independent-g3-review",
         "reason": "The runbook definition assigns schema 0.3 to Automation and explicitly distinguishes the Command, Policy and Session types.",
         "math": "none",
@@ -337,7 +337,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "35e60b1e519dcec5b23da53c1717c3a98d4fbe9a90a46782e9cba03f9faa7446",
+        "revision": "90b17fc8b16010eb63f04099f9baaa3a0e33eeb3e51b804dbd8f63ecf5a2625d",
         "reviewer": "independent-g3-review",
         "reason": "The source allows custom scripts on both sides of image updates. A single phase or a first-boot-only hook understates the documented behavior.",
         "math": "none",
@@ -365,7 +365,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d6c97758278a3194aa77c20d0f75292dd7eb371ad1c676f8a099130e31fdf032",
+        "revision": "5c3568a1844a865cc1fa78b1f64f595f574d5d1ae2f847ff9294984ed4c1fe13",
         "reviewer": "independent-g3-review",
         "reason": "The lifecycle example counts from upload initiation. No part transfer or later rule activation restarts that seven-day eligibility period.",
         "math": "none",
@@ -393,7 +393,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f4dcd7f3cb64c7c83c4e22d477dc77d1d5481a563ce7c143f744a2f3fa73315a",
+        "revision": "5d719da6a48a011970234d0cab29406e60734ec80f73ca856bdb904147ed6c41",
         "reviewer": "independent-g3-review",
         "reason": "Virtual-hosted requests and a period-free DNS name are both mandatory. Each alternative violates the name requirement, the addressing style or both.",
         "math": "none",
@@ -428,7 +428,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0f71baec03b62b7e37cc6fcc50ea8bd3f82eadd1799b5feb015ea9a66dd957a4",
+        "revision": "b6aef54db9086f95aab89f7d1f081af6b77a18e293c491a895ca6ca24bbdb460",
         "reviewer": "independent-g3-review",
         "reason": "The stateful gateway forwards responses to outbound IPv6 traffic and blocks new inbound flows. This excludes both categories together, neither, and unsolicited requests alone.",
         "math": "none",
@@ -456,7 +456,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5dad1fc134430531d886b1048df03f2a00b5d470f0d653754564ef3a2d6f0268",
+        "revision": "6e200ecfe5b70694e8b4f7265461d9f4ca790b585156f7a44dd463118a798633",
         "reviewer": "independent-g3-review",
         "reason": "The interface endpoint prerequisites require both VPC hostname and resolution attributes. Every competing combination omits at least one prerequisite.",
         "math": "none",
@@ -484,7 +484,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "29e7037e76b20402b98282f2e1a5bdb9314b775765f008e01922fc1f04827c2f",
+        "revision": "254f10004d7c0d68d47288db9a6833239571954d420009a9c685c388991a6276",
         "reviewer": "independent-g3-review",
         "reason": "PrivateLink creates one interface and address in each chosen subnet. Neither shared addressing, concentration in the first subnet nor two addresses per IPv4 subnet matches that model.",
         "math": "none",
@@ -512,7 +512,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e7db9d397c954e0b9f4c3f621190669fba6b53309d9e11a7d3d2e978e40e6650",
+        "revision": "7bde50abc3fc5d40328b1ce5228e376731a4a44343d5d54af59bbf0af7622cab",
         "reviewer": "independent-g3-review",
         "reason": "The documented flow guarantee is a stable attachment Availability Zone, with no corresponding guarantee for NAT ports, route contents or the host count.",
         "math": "none",
@@ -540,7 +540,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "465753d1771b62b01c5e1979c56e0b89f21494f5c683bf24ecb9528a1c5390ba",
+        "revision": "e79389e9abf2484d7d9175029e026fa63e6095d98d8f4c91e9f63a849d61fede",
         "reviewer": "independent-g3-review",
         "reason": "The best network response time is the latency policy criterion. Geographic policies use location, and failover chooses on health rather than relative delay.",
         "math": "none",
@@ -568,7 +568,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c29069da9da5c89e4fe346021bfbb34568dd7da88af106722cd94a8519b77975",
+        "revision": "d06c10b614032d7f5d7586f044e2bbc0c3aa71e237a9b44619d072a94889bbfe",
         "reviewer": "independent-g3-review",
         "reason": "Scaling policies continue under the scheduled bounds. Eight lies between four and ten, excluding a fixed target, prior bounds and a scale-in-only restriction.",
         "math": "none",
@@ -603,7 +603,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1631b4139605bebd6ebf08b8a34416b80e1175b2bdfc8aa2f1bc7ab82ee2ca0e",
+        "revision": "a65be29c5099b0ead0e4b375242580d6142ad79b7c9ddcc04c56f940e7442c07",
         "reviewer": "independent-g3-review",
         "reason": "The default HTTP/1.1 success code is 200. A prompt 302 is a received code outside the matcher, excluding timeout and unused or initial states.",
         "math": "none",
@@ -631,7 +631,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cfe7c3ac049cc55e255449f6ea9b37cef76c72ade345d1cc63709e017fcb02db",
+        "revision": "2ae18442e2a24804845b7ed935ff8238196c062402ebad023b0344efdbfe8894",
         "reviewer": "independent-g3-review",
         "reason": "Failover explicitly switches to a standby in another zone. It is neither a restart of the existing primary, promotion of a separate read replica nor an isolated standby reboot.",
         "math": "none",
@@ -659,7 +659,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "20902cd3a7e74ce11979d251cf6736aa0d9c55d0cf14e3af4bc91dfe6aae4927",
+        "revision": "75a670ff9afe378b6593eb31bb30df35818dde195070f587b11f3e9b9d3b74dc",
         "reviewer": "independent-g3-review",
         "reason": "The reader endpoint distributes connections, leaving queries and transactions on their existing connection. It does not divide individual queries or their pages among replicas.",
         "math": "none",
@@ -672,6 +672,167 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://docs.amazonaws.cn/en_us/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html": "7df5f52923ec58e10531fa1487db56ce524fca6e81909b7925973be28b8dd41b"
+      }
+    },
+    "SOA-MON-026": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "How it works",
+          "quote": "Every hour, CloudTrail also creates and delivers a file that references the log files for the last hour and contains a hash of each. This file is called a digest file. CloudTrail signs each digest file using the private key of a public and private key pair.",
+          "claim": "CloudTrail delivers a signed digest each hour. To check the logs, run the validation separately with the AWS CLI or your own solution."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Enabling validation and validating files",
+          "quote": "Enabling log file integrity validation allows CloudTrail to deliver digest log files to your Amazon S3 bucket, but does not validate the integrity of the files. For more information, see Enabling log file integrity validation for CloudTrail. To validate the integrity of CloudTrail log files, you can use the Amazon CLI or create your own solution.",
+          "claim": "CloudTrail delivers a signed digest each hour. To check the logs, run the validation separately with the AWS CLI or your own solution."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6382b2ef2363185122eb10d6151e61400f1b38f0b058db78c0278c1940c2e78e",
+        "reviewer": "independent-g3-review",
+        "reason": "Enabling this option delivers signed hourly digests referencing file hashes to S3. Individual file signing and validation or reporting are outside this automatic step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html": "57e5bac8f9fb32feb6608906ed673849d43c5b6ae3c918e2bef50a1a5b2c0318"
+      }
+    },
+    "SOA-NET-011": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-gateway.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Gateway endpoints, Security, outbound network ACL example",
+          "quote": "You can't reference prefix lists in network ACL rules, but you can get the IP address ranges for the service from its prefix list. Destination Protocol Port range service_cidr_block_1 TCP 443",
+          "claim": "Network ACL rules take IP address ranges. Use the S3 CIDR blocks from the service prefix list, since the rules cannot reference its ID."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fdf69ac47e1808487ab10dc90c2599ad55ed5553ef86a68da36124f7b1639b5f",
+        "reviewer": "independent-g3-review",
+        "reason": "Outbound ACLs take service CIDR blocks extracted from the prefix list. They cannot accept a list ID, an endpoint network interface or a DNS name for this gateway endpoint.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/vpc/latest/privatelink/vpce-gateway.html": "5cc61da84a0d433f1cbaaba4851f653c84c5f7bc5fbb38da55281747269bfb1d"
+      }
+    },
+    "SOA-NET-021": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/vpc/latest/userguide/flow-log-records.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Flow log records, Available fields, action",
+          "quote": "The traffic was rejected. For example, the traffic was not allowed by the security groups or network ACLs, or packets arrived after the connection was closed.",
+          "claim": "VPC Flow Logs can show REJECT for packets that arrive after a connection closes. The action alone does not establish that a security group or network ACL blocked the traffic."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26cb5662338a4c4e4576ee386da558cb934a69d252fc6f61d5cd618d03656b4a",
+        "reviewer": "independent-g3-review",
+        "reason": "The action definition includes late packets after closure even if rules allow traffic. Neither an application denial nor TCP window flow control is that VPC rejection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/vpc/latest/userguide/flow-log-records.html": "6a0f6eae50b5ef507818f65a8a07d9bfb32edb5916c5b9fb18cc5b2903e78090"
+      }
+    },
+    "SOA-MON-003": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Two out of three alarm, second row",
+          "quote": "In rows 1 and 2, the alarm always goes to ALARM state because 2 of the 3 most recent data points are breaching. In row 2, the two oldest data points in the evaluation range are not needed because none of the 3 most recent data points are missing",
+          "claim": "Only the three most recent points matter when none is missing. The final X O X contains two breaches, which need not be consecutive."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Two out of three alarm, evaluation period and example",
+          "quote": "Datapoints to Alarm is only 2 while Evaluation Periods is 3. This is a 2 out of 3, M out of N alarm. The evaluation range is 5. This is the maximum number of recent data points that are retrieved and can be used in case some data points are missing. Data points # of missing data points Missing Ignore Breaching Not breaching 0 - X - X 0 ALARM ALARM ALARM ALARM 0 0 X 0 X 0 ALARM",
+          "claim": "Only the three most recent points matter when none is missing. The final X O X contains two breaches, which need not be consecutive."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f025550552a6bfb0582baba2c2eab9dbbdfc6c10ece0ea082b6fabe80076e5ea",
+        "reviewer": "independent-g3-review",
+        "reason": "The last three points contain one, one, two and one breaches respectively. Only X O X among those windows meets two of three, with no missing data.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html": "e39df77359088652004cfa40ae49a838a29bbba4aa1c36c7b5b0b33fcc060c1c"
+      }
+    },
+    "SOA-DEP-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Continue rolling back an update",
+          "quote": "A stack in the UPDATE_ROLLBACK_FAILED state can't be updated, but it can be rolled back to a working state (UPDATE_ROLLBACK_COMPLETE). After returning the stack to its original settings, you can try to update it again.",
+          "claim": "The stack is in UPDATE_ROLLBACK_FAILED. Use continue-update-rollback to return it to a working state before trying a new update."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "CLI steps",
+          "quote": "Use the continue-update-rollback command with the --stack-name option to specify the ID of the stack that you want to continue to roll back.",
+          "claim": "The stack is in UPDATE_ROLLBACK_FAILED. Use continue-update-rollback to return it to a working state before trying a new update."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bbb6357fa5907fca1368cbd5875cd11a9f0da1fa6c7e489475cb1ab03993d4e5",
+        "reviewer": "independent-g3-review",
+        "reason": "A failed rollback requires continue-update-rollback after the cause is resolved. Cancellation, a fresh update and a rollback command for other stack states cannot resume this failed update rollback.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html": "9942423872e4e5ee5ce5bec61bbcc1825ee9b6e6248e24ae7beb4d4150de0633"
       }
     }
   }

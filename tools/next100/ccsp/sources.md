@@ -194,6 +194,8 @@ Checked 2026-12-04.
 
 Rechecked the following items against the primary sources listed below.
 
+https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf
+
 - NIST SP 800-88 Rev. 2, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf
   CCSP-CON-018
 
@@ -213,7 +215,19 @@ Rechecked the following items against the primary sources listed below.
   CCSP-OPS-001
 
 - NIST SP 800-115, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf
-  CCSP-OPS-015
+  CCSP-OPS-015, CCSP-OPS-012
 
 - NIST SP 800-34 Rev. 1, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf
   CCSP-PLT-007
+
+- NIST SP 800-125, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf
+  CCSP-CON-015, CCSP-PLT-023
+
+- NIST SP 800-86, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf
+  CCSP-DAT-030
+
+- EDPB Guidelines 3/2018 on the territorial scope of the GDPR, read 2026-12-21. https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf
+  CCSP-LEG-010
+
+- NIST SP 800-190, read 2026-12-21. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-190.pdf
+  CCSP-DAT-020

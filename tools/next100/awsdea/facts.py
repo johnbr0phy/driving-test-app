@@ -29,12 +29,12 @@ FACTS = [
     # TRN: transformation and processing (task 1.2)
     ("F040", "TRN", "rule", "AWS Glue job bookmarks default to Disable when no bookmark option is set, so such a job reprocesses the whole dataset on every run.", "GLUE-BKM"),
     ("F041", "TRN", "rule", "For Amazon S3 sources, Glue job bookmarks track object last-modified times, so a file that is changed is processed again.", "GLUE-BKM"),
-    ("F042", "TRN", "rule", "For JDBC sources, Glue job bookmarks track a bookmark key, by default a sequentially increasing primary key, so they catch new rows but not updated rows.", "GLUE-BKM; GLUE-WP"),
+    ("F042", "TRN", "rule", "For JDBC sources, Glue can use a primary key by default if its values increase or decrease sequentially without gaps. Updating other columns leaves that key unchanged.", "GLUE-BKM; GLUE-WP"),
     ("F043", "TRN", "rule", "A Glue job saves its bookmark state only when the script calls job.commit, and each source needs a transformation_ctx.", "GLUE-BKM"),
     ("F044", "TRN", "rule", "The Pause bookmark option runs a Glue job on the data after the last bookmark without updating the bookmark state.", "GLUE-BKM"),
     ("F045", "TRN", "rule", "Resetting a Glue job bookmark makes the next run reprocess all data, but it does not delete files the job already wrote to the target.", "GLUE-BKM"),
     ("F046", "TRN", "number", "One AWS Glue DPU provides 4 vCPU and 16 GB of memory.", "GLUE-JOB"),
-    ("F047", "TRN", "condition", "The Glue G.025X worker type is meant only for low-volume streaming jobs.", "GLUE-JOB"),
+    ("F047", "TRN", "condition", "AWS recommends G.025X for low-volume streaming on Glue 3.0 or later. Each worker has 2 vCPUs and 4 GB of memory.", "GLUE-JOB"),
     ("F048", "TRN", "condition", "The Glue Flex execution class lowers cost for non-urgent jobs such as tests and one-time loads, and is not for time-sensitive jobs.", "GLUE-JOB"),
     ("F050", "TRN", "rule", "Gzip-compressed files cannot be split for parallel reading, but bzip2-compressed files can.", "GLUE-WP; ATH-DATA"),
     ("F051", "TRN", "number", "AWS Glue guidance targets output files of about 128 MB to 1 GB each.", "GLUE-WP"),
@@ -179,7 +179,7 @@ FACTS = [
     ("F223", "SEC", "number", "CloudTrail event history shows the last 90 days of management events in a Region with no trail and no charge.", "CT-HISTORY"),
     ("F225", "SEC", "rule", "CloudTrail Lake event data stores can be queried across attributes, Regions and an organization's accounts, unlike event history.", "CT-HISTORY"),
     ("F227", "SEC", "rule", "Amazon Macie analyzes objects in S3 general purpose buckets only, so RDS or DynamoDB data must be exported to S3 first.", "MACIE-DISC"),
-    ("F228", "SEC", "rule", "Macie automated sensitive data discovery samples representative objects daily, while a discovery job analyzes chosen buckets once or on a schedule.", "MACIE-DISC"),
+    ("F228", "SEC", "rule", "Macie automated sensitive data discovery samples representative objects daily, while a discovery job analyzes chosen buckets once or on a schedule. A sampling depth below 100% selects eligible objects at random for full analysis.", "MACIE-DISC"),
     ("F229", "SEC", "rule", "A Macie custom data identifier is a regular expression, optionally refined by character sequences and a proximity rule.", "MACIE-DISC"),
     ("F230", "SEC", "rule", "A Macie allow list names text that Macie ignores even when it matches a managed or custom data identifier.", "MACIE-DISC"),
 ]

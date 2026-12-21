@@ -22,7 +22,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4aca7a72eda36368218a6319d3b0d2808e47b6bd896b82a08998e5080e44df3f",
+        "revision": "bcb90114befb22f3f74ac7dc9dd0cd40a366a323f563e64d1c7551579bfa14e0",
         "reviewer": "independent-g3-review",
         "reason": "Each record must supply event time together with its identifier. No separate partition, label or row version field defines the observation in Feature Store.",
         "math": "none",
@@ -50,7 +50,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a25ae0e125b229f9ac70ee4e284e3e276d585a87b38d155943c09414fa9f5978",
+        "revision": "1ab26fd2ea89737002f21fa5970044e93e856715514b4d441fb456024aec450f",
         "reviewer": "independent-g3-review",
         "reason": "The GetRecord contract is online-only and produces an empty result on a missing identifier. It neither reaches offline history nor fabricates nulls or raises the listed exception.",
         "math": "none",
@@ -78,7 +78,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "eca5be57731735c98abfa1c3fa540064e6a7a945107e8c66f42f9e84df012fd8",
+        "revision": "bfbcbecbde63743dd5367f735721c73df546c189db722f7c1a190f78ff7fbb41",
         "reviewer": "independent-g3-review",
         "reason": "With both stores enabled, TargetStores can send data to one or both. Each competing option incorrectly restricts which combination is valid.",
         "math": "none",
@@ -106,7 +106,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4feaf980b84f8e504532b7d3c3e7d407fa38ae25e5bcb032961851ab0669639b",
+        "revision": "d859504add08adeb38bee9dd4e42c77e84cb2b91dd858eb42fb542f2c888b85d",
         "reviewer": "independent-g3-review",
         "reason": "The similarity embedding maps close spellings to nearby values for noisy categories. Ordinal positions, frequency counts and isolated one-hot labels lack that relation.",
         "math": "none",
@@ -134,7 +134,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "32ebce2b7390f9cd36a0b891a65027e714b32df7a0359f178f14d7decb76212d",
+        "revision": "49c496636a6c2f7fcf3b9b7082bd8c784a03ad320eec7f2347213c57f9c0cbf9",
         "reviewer": "independent-g3-review",
         "reason": "CDD explicitly compares outcomes for facets as a whole and within subgroups, with the documented signed range. The listed distribution distances do not implement this subgroup criterion.",
         "math": "none",
@@ -162,7 +162,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "21b33b0da8f5ab7fb863f32a8daba530258017ac43415f27ad2cde08d67abdcf",
+        "revision": "39eef7494cce5c9997a8741d9dfb6de3a563cf7b459ccf6f6d073a17d13ef49f",
         "reviewer": "independent-g3-review",
         "reason": "MaxTokens sets a token limit and OverlapPercentage uses a percentage. Neither character counts nor overlap expressed directly in tokens matches these fields.",
         "math": "none",
@@ -190,7 +190,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "460ed2b1bb04c1c66159472a31a71e004d695f8ece7b9f95e30f9d07a46841c8",
+        "revision": "a2bd2b78c248e99a764479ce98bdff1d462c4bbfacb07bad384890edd3a95a63",
         "reviewer": "independent-g3-review",
         "reason": "The asynchronous inference guide pairs S3 results with optional SNS outcome notifications. The queue, event bus and stream are not the named direct mechanism.",
         "math": "none",
@@ -218,7 +218,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8b8431e6e289952cf3ee1b8b6feb180704f0afee2fa90b3fb229134c5e8ebe6c",
+        "revision": "1a977f1e6ac683e62162afe1ce744ce7fa6cf19b146f2d6664c61ff58211da48",
         "reviewer": "independent-g3-review",
         "reason": "Provisioning can equal the maximum. Nineteen and twenty are allowed while twenty-one exceeds it, ruling out both restrictive and excessive sets.",
         "math": "none",
@@ -246,7 +246,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4fde7ecb05d69c53b24e25e879ce3be400c6fbd8be253e6b168984fd5d14a26f",
+        "revision": "c09de5eb173a4a5b51e9dc12df911253b4cd5c7f5faa38df771aee692b52f723",
         "reviewer": "independent-g3-review",
         "reason": "The weight update adjusts subsequent variant traffic without redeployment. Per-request targeting and configuration creation or replacement answer different needs.",
         "math": "none",
@@ -281,7 +281,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dade22bc2dc2b9541a41e61576d495effa8f56869dd86068f7ff860eb7308df9",
+        "revision": "e750232d8e9cad316f8867a486f5874966cf2cac6b43e4015f7b5a4f87396592",
         "reviewer": "independent-g3-review",
         "reason": "InvokeEndpoint ties the target host name to direct invocation. A serial pipeline visits each container, while testing and variant distribution are not individual host-selection modes.",
         "math": "none",
@@ -310,7 +310,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7c41e3502a69bf5b4ebcd76621c569970f96955ab2143ee0162ce239b2b10979",
+        "revision": "818587d3f6293b03cac625c15191066a46cfec2027f39c83a35fe4ef64d0efb2",
         "reviewer": "independent-g3-review",
         "reason": "The SDK marks Name and RatingMethod as required and explicitly calls Description optional. With Name supplied, the rating method is the sole remaining mandatory field.",
         "math": "none",
@@ -345,7 +345,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b42dacda541d95cffa6994b7afb57cc4ade8d89428d9ff958148d405f8585b81",
+        "revision": "8abc3dc636ee89c21bc2f19866bad7de81118c6020ba5a77cb4892436ae3e1aa",
         "reviewer": "independent-g3-review",
         "reason": "Only ApplyGuardrail accepts the existing content for evaluation and returns action and assessments. The other operations concern guardrail definitions and versions.",
         "math": "none",
@@ -380,7 +380,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e6354e532679683df30413a8f0808f9f6e50d6d2606345860b2ad56ce3005155",
+        "revision": "fa9e14c49c223e690fcf342f69e7eeb8d5e5b106601d6369eb9a26fdf2daddfc",
         "reviewer": "independent-g3-review",
         "reason": "The isolated VPC needs an interface endpoint for CloudWatch Logs as explicitly documented. Gateway, load balancer and peering options cannot substitute for that service endpoint.",
         "math": "none",
@@ -394,6 +394,97 @@
       "documents": {
         "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/train-vpc.html": "4d5cc13f46c3316e68453263c18007c6f55431d81e3d46681b5040812fdeb46c",
         "https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest/logs/cloudwatch-logs-and-interface-VPC.html": "0a089e5e69562f534c1e5e86b41f704cc486a6cc32b221af31b7dbb16e562398"
+      }
+    },
+    "MLA-DAT-041": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/data-wrangler-transform.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Split data, Split by key",
+          "quote": "Avoids data with the same key occurring in more than one split. For example, if you have a dataset with the column 'customer_id' and you're using it as a key, no customer id is in more than one split.",
+          "claim": "The key is user_id. All records for user 1001 stay together in validation, leaving none in the training or test sets."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c8831ad78ca11321ab7c5e3e8a0871978367b81d3284da0de6d19d6acc155ad",
+        "reviewer": "independent-g3-review",
+        "reason": "Split by key keeps one user ID in exactly one set. Placing this user in validation excludes both training and test, including their combination.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/data-wrangler-transform.html": "929b7857c15af7317c253008217ef10a019e15153437bc559e13596ad860c9f1"
+      }
+    },
+    "MLA-DEP-020": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/deployment-guardrails-blue-green.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Baking period and auto-rollbacks",
+          "quote": "If any of the pre-specified alarms trip during any baking period, then all endpoint traffic rolls back to the blue fleet. The baking period helps you to build confidence in your update before making the traffic shift permanent. Auto-rollbacks. You can specify Amazon CloudWatch alarms that SageMaker AI uses to monitor the green fleet.",
+          "claim": "An alarm selected for the deployment triggers automatic rollback during any baking period. All endpoint traffic returns to the blue fleet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "713805c5769c9ba7747c7a6775db4ad7b4b1daf7e8ec6177192b2ec6dd99ba8c",
+        "reviewer": "independent-g3-review",
+        "reason": "An alarm configured for the baking period returns all endpoint traffic to blue. Both retaining or increasing green traffic and removing blue conflict with rollback.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/deployment-guardrails-blue-green.html": "ecd9991c3f6c5cfb8d8ba1b4a76b0c2228a851a407d1338430e3f55fe688a584"
+      }
+    },
+    "MLA-DEP-021": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/deployment-guardrails-blue-green.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Blue/green deployment lifecycle",
+          "quote": "In a blue/green deployment, SageMaker AI provisions a new fleet with the updates (the green fleet). Then, SageMaker AI shifts traffic from the old fleet (the blue fleet) to the green fleet. Once the green fleet operates smoothly for a set evaluation period (called the baking period), SageMaker AI terminates the blue fleet.",
+          "claim": "The original fleet stays available for rollback during the baking period. SageMaker AI retires it after the new fleet completes that period successfully."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/deployment-guardrails-blue-green.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Baking period",
+          "quote": "If any of the pre-specified alarms trip during any baking period, then all endpoint traffic rolls back to the blue fleet.",
+          "claim": "The original fleet stays available for rollback during the baking period. SageMaker AI retires it after the new fleet completes that period successfully."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7fbf1ecbed620576a9955827a5e41d3302bdb11f8a8f950ead175179ff484f2",
+        "reviewer": "independent-g3-review",
+        "reason": "SageMaker terminates blue after green operates successfully through the evaluation period. All other times precede that completion and retain the rollback fleet.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/sagemaker/latest/dg/deployment-guardrails-blue-green.html": "ecd9991c3f6c5cfb8d8ba1b4a76b0c2228a851a407d1338430e3f55fe688a584"
       }
     }
   }

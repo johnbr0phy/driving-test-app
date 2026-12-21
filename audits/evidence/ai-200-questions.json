@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2640f52078f8aa795972a533da823bb1e2893054c471a8ad804f5d418c7c32e3",
+        "revision": "24cc9db308714db491900b602a0a20e58c5fe1e22f08943f7da8d2653e414530",
         "reviewer": "independent-g3-review",
         "reason": "The classic custom-container default is 80. Its documented override is WEBSITES_PORT with 8080, excluding the unchanged port or either differently named variable.",
         "math": "none",
@@ -57,7 +57,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3647207f050f2fa0814412da29ccf850d48312c32406125f738234460464cc1b",
+        "revision": "872ad2a1dc7e6023c95ecca07ae8774cf991f27c69575be60c0779c93b851659",
         "reviewer": "independent-g3-review",
         "reason": "AcrPull provides the read-only image grant and the managed credentials setting must be true. AcrPush would allow uploads and false would disable this authentication path.",
         "math": "none",
@@ -86,7 +86,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "00e7fa36160a4f26ffbe2f6e16f4399d3a580d51322f31a17beb580d51d9991f",
+        "revision": "fbe190b611c6992c42f4ee8b2c50bfcab7670b6a2e59fe0cd2772c3aabba9c36",
         "reviewer": "independent-g3-review",
         "reason": "App Service normally refreshes its versionless Key Vault reference every 24 hours. No shorter alternative or two-day period matches that cache cycle.",
         "math": "none",
@@ -114,7 +114,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "43db9fc1f16f20b09ff6b136f6f46f33085c93554ec67f25a7c98f86f2f931cf",
+        "revision": "403ec7ec6604b3ccefe4997e6893ec718cb028a5bf1abf1f49dde2191ff611c2",
         "reviewer": "independent-g3-review",
         "reason": "The route parameter dictionary uses the placeholder name id. Query parameters would access 7 and looking up the literal 42 as a key cannot retrieve the captured segment.",
         "math": "none",
@@ -142,7 +142,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "27a4b11c82c5d0b4c6eedf542aacfe100118a2bbc94b0120fbc80cc576934a25",
+        "revision": "5c9451191dcd44611c7fdf8874b21fe0fd48620bc57f43463fe2551a41a7e357",
         "reviewer": "independent-g3-review",
         "reason": "The no-argument fallback explicitly reads APPLICATIONINSIGHTS_CONNECTION_STRING. Neither the abbreviation, OTLP endpoint nor instrumentation key is that variable.",
         "math": "none",
@@ -170,7 +170,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "56a03cb291c54b045296cf168d27d82d9a6b38961481a8baead03cbeae7f9e4e",
+        "revision": "7bfbae88dd420715dd57544b20b7f9a7860bc26c47dd3d2e6bc74ffe83332aa8",
         "reviewer": "independent-g3-review",
         "reason": "The documented nesting is library name then enabled. Setting only Flask false keeps default Django tracing, whereas a scalar, disabled list or inverted nesting violates the option schema.",
         "math": "none",
@@ -219,7 +219,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cb4ccdacea59f25b3c4a5adad2fea0c01350c5e0e4b2bf6461921224c41e0c68",
+        "revision": "ca494d84898eef1d5dc4b11fd290205b9cad17ee7f3d487ca8355e3501209f96",
         "reviewer": "independent-g3-review",
         "reason": "Top sorts descending by default, so the largest DurationMs values lead. Ascending yields the fastest, and taking rows before sorting limits the candidate set prematurely.",
         "math": "none",
@@ -249,7 +249,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0cf57191d1d65fe0f6cd32e1b3cae64034cd73d5c796ee1da8fea7329fe975fa",
+        "revision": "0fec8a0cbff496d84cb3e2cb0384f73af4ab9d3be00f85c969a1669588491e8f",
         "reviewer": "independent-g3-review",
         "reason": "Enabled expiration dead-lettering moves the active message. Deferred messages are explicitly exempt, excluding both, neither and deferred-only.",
         "math": "none",
@@ -284,7 +284,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "26c4368dbcaafa2100703f0bc57fddf2b77c92d8398f08b7f34e1afb96e1f85d",
+        "revision": "ae54a7d66859e7363fb92d519557cf4ddc8c72e8d027df99cd915ec4b2fbd2ea",
         "reviewer": "independent-g3-review",
         "reason": "The check-acr CLI reference requires a registry FQDN. A bare name, resource ID and image reference do not meet this host requirement.",
         "math": "none",
@@ -313,7 +313,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d75a5159c205993760548b8e19a1f8f35a910b0f21336c8bf1bc529b348f2e3f",
+        "revision": "038b51a86898867b77cd48febad766ad478641cd46f0997fbc4782d44abd9dd4",
         "reviewer": "independent-g3-review",
         "reason": "The documented allocation is per operation per connection. A global increase multiplies concurrent memory exposure, unlike a shared cache, stored-vector allocation or index setting.",
         "math": "none",
@@ -341,7 +341,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "726cef77486646c1352ed8d10c271097b993785e47c3025875d22c5aa0918107",
+        "revision": "ccf19ba15025a9c9bc8b3a5ca36366801244129bfb2e1795e1132c66d15d24a4",
         "reviewer": "independent-g3-review",
         "reason": "The Python SETEX example places seconds before the value. PSETEX uses milliseconds and either reversed argument order fails the requested lifetime.",
         "math": "none",
@@ -390,7 +390,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "db8759e540aac6e309b76d1ef4dcef0ff20e0d9106c040bc5805177a8a915585",
+        "revision": "c6354484013415627de9cbb77bbfc35c09f278b28299a0b8a4e4bc9f339879bd",
         "reviewer": "independent-g3-review",
         "reason": "The documented 30-day trigger for a secret is SecretNearExpiry. A key event has the wrong object and neither creation nor actual expiration supplies that advance warning.",
         "math": "none",
@@ -419,7 +419,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "eb68e154fb5c42cb5ea4e408c0c3c9a1cee16ea7363d8d4966e355eaf5736c3e",
+        "revision": "6a71535927fb99cc042c00f81eaf6cf73436f7c1698fd9a5187071c6718ed57b",
         "reviewer": "independent-g3-review",
         "reason": "With selectors omitted the provider loads unlabelled feature flags. A production filter needs explicit selection, and enabling the feature does not select all labels or just active flags.",
         "math": "none",
@@ -447,7 +447,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f7562df8e249e7733e56c9ef5dabaa1a9f1b7446b401df18c1e53cfa1840e0b4",
+        "revision": "271c061f97d016cffb730fc8e411e1117c0bcc16830bf94723f11587452faa9e",
         "reviewer": "independent-g3-review",
         "reason": "Literal prefix trimming must remove MyApp and its separator. The wildcard, omission of the colon and extra Db component all leave a different key.",
         "math": "none",
@@ -460,6 +460,41 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider": "16641e5b252d8bb8fd926dd35361ed1d77b2f5f203992de77dcb3c57289a88b6"
+      }
+    },
+    "AI200-MON-014": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "OpenTelemetry metric instruments, aggregation types",
+          "quote": "Histogram Min, Max, Average, Sum, and Count Asynchronous Gauge Average",
+          "claim": "Azure Monitor flattens a histogram into five aggregates. Sum and count accompany the minimum, maximum and average."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify",
+          "edition": "Microsoft Learn, Azure developer documentation",
+          "locator": "Histogram aggregation",
+          "quote": "Azure Monitor currently flattens the histogram instrument into the five supported aggregation types",
+          "claim": "Azure Monitor flattens a histogram into five aggregates. Sum and count accompany the minimum, maximum and average."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "596cbdb143039cd0a8a8811f9203805502e08884ba6a3c55a5678638ef98a630",
+        "reviewer": "independent-g3-review",
+        "reason": "The documented five aggregates include Sum and Count in addition to the three in the stem. Neither median nor variance is returned by this Azure Monitor histogram mapping.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify": "04b30ebcea704c9e4a6270bd840899b48a84095bc33354396d81d0acb98fcd0f"
       }
     }
   }

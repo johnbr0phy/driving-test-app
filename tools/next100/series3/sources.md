@@ -140,6 +140,8 @@ https://www.law.cornell.edu/cfr/text/17/1.55
 
 https://www.law.cornell.edu/cfr/text/17/15.00
 
+https://www.nfa.futures.org/rulebooksql/rules.aspx?ruleid=bylaw+1101&section=3
+
 - Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/1.55
   SERIES3-ACC-001
 
@@ -157,3 +159,6 @@ https://www.law.cornell.edu/cfr/text/17/15.00
 
 - NFA Proficiency Requirements, read 2026-12-21. https://www.nfa.futures.org/registration-membership/how-to-register/proficiency-requirements.html
   SERIES3-REG-009
+
+- National Futures Association Bylaws, read 2026-12-21. https://www.nfa.futures.org/rulebooksql/rules.aspx?ruleid=bylaw+1101&section=3
+  SERIES3-REG-006

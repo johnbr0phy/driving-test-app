@@ -2,6 +2,34 @@
   "bank": "data/cswip-3-1-questions.json",
   "sources": "tools/next100/cswip/sources.md",
   "items": {
+    "CSWIP-SYM-001": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols",
+          "edition": "TWI, Weld symbols",
+          "locator": "The Broken Reference Line, Fig. 19",
+          "quote": "The main feature that distinguishes weld symbol standards is that for ISO 2553 and BS EN 22553, there is an additional feature of a broken reference line. This method is used when a weldment or weld preparation needs to be specified on the 'other side' of the arrow as shown in Fig.19. Any symbol that is used to show a joint or weld type feature on the other side of the arrow line is always placed on a dotted line.",
+          "claim": "In this convention the broken line carries the symbol for a weld on the other side."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b3aafbced965fdbaeae78e5cd45d3c715e9bee3629c3227d7d7affc88409854",
+        "reviewer": "independent-source-reader",
+        "reason": "TWI Figure 19 puts the other-side symbol on the dashed reference line in the dual-line convention. The solid line denotes arrow-side work and neither the arrowhead nor the tail carries this placement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols": "a34084f787e403d5fa250415ce86c5445a1ae149ca22c28b42764dd563b7b797"
+      }
+    },
     "CSWIP-DEF-028": {
       "author": "writer-4",
       "citations": [
@@ -15,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "592e20030e9f0ea1e5eca6e09d8548c68b51ee169ef95ba92d8ac4f8ac233156",
+        "revision": "037f9a8fb37f9683dafa14209d35d9b40c0ac705802b9adf9e41a75797250c2a",
         "reviewer": "independent-source-reader",
-        "reason": "TWI locates the gas trap in the crevice beneath the vertical T member when both sides are welded. Neither an outer toe, the final run surface nor the cap stop is the identified enclosed gap.",
+        "reason": "TWI identifies the gap beneath the vertical member as a gas trap in a T joint fillet welded on both sides. The outer toe, exposed weld face and cap stop are outside that crevice.",
         "math": "none",
         "official": true,
         "question": true,
@@ -43,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "baae08cbd5605eea5cab2ea814ed911ec8d9832af9515baf3b99ae20d94bee95",
+        "revision": "11057248eb4ecd444d7fd3617601dbf2a284be7d4b01cf5360975d5b2181e86e",
         "reviewer": "independent-source-reader",
-        "reason": "TWI requires a susceptible hard, brittle structure alongside hydrogen and tensile stress. A ductile structure lacks that property, and neither high sulphur nor high heat input is the third necessary factor.",
+        "reason": "TWI lists a hard brittle structure with hydrogen and tensile stress. Ductility conflicts with the vulnerable structure and neither high sulphur nor high heat input is a required member of that trio.",
         "math": "none",
         "official": true,
         "question": true,
@@ -71,9 +99,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7cd67f198ef9881514279018059135b169339cd6a96505fe1654a740f789c349",
+        "revision": "53428a991c80f4602456b2780af73b0443e975f5b13f614ca3f6adb1f70e8018",
         "reviewer": "independent-source-reader",
-        "reason": "TWI's Table 12 comparison extends multi-layer qualification to single-layer fillets as well. Both single-category answers omit a covered category and the test does not restrict qualification to the exact number of layers deposited.",
+        "reason": "TWI's ISO 9606-1 Table 12 entry extends multi-layer fillet qualification to single-layer work. Limiting it to only one category or the tested count fails to include both.",
         "math": "none",
         "official": true,
         "question": true,

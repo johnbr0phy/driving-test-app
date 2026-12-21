@@ -1,0 +1,748 @@
+{
+  "bank": "data/firefighter-2-questions.json",
+  "sources": "tools/next100/ffii/sources.md",
+  "items": {
+    "FFII-ATK-005": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf",
+          "edition": "Washington State Patrol Firefighter II, June 2024",
+          "locator": "Skill sheet 6",
+          "quote": "Conduct a size-up that considers the scenario’s anticipated fire spread and development, evaluate and forecast the given fire scenario’s anticipated growth and development",
+          "claim": "The size-up forecast addresses how the fire is likely to grow and spread."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86beb808dc185cba7783e47a2d03a8a9da0cc96bb9aad9fb21eb2a8ac07bb060",
+        "reviewer": "independent-source-reader",
+        "reason": "Washington skill sheet 6 requires forecasting fire growth and spread in the initial size-up. Roof collapse and smoke near exposures are narrower hazards and extinguishment time is outside that forecast.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf": "5616ecd4a09a1ece5b720271e9e072191d80f3d1de270f0ae0b715d2e4539432"
+      }
+    },
+    "FFII-ATK-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-LPS73419/pdf/GOVPUB-L35-PURL-LPS73419.pdf",
+          "edition": "OSHA Fire Service Features of Buildings and Fire Protection Systems, 2006",
+          "locator": "p. 26, Lightweight Construction",
+          "quote": "Both wood and metal trusses are made of interdependent members which all fail if one member fails. Adjacent trusses, in their weakened state, are then unable to carry the additional load and these also fail in quick succession.",
+          "claim": "Members of a truss depend on one another. After a truss fails, weakened adjacent trusses may be unable to carry the additional load."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "39c458a865cb7f40097af5cbc7f609d795cc7a157043b04a62eaaf65b68563a9",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA explains progressive truss failure by the transfer of extra load to already weakened neighbors. Neither shortened spans, displaced insulation nor contracting decking describes that mechanism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-LPS73419/pdf/GOVPUB-L35-PURL-LPS73419.pdf": "83957c8db9d8b5655b9e56eae5070bdb984330538d860584f341266b7c0ffc5f"
+      }
+    },
+    "FFII-ATK-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://fsri.org/research/study-coordinated-fire-attack-utilizing-acquired-structures",
+          "edition": "UL FSRI Coordinated Fire Attack study",
+          "locator": "Apartment experiments",
+          "quote": "in experiments where the apartment door was left open, temperatures and carbon monoxide exposures increased throughout the common stairwell.",
+          "claim": "The experiments showed increases in both temperature and carbon monoxide exposure throughout the common stairwell."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16978093c22acf55c5a9c9b7e73c8bb3d251720f79569201ab90bf93aa20685f",
+        "reviewer": "independent-source-reader",
+        "reason": "FSRI's open-door apartment tests recorded higher temperature and higher carbon monoxide exposure throughout the shared stairwell. Each other pair incorrectly shows a decrease in one or both measures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://fsri.org/research/study-coordinated-fire-attack-utilizing-acquired-structures": "43f450d150b597fdb44ca609b9f59038e3bec26d281a36e4998b823beb499299"
+      }
+    },
+    "FFII-COM-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://botanicgardens.uw.edu/wp-content/uploads/sites/7/2018/12/FEMA_-ICS-Review-Materials.pdf",
+          "edition": "FEMA, ICS Review Material, May 2008",
+          "locator": "p. 11",
+          "quote": "Major responsibilities of the Planning Section Chief are to:  Collect and manage all incident-relevant operational data.  Supervise preparation of the IAP.",
+          "claim": "Planning manages operational data and supervises preparation of the incident action plan."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e86521160bbcaceb80e62b31c68f6dea59a6d0e21980e809b2b344c110c7fee",
+        "reviewer": "independent-source-reader",
+        "reason": "FEMA assigns incident data management and IAP preparation oversight together to Planning. Logistics, Operations and Finance have other roles and do not hold this pair of duties.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://botanicgardens.uw.edu/wp-content/uploads/sites/7/2018/12/FEMA_-ICS-Review-Materials.pdf": "68bab29eab63243cde667e743ab024ae4d1e517616505d9df599059c8af71121"
+      }
+    },
+    "FFII-COM-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://botanicgardens.uw.edu/wp-content/uploads/sites/7/2018/12/FEMA_-ICS-Review-Materials.pdf",
+          "edition": "FEMA, ICS Review Material, May 2008",
+          "locator": "p. 12",
+          "quote": "Major responsibilities of the Finance/Administration Section Chief are to:  Manage all financial aspects of an incident.  Provide financial and cost analysis information as requested.  Ensure compensation and claims functions are being addressed relative to the incident.  Gather pertinent information from briefings with responsible agencies.  Develop an operating plan for the Finance/Administration Section and fill Section supply and support needs.  Determine the need to set up and operate an incident commissary.",
+          "claim": "The Finance/Administration chief decides whether an incident commissary is needed. Logistics provides transportation, medical services and equipment maintenance."
+        },
+        {
+          "url": "https://botanicgardens.uw.edu/wp-content/uploads/sites/7/2018/12/FEMA_-ICS-Review-Materials.pdf",
+          "edition": "FEMA, ICS Review Material, May 2008",
+          "locator": "p. 12",
+          "quote": "Major responsibilities of the Logistics Section Chief are to:  Provide all facilities, transportation, communications, supplies, equipment maintenance and fueling, food and medical services for incident personnel, and all off-incident resources.",
+          "claim": "The Finance/Administration chief decides whether an incident commissary is needed. Logistics provides transportation, medical services and equipment maintenance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2b071386c2fb4a568a446002f89a0f9c44e7a0c6ec57f0869c32870cfbfd9e2",
+        "reviewer": "independent-source-reader",
+        "reason": "FEMA assigns the commissary decision to Finance and Administration. The same page lists crew transportation, crew medical services and equipment maintenance under Logistics.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://botanicgardens.uw.edu/wp-content/uploads/sites/7/2018/12/FEMA_-ICS-Review-Materials.pdf": "68bab29eab63243cde667e743ab024ae4d1e517616505d9df599059c8af71121"
+      }
+    },
+    "FFII-EXT-012": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.ems.gov/assets/EMS-Electric-Vehicle-Resource-Page-R5.pdf",
+          "edition": "EMS Guidance for Responding to Crashes and Fires Involving Electric and Hybrid-Electric Vehicles, February 2024",
+          "locator": "p. 2, How to safely disable the vehicle",
+          "quote": "Safety restraints, air bags, and other safety systems may be active for up to 5 minutes after disconnecting the 12-volt battery.",
+          "claim": "The guidance warns that airbags and other safety restraints may remain active for up to five minutes after disconnection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "70581175d4feeed964f0bdb40c6ea6e8ab6c86c97e467e3c1f1ca12fd24d102a",
+        "reviewer": "independent-source-reader",
+        "reason": "The February 2024 EMS caution gives five minutes as the possible period of airbag activity after 12-volt disconnection. Thirty seconds and two minutes understate that warning and ten minutes exceeds it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ems.gov/assets/EMS-Electric-Vehicle-Resource-Page-R5.pdf": "656eda47a58e5bad8a30896e172a00e561c1833b35a59d3d6892fbb5392803e0"
+      }
+    },
+    "FFII-EXT-026": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf",
+          "edition": "29 CFR 1910.146, 2025 edition, GPO",
+          "locator": "(b), Confined space",
+          "quote": "Confined space means a space that: (1) Is large enough and so configured that an employee can bodily enter and perform assigned work; and (2) Has limited or restricted means for entry or exit (for example, tanks, vessels, silos, storage bins, hoppers, vaults, and pits are spaces that may have limited means of entry.); and (3) Is not designed for continuous employee occupancy.",
+          "claim": "OSHA requires limited entry or exit and a space not designed for continuous employee occupancy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b4011b2258a81077f4264c3a37d3bf6dd40b46718b4befc424201c5d8ff47a3",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1910.146(b) adds restricted entry or exit and a design unsuitable for continuous occupancy to bodily access for work. Unrestricted access or a continuous occupancy design fails one of those tests.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf": "a29b3c18e1f12c2601f4e336c0f110e4207a18b6065458c22a02a2c2f225a396"
+      }
+    },
+    "FFII-FOM-004": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://portal.ct.gov/-/media/cfpc/files/new-items-2019/uploaded-files/instructor-lesson-plans/uploaded-files/unit-8/ss-823-instructor-reference-materials.pdf",
+          "edition": "National Foam, A Firefighter’s Guide to Foam, Connecticut Fire Academy instructor reference materials",
+          "locator": "p. 4, Expansion Rates",
+          "quote": "Expansion rate is the ratio of finished foam produced from a volume of foam solution after being expanded from a foam making device. NFPA categorizes foam concentrates into three expansion ranges, as follows: 1. LOW EXPANSION – Expansion ratio up to 20:1.",
+          "claim": "The guide classifies ratios up to 20:1 as low expansion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "651829804c88369b05d0328387b7d4f134861147939adedc140eed4f1af114fa",
+        "reviewer": "independent-source-reader",
+        "reason": "National Foam's expansion table on page 4 sets the low expansion ceiling at 20 to 1. Ten is within the range but below its ceiling, while 50 and 100 exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://portal.ct.gov/-/media/cfpc/files/new-items-2019/uploaded-files/instructor-lesson-plans/uploaded-files/unit-8/ss-823-instructor-reference-materials.pdf": "17e03422278dc8eee83747a9528f20b2514b65db1a34780748ab7d6633d6c9c7"
+      }
+    },
+    "FFII-MNT-004": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf",
+          "edition": "OSHA Using Portable Generators Safely",
+          "locator": "p. 1, GFCIs",
+          "quote": "Use ground fault circuit interrupters (GFCIs), especially where electrical equipment is used in or around wet or damp locations. GFCIs shut off power when an electrical current is detected outside normal paths.",
+          "claim": "The GFCI interrupts power when it detects current outside the intended path. Its trigger differs from an overload trip."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2b057e060dcc92f656ce0e880080fe51d6d3cf15724c1491c575a9f88362c43",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA defines the GFCI trigger as current straying from its normal path. Output voltage change, supply frequency and exceeding rated current are different electrical conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf": "e583dacc96ef6906f98dd480acebd97d3feec60c38756a8b3d6aad1ba9520f56"
+      }
+    },
+    "FFII-MNT-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf",
+          "edition": "Washington State Patrol Firefighter II, June 2024",
+          "locator": "Skill sheet 19",
+          "quote": "Mark hose directly behind coupling, inspect gasket condition, and visually 1. inspect hose for damage",
+          "claim": "The tester marks the hose immediately behind the coupling. The post-test inspection checks for slipped couplings."
+        },
+        {
+          "url": "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf",
+          "edition": "Washington State Patrol Firefighter II, June 2024",
+          "locator": "Skill sheet 19",
+          "quote": "Decrease pressure, bleed lines, and inspect each hose for any slipped 5. couplings",
+          "claim": "The tester marks the hose immediately behind the coupling. The post-test inspection checks for slipped couplings."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21bb1b0304d325499facb14c3ccba12ffebcd78a38f42710b6a237455a0032d7",
+        "reviewer": "independent-source-reader",
+        "reason": "Washington sheet 19 requires marking the hose immediately behind the coupling before checking later for slippage. Marks on threads or swivels and a mark a foot back miss that location.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf": "5616ecd4a09a1ece5b720271e9e072191d80f3d1de270f0ae0b715d2e4539432"
+      }
+    },
+    "FFII-ORG-001": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.nist.gov/glossary-term/29381",
+          "edition": "NIST OSAC Lexicon",
+          "locator": "Point of Origin",
+          "quote": "The physical location within the area of origin where a heat source, a fuel, and an oxidizing agent first interact, resulting in a fire or explosion.",
+          "claim": "The point marks where the heat source, fuel and oxidizing agent first interacted to cause the fire."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a495f15ccbaa9ac116dd37af0cec1d09734d66349ed028f7aa31aa244b7ced3c",
+        "reviewer": "independent-source-reader",
+        "reason": "NIST places origin where heat, fuel and oxidizer first interact to cause the fire. Visible flame, detector activation and sustained smoke can occur later or be observed elsewhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nist.gov/glossary-term/29381": "4fbf21787b9b80eeca1df506b845b6ee0adbbf6d6b57e364771d31011f7d0758"
+      }
+    },
+    "FFII-ORG-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.ojp.gov/pdffiles1/nij/181584.pdf",
+          "edition": "NIJ Fire and Arson Scene Evidence, 2000",
+          "locator": "PDF p. 27",
+          "quote": "Conditions of the structure (e.g., lights turned on; fire through the roof; walls standing; open, closed, or broken windows and doors).",
+          "claim": "The guide calls for observing the condition of openings, including whether windows and doors were open, closed or broken."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "44aaf3e0ef0ce605f24163d6804743d51f4c89a69b1f498d2b7ebf6262374e62",
+        "reviewer": "independent-source-reader",
+        "reason": "NIJ asks responders to observe whether windows are open, closed or broken. Pane type, opening mechanism and fitted screens concern construction rather than that arrival condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ojp.gov/pdffiles1/nij/181584.pdf": "8c5d065cfa621c71c74b32edea7d82d9a91f3e488ea58261b8807b27e7721637"
+      }
+    },
+    "FFII-ORG-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.ojp.gov/pdffiles1/nij/181584.pdf",
+          "edition": "NIJ Fire and Arson Scene Evidence, 2000",
+          "locator": "PDF p. 46",
+          "quote": "Document all transfers of custody, including the name of the recipient and the date and manner of transfer.",
+          "claim": "The chain of custody must include the manner of each transfer along with the recipient and date."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6d23d0a128624973a145296458b635f85f16ff33b62c7197bef7e5e560f0a7d",
+        "reviewer": "independent-source-reader",
+        "reason": "NIJ calls for recipient, date and manner of every custody transfer. Search authority, laboratory destination and planned tests do not describe how custody passed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ojp.gov/pdffiles1/nij/181584.pdf": "8c5d065cfa621c71c74b32edea7d82d9a91f3e488ea58261b8807b27e7721637"
+      }
+    },
+    "FFII-ORG-015": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.ojp.gov/pdffiles1/nij/181584.pdf",
+          "edition": "NIJ Fire and Arson Scene Evidence, 2000",
+          "locator": "PDF p. 17",
+          "quote": "While the fire service has the primary civil responsibility to establish a fire’s cause, if the cause is determined to be accidental, the scene is released to the owner or the owner’s insurance company for further examination. If the conclusion is that the fire was purposely set, a crime has been committed and law enforcement authority is needed to investigate the crime.",
+          "claim": "The fire service has primary civil responsibility for cause. A criminal investigation requires law enforcement authority."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50ed20f8de6fae0d904038864621cbddd6919edabe78abc9b4f95843a6fde1d3",
+        "reviewer": "independent-source-reader",
+        "reason": "NIJ assigns primary civil cause investigation to the fire service. Police investigate crime, while an owner or insurer may examine the site after an accidental cause is established.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ojp.gov/pdffiles1/nij/181584.pdf": "8c5d065cfa621c71c74b32edea7d82d9a91f3e488ea58261b8807b27e7721637"
+      }
+    },
+    "FFII-PRE-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.oregon.gov/dpsst/FirePrograms/FireForms/NFPA%201010%20Firefighter%20II%20Task%20Book.pdf",
+          "edition": "Oregon DPSST Firefighter II Task Book, NFPA 1010",
+          "locator": "7.5.3(A)",
+          "quote": "Prepare a preincident survey, given forms, necessary tools, and an assignment, so that all required occupancy information is recorded, items of concern are noted, and accurate sketches or diagrams are prepared. (See NFPA 1010 Annex A.7.5.3.) (A) Requisite Knowledge. The sources of water supply for fire protection",
+          "claim": "The task book specifically calls for knowing the sources of water available for fire protection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f848837f392e2f2d0a9f8f4b17a5252563a4e4c603d081abf9c3cfd4727563b",
+        "reviewer": "independent-source-reader",
+        "reason": "Oregon 7.5.3(A) identifies available sources of water for fire protection as requisite knowledge. The cited entry does not request hydrant test age, sprinkler test results or prior usage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.oregon.gov/dpsst/FirePrograms/FireForms/NFPA%201010%20Firefighter%20II%20Task%20Book.pdf": "53a6cccfdb0c0b852acefcd9f0f3bb951e105cdabcd2426bb9835052d0826421"
+      }
+    },
+    "FFII-PRE-005": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf",
+          "edition": "Washington State Patrol Firefighter II, June 2024",
+          "locator": "Skill sheet 17",
+          "quote": "Identify the components of fire suppression and detection systems to include 2. in the survey",
+          "claim": "The survey explicitly calls for identifying components of fire suppression and detection systems."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f5a6fc583cf431ac09b5977c4baddf902c084f933b80fac5c45eb2a6c271ea7",
+        "reviewer": "independent-source-reader",
+        "reason": "Washington sheet 17 requires identifying components of suppression and detection systems. Smoke control and ventilation, recall and power, and access and communications are separate system pairs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf": "5616ecd4a09a1ece5b720271e9e072191d80f3d1de270f0ae0b715d2e4539432"
+      }
+    },
+    "FFII-PRV-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "edition": "US Fire Administration Smoke Alarms",
+          "locator": "Choosing alarms",
+          "quote": "Choose interconnected smoke alarms so that when one sounds, they all sound.",
+          "claim": "When one alarm sounds, all the interconnected alarms sound."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "745c21815ff25f506a05668a9c9f60ea401f6d4f3f0aa5fd53c2b78e2b0deffa",
+        "reviewer": "independent-source-reader",
+        "reason": "USFA explains that interconnected alarms all sound on activation of one. Restricting that response to one floor, the nearest neighbor or a master device leaves out linked units.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/": "afbf52c813ded40ce2ebe8751eb79a1568c1cab8f934e10733f27d9e3db0e4ca"
+      }
+    },
+    "FFII-RPT-012": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.usfa.fema.gov/downloads/pdf/nfirs_q494/nfirs_module_4_civilian_fire_casualty.pdf",
+          "edition": "USFA NFIRS 5.0 Civilian Fire Casualty Module",
+          "locator": "p. 4-4, Using the module",
+          "quote": "Civilian Fire Casualty Module is used to record any civilian (nonfire service) casualty associated with a fire-related incident. When you enter information on Block H1 of the Basic Module, the completion of this Module is required. NOTE: A casualty is a person who dies or is physically injured as the direct result of a fire-related incident. In this circumstance the term civilian includes, but is not limited to, private citizens, emergency medical responders (not part of the fire department), utility workers, and police.",
+          "claim": "The NFIRS definition of a civilian casualty included injured police officers. A fire-related casualty in H1 required the Civilian Fire Casualty Module."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2924cea59b0bd0b7d2109f16b1be2a3aaaf26a70001cba4b1f1dad0ab4f503ce",
+        "reviewer": "independent-source-reader",
+        "reason": "NFIRS 5.0 classified police as civilian casualties for this fire injury, requiring the Civilian Fire Casualty Module with H1. Fire service casualties, medical services and personnel modules cannot replace that record.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.usfa.fema.gov/downloads/pdf/nfirs_q494/nfirs_module_4_civilian_fire_casualty.pdf": "dde48314a562a159ee95658f62b86b25dda15f96bd6c2b6f96e0e80ece5ae652"
+      }
+    },
+    "FFII-RPT-015": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf",
+          "edition": "Washington State Patrol Firefighter II, June 2024",
+          "locator": "Skill sheet 3",
+          "quote": "Transmit situation reports that accurately communicate conditions and the team’s situational status 4. Communicate current actions team is taking 5. Communicate team needs as it relates the need for additional personnel, replacement personnel, and/ or equipment",
+          "claim": "Washington requires the report to include current team actions along with conditions, status and needs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49f232bf23d442ad9da26b17353084a8a24a296fbc6d5224234cd5a941ab18df",
+        "reviewer": "independent-source-reader",
+        "reason": "Washington sheet 3 adds current crew actions to the reported conditions, status and needs. Radio check time, member names and arrival times are outside that set.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://wsp.wa.gov/wp-content/uploads/2024/10/Skill_Sheets_Firefighter_II.pdf": "5616ecd4a09a1ece5b720271e9e072191d80f3d1de270f0ae0b715d2e4539432"
+      }
+    },
+    "FFII-TIC-005": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.oregon.gov/dpsst/FirePrograms/FireForms/NFPA%201010%20Firefighter%20II%20Task%20Book.pdf",
+          "edition": "Oregon DPSST Firefighter II Task Book, NFPA 1010",
+          "locator": "7.3.3(B)",
+          "quote": "Demonstrate the use of a TI and accurately interpret TI data to locate victims, fire, hot spots, and liquid levels in containers.",
+          "claim": "The task calls for interpreting thermal imaging data to locate liquid levels in containers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5fa6e29944ec03dafbb70541702fc97e4ef53a2a7e18c1a59ae6af980e371a31",
+        "reviewer": "independent-source-reader",
+        "reason": "Task 7.3.3(B) lists locating liquid levels in containers with thermal imaging. Wall thickness, corrosion severity and vapor pressure are absent from the listed observations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.oregon.gov/dpsst/FirePrograms/FireForms/NFPA%201010%20Firefighter%20II%20Task%20Book.pdf": "53a6cccfdb0c0b852acefcd9f0f3bb951e105cdabcd2426bb9835052d0826421"
+      }
+    },
+    "FFII-TIC-006": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://portal.ct.gov/-/media/cfpc/files/new-items-2019/uploaded-files/instructor-lesson-plans/uploaded-files/unit-8/812-salvage--overhaul-ppt-instructors-notes.pdf",
+          "edition": "Connecticut Fire Academy, Salvage and Overhaul, Unit 8.1.2",
+          "locator": "PDF p. 12, slide 32",
+          "quote": "Thermal Imaging • Displays minute differences in temperature • Can quickly identify areas that need to be opened • Cannot rule out concealed fire",
+          "claim": "Temperature differences help locate areas to open for inspection. An image alone cannot rule out concealed fire."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ffedd730877ba6e4857a937a9408c044872ced22fb1d1c1e725166abd62d7fbf",
+        "reviewer": "independent-source-reader",
+        "reason": "Connecticut slide 32 explains that thermal differences guide where to open up while concealed fire remains possible. It provides no instruction for selecting hoses, ceiling tools or discarded debris.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://portal.ct.gov/-/media/cfpc/files/new-items-2019/uploaded-files/instructor-lesson-plans/uploaded-files/unit-8/812-salvage--overhaul-ppt-instructors-notes.pdf": "012f78f24f51cabc59f0e8419993a4182e5e4af685ac4bd5782df40f0e26891b"
+      }
+    },
+    "FFII-TIC-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-714bc19cf9b32f6c33b1818ffac6409d/pdf/GOVPUB-C13-714bc19cf9b32f6c33b1818ffac6409d.pdf",
+          "edition": "NIST Technical Note 1499, 2008",
+          "locator": "printed p. 26, table 4-3",
+          "quote": "Table 4-3. First Responder TIC Operations Activity Size up Communication Search Tactical Overhaul Forensics Wildland Fires Hazmat Other Description Assess hazard, find fire/heat sources, escape points, and vents Lead or direct searches, interface with incident command, account for team members Locate victims, other first responders, fugitives, missing persons in dark and/or smoky environments Direct hose stream, check upper layer temperature, check for changing conditions, detect obstacles, passageways, damaged structural members, judge distances, use in rapid intervention teams",
+          "claim": "NIST groups checking upper layer temperature with directing a hose stream and checking for changing conditions under tactical operations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87f20631c3b5a5c56dee3b0ed93665fb6429663221f568719aa690a28c1c0d75",
+        "reviewer": "independent-source-reader",
+        "reason": "I checked NIST printed page 26 table 4-3. Upper layer temperature appears in the Tactical row with hose direction and changing conditions. Size up, Search and Forensics occupy separate rows.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/GOVPUB-C13-714bc19cf9b32f6c33b1818ffac6409d/pdf/GOVPUB-C13-714bc19cf9b32f6c33b1818ffac6409d.pdf": "5898bb3c81d4cf4eb3a77f4c93d254a3fe5974dbf108bcaa5fa5c4ae5d14f673"
+      }
+    },
+    "FFII-COM-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://botanicgardens.uw.edu/wp-content/uploads/sites/7/2018/12/FEMA_-ICS-Review-Materials.pdf",
+          "edition": "FEMA, ICS Review Material, May 2008",
+          "locator": "p. 5",
+          "quote": "Step 4: At the appropriate time, notice of a change in incident command should be made to:     Agency headquarters (through dispatch). General Staff members (if designated). Command Staff members (if designated). All incident personnel.",
+          "claim": "The transfer procedure sends notice to agency headquarters through dispatch. Incident personnel must also receive notice."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2e5e6b67c8c90acade38d21504b2c7cc1532785a837ee5795cfac25d49464d14",
+        "reviewer": "independent-source-reader",
+        "reason": "FEMA's fourth transfer step routes notice to agency headquarters through dispatch. It separately lists incident personnel and assigns no such relay to public information, liaison or planning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://botanicgardens.uw.edu/wp-content/uploads/sites/7/2018/12/FEMA_-ICS-Review-Materials.pdf": "68bab29eab63243cde667e743ab024ae4d1e517616505d9df599059c8af71121"
+      }
+    },
+    "FFII-FOM-021": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://apps.usfa.fema.gov/pdf/efop/efo247968.pdf",
+          "edition": "Greensboro Fire Department, D. Faulk, Development of a policy for the use of Class A foam",
+          "locator": "p. 73, item 3",
+          "quote": "Back pressure is determined by: a. Nozzle Pressure b. Friction loss between the nozzle and the eductor. c. Pressure created by elevation.",
+          "claim": "Back pressure depends on the nozzle pressure, friction loss between eductor and nozzle, and the pressure due to elevation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "029d1c5667480968961c6eac2275f2442fb857bc9cf87a01d70ecaea17d86db6",
+        "reviewer": "independent-source-reader",
+        "reason": "The Greensboro guidance includes pressure created by elevation with nozzle pressure and downstream friction loss. Hydrant, foam pail and pump intake pressures are absent from that back pressure list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://apps.usfa.fema.gov/pdf/efop/efo247968.pdf": "63b51b96844da69e58167f2524ee4c483c72edfd4a2f5bd0c7b8d7203f63b0ce"
+      }
+    },
+    "FFII-MNT-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf",
+          "edition": "OSHA, Using Portable Generators Safely",
+          "locator": "p. 2, Carbon Monoxide Poisoning",
+          "quote": "Carbon Monoxide Poisoning Carbon monoxide (CO) is a colorless, odorless, toxic gas. Many people have died from CO poisoning because their generator was not adequately ventilated. • Never use a generator indoors or in enclosed spaces such as garages, crawl spaces, and basements. NOTE: Open windows and doors may NOT prevent CO from building up when a generator is located in an enclosed space. • Make sure a generator has 3 to 4 feet of clear space on all sides and above it to ensure adequate ventilation. • Do not use a generator outdoors if its placement near doors, windows, and vents could allow CO to enter and build up in occupied spaces.",
+          "claim": "Carbon monoxide from the exhaust can enter through doors, windows or vents and build up indoors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c91bbdda98ed7e84ea4f2ef9690e9db1ce518f8b060d8cd1bb067dc530f927e",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA warns that exhaust carbon monoxide can enter through nearby openings and accumulate indoors. Carbon dioxide, nitrogen dioxide and sulfur dioxide are different gases from the one specified.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf": "e583dacc96ef6906f98dd480acebd97d3feec60c38756a8b3d6aad1ba9520f56"
+      }
+    },
+    "FFII-MNT-001": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf",
+          "edition": "OSHA, Using Portable Generators Safely",
+          "locator": "p. 2, Fire Hazards",
+          "quote": "Generator fuels (gasoline, kerosene, etc.) can ignite when spilled on hot engine parts. • Before refueling, shut down the generator and allow it to cool.",
+          "claim": "Shut down the generator and let it cool before refueling. Spilled fuel can ignite on hot engine parts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f08c10ae56f3689b1857394a2faee302f4ac160d8436c4681ee984982e4706b",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA directs shutting down and cooling the engine because spilled fuel can ignite on hot parts. Charged terminals, static discharge and exhaust pressure are outside this cited ignition mechanism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/GOVPUB-L35-PURL-gpo9620/pdf/GOVPUB-L35-PURL-gpo9620.pdf": "e583dacc96ef6906f98dd480acebd97d3feec60c38756a8b3d6aad1ba9520f56"
+      }
+    }
+  }
+}

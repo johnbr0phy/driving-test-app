@@ -123,7 +123,7 @@ FACTS = [
     ("F168", "NDT", "rule", "Where grinding has smeared metal over a surface before penetrant testing, an acid etch may be needed to remove the smearing.", "TWI JK122 penetrant"),
 
     # SYM: weld symbols and drawings
-    ("F128", "SYM", "rule", "Under ISO 2553 a weld on the other side of the arrow is shown on a broken (dashed) reference line.", "TWI weld symbols"),
+    ("F128", "SYM", "rule", "In the two-line ISO 2553 convention a weld on the other side of the arrow is shown on a broken (dashed) reference line.", "TWI weld symbols"),
     ("F129", "SYM", "rule", "Under BS 499 and AWS, a symbol below the reference line means the arrow side and above it the other side.", "TWI weld symbols"),
     ("F130", "SYM", "definition", "In ISO 2553 fillet notation, a is the design throat thickness, z is the leg length and s is the deep penetration throat.", "TWI weld symbols JK066"),
     ("F131", "SYM", "rule", "Numbers to the right of a weld symbol give the number of weld elements, their length and the spacing of an intermittent weld.", "TWI weld symbols"),

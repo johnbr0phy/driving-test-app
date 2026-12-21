@@ -150,3 +150,30 @@ types and childproofing come from the guide and the State Police FAQ.
   roster, dealer licensing, and the statistics in the suicide prevention module beyond its
   headline points.
 - Federal law, and any other state's law.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://static.case.law/mass/428/html/0393-01.html
+
+https://static.case.law/mass/351/html/0203-01.html
+
+https://static.case.law/mass/461/html/0198-01.html
+
+https://malegislature.gov/Bills/193/H4885/House/Bill/Text
+
+- Massachusetts Supreme Judicial Court, Commonwealth v. Pike, 428 Mass. 393 (Harvard Law Library, Caselaw Access Project), read 2026-12-21. https://static.case.law/mass/428/html/0393-01.html
+  MALTC-DIS-004, MALTC-FRC-009, MALTC-FRC-010
+
+- Massachusetts Supreme Judicial Court, Commonwealth v. Kendrick, 351 Mass. 203 (Harvard Law Library, Caselaw Access Project), read 2026-12-21. https://static.case.law/mass/351/html/0203-01.html
+  MALTC-DIS-005, MALTC-FRC-012, MALTC-FRC-028
+
+- Massachusetts Supreme Judicial Court, Commonwealth v. Young, 461 Mass. 198 (Harvard Law Library, Caselaw Access Project), read 2026-12-21. https://static.case.law/mass/461/html/0198-01.html
+  MALTC-FRC-024
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  MALTC-SAF-007, MALTC-SAF-018, MALTC-STO-013, MALTC-STO-018, MALTC-STO-021, MALTC-SUI-005, MALTC-SAF-020, MALTC-STO-019
+
+- Massachusetts General Court, H.4885, enacted as Chapter 135 of the Acts of 2024, read 2026-12-21. https://malegislature.gov/Bills/193/H4885/House/Bill/Text
+  MALTC-SUI-012, MALTC-CAR-003, MALTC-LIC-028

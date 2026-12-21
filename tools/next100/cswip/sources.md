@@ -201,6 +201,9 @@ the gap and two spare, each read that day from pages already on this list:
 
 Rechecked the following items against the primary sources listed below.
 
+- TWI, Weld symbols, read 2026-12-21. https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols
+  CSWIP-SYM-001
+
 - TWI Job Knowledge 42, Porosity, read 2026-12-21. https://www.twi-global.com/technical-knowledge/job-knowledge/defects-imperfections-in-welds-porosity-042
   CSWIP-DEF-028
 

@@ -564,14 +564,14 @@
     "state": "ALL",
     "questionId": "UKPTS-ELE-009",
     "category": "ptsElectrified",
-    "question": "Who should you report a broken overhead wire to first?",
-    "optionA": "Electrical control operator",
-    "optionB": "Your Primary Sponsor",
-    "optionC": "Network Rail head office desk",
-    "optionD": "Nearest station manager",
+    "question": "You find a broken wire connected to the OLE. You do not normally speak directly to the electrical control operator. Who must you report it to under Module AC?",
+    "optionA": "The signaller",
+    "optionB": "The route asset manager",
+    "optionC": "The electrical control operator",
+    "optionD": "The maintenance supervisor",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Module AC says report broken or displaced wires, damaged OLE and objects touching it to the ECO immediately, or to the signaller if it affects train safety."
+    "explanation": "The defect must reach the electrical control operator immediately. Report it to the signaller if you do not normally speak directly to the operator or the defect will affect safe train operation."
   },
   {
     "type": "UKPTS",
@@ -760,14 +760,14 @@
     "state": "ALL",
     "questionId": "UKPTS-ELE-023",
     "category": "ptsElectrified",
-    "question": "If a conductor rail rescue cannot wait, what should you stand on?",
-    "optionA": "The nearest running rail head",
-    "optionB": "Wet ballast right beside the rail",
-    "optionC": "Something dry and non-conductive",
-    "optionD": "A metal trackside cable cover",
+    "question": "Which hazard does RT3170 identify during a rescue on an overhead line after the ECO confirms an emergency switch-off?",
+    "optionA": "A reversal of polarity",
+    "optionB": "A change in supply frequency",
+    "optionC": "Residual voltage",
+    "optionD": "An overloaded return circuit",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "RT3170 says cover your hands, stand on something dry and non-conductive, and never use metal or wet materials."
+    "explanation": "RT3170 warns that voltage may remain even after the emergency switch-off. A switch-off alone does not make overhead equipment safe."
   },
   {
     "type": "UKPTS",

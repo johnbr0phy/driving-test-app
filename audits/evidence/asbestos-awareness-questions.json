@@ -1,0 +1,342 @@
+{
+  "bank": "data/asbestos-awareness-questions.json",
+  "sources": "tools/next100/auasbestos/sources.md",
+  "items": {
+    "AUASB-DUT-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221184_cp_removeasbestos.pdf",
+          "edition": "Government of Western Australia, How to safely remove asbestos Code of Practice (2022)",
+          "locator": "PDF p. 31",
+          "quote": "Clearance inspections must be carried out and clearance certificates issued by: • an independent competent person, for asbestos work that is not required to be carried out by a Class A licensed asbestos removalist (for example, if removal work involved more than 10 m2 of non-friable asbestos); – the independent competent person must be a licensed asbestos assessor for Class A asbestos removal work (for example, if the removal work involved friable asbestos).",
+          "claim": "An independent competent person may inspect this work. Class A work requires an independent licensed asbestos assessor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "165aecb0bb49d70e9916e4b885fe1e5d37cebdcb301f1f54524bd9563919de8d",
+        "reviewer": "independent-source-reader",
+        "reason": "WA's removal code requires an independent competent person when only Class B work is involved. A removal supervisor lacks independence on that job, and Class A removal or building credentials alone do not establish clearance competence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221184_cp_removeasbestos.pdf": "1b11aa0dce99f7b971f8b039093f86bebd733b6d349c1fb8e82fcce6b88f2af9"
+      }
+    },
+    "AUASB-DUT-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 34",
+          "quote": "Training on the hazards and risks associated with NOA must be provided to workers who carry out work where NOA is found.",
+          "claim": "The code covers workers carrying out work where the deposit is found. Training extends beyond the crew handling rock."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "923dfb1930d178ca4fd6944ad970e39ac73cd6f5a364242302bc70867d8e7bd7",
+        "reviewer": "independent-source-reader",
+        "reason": "Training in the hazards of naturally occurring asbestos covers everyone working where it is found. Restricting it to sample takers, rock handlers or machinery operators leaves others out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-FND-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 20",
+          "quote": "If cement sheet is present and was installed up until 1990, it is likely to contain asbestos bonded to the cement particles.",
+          "claim": "The code describes cement sheet installed up to 1990 as likely to contain asbestos. The date alone cannot confirm the material."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "466f559f588f28879469feee34dec28b06f8825f3b5285cb3cf083034414c899",
+        "reviewer": "independent-source-reader",
+        "reason": "WA identifies cement sheet installed up to 1990 as likely to contain asbestos. The 1985 cutoff is premature and 1995 and 2003 are both later than this indicator.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-FND-019": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 33",
+          "quote": "NOA is defined in the WHS Regulations as the natural geological occurrence of asbestos minerals found in association with geological deposits including rock, sediment or soil.",
+          "claim": "The definition lists rock, sediment and soil as examples of geological deposits associated with asbestos minerals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62156ff7a48232724a1a92e008956b4b16570e9bf26567cc4fe2ed4fe5bb7c7f",
+        "reviewer": "independent-source-reader",
+        "reason": "The regulatory definition lists sediment alongside rock and soil. Peat, basalt and limestone are absent from this particular list of named deposits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-FND-020": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 22",
+          "quote": "buildings constructed after 31 December 2003 where the building is constructed (including the roof) wholly of metal, brick or concrete, and has no internal walls that are made of fibro, gyprock or similar cladding, for instance a corrugated iron shed or a Colorbond® type warehouse building constructed of double brick with bare brick internally. Flooring (vinyl tiles), switchboards and under-eaves lining should also be considered",
+          "claim": "For this type of building constructed after 31 December 2003, the code says to consider under-eaves lining along with vinyl floor tiles and switchboards."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6be7f9153fd3e41f1d0be8695196a19f97dfc1e6c30e3a47b92799ed91869cb6",
+        "reviewer": "independent-source-reader",
+        "reason": "Printed page 16 includes under-eaves lining in its post-2003 brick warehouse example alongside vinyl flooring and switchboards. Window flashing, door trim and gutter lining are outside the specified checks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-FND-021": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 20",
+          "quote": "Likewise, pipes throughout the building that carry water and sewage may also contain asbestos.",
+          "claim": "Water and sewage pipes are the two examples in the building materials guidance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "74ee0b09941212b01a96058e9b1eb60509aa82152c370ecd49fb5ccd5c458683",
+        "reviewer": "independent-source-reader",
+        "reason": "The code cites pipes carrying water and sewage in the building materials section. It does not give fuel and gas, steam and refrigerant or oil and compressed air as that pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-FND-028": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 20",
+          "quote": "Areas of buildings that are prone to wet conditions may contain asbestos in the walls and floors due to its hardiness and waterproofing qualities compared to other materials. For example, bathrooms, toilets and laundries may have asbestos sheeting or vinyl tiles.",
+          "claim": "The code cites hardiness and waterproofing as reasons for the historical use of asbestos in wet areas."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fefcd0775819b034beb13edc91eb66c9ec906063075130ea37c8d3f571cee230",
+        "reviewer": "independent-source-reader",
+        "reason": "The wet-area passage pairs waterproofing with hardiness, or durability, in laundry walls and floors. Low weight, flexibility and insulation differ from the second quality named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-PPE-024": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221184_cp_removeasbestos.pdf",
+          "edition": "Government of Western Australia, How to safely remove asbestos Code of Practice (2022)",
+          "locator": "PDF p. 47",
+          "quote": "Disposable coveralls should be wrapped in a double layer of heavy duty polyethylene sheeting (minimum 200 µm thickness) or double bagged before disposal as asbestos-contaminated waste after the removal task is completed.",
+          "claim": "The code specifies a minimum thickness of 200 micrometres for the polyethylene used to double-wrap coveralls as asbestos waste."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac09f9e449ccb0b04c1111cdd000226c654304ba994f418624d929670d7e881e",
+        "reviewer": "independent-source-reader",
+        "reason": "WA specifies at least 200 micrometres of polyethylene sheeting for double wrapping. One hundred and 150 fall short, and 250 exceeds the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221184_cp_removeasbestos.pdf": "1b11aa0dce99f7b971f8b039093f86bebd733b6d349c1fb8e82fcce6b88f2af9"
+      }
+    },
+    "AUASB-REG-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 22",
+          "quote": "Once the presence and location of asbestos has been assumed: • all requirements for managing asbestos must be followed until the material is removed or testing has confirmed that it is not or does not contain asbestos",
+          "claim": "The presumption remains in force until removal or testing confirms that the sheets do not contain asbestos."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "094828434370983d0918088d0980c454ded395286503a983516502e226507e0e",
+        "reviewer": "independent-source-reader",
+        "reason": "Apart from removal the presumption ends when testing excludes asbestos in the material itself. Inspection, ambient air monitoring and surveying neighboring rooms do not establish sheet composition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-REG-021": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 24",
+          "quote": "Where it is not reasonably practicable to use labels or warning signs to indicate the presence and location of asbestos or ACM, ensuring workers such as plumbers, electricians and carpenters are informed about the presence and location of asbestos before they commence work may be achieved by implementing a permit-to-work system.",
+          "claim": "The code gives a permit-to-work system as a way to tell tradespeople where asbestos is present before work begins."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "53293113fef5bb2231a407d14207d6954505e9c9e6b0b6574fef53179b648b31",
+        "reviewer": "independent-source-reader",
+        "reason": "WA gives a permit-to-work system for informing tradespeople before work when signs or labels are impracticable. The example omits induction registers, toolbox meetings and training logs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-REG-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf",
+          "edition": "Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022)",
+          "locator": "PDF p. 26",
+          "quote": "When deciding if there is a risk to health from asbestos, consider whether the asbestos or ACM is: • in poor condition • likely to be further damaged or to deteriorate • likely to be disturbed due to work practices carried out in the workplace (for example, routine and maintenance activities and their frequency) • in an area where workers are exposed to the material.",
+          "claim": "Frequency of maintenance helps determine how likely it is that work will disturb the material."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb53b238fe1df9414d2ed0ec4bcaf9e6137357e5db1b5796424e033281ef564c",
+        "reviewer": "independent-source-reader",
+        "reason": "The code asks how often routine and maintenance work occurs to assess disturbance risk. Tool count, work shift and area covered are outside that example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf": "e0c95addc7bf16052e3cfe11a9677b72cf74b160bda3712801ee41243a2a0b81"
+      }
+    },
+    "AUASB-FND-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221184_cp_removeasbestos.pdf",
+          "edition": "Government of Western Australia, How to safely remove asbestos Code of Practice (2022)",
+          "locator": "PDF p. 14, Class A or B examples",
+          "quote": "Examples of Class A or B licensed asbestos removal work • Asbestos cement sheets are to be removed from a factory toilet block. The material to be removed is non-friable asbestos. The area to be removed is 12 m2 in total so a licensed asbestos removalist must be used. As the material to be removed is nonfriable the work can be done by a Class A or Class B licensed asbestos removalist. • A company is engaged to remove 0.5 m3 (cubic metres) of asbestos lagging from a pipe in order to carry out maintenance work. This involves the removal of friable asbestos. The company must hold a Class A asbestos removal licence to do this work.",
+          "claim": "The example identifies the pipe lagging as friable and the asbestos cement sheets from the toilet block as non-friable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "855d9284a4ae92fedaaf0b24584e24fcfc3be4de0e46a2e1c4ec16af55420dce",
+        "reviewer": "independent-source-reader",
+        "reason": "I checked the printed examples on page 8. Pipe lagging for maintenance is the friable Class A case. Toilet-block sheet is non-friable and the eave and air conditioner jobs illustrate unlicensed cement removal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221184_cp_removeasbestos.pdf": "1b11aa0dce99f7b971f8b039093f86bebd733b6d349c1fb8e82fcce6b88f2af9"
+      }
+    }
+  }
+}

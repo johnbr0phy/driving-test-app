@@ -235,3 +235,42 @@ the splits are Tigertest's own.
 
 Scaling to 50 by largest remainder: 8.70, 13.04, 11.30, 16.96 gives 8, 13, 11, 16 (48), and the two
 largest remainders (Positioning and Procedures, then Patient Care) take the last two questions.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://acsearch.acr.org/list/GetAppendix?TopicId=396&TopicName=Breast+Imaging+During+Pregnancy
+
+https://www.radiologyinfo.org/en/info/mammo
+
+https://dicom.nema.org/medical/Dicom/2017b/output/chtml/part03/sect_C.8.11.7.html
+
+https://www.cancer.gov/types/breast/breast-changes/understanding-breast-changes.pdf
+
+- ACR Appropriateness Criteria, Breast Imaging During Pregnancy, read 2026-12-21. https://acsearch.acr.org/list/GetAppendix?TopicId=396&TopicName=Breast+Imaging+During+Pregnancy
+  ARRTMAMMO-PRC-018
+
+- RadiologyInfo, Mammography, read 2026-12-21. https://www.radiologyinfo.org/en/info/mammo
+  ARRTMAMMO-PCR-002
+
+- ACR Mammography Positioning Review Guidelines Table, 2024, read 2026-12-21. https://learningnetworksupport.acr.org/support/solutions/articles/11000115257
+  ARRTMAMMO-POS-009
+
+- Dartmouth Geisel School of Medicine, Views for Diagnostic Mammography, read 2026-12-21. https://geiselmed.dartmouth.edu/radiology/divisions/clinical-divisions/breast/views-for-diagnostic-mammography/
+  ARRTMAMMO-POS-023, ARRTMAMMO-POS-026, ARRTMAMMO-POS-044
+
+- UCLA Health, Breast Lesion Localization, read 2026-12-21. https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/screening-mammogram/breast-lesion-localization
+  ARRTMAMMO-POS-024
+
+- DICOM PS3.3 2017b, Information Object Definitions, read 2026-12-21. https://dicom.nema.org/medical/Dicom/2017b/output/chtml/part03/sect_C.8.11.7.html
+  ARRTMAMMO-PRC-009
+
+- NCI Understanding Breast Changes and Conditions, NIH 24-3536, August 2024, read 2026-12-21. https://www.cancer.gov/types/breast/breast-changes/understanding-breast-changes.pdf
+  ARRTMAMMO-PTH-023
+
+- 21 CFR 900.12, Quality standards, read 2026-12-21. https://www.law.cornell.edu/cfr/text/21/900.12
+  ARRTMAMMO-QAC-014
+
+- ACR Digital Mammography QC Manual FAQs, May 2024, read 2026-12-21. https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Accreditation/Resources/DMQC-FAQs.pdf
+  ARRTMAMMO-QAC-024

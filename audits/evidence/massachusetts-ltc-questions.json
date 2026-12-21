@@ -1,0 +1,524 @@
+{
+  "bank": "data/massachusetts-ltc-questions.json",
+  "sources": "tools/next100/maltc/sources.md",
+  "items": {
+    "MALTC-DIS-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://static.case.law/mass/428/html/0393-01.html",
+          "edition": "Massachusetts Supreme Judicial Court, Commonwealth v. Pike, 428 Mass. 393 (Harvard Law Library, Caselaw Access Project)",
+          "locator": "p. 398, Duty to retreat",
+          "quote": "This rule does not impose an absolute duty to retreat regardless of personal safety considerations; an individual need not place himself in danger nor use every means of escape short of death before resorting to self-defense. See Barber, supra at 1013-1014; Commonwealth v. Hicks, 22 Mass. App. Ct. 139, 144 (1986). He must, however, use every reasonable avenue of escape available to him.",
+          "claim": "The duty extends to every reasonable avenue of escape. It does not require retreat at the cost of personal safety."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd76ecce1b1ee372c465c751f3c67df7f4c190051f63c5a0f31c826c642e2059",
+        "reviewer": "independent-4-evidence",
+        "reason": "Pike balances reasonable escape against personal safety. Risk to property alone and a near-certainty threshold for fatal or permanent harm are outside that balancing rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://static.case.law/mass/428/html/0393-01.html": "a75b3946bf3d5585c21b3c003149e7af9b0f4b08243585852bb7408460901ae5"
+      }
+    },
+    "MALTC-DIS-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://static.case.law/mass/351/html/0203-01.html",
+          "edition": "Massachusetts Supreme Judicial Court, Commonwealth v. Kendrick, 351 Mass. 203 (Harvard Law Library, Caselaw Access Project)",
+          "locator": "p. 212, Reasonableness of force",
+          "quote": "the jury should consider evidence of the relative physical capabilities of the combatants, the characteristics of the weapons used, and the availability of maneuver room in, or means of escape from, the doorway area.",
+          "claim": "The court directed jurors to consider the space for maneuvering or escaping from the doorway."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a6d3ea6eb55f1cdd0216758f43633833422e01d2635ee214da6d9a30b4aff70",
+        "reviewer": "independent-4-evidence",
+        "reason": "Kendrick points to the available room to maneuver or escape from the doorway. Lighting, lock operation and swing angle are absent from that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://static.case.law/mass/351/html/0203-01.html": "869233b13be5022ff2fc3c570ad499a3ce99f545d85bf67defaa599723de5a55"
+      }
+    },
+    "MALTC-FRC-009": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://static.case.law/mass/428/html/0393-01.html",
+          "edition": "Massachusetts Supreme Judicial Court, Commonwealth v. Pike, 428 Mass. 393 (Harvard Law Library, Caselaw Access Project)",
+          "locator": "p. 398, Self-defense and motive",
+          "quote": "This testimony indicates that the defendant threw the radio at Holmes out of a feeling of anger or revenge resulting from the first stage of the altercation. It does not support at all the contention that he acted out of fear of “imminent danger of death or serious bodily harm, from which he could save himself only by using deadly force.",
+          "claim": "The court found evidence of anger or revenge over the earlier encounter instead of fear of imminent death or serious bodily harm."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cdd8841e26b3f0962a2ff88535aa2b315c68508172456839c1674644a5714ff",
+        "reviewer": "independent-4-evidence",
+        "reason": "Pike treats the radio throw as evidence of anger or revenge after the first encounter. Fear would support the contrary theory, and neither alleged uncertainty explains the court’s conclusion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://static.case.law/mass/428/html/0393-01.html": "a75b3946bf3d5585c21b3c003149e7af9b0f4b08243585852bb7408460901ae5"
+      }
+    },
+    "MALTC-FRC-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://static.case.law/mass/428/html/0393-01.html",
+          "edition": "Massachusetts Supreme Judicial Court, Commonwealth v. Pike, 428 Mass. 393 (Harvard Law Library, Caselaw Access Project)",
+          "locator": "p. 396, Self-defense",
+          "quote": "the defendant reasonably and actually believed that he was in “imminent danger of death or serious bodily harm, from which he could save himself only by using deadly force.",
+          "claim": "The court considers whether the defendant actually and reasonably believed the danger was imminent and could be avoided only by deadly force."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c8c913d2c6a0e02f852b38d5eed21174a31e179ff24f8c9ecab33bfb1e2c53b",
+        "reviewer": "independent-4-evidence",
+        "reason": "Pike requires both actual belief and reasonableness, rejecting either condition alone and adding no requirement for the belief to prove factually correct.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://static.case.law/mass/428/html/0393-01.html": "a75b3946bf3d5585c21b3c003149e7af9b0f4b08243585852bb7408460901ae5"
+      }
+    },
+    "MALTC-FRC-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://static.case.law/mass/351/html/0203-01.html",
+          "edition": "Massachusetts Supreme Judicial Court, Commonwealth v. Kendrick, 351 Mass. 203 (Harvard Law Library, Caselaw Access Project)",
+          "locator": "p. 212, Reasonableness of force",
+          "quote": "the jury should consider evidence of the relative physical capabilities of the combatants, the characteristics of the weapons used, and the availability of maneuver room in, or means of escape from, the doorway area.",
+          "claim": "The court identified relative physical capabilities as one factor for the jury to consider."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b77bead4c59fd713822759cab99e40b64a26e08e9abe80d6e5a0269a7d9e23f",
+        "reviewer": "independent-4-evidence",
+        "reason": "Kendrick identifies the combatants’ relative physical capabilities. Comparison of warnings, travel distances or time on scene is outside the listed factors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://static.case.law/mass/351/html/0203-01.html": "869233b13be5022ff2fc3c570ad499a3ce99f545d85bf67defaa599723de5a55"
+      }
+    },
+    "MALTC-FRC-024": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://static.case.law/mass/461/html/0198-01.html",
+          "edition": "Massachusetts Supreme Judicial Court, Commonwealth v. Young, 461 Mass. 198 (Harvard Law Library, Caselaw Access Project)",
+          "locator": "p. 208, Defense of another",
+          "quote": "a reasonable person in the actor’s position would believe his intervention to be necessary for the protection of the third person, and (b) in the circumstances as that reasonable person would believe them to be, the third person would be justified in using such force to protect himself.",
+          "claim": "A reasonable person in the defendant’s position must see intervention as necessary. The other person must be justified in using that force as the circumstances reasonably appeared."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c2de0dbde34b4b332d2aa2c20e516cbaf56790b9702eab2715332862cca5805",
+        "reviewer": "independent-4-evidence",
+        "reason": "Young applies the reasonable-person test from the defendant’s position when intervening, without hindsight or substitution of the perspectives of the victim or alleged attacker. The second element is distinguished in the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://static.case.law/mass/461/html/0198-01.html": "8d5a94ead749559d72bf9499cc213dc4bd5bb5f488cd00ef48394f221361dd5e"
+      }
+    },
+    "MALTC-FRC-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://static.case.law/mass/351/html/0203-01.html",
+          "edition": "Massachusetts Supreme Judicial Court, Commonwealth v. Kendrick, 351 Mass. 203 (Harvard Law Library, Caselaw Access Project)",
+          "locator": "p. 212, Self-defense and necessity",
+          "quote": "The right of self-defence arises from necessity, and ends when the necessity ends.",
+          "claim": "The right to defend oneself depends on necessity. It ends when the need for protection ends."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3032886a14bb8aa03026528a293b017f2862ba777be158860eea6e56a95b6d14",
+        "reviewer": "independent-4-evidence",
+        "reason": "Kendrick expressly ties the duration of the right to necessity. Prior injuries, timing or the initial aggressor alone cannot establish a continuing right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://static.case.law/mass/351/html/0203-01.html": "869233b13be5022ff2fc3c570ad499a3ce99f545d85bf67defaa599723de5a55"
+      }
+    },
+    "MALTC-SAF-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 7-8",
+          "quote": "4. Know your target, its surroundings, and beyond. • Check that the areas in front of and behind your target are safe before shooting. • Be aware that if the bullet misses or completely passes through the target, it could strike a person or object. • Identify the target and make sure it is what you intend to shoot. If you are in doubt, DON’T SHOOT! 4 • Never fire at a target that is only a movement, color, sound or unidentifiable shape.",
+          "claim": "The fourth rule requires knowing the target, its surroundings and what lies beyond. Unidentified movement is a reason to hold fire."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "29c3e512738310ef7c4fa5560de555ed6f9104c9e3de45a019d8bc568e1db545",
+        "reviewer": "independent-4-evidence",
+        "reason": "The fourth rule explicitly covers unidentifiable movement and the area around and behind the target. The other protective practices address different hazards.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-SAF-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 27",
+          "quote": "STOP FIRING! KEEP THE FIREARM POINTED IN A SAFE DIRECTION. WAIT 30 SECONDS BEFORE ATTEMPTING TO CLEAR THE MALFUNCTION. SEEK COMPETENT HELP. If you are at a range, the usual procedure to follow when a malfunction occurs is to keep your firearm pointed down range, keep your finger off the trigger and raise your non-shooting hand until a range official arrives.",
+          "claim": "Stop firing and seek competent help. Maintain the signal until a range official reaches you."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6faaf3390a42c1e0860ae2028612c5c026636edd673f9a16cbe85f95b69e98a",
+        "reviewer": "independent-4-evidence",
+        "reason": "The range procedure maintains the signal until an official arrives, rather than ending at acknowledgement, a pause by other shooters or an announcement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-STO-013": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 31",
+          "quote": "However, neither trigger locks nor cable locks are designed to prevent access to the firearm. Smaller lock boxes and larger firearm safes are two of the most common types of locking storage containers. One advantage of lock boxes and firearm safes is that they are designed to completely prevent unintended handling and removal of a firearm.",
+          "claim": "Trigger locks and cable locks do not prevent access to the firearm itself. Lock boxes and safes are designed to prevent unintended handling and removal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efb4279c30100124bb8c75581fd50d0e937cbbc587d67dfc0b365be6125f5e6a",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guide distinguishes preventing operation from preventing access. Lock boxes and safes address both handling and removal, unlike the three partial protections.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-STO-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 31",
+          "quote": "Do not store your firearm in a bedside table, under your mattress or pillow, or on a closet shelf. • Do not store your firearm among your valuables (such as jewelry or cameras) unless it is locked in a secure container.",
+          "claim": "The guide permits storage among valuables only in a secure locked container. It lists the other three locations without that exception."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7ebaee88aa03eb51893c5063fb16299cf9e7a9de833f64033642719d9fdae39",
+        "reviewer": "independent-4-evidence",
+        "reason": "The exception for a secure locked container accompanies valuables. Bedside tables, closet shelves and mattresses carry no corresponding exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-STO-021": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 11",
+          "quote": "1. Stop The first rule for a child to follow if they find or see a firearm is to stop what they are doing. 2. Don’t Touch! The second rule is for a child not to touch a firearm they find or see.",
+          "claim": "The guide puts stopping first. Children should avoid touching the firearm, leave the area and tell an adult."
+        },
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 11",
+          "quote": "3. Leave the Area The third rule is to immediately leave the area. This would include never taking a firearm away from another child or trying to stop someone from using a firearm. 4. Tell an Adult The last rule is for a child to tell an adult about the firearm they have seen.",
+          "claim": "The guide puts stopping first. Children should avoid touching the firearm, leave the area and tell an adult."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a888e3858eec4444312cb763ac76bcb31dd69fa3ddc8a6969775612bb2953876",
+        "reviewer": "independent-4-evidence",
+        "reason": "The numbered guide puts stopping first. Avoiding contact, leaving the area and telling an adult follow as steps two through four.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-SUI-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://malegislature.gov/Bills/193/H4885/House/Bill/Text",
+          "edition": "Massachusetts General Court, H.4885, enacted as Chapter 135 of the Acts of 2024",
+          "locator": "Section 49, amending chapter 140, section 131(a)",
+          "quote": "The issuance and possession of a license to carry firearms shall be subject to the following conditions and restrictions: (a) A license shall entitle a holder thereof of a license to purchase, rent, lease, borrow, possess and carry firearms, including large capacity firearms and ammunition therefor.",
+          "claim": "Section 131(a) authorizes handgun possession. A firearm identification card alone covers specified rifles and shotguns. This addresses possession only. A transfer must separately comply with applicable law."
+        },
+        {
+          "url": "https://malegislature.gov/Bills/193/H4885/House/Bill/Text",
+          "edition": "Massachusetts General Court, H.4885, enacted as Chapter 135 of the Acts of 2024",
+          "locator": "Section 44, amending chapter 140, section 129B(c)",
+          "quote": "A firearm identification card shall entitle a holder thereof to purchase, transfer, possess and carry rifles and shotguns that are not large capacity or semi-automatic, and the ammunition therefore. A firearm identification card shall not entitle a holder thereof to transfer, possess or carry any other firearm",
+          "claim": "Section 131(a) authorizes handgun possession. A firearm identification card alone covers specified rifles and shotguns. This addresses possession only. A transfer must separately comply with applicable law."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84a89948935c8dd25f57bb1a32f0fe96eacbd8df6a02f0a86d6712dc9b88abc6",
+        "reviewer": "independent-4-evidence",
+        "reason": "Sections 131(a) and 129B distinguish the carry license from an identification card with limited rifle and shotgun coverage. Hunting and course credentials do not supply the license. This is confined to possession.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://malegislature.gov/Bills/193/H4885/House/Bill/Text": "12a13aeb6700f18eb8fb24b6a36905b340b7aa80744b805ab971e85d1fac1cd3"
+      }
+    },
+    "MALTC-SUI-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 5",
+          "quote": "many people experiencing depression, intoxication, substance abuse issues, or anger die by suicide using firearms, most commonly handguns. The developmental issues associated with adolescence make teenagers particularly susceptible to suicide. Safe and responsible firearm storage, particularly when a member of the household is experiencing one of the conditions, can help prevent tragedies. Reasons for and Risks of Owning a Firearm Bringing firearms into the home can increase the risk of death to someone in the household by suicide, homicide, or unintentional injury due to firearm availability.",
+          "claim": "The guide identifies suicide, homicide and unintentional injury as risks. It discusses depression and substance misuse as reasons to take particular care with safe storage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd9a423d9a55345a003015e16dfdaa3cac36692bbe2b1d15496173b3e63284fb",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guide lists homicide and unintentional injury alongside suicide, while depression and substance misuse are background risk factors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-CAR-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://malegislature.gov/Bills/193/H4885/House/Bill/Text",
+          "edition": "Massachusetts General Court, H.4885, enacted as Chapter 135 of the Acts of 2024",
+          "locator": "Section 28, amending chapter 140, section 121",
+          "quote": "including in an unoccupied motor vehicle, a locked trunk not accessible from the passenger compartment, a locked console or locked glovebox",
+          "claim": "Section 121 includes a locked trunk if it cannot be accessed from the passenger compartment. It also lists locked consoles and gloveboxes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22d600c293d675bc6dd700bdd3c0279ce908222e17530e4bf5b4ad17caed8e0c",
+        "reviewer": "independent-4-evidence",
+        "reason": "The statutory trunk requirement is lack of access from the passenger compartment. It includes no separate-key, double-lock or alarm condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://malegislature.gov/Bills/193/H4885/House/Bill/Text": "12a13aeb6700f18eb8fb24b6a36905b340b7aa80744b805ab971e85d1fac1cd3"
+      }
+    },
+    "MALTC-LIC-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://malegislature.gov/Bills/193/H4885/House/Bill/Text",
+          "edition": "Massachusetts General Court, H.4885, enacted as Chapter 135 of the Acts of 2024",
+          "locator": "Section 30, amending chapter 140, section 121",
+          "quote": "a firearm that has not been serialized or a firearm whose serial or other identification number has been removed, defaced, altered, obliterated or mutilated in any manner.",
+          "claim": "Section 121 covers a firearm that lacks a serial number or has had its serial or other identification number removed, altered or defaced."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a5caec7e1ad6e603f0ab07d29223b7c13ab8f8ba5404d3b36373c7cbaa1581a",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 121 includes a removed serial number. Receipt, former-address and spelling problems concern records and leave the statutory identifier intact.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://malegislature.gov/Bills/193/H4885/House/Bill/Text": "12a13aeb6700f18eb8fb24b6a36905b340b7aa80744b805ab971e85d1fac1cd3"
+      }
+    },
+    "MALTC-SAF-020": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 29",
+          "quote": "To avoid accidental ingestion of lead particles, never handle food or drink without first washing your hands.",
+          "claim": "Wash your hands before handling food or drink to prevent accidental ingestion of lead particles."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4f8b2303c1435e020b2b858754d2b362e5a788a5dc959ae4016181025506d30",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guide names lead as the ingestion hazard requiring handwashing. Copper, zinc and aluminum are absent from that warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "MALTC-STO-019": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 10",
+          "quote": "Child safety precautions still apply even if you have no children or if your children have grown to adulthood and left home. A nephew, niece, neighbor’s child or a grandchild may come to visit. Always practice firearm safety. To prevent injury or death caused by improper storage of firearms in a home where children are likely to be present, you should store all firearms unloaded and securely stored. Ammunition should be stored in a location separate from the firearm.",
+          "claim": "Child safety precautions apply even if children only visit. Store firearms unloaded and secured, with ammunition in a separate location."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76e19cfc6b27dcfd42bdf2b1ed45e6c1fd918eb0f60bedbee6469f9c1aa94055",
+        "reviewer": "independent-4-evidence",
+        "reason": "The guide explicitly extends both unloading and secure storage to homes with visiting children. Concealment, height and locking a loaded firearm each omit a protection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    }
+  }
+}

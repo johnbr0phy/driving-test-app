@@ -214,14 +214,14 @@
     "state": "ALL",
     "questionId": "NCEESFS-FLD-016",
     "category": "nceesfsFld",
-    "question": "A CDOT crew finds a target height error during reduction. Which file must remain unchanged?",
-    "optionA": "Working observation file",
-    "optionB": "Reduced coordinate list",
-    "optionC": "Adjusted traverse report",
-    "optionD": "Raw collector download",
+    "question": "A CDOT electronic file contains an incorrect target height. Which record retains the untouched observations after reduction?",
+    "optionA": "Adjusted coordinate list",
+    "optionB": "Correction history report",
+    "optionC": "Final traverse worksheet",
+    "optionD": "Original instrument download",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "CDOT treats the unedited collector observations as original field notes. Make corrections in the processing copy."
+    "explanation": "Preserve the raw file as the observation record. A separate working copy can incorporate the corrected height and support recomputation."
   },
   {
     "type": "NCEESFS",
@@ -284,14 +284,14 @@
     "state": "ALL",
     "questionId": "NCEESFS-FLD-021",
     "category": "nceesfsFld",
-    "question": "A profile crosses a vertical retaining wall between regular stations. Which elevations should the crew measure there?",
-    "optionA": "Top and bottom of the wall",
-    "optionB": "Wall top and next regular station",
-    "optionC": "Wall toe and preceding station",
-    "optionD": "Nearest stations on either side",
+    "question": "A profile crosses a wall twice. Toe shots are K at station 48 and M at 52. Cap shots are R at 52 and T at 48. Which pair captures the step at 48?",
+    "optionA": "K and T",
+    "optionB": "K and R",
+    "optionC": "M and R",
+    "optionD": "M and T",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "MnDOT calls for shots at the top and bottom of vertical features. Regular station readings cannot replace either wall elevation."
+    "explanation": "Use the toe and cap at the same profile crossing. K and T share station 48, while an observation at 52 could introduce a different wall height."
   },
   {
     "type": "NCEESFS",
@@ -480,14 +480,14 @@
     "state": "ALL",
     "questionId": "NCEESFS-MAP-003",
     "category": "nceesfsMap",
-    "question": "A gutter survey has noncoplanar vertices. Which single DXF entity preserves their individual world coordinates?",
-    "optionA": "2D POLYLINE",
-    "optionB": "LWPOLYLINE with elevation",
-    "optionC": "3D POLYLINE",
-    "optionD": "LWPOLYLINE with a tilted plane",
+    "question": "A horizontal DXF lightweight polyline flattens a descending gutter. Which replacement preserves each surveyed vertex elevation?",
+    "optionA": "2D polyline with a revised origin",
+    "optionB": "Lightweight polyline with thickness",
+    "optionC": "3D polyline with individual heights",
+    "optionD": "2D polyline with variable width",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A 3D POLYLINE stores vertices in world coordinates. A planar entity cannot contain all the points even if its plane is tilted."
+    "explanation": "The horizontal lightweight entity gives its vertices one elevation. A 3D polyline retains the height changes along the gutter."
   },
   {
     "type": "NCEESFS",
@@ -984,14 +984,14 @@
     "state": "ALL",
     "questionId": "NCEESFS-BND-011",
     "category": "nceesfsBnd",
-    "question": "A California parcel fronts Oak Street and abuts senior Tract A along its rear line. Pine Street and Tract B touch corners only. Which relationships must the record show?",
+    "question": "A California survey shares lines with Oak Street and senior Tract A. Pine Street and Tract B touch only at corners. Which pair needs common-line relationships shown?",
     "optionA": "Pine Street and Tract B",
     "optionB": "Pine Street and Tract A",
     "optionC": "Oak Street and Tract A",
     "optionD": "Oak Street and Tract B",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "California requires the record to show applicable relationships to streets, adjacent tracts and senior conveyances that share boundary lines. Corner contact alone does not qualify."
+    "explanation": "The record shows applicable relationships where the surveyed boundary coincides with a street or adjoining tract. Corner contacts alone do not create common lines."
   },
   {
     "type": "NCEESFS",
@@ -2412,14 +2412,14 @@
     "state": "ALL",
     "questionId": "NCEESFS-BUS-013",
     "category": "nceesfsBus",
-    "question": "Which procedure for later project changes must a covered California survey contract describe?",
-    "optionA": "Adding services to the engagement",
-    "optionB": "Resolving disputes about invoices",
-    "optionC": "Replacing the surveyor of record",
-    "optionD": "Extending the survey delivery date",
+    "question": "A covered California survey contract specifies scope and payment. What provision governs later requests beyond that scope?",
+    "optionA": "Procedure for additional services",
+    "optionB": "Procedure for terminating the contract",
+    "optionC": "Description of original deliverables",
+    "optionD": "Current liability coverage disclosure",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The written contract must explain how the surveyor and client will accommodate additional services."
+    "explanation": "The contract needs a process for accommodating extra services. A description of the original services and fees does not explain how to authorize new work."
   },
   {
     "type": "NCEESFS",

@@ -30,7 +30,8 @@ mock("../lib/enrollment.ts", { getBrowserId: () => null, trackEnrollment: () => 
 
 const { POST: funnel } = require("../app/api/analytics/funnel/route.ts");
 const { POST: questions } = require("../app/api/analytics/questions/route.ts");
-const { beginLandingComparison, layoutActivityExposure } = require("../lib/funnel.ts");
+const { beginLandingComparison, layoutActivityExposure, trackLayoutCompletion, trackLayoutReturn } = require("../lib/funnel.ts");
+const { DASHBOARD_LAYOUT_DOC } = require("../lib/landingLayoutTest.ts");
 let flush;
 global.document = { visibilityState: "hidden", addEventListener: (event, cb) => {
   if (event === "visibilitychange") flush = cb;
@@ -61,6 +62,55 @@ function send(handler, body, headers = {}) {
     method: "POST", headers: { "user-agent": ua, ...headers }, body: JSON.stringify(body),
   }));
 }
+
+test("C enrollment, questions, first set and returns use one new document without a dashboard impression", async t => {
+  const now = Date.now();
+  t.mock.method(Date, "now", () => now);
+  beginLandingComparison("c", false)();
+  trackQuestionsAnswered(1, "cdl");
+  flush();
+  await tick();
+  window.matchMedia = () => ({ matches: false });
+  await trackLayoutCompletion();
+  await trackLayoutCompletion();
+  Date.now.mock.mockImplementation(() => now + 25 * 3600000);
+  trackLayoutReturn();
+  assert.deepEqual(posts.map(p => p.step), ["layout_shown", "answered", undefined, "layout_completed", "layout_return"]);
+  assert.ok(posts.every(p => p.layout === "c_mobile"));
+  assert.deepEqual(Object.keys(posts[3]).sort(), ["layout", "step", "url"]);
+  for (const p of posts) await send(p.step ? funnel : questions, { ...p, wal: false });
+  const fresh = writes.filter(w => w.id === DASHBOARD_LAYOUT_DOC).map(w => w.data);
+  const inc = FieldValue.increment(1);
+  assert.equal(fresh.length, 5);
+  assert.deepEqual(fresh[0].groups.c_mobile, { shown: inc });
+  assert.deepEqual(fresh[0].days[posts[0].cohort].c_mobile, { shown: inc });
+  assert.deepEqual(fresh[1].groups.c_mobile, { answered: inc, card: inc });
+  assert.deepEqual(fresh[2].groups.c_mobile, { questions: inc });
+  assert.deepEqual(fresh[3].groups.c_mobile, { completed: inc });
+  assert.deepEqual(fresh[4].days[posts[0].cohort].c_mobile, { back1: inc, back3: inc, back7: inc });
+  assert.ok(!writes.some(w => [LANDING_LAYOUT_DOC, LANDING_ACTIVITY_DOC, LANDING_RETURNS_DOC].includes(w.id)));
+});
+
+test("completion excludes previews, opt-outs, expired windows, and legacy groups", async () => {
+  const attempt = (group, at = Date.now()) => {
+    localStorage.setItem(seen, JSON.stringify({ group, at, activity: true }));
+    return trackLayoutCompletion();
+  };
+  location.search = "?layoutTest=c";
+  await attempt("c_mobile");
+  location.search = "";
+  document.cookie = "tt-consent=denied";
+  await attempt("start_mobile");
+  document.cookie = "";
+  await attempt("start_mobile", Date.now() - LAYOUT_WINDOW_MS);
+  await attempt("b_desktop");
+  assert.equal(posts.length, 0);
+  await attempt("start_mobile");
+  assert.equal(posts[0].layout, "start_mobile");
+  assert.equal((await send(funnel, {step:"layout_completed", layout:"a_mobile"})).status, 400);
+  await send(funnel, posts[0], {cookie:"tt-consent=denied"});
+  assert.equal(writes.length, 0);
+});
 
 test("the original card, later practice and signed-in answers count once, with the original screen", async () => {
   beginLandingComparison("a", false)();
@@ -173,6 +223,10 @@ test("the admin report keeps the two start times and exposes only aggregated out
     doc: key => ({ get: async () => {
       reads++;
       const activity = key === LANDING_ACTIVITY_DOC;
+      if (key === DASHBOARD_LAYOUT_DOC) return {
+        createTime: { toDate: () => new Date(at) },
+        data: () => ({ groups: { c_mobile: { shown: 3, completed: 2, questions: 9 } } }),
+      };
       if (key === LANDING_RETURNS_DOC) return {
         createTime: { toDate: () => new Date(at) },
         data: () => ({ days: { "2026-01-01": { b_mobile: { shown: 4, back1: 1, back3: 1, back7: 2 } } } }),
@@ -213,12 +267,16 @@ test("the admin report keeps the two start times and exposes only aggregated out
   assert.equal(report.since, new Date(at - LAYOUT_WINDOW_MS).toISOString());
   assert.equal(report.activity.since, new Date(at).toISOString());
   assert.deepEqual(report.groups.b_mobile, { shown: 15, card: 7 });
+  assert.equal(report.current.groups.c_mobile.completed, 2);
+  assert.deepEqual(report.current.activity.groups.c_mobile, { shown: 3, questions: 9, premium: 0 });
+  assert.equal(report.current.groups.b_mobile, undefined);
+  assert.equal(report.activity.groups.c_mobile, undefined);
   assert.deepEqual(report.activity.groups.b_mobile, { shown: 5, questions: 9, premium: 1 });
   assert.deepEqual(report.returns.groups.b_mobile, { shown: 4, day1: 4, back1: 1, day3: 4, back3: 1, day7: 4, back7: 2 });
   assert.doesNotMatch(JSON.stringify(report), /private|buyer@/);
   assert.equal((await read("admin")).headers.get("x-cache"), "HIT");
   assert.equal((await read("guest")).status, 403);
-  assert.equal(reads, 3);
+  assert.equal(reads, 4);
 });
 
 test("real practice stores count the landing tap and later answers once across changes, skips and submit", () => {

@@ -1,6 +1,7 @@
 "use client";
 
 import { observeGuestStats } from "@/lib/guestStatsEntry";
+import { FirstQuestionStep, practiceCopy, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
 
 // v2 dashboard in the Tigertest style: goal first, then a numbered step list
 // (one mastery drill per skill area, then the full timed test) with stamps
@@ -59,6 +60,7 @@ function shortDate(iso: string, examId: string, lang: Language) {
 export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   useTrackDashboardView();
   const routes = v2Routes(exam);
+  const language = useV2Language();
   const { dashboard: ui, runner, results: resultLabels } = useV2Ui();
   const heroVariant = useHeroVariant();
   const hydrated = useHydration();
@@ -90,7 +92,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
 
   const fixedGoal = exam.fixedGoal !== undefined;
   const goal = goalFor(exam, savedGoal);
-  const hasGoal = hydrated && (fixedGoal || savedGoal !== undefined);
 
   // ---- Step state ----
   const drillSteps = exam.drills.map((d) => {
@@ -120,8 +121,14 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
     steps.push({ kind: "exam", drill: d, complete: d.complete, started: d.mastered > 0 || d.seen });
     return steps;
   });
-  const totalSteps = phoneSteps.length + testSteps.length;
-  const doneSteps = phoneSteps.filter((s) => s.complete).length + testSteps.filter((s) => s.complete).length;
+  const completedPractice = phoneSteps.filter((s) => s.complete).length + testSteps.filter((s) => s.complete).length;
+  const { first, done: doneSteps, total: totalSteps } = useDashboardSteps(
+    exam.id, completedPractice, phoneSteps.length + testSteps.length, drills,
+  );
+  const justStarted = first === 1 && !completedPractice && guestAnswered === 1;
+  // C lands directly on the numbered steps. Show the existing default in
+  // the editable goal strip without saving a choice on the learner's behalf.
+  const hasGoal = hydrated && (first === 1 || fixedGoal || savedGoal !== undefined);
   const anyProgress = drillSteps.some((s) => s.started) || testSteps.some((s) => s.attempts.length > 0 || s.session);
   const bestOverall = history.length ? Math.max(...history.map((r) => r.composite)) : null;
 
@@ -192,7 +199,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   );
 
   return (
-    <div className="flex-1 bg-gray-50 dark:bg-gray-950">
+    <div className="flex-1 bg-gray-50 dark:bg-gray-950" data-first-answer-only={justStarted || undefined}>
       {exam.fromV1 && <V1ProgressCarryOver exam={exam} />}
       <div className="relative">
         <div className="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-brand-light to-transparent pointer-events-none" />
@@ -201,7 +208,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
           <ClassBanner examId={exam.id} className="mb-4" />
           <Suspense fallback={null}>
             <CheckoutRetry dashboardExamId={exam.id}>
-              {signedOut && (
+              {signedOut && !justStarted && (
                 <GuestSaveCard
                   className="mb-4"
                   dataTheme={exam.id}
@@ -223,7 +230,10 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                 <Image src={tigerFace(doneSteps, totalSteps, exam.id)} alt={ui.tigerAlt} width={48} height={48} className="w-12 h-12 flex-shrink-0" />
                 <div className="flex-1 min-w-0">
                   <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{ui.heroTitle(doneSteps, totalSteps, exam.copy.completedTitle)}</h1>
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{heroLine(exam.copy.heroSubs, doneSteps, totalSteps, exam.copy.heroSubsOnly ? 0 : heroVariant, exam.language ?? "en")}</p>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+                    {justStarted ? practiceCopy[language].rule
+                      : heroLine(exam.copy.heroSubs, doneSteps, totalSteps, exam.copy.heroSubsOnly ? 0 : heroVariant, exam.language ?? "en")}
+                  </p>
                 </div>
                 <div className="flex-shrink-0 text-right">
                   <div className={`text-2xl font-bold tabular-nums ${doneSteps === totalSteps ? "text-green-600 dark:text-green-400" : "text-gray-900 dark:text-gray-50"}`}>
@@ -234,7 +244,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
               </div>
               <GoalStrip exam={exam} goal={goal} best={bestOverall} onEdit={fixedGoal ? undefined : () => setEditingGoal(true)} />
               {exam.copy.progressNote && <p className="mt-3 text-xs text-gray-600 dark:text-gray-300">{exam.copy.progressNote}</p>}
-              <TeachNudge dashboardKey={`v2:${exam.id}`} examId={exam.id} done={doneSteps} />
+              <TeachNudge dashboardKey={`v2:${exam.id}`} examId={exam.id} done={completedPractice} />
             </div>
           )}
 
@@ -243,10 +253,11 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             <Smartphone className="h-3.5 w-3.5" /> {ui.phoneHeading}
           </p>
           <div className="mb-6 space-y-1.5">
+            {first === 1 && <FirstQuestionStep lang={language} />}
             {phoneSteps.map((step, index) => {
               const s = step.drill;
               const section = getSectionV2(exam, s.def.section);
-              const isStartHere = index === 0 && !anyProgress;
+              const isStartHere = index === 0 && (justStarted || !anyProgress);
               // Section labels only help when the drills span more than one section.
               const newSection =
                 exam.sections.length > 1 && (index === 0 || phoneSteps[index - 1].drill.def.section !== s.def.section);
@@ -257,7 +268,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                 ? { label: ui.stampComplete, color: "green" as const }
                 : isStartHere && hasGoal
                   ? { label: ui.stampStartHere, color: "amber" as const }
-                  : step.started
+                  : !justStarted && step.started
                     ? { label: ui.stampKeepGoing, color: "amber" as const }
                     : undefined;
               const subtitle = basics
@@ -293,7 +304,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                     title={basics ? ui.basicsStepTitle(s.def.name) : s.def.name}
                     subtitle={subtitle}
                     completed={step.complete}
-                    stepNumber={index + 1}
+                    stepNumber={first + index + 1}
                     stamp={stamp}
                     isPremiumLocked={gated}
                     unlockRef={unlockRef}
@@ -339,7 +350,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                     title={`🎯 ${s.def.name}`}
                     subtitle={subtitle}
                     completed={s.complete}
-                    stepNumber={phoneSteps.length + index + 1}
+                    stepNumber={first + phoneSteps.length + index + 1}
                     stamp={stamp}
                     isPremiumLocked={s.locked}
                     unlockRef={unlockRef}

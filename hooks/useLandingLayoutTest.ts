@@ -25,5 +25,9 @@ export function useLandingLayoutTest(marker: RefObject<HTMLScriptElement | null>
       answer: arm && !resuming ? beginLandingComparison(arm, loading) : undefined,
     };
   }, [active, loading, marker, pathname]);
-  return () => current.current?.answer?.();
+  return () => {
+    current.current?.answer?.();
+    // Presentation also works for previews and people who declined analytics.
+    return marker.current?.dataset.landingLayout === "c";
+  };
 }

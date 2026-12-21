@@ -1,7 +1,8 @@
 // One bit of presentation state, independent of any earlier landing experiments.
 // The marker script runs while the static HTML is being parsed. Next.js client
 // navigation skips inline scripts, so applyLandingLayout also runs before paint.
-const ARM_KEY = "tigertest-answer-first-1";
+const ARM_KEY = "tigertest-question-dashboard-1";
+export const LAYOUT_SEEN = "tigertest-answer-first-1:seen";
 // Measure the actual heading, including the translated name and year.
 // The short name passed to the CTA can be just an exam code.
 const LONG_HEADING = 52;
@@ -12,11 +13,14 @@ export const LANDING_ACTIVITY_DOC = "analytics/answerFirst1Activity";
 export const LAYOUT_WINDOW_MS = 24 * 60 * 60 * 1000;
 // Return visits by the day the browser was first enrolled (UTC), for impressions since Dec 18.
 export const LANDING_RETURNS_DOC = "analytics/answerFirst1Returns";
+// A fresh control and C start together. Keep old clients, checkouts and
+// outstanding return windows in their original A/B groups.
+export const DASHBOARD_LAYOUT_DOC = "analytics/questionDashboard1";
 export const LAYOUT_SCREENS = ["mobile", "desktop"] as const;
-export type LayoutArm = "a" | "b";
+export type LayoutArm = "a" | "b" | "start" | "c";
 export type LayoutScreen = (typeof LAYOUT_SCREENS)[number];
 export type LayoutGroup = `${LayoutArm}_${LayoutScreen}`;
-export type LayoutTotals = Record<"shown" | "card" | "answered" | "dashboard" | "signup", number>;
+export type LayoutTotals = Record<"shown" | "card" | "answered" | "dashboard" | "signup" | "completed", number>;
 export type LayoutActivity = Record<"shown" | "questions" | "premium", number>;
 /** Browsers enrolled, then for each return window the browsers old enough to judge and those that came back. */
 export type LayoutReturnTotals = Record<"shown" | "day1" | "back1" | "day3" | "back3" | "day7" | "back7", number>;
@@ -25,6 +29,7 @@ export type LayoutReport = LayoutBreakdown<LayoutTotals> & {
   activity?: LayoutBreakdown<LayoutActivity>;
   returns?: LayoutBreakdown<LayoutReturnTotals>;
 };
+export type LayoutReports = LayoutReport & { current?: LayoutReport };
 
 // A return is any page view on this browser in the window after the first
 // landing, measured from the original impression time. Day 1 is hours 24 to
@@ -77,7 +82,12 @@ export function matureReturns(days: LayoutReturnDays | undefined, now: number) {
 }
 
 export function isLayoutGroup(group: unknown): group is LayoutGroup {
-  return group === "a_mobile" || group === "a_desktop" || group === "b_mobile" || group === "b_desktop";
+  return group === "a_mobile" || group === "a_desktop" || group === "b_mobile" || group === "b_desktop" ||
+    isDashboardGroup(group);
+}
+
+export function isDashboardGroup(group: unknown): group is LayoutGroup & `${"start" | "c"}_${LayoutScreen}` {
+  return group === "start_mobile" || group === "start_desktop" || group === "c_mobile" || group === "c_desktop";
 }
 
 export const LANDING_LAYOUT_SCRIPT = `(function () {
@@ -87,22 +97,23 @@ export const LANDING_LAYOUT_SCRIPT = `(function () {
     var marker = document.currentScript;
     var heading = marker.parentElement && marker.parentElement.querySelector(":scope > h1");
     if (heading && heading.textContent.trim().length >= ${LONG_HEADING}) marker.dataset.longHeading = "";
-    if (preview === "a" || preview === "b") {
+    if (preview === "a" || preview === "b" || preview === "c") {
       marker.dataset.landingLayout = preview;
       return;
     }
-    var arm = localStorage.getItem("${ARM_KEY}");
-    if (arm !== "a" && arm !== "b") {
-      arm = Math.random() < 0.5 ? "a" : "b";
+    var seen = JSON.parse(localStorage.getItem("${LAYOUT_SEEN}") || "null");
+    var arm = seen && typeof seen.group === "string" ? seen.group.split("_")[0] : localStorage.getItem("${ARM_KEY}");
+    if (arm !== "start" && arm !== "c" && arm !== "a" && arm !== "b") {
+      arm = Math.random() < 0.5 ? "start" : "c";
       localStorage.setItem("${ARM_KEY}", arm);
     }
-    marker.dataset.landingLayout = arm;
+    marker.dataset.landingLayout = arm === "start" ? "a" : arm;
   } catch (e) {}
 })();`;
 
 export function layoutPreview() {
   const preview = new URLSearchParams(location.search).get(PREVIEW_PARAM);
-  return preview === "a" || preview === "b" ? preview : null;
+  return preview === "a" || preview === "b" || preview === "c" ? preview : null;
 }
 
 // null keeps the fallback or forced preview out of the comparison.
@@ -116,10 +127,16 @@ export function applyLandingLayout(marker: HTMLScriptElement): LayoutArm | null 
       marker.dataset.landingLayout = preview;
       return null;
     }
+    const seen = JSON.parse(localStorage.getItem(LAYOUT_SEEN) || "null");
+    if (isLayoutGroup(seen?.group)) {
+      const original = seen.group.split("_")[0];
+      marker.dataset.landingLayout = original === "start" ? "a" : original;
+      return null;
+    }
     const saved = localStorage.getItem(ARM_KEY);
-    const arm = saved === "a" || saved === "b" ? saved : Math.random() < 0.5 ? "a" : "b";
+    const arm = saved === "start" || saved === "c" ? saved : Math.random() < 0.5 ? "start" : "c";
     if (saved !== arm) localStorage.setItem(ARM_KEY, arm);
-    marker.dataset.landingLayout = arm;
+    marker.dataset.landingLayout = arm === "start" ? "a" : arm;
     return arm;
   } catch {
     marker.dataset.landingLayout = "a";

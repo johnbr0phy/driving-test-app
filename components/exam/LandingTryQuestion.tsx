@@ -13,7 +13,7 @@ import { useStartedTests } from "@/hooks/useStartedTests";
 import { recordClassAnswer, recordClassAnswerById } from "@/lib/classProgress";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
 import { answerFirstCopy, landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
-import type { Language } from "@/i18n";
+import { createT, type Language } from "@/i18n";
 import type { Question } from "@/types";
 
 // The playable question in a landing hero (lib/landingTryQuestion.ts). The
@@ -64,7 +64,7 @@ export function TopicTryCard({ q, rich }: { q: TryQuestion; rich?: TryRichNodes 
   );
 }
 
-export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first }: {
+export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first, continueHref }: {
   q: TryQuestion;
   rich?: TryRichNodes;
   lang?: Language;
@@ -75,6 +75,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   savedLabel?: string;
   /** Only the exam landing participates in the layout test. */
   first?: { topic?: string };
+  continueHref?: string;
 }) {
   const { user, loading } = useAuth();
   const { setLanguage } = useTranslation();
@@ -212,6 +213,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
       <div className="try-options mt-4 grid gap-2">
         {q.options.map((text, i) => {
           const isKey = i === q.correctIndex;
+          if (continueHref && answered && !isKey && i !== picked) return null;
           const state = !answered ? "idle" : isKey ? "right" : i === picked ? "wrong" : "dim";
           return (
             <button
@@ -262,14 +264,14 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
           )}
           <div className="mt-4 flex flex-wrap items-center gap-3">
             <Link
-              href={q.practiceHref}
+              href={continueHref ?? q.practiceHref}
               // Switching language refreshes the page, so it waits for this tap.
               onClick={() => lang && switchLanguage && setLanguage(lang)}
-              className="inline-flex items-center rounded-full bg-gray-900 dark:bg-white px-6 py-3 text-base font-medium text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200"
+              className={`inline-flex items-center rounded-full bg-gray-900 dark:bg-white px-6 py-3 text-base font-medium text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 ${continueHref ? "w-full justify-center" : ""}`}
             >
-              {copy.next}
+              {continueHref ? createT(lang ?? "en")("common.continue") : copy.next}
             </Link>
-            {recorded && <span className="text-xs text-gray-500 dark:text-gray-400">{savedLabel ?? copy.saved}</span>}
+            {recorded && !continueHref && <span className="text-xs text-gray-500 dark:text-gray-400">{savedLabel ?? copy.saved}</span>}
           </div>
         </div>
       )}

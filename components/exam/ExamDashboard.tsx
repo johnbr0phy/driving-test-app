@@ -1,6 +1,7 @@
 "use client";
 
 import { useQuestionBank } from "@/components/exam/useSharedExamRoute";
+import { FirstQuestionStep, practiceCopy, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
 import { observeGuestStats } from "@/lib/guestStatsEntry";
 
 import { practiceStepComplete } from "@/lib/examScoring";
@@ -227,11 +228,15 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     return scoreCompletes(testId, stats?.bestScore ?? null);
   };
 
-  const completedSteps = [
+  const completedPractice = [
     ...parts.map((p) => partProgress(p).complete),
     ...routes.testIds.map(testComplete),
   ].filter(Boolean).length;
-  const totalSteps = parts.length + routes.testIds.length;
+  const { first, done: completedSteps, total: totalSteps } = useDashboardSteps(
+    exam.id, completedPractice, parts.length + routes.testIds.length, trainingSets,
+  );
+  const justStarted = first === 1 && !completedPractice &&
+    (guestProgress ?? v1GuestCounts(exam.stateCode, completedTests, trainingAnswerHistory)).answered === 1;
   // Completing every step on a raw-score exam says nothing about passing it.
   const completedRawPractice = exam.passPct === null && completedSteps === totalSteps ? ui.rawPracticeComplete : undefined;
   const anyProgress =
@@ -250,7 +255,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   const renderPart = (p: TrainingPart, stepNumber: number) => {
     const def = p.set;
     const progress = partProgress(p);
-    const isStartHere = stepNumber === 1 && !anyProgress;
+    const isStartHere = justStarted ? stepNumber === 2 : stepNumber === 1 && !anyProgress;
     const rowId = `training-${def.setNumber}-${p.part}`;
     const locked = locks.partLocked(p);
     const partTitle = trainingPartName(p, lang);
@@ -269,7 +274,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               ? { label: t("dashboard.stampComplete"), color: "green" as const }
               : isStartHere
                 ? { label: t("dashboard.stampStartHere"), color: "amber" as const }
-                : progress.correct > 0
+                : !justStarted && progress.correct > 0
                   ? { label: t("dashboard.stampContinue"), color: "amber" as const }
                   : undefined
           }
@@ -423,13 +428,13 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   if (hydrated && forwardTo) return null;
 
   return (
-    <div className="flex-1 bg-gray-50 dark:bg-gray-950">
+    <div className="flex-1 bg-gray-50 dark:bg-gray-950" data-first-answer-only={justStarted || undefined}>
       <div className="relative">
       <div className="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-brand-light to-transparent pointer-events-none" />
       <div className="relative container mx-auto px-4 sm:px-6 py-6 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl">
 
         <CheckoutRetry dashboardExamId={exam.id}>
-          {isGuest && (
+          {isGuest && !justStarted && (
             <GuestSaveCard
               className="mb-4"
               signupHref={routes.signup}
@@ -470,7 +475,9 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             <div className="flex-1 min-w-0">
               <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{completedRawPractice?.title ?? ui.heroTitle(completedSteps, totalSteps)}</h1>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                {completedRawPractice?.description ?? heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang, exam.locale)}
+                {completedRawPractice?.description ?? (justStarted
+                  ? practiceCopy[lang].rule
+                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, heroVariant, lang, exam.locale))}
               </p>
             </div>
             <div className="flex-shrink-0 text-right">
@@ -480,7 +487,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           </div>
           <ExamStateLine exam={exam} />
           {testLanguages.length > 1 &&
-            (testLanguagePicked || completedSteps > 0 ? (
+            (testLanguagePicked || completedPractice > 0 ? (
               <TestSettingsLine
                 summary={
                   <>
@@ -493,12 +500,13 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             ) : (
               <TestLanguageChoice offered={testLanguages} value={lang} onChange={setTestLanguage} className="mt-3" />
             ))}
-          <TeachNudge dashboardKey={exam.id} examId={exam.variantOf ?? exam.id} done={completedSteps} />
+          <TeachNudge dashboardKey={exam.id} examId={exam.variantOf ?? exam.id} done={completedPractice} />
         </div>
 
         <div className="mb-6 space-y-2">
+          {first === 1 && <FirstQuestionStep lang={lang} />}
           {(() => {
-            let step = 0;
+            let step = first;
             return stepGroups.map((g, gi) => (
               <div key={gi} className="space-y-1.5">
                 {g.parts.map((p) => <div key={`${p.set.id}-${p.part}`}>{renderPart(p, ++step)}</div>)}

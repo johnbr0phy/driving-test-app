@@ -9,13 +9,14 @@ type Metric = Exclude<keyof LayoutTotals, "shown">;
 const metrics: [Metric, string][] = [
   ["card", "First card answered"],
   ["answered", "Answered anywhere"],
+  ["completed", "Finished a practice set"],
   ["dashboard", "Reached a dashboard"],
   ["signup", "Created an account"],
 ];
 const cell = "py-2 pl-1.5 sm:pl-4 text-right tabular-nums sm:whitespace-nowrap";
 
 function totals(report: LayoutReport, arm: LayoutArm, screen: Screen) {
-  const sum: LayoutTotals = { shown: 0, card: 0, answered: 0, dashboard: 0, signup: 0 };
+  const sum: LayoutTotals = { shown: 0, card: 0, answered: 0, completed: 0, dashboard: 0, signup: 0 };
   const activity: LayoutActivity = { shown: 0, questions: 0, premium: 0 };
   const returns: LayoutReturnTotals = { shown: 0, day1: 0, back1: 0, day3: 0, back3: 0, day7: 0, back7: 0 };
   for (const size of LAYOUT_SCREENS) {
@@ -54,7 +55,7 @@ function row(label: string, a: string, b: string, change = "", primary = false) 
   );
 }
 
-function ComparisonTable({ label, children }: { label: string; children: React.ReactNode }) {
+function ComparisonTable({ label, hybrid, children }: { label: string; hybrid: boolean; children: React.ReactNode }) {
   return (
     <TableScroll className="mt-2">
       <table className="w-full text-[13px] sm:text-sm" aria-label={label}>
@@ -62,8 +63,8 @@ function ComparisonTable({ label, children }: { label: string; children: React.R
           <tr className={`${ROW} text-xs text-gray-500 dark:text-gray-400`}>
             <th scope="col" className={`w-[34%] text-left font-medium ${STICKY_COL}`}>Outcome</th>
             <th scope="col" className={`${cell} w-[22%]`}>A<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">Start</span></th>
-            <th scope="col" className={`${cell} w-[22%]`}>B<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">Question</span></th>
-            <th scope="col" className={`${cell} whitespace-nowrap`}>B minus A</th>
+            <th scope="col" className={`${cell} w-[22%]`}>{hybrid ? "C" : "B"}<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">{hybrid ? "Hybrid" : "Question"}</span></th>
+            <th scope="col" className={`${cell} whitespace-nowrap`}>{hybrid ? "C" : "B"} minus A</th>
           </tr>
         </thead>
         <tbody className="divide-y divide-gray-100 dark:divide-gray-800">{children}</tbody>
@@ -72,10 +73,10 @@ function ComparisonTable({ label, children }: { label: string; children: React.R
   );
 }
 
-export function LandingLayoutCard({ report }: { report: LayoutReport }) {
+export function LandingLayoutCard({ report, hybrid = false }: { report: LayoutReport; hybrid?: boolean }) {
   const [screen, setScreen] = useState<Screen>("all");
-  const a = totals(report, "a", screen);
-  const b = totals(report, "b", screen);
+  const a = totals(report, hybrid ? "start" : "a", screen);
+  const b = totals(report, hybrid ? "c" : "b", screen);
   const both = a.shown > 0 && b.shown > 0;
   const trackedA = a.activity;
   const trackedB = b.activity;
@@ -87,9 +88,9 @@ export function LandingLayoutCard({ report }: { report: LayoutReport }) {
       ? difference(100 * backA[back] / backA[base], 100 * backB[back] / backB[base], 1, " pp") : "Pending");
   return (
     <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-900 dark:text-gray-50`}>
-      <h2 className="text-base font-semibold">Does leading with the question get more first answers?</h2>
+      <h2 className="text-base font-semibold">{hybrid ? "Does going to the dashboard after one answer help people finish a set?" : "Does leading with the question get more first answers?"}</h2>
       <p className="mt-1 text-gray-600 dark:text-gray-300">
-        A puts the start button first. B puts the same question first. Each eligible signed-out browser counts once,
+        A puts the start button first. {hybrid ? "C opens with a question. Continue takes learners to the dashboard with step 1 complete." : "B puts the same question first."} Each eligible signed-out browser counts once,
         even if the visitor never scrolls to the choices.
         {report.since && ` Counting since ${report.since.slice(0, 10)}.`}
       </p>
@@ -101,13 +102,13 @@ export function LandingLayoutCard({ report }: { report: LayoutReport }) {
           </button>
         ))}
       </div>
-      <ComparisonTable label="Landing page results">
+      <ComparisonTable label="Landing page results" hybrid={hybrid}>
         {row("Browsers", count(a.shown), count(b.shown))}
-        {metrics.map(([key, label]) => row(label, rate(a[key], a.shown), rate(b[key], b.shown),
-          both ? difference(100 * a[key] / a.shown, 100 * b[key] / b.shown, 1, " pp") : "Pending", key === "card"))}
+        {metrics.filter(([key]) => hybrid || key !== "completed").map(([key, label]) => row(label, rate(a[key], a.shown), rate(b[key], b.shown),
+          both ? difference(100 * a[key] / a.shown, 100 * b[key] / b.shown, 1, " pp") : "Pending", key === (hybrid ? "completed" : "card")))}
       </ComparisonTable>
       <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
-        The primary measure is a first answer on the original landing card. Mobile means a screen up to 840 pixels wide at the first visit.
+        {hybrid ? "The primary measure is the share of browsers that master at least one training set, part or drill within 24 hours. Answering the opening question alone does not count as finishing a set." : "The primary measure is a first answer on the original landing card."} Mobile means a screen up to 840 pixels wide at the first visit.
       </p>
       <h3 className="mt-4 border-t border-gray-200 dark:border-gray-800 pt-4 font-semibold">Practice and Premium</h3>
       <p className="mt-1 text-gray-600 dark:text-gray-300">
@@ -115,7 +116,7 @@ export function LandingLayoutCard({ report }: { report: LayoutReport }) {
           ? <>New browsers since <time dateTime={report.activity.since} className="whitespace-nowrap">{report.activity.since.slice(0, 16).replace("T", " ")} UTC</time>.</>
           : "Waiting for the first eligible browser."}
       </p>
-      <ComparisonTable label="Practice and Premium">
+      <ComparisonTable label="Practice and Premium" hybrid={hybrid}>
         {row("Browsers tracked", count(trackedA.shown), count(trackedB.shown))}
         {row("Avg questions answered", average(trackedA), average(trackedB), bothTracked
           ? difference(trackedA.questions / trackedA.shown, trackedB.questions / trackedB.shown, 2) : "Pending")}
@@ -135,7 +136,7 @@ export function LandingLayoutCard({ report }: { report: LayoutReport }) {
           ? <>New browsers since <time dateTime={report.returns.since} className="whitespace-nowrap">{report.returns.since.slice(0, 16).replace("T", " ")} UTC</time>.</>
           : "Waiting for the first eligible browser."}
       </p>
-      <ComparisonTable label="Coming back">
+      <ComparisonTable label="Coming back" hybrid={hybrid}>
         {row("Browsers tracked", count(backA.shown), count(backB.shown))}
         {row("Old enough for day 1", count(backA.day1), count(backB.day1))}
         {backRow("Back on day 1", "day1", "back1")}

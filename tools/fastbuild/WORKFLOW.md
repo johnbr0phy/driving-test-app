@@ -496,6 +496,14 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   because worker-level content (traffic control tasks, truck engines and brakes, CSI sell-side
   process) is only in paid or unreadable course texts.
 
+- Replace, do not reshape, in the last options-only round. On Dec 21 2026 fortianalyzer (12 cues)
+  and cfer (8 cues, on its resume) were both deferred after three rounds, a few items over the 3%
+  limit: each round's reworded options brought new cues (seen on Dec 13 2026 too, attheorie and
+  cacsc2). In round 3 the fixer should give every still-cued item a spare approved fact of another
+  type (a number, time or step, not a verdict), and the builder should keep spare facts for that.
+  A script scan for the known shapes before the gate (a lone option naming the manufacturer or a
+  regulator, a lone yes or no, limit words on three options) would catch part of them earlier.
+
 - Generated files (`lib/examSources.json`, bank sizes, training parts) must be built with no
   untracked exam research in the checkout: `build_exam_sources.py` reads every
   `tools/next100/*/sources.md`, so unbuilt research made the file stale on the PR branch and failed
@@ -541,3 +549,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-13 | publicadjuster (national part, from the top 10) | 1 (publicadjuster) | none | Built from NAIC models, ISO forms, the New York standard fire policy and the NFIP form, blueprint from five state outlines (no national exam exists). Fact gate cut 24 facts, then 5 of the 20 replacements (common sense, restating another fact, an old form edition). Source check 6 findings (an edition, a missing policy condition, a model's exceptions), options-only 64% with 7 confirmed cues, re-read clean; blind 198 of 200 on first read, both disagreements were NFIP figures the source confirms. State versions (FL, TX, CA) are a separate build. |
 | 2026-12-15 | accalw (ACCA Corporate and Business Law, from a search request; TOEFL Listening skipped because it needs audio) | 1 (accalw) | none | Own ID block 4284800 from next-id. Fact gate cut 8 facts. Options-only 76% with 0 cues; the options-only reader ran on a different model from the usual one because it was not available here. Source check found 11 items: one key on a section never brought into force, 8 stems missing a condition, 2 explanations claiming more than the source. Blind 200 of 200 on first read; 2 stems reworded from reader notes and reread clean. Scaffolder mascot anchor fixed for the typed BORROWED_SETS map. |
 | 2026-12-21 | fortianalyzer, cfer | 0 | fortianalyzer (options-only: 12 confirmed surface cues after 3 rounds, over 3% of items), cfer (bank checks: the topic 'training and competency records' has 2 approved facts, so 4 questions at most where topics.json wants 6 to 10; every other gate passed) | fortianalyzer: the fact gate cut 31 facts, about 20 of them names that give the answer away (a status, function, widget or column name) and the built-in-item pattern written once per feature, then administrator duties in an analyst exam and quotes narrower than the fact; in questions the key echoed the stem's feature word or was the one broad option. cfer: nothing compares a topic's facts with its minimum questions before the bank is written. Research for both is kept. |
+| 2026-12-21 | cfer (resume, after the topic plan was lowered) | 0 | cfer (options-only: 8 confirmed surface cues after 3 rounds, over 3% of items) | The fact gate cut 4 of the added training-records facts (common sense, the manager's or vendor's duty, one restating F150); the topic kept 3 facts. In questions the key stood out by shape: the only option naming the manufacturer or deferring to a regulator, the only hedged, moderate, strict or thorough option, a yes or no verdict against unsafe options, a stem word or synonym echoed in the key. Second options-only deferral of the day; see Open changes. |

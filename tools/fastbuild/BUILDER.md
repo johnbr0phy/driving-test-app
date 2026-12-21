@@ -244,8 +244,8 @@ then three wrong options of the same shape and length.
 - **No repeats**: each concept at most twice, a key text at most 3 times, no near-duplicate stems. Two questions on one fact ask different things: neither is the
   other reversed or states the other's answer (Dec 7 2026, hazwoper).
 - **Scope**: only what sources.md puts in scope, never a neighbouring syllabus.
-- **Key never echoes the stem**: if a stem word appears in the key, reword, or use it in wrong
-  options too. In a product exam the echo is the feature word (handler, playbook, cache, a field
+- **Key never echoes the stem**: if a stem word or its synonym (lowest and minimum, cfer) appears
+  in the key, reword, or use it in wrong options too. In a product exam the echo is the feature word (handler, playbook, cache, a field
   name): put it in all four options or in none, and never make the key the one option that says
   "all" or "any" against three narrow ones (Dec 21 2026, fortianalyzer: deferred with 12 cues
   after 3 rounds).
@@ -288,8 +288,13 @@ then three wrong options of the same shape and length.
 - **Giveaway shapes to avoid** (worst in ethics, conduct and judgement exams):
   - the key is the only professional, ethical or sensible-sounding move ("explain the limit",
     "consult the client") while the others are rude, careless or illegal;
-  - the key is the only hedged option ("only what is necessary", "yes, if fully informed")
-    against flat extremes ("never", "always", "without any explanation");
+  - the key is the only hedged or moderate option ("only what is necessary", "yes, if fully
+    informed") against flat extremes ("never", "always", "without any explanation");
+  - the key is the only option that defers to an authority (the manufacturer's instructions, a
+    regulator, the standard), or the only thorough one (a stopping rule that waits for a result,
+    the one mechanism among bare claims). Give the authority or the thorough form to two options
+    and ask which instruction or figure. A yes or no verdict with unsafe wrong options is cued
+    by nature: ask for the limit, time or step (Dec 21 2026, cfer: deferred, 8 cues after 3 rounds);
   - the key is the odd one out by kind (the one person among organizations, the one routine
     item among big decisions, the one narrow source among broad ones, the one small-muscle
     activity, the one value in seconds). Fact versus opinion items make the key the odd one out
@@ -300,8 +305,8 @@ then three wrong options of the same shape and length.
     calrbs LAW-012, LAW-031). When an answer has two elements (who and when, the rule and its
     limit), build the options as a 2 by 2 grid of two independent elements, so each element value
     appears in exactly two options: A1 B1, A1 B2, A2 B1, A2 B2;
-  - the key is the only plain option: every wrong option carries "only", "only if", "never" or
-    another limit, or the key is the only lenient (or only strict) option among the four (Dec 12
+  - the key is the only plain option: every wrong option carries "only", "only if", "never", "no others"
+    or another limit, or the key is the only lenient (or only strict) option among the four (Dec 12
     2026, calrbs MGT-001, MGT-024, LAW-028 and 8 more found by a bank-wide scan). Split such
     conditions two and two: two options with a limit and two without, two lenient and two strict.
   - in a math exam, the key is the only irregular-looking or longest number (Dec 12 2026,
@@ -347,9 +352,7 @@ After writing each category, reread only its option lists, stems covered. Any it
 can still spot the key (one of the giveaway shapes above) gets rewritten before you move on.
 When the whole bank is written, scan every option list once for the two Dec 12 2026 shapes: the
 key sharing the most words with the others, and limit words ("only", "never", "must", "unless")
-on three options but not the key, or on the key alone. On Dec 12 2026 these two shapes were the
-main surface cues: calrbs needed a fourth options-only round, and ftcegk and texescore needed
-three and a last re-read. Then run:
+on three options but not the key, or on the key alone. Then run:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
 ```

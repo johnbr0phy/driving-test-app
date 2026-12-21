@@ -462,7 +462,7 @@ Return a short table: exam, route, bank size, pass mark, findings fixed, every c
 const kept = failed.filter((f) => BUILD_IDS.includes(f.id) || PREBUILT.includes(f.id))
 if (kept.length) {
   await agent(`${COMMON} You may commit and push. ${RULES}
-These exams were deferred in this run: ${JSON.stringify(kept.map((f) => ({ id: f.id, why: f.notes })))}. For each id whose folder tools/next100/<id>/ exists and holds a sources.md: write tools/next100/<id>/DEFERRED.md with today's date, the reason above in plain words and what the next run should do first; git add only tools/next100/<id>/ (never a bank file under data/, never a shared file). Commit once, "Research kept for deferred exams: <ids>", and git push -u origin ${BRANCH}. Return the ids committed.`,
+These exams were deferred in this run: ${JSON.stringify(kept.map((f) => ({ id: f.id, why: f.notes })))}. For each id whose folder tools/next100/<id>/ exists and holds a sources.md: write tools/next100/<id>/DEFERRED.md with today's date, the reason above in plain words and what the next run should do first; then run python3 -I tools/build_exam_sources.py (kept sources belong in lib/examSources.json, and CI fails when it is stale); git add only tools/next100/<id>/ and lib/examSources.json (never a bank file under data/, never another shared file). Commit once, "Research kept for deferred exams: <ids>", and git push -u origin ${BRANCH}. Return the ids committed.`,
     { label: 'keep-research', phase: 'Integrate', effort: 'low', model: SURFACE_MODEL })
 }
 

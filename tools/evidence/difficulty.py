@@ -16,19 +16,32 @@ def view(q):
     if 'questionId' in q:
         options = [q['option' + c] for c in 'ABCD']
         key = q['correctIndex']
+    elif '_lesson' in q:
+        options, key = q['options'], q['answer']
+    elif q.get('format') == 'single':
+        keys = q.get('correct')
+        require(isinstance(keys, list) and len(keys) == 1, 'Expected one single-answer key')
+        options, key = q['options'], keys[0]
     elif 'correctIndex' in q:
         options, key = q['options'], q['correctIndex']
-    elif q.get('format') == 'single':
-        options, key = q['options'], q['correct'][0]
     else:
         return None
+    require(isinstance(options, list) and len(options) > 1 and
+            type(key) is int and 0 <= key < len(options), 'Invalid single-answer options or key')
     context = {k: q[k] for k in ('question', 'stem', '_stimulus', '_sign', 'figure',
-                                  'passage', 'context') if k in q}
+                                  'passage', 'context', 'blank', 'table') if k in q}
+    # Only the learner's table belongs in this packet. The lesson contains
+    # worked answers, a rule, and walkthroughs which could give away the key.
+    if '_lesson' in q and 'table' in q['_lesson'] and 'blank' not in q:
+        context.setdefault('table', q['_lesson']['table'])
     return dict(context=context, options=options, key=key)
 
 
 def questions(root, path, ref=None):
-    return {i: v for i, q in banks.items(root, path, ref) if (v := view(q)) is not None}
+    # The revision includes the bank, even when two state copies share IDs
+    # and content. Neither reader sees the path in their packet.
+    return {i: dict(v, bank=path) for i, q in banks.items(root, path, ref)
+            if (v := view(q)) is not None}
 
 
 def log_path(path):
@@ -139,6 +152,11 @@ def gate(root, base):
     changed = set(git('diff', '--no-renames', '--name-only', '-z', base, '--').split('\0'))
     paths = set(banks.discover(root))
     affected = paths & changed
+    if any(name.startswith(('public/signs/', 'public/figures/')) or name == 'lib/signImages.ts'
+           for name in changed):
+        # Resolve image hashes and sign descriptions for reviewed banks only.
+        # A shared asset edit does not require reviewing all legacy banks.
+        affected.update(p for p in paths if log_path(p) in prior or (root / log_path(p)).is_file())
     for name in changed:
         if name.startswith(LOG + '/'):
             path = 'data/' + name.removeprefix(LOG + '/')

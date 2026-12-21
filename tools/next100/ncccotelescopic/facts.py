@@ -4,7 +4,7 @@ Telescopic Boom Swing Cab (TLL) and Telescopic Boom Fixed Cab (TSS), which share
 Every fact was read on 2026-12-12 in a source listed in sources.md: OSHA 29 CFR 1926 Subpart CC
 and 1910.180 on osha.gov, NIOSH Alert 2006-142, the US Navy Equipment Operator Basic training
 manual (NAVEDTRA 14081, chapter 12), the US Army crane manual TM 5-3810-306-10 (appendix F load
-chart notes for a rough terrain crane) and the PNNL Hoisting and Rigging Manual definitions, with
+chart notes for a rough terrain crane) and the DOE Hanford Hoisting and Rigging Manual, definitions p. 26, with
 CCO's Mobile Crane Operator candidate handbook for the outline.
 
 Manufacturer load charts differ. Chart facts here are the general rules the sources give; a
@@ -20,7 +20,7 @@ Manual definitions.
 _ROWS = [
     # ---- SIT: Site (about 23%) ----
     ("F001", "SIT", "rule", "Ground under a crane must be firm, drained and graded so that, with supporting materials such as mats or blocking, the manufacturer's support and levelness requirements are met.", "OSHA 1926.1402(b)", "ground and blocking"),
-    ("F002", "SIT", "role", "The controlling entity must tell the crane user and operator about known hazards beneath the setup area, such as voids, tanks and utilities.", "OSHA 1926.1402(e)", "ground and blocking"),
+    ("F002", "SIT", "role", "The controlling entity must tell the crane user and operator about known hazards beneath the setup area, such as voids, tanks and utilities.", "OSHA 1926.1402(c)(2)", "ground and blocking"),
     ("F003", "SIT", "rule", "Cribbing goes under the outrigger pads when poor ground cannot carry the total weight of the crane and load.", "NEO 12-31 load capacity", "ground and blocking"),
     ("F004", "SIT", "rule", "Outrigger blocking goes only under the outrigger float or pad, or under the outer bearing surface of a beam built without a jack.", "OSHA 1926.1404(q)(5)(ii)", "ground and blocking"),
     ("F005", "SIT", "rule", "Capacity drops when the crane is out of level, even by a few degrees.", "NEO 12-31 load capacity", "ground and blocking"),
@@ -36,7 +36,7 @@ _ROWS = [
     ("F015", "SIT", "sequence", "Before a crew member goes to a spot out of the operator's view where crane movement could hurt them, the operator is told, and the operator waits to hear the worker is safe.", "OSHA 1926.1404(e)", "extensions and jibs"),
     ("F016", "SIT", "rule", "When pins are being removed, workers must not be under the boom, jib or other components unless site limits force it and the A/D director sets risk-reducing procedures.", "OSHA 1926.1404(f)", "extensions and jibs"),
     ("F017", "SIT", "rule", "The weight of each component being assembled, such as a jib or boom extension, must be readily available.", "OSHA 1926.1404(k)", "extensions and jibs"),
-    ("F018", "SIT", "rule", "Before lifting on rubber, tires are inflated to the recommended pressure.", "TM chart notes, setup 3", "on rubber setup"),
+    ("F018", "SIT", "rule", "The RT875CC on-rubber chart uses 75 psi cold inflation for the specified tires.", "TM chart notes, on rubber 2", "on rubber setup"),
     ("F019", "SIT", "condition", "Chart notes for a rough terrain crane require the rear axle lockout to be working before lifting on rubber.", "TM chart notes, note 5", "on rubber setup"),
     ("F020", "SIT", "condition", "Chart notes say on-rubber capacities must be reduced for lower tire pressure and that damaged tires are hazardous.", "TM chart notes, note 6", "on rubber setup"),
 
@@ -62,8 +62,8 @@ _ROWS = [
     ("F048", "OPS", "rule", "Anyone who sees a safety problem gives the stop or emergency stop signal, and the operator obeys it whoever gives it.", "OSHA 1926.1417(y)", "operating rules"),
     ("F049", "OPS", "role", "When a local storm warning is issued, a competent person decides whether to carry out the manufacturer's steps for securing the crane.", "OSHA 1926.1417(h)", "shutdown and weather"),
     ("F050", "OPS", "role", "A competent person adjusts the crane or the operation for the effect of wind, ice and snow on stability and rated capacity.", "OSHA 1926.1417(n)", "shutdown and weather"),
-    ("F051", "OPS", "rule", "If a do-not-operate tag is on the crane or its controls, the operator does not start it until a person authorized to remove the tag has removed it.", "OSHA 1926.1417(f)", "shutdown and weather"),
-    ("F052", "OPS", "rule", "Under 1910.180, if a load must stay suspended for a long time, the operator holds the drum from turning in the lowering direction with the controls.", "OSHA 1910.180(h)(4)(iii)", "shutdown and weather"),
+    ("F051", "OPS", "rule", "For a do-not-operate sign on the equipment or starting control, OSHA requires authorized removal or operator verification that nobody is servicing, working on or in danger on the machine and that repairs are complete and it works properly.", "OSHA 1926.1417(f)", "shutdown and weather"),
+    ("F052", "OPS", "rule", "Under 1910.180, if a load must stay suspended for a long time, the operator uses the positive control at the operating station to prevent the drum from turning in the lowering direction.", "OSHA 1910.180(h)(4)(iii)", "shutdown and weather"),
 
     # ---- TEC: Technical Knowledge (about 19%) ----
     ("F060", "TEC", "definition", "Two-blocking is the lower load block or hook assembly coming into contact with the upper block or boom point sheave assembly.", "OSHA 1926.1401 definitions, Two-blocking", "terms and functions"),
@@ -86,13 +86,13 @@ _ROWS = [
     # ---- CHT: Manufacturers' Load Charts (about 35%) ----
     ("F090", "CHT", "number", "Under 1910.180, a truck or wheel-mounted crane's rated loads may not exceed 85 percent of the tipping load, with or without outriggers.", "OSHA 1910.180(c)(1)(i)", "capacity basis and chart limits"),
     ("F091", "CHT", "rule", "Rated capacities of mobile cranes rest on both strength and stability, and charts mark the change between them with a shaded area or bold line.", "NEO 12-31 load capacity", "capacity basis and chart limits"),
-    ("F092", "CHT", "rule", "Capacities above the bold line are based on structural strength, so overloading there risks structural failure rather than tipping.", "TM chart notes; NEO 12-31", "capacity basis and chart limits"),
+    ("F092", "CHT", "rule", "On the TM chart, capacities above the bold line are based on structural strength, so overloading there risks structural failure rather than tipping.", "TM chart notes; NEO 12-31", "capacity basis and chart limits"),
     ("F093", "CHT", "rule", "The crane must not be operated at a radius or boom length for which the chart lists no capacity, because it can tip with nothing on the hook.", "TM chart notes, unlisted positions", "capacity basis and chart limits"),
     ("F094", "CHT", "rule", "Load ratings are for freely suspended loads and do not allow for wind on the load or boom.", "TM chart notes, operation 4 and 5", "capacity basis and chart limits"),
     ("F095", "CHT", "rule", "Rated capacities are the maximum working loads the manufacturer allows for each set of conditions, such as boom length, radius and outrigger setup.", "OSHA 1926.1401 definitions, Rated capacity", "capacity basis and chart limits"),
     ("F096", "CHT", "rule", "The equipment must not be operated beyond its rated capacity, and no one may require the operator to do so.", "OSHA 1926.1417(o)(1) and (2)", "capacity basis and chart limits"),
     ("F097", "CHT", "rule", "A chart lists separate capacities with outriggers set and without outriggers.", "NEO 12-32 load rating chart", "on rubber and outrigger charts"),
-    ("F098", "CHT", "rule", "Chart notes for a rough terrain crane give on-rubber pick and carry ratings separately from stationary ratings.", "TM chart page, on-rubber columns", "on rubber and outrigger charts"),
+    ("F098", "CHT", "rule", "Chart notes for a rough terrain crane give on-rubber pick and carry ratings up to 2.5 mph separately from stationary ratings.", "TM chart page, on-rubber columns", "on rubber and outrigger charts"),
     ("F099", "CHT", "rule", "Capacities change as the crane swings from one quadrant of operation to another.", "NEO 12-32 load rating chart", "on rubber and outrigger charts"),
     ("F100", "CHT", "rule", "When the actual radius is not listed, the next longer listed radius is used.", "NEO 12-32 load rating chart; TM chart notes", "reading the chart"),
     ("F101", "CHT", "rule", "When the boom angle falls between listed angles, the next lower listed angle is used.", "NEO 12-32 load rating chart", "reading the chart"),
@@ -102,7 +102,7 @@ _ROWS = [
     ("F105", "CHT", "rule", "The boom angle indicator should not be trusted for radius on lifts over 75 percent of rated capacity; the radius is measured instead.", "NEO 12-32 load rating chart", "reading the chart"),
     ("F106", "CHT", "rule", "The number of parts of line reeved on the main hoist block can limit the crane's capacity.", "NEO 12-31 and 12-32", "parts of line"),
     ("F107", "CHT", "rule", "The hook load the hoist reeving can carry is the allowed line pull per part times the number of parts of line.", "PNNL definitions; NEO 12-32", "parts of line"),
-    ("F108", "CHT", "definition", "Parts of line are the running ropes supporting the load block.", "PNNL Hoisting and Rigging Manual definitions", "parts of line"),
+    ("F108", "CHT", "definition", "Parts of line are the running ropes supporting the load block.", "DOE Hanford Hoisting and Rigging Manual, definitions p. 26", "parts of line"),
     ("F109", "CHT", "rule", "The load includes load-attaching equipment such as the load block, ropes, slings and shackles.", "OSHA 1926.1401 definitions, Load; NIOSH 2006-142", "gross, net and deductions"),
     ("F110", "CHT", "rule", "Net capacity is the chart's gross capacity minus every deduction the chart notes require, such as the hook block, slings and a stowed or erected jib.", "NIOSH 2006-142; OSHA 1926.1401 Load", "gross, net and deductions"),
     ("F111", "CHT", "rule", "Chart ratings assume the originally furnished hook block and attachments, so other gear must be allowed for.", "TM chart notes, operation 3", "gross, net and deductions"),

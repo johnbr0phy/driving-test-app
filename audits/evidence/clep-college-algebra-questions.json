@@ -1,0 +1,34 @@
+{
+  "bank": "data/clep-college-algebra-questions.json",
+  "sources": "tools/next100/clepalg/sources.md",
+  "items": {
+    "CLEPALG-FUN-033": {
+      "author": "earlier100-algebra",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/college-algebra-2e/pages/3-key-concepts",
+          "edition": "OpenStax College Algebra 2e",
+          "locator": "3.1, Functions and function notation",
+          "quote": "A function is a specific type of relation in which each domain value, or input, leads to exactly one range value, or output.",
+          "claim": "A function assigns one output to each input in its domain. In x = y², the same positive x allows both a positive and a negative y. Each other relation gives just one y."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "29ecc5653f52ace4154f7b2827c077fe7de59804d5d5a55d828ff2eb1be86d25",
+        "reviewer": "independent-source-reader",
+        "reason": "The single-output test fails for the square because every positive input has two opposite real square roots. The other three inverses are the real cube root of x, x divided by two and x minus two, all single-valued.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/college-algebra-2e/pages/3-key-concepts": "a06eff0e0c8cb0e562c6180fe8f5e42c81a04cef4b42437b7ee07ecc23ebded7"
+      }
+    }
+  }
+}

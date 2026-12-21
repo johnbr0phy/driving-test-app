@@ -1,0 +1,245 @@
+{
+  "bank": "data/emergency-first-aid-at-work-questions.json",
+  "sources": "tools/next100/ukefaw/sources.md",
+  "items": {
+    "UKEFAW-ASS-001": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.1st4sport.com/Website/media/specs/PDFs/L3AEFAWR.pdf",
+          "edition": "1st4sport Level 3 Award in Emergency First Aid at Work",
+          "locator": "p. 7, 2.2 primary survey",
+          "quote": "D: Danger R: Response C: Catastrophic bleeding A: Airway B: Breathing C: Circulation D: Disability E: Exposure",
+          "claim": "The EFAW primary survey puts breathing immediately after airway and before circulation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1315c94bad5db4c9cea1e6e35909ef4db7f570005fd35d44dc52be57ab80e7f3",
+        "reviewer": "independent-source-reader",
+        "reason": "The EFAW specification places breathing between airway and circulation. Response precedes airway, while disability and exposure both follow circulation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.1st4sport.com/Website/media/specs/PDFs/L3AEFAWR.pdf": "c930da1c26f79dda783a15e88bb3e976f9874d6f21a02d8c4ec5f20c2e4515e1"
+      }
+    },
+    "UKEFAW-ASS-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.1st4sport.com/Website/media/specs/PDFs/L3AEFAWR.pdf",
+          "edition": "1st4sport Level 3 Award in Emergency First Aid at Work",
+          "locator": "p. 7, 2.2 primary survey",
+          "quote": "D: Danger R: Response C: Catastrophic bleeding A: Airway B: Breathing C: Circulation D: Disability E: Exposure",
+          "claim": "The survey starts with danger and response, then catastrophic bleeding. Circulation and disability come after airway and breathing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63ff52e44534ae39556ee99388af277a4e15c5d5da413816fb44021d5a6de7f5",
+        "reviewer": "independent-source-reader",
+        "reason": "The listed EFAW sequence opens with danger, response and catastrophic bleeding. Reversing the last two alters the sequence, while circulation and disability both come after airway and breathing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.1st4sport.com/Website/media/specs/PDFs/L3AEFAWR.pdf": "c930da1c26f79dda783a15e88bb3e976f9874d6f21a02d8c4ec5f20c2e4515e1"
+      }
+    },
+    "UKEFAW-CPR-032": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+          "edition": "Resuscitation Council UK Adult Basic Life Support Guidelines 2025",
+          "locator": "Changes to the 2025 guidelines",
+          "quote": "Call 999 for any unresponsive person. Rescuers no longer need to confirm abnormal breathing before calling. Initiate the call first, then assess breathing while waiting for the call to be answered. The ambulance service call handler will be able to assist you in identifying abnormal breathing, if needed. Exercise is a common precipitant of cardiac arrest. The 2021 guidelines emphasised descriptions of slow or laboured breathing as indicators of abnormal breathing. For 2025, we recognise that early after the onset of cardiac arrest, athletes may display a near-normal or panting breathing pattern.",
+          "claim": "Athletes can appear to breathe almost normally or pant early in cardiac arrest. UK guidance calls for a 999 call for anyone unresponsive, with breathing assessed while the call connects."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f73c36e5500044fd09cf5a88058a36a0ca40b3a8193790ba5b9fb6b505d7c6f",
+        "reviewer": "independent-source-reader",
+        "reason": "The 2025 update identifies near-normal breathing and panting in athletes. Slow and laboured breathing are the earlier descriptions, so neither their pairing nor either mixed pair answers the update question. The same text gives the 999 call before assessing breathing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines": "6b7068dd83e785c36185a3b7a8ebec5a721dc7508e47eb58e9cea15fbf148159"
+      }
+    },
+    "UKEFAW-CPR-039": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+          "edition": "Resuscitation Council UK Adult Basic Life Support Guidelines 2025",
+          "locator": "How to find an AED",
+          "quote": "Circuit-registered AEDs local to your area can be located on Defib Finder.",
+          "claim": "The guidance names Defib Finder as the public tool for locating AEDs registered on The Circuit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c9c5f04ccd4b16228b47e38e01ff1ea2cd625c247b0ee11e77510c5b99a78bc",
+        "reviewer": "independent-source-reader",
+        "reason": "Under How to find an AED, the Council identifies Defib Finder as the local search tool for The Circuit. AED Locator UK, Defib Tracker and HeartSafe Map are absent from that recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines": "6b7068dd83e785c36185a3b7a8ebec5a721dc7508e47eb58e9cea15fbf148159"
+      }
+    },
+    "UKEFAW-MIN-008": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nhs.uk/conditions/nosebleed/",
+          "edition": "NHS Nosebleed",
+          "locator": "How to stop a nosebleed yourself",
+          "quote": "sit down and lean forward, with your head tilted forward and your mouth open pinch your nose just above your nostrils for 10 to 15 minutes breathe through your mouth",
+          "claim": "NHS guidance pairs an open mouth with mouth breathing while the nose is pinched."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de728d98509579907c6c0678f036a86c9e524e4ed8fbc11f797d99a1b94ae69b",
+        "reviewer": "independent-source-reader",
+        "reason": "NHS instructions combine keeping the mouth open with breathing through it while pinching the nose. Both nasal breathing options use the wrong route, and opening the mouth only to exhale does not meet either instruction fully.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nhs.uk/conditions/nosebleed/": "3dc214895d9d5e96d5afd57d54d15dd752a32b8fba5d607c162ee8d75dcc6216"
+      }
+    },
+    "UKEFAW-REC-016": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit",
+          "edition": "NHS What to do if someone has a seizure (fit)",
+          "locator": "When to call an ambulance",
+          "quote": "Call 999 and ask for an ambulance if: it's the first time someone has had a seizure the seizure lasts longer than is usual for them the seizure lasts more than 5 minutes, if you do not know how long their seizures usually last",
+          "claim": "The NHS threshold is over 5 minutes when usual duration is unknown. A first seizure or a seizure lasting longer than usual is a separate reason to call 999."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11bd98de0d08a848c8ee93f3d6ba96ebe37d582033c55af4313ebcb3646b9122",
+        "reviewer": "independent-source-reader",
+        "reason": "For a repeat seizure of unknown usual length NHS gives a threshold of over five minutes. Two minutes is early, ten and thirty delay the call. First seizure and exceeding a known usual duration are separate triggers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit": "c57f838972cd38fa9aa402b0eecf1e200b87ec26ee44e52f899eedb249affaf5"
+      }
+    },
+    "UKEFAW-ROL-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.hse.gov.uk/firstaid/faqs.htm",
+          "edition": "HSE Frequently asked questions on first aid",
+          "locator": "Do appointed persons need to undertake first-aid training?",
+          "quote": "To fulfil their role, appointed persons do not need first-aid training.",
+          "claim": "HSE requires no first-aid training for this role. In a cardiac arrest, the UK guidelines call for ambulance handlers to give CPR instructions to all callers."
+        },
+        {
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+          "edition": "Resuscitation Council UK Adult Basic Life Support Guidelines 2025",
+          "locator": "Role of ambulance service call handlers",
+          "quote": "Once cardiac arrest is recognised, ambulance service call handlers should provide CPR instructions to all callers.",
+          "claim": "HSE requires no first-aid training for this role. In a cardiac arrest, the UK guidelines call for ambulance handlers to give CPR instructions to all callers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bfc3dada7c6d1d410c463b0621dbde6f59e2c3bc5c0a44c62796b0d5b53e8ef1",
+        "reviewer": "independent-source-reader",
+        "reason": "HSE expressly removes any training requirement for the appointed role alone, excluding EFAW, basic life support and FAW as compulsory courses. The separate Council guidance directs handlers to coach all callers once they recognise cardiac arrest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.hse.gov.uk/firstaid/faqs.htm": "b9994e27b63d75465604bfcb05542369595327e263a58a092e82db2998e3736e",
+        "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines": "6b7068dd83e785c36185a3b7a8ebec5a721dc7508e47eb58e9cea15fbf148159"
+      }
+    },
+    "UKEFAW-SHK-007": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sja.org.uk/first-aid-advice/shock/",
+          "edition": "St John Ambulance Shock",
+          "locator": "What to do, step 2",
+          "quote": "If available, lay them down on a rug or blanket to protect them from the cold.",
+          "claim": "St John Ambulance suggests a blanket underneath for protection from cold ground and another covering the casualty for warmth."
+        },
+        {
+          "url": "https://www.sja.org.uk/first-aid-advice/shock/",
+          "edition": "St John Ambulance Shock",
+          "locator": "What to do, step 5",
+          "quote": "While waiting for help to arrive, cover them with a coat or blanket to help keep them warm.",
+          "claim": "St John Ambulance suggests a blanket underneath for protection from cold ground and another covering the casualty for warmth."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8a2153a3273fd4bbb76f2db2e48c742eb5fa2750463878c19b4cf9a840b5569",
+        "reviewer": "independent-source-reader",
+        "reason": "St John advises insulation from cold ground under the casualty and a covering for warmth. Putting both blankets on one side misses the other purpose, and leg support alone leaves the body against the ground.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sja.org.uk/first-aid-advice/shock/": "aeba97c3d3a46934ef2f420c2eaceec92bc4ab00f3e74233aedd5795f2d7ad5e"
+      }
+    }
+  }
+}

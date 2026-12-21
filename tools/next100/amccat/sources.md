@@ -269,3 +269,15 @@ line on Tigertest's tests is our own, not the AMC's scale.
 
 - F157 / AMCCAT-MED-046. ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, recommendation V.7 and discussion, https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf, fetched 2026-12-13. For patients at risk, provide thiamine promptly. Glucose and thiamine may be given concurrently. Schabelman and Kuo, Glucose before thiamine for Wernicke encephalopathy, https://doi.org/10.1016/j.jemermed.2011.05.076, abstract fetched 2026-12-13 via Europe PMC (PMID 22104258). Do not delay glucose in hypoglycaemia. This replaces the strict order suggested by the earlier status epilepticus reference.
 - F502 / AMCCAT-MEN-012. Australian Prescriber, Lithium therapy and its interactions, https://australianprescriber.tg.org.au/articles/lithium-therapy-and-its-interactions.html, fetched 2026-12-13. Routine monitoring uses a sample 12 hours after the last dose. The toxicity reference is no longer used to time routine monitoring.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vaccinations.pdf?thn=0
+
+- King Edward Memorial Hospital, Western Australia, Vaccinations, read 2026-12-21. https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vaccinations.pdf?thn=0
+  AMCCAT-CHD-005
+
+- Healthdirect Australia, Cervical screening test, read 2026-12-21. https://www.healthdirect.gov.au/cervical-screening-test
+  AMCCAT-POP-010

@@ -182,7 +182,7 @@ FACTS = [
     ("F190", "FAC", "condition", "A NYC restaurant may vacuum pack fish only if the fish is frozen before, during and after packing.", "Art 81 81.12(e)"),
     # FAC: pest control
     ("F191", "FAC", "number", "NYC Health Code: without a pest barrier, the gap at an outside door may be no larger than 1/8 inch.", "Art 81 81.23(b)(3)"),
-    ("F192", "FAC", "rule", "A NYC restaurant worker may not use even a store-bought can of bug spray on the premises unless certified as a commercial pesticide applicator.", "FPC manual p41 and p46; Art 81 81.23(d)"),
+    ("F192", "FAC", "rule", "A restaurant must contract with a pest management professional licensed by the New York State Department of Environmental Conservation.", "Art 81 81.23(b)(2)"),
     ("F193", "FAC", "number", "NYC restaurants must have a contract with a licensed pest professional for preventive visits at least once a month.", "Art 81 81.23(b)(2)"),
     ("F194", "FAC", "condition", "Electric fly zappers are prohibited in NYC food establishments, but light traps that catch flies on a glue board are allowed.", "FPC manual p39"),
     ("F196", "FAC", "sign", "Seeing German cockroaches in the daytime usually means a severe infestation.", "FPC manual p40"),

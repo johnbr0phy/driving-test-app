@@ -1852,14 +1852,14 @@
     "state": "ALL",
     "questionId": "CLEPALG-FUN-033",
     "category": "clepalgFunctions",
-    "question": "Which equation does NOT define y as a function of x?",
+    "question": "For real numbers, which equation fails to define y as a function of x?",
     "optionA": "x = y²",
-    "optionB": "y = x²",
-    "optionC": "y = |x|",
-    "optionD": "y = ∛x",
+    "optionB": "x = y³",
+    "optionC": "x = 2y",
+    "optionD": "x = y + 2",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "For x = 4, x = y² gives y = 2 and y = -2, so a vertical line crosses its graph twice. Each of the other equations gives one y for each x."
+    "explanation": "A function assigns one output to each input in its domain. In x = y², the same positive x allows both a positive and a negative y. Each other relation gives just one y."
   },
   {
     "type": "CLEPALG",

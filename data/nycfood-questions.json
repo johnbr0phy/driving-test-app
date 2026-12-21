@@ -578,14 +578,14 @@
     "state": "ALL",
     "questionId": "NYCF-HYG-014",
     "category": "nyfHygiene",
-    "question": "Four cooks have sore throats. Whose cause is on the NYC list that keeps a worker out of a food establishment?",
-    "optionA": "Cook with a pollen allergy",
-    "optionB": "Cook with a strep infection",
-    "optionC": "Cook with acid reflux",
-    "optionD": "Cook who strained her voice",
+    "question": "Which diagnosed throat infection does NYC Health Code section 81.13(a) specifically name as grounds for excluding a food worker?",
+    "optionA": "Viral laryngitis",
+    "optionB": "Streptococcal sore throat",
+    "optionC": "Rhinovirus pharyngitis",
+    "optionD": "Infectious mononucleosis",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Streptococcal sore throat is on the NYC list of illnesses that keep a worker out of a food establishment."
+    "explanation": "The work restriction explicitly lists streptococcal sore throat, including scarlet fever. The question concerns the named conditions in this provision."
   },
   {
     "type": "NYCFOOD",
@@ -2230,14 +2230,14 @@
     "state": "ALL",
     "questionId": "NYCF-CLN-028",
     "category": "nyfCleaning",
-    "question": "Which part of a microwave oven counts as a food-contact surface?",
-    "optionA": "Outside of the door",
-    "optionB": "Control panel",
-    "optionC": "Rear air vent",
-    "optionD": "Inside top",
+    "question": "A microwave ceiling could drip onto food, and a shelf could drip onto clean cutting boards. Which are food-contact surfaces?",
+    "optionA": "Microwave ceiling alone",
+    "optionB": "Shelf alone",
+    "optionC": "Neither surface",
+    "optionD": "Both surfaces",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The inside top counts because residue can drip from it onto food."
+    "explanation": "The rule covers surfaces that can drip onto food or onto another food-contact surface, such as a cutting board."
   },
   {
     "type": "NYCFOOD",
@@ -2356,14 +2356,14 @@
     "state": "ALL",
     "questionId": "NYCF-FAC-005",
     "category": "nyfFacilities",
-    "question": "A NYC restaurant plans to start vacuum packing. Who must approve its HACCP plan first?",
-    "optionA": "Health Department",
-    "optionB": "Fire Department",
-    "optionC": "Packing machine's maker",
-    "optionD": "Restaurant's own chef",
+    "question": "A NYC restaurant plans to vacuum-pack food under reduced oxygen rules. When must it obtain Health Department HACCP approval?",
+    "optionA": "Before starting the process",
+    "optionB": "Before selling the first batch",
+    "optionC": "At the first routine inspection",
+    "optionD": "At the next permit renewal",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A NYC restaurant must have its HACCP plan approved by the Health Department before it starts vacuum packing or sous vide cooking."
+    "explanation": "The restaurant needs approval before it begins reduced oxygen packaging, including covered vacuum packaging."
   },
   {
     "type": "NYCFOOD",
@@ -2454,14 +2454,14 @@
     "state": "ALL",
     "questionId": "NYCF-FAC-012",
     "category": "nyfFacilities",
-    "question": "Who may use a store-bought can of roach spray in a NYC restaurant?",
-    "optionA": "Food Protection Certificate holder",
-    "optionB": "Owner, when the place is closed",
-    "optionC": "Any worker, if food is covered",
-    "optionD": "Certified pesticide applicator",
+    "question": "Which agency must license the pest professional a NYC restaurant contracts with under Article 81?",
+    "optionA": "NYC Department of Health and Mental Hygiene",
+    "optionB": "NYS Department of Agriculture and Markets",
+    "optionC": "NYC Department of Environmental Protection",
+    "optionD": "NYS Department of Environmental Conservation",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Even store-bought bug spray may be used on the premises only by someone certified as a commercial pesticide applicator."
+    "explanation": "The Health Code requires the restaurant to contract with a pest management professional licensed by the state Department of Environmental Conservation."
   },
   {
     "type": "NYCFOOD",

@@ -273,3 +273,18 @@ spec.json moved BOD to 7 per test and MIN to 12 and LAW to 13 (see blueprintComm
 - Hemp product rules beyond the ban on hemp or THC in alcohol (they changed after 2023).
 - Teen crash shares and other percentage claims from the ABC intoxication page.
 - Social impact of alcohol (s. 162): mostly common knowledge; no question rests on it alone.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.law.cornell.edu/regulations/california/4-CCR-165
+
+- California ABC, On-Sale Licensee Informational Guide, read 2026-12-21. https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf
+  CRBS-INT-008, CRBS-LAW-031
+
+- California Code of Regulations, Title 4, read 2026-12-21. https://www.law.cornell.edu/regulations/california/4-CCR-165
+  CRBS-INT-011
+
+- California ABC, On-Sale Licensee Informational Guide, read 2026-12-21. https://www.abc.ca.gov/education/merchant-education/on-sale-licensee-informational-guide/minors
+  CRBS-MGT-005

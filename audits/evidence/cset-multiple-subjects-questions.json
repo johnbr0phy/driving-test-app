@@ -1,0 +1,174 @@
+{
+  "bank": "data/cset-multiple-subjects-questions.json",
+  "sources": "tools/next100/csetms/sources.md",
+  "items": {
+    "CSETMS-HSS-007": {
+      "author": "earlier100-cset",
+      "citations": [
+        {
+          "url": "https://www.cde.ca.gov/ci/HS/cf/documents/hssfwchapter7.pdf",
+          "edition": "California History and Social Science Framework",
+          "locator": "Chapter 7, statehood",
+          "quote": "In discussing California statehood, students should consider the link between California’s bid to join the Union and the controversy over slavery expansion in the United States. California played an important role in the Compromise of 1850, which signaled Congress’ desire to balance slave and nonslave representation in government",
+          "claim": "The Compromise of 1850 dealt with California's bid for statehood and the balance between free and slave states."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9aee2aae06e5a73d88ab2c25c33f9609b6309479506151612cada84a70ef0a7",
+        "reviewer": "independent-source-reader",
+        "reason": "The California framework links the statehood bid and the balance of slave and free representation to the Compromise of 1850. It identifies none of the Missouri, Connecticut or 1877 settlements with this admission.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cde.ca.gov/ci/HS/cf/documents/hssfwchapter7.pdf": "697d0312cff6ec4124b4aef61544cd0fd1ca52c02b1a3ab99c22ab5d271d4555"
+      }
+    },
+    "CSETMS-RLL-024": {
+      "author": "earlier100-cset",
+      "citations": [
+        {
+          "url": "https://www.cde.ca.gov/ci/cl/litroadmapglossary.asp",
+          "edition": "California Department of Education literacy glossary",
+          "locator": "Base Word",
+          "quote": "Base Word: A free morpheme (one that can stand alone in word formation), usually of Anglo-Saxon origin, to which affixes can be added.",
+          "claim": "The glossary calls a base word a free morpheme. It uses root word for a morpheme that cannot stand on its own."
+        },
+        {
+          "url": "https://www.cde.ca.gov/ci/cl/litroadmapglossary.asp",
+          "edition": "California Department of Education literacy glossary",
+          "locator": "Root word",
+          "quote": "Root word: A morpheme, usually of Latin origin in English, that cannot stand alone but that is used to form a family of words with related meanings.",
+          "claim": "The glossary calls a base word a free morpheme. It uses root word for a morpheme that cannot stand on its own."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "66623cff7f865da092707ac428bad0a04e854742bf2bedf66c2c101948e93253",
+        "reviewer": "independent-source-reader",
+        "reason": "The glossary distinguishes a base that stands alone from a root that cannot. It permits affixes on bases, which rules out a ban on them and also means neither a prefix nor a suffix is required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cde.ca.gov/ci/cl/litroadmapglossary.asp": "9c8c9156fdc848a837de8ee5de4c78d984cdd14f6a02d30fac5e8e765d3b12c1"
+      }
+    },
+    "CSETMS-PED-005": {
+      "author": "earlier100-cset",
+      "citations": [
+        {
+          "url": "https://exerciseprescription.online.uconn.edu/fitt/",
+          "edition": "University of Connecticut, FITT principle",
+          "locator": "Frequency",
+          "quote": "Frequency This refers to how often you perform your exercise routine.",
+          "claim": "The number of sessions falls and each session lasts longer. FITT treats session duration separately from how often the sessions occur."
+        },
+        {
+          "url": "https://exerciseprescription.online.uconn.edu/fitt/",
+          "edition": "University of Connecticut, FITT principle",
+          "locator": "Time",
+          "quote": "Time This refers to the duration of your exercise session, including your workout period and warm-up and cool-down.",
+          "claim": "The number of sessions falls and each session lasts longer. FITT treats session duration separately from how often the sessions occur."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2de1be74c63acc5ba06b86271c905fac4288890025ec26dc495ded2f1ee46b75",
+        "reviewer": "independent-source-reader",
+        "reason": "The FITT definitions measure frequency by sessions per week and time by session duration. The weekly count drops from three to two and duration increases from 20 to 30 minutes. Running and pace remain the same, excluding pairs with type or intensity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://exerciseprescription.online.uconn.edu/fitt/": "611c297df6132cc80c1da67ad9097ff388e79d806ef858e6ec928eb2217e71a6"
+      }
+    },
+    "CSETMS-PED-012": {
+      "author": "earlier100-cset",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development",
+          "edition": "OpenStax Psychology 2e",
+          "locator": "9.3, Motor Skills",
+          "quote": "grasping a toy, writing with a pencil, and using a spoon). Gross motor skills focus on large muscle groups that control our arms and legs and involve larger movements (e.g., balancing, running, and jumping).",
+          "claim": "Gross motor skills involve larger movements such as balancing and jumping. Grasping a toy, writing and using a spoon are fine motor tasks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "490f4d32f44084e289e25d8c84219fe1289805209ee5ffc3d8d7121f3fe23537",
+        "reviewer": "independent-source-reader",
+        "reason": "The motor skills section specifically groups balancing and jumping as large-muscle activities. Each rival pairs a gross movement with one of the listed fine tasks, grasping a toy, writing or using a spoon.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development": "2ecca5f1f0f0e1d8b9a863e4275836988cfb1cef0308a971d6c3c860cc1ae10e"
+      }
+    },
+    "CSETMS-VPA-007": {
+      "author": "earlier100-cset",
+      "citations": [
+        {
+          "url": "https://novaonline.nvcc.edu/MUS121OER/col10209-1.10.pdf",
+          "edition": "Schmidt-Jones, Reading Music: Common Notation v1.10",
+          "locator": "2.6.1, Metronome markings",
+          "quote": "Metronome markings are given in beats per minute.",
+          "claim": "A metronome marking specifies beats per minute. Allegro is a word indicating a relatively fast tempo."
+        },
+        {
+          "url": "https://novaonline.nvcc.edu/MUS121OER/col10209-1.10.pdf",
+          "edition": "Schmidt-Jones, Reading Music: Common Notation v1.10",
+          "locator": "2.6.1, Allegro",
+          "quote": "Allegro should certainly be quite a bit faster than andante, but it may not be exactly 120 beats per minute.",
+          "claim": "A metronome marking specifies beats per minute. Allegro is a word indicating a relatively fast tempo."
+        },
+        {
+          "url": "https://novaonline.nvcc.edu/MUS121OER/col10209-1.10.pdf",
+          "edition": "Schmidt-Jones, Reading Music: Common Notation v1.10",
+          "locator": "3.1, Dynamics",
+          "quote": "gradually get louder (crescendo) until the music is loud (forte)",
+          "claim": "A metronome marking specifies beats per minute. Allegro is a word indicating a relatively fast tempo."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d776ef6ab194a33b636149d22788910c3ee3e24c154a486a7b86eb1d246f49b8",
+        "reviewer": "independent-source-reader",
+        "reason": "Sections 2.6 and 3.1 distinguish speed from loudness. Allegro conveys fast pace and a metronome marking gives beats per minute. Forte indicates loudness and crescendo a gradual increase in it, excluding every pair containing either one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://novaonline.nvcc.edu/MUS121OER/col10209-1.10.pdf": "47dd132b16d4d659b47c948b8c35bbe6018983a4377aef6d9fd391ed0d08b850"
+      }
+    }
+  }
+}

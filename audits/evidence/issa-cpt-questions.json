@@ -1,0 +1,181 @@
+{
+  "bank": "data/issa-cpt-questions.json",
+  "sources": "tools/next100/issacpt/sources.md",
+  "items": {
+    "ISSA-ASM-021": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cdc.gov/bmi/faq/",
+          "edition": "CDC BMI Frequently Asked Questions",
+          "locator": "How is BMI calculated?",
+          "quote": "BMI is a calculated measure of body weight relative to height.",
+          "claim": "BMI uses total weight relative to height, so a kilogram of muscle counts as much as a kilogram of fat. It cannot distinguish lean mass from fat mass."
+        },
+        {
+          "url": "https://www.cdc.gov/bmi/faq/",
+          "edition": "CDC BMI Frequently Asked Questions",
+          "locator": "Body fat and BMI",
+          "quote": "BMI cannot distinguish fat mass from lean body mass (muscle and bone).",
+          "claim": "BMI uses total weight relative to height, so a kilogram of muscle counts as much as a kilogram of fat. It cannot distinguish lean mass from fat mass."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4da52dfe02243ecbdc92fc82fc8b0b5667471602eff11bd062d3a8f5d56693f",
+        "reviewer": "independent-source-reader",
+        "reason": "CDC describes BMI as body weight relative to height with no separation of muscle from fat. The same mass therefore contributes equally, ruling out discounting either tissue or omitting muscle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cdc.gov/bmi/faq/": "f0dacd5f4cba55b22ede910f8a6c89d6fcfdd72ac06dd4c26b0f4d69512c4aac"
+      }
+    },
+    "ISSA-NUT-027": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give",
+          "edition": "ISSA What Nutrition Advice Can a Personal Trainer Give?",
+          "locator": "State rules",
+          "quote": "No state laws, so anyone can legally give nutritional advice No state laws, but there are restrictions as to when you can use titles such as dietitian or nutritionist Certification is required to provide nutrition advice Licensure by a state agency is required to act as a personal trainer and nutritionist",
+          "claim": "The restriction covers the job title. In the other regulated categories ISSA describes, giving the advice itself requires a credential."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e3990021ed8ca30c33be700fd3f5fc64bcd6bc7654a22367f24a18ba112e7f1",
+        "reviewer": "independent-source-reader",
+        "reason": "The ISSA categories distinguish restricted title use from licensing or certification to give advice. Here advice is permitted without credentials but the name is reserved, so the unrestricted category also fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give": "c61849c6b5f9464e057442cda26e5af034afe3269996fbe88f4dd95a8fadde3d"
+      }
+    },
+    "ISSA-PRG-037": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+          "edition": "Physical Activity Guidelines for Americans, second edition",
+          "locator": "Key guidelines for adults, p. 56",
+          "quote": "Additional health benefits are gained by engaging in physical activity beyond the equivalent of 300 minutes (5 hours) of moderate-intensity physical activity a week.",
+          "claim": "The guidelines describe additional health gains beyond the equivalent of 300 minutes of moderate activity per week."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ecc1cbbcd478683acc4efbb0d8dea119ad195e0af5b0af01133bd80eab98cb3c",
+        "reviewer": "independent-source-reader",
+        "reason": "The adult guideline explicitly names benefit beyond 300 moderate minutes weekly. The 150 and 75 minute figures are minimums for moderate and vigorous work respectively, and 200 is inside the moderate range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf": "0147d4dfc5ae76613a8b8d9d1c95244477527989f1d841845866ae5b5340cda5"
+      }
+    },
+    "ISSA-PRO-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach",
+          "edition": "ISSA What Is the Scope of Practice for a Health Coach?",
+          "locator": "Health coach best practices",
+          "quote": "They use health coach best practices such as motivational interviewing to help clients find their intrinsic motivation.",
+          "claim": "The coach helps clients identify what drives them to change from within."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ff8f69a598bb5df20007eebef0bb63c475e58520cbd337b61f369644ff59e2d",
+        "reviewer": "independent-source-reader",
+        "reason": "ISSA ties interviewing to finding intrinsic motivation, meaning the client's own reasons to change. Selecting a reward, delegating goals to the coach and pledging adherence do not establish that motivation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach": "e99eadaef32cfa3d8f7266231146fd0c3b2582697942e0ce747d142e8bf11156"
+      }
+    },
+    "ISSA-SPC-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+          "edition": "CDC Treatment of Low Blood Sugar",
+          "locator": "The 15-15 rule",
+          "quote": "Have 15 grams of carbs, then wait 15 minutes. Check your blood sugar again.",
+          "claim": "The CDC gives a 15-minute interval between taking carbohydrate and checking blood sugar again."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db116e3dc30ab37e0affb7e04101d4736799bab38f541511c29f4c904dd03e27",
+        "reviewer": "independent-source-reader",
+        "reason": "The CDC sequence places the first repeat glucose check 15 minutes after taking carbohydrate. Five minutes is too soon and both 30 and 60 minutes defer the specified check.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html": "56db978c093e234107a19611b0af658c34c3df3ae3f504b03290779b914e7eb3"
+      }
+    },
+    "ISSA-SPC-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
+          "edition": "CDC Treatment of Low Blood Sugar",
+          "locator": "The 15-15 rule",
+          "quote": "Have 15 grams of carbs, then wait 15 minutes. Check your blood sugar again. If it's still less than 70 mg/dL, repeat this process. Keep repeating these steps until your blood sugar is back up in your target range. After treating your low blood sugar, eat a balanced snack or meal with protein and carbs. Tips to keep in mind: Young children may need less than 15 grams of carbs, especially infants and toddlers.",
+          "claim": "The standard adult amount is 15 grams. Young children may need less."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0257342bb5cba73bd46c6e56e53e2a1429bb1cd04f86f71c4fa8dd9a45bb262",
+        "reviewer": "independent-source-reader",
+        "reason": "CDC gives 15 grams as the initial amount with a separate note that very young children may need less. Five grams falls below the adult amount and 30 and 50 grams exceed it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html": "56db978c093e234107a19611b0af658c34c3df3ae3f504b03290779b914e7eb3"
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "bank": "data/nycfood-questions.json",
+  "sources": "tools/next100/nycfood/sources.md",
+  "items": {
+    "NYCF-CLN-028": {
+      "author": "earlier100-food",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+          "edition": "NYC Food Protection Training Manual",
+          "locator": "Page 31, food contact surfaces",
+          "quote": "These may also include surfaces from which food may drip, drain, or splash back on to other food contact surfaces or food. For example, when using microwave ovens, the food particles stuck on the sides or top of the interior of microwave oven may splash or drip back on to the foods being reheated or cooked in the microwave oven.",
+          "claim": "The rule covers surfaces that can drip onto food or onto another food-contact surface, such as a cutting board."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7bad16f85803872ee333b4595114b921f60aa66de931d386d9baeb96535565f0",
+        "reviewer": "independent-source-reader",
+        "reason": "The manual counts both paths. The oven top can drip onto food and the shelf can drip onto a board used for food contact. Choosing either alone omits a covered route, and excluding both would require direct contact contrary to the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf": "90199185c60aaad3ba32bb08801ead6eed8ea142ea39da155f6326601aa9a874"
+      }
+    },
+    "NYCF-FAC-005": {
+      "author": "earlier100-food",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+          "edition": "New York City Health Code, Article 81",
+          "locator": "Sections 81.03(hh) and 81.12(b)",
+          "quote": "Reduced oxygen packaging includes, but is not limited to, vacuum packaging, cook chill packaging, and sous vide processing.",
+          "claim": "The restaurant needs approval before it begins reduced oxygen packaging, including covered vacuum packaging."
+        },
+        {
+          "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+          "edition": "New York City Health Code, Article 81",
+          "locator": "Sections 81.03(hh) and 81.12(b)",
+          "quote": "A food service establishment shall not utilize ROP processes without obtaining prior Department approval of a Hazard Analysis and Critical Control Point (HACCP) plan.",
+          "claim": "The restaurant needs approval before it begins reduced oxygen packaging, including covered vacuum packaging."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "66fcc4a14c23cbaf9ed7221cc80093314c688f7624f90af177a83710d502ade9",
+        "reviewer": "independent-source-reader",
+        "reason": "Article 81 includes covered vacuum packing in reduced oxygen packaging and requires HACCP approval before the process is used. First sale, routine inspection and permit renewal could all occur after processing had begun.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf": "101ebd02938ae70a92384e528112bf5037316532f520062680ca30a2ed6eb456"
+      }
+    },
+    "NYCF-FAC-012": {
+      "author": "earlier100-food",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+          "edition": "New York City Health Code, Article 81",
+          "locator": "Section 81.23, Exterminator required",
+          "quote": "Permittees shall contract with a pest management professional licensed by New York State Department of Environmental Conservation to provide preventive measures and extermination services",
+          "claim": "The Health Code requires the restaurant to contract with a pest management professional licensed by the state Department of Environmental Conservation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5587085ae8872acace5dea2f9d12bc60e535edfbbb2efc93183c00b319f63021",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 81.23(b)(2) requires a professional licensed by the state Department of Environmental Conservation. Neither of the two city agencies nor the state Department of Agriculture and Markets is the licensing body it names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf": "101ebd02938ae70a92384e528112bf5037316532f520062680ca30a2ed6eb456"
+      }
+    },
+    "NYCF-HYG-014": {
+      "author": "earlier100-food",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+          "edition": "New York City Health Code, Article 81",
+          "locator": "Section 81.13(a)",
+          "quote": "No person shall work or shall be knowingly or negligently permitted to work in a food service establishment while afflicted with a boil or infected wound and unless he or she is free from acute, infectious diarrhea, amebiasis, cholera, cryptosporidiosis, diphtheria, E. coli 0157:H7, giardiasis, hepatitis A, poliomyelitis, salmonellosis, shigellosis, streptococcal sore throat (including scarlet fever)",
+          "claim": "The work restriction explicitly lists streptococcal sore throat, including scarlet fever. The question concerns the named conditions in this provision."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ac4311a649d3ba2539543c2a83d12200eab48369fe9e5f732cfb44e953cb7f8",
+        "reviewer": "independent-source-reader",
+        "reason": "The explicit list in section 81.13(a) includes streptococcal sore throat and scarlet fever. It does not name viral laryngitis, rhinovirus pharyngitis or mononucleosis. The stem asks about that list, avoiding any inference about other exclusions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf": "101ebd02938ae70a92384e528112bf5037316532f520062680ca30a2ed6eb456"
+      }
+    }
+  }
+}

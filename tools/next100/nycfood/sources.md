@@ -50,3 +50,13 @@ from freezing, so the raw fish questions say wild.
 - Staphylococcus: the manual's table calls it an infection, the study guide an intoxication. The intoxication reading and the toxin's survival of cooking are used; no onset time is asked.
 - Smallest opening for a rat (manual 1/2 inch, study guide a quarter coin), milk expiry days (manual and study guide only, not in Article 81), air-cooled hard-boiled eggs as a non-TCS food (manual only). Left out.
 - Not used: fees, fines, the city's smoking and tobacco sale penalties, foot-candle and pipe-size design figures, insect and rodent life-cycle figures, section numbers.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- NYC Food Protection Training Manual, read 2026-12-21. https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf
+  NYCF-CLN-028
+
+- New York City Health Code, Article 81, read 2026-12-21. https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf
+  NYCF-FAC-005, NYCF-FAC-012, NYCF-HYG-014

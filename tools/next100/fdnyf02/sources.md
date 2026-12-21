@@ -28,3 +28,10 @@ Left out: incident anecdotes, fees, forms, dates of code changes, detailed insta
 ## Content review, 2026-12-13
 
 Rechecked all four groups against the July 2026 FDNY booklet. The revised scenarios use its definition of building occupants (p. 10), the major spill instructions (p. 25), the limits on fire alarm voice messages and separate public address use (p. 34), and the distinction between sprinkler and standpipe service credentials (pp. 35-36). The battery items follow the shelter guidance on pp. 45-47.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- FDNY F-02 study material, July 2026, read 2026-12-21. https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf
+  F02-EXT-013, F02-EXT-023, F02-EXT-024, F02-PAT-021, F02-SYS-014

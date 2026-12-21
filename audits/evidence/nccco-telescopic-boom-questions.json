@@ -1,0 +1,526 @@
+{
+  "bank": "data/nccco-telescopic-boom-questions.json",
+  "sources": "tools/next100/ncccotelescopic/sources.md",
+  "items": {
+    "NCTEL-SIT-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402",
+          "edition": "OSHA, 29 CFR 1926.1402",
+          "locator": "(c)(1) and (2)",
+          "quote": "The controlling entity must: 1926.1402(c)(1) Ensure that ground preparations necessary to meet the requirements in paragraph (b) of this section are provided. 1926.1402(c)(2) Inform the user of the equipment and the operator of the location of hazards beneath the equipment set-up area (such as voids, tanks, utilities) if those hazards are identified in documents (such as site drawings, as-built drawings, and soil analyses) that are in the possession of the controlling entity (whether at the site or off-site) or the hazards are otherwise known to that controlling entity.",
+          "claim": "OSHA assigns this duty to the controlling entity for hazards it knows about or that appear in documents it holds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1a7688b6f15aef31e024e476d8cb5a37fb0dc72f975359f063352748437d6e3",
+        "reviewer": "independent-source-reader",
+        "reason": "Under 1926.1402(c) the controlling entity must disclose known or documented subsurface hazards to both user and operator. A lift director, assembly director or safety officer has no such duty by virtue of that title alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402": "4b8a8f8665a7d7b42026ad994d68ba78349a8c4091467c75b0f08a3efb4a0fda"
+      }
+    },
+    "NCTEL-SIT-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404",
+          "edition": "OSHA, 29 CFR 1926.1404",
+          "locator": "(q)(1)",
+          "quote": "The outriggers or stabilizers must be either fully extended or, if manufacturer procedures permit, deployed as specified in the load chart.",
+          "claim": "Partial extension requires permission in the manufacturer's procedures and deployment as the chart specifies."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7176a012cef1478868f5180a387cb9fdd5584eea054cecd87161a6c58ff91c5c",
+        "reviewer": "independent-source-reader",
+        "reason": "Paragraph (q)(1) allows partial extension only under manufacturer procedures and the load chart. A lift director's revision, an engineer's halved rating or an operator's interpolation cannot replace chart coverage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404": "86b1a13757b83d8c18185e0b5236dd72bb82516bd56ac201e2484c0ebe8a1535"
+      }
+    },
+    "NCTEL-SIT-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404",
+          "edition": "OSHA, 29 CFR 1926.1404",
+          "locator": "(q)(3)",
+          "quote": "When outrigger floats are used, they must be attached to the outriggers.",
+          "claim": "OSHA requires attachment to the outriggers themselves. Supporting material under each float does not replace that connection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95cdca24fc54538113e87b82a838c1c8f8e1da076ac5d829ed07d37c007d44fa",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA requires the float to attach to the outrigger. Mats and cribbing can support it from below and the carrier holds the crane, but none supplies the required direct jack connection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404": "86b1a13757b83d8c18185e0b5236dd72bb82516bd56ac201e2484c0ebe8a1535"
+      }
+    },
+    "NCTEL-SIT-018": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404",
+          "edition": "OSHA, 29 CFR 1926.1404",
+          "locator": "(a)(1) and (2)",
+          "quote": "Assembly/disassembly must be directed by a person who meets the criteria for both a competent person and a qualified person, or by a competent person who is assisted by one or more qualified persons (\"A/D director\"). 1926.1404(a)(2) Where the assembly/disassembly is being performed by only one person, that person must meet the criteria for both a competent person and a qualified person.",
+          "claim": "A competent person may direct the crew with qualified assistance. Working alone requires meeting both sets of criteria."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "883ce5669061c3dc3bf0747a276b85163bb4308c60516c0775392b0b8e7730a9",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1404(a) specifies a competent person with qualified assistance, or both qualifications in one person when alone. Operator licensing, signalling duties and mechanic seniority do not independently meet that designation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404": "86b1a13757b83d8c18185e0b5236dd72bb82516bd56ac201e2484c0ebe8a1535"
+      }
+    },
+    "NCTEL-SIT-022": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-5, On rubber, note 2",
+          "quote": "Capacities are applicable to machines equipped with 29.5 x 25 (28 PR) bias ply tires, at 75 psi cold inflation pressure.",
+          "claim": "The chart specifies 75 psi cold. A reading at operating temperature is not the stated basis for the rating."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab0303b6caaafb4dc9697c2a5a42ad221e29fd66d8a73e30ca5366062afeb577",
+        "reviewer": "independent-source-reader",
+        "reason": "Appendix F note 2 fixes the rating at 75 psi cold for the specified bias-ply tires. A hot reading changes the condition and 65 and 85 psi both depart from the chart pressure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm": "04380c53d1cddc6ec0895ccafd0937fe61f388f9c4ba04e560d0d8680dc0ec60"
+      }
+    },
+    "NCTEL-SIT-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-5, On rubber, note 5",
+          "quote": "Rear axle lockout valve must be functioning properly before lifting on rubber.",
+          "claim": "Note 5 on the on-rubber chart specifically requires a functioning rear axle lockout valve."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "59af790b03251421fb38f8e2129053b7fa722a3670e9a7bf6894b3cbfbca8051",
+        "reviewer": "independent-source-reader",
+        "reason": "The RT875CC on-rubber note 5 expressly requires the rear axle lockout valve to work before lifting. It names neither a front lockout, differential lock nor outrigger check valve for this condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm": "04380c53d1cddc6ec0895ccafd0937fe61f388f9c4ba04e560d0d8680dc0ec60"
+      }
+    },
+    "NCTEL-OPS-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417",
+          "edition": "OSHA, 29 CFR 1926.1417",
+          "locator": "(r)",
+          "quote": "On wheel-mounted equipment, no loads must be lifted over the front area, except as permitted by the manufacturer.",
+          "claim": "OSHA bars lifts over the front of wheel-mounted equipment unless the manufacturer permits them."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b074f469037bfa835b4c5a242d4e4a13b79c83cf7e33b0dd0f9451f0f08282e4",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA 1926.1417(r) permits front lifts on wheel-mounted equipment only under the manufacturer's permission. Approval by the controlling entity, lift director or site safety officer alone cannot supply that exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417": "531734f80bf419b4d8fa33645686660c7bc4b4bd9aa951fcafad197591e39fd5"
+      }
+    },
+    "NCTEL-OPS-016": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1416",
+          "edition": "OSHA, 29 CFR 1926.1416",
+          "locator": "(e)(3)(i) and (ii)",
+          "quote": "Mark the boom with measured marks to calculate boom length, 1926.1416(e)(3)(ii) Calculate boom length from boom angle and radius measurements,",
+          "claim": "Measured marks on the boom can be used to calculate its length. A boom angle reading by itself is insufficient."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38e67732ec955b45a5e32f8ffe2c9bacea0c27ceb17ae3d90b07a5a66ae22b1a",
+        "reviewer": "independent-source-reader",
+        "reason": "OSHA allows measured marks on the boom to determine length. Cable travel and mast elevation are not the prescribed marks. The separate angle calculation also needs radius, so an angle scale by itself fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1416": "aa1a4a3aeaff38f3389024e97b770439ce58c7d8b926e97afb1d5382e3f8c037"
+      }
+    },
+    "NCTEL-OPS-026": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417",
+          "edition": "OSHA, 29 CFR 1926.1417",
+          "locator": "(n)",
+          "quote": "The competent person must adjust the equipment and/or operations to address the effect of wind, ice, and snow on equipment stability and rated capacity.",
+          "claim": "OSHA assigns the competent person responsibility for adjusting equipment or operations when weather affects stability or rated capacity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "144eb4f005eb725776dbca71d7c3ae7eaf1df5c714634b5e843440d86d63d812",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1417(n) places wind-related equipment or operating adjustments on the competent person. Controlling the site, rigging or signalling does not alone confer that role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417": "531734f80bf419b4d8fa33645686660c7bc4b4bd9aa951fcafad197591e39fd5"
+      }
+    },
+    "NCTEL-OPS-027": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417",
+          "edition": "OSHA, 29 CFR 1926.1417",
+          "locator": "(f)(2)(i)",
+          "quote": "If there is a warning (tag-out or maintenance/do not operate) sign on the equipment or starting control, the operator must not activate the switch or start the equipment until the sign has been removed by a person authorized to remove it, or until the operator has verified that: 1926.1417(f)(2)(i)(A) No one is servicing, working on, or otherwise in a dangerous position on the machine. 1926.1417(f)(2)(i)(B) The equipment has been repaired and is working properly.",
+          "claim": "For a do-not-operate sign on the equipment or starting control, OSHA requires authorized removal or operator verification that nobody is servicing, working on or in danger on the machine and that repairs are complete and it works properly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d155c98b6a23ac0e77e29c98afe48b0ed5872506224e4aa59cd036e50d374039",
+        "reviewer": "independent-source-reader",
+        "reason": "For a starting-control warning the operator may verify both personnel safety and completed repairs with proper operation. The foreman, controlling entity and inspector cannot perform this alternative check in the operator's place.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417": "531734f80bf419b4d8fa33645686660c7bc4b4bd9aa951fcafad197591e39fd5"
+      }
+    },
+    "NCTEL-OPS-028": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.180",
+          "edition": "OSHA, 29 CFR 1910.180",
+          "locator": "(h)(4)(iii)",
+          "quote": "If the load must remain suspended for any considerable length of time, the operator shall hold the drum from rotating in the lowering direction by activating the positive controllable means of the operator's station.",
+          "claim": "The operator must engage the positive control at the operating station to hold the drum against rotation in the lowering direction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1c15fe74de23c9342db9308793be5ac66332bf473e6b600d48bf6f543fe83533",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1910.180(h)(4)(iii) requires a positive hold against drum rotation in the lowering direction. Winding in is the opposite motion, and raising the boom or swinging the upperworks does not describe the specified drum motion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.180": "e46ce072a868459819f7e826aeec9f19329a12e9e84b1dc15a25b9f2deb3ab8e"
+      }
+    },
+    "NCTEL-CHT-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm",
+          "edition": "US Navy, Equipment Operator Basic, NAVEDTRA 14081",
+          "locator": "12-31, Load Capacity",
+          "quote": "The rated capacities of mobile cranes are based on both strength and stability. Manufacturers of cranes will normally denote on the load charts a shaded area or a bold line across the chart dividing the lifting capacities based on strength or stability of the crane. It is extremely important to know the difference for, in one case, one of the structural components of the crane will break and, in the other case, the crane will tip over.",
+          "claim": "A bold line or shading often marks where strength and stability limits divide."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2757caeba1dbb9346c3a8157b9dcc8ec04d2852faf77fe30a1fc7864a8620d27",
+        "reviewer": "independent-source-reader",
+        "reason": "The Navy text describes the bold boundary as separating component strength from stability against tipping. Hoist choice, lift quadrant and travelling versus stationary operation are configuration distinctions outside that boundary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm": "595275ecf1f58bde04e39841c360f7740e4191d1ed5eaafabffd731bb275b1b6"
+      }
+    },
+    "NCTEL-CHT-005": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_134.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-3, Operation, note 14",
+          "quote": "Capacities appearing above the bold line are based on structural strength and tipping should not be relied upon as a capacity limitation.",
+          "claim": "The chart bases those entries on component strength. Tipping does not set that limit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "278927831a086edcc57eeb975168634e87dc26cf13f43d170d908f9bde42924a",
+        "reviewer": "independent-source-reader",
+        "reason": "Army chart note 14 assigns ratings above the bold line to structural strength and specifically rejects reliance on tipping. It identifies neither brake torque nor ground bearing capacity as the basis of these entries.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_134.htm": "a4b50dadb44b88a9f2e076e6678f04b590a3681bd0a72607b00009ecbb089b66"
+      }
+    },
+    "NCTEL-CHT-006": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_134.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-3, Operation, note 14",
+          "quote": "Capacities appearing above the bold line are based on structural strength and tipping should not be relied upon as a capacity limitation.",
+          "claim": "Use the listed strength rating. No percentage of the tipping load substitutes for it above the bold line."
+        },
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-2, Operation, note 1",
+          "quote": "Rated loads at rated radius shall not be exceeded. Do not tip the machine to determine allowable loads.",
+          "claim": "Use the listed strength rating. No percentage of the tipping load substitutes for it above the bold line."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a46e296e0bd896e1cfa1dda99e4e084f870ea48b82887465e6d357133ed06307",
+        "reviewer": "independent-source-reader",
+        "reason": "The Army notes require the rating at the applicable radius and use strength above the line. A smaller radius gives a different configuration, and neither 75 nor 85 percent of a tipping load establishes this strength limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_134.htm": "a4b50dadb44b88a9f2e076e6678f04b590a3681bd0a72607b00009ecbb089b66",
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm": "f9252f00295813cb052421b248828717b4a3fe70794c6b961b9c84a3cd120455"
+      }
+    },
+    "NCTEL-CHT-013": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm",
+          "edition": "US Navy, Equipment Operator Basic, NAVEDTRA 14081",
+          "locator": "12-32, Load Rating Chart",
+          "quote": "The load chart provides the capacity of the crane with outriggers set and without outriggers. “Outriggers set” means the outriggers are fully extended and the weight of the crane is off of the suspension system or the tires are off the ground.",
+          "claim": "This example requires full outrigger extension with the weight off the suspension. Apply the chart for the actual crane."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0791851c3862f8830f197cfb9e74980c4d01e3f32fdd300620eaf0225bc39a6e",
+        "reviewer": "independent-source-reader",
+        "reason": "The Navy example requires both full extension and unloading the suspension for the outriggers-set rating. Both half-extension arrangements fall short and full extension with weight still on tires also fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm": "c06df51ed75f7dc518eeea1647b8204ffa1f518aa341652929dd042b2319fb8e"
+      }
+    },
+    "NCTEL-CHT-014": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_135.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-4, On rubber, table heading",
+          "quote": "LIFTING CAPACITIES ON RUBBER (POUNDS) 29.5 x 25 (28 PLY) TIRES Radius Stationary Stationary Pick & Carry Cap. in Feet Capacity Capacity Up to 2.5 MPH Defined Arc 360 Degree Boom Centered (3) Over Front Arc (7) Over Front",
+          "claim": "The column covers speeds up to 2.5 mph. Near maximum structural ratings a separate restriction limits travel to creep speed."
+        },
+        {
+          "url": "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm",
+          "edition": "US Army TM 5-3810-306-10, Appendix F",
+          "locator": "F-5, Notes 7 and 8",
+          "quote": "when handling loads in the structural range with capacities close to maximum ratings, travel must be reduced to creep speeds. 8. Creep-not over 200 ft. of movement in any 30 min. period and not exceeding 1 mph.",
+          "claim": "The column covers speeds up to 2.5 mph. Near maximum structural ratings a separate restriction limits travel to creep speed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c3813226dbdef6baa2d135b94711259ba8ee1cc650ee20918311c42a44445ef",
+        "reviewer": "independent-source-reader",
+        "reason": "The RT875CC pick-and-carry heading gives 2.5 mph. The 1 mph limit applies separately to creep near maximum structural ratings, and neither 1.5 nor 5 mph is the column heading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_135.htm": "7c6cb86bfa4028cde69ca469c9b8b00d94146c4a9795724b2dc0e7cfe4ec661d",
+        "https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm": "04380c53d1cddc6ec0895ccafd0937fe61f388f9c4ba04e560d0d8680dc0ec60"
+      }
+    },
+    "NCTEL-CHT-027": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm",
+          "edition": "US Navy, Equipment Operator Basic, NAVEDTRA 14081",
+          "locator": "12-32, Load Rating Chart",
+          "quote": "The number of part lines reeved on the main hoist block can affect the capacity of the crane. If the crane is capable of being reeved with an eight-part line and the reeving is changed to a six-part line, the capacity of the crane changes. On newer models of cranes, the capacity for different parts of line configurations is noted on the load charts. On older models, you must refer to the manufacturer’s manual.",
+          "claim": "The parts reeved can change the rating. The Navy guide directs operators to the manufacturer's manual for older models."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "792355e7961446480fc42cd3eb94149d3008e23e379c95e7a4b1c8b4e0be0473",
+        "reviewer": "independent-source-reader",
+        "reason": "The Navy explains that reeving changes capacity and sends operators of older models to the crane manufacturer's manual. Rope tables, block certificates and past load tests cannot supply that prescribed configuration reference.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm": "c06df51ed75f7dc518eeea1647b8204ffa1f518aa341652929dd042b2319fb8e"
+      }
+    },
+    "NCTEL-CHT-030": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.hanford.gov/files.cfm/hr_chapter_22.pdf",
+          "edition": "DOE/RL-92-36, Hanford Site Hoisting and Rigging Manual, Rev 1",
+          "locator": "Chapter 22, p. 26, Parts of Line",
+          "quote": "Parts of Line--A number of running ropes supporting a load or force, also called parts or falls.",
+          "claim": "Each running part supporting the load counts as a fall. The strands that make up the rope are not separate falls."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "371f49ed0615c5c3d8410dcf39c575853e5aaaabdff0b3879e0ea0eb9cb62d5f",
+        "reviewer": "independent-source-reader",
+        "reason": "Hanford defines parts or falls as the running rope sections supporting the force. Drum wraps, component strands of the rope and the slings below the hook are different counts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.hanford.gov/files.cfm/hr_chapter_22.pdf": "eb194e821d3e0403311dcf3a6b5bcb162f9373e4af42114eacb46203f4fbd388"
+      }
+    }
+  }
+}

@@ -25,9 +25,9 @@ Q = [
      "Sonoma", ["Monterey", "San Diego", "Los Angeles"],
      "The Bear Flag Revolt began at Sonoma in June 1846, and the rebels jailed Mariano Vallejo. Monterey was the capital where Sloat raised the US flag.",
      "F108 CDE HSS Framework ch 7, Bear Flag Revolt"),
-    ("California became a state in 1850 as part of which agreement?",
-     "Compromise of 1850", ["Missouri Compromise", "Treaty of Guadalupe Hidalgo", "Kansas-Nebraska Act"],
-     "California entered the Union in 1850 as part of the Compromise of 1850.",
+    ("Which congressional compromise addressed California's admission to the Union?",
+     "Compromise of 1850", ['Missouri Compromise', 'Compromise of 1877', 'Connecticut Compromise'],
+     "The Compromise of 1850 dealt with California's bid for statehood and the balance between free and slave states.",
      "F111 CDE HSS Framework ch 7, statehood"),
     # California since statehood
     ("Under which governor did California adopt the initiative, referendum and recall in 1911?",

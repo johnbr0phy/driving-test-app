@@ -91,10 +91,10 @@ Q = [
         'F061 F-02 p. 34',
     ),
     (
-        'The shelter has a separate public address system. How may staff use it during a fire?',
-        'Give evacuation directions',
-        ['Transmit the alarm to FDNY', 'Receive floor reports by voice', 'Notify the central station'],
-        'A separate public address system may carry one-way warnings and instructions to occupants. It cannot take the place of the emergency call or the required alarm procedures.',
+        'A shelter PA is separate from its approved fire alarm. Which fire messages may it carry to residents?',
+        'Both warnings and instructions',
+        ['Warnings but no instructions', 'Instructions but no warnings', 'Neither warnings nor instructions'],
+        'The separate system can warn and instruct occupants.',
         'F062 F-02 p. 34',
     ),
     (

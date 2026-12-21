@@ -174,3 +174,25 @@ pages, HSE L74, INDG347, the HSE first aid training page and FAQs, Qualifi and 1
 - Wrong options of UKEFAW-ASS-006, BLD-015, CHO-009, REC-019 and SHK-008 rewritten to the key's shape
   (CHO-009 now asks why the check is needed: thrusts can cause internal injury, RCUK 2025 first aid).
   No key changed.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- 1st4sport Level 3 Award in Emergency First Aid at Work, read 2026-12-21. https://www.1st4sport.com/Website/media/specs/PDFs/L3AEFAWR.pdf
+  UKEFAW-ASS-001, UKEFAW-ASS-018
+
+- Resuscitation Council UK Adult Basic Life Support Guidelines 2025, read 2026-12-21. https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines
+  UKEFAW-CPR-032, UKEFAW-CPR-039, UKEFAW-ROL-006
+
+- NHS Nosebleed, read 2026-12-21. https://www.nhs.uk/conditions/nosebleed/
+  UKEFAW-MIN-008
+
+- NHS What to do if someone has a seizure (fit), read 2026-12-21. https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit
+  UKEFAW-REC-016
+
+- HSE Frequently asked questions on first aid, read 2026-12-21. https://www.hse.gov.uk/firstaid/faqs.htm
+  UKEFAW-ROL-006
+
+- St John Ambulance Shock, read 2026-12-21. https://www.sja.org.uk/first-aid-advice/shock/
+  UKEFAW-SHK-007

@@ -1,0 +1,118 @@
+{
+  "bank": "data/fdnys12-questions.json",
+  "sources": "tools/next100/fdnys12/sources.md",
+  "items": {
+    "S12-SYS-014": {
+      "author": "earlier100-sprinklers",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf",
+          "edition": "FDNY S-12/S-15 study material, March 2024",
+          "locator": "Section 7.3, p. 30",
+          "quote": "The preaction valve is tripped by the fire detection system before any of the sprinkler heads open.",
+          "claim": "In this sequence the fire detection system trips the preaction valve before any sprinkler head opens."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7110e893767578f11b872f6b9b9cdddfdf4919eddf28bd6247ec459236358999",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 7.3 puts automatic valve operation by the detector ahead of sprinkler opening in the stated sequence. Air leaving an open head and water spraying onto the fire both require an open head, so neither can precede the trip.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf": "9b746a2ced41f72563ef0efa9cfa9c188745a0c21358fb739852d1b63aea40b6"
+      }
+    },
+    "S12-SYS-021": {
+      "author": "earlier100-sprinklers",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf",
+          "edition": "FDNY S-12/S-15 study material, March 2024",
+          "locator": "Section 7.5, p. 31",
+          "quote": "Water is supplied when needed by pumping water into the system through the Fire Department connection. Some of these systems are supplied by manual operation of a water control valve",
+          "claim": "They pump through the Fire Department connection. Some installations instead admit water through a manually operated control valve."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6747ea9a2a5175578e091303aae424db161b3221d928485fd333f8ea2d503759",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 7.5 pairs external pumping through the Fire Department connection with manual admission through a water control valve on some installations. A dry pipe valve and a preaction valve belong to different systems, so any pair including either fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf": "9b746a2ced41f72563ef0efa9cfa9c188745a0c21358fb739852d1b63aea40b6"
+      }
+    },
+    "S12-ITM-003": {
+      "author": "earlier100-sprinklers",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf",
+          "edition": "FDNY S-12/S-15 study material, March 2024",
+          "locator": "Section 12.5.1 A, p. 64",
+          "quote": "Sprinklers installed in areas that are inaccessible for safety considerations due to process operations shall be inspected during each scheduled shutdown.",
+          "claim": "Inspect the inaccessible sprinklers during each scheduled shutdown, even when several shutdowns occur in one year."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "663a7870bbff21d8b362a2bf9d0b278a1e43471521129bf1478ba4aa0fe0fa3a",
+        "reviewer": "independent-source-reader",
+        "reason": "The safety restriction during operation triggers inspection on each scheduled shutdown. Restricting it to the first or last shutdown of the year would skip intervening opportunities, and repairs are no prerequisite.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf": "9b746a2ced41f72563ef0efa9cfa9c188745a0c21358fb739852d1b63aea40b6"
+      }
+    },
+    "S12-ITM-005": {
+      "author": "earlier100-sprinklers",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf",
+          "edition": "FDNY S-12/S-15 study material, March 2024",
+          "locator": "Chapter 11, p. 52",
+          "quote": "When there is an indication of concealed piping system’s sprinklers heads either too far above or below a hung ceiling, further investigation is required to determine if hangers and supports are defective or missing.",
+          "claim": "Investigate the hangers and supports above the ceiling. Head position alone does not establish the cause."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7d24256dd011ab62708fc0534b47b78673be60bca4d8c350fdab449e79c55bf",
+        "reviewer": "independent-source-reader",
+        "reason": "FDNY requires checking for defective or missing hangers and supports when heads project too far above or below a hung ceiling. Drop length, ceiling movement and frame length could be suspected but are outside this specific inspection instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf": "9b746a2ced41f72563ef0efa9cfa9c188745a0c21358fb739852d1b63aea40b6"
+      }
+    }
+  }
+}

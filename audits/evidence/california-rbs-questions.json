@@ -1,0 +1,118 @@
+{
+  "bank": "data/california-rbs-questions.json",
+  "sources": "tools/next100/calrbs/sources.md",
+  "items": {
+    "CRBS-INT-008": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf",
+          "edition": "California ABC, On-Sale Licensee Informational Guide",
+          "locator": "Business and Professions Code 25602(a)",
+          "quote": "Every person who sells, furnishes, gives, or causes to be sold, furnished, or given away, any alcoholic beverage to any habitual or common drunkard or to any obviously intoxicated person is guilty of a misdemeanor.",
+          "claim": "California covers both furnishing alcohol and causing it to be furnished. The manager orders the service and the bartender carries it out."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fa70c3d12b0dffaa5c37e563c7ae78f46e79742c762fd04078f3a1880e54860",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 25602(a) covers any person who furnishes the drink or causes that service. The bartender furnishes it and the manager causes it, so neither acts alone for liability purposes and the licensee's absence excuses neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf": "f43f7b056139211f210c51d3d480a57a014a87d79a3f8551438c7f031a59c5ae"
+      }
+    },
+    "CRBS-INT-011": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/regulations/california/4-CCR-165",
+          "edition": "California Code of Regulations, Title 4",
+          "locator": "Section 165(l)(6)-(7)",
+          "quote": "managers and co-workers of the decision, identity of the person, and reasons the person should no longer be served alcohol; (7) Inform other members of the patron's group, if any",
+          "claim": "Tell the other members of the group. This applies beyond the person paying or booking the table."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91cf6bd7c60bdc8444e75b65cf7cbcec134c35a55d53e505a1d75b3ed0714122",
+        "reviewer": "independent-source-reader",
+        "reason": "The refusal guidance names the patron's other group members in addition to staff and managers. Limiting notice to the payer or person who reserved would omit companions, while nearby diners may be unrelated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/california/4-CCR-165": "3d5d70d89fa25985612fab5770b984ce85fad1b4b9a1921ccbf3a5bc2bdce237"
+      }
+    },
+    "CRBS-LAW-031": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf",
+          "edition": "California ABC, On-Sale Licensee Informational Guide",
+          "locator": "Business and Professions Code 24200.5(a)",
+          "quote": "If a retail licensee has knowingly permitted the illegal sale, or negotiations for the sales, of controlled substances or dangerous drugs upon his or her licensed premises. Successive sales, or negotiations for sales, over any continuous period of time shall be deemed evidence of permission.",
+          "claim": "California names successive sales or negotiations for sales on the premises as evidence of permission. Completed transactions are unnecessary for the negotiations provision."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3229ad745216538623a0aeda6e995662aef8b10137e650b024b7a86b335be7de",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 24200.5(a) deems successive negotiations on the licensed premises evidence even without a completed sale. A lone negotiation lacks repetition, while off-site purchases and sales next door concern the wrong premises.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf": "f43f7b056139211f210c51d3d480a57a014a87d79a3f8551438c7f031a59c5ae"
+      }
+    },
+    "CRBS-MGT-005": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.abc.ca.gov/education/merchant-education/on-sale-licensee-informational-guide/minors",
+          "edition": "California ABC, On-Sale Licensee Informational Guide",
+          "locator": "Business and Professions Code 25663, definition of service",
+          "quote": "“serve” or “service” includes the delivery, presentation, opening, or pouring of an alcoholic beverage.",
+          "claim": "The statute includes delivering, presenting, opening and pouring an alcoholic beverage. Taking an order, handling payment and clearing glassware are not among those named actions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9e8ece3438a177af9a124a9312e8269d47ed1441ccfa9c6f217ee5ba33a28b35",
+        "reviewer": "independent-source-reader",
+        "reason": "The definition in section 25663 expressly includes opening along with delivery, presentation and pouring. Taking the order, collecting payment and removing glassware are absent from the named actions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.abc.ca.gov/education/merchant-education/on-sale-licensee-informational-guide/minors": "2507cc410f8e54835d78f1cebe1fd11e510ad779c236a1678da30da2800783b9"
+      }
+    }
+  }
+}

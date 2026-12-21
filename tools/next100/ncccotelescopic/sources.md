@@ -90,3 +90,51 @@ both.
 ASME B30.5 and B30.30 are paywalled and were not read; no fact rests on them. Range diagram
 reading, power flow and manufacturer-specific procedures were not confirmed in a free source and
 have no question, except where a stem states the chart note it needs.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm
+
+https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_134.htm
+
+https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_135.htm
+
+https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
+
+- OSHA, 29 CFR 1926.1402, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1402
+  NCTEL-SIT-003
+
+- OSHA, 29 CFR 1926.1404, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404
+  NCTEL-SIT-008, NCTEL-SIT-010, NCTEL-SIT-018
+
+- US Army TM 5-3810-306-10, Appendix F, read 2026-12-21. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_136.htm
+  NCTEL-SIT-022, NCTEL-SIT-023, NCTEL-CHT-014
+
+- OSHA, 29 CFR 1926.1417, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417
+  NCTEL-OPS-003, NCTEL-OPS-026, NCTEL-OPS-027
+
+- OSHA, 29 CFR 1926.1416, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1416
+  NCTEL-OPS-016
+
+- OSHA, 29 CFR 1910.180, read 2026-12-21. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.180
+  NCTEL-OPS-028
+
+- US Navy, Equipment Operator Basic, NAVEDTRA 14081, read 2026-12-21. https://enginemechanics.tpub.com/14081/css/Load-Capacity-329.htm
+  NCTEL-CHT-003
+
+- US Army TM 5-3810-306-10, Appendix F, read 2026-12-21. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_134.htm
+  NCTEL-CHT-005, NCTEL-CHT-006
+
+- US Army TM 5-3810-306-10, Appendix F, read 2026-12-21. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm
+  NCTEL-CHT-006
+
+- US Navy, Equipment Operator Basic, NAVEDTRA 14081, read 2026-12-21. https://enginemechanics.tpub.com/14081/css/Load-Rating-Chart-330.htm
+  NCTEL-CHT-013, NCTEL-CHT-027
+
+- US Army TM 5-3810-306-10, Appendix F, read 2026-12-21. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_135.htm
+  NCTEL-CHT-014
+
+- DOE/RL-92-36, Hanford Site Hoisting and Rigging Manual, Rev 1, read 2026-12-21. https://www.hanford.gov/files.cfm/hr_chapter_22.pdf
+  NCTEL-CHT-030

@@ -400,3 +400,13 @@ The web search limit was already used up, so no new address was opened: every pa
 - The ANCC FNP-BC exam (different owner, format and blueprint).
 - Exam fees and pass rates; state scope-of-practice and prescriptive-authority rules; vaccine schedules in dispute.
 - NPCB practice-exam items and any review-course material: not read.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- AAFP Alcohol Withdrawal Syndrome: Outpatient Management, 2021, read 2026-12-21. https://www.aafp.org/pubs/afp/issues/2021/0900/p253.html
+  FNP-HIS-014
+
+- AAFP Acute Otitis Externa: Rapid Evidence Review, 2023, read 2026-12-21. https://www.aafp.org/pubs/afp/issues/2023/0200/acute-otitis-externa.html
+  FNP-PEX-002

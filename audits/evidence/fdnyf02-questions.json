@@ -1,0 +1,160 @@
+{
+  "bank": "data/fdnyf02-questions.json",
+  "sources": "tools/next100/fdnyf02/sources.md",
+  "items": {
+    "F02-EXT-013": {
+      "author": "earlier100-nyc",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf",
+          "edition": "FDNY F-02 study material, July 2026",
+          "locator": "Page 24",
+          "quote": "Caller location and the location of the injured (if different from your location), including the business name, street address, cross street, floor and room number (if applicable)",
+          "claim": "Give both locations when they differ. Include the floor and room number if known."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f604cda6a00ca0ce283a803a63aff6d04f40273746dfd2954fdedeb2ed4ecee0",
+        "reviewer": "independent-source-reader",
+        "reason": "FDNY asks for both locations because the guard and injured person are on different floors, with room and floor details when applicable. Substituting the ambulance entrance omits one of those people, and the command center cannot replace the caller's location.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf": "fd710295dcbcdb1c192b75c34bd84e718f73e61219ee8f86667835a282a3bfe8"
+      }
+    },
+    "F02-EXT-023": {
+      "author": "earlier100-nyc",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf",
+          "edition": "FDNY F-02 study material, July 2026",
+          "locator": "Page 10",
+          "quote": "EVACUATION – the emptying of a building of all building occupants in response to a fire or an emergency.",
+          "claim": "Evacuation means all occupants leave the building. Staff count as occupants too."
+        },
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf",
+          "edition": "FDNY F-02 study material, July 2026",
+          "locator": "Page 10",
+          "quote": "BUILDING OCCUPANTS – All persons in the shelter, including employees, clients, staff and visitors.",
+          "claim": "Evacuation means all occupants leave the building. Staff count as occupants too."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "64463d1219b5639b8c1c6e0645683da76342cb3a5ea8ff70bec2b5fe42d61376",
+        "reviewer": "independent-source-reader",
+        "reason": "The F-02 definition requires the whole building to be emptied of all occupants, including staff. Clearing one floor or relocating to another area leaves people inside, as does sending residents outside while employees remain.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf": "fd710295dcbcdb1c192b75c34bd84e718f73e61219ee8f86667835a282a3bfe8"
+      }
+    },
+    "F02-EXT-024": {
+      "author": "earlier100-nyc",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf",
+          "edition": "FDNY F-02 study material, July 2026",
+          "locator": "Page 10",
+          "quote": "The emergency preparedness plan is also known as the fire safety and evacuation plan and/or emergency action plan.",
+          "claim": "FDNY also calls it the emergency action plan or the fire safety and evacuation plan."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "541f6eb454942dacccb740bdb1a860fa0f4b0db41dc14c679c9c57697465e730",
+        "reviewer": "independent-source-reader",
+        "reason": "Page 10 lists emergency action plan and fire safety and evacuation plan as alternate titles. Reporting, staffing and inspection plans are absent from the definition and each describes only one task.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf": "fd710295dcbcdb1c192b75c34bd84e718f73e61219ee8f86667835a282a3bfe8"
+      }
+    },
+    "F02-PAT-021": {
+      "author": "earlier100-nyc",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf",
+          "edition": "FDNY F-02 study material, July 2026",
+          "locator": "Page 20",
+          "quote": "the date, name, Certificate of Fitness number and signature of the fire guard who conducted the patrols or fire watch inspections",
+          "claim": "The record needs the patrolling guard's name, certificate number, date and signature."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "acb51ea9e535e675f365922fe4829af361b0fa9515dc9faacb62f5bcd885e36a",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 4.4 ties the date, name, certificate number and signature to the guard who actually conducted the round. Assignment, later log review and taking over the next shift do not establish that participation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf": "fd710295dcbcdb1c192b75c34bd84e718f73e61219ee8f86667835a282a3bfe8"
+      }
+    },
+    "F02-SYS-014": {
+      "author": "earlier100-nyc",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf",
+          "edition": "FDNY F-02 study material, July 2026",
+          "locator": "Page 34",
+          "quote": "One-way voice communication entails the use of a public address system. Some buildings also have a public address system installed which is not part of the approved fire alarm system. Although not approved, the public address system may be used to warn and instruct building occupants in case of a fire emergency.",
+          "claim": "The separate system can warn and instruct occupants."
+        },
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf",
+          "edition": "FDNY F-02 study material, July 2026",
+          "locator": "Page 34",
+          "quote": "Two-way voice communication uses warden phones that are placed at several locations throughout the building, usually near the exit stairways in the building.",
+          "claim": "The separate system can warn and instruct occupants."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2090177fbe244fe946ab33b0b85bef5cd4eba32df5468cff2ff45ceb2c2107ee",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 8.6 explicitly permits the separate PA to warn and instruct occupants during a fire. Excluding warnings, excluding instructions or barring both would each remove a permitted use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f02-noe-study-materials.pdf": "fd710295dcbcdb1c192b75c34bd84e718f73e61219ee8f86667835a282a3bfe8"
+      }
+    }
+  }
+}

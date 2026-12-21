@@ -47,3 +47,10 @@ Every question is original, written by Tigertest from the facts in `facts.py`. N
 - The five-year trip test in front of FDNY (FC 903.6), which runs beside the NFPA 25 three-year test and is easily confused with it.
 - Foam-water material and chapters 17 to 19 (S-15), water spray fixed systems, seismic brace spacing and other design figures, fees, phone numbers, the sample questions on pages 10 and 11, photo identification of recalled heads, and the claimed 96% success rate.
 - From the unfinished November 2026 draft only topics were taken. Its facts were checked again in the sources above; its items on obvious safe choices were dropped.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- FDNY S-12/S-15 study material, March 2024, read 2026-12-21. https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf
+  S12-SYS-014, S12-SYS-021, S12-ITM-003, S12-ITM-005

@@ -1,11 +1,9 @@
 # ELS Competency 1: knowledge of language structure. Keys from facts.py (LST).
 Q = [
-    ("Which sentence has no dangling modifier?",
-     "Walking to school, Lena noticed a fox in the park.",
-     ["Walking to school, a fox caught Lena's eye.",
-      "Walking to school, a fox was spotted in the park by Lena.",
-      "Walking to school, the park had a fox that Lena saw."],
-     "The opening phrase describes whoever is walking, so the main clause must start with that person, Lena. In the other sentences the subject is a fox or the park, which were not walking to school.",
+    ('Lena was walking to school when she saw a mural. Which sentence avoids a dangling modifier?',
+     'Walking to school, Lena noticed a mural.',
+     ["Walking to school, a mural caught Lena's eye.", 'Walking to school, the colors of the mural stood out to Lena.', "Walking to school, Lena's attention turned to a mural."],
+     'The subject after the opening phrase must be the walker, Lena. The mural, its colors and her attention cannot walk.',
      "F001 GK ELS C1 S1; OWL dangling modifiers"),
     ("Read: 'After grading the essays, the papers were returned to the class.' What is the error?",
      "Dangling modifier",

@@ -55,9 +55,9 @@ Q = [
      "It can happen at any stage, not a reset", ["It returns the client to precontemplation", "It means the client was not truly ready", "It can only happen in the first months"],
      "ISSA says relapse can happen at any stage of change and does not send the person back to the beginning.",
      t("F127")),
-    ("ISSA: what is motivational interviewing used for with clients?",
-     "Helping them find their own motivation", ["Setting rewards to drive effort", "Screening for health risks", "Scoring their readiness to train"],
-     "ISSA describes motivational interviewing as a way to help clients find their own intrinsic motivation.",
+    ('According to ISSA, what does a coach try to elicit through motivational interviewing?',
+     "The client's own reasons for change", ['Rewards the client would value', 'Permission to set goals for the client', 'A promise to follow the training plan'],
+     'The coach helps clients identify what drives them to change from within.',
      t("F128")),
 
     # scope, liability and insurance

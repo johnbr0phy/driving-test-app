@@ -480,14 +480,14 @@
     "state": "ALL",
     "questionId": "FDNYS60-SYS-015",
     "category": "fdnys60Systems",
-    "question": "On a dry construction standpipe, what can trigger the air alarm?",
-    "optionA": "Rise in water temperature",
-    "optionB": "Low level in the roof tank",
-    "optionC": "Loss of required pressure",
-    "optionD": "Flow through a sprinkler",
+    "question": "Under FDNY's automatic air pressure alarm rule, a dry standpipe has a supervisory pressure of 18 psig. Which pair of readings must both activate the alarm?",
+    "optionA": "18 and 25 psig",
+    "optionB": "17 and 24 psig",
+    "optionC": "17 and 26 psig",
+    "optionD": "19 and 26 psig",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The system signals when it cannot hold the required air pressure. That signal alone does not establish that a fire has started."
+    "explanation": "The rule requires activation below 18 psig or above 25 psig. Thus 17 and 26 psig trigger the alarm, while 18 and 25 psig are the boundaries."
   },
   {
     "type": "FDNYS60",

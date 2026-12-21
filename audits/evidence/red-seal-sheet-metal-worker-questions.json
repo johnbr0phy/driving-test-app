@@ -1,0 +1,230 @@
+{
+  "bank": "data/red-seal-sheet-metal-worker-questions.json",
+  "sources": "tools/next100/carssheet/sources.md",
+  "items": {
+    "CASMW-ROF-001": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "Consider the prevailing wind alongside the building dimensions, trade standards and job specifications when orienting joints.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS D-15.01.06P",
+          "quote": "orientation of seams and joints are determined taking into consideration the prevailing wind and according to building dimensions, trade standards and job specifications"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd6b68c0d8aafe3e612effcaefe2fef5238ed819d37e052a17fe21e62f8fe000",
+        "reviewer": "independent-legreview3",
+        "reason": "The seam criterion cites prevailing wind along with dimensions and specifications. Snowmelt, sunlight and runoff do not replace the stated wind consideration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf": "1162bce068a02e3b489cd93178c09176845b91cf284490958497f62dc9343253"
+      }
+    },
+    "CASMW-SIT-006": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "A truss member may be drilled only where its design allows for the hole.",
+          "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=adf1ad94-7ea8-4b08-a19f-653ebb7f45f6",
+          "edition": "nrc-publications.canada.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS C-9.03.03P, NBC 9.23.1.1, 9.23.5.5(1)",
+          "quote": "Roof truss members shall not be notched, drilled or otherwise weakened unless such notching or drilling is allowed for in the design of the truss."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eefe74120ad4d7bcc715e3094be76266dce93423fcf4c32a2e375e4964148417",
+        "reviewer": "independent-round1",
+        "reason": "NBC 9.23.5.5 requires the truss design to allow drilling. Centerline placement, connector clearance and joist rules do not independently authorize the truss hole.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://nrc-publications.canada.ca/eng/view/ft/?id=adf1ad94-7ea8-4b08-a19f-653ebb7f45f6": "6deee2c00c46c95b0214361bf0dbf0fae4394cc1137d27467ec9c7756278b026"
+      }
+    },
+    "CASMW-AIR-008": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "The machine must be unable to operate while its required dust collection system is off. A restart lockout alone would allow cutting to continue.",
+          "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=e8a18373-a824-42d5-8823-bfad854c2ebd",
+          "edition": "nrc-publications.canada.ca primary text, accessed 2026-12-20",
+          "locator": "NFC 5.3.1.1, 5.3.1.8(1)",
+          "quote": "Equipment required to have a dust-collecting system shall be interlocked to prevent it from operating if the dust-collecting system is not in operation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af4f0c9d07ed20d279b5857f208e968f19305a04fc5e1a8664cf011bdecf720a",
+        "reviewer": "independent-legreview3",
+        "reason": "The interlock must prevent continued machine operation without collection. Next-start lockout, an alarm and slowing the machine all permit continued cutting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://nrc-publications.canada.ca/eng/view/ft/?id=e8a18373-a824-42d5-8823-bfad854c2ebd": "e3bb8c76b8311c099ef65aecafabc03d694471583e6a93955720114db2409f89"
+      }
+    },
+    "CASMW-COM-018": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "The Red Seal rigging procedure calls for identifying the load's centre of gravity from drawings and pre-lift checks.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS A-2.12.06P",
+          "quote": "centre of gravity of load is identified according to drawings and pre-lift checks"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67a7167e35264e81f3a88c9d5ad15751ffd44d93fc77d3d126ff40a408d058f3",
+        "reviewer": "independent-legreview3",
+        "reason": "Red Seal identifies drawings plus pre-lift checks. Sling tags, crane charts and hook ratings address limits, and neither sling angles nor shipping weight supplies the specified load assessment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf": "1162bce068a02e3b489cd93178c09176845b91cf284490958497f62dc9343253"
+      }
+    },
+    "CASMW-COM-023": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "Resistance spot welder setup includes setting time, determining amperage and adjusting pressure.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS A-2.04 range p36",
+          "quote": "procedures used to set up and adjust resistance spot welding equipment include: set time, determine amperage, adjust pressure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "004d52a8acbde9367e72c87baf2f86b8dd825830d102063c29560f9715884039",
+        "reviewer": "independent-legreview3",
+        "reason": "The standard gives time, current and pressure. Voltage incorrectly replaces current, voltage with travel speed omits time and pressure, and wire feed replaces time.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf": "1162bce068a02e3b489cd93178c09176845b91cf284490958497f62dc9343253"
+      }
+    },
+    "CASMW-ROF-003": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "Preparing the surface includes cleaning and fitting any required backer rod. Sealant application follows preparation.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS D-15.04.03P-04P, glossary p166",
+          "quote": "prepare surface for sealant surface is prepared by cleaning and installing backer rod as required D-15.04.04P apply sealant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "426a851cbfeeadad731022bc4e1dbcaad744cb97360005b7059f4cd73143f62f",
+        "reviewer": "independent-legreview3",
+        "reason": "Fitting required backer rod is preparation before application. The first bead, tooling and curing all occur too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf": "1162bce068a02e3b489cd93178c09176845b91cf284490958497f62dc9343253"
+      }
+    },
+    "CASMW-COM-040": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "Follow up by checking that the apprentice performs the skill correctly. Watching the mentor again does not establish that.",
+          "url": "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf",
+          "edition": "red-seal.ca primary text, accessed 2026-12-20",
+          "locator": "RSOS A-4.02.03P and range p58",
+          "quote": "steps required to demonstrate a skill include: understanding the who, what, where, when, why, and how, explaining, showing, giving encouragement, following up to ensure skill is performed correctly"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a077c8fe60c94e4745ffe9e236f36ecc86f3a6f62e153d96ffd12aa0c34a3c7",
+        "reviewer": "independent-legreview3",
+        "reason": "Follow-up requires correct execution of the seam. Describing, recognizing and choosing tools each demonstrate only part of that practical skill.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://red-seal.ca/_conf/assets/custom/docms/sheetmetalwork/previous/rsos.pdf": "1162bce068a02e3b489cd93178c09176845b91cf284490958497f62dc9343253"
+      }
+    },
+    "CASMW-AIR-031": {
+      "author": "repair-carssheet",
+      "citations": [
+        {
+          "claim": "The grille requirement applies to room exhaust openings less than 2 m above the floor.",
+          "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=adf1ad94-7ea8-4b08-a19f-653ebb7f45f6",
+          "edition": "nrc-publications.canada.ca primary text, accessed 2026-12-20",
+          "locator": "NBC 6.3.2.1, 6.3.2.9(1)",
+          "quote": "Supply, return and exhaust air openings located less than 2 m above the floor in rooms or spaces in buildings shall be protected by grilles"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a475b706f54905d35a9f69a281ddb941f65b14cd8174a1d2c27beb993be26e4",
+        "reviewer": "independent-legreview3",
+        "reason": "The NBC states less than 2 m above the floor. The two smaller thresholds miss required openings and 2.4 m extends the rule beyond its range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://nrc-publications.canada.ca/eng/view/ft/?id=adf1ad94-7ea8-4b08-a19f-653ebb7f45f6": "6deee2c00c46c95b0214361bf0dbf0fae4394cc1137d27467ec9c7756278b026"
+      }
+    }
+  }
+}

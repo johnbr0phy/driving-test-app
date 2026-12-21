@@ -1,0 +1,90 @@
+{
+  "bank": "data/saskatchewan-school-bus-questions.json",
+  "sources": "tools/next100/caskbus/sources.md",
+  "items": {
+    "CASKBUS-STP-014": {
+      "author": "repair-caskbus",
+      "citations": [
+        {
+          "claim": "The 25 m minimum applies through 50 km/h. Above that limit the minimum increases to 100 m.",
+          "url": "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7",
+          "edition": "sgi.sk.ca primary text, accessed 2026-12-20",
+          "locator": "SGI Professional Driver's Handbook ch. 8 pp. 136, 142 General procedures step 3",
+          "quote": "Activate your safety lights at least 100 m before the bus stop on a highway with a speed limit of more than 50 km/h and at least 25 m before the bus stop on a highway with a speed limit of 50 km/h or less."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87e83398fe3d30520de4b0c331c00b35716c3c033faa43445218aac40a4d6b70",
+        "reviewer": "independent-legreview1",
+        "reason": "SGI places exactly 50 in the 25 m band and 60 in the 100 m band. The first and fourth choices overstate the first minimum and the third understates the second.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7": "8dc18e9f7b1f790d6a5c681cccff9b1b2d51b8c82d467dcc631b0a7cb5b72c0a"
+      }
+    },
+    "CASKBUS-INS-008": {
+      "author": "repair-caskbus",
+      "citations": [
+        {
+          "claim": "Checking gauge operating ranges requires a running engine. For switch positions, the key must be on but the engine can be off.",
+          "url": "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7",
+          "edition": "sgi.sk.ca primary text, accessed 2026-12-20",
+          "locator": "SGI Professional Driver's Handbook ch. 5 p. 101 Gauges and Switches",
+          "quote": "Gauges Engine must be running. Identify each gauge and make sure each gauge is in its normal operating range. Switches Engine does not have to be running, but the key must be turned on."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "642e2a6ea597c668f7aa0b2584cf267a248b2996b355be4799cf66ea8eb6d63e",
+        "reviewer": "independent-legreview1",
+        "reason": "SGI requires running for gauges but only ignition for switches. The reversed pair and both-off choice miss the gauge requirement, while running for both exceeds the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7": "8dc18e9f7b1f790d6a5c681cccff9b1b2d51b8c82d467dcc631b0a7cb5b72c0a"
+      }
+    },
+    "CASKBUS-STP-009": {
+      "author": "repair-caskbus",
+      "citations": [
+        {
+          "claim": "Safety lights must come on before the bus stops to load passengers. Waiting for boarding gives other drivers too little warning.",
+          "url": "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7",
+          "edition": "sgi.sk.ca primary text, accessed 2026-12-20",
+          "locator": "SGI Professional Driver's Handbook ch. 8 p. 137 Safety lights",
+          "quote": "Every school bus driver shall: • Activate safety lights, except where prohibited by law, before stopping to load or unload passengers:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ee16b4a5df4903e0d42bac1644c7647f4ada7ba3a843eb4870a31e0fe491c3a",
+        "reviewer": "independent-legreview1",
+        "reason": "SGI requires lights before stopping. Waiting for a stopped bus or boarding is late, and pupils approaching the road is not the prescribed trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://sgi.sk.ca/documents/37148/138037/pro_driver_handbook.pdf/7e86caec-6a27-49e6-be4e-85b86fa965b7": "8dc18e9f7b1f790d6a5c681cccff9b1b2d51b8c82d467dcc631b0a7cb5b72c0a"
+      }
+    }
+  }
+}

@@ -1668,9 +1668,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b579d3fc3af4facd22f71ac0898e752e2031b37b2d1bd7311dee258cc7b440b5",
-        "reviewer": "faaiar-evidence-2",
-        "reason": "Section 39.27 gives the AD priority over conflicting incorporated instructions. Its 300-hour interval governs every repeat. The bulletin's 200 hours cannot govern all repeats, the first repeat, or repeats after the first.",
+        "revision": "2ddf0575eeffb7c660868c587fb97d34f01bc79ad050974136d45fe2648b211f",
+        "reviewer": "independent-temp1",
+        "reason": "Section 39.27 gives the directive precedence in a conflict. The bulletin's 200 hours, a 250-hour compromise and a 100-hour difference all depart from the controlling 300 hours.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1678,7 +1678,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part39.pdf": "93a1015a101efa6de77476298250baa1408942aa6d64fb612e49b8578a3b7201"
       }
@@ -2372,19 +2372,32 @@
           "quote": "(iv) The current inspection status of the aircraft, including the time since the last inspection required by the inspection program under which the aircraft and its appliances are maintained."
         }
       ],
-      "calculations": [],
+      "calculations": [
+        {
+          "expression": "760-700",
+          "result": "60",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "760-700",
+          "result": "60",
+          "unit": "hours",
+          "target": "explanation"
+        }
+      ],
       "review": {
-        "revision": "32308377491a858b2a719e6b8e98d8fe68880ed8769aa1fb757e0c98c575a7d5",
-        "reviewer": "faaiar-evidence-2",
-        "reason": "Section 91.417(a)(2)(iv) measures inspection status from the latest required program inspection, the May event here. Neither the June repair nor the August alteration qualifies, and the July unscheduled check is not identified as a program inspection. Total time is separately required by (i).",
-        "math": "none",
+        "revision": "a552882120fbd0b358708e31eeea2ff208636fc6dbbff065ccacdcbcb4db3333",
+        "reviewer": "independent-retry0",
+        "reason": "Section 91.417 uses the latest program inspection. 760 minus 700 gives 60 hours in both fields. The repair gives 35, the earlier inspection 160 and the interval between inspections 100.",
+        "math": "checked",
         "official": true,
         "question": true,
         "answer": true,
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
       }
@@ -2937,9 +2950,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ccabc554ed5449e1372202988672bbc9ba7d87ce0b424478ba470e9fbeb8eb37",
-        "reviewer": "faaiar-evidence-2",
-        "reason": "AC 43-210A paragraph 3.3.1 describes a one-time field approval for one aircraft. Serial 810 is the identified aircraft. Later serial numbers, common model series and common production lot cannot extend that approval.",
+        "revision": "714edaf7ac1a6eb35d2751dd66c05896c5737b3c99782bc8a2918aeb882d851f",
+        "reviewer": "independent-temp1",
+        "reason": "FAA field approval applies to a single aircraft. Matching model, sharing a type certificate and having an identical alteration do not extend approval beyond serial 810.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2947,7 +2960,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-210A_CHG_2.pdf": "48185f9d3c34f8eaa2e94b98fd1a91786329c19f8aa6d93b906e7c8c4c1b3ca8"
       }
@@ -3190,9 +3203,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "311cb45d5a1a6649dde2ea34c59e2c72ba78e5e32836a0d7dc81a4494083d020",
-        "reviewer": "faaiar-evidence-2",
-        "reason": "Appendix A(b)(1)(xxv) requires three or more adjacent ribs for this trigger. Ribs 6, 7 and 8 form a continuous run. The first group has two separate pairs, the third has no neighbors, and the last has only the pair 4 and 5.",
+        "revision": "e90b9cc21aa0dd01ef1c49019cd9f46419595c85bf31520b8df21493a1818eb1",
+        "reviewer": "independent-temp1",
+        "reason": "Appendix A requires at least three adjacent ribs. Ribs 6 through 8 form that run, 6 and 7 are only two, adding 9 leaves a gap, and the four-rib set contains two separated pairs.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3200,7 +3213,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf": "91b3ca39c24e05fe8e49682b7a91598a655f571ee26bcea4089bbac195222c1b"
       }
@@ -3549,9 +3562,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "af9d104a4d2ab4cb78350f0396cdc0627f8173b7cc1e3696749589866b380ba3",
-        "reviewer": "faaiar-evidence-3",
-        "reason": "Figure 2-1 permits an applicable appliance manual for a major repair unless the FAA specifically disapproves it. Approval of another method does not itself disapprove this one. The appliance provision requires neither a TCDS note nor an individual stamp.",
+        "revision": "2fd410ddba51c49490ac089294e6f02fccf43b11bf987194f340a54cd724b27b",
+        "reviewer": "independent-temp1",
+        "reason": "The AC accepts appliance instructions unless FAA specifically withholds approval. Page stamps, AD incorporation and individual field approvals are not stated prerequisites.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3559,7 +3572,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-20",
       "documents": {
         "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-210A_CHG_2.pdf": "48185f9d3c34f8eaa2e94b98fd1a91786329c19f8aa6d93b906e7c8c4c1b3ca8"
       }

@@ -1,0 +1,90 @@
+{
+  "bank": "data/attheorie-questions.json",
+  "sources": "tools/next100/attheorie/sources.md",
+  "items": {
+    "ATTH-VOR-010": {
+      "author": "repair-attheorie",
+      "citations": [
+        {
+          "claim": "Der rote Pfeil kennzeichnet die Fahrtrichtung, für die bei Gegenverkehr Wartepflicht besteht.",
+          "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40261453/NOR40261453.html",
+          "edition": "www.ris.bka.gv.at primary text, accessed 2026-12-20",
+          "locator": "StVO § 52 lit. a Z 5",
+          "quote": "Dieses Zeichen zeigt an, dass der Lenker eines in der durch den roten Pfeil bezeichneten Fahrtrichtung fahrenden Fahrzeuges bei Gegenverkehr zu warten hat."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0753f6cdb0ef13a6408cfcb5093022d435e1631b92ef6e5b10ef9f08a194d038",
+        "reviewer": "independent-legreview1",
+        "reason": "Z 5 places waiting duty on traffic following the red arrow. The opposing driver, vehicle size and arrival order do not control this sign.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40261453/NOR40261453.html": "f7bd1049faf14326ff68272971def44ce944b2731ca63b93eb6ddf138100f235"
+      }
+    },
+    "ATTH-VOR-011": {
+      "author": "repair-attheorie",
+      "citations": [
+        {
+          "claim": "Ändert die Vorrangstraße an einer Kreuzung ihre Richtung, zeigt eine Zusatztafel ihren weiteren Verlauf an.",
+          "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40261453/NOR40261453.html",
+          "edition": "www.ris.bka.gv.at primary text, accessed 2026-12-20",
+          "locator": "StVO § 52 lit. c Z 25a und 25b",
+          "quote": "Wenn eine Vorrangstraße auf einer Kreuzung die Richtung ihres Verlaufes ändert, so ist der Verlauf der Vorrangstraße auf einer Zusatztafel nach Paragraph 54, Absatz 5, Litera e, erkennbar zu machen."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "47c5be66419f7a3af6db44c4856153e931f066e2ec5bec65c7b59fc2173cfb26",
+        "reviewer": "independent-legreview1",
+        "reason": "Austrian law specifies a supplementary plate for the changing priority route. Width, through-lane direction and centerline geometry are not the prescribed indicators.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40261453/NOR40261453.html": "f7bd1049faf14326ff68272971def44ce944b2731ca63b93eb6ddf138100f235"
+      }
+    },
+    "ATTH-ZEI-007": {
+      "author": "repair-attheorie",
+      "citations": [
+        {
+          "claim": "Das Zeichen beendet die für diesen Straßenabschnitt durch Verkehrszeichen angeordneten Überholverbote und Geschwindigkeitsbegrenzungen.",
+          "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40261453/NOR40261453.html",
+          "edition": "www.ris.bka.gv.at primary text, accessed 2026-12-20",
+          "locator": "StVO § 52 lit. a Z 11",
+          "quote": "Dieses Zeichen zeigt das Ende von Überholverboten und Geschwindigkeitsbegrenzungen an, die für den betreffenden Straßenabschnitt durch Straßenverkehrszeichen kundgemacht worden sind."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f54937287b98e1ea635a6cc7c7861fe7bac7e6ba381a8e7479737013f6b6f776",
+        "reviewer": "independent-legreview1",
+        "reason": "Austrian section 52 Z 11 ends signed passing and speed restrictions. Parking is outside its scope, general statutory speeds remain, and its effect is not confined to trucks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40261453/NOR40261453.html": "f7bd1049faf14326ff68272971def44ce944b2731ca63b93eb6ddf138100f235"
+      }
+    }
+  }
+}

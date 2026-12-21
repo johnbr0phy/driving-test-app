@@ -125,3 +125,5 @@ Each practice set has 30 technical and risk items, 10 ethics items and 10 indust
 - [Alberta SEF 74, Open Lot Pilferage, Owned Automobiles, June 2022](https://www.alberta.ca/system/files/custom_downloaded_images/insurance-automobile-endorsement-sef-74-effective-2022-0601.pdf), fetched 2026-12-16. Garage Section C and separate theft occurrences, p. 2.
 - [Alberta SEF 75, Open Lot Pilferage, Customers' Automobiles, June 2022](https://www.alberta.ca/system/files/custom_downloaded_images/insurance-automobile-endorsement-sef-75-effective-2022-0601.pdf), fetched 2026-12-16. Garage Section E specified perils, p. 2.
 - [Alberta SEF 76, Additional Insured Endorsement Broad Form, June 2022](https://www.alberta.ca/system/files/custom_downloaded_images/insurance-automobile-endorsement-sef-76-effective-2022-0601.pdf), fetched 2026-12-16. Regular or frequent use exception, p. 2.
+
+Primary passages for the revised questions were checked on 2026-12-20.

@@ -162,6 +162,8 @@ in the bank's source files, never by raising a limit or adding the bank to a bas
 If you cannot start a fresh session, flag the incomplete second review in the PR body.
 Leave the PR in draft and do not record a completed review in `tools/queue/reviews.json`.
 
+Run the [blind difficulty review](difficulty.md) for new questions. Require a fresh novice read, a plausible mistake for each wrong option and an independent investigation of unusually successful guesses. Commit the difficulty record with the bank. Expert agreement alone cannot establish difficulty.
+
 ## Before the PR
 
 ```bash

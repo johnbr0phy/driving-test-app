@@ -55,3 +55,5 @@ Subtopic splits are editorial. All 200 practice questions are original. No sampl
 The practice sets cover selected supervisory decisions in all three functions. FINRA's test is longer. The cases use ordinary accounts and individual annuity recommendations outside excluded employer plans. Account discretion and deferred variable annuity controls do not replace Regulation Best Interest. Capital items assume ordinary broker-dealers without special or consolidated requirements. Complaint cases assume no filing that already satisfies the event reporting obligation.
 
 Rules were checked as of December 16, 2026. FINRA's version selectors show upcoming versions of 3130 on December 21, 1240 on January 1, 2027, 1210 on January 19, 2027 and 2210 on February 1, 2027. Recheck those sections on the respective dates. Business gift questions use 3220 as amended March 30, 2026.
+
+Primary passages for the revised questions were checked on 2026-12-20.

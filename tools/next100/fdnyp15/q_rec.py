@@ -44,10 +44,7 @@ Q = [
      "10,000 gallons", ["8,000 gallons", "9,000 gallons", "19,000 gallons"],
      "Use the largest of design capacity, total deliveries and total dispensing. Here the amount dispensed is largest, so it sets the base.",
      "F059 6 NYCRR 613-2.3(c)(1)(vii)(b)"),
-    ("Gasoline vapors appear in soil beside a retail underground tank. No release is confirmed. Which report does NYS DEC require?",
-     "Suspected leak report", ["Confirmed spill report", "Tank overfill report", "Failed tank test report"],
-     "Petroleum vapors in soil outside the system trigger a suspected-leak report. The finding alone does not establish a confirmed release.",
-     "F077 6 NYCRR 613-2.4(b)(1)(i)"),
+    ('Gasoline vapors appear in soil beside a retail underground tank. When must the operator notify DEC?', 'Within two hours of discovery', ['Within two hours of confirmation', 'After the next monitoring cycle', 'After completing a tightness test'], 'Petroleum vapors outside the tank system trigger suspected leak reporting. The two-hour deadline runs from discovery.', 'F077 6 NYCRR 613-2.4(b)(1)(i)'),
 
     ("Two retail underground gasoline tanks have continuous leak detection. One received fuel today. Which tanks still need inventory monitoring?",
      "Both tanks", ["Tank receiving fuel only", "Tank without a delivery only", "Neither tank"],

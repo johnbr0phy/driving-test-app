@@ -140,3 +140,5 @@ The independent gate on 2026-12-16 withheld F205 because the drive’s name reve
 
 - **OpenStax CP AP2e, College Physics for AP Courses 2e, 21.2, Electromotive Force and Terminal Voltage**, fetched 2026-12-16. Simple source voltage under load, cell polarity and charging in F198–F200.
   https://openstax.org/books/college-physics-ap-courses-2e/pages/21-2-electromotive-force-terminal-voltage
+
+Primary passages for the revised questions were checked on 2026-12-20.

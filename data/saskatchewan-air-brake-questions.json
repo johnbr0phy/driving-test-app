@@ -844,14 +844,14 @@
     "state": "ALL",
     "questionId": "CASKAIR-CHK-009",
     "category": "caskairChecks",
-    "question": "At 700 rpm, a single unit builds from 85 to 100 psi. Which time meets SGI's recommended target?",
-    "optionA": "110 seconds",
-    "optionB": "125 seconds",
-    "optionC": "130 seconds",
-    "optionD": "150 seconds",
+    "question": "At 700 rpm, a single unit builds from 85 to 100 psi in 120 seconds. How does SGI rate that time?",
+    "optionA": "Too slow, must be under two minutes",
+    "optionB": "Acceptable, two minutes is inclusive",
+    "optionC": "Acceptable, up to three minutes allowed",
+    "optionD": "Too slow, must be under one minute",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "At 600 to 800 rpm the pressure rise should take less than two minutes. Exactly 120 seconds misses the target."
+    "explanation": "SGI recommends less than two minutes at 600 to 800 rpm. Two minutes equals 120 seconds, so the observed time misses the strict limit."
   },
   {
     "type": "CASKAIR",

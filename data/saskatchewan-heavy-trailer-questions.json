@@ -788,14 +788,14 @@
     "state": "ALL",
     "questionId": "CASKTRAILER-BRK-017",
     "category": "casktrailerBrakes",
-    "question": "In SGI's air brake example, ABS controls each wheel independently. The left rear trailer wheel starts to lock. Where does pressure drop?",
+    "question": "A trailer's left rear wheel begins to lock under braking. Where does SGI's example ABS reduce pressure?",
     "optionA": "At that single wheel",
     "optionB": "At both wheels on that axle",
     "optionC": "At every wheel on that side",
     "optionD": "At all wheels on the trailer",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "In this system the ABS releases pressure at the individual wheel about to lock. That leaves the other wheels on the same axle and side unaffected."
+    "explanation": "The system releases pressure only at the wheel starting to lock. The other wheels retain their braking pressure."
   },
   {
     "type": "CASKTRAILER",

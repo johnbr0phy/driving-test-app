@@ -592,14 +592,14 @@
     "state": "ALL",
     "questionId": "FDNYG23-EVT-019",
     "category": "fdnyg23Events",
-    "question": "Beyond checking cooking equipment, which part of a fair booth belongs in the holder's daily LPG inspection?",
-    "optionA": "Customer queue area",
-    "optionB": "Food preparation counter",
-    "optionC": "Spare cylinder area",
-    "optionD": "Refuse collection area",
+    "question": "Under FDNY G-23 guidance for a festival, when must the Certificate of Fitness holder supervising LPG use inspect equipment and incidental storage?",
+    "optionA": "Before each cylinder delivery",
+    "optionB": "Once before the festival opens",
+    "optionC": "Before first use each day",
+    "optionD": "At the close of each shift",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The daily inspection includes storage connected with the operation, even when the spare containers are separate from the appliances."
+    "explanation": "The supervising certificate holder must inspect both the equipment and incidental storage before operations begin each day."
   },
   {
     "type": "FDNYG23",
@@ -1040,14 +1040,14 @@
     "state": "ALL",
     "questionId": "FDNYG23-GAS-027",
     "category": "fdnyg23Cylinders",
-    "question": "A rated sling fits two cylinders. A is designed for suspension and B for cart handling alone. Which may the sling support?",
-    "optionA": "Cylinder B alone",
-    "optionB": "Both cylinders",
-    "optionC": "Cylinder A alone",
-    "optionD": "Neither cylinder",
+    "question": "A crew wants to suspend an LPG cylinder in a rated sling. What must they verify?",
+    "optionA": "Valve guard covers the outlet",
+    "optionB": "Protective cap is threaded on",
+    "optionC": "Cylinder design allows suspension",
+    "optionD": "Cylinder is secured upright",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Cylinder A has the required design for suspension. The sling's rating does not qualify cylinder B for that handling."
+    "explanation": "The container must be designed for this handling method. A rated sling by itself does not establish that the cylinder is suitable."
   },
   {
     "type": "FDNYG23",
@@ -1264,14 +1264,14 @@
     "state": "ALL",
     "questionId": "FDNYG23-FIR-015",
     "category": "fdnyg23Fire",
-    "question": "An unchanged LPG connection passed checks at delivery and this morning. A leak is now suspected. Does either earlier check remove the need to retest?",
-    "optionA": "Delivery check alone",
-    "optionB": "Morning check alone",
-    "optionC": "Neither check",
-    "optionD": "Either check",
+    "question": "A NYC crew reconnects an LPG cylinder in the morning. Later they suspect a leak at the same connection. When must they test with soap solution or an equivalent?",
+    "optionA": "At reconnection alone",
+    "optionB": "On suspicion of leakage alone",
+    "optionC": "At reconnection and on suspicion of leakage",
+    "optionD": "At the next scheduled startup",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Suspected leakage triggers another connection test even if an earlier check found no leak. No change of connection is needed to trigger that duty."
+    "explanation": "NYC requires a test each time a connection is made and whenever a leak is suspected. A successful morning check does not cover a later suspected leak."
   },
   {
     "type": "FDNYG23",

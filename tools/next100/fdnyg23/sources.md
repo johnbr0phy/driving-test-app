@@ -44,3 +44,5 @@ All practice questions are original. No exam, sample or third-party questions ar
 Four forms use six mobile and commercial, six fair and fryer, seven cylinder and six leak and fire questions each. These are Tigertest weights. The corresponding training sets use 24, 24, 28 and 24 questions. The practice does not reproduce the official touch screen or enforce its time limit.
 
 Omit the inconsistent truck cylinder weights on p.46, the general permit table for 20-pound containers that differs from R6109-01(d), the exact connection threshold at 16.4 ounces, general requalification intervals and the conflicting stationary gas wording. Use the named mobile table alone when testing a single exposure. Distinguish the unattended truck rule from operating clearances and avoid sensitive-site conflicts with stationary installations. The cart rating in Part 3 refers to the required unit-mounted extinguisher, without deciding additional protection required for other hazards. Exclude other certificates' work, incident details and construction-specific rules.
+
+Primary passages for the revised questions were checked on 2026-12-20.

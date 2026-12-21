@@ -1,0 +1,461 @@
+{
+  "bank": "data/patent-bar-questions.json",
+  "sources": "tools/next100/patentbar/sources.md",
+  "items": {
+    "PATENTBAR-PAT-004": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "The exception covers the inventor's own disclosure one year or less before the effective filing date. An independent rival did not obtain the invention from the inventor.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9015-appx-l.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "35 USC 102(b)(1)(A)",
+          "quote": "A disclosure made 1 year or less before the effective filing date of a claimed invention shall not be prior art to the claimed invention under subsection (a)(1) if"
+        },
+        {
+          "claim": "The exception covers the inventor's own disclosure one year or less before the effective filing date. An independent rival did not obtain the invention from the inventor.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9015-appx-l.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "35 USC 102(b)(1)(A)",
+          "quote": "the disclosure was made by the inventor or joint inventor or by another who obtained the subject matter disclosed directly or indirectly from the inventor or a joint inventor;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5a6ce32d88ce7abd52ea2f3b2367fa8b658823d3a3ac2be7b72fdc96419e33e",
+        "reviewer": "independent-legreview2",
+        "reason": "Inventor origin and a period of at most one year are both necessary under this exception. Eleven months qualifies, thirteen exceeds it and neither independent rival publication derives from the inventor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9015-appx-l.pdf": "8b300cfea0edd6d19bf0cc3dcf049516521828ddee22b8efe9c99276aab6c80c"
+      }
+    },
+    "PATENTBAR-PAT-010": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "Interested people skilled in the field must be able to locate the material with reasonable diligence. Open indexing gives them that access.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s2128.html",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "MPEP 2128, 2128.01",
+          "quote": "A reference will be considered publicly accessible if it was ‘disseminated or otherwise made available to the extent that persons interested and ordinarily skilled in the subject matter or art exercising reasonable diligence[] can locate it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c1e4564de0cd8fc50c1d7f0708ee87c53bcb049cf8922a2e23ee060e3d8e5fa",
+        "reviewer": "independent-round2",
+        "reason": "USPTO applies reasonable discoverability by interested skilled people. Actual retrieval is unnecessary and neither full-text indexing nor a permanent catalogue number is a required standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/s2128.html": "a16071e66573224638cf346bcdd4bab82eba88594784187f5c71c3b35179bc17"
+      }
+    },
+    "PATENTBAR-PAT-013": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "Commercial success carries weight when it stems from the claimed advance. Recognizing a feature does not establish that it drove purchases.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s716.html",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "MPEP 716.03(b) I",
+          "quote": "COMMERCIAL SUCCESS MUST BE ATTRIBUTABLE TO THE CLAIMED INVENTION In considering evidence of commercial success, care should be taken to determine that the commercial success alleged is a result of the invention claimed, in a marketplace where the consumer is free to choose on the basis of objective principles, and that such success is not the result of heavy promotion or advertising"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2cf2984219877b23ea1505736688a80060846f0a1db627ea60fff214b64cfd6e",
+        "reviewer": "independent-legreview2",
+        "reason": "Purchase because of the hinge connects demand to the claimed advance. Recognition and demonstrations establish awareness or promotion only, while fabric preference assigns success to another feature.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/s716.html": "45b003127c9edde905cf0cac72df0c39c23bbcfa7662b3baa238da8c12bbcce4"
+      }
+    },
+    "PATENTBAR-PAT-016": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "Comprising permits additional elements. A stand containing the base and mast qualifies with or without a shelf.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s2111.html",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "MPEP 2111.03 I",
+          "quote": "The transitional term “comprising”, which is synonymous with “including,” “containing,” or “characterized by,” is inclusive or open-ended and does not exclude additional, unrecited elements or method steps."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5968fab710a705e2390fa649675603baeaa6d171c20b2291bdfb64e3218ab360",
+        "reviewer": "independent-legreview2",
+        "reason": "Comprising requires the base and mast but allows a shelf. Both models qualify, so neither single-model restriction nor any new shelf requirement follows.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/s2111.html": "9f54c43596de577832b2739713b7d26b907b08a72112b7198b76ce7cbe71a29f"
+      }
+    },
+    "PATENTBAR-PAT-027": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "A reference can qualify through reasonable pertinence to the problem even outside the inventor's field.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s2141.html",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "MPEP 2141.01(a)",
+          "quote": "A reference is analogous art to the claimed invention if: (1) the reference is from the same field of endeavor as the claimed invention (even if it addresses a different problem); or (2) the reference is reasonably pertinent to the problem faced by the inventor (even if it is not in the same field of endeavor as the claimed invention)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e9e281c4a86559dd3753dacb4ae6c60aee10b62410b247e1026073288263e6f",
+        "reviewer": "independent-retry0",
+        "reason": "MPEP treats same field and reasonable pertinence as independent grounds. Each reference meets one, so selecting either alone or rejecting both excludes qualifying art.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/s2141.html": "67d69cc6016e8442e530803079a9f0a36d3042b2cb851f09ae870ecfd242b8d5"
+      }
+    },
+    "PATENTBAR-PRI-001": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "A party to whom the inventor is obligated to assign may apply before formal transfer. Dana remains the inventor.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.46(a)-(b)",
+          "quote": "A person to whom the inventor has assigned or is under an obligation to assign the invention may make an application for patent."
+        },
+        {
+          "claim": "A party to whom the inventor is obligated to assign may apply before formal transfer. Dana remains the inventor.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.42",
+          "quote": "the word \"applicant\" refers to the assignee, the person to whom the inventor is under an obligation to assign the invention, or the person who otherwise shows sufficient proprietary interest in the matter, who is applying for a patent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2604554faa25a1c77b36ca14c46613405a91618e0b1df369b2e27c45a071242d",
+        "reviewer": "independent-legreview2",
+        "reason": "Rule 1.46 accepts an obligation to assign, permitting Fenwick to apply before title passes. Employment alone and personal status as counsel do not confer that obligation, and waiting for title is unnecessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf": "a1980f47e03cc05ef6b38341a4c3f53acd8eee047f5088568ddfa4e28f7f16e6"
+      }
+    },
+    "PATENTBAR-PRI-018": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "A continuation can claim the disclosed sliding arrangement in different words. The parent supplies no basis for a hinge, magnet or spring.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s201.html",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "MPEP 201.07",
+          "quote": "A continuation application is an application for the invention(s) disclosed in a prior- filed copending nonprovisional application, international application designating the United States, or international design application designating the United States. The disclosure presented in the continuation must not include any subject matter which would constitute new matter if submitted as an amendment to the parent application."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7f87bf001c45618255c07a738e29e8d15d2bd62f38c9164fa4f1b6cdc2b5987",
+        "reviewer": "independent-legreview2",
+        "reason": "The parent discloses the clasp, so omitting it merely because it was unclaimed is unnecessary. The later spring is new matter, excluding spring alone and both features.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/s201.html": "11b9d16713ca58f4ad12f82d66caed8ec45cc7eb50021a83c04a88158ba0466e"
+      }
+    },
+    "PATENTBAR-PRO-031": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "The Office may accept a statement that the requested information is unknown or not readily available as a complete response.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.105(a)(3)",
+          "quote": "Any reply to a requirement for information pursuant to this section that states either that the information required to be submitted is unknown to or is not readily available to the party or parties from which it was requested may be accepted as a complete reply."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "273bc65017ca4e3a19b4354dec2583060cc0b3e02346670c8a95fdcf6fc4d8a9",
+        "reviewer": "independent-retry0",
+        "reason": "Rule 1.105 expressly allows either unknown or not readily available information at the Office's discretion. Each single-statement choice drops one basis and neither drops both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf": "a1980f47e03cc05ef6b38341a4c3f53acd8eee047f5088568ddfa4e28f7f16e6"
+      }
+    },
+    "PATENTBAR-ETH-012": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "The duty to disclose material information applies to pending claims. Rule 11.106(c) requires the practitioner to supply what that duty demands.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 11.106(c), Representation rule 11.106",
+          "quote": "A practitioner shall disclose to the Office information necessary to comply with applicable duty of disclosure provisions."
+        },
+        {
+          "claim": "The duty to disclose material information applies to pending claims. Rule 11.106(c) requires the practitioner to supply what that duty demands.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.56(a)",
+          "quote": "Each individual associated with the filing and prosecution of a patent application has a duty of candor and good faith in dealing with the Office, which includes a duty to disclose to the Office all information known to that individual to be material to patentability as defined in this section."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b106094972a869ea75ebcf84a36404a5f6d6eff6aea4dabde14d27a8b474e691",
+        "reviewer": "independent-legreview2",
+        "reason": "Material patentability information must reach the Office under the applicable duty. Client permission and examiner requests are not prerequisites and private retention does not disclose it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf": "a1980f47e03cc05ef6b38341a4c3f53acd8eee047f5088568ddfa4e28f7f16e6"
+      }
+    },
+    "PATENTBAR-FIL-002": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "A dependent claim incorporates all limitations of its parent. Requiring copper and tinted glass narrows both features together.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9015-appx-l.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "35 USC 112(d)",
+          "quote": "Subject to subsection (e), a claim in dependent form shall contain a reference to a claim previously set forth and then specify a further limitation of the subject matter claimed. A claim in dependent form shall be construed to incorporate by reference all the limitations of the claim to which it refers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "232e692a2b045f14acb97fedd8db441f00d971931d2ede3626623a06369c4357",
+        "reviewer": "independent-round0",
+        "reason": "Section 112(d) retains metal and glass while permitting narrower features. Copper and tinted glass retain both. Acrylic substitutes for glass and ceramic for metal, so each other pairing drops at least one requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9015-appx-l.pdf": "8b300cfea0edd6d19bf0cc3dcf049516521828ddee22b8efe9c99276aab6c80c"
+      }
+    },
+    "PATENTBAR-PAT-005": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "Both the disclosed subject matter and the claimed invention must be subject to assignment to the same person by the claimed invention's effective filing date.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9015-appx-l.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "35 USC 102(a)(2), 102(b)(2)(C)",
+          "quote": "the subject matter disclosed and the claimed invention, not later than the effective filing date of the claimed invention, were owned by the same person or subject to an obligation of assignment to the same person."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5360bb26d29c50d8d2e31fc92303026818db6926709e6d0611aa6b72545031d5",
+        "reviewer": "independent-legreview2",
+        "reason": "Common assignment obligations must cover both subjects by the effective date. Later obligations miss the deadline, different companies lack commonality and a single obligation lacks coverage of both subjects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9015-appx-l.pdf": "8b300cfea0edd6d19bf0cc3dcf049516521828ddee22b8efe9c99276aab6c80c"
+      }
+    },
+    "PATENTBAR-PAT-012": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "A single reference must disclose every element in the claimed arrangement. Different terminology for the seal does not prevent anticipation.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s2131.html",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "MPEP 2131",
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference."
+        },
+        {
+          "claim": "A single reference must disclose every element in the claimed arrangement. Different terminology for the seal does not prevent anticipation.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s2131.html",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "MPEP 2131",
+          "quote": "The elements must be arranged as required by the claim, but this is not an ipsissimis verbis test, i.e., identity of terminology is not required."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f954dae398ab13bcff3b0c7c1899c1a8834dd511a171050f2ec583caff3ee79",
+        "reviewer": "independent-legreview2",
+        "reason": "One reference shows the claimed internal seal arrangement using gasket terminology. Combining references fails the single-reference test, external placement reverses the relationship and unrelated devices lack the arrangement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/s2131.html": "0e4c2b494a7f8721146900bf08d312b253d7194ac71c766c721bf7808d7f5baa"
+      }
+    },
+    "PATENTBAR-PCT-003": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "Prior communication by the International Bureau satisfies the copy requirement for the foreign-filed application.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.495(b)(1)",
+          "quote": "A copy of the international application, unless it has been previously communicated by the International Bureau or unless it was originally filed in the United States Patent and Trademark Office;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8772b8ff2d45fc0a99da2e5ef65425e32c1d69e1f0fa5e334e3854a45a2e0b6",
+        "reviewer": "independent-legreview2",
+        "reason": "For this foreign filing, prior International Bureau transmission to the USPTO supplies the exception. Delivery to applicant, transmission to a search authority and counsel retaining a copy do not accomplish that communication.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf": "a1980f47e03cc05ef6b38341a4c3f53acd8eee047f5088568ddfa4e28f7f16e6"
+      }
+    },
+    "PATENTBAR-PRI-011": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "The provisional must name at least one inventor named in the later application. Jo supplies that overlap.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.78(a)(2)",
+          "quote": "Each prior-filed provisional application must name the inventor or a joint inventor named in the later-filed application as the inventor or a joint inventor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d7afc397d30db7ef40d87d14c33547a74cda6dff625f58c2edf4b6169a37c0e",
+        "reviewer": "independent-legreview2",
+        "reason": "Rule 1.78 requires at least one common inventor, supplied by Jo. Ravi need not remain, Lee may be added for this test and a filing with no overlap fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf": "a1980f47e03cc05ef6b38341a4c3f53acd8eee047f5088568ddfa4e28f7f16e6"
+      }
+    },
+    "PATENTBAR-PRI-020": {
+      "author": "repair-patentbar",
+      "citations": [
+        {
+          "claim": "An assignee applying under Rule 1.46 may execute the substitute statement when diligent efforts fail to locate the inventor.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.64(a), 1.46(d)",
+          "quote": "An applicant under § 1.43, 1.45 or 1.46 may execute a substitute statement in lieu of an oath or declaration under § 1.63 if the inventor is deceased, is under a legal incapacity, has refused to execute the oath or declaration under § 1.63, or cannot be found or reached after diligent effort."
+        },
+        {
+          "claim": "An assignee applying under Rule 1.46 may execute the substitute statement when diligent efforts fail to locate the inventor.",
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf",
+          "edition": "www.uspto.gov primary text, accessed 2026-12-20",
+          "locator": "37 CFR 1.46(a)",
+          "quote": "A person to whom the inventor has assigned or is under an obligation to assign the invention may make an application for patent."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e488fe603242b6f3b3c311e092c30425bc8943d2f524c4a9d9d7bd79ad48428",
+        "reviewer": "independent-retry0",
+        "reason": "Rules 1.46 and 1.64 authorize this applicant's substitute statement after diligent efforts. A bare assignment, search report and signing in the inventor's name do not exercise that authority.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.pdf": "a1980f47e03cc05ef6b38341a4c3f53acd8eee047f5088568ddfa4e28f7f16e6"
+      }
+    }
+  }
+}

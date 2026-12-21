@@ -634,14 +634,14 @@
     "state": "ALL",
     "questionId": "CFAL2-FSA-014",
     "category": "cfal2Fsa",
-    "question": "A student values a euro pension plan; a deep market in high quality euro corporate bonds exists. What rate discounts the obligation under IAS 19?",
-    "optionA": "The expected long-run return on the plan's assets",
-    "optionB": "Year-end yields on high quality euro corporate bonds",
-    "optionC": "Year-end yields on high quality US dollar corporate bonds",
-    "optionD": "The sponsor's own marginal borrowing rate",
+    "question": "A euro pension obligation has a 15-year term. Deep corporate bond markets exist in euros and dollars. Which year-end yield meets IAS 19?",
+    "optionA": "15-year high-quality dollar corporates",
+    "optionB": "15-year high-quality euro corporates",
+    "optionC": "5-year high-quality euro corporates",
+    "optionD": "15-year euro government bonds",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The obligation is discounted at market yields at the end of the period on high quality corporate bonds that match the currency and timing of the benefits."
+    "explanation": "IAS 19 uses reporting-date yields on high-quality corporate bonds matching the obligation's currency and estimated term when a deep market exists."
   },
   {
     "type": "CFAL2",
@@ -2790,13 +2790,13 @@
     "state": "ALL",
     "questionId": "CFAL2-ETH-024",
     "category": "cfal2Ethics",
-    "question": "A man must choose a subadviser for a client mandate. Which selection basis meets Standard V(A)?",
-    "optionA": "Fees and three-year returns, by score",
-    "optionB": "Returns, firm size and the fee level",
-    "optionC": "The client's referral and the lowest fee",
-    "optionD": "Set criteria on ethics, controls and returns",
+    "question": "Which subadviser review best supports a reasonable basis for selection under Standard V(A)?",
+    "optionA": "Assess fees, recent returns and fund size",
+    "optionB": "Compare portfolio turnover, fees and benchmarks",
+    "optionC": "Compare mandates, asset growth and market share",
+    "optionD": "Assess conduct, internal controls and performance",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Choosing an adviser on the lowest fee or on returns alone breaches Standard V(A). Advisers are reviewed with consistent criteria such as their code of ethics, controls, return data and adherence to strategy."
+    "explanation": "Consistent selection criteria should address ethical practices and controls alongside investment performance."
   }
 ]

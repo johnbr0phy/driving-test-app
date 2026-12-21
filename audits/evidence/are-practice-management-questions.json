@@ -1,0 +1,230 @@
+{
+  "bank": "data/are-practice-management-questions.json",
+  "sources": "tools/next100/arepcm/sources.md",
+  "items": {
+    "AREPCM-DEL-013": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "The AIA/AGC primer excludes price from pure qualifications selection. Even a fee tie-breaker would introduce a price element.",
+          "url": "https://www.aia.org/resource-center/primer-project-delivery-terms",
+          "edition": "www.aia.org primary text, accessed 2026-12-20",
+          "locator": "PYM Selection Procedures, Qualifications-based selection",
+          "quote": "Qualifications-based selection: Total construction cost is not a factor in the owner’s final selection. Instead, the final selection is based on either a “pure qualifications-based selection” (qualifications only, no element of price) or a combination of qualifications and fees."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab53bf8aeba192f0be82694af040f9b2400f17fd690ad132a0314d5fdedb13e5",
+        "reviewer": "independent-legreview1",
+        "reason": "The primer excludes any price element in pure qualifications ranking. Shortlisting, breaking ties and post-interview ranking would all introduce fees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.aia.org/resource-center/primer-project-delivery-terms": "13a29b761baae9c1f2c10de73d1df5f383c1727f738908acbe0a91dc17cde548"
+      }
+    },
+    "AREPCM-DEL-020": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "A133 allows parts of the two service phases to proceed concurrently. Early construction can therefore overlap remaining preconstruction work.",
+          "url": "https://help.aiacontracts.com/hc/en-us/articles/1500009312921-instructions-a133-2019-standard-form-of-agreement-between-owner-and-construction-manager-as-constructor-where-the-basis-of-payment-is-the-cost-",
+          "edition": "help.aiacontracts.com primary text, accessed 2026-12-20",
+          "locator": "A133I Synopsis",
+          "quote": "The document divides the construction manager’s services into two phases: the preconstruction phase and the construction phase, portions of which may proceed concurrently in order to fast track the process."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b3374ce6b67cadfda5cf4c896e29485734c1c1f4a0f3444ca6364cff9c87d8b3",
+        "reviewer": "independent-legreview1",
+        "reason": "A133 permits overlapping phases. Site work therefore requires neither prior completion, transfer to the architect nor a pause until a package closes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://help.aiacontracts.com/hc/en-us/articles/1500009312921-instructions-a133-2019-standard-form-of-agreement-between-owner-and-construction-manager-as-constructor-where-the-basis-of-payment-is-the-cost-": "f9c494474e61cc969c5fd9e3ae1e36cb666072a41f4b3c9639c23d3571494951"
+      }
+    },
+    "AREPCM-DEL-025": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "A potential financial interest in a participant already creates a conflict. Full disclosure and written waivers from all parties are necessary before continuing.",
+          "url": "https://www.ncarb.org/sites/default/files/Rules_of_Conduct.pdf",
+          "edition": "www.ncarb.org primary text, accessed 2026-12-20",
+          "locator": "MRC Rule 2.3",
+          "quote": "An architect shall not perform professional services in the face of a conflict of interest that is not fully disclosed and waived in writing by all parties. An architect has a conflict of interest when: (a) the architect has or may acquire a financial or other interest in the project, someone participating in it, or any component of it;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5c381866835e8fad2bf6f73fa535737927691081b3b3400edbc7ac121ccbea1",
+        "reviewer": "independent-legreview1",
+        "reason": "Rule 2.3 includes prospective financial interests and requires all parties' written waivers. Owner alone is insufficient and both acquisition-based answers wait too long.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ncarb.org/sites/default/files/Rules_of_Conduct.pdf": "58d17d5d69e94ac269d0dcab69f85480fe8265eba536b812e7096099bbb1a66c"
+      }
+    },
+    "AREPCM-MET-034": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "E201 requires model authors to state the extent of authorized reliance for interim deliverables. G203 Article 8 records how that authorization will be communicated.",
+          "url": "https://help.aiacontracts.com/hc/en-us/articles/7356618493075-instructions-g203-2022-bim-execution-plan",
+          "edition": "help.aiacontracts.com primary text, accessed 2026-12-20",
+          "locator": "G203I Article 8",
+          "quote": "Section 2.5.4 of E201-2022 requires that model authors “describe the extent of authorized reliance on its Interim Deliverable.” Article 8 of G203-2022 is the place where model authors determine how they will “describe the extent of authorized reliance…” Specifically, the fill point in Article 8 instructs parties to “[d]efine the means of authorization, whether described within the Model Version or in a separate document, or both."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a90c1414beab587913d1137df4cc9d97f11078df3fdd09b7267c26bc824bbec",
+        "reviewer": "independent-legreview1",
+        "reason": "E201 names the model author and G203 specifies communication methods. Fabricators, estimators and recipients are not assigned authorization by those roles alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://help.aiacontracts.com/hc/en-us/articles/7356618493075-instructions-g203-2022-bim-execution-plan": "c7d2059478e73f2e365d3ffa3016f2c229a60f4f9c878e8000b8058441256a06"
+      }
+    },
+    "AREPCM-OPS-015": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "Behavioral control includes the right to decide how the work is done. Providing tools and reimbursing costs concern financial control.",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+          "edition": "www.irs.gov primary text, accessed 2026-12-20",
+          "locator": "NL Common law rules, Behavioral",
+          "quote": "Behavioral: Does the company control or have the right to control what the worker does and how the worker does his or her job? Financial: Are the business aspects of the worker’s job controlled by the payer? (these include things like how worker is paid, whether expenses are reimbursed, who provides tools/supplies, etc.)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4ee2666a6ea2815881a9ad6292ae76ca47fed3178fda3ff8665351a0c9e2104",
+        "reviewer": "independent-legreview1",
+        "reason": "IRS behavioral control concerns how work is performed. Prescribing methods fits, software and printing costs concern financial control, and vacation is a benefit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee": "04ff8a77595537d8d0ff13753a1be9d543cb152677957d1dc31b638114044869"
+      }
+    },
+    "AREPCM-OPS-037": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "The architect and engaged team must have the necessary technical skills while performing the work. A later review cannot supply expertise missing during design.",
+          "url": "https://www.ncarb.org/sites/default/files/Rules_of_Conduct.pdf",
+          "edition": "www.ncarb.org primary text, accessed 2026-12-20",
+          "locator": "MRC Rule 1.3",
+          "quote": "An architect shall perform professional services only when the architect, together with those whom the architect may engage, has the necessary knowledge and skill in the specific technical areas involved."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82efcf21636a99f366ed3957ab1bcaa78ffadc1783015d5ff5fe919bad426c97",
+        "reviewer": "independent-legreview1",
+        "reason": "Rule 1.3 combines architect and engaged consultant expertise. Each party alone is incomplete, and the owner's own staff are not the consultant engaged here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ncarb.org/sites/default/files/Rules_of_Conduct.pdf": "58d17d5d69e94ac269d0dcab69f85480fe8265eba536b812e7096099bbb1a66c"
+      }
+    },
+    "AREPCM-OPS-012": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "The monthly test requires at least 130 hours of service. The alternative weekly test uses an average of at least 30 hours.",
+          "url": "https://www.irs.gov/affordable-care-act/employers/determining-if-an-employer-is-an-applicable-large-employer",
+          "edition": "www.irs.gov primary text, accessed 2026-12-20",
+          "locator": "ALE Full-time employees and full-time equivalent employees",
+          "quote": "A full-time employee for any calendar month is an employee who has on average at least 30 hours of service per week during the calendar month, or at least 130 hours of service during the calendar month."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f39f2d097b86f3209cc6cf2703c5b9cabaa93a062c4af9e35523cca9c4dd523c",
+        "reviewer": "independent-legreview1",
+        "reason": "The IRS monthly threshold is 130 service hours, alternatively 30 weekly on average. 120 falls short and 140 and 160 exceed the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.irs.gov/affordable-care-act/employers/determining-if-an-employer-is-an-applicable-large-employer": "0299d01c53395f2b24459a159d0cee28a8ce9a749857b54e167b225420f9b6c0"
+      }
+    },
+    "AREPCM-OPS-027": {
+      "author": "repair-arepcm",
+      "citations": [
+        {
+          "claim": "Expense reimbursement concerns control over the business side of the work. Employee benefits are evidence about the type of relationship.",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+          "edition": "www.irs.gov primary text, accessed 2026-12-20",
+          "locator": "NL Common law rules, Financial",
+          "quote": "Financial: Are the business aspects of the worker’s job controlled by the payer? (these include things like how worker is paid, whether expenses are reimbursed, who provides tools/supplies, etc.) Type of relationship: Are there written contracts or employee type benefits (that is, pension plan, insurance, vacation pay, etc.)?"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a85ae8e34ad2b0d94c092cbe0c1cdc78f7ca2e160588132101dafd96a37bbcef",
+        "reviewer": "independent-legreview1",
+        "reason": "The IRS treats software expense reimbursement as financial control. Vacation, insurance and pension contributions are employee benefits indicating relationship type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee": "04ff8a77595537d8d0ff13753a1be9d543cb152677957d1dc31b638114044869"
+      }
+    }
+  }
+}

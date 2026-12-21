@@ -1,0 +1,90 @@
+{
+  "bank": "data/vicboat-questions.json",
+  "sources": "tools/next100/vicboat/sources.md",
+  "items": {
+    "VICBT-KIT-023": {
+      "author": "repair-vicboat",
+      "citations": [
+        {
+          "claim": "Children under 12 must wear lifejackets. Of passengers aged 10 through 14, that covers those aged 10 and 11.",
+          "url": "https://safetransport.vic.gov.au/on-the-water/recreational-boating/wear-a-lifejacket/",
+          "edition": "safetransport.vic.gov.au primary text, accessed 2026-12-20",
+          "locator": "LIC Lifejackets, OPS Supervision and lifejackets, HB p55",
+          "quote": "Children under 12 must wear a lifejacket at all times."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "505cf4da6fca36139e4c4ce380015e6aa2c296b39a63ae84f54326f340a47613",
+        "reviewer": "independent-legreview0",
+        "reason": "Under twelve covers ten and eleven in this group. Each broader choice includes age twelve or older.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://safetransport.vic.gov.au/on-the-water/recreational-boating/wear-a-lifejacket/": "e201afaad0063fa179fea597a428d0ee42199bf32418122a123eedb99b7a7568"
+      }
+    },
+    "VICBT-KIT-009": {
+      "author": "repair-vicboat",
+      "citations": [
+        {
+          "claim": "The standard requirement includes boats exactly 4.8 m long. On the 5 m boat the rule applies at times of heightened risk.",
+          "url": "https://safetransport.vic.gov.au/on-the-water/recreational-boating/wear-a-lifejacket/",
+          "edition": "safetransport.vic.gov.au primary text, accessed 2026-12-20",
+          "locator": "LIC Lifejackets, HB pp41-43,52,54",
+          "quote": "Powerboat up to and including 4.8m in length Level 100 Level 100 Level 100, Level 50 or Level 50s Powerboat more than 4.8m but not more than 12m in length (at times of heightened risk)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7647424431b6fccc73d9b1ad892d97a662f203ef2dc7f215dc541ca2b46da85d",
+        "reviewer": "independent-legreview0",
+        "reason": "Victorian guidance includes exactly 4.8 m and restricts the five-metre requirement to heightened risk. Both and larger-only add an exempt boat, while neither omits the covered boat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://safetransport.vic.gov.au/on-the-water/recreational-boating/wear-a-lifejacket/": "e201afaad0063fa179fea597a428d0ee42199bf32418122a123eedb99b7a7568"
+      }
+    },
+    "VICBT-LAW-023": {
+      "author": "repair-vicboat",
+      "citations": [
+        {
+          "claim": "The inland five-knot limit applies within 50 m of a fixed or floating structure, including one away from shore.",
+          "url": "https://safetransport.vic.gov.au/on-the-water/recreational-boating/navigation/",
+          "edition": "safetransport.vic.gov.au primary text, accessed 2026-12-20",
+          "locator": "NAV On inland waters, HB p74",
+          "quote": "On inland waters, a five-knot speed limit applies to all vessels within: 50m of the water’s edge 50m of any fixed or floating structure in or on the water."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9988ced24591ebe50cbdec6f95e5bfe40543a1b819aa7439429c627b478d212",
+        "reviewer": "independent-legreview0",
+        "reason": "The lake platform is a floating structure within the 50 m zone. Victoria specifies five knots, excluding four, six and eight.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://safetransport.vic.gov.au/on-the-water/recreational-boating/navigation/": "365073c542f5e7ac6eda73784c5fb7794b3471919714c85971c58059c037cf5a"
+      }
+    }
+  }
+}

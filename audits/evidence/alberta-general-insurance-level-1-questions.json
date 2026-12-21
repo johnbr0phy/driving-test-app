@@ -1,0 +1,572 @@
+{
+  "bank": "data/alberta-general-insurance-level-1-questions.json",
+  "sources": "tools/next100/caogl/sources.md",
+  "items": {
+    "CAOGL-ARM-004": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Watercraft are often subject to a separate dollar ceiling. Check that amount before deciding whether to seek additional coverage.",
+          "url": "https://www.ibc.ca/insurance-basics/how-insurance-works/know-your-policy",
+          "edition": "www.ibc.ca primary text, accessed 2026-12-20",
+          "locator": "IBC Home, Seasonal and secondary residences, watercraft + IBC Know Your Policy, special limits",
+          "quote": "Your policy covers insured property only up to a specific amount, which is known as a Special Limit. Items such as cash, jewellery, furs, watercraft, fine art and antiques are typically subject to a dollar limit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efff9aa07e175fd01ca30e3afa4a6ecc7e2993c476f06936365ce1f68ab98fbc",
+        "reviewer": "independent-legreview1",
+        "reason": "IBC lists watercraft among property with special limits. Liability, cottage building and boathouse limits concern different risks or assets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ibc.ca/insurance-basics/how-insurance-works/know-your-policy": "e2c9c5176199bccc50f121472da944c7569d2e44552a4f519891da675cafcd31"
+      }
+    },
+    "CAOGL-ARM-025": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "SPF 1 excludes automobiles owned by the insured or anyone residing in the same dwelling. Kinship alone is not the test.",
+          "url": "https://www.alberta.ca/system/files/tbf-superintendent-of-insurance-spf-no-1-owners-automobile-policy.pdf",
+          "edition": "www.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "SPF 1 General provisions, Temporary substitute automobile, 2022 p 17 and 2027 p 14",
+          "quote": "A Temporary Substitute Automobile – an automobile not owned by the Insured, nor by any person or persons residing in the same dwelling premises as the Insured, while temporarily used as the substitute for the Described Automobile which is not in use by any person insured by this Policy, because of its breakdown, repair, servicing, loss, destruction or sale;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "667f42bf6d612a29c458a644f0fdba0ffd4a6119d5c7eef88eb43c263446ef63",
+        "reviewer": "independent-legreview1",
+        "reason": "SPF 1 disqualifies substitute vehicles owned by co-residents. The roommate shares the dwelling, while the parent, brother and classmate all live elsewhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.alberta.ca/system/files/tbf-superintendent-of-insurance-spf-no-1-owners-automobile-policy.pdf": "fa68d1bdff6067ec3f76d90b4ad4d6dc4866c1923adc43c05d5a200008f438b9"
+      }
+    },
+    "CAOGL-ARM-034": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "The tenant has invested in fitting out rented space. These additions are leasehold improvements, distinct from stock and movable equipment.",
+          "url": "https://www.ibc.ca/insurance-basics/business/how-business-insurance-rates-are-set",
+          "edition": "www.ibc.ca primary text, accessed 2026-12-20",
+          "locator": "IBC Business Rates, 6 factors, What kinds of insurance do you need",
+          "quote": "Even if you rent your business premises, you have likely made leasehold improvements you should insure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37b65b22f39657434f3a0334fd610e1338510a532908a527c654cf77b51b40aa",
+        "reviewer": "independent-legreview1",
+        "reason": "IBC directs tenants to insure improvements they fund. Permanent partitions in a bare unit are additions, not the original building, movable equipment or stock.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ibc.ca/insurance-basics/business/how-business-insurance-rates-are-set": "a940dab450e95aab107164d8f7416fca02968047666fc9ac513b9d2379a3a924"
+      }
+    },
+    "CAOGL-ARM-046": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Commercial liability generally provides a defence for business-related bodily injury claims. Homeowners personal liability typically excludes this exposure.",
+          "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+          "edition": "www.ibc.ca primary text, accessed 2026-12-20",
+          "locator": "FCAC Home, Insurance for a home-based business + IBC Business, Home business insurance",
+          "quote": "Commercial liability insurance would generally cover you against amounts you are legally obligated to pay for bodily injury or property damage to others and would pay the legal costs to defend you in a lawsuit. Personal liability on your homeowners policy would typically not cover such situations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd10717ad1cfcd1f91ab7e1b7e39db06a5de307aca392294459b4928623e7bae",
+        "reviewer": "independent-legreview1",
+        "reason": "IBC assigns business injury defense to commercial liability. Contents and equipment cover property and ordinary personal liability typically excludes the business exposure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage": "c7b4de060cb2ce0318c4d1ef48ee960e45b9a4f6fd80be0e9f6b17d01bfb6d83"
+      }
+    },
+    "CAOGL-ARM-053": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "The regulation permits adverse action for failing to supply information required by the approved form. A separate sales questionnaire does not establish that ground.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2015_028.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Insurance Act s 555(1)-(3)(g) + Adverse Contractual Action Regulation s 1(2)(a)(iv)",
+          "quote": "the following are reasons under which adverse contractual action may be taken: (a) the insured or the applicant (i) fails to complete the approved application form, (ii) provides false information on the approved application form, (iii) makes any misrepresentation in the information provided for the purposes of obtaining, updating or renewing an automobile insurance policy, including on the application form, (iv) fails to submit any information required in the approved application form"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b71aaa4618076da01ec9c4252ecc0ae4d2936e53915db7b7cd96e2c54e9404df",
+        "reviewer": "independent-legreview1",
+        "reason": "The regulation ties noncompletion to the approved application. Only history is required there, so the worksheet alone, both and neither misstate the statutory basis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Regs/2015_028.pdf": "8d725128c19a94129a9999aa2a87df05246167e840beeedb84a9fa2c1135d090"
+      }
+    },
+    "CAOGL-ETH-009": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Withdrawal does not override PIPA's retention rule. A reasonable legal need can justify keeping evidence while the case continues.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA ss 9(4), 16, 35(1),(3)",
+          "quote": "35(1) An organization may retain personal information only for as long as the organization reasonably requires the personal information for legal or business purposes. (2) Within a reasonable period of time after an organization no longer reasonably requires personal information for legal or business purposes, the organization must (a) destroy the records containing the personal information, or (b) render the personal information non-identifying so that it can no longer be used to identify an individual. (3) Subsection (1) applies notwithstanding any withdrawal or variation of the consent of the individual that the personal information is about under section 9."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb71436d9d416f576914052b24fc29734ffb4ec41171b969c95168ec5653cda6",
+        "reviewer": "independent-legreview1",
+        "reason": "PIPA permits retention while reasonably needed for business or law despite withdrawal. Consent expiry, policy expiry and a destruction request do not independently end that need.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf": "c102dda9653883763aeb09b7bc3165fdc8f4c122963d61c3cac0e0ffa329ab5e"
+      }
+    },
+    "CAOGL-ETH-014": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "The organization must be able to identify the record with reasonable effort. A policy number and description can suffice without an internal file code.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA ss 25(1), 26(1)",
+          "quote": "A request under section 24(1) or 25(1) must (a) be in writing, and (b) include sufficient detail to enable the organization, with a reasonable effort, to identify any record in the custody or under the control of the organization containing the personal information in respect of which the request is made."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "287541beb906d39233933a7f53de8068892e2273cf9dafcbf6e6fb5f5edd1b31",
+        "reviewer": "independent-legreview1",
+        "reason": "PIPA sets reasonable effort as the identification standard. Zero searching, the internal title and an exact creation date all demand more than the provision requires.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf": "c102dda9653883763aeb09b7bc3165fdc8f4c122963d61c3cac0e0ffa329ab5e"
+      }
+    },
+    "CAOGL-ETH-019": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "A non-applicant who benefits from a policy is deemed to consent for enrolment or coverage. This does not extend to unrelated sales.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA s 8(2.2),(4)",
+          "quote": "(2.2) An individual is deemed to consent to the collection, use or disclosure of personal information about the individual by an organization for the purpose of the individual’s enrolment in or coverage under an insurance policy, pension plan or benefit plan or a policy, plan or contract that provides for a similar type of coverage or benefit if the individual (a) has an interest in or derives a benefit from that policy, plan or contract, and (b) is not the applicant for the policy, plan or contract."
+        },
+        {
+          "claim": "A non-applicant who benefits from a policy is deemed to consent for enrolment or coverage. This does not extend to unrelated sales.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA s 8(2.2),(4)",
+          "quote": "(4) Subsections (2), (2.1), (2.2) and (3) are not to be construed so as to authorize an organization to collect, use or disclose personal information for any purpose other than the particular purposes for which the information was collected."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cbe8e7a8ad27e1f8d4f422205857d22f76f87b985598834c5239092eeefdc52c",
+        "reviewer": "independent-legreview1",
+        "reason": "Deemed consent concerns enrollment of a benefiting nonapplicant. A separate quote, an unrelated claim and employer marketing all go beyond her policy's enrollment purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf": "c102dda9653883763aeb09b7bc3165fdc8f4c122963d61c3cac0e0ffa329ab5e"
+      }
+    },
+    "CAOGL-ETH-027": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "PIPA requires an explanation of likely consequences unless they would be reasonably obvious to the individual. The duty does not depend on a request.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA s 9(1)-(5)",
+          "quote": "(2) On receipt of notice referred to in subsection (1), an organization must, subject to subsection (3), inform the individual of the likely consequences to the individual of withdrawing or varying the consent. (3) An organization is not required to inform an individual under subsection (2) if the likely consequences of withdrawing or varying the consent would be reasonably obvious to the individual."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "859a044158d1795bca1852fec39232e41e4044b2bfb50f02ad657b8ecb03d226",
+        "reviewer": "independent-legreview1",
+        "reason": "PIPA relieves the duty only for reasonably obvious consequences. Written notice, silence about effects and unchanged premium do not establish obviousness.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf": "c102dda9653883763aeb09b7bc3165fdc8f4c122963d61c3cac0e0ffa329ab5e"
+      }
+    },
+    "CAOGL-ETH-029": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "PIPA permits disclosure without consent to comply with a binding production order. The order here covers the rider alone.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA ss 19, 20(e) + GIC Code 5.3.10",
+          "quote": "An organization may disclose personal information about an individual without the consent of the individual but only if one or more of the following are applicable:"
+        },
+        {
+          "claim": "PIPA permits disclosure without consent to comply with a binding production order. The order here covers the rider alone.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA ss 19, 20(e) + GIC Code 5.3.10",
+          "quote": "(e) the disclosure of the information is for the purpose of complying with a subpoena, warrant or order issued or made by a court, person or body having jurisdiction to compel the production of information or with a rule of court that relates to the production of information;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5de965360aee592b6e53f2b1996b0daf9b1ad6e40b8fd5dd7fca092122ed4d6",
+        "reviewer": "independent-legreview1",
+        "reason": "PIPA authorizes production of the ordered rider without consent. Claim notes and the full application and policy exceed the order, and written permission is unnecessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf": "c102dda9653883763aeb09b7bc3165fdc8f4c122963d61c3cac0e0ffa329ab5e"
+      }
+    },
+    "CAOGL-ETH-034": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "The practices must identify what the overseas provider is authorised to collect, use or disclose personal information for. Country names alone do not explain the purposes.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "PIPA s 6(1)-(3)",
+          "quote": "If an organization uses a service provider outside Canada to collect, use, disclose or store personal information for or on behalf of the organization, the policies and practices referred to in subsection (1) must include information regarding (a) the countries outside Canada in which the collection, use, disclosure or storage is occurring or may occur, and (b) the purposes for which the service provider outside Canada has been authorized to collect, use or disclose personal information for or on behalf of the organization."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1985ee004d47a617326a83869536f3f315d97b89c537511c79f10bae1ae4c185",
+        "reviewer": "independent-legreview1",
+        "reason": "Section 6 requires countries and authorized purposes. It does not substitute staff lists, server addresses or audit dates for purposes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf": "c102dda9653883763aeb09b7bc3165fdc8f4c122963d61c3cac0e0ffa329ab5e"
+      }
+    },
+    "CAOGL-ETH-036": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "The file should capture what the client instructed the broker to do. A quotation or premium calculation alone does not record the client's decision.",
+          "url": "https://www.abcouncil.ab.ca/wp-content/uploads/2024/08/General-Insurance-Council.pdf",
+          "edition": "www.abcouncil.ab.ca primary text, accessed 2026-12-20",
+          "locator": "GIC Code 3.3.2, communications and instructions + CDD 7.4",
+          "quote": "failing to properly document communications and instructions from a client to ensure mutual understanding and provide a record of the transaction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f584927cf05ccd46cbf6a8e539b64ff1654928167132362a6d26c3b94156297",
+        "reviewer": "independent-legreview1",
+        "reason": "The GIC calls for communication and instructions. Both recommendation options omit the client's decision and premium plus contact details captures neither part.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.abcouncil.ab.ca/wp-content/uploads/2024/08/General-Insurance-Council.pdf": "d4eb3e2506cea511f5e21edb89cc43505f7f45917112a1ac7ba04408fc90ae9a"
+      }
+    },
+    "CAOGL-PLT-012": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Marine insurance expressly includes damage during non-water transit incidental to a voyage. The train journey remains within that definition.",
+          "url": "https://kings-printer.alberta.ca/documents/Regs/2011_144.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Classes Regulation s 1(1)(m)(ii)",
+          "quote": "“marine insurance” means insurance against (i) liability arising out of (A) bodily injury to or the death of a person, or (B) the loss of or damage to property, or (ii) the loss of or damage to property, 4 Section 1 CLASSES OF INSURANCE REGULATION AR 144/2011 occurring during a voyage or marine adventure at sea or on an inland waterway, or during a delay or a transit other than by water that is incidental to a voyage or marine adventure at sea or on an inland waterway;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "516b5d5fd659c011d15675861a51dcd2ef2c2bb055f0ecde78ebec79be97ab9b",
+        "reviewer": "independent-legreview1",
+        "reason": "Alberta expressly includes incidental non-water cargo transit in marine insurance. The loss concerns the goods themselves, not liability or passenger travel, and the marine definition specifically addresses this rail leg.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Regs/2011_144.pdf": "64a04218c01c59bc493d0ea1c8a150691a26bf80ad9fc8adb3909c8104bc1a5d"
+      }
+    },
+    "CAOGL-PLT-049": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "The declaration identifies the insured individual or business. Arranging payment does not determine who the policy names.",
+          "url": "https://www.ibc.ca/insurance-basics/how-insurance-works/know-your-policy",
+          "edition": "www.ibc.ca primary text, accessed 2026-12-20",
+          "locator": "Insurance Act s 516(3)(b) + IBC Know Your Policy, Declaration",
+          "quote": "A declaration includes information about: Type of document (i.e., renewal) and policy number Who’s insured (i.e., individual or business) and mailing address"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "adfd823f0a7543f702ca470f483fff76850b613ae462afbd920d7b54a85c6653",
+        "reviewer": "independent-legreview1",
+        "reason": "IBC identifies the declarations as naming the insured. Payment instructions and receipts concern payment, and a shareholder register documents ownership rather than insurance status.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ibc.ca/insurance-basics/how-insurance-works/know-your-policy": "e2c9c5176199bccc50f121472da944c7569d2e44552a4f519891da675cafcd31"
+      }
+    },
+    "CAOGL-PLT-062": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "The exclusion concerns damage while moving the building. Damage before departure or after resettlement falls outside that period.",
+          "url": "https://www.abcouncil.ab.ca/wp-content/uploads/2024/07/General-Level-1-CDD-March-2021.pdf",
+          "edition": "www.abcouncil.ab.ca primary text, accessed 2026-12-20",
+          "locator": "CDD 1.3.9 + IBC Know Your Policy, exclusions + Insurance Act s 516(1)",
+          "quote": "1.3.9 Other (rented, mobile home) demonstrate knowledge and ability to recommend appropriate mobile home coverage (coverages A, B, C & D) and how it differs from basic homeowner’s policy e.g. exclusion for loss or damage occurring while moving mobile home building"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "08b937305af0333f186871817758c3b46ac913d5e4ed887234fb0aab8268d693",
+        "reviewer": "independent-legreview1",
+        "reason": "The CDD example excludes losses during movement. The wall cracked during transit, but the pipe broke afterward, excluding pipe alone, both and neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.abcouncil.ab.ca/wp-content/uploads/2024/07/General-Level-1-CDD-March-2021.pdf": "7f0f29a0281b0041c6cdb87c03f2168a5f35aa20146d385ee7023ee1cc3be9e1"
+      }
+    },
+    "CAOGL-PLT-064": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Personal liability coverage can meet defence costs and amounts owed after a successful suit, subject to the chosen limit.",
+          "url": "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage",
+          "edition": "www.ibc.ca primary text, accessed 2026-12-20",
+          "locator": "IBC Home, Tenant/Renter's insurance, Personal liability",
+          "quote": "“Personal liability” covers up to the limit chosen for any amount you'd have to pay someone who successfully sues you and the cost of defending you in a lawsuit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3db24c97aebfbdd4ceba4b65510bd41a5bb1154b8150d0f62f04eb8c3e45f899",
+        "reviewer": "independent-legreview1",
+        "reason": "IBC covers defense and liability after a successful suit within limits. It neither stops at filing nor omits defense nor conditions it on winning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage": "f84d039a8220c07eb42dd21387af4ca28fdbea19b8a5d1834efc31948f5b0a3c"
+      }
+    },
+    "CAOGL-ETH-024": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Subtracting the separate $60 service fee from $1,020 leaves a policy premium of $960. The agent must use the amount set out in the policy.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/I03.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Insurance Act ss 500, 505",
+          "quote": "No insurer, no officer, employee or agent of an insurer and no insurance agent may indicate that the premium to be paid for a policy is an amount that is different than the amount of the premium set out in the policy."
+        },
+        {
+          "claim": "Subtracting the separate $60 service fee from $1,020 leaves a policy premium of $960. The agent must use the amount set out in the policy.",
+          "url": "https://kings-printer.alberta.ca/documents/Acts/I03.pdf",
+          "edition": "kings-printer.alberta.ca primary text, accessed 2026-12-20",
+          "locator": "Insurance Act ss 500, 505",
+          "quote": "In this section, “fee” does not include the premium payable under a contract of insurance."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1020-60",
+          "result": "960",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "1020-60",
+          "result": "960",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3c4f29562e131b3515667ad9c138581607e600223b71d39a87e08a8a3f68dbf9",
+        "reviewer": "independent-round0",
+        "reason": "Alberta separates fees from the policy premium. $1,020 minus $60 equals $960 for both entries. The payment includes the fee, $1,080 adds it twice and $60 is the fee alone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://kings-printer.alberta.ca/documents/Acts/I03.pdf": "2a9d5fa8aae55f1d4cad73b902c88a7bf04723827e7425afdaca29a9d379085d"
+      }
+    },
+    "CAOGL-IND-010": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Agents should refer matters beyond their expertise to an appropriate professional. A disclaimer does not supply the legal expertise needed here.",
+          "url": "https://www.abcouncil.ab.ca/wp-content/uploads/2024/08/General-Insurance-Council.pdf",
+          "edition": "www.abcouncil.ab.ca primary text, accessed 2026-12-20",
+          "locator": "GIC Code 3.3.1-2, 3.3.5 + CDD 8.6",
+          "quote": "Agents must refrain from giving advice in areas beyond their expertise as an insurance agent. For example, an agent should refer matters that would be more properly dealt with by other professionals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a07d2b6bfda9d8802d98afd0834fd6290f79d3ded904f7f60a9d619ca7f79b75",
+        "reviewer": "independent-legreview1",
+        "reason": "The GIC directs matters beyond competence to appropriate professionals. Counsel interprets legal orders, whereas underwriting, ordinary claims staff and the customer lack an indicated legal advisory role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.abcouncil.ab.ca/wp-content/uploads/2024/08/General-Insurance-Council.pdf": "d4eb3e2506cea511f5e21edb89cc43505f7f45917112a1ac7ba04408fc90ae9a"
+      }
+    },
+    "CAOGL-IND-025": {
+      "author": "repair-caogl",
+      "citations": [
+        {
+          "claim": "Insurers consider how the business manages risk as well as its operations and products. Similar merchandise does not establish identical risk controls.",
+          "url": "https://www.ibc.ca/insurance-basics/business/how-business-insurance-rates-are-set",
+          "edition": "www.ibc.ca primary text, accessed 2026-12-20",
+          "locator": "IBC Business Rates, Know your business policy",
+          "quote": "When calculating a business insurance premium, insurers consider many factors such as the type of business you run, the type of products you make or sell and the risk management strategies you have in place."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fda363a0fe22c7a1606f29c08f7235bc4e3d746a679009f36d12700f8f214df",
+        "reviewer": "independent-legreview1",
+        "reason": "IBC explicitly lists business type, products and risk strategies. The other combinations introduce tenure, sales terms or both in place of listed factors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ibc.ca/insurance-basics/business/how-business-insurance-rates-are-set": "a940dab450e95aab107164d8f7416fca02968047666fc9ac513b9d2379a3a924"
+      }
+    }
+  }
+}

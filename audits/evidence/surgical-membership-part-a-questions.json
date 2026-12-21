@@ -1,0 +1,34 @@
+{
+  "bank": "data/surgical-membership-part-a-questions.json",
+  "sources": "tools/next100/ukmrcsa/sources.md",
+  "items": {
+    "UKMRCSA-SCP-020": {
+      "author": "repair-ukmrcsa",
+      "citations": [
+        {
+          "claim": "Anaesthesia can temporarily prevent the patient from sensing the need to pass urine even with a full bladder.",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes",
+          "edition": "www.niddk.nih.gov primary text, accessed 2026-12-20",
+          "locator": "S53 NIDDK Causes of urinary retention, Surgery",
+          "quote": "You are also given anesthesia, which can prevent you from feeling the need to urinate despite having a full bladder."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "878823a8258d6ed12456edf57e7f01a815a8ba7a1a5dfab06155630df7788404",
+        "reviewer": "independent-legreview2",
+        "reason": "NIDDK explains postoperative loss of bladder sensation despite filling. Filtration and overnight production concern urine quantity, and outlet resistance concerns passage rather than awareness of fullness.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes": "4b19591210ff32ce73239b6fe1781e4e6da033eee2f05e5841ecf64637ec9c48"
+      }
+    }
+  }
+}

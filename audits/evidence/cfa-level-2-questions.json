@@ -1,0 +1,62 @@
+{
+  "bank": "data/cfa-level-2-questions.json",
+  "sources": "tools/next100/cfal2/sources.md",
+  "items": {
+    "CFAL2-FSA-014": {
+      "author": "repair-cfal2",
+      "citations": [
+        {
+          "claim": "IAS 19 uses reporting-date yields on high-quality corporate bonds matching the obligation's currency and estimated term when a deep market exists.",
+          "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html",
+          "edition": "www.ifrs.org primary text, accessed 2026-12-20",
+          "locator": "IAS 19 paragraph 83",
+          "quote": "The rate used to discount post‑employment benefit obligations (both funded and unfunded) shall be determined by reference to market yields at the end of the reporting period on high quality corporate bonds. For currencies for which there is no deep market in such high quality corporate bonds, the market yields (at the end of the reporting period) on government bonds denominated in that currency shall be used. The currency and term of the corporate bonds or government bonds shall be consistent with the currency and estimated term of the post‑employment benefit obligations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff292005d0a74917d88dbef690f526e3a0dd0293a613e5a75e1273f00f78a8d8",
+        "reviewer": "independent-legreview2",
+        "reason": "IAS 19 requires matching term and currency in the deep corporate market. Dollars mismatch currency, five years mismatches term and the government fallback is unwarranted for a deep euro market.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html": "ae65c079084df427cd5177c5af51dff1992ad91eb8f293b8bee1990871b38c0c"
+      }
+    },
+    "CFAL2-ETH-024": {
+      "author": "repair-cfal2",
+      "citations": [
+        {
+          "claim": "Consistent selection criteria should address ethical practices and controls alongside investment performance.",
+          "url": "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a",
+          "edition": "www.cfainstitute.org primary text, accessed 2026-12-20",
+          "locator": "CFAI SOP guidance page V(A)",
+          "quote": "Members and candidates who are directly involved with the use of external advisers and subadvisers should develop and use consistent, objective criteria for selecting and evaluating these advisers. Such criteria include but are not limited to, reviewing the adviser’s established code of ethics, understanding the adviser’s compliance and internal control procedures, assessing the quality of the published return information, and reviewing the adviser’s investment process and adherence to its stated strategy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41f67e05af9f47232a0d66264859cbc71b100d46883409d89b32fff33e33dce8",
+        "reviewer": "independent-legreview2",
+        "reason": "The CFA guidance expressly includes ethics, compliance controls and return information. The fee/size, turnover/benchmark and growth/market-share reviews each omit ethics and internal controls.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a": "c69cb1bad35e5ad77b9cdb8fe3092a327cdb0b80e52cc177afe048c6f910149d"
+      }
+    }
+  }
+}

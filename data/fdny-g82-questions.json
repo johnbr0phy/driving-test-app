@@ -382,14 +382,14 @@
     "state": "ALL",
     "questionId": "FDNYG82-ALM-004",
     "category": "fdnyg82Alarms",
-    "question": "During a routine CO2 check, which source and inlet readings show a large pressure difference suggesting a line leak?",
-    "optionA": "110 psi and 109 psi",
-    "optionB": "90 psi and 89 psi",
-    "optionC": "90 psi and 90 psi",
-    "optionD": "110 psi and 70 psi",
+    "question": "A CO2 source reads 110 psi and the corresponding inlet reads 70 psi. What should the operator suspect?",
+    "optionA": "Normal pressure equalisation",
+    "optionB": "Excess liquid in the source tank",
+    "optionC": "Fault in the beverage syrup pump",
+    "optionD": "Leak in the connecting lines",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The inlet pressure should be close to the source pressure. A drop from 110 to 70 psi stands out and may indicate leakage along the line."
+    "explanation": "Inlet pressure should closely match source pressure. A large difference can indicate a leak between the source and container."
   },
   {
     "type": "FDNYG82",
@@ -704,14 +704,14 @@
     "state": "ALL",
     "questionId": "FDNYG82-SYS-003",
     "category": "fdnyg82Systems",
-    "question": "A fountain will store 300 pounds of low-pressure liquid CO2 outdoors. Which pair must accompany the FDNY application to show the proposed location?",
-    "optionA": "Site diagram and test records",
-    "optionB": "Equipment list and photographs",
+    "question": "Which materials must accompany an FDNY application for outdoor CO2 storage at a beverage fountain?",
+    "optionA": "Site diagram and tank invoice",
+    "optionB": "Photographs and equipment schedule",
     "optionC": "Site diagram and photographs",
-    "optionD": "Equipment list and test records",
+    "optionD": "Equipment schedule and tank invoice",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "FDNY needs a diagram and photos showing the site, clearances and surrounding conditions. Outdoor installation requires advance approval."
+    "explanation": "FDNY requires both a site diagram and photographs showing the proposed location and nearby features."
   },
   {
     "type": "FDNYG82",

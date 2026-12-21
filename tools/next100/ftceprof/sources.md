@@ -145,3 +145,7 @@ The National Center on Intensive Intervention defines the data-based individuali
 ### Scope limits
 
 The direct Florida educator-practices rule gateway and a federal assistive technology landing page could not be opened. No facts rely on those pages. The bank uses the state curriculum standards, FDOE Accommodations manual and other primary sources above. It avoids volatile fees, future testing schedules, product endorsements and any numerical teaching rule that depends on one study.
+
+Primary passages for the revised questions were checked on 2026-12-20.
+- Florida Department of Education, B.E.S.T. Standards for English Language Arts, 2025, ELA.6.R.2.3 (accessed 2026-12-20). https://cdn.fldoe.org/file/7539/elabeststandardsfinal.pdf
+- Florida Department of Education, Accommodations, fourth edition, 2018, chapter 4 (accessed 2026-12-20). https://cdn.fldoe.org/core/fileparse.php/7690/urlt/0070069-accomm-educator.pdf

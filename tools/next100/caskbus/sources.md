@@ -33,3 +33,5 @@ Four 15-question practice tests use four options per question and report correct
   Printed p. 37, Sharing the road with school buses, explains which vehicles must stop. This informs what a school bus driver can expect at a stop and when to report a suspected illegal pass under chapter 8 p. 144. No general learner or sign questions.
 
 Page references use the printed page numbers. The sources describe SGI's driver guidance. No independent interpretation of legislation is used.
+
+Primary passages for the revised questions were checked on 2026-12-20.

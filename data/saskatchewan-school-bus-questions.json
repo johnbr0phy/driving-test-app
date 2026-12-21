@@ -564,14 +564,14 @@
     "state": "ALL",
     "questionId": "CASKBUS-STP-009",
     "category": "caskbusStops",
-    "question": "Where permitted, which stop calls for school bus safety lights?",
-    "optionA": "Picking up a student",
-    "optionB": "Waiting at a railway",
-    "optionC": "Pausing to let cars pass",
-    "optionD": "Checking a route change",
+    "question": "Where permitted, when should a driver activate school bus safety lights for a pickup?",
+    "optionA": "While approaching the pupil stop",
+    "optionB": "Once stopped with the doors shut",
+    "optionC": "As the first pupil steps aboard",
+    "optionD": "When pupils approach the roadway",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Safety lights are for loading or unloading passengers, including the approach as the bus stops for that purpose."
+    "explanation": "Safety lights must come on before the bus stops to load passengers. Waiting for boarding gives other drivers too little warning."
   },
   {
     "type": "CASKBUS",
@@ -634,14 +634,14 @@
     "state": "ALL",
     "questionId": "CASKBUS-STP-014",
     "category": "caskbusStops",
-    "question": "A pupil stop is 60 m ahead. At which posted limit is there still time to start permitted safety lights?",
-    "optionA": "60 km/h",
-    "optionB": "50 km/h",
-    "optionC": "70 km/h",
-    "optionD": "80 km/h",
+    "question": "In Saskatchewan, at posted limits of 50 and 60 km/h respectively, how far before a pupil stop must permitted school bus safety lights first come on?",
+    "optionA": "At least 100 m and 100 m",
+    "optionB": "At least 25 m and 100 m",
+    "optionC": "At least 25 m and 50 m",
+    "optionD": "At least 50 m and 100 m",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "At 50 km/h the minimum warning distance is 25 m. Each higher limit listed would require at least 100 m."
+    "explanation": "At 50 km/h or less the minimum is 25 m. At 60 km/h the limit exceeds 50 km/h, so the minimum is 100 m."
   },
   {
     "type": "CASKBUS",
@@ -774,14 +774,14 @@
     "state": "ALL",
     "questionId": "CASKBUS-INS-008",
     "category": "caskbusChecks",
-    "question": "The driver switches the key on. Which school bus check also needs the engine running?",
-    "optionA": "Dashboard switch positions",
-    "optionB": "Driver seat adjustment",
-    "optionC": "Passenger seat mounting",
-    "optionD": "Gauge operating ranges",
+    "question": "Under the Saskatchewan school bus inspection checklist, what is the minimum engine requirement for gauges and switch positions, respectively?",
+    "optionA": "Key on for gauges, engine running for switches",
+    "optionB": "Key on with engine off for both",
+    "optionC": "Engine running for both",
+    "optionD": "Engine running for gauges, key on for switches",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The engine must run for the gauge check. Switch positions can be checked with the key on and the engine stopped."
+    "explanation": "Gauges must be checked with the engine running. Switch positions require the key on, but the engine can be off."
   },
   {
     "type": "CASKBUS",

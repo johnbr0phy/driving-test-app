@@ -248,3 +248,5 @@ The NCI articles and PDQ patient summaries provide background on tumour biology,
 CDC material is freely available from CDC. Use of this source does not imply endorsement by CDC, ATSDR, HHS or the United States government.
 
 - S219 · [Analyzing and Interpreting Data - Field Epi Manual - CDC](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html), fetched 2026-12-16. F119.
+
+Primary passages for the revised questions were checked on 2026-12-20.

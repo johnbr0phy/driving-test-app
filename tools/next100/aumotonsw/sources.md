@@ -24,3 +24,5 @@ All questions are original. No official practice bank, sample questions, past pa
 ## Clarifications checked 2026-12-16
 
 The Learner page and Rider p 16 distinguish a switch while on L plates from progression to P1. The licence icons on Rider pp 15-16 show the green P duties on a motorcycle and trailer. The Gear page gives the learner visibility condition for personal trips and separate work requirements for delivery riders. Rider p 63 illustrates the hand above the elbow. Rider pp 33, 64 and 66 distinguish sight distance from following time, night limits by engine size and effective lamp range, and load limits measured from wheel extremities. Page 66 also gives the strict farming distance. Rider p 22 and Road pp 43-44 cover illegal drugs and oral fluid findings. Road pp 87 and 90 cover cross traffic and pedestrian duties. Road p 175 gives the reporting duty when police do not attend and a vehicle is towed away.
+
+Primary passages for the revised questions were checked on 2026-12-20.

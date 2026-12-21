@@ -1,0 +1,34 @@
+{
+  "bank": "data/fe-civil-questions.json",
+  "sources": "tools/next100/fecivil/sources.md",
+  "items": {
+    "FECIVIL-GEO-017": {
+      "author": "repair-fecivil",
+      "citations": [
+        {
+          "claim": "WSDOT recommends shafts where driving piles could damage nearby structures. Changing the pile material does not eliminate the driving operation.",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M46-03/Chapter8.pdf",
+          "edition": "wsdot.wa.gov primary text, accessed 2026-12-20",
+          "locator": "WA Foundations, sec. 8.4",
+          "quote": "Shafts should be used in lieu of piles where deep foundations are needed and pile driving vibrations could cause damage to existing adjacent facilities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a219dd44f0f4a1f122b266ecb54c5a500408b7548f5bd7c12bc60b0b32311cac",
+        "reviewer": "independent-legreview0",
+        "reason": "WSDOT specifies shafts for vibration-sensitive neighbors. Staging steel piles, concrete piles and grouped pipe piles all retain pile driving.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://wsdot.wa.gov/publications/manuals/fulltext/M46-03/Chapter8.pdf": "9b5290487a34092cbe751a728109ec90a6376dcb54d14e4000fe66e22b018eee"
+      }
+    }
+  }
+}

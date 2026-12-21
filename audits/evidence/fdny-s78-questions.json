@@ -1,0 +1,62 @@
+{
+  "bank": "data/fdny-s78-questions.json",
+  "sources": "tools/next100/fdnys78/sources.md",
+  "items": {
+    "FDNYS78-DUT-015": {
+      "author": "repair-fdnys78",
+      "citations": [
+        {
+          "claim": "A certified smoke detector company employs an S-78 holder for this work. The F-78 applies to an employee of the owner or operator.",
+          "url": "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s78.page",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "S-78 p.11, FC 901.6.3.4, R907-01(e)(3)",
+          "quote": "An owner or operator may hire either an employee with a Certificate of Fitness for Cleaning and Testing of Smoke Detectors (F-78), or an FDNY CERTIFIED SMOKE DETECTOR COMPANY, which employs an individual with a Certificate of Fitness for Cleaning and Testing of Smoke Detectors (S-78)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "44f1471d74c5d0b09ff311d52b125249070f5be5114cf0291a0e5f7a851d5fd6",
+        "reviewer": "independent-legreview3",
+        "reason": "S-78 applies to a certified company technician. F-78 is the owner employee route, and neither S-95 nor S-97 is the named cleaning credential.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s78.page": "81d8292b03f3b29981498b90403e1041528565d39ca09169b02c43fffdd85018"
+      }
+    },
+    "FDNYS78-TST-017": {
+      "author": "repair-fdnys78",
+      "citations": [
+        {
+          "claim": "The control equipment must be listed and configured for the sensitivity check. A general alarm function alone does not meet both conditions.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "www.nyc.gov primary text, accessed 2026-12-20",
+          "locator": "FC 907.20.4(3), S-78 p.24",
+          "quote": "Listed control equipment arranged for the purpose;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0c000578e8bd97c07e0e829aeb8d15c654f55c39bcbb487a489fa0a4d45d112",
+        "reviewer": "independent-legreview3",
+        "reason": "Section 907.20.4(3) requires both listing and sensitivity configuration. A lacks the latter and B the former, ruling out either alone or together.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-20",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    }
+  }
+}

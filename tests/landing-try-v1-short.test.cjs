@@ -12,10 +12,8 @@ const path = require("node:path");
 const root = path.join(__dirname, "..");
 for (const f of fs.readdirSync(path.join(root, "lib/banks"))) if (f.endsWith(".ts")) require(path.join(root, "lib/banks", f));
 const { pickLandingTryQuestion, TRY_FITS_CHARS } = require("../lib/landingTryQuestion.ts");
-const { getExamByPath, examTrainingParts } = require("../lib/exams.ts");
-const { getExamRoutes } = require("../lib/examRoutes.ts");
-const { lockedTrainingParts, lockedTestIds } = require("../lib/examLocks.ts");
-const { landingPracticePlan } = require("../lib/landingPracticePlan.ts");
+const { getExamByPath } = require("../lib/exams.ts");
+const { lockedTrainingParts } = require("../lib/examLocks.ts");
 
 function v1Landings() {
   const out = [];
@@ -31,28 +29,6 @@ function v1Landings() {
 }
 
 const size = (q) => q.stem.length + q.options.join("").length;
-
-test("C resumes the actual v1 part and offers only distinct free steps, including a free test", () => {
-  for (const { href } of v1Landings()) {
-    const q = pickLandingTryQuestion(href);
-    if (!q) continue;
-    const exam = getExamByPath(href);
-    const routes = getExamRoutes(exam.id);
-    const plan = landingPracticePlan(q);
-    assert.equal(plan.dashboard, routes.dashboard);
-    assert.equal(plan.current.href, q.practiceHref);
-    const free = examTrainingParts(exam).filter(p =>
-      !lockedTrainingParts(exam).some(l => p.set.id === l.set.id && p.part === l.part));
-    const parts = new Map(free.map(p => [routes.training(p.set.setNumber, p.partCount > 1 ? p.part : undefined), p.size]));
-    assert.equal(parts.get(plan.current.href), plan.current.size, href);
-    const tests = routes.testIds.filter(id => !lockedTestIds(exam).includes(id)).map(routes.test);
-    const links = plan.more.map(s => s.href);
-    assert.equal(new Set([...links, q.practiceHref]).size, links.length + 1);
-    assert.ok(links.length <= 3 && links.every(h => parts.has(h) || tests.includes(h)), href);
-    assert.ok(links.some(h => tests.includes(h)), href);
-    assert.doesNotMatch(JSON.stringify(plan), /"options"|"correctIndex"|"questionId"/);
-  }
-});
 
 test("every v1 landing card fits a phone", () => {
   const landings = v1Landings();

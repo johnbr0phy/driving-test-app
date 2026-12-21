@@ -16,7 +16,7 @@ Every header logo is `components/BrandLockup.tsx`, the same everywhere: the DMV 
 
 On desktop, the question-first landing aligns the upright tiger with the top of the question card and the left edge of the heading. The margin in `components/exam/landingAnswerFirst.css` accounts for the transparent edges of the smiling portraits. The mobile layout keeps the tiger perched beside the title.
 
-The C landing shows the dashboard's green Passed stamp for a correct opening question. `FirstQuestionPass` explains how to earn a green set. `DashboardFirstPass` repeats the cue once at the top of the matching v1 or v2 dashboard, only if the answer is still mastered. It adds no numbered row and never changes the exam total, goal or score. This is specific to the playable exam landing, so quizzes and the separate DMV hero are unchanged.
+C grades the opening question normally. Its only next action is Continue to the full dashboard. A saved attempt, right or wrong, earns the green free `FirstQuestionStep` at the head of the list. Include that row in both displayed counts and offset all remaining numbers by one. Show Start here on step 2 until the learner continues. Use the normal scoring, retry, access and completion rules for the original steps. This is specific to the playable exam landing, so quizzes and the separate DMV hero are unchanged.
 
 ### Stageshow demos
 

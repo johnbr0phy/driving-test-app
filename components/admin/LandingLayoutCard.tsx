@@ -88,9 +88,9 @@ export function LandingLayoutCard({ report, hybrid = false }: { report: LayoutRe
       ? difference(100 * backA[back] / backA[base], 100 * backB[back] / backB[base], 1, " pp") : "Pending");
   return (
     <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-900 dark:text-gray-50`}>
-      <h2 className="text-base font-semibold">{hybrid ? "Does showing free practice after one answer help people finish a set?" : "Does leading with the question get more first answers?"}</h2>
+      <h2 className="text-base font-semibold">{hybrid ? "Does going to the dashboard after one answer help people finish a set?" : "Does leading with the question get more first answers?"}</h2>
       <p className="mt-1 text-gray-600 dark:text-gray-300">
-        A puts the start button first. {hybrid ? "C opens with a question and shows free practice after the answer." : "B puts the same question first."} Each eligible signed-out browser counts once,
+        A puts the start button first. {hybrid ? "C opens with a question. Continue takes learners to the dashboard with step 1 complete." : "B puts the same question first."} Each eligible signed-out browser counts once,
         even if the visitor never scrolls to the choices.
         {report.since && ` Counting since ${report.since.slice(0, 10)}.`}
       </p>
@@ -108,7 +108,7 @@ export function LandingLayoutCard({ report, hybrid = false }: { report: LayoutRe
           both ? difference(100 * a[key] / a.shown, 100 * b[key] / b.shown, 1, " pp") : "Pending", key === (hybrid ? "completed" : "card")))}
       </ComparisonTable>
       <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
-        {hybrid ? "The primary measure is the share of browsers that master at least one training set, part or drill within 24 hours. Only visits to the full dashboard count as dashboard views." : "The primary measure is a first answer on the original landing card."} Mobile means a screen up to 840 pixels wide at the first visit.
+        {hybrid ? "The primary measure is the share of browsers that master at least one training set, part or drill within 24 hours. Answering the opening question alone does not count as finishing a set." : "The primary measure is a first answer on the original landing card."} Mobile means a screen up to 840 pixels wide at the first visit.
       </p>
       <h3 className="mt-4 border-t border-gray-200 dark:border-gray-800 pt-4 font-semibold">Practice and Premium</h3>
       <p className="mt-1 text-gray-600 dark:text-gray-300">

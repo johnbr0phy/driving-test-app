@@ -4,6 +4,7 @@ import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { useLandingLayoutTest } from "@/hooks/useLandingLayoutTest";
+import { rememberFirstQuestion } from "./FirstQuestionStep";
 import { LANDING_LAYOUT_SCRIPT } from "@/lib/landingLayoutTest";
 import { answerFirstCopy, landingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import "./landingAnswerFirst.css";
@@ -20,7 +21,6 @@ import { pageEnglishLocale } from "@/lib/pageLanguage";
 import type { Language } from "@/i18n";
 import { LandingTryQuestion, type TryRichNodes } from "@/components/exam/LandingTryQuestion";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
-import type { LandingPracticePlan } from "@/lib/landingPracticePlan";
 
 // The homepage hero (components/HomeHero.tsx) for a non-DMV test: short
 // subtitle, black pill CTA that turns into "Go to Dashboard" once there is a
@@ -236,14 +236,14 @@ export function ExamLandingHeroClient({
   tryQuestion?: TryQuestion | null;
   /** Server-drawn rich text for a v2 question with markup or KaTeX. */
   tryRich?: TryRichNodes;
-  first?: { mascot: string; topic?: string; facts: string; plan?: LandingPracticePlan };
+  first?: { mascot: string; topic?: string; facts: string };
 }) {
   const { hasSession, user, loading, onStart, copy } = useStartCta(dashboardHref, lang, tryQuestion?.examId);
   // Answering the try card starts a guest session, which would turn
   // "Start practicing" into "Go to Dashboard" and shift the page while the
   // visitor reads. Hold the label it had when they answered.
   const [heldLabel, setHeldLabel] = useState<string | null>(null);
-  const [showPlan, setShowPlan] = useState(false);
+  const [continueToDashboard, setContinueToDashboard] = useState(false);
   const label = heldLabel ?? (hasSession ? copy.dashboard : copy.start);
 
   // Answering the card counts as starting the exam, so next visit gets "Go to
@@ -253,7 +253,10 @@ export function ExamLandingHeroClient({
   const layoutMarker = useRef<HTMLScriptElement>(null);
   const recordAnswer = useLandingLayoutTest(layoutMarker, !!tryQuestion && !returning, loading);
   const hold = () => {
-    setShowPlan(recordAnswer());
+    if (recordAnswer() && tryQuestion) {
+      rememberFirstQuestion(tryQuestion);
+      setContinueToDashboard(true);
+    }
     setHeldLabel((h) => h ?? label);
     const id = tryQuestion?.examId ?? getExamByPath(dashboardHref)?.id;
     if (id) markExamStarted(id);
@@ -306,10 +309,10 @@ export function ExamLandingHeroClient({
           aria-hidden
           style={{ "--portrait": `url("${first?.mascot}")` } as CSSProperties}
         />
-        <p className="answer-first landing-invite">{heldLabel ? prompt.explanation : prompt.instruction}</p>
+        {!continueToDashboard && <p className="answer-first landing-invite">{heldLabel ? prompt.explanation : prompt.instruction}</p>}
         <div className="landing-try-start flex flex-col items-center gap-3">{startPill(!tryQuestion.v2)}</div>
         <LandingTryQuestion q={tryQuestion} rich={tryRich} lang={lang} onAnswer={hold} first={first}
-          plan={showPlan ? first?.plan : undefined} />
+          continueHref={continueToDashboard ? dashboardHref : undefined} />
         <a href={first?.facts} className="answer-first landing-explore">
           {prompt.explore} <ChevronDown size={17} aria-hidden />
         </a>

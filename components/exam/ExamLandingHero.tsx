@@ -5,7 +5,6 @@ import { pickLandingTryQuestion, type LandingTryQuestion, type TryTopic } from "
 import { getExamById, localizeExam } from "@/lib/exams";
 import { getExamV2 } from "@/lib/v2/registry";
 import { getTigerAsset } from "@/lib/tigerAssets";
-import { landingPracticePlan } from "@/lib/landingPracticePlan";
 import type { Language } from "@/i18n";
 
 export { ExamLandingCTA } from "@/components/exam/ExamLandingHeroClient";
@@ -40,7 +39,6 @@ export function ExamLandingHero({
       tryRich={tryRichNodes(q)}
       first={q ? {
         mascot: getTigerAsset(q.examId, 3),
-        plan: landingPracticePlan(q, props.lang),
         topic: questionTopic(q, props.lang),
         facts: tryFrom ? "#state-facts" : "#exam-facts",
       } : undefined}

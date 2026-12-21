@@ -187,6 +187,8 @@ https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf
 
 https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf
 
+https://www.supremecourt.gov/DocketPDF/26/26-374/424541/20260916143943154_26-%20Petition.pdf
+
 https://www.govinfo.gov/content/pkg/USCOURTS-nynd-1_23-cv-00220/pdf/USCOURTS-nynd-1_23-cv-00220-0.pdf
 
 https://www.supremecourt.gov/DocketPDF/18/18-280/108869/20190722151524926_18-280%20Suggestion%20of%20Mootness.pdf
@@ -212,7 +214,10 @@ https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-02168/pdf/USCOURTS-nye
   NYCCW-LAW-012
 
 - New York State Legislature, enacted A.3005-C, 2023, read 2026-12-21. https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf
-  NYCCW-PLC-006, NYCCW-PLC-028, NYCCW-PLC-011, NYCCW-PLC-015, NYCCW-PLC-029
+  NYCCW-PLC-006, NYCCW-PLC-011, NYCCW-PLC-015, NYCCW-PLC-029
+
+- New York Penal Law 265.01-e, statutory appendix to petition in U.S. Supreme Court docket 26-374, read 2026-12-21. https://www.supremecourt.gov/DocketPDF/26/26-374/424541/20260916143943154_26-%20Petition.pdf
+  NYCCW-PLC-028
 
 - California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
   NYCCW-SAF-013, NYCCW-SUI-012

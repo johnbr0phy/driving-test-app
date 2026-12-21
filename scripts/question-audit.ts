@@ -24,9 +24,9 @@
  * too unsure to be a finding keeps the question as it is. A question with an
  * open finding is not judged again.
  *
- * Nobody reviews any of this by hand. A report is judged once and closed: "ok"
- * (or a low-confidence doubt) closes it with a "the key is right" reply, a
- * finding closes it when the fix merges (--resolve) with a "fixed" reply, or a
+ * Only an "ok" verdict immediately queues a "right" reply. Low-confidence
+ * doubts wait for an owner decision. A confirmed finding closes when the
+ * fix merges (--resolve) with a "fixed" reply, or a
  * "right" reply when the fix run checked the source and kept the key
  * (lib/server/reportClose.ts; /api/cron/report-replies sends the emails).
  * Findings the fix run did not settle are carried into the next run's report
@@ -50,6 +50,7 @@ import { ALL_EXAMS } from "@/lib/exams";
 import FRESHNESS from "@/lib/examFreshness.json";
 import { SIGN_BY_QUESTION_ID, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 import { reviewFresh, type FlagReview } from "@/lib/questionQuality";
+import { closeReviewedReports } from "@/lib/server/reportClose";
 import { NOT_IN_BANK_REASON } from "@/lib/reportOutcome";
 import { HAIKU_PRICES, PRICES } from "@/lib/apiBudget";
 import { gaveUpNote, parseResolutions, toFixNote, withFixNote } from "@/lib/auditFixNotes";
@@ -270,6 +271,7 @@ if (EXPORT_OPEN) {
   return;
 }
 
+const reviewCutoff = new Date().toISOString();
 const recentCutoff = new Date(Date.now() - RECENT_DAYS * 86_400_000).toISOString();
 const auditedAt = new Map<string, string>();
 const openFindings = new Map<string, { status: string; verdict: string; ownerAsk?: boolean }>();
@@ -326,9 +328,7 @@ if (db) {
     // judge saw with another report): close it on that verdict now.
     const review = reviews.get(`${r.examId}|${r.questionId}`);
     if (review && review.at > (r.createdAt ?? "")) {
-      if (!DRY && (review.verdict === "ok" || review.confidence === "low")) {
-        await closeQuestionReports(db, r.questionId, "dismissed", "right", review.reason || "Checked against the sources: the key is right.");
-      }
+      if (!DRY) await closeReviewedReports(db, r.questionId, review, review.at);
       continue;
     }
     enqueue(q, "report", `A student reported: ${r.reason}${r.note ? `: "${r.note}"` : ""}`, { examId: r.examId });
@@ -727,21 +727,17 @@ if (db) {
   const reviewed: Record<string, Record<string, FlagReview>> = {};
   for (const r of results) {
     if (!r.signalExamId || !r.verdict) continue;
-    (reviewed[r.signalExamId] ??= {})[r.questionId] = { at: summary.at, verdict: r.verdict.verdict, confidence: r.verdict.confidence, reason: r.verdict.reason, n: r.n ?? 0, runId };
+    (reviewed[r.signalExamId] ??= {})[r.questionId] = { at: reviewCutoff, verdict: r.verdict.verdict, confidence: r.verdict.confidence, reason: r.verdict.reason, n: r.n ?? 0, runId };
   }
   for (const [examId, entries] of Object.entries(reviewed)) batch.set(db.collection("questionFlagReviews").doc(examId), entries, { merge: true });
   await batch.commit();
-  // Reported questions the judge found right (or could not fault with any
-  // confidence): close the reports now, with a reply saying the key stands.
-  // A confirmed problem keeps its reports open until the fix merges (--resolve).
-  const { closeQuestionReports } = await import("@/lib/server/reportClose");
-  let replied = 0;
+  // New and previously saved verdicts use the same reply and hold rules.
+  let closed = 0;
   for (const r of results) {
     if (!r.trigger.includes("report") || !r.verdict) continue;
-    if (r.verdict.verdict !== "ok" && r.verdict.confidence !== "low") continue;
-    replied += await closeQuestionReports(db, r.questionId, "dismissed", "right", r.verdict.reason || "Checked against the sources: the key is right.");
+    closed += await closeReviewedReports(db, r.questionId, r.verdict, reviewCutoff);
   }
-  if (replied) console.log(`[audit] closed ${replied} reports on questions found right`);
+  if (closed) console.log(`[audit] closed ${closed} reports, including any held for a decision`);
   console.log(`[audit] saved run ${runId} to Firestore`);
 }
 }

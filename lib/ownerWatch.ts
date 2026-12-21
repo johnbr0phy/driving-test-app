@@ -257,7 +257,7 @@ export function heldReportsEmail(items: HeldReportLine[], siteUrl: string, dashU
     })
     .join("");
   const html =
-    `<p><strong>The audit could not settle ${items.length === 1 ? "this student report" : "these student reports"} after 3 fix runs, so the question was kept as it is.</strong></p>` +
+    `<p><strong>The audit could not settle ${items.length === 1 ? "this student report" : "these student reports"}. The question is unchanged.</strong></p>` +
     `<ul>${rows}</ul>` +
     `<p>No student has been emailed. Pick a reply, or close it with no email, on <a href="${esc(href)}">${where}</a>.</p>`;
   return { subject, html };

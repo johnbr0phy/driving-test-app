@@ -2006,14 +2006,14 @@
     "state": "ALL",
     "questionId": "DBDE-CIC-012",
     "category": "databricksdeCicd",
-    "question": "Which resources does databricks bundle destroy delete?",
-    "optionA": "Only the local bundle files",
-    "optionB": "Every job in the workspace",
-    "optionC": "Jobs it deployed, keeping pipelines",
-    "optionD": "Only the jobs, pipelines and artifacts it deployed",
+    "question": "A bundle deploys separate jobs and pipelines to dev and prod targets in one workspace. With no lifecycle protection, which does a confirmed bundle destroy for dev remove?",
+    "optionA": "Jobs and pipelines for both targets",
+    "optionB": "Jobs for both targets, no pipelines",
+    "optionC": "All pipelines plus the dev jobs",
+    "optionD": "Dev jobs and pipelines",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "bundle destroy permanently deletes the jobs, pipelines and artifacts the bundle deployed, after a prompt unless --auto-approve is given."
+    "explanation": "The target is part of the bundle identity. Deleting the dev deployment removes its deployed resources and artifacts, leaving the prod deployment alone."
   },
   {
     "type": "DBDE",
@@ -2181,21 +2181,21 @@
     "optionD": "Up to 60 days",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The Runs tab keeps run history for up to 60 days. The system.lakeflow tables keep account-wide run records for longer analysis."
+    "explanation": "The Runs tab lists job and pipeline runs for the past 60 days."
   },
   {
     "type": "DBDE",
     "state": "ALL",
     "questionId": "DBDE-OPT-005",
     "category": "databricksdeOptimize",
-    "question": "You need run duration trends for every job in the account over a year. Where do you look?",
-    "optionA": "system.lakeflow system tables",
-    "optionB": "Each job's Runs tab",
-    "optionC": "Spark UI event timeline per cluster",
-    "optionD": "DESCRIBE HISTORY on each job's tables",
+    "question": "An account admin queries system.lakeflow.job_run_timeline for the past year. Which workspaces can supply records to that query?",
+    "optionA": "Account workspaces in the same region",
+    "optionB": "Account workspaces in every region",
+    "optionC": "The current workspace alone",
+    "optionD": "Workspaces using the same cluster policy",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The Runs tab keeps only 60 days of one job's runs. The system.lakeflow system tables keep account-wide run records for longer analysis."
+    "explanation": "The table keeps 395 days of job run start and end times. To see records from another region, query from a workspace there."
   },
   {
     "type": "DBDE",

@@ -2,6 +2,34 @@
   "bank": "data/ihs-ile-questions.json",
   "sources": "tools/next100/ihsile/sources.md",
   "items": {
+    "ILE-INT-036": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.asha.org/Practice-Portal/Professional-Issues/Hearing-Aids-For-Adults/",
+          "edition": "ASHA Hearing Aids For Adults",
+          "locator": "Medical referral",
+          "quote": "unilateral hearing loss of sudden or recent onset within the previous 90 days",
+          "claim": "ASHA lists sudden or recent unilateral hearing loss within the previous 90 days as a reason for medical referral."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff6e71cbeba576afc5d938cd788029c3384b82baad72ddcf70b4ec9452e78362",
+        "reviewer": "independent-source-reader",
+        "reason": "ASHA's referral list places sudden or recent unilateral loss within the previous 90 days. Thirty and 60 days shorten that look-back period and 120 extends it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.asha.org/Practice-Portal/Professional-Issues/Hearing-Aids-For-Adults/": "40d97a379f94496915beb1347abdd4e93fe91f3e53991b19a9235cfff694b576"
+      }
+    },
     "ILE-CON-015": {
       "author": "writer-2",
       "citations": [
@@ -29,9 +57,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "43d416046a4bbee464ae2b922814b34f064897c98db1930706788dffebd70a06",
+        "revision": "789741641696d45c08d492eb17f8c287fff8992a7e6f30fd8d3c2d3519de5f0f",
         "reviewer": "independent-source-reader",
-        "reason": "Ontario Appendix E stores the measured test-box response after fitting. A software prediction is unmeasured and sound-field thresholds or speech recognition measure listener performance instead of the instrument's output.",
+        "reason": "Ontario Appendix E stores the measured test-box curve after adjustment and records final verification data. Predictions and speech scores are different outputs and the protocol explicitly excludes aided sound-field thresholds as verification.",
         "math": "none",
         "official": true,
         "question": true,
@@ -64,9 +92,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6f317d79fd6d2849b9b5234c11c2883c73025795be628184d0804129f8bb1d99",
+        "revision": "ca3d718b6fa5c924ebe1438811d17fb2003d03052c99826f8ec0b714e646b917",
         "reviewer": "independent-source-reader",
-        "reason": "IHS specifies measuring the aid's current drain, and the Verifit manual uses this to estimate battery life. Voltage, contact resistance and remaining cell charge do not measure the device's current draw.",
+        "reason": "IHS specifies current drain on a malfunctioning aid and Verifit uses measured operating current to estimate battery life. Voltage, contact resistance and remaining capacity do not measure the aid's draw.",
         "math": "none",
         "official": true,
         "question": true,
@@ -93,9 +121,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "486fa5f4ea4b047dd076717a646b9bd56e21322f87a8cd20becc75206cd20e5b",
+        "revision": "4bd3c145809d4bf19bca394436d9458617673ee768f4d657b37c3100039def1d",
         "reviewer": "independent-source-reader",
-        "reason": "ASHA describes speech-like spectra and timing from six languages. Neither warble tones nor swept pure tones or steady noise reproduce these combined speech patterns.",
+        "reason": "ASHA describes the combination of timing and spectral features from six languages to simulate speech. Warbles, pure-tone sweeps and steady broadband noise do not reproduce this pattern.",
         "math": "none",
         "official": true,
         "question": true,
@@ -121,9 +149,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "74b016c39ed131a43b9ae4fbd0884148a65f91994e188c3b6a3f9c64207d47f4",
+        "revision": "8a6b3dab0ad80b2e05eee9668dd6b55590a0fb95367cf6f7d826ad7f4790ff8d",
         "reviewer": "independent-source-reader",
-        "reason": "The Verifit manual identifies the thick and thin response curves with front and back speakers respectively. Each other pair includes a lateral speaker absent from this test.",
+        "reason": "The Verifit on-ear guide identifies front and back responses in the thick and thin curves. Each competing pair substitutes at least one lateral speaker.",
         "math": "none",
         "official": true,
         "question": true,
@@ -149,9 +177,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fc22a53b77d2916f479e5794fcda10699d19ab880c7dc5f7ebe0829538faf2e1",
+        "revision": "3b474654a21b17268913749d80ddfcd67bddeb28573370dc7652ba6522f2d40f",
         "reviewer": "independent-source-reader",
-        "reason": "Smriga connects tubing length to how the aid sits and whether front and rear microphone ports are horizontal. Vent, receiver and earhook assembly alignments are different features.",
+        "reason": "Smriga links tubing length to the aid's resting angle and horizontal alignment of the front and rear microphone ports. The vent, receiver and earhook connections are separate fittings.",
         "math": "none",
         "official": true,
         "question": true,
@@ -177,9 +205,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a6371007bbd2dd6beac66d81e758fe0752cf9a9a96ac10f959cb91d87c034143",
+        "revision": "65680b4cef358fdc5d2aac4aefc6732e4ea6b977e71fdd97ec6fe165d09a198a",
         "reviewer": "independent-source-reader",
-        "reason": "ASHA links damage to cochlear nerve synapses with speech-in-noise difficulty hidden on standard threshold testing. Presbycusis and conductive or mixed threshold losses lack this specific hidden-loss definition.",
+        "reason": "ASHA identifies synapse damage as a possible cause of poor speech-in-noise performance with normal pure-tone findings. Conductive, mixed and typical age-related losses are generally visible on routine audiometry.",
         "math": "none",
         "official": true,
         "question": true,

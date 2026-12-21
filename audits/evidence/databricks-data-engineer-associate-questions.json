@@ -22,7 +22,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "96f9f5c843c014f85d6a5679310799f9fbbda55c033977675e0566de3972274f",
+        "revision": "fe702cc84a620aa108ab2ddc656d137489087101872fc1d960d4d64668e3a836",
         "reviewer": "independent-g3-review",
         "reason": "The explicit prod flag selects just that invocation. The next unqualified deployment still uses dev, eliminating reversed and repeated target sequences.",
         "math": "none",
@@ -57,7 +57,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e54171f731dc06e7f7993aa75e92286d8791e146c047fdfbe91cf255898c9fca",
+        "revision": "0007c8b75b6402dc3cd74902a01a445da1f0cc3b729c49d808f7cd6f297a83ea",
         "reviewer": "independent-g3-review",
         "reason": "The connected user is tested, with both direct and nested membership accepted. Neither owner identity nor a direct-only test matches the function contract.",
         "math": "none",
@@ -86,7 +86,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8429f9f751895674eea531902a7ee360394cc29692e0fbb32c89096f15b43c3b",
+        "revision": "b4394316a5d0cebf190dfd47d490d3d498fb65fca32a51913d05f31b8aae2c16",
         "reviewer": "independent-g3-review",
         "reason": "The prerequisite names the external location covering the path. Catalog and schema take separate use and table permissions, and a storage credential is not the required grant scope.",
         "math": "none",
@@ -114,7 +114,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5a0f8e2e1427d4829c0ec6fec4e03b94bf5fdb661646c83d478e3710bded0367",
+        "revision": "61e1bd688a92130d1d7c6c5ebc27f457b0a18edd62d0d25d9a04af9e818a6693",
         "reviewer": "independent-g3-review",
         "reason": "In rescue mode new columns enter the rescue column while processing continues with the old schema. Every other pairing stops the stream or expands that schema.",
         "math": "none",
@@ -142,7 +142,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "33b4dcb8af74d36e9cade81fb24f0d36fd9f98ba3d819bc09a6cd98c38375a9e",
+        "revision": "bfd816616e009539107ce528857dc393d5e257d19b3e4782a12ff08a30783d4b",
         "reviewer": "independent-g3-review",
         "reason": "Putting an entire JSON record into one VARIANT removes ingestion-time schema evolution and precludes rescuedDataColumn. Both positive alternatives and either single feature conflict.",
         "math": "none",
@@ -170,7 +170,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4b5caf0f6beb3878d8a5bfa5192cac3abc8ab186b4954dfeb8a8faddbc4283f2",
+        "revision": "3e21a83a8226c4f5054644c6034a84e16a2f351ac71add764304e7e11177cff4",
         "reviewer": "independent-g3-review",
         "reason": "The documented transition can skip or delay an hourly run. It does not prescribe an automatic UTC conversion, early launch or duplicate launch at the next hour.",
         "math": "none",
@@ -205,7 +205,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "332dad7778cad10699bed9acca25324927487effe53e192086011103a0b4134e",
+        "revision": "8a02af81b423b995f9615b2006b170d46e2454e3a4206dc9e364af24587fa501",
         "reviewer": "independent-g3-review",
         "reason": "For an out-of-job notebook debugValue overrides the normal TypeError. Eight handles a missing key in a running job, and ValueError is not the out-of-job behavior.",
         "math": "none",
@@ -233,7 +233,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bd57436be30acd5edc30bcab1adff133b9c1c013fb94d2aaad589b2d16e6817d",
+        "revision": "fdb8b8ddd9c31dcefd51b3fe07ca75ac3332f6da7178d6fb6e3e893f1ab8cbec",
         "reviewer": "independent-g3-review",
         "reason": "Retirement concerns existing target rows absent from the source. Matched updates and either form of target-side nonmatch do not select those rows.",
         "math": "none",
@@ -261,7 +261,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d3fd16745404e03d7639ce2606aab978b09024d56c19371969a26a387638e7d8",
+        "revision": "7e6a2c9bbd4bfa899ce1665d7f2c78b3e860fcbbdd6b12d16d59be28f0f81f39",
         "reviewer": "independent-g3-review",
         "reason": "The merge permits only one source update per matching target. Selecting the latest per ID achieves that. Sorting, partitioning and removing identical duplicates can leave both distinct updates.",
         "math": "none",
@@ -274,6 +274,105 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://docs.databricks.com/aws/en/delta/merge": "f9fd42b27d99544a449e848aee3bc22f155abc57f8ad1b1e4c5f4c5f896a6139"
+      }
+    },
+    "DBDE-CIC-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/dev-tools/cli/bundle-commands",
+          "edition": "Databricks on AWS documentation",
+          "locator": "bundle destroy, resources and identity",
+          "quote": "Delete jobs, pipelines, other resources, and artifacts that were previously deployed. databricks bundle destroy [flags] note A bundle's identity is comprised of the bundle name, the bundle target, and the workspace.",
+          "claim": "The target is part of the bundle identity. Deleting the dev deployment removes its deployed resources and artifacts, leaving the prod deployment alone."
+        },
+        {
+          "url": "https://docs.databricks.com/aws/en/dev-tools/cli/bundle-commands",
+          "edition": "Databricks on AWS documentation",
+          "locator": "bundle destroy, lifecycle",
+          "quote": "You can use the lifecycle setting to prevent specific resources from being destroyed.",
+          "claim": "The target is part of the bundle identity. Deleting the dev deployment removes its deployed resources and artifacts, leaving the prod deployment alone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9d09953df1af542a78a87bdc80e2ff5e7c0c1ce72133a7e6d09c9f0ea369400",
+        "reviewer": "independent-g3-review",
+        "reason": "The target forms part of bundle identity. With lifecycle exceptions excluded, confirming deletion for dev removes the jobs and pipelines deployed to dev and leaves prod intact.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/dev-tools/cli/bundle-commands": "7f1c188f8bce109f47b6ca5eb3bab207886b78871437ea51d3ea775bbbc98730"
+      }
+    },
+    "DBDE-OPT-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/jobs/monitor",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Runs list",
+          "quote": "Databricks retains run history for 60 days for both jobs and pipelines.",
+          "claim": "The Runs tab lists job and pipeline runs for the past 60 days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7557267581e4e389bad8f5b38575e8e5bbe578c4ace26afedaacbbd3347d280c",
+        "reviewer": "independent-g3-review",
+        "reason": "The Runs list documentation specifies sixty days for jobs and pipelines. Thirty, ninety and a full year are not the documented duration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/jobs/monitor": "caca24ed02fdf74a529ea1d196549c819f23121afeb3ab1f71e5ee5258ad2782"
+      }
+    },
+    "DBDE-OPT-005": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.databricks.com/aws/en/admin/system-tables/jobs",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Lakeflow system tables, scope and access",
+          "quote": "The lakeflow system tables record job and pipeline activity in your account. These tables include records from all workspaces in your account deployed in the same cloud region. To see records from another region, you must view the tables from a workspace deployed in that region. Access​ Account admins can query the system tables and see all rows.",
+          "claim": "The table keeps 395 days of job run start and end times. To see records from another region, query from a workspace there."
+        },
+        {
+          "url": "https://docs.databricks.com/aws/en/admin/system-tables/",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Job run timeline, retention and scope",
+          "quote": "Job run timeline Tracks the start and end times of job runs. system.lakeflow.job_run_timeline system.lakeflow_by_principal.job_run_timeline Yes 395 days Regional",
+          "claim": "The table keeps 395 days of job run start and end times. To see records from another region, query from a workspace there."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8c43f096c7b04d0fc32e4d6e077208fd0bfbfb0e75c597b93fe5b16502c3631",
+        "reviewer": "independent-g3-review",
+        "reason": "The timeline retains 395 days and its documented scope includes all workspaces in that account’s cloud region. Neither a shared policy, a single workspace, nor multiple regions defines this grouping.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.databricks.com/aws/en/admin/system-tables/jobs": "93740e60baf4f1bcc5c86d5001377d98fe568b619d9b0b402731547eeaec1315",
+        "https://docs.databricks.com/aws/en/admin/system-tables/": "e7abf849b750099fd3dbe224326d03d9543f799abb3b3e10c3a58accec88e6dc"
       }
     }
   }

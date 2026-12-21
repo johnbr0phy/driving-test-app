@@ -381,3 +381,6 @@ https://learn.microsoft.com/en-us/azure/event-grid/event-schema-key-vault
 
 - Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-app-configuration/reference-python-provider
   AI200-SEC-021, AI200-SEC-024
+
+- Microsoft Learn, Azure developer documentation, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify
+  AI200-MON-014

@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e3584778ecf3e0782ee4516e90ddf2a3d0d891713fd2cd6736b434722038e2ac",
+        "revision": "2ee920323b4d9cd080fd5d9fb490c5ede633f129a5281861c86b6fc1b94018fc",
         "reviewer": "independent-4-evidence",
-        "reason": "The Illinois court identifies self-defense under section 7-14 as an affirmative defense. Current statutory text confirms that classification, excluding immunity, presumption and mitigation.",
+        "reason": "The court expressly classifies self-defense under section 7-14 as affirmative. The competing procedural, immunity and sentencing categories do not match that classification.",
         "math": "none",
         "official": true,
         "question": true,
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "23f1f1ac6fc073464fb017d02657324feb979ed1990d7ac19c3b649f1ac31639",
+        "revision": "74c51416a81277d4806131b3b42942b61545736b34377a6b90f2ba26f12a246f",
         "reviewer": "independent-4-evidence",
-        "reason": "The guide connects uncontrolled information sharing to targeted burglary, rather than requests for loans, protection or lessons.",
+        "reason": "Wisconsin DOJ links uncontrolled disclosure with the risk of burglary. Borrowing, training or protection requests are not its examples.",
         "math": "none",
         "official": true,
         "question": true,
@@ -78,9 +78,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3d5e14d8c12aa04ddc83c1d566ff721294c318a68184da212cc53d080df767e9",
+        "revision": "52dba818690afc163493fbda833c410268a70a97d60a93b6d0ad21dcedec967a",
         "reviewer": "independent-4-evidence",
-        "reason": "The Wisconsin examples pair a nightstand with a high shelf. The guide also calls for locked storage, and neither coat pocket nor closet forms the cited pair.",
+        "reason": "The children and weapons discussion identifies the nightstand and high shelf, without mentioning a pocket or closet in that pair.",
         "math": "none",
         "official": true,
         "question": true,
@@ -106,9 +106,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "63ec0f805a3e45cb69fa3ccfd6d149634b71ee29449f7820cbec06dbf44168cc",
+        "revision": "d42cb1299899be691173c1cd687944c0c6f87a757d61d0fb0de7dba552ec6bcb",
         "reviewer": "independent-4-evidence",
-        "reason": "The guidance directs users to the manufacturer for a commercial lock and advises keeping the keys. It names no state sequence, dealer checklist or insurer diagram.",
+        "reason": "The guide specifies the manufacturer’s instructions. A general state, dealer or insurer procedure is not the identified authority.",
         "math": "none",
         "official": true,
         "question": true,
@@ -134,9 +134,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1cad483131e5344ae1b63753c8bb04a3bb627cbecde85789224e9bffac8f3dc9",
+        "revision": "4cce0a6f49c74bd69fc4f0171ef4f3e09928834a7b7c359c2e23728107549a7c",
         "reviewer": "independent-4-evidence",
-        "reason": "The State Police separate risk of harm to self or others from a possession prohibition. Neither licensing status nor training is its test for risk.",
+        "reason": "ISP distinguishes people at risk of harming themselves or others from prohibited people. Applications and training status do not define that risk.",
         "math": "none",
         "official": true,
         "question": true,
@@ -162,9 +162,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f72e043464e3612918c7cbdb95e46a9ec82ccca37fea81c6e3b978c06405b882",
+        "revision": "ab9c75417d2620f7b1d67d701f74d5f6323c48a588a3c8fe14dc5704fc11253f",
         "reviewer": "independent-4-evidence",
-        "reason": "The California guidance singles out a machinery warning alongside drowsiness. It does not mention exercise, caffeine or blood pressure in that instruction.",
+        "reason": "California DOJ pairs drowsiness with a warning against machinery operation. It does not list the caffeine, exercise or blood-pressure warnings.",
         "math": "none",
         "official": true,
         "question": true,
@@ -175,6 +175,90 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://oag.ca.gov/sites/all/files/agweb/pdfs/firearms/forms/hscsg.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "ILCCL-FRC-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.illinoiscourts.gov/Resources/21363637-a236-4065-85ec-bfff1e01cb79/1100061_R23.pdf",
+          "edition": "Illinois Appellate Court, People v. Owens, No. 1-10-0061, statutory text reproduced",
+          "locator": "pp. 16-17, 720 ILCS 5/7-2(a)(1)",
+          "quote": "The entry is made or attempted in a violent, riotous, or tumultuous manner, and he reasonably believes that such force is necessary to prevent an assault upon, or offer of personal violence to, him 16 1-10-0061 or another then in the dwelling",
+          "claim": "The provision specifies violent, riotous or tumultuous entry or attempted entry. It also requires a reasonable belief that such force is necessary to prevent an assault or personal violence against someone in the dwelling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1660a0230938c857c090a0da9a810f446c2d2971de60c8538610e27972ab57a6",
+        "reviewer": "independent-4-evidence",
+        "reason": "Subsection (a)(1) identifies a violent, riotous or tumultuous attempt, independent of time or deception. The explanation preserves the additional personal safety requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.illinoiscourts.gov/Resources/21363637-a236-4065-85ec-bfff1e01cb79/1100061_R23.pdf": "92951c67af2933368b4730fe163e2ab9ec035e2b0ffbe0dfbc96c5017e203adc"
+      }
+    },
+    "ILCCL-FRC-015": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.illinoiscourts.gov/Resources/cc48f662-c29b-48dd-a1b4-041ec83de527/2060384.pdf",
+          "edition": "Illinois Appellate Court, People v. Chatman, 2008",
+          "locator": "p. 6, initial aggressor instruction",
+          "quote": "In good faith, he withdraws from physical contact with the other person and indicates clearly to the other person that he desires to withdraw and terminate the use of force, but the other person continues or resumes the use of force.",
+          "claim": "The exception requires both a good-faith withdrawal that is clearly communicated and continued or renewed force from the other person."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd444d3a2f6312dd004a346352783e07a30b900c8a37bfd8c1cca152628dbe2f",
+        "reviewer": "independent-4-evidence",
+        "reason": "The quoted jury instruction requires continued or resumed force after communicated withdrawal. Verbal disagreement, lack of acknowledgement and later threats do not establish it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.illinoiscourts.gov/Resources/cc48f662-c29b-48dd-a1b4-041ec83de527/2060384.pdf": "a5f5684765d7c9863ddf8b127819e4f2deea7f8bcf4707aafcc6c0d41d0580da"
+      }
+    },
+    "ILCCL-SAF-019": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://isp.illinois.gov/StaticFiles/docs/Directors/LegislationNPublicNotice/2025%20Legislative%20Update.pdf",
+          "edition": "Illinois State Police, 2025 Legislative Update",
+          "locator": "PDF p. 30, Safe Gun Storage Act",
+          "quote": "the firearm owner knows or reasonably should know a minor without the lawful permission of the minor's parent, guardian, or person having charge of the minor, an at-risk person, or a prohibited person is likely to gain access to the firearm unless the firearm is secured in a locked container, properly engaged so as to render the firearm inaccessible or unusable to any person other than the owner or other lawfully authorized user.",
+          "claim": "The lock must make the firearm inaccessible or unusable to anyone except the owner or another lawfully authorized user. Being an adult in the home does not by itself establish that authorization."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "447c9ac976c0cf049359789ec30365fa27054dae2c79ea3dde292dcea9bfbbf7",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Act identifies the owner or another lawfully authorized user. Adult residence, household membership or nomination by the minor’s guardian alone does not meet that test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://isp.illinois.gov/StaticFiles/docs/Directors/LegislationNPublicNotice/2025%20Legislative%20Update.pdf": "6eaefee3cf79f3a1ceeca373d43e699acd9a616e84a888d3beff26eaa29a0095"
       }
     }
   }

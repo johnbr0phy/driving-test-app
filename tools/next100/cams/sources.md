@@ -64,7 +64,7 @@ https://www.law.cornell.edu/cfr/text/31/1020.320
 https://www.law.cornell.edu/uscode/text/31/5332
 
 - FATF Recommendations, 2025, read 2026-12-21. https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf
-  CAMS-FRM-006, CAMS-FRM-009, CAMS-FRM-012, CAMS-FRM-014, CAMS-FRM-015, CAMS-FRM-019, CAMS-FRM-026, CAMS-PRG-003, CAMS-PRG-006, CAMS-PRG-013, CAMS-PRG-016, CAMS-RSK-011, CAMS-RSK-012, CAMS-RSK-046, CAMS-RSK-052
+  CAMS-FRM-006, CAMS-FRM-009, CAMS-FRM-012, CAMS-FRM-014, CAMS-FRM-015, CAMS-FRM-019, CAMS-FRM-026, CAMS-PRG-003, CAMS-PRG-006, CAMS-PRG-013, CAMS-PRG-016, CAMS-RSK-011, CAMS-RSK-012, CAMS-RSK-046, CAMS-RSK-052, CAMS-PRG-011, CAMS-PRG-037, CAMS-PRG-038, CAMS-PRG-044
 
 - Wolfsberg Frequently Asked Questions on Risk Assessments, 2015, read 2026-12-21. https://db.wolfsberg-group.org/assets/3deb66d7-6aca-490c-bcd9-c1a3d34a807b/17.%20Wolfsberg-Risk-Assessment-FAQs-2015.pdf
   CAMS-FRM-048, CAMS-PRG-039
@@ -76,7 +76,7 @@ https://www.law.cornell.edu/uscode/text/31/5332
   CAMS-RSK-001, CAMS-RSK-008
 
 - US Treasury, 2024 National Money Laundering Risk Assessment, read 2026-12-21. https://home.treasury.gov/system/files/136/2024-National-Money-Laundering-Risk-Assessment.pdf
-  CAMS-RSK-019, CAMS-RSK-020, CAMS-RSK-024, CAMS-RSK-036, CAMS-TLS-046
+  CAMS-RSK-019, CAMS-RSK-020, CAMS-RSK-024, CAMS-RSK-036, CAMS-TLS-046, CAMS-RSK-032, CAMS-RSK-037
 
 - US Code, Title 31, read 2026-12-21. https://www.law.cornell.edu/uscode/text/31/5332
   CAMS-RSK-025
@@ -88,4 +88,7 @@ https://www.law.cornell.edu/uscode/text/31/5332
   CAMS-TLS-005, CAMS-TLS-007, CAMS-TLS-008, CAMS-TLS-012, CAMS-TLS-014, CAMS-TLS-022
 
 - Wolfsberg Statement on Monitoring for Suspicious Activity, 2024, read 2026-12-21. https://db.wolfsberg-group.org/assets/e3d83d2f-fad9-46d2-b5a9-3cf4e932f53f/Wolfsberg%20Group%20Statement%20on%20Effective%20Monitoring%20for%20Suspicious%20Activity.pdf
-  CAMS-TLS-029
+  CAMS-TLS-029, CAMS-TLS-034
+
+- Wolfsberg Guidance on PEPs, 2017, read 2026-12-21. https://db.wolfsberg-group.org/assets/9c6630de-69a8-4f55-9289-4db938938e34/Wolfsberg%20Guidance%20on%20PEPs.pdf
+  CAMS-PRG-052

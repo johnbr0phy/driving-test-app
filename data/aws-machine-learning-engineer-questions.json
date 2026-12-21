@@ -564,14 +564,14 @@
     "state": "ALL",
     "questionId": "MLA-DAT-041",
     "category": "awsmlaData",
-    "question": "After a Data Wrangler split by key on user_id, how many splits can hold rows for user 1001?",
-    "optionA": "Exactly one",
-    "optionB": "Every split",
-    "optionC": "At most two",
-    "optionD": "Training split only",
+    "question": "Data Wrangler splits rows by user_id into training, validation and test sets. User 1001 appears in validation. Which other sets can include that user?",
+    "optionA": "Neither training nor test",
+    "optionB": "Training only",
+    "optionC": "Test only",
+    "optionD": "Both training and test",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Split by key keeps all rows that share a key value in one split, so the same key never appears in both training and test data. That split may be either one."
+    "explanation": "The key is user_id. All records for user 1001 stay together in validation, leaving none in the training or test sets."
   },
   {
     "type": "AWSMLA",
@@ -1726,28 +1726,28 @@
     "state": "ALL",
     "questionId": "MLA-DEP-020",
     "category": "awsmlaDeploy",
-    "question": "A CloudWatch alarm trips during a baking period of a SageMaker AI blue/green update. What happens?",
+    "question": "A configured CloudWatch alarm trips during a baking period of a SageMaker AI blue/green update. What happens?",
     "optionA": "Green fleet keeps its current share",
     "optionB": "Green fleet gets the remaining traffic",
     "optionC": "Blue fleet is terminated early",
     "optionD": "Blue fleet gets all traffic back",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "If a CloudWatch alarm trips during any baking period, SageMaker AI shifts all traffic back to the blue fleet."
+    "explanation": "An alarm selected for the deployment triggers automatic rollback during any baking period. All endpoint traffic returns to the blue fleet."
   },
   {
     "type": "AWSMLA",
     "state": "ALL",
     "questionId": "MLA-DEP-021",
     "category": "awsmlaDeploy",
-    "question": "A linear blue/green update has four steps. An alarm trips in the third baking period. Where does traffic go?",
-    "optionA": "All of it to the blue fleet",
-    "optionB": "Back to the second step's split",
-    "optionC": "Stays at the third step's split",
-    "optionD": "All of it to the green fleet",
+    "question": "In a successful SageMaker AI blue/green update with a baking period, when can the service retire the original fleet?",
+    "optionA": "After the new fleet passes its final evaluation",
+    "optionB": "As soon as the new fleet is provisioned",
+    "optionC": "As the first traffic reaches the new fleet",
+    "optionD": "At the start of the final evaluation",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "An alarm in any baking period rolls all traffic back to the blue fleet, not to an earlier step."
+    "explanation": "The original fleet stays available for rollback during the baking period. SageMaker AI retires it after the new fleet completes that period successfully."
   },
   {
     "type": "AWSMLA",

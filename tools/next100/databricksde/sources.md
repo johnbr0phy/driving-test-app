@@ -364,6 +364,8 @@ https://docs.databricks.com/aws/en/sql/language-manual/functions/is_account_grou
 
 https://docs.databricks.com/aws/en/dev-tools/databricks-utils
 
+https://docs.databricks.com/aws/en/admin/system-tables/jobs
+
 - Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/dev-tools/bundles/settings
   DBDE-CIC-005
 
@@ -390,3 +392,15 @@ https://docs.databricks.com/aws/en/dev-tools/databricks-utils
 
 - Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/delta/merge
   DBDE-TRN-020, DBDE-TRN-022
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/dev-tools/cli/bundle-commands
+  DBDE-CIC-012
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/jobs/monitor
+  DBDE-OPT-004
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/admin/system-tables/jobs
+  DBDE-OPT-005
+
+- Databricks on AWS documentation, read 2026-12-21. https://docs.databricks.com/aws/en/admin/system-tables/
+  DBDE-OPT-005

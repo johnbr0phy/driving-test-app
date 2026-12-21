@@ -116,14 +116,14 @@
     "state": "ALL",
     "questionId": "RYDS-SEA-009",
     "category": "rydayskipSeamanship",
-    "question": "You see a large floating container adrift. What does SOLAS V require you to do?",
-    "optionA": "Report it to the Coastguard",
-    "optionB": "Tow it into the nearest port",
-    "optionC": "Mark it with a lifebuoy only",
-    "optionD": "Nothing unless it hits you",
+    "question": "A drifting container poses a serious, unreported navigation hazard. Under the MCA guidance on SOLAS V, who needs to be informed?",
+    "optionA": "The Coastguard and vessels nearby",
+    "optionB": "The Coastguard and the cargo owner",
+    "optionC": "The harbourmaster and vessels nearby",
+    "optionD": "The harbourmaster and the cargo owner",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Regulations V/31 to V/33 require you to report anything that could be a serious hazard to navigation, for example by VHF to the Coastguard, who then warn others."
+    "explanation": "Notify the Coastguard and make sure vessels in the vicinity are warned. The Coastguard can relay the warning to other vessels."
   },
   {
     "type": "RYDAYSKIP",
@@ -382,14 +382,14 @@
     "state": "ALL",
     "questionId": "RYDS-SEA-028",
     "category": "rydayskipSeamanship",
-    "question": "What does HM Coastguard advise about a motorboat's kill cord?",
-    "optionA": "Wear it only when helming alone",
-    "optionB": "Wear it only at planing speed",
-    "optionC": "Wear it only in open water",
-    "optionD": "Wear it, and carry a spare",
+    "question": "For a motorboat with a kill cord fitted, which routine does HM Coastguard recommend?",
+    "optionA": "Wear it every trip and keep a spare ashore",
+    "optionB": "Wear it when alone and carry a spare",
+    "optionC": "Wear it when alone and keep a spare ashore",
+    "optionD": "Wear it every trip and carry a spare",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Always wear a kill cord if fitted and carry a spare."
+    "explanation": "Wear the fitted kill cord whenever operating the boat and have a spare on board."
   },
   {
     "type": "RYDAYSKIP",
@@ -494,14 +494,14 @@
     "state": "ALL",
     "questionId": "RYDS-SEA-036",
     "category": "rydayskipSeamanship",
-    "question": "Your crew want to tell a nearby lifeboat that all is well. May they fire a red hand flare?",
-    "optionA": "Yes, if it is held low",
-    "optionB": "Yes, but only by day",
-    "optionC": "Only with Coastguard consent",
-    "optionD": "No, it means distress",
+    "question": "A crew wants to signal that everyone is safe. Under COLREG Annex IV, which meaning is reserved for a red hand flare?",
+    "optionA": "A request for a position check",
+    "optionB": "A warning of a submerged danger",
+    "optionC": "Acknowledgement of a rescue message",
+    "optionD": "Distress and need of assistance",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Annex IV prohibits using a distress signal except to indicate distress and need of assistance, and SOLAS regulation V/35 prohibits misuse of distress signals."
+    "explanation": "The red hand flare signals distress and a need for assistance. Using it to signal that all is well is prohibited."
   },
   {
     "type": "RYDAYSKIP",
@@ -620,14 +620,14 @@
     "state": "ALL",
     "questionId": "RYDS-CHT-009",
     "category": "rydayskipCharts",
-    "question": "One nautical mile is equal to what?",
+    "question": "When measuring chart distances off the English coast, one nautical mile is approximately which angular interval?",
     "optionA": "One minute of latitude",
     "optionB": "One minute of longitude",
     "optionC": "One degree of latitude",
-    "optionD": "1,000 metres exactly",
+    "optionD": "One degree of longitude",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A nautical mile equals one minute of latitude, set at exactly 1.852 km."
+    "explanation": "One minute of latitude is a practical approximation on a chart. An international nautical mile is exactly 1.852 km."
   },
   {
     "type": "RYDAYSKIP",

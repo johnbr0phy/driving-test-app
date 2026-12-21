@@ -1570,19 +1570,19 @@
     "format": "multi",
     "skill": "Ransomware protection",
     "select": 2,
-    "stem": "An attacker may gain administrator access to a workload account. Which two settings stop that attacker deleting data copies early? (Choose two.)",
+    "stem": "Retention dates are still in the future. Which two copies resist early deletion even by an administrator with permission to bypass governance controls? (Choose two.)",
     "options": [
-      "S3 Versioning on its own",
-      "Backup vault access policy alone",
-      "EBS snapshot lock in governance mode",
-      "EBS snapshot lock in compliance mode",
-      "S3 Object Lock in compliance mode"
+      "An EBS snapshot in its compliance cooling-off period",
+      "An EBS snapshot locked in governance mode",
+      "An S3 object version under governance retention",
+      "An EBS snapshot past its compliance cooling-off period",
+      "An S3 object version under compliance retention"
     ],
     "correct": [
       3,
       4
     ],
-    "explanation": "In compliance mode, after any cooling-off period, no user can unlock an EBS snapshot or delete an S3 object version before its retention ends, including the root user. Governance mode and access policies can be changed by anyone with enough IAM permissions."
+    "explanation": "Compliance retention protects an S3 version even from root. An EBS compliance lock prevents early unlocking after its cooling-off period. An authorized administrator can undo governance protection or unlock a snapshot during cooling-off."
   },
   {
     "id": "SAP-T1-075",
@@ -2256,17 +2256,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Planned Region change",
-    "stem": "An Aurora global database's primary Region fails. How can the secondary resume writes in minutes and keep the topology if a few seconds of data loss are acceptable?",
+    "stem": "Just before a planned Aurora global database switchover, the primary Region goes offline. Which action promotes a secondary now and automatically rejoins the recovered Region?",
     "options": [
-      "Switchover to the secondary",
-      "Detach and promote the secondary",
-      "Restore the latest snapshot",
-      "Managed failover allowing data loss"
+      "Switch over to the secondary cluster",
+      "Restore a snapshot in the secondary Region",
+      "Detach and promote the secondary cluster",
+      "Perform a managed failover to the secondary"
     ],
     "correct": [
       3
     ],
-    "explanation": "A managed failover is meant for an unplanned outage: it promotes the secondary without waiting for it to be fully in sync, so recent writes can be lost, and it keeps the global database's topology. A switchover waits for the Regions to be synchronized, so it needs a healthy primary. Detaching the secondary creates a standalone cluster, and a snapshot restore loses more data and takes longer."
+    "explanation": "Managed failover promotes a secondary during an outage and rejoins the recovered Region as a secondary. Switchover needs healthy clusters. Detaching or restoring requires rebuilding the links."
   },
   {
     "id": "SAP-T2-032",

@@ -431,21 +431,21 @@
     "optionD": "Rows with null values",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "For JDBC sources, bookmarks track a bookmark key, by default a sequentially increasing primary key. They catch new rows but not rows updated in place."
+    "explanation": "The selected JDBC bookmark key is the ID. Updating an already processed row without changing its ID does not give the row a new key."
   },
   {
     "type": "AWSDEA",
     "state": "ALL",
     "questionId": "DEA-TRN-004",
     "category": "awsdeaTransform",
-    "question": "By default, what do Glue job bookmarks track for a JDBC source?",
-    "optionA": "Row last-modified time",
-    "optionB": "Database transaction log",
-    "optionC": "Table row count",
-    "optionD": "Increasing primary key",
+    "question": "Which primary key sequence, in insertion order, qualifies as the default JDBC bookmark key in AWS Glue?",
+    "optionA": "41, 42, 44, 45",
+    "optionB": "41, 40, 38, 37",
+    "optionC": "41, 43, 42, 44",
+    "optionD": "41, 40, 39, 38",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "For JDBC sources, Glue job bookmarks track a bookmark key, by default a sequentially increasing primary key."
+    "explanation": "The primary key must increase or decrease sequentially without gaps. The sequence from 41 down to 38 meets both conditions."
   },
   {
     "type": "AWSDEA",
@@ -522,28 +522,28 @@
     "state": "ALL",
     "questionId": "DEA-TRN-010",
     "category": "awsdeaTransform",
-    "question": "Which Glue worker type is meant only for low-volume streaming jobs?",
+    "question": "Which worker type does AWS Glue recommend for low-volume streaming jobs?",
     "optionA": "G.1X",
     "optionB": "G.025X",
     "optionC": "G.4X",
     "optionD": "G.8X",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The G.025X worker type is meant only for low-volume streaming jobs."
+    "explanation": "AWS recommends G.025X for low-volume streaming. It is available for streaming jobs in Glue 3.0 or later."
   },
   {
     "type": "AWSDEA",
     "state": "ALL",
     "questionId": "DEA-TRN-011",
     "category": "awsdeaTransform",
-    "question": "A team picks G.025X workers for a nightly 2 TB batch job. Why is this a poor choice?",
-    "optionA": "It is for memory-heavy jobs",
-    "optionB": "It runs only as a Python shell job",
-    "optionC": "It is for low-volume streaming",
-    "optionD": "It needs the Flex execution class",
+    "question": "What CPU and memory allocation does one AWS Glue G.025X worker provide?",
+    "optionA": "1 vCPU and 4 GB",
+    "optionB": "2 vCPUs and 8 GB",
+    "optionC": "2 vCPUs and 4 GB",
+    "optionD": "1 vCPU and 8 GB",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The G.025X worker type is meant only for low-volume streaming jobs, not large batch jobs."
+    "explanation": "Each G.025X worker provides two virtual CPUs and 4 GB of memory."
   },
   {
     "type": "AWSDEA",
@@ -648,14 +648,14 @@
     "state": "ALL",
     "questionId": "DEA-TRN-019",
     "category": "awsdeaTransform",
-    "question": "Five years of S3 events are mostly queried by day. Which column should Glue partition on?",
-    "optionA": "Customer ID",
-    "optionB": "Transaction ID",
-    "optionC": "Event date",
-    "optionD": "Event time to the second",
+    "question": "Sales events can arrive in S3 several days late. Reports usually query one sales day, occasionally one hour. Which Glue partition layout balances pruning with partition count?",
+    "optionA": "Arrival year, month and day",
+    "optionB": "Sale year, month, day and hour",
+    "optionC": "Sale year, month and day",
+    "optionD": "Sale year and month",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Glue partition columns should have low cardinality, such as date parts, rather than unique values such as IDs or exact timestamps."
+    "explanation": "Partition by the date of sale to isolate the requested day even when events arrive late. Occasional hourly queries can filter on the timestamp within that partition."
   },
   {
     "type": "AWSDEA",
@@ -2734,14 +2734,14 @@
     "state": "ALL",
     "questionId": "DEA-SEC-032",
     "category": "awsdeaSecurity",
-    "question": "Which Macie feature samples representative S3 objects every day?",
-    "optionA": "One-time discovery job",
-    "optionB": "Custom data identifier",
-    "optionC": "Allow list",
-    "optionD": "Automated discovery",
+    "question": "A Macie discovery job runs daily with sampling depth set to 10%. Which unit does Macie select at random for analysis?",
+    "optionA": "S3 buckets in scope",
+    "optionB": "Records in each object",
+    "optionC": "Bytes in each object",
+    "optionD": "Eligible S3 objects",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Automated sensitive data discovery samples representative objects daily. A discovery job analyzes chosen buckets once or on a schedule."
+    "explanation": "Macie selects up to 10% of eligible objects at random and analyzes all the data in each selected object. The daily schedule controls when the job runs."
   },
   {
     "type": "AWSDEA",

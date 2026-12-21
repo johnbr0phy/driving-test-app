@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f42128cf8de0ac472f248c9d70e0ecb642fadf83b28ea767aa54cc8ee399e191",
+        "revision": "cef6f78f780dac056cdebd268f420ea3fe7e7499fdb132c5f6454b8bea7e5b5d",
         "reviewer": "independent-g3-review",
         "reason": "Athena documents both a memory saving and shorter execution with the estimate. All other pairings reverse at least one of those effects.",
         "math": "none",
@@ -50,7 +50,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "31d09e8f9d971f401ae9660a9ac39aabd3d3d39b4f3c63c4e3a7098a4608714d",
+        "revision": "40fcbf1bbf4cccd53ebe38390a112ce2d367ff760a6e2a718ec026a797e23230",
         "reviewer": "independent-g3-review",
         "reason": "Whole-column evaluation fails both individual conditions here. Row evaluation applies the disjunction before combining records, giving a pass only for ROW as in the documented example.",
         "math": "none",
@@ -78,7 +78,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6e2fcb8ea4b3f2676cb8eec8da15ac69b9a8c0a1f70f0598c620861b70d22e60",
+        "revision": "dfe1769743a6666148b181c6efa127075d4a034dbfe4f2c581a6c062c45610bd",
         "reviewer": "independent-g3-review",
         "reason": "The comparison is strictly against the five historical counts. The window is measured in observations, excludes the current run, and imposes no literal five-row minimum.",
         "math": "none",
@@ -106,7 +106,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9791cc548b7ee64ff558d996f38a0b0189e856a7fc49860aab06aa1510570682",
+        "revision": "3577bd7968e4abc08854ff53a4ef6f0887ce2479949ff8aa8c31cdccee507dac",
         "reviewer": "independent-g3-review",
         "reason": "The selected failure action aborts immediately and suppresses even the transform output, eliminating every choice that writes records or results.",
         "math": "none",
@@ -148,7 +148,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "449e0378474a9637e4a38229bc53b85c130ad99aba60f849fce5ba4227dbec58",
+        "revision": "0427e5395cf211127d62073a722b0684b3fab66bfca34e6fc2a051afea6393fd",
         "reviewer": "independent-g3-review",
         "reason": "The exact documented count failure example preserves a Passed record status when individual checks succeed. The dataset failure neither skips, suppresses nor fails that record.",
         "math": "none",
@@ -176,7 +176,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7ed254b4141fb6c99abd64cd130f567e1119ba0251e8114d7f0849ce4b00cceb",
+        "revision": "98656a6e264b98c17a2112d8bfe1f5a101117a0f601d187d299f45f9ea3877e2",
         "reviewer": "independent-g3-review",
         "reason": "All fields satisfy the all-columns condition. France selects records, leaving no column restriction that could produce cell filtering or any database-wide grant.",
         "math": "none",
@@ -204,7 +204,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "8c6a976257d9d2508e5e54f3fc258833dc6b884c9228fdc93a4226764f356eec",
+        "revision": "c97130e214f844304951f0f52998bcdcc0d1026a5ad9b8729c5edeba8a634cae",
         "reviewer": "independent-g3-review",
         "reason": "The sales amount projection plus the geographic predicate meets both requirements for cell filtering. Neither dimension alone nor table-wide access does.",
         "math": "none",
@@ -239,7 +239,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "30384d51bf3ff13b8a411ca1594b36e58044f0946c1a07f60dae2a6ff8d956f7",
+        "revision": "19fed7e9b51290ea08c284884c9b3b105b160c23f45646922043d656472a781d",
         "reviewer": "independent-g3-review",
         "reason": "Consistent KEY distribution on the shared join column colocates its values. EVEN disregards values on either side, and the unrelated order key cannot guarantee a match.",
         "math": "none",
@@ -274,7 +274,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "eba44b9b4fe4878ef5df45f022abecc6a2cda0a681489d0f42f680fa67f14a04",
+        "revision": "bca5c9c9fc7fbde465438d244ee5a858616225cd98169bac7e78632943a4445d",
         "reviewer": "independent-g3-review",
         "reason": "The documented SVV_TABLE_INFO query selects skew_rows with the specified fullest-to-emptiest ratio. A column list, privileges or Redshift table listing is not that statistics view.",
         "math": "none",
@@ -302,7 +302,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1415e3df5e4fb6ed281e7ebf28b8eaca6230efa78a8a4266919fde84ebe39695",
+        "revision": "ac5859ab18839d07c5f05361f72b53a4595592c62400edca10ad8eaa4b3576c1",
         "reviewer": "independent-g3-review",
         "reason": "The Kinesis streaming documentation explicitly defaults to manual refresh, ruling out record, query and scheduled triggers when AUTO REFRESH is omitted.",
         "math": "none",
@@ -330,7 +330,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d9df6f1739906a6dbbb6ec52ea5d140360b3b28b62167ca6ea9b3899ff85ca57",
+        "revision": "6d659439b35a83030e1859a393a8cd0cc6b3c4ccf7b6291cb364d0f8125b6731",
         "reviewer": "independent-g3-review",
         "reason": "The catalog flag must be true to register partitions. LOG preserves the schema while the implicit UPDATE_IN_DATABASE mode overwrites it.",
         "math": "none",
@@ -343,6 +343,196 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html": "3196fbca5f2450043be87cca4ba6a2529ee0c9fa6de30358c9a2a7512c0af1e6"
+      }
+    },
+    "DEA-TRN-003": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/monitor-continuations.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Tracking processed data with bookmarks",
+          "quote": "With job bookmarks, you can process new data when rerunning on a scheduled interval.",
+          "claim": "The selected JDBC bookmark key is the ID. Updating an already processed row without changing its ID does not give the row a new key."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/monitor-continuations.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "JDBC sources, bookmark keys",
+          "quote": "For each table, Amazon Glue uses one or more columns as bookmark keys to determine new and processed data.",
+          "claim": "The selected JDBC bookmark key is the ID. Updating an already processed row without changing its ID does not give the row a new key."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49ad1969498de668499acd423013d68fb9263dc73a6436a6654d17ab2a62154f",
+        "reviewer": "independent-g3-review",
+        "reason": "Glue distinguishes processed rows by the chosen ID, so changing other fields in place does not advance the bookmark. Newly inserted higher IDs qualify, and unrelated null fields do not control the bookmark.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/monitor-continuations.html": "ad0384aa85da03ab45adc7757345620d0a63e67687ea4c13892b15d02f64e54a"
+      }
+    },
+    "DEA-TRN-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/monitor-continuations.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "JDBC sources, default bookmark key",
+          "quote": "Amazon Glue by default uses the primary key as the bookmark key, provided that it is sequentially increasing or decreasing (with no gaps).",
+          "claim": "The primary key must increase or decrease sequentially without gaps. The sequence from 41 down to 38 meets both conditions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c5d9408acb3f1d9f6db032ac529df89e8eb777b2b509d395723a296235c62709",
+        "reviewer": "independent-g3-review",
+        "reason": "The last sequence decreases by one each time. Two other sequences skip an ID and one reverses direction, violating the documented default key rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/monitor-continuations.html": "ad0384aa85da03ab45adc7757345620d0a63e67687ea4c13892b15d02f64e54a"
+      }
+    },
+    "DEA-TRN-010": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/add-job.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Configuring job properties, G.025X",
+          "quote": "G.025X – When you choose this type, you also provide a value for Number of workers. Each worker maps to 0.25 DPU (2 vCPUs, 4 GB of memory) with 84GB disk (approximately 34GB free). We recommend this worker type for low volume streaming jobs. This worker type is only available for Amazon Glue version 3.0 or later streaming jobs.",
+          "claim": "AWS recommends G.025X for low-volume streaming. It is available for streaming jobs in Glue 3.0 or later."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7138ae3312428874ea482583675f079d42515bfd783748f2d439519b2aacfea7",
+        "reviewer": "independent-g3-review",
+        "reason": "The G.025X entry expressly recommends it for low-volume streaming on Glue 3.0 or later. None of the larger listed workers carries that particular recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/add-job.html": "f3ee2c326bb09480f9cee0a9d0570de414cc04c2c0a50e1af2db342bc578e0ca"
+      }
+    },
+    "DEA-TRN-011": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/add-job.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Configuring job properties, G.025X",
+          "quote": "G.025X – When you choose this type, you also provide a value for Number of workers. Each worker maps to 0.25 DPU (2 vCPUs, 4 GB of memory)",
+          "claim": "Each G.025X worker provides two virtual CPUs and 4 GB of memory."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fba04fd432fb2556961fb9327d8dd21440d4a5aad549d161a1b1db4f256cd058",
+        "reviewer": "independent-g3-review",
+        "reason": "The G.025X specification gives two vCPUs and four GB for one worker. The other pairs halve CPU, double memory, or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/add-job.html": "f3ee2c326bb09480f9cee0a9d0570de414cc04c2c0a50e1af2db342bc578e0ca"
+      }
+    },
+    "DEA-TRN-019": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://docs.amazonaws.cn/en_us/glue/latest/dg/aws-glue-programming-etl-partitions.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Managing partitions, date example",
+          "quote": "For example, you might decide to partition your application logs in Amazon Simple Storage Service (Amazon S3) by date, broken down by year, month, and day. Files that correspond to a single day's worth of data are then placed under a prefix such as s3://my_bucket/logs/year=2018/month=01/day=23/. Systems like Amazon Athena, Amazon Redshift Spectrum, and now Amazon Glue can use these partitions to filter data by partition value without having to read all the underlying data from Amazon S3.",
+          "claim": "Partition by the date of sale to isolate the requested day even when events arrive late. Occasional hourly queries can filter on the timestamp within that partition."
+        },
+        {
+          "url": "https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-data-optimization-techniques.html",
+          "edition": "Amazon Web Services, English developer documentation",
+          "locator": "Pick partition keys, optimize for common queries",
+          "quote": "A good strategy is to optimize for the most common queries and avoid optimizing for rare queries. For example, if your queries look at time spans of days, don't partition by hour, even if some queries filter to that level. If your data has a granular timestamp column, the rare queries that filter by hour can use the timestamp column.",
+          "claim": "Partition by the date of sale to isolate the requested day even when events arrive late. Occasional hourly queries can filter on the timestamp within that partition."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6b3b9afa75500fbefe6193e683b5379830bae82b87e3bf5da9dc28e4acbb1422",
+        "reviewer": "independent-g3-review",
+        "reason": "Sale-day partitions match the dominant query, avoiding arrival dates for late rows. Months cannot prune to a day, and hours multiply partitions for a rare query handled by a timestamp filter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://docs.amazonaws.cn/en_us/glue/latest/dg/aws-glue-programming-etl-partitions.html": "cdd54702bb911b2dc05b4894bf2f81670734e4587763c851000906ff464f4c13",
+        "https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-data-optimization-techniques.html": "7321f92ccb1713287bcf9796d5755240f08a25bc40696efd273e5ea27306ba50"
+      }
+    },
+    "DEA-SEC-032": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/macie2/api_op_CreateClassificationJob.go",
+          "edition": "AWS SDK for Go v2, Amazon Macie CreateClassificationJobInput",
+          "locator": "JobType",
+          "quote": "- SCHEDULED - Run the job on a daily, weekly, or monthly basis. If you // specify this value, use the scheduleFrequency property to specify the recurrence // pattern for the job.",
+          "claim": "Macie selects up to 10% of eligible objects at random and analyzes all the data in each selected object. The daily schedule controls when the job runs."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/macie2/api_op_CreateClassificationJob.go",
+          "edition": "AWS SDK for Go v2, Amazon Macie CreateClassificationJobInput",
+          "locator": "SamplingPercentage",
+          "quote": "The sampling depth, as a percentage, for the job to apply when processing // objects. This value determines the percentage of eligible objects that the job // analyzes. If this value is less than 100, Amazon Macie selects the objects to // analyze at random, up to the specified percentage, and analyzes all the data in // those objects.",
+          "claim": "Macie selects up to 10% of eligible objects at random and analyzes all the data in each selected object. The daily schedule controls when the job runs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34e18d32f46d9e46f78d096a8e19b13fb8377858134187c561e7a6a3fdd8d97f",
+        "reviewer": "independent-g3-review",
+        "reason": "The Macie job specification applies the sampling percentage to eligible objects and examines all data within each selected object. Records, bytes and whole buckets are different units.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/macie2/api_op_CreateClassificationJob.go": "fa2f0e3db8804ab0c3e2fd2bf0f80192bf7d59dabd065c743435214e6d3e59c7"
       }
     }
   }

@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9967527c1230013c677ddf84c2fc3e4b33b6842fec2de34eb3f42d10411f4a37",
+        "revision": "9f612b63d1c8e08b5218c665ef5b65554aa67ce841d12e3894728ec22f236f8a",
         "reviewer": "independent-g3-review",
         "reason": "NIST names cryptographic erase as a possible purge for abstracted storage without physical media access. Object deletion, virtual reformatting and account removal do not establish such a purge.",
         "math": "none",
@@ -50,7 +50,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "34a55a7df8f24f48740e92e254b21862816c5f215fb373e9d43a0e0377a9dfaa",
+        "revision": "c0d7c0d041478ee6b4342bf6ab621cc701034a37f66e39021d411cf3d069d090",
         "reviewer": "independent-g3-review",
         "reason": "A KEK protects other keys by definition. Application content belongs to the DEK domain, and neither session protection nor signatures define the KEK function.",
         "math": "none",
@@ -85,7 +85,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e5c404847b0cff1d7f02a7b921132e25ddb5f817a09d57228ec429bd62a050e9",
+        "revision": "9d8a77af8ef71ca7270b98224a341df9463c5f08ac0cb3c82f28685070c2714f",
         "reviewer": "independent-g3-review",
         "reason": "NIST places backup recovery within the authorized key lifetime. Expired, revoked and retention-end cases refer to later stages outside this stated recovery interval.",
         "math": "none",
@@ -113,7 +113,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3ab49929a2b0e706921c7152c4d3e6e2cbe8e3aa24896a45a7f60fba049856e8",
+        "revision": "46e3f81ab7b635db1b54b075594931cfcd7def43eb87321e532ba3fb7a120e2c",
         "reviewer": "independent-g3-review",
         "reason": "Pseudonymous linkage can retain a protected mapping back to an individual. That linkage does not recreate deleted data, establish consent or attest to provenance.",
         "math": "none",
@@ -141,7 +141,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "33c38ad068d1a26a7ef8faf52caaf6256f229103a51e770d73c5252d07cc3a2b",
+        "revision": "5ed6406bfede1d3d58e547851497c928809ed4ada68f888209e48e0d22d20205",
         "reviewer": "independent-g3-review",
         "reason": "NIST names architecture and parameters as model information in the extraction category. The other categories concern data membership, reconstructed data or inferred properties.",
         "math": "none",
@@ -169,7 +169,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1099636dc5a40d59bf2637fbe9e380148fbd1821b47301981493fdde3456feb3",
+        "revision": "4d8c81953510979bb3d1c53cf02d0095031f226fa66e72ede6b1eefb91c92960",
         "reviewer": "independent-g3-review",
         "reason": "The NIST eDiscovery example links failure to preserve original metadata with spoliation. The passage does not identify delays, duplicate hits or retention differences as that archival risk.",
         "math": "none",
@@ -197,7 +197,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b6ac6e0cd43e1ec3e62a896b5e55ee594f65fb05644e1d59a4c85a1f560c91b8",
+        "revision": "88c8ab12009a862a386a52a23783bbdf447a5870719e4158c46c06abecaa0858",
         "reviewer": "independent-g3-review",
         "reason": "The documented analysis checks continuing collection-place rules and destination laws. Headquarters, signing and incorporation locations do not replace either relevant jurisdiction.",
         "math": "none",
@@ -225,7 +225,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4572ac4e0eaea072e1f8977cee17cf19c395edbebbb08f9645e7dfc1c585dd2e",
+        "revision": "1e78edde0f5fa6551ea69a2c0972550dd32a703837724c3a75e3486dbc41a29b",
         "reviewer": "independent-g3-review",
         "reason": "A formally agreed baseline changes through change control. Deployment records, a compliance result and patch schedules alone do not revise that agreement.",
         "math": "none",
@@ -253,7 +253,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6562e0673ef343ab5fe236ef30e67bc4765f54ecf68fbca45830f3da1181094c",
+        "revision": "50edabb1d650958467b16ea38331cd7753abd9bdc2eb0dcf29e4d1448d60f4e9",
         "reviewer": "independent-g3-review",
         "reason": "The publication places logs and rulesets in its passive review category. The other categories involve identifying or testing targets, beyond this examination of existing records.",
         "math": "none",
@@ -281,7 +281,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "00c004401ef5fb0cdd4b5b7db1e1d3d4667d5fc188059e41af5c8436d91c322e",
+        "revision": "39d1d65f771852c514fa153bd3eade8899497a10fc43db6047534f4eac2c992c",
         "reviewer": "independent-g3-review",
         "reason": "NIST reserves technical identity, real-time redundancy and virtually full availability for mirrored sites. Mobile, warm and ordinary hot sites lack that combination in this comparison.",
         "math": "none",
@@ -309,7 +309,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dd54a76d5b08d78347d54f209ebc3f8983cbfebfff450c690b527d6eeee493b9",
+        "revision": "fefa1bed5ae499ac9b90ad0d207d015140d35eb126e2b51f1fa789e3a6075cea",
         "reviewer": "independent-g3-review",
         "reason": "SP 800-144 uses the federal records example of floodplain distance and elevation. It does not give replica spacing, office distance or a border setback in this example.",
         "math": "none",
@@ -322,6 +322,174 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf": "47f0fdf31f4f2b37fb2a8fa0bf77235aad0b3daa74a6397603a619a839500a42"
+      }
+    },
+    "CCSP-CON-015": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf",
+          "edition": "NIST SP 800-125",
+          "locator": "PDF page 19",
+          "quote": "the attacker might be able to compromise the hypervisor and gain control over all of its guest OSs. So the hypervisor provides a single point of security failure for all the guest OSs; a single breach of the hypervisor places all the guest OSs at high risk.",
+          "claim": "The hypervisor controls each guest OS it hosts. A breach can affect every guest on that host, even when the guests use separate virtual disks and networks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "990f4982f6abe52f68491a23f0f29945373e168ea3fe2c59b665c083467ab8cb",
+        "reviewer": "independent-g3-review",
+        "reason": "The hypervisor is shared by every guest it hosts. Separate disks or switches do not narrow this set, and unrelated hosts in the management cluster are outside it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf": "da8bd5054eb1d6a1942cf756901e5ebfece26458580af143971bc54f45d5114d"
+      }
+    },
+    "CCSP-DAT-030": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf",
+          "edition": "NIST SP 800-86",
+          "locator": "PDF page 28",
+          "quote": "This involves keeping a log of every person who had physical custody of the evidence, documenting the actions that they performed on the evidence and at what time",
+          "claim": "For each person who had physical custody, record what they did with the evidence and when. A work schedule does not establish the time of an action."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23b3fd19dbb9d7da8851328e11598615c756dba260e4a9c692273af9ad9c66c0",
+        "reviewer": "independent-g3-review",
+        "reason": "NIST calls for a record of each custody holder’s actions and their actual times. Shift schedules, job titles and case priorities cannot supply that record.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf": "ea7eb645bcd3feaf3ab9ea7dfc3c8987a08bf260c40682df1e5e8292bf9fe9b4"
+      }
+    },
+    "CCSP-LEG-010": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf",
+          "edition": "EDPB Guidelines 3/2018 on the territorial scope of the GDPR",
+          "locator": "PDF page 19, Monitoring of data subjects",
+          "quote": "For Article 3(2)(b) to trigger the application of the GDPR, the behaviour monitored must first relate to a data subject in the Union and, as a cumulative criterion, the monitored behaviour must take place within the territory of the Union.",
+          "claim": "The person must be in the EU and the monitored behaviour must take place there. Nationality and server location do not determine that link."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3e42d49f60d0ff2da270eb1ce9e22b103d3063c5652c9544a3066080aba0f98",
+        "reviewer": "independent-g3-review",
+        "reason": "The EDPB requires a data subject in the Union and monitored conduct there. The browsing location satisfies both criteria, unlike citizenship and the controller’s processing or storage location.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_3_2018_territorial_scope_after_public_consultation_en_1.pdf": "84e142c5fc7ccd14687dac11083e5a1a78c887af9f6278020f571984297e66b4"
+      }
+    },
+    "CCSP-OPS-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf",
+          "edition": "NIST SP 800-115",
+          "locator": "PDF page 29",
+          "quote": "application vulnerability scanners typically have high false positive rates. Assessors should configure and calibrate their scanners to minimize both false positives and false negatives to the greatest possible extent, and meaningfully interpret results to identify the real vulnerabilities. Scanners also suffer from the high false negative rates that characterize other signature-based tools",
+          "claim": "Automated checks can flag problems that are absent and miss problems that are present. NIST highlights both types of error."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "224de42fbf38d4abd9935b21282667c8265dce661ee5ad29c6b6738e1a3dd002",
+        "reviewer": "independent-g3-review",
+        "reason": "The cited assessment guidance identifies high rates of both false positives and false negatives for this type of tool. It does not restrict the warning to one error or exempt either.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf": "58e5ed41e5c8ca34ce14fd80b70f118f2c6d613d1647bc307edca30bcc45f063"
+      }
+    },
+    "CCSP-PLT-023": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf",
+          "edition": "NIST SP 800-125",
+          "locator": "PDF page 25",
+          "quote": "In each guest OS, disconnect unused virtual hardware. This is particularly important for virtual drives (usually virtual CDs and floppy drives), but is also important for virtual network adapters other than the primary network interface and serial and/or parallel ports.",
+          "claim": "NIST recommends disconnecting unused virtual hardware in each guest OS. It specifically includes virtual drives and network adapters other than the primary interface."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0750858e868e4e64e9a28c71be32e84f47e3694846254a7cd0af3f7e1ad77b5f",
+        "reviewer": "independent-g3-review",
+        "reason": "The hardening recommendation explicitly includes unused virtual drives and nonprimary network adapters. Leaving either connected contradicts the guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf": "da8bd5054eb1d6a1942cf756901e5ebfece26458580af143971bc54f45d5114d"
+      }
+    },
+    "CCSP-DAT-020": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-190.pdf",
+          "edition": "NIST SP 800-190",
+          "locator": "PDF page 32",
+          "quote": "For example, an organization could use these tools to securely provision the database connection string into a web application container. The orchestrator can ensure that only the web application container had access to this secret, that it is not persisted to disk, and that anytime the web app is deployed, the secret is provisioned into it.",
+          "claim": "The orchestrator supplies the connection string at deployment to the application that needs it. The logging sidecar has no need for the secret."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "987e4e26c8991692f747da5e4709ac8811c72991009896b6c8799557607e0a11",
+        "reviewer": "independent-g3-review",
+        "reason": "The NIST example provisions the connection string at deployment to the web app alone. Build-time inclusion or granting the logging container access breaks that separation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-190.pdf": "0ebad52c4a3aba971b3a707b056e57238d1c4ad8f212dffd461ff9f5fed1bdb6"
       }
     }
   }

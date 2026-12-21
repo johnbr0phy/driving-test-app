@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3a671d5e19c4bc3ebfad16c7200208524f0f0176d385f022d0016e2e37be3f1f",
+        "revision": "62ed0ebc4cd423ef9ae89ca5ebe67619bbc4e8259b8dc5ce3829dcfc3029b86a",
         "reviewer": "independent-g3-review",
         "reason": "Price and Cost are same-table columns. Each competing predicate references Margin, violating the explicit Boolean filter prohibition on measures.",
         "math": "none",
@@ -50,7 +50,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d582fa340a8adae3dee49578d334f4520f2cf9a96f93a4e9cd3d71e5805cc848",
+        "revision": "a6738772d31d77131c616fd085107ced1b1acf5f487b0a9b44defb258c5299e8",
         "reviewer": "independent-g3-review",
         "reason": "REMOVEFILTERS only clears filters. ALL, ALLEXCEPT and ALLNOBLANKROW belong to the ALL family that can also produce tables.",
         "math": "none",
@@ -79,7 +79,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ff201c39609550a69b7cfcee059dbd018307e26340dcb6be9fe11a02d49be38e",
+        "revision": "b3046dfbb377b763d9d4546fbbbe6558f385ae824f57ade9f2f786bca1dfd585",
         "reviewer": "independent-g3-review",
         "reason": "ALLEXCEPT retains the named Country filter and clears City from that table. Reversing them, keeping both or clearing both contradicts the exception list.",
         "math": "none",
@@ -121,7 +121,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dfdecb4be902dc50bdded7e5747587866ecc6d9112283b5b75b9ea8c6474b43e",
+        "revision": "e3cdd9674959491939acfd9b220a79aaa3271acbd4c04a6cdc768f558ffb93c4",
         "reviewer": "independent-g3-review",
         "reason": "Private sources cannot share the folding partition while privacy rules apply. Folding plus ignored privacy permits inlining the CSV in SQL, while disabling folding removes that optimization.",
         "math": "none",
@@ -149,7 +149,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4607da48f49a555d9136fab0f30127ee8affd6909f2a8b7846b9743eebd7e605",
+        "revision": "506841e891008c0478911748f446fdff5f669ce7eb45017d5f9862311972b3f2",
         "reviewer": "independent-g3-review",
         "reason": "The Query option expressly consumes a list query. Single-column tables, records and comma-separated scalar text retain incompatible output types.",
         "math": "none",
@@ -177,7 +177,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "66168f974709ab88fd912fa428824a15bee2a2f11d0b66332a41ed1e532470f2",
+        "revision": "ecf863c95cb6695e6b2c031a2500d0cb3a5d22a701151a33924d24ef37fd3caf",
         "reviewer": "independent-g3-review",
         "reason": "Microsoft specifies Build as the additional model grant for a Viewer using Analyze in Excel. Read, Write and Reshare are not this named permission.",
         "math": "none",
@@ -205,7 +205,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fe93e259aa07667cb38740c3336c370dced5c39caea60be90e5ad91499433c2b",
+        "revision": "452caf21c40f881780bb5c713e72aa42295d551b94ef323023154b1ee12feb16",
         "reviewer": "independent-g3-review",
         "reason": "RLS defaults to one-way propagation even on a bidirectional relationship. Dual security flow requires its own setting, and no visual choice governs this propagation.",
         "math": "none",
@@ -240,7 +240,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6a056a6278cd297b2e6f01672d7b306d29ec6a2dffa3d74f45b622c13f7da845",
+        "revision": "7f78faa0c7d17ac18191b758cd0bd9d0837bbed6bc4073f6295b7f15386fcb85",
         "reviewer": "independent-g3-review",
         "reason": "Current Microsoft guidance identifies Design > Import theme for an existing JSON file. Download exports, Home is the wrong tab and data import does not apply a theme.",
         "math": "none",
@@ -275,7 +275,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4ac61c38b793b4563f748648ba7ecfa2606724d1fe4f69692c09e67e91f2b48d",
+        "revision": "b96d483afc2bad59730a44bd322e8f9eb25a09d0519f0ce2c2e15669357b7add",
         "reviewer": "independent-g3-review",
         "reason": "The target page needs the matching source field in its dedicated drillthrough well. Summary filters and ordinary page filters do not register the destination.",
         "math": "none",
@@ -310,7 +310,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f0798cca605f3ae72f65a9006c9a91d6d2756ef9baa4ee97edb958445ea14238",
+        "revision": "1433df6a7d150563f1c6fd8fb62227b4bb9cc4285856c1b96692af69a3ce46d7",
         "reviewer": "independent-g3-review",
         "reason": "Page Information activates the tooltip. The template only changes dimensions and other sizes work, excluding template-only, both-required and neither-required choices.",
         "math": "none",
@@ -338,7 +338,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3dc1cfeab7df97bf99b0b01a3d786ec4a83474a69160b65ae1390ceb49e6ade0",
+        "revision": "8a7d4e43f6d79d095c4e767cb52f1a6a374e243076a54b4f882bc064bce75500",
         "reviewer": "independent-g3-review",
         "reason": "The synchronization setting still applies selections when the slicer is hidden. West therefore filters page 3 and the slicer stays unseen, unlike the visible or unchanged alternatives.",
         "math": "none",
@@ -351,6 +351,168 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers": "9f6b90fe9ba25fb1b52c7bc4f85561b3b80421ec4ca94a8491528c76daa5981c"
+      }
+    },
+    "PL300-DAX-013": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dax/statistical-functions-dax",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Statistical functions, STDEV.P and STDEV.S",
+          "quote": "STDEV.P Returns the standard deviation of the entire population. STDEV.S Returns the standard deviation of a sample population.",
+          "claim": "The responses cover a sample of customers, so use STDEV.S. STDEV.P assumes the entire population, and the VAR functions return variance."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dax/statistical-functions-dax",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Statistical functions, VAR.P and VAR.S",
+          "quote": "VAR.P Returns the variance of the entire population. VAR.S Returns the variance of a sample population.",
+          "claim": "The responses cover a sample of customers, so use STDEV.S. STDEV.P assumes the entire population, and the VAR functions return variance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2597b082c2954d4f10b248b9128e64f0d0dedb6b2b8e8b5bd0bbdc56628da181",
+        "reviewer": "independent-g3-review",
+        "reason": "Five hundred of eight thousand is a sample, requiring STDEV.S. The .P function uses a full population and the VAR family gives variance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/statistical-functions-dax": "ea2380e92ee9675ab3db11125ec1bdac1677c0776200d31f18f655dab1af9dfc"
+      }
+    },
+    "PL300-DAX-016": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dax/totalytd-function-dax",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "TOTALYTD, Remarks",
+          "quote": "The year_end_date parameter is a string literal of a date, in the same locale as the locale of the client where the workbook was created. The year portion of the date is not required and is ignored. For example, the following formula specifies a (fiscal) year_end_date of 6/30 in an EN-US locale workbook.",
+          "claim": "The fiscal year ends on June 30. TOTALYTD accepts a date string in the client locale, so \"6/30\" works for US English."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9cff7106bc98678954be14368bb93d5a40e817af3cb6a843425a351b05d7734",
+        "reviewer": "independent-g3-review",
+        "reason": "The last day before July 1 is June 30. The documented US locale argument supplies that month and day as a date string, excluding the opening date and other month ends.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/totalytd-function-dax": "f86a756d03402238badc594be5e87a4c7b29d2fed5394cd45c89cedb3efb0858"
+      }
+    },
+    "PL300-MOD-004": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Inactive relationships, Orders measure",
+          "quote": "It's the relationship to the OrderDate column that's active. All of the six measures—except one—must filter by the OrderDate column. The Orders Shipped measure, however, must filter by the ShipDate column. Here's the Orders measure definition. It simply counts the rows of the Sales table within the filter context. Any filters applied to the Date table propagate to the OrderDate column. Orders = COUNTROWS(Sales)",
+          "claim": "The slicer filters OrderDate through the active relationship. This measure leaves ShipDate unfiltered, so it includes April orders shipped later."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3012d40cab01dd9c5c99f53d22e582227ab51fce504aeb6f2589a9696d137ec3",
+        "reviewer": "independent-g3-review",
+        "reason": "COUNTROWS propagates the filter through active OrderDate only. An April shipment date neither includes a March order nor excludes an April order shipped later.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive": "1196181bf30698623b58562173a4cd9ef39070e4fca68061c85424df7c4ddfb8"
+      }
+    },
+    "PL300-USE-010": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Drillthrough overview",
+          "quote": "Drillthrough is a navigation feature that lets report viewers move from one page to another filtered to a specific value. It's commonly used to show detailed information about a selected entity, like a customer, product, or region. Drillthrough can be triggered by right-clicking a visual or selecting a button, making it easy for users to explore detailed insights.",
+          "claim": "A drillthrough page receives the selected product as a filter and supports interactive slicers. A report page tooltip cannot accept slicer selections."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/report-page-tooltips",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Report page tooltips, Important",
+          "quote": "Page tooltips aren't interactive. Users can't select slicers, tab through content, or scroll within the tooltip.",
+          "claim": "A drillthrough page receives the selected product as a filter and supports interactive slicers. A report page tooltip cannot accept slicer selections."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/report-page-tooltips",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Report page tooltips, Important",
+          "quote": "If you need users to interact with filtered data, create a drillthrough page instead.",
+          "claim": "A drillthrough page receives the selected product as a filter and supports interactive slicers. A report page tooltip cannot accept slicer selections."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f23eb04ff7ef42c44e342aa9cbd71d799dc018e25022bfe10664d98686c7460",
+        "reviewer": "independent-g3-review",
+        "reason": "Drillthrough passes the selected product to a filterable details page by right-click. Tooltips lack slicer interaction, and bookmark or page navigation alone does not pass this selected value.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough": "f08a8511b8e2262ed7b44ed6bbcdb82bdef31f0e13aa74382ef7571cf8789dc2",
+        "https://learn.microsoft.com/en-us/power-bi/guidance/report-page-tooltips": "35222ddb46d004cb6a1488b2f9afcae0ddfef5a26a6370d6c7b49b5d38ebcd0e"
+      }
+    },
+    "PL300-RPT-012": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-reports-visual-interactions",
+          "edition": "Microsoft Learn, Power BI and Power Query",
+          "locator": "Change interactions when drilling",
+          "quote": "Under Apply drill down filters to, select the drop-down caret, and select Entire page. Now when you drill down (and up) in a visualization, the other visualizations on the report page change to reflect your current drilling selection.",
+          "claim": "With Entire page selected, other visuals reflect the current level and selection as the user drills in either direction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23ba9dcfb5be109c07d2c6fdd8306bc35a26723b3b8b07819ce91eaa796d9103",
+        "reviewer": "independent-g3-review",
+        "reason": "Microsoft explicitly includes upward and downward drilling for Entire page interactions. Both single direction choices and neither are excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/create-reports/service-reports-visual-interactions": "c574c88b2a0bf5a45301d9efebbdd3aa33170aa93623f260c0264186ccb1dab7"
       }
     }
   }

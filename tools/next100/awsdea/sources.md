@@ -147,6 +147,16 @@ https://docs.amazonaws.cn/en_us/redshift/latest/dg/materialized-view-streaming-i
 
 https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html
 
+https://docs.amazonaws.cn/en_us/glue/latest/dg/monitor-continuations.html
+
+https://docs.amazonaws.cn/en_us/glue/latest/dg/add-job.html
+
+https://docs.amazonaws.cn/en_us/glue/latest/dg/aws-glue-programming-etl-partitions.html
+
+https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-data-optimization-techniques.html
+
+https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/macie2/api_op_CreateClassificationJob.go
+
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-query-optimization-techniques.html
   DEA-OPS-004
 
@@ -170,3 +180,18 @@ https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html
 
 - Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/glue/latest/dg/update-from-job.html
   DEA-STO-032
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/glue/latest/dg/monitor-continuations.html
+  DEA-TRN-003, DEA-TRN-004
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/glue/latest/dg/add-job.html
+  DEA-TRN-010, DEA-TRN-011
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/glue/latest/dg/aws-glue-programming-etl-partitions.html
+  DEA-TRN-019
+
+- Amazon Web Services, English developer documentation, read 2026-12-21. https://docs.amazonaws.cn/en_us/athena/latest/ug/performance-tuning-data-optimization-techniques.html
+  DEA-TRN-019
+
+- AWS SDK for Go v2, Amazon Macie CreateClassificationJobInput, read 2026-12-21. https://raw.githubusercontent.com/aws/aws-sdk-go-v2/main/service/macie2/api_op_CreateClassificationJob.go
+  DEA-SEC-032

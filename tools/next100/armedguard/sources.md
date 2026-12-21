@@ -126,4 +126,4 @@ where a question touches one it says the rule varies by state and keys the gener
 Rechecked the following items against the primary sources listed below.
 
 - California BSIS Firearms Training Manual, July 2023, read 2026-12-21. https://www.bsis.ca.gov/forms_pubs/firearms_manual.pdf
-  ARMG-BIA-015, ARMG-DEE-002, ARMG-DEE-011, ARMG-INC-009, ARMG-INC-012, ARMG-LEG-002, ARMG-LEG-006, ARMG-LEG-008, ARMG-OPT-008
+  ARMG-BIA-015, ARMG-DEE-002, ARMG-DEE-011, ARMG-INC-009, ARMG-INC-012, ARMG-LEG-002, ARMG-LEG-006, ARMG-LEG-008, ARMG-OPT-008, ARMG-PRM-010, ARMG-DEE-004, ARMG-ACT-003

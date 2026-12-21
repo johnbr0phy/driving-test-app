@@ -459,6 +459,10 @@ https://learn.microsoft.com/en-us/dax/removefilters-function-dax
 
 https://learn.microsoft.com/en-us/dax/allexcept-function-dax
 
+https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive
+
+https://learn.microsoft.com/en-us/power-bi/guidance/report-page-tooltips
+
 - Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/dax/calculate-function-dax
   PL300-DAX-001, PL300-DAX-003
 
@@ -484,10 +488,25 @@ https://learn.microsoft.com/en-us/dax/allexcept-function-dax
   PL300-RPT-003
 
 - Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough
-  PL300-USE-006
+  PL300-USE-006, PL300-USE-010
 
 - Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-tooltips
   PL300-USE-009
 
 - Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers
   PL300-USE-012
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/dax/statistical-functions-dax
+  PL300-DAX-013
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/dax/totalytd-function-dax
+  PL300-DAX-016
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive
+  PL300-MOD-004
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/guidance/report-page-tooltips
+  PL300-USE-010
+
+- Microsoft Learn, Power BI and Power Query, read 2026-12-21. https://learn.microsoft.com/en-us/power-bi/create-reports/service-reports-visual-interactions
+  PL300-RPT-012

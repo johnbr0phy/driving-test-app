@@ -131,7 +131,7 @@ FACTS = [
     # Reciprocating engine induction and cooling (IND)
     ("F120", "IND", "rule", "Carburetor heat sends warm air from around the exhaust into the carburetor.", "AMTH-P ch3 Carburetor Heat"),
     ("F121", "IND", "role", "An alternate air door is spring loaded closed and sucked open if the normal air path is blocked.", "AMTH-P ch3 Alternate Air"),
-    ("F122", "IND", "rule", "Carburetor heat is not used during starting, because a backfire could damage the heater valves.", "AMTH-P ch3 Induction System Icing"),
+    ("F122", "IND", "rule", "Carburetor heat is not used during starting, because a backfire could damage the heater valves. For ground operation after start, use only enough heat to keep the engine running smoothly.", "AMTH-P ch3 Induction System Icing"),
     ("F123", "IND", "number", "Fuel evaporation ice can form at carburetor air temperatures as high as 100 degrees F.", "AMTH-P ch2 Carburetor Icing"),
     ("F124", "IND", "rule", "Throttle ice forms on the back of a partly closed throttle valve.", "AMTH-P ch2 Throttle Ice"),
     ("F125", "IND", "rule", "With the waste gate fully closed all exhaust goes through the turbine; fully open gives little or no boost.", "AMTH-P ch3 Waste Gate"),

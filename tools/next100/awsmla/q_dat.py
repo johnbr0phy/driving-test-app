@@ -167,9 +167,9 @@ Q = [
      "Split by key", ["Stratify on customer ID", "Randomized split", "Shuffle, then ordered split"],
      "Split by key keeps all rows that share a key value in one split. Stratifying only keeps proportions.",
      "F033 Data Wrangler transforms"),
-    ("After a Data Wrangler split by key on user_id, how many splits can hold rows for user 1001?",
-     "Exactly one", ["Every split", "At most two", "Training split only"],
-     "Split by key keeps all rows that share a key value in one split, so the same key never appears in both training and test data. That split may be either one.",
+    ('Data Wrangler splits rows by user_id into training, validation and test sets. User 1001 appears in validation. Which other sets can include that user?',
+     'Neither training nor test', ['Training only', 'Test only', 'Both training and test'],
+     'The key is user_id. All records for user 1001 stay together in validation, leaving none in the training or test sets.',
      "F033 Data Wrangler transforms"),
 
     # bias metrics

@@ -9,7 +9,7 @@
  * reported in). Only a report with no email gets nothing. Transactional: they asked us,
  * so it is not a campaign and does not count in CAMPAIGN_CRON_COUNT.
  *
- * Except "kept" ("Not confirmed": not settled after 3 fix runs). Since John,
+ * Except "kept" ("Not confirmed", including low-confidence doubts). Since John,
  * Dec 12 2026, those are held: no student email until John picks a reply, on
  * his review dashboard (/api/cron/review-dash posts each one there) or the
  * /admin Questions tab (POST /api/admin/questions). This run emails John

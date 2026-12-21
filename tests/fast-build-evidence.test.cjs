@@ -8,12 +8,12 @@ const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 const run = new AsyncFunction("args", "phase", "log", "agent", "pipeline", "parallel",
   readFileSync(".claude/workflows/fast-build-tests.js", "utf8").replace(/^export /, ""));
 
-async function scenario({ absent, partial, objections = 0, checks = [], fixed = 1, parts = 2, ids } = {}) {
+async function scenario({ absent, partial, objections = 0, checks = [], fixed = 1, parts = 2, ids, resume, added = "" } = {}) {
   const calls = [];
   const prompts = {};
   const models = {};
   const clean = { complete: true, pass: true, overall: "120/200 (60%)", agreement: 1, cues: [], giveaways: [], disagreements: [], reread: [], flagged: [] };
-  const picks = ids ? { ids } : { prebuilt: ["demo"] };
+  const picks = ids ? { ids, resume } : { prebuilt: ["demo"] };
   const result = await run({ branch: "trial", ...picks }, () => {}, () => {},
     async (prompt, { label, model }) => {
       const step = label.split(":")[0];
@@ -24,6 +24,7 @@ async function scenario({ absent, partial, objections = 0, checks = [], fixed = 
       const ok = { id: "demo", status: "ok", reason: "" };
       if (step === "duplicate-check") return { buildable: ids, dropped: [] };
       if (step === "fact-gate") return { cut: [], short: [] };
+      if (step === "research") return { ...ok, notes: added };
       if (step === "packets" || step === "write") return { ...ok, notes: "data/demo-questions.json" };
       if (step === "read-check") return { ...clean, ...checks.shift() };
       if (step === "evidence-collect") return { ...ok, parts };
@@ -107,4 +108,18 @@ test("a bank far off its source is deferred before anyone fixes it, an unfinishe
   const half = { complete: false };
   assert.equal((await scenario({ ids: ["demo"], checks: [half] })).ready.length, 1);
   assert.equal((await scenario({ ids: ["demo"], checks: [half, half] })).ready.length, 0);
+});
+
+test("a resumed exam gates only its new facts, keeps its questions and skips no later gate", async () => {
+  const fresh = await scenario({ ids: ["demo"], added: "F201" });
+  assert.match(fresh.prompts["fact-gate"][0], /Read every fact/);
+  const one = await scenario({ ids: ["demo"], resume: ["demo"], added: "F201, F202" });
+  assert.match(one.prompts["fact-gate"][0], /Read ONLY these fact ids: \["F201","F202"\]/);
+  assert.match(one.prompts.write[0], /keep them/);
+  const none = await scenario({ ids: ["demo"], resume: ["demo"] });
+  assert.ok(!none.calls.includes("fact-gate"));
+  for (const r of [one, none]) {
+    assert.equal(r.ready.length, 1);
+    assert.deepEqual(reads(r.calls), reads(fresh.calls));
+  }
 });

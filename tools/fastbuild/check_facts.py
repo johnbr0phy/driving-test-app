@@ -37,7 +37,7 @@ against the live page, and review.py seed copies the passages into the evidence 
 
 When <dir> has a topics.json (exams whose blueprint lists tasks, not subject matter), facts.py
 also defines TOPICS = {"F001": "asthma"}: every fact belongs to a planned topic, every topic has a
-fact, and with --used every topic has between its min and max questions and at least
+fact and enough facts for its min questions (two per fact), and with --used every topic has between its min and max questions and at least
 caseShareMin of the stems are cases (a person or situation before the question).
 Exit 0 only when everything passes.
 """
@@ -122,6 +122,12 @@ def check_topics(d, mod, ids, counts, used, errors, bank):
             errors.append(f"{fid}: topic {of.get(fid)!r} is not in topics.json")
     have = {of[f] for f in ids if f in of}
     errors.extend(f"topic '{n}': no fact" for n in topics if n not in have)
+    # A fact carries at most two questions. Dec 21 2026: cfer's whole bank was written before
+    # anything noticed that a topic with two facts could not reach its minimum of six questions.
+    for name, t in topics.items():
+        n_facts = sum(1 for f in ids if of.get(f) == name)
+        if name in have and n_facts * 2 < t["min"]:
+            errors.append(f"topic '{name}': {n_facts} facts, needs at least {-(-t['min'] // 2)} for its {t['min']} questions")
     if not used:
         return
     n_q = {n: 0 for n in topics}

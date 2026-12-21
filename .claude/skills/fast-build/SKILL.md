@@ -62,7 +62,7 @@ What is different:
    a fix and re-read loop, then the evidence gate (subject reader, both records, strict verification). Integration agents wire only exams that passed every gate,
    eight at a time with `bash scripts/automerge-checks.sh --push` after each committed group (no screenshots: the try card replaces them), a
    step commits the research of every deferred exam, and a Learn step turns new kinds of fault
-   into rules. `prebuilt` lists exams that passed the earlier reviews in a previous run.
+   into rules. `resume` lists deferred exams to finish from their kept work (WORKFLOW.md, "Resuming a deferred exam"). `prebuilt` lists exams that passed the earlier reviews in a previous run.
    They still get the options-only and novice reads and the full evidence gate. The checkout must be a worktree under `~/tt-work/` (kept out of Spotlight), never /tmp (a wiped /tmp
    worktree lost a whole run on Oct 31 2026).
 4. **PR.** Only after the workflow has returned (Learn included): one PR per chunk against main, "N new

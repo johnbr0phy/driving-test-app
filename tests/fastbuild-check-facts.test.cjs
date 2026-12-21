@@ -81,6 +81,21 @@ test('a topic plan is enforced: every topic covered, none overloaded, and enough
   assert.match(build(i => (i % 2 ? 'knee' : 'asthma'), tags, ['What is a?', 'What is b?']).stdout, /case stems are 0%/);
 });
 
+// Dec 21 2026: cfer was deferred after its bank was written, over a topic with two facts and a
+// minimum of six questions.
+test('a topic with too few facts for its questions fails before any question is written', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'facts-'));
+  const check = facts => {
+    sheet(dir, good(12));
+    const topics = Object.fromEntries(good(12).map((f, i) => [f[0], i < facts ? 'records' : 'cleaning']));
+    fs.appendFileSync(path.join(dir, 'facts.py'), `TOPICS = ${JSON.stringify(topics)}\n`);
+    fs.writeFileSync(path.join(dir, 'topics.json'), JSON.stringify({ topics: [{ name: 'records', min: 5, max: 8 }, { name: 'cleaning', min: 6, max: 12 }] }));
+    return run(dir);
+  };
+  assert.match(check(2).stdout, /'records': 2 facts, needs at least 3 for its 5 questions/);
+  assert.equal(check(3).status, 0);
+});
+
 test('each fact carries the passage it was read from, on a page sources.md lists', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'facts-'));
   sheet(dir, good(12));

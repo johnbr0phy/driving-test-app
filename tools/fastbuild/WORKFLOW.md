@@ -202,6 +202,13 @@ cost a deferral, gets one of these:
 
 It adds one line to the run log at the end of this file.
 
+## Resuming a deferred exam
+
+An exam that passed the fact gate and was deferred with its questions written goes in both `ids`
+and `resume`. Research adds only what DEFERRED.md names, the fact gate reads only the facts added
+or changed, and the writer keeps the existing questions. Every later gate runs in full. Do not
+resume an exam deferred by the fact gate itself: its sheet was never approved.
+
 ## Gates
 
 | Gate | Pass | Rounds before deferral | Where it is set |
@@ -379,12 +386,9 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   has under 75% of its pool, so a short sheet is caught before the gate (nabnha lost its only
   fact for one topic; coa had four segments short after 39 cuts; in the second Dec 7 2026 run
   coa was one fact short in a pool of 8 and cpo lost all four facts of one topic).
-  It should also fail a topic whose facts cannot carry its `min` questions (two per fact), on the
-  first sheet and again after each gate round, so the builder lowers the `min` or finds facts
-  while sources are open. On Dec 21 2026 cfer passed the fact gate with two facts in 'training and
-  competency records' (`min` 6) and was deferred at `check_bank.py --require-facts` with every
-  other gate passed. John decides: may the workflow lower a topic's `min` to what its approved
-  facts carry (recorded in the exam's doc), as part (1) of the next item does for an empty topic?
+  Done on Dec 21 2026: it fails a topic whose facts cannot carry its `min` questions (two per
+  fact), after research and after each gate round. cfer had passed the fact gate with two facts in
+  a topic with a `min` of 6, and was deferred only once its whole bank was written.
 - A last fact-gate round that leaves one topic empty, or one category one or two facts short,
   should not defer the whole exam (second Dec 7 2026 run: cpo had 33 facts where its category
   needed 22, but the topic 'pumps, piping and meters' had none; coa needed one more ethics

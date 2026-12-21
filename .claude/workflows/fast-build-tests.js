@@ -35,6 +35,10 @@ const PREBUILT = A.prebuilt || []
 // question rows and review notes. They save research and writing; they skip no gate.
 const DRAFTS = A.drafts || ''
 const DRAFT_IDS = A.draftIds || []
+// Exams deferred after their fact sheet passed the fact gate and their questions were written
+// (Dec 21 2026, cfer: one fact short in one topic). They keep the approved facts and question
+// files, only facts added or changed now go through the fact gate, and they skip no later gate.
+const RESUME = A.resume || []
 if ((!IDS.length && !PREBUILT.length) || !BRANCH) throw new Error('args: {ids: ["bcba", ...], branch: "claude/...", prebuilt?: [...]}')
 // 64 since Dec 7 2026 (John asked for 50 overnight). The runtime runs about ten agents at a time
 // and queues the rest; integration is done eight exams at a time, with a push after each group.
@@ -266,7 +270,7 @@ ${DRAFT_IDS.includes(id) ? `An unfinished draft of this exam is in ${DRAFTS}/${i
 If tools/next100/${id}/ already holds sources.md or facts.py from an earlier run (a DEFERRED.md says why it stopped), read them first and build on them: keep sources fetched in the last 30 days, re-check the rest, and fix what the deferral names before anything else.
 First run: npx tsx scripts/check-duplicates.ts ${id}. If it exits 1, stop and return failed with reason "duplicate: <its first line>".
 When the owner's textbook or standards cost money, look first for free sources on the practical core of the job (government and military technical manuals, state board study guides, open textbooks, college teaching material) before agency web pages: on Dec 8 2026 three live tests (ihsile, nbefuneral, ncccorigger) had 116 questions replaced because they tested whatever free document was at hand.
-Follow tools/fastbuild/BUILDER.md sections 1 to 3 exactly: sources.md, facts.py (FACTS and EVIDENCE: copy the passage behind each fact while its page is open), spec.json. Write NO question files yet. Read tools/fastbuild/SPEC.md and tools/fastbuild/example.spec.json for the spec, and one nearby exam's docs/exams/<id>.md for tone. Do not read tools/next100/BRIEF.md or the exam-bank skill.
+Follow tools/fastbuild/BUILDER.md sections 1 to 3 exactly: sources.md, facts.py (FACTS and EVIDENCE: copy the passage behind each fact while its page is open), spec.json. ${RESUME.includes(id) ? 'The question files (q_*.py) already there stay as they are. Every fact on the sheet has passed the fact gate: change or add only what the deferral names, and list in notes the ids of the facts you added or changed, comma-separated, and no other fact id. ' : 'Write NO question files yet. '}Read tools/fastbuild/SPEC.md and tools/fastbuild/example.spec.json for the spec, and one nearby exam's docs/exams/<id>.md for tone. Do not read tools/next100/BRIEF.md or the exam-bank skill.
 Finish when python3 -I tools/fastbuild/check_facts.py tools/next100/${id} --evidence prints PASS and ${REVIEW} quotes tools/next100/${id} prints PASS quotes. A page that command cannot fetch cannot support a fact: find the same rule on another official page, or drop the fact. Return ok, or failed with the reason (no official source, duplicate under another name).`,
     { label: `research:${id}`, phase: 'Research', schema: STEP, model: BUILD_MODEL })
   if (!r || r.status !== 'ok') return fail(r?.reason || 'research died')
@@ -274,8 +278,8 @@ Finish when python3 -I tools/fastbuild/check_facts.py tools/next100/${id} --evid
   // Fact gate: a fresh reader applies the level test before any question exists. A second round
   // reads only the facts the fix added; when the fix only removed facts, there is nothing new to
   // gate (Dec 4 2026, ai200: 16 cuts, no segment short, so the second read was skipped).
-  let newFacts = null
-  for (let round = 1; ; round++) {
+  let newFacts = RESUME.includes(id) ? (r.notes || '').match(/F\d{3,}/g) || [] : null
+  for (let round = 1; !newFacts || newFacts.length; round++) {
     const scope = newFacts ? `Read ONLY these fact ids: ${JSON.stringify(newFacts)}; every other fact already passed.` : 'Read every fact.'
     const g = await agent(`${COMMON} Change no files. Read tools/fastbuild/BUILDER.md section 2 ("The level test"), then tools/next100/${id}/spec.json (categories only), tools/next100/${id}/sources.md and tools/next100/${id}/facts.py. ${scope} For each fact decide whether it fails any of the five tests: common sense (an untrained adult would get it right), not used on the job or in the real exam (document numbers, codes, dates of courses), off the candidate's level (planner, designer or approver figures; or, for a professional or expert exam, plain recall that belongs to the tier below), one study's result, or unstable or source-dependent without the source named. A fact that is one private company's own figure, clause or product rule fails even when the company is named, unless the exam is set from that company's document. Also cut a fact its passage in EVIDENCE does not state, or states more narrowly (skip this for a sheet without EVIDENCE), and what the real exam would not ask: a side document's content (patient leaflets, an agency's general advice, how a guideline was written) or an employer's or regulator's duty outside the candidate's work. Return every failing fact id with the test it fails, and the segments that would be left with fewer good facts than check_facts requires.`,
       { label: `fact-gate:${id}:${round}`, phase: 'Fact gate', schema: FACTGATE, model: BLIND_MODEL })
@@ -289,10 +293,10 @@ Finish when python3 -I tools/fastbuild/check_facts.py tools/next100/${id} --evid
     const fx = await agent(last
       ? `${COMMON} ${ONLY(id)}
 The fact gate still cuts these facts from tools/next100/${id}/facts.py after ${round} rounds: ${JSON.stringify(g.cut)}.
-Remove each of them and add nothing (also remove their ids from EVIDENCE and TOPICS, if facts.py has them). Then run python3 -I tools/fastbuild/check_facts.py tools/next100/${id}. If it prints PASS, return ok. If a category is now under its count, or a topic has no fact, return failed with reason "short: <the check_facts lines>". In notes write "none".`
+Remove each of them and add nothing (also remove their ids from EVIDENCE and TOPICS, if facts.py has them). Then run python3 -I tools/fastbuild/check_facts.py tools/next100/${id}. If it prints PASS, return ok. If a category is now under its count, or a topic has no fact or too few, return failed with reason "short: <the check_facts lines>". In notes write "none".`
       : `${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.factFix)}
 The fact gate cut these facts from tools/next100/${id}/facts.py: ${JSON.stringify(g.cut)}. Short segments: ${JSON.stringify(g.short)}.
-Remove each cut fact. Add a fact only where check_facts would otherwise fail the segment's count: drop, do not replace, while the count holds. Each added fact is a number, order, role or case rule from an official source recorded (dated) in sources.md, never a new definition, and passes the level test in tools/fastbuild/BUILDER.md section 2 with its subject covered. If the sheet has EVIDENCE, remove the cut facts' passages and add one for each new fact; ${REVIEW} quotes tools/next100/${id} must print PASS quotes. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS. In notes, list the ids of the facts you added, comma-separated, or "none".`,
+Remove each cut fact. Add a fact only where check_facts would otherwise fail a segment's count or a topic (no fact, or too few for its questions): drop, do not replace, while the counts hold. Each added fact is a number, order, role or case rule from an official source recorded (dated) in sources.md, never a new definition, and passes the level test in tools/fastbuild/BUILDER.md section 2 with its subject covered. If the sheet has EVIDENCE, remove the cut facts' passages and add one for each new fact; ${REVIEW} quotes tools/next100/${id} must print PASS quotes. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS. In notes, list the ids of the facts you added, comma-separated, or "none".`,
       { label: `fact-fix:${id}:${round}`, phase: 'Fact gate', schema: STEP, model: BUILD_MODEL })
     if (last && fx && fx.status !== 'ok' && /short/i.test(fx.reason || '')) {
       // One top-up before deferring (Dec 7 2026: coa was one fact short in one segment and cpo
@@ -323,7 +327,7 @@ Remove these facts from tools/next100/${id}/facts.py and add nothing (also from 
 
   // Questions from approved facts only.
   const w = await agent(`${COMMON} ${ONLY(id)}
-Write the questions for exam "${id}": tools/fastbuild/BUILDER.md sections 4 and 5. The fact sheet tools/next100/${id}/facts.py is approved: every key is one of its facts and every source tag starts with that fact id. Do not add facts. Before handing off, read each category's options with the stems covered and rewrite any item whose key you can pick from form alone.
+Write the questions for exam "${id}": tools/fastbuild/BUILDER.md sections 4 and 5. The fact sheet tools/next100/${id}/facts.py is approved: every key is one of its facts and every source tag starts with that fact id. Do not add facts. ${RESUME.includes(id) ? 'The q_*.py files there hold this exam\'s questions from the earlier run, written from the same sheet: keep them, and change only what check_bank.py needs to pass, using the facts added since. ' : ''}Before handing off, read each category's options with the stems covered and rewrite any item whose key you can pick from form alone.
 ${DRAFT_IDS.includes(id) ? `The old draft's questions are in ${DRAFTS}/${id}/ (read only). Reuse one only when its key is an approved fact and it meets every rule in section 4, usually after rewriting its wrong options; write the rest new. If its review notes say the options gave the key away, do not carry those option sets over.\n` : ''}Lessons from earlier runs (Dec 2026): prefix every category key with the exam id; a US display name must not start with "New"; keep options that open with The/A/An under 25% of the bank; never add a search alias that opens your exam for another exam's name (check with tests/test-search-aliases.test.cjs); the stem states every condition the key depends on (the Act, the jurisdiction, the version, the deciding detail of the case); an explanation claims no more than the fact and its source say.
 Finish when python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts prints ALL PASS. ${PACKETS(id, 1, true)}. Return ok with the bank file path in notes, or failed with the reason.`,
     { label: `write:${id}`, phase: 'Write', schema: STEP, model: BUILD_MODEL })
@@ -432,7 +436,7 @@ log(`${ready.length} ready, ${failed.length} failed`)
 // Integrate only what passed every gate: removing a wired exam later means hand edits in about
 // 30 shared files (Dec 4 2026, autraffic). Eight exams per agent, pushed after each group, so a
 // long run that is stopped keeps every finished group.
-const RULES = `Rules for every commit and file: no model name anywhere (commit message, trailer, code comment, docs), no em dashes. Never edit lib/testSearch.ts or any search ranking code: a build adds only its own exam's aliases, and an alias that fails tests/test-search-aliases.test.cjs is removed, not worked around (Dec 3 2026: a ranking edit in a build PR was reverted). A test that counts a region's or group's exams is updated to the new count, never deleted. Open no PR and merge nothing.`
+const RULES = `Rules for every commit and file: no model name anywhere (commit message, trailer, code comment, docs), so no Co-Authored-By line in any commit: CLAUDE.md bans it and overrides a default that asks for one (Dec 21 2026: two agents added it). No em dashes. Never edit lib/testSearch.ts or any search ranking code: a build adds only its own exam's aliases, and an alias that fails tests/test-search-aliases.test.cjs is removed, not worked around (Dec 3 2026: a ranking edit in a build PR was reverted). A test that counts a region's or group's exams is updated to the new count, never deleted. Open no PR and merge nothing.`
 const integration = []
 if (ready.length) {
   phase('Integrate')

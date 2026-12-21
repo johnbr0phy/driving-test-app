@@ -15,9 +15,9 @@ const siteUrl = SITE_URL;
 
 const title = "Malaysia KPP01 Practice Test 2026 - Free JPJ Theory Test";
 const metaDescription =
-  "Free KPP01 practice test for the JPJ theory exam: 200 original questions, four 50-question mock tests with the 42-of-50 pass mark, every answer explained.";
+  "Try four 50-question KPP01 car mock tests with explanations. Preparing for the 70-question KPP Gabungan? Practise shared road rules here.";
 const description =
-  "Free practice for Malaysia's JPJ KPP01 computer theory test (Ujian Undang-Undang Bahagian 1) for a car licence: 200 original questions on road signs, road markings and traffic lights, traffic rules and right of way, speed and expressways, parking, licences and the law, defensive driving, and breakdowns and crashes. Four mock tests of 50 questions with the 42 of 50 pass mark, and five training sets.";
+  "Practise Malaysia's JPJ KPP01 car theory test with 200 questions across five training sets and four 50-question mocks. The car practice target is 42 out of 50. For KPP Gabungan, use these questions to revise shared topics alongside motorcycle study. The combined test requires 56 out of 70.";
 
 export const metadata: Metadata = {
   title,
@@ -46,11 +46,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How many questions are on the KPP01 theory test and what is the pass mark?",
-    a: "JPJ's KPP FAQ lists the car KPP01 computer test as 50 questions in 45 minutes, with 42 correct needed to pass. Since 29 August 2025, candidates on the combined motorcycle and car module (KPP Gabungan) sit one 70-question test in 1 hour 15 minutes and need 56 correct, which is 80%. The mock tests here are 50 questions with the 42 of 50 pass mark.",
+    a: "The four mocks here follow the car format of 50 questions in 45 minutes, with 42 correct to pass. JPJ gives candidates taking KPP Gabungan 75 minutes for 70 questions. You need 56 correct to pass that combined car and motorcycle test.",
+  },
+  {
+    q: "Can I use these mocks for KPP Gabungan?",
+    a: "Use them to revise road signs, traffic rules and hazards. You will also need to study motorcycle topics and practise the longer combined format. Your score here is for the car questions only.",
   },
   {
     q: "What topics does the KPP01 test cover?",
-    a: "Road signs, road markings and traffic lights, traffic rules and right of way, speed limits and expressway driving, parking, licences and the Road Transport Act, defensive driving and what to do after a breakdown or crash. Study guides say the 50-question test has three parts: 15 sign questions, 25 traffic rule questions and 10 on law, safety and KEJARA. JPJ does not publish a breakdown, so treat that as what guides say.",
+    a: "These car practice sets cover road signs, markings and traffic lights, right of way, speed limits, expressways, parking, licences, KEJARA, defensive driving and what to do after a breakdown or crash.",
   },
   {
     q: "What happens after I pass KPP01?",
@@ -79,7 +83,7 @@ const jsonLd = {
       offers: examOffers("mykpp", "MYR"),
       featureList: [
         "200 KPP01 practice questions",
-        "4 mock tests of 50 questions with the 42 of 50 pass mark",
+        "4 car mock tests of 50 questions each, with a target of 42 correct",
         "5 training sets by topic",
         "Instant feedback with explanations",
         "Auto-save progress",
@@ -126,7 +130,7 @@ export default function MalaysiaKpp01LandingPage() {
           <ExamLandingHero
             dashboardHref="/malaysia-kpp/dashboard"
             shortName="KPP01"
-            subtitle="200 JPJ theory test questions. Four 50-question mock tests, 42 to pass. Free to start, no account needed."
+            subtitle="Free to start. Four 50-question car mocks, 42 to pass. For the 70-question KPP Gabungan, use these to revise shared road rules."
             shots={{ mobile: "/landing/mykpp-mobile.png", desktop: "/landing/mykpp-desktop.png" }}
           />
         </div>
@@ -147,7 +151,7 @@ export default function MalaysiaKpp01LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Train by Topic</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Five training sets cover every part of the KPP01 syllabus, from BERHENTI and BERI LALUAN signs to expressway emergency lanes. Questions you miss come back until you have mastered them.
+                Five training sets cover car theory, from BERHENTI and BERI LALUAN signs to expressway emergency lanes. Questions you miss come back until you have mastered them.
               </p>
             </div>
           </div>
@@ -156,9 +160,9 @@ export default function MalaysiaKpp01LandingPage() {
               <Monitor className="w-7 h-7 text-gray-500 dark:text-gray-400" />
             </div>
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Real-Length Mock Tests</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Car Mock Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests with the KPP01 pass mark of 42, so you can only drop eight. No question repeats across tests, and every answer explains the rule and the common wrong pick.
+                Each car mock has 50 questions. Aim for 42 correct and review the explanation for each answer. The combined KPP Gabungan exam requires 56 correct out of 70.
               </p>
             </div>
           </div>
@@ -171,10 +175,10 @@ export default function MalaysiaKpp01LandingPage() {
           <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
             <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-                Built on Malaysian Road Law
+                What the Car Mocks Cover
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                JPJ does not publish how many questions come from each topic. Study guides say the 50-question test has 15 sign questions, 25 on traffic rules and 10 on law, safety and KEJARA, so each mock test has 15 sign and marking questions, 25 on rules, speed, parking and hazards, and 10 on licences, law and emergencies. Every rule is Malaysia&apos;s own: left-hand traffic, the Malay sign wording, the 110 and 90 km/h national limits, expressway emergency lanes, KEJARA and the LDL and P licence conditions.
+                Each mock includes 15 questions on signs and markings, 25 on driving rules and hazards, and 10 on licences, law and emergencies. The percentages below show how we divide our practice questions. See the <a href="https://www.jpj.gov.my/wp-content/uploads/2025/10/FAQ-KPP-GABUNGAN-NEW.pdf#page=10" className="underline">JPJ guidance on test formats (PDF, page 10)</a> to check which exam you will sit.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -226,13 +230,13 @@ export default function MalaysiaKpp01LandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Learn the signs by shape, colour and word</h3>
               <p>
-                Signs are the biggest single topic. Yellow diamonds warn, red circles forbid and blue circles instruct; green guide signs are for tolled expressways and blue ones for other roads. Learn the Malay words too: BERHENTI, BERI LALUAN, IKUT KIRI, JALAN SEHALA, AWAS, KURANGKAN LAJU and TAMAT.
+                Signs are the largest topic in these mocks. Yellow diamonds warn, red circles forbid and blue circles instruct; green guide signs are for tolled expressways and blue ones for other roads. Learn the Malay words too: BERHENTI, BERI LALUAN, IKUT KIRI, JALAN SEHALA, AWAS, KURANGKAN LAJU and TAMAT.
               </p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Make a table of the numbers</h3>
               <p>
-                The test likes numbers: 110 km/h on expressways and 90 km/h on federal roads unless signed lower, a following gap of at least two seconds (double it in rain), a breath alcohol limit of 22 micrograms per 100 ml, a 2-year P licence, a minimum age of 17 for a car, and 24 hours to report a crash to the police.
+                Learn the usual speed limits of 110 km/h on expressways and 90 km/h on federal roads unless signed lower. Other numbers to remember include a following gap of at least two seconds (double it in rain), a breath alcohol limit of 22 micrograms per 100 ml, a 2-year P licence, a minimum age of 17 for a car, and 24 hours to report a crash to the police.
               </p>
             </div>
             <div>
@@ -242,9 +246,9 @@ export default function MalaysiaKpp01LandingPage() {
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Aim well above 42</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Check your progress</h3>
               <p>
-                With only eight mistakes allowed, aim for 46 or more in every mock test. Tigertest tracks your accuracy by topic, so drill the questions you missed, retrain the weakest set, then take all four tests back to back before your test day.
+                Review missed questions by topic, then try a different car mock. For KPP Gabungan, practise answering 70 questions in 75 minutes using combined car and motorcycle materials.
               </p>
             </div>
           </div>
@@ -275,7 +279,7 @@ export default function MalaysiaKpp01LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Get Your LDL?</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across every part of the KPP01 syllabus.</p>
+          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. Practise 200 car theory questions.</p>
           <ExamLandingCTA dashboardHref="/malaysia-kpp/dashboard" />
         </div>
       </div>

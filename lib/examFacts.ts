@@ -7313,18 +7313,18 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   mykpp: {
     answer:
-      "KPP01 is the computer theory test (Ujian Undang-Undang Bahagian 1) you pass before you get a Learner's Driving Licence in Malaysia. JPJ's KPP FAQ lists the car test as 50 multiple-choice questions in 45 minutes, with 42 correct needed to pass; since 29 August 2025 candidates on the combined motorcycle and car module sit 70 questions in 1 hour 15 minutes and need 56. You take a KPP01 class at a JPJ-registered driving institute first, and you must be at least 17 for a car licence. After passing you get an LDL, which lets you drive only under an institute instructor or a JPJ examiner.",
+      "KPP01 is the computer theory test (Ujian Undang-Undang Bahagian 1) for a learner's driving licence in Malaysia. Our four mocks follow the car format. If you are taking the combined car and motorcycle exam (KPP Gabungan), you have 75 minutes to answer 70 questions and need 56 correct. Check your format with your driving institute.",
     rows: [
-      { label: "Questions", value: "50 (car KPP01); 70 for KPP Gabungan" },
-      { label: "Pass mark", value: "42 of 50; 56 of 70 for KPP Gabungan" },
-      { label: "Time", value: "45 minutes; 1 h 15 min for KPP Gabungan" },
+      { label: "Questions", value: "50 for car practice, 70 for KPP Gabungan" },
+      { label: "Pass mark", value: "42 of 50 for car practice, 56 of 70 for KPP Gabungan" },
+      { label: "Time", value: "45 minutes for the car format, 75 minutes for KPP Gabungan" },
       { label: "Minimum age", value: "17 (class D car)" },
       { label: "Before the test", value: "KPP01 class at a JPJ-registered driving institute" },
       { label: "After passing", value: "Learner's Driving Licence (LDL), then circuit and road training" },
       { label: "Run by", value: "JPJ (Jabatan Pengangkutan Jalan)" },
     ],
-    basedOn: "JPJ KPP Gabungan FAQ and MyGOV driving licence guidance, checked October 2026",
-    source: { name: "MyGOV: Memohon lesen memandu", url: "https://www.malaysia.gov.my/my/categories/pengangkutan/lesen-memandu/memohon-lesen-memandu" },
+    basedOn: "JPJ KPP Gabungan FAQ (page 10) and MyGOV driving licence guidance",
+    source: { name: "JPJ KPP Gabungan FAQ (PDF, page 10)", url: "https://www.jpj.gov.my/wp-content/uploads/2025/10/FAQ-KPP-GABUNGAN-NEW.pdf#page=10" },
   },
   hkdrive: {
     answer:

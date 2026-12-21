@@ -1,0 +1,87 @@
+{
+ "runId": "2026-12-21-42c2c1",
+ "at": "2026-12-21T15:36:57.494Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 85
+ },
+ "checked": 43,
+ "blindChecked": 42,
+ "disagreements": 26,
+ "adjudicated": 43,
+ "findings": [
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-RUL-009",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "C"
+    ],
+    "confidence": "low",
+    "defensibleOthers": [
+     "B"
+    ],
+    "problem": "The question doesn't state the specific Ontario rule it means (for example, the required amount of solid hunter orange on the chest and back, and whether it must stay visible). Without that, option B (silver stripes) could also be argued to fail, since the rule calls for solid orange, and option C's answer depends on how much a small pack covers."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "medium",
+    "correctAnswer": [
+     "A"
+    ],
+    "reason": "O. Reg. 665/98 s. 26 requires a solid hunter orange garment covering at least 400 square inches above the waist, visible from all sides, plus a hunter orange head cover. The stem gives no areas or coverage facts, so several options turn on unstated details. A small pack (C) can hide orange from behind, stripes (B) could be argued to break the solid-colour requirement, and the explanation itself only says A 'may not qualify'. The independent examiner chose C and also found B defensible, which supports that no single option is clearly the answer.",
+    "fix": "Rewrite the stem: 'During a gun season for deer in Ontario, which upper-body garment fails the hunter orange rule in O. Reg. 665/98?' Options: A) A solid hunter orange vest covering about 300 square inches above the waist; B) A solid hunter orange vest covering 450 square inches above the waist, visible from all sides; C) A solid hunter orange jacket covering 600 square inches above the waist, visible from all sides; D) A solid hunter orange coat covering 800 square inches above the waist, visible from all sides. Key: A. Explanation: 'The garment must be solid hunter orange, cover at least 400 square inches above the waist and be visible from all sides, worn with a hunter orange head cover. A 300-square-inch vest is below the minimum.'"
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-EQP-001",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [],
+    "confidence": "medium",
+    "defensibleOthers": [
+     "A"
+    ],
+    "problem": "None of the four options is a firearm under the usual definition (the Criminal Code and most wildlife statutes exclude crossbows, slingshots, spears, and knives), so the question appears to have no correct answer as written. It also does not name a jurisdiction. The Fish and Wildlife Conservation Act, 1997 is an Ontario statute, and I could not verify its exact wording on firearms, so the question may rest on a definition I am not certain of. Crossbow is included as defensible only because a statute could define it as a firearm for hunting purposes."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "medium",
+    "correctAnswer": [
+     "A",
+     "C"
+    ],
+    "reason": "Section 1 of Ontario's Fish and Wildlife Conservation Act, 1997 defines a firearm broadly as a device that propels a projectile. The definition expressly includes bows, crossbows, air guns and pellet guns, so A is correct. A slingshot is also a device that propels a projectile, so C fits the same general definition, and I know of no exclusion for slingshots. Two options are therefore defensible.",
+    "fix": "Replace option C \"A slingshot\" with \"A snare\". Revise the explanation to: \"Section 1 of the Fish and Wildlife Conservation Act, 1997 defines a firearm as a device that propels a projectile, and it expressly includes a bow, crossbow, air gun and pellet gun. So firearm rules, such as the night-hunting and loaded-in-vehicle rules, apply to bows and crossbows too. A knife, a snare and a hand-held spear do not propel a projectile.\""
+   }
+  }
+ ],
+ "signalsCleared": 33
+}

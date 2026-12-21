@@ -29147,16 +29147,16 @@ const mykpp: ExamConfig = {
   copy: {
     guestPrompt: "to save your KPP01 progress and track every question you miss",
     trainingHeading: "Train by KPP01 topic",
-    trainingSub: "Five sets covering every part of the KPP01 syllabus, from road signs to expressway emergencies. Instant feedback, and missed questions come back until you master them.",
-    testsHeading: "Mock tests · 50 questions like the real KPP01, 42 to pass",
+    trainingSub: "Practise car theory across five sets, from road signs to expressway emergencies. Review missed questions as you go.",
+    testsHeading: "Car mock tests · 50 questions, 42 to pass",
     heroSubs: [
-      "Five topics, four real-length tests. Start with Road Signs.",
+      "Five training sets and four car mocks. Start with Road Signs.",
       "Master each set, then take a mock test.",
       "Keep going. Take a mock test to see where you stand.",
       "Review your mistakes, then retake any mock test you haven't passed.",
-      "All done. Book your KPP01 test.",
+      "Car practice complete. Check your exam format before booking.",
     ],
-    sourceLine: "Based on Malaysian road law and the JPJ KPP syllabus. Original questions; 50 per test, 42 to pass like the KPP01 computer test.",
+    sourceLine: "These KPP01 mocks follow the car format. For the 70-question KPP Gabungan, study motorcycle topics too. You need 56 correct on the combined exam.",
     analyticsKey: "mykpp",
   },
 };

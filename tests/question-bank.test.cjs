@@ -76,3 +76,27 @@ test('validates registry ids and uses the same authorization across engines', as
   assert.ok((await read(v2, { authorization: 'Bearer valid' })).bank.questions.every(q => !q.redacted));
   assert.ok((await read({ kind: 'v2', id: 'sat' })).fullAccess);
 });
+
+test('a recent bank revision never substitutes for current access', async () => {
+  const paid = { authorization: 'Bearer valid' };
+  const free = { authorization: 'Bearer free' };
+  for (const request of [
+    { kind: 'v1', id: 'huhorgasz' },
+    { kind: 'dmv', id: 'dmv', state: 'CA', language: 'en' },
+    { kind: 'v2', id: 'awssaa' },
+  ]) {
+    const { revision } = await read(request, paid);
+    assert.ok(revision);
+    const repeat = { ...request, revision };
+    assert.deepEqual(await read(repeat, paid), { unchanged: true });
+    assert.deepEqual(await read(repeat, free), await read(request));
+    await read(repeat, { authorization: 'Bearer invalid' }, 503);
+    assert.ok((await read({ ...request, revision: 'stale' }, paid)).bank);
+  }
+  const exam = { kind: 'v1', id: 'huhorgasz' };
+  const proof = { 'x-tigertest-classes': 'ABCDE:' + member };
+  const { revision } = await read(exam, proof);
+  assert.deepEqual(await read({ ...exam, revision }, proof), { unchanged: true });
+  assert.equal((await read({ ...exam, revision })).fullAccess, false);
+  assert.ok((await read({ kind: 'v1', id: 'moto', revision }, paid)).bank);
+});

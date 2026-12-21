@@ -118,3 +118,100 @@ All eight reviewer findings were confirmed and fixed in the q_*.py sources; IDs,
   listed or quoted (so Rule 174(d) does not apply); key stays 90 days under Section 4(a)(3).
 - MNA-028 and MNA-003: stems no longer repeat the key's "confidential" wording (now "NDAs" and
   "offering memorandum").
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.law.cornell.edu/uscode/text/15/77k
+
+https://www.finra.org/sites/default/files/NoticeDocument/p121304.pdf
+
+https://www.law.cornell.edu/cfr/text/17/230.506
+
+https://www.law.cornell.edu/cfr/text/17/230.502
+
+https://pages.stern.nyu.edu/adamodar/pdfiles/eqnotes/packet2bshort.pdf
+
+https://pages.stern.nyu.edu/~adamodar/pdfiles/cfovhds/cfpacket1spr24.pdf
+
+https://courts.delaware.gov/Opinions/Download.aspx?id=377520
+
+https://www.irs.gov/businesses/small-businesses-self-employed/sale-of-a-business
+
+https://www.justice.gov/atr/page/file/1312771/dl?inline=
+
+https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150
+
+https://www.law.cornell.edu/uscode/text/15/18a
+
+https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch25.pdf
+
+https://www.law.cornell.edu/cfr/text/17/230.430
+
+https://www.law.cornell.edu/cfr/text/17/230.134
+
+https://www.finra.org/rules-guidance/rulebooks/finra-rules/5141
+
+https://www.law.cornell.edu/cfr/text/17/240.14e-2
+
+https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241
+
+https://www.law.cornell.edu/cfr/text/17/240.14e-5
+
+- Securities Act of 1933, Section 11, read 2026-12-21. https://www.law.cornell.edu/uscode/text/15/77k
+  SERIES79-DDG-017
+
+- FINRA Regulatory Notice 10-22, read 2026-12-21. https://www.finra.org/sites/default/files/NoticeDocument/p121304.pdf
+  SERIES79-DDG-023
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/230.506
+  SERIES79-EXM-002
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/230.502
+  SERIES79-EXM-002
+
+- Aswath Damodaran, NYU Stern, Relative Valuation, read 2026-12-21. https://pages.stern.nyu.edu/adamodar/pdfiles/eqnotes/packet2bshort.pdf
+  SERIES79-FIN-041
+
+- Aswath Damodaran, NYU Stern, Corporate Finance, Spring 2024, read 2026-12-21. https://pages.stern.nyu.edu/~adamodar/pdfiles/cfovhds/cfpacket1spr24.pdf
+  SERIES79-FIN-044
+
+- Delaware Court of Chancery, International Rail Partners v American Rail Partners, March 31, 2025, read 2026-12-21. https://courts.delaware.gov/Opinions/Download.aspx?id=377520
+  SERIES79-MNA-004, SERIES79-DDG-019, SERIES79-MNA-006
+
+- Internal Revenue Service, Sale of a business, read 2026-12-21. https://www.irs.gov/businesses/small-businesses-self-employed/sale-of-a-business
+  SERIES79-MNA-008
+
+- United States, Suspensory Effects of Merger Notifications and Gun Jumping, OECD contribution, November 2018, read 2026-12-21. https://www.justice.gov/atr/page/file/1312771/dl?inline=
+  SERIES79-MNA-010
+
+- FINRA Rule 5150, read 2026-12-21. https://www.finra.org/rules-guidance/rulebooks/finra-rules/5150
+  SERIES79-MNA-015, SERIES79-MNA-017
+
+- United States Code, Title 15, read 2026-12-21. https://www.law.cornell.edu/uscode/text/15/18a
+  SERIES79-MNA-025
+
+- Aswath Damodaran, Investment Valuation, chapter 25, read 2026-12-21. https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch25.pdf
+  SERIES79-MNA-026
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/230.430
+  SERIES79-PUB-001
+
+- Securities Act of 1933, Section 5, read 2026-12-21. https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77e.htm
+  SERIES79-PUB-001
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/230.134
+  SERIES79-PUB-006
+
+- FINRA Rule 5141, read 2026-12-21. https://www.finra.org/rules-guidance/rulebooks/finra-rules/5141
+  SERIES79-SYN-016
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/240.14e-2
+  SERIES79-TND-006
+
+- FINRA Rule 2241, read 2026-12-21. https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241
+  SERIES79-DAT-015
+
+- Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/240.14e-5
+  SERIES79-TND-007

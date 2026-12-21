@@ -536,14 +536,14 @@
     "state": "ALL",
     "questionId": "NCLE-INS-007",
     "category": "ncleInstruments",
-    "question": "Which slit lamp technique shows a cross-section of the cornea and the depth of a finding?",
+    "question": "Which slit lamp technique best locates a finding within the individual layers of the cornea?",
     "optionA": "Diffuse illumination",
     "optionB": "Retro-illumination",
     "optionC": "Optic section",
     "optionD": "Sclerotic scatter",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An optic section uses a narrow beam at an oblique angle to show a cross-section of the cornea and the depth of a finding."
+    "explanation": "An optic section uses a narrow, oblique beam to reveal the different corneal layers."
   },
   {
     "type": "NCLE",
@@ -1026,14 +1026,14 @@
     "state": "ALL",
     "questionId": "NCLE-PRE-018",
     "category": "nclePrefitting",
-    "question": "Which toric lens design is thin at the top and bottom and thicker across the middle?",
-    "optionA": "Prism-ballast",
+    "question": "Which toric lens stabilization design is also called double slab-off?",
+    "optionA": "Back-surface toricity",
     "optionB": "Thin-zone",
-    "optionC": "Peri-ballast",
-    "optionD": "Truncated prism-ballast",
+    "optionC": "Truncation",
+    "optionD": "Periballast",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A thin-zone toric lens is thin at the top and bottom and thicker across the middle. A prism-ballast lens is thin at the top and thick at the bottom."
+    "explanation": "Double slab-off is another name for thin-zone stabilization in a toric contact lens."
   },
   {
     "type": "NCLE",
@@ -1208,14 +1208,14 @@
     "state": "ALL",
     "questionId": "NCLE-PRE-031",
     "category": "nclePrefitting",
-    "question": "A patient with aniridia is troubled by bright light. Which lens can reduce the photophobia?",
-    "optionA": "Clear hyper-Dk rigid lens",
-    "optionB": "Clear daily disposable lens",
-    "optionC": "Tinted lens",
-    "optionD": "Orthokeratology lens",
+    "question": "In which pair of conditions may tinted contact lenses help manage photophobia?",
+    "optionA": "Astigmatism and presbyopia",
+    "optionB": "Aphakia and amblyopia",
+    "optionC": "Albinism and traumatic aniridia",
+    "optionD": "Anisometropia and myopia",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Tinted lenses can reduce photophobia in albinism and aniridia."
+    "explanation": "Tinted lenses may reduce light sensitivity in albinism. Relief has also been reported in traumatic aniridia."
   },
   {
     "type": "NCLE",
@@ -1250,14 +1250,14 @@
     "state": "ALL",
     "questionId": "NCLE-DIA-002",
     "category": "ncleDiagnostic",
-    "question": "What does the fitter do in a push-up test on a soft lens?",
-    "optionA": "Press the lens in through the upper lid",
-    "optionB": "Nudge the lens up across the lower limbus",
-    "optionC": "Slide the lens sideways onto the sclera",
-    "optionD": "Pinch the lens off and watch it reseat",
+    "question": "Which feature of a soft lens does the BCLA CLEAR push-up test assess after displacement?",
+    "optionA": "Extent of limbal overlap",
+    "optionB": "Speed of recovery",
+    "optionC": "Amount of rotational drift",
+    "optionD": "Direction of edge lift",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "For the push-up test the lens is nudged up across the lower limbus and its speed of return is watched."
+    "explanation": "The fitter displaces the lens across the lower limbus and observes how quickly it returns."
   },
   {
     "type": "NCLE",
@@ -1642,14 +1642,14 @@
     "state": "ALL",
     "questionId": "NCLE-DSP-006",
     "category": "ncleDispensing",
-    "question": "What describes planned replacement lenses?",
-    "optionA": "Worn once, then discarded",
-    "optionB": "Cleaned nightly, discarded on schedule",
-    "optionC": "Worn overnight for up to 30 days",
-    "optionD": "Cleaned nightly, kept until damaged",
+    "question": "A patient removes reusable soft lenses before the end of the replacement period. What care is required before reinsertion?",
+    "optionA": "Rinsing and storage in sterile saline",
+    "optionB": "Cleaning, rinsing and disinfection",
+    "optionC": "Cleaning and rinsing with rewetting drops",
+    "optionD": "Soaking in a daily surfactant cleaner",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Planned replacement lenses are removed, cleaned and disinfected each night and discarded on a set schedule."
+    "explanation": "Lenses intended for reuse must be cleaned, rinsed and disinfected after removal and before reinsertion using the recommended care system."
   },
   {
     "type": "NCLE",
@@ -1810,14 +1810,14 @@
     "state": "ALL",
     "questionId": "NCLE-DSP-018",
     "category": "ncleDispensing",
-    "question": "A patient reacts to multipurpose solution. Why does a hydrogen peroxide system suit this wearer?",
-    "optionA": "It needs no neutralizing",
-    "optionB": "It is preservative-free",
-    "optionC": "It works in ten minutes",
-    "optionD": "It needs no lens case",
+    "question": "Which component is absent from the Menicon 3% hydrogen peroxide solution described in FDA filing K191872?",
+    "optionA": "A phosphate buffer",
+    "optionB": "A preservative",
+    "optionC": "A stabilizing agent",
+    "optionD": "Sodium chloride",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Hydrogen peroxide systems are preservative-free, so they suit wearers who react to multipurpose solution."
+    "explanation": "The filing describes a preservative-free solution containing a stabilizer, sodium chloride and a phosphate buffer."
   },
   {
     "type": "NCLE",
@@ -1922,14 +1922,14 @@
     "state": "ALL",
     "questionId": "NCLE-DSP-026",
     "category": "ncleDispensing",
-    "question": "Which care products are never used on soft lenses?",
-    "optionA": "Hydrogen peroxide systems",
-    "optionB": "Rigid lens care products",
-    "optionC": "Sterile saline rinses",
-    "optionD": "Multipurpose solutions",
+    "question": "Under the Precision7 package insert, what must a solution sold for rigid lenses also be labeled for before it can be considered for this lens?",
+    "optionA": "Use with overnight wear lenses",
+    "optionB": "Use with soft contact lenses",
+    "optionC": "Use with plasma-treated lenses",
+    "optionD": "Use with hybrid contact lenses",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Rigid lens care products are never used on soft lenses."
+    "explanation": "A product labeled solely for rigid lenses can injure the cornea if used with soft lenses. Check for an explicit soft-lens indication."
   },
   {
     "type": "NCLE",
@@ -1978,14 +1978,14 @@
     "state": "ALL",
     "questionId": "NCLE-DSP-030",
     "category": "ncleDispensing",
-    "question": "With what is a lens case rinsed?",
-    "optionA": "Warm tap water",
-    "optionB": "Fresh disinfecting solution",
-    "optionC": "Bottled drinking water",
-    "optionD": "Boiled, cooled water",
+    "question": "What does the Optimum Infinite label recommend for rinsing and drying the lens case?",
+    "optionA": "Fresh sterile rinsing solution, then towel drying",
+    "optionB": "Fresh sterile rinsing solution, then air drying",
+    "optionC": "Distilled water, then air drying",
+    "optionD": "Distilled water, then towel drying",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The lens case is rinsed with fresh solution, never with tap water."
+    "explanation": "Use fresh sterile rinsing solution for the case and let it air dry."
   },
   {
     "type": "NCLE",
@@ -2118,14 +2118,14 @@
     "state": "ALL",
     "questionId": "NCLE-DSP-040",
     "category": "ncleDispensing",
-    "question": "A patient's plasma-treated rigid lenses are sent for in-office polishing. What is the risk?",
-    "optionA": "Lens edge is thickened",
-    "optionB": "Material's Dk is lowered",
-    "optionC": "Handling tint is bleached",
-    "optionD": "Plasma treatment is worn away",
+    "question": "Which combination describes the effect of oxygen plasma treatment on a scleral lens surface?",
+    "optionA": "Greater wettability and a larger wetting angle",
+    "optionB": "Lower wettability and a smaller wetting angle",
+    "optionC": "Lower wettability and a larger wetting angle",
+    "optionD": "Greater wettability and a smaller wetting angle",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Abrasive cleaners and in-office polishing wear away a plasma-treated rigid lens surface."
+    "explanation": "Oxygen plasma creates a more hydrophilic surface, improving wettability and reducing the wetting angle."
   },
   {
     "type": "NCLE",
@@ -2370,14 +2370,14 @@
     "state": "ALL",
     "questionId": "NCLE-FOL-018",
     "category": "ncleFollowUp",
-    "question": "Translucent spheres sit between a soft lens and the cornea and leave small pits in the epithelium. What are they?",
+    "question": "After overnight lens wear, translucent deposits between the lens and cornea leave shallow depressions when removed. What are they?",
     "optionA": "Epithelial microcysts",
     "optionB": "Mucin balls",
     "optionC": "Endothelial blebs",
     "optionD": "Lipid deposits",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Mucin balls are translucent spheres trapped between the lens and the cornea that leave small pits in the epithelium."
+    "explanation": "Mucin balls can collect under the lens and leave small depressions in the corneal surface."
   },
   {
     "type": "NCLE",
@@ -2468,14 +2468,14 @@
     "state": "ALL",
     "questionId": "NCLE-FOL-025",
     "category": "ncleFollowUp",
-    "question": "Which refit helps vascularized limbal keratitis in a rigid lens wearer?",
-    "optionA": "Lens that covers the limbus",
-    "optionB": "Same lens in a higher-Dk material",
-    "optionC": "Same lens with a thicker edge",
-    "optionD": "Same lens with plasma treatment",
+    "question": "For a rigid lens wearer with vascularized limbal keratitis, which pair of lens parameters does the CLEAR report suggest modifying?",
+    "optionA": "Lens diameter and peripheral curves",
+    "optionB": "Lens diameter and center thickness",
+    "optionC": "Center thickness and surface treatment",
+    "optionD": "Peripheral curves and surface treatment",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Vascularized limbal keratitis is managed by changing the lens diameter or peripheral curves, cutting wear time, or refitting in a lens that covers the limbus."
+    "explanation": "The CLEAR report names lens diameter and peripheral curve design as adjustments for vascularized limbal keratitis."
   },
   {
     "type": "NCLE",

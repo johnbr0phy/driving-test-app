@@ -107,8 +107,8 @@ Q = [
      "Flexion", ["Extension", "Rotation", "Abduction"],
      "Flexion decreases the joint angle in the sagittal plane, as in the knee bending during a squat descent.",
      "OpenStax A&P 2e 9.5"),
-    ("A 9-year-old is learning a new lift. Which approach does the NSCA youth statement suggest?",
-     "Start light, add weight gradually", ["Start heavy to speed adaptation", "Start at 1RM to set a baseline", "Start at a machine's max load"],
-     "All youth training should begin with a light load and progress gradually while learning proper technique.",
+    ('A 9-year-old has learned proper lifting technique with light loads. As strength improves, what range of resistance increases does the NSCA youth statement suggest?',
+     '5 to 10%', ['1 to 3%', '10 to 15%', '15 to 20%'],
+     'The NSCA recommends starting light and increasing resistance gradually by 5 to 10% as strength improves.',
      "NSCA youth position statement 2009"),
 ]

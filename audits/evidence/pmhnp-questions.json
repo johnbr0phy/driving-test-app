@@ -1,0 +1,294 @@
+{
+  "bank": "data/pmhnp-questions.json",
+  "sources": "tools/next100/pmhnp/sources.md",
+  "items": {
+    "PMHNP-ETH-030": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.aafp.org/pubs/afp/issues/2018/0701/p40.html",
+          "edition": "AAFP Evaluating Medical Decision-Making Capacity in Practice, 2018",
+          "locator": "Evaluation, Initial steps",
+          "quote": "The first step is to ensure that there are no communication barriers impairing the patient's ability to understand information and communicate with the physician. These might include physical barriers, such as hearing and vision impairments, dysarthria, or dysphagia.9 Language barriers may also be present",
+          "claim": "The clinician first checks whether language, hearing or other communication barriers interfere with understanding. Reversible medical causes are considered next."
+        },
+        {
+          "url": "https://www.aafp.org/pubs/afp/issues/2018/0701/p40.html",
+          "edition": "AAFP Evaluating Medical Decision-Making Capacity in Practice, 2018",
+          "locator": "Clinical recommendations",
+          "quote": "This should include an assessment of any language or communication barriers interfering with the patient's understanding; identification and treatment of any reversible causes of incapacity",
+          "claim": "The clinician first checks whether language, hearing or other communication barriers interfere with understanding. Reversible medical causes are considered next."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "186220e94e6fd1232428ff35030cc894fb866cdbfaea1be5d29cb208e08ca68a",
+        "reviewer": "independent-source-reader",
+        "reason": "AAFP checks communication barriers such as language or hearing first. Looking for reversible medical causes follows, then a directed interview and a formal assessment if needed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aafp.org/pubs/afp/issues/2018/0701/p40.html": "b095a468514d7da5746b0f9f5c241f3f2c749ad2c36688d1670ceca4c9b42816"
+      }
+    },
+    "PMHNP-EMR-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23962.pdf",
+          "edition": "DEA final rule amending 21 CFR 1306.07, November 25, 2026",
+          "locator": "Paragraph (a)(1), PDF p. 5",
+          "quote": "The practitioner is separately registered with DEA as an opioid treatment program.",
+          "claim": "Routine outpatient dispensing requires registration as an opioid treatment program. Paragraph (b) separately permits dispensing to initiate treatment under specified conditions."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23962.pdf",
+          "edition": "DEA final rule amending 21 CFR 1306.07, November 25, 2026",
+          "locator": "Paragraph (b), PDF p. 5",
+          "quote": "(b) Nothing in this section shall prohibit a practitioner, who is not specifically registered to conduct an opioid treatment program, from dispensing (but not prescribing) narcotic drugs, in accordance with applicable Federal, State, and local laws relating to controlled substances, to one person or for one person’s use at one time for the purpose of initiating maintenance treatment or detoxification treatment (or both).",
+          "claim": "Routine outpatient dispensing requires registration as an opioid treatment program. Paragraph (b) separately permits dispensing to initiate treatment under specified conditions."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec8-12.pdf",
+          "edition": "42 CFR 8.12, 2025",
+          "locator": "Paragraph (h)(2)(i), PDF p. 5",
+          "quote": "Currently the following MOUD will be considered to be approved by the Food and Drug Administration for use in the treatment of OUD: (i) Methadone;",
+          "claim": "Routine outpatient dispensing requires registration as an opioid treatment program. Paragraph (b) separately permits dispensing to initiate treatment under specified conditions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ff0624cf2999777e7e3955f3a6ba1a19e01b49a7a12f4411f0a8cfa14abf325",
+        "reviewer": "independent-source-reader",
+        "reason": "Effective November 25, 2026, amended paragraph (a)(1) specifies opioid treatment program registration. Pharmacy, clinic and individual registration alone do not meet this requirement. The initiation exception in (b) does not cover routine maintenance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23962.pdf": "daa5ae8c712a8325768d04048ee50e222c317cb7dba14eefa0695cae44bf4d36",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec8-12.pdf": "1840981e35e106946fdb16c074a8c6c0b58907e86b2e58a5ffb511bc02ef8f88"
+      }
+    },
+    "PMHNP-ETH-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-512.pdf",
+          "edition": "45 CFR 164.512, 2025",
+          "locator": "Paragraph (j)(1)(i), PDF p. 8",
+          "quote": "A covered entity may, consistent with applicable law and standards of ethical conduct, use or disclose protected health information, if the covered entity, in good faith, believes the use or disclosure: (i)(A) Is necessary to prevent or lessen a serious and imminent threat to the health or safety of a person or the public; and (B) Is to a person or persons reasonably able to prevent or lessen the threat, including the target of the threat;",
+          "claim": "Consistent with applicable law and ethical standards, the PMHNP may inform someone reasonably able to prevent or lessen the threat. That person may be the target."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "839639c841b3af0445caa4b1da9cb4bde1ad0eea7e38fd592084088a26a30662",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 164.512(j)(1)(i) permits disclosure to a person reasonably able to avert or lessen the serious imminent threat, including the target. Kinship, care responsibility and investigative powers alone do not establish that ability.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-512.pdf": "d17c0e0fcd057385a45a211d190bee09c6ff8861c203ccc7d89b94290cd5dff9"
+      }
+    },
+    "PMHNP-ASM-019": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf",
+          "edition": "FDA Zoloft prescribing information, 2023",
+          "locator": "Section 5.7, PDF p. 8",
+          "quote": "The pupillary dilation that occurs following use of many antidepressant drugs including ZOLOFT may trigger an angle closure attack in a patient with anatomically narrow angles who does not have a patent iridectomy. Avoid use of antidepressants, including ZOLOFT, in patients with untreated anatomically narrow angles.",
+          "claim": "Sertraline may dilate the pupils. This can precipitate an attack in someone with untreated narrow angles."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24249ef3b8e1b50696d712e3bf4b77f1db3ef8f5e835f74a9253bda9a4e983d4",
+        "reviewer": "independent-source-reader",
+        "reason": "FDA section 5.7 identifies sertraline-associated dilation as the trigger in susceptible narrow angles. Constriction is the opposite effect and tear output and retinal flow are outside the warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf": "6b868f4348c384ef4acdbc7634667af6b10e37a4daf603e511b652cb0d893e68"
+      }
+    },
+    "PMHNP-ASM-022": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Quick-Reference-Guide.pdf",
+          "edition": "VA/DoD PTSD Quick Reference Guide, 2023",
+          "locator": "Recommendations 1 and 2, PDF p. 3",
+          "quote": "When screening for PTSD, we suggest using the Primary Care PTSD Screen for DSM-5. Weak for Reviewed, New-replaced 2. For confirmation of the diagnosis of PTSD, we suggest using a validated structured clinician-administered interview, such as the Clinician-Administered PTSD Scale or PTSD Symptom Scale - Interview Version.",
+          "claim": "VA/DoD suggests the Primary Care PTSD Screen for DSM-5 for screening. A structured interview can confirm the diagnosis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52172ddc811e28512b424c4a475905f5842b9e371364a15a88d4c644d58d448c",
+        "reviewer": "independent-source-reader",
+        "reason": "VA/DoD suggests the Primary Care PTSD Screen for initial case finding. The clinician scale and symptom interview serve confirmation and the Checklist is outside this screening recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Quick-Reference-Guide.pdf": "24d849475a38a6d5319be1fb38c2883f2f5c84c9bd0232d640562147514db16f"
+      }
+    },
+    "PMHNP-ASM-024": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.aafp.org/pubs/afp/issues/2022/0800/generalized-anxiety-disorder-panic-disorder.html",
+          "edition": "AAFP Generalized Anxiety Disorder and Panic Disorder in Adults, 2022",
+          "locator": "Tables and figures",
+          "quote": "PHQ-PD Screening Tool for Panic Disorder",
+          "claim": "The symptoms suggest panic attacks. The PHQ-PD screens for panic disorder."
+        },
+        {
+          "url": "https://www.aafp.org/pubs/afp/issues/2022/0800/generalized-anxiety-disorder-panic-disorder.html",
+          "edition": "AAFP Generalized Anxiety Disorder and Panic Disorder in Adults, 2022",
+          "locator": "Panic disorder diagnostic criteria",
+          "quote": "Palpitations, pounding heart, or accelerated heart rate. Sweating. Trembling or shaking. Sensations of shortness of breath or smothering. Feelings of choking. Chest pain or discomfort. Nausea or abdominal distress. Feeling dizzy, unsteady, light-headed, or faint. Chills or heat sensations. Paresthesias (numbness or tingling sensations). Derealization (feelings of unreality) or depersonalization (being detached from oneself). Fear of losing control or “going crazy.” Fear of dying.",
+          "claim": "The symptoms suggest panic attacks. The PHQ-PD screens for panic disorder."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5dc122f392862609e2760fdb34609c2576dc5e6b58ff4c91d914a42e6e0f3ed8",
+        "reviewer": "independent-source-reader",
+        "reason": "AAFP lists racing heart and fear of dying among panic symptoms and identifies PHQ-PD for panic screening. GAD-2, PC-PTSD-5 and the Mood Disorder Questionnaire screen for other conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aafp.org/pubs/afp/issues/2022/0800/generalized-anxiety-disorder-panic-disorder.html": "b0dbc5c6953d3575903fc6d185dee97d756c14d9fb40ebbee7822e1b130e0e26"
+      }
+    },
+    "PMHNP-EMR-017": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://uspstf.ahrq.gov/uspstf/draft-recommendation/unhealthy-alcohol-use-adolescents-adults-behavioral-counseling-interventions",
+          "edition": "USPSTF draft recommendation on unhealthy alcohol use, August 2025",
+          "locator": "Behavioral counseling interventions",
+          "quote": "Most interventions were brief, 15 minutes or less and completed in a single session.",
+          "claim": "Most interventions consisted of a single session lasting no more than 15 minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ea940fbf9e339126aaf5df0d34a11e4b8f70259847770c91cf095b589fb6e48",
+        "reviewer": "independent-source-reader",
+        "reason": "The August 2025 draft states that most interventions used one session lasting at most 15 minutes. Both two-session choices exceed its count and the longer single session exceeds its duration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://uspstf.ahrq.gov/uspstf/draft-recommendation/unhealthy-alcohol-use-adolescents-adults-behavioral-counseling-interventions": "701464e3b37ed3d39360d831585c3adb150e2a72b516d817185ee08afc1c7784"
+      }
+    },
+    "PMHNP-ETH-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://bja.ojp.gov/sites/bja/files/media/document/mhguidancepdf.pdf",
+          "edition": "HHS HIPAA Privacy Rule and Sharing Information Related to Mental Health",
+          "locator": "General rule and exception, PDF p. 3",
+          "quote": "Generally, the Privacy Rule applies uniformly to all protected health information, without regard to the type of information. One exception to this general rule is for psychotherapy notes",
+          "claim": "The Privacy Rule generally applies equally across types of protected health information. Psychotherapy notes are an exception."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2655b3a67d376b7ea2280cc9671938b444a019cba326d125b8b075312c5b872",
+        "reviewer": "independent-source-reader",
+        "reason": "HHS describes generally uniform protection across health records and makes an exception for psychotherapy notes. These records fall outside that exception and have no separate general restrictions on treatment or payment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://bja.ojp.gov/sites/bja/files/media/document/mhguidancepdf.pdf": "d7b4dd4c0b088e3962b5c6c81ec42a78bc06807d9e31af61ea57dbb628f0b948"
+      }
+    },
+    "PMHNP-PSY-004": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.currytbcenter.ucsf.edu/sites/default/files/2023-11/2b_SAMHSA%20Motivation%20Interviewing%20and%20Substance%20Use%20Disorder%20TXHandout.pdf",
+          "edition": "SAMHSA Using Motivational Interviewing in Substance Use Disorder Treatment",
+          "locator": "DARN-CAT, PDF p. 4",
+          "quote": "Providers can remember to listen for different types of change talk using the acronym DARN-CAT: Desire, Ability, Reason, Need, Commitment, Activation, and Taking steps.",
+          "claim": "The client expresses a necessity for change without making a pledge to act."
+        },
+        {
+          "url": "https://www.currytbcenter.ucsf.edu/sites/default/files/2023-11/2b_SAMHSA%20Motivation%20Interviewing%20and%20Substance%20Use%20Disorder%20TXHandout.pdf",
+          "edition": "SAMHSA Using Motivational Interviewing in Substance Use Disorder Treatment",
+          "locator": "Examples, PDF p. 5",
+          "quote": "Need Statements about the need to change: “What needs to happen for you to feel ready to give up cocaine?” “How important is it for you to stop smoking?”",
+          "claim": "The client expresses a necessity for change without making a pledge to act."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ddc4e18cbf46a4be9668d71c17618ad9e2db5fe8c4e1ffa8309bf1466a67ed7",
+        "reviewer": "independent-source-reader",
+        "reason": "In the SAMHSA model a statement of necessity expresses need. The speaker describes having to change without expressing a preference, assessing ability or pledging action.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.currytbcenter.ucsf.edu/sites/default/files/2023-11/2b_SAMHSA%20Motivation%20Interviewing%20and%20Substance%20Use%20Disorder%20TXHandout.pdf": "023c81b7064997f44cc9a57ec0cd2dd71e9bc6538c7000938a80982c547baac4"
+      }
+    }
+  }
+}

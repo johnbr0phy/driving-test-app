@@ -96,3 +96,51 @@ Every question in this bank is original, written for Tigertest from the facts on
 - Prevalence figures, study percentages, relative risks and sensitivity and specificity values (single-study or review statistics).
 - Extended-release naltrexone opioid-free interval: only a case-based figure (up to 14 days) was read; left out.
 - ANCC fees, eligibility details and renewal: format facts only, kept for the landing and FAQs, never in questions.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.aafp.org/pubs/afp/issues/2018/0701/p40.html
+
+https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23962.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec8-12.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-512.pdf
+
+https://www.aafp.org/pubs/afp/issues/2022/0800/generalized-anxiety-disorder-panic-disorder.html
+
+https://uspstf.ahrq.gov/uspstf/draft-recommendation/unhealthy-alcohol-use-adolescents-adults-behavioral-counseling-interventions
+
+https://bja.ojp.gov/sites/bja/files/media/document/mhguidancepdf.pdf
+
+- AAFP Evaluating Medical Decision-Making Capacity in Practice, 2018, read 2026-12-21. https://www.aafp.org/pubs/afp/issues/2018/0701/p40.html
+  PMHNP-ETH-030
+
+- DEA final rule amending 21 CFR 1306.07, November 25, 2026, read 2026-12-21. https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23962.pdf
+  PMHNP-EMR-014
+
+- 42 CFR 8.12, 2025, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol1/pdf/CFR-2025-title42-vol1-sec8-12.pdf
+  PMHNP-EMR-014
+
+- 45 CFR 164.512, 2025, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-512.pdf
+  PMHNP-ETH-015
+
+- FDA Zoloft prescribing information, 2023, read 2026-12-21. https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf
+  PMHNP-ASM-019
+
+- VA/DoD PTSD Quick Reference Guide, 2023, read 2026-12-21. https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Quick-Reference-Guide.pdf
+  PMHNP-ASM-022
+
+- AAFP Generalized Anxiety Disorder and Panic Disorder in Adults, 2022, read 2026-12-21. https://www.aafp.org/pubs/afp/issues/2022/0800/generalized-anxiety-disorder-panic-disorder.html
+  PMHNP-ASM-024
+
+- USPSTF draft recommendation on unhealthy alcohol use, August 2025, read 2026-12-21. https://uspstf.ahrq.gov/uspstf/draft-recommendation/unhealthy-alcohol-use-adolescents-adults-behavioral-counseling-interventions
+  PMHNP-EMR-017
+
+- HHS HIPAA Privacy Rule and Sharing Information Related to Mental Health, read 2026-12-21. https://bja.ojp.gov/sites/bja/files/media/document/mhguidancepdf.pdf
+  PMHNP-ETH-010
+
+- SAMHSA Using Motivational Interviewing in Substance Use Disorder Treatment, read 2026-12-21. https://www.currytbcenter.ucsf.edu/sites/default/files/2023-11/2b_SAMHSA%20Motivation%20Interviewing%20and%20Substance%20Use%20Disorder%20TXHandout.pdf
+  PMHNP-PSY-004

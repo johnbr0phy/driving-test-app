@@ -401,3 +401,11 @@ https://www.wa.gov.au/media/56469/download
 
 - UEEEL0039, Assessment Requirements, Release 2, read 2026-12-21. https://training.gov.au/TrainingComponentFiles/UEE/UEEEL0039_AssessmentRequirements_R2.pdf
   AUCAP-TST-007
+
+## Further checks, 2026-12-21
+
+- ERAC, Alterations and RCDs, version 1, 23 March 2022. https://www.erac.gov.au/wp-content/uploads/2022/05/ERAC_AdvisoryNote_RCDsClause2.6.3.2.5.pdf
+  AUCAP-ERT-022, AUCAP-ERT-023
+
+- Building Commission NSW, Equipotential bonding showers and bathrooms, advisory note 7/2023. https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-standards-rules-and-notes/equipotential-bonding-showers-and-bathrooms
+  AUCAP-SPL-013, AUCAP-SPL-014, AUCAP-SPL-018

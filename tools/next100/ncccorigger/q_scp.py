@@ -59,10 +59,10 @@ Q = [
  "The hook goes directly over the load's center of gravity, even when that is not the middle of the load.",
  "F224 SLAC lift requirements 2025, 2.5; DOE TR244C p46; BNL workbook p12, asymmetric loads"),
 # electrical hazards
-("Under OSHA's crane rules, who must confirm that a power line is deenergized before it stops being presumed energized?",
+('Under OSHA crane rules, whose confirmation of deenergization and visible grounding at the worksite can end the presumption that a power line is live?',
  "Utility owner or operator",
  ["Crane operator", "Controlling entity", "Site electrician"],
- "OSHA presumes a power line is energized unless the utility owner or operator confirms it is deenergized and it is visibly grounded at the worksite.",
+ 'The utility owner or operator must confirm that the line has been and remains deenergized and visibly grounded at the worksite.',
  "F013 RRM ch6 OSHA 1926.1408(e)"),
 ("The utility confirms a power line is deenergized. What else must be true at the worksite before OSHA stops presuming it energized?",
  "It is visibly grounded",

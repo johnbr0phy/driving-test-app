@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "473a91bcace8661a3bed2d0f345ef88712e7ba497c46e4233e01191bad052e55",
+        "revision": "4b79f41c68b26c47440b16ccfa1503ddfab4a1e2fdc8bdf60121fe632b16b434",
         "reviewer": "independent-jb-review",
         "reason": "Page 20 uses a strict greater-than-12-tonne GVM test. Only the 13 t rigid truck meets it and neither is a combination.",
         "math": "none",
@@ -43,7 +43,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "791733af95d4c1311ece579eb6d0050446a8098d7967307150afbd7c4853592a",
+        "revision": "ff13484ac589a905d378fa92719c80f506d0052d7d0fec8950f751b4ba1b0ca9",
         "reviewer": "independent-jb-review",
         "reason": "Page 39 includes 7.5 m in long vehicles. A rigid truck follows another long vehicle, with none of the multilane, overtaking or built-up-area exceptions. The other lengths start too early or too late.",
         "math": "none",
@@ -71,7 +71,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f1a9a0a970de9a29145b8a1d9d88a32e1ebfac94e8d30ee1e86f90f63caabe56",
+        "revision": "6bf5b97b223dd466ef2a7be1e49aacba5991a9412dfb43bcb41e68b2105ed073",
         "reviewer": "independent-jb-review",
         "reason": "The handbook bases clearance on the 80 km/h posted limit, above the 60 threshold. The lower travel speed cannot substitute the 1 m rule, and 1.2 m and 2 m are not the stated minimum.",
         "math": "none",
@@ -99,7 +99,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9dff582dfb00694404a84a2e2b974c85a8d7f138d423a972975ced378ab671ca",
+        "revision": "5711ee9594641a8c26ebc1b2dfeaf442792107c962e4531ea6a5fa465760939e",
         "reviewer": "independent-jb-review",
         "reason": "The specified mass is inclusive for the truck and buses are excepted on page 54. Neither is barred, eliminating all single-vehicle outcomes.",
         "math": "none",
@@ -127,7 +127,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "215b89f1bb6664b4d61a3c319f7dc37ca206ec0ae2f723d28a2b76c0d7ed46cb",
+        "revision": "edab202a4403859f5ed01c8fe719e499a99e4448914e2d1e233981e8502079a4",
         "reviewer": "independent-jb-review",
         "reason": "The default sign on page 54 bars trucks above 4.5 t for through trips. The only-route destination exception has no application and all higher threshold choices omit covered trucks.",
         "math": "none",
@@ -155,9 +155,100 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2acc9910664ee7e90f412e5bf2330ff91d3579293b6535912e1cf430ad61f0d8",
+        "revision": "6bd9520fbe2d2826b3fd1cd7c4ba5383e2aa7004e02f44b5137b1309c9841582",
         "reviewer": "independent-jb-review",
         "reason": "The ten-person minibus meets the capacity condition on page 56. Of these trips, only paid carriage supplies the hire or reward condition. The social trips have no business purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-SGN-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 57",
+          "quote": "B signals are attached to the traffic lights and show a white B on a black background. Some traffic lights have a red, yellow and white signal attached.",
+          "claim": "The three colours on this type of bus signal are red, yellow and white."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76f4fec78db807bc1d7616e659e89a6423286a0c9ac129073c09393bafb12e04",
+        "reviewer": "independent-jb-review",
+        "reason": "The three-colour signal on page 57 uses red, yellow and white. Each alternative includes green from an ordinary signal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-SGN-019": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 57",
+          "quote": "Shortly before the usual traffic signals change to green the B signal lights up white. Buses may proceed in any direction unless signs or markings indicate otherwise.",
+          "claim": "The white B signal permits a bus to turn either way in these circumstances."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9e5dfcd0761f25de2e8fe0ab6f686ebb75af3b035b47938e370e59978984f90f",
+        "reviewer": "independent-jb-review",
+        "reason": "The handbook allows a bus to proceed in any direction with the white B in the absence of signs or markings. Both turns follow, not just one or neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf": "c01ef1c10efaba4b8fb13efef45dcfaf42dae27bb9113f9566607d49860a5da4"
+      }
+    },
+    "AUHR-SGN-020": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 56",
+          "quote": "Other vehicle drivers should give way to a bus displaying the give way sign in a built-up area, when the bus is about to enter or proceed in the lane or line of traffic and the bus is in front of the driver. You are still required to obey the road rules when entering the traffic.",
+          "claim": "Give way to the bus ahead as it is about to enter your lane. The driver must also follow the road rules and indicate for at least five seconds."
+        },
+        {
+          "url": "https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf",
+          "edition": "Transport for NSW, Heavy Vehicle Driver Handbook, July 2022",
+          "locator": "Page 57",
+          "quote": "Indicate for at least five seconds before pulling out of a bus stop.",
+          "claim": "Give way to the bus ahead as it is about to enter your lane. The driver must also follow the road rules and indicate for at least five seconds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "823a512e49fd198ad845eda54f532942f1dfc3acc8e8763860b2c9035bc99745",
+        "reviewer": "independent-jb-review",
+        "reason": "The bus is ahead and entering from the left kerb with the sign, built-up area, appropriate lane and five seconds of indication specified. Give way before it enters. Neither wheel position nor speed is the trigger.",
         "math": "none",
         "official": true,
         "question": true,

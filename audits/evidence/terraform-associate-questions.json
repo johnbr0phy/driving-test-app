@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d315f9ea0bad54f2b68092ec805432b50c488ba67ca34105ffe4876ed2622147",
+        "revision": "25404bdf30422a2863feb19cbd9bbe71b241f83e17b8796afd6f7319b881f8b5",
         "reviewer": "independent-g3-review",
         "reason": "The lifecycle rule considers tags for initial creation and ignores them on later update plans, excluding update-only, both and neither.",
         "math": "none",
@@ -50,7 +50,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "54b071d1bbe45099858d0c0f6d090845b2c69dc2e28fc2033b8295d684caccd7",
+        "revision": "9898dc4341a4b096fc52179b3f69f207399268efbdde009793bbdbd7a9ab5d40",
         "reviewer": "independent-g3-review",
         "reason": "The resource ID first exists on creation. The postcondition evaluates that resource operation, so provider initialization and planning are too early and downstream completion is unnecessary.",
         "math": "none",
@@ -79,7 +79,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c4cc121675ba9058a41f86bacacb9da0ffa45764ad56677f4df0dfb48d2f93e5",
+        "revision": "132648f81d42a60884796047800fa460abaf9f2041d469c154b2f01c8262f562",
         "reviewer": "independent-g3-review",
         "reason": "Upgrade discards the old lock selection and picks the newest eligible provider. 2.2 qualifies, 3.0 violates the strict upper bound and deleting the lock file is unnecessary.",
         "math": "none",
@@ -107,7 +107,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cb82b646396d7ab928bf437d1f9e961097ccfaf125f632da3af674a9d887df91",
+        "revision": "32f9a4db877166c797667e1c27c41aba11566cfe2fcebb2d651da00b8a2ec87b",
         "reviewer": "independent-g3-review",
         "reason": "HashiCorp places the full public provider collection in the Terraform Registry. A private registry, mirror or release archive is not that cross-author catalog.",
         "math": "none",
@@ -135,7 +135,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b9d460a5201af1049cff6fdfda2dac0b0258bb63a9e8df107e38485e221e15be",
+        "revision": "7e489a2cda3ed4aebb09a3ab287531b42b115d84c5e09bb9360a7564ea7ac82e",
         "reviewer": "independent-g3-review",
         "reason": "The provisioner warning recommends configuration management. Remote execution wrapped in a module, local execution and file delivery all retain the discouraged provisioner mechanism.",
         "math": "none",
@@ -163,7 +163,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "49df76d0a9fef02dada98ffcb6b0924e30aa8277f27c30f49d8411cad8ea7115",
+        "revision": "33baf84cbe0f7b0c46974b2fee2d4b03918ca71c945b45b3ed2281b0580ca7ab",
         "reviewer": "independent-g3-review",
         "reason": "HashiCorp demonstrates state list -id returning a module-qualified address. Displaying a state entry or plan and pulling raw state do not implement that filter.",
         "math": "none",
@@ -198,7 +198,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "37b72a052361b066ee04763ae63bdee67619c1d39252edbe5a5691ec949b3c49",
+        "revision": "2a6b4e4806b91f9d2303b1438f0bfa0e597ed1c053ec55734002bae935aa63d4",
         "reviewer": "independent-g3-review",
         "reason": "Migration may ask for workspace confirmation. Force-copy suppresses that prompt, reconfiguration discards prior backend information and backend=false skips setup.",
         "math": "none",
@@ -233,7 +233,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a1c2eeb1003a8a11c1a3cb3caaf086837a34f797729423eff4442796d72e5d2b",
+        "revision": "7e91385fe808e51783af1ccb7ee633d92e2f67d1c773acd1ea91e2771e215198",
         "reviewer": "independent-g3-review",
         "reason": "Only readonly lockfile mode verifies recorded checksums without permitting updates. State locking and module retrieval controls do not impose this conflict.",
         "math": "none",
@@ -268,7 +268,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1b40a900c559540df94e8ebe22c24f06aeb2879df975a2458ef428b5d75f4f44",
+        "revision": "30b41be58a648ca2a67977f6b92d9b5d651ed58d074a46840eeae1db19df9681",
         "reviewer": "independent-g3-review",
         "reason": "Initialization for validation installs referenced providers and modules even without backend configuration. Skipping modules needs its own flag, ruling out the reduced sets.",
         "math": "none",
@@ -304,7 +304,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "efb3804d0792e4aa3ade5f8aa9b8987a7be9203b66bff2b064a19df80179e70e",
+        "revision": "6d678eb24decc9288f5201ab329532c380dfe7ce66704ded5ce5e3808dba1c47",
         "reviewer": "independent-g3-review",
         "reason": "The command checks configuration files with initialized dependencies. It expressly excludes external services, covering the state, backend and live API alternatives.",
         "math": "none",
@@ -332,7 +332,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1f50523fe63cc1d512308382fb4ecc7f8acecafebdf7e9575eaf9f5022a051ff",
+        "revision": "e6db37f8decc3aa53fdbdfde15efe702c01ead4f4333f9db57c02bbc2d64cae7",
         "reviewer": "independent-g3-review",
         "reason": "The plan documentation explicitly states cleartext storage despite terminal masking. The value is retained directly, without hashing, encryption or a file reference.",
         "math": "none",
@@ -360,7 +360,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "65e0490ff8021be0282f0746926417c8df8485611f87caccc8ec7afe5a225564",
+        "revision": "3f35270d3b67ad0f362f0233882fe7630eb2ab205b048ce92eb369396324429d",
         "reviewer": "independent-g3-review",
         "reason": "A requested replacement overrides an ordinary update. No conflict error, standalone state removal or preservation of the update is specified.",
         "math": "none",
@@ -395,7 +395,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "907b00d90c938d39bb2e10900157bbbfbac29a0c6df8a8605d69b1382a536e2b",
+        "revision": "61389df58285d551e8ebf562d154e37abf1dfdafad87f2ddcee347f5008c922d",
         "reviewer": "independent-g3-review",
         "reason": "Recursive traversal and a nonwriting failure exit need both flags. Diff displays changes and write=false only suppresses writes, while check without recursion skips subdirectories.",
         "math": "none",
@@ -408,6 +408,48 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://developer.hashicorp.com/terraform/cli/v1.12.x/commands/fmt": "0106c28252863b4d37ab55a17871c32ecfbf7aa9bff2c2808183f541296af4f2"
+      }
+    },
+    "TFA-CFG-041": {
+      "author": "writer-0",
+      "citations": [
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/manage-sensitive-data/write-only",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "Update write-only arguments with versions",
+          "quote": "Terraform does not store write-only arguments in state files, so Terraform has no way of knowing if a write-only argument value has changed. Because Terraform cannot track write-only argument values, it sends write-only arguments to the provider during every operation. Terraform also cannot create plan diffs for write-only arguments because it does not store those values in plan files.",
+          "claim": "Terraform tracks the version in state but discards the write-only value. Increment password_wo_version to tell the AWS provider to apply the new password."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/manage-sensitive-data/write-only",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "Update write-only arguments with versions",
+          "quote": "Terraform stores version arguments in state, and can track if a version argument changes.",
+          "claim": "Terraform tracks the version in state but discards the write-only value. Increment password_wo_version to tell the AWS provider to apply the new password."
+        },
+        {
+          "url": "https://developer.hashicorp.com/terraform/language/v1.12.x/manage-sensitive-data/write-only",
+          "edition": "HashiCorp Terraform v1.12.x",
+          "locator": "Update write-only arguments with versions",
+          "quote": "When you increment the password_wo_version argument, Terraform notices that change in its plan and notifies the aws provider. The aws provider then uses the new password_wo value to update the aws_db_instance resource.",
+          "claim": "Terraform tracks the version in state but discards the write-only value. Increment password_wo_version to tell the AWS provider to apply the new password."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a96163d52164baa90ce1dab46e6df40e7e10149b3f52a703d4e597d3b73a6ce7",
+        "reviewer": "independent-g3-review",
+        "reason": "The AWS example relies on a changed version to plan a password change. A write-only value alone triggers neither update, replacement nor an automatic version bump.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://developer.hashicorp.com/terraform/language/v1.12.x/manage-sensitive-data/write-only": "02d2e05bd3bdf9ccf50041181ba8e74e643122438f4d125edf195f28850f7968"
       }
     }
   }

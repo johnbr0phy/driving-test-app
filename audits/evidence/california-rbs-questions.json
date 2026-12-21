@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3fa70c3d12b0dffaa5c37e563c7ae78f46e79742c762fd04078f3a1880e54860",
+        "revision": "607d09ce335ed8a01a0f4f69e26c59c398cc234b387fbd514f3a1d045002ae6d",
         "reviewer": "independent-source-reader",
-        "reason": "Section 25602(a) covers any person who furnishes the drink or causes that service. The bartender furnishes it and the manager causes it, so neither acts alone for liability purposes and the licensee's absence excuses neither.",
+        "reason": "Section 25602(a) covers both furnishing and causing alcohol to be furnished. The bartender performs one and the manager the other, with no licensee-presence requirement.",
         "math": "none",
         "official": true,
         "question": true,
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "91cf6bd7c60bdc8444e75b65cf7cbcec134c35a55d53e505a1d75b3ed0714122",
+        "revision": "f8343b663a31de15df91a3db2188d0e47ef0a8cdb2581b1c39b93462425a3c3f",
         "reviewer": "independent-source-reader",
-        "reason": "The refusal guidance names the patron's other group members in addition to staff and managers. Limiting notice to the payer or person who reserved would omit companions, while nearby diners may be unrelated.",
+        "reason": "Section 165(l) adds other members of the patron's group after staff notification. It does not extend to neighboring tables or restrict notice to whoever pays or booked.",
         "math": "none",
         "official": true,
         "question": true,
@@ -56,34 +56,6 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.law.cornell.edu/regulations/california/4-CCR-165": "3d5d70d89fa25985612fab5770b984ce85fad1b4b9a1921ccbf3a5bc2bdce237"
-      }
-    },
-    "CRBS-LAW-031": {
-      "author": "earlier100-rbs",
-      "citations": [
-        {
-          "url": "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf",
-          "edition": "California ABC, On-Sale Licensee Informational Guide",
-          "locator": "Business and Professions Code 24200.5(a)",
-          "quote": "If a retail licensee has knowingly permitted the illegal sale, or negotiations for the sales, of controlled substances or dangerous drugs upon his or her licensed premises. Successive sales, or negotiations for sales, over any continuous period of time shall be deemed evidence of permission.",
-          "claim": "California names successive sales or negotiations for sales on the premises as evidence of permission. Completed transactions are unnecessary for the negotiations provision."
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "3229ad745216538623a0aeda6e995662aef8b10137e650b024b7a86b335be7de",
-        "reviewer": "independent-source-reader",
-        "reason": "Section 24200.5(a) deems successive negotiations on the licensed premises evidence even without a completed sale. A lone negotiation lacks repetition, while off-site purchases and sales next door concern the wrong premises.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-21",
-      "documents": {
-        "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf": "f43f7b056139211f210c51d3d480a57a014a87d79a3f8551438c7f031a59c5ae"
       }
     },
     "CRBS-MGT-005": {
@@ -99,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9e8ece3438a177af9a124a9312e8269d47ed1441ccfa9c6f217ee5ba33a28b35",
+        "revision": "45163db00c012fc1b5f042e18cc55e5bb1e30f0c496c825e42885c3e20e3c74a",
         "reviewer": "independent-source-reader",
-        "reason": "The definition in section 25663 expressly includes opening along with delivery, presentation and pouring. Taking the order, collecting payment and removing glassware are absent from the named actions.",
+        "reason": "The section 25663 definition expressly includes opening an alcoholic beverage. Taking an order, accepting payment and clearing glassware are different tasks outside that enumeration.",
         "math": "none",
         "official": true,
         "question": true,
@@ -112,6 +84,146 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.abc.ca.gov/education/merchant-education/on-sale-licensee-informational-guide/minors": "2507cc410f8e54835d78f1cebe1fd11e510ad779c236a1678da30da2800783b9"
+      }
+    },
+    "CRBS-INT-002": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.law.cornell.edu/regulations/california/4-CCR-165",
+          "edition": "California Code of Regulations, Title 4",
+          "locator": "Section 165(j)(1)",
+          "quote": "Avoiding service to obviously intoxicated patrons: (1) Use effective listening and visual cues to determine when patrons have become obviously intoxicated;",
+          "claim": "Listen to the patron and watch for changes in behavior. A bar tab or drink strength alone does not show how the person is acting."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c042349a7b2b54aae667080d3e0cea5ef219eb5a94f34d527723a58e975778ea",
+        "reviewer": "independent-source-reader",
+        "reason": "Title 4 section 165(j)(1) calls for listening and visual cues, captured by speech and movement. Drink count, duration seated and beverage strength lack that direct observation of behavior.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/california/4-CCR-165": "3d5d70d89fa25985612fab5770b984ce85fad1b4b9a1921ccbf3a5bc2bdce237"
+      }
+    },
+    "CRBS-LAW-018": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.abc.ca.gov/education/licensee-education/laws-and-liability/",
+          "edition": "California ABC, Laws and Liability",
+          "locator": "Liability table",
+          "quote": "The liability of licensees and their employees falls into three areas of law: criminal, administrative, and civil. One situation that could potentially result in all three types of liability is the sale of alcohol to a minor. Type of Liability Arena Penalty Criminal Court Fine, Community Service, Jail Administrative ABC Fine, Suspension, Revocation Civil Lawsuit Money Judgment",
+          "claim": "Jail is a criminal penalty. ABC can suspend a license in an administrative action. A civil suit can lead to a money judgment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8bb71fa7fd78366505d81f1d9520052f2008d5a7854b2d12776ec934bd923087",
+        "reviewer": "independent-source-reader",
+        "reason": "ABC maps jail to criminal court, license suspension to its administrative process and a money judgment to a civil suit. Each alternative misorders at least two consequences.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.abc.ca.gov/education/licensee-education/laws-and-liability/": "962ddd8b87639c3193b3bceff7a0e00091856d6e8b4942f85eb0ffb8aee65de9"
+      }
+    },
+    "CRBS-LAW-032": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf",
+          "edition": "California ABC, On-Sale Licensee Informational Guide",
+          "locator": "Business and Professions Code 24200.5(a)",
+          "quote": "If a retail licensee has knowingly permitted the illegal sale, or negotiations for the sales, of controlled substances or dangerous drugs upon his or her licensed premises. Successive sales, or negotiations for sales, over any continuous period of time shall be deemed evidence of permission.",
+          "claim": "Successive sales on the premises count as evidence of permission. This rule does not require proof that the licensee handled the drugs or took a share of the proceeds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "51a8bd940d3e934a68b0306ba5d906e71eec529b15ee8eb6f529ea921866a94b",
+        "reviewer": "independent-source-reader",
+        "reason": "Under 24200.5(a) successive on-premises sales supply evidence of permission. They do not themselves establish proceeds received, drug ownership or an employment relationship.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf": "f43f7b056139211f210c51d3d480a57a014a87d79a3f8551438c7f031a59c5ae"
+      }
+    },
+    "CRBS-MGT-008": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.abc.ca.gov/education/merchant-education/on-sale-licensee-informational-guide/minors",
+          "edition": "California ABC, On-Sale Licensee Informational Guide",
+          "locator": "Business and Professions Code 25663(a)",
+          "quote": "Every person who employs or uses the services of any person under the age of 21 years in or on that portion of any premises, during business hours, which are primarily designed and used for the sale and service of alcoholic beverages for consumption on the premises, is guilty of a misdemeanor.",
+          "claim": "The restriction covers work by anyone under 21 in the area mainly used to sell and serve alcohol during business hours. It applies even to stocking ice."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4f0628626875b17c510cd34b3ea2ee1ca9dccf92ea17e87dc300a36d789accc",
+        "reviewer": "independent-source-reader",
+        "reason": "The under-21 services restriction in 25663(a) applies during business hours to the area primarily for alcohol sales and service. Stocking ice there is covered, while meal, kitchen and general storage areas have other primary uses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.abc.ca.gov/education/merchant-education/on-sale-licensee-informational-guide/minors": "2507cc410f8e54835d78f1cebe1fd11e510ad779c236a1678da30da2800783b9"
+      }
+    },
+    "CRBS-LAW-031": {
+      "author": "earlier100-rbs",
+      "citations": [
+        {
+          "url": "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf",
+          "edition": "California ABC, On-Sale Licensee Informational Guide",
+          "locator": "Business and Professions Code 24200.5(a)",
+          "quote": "If a retail licensee has knowingly permitted the illegal sale, or negotiations for the sales, of controlled substances or dangerous drugs upon his or her licensed premises. Successive sales, or negotiations for sales, over any continuous period of time shall be deemed evidence of permission.",
+          "claim": "California names successive sales or negotiations for sales on the premises as evidence of permission. Completed transactions are unnecessary for the negotiations provision."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "128c2050416a70213e7c845bfd393e8d0cc5866188a298fc6cc1dd8339214fcb",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 24200.5(a) expressly treats successive on-premises negotiations for drug sales as evidence even before a sale is completed. A single negotiation lacks repetition and personal purchases or neighboring transactions miss the specified activity or premises.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf": "f43f7b056139211f210c51d3d480a57a014a87d79a3f8551438c7f031a59c5ae"
       }
     }
   }

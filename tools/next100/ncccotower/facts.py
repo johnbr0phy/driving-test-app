@@ -17,7 +17,7 @@ _ROWS = [
     ("F003", "SIT", "rule", "Ground under a crane must be firm, drained and graded so that, with supporting materials, the manufacturer's support and levelness requirements are met.", "OSHA 1926.1402(b)", "site setup and foundations"),
     ("F004", "SIT", "role", "The controlling entity must tell the crane user and operator about known hazards beneath the setup area, such as voids, tanks and utilities.", "OSHA 1926.1402(c)(2)", "site setup and foundations"),
     ("F005", "SIT", "rule", "The size and location of signs on a tower crane follow the manufacturer, or a registered professional engineer approves them in writing.", "OSHA 1926.1435(c)", "site setup and foundations"),
-    ("F006", "SIT", "number", "OSHA's power line precautions start when any part of the crane, load line or load could come within 20 feet of a line of up to 350 kV.", "OSHA 1926.1408(a)(2)", "power lines and site control"),
+    ("F006", "SIT", "number", "Before operations, assess at maximum working radius in the work zone whether any part of the crane, load line or load could come within 20 feet of a line of up to 350 kV.", "OSHA 1926.1408(a)(2)", "power lines and site control"),
     ("F007", "SIT", "rule", "Unless the utility confirms a power line is deenergized and visibly grounded, it is treated as energized.", "OSHA 1926.1408(e)", "power lines and site control"),
     ("F008", "SIT", "number", "When asked, the utility or line owner gives the line voltage within two working days.", "OSHA 1926.1408(c)", "power lines and site control"),
     ("F009", "SIT", "rule", "When work comes within 20 feet of a line, the measures include a planning meeting, nonconductive tag lines if tag lines are used, an elevated warning line or barricade, and at least one more such as a proximity alarm or dedicated spotter.", "OSHA 1926.1408(b)", "power lines and site control"),
@@ -130,7 +130,7 @@ _ROWS = [
     ("F126", "OPB", "number", "Neither the load nor the boom may be lowered so far that fewer than two full wraps of rope stay on the drum.", "OSHA 1926.1417(t)", "special conditions"),
     ("F127", "OPB", "number", "Each time a load of 90 percent or more of maximum line pull is handled, the brakes are tested by lifting the load a few inches and applying them.", "OSHA 1926.1417(s)", "special conditions"),
     ("F128", "OPB", "rule", "The operator may not leave the controls with a load suspended unless every listed condition is met, including staying next to the crane and barricading the fall zone.", "OSHA 1926.1417(e)", "special conditions"),
-    ("F129", "OPB", "rule", "Anyone who sees a safety problem gives the stop or emergency stop signal, and the operator obeys it whoever gives it.", "OSHA 1926.1417(y)", "special conditions"),
+    ("F129", "OPB", "rule", "Anyone who sees a safety problem gives the stop or emergency stop signal, and the operator obeys it whoever gives it. The warning goes to the operator or signal person.", "OSHA 1926.1417(y) and 1926.1419(j)", "special conditions"),
 
     # ---- TEC: Technical Knowledge (about 15%) ----
     ("F140", "TEC", "definition", "A tower crane uses a vertical mast or tower to hold a working boom (jib) up high, and the jib always rotates to swing loads.", "OSHA 1926.1401 definitions, Tower crane", "tower crane types and terms"),

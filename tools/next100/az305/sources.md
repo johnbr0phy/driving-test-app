@@ -617,6 +617,8 @@ https://learn.microsoft.com/en-us/azure/governance/management-groups/how-to/prot
 
 https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview
 
+https://learn.microsoft.com/en-us/azure/azure-monitor/app/transaction-diagnostics
+
 - Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources
   AZ305-BDR-009
 
@@ -670,3 +672,6 @@ https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview
 
 - Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/training/modules/design-data-storage-solution-for-relational-data/7-design-security-for-data-at-rest-data-transmission-data-use
   AZ305-REL-020
+
+- Microsoft Learn, Azure architecture and service guidance, read 2026-12-21. https://learn.microsoft.com/en-us/azure/azure-monitor/app/transaction-diagnostics
+  AZ305-MON-009

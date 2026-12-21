@@ -291,4 +291,4 @@ Rechecked the following items against the primary sources listed below.
 https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf
 
 - Transport for NSW, Heavy Vehicle Driver Handbook, July 2022, read 2026-12-21. https://www.nsw.gov.au/sites/default/files/2022-07/heavy-vehicle-driver-handbook_120722.pdf
-  AUHR-FAT-002, AUHR-RUL-010, AUHR-RUL-035, AUHR-SGN-007, AUHR-SGN-008, AUHR-SGN-014
+  AUHR-FAT-002, AUHR-RUL-010, AUHR-RUL-035, AUHR-SGN-007, AUHR-SGN-008, AUHR-SGN-014, AUHR-SGN-018, AUHR-SGN-019, AUHR-SGN-020

@@ -22,9 +22,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ddec60a4aaa177e391da94d57d4a63ca9709872155dc0dc0f69c7c7ed0706dfa",
+        "revision": "e334bf1d83c09e092ad3224b333f23667fd854ec6f5994e6f8e57f2bcd8a50ae",
         "reviewer": "independent-source-reader",
-        "reason": "Guiding within the fall zone invokes the qualified rigger rule, and OSHA defines that by the qualified person criteria. Crane certification, site competence or designation for signalling cannot establish task-specific rigging qualifications by itself.",
+        "reason": "Sections 1425(c)(3) and 1401 require a rigger meeting qualified-person criteria for guiding loads in the fall zone. Operator certification, site competence and signal duties alone do not establish that qualification.",
         "math": "none",
         "official": true,
         "question": true,
@@ -51,9 +51,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dabff7a3a94c817d5b342d31bbddc0ffb2a27f14c3e575612c0af7289a59a927",
+        "revision": "ab8d1099e85c43d3c0835b9f7b6daf67d3841adae3211efda2663b920d80a5a0",
         "reviewer": "independent-source-reader",
-        "reason": "The manual makes specific design for single-point loading the exception to equal loading of a duplex hook. Halving the rating, using articulation or fitting a collector ring is not that design exception.",
+        "reason": "B30.10 10-1.11.2(b) allows one-sided loading only for a duplex hook specifically designed for single-point use. Derating, articulation or adding a ring does not establish that design.",
         "math": "none",
         "official": true,
         "question": true,
@@ -79,9 +79,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "05b7e61d505fbe73ca8eab5c1272a56897a5bd9216fb821ce39959a6de973b2d",
+        "revision": "ace4a4407b5bd8823d71d5841069626fa637e2ec7bd3da39973325d43cb01dbb",
         "reviewer": "independent-source-reader",
-        "reason": "The Navy describes a spreader changing sling angles to avoid crushing a long load. It addresses the shallow sling geometry, not rotation around the hoist, loading the hook tip or crossing parts of rope.",
+        "reason": "The Navy spreader discussion identifies sling-angle control and avoiding crushing on long loads. Hoist-line rotation, tip loading and crossing rope parts are separate rigging hazards.",
         "math": "none",
         "official": true,
         "question": true,
@@ -114,9 +114,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5b3e5dd9c3ecc7ad05740d821f90500ba39b2b46d8cc05a1e51e8fb490b9c8c0",
+        "revision": "01f76c3a4d739c5ca3b7a1b02189fdb4dbc4459da6f061031539d8039a4f3779",
         "reviewer": "independent-source-reader",
-        "reason": "The reference manual centers the force in the hook's bowl or saddle and forbids tip, side and back loading. The inside tip and latch junction concentrate load at the tip and the shank back loads the wrong surface.",
+        "reason": "The hook rules require bearing at the center of the bowl and prohibit tip and back loading. Neither the inside tip, the back of the shank nor the latch junction is the specified bearing surface.",
         "math": "none",
         "official": true,
         "question": true,
@@ -149,9 +149,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "aa5ece4bcfbfe081467cad1dcf9414e336537b5f416ddeedbf58b27ea0dd2b9a",
+        "revision": "15b534622f571443c572f86f8f79b4728f87501f07e2c48bcbdb5ed95d367c40",
         "reviewer": "independent-source-reader",
-        "reason": "The double infeasibility exception requires both warning signs and conspicuous equipment markings with employee training. Ground arcs omit the equipment markings, and neither beacons nor reflective stakes replace the signs.",
+        "reason": "Section 1424(a)(2)(ii) combines signs, high-visibility markings on equipment and training under this infeasibility exception. Ground arcs omit equipment markings and beacons or stakes omit required warning signs.",
         "math": "none",
         "official": true,
         "question": true,
@@ -177,9 +177,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6c60844e358ee07f023688b64594c320230b53c0d76b12f0ff7ba9931319ac8e",
+        "revision": "cba20d588643c0c5f049d4ef73e99f04daf540c249a619bf4b5cdd09c703e954",
         "reviewer": "independent-source-reader",
-        "reason": "OSHA pairs a practical test with either oral or written examination. Oral with practical meets both requirements. Written plus oral lacks the demonstration, and neither hearing nor vision testing substitutes for either required part.",
+        "reason": "Section 1428(c)(5) pairs practical testing with an oral or written test. Combining oral and written leaves out practical demonstration and hearing or vision tests cannot replace the required assessments.",
         "math": "none",
         "official": true,
         "question": true,
@@ -205,9 +205,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7d1973d4f64efd531507e802551729714d4ca48754802cb7e8b3fb08267dc611",
+        "revision": "beb8486f4e017b54898a1a76b923da4d60ba189b9a717e8a2555aaaf38f3e566",
         "reviewer": "independent-source-reader",
-        "reason": "Section 1431(n) names Subpart V power transmission and distribution as the exception to the stated 20-foot limit up to 350 kV. Power generation, building wiring and telecommunications are distinct from that named work.",
+        "reason": "Section 1431(n) states the 20-foot limit up to 350 kV and names Subpart V power transmission and distribution as the exception. It does not extend the exception by name to generation, premises wiring or telecommunications.",
         "math": "none",
         "official": true,
         "question": true,
@@ -218,6 +218,90 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf": "8cbf3b900366cad74e414c19d6861ec423c55c45a5a76abd9482792f360d031a"
+      }
+    },
+    "NCRIG-SCP-012": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1408.pdf",
+          "edition": "29 CFR 1926.1408, 2025 edition, GPO",
+          "locator": "(e)",
+          "quote": "(e) Power lines presumed energized. The employer must assume that all power lines are energized unless the utility owner/operator confirms that the power line has been and continues to be deenergized and visibly grounded at the worksite.",
+          "claim": "The utility owner or operator must confirm that the line has been and remains deenergized and visibly grounded at the worksite."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fff56abd535b228f8d223863574dd6a7d71f2bfccf7f02417c1c34946063bde4",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1408(e) assigns confirmation of continuing deenergization and visible worksite grounding to the utility owner or operator. The crane operator, site electrician and controlling entity lack that authority solely by role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1408.pdf": "ddfe3ed346b9aed9086d393d00a26131635703d6f4d4ea080f45e1e59d8eb23d"
+      }
+    },
+    "NCRIG-VOC-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1420.pdf",
+          "edition": "29 CFR 1926.1420, 2025 edition, GPO",
+          "locator": "(c)",
+          "quote": "(c) The operator’s reception of signals must be by a hands-free system.",
+          "claim": "The hands-free reception requirement applies to the operator. It does not identify the other roles as the required receiver."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "499e50c3c1ba2eaac246855cb09ca1c531e96e0a39744014fe954659ab1b31be",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 1420(c) explicitly identifies the operator's reception as hands-free. It places no such recipient designation on the signal person, lift director or assembly director.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1420.pdf": "c2ffb32f3a27c33999e2dae95df0a4da8b73428391cd08cc5b943527dba35adf"
+      }
+    },
+    "NCRIG-VOC-014": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1419.pdf",
+          "edition": "29 CFR 1926.1419, 2025 edition, GPO",
+          "locator": "(g)",
+          "quote": "(g) If the operator becomes aware of a safety problem and needs to communicate with the signal person, the operator must safely stop operations. Operations must not resume until the operator and signal person agree that the problem has been resolved.",
+          "claim": "The operator must stop safely when the safety problem requires communication with the signal person. No acknowledgment or separate stop signal is needed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f88507a151fd7dfcd020d92012cd9e2911edb8bb2dc10f3d2e66b9af72a3508e",
+        "reviewer": "independent-source-reader",
+        "reason": "Under 1419(g), awareness of the hazard plus the need to confer triggers a safe stop. Acknowledgment from the signal person or confirmation or direction from senior personnel is unnecessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1419.pdf": "ccc627cd3b5f4751a68f99819a4043436acd53c5998bf10d29bf5f2b882b603a"
       }
     }
   }

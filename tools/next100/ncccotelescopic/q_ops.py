@@ -36,10 +36,10 @@ Q = [
  ["A qualified rigger", "A qualified signal person", "A certified operator"],
  "When equipment travels with a load, a competent person supervises and decides load position, boom location, ground support, route, obstructions and speed.",
  "F034 OSHA 1926.1417(u)"),
-("A load starts drifting outward during a swing, past where the operator can control it. What is too high?",
- "Rotation speed",
- ["Tire pressure", "Boom angle", "Engine coolant"],
- "Swing speed must be kept low enough that the load does not swing out beyond the radius at which it can be controlled.",
+('Under 1926.1417(v), which consideration limits crane rotation speed?',
+ 'The radius at which the load remains controllable',
+ ['The radius assigned to the pickup area', 'The radius corresponding to maximum line pull', 'The radius printed on the lift permit'],
+ 'The load must stay within a controllable radius during rotation.',
  "F035 OSHA 1926.1417(v) and (w)"),
 
 # two-blocking and the boom length indicator
@@ -120,10 +120,10 @@ Q = [
  ["Engine is shut off first", "Load is under 2,000 lb", "Boom is fully retracted"],
  "The operator may leave the controls with a load suspended only if all listed conditions are met, including staying adjacent to the equipment.",
  "F047 OSHA 1926.1417(e)"),
-("A truck driver sees a worker walk under the load and gives the stop signal. What does the operator do?",
- "Stop",
- ["Ignore it", "Finish the swing", "Call the signal person"],
- "Anyone who sees a safety problem gives the stop signal, and the operator obeys it no matter who gives it.",
+('Under 1926.1417(y), which pair of signals must a crane operator obey regardless of who gives them?',
+ 'Stop and emergency stop',
+ ['Stop and move slowly', 'Emergency stop and dog everything', 'Move slowly and dog everything'],
+ 'The operator must obey both stop and emergency stop signals regardless of their source.',
  "F048 OSHA 1926.1417(y)"),
 
 # shutdown and weather

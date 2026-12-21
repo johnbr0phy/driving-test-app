@@ -85,3 +85,14 @@ Federal regulations checked against the printed CFR on 2026-12-21.
 
 - https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf
   NCOVH-WRK-026, NCOVH-WRK-036, NCOVH-PRE-034, NCOVH-PRE-038, NCOVH-LDH-008, NCOVH-LDH-014, NCOVH-LDH-041
+
+## Further checks, 2026-12-21
+
+- 29 CFR 1910.179, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf
+  NCOVH-PRE-042, NCOVH-LDH-019, NCOVH-LDH-021, NCOVH-LDH-029, NCOVH-LDH-049, NCOVH-SHD-001, NCOVH-SHD-008, NCOVH-SHD-010, NCOVH-SHD-011
+
+- 29 CFR 1910.184, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf
+  NCOVH-WRK-008, NCOVH-WRK-010, NCOVH-LDH-026
+
+- Harrington SMR Series Motorized Trolley manual, December 2024. https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf
+  NCOVH-LDH-024, NCOVH-LDH-027, NCOVH-LDH-034, NCOVH-SHD-003

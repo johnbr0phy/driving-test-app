@@ -109,6 +109,8 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf
 
+https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
+
 https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach
 
 https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf
@@ -118,6 +120,9 @@ https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabe
 
 - ISSA What Nutrition Advice Can a Personal Trainer Give?, read 2026-12-21. https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give
   ISSA-NUT-027
+
+- ACSM Progression Models in Resistance Training for Healthy Adults, 2009, read 2026-12-21. https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf
+  ISSA-PRG-023
 
 - Physical Activity Guidelines for Americans, second edition, read 2026-12-21. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
   ISSA-PRG-037

@@ -179,6 +179,8 @@ https://www.flsenate.gov/Laws/Statutes/2026/0624.09
 
 https://www.flsenate.gov/Laws/Statutes/2026/0631.57
 
+https://www.flsenate.gov/Laws/Statutes/2026/767.04
+
 - Society of Actuaries GI 302 study note, US policies, read 2026-12-21. https://www.soa.org/globalassets/assets/files/edu/2025/fall/study-note/2025-11-gi-302-study-note-us-policies.pdf
   FLPER-CAS-022
 
@@ -196,3 +198,9 @@ https://www.flsenate.gov/Laws/Statutes/2026/0631.57
 
 - US Code, Title 15, Fair Credit Reporting Act, read 2026-12-21. https://www.law.cornell.edu/uscode/text/15/1681a
   FLPER-CON-053
+
+- Florida Statutes 2026, read 2026-12-21. https://www.flsenate.gov/Laws/Statutes/2026/767.04
+  FLPER-CON-030
+
+- Florida Department of Financial Services, Homeowners Insurance Overview, read 2026-12-21. https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview
+  FLPER-CON-025

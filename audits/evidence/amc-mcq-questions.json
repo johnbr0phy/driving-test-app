@@ -2,6 +2,62 @@
   "bank": "data/amc-mcq-questions.json",
   "sources": "tools/next100/amccat/sources.md",
   "items": {
+    "AMCCAT-CHD-007": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/",
+          "edition": "Royal Children's Hospital Melbourne, Bronchiolitis",
+          "locator": "Do not administer",
+          "quote": "Do not administer Beta-2 agonists, including in infants with a personal or family history of atopy Corticosteroids (nebulised, oral, intramuscular or intravenous)",
+          "claim": "RCH advises against beta-2 agonists even in infants with atopy. It also advises against corticosteroids for bronchiolitis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8974f506238abaa1007bd0544daf73ec19af57cbc2671f8a9ae1b0780644b29",
+        "reviewer": "independent-source-reader",
+        "reason": "RCH lists both corticosteroids and beta-2 agonists under do not administer, even with atopy for the latter. The other pairs include nasal oxygen or NG hydration, forms of support the same guideline permits when indicated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/": "cde5b3639f9248892d20923bb7206b9614b5a38f13df926d7fe821bb34eb61b0"
+      }
+    },
+    "AMCCAT-POP-016": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Engaging_with_and_assessing_the_adolescent_patient/",
+          "edition": "Royal Children's Hospital Melbourne, Engaging with and assessing the adolescent patient",
+          "locator": "Confidentiality and consent",
+          "quote": "Adolescents have the legal right to confidential health care unless: They cannot be considered a mature minor and/or There is significant concern regarding risk (ie harm to self or others or physical, emotional or sexual abuse)",
+          "claim": "RCH recognises confidentiality for a mature minor unless there is significant concern about harm or abuse."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17536cd9604fe6caabdb47d559164371c1355fe82db29cf928245ab1742550c5",
+        "reviewer": "independent-source-reader",
+        "reason": "The RCH confidentiality section makes lack of mature-minor capacity and significant concern about harm or abuse separate exceptions. Only the mature minor with no such safety concern avoids both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.rch.org.au/clinicalguide/guideline_index/Engaging_with_and_assessing_the_adolescent_patient/": "b1aae5991ecde43b9eb54468f78c5987fdd20fd54480d7b9a2e3f57c80d1f0a4"
+      }
+    },
     "AMCCAT-CHD-005": {
       "author": "writer-2",
       "citations": [
@@ -15,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "abc5fc8d1516e753f55c05c5395d0cac0e756775b369d4795adc50994efa4cf3",
+        "revision": "eec321d300b3003eb529baadd2e7ca79376943cb96149cc5ed631f87810a6342",
         "reviewer": "independent-source-reader",
-        "reason": "The Western Australian neonatal guideline agrees with the national handbook on vaccination once stable, preferably in the first 24 hours. Forty-eight and 72 hours miss that target. Seven days is the outer limit.",
+        "reason": "King Edward Memorial specifies the first 24 hours as preferred once stable. Seven days is the outer limit, while 48 and 72 hours are later than the stated preference.",
         "math": "none",
         "official": true,
         "question": true,
@@ -43,9 +99,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4116ae65861e2241e26f4bcbed5f377896a8b6e554453dca08fd6b5c6075cfd8",
+        "revision": "1e9be52600d8d3ada457dfc7a7fbb2de18a171ec8b6f435b031f32db3e2a0bd7",
         "reviewer": "independent-source-reader",
-        "reason": "Healthdirect identifies the exit test as HPV testing at ages 70 to 74. A test at 65 to 69 is too early for routine exit, and a Pap smear is the wrong modality in either age band.",
+        "reason": "Healthdirect names the HPV exit test at ages 70 through 74. Substituting cytology, an earlier 65 to 69 interval or both misses at least one program criterion.",
         "math": "none",
         "official": true,
         "question": true,

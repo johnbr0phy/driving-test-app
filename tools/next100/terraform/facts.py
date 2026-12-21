@@ -108,7 +108,7 @@ FACTS = [
     ("F149", "CFG", "rule", "A postcondition can refer to the resource's own attributes with self.", "resource block v1.12"),
     ("F150", "CFG", "condition", "Marking a variable or output sensitive hides it in CLI output, but its value is still stored in state and plan files.", "Manage sensitive data v1.12"),
     ("F151", "CFG", "rule", "In Terraform 1.10 and later, an ephemeral variable or output is left out of state and plan files.", "Manage sensitive data v1.12; variable block v1.12"),
-    ("F152", "CFG", "rule", "A write-only argument (Terraform 1.11 and later, named with _wo) is never stored, so a matching _wo_version argument must change to update it.", "Manage sensitive data v1.12"),
+    ("F152", "CFG", "rule", "Terraform omits write-only values from state. In the AWS provider, increment password_wo_version to apply a new password_wo to aws_db_instance.", "Manage sensitive data v1.12"),
     ("F153", "CFG", "condition", "An output whose value uses a sensitive value must set sensitive = true, or Terraform returns an error.", "Sensitive variables tutorial"),
     ("F154", "CFG", "rule", "The Vault provider can generate short-lived cloud credentials for each run, so no long-lived secret sits in the configuration.", "Vault secrets tutorial"),
     ("F157", "CFG", "condition", "Ephemeral outputs are allowed only in child modules, not in the root module.", "output block v1.12"),

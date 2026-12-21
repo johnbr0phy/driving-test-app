@@ -198,9 +198,14 @@ Sources re-read for this fix (searches used: 4 of 4):
 
 Rechecked the following items against the primary sources listed below.
 
+https://pressbooks.ccconline.org/his111/chapter/3-3-africa/
+
 https://nces.ed.gov/sites/default/files/rel-southeast/document/2025/01/Prefix%2C%20Base%20Word%2C%20Suffix.pdf
 
 https://exerciseprescription.online.uconn.edu/fitt/
+
+- Colorado Community College System, World History to 1500, read 2026-12-21. https://pressbooks.ccconline.org/his111/chapter/3-3-africa/
+  CSETMS-HSS-036
 
 - California History and Social Science Framework, read 2026-12-21. https://www.cde.ca.gov/ci/HS/cf/documents/hssfwchapter7.pdf
   CSETMS-HSS-007

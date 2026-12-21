@@ -29,7 +29,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e03f2494ce9eced2cb0f866c5c3d1bd865eebfada5ea71c152c39391efdd6f66",
+        "revision": "f99bb22c587e6030acf2e1ae05e612801abdc54219488cc5094980f3fdce59c4",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The Society of Actuaries table links named non-owner to borrowed or rented cars and includes Part A liability. Joint title, loan gaps and miscellaneous vehicle types address other circumstances.",
         "math": "none",
@@ -57,7 +57,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b16b0ab85a71f18d89a39c410791cfe0e050563363d25a40ac2196e5eea31842",
+        "revision": "8f395c5d5e61c687939868ea3bfce36b20ac17b085a085d960ec838b9d7befcf",
         "reviewer": "fresh-0-finance-reader",
         "reason": "Section 20.121 expressly assigns rates, forms and insurer solvency together to OIR. The financial regulation, consumer services and general department choices lack this specific joint assignment.",
         "math": "none",
@@ -92,7 +92,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0bd1e35e9686a3a27ae89848cd267829f43c0f63e6288549ee776f5719e51ef5",
+        "revision": "bed923d3dee84f615fb30397da5ac977be2da8238727b3a6575389086728d729",
         "reviewer": "fresh-0-finance-reader",
         "reason": "Under 624.09 a current certificate of authority establishes an authorized insurer. Agent or agency credentials and surplus lines permission do not give the carrier admitted status.",
         "math": "none",
@@ -121,7 +121,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e95d7ce7eb4438e259e4f584807c6c3d5b98ab70393d8d37bd503b5696d5dfdc",
+        "revision": "cea66351237ed4fd96fd4841fa072149f4e5b87c027d30b0a78f3d20c1df0c08",
         "reviewer": "fresh-0-finance-reader",
         "reason": "Section 631.57 supplies a 30-day post-insolvency claim window. Continued coverage rules out an earlier cutoff, and neither 45 nor 60 extends this statutory period.",
         "math": "none",
@@ -149,7 +149,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9f904d7291895013b45c24e54ba9397bf1f318068838b6e1f9b568a274e1f66f",
+        "revision": "c6715dd11abc2cfccce1432c0e7eb8f46b835ab5c4048986b2ea54c89f3ec67a",
         "reviewer": "fresh-0-finance-reader",
         "reason": "Section 627.405 expressly tests the interest at loss. Application, premium payment and filing dates are distinct and cannot substitute.",
         "math": "none",
@@ -177,7 +177,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c51c6ba1568e1c459cb816891bc4fd0f4df873a25e9e1066c78af9c2040543a9",
+        "revision": "4b653c95b8d603485367c310a370af4230133e07a9aa663f3e19d4e23a7f9d58",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The FCRA definition includes increased insurance charges even where coverage is offered. Requests for references, inspection and a quote review alone do not impose a changed price or coverage term.",
         "math": "none",
@@ -190,6 +190,62 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.law.cornell.edu/uscode/text/15/1681a": "f287d17941e7a7249ffe627cd6032c221642c40197b0640e27ed6fd6b2f6dc8e"
+      }
+    },
+    "FLPER-CON-030": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/767.04",
+          "edition": "Florida Statutes 2026",
+          "locator": "Section 767.04, posted sign exception",
+          "quote": "However, the owner is not liable, except as to a person under the age of 6, or unless the damages are proximately caused by a negligent act or omission of the owner, if at the time of any such injury the owner had displayed in a prominent place on his or her premises a sign easily readable including the words “Bad Dog.”",
+          "claim": "The sign does not shield the owner from liability for a bite to a child under six. A six-year-old has already crossed the statutory cutoff."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c772a96cbd4bd595ade39dccd5194656157ae0f09f23e881646450f29e0fb6d",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Section 767.04 protects children under six despite the posted sign. The five-year-old falls inside the exception, while each older choice is at or above the cutoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/767.04": "b29b4a5dc29d7096d7c413e489b02b4fa0e38228d0788248a9819b7881dbf42e"
+      }
+    },
+    "FLPER-CON-025": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+          "edition": "Florida Department of Financial Services, Homeowners Insurance Overview",
+          "locator": "Additional Living Expenses",
+          "quote": "Additional Living Expenses (ALE) provides indemnity for \"additional\" expenses of an insured who must live elsewhere due to a covered loss to the insured residence. ALE pays only reasonable \"excess\" expenses until the property is habitable.",
+          "claim": "The policy covers reasonable extra costs of living elsewhere until the home is habitable. Ordinary household spending is excluded from the calculation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d2458c2d8e2c4f7bdd74fcd9daec4dd643f45ef2f5fe0319aaa01b41ef9ada0",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Florida DFS limits additional living expenses to reasonable excess expense. Gross lodging and living costs, ordinary expenses and amounts saved do not measure that increment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview": "074c6516d6b6c0884da1f1a3a6d04ae7b5128a4313f063344d026b65bd676118"
       }
     }
   }

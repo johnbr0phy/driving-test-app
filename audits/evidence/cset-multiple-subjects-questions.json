@@ -2,6 +2,34 @@
   "bank": "data/cset-multiple-subjects-questions.json",
   "sources": "tools/next100/csetms/sources.md",
   "items": {
+    "CSETMS-HSS-036": {
+      "author": "earlier100-cset",
+      "citations": [
+        {
+          "url": "https://pressbooks.ccconline.org/his111/chapter/3-3-africa/",
+          "edition": "Colorado Community College System, World History to 1500",
+          "locator": "Section 3.3, Mali Empire",
+          "quote": "Mansa Musa paid for his various projects by collecting tribute from surrounding states and taxing trans-Saharan and inter-regional trade.",
+          "claim": "Mansa Musa collected tribute and taxed trade across the Sahara and between regions. Those revenues helped fund his projects."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "126b1eaac829f1bb07eb0502229d1209d5af4224c123ebdcea71f04d9949411f",
+        "reviewer": "independent-source-reader",
+        "reason": "Section 3.3 expressly credits tribute from neighboring states and taxation of Saharan and regional trade for Musa's projects. Camel rental, salt storage fees and gold-export royalties are absent from that account.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pressbooks.ccconline.org/his111/chapter/3-3-africa/": "2ec624ad4a6002f0e0575b2a2136ad2f038f583d20c3adbbeba77983b380e90e"
+      }
+    },
     "CSETMS-HSS-007": {
       "author": "earlier100-cset",
       "citations": [
@@ -15,7 +43,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "039f4d9647faa215cba2b409674570ea864e1d28f0d59b726d2f9bd77dcf67b8",
+        "revision": "4d478b3d269b85b185883f0e2f381720e8303a20ba452e03c30482b561eed844",
         "reviewer": "independent-source-reader",
         "reason": "The California framework links statehood and the congressional balance over slavery to the 1850 compromise. Missouri, 1877 and Connecticut denote different compromises outside that statehood account.",
         "math": "none",
@@ -43,7 +71,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "82de2de920d85fdf040705e86f8754bc72efc42b4e5c04e07ab720b3a56c653c",
+        "revision": "4d8484d99cbcef87307700c06a7e3706fa08779249cb19cb3b4976a4a42fcf39",
         "reviewer": "independent-source-reader",
         "reason": "The IES example explicitly identifies help as the independent meaningful base. Un- precedes it and -ful follows it as affixes, and help itself is a single base rather than a compound.",
         "math": "none",
@@ -78,7 +106,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "04d64e3acbd4a546b879f0d8ecb6db4ecd8184dae999a39ff6e36e6fb8515088",
+        "revision": "9d7c18b655c725b85a80bec2679686b19099504bd12bb09bf1b3cb49290caabc",
         "reviewer": "independent-source-reader",
         "reason": "UConn defines frequency by sessions and time by duration per session. Three changes to two and 20 minutes to 30, while the exercise and pace stay fixed, excluding every option with type or intensity.",
         "math": "none",
@@ -106,7 +134,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9e7bb2c4ed7a19aee5efc037c4960500c95f5ae30f5260706a669beea9901757",
+        "revision": "1f740dd3f1f999f02a74d7f0ba4659c611af06ef506b1e2e5c2acdb8c490cc49",
         "reviewer": "independent-source-reader",
         "reason": "OpenStax classifies balancing and jumping together as large-muscle skills. Each other pair includes a fine-motor example such as grasping a toy, writing or using a spoon.",
         "math": "none",
@@ -148,7 +176,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ac8f79e94b09c769e779715659814dcb766cf4df7d1fa35d102d03544c4e415d",
+        "revision": "4b11109148bd265c7e9abb4ebd40d4d7cf61f106f6c8b34330f634269dd9e6f2",
         "reviewer": "independent-source-reader",
         "reason": "Allegro gives a relative speed and the metronome gives beats per minute. Forte and crescendo concern loudness, so any pair containing them lacks two tempo indications.",
         "math": "none",

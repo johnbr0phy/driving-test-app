@@ -59,23 +59,28 @@ https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_
 
 https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_6.pdf
 
+https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_7.pdf
+
 - Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 5, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_5.pdf
   HKEAQE-BLD-012
 
 - Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 3, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_3.pdf
-  HKEAQE-LAW-021, HKEAQE-LAW-024, HKEAQE-LAW-025
+  HKEAQE-LAW-021, HKEAQE-LAW-024, HKEAQE-LAW-025, HKEAQE-LAW-012, HKEAQE-LAW-030
 
 - Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 8, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_8.pdf
-  HKEAQE-MGT-007, HKEAQE-MGT-011, HKEAQE-MGT-015
+  HKEAQE-MGT-007, HKEAQE-MGT-011, HKEAQE-MGT-015, HKEAQE-MGT-008, HKEAQE-MGT-019
 
 - Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 2, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_2.pdf
-  HKEAQE-PRC-005, HKEAQE-PRC-006, HKEAQE-PRC-008, HKEAQE-PRC-010, HKEAQE-PRC-013, HKEAQE-PRC-015, HKEAQE-PRC-025
+  HKEAQE-PRC-005, HKEAQE-PRC-006, HKEAQE-PRC-008, HKEAQE-PRC-010, HKEAQE-PRC-013, HKEAQE-PRC-015, HKEAQE-PRC-025, HKEAQE-EAO-016, HKEAQE-EAO-032, HKEAQE-PRC-023, HKEAQE-PRC-026
 
 - Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 4, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_4.pdf
-  HKEAQE-SRC-002, HKEAQE-SRC-004, HKEAQE-SRC-005, HKEAQE-SRC-012
+  HKEAQE-SRC-002, HKEAQE-SRC-004, HKEAQE-SRC-005, HKEAQE-SRC-012, HKEAQE-SRC-014, HKEAQE-SRC-020
 
 - Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 1, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_1.pdf
   HKEAQE-TRD-005, HKEAQE-TRD-008, HKEAQE-TRD-009
 
 - Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 6, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_6.pdf
   HKEAQE-VAL-001, HKEAQE-VAL-002, HKEAQE-VAL-004
+
+- Estate Agents Authority, A Study Guide to Estate Agency Law and Practice, Part 7, read 2026-12-21. https://www.eaa.org.hk/Portals/0/Sections/CC/A_Study_Guide_to_Estate_Agency_Law_and_Practice/Eng/part_7.pdf
+  HKEAQE-TEN-018, HKEAQE-TEN-020

@@ -147,8 +147,8 @@ Q = [
      "476 CE", ["1453 CE", "31 BCE", "800 CE"],
      "The Western Roman Empire ended in 476 CE. The eastern half went on as the Byzantine Empire until 1453.",
      "F178 CDE HSS Framework ch 11, fall of Rome"),
-    ("How did the West African empire of Mali grow rich?",
-     "Taxing the gold and salt trade", ["Exporting silk to China", "Mining silver in Spain", "Taxing grain on the Nile"],
-     "Mali grew rich by taxing the trans-Saharan trade in gold and salt.",
+    ('How did Mansa Musa raise money for public projects in the Mali Empire?',
+     'Tribute from nearby states and taxes on caravan trade', ['Rental of state-owned camels to desert merchants', 'Fees for storing salt in royal granaries', 'Royalties from granting exclusive gold-export rights'],
+     'Mansa Musa collected tribute and taxed trade across the Sahara and between regions. Those revenues helped fund his projects.',
      "F179 CDE HSS Framework ch 11, West Africa"),
 ]

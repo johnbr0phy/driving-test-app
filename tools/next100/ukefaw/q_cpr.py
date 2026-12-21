@@ -155,8 +155,8 @@ Q = [
  "Defib Finder", ['AED Locator UK', 'Defib Tracker', 'HeartSafe Map'],
  'The guidance names Defib Finder as the public tool for locating AEDs registered on The Circuit.',
  "Clinical: RCUK 2025 adult BLS finding an AED"),
-("When should rescue breaths be given with chest compressions under the 2025 UK guidelines?",
- "If you are trained to", ["Only with a face shield", "Only after 2 minutes of CPR", "Only if 2 rescuers are there"],
- "Trained rescuers give 30:2. Anyone not trained in rescue breaths gives continuous compressions.",
+('Under 2025 UK guidance, which adult CPR patterns apply to a rescuer trained to give breaths and to one without that training, respectively?',
+ '30:2 and continuous compressions', ['15:2 and continuous compressions', '30:2 and 15:2', 'Continuous compressions and 30:2'],
+ 'Rescuers trained to give breaths alternate 30 compressions with 2 breaths. Those without that training give continuous compressions.',
  "Clinical: RCUK 2025 adult BLS rescue breaths"),
 ]

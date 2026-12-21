@@ -15,7 +15,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "89e23f9c589ebd7462f1ab298bac6b8c2fecc6e1d58c32e4b35d1100b7a3f245",
+        "revision": "84647de91762f67faac566977079a60dae976437526ae413e200ca495258fdf7",
         "reviewer": "independent-source-reader",
         "reason": "GB licensing guidance names DVLA as recipient of a driver's health notification. A year exceeds the short-term exception. Neither DVSA, the Traffic Commissioner nor HSE is the named licensing authority for this duty.",
         "math": "none",
@@ -43,7 +43,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2e4750a737da8808f4636a95075497939bcd27e9db96235ec02ca7219697c893",
+        "revision": "5fe9cb50aea5d9bdbd075a96296d8d3d9b81fabba5f7d27d8a0ee95653793194",
         "reviewer": "independent-source-reader",
         "reason": "GOV.UK requires all 35 hours to be International and provides an opt-out in the hours service. Operator deletion and licence renewal are not the prescribed process, and by card issue the counted International hours cannot be reused.",
         "math": "none",
@@ -56,6 +56,34 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.gov.uk/driver-cpc-training/how-much-training-you-need-to-do": "6b89c5da948fe07f2d04c50e740234f7983f92535d0162ead08714efe01ccd31"
+      }
+    },
+    "UKCPC2-HRS-054": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/drivers-hours/gb-domestic-rules",
+          "edition": "GOV.UK, Drivers’ hours, GB domestic rules",
+          "locator": "Passenger-carrying vehicles, Breaks from driving",
+          "quote": "If you work for less than 8 hours and 30 minutes, you must take a break after 5 hours and 30 minutes of driving. The break must last for 30 minutes or more.",
+          "claim": "On a working day shorter than 8.5 hours, the driver must take a break of at least 30 minutes after 5.5 hours of driving."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "04fe144ac4a9b36a540c2766a938a05c3071d1701324073e8e46c19203f0b705",
+        "reviewer": "independent-source-reader",
+        "reason": "The eight-hour shift falls under the short-day passenger rule. Five hours and 30 minutes of driving triggers at least 30 minutes of rest. Four and a half or five are early and six is late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/drivers-hours/gb-domestic-rules": "f8e9f38c744643605ab5de87dcf706570d308dd0bf8724c70fa439cf8e73c096"
       }
     },
     "UKCPC2-LDS-007": {
@@ -71,7 +99,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "92dbba8fa9300f10ebc3f63deaf90d29b9a762f2b75413bde88f39f80d450879",
+        "revision": "02a73c24b4a2c5cef8c56061faba579b2f17255f56568924feb3fa91fd4f8a55",
         "reviewer": "independent-source-reader",
         "reason": "DVSA stops travel until the defect is safe and gives one hour after prohibition as the usual repair window before possible immobilisation. Half an hour is shorter and neither two nor four hours is its stated norm.",
         "math": "none",
@@ -99,7 +127,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "232c8617f8894d5e5d82b5d0cbbaec71b43311bf7a2f36fbd37f4d685762470f",
+        "revision": "a7bdce187b2318d7e7861a2693966f8d069b74a1070e2de67c1417a7480525bd",
         "reviewer": "independent-source-reader",
         "reason": "DVSA expressly calls for a second analogue chart when the day's vehicle changes exceed the available space. A handwritten attachment, printout or logbook entry cannot replace that chart.",
         "math": "none",
@@ -127,7 +155,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "24440ace787b524a4aad034255c75991212a8785687d5c089a805eaf1dc43b54",
+        "revision": "baeab98ee499ec8b329ab27ed295d261fa2451aa2e7563aa2f93cf275e05fb91",
         "reviewer": "independent-source-reader",
         "reason": "The assimilated rules explicitly cover train as well as ferry interruptions and require ferry mode in addition to rest. Each setting alone omits one required indication and availability would misclassify the resumed rest.",
         "math": "none",
@@ -140,6 +168,34 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules": "e3ea636d5d74af0a3115ec4810556118a4989c53132c1c0a78d9d2e3199536e6"
+      }
+    },
+    "UKCPC2-LDS-022": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/government/publications/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle",
+          "edition": "Home Office, Clandestine entrant penalty scheme, Check and secure your vehicle",
+          "locator": "Making checks and complying with customs",
+          "quote": "We do not expect anyone to undertake checks that would involve breaking a customs seal. A person who is responsible for carrying out checks should endorse their records to indicate any checks they were not able to carry out due to the presence of a customs seal.",
+          "claim": "Keep the customs seal intact. Record any checks that could not be completed because of it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c445e6ad59a5ddb96d5f6b44361931fb1bf1df09e633d54bf35b99af817738e6",
+        "reviewer": "independent-source-reader",
+        "reason": "Home Office guidance preserves the customs seal and requires documenting checks it prevented. Expected customs action, another driver's plans and importer requests do not record the missed checks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/government/publications/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle": "b0cde700908f5113eeed78be97f589cfb8d34b93111954d62a67d30bd147713d"
       }
     }
   }

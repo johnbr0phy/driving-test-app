@@ -43,7 +43,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "32914e4390803d95bf20a68bfc24e9186672d3f47ddcdc06972c611d2b4304fd",
+        "revision": "e095ec49a53a819d682b54e42956167994796f5942438d581e90846026f42000",
         "reviewer": "fresh-0-finance-reader",
         "reason": "IAS 38 paragraphs 57 and 65 require recognition from qualification onward. FASB Statement 2 paragraph 12 and the current comparison confirm general US expensing for nonspecialized development. Only the contrasting treatment in C fits.",
         "math": "none",
@@ -74,7 +74,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "55f24b0b91c1960f5f7d789191e33550389207135dbf8630d2bc24aa03a8ccfe",
+        "revision": "dd8b90377c633ff125f22f986614927b66289fc25e7446aad01d40190c49833d",
         "reviewer": "fresh-0-finance-reader",
         "reason": "ASC 842-20-25-1 requires both a right-of-use asset and lease liability at commencement. Five years rules out short-term treatment and no option omitting either balance fits.",
         "math": "none",
@@ -102,7 +102,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7e18eefa9e56c67e89eb05b22fd80f8f565cd46633f743b76b95d9617039297c",
+        "revision": "a9af88e7940f8c11021ca085f96e874b9e4b0dba26d7621f2c3efc3da4df9f8f",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The textbook identifies engineering for one product as product-level. All runs of one model exclude unit and batch scope, and the change does not cover every product in the factory.",
         "math": "none",
@@ -130,7 +130,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1604b08a6b6b6c7db24c63ec3531a7c50aaed973a705baf47edc39814e792567",
+        "revision": "e0aef23cea48c2340badd586b7e3da99342758ee8f98b9a1a833c47d4fbb3518",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The matrix describes cash cows as strong positions in low-growth markets that finance other opportunities. Further share expansion, price cuts and rapid capacity growth miss this portfolio role.",
         "math": "none",
@@ -158,7 +158,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e7cad673c77c0cec28e2413e730b4b922a304a21e1a89d155ff1540b1867537f",
+        "revision": "19c630665845dba419eb9d00fc2ad06dec6f814a07cc6cb306de3acc53ee75e9",
         "reviewer": "fresh-0-finance-reader",
         "reason": "ACCA measures activity consumption at a cost per driver. Setups meet that definition. Neither changes from a prior budget, justification from zero nor a moving horizon is specified.",
         "math": "none",
@@ -199,7 +199,7 @@
         }
       ],
       "review": {
-        "revision": "0c9d2c12e8255ca6aed9c7ba034e64975dd72c3921b3118b65545a6670edd9a1",
+        "revision": "37ee932128db6383e46fb6535c4871cfa7a6cd89b80c7eb475ce842742a7b87d",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The schedule omits uncollectible amounts. Adding March 75% and April 20% gives 95%, so 75% omits April, 90% understates it and 100% includes bad debts.",
         "math": "checked",
@@ -234,7 +234,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6ed845eca244873bbe3307de080165a09e85c6568204308e9d7ec9fb9e3f2b64",
+        "revision": "45d45f75cee8523b1cb86c664de8d58ba5a2801623aa52e0836aa3eeccf4a141",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The revenue center definition fits sales alone. Costs, a margin after costs and returns on investment would each require inputs outside the manager’s stated test.",
         "math": "none",
@@ -262,7 +262,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "456b3c4e6c22cd80822ed3cc5a730ca0e9c70878c7bf2b40b1574a36633274f4",
+        "revision": "24ba636922b7df1be6c59627df94cd5a3905c31b0f05872d48f4da0994159425",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The textbook places both order processing and payroll in day-to-day TPS work. Reporting, decision analysis and executive planning are different functions.",
         "math": "none",
@@ -290,7 +290,7 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a604fce8cea717d5e1256fa30c03f2a72fc6d0fc6a94f6ebf7228a3b10939c1b",
+        "revision": "972a1e2e56f8cabb4bf13060f9fc19984122db7cad93e6c56cd532ee0e074fdd",
         "reviewer": "fresh-0-finance-reader",
         "reason": "The EIS definition specifies senior strategic goals and the plans to achieve them. The other systems focus on decisions, routine managerial reports and transaction capture.",
         "math": "none",
@@ -303,6 +303,118 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems": "622e77740d67daedcf4a414742477cd91c0f5d5a1e42f6b8809d7a0318327980"
+      }
+    },
+    "IMACMA1-CST-016": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/6-3-calculate-activity-based-product-costs",
+          "edition": "OpenStax Principles of Managerial Accounting",
+          "locator": "6.3, cost levels",
+          "quote": "A factory-level cost is incurred because products are being produced and includes costs such as the plant supervisor’s salary and rent on the factory building.",
+          "claim": "Plant supervision supports factory operations across products and production runs. It is a facility-level cost."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e430a799730cb8a02bc64c653df18d4b2bc8ba169768c58a5a014cb823d9d6f3",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "OpenStax specifically lists the plant supervisor’s salary at factory level. Product redesign, setup and item packaging correspond to product, batch and unit, respectively.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/6-3-calculate-activity-based-product-costs": "37b1d8ac932089480daa975cefc585dda6dc286790d352dda01ee2073e8112c8"
+      }
+    },
+    "IMACMA1-TEC-014": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://digital.gov/guides/research-collaboration/designing/prototyping",
+          "edition": "US General Services Administration, Prototyping",
+          "locator": "Why",
+          "quote": "Combined with other methods like usability testing or a cognitive walkthrough, prototypes help you test whether a design concept will work.",
+          "claim": "Trying the proposed workflow helps users and designers assess the design concept before the full system is built."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3622590a65ecbb14cc0dd661eadf72fd63fb1bae167f1d7e3b0a6711f0bd2aaa",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The digital.gov guidance links a usability test of a prototype to checking the design concept. It cannot validate the production load, converted balances or access controls.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://digital.gov/guides/research-collaboration/designing/prototyping": "f16ff5fc4b50df47dfc385b352aa39c7532f97eee8c6cacb4a16763b6b3b8183"
+      }
+    },
+    "IMACMA1-TEC-016": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://digital.gov/s3/files/m-files/rpa-playbook.pdf",
+          "edition": "Federal RPA Community of Practice, RPA Playbook",
+          "locator": "RPA Fundamentals",
+          "quote": "Robotic Process Automation (RPA) is a low to no-code Commercial Off the Shelf (COTS) technology that can be used to automate repetitive, rules-based tasks. Like an Excel macro operating within a spreadsheet, RPA can record actions performed across a personal computer, access systems, and perform delineated tasks for human users. RPA products vary in their exact capabilities, but all RPA technologies emulate human actions",
+          "claim": "Robotic process automation emulates user actions and can repeat tasks governed by defined rules."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b567a557f403aa176413a4a74361ff5adfde024cf33f7654babf7391e5facd7",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The federal RPA guide describes recording user actions and replaying them across systems. Process analysis, recognizing text and prediction do not perform those steps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://digital.gov/s3/files/m-files/rpa-playbook.pdf": "8ffa2a247d86147613c433601ededf777a7b9701f057d4c8a902d539de6f1c19"
+      }
+    },
+    "IMACMA1-TEC-017": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://digital.gov/s3/files/m-files/rpa-playbook.pdf",
+          "edition": "Federal RPA Community of Practice, RPA Playbook",
+          "locator": "RPA Fundamentals",
+          "quote": "automate repetitive, rules-based tasks. Like an Excel macro operating within a spreadsheet, RPA can record actions performed across a personal computer, access systems, and perform delineated tasks for human users. RPA products vary in their exact capabilities, but all RPA technologies emulate human actions, enabling process owners or staff with appropriate training to rapidly design, test, and deploy automations dramatically reducing an organization’s low-value workload. Popular uses of RPA include data entry, data reconciliation",
+          "claim": "Posting matched invoices follows repeatable checks and data entry rules. The other tasks require judgment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "29ddd79614ecc84b69e0bc7d54a858c051bc0f3b5c7ca9f94def069a5b680c30",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Matched invoices allow predefined checks and routine posting under the stated RPA principle. Negotiations, disputed estimates and ambiguous language demand separate judgment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://digital.gov/s3/files/m-files/rpa-playbook.pdf": "8ffa2a247d86147613c433601ededf777a7b9701f057d4c8a902d539de6f1c19"
       }
     }
   }

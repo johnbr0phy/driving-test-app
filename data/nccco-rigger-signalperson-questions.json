@@ -158,14 +158,14 @@
     "state": "ALL",
     "questionId": "NCRIG-SCP-012",
     "category": "ncrigScope",
-    "question": "Under OSHA's crane rules, who must confirm that a power line is deenergized before it stops being presumed energized?",
+    "question": "Under OSHA crane rules, whose confirmation of deenergization and visible grounding at the worksite can end the presumption that a power line is live?",
     "optionA": "Crane operator",
     "optionB": "Controlling entity",
     "optionC": "Site electrician",
     "optionD": "Utility owner or operator",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "OSHA presumes a power line is energized unless the utility owner or operator confirms it is deenergized and it is visibly grounded at the worksite."
+    "explanation": "The utility owner or operator must confirm that the line has been and remains deenergized and visibly grounded at the worksite."
   },
   {
     "type": "NCCCORIG",
@@ -1978,14 +1978,14 @@
     "state": "ALL",
     "questionId": "NCRIG-VOC-010",
     "category": "ncrigVoice",
-    "question": "Under OSHA's crane rules, how must the operator receive electronically transmitted signals?",
-    "optionA": "Through a handheld radio",
-    "optionB": "Through a hands-free system",
-    "optionC": "Through a push-to-talk handset",
-    "optionD": "Through a phone held to the ear",
+    "question": "Whose reception of electronic lift signals must use a hands-free system under OSHA 1926.1420(c)?",
+    "optionA": "Signal person",
+    "optionB": "Crane operator",
+    "optionC": "Lift director",
+    "optionD": "Assembly director",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "OSHA has the operator receive electronically transmitted signals through a hands-free system."
+    "explanation": "The hands-free reception requirement applies to the operator. It does not identify the other roles as the required receiver."
   },
   {
     "type": "NCCCORIG",
@@ -2034,14 +2034,14 @@
     "state": "ALL",
     "questionId": "NCRIG-VOC-014",
     "category": "ncrigVoice",
-    "question": "The operator needs to raise a safety problem with the signal person. What does the operator do first under OSHA's crane rules?",
-    "optionA": "Sound the horn and keep working",
-    "optionB": "Safely stop operations",
-    "optionC": "Radio the lift director",
-    "optionD": "Finish the movement under way",
+    "question": "A lift operator sees a safety problem. Which event triggers the safe stop required under 1926.1419(g)?",
+    "optionA": "An acknowledgment from the signal person",
+    "optionB": "A need to confer with the signal person",
+    "optionC": "A confirmation from the lift director",
+    "optionD": "A direction from the site supervisor",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "When the operator needs to raise a safety problem with the signal person, the operator safely stops operations."
+    "explanation": "The operator must stop safely when the safety problem requires communication with the signal person. No acknowledgment or separate stop signal is needed."
   },
   {
     "type": "NCCCORIG",

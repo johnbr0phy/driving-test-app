@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3f273d0b53110e9bdaf6e595c9b90b51ca52b60f812bfda3dbe6d4f5e353e765",
+        "revision": "30ffd0ff4f8d4eb0b7ae784aeefd0d7dc22b2177097a0400a40290659ac5cde9",
         "reviewer": "independent-source-reader",
-        "reason": "NHLBI states that BMI uses height and weight without adjusting for composition. Equal mass therefore contributes equally, excluding either tissue discount and complete exclusion of muscle.",
+        "reason": "NHLBI identifies total weight and height as the inputs and excludes a body-composition adjustment. Equal masses therefore contribute equally, with no discount for fat or muscle and no exclusion of muscle.",
         "math": "none",
         "official": true,
         "question": true,
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b4adb3f8205370940eeabc73383b61145ed060f446384a7b015ef88e29b80e33",
+        "revision": "30a077100d5727b588d0a52c322fc2e372554bb312bce3ae07e129409e6558a4",
         "reviewer": "independent-source-reader",
-        "reason": "The ISSA categories distinguish restrictions on a professional title from credentials required for practice. Neither certification nor licensure is required in this case, and the title restriction precludes the unrestricted category.",
+        "reason": "ISSA separates restrictions on calling oneself a nutritionist from credentials required to provide advice. A restricted title rules out unrestricted practice and advice remains open without a licence or certificate.",
         "math": "none",
         "official": true,
         "question": true,
@@ -56,6 +56,34 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give": "c61849c6b5f9464e057442cda26e5af034afe3269996fbe88f4dd95a8fadde3d"
+      }
+    },
+    "ISSA-PRG-023": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf",
+          "edition": "ACSM Progression Models in Resistance Training for Healthy Adults, 2009",
+          "locator": "Loading, evidence category B, PDF p. 4",
+          "quote": "2–10% (lower percent for small muscle mass exercises, higher percent increase for large muscle mass exercises) increase in load be applied when the individual can perform the current workload for one to two repetitions over the desired number on two consecutive training sessions (68).",
+          "claim": "ACSM recommends a 2 to 10% increase after the client completes one or two repetitions above the target in two consecutive sessions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe2cb04d8814505c178d67fc816f00615cce8c21f279051bf1f843bb6f7c276a",
+        "reviewer": "independent-source-reader",
+        "reason": "ACSM 2009 Loading and its summary table both give a 2 to 10% increase after one or two extra repetitions on two consecutive sessions. The higher ranges exceed the ceiling and the half-to-one percent interval falls below the floor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.sfu.ca/~ryand/kin343/ACSMresistance.pdf": "f348bfebc9c49728a081e818b28712a5254ab98e4f5e1ff6b84a7011c7fd64e6"
       }
     },
     "ISSA-PRG-037": {
@@ -71,9 +99,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9e9b4d3023134004d54f65e1904669ca2b931aac7f958533f1b72e3a93773b5c",
+        "revision": "67ff34506acc47264b22d6ee44553fe6fa39d2ff2a84b7a2176c216d82f3b631",
         "reviewer": "independent-source-reader",
-        "reason": "The adult guidelines explicitly place additional gains beyond 300 moderate minutes per week. Neither 150 nor 200 is that upper benchmark, and 75 minutes corresponds to the lower vigorous guideline.",
+        "reason": "The adult guideline identifies extra benefits beyond 300 moderate minutes weekly. The 150 and 200 minute options fall within the standard range and 75 is the vigorous minimum.",
         "math": "none",
         "official": true,
         "question": true,
@@ -99,9 +127,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "80d52eb41cd1de293e4d58d4b72d342112b21aef894a67656bf8fe2382aa47c9",
+        "revision": "46af40b2ea19870b070d4070eb9e7e12729ce2246840b4b0b190175cc08ce0d0",
         "reviewer": "independent-source-reader",
-        "reason": "ISSA identifies intrinsic motivation as the aim, making the client's reasons the target. External rewards, coach-directed goals and a compliance promise each omit that internal motivation.",
+        "reason": "ISSA identifies finding intrinsic motivation as the aim. A client's own reasons express this directly, unlike external rewards, handing goals to the coach or pledging compliance.",
         "math": "none",
         "official": true,
         "question": true,
@@ -127,9 +155,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "91da238baac017b398817894a56b0ea850c89f6b65ece9bb888c828d374ede4d",
+        "revision": "a409648b4623b505042ff647be304dae8ae685fbd69609ec7e30ea6b5b7c88b9",
         "reviewer": "independent-source-reader",
-        "reason": "The ADA infographic specifies checking again 15 minutes after carbohydrate intake in a conscious person. Five minutes is earlier, while 30 and 60 delay the first check.",
+        "reason": "The ADA graphic pairs fast-acting carbohydrate with a first check after 15 minutes. Five minutes is early and 30 or 60 minutes exceeds the stated interval.",
         "math": "none",
         "official": true,
         "question": true,
@@ -155,9 +183,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f8df1b9f7a9d267b5b38df1a2c1e3c22abc1213f0e99ea0f0c224248e89272c4",
+        "revision": "db13b8cbdbf4452b4533dbdecd086ba7c649f112dac6f50a0034e02f7094356e",
         "reviewer": "independent-source-reader",
-        "reason": "The ADA conscious-person rule starts with 15 grams of fast-acting carbohydrate. Five grams falls short and neither 30 nor 50 grams is its initial amount.",
+        "reason": "The ADA guidance for a conscious person specifies an initial 15 grams of fast-acting carbohydrate. Five grams falls short and neither 30 nor 50 grams is the stated single dose.",
         "math": "none",
         "official": true,
         "question": true,

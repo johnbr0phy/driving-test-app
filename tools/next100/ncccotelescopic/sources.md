@@ -155,3 +155,23 @@ Federal regulations checked against the printed CFR on 2026-12-21.
 
 - https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-180.pdf
   NCTEL-OPS-028
+
+## Further checks, 2026-12-21
+
+- 29 CFR 1926.1402, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1402.pdf
+  NCTEL-SIT-002
+
+- 29 CFR 1926.1416, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1416.pdf
+  NCTEL-SIT-015
+
+- 29 CFR 1926.1417, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf
+  NCTEL-OPS-008, NCTEL-OPS-024, NCTEL-CHT-011, NCTEL-CHT-039
+
+- US Army TM 5-3810-306-10, Appendix F. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_134.htm
+  NCTEL-CHT-008, NCTEL-CHT-025
+
+- 29 CFR 1926.1401, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf
+  NCTEL-CHT-034
+
+- US Army TM 5-3810-306-10, Appendix F. https://constructioncranes.tpub.com/TM-5-3810-306-10/css/TM-5-3810-306-10_133.htm
+  NCTEL-CHT-036

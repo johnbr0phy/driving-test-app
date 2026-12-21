@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7bad16f85803872ee333b4595114b921f60aa66de931d386d9baeb96535565f0",
+        "revision": "2a443d1287be9fbb9a2c8f275f05a1cb663abe6ae1b2576c6c80371498b80319",
         "reviewer": "independent-source-reader",
-        "reason": "The manual counts both paths. The oven top can drip onto food and the shelf can drip onto a board used for food contact. Choosing either alone omits a covered route, and excluding both would require direct contact contrary to the definition.",
+        "reason": "The NYC manual includes surfaces that can drip onto food or another food-contact surface. The microwave ceiling meets the first pathway and the shelf above cutting boards meets the second, so neither can be excluded.",
         "math": "none",
         "official": true,
         "question": true,
@@ -50,9 +50,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "66fcc4a14c23cbaf9ed7221cc80093314c688f7624f90af177a83710d502ade9",
+        "revision": "c88a87bda8a0c76095f6d9ade2ad760c39b089a01dd3f82e29c165112a8dce01",
         "reviewer": "independent-source-reader",
-        "reason": "Article 81 includes covered vacuum packing in reduced oxygen packaging and requires HACCP approval before the process is used. First sale, routine inspection and permit renewal could all occur after processing had begun.",
+        "reason": "Article 81 includes vacuum packaging within covered ROP and requires HACCP approval before its use. Waiting for sales, a routine inspection or permit renewal could leave processing underway without prior approval.",
         "math": "none",
         "official": true,
         "question": true,
@@ -78,9 +78,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5587085ae8872acace5dea2f9d12bc60e535edfbbb2efc93183c00b319f63021",
+        "revision": "c11c9fce9e51144a8d2d6988a239a62560263626428fb59f9e4a31f1cbb5c620",
         "reviewer": "independent-source-reader",
-        "reason": "Section 81.23(b)(2) requires a professional licensed by the state Department of Environmental Conservation. Neither of the two city agencies nor the state Department of Agriculture and Markets is the licensing body it names.",
+        "reason": "Section 81.23 expressly names the state Department of Environmental Conservation as licensor. The two municipal agencies and the state's agricultural department are distinct bodies.",
         "math": "none",
         "official": true,
         "question": true,
@@ -106,9 +106,65 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5ac4311a649d3ba2539543c2a83d12200eab48369fe9e5f732cfb44e953cb7f8",
+        "revision": "9fd4bf7121d45422b9278c193fdeb7a34a4b6bf9e62a69891ebbd3f8c6447551",
         "reviewer": "independent-source-reader",
-        "reason": "The explicit list in section 81.13(a) includes streptococcal sore throat and scarlet fever. It does not name viral laryngitis, rhinovirus pharyngitis or mononucleosis. The stem asks about that list, avoiding any inference about other exclusions.",
+        "reason": "Section 81.13(a) lists streptococcal sore throat including scarlet fever. Viral laryngitis, rhinovirus pharyngitis and mononucleosis are absent from the named conditions in this provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf": "101ebd02938ae70a92384e528112bf5037316532f520062680ca30a2ed6eb456"
+      }
+    },
+    "NYCF-HAZ-028": {
+      "author": "earlier100-food",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+          "edition": "NYC Department of Health, Food Protection Course manual",
+          "locator": "Food storage containers",
+          "quote": "Only use food containers that are clean, non-absorbent and are made from food-grade material intended for such use. Containers made from metal may react with certain type of high acid foods such as sauerkraut, citrus juices, tomato sauce, etc. Plastic food-grade containers are the best choice for these types of foods. Containers made of copper, brass, tin and galvanized metal should not be used.",
+          "claim": "Acidic sauce can react with some metals. The manual recommends food-grade plastic and rules out copper, tin and brass."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3280bbe584a635d907a0adf5c61390efc1731f14c5534ff627485774f9420f82",
+        "reviewer": "independent-source-reader",
+        "reason": "The NYC storage section gives tomato sauce as a high-acid food suited to food-grade plastic. It specifically excludes copper, brass and tin even when the container is otherwise intended for food.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf": "90199185c60aaad3ba32bb08801ead6eed8ea142ea39da155f6326601aa9a874"
+      }
+    },
+    "NYCF-TMP-034": {
+      "author": "earlier100-food",
+      "citations": [
+        {
+          "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+          "edition": "New York City Health Code, Article 81",
+          "locator": "81.09(f)(5)",
+          "quote": "Whole frozen poultry, other than a single portion intended for service to an individual consumer, must be completely thawed prior to conventional cooking; a single portion may be thawed during the cooking process.",
+          "claim": "The exception turns on portion size. A whole bird intended as a single serving may thaw during cooking. A bird for several people must thaw completely first."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbca0a5c39fd15fb99f35b4460ed6568df65cea9bd0c6364854d85a762c04df4",
+        "reviewer": "independent-source-reader",
+        "reason": "Code 81.09(f)(5) permits a single serving for one consumer to thaw during cooking. Only the one-person hen meets that test. The other hen and both ducks are for multiple diners.",
         "math": "none",
         "official": true,
         "question": true,

@@ -22,9 +22,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5ab472c39fe685755d9c674fb84bf79799220ad8dfa9d7472e126a977f15a6bd",
+        "revision": "a6048a44623b4ae60bdfddd8ee19e8ca9c05ae39f015e5fa735968a7e051d8e3",
         "reviewer": "independent-source-reader",
-        "reason": "The WA note treats acceptable loop impedance as an indication and separately requires the MEN visual check. RCD testing, accepting the loop result alone and waiting for an abnormal result each omit that mandatory inspection.",
+        "reason": "WA calls the loop result an indication and still requires visual inspection of the MEN link. An RCD test or reliance on the result alone fails the separate visual requirement, even if the reading is acceptable.",
         "math": "none",
         "official": true,
         "question": true,
@@ -50,9 +50,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b03041dce37d223af47e540515a6048814aaa87a316a819e178d1358ea3259a3",
+        "revision": "dc3ac52e80dd329b16bfa68cddca7fa2d0b7ee80fc7d6ebeb6c0717bd960de75",
         "reviewer": "independent-source-reader",
-        "reason": "The performance criteria include unintended interconnection between circuits alongside shorts and dangerous transpositions. Conductor sizing, electrode resistance and insulation condition do not themselves describe the listed connection faults.",
+        "reason": "UEEEL0039 specifically checks against interconnection of different circuits along with shorts and transposition. Conductor size, electrode resistance and damaged insulation concern different verification tasks.",
         "math": "none",
         "official": true,
         "question": true,
@@ -63,6 +63,146 @@
       "verified_on": "2026-12-21",
       "documents": {
         "https://training.gov.au/TrainingComponentFiles/UEE/UEEEL0039_AssessmentRequirements_R2.pdf": "a83ce27300aa137236ae28812840b3047a6f05fb1a7a65d01ecfc84126135a30"
+      }
+    },
+    "AUCAP-ERT-022": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.erac.gov.au/wp-content/uploads/2022/05/ERAC_AdvisoryNote_RCDsClause2.6.3.2.5.pdf",
+          "edition": "ERAC, Alterations and RCDs, version 1, 23 March 2022",
+          "locator": "p. 2, clause 2.6.3.2.5",
+          "quote": "Example 2: A switchboard is replaced for any reason. All applicable final sub-circuits originating from that switchboard are required to have a RCD protection.",
+          "claim": "Replacement for any reason requires RCD protection for all applicable final subcircuits originating from the replaced board, including unchanged ones."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a45a91ff7375b846fbf38fb1ca3267ab36ddf28fc7826bf0376408598fb2882e",
+        "reviewer": "independent-source-reader",
+        "reason": "ERAC example 2 covers replacement for any reason and all applicable final subcircuits from that board. Limiting the scope to changed, storm-damaged or socket circuits would exclude other covered circuits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.erac.gov.au/wp-content/uploads/2022/05/ERAC_AdvisoryNote_RCDsClause2.6.3.2.5.pdf": "97105dc5a4a08d03f444e64a3ddf65547b4829b9e0ceb6324399ab518d4ee4f3"
+      }
+    },
+    "AUCAP-ERT-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.erac.gov.au/wp-content/uploads/2022/05/ERAC_AdvisoryNote_RCDsClause2.6.3.2.5.pdf",
+          "edition": "ERAC, Alterations and RCDs, version 1, 23 March 2022",
+          "locator": "p. 2, clause 2.6.3.2.5",
+          "quote": "Although it is always recommended that owners be advised of the benefits of RCD protection, an alteration does not necessitate the whole electrical installation to be upgraded to include RCD protection on all existing final sub-circuits.",
+          "claim": "ERAC recommends advising owners of the benefits of protection even when an alteration does not require a complete upgrade."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1d91f0701ce557a828e4aac4db3ea4be69dd689b447ed9829573f47cd5902cfa",
+        "reviewer": "independent-source-reader",
+        "reason": "ERAC's closing paragraph recommends explaining the benefits of RCD protection even absent a full-upgrade requirement. Device counts, service lives and test sequences are outside that advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.erac.gov.au/wp-content/uploads/2022/05/ERAC_AdvisoryNote_RCDsClause2.6.3.2.5.pdf": "97105dc5a4a08d03f444e64a3ddf65547b4829b9e0ceb6324399ab518d4ee4f3"
+      }
+    },
+    "AUCAP-SPL-013": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-standards-rules-and-notes/equipotential-bonding-showers-and-bathrooms",
+          "edition": "Building Commission NSW, Equipotential bonding showers and bathrooms, advisory note 7/2023",
+          "locator": "Clause 5.6.2.5, combined outbuildings and notes",
+          "quote": "For a combined outbuilding, each structure within that outbuilding that contains a shower or bathroom shall contain its own individual bonding connection to the conductive reinforcing within that structure. Providing the reinforcement is electrically continuous across the whole of the combined outbuilding (refer to Note 3), one bonding conductor connecting the reinforcement to the earth bar or link of the switchboard that supplies all of the combined outbuilding is satisfactory.",
+          "claim": "Each structure containing a shower or bathroom needs its own connection where the reinforcement is not electrically continuous across the combined outbuilding."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae37c61a99112389690ced009f1dc2be12a5d016891a2badbe3bb0c2e2251199",
+        "reviewer": "independent-source-reader",
+        "reason": "NSW requires individual connections for each structure with a shower or bathroom absent electrical continuity. Water service, a distribution board or a drain alone does not define that category.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-standards-rules-and-notes/equipotential-bonding-showers-and-bathrooms": "0ae21c7447bf51640960cff8e1a8190ffc39223d9d3a5581ede41565f19a09e2"
+      }
+    },
+    "AUCAP-SPL-014": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-standards-rules-and-notes/equipotential-bonding-showers-and-bathrooms",
+          "edition": "Building Commission NSW, Equipotential bonding showers and bathrooms, advisory note 7/2023",
+          "locator": "Clause 5.6.2.5, combined outbuildings and notes",
+          "quote": "Providing the reinforcement is electrically continuous across the whole of the combined outbuilding (refer to Note 3), one bonding conductor connecting the reinforcement to the earth bar or link of the switchboard that supplies all of the combined outbuilding is satisfactory.",
+          "claim": "The guidance identifies the earth bar or link of the switchboard supplying the entire combined outbuilding."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c773db643801956f60d3bd845c414b74c06c97edb9257b75dd91efd951b1d6e",
+        "reviewer": "independent-source-reader",
+        "reason": "For continuous reinforcement, NSW identifies the earth bar or link of the board supplying all structures. The main electrode, a water pipe and a neutral bar are different termination points.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-standards-rules-and-notes/equipotential-bonding-showers-and-bathrooms": "0ae21c7447bf51640960cff8e1a8190ffc39223d9d3a5581ede41565f19a09e2"
+      }
+    },
+    "AUCAP-SPL-018": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-standards-rules-and-notes/equipotential-bonding-showers-and-bathrooms",
+          "edition": "Building Commission NSW, Equipotential bonding showers and bathrooms, advisory note 7/2023",
+          "locator": "Clause 5.6.2.5, combined outbuildings and notes",
+          "quote": "Conductive tie-wires used during construction of reinforced concrete structures are considered to be an adequate electrical bond between the conductive reinforcing components.",
+          "claim": "The NSW note recognises conductive tie-wires used in reinforced concrete construction as an adequate electrical bond between the components."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc94f3493da238158ce45a1d2416f2b7b286da3836b666c046c258739a5d3cdd",
+        "reviewer": "independent-source-reader",
+        "reason": "NSW specifically recognizes conductive reinforcement tie-wires as an adequate bond. Overlap, spacers and chairs are not named as establishing that electrical continuity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-standards-rules-and-notes/equipotential-bonding-showers-and-bathrooms": "0ae21c7447bf51640960cff8e1a8190ffc39223d9d3a5581ede41565f19a09e2"
       }
     }
   }

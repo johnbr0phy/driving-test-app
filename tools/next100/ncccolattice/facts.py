@@ -16,9 +16,9 @@ appendix F load chart notes; NIOSH = NIOSH Alert 2006-142.
 
 _ROWS = [
     # ---- SIT: Site (about 23%) ----
-    ("F001", "SIT", "rule", "Ground under a crane must be firm, drained and graded so that, with supporting materials such as mats or blocking, the manufacturer's support and levelness requirements are met.", "OSHA 1926.1402(b)", "ground, mats and blocking"),
+    ("F001", "SIT", "rule", "Ground under a crane must be firm, drained and graded so that, with supporting materials such as mats or blocking, the manufacturer's support and levelness requirements are met. The definition of supporting materials includes marsh buggies in wetlands.", "OSHA 1926.1402(a)(2) and (b)", "ground, mats and blocking"),
     ("F002", "SIT", "role", "The controlling entity must make sure ground preparations are done and must tell the crane user and operator about known hazards beneath the setup area, such as voids, tanks and utilities.", "OSHA 1926.1402(c)", "ground, mats and blocking"),
-    ("F003", "SIT", "sequence", "When the A/D director or operator finds the ground does not meet requirements, their employer raises the needed ground preparations with the controlling entity before work goes on.", "OSHA 1926.1402(d)", "ground, mats and blocking"),
+    ("F003", "SIT", "sequence", "When the A/D director or operator finds the ground does not meet requirements, their employer raises the needed ground preparations with the controlling entity before work goes on.", "OSHA 1926.1402(e)", "ground, mats and blocking"),
     ("F004", "SIT", "definition", "Blocking, also called cribbing, is wood or other material used to support equipment or a component and to distribute loads to the ground.", "OSHA 1926.1401 definitions, Blocking", "ground, mats and blocking"),
     ("F005", "SIT", "condition", "Load chart notes rate the crane only on a firm, level surface, and weak ground can call for structural supports under the crane to spread the load.", "OSHA 1926.1402(b), TM F-2 Setup 1", "ground, mats and blocking"),
     ("F006", "SIT", "rule", "Cribbing is needed under the supports when poor ground cannot carry the total weight of the crane and load.", "NEO 12-31 load capacity", "ground, mats and blocking"),

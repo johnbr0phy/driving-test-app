@@ -55,6 +55,6 @@ Q = [
      "Sesame is one of the nine allergens on the NYC Health Department's current allergy poster.", 'F033 NYC Health allergy poster 4.23'),
     ('Which additive may a NYC restaurant NOT put on cut fruit to keep it looking fresh?', 'Sulfites', ['Lemon juice', 'Ascorbic acid', 'Citric acid'],
      'A NYC restaurant may not add sulfites to food, such as cut fruit or vegetables, to keep it looking fresh.', 'F035 FPC manual p11 and p12'),
-    ('What is the best container for storing leftover tomato sauce?', 'Food-grade plastic tub', ['Copper saucepan', 'Galvanized metal bucket', 'Opened tomato can'],
-     'Acid draws toxic metal out of metal containers, so acidic foods such as tomato sauce should be stored in food-grade plastic.', 'F036 FPC manual p8 and p11'),
+    ('Which clean storage container does the NYC Food Protection manual recommend for leftover tomato sauce?', 'A plastic tub made for food storage', ['A copper pot made for cooking', 'A tin pail made for food storage', 'A brass bowl made for serving'],
+     'Acidic sauce can react with some metals. The manual recommends food-grade plastic and rules out copper, tin and brass.', 'F036 FPC manual p8 and p11'),
 ]

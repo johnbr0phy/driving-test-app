@@ -676,14 +676,14 @@
     "state": "ALL",
     "questionId": "AZ305-MON-009",
     "category": "az305Monitor",
-    "question": "Developers must see how long a slow checkout spends in the web tier, the API and the database. Which tool fits?",
-    "optionA": "Distributed tracing in App Insights",
-    "optionB": "VM insights dependency maps",
-    "optionC": "Network Watcher connection monitor",
-    "optionD": "Activity log change history",
+    "question": "An architect has isolated one slow checkout in Application Insights. Which tool shows the entire request across components, including dependencies and exception details?",
+    "optionA": "Transaction diagnostics view",
+    "optionB": "Performance view",
+    "optionC": "Search view",
+    "optionD": "Failures view",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Application Insights provides distributed tracing across the components of an application, so one request can be followed through each tier."
+    "explanation": "Transaction diagnostics shows the end-to-end operation. The other views help find slow operations, individual telemetry items or failures to investigate."
   },
   {
     "type": "AZ305",

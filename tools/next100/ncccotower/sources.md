@@ -133,3 +133,17 @@ Federal regulations checked against the printed CFR on 2026-12-21.
 
 - https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf
   NCTWR-TEC-024
+
+## Further checks, 2026-12-21
+
+- 29 CFR 1926.1408, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1408.pdf
+  NCTWR-SIT-010
+
+- 29 CFR 1926.1404, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1404.pdf
+  NCTWR-ECD-008
+
+- 29 CFR 1926.1435, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1435.pdf
+  NCTWR-ECD-016, NCTWR-ECD-033, NCTWR-OPA-048
+
+- 29 CFR 1926.1419, 2025 edition, GPO. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1419.pdf
+  NCTWR-OPB-048

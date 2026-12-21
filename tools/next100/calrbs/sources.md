@@ -280,11 +280,16 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.law.cornell.edu/regulations/california/4-CCR-165
 
+https://www.abc.ca.gov/education/licensee-education/laws-and-liability/
+
 - California ABC, On-Sale Licensee Informational Guide, read 2026-12-21. https://www.abc.ca.gov/wp-content/uploads/2025/11/on-sale-licensee-informational-guide.pdf
-  CRBS-INT-008, CRBS-LAW-031
+  CRBS-INT-008, CRBS-LAW-032, CRBS-LAW-031
 
 - California Code of Regulations, Title 4, read 2026-12-21. https://www.law.cornell.edu/regulations/california/4-CCR-165
-  CRBS-INT-011
+  CRBS-INT-011, CRBS-INT-002
 
 - California ABC, On-Sale Licensee Informational Guide, read 2026-12-21. https://www.abc.ca.gov/education/merchant-education/on-sale-licensee-informational-guide/minors
-  CRBS-MGT-005
+  CRBS-MGT-005, CRBS-MGT-008
+
+- California ABC, Laws and Liability, read 2026-12-21. https://www.abc.ca.gov/education/licensee-education/laws-and-liability/
+  CRBS-LAW-018

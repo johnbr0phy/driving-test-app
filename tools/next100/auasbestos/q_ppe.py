@@ -115,9 +115,9 @@ Q = [
      ['Disposable P1', 'Disposable P2', 'Half-face P1'],
      "The code's RPE table gives a full-face P3 cartridge respirator for extensive sampling or small-scale friable maintenance.",
      'Law: SWA How to safely remove asbestos Table 5'),
-    ('What happens to disposable coveralls after one use?',
-     'Bagged as asbestos waste',
-     ['Sent to a specialist laundry', 'Vacuumed, then reused', 'Wet wiped, then reused'],
-     'Disposable coveralls are never laundered, reused or taken home. They are disposed of as asbestos waste after one use.',
+    ('When wrapping used disposable coveralls in two layers of heavy-duty polyethylene for disposal, what minimum sheet thickness does the code specify?',
+     '200 micrometres',
+     ['100 micrometres', '150 micrometres', '250 micrometres'],
+     'The code specifies a minimum thickness of 200 micrometres for the polyethylene used to double-wrap coveralls as asbestos waste.',
      'Law: SWA How to safely remove asbestos s 4.5'),
 ]

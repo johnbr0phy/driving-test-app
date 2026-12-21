@@ -2,10 +2,10 @@ A = "Law: Penal Law 35.15"
 B = "Law: Penal Law 35.20"
 T = "Law: Penal Law 10.00"
 Q = [
-    ("What makes physical force 'deadly physical force' under the Penal Law?",
-     "It can readily cause death or serious injury",
-     ["It is used with any kind of weapon", "It leaves the other person in pain", "It is used by more than one person"],
-     "Deadly physical force is force which, under the circumstances in which it is used, is readily capable of causing death or other serious physical injury.",
+    ('What is the test for deadly physical force under New York Penal Law 10.00(11)?',
+     'It could readily cause death or serious physical injury',
+     ['It actually causes death or serious physical injury', 'It is intended to cause death or serious physical injury', 'It causes fear of death or serious physical injury'],
+     'The test concerns what the force could readily cause in the circumstances in which it was used. Actual injury is unnecessary.',
      T + "(11)"),
     ("Which injury meets the Penal Law's meaning of serious physical injury?",
      "One with a substantial risk of death",

@@ -119,3 +119,108 @@ Format facts are in the spec's facts, landing and FAQ only. No question asks abo
   statements and long-settled teaching (grading, chaining, cueing, joint protection, energy
   conservation, precautions), with figures only where a source above gives them.
 - Tigertest's 70% line is a practice target, not NBCOT's standard (a scaled 450).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.ucdenver.edu/docs/librariesprovider38/clinic-documents/seating-guide/glossary-of-wheelchair-terms-and-definitions-version1-0.pdf
+
+https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
+
+https://www.ucdenver.edu/center-for-innovative-design-and-engineering/community-engagement/colorado-assistive-technology-act-program/technology-and-transition-to-employment/alternative-keyboards
+
+https://support.apple.com/guide/iphone/zoom-in-iph3e2e367e/ios
+
+https://www.uhd.nhs.uk/uploads/about/docs/our_publications/patient_information_leaflets/dpc/one_handed_techniques_571-22.pdf
+
+https://montech.ruralinstitute.umt.edu/mtdb/item_view.asp?ID=6710
+
+https://wc-transportation-safety.umtri.umich.edu/wp-content/uploads/sites/517/2024/08/UMTRI_WTS_OpenHouse20210805NoVideo.pdf
+
+https://www.nhtsa.gov/sites/nhtsa.gov/files/handcontrol.pdf
+
+https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation
+
+https://msktc.org/burn/factsheets/Scar-Management
+
+https://www.nice.org.uk/guidance/ng236/chapter/Recommendations
+
+https://childrenandfamilyhealthdevon.nhs.uk/resources/breaking-down-a-task-to-help-learning/
+
+https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf
+
+https://msktc.org/sites/default/files/2025-05/MemoryandModtoSevTBI-508.pdf
+
+https://www.royalberkshire.nhs.uk/media/h2enatiw/getting-ready-for-planned-revision-total-hip-replacement-surgery_may25.pdf
+
+https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know
+
+https://medlineplus.gov/ency/patientinstructions/000324.htm
+
+https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf
+
+https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15
+
+- Glossary of Wheelchair Terms and Definitions, version 1.0, read 2026-12-21. https://www.ucdenver.edu/docs/librariesprovider38/clinic-documents/seating-guide/glossary-of-wheelchair-terms-and-definitions-version1-0.pdf
+  COTA-AST-004
+
+- ASHA Augmentative and Alternative Communication, read 2026-12-21. https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
+  COTA-AST-008
+
+- University of Colorado Denver, Alternative Keyboards, read 2026-12-21. https://www.ucdenver.edu/center-for-innovative-design-and-engineering/community-engagement/colorado-assistive-technology-act-program/technology-and-transition-to-employment/alternative-keyboards
+  COTA-AST-010
+
+- Apple iPhone User Guide, Zoom in on the screen, read 2026-12-21. https://support.apple.com/guide/iphone/zoom-in-iph3e2e367e/ios
+  COTA-AST-011
+
+- MedlinePlus Taking Care of Your New Hip Joint, read 2026-12-21. https://medlineplus.gov/ency/patientinstructions/000171.htm
+  COTA-AST-012
+
+- University Hospitals Dorset, One Handed Techniques, read 2026-12-21. https://www.uhd.nhs.uk/uploads/about/docs/our_publications/patient_information_leaflets/dpc/one_handed_techniques_571-22.pdf
+  COTA-AST-013, COTA-OCC-026
+
+- Montana Assistive Technology Program, Universal Cuff, read 2026-12-21. https://montech.ruralinstitute.umt.edu/mtdb/item_view.asp?ID=6710
+  COTA-AST-014
+
+- University of Michigan Transportation Research Institute, Wheelchair Transportation Safety, 2021, read 2026-12-21. https://wc-transportation-safety.umtri.umich.edu/wp-content/uploads/sites/517/2024/08/UMTRI_WTS_OpenHouse20210805NoVideo.pdf
+  COTA-AST-015
+
+- US Department of Transportation, Hand Control Usage and Safety Assessment, 2001, read 2026-12-21. https://www.nhtsa.gov/sites/nhtsa.gov/files/handcontrol.pdf
+  COTA-AST-016
+
+- Institute for Healthcare Improvement, SBAR Tool, read 2026-12-21. https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation
+  COTA-COL-020
+
+- NBCOT Certification Exam Handbook, read 2026-12-21. https://www.nbcot.org/-/media/PDFs/Cert_Exam_Handbook.pdf
+  COTA-LAW-015
+
+- MSKTC Scar Management After Burn Injury, read 2026-12-21. https://msktc.org/burn/factsheets/Scar-Management
+  COTA-MOT-009
+
+- NICE NG236 Stroke rehabilitation in adults, read 2026-12-21. https://www.nice.org.uk/guidance/ng236/chapter/Recommendations
+  COTA-MOT-011
+
+- Children and Family Health Devon, Breaking down a task to help learning, read 2026-12-21. https://childrenandfamilyhealthdevon.nhs.uk/resources/breaking-down-a-task-to-help-learning/
+  COTA-OCC-018
+
+- Royal Papworth Hospital, Energy Conservation, read 2026-12-21. https://royalpapworth.nhs.uk/application/files/3117/2780/6540/PI-179-Energy-Conservation-vs3.pdf
+  COTA-OCC-019, COTA-OCC-022
+
+- MSKTC, Memory and Moderate to Severe Traumatic Brain Injury, February 2025, read 2026-12-21. https://msktc.org/sites/default/files/2025-05/MemoryandModtoSevTBI-508.pdf
+  COTA-OCC-023
+
+- Royal Berkshire NHS, Getting Ready for Planned Revision Total Hip Replacement Surgery, May 2025, read 2026-12-21. https://www.royalberkshire.nhs.uk/media/h2enatiw/getting-ready-for-planned-revision-total-hip-replacement-surgery_may25.pdf
+  COTA-OCC-030
+
+- NCCIH Relaxation Techniques: What You Need To Know, read 2026-12-21. https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know
+  COTA-OCC-036
+
+- MedlinePlus Monitoring Your Blood Sugar, read 2026-12-21. https://medlineplus.gov/ency/patientinstructions/000324.htm
+  COTA-OCC-040
+
+- WHO ICF Checklist, read 2026-12-21. https://cdn.who.int/media/docs/default-source/classification/icf/icfchecklist.pdf
+  COTA-PRF-010, COTA-PRF-011
+
+- Cochrane Handbook, Chapter 15, read 2026-12-21. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15
+  COTA-SAF-003

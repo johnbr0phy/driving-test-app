@@ -101,7 +101,7 @@ FACTS = [
     ("F031", "INV", "rule", "Under strong-form efficiency, prices reflect both public and private information, so even insiders cannot earn excess returns.", "SAYLOR-ME and CFA-ME market efficiency"),
 
     # Portfolio analysis, more (POR)
-    ("F117", "POR", "rule", "Each stock added to a portfolio lowers its standard deviation by less than the stock added before it.", "OS-15.2 risk and return of multiple assets"),
+    ("F117", "POR", "rule", "Diversification generally reduces standard deviation most in small portfolios. The benefit of a particular addition depends on how its returns move with the existing holdings.", "OS-15.2 risk and return of multiple assets"),
     ("F120", "POR", "rule", "A stock's beta is the slope of the line from a regression of its returns on the market's returns.", "OS-15.3 capital asset pricing model"),
     ("F121", "POR", "rule", "The yield on government treasury securities is used as the risk-free rate in the capital asset pricing model.", "OS-15.3 capital asset pricing model"),
     ("F122", "POR", "rule", "The geometric average return shows compounded growth per year, while the arithmetic average is used to predict a typical single year.", "OS-15.1 risk and return of an asset"),
@@ -130,7 +130,7 @@ FACTS = [
     ("F608", "RET", "number", "A deceased person's legal representative can contribute to the surviving spouse's RRSP in the year of death or within 60 days after that year ends.", "CRA-SPOUSAL contributing to a spouse's RRSP"),
     ("F615", "RET", "rule", "Beneficiaries in Canada pay no inheritance tax; the deceased's taxes are paid by the estate before the executor distributes what is left.", "GSAM-INHERIT child receives an inheritance"),
     ("F616", "RET", "rule", "Series F mutual fund units, used in fee-based accounts, generally pay no trailing commission and charge a lower management fee than the retail series.", "GSAM-GLOSS fee-based series"),
-    ("F618", "RET", "rule", "In a spousal trust, all income must go to the spouse, and tax is deferred until the spouse sells or gifts the assets or dies.", "GSAM-GLOSS spousal trust"),
+    ("F618", "RET", "rule", "For a testamentary spouse trust to qualify, the spouse must have an enforceable right to all trust income arising before death.", "CRA Folio S6-F4-C1, paragraphs 1.19, 1.27, 1.29"),
     ("F620", "RET", "condition", "A client eager for risk who could not afford a loss has high risk tolerance but low risk capacity.", "GSAM-IPS investment policy statement"),
     ("F623", "RET", "role", "A client's trusted contact person cannot make decisions or authorize transactions on the client's account.", "FCNB-TCP trusted contact person"),
     ("F625", "RET", "number", "Under NI 31-103, know-your-client information is reviewed at least once every 12 months for a managed account and at least once every 36 months for other accounts.", "NI 31-103 CFR amendments s 13.2(4.1)"),

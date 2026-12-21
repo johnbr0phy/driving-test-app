@@ -1,0 +1,321 @@
+{
+  "bank": "data/sg-cmfas-hi-questions.json",
+  "sources": "tools/next100/sghi/sources.md",
+  "items": {
+    "SGHI-ADV-002": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf",
+          "edition": "LIA Guidelines on Needs-based Sales Process for Individual Health Insurance Products",
+          "locator": "Objectives and desired outcome",
+          "quote": "It is important for a representative to obtain relevant information on a client’s health insurance needs, objectives and goals, and to put this information through proper analysis before making appropriate recommendations on product suitability.",
+          "claim": "The intermediary should assess the client's needs and objectives alongside the client's financial situation. A list of preferences alone leaves out affordability."
+        },
+        {
+          "url": "https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf",
+          "edition": "LIA Guidelines on Needs-based Sales Process for Individual Health Insurance Products",
+          "locator": "Know Your Client form",
+          "quote": "The information that you provide on your financial situation and your particular needs will be the basis on which advice will be given.",
+          "claim": "The intermediary should assess the client's needs and objectives alongside the client's financial situation. A list of preferences alone leaves out affordability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "02d5c1598ff0cb5483827b9f6f7b0de2a5d2ef7eed4ec36c009a58c06ec583d9",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "LIA requires objectives, needs and financial circumstances together. The other combinations offer demographic, coverage or preference data without all three essential dimensions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf": "2316132b60d9d9955d69f7e9ac489f7b2dc3d6ea55c99c0723c9532b2d5516c7"
+      }
+    },
+    "SGHI-ADV-022": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf",
+          "edition": "LIA Guidelines on Needs-based Sales Process for Individual Health Insurance Products",
+          "locator": "Client declaration on switching",
+          "quote": "If I/we should decide to switch from one health insurance product to another health insurance product, I/we understand that: A) I/We may not be insurable at standard terms B) I/We may have to pay a different premium C) Terms and conditions may differ",
+          "claim": "Switching can change insurability, premiums and terms. A cheaper quote does not establish that the client qualifies for standard cover."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8e43f23b3f620f30b286e834d48abc6c85e4c4a508e46fc6dcbf18b081cf289",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The declaration expressly warns of possible loss of standard insurability and changed premiums or terms. It does not specify future payments to the old insurer, automatic MediSave reduction or loss of compulsory cover.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lia.org.sg/media/1466/lia-guidelines-for-indvidual-insurance-products-mu5012blia_ff.pdf": "2316132b60d9d9955d69f7e9ac489f7b2dc3d6ea55c99c0723c9532b2d5516c7"
+      }
+    },
+    "SGHI-DIS-014": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf",
+          "edition": "LIA and GIA Disclosure Requirements for Accident and Health Insurance Products, November 2025",
+          "locator": "Item d, amount and timing of policy moneys",
+          "quote": "Where the policy moneys are not guaranteed, it should be mentioned explicitly including the terms and conditions for policy moneys to be paid.",
+          "claim": "The disclosure must make the lack of a guarantee clear and explain what conditions must be met for payment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "604cb6f923304d9931585a00fda4acf883481ab187a63118008bdb2b37030f93",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Item d requires explicit disclosure of non-guaranteed status and conditions of payment. Timing, past or estimated amount and administrative details cannot replace both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf": "2411f4918064fb26d012175f32f36545c8161d2fdb551498c2b7cce12d5a60a4"
+      }
+    },
+    "SGHI-DIS-022": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.income.com.sg/group-insurance-for-employees/group-personal-accident",
+          "edition": "Income Insurance, Group Personal Accident",
+          "locator": "Medical Expenses",
+          "quote": "You will be reimbursed for medical expenses that were incurred due to accidental injuries.",
+          "claim": "This extension reimburses medical expenses caused by accidental injuries. An unrelated illness or routine screening falls outside that description."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "016b884d5b11b64299c6556edd2d8ec0b02c77c0a9d60c1ed49365f41f484172",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Income reimburses treatment expenses due to accidental injury. The fracture qualifies, whereas unrelated illness and routine screening lack that cause and lost earnings are not treatment costs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.income.com.sg/group-insurance-for-employees/group-personal-accident": "478ff87686a8467c07acafe91982e6a3dd17a1b61d066c95beccda5f1f2375ad"
+      }
+    },
+    "SGHI-DIS-026": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.income.com.sg/group-insurance-for-employees/group-personal-accident",
+          "edition": "Income Insurance, Group Personal Accident",
+          "locator": "Core benefits",
+          "quote": "Protection against accidental death (before age 70) for your employees. Accidental total and permanent disability benefit Protection against accidental total and permanent disability (TPD before age 70) for your employees.",
+          "claim": "Both listed benefits require an accident. The disability benefit is for total and permanent disability before age 70."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6462bd7488cc333650ba2ecb66fb53060afd62c9421367034782d2c43a00d34a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Income’s under-70 core benefits cover accidental death plus accidental total permanent disability. Illness, all-cause death and temporary disability each depart from that listed pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.income.com.sg/group-insurance-for-employees/group-personal-accident": "478ff87686a8467c07acafe91982e6a3dd17a1b61d066c95beccda5f1f2375ad"
+      }
+    },
+    "SGHI-DIS-030": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf",
+          "edition": "LIA and GIA Disclosure Requirements for Accident and Health Insurance Products, November 2025",
+          "locator": "Item w, MAS Notice 120 Appendix C",
+          "quote": "If the policy is not a Medisave-approved policy, this statement has to be included as stipulated in Appendix C of the MAS Notice 120: “This policy is not a Medisave-approved policy and you may not use Medisave to pay the premium for this policy.",
+          "claim": "The prescribed statement says that the policy is not approved and that MediSave cannot be used for its premiums."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3bc3420f0095ede0e892d0a65747a3f1ae203a211160c4ae2f84aee2af8b014e",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Item w quotes the Appendix C warning about premiums for a policy without MediSave approval. It rules out premium payment from MediSave without an initial, renewal or annual-limit exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.lia.org.sg/media/4717/lia-gia-disclosure.pdf": "2411f4918064fb26d012175f32f36545c8161d2fdb551498c2b7cce12d5a60a4"
+      }
+    },
+    "SGHI-FIN-018": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.moh.gov.sg/healthcare-schemes-subsidies/medisave",
+          "edition": "Ministry of Health, MediSave",
+          "locator": "Long term care",
+          "quote": "Long-term care support includes coverage for hospice palliative care, day rehabilitation, and home-based services.",
+          "claim": "MOH groups hospice palliative care, day rehabilitation and home-based services under long-term care."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "217ce4de9c71e6571bee1c43fda909ac10720a2f43104ec9623cdc8a0b05e338",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "MOH lists day rehabilitation and hospice palliative care together. Each other pair adds a scan, vaccination or routine screening outside that long-term-care list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.moh.gov.sg/healthcare-schemes-subsidies/medisave": "8bf6200cf2b7189968f47294691c618dbea5b9c83d1619c8139a9897c0ef6d47"
+      }
+    },
+    "SGHI-ISP-013": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cpf.gov.sg/member/healthcare-financing/getting-supplementary-coverage/integrated-shield-plan",
+          "edition": "CPF Board, Integrated Shield Plan",
+          "locator": "Premiums",
+          "quote": "Your private insurer handles the premiums and claims for your Integrated Shield Plan coverage, which consists of two components: MediShield Life component Fully payable from your MediSave Additional private insurance component Payable from MediSave up to the Additional Withdrawal Limit Any amount exceeding this limit must be paid in cash",
+          "claim": "MediSave can pay the MediShield Life premium in full. The additional private component is subject to the withdrawal limit, with any excess payable in cash."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5f657ef49cfb9be91678b2bedb29dc440485805bdaa4dd181c4bde28b2e1ece",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CPF identifies the private component as limited and the MediShield Life component as fully payable from MediSave. Combining payments does not change the distinction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cpf.gov.sg/member/healthcare-financing/getting-supplementary-coverage/integrated-shield-plan": "c297c55aef00528be4f0598352ec13fc2974b564baa03e2d260d2108f36efd85"
+      }
+    },
+    "SGHI-LTC-003": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cpf.gov.sg/member/healthcare-financing/careshield-life",
+          "edition": "CPF Board, CareShield Life",
+          "locator": "Eligibility, Born in 1980 or after",
+          "quote": "All Singapore Citizens and Permanent Residents are eligible to join, but when you can join depends on the year you were born. Born in 1980 or after Automatically covered once you turn 30 You’re automatically covered once you turn 30, or from 1 October 2020, whichever is later, regardless of any pre-existing medical conditions and/or disability.",
+          "claim": "For this birth year, automatic cover starts at age 30. A pre-existing disability does not delay entry."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a7ddd0c961a0184ea876436d2d21d551d03d852d238480316a413a5f51afaf2",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CPF automatically covers the post-1980 cohort from age 30 or October 2020 if later. For a 1995 birth, age 30 comes later and existing disability does not trigger assessment or postponement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cpf.gov.sg/member/healthcare-financing/careshield-life": "7356d98f16503ab00b68460bb52127c2c1b358505453c8874c3475a81a2cb554"
+      }
+    },
+    "SGHI-LTC-017": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cpf.gov.sg/member/healthcare-financing/careshield-life",
+          "edition": "CPF Board, CareShield Life",
+          "locator": "Premiums, Additional Premium Support",
+          "quote": "Additional Premium Support (APS) If you can't afford your CareShield Life premiums after premium subsidies and family support, you may be eligible for APS.",
+          "claim": "Additional Premium Support may help if subsidies and family assistance together still leave the member unable to afford premiums."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6188415b0b4096b3d0daf9c4ea019c976ef1d7b96f2cd5af9e7453399c52007e",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CPF identifies unaffordable premiums remaining after subsidies and family support. Subsidy qualification, disability payout eligibility or complete family coverage does not meet that residual need.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cpf.gov.sg/member/healthcare-financing/careshield-life": "7356d98f16503ab00b68460bb52127c2c1b358505453c8874c3475a81a2cb554"
+      }
+    },
+    "SGHI-MSL-027": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cpf.gov.sg/member/healthcare-financing/medishield-life/medishield-life-premiums-and-subsidies",
+          "edition": "CPF Board, MediShield Life premiums and subsidies",
+          "locator": "Subsidies, item 4",
+          "quote": "Additional Premium Support helps families who still need assistance even after Government subsidies and MediSave use.",
+          "claim": "Additional Premium Support is intended for families that still need help after government subsidies and MediSave use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8fad89b8cb76dc0ef3854cb2bb548da732defd6550e9c01a4ca9c182d563a8d7",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CPF explicitly identifies Additional Premium Support as the remaining safeguard after subsidies and MediSave. The other choices are subsidy types rather than that further assistance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cpf.gov.sg/member/healthcare-financing/medishield-life/medishield-life-premiums-and-subsidies": "df52055b322c5814cf14a89465bc0582bc131e12833753d53b826a1dd93d702c"
+      }
+    }
+  }
+}

@@ -56,7 +56,7 @@ Q = [
 ("A client in a skilled nursing facility has met every goal and no longer needs skilled service. What is the next step?",
  "Discuss discharge with the OTR", ["Write the discharge summary alone", "Set new goals to continue", "Cut visits to once a week"],
  "The COTA reports that goals are met and recommends discharge, and the OTR makes the decision and completes the discharge plan. Skilled service should not continue once it is no longer needed."),
-("Which handoff format organizes information as situation, background, assessment and recommendation?",
- "SBAR", ["SOAP", "PICO", "SMART"],
- "SBAR is a structured way to pass on a concern to another professional. SOAP is a note format, PICO frames a research question and SMART describes well-written goals."),
+('In an SBAR handoff, which statement belongs in the assessment section?',
+ 'I think fatigue is limiting transfers.', ['The client now needs help with transfers.', 'The client transferred independently yesterday.', 'Please review the transfer plan today.'],
+ "Assessment conveys the clinician's interpretation. The current problem, relevant history and requested action belong in the other sections."),
 ]

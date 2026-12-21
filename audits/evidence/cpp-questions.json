@@ -1,0 +1,349 @@
+{
+  "bank": "data/cpp-questions.json",
+  "sources": "tools/next100/cpp/sources.md",
+  "items": {
+    "CPP-FLS-004": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.irs.gov/publications/p15a",
+          "edition": "IRS Publication 15-A",
+          "locator": "Section 1, statutory nonemployees",
+          "quote": "Direct sellers and licensed real estate agents are treated as self-employed for all federal tax purposes, including income and employment taxes, if: Substantially all payments for their services as direct sellers or real estate agents are directly related to sales or other output, rather than to the number of hours worked; and Their services are performed under a written contract providing that they won’t be treated as employees for federal tax purposes.",
+          "claim": "Substantially all pay must depend on sales or output. The written contract must also provide for treatment outside employee status for federal tax purposes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20ff2f13fec7ddd0803f4902895f9a405ea845ead67d5cb31ebee65604dea84f",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "IRS Publication 15-A requires substantially output-based compensation as well as the written nonemployee agreement. A sales commission meets this, while salary, daily wages and an hourly rate with a small bonus do not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.irs.gov/publications/p15a": "a0bed607e8b31d764192b2117d467805d608e3b2303bf84413c98aa68ee11c0a"
+      }
+    },
+    "CPP-FLS-018": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/67-sca",
+          "edition": "US Department of Labor, Fact Sheet 67",
+          "locator": "Coverage",
+          "quote": "The McNamara-O’Hara Service Contract Act (SCA) Revised July 2009 This fact sheet provides general information concerning the McNamara-O’Hara Service Contract Act. Coverage The McNamara-O’Hara Service Contract Act (SCA) covers contracts entered into by federal and District of Columbia agencies that have as their principal purpose furnishing services in the U.S. through the use of “service employees.”",
+          "claim": "The Act covers contracts mainly for services performed by service employees. Construction, painting and repairs of public buildings fall under separate rules."
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/67-sca",
+          "edition": "US Department of Labor, Fact Sheet 67",
+          "locator": "Exemptions",
+          "quote": "Contracts for construction, alteration, or repair, including painting, and decorating, of public buildings or public works (these are covered by the Davis-Bacon Act)",
+          "claim": "The Act covers contracts mainly for services performed by service employees. Construction, painting and repairs of public buildings fall under separate rules."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fc237a791d1c7c8ef5e258f3ec4360062d784ce5c3ab854d433136c4fecb4ca8",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "DOL identifies domestic service contracts and specifically excludes construction, painting and repair of public buildings. Only courthouse cleaning remains within the service category.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.dol.gov/agencies/whd/fact-sheets/67-sca": "b5fe3323663f96c1606d28d50e8472c602adda6035b5b745d32ef4d3a55c450f"
+      }
+    },
+    "CPP-MGT-002": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.miamidade.gov/resources/management/documents/performance/quarterly-reports/FY2025-26/internal-compliance.pdf",
+          "edition": "Miami-Dade County, Internal Compliance performance report, December 2025",
+          "locator": "Increase operational efficiency",
+          "quote": "Payroll accuracy rate Dec '25 99% 95% 99% 95%",
+          "claim": "The payroll accuracy metric is a rate reported as a percentage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c96d02c8903512cc4d4a68a8723c7fab40d0134cbd643d9a4f8979539b6812a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Miami-Dade reports payroll accuracy as a percentage. Error-free checks as a proportion of all checks measure that outcome across run sizes, unlike corrections, timeliness or inquiries.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.miamidade.gov/resources/management/documents/performance/quarterly-reports/FY2025-26/internal-compliance.pdf": "5633cb145e8441c5f18e2844b41341d685ffc1a87e6136b48b98706c9d4bf9c7"
+      }
+    },
+    "CPP-MGT-007": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/job-analysis/",
+          "edition": "US Office of Personnel Management, Job Analysis",
+          "locator": "Purpose of job analysis",
+          "quote": "the tasks performed in a job, the competencies required to perform those tasks, and the connection between the tasks and competencies.",
+          "claim": "Job analysis links tasks with the skills needed to perform them. Investigating differences is a skill used in reconciling totals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e2385617696ce2d32968a34f08bf7de575cbb34838a30d353c3fe48f65d9fbd",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "OPM links work tasks with their necessary competencies. Analyzing discrepancies supports reconciliation. A reporting line, quota and shift are organizational conditions rather than job skills.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.opm.gov/policy-data-oversight/assessment-and-selection/job-analysis/": "6566846b8b6adcf4d1c2590011669c71f991a3fcc92cedf22c6d2d5e58933be1"
+      }
+    },
+    "CPP-MGT-016": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.tarrantcountytx.gov/content/dam/main/auditor/PBSC/QA%20Pay%20Stubs%20and%20Benefits%20Accruals-v1.pdf",
+          "edition": "Tarrant County, Frequently Asked Questions Regarding Pay Stubs and Benefit Accruals",
+          "locator": "Page 1",
+          "quote": "FREQUENTLY ASKED QUESTIONS REGARDING PAY STUBS AND BENEFIT ACCRUALS. Page 1 of 2 Q: Is my paystub in ESS a static document or does it change? A: In ESS the paystub is not a completely static PDF or document. It is a template that pulls both static information and dynamic or changing information.",
+          "claim": "A pay stub FAQ can distinguish a payday figure from a balance updated after payday. A single sample shows only one point in time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ac66721e7ec7b8c9b0824a3490985251a2f100564535388b62a81f97d83eab9",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The county FAQ explains the distinction between static and updating information. A single example, code table or calendar does not identify which entries change after payday.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.tarrantcountytx.gov/content/dam/main/auditor/PBSC/QA%20Pay%20Stubs%20and%20Benefits%20Accruals-v1.pdf": "7efcef2bfd05ef32c33b22dea431609925134b0db204b905bfe746d58b96e222"
+      }
+    },
+    "CPP-MGT-018": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.dol.gov/general/topic/wages/lastpaycheck",
+          "edition": "US Department of Labor, Last Paycheck",
+          "locator": "Final paycheck timing",
+          "quote": "not required by federal law to give former employees their final paycheck immediately. Some states, however, may require immediate payment.",
+          "claim": "Federal law does not require immediate final pay. A state may impose an earlier deadline, so payroll must check the applicable state rule."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "be3cb3154060e462f1fe044e808b0085316dcedf29b970da4ecd7961820b9e4f",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "DOL states federal law does not generally require an immediate final check and state rules may. Federal tax deposits and reporting dates govern separate obligations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.dol.gov/general/topic/wages/lastpaycheck": "e66875d0e60a5619faf370faffe01f7bad58ac44a618afa2ffba10dd031f1792"
+      }
+    },
+    "CPP-SYS-012": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.gao.gov/assets/afmd-81-76.pdf",
+          "edition": "US GAO, Evaluating Internal Controls in Computer-Based Systems",
+          "locator": "Predetermined control totals",
+          "quote": "Predetermined control totals which are established by summing certain fields of input transactions. These totals can be financial (total amount of sales or payroll amounts) or hash totals of fields which are not usually summed (inventory stock numbers or social security numbers).",
+          "claim": "A hash total adds identifiers. Replacing a record with one bearing a different employee number changes the sum even though the count stays the same."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fa9daf82d69995d6dfdd47fbf8d8921d71b1dad3d136e18a36641e73e2588d5",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "GAO identifies sums of identifiers as hash totals. Substituting an employee number changes the sum at fixed count, while reordering, pay-rate edits and department changes leave the identifiers intact.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gao.gov/assets/afmd-81-76.pdf": "3d23fbf1ceab3dc18811a504033a4b8188e11e20bdcf780a4f983aa592f61b09"
+      }
+    },
+    "CPP-SYS-014": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.csudh.edu/Assets/csudh-sites/hr/docs/employment-services/self-service-quick-reference-guide.pdf",
+          "edition": "California State University Dominguez Hills, Self-Service for Employees",
+          "locator": "My Personal Information",
+          "quote": "Through the Self-Service portal, you will be able to maintain your personal information such as, home address, phone numbers, emergency contact, email addresses",
+          "claim": "Self-service systems commonly let employees maintain their own contact details, including an address and an emergency contact."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e7219bf10d2d1e7ca80fc82f90fe47cc532957f5390135fab22718fbaa26da3",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The university guide expressly lists both optional contact details in personal self-service. The other pairs each contain a budget, grade or job classification outside those personal fields.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.csudh.edu/Assets/csudh-sites/hr/docs/employment-services/self-service-quick-reference-guide.pdf": "2e3c29aa1d58fc7dbaba640f4e6f2cf6270232e01bf6fb4e43f9e2c29ca74ade"
+      }
+    },
+    "CPP-SYS-021": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://content.boston.gov/sites/default/files/file/2025/06/2-Business%20Continuity%20Training%20Program%20Guidance_0.pdf",
+          "edition": "City of Boston, Business Continuity Training Program Guidance",
+          "locator": "Payroll processing, system failure",
+          "quote": "Alternate/backup person(s) conducts payroll ● Planning Considerations: ○ Identify alternate/backup person [title/position] ○ Develop a payroll instructions document ○ Obtain payroll system credentials for alternate person(s) Denial of service due to equipment or systems failure (e.g. unable to access online payroll system) ● Manual process/phone call to payroll company",
+          "claim": "When the system is unavailable, the team can process payroll manually with the provider. A substitute operator addresses a staffing shortage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d344dda56d0bb7ec3619c88ecb910145f81ff019dbca3eb12f78adcf4bafd370",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Boston prescribes manual processing with the payroll company for system failure. Backup staff, substitute credentials and operator instructions are for a reduced workforce, which the scenario excludes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://content.boston.gov/sites/default/files/file/2025/06/2-Business%20Continuity%20Training%20Program%20Guidance_0.pdf": "13c10af79ee2e1d8029f87c5642b98a938831e8b4a74cca2ab10c4692d6d4f55"
+      }
+    },
+    "CPP-SYS-022": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.oregon.gov/das/HR/Documents/Budget_Cost%20Center%20%20Cost%20Allocations.pdf",
+          "edition": "Oregon Department of Administrative Services, Cost Center and Cost Allocations",
+          "locator": "Pages 4-5, costing allocation",
+          "quote": "Additional cost centers can be added to a worker as a Costing Allocation. The Cost Center from the Organization Assignments will still show as the default, but the Costing Allocation will override the default when it is assigned.",
+          "claim": "An assigned worker allocation takes priority over the default from the position. Check that override when one worker posts to a different cost center."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d1df1457a52219409f72af73c9938d66d22d9656a2b054c4cba0ec2e4b91ecc",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Oregon specifies that a worker’s assigned allocation overrides the position default. A salary budget or pay calendar does not replace the default cost center for one individual.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.oregon.gov/das/HR/Documents/Budget_Cost%20Center%20%20Cost%20Allocations.pdf": "5ddd6eec221fee493e5ffe501d3d3c91a97ca5229a1bb0eb27a1be1a733ec71f"
+      }
+    },
+    "CPP-SYS-023": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.cms.gov/files/document/itframeworkoverviewtextualpdf",
+          "edition": "CMS Integrated IT Investment and System Life Cycle Framework",
+          "locator": "Post-Implementation Review",
+          "quote": "After a period of sustained operation (after at least one full processing and reporting cycle has been completed and all users have been trained and are comfortable with the operation), a PIR is conducted of the completed IT solution or automated system/application that was released into the production environment to determine if it is operating as expected.",
+          "claim": "The review looks at sustained operation. At least one processing and reporting cycle should be complete, and users should be trained and comfortable with the system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c05298b78f64587824207ad0ba09667304823270bf0ae7fa6d3b577b0ef1fd3a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "CMS requires a completed processing and reporting cycle plus trained, comfortable users. Login, data upload and calculation before reporting each fall short of that sustained operation condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cms.gov/files/document/itframeworkoverviewtextualpdf": "f27086b8877591f8eb4e4ee74618cc3fa7101c9e60abe6b9213ca61fc18e51cc"
+      }
+    },
+    "CPP-MGT-020": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.fsa.usda.gov/Internet/FSA_File/conflictresolution.pdf",
+          "edition": "USDA Farm Service Agency, Conflict Resolution",
+          "locator": "Steps from defining the conflict through exploring alternatives",
+          "quote": "Define the conflict—Describe the conflict in clear, concrete terms. Be specific and start sentences with “I,” not “you.” Focus on behaviors or problems, not people. • Communicate understanding—Listen to really understand the other person’s feelings and needs. Step back and try to imagine how the other person sees things. • Explore alternative solutions—Take turns offering alternative solutions. Examine consequences of each solution.",
+          "claim": "After defining the problem, each specialist listens to understand the other's needs. They then explore alternatives and choose a solution."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92331d1c2181881227056b7561f193c3406de4c75bb3598835f171766fc681da",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "USDA places listening for the other person’s feelings and needs immediately after defining the conflict. Generating alternatives, weighing consequences and agreement follow that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.fsa.usda.gov/Internet/FSA_File/conflictresolution.pdf": "56135308f67474914dd6f83b37a20df48f5f30deafd4efc192bd233e0bb5dc1c"
+      }
+    }
+  }
+}

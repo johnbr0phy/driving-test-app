@@ -122,3 +122,25 @@ Mental health and mental health resources:
   Certificate test (`cafsc`).
 - Paragraph (13) of 26230(a) (state parks and wildlife land) because of its hunting-area
   exceptions.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://oag.ca.gov/system/files/media/bof-4012.pdf
+
+https://courts.ca.gov/sites/default/files/courts/default/2024-11/gv130.pdf
+
+https://oag.ca.gov/system/files/media/2025-dle-06.pdf
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  CACCW-FRC-035, CACCW-SAF-004
+
+- California DOJ, BOF 4012, revision 09/2026, read 2026-12-21. https://oag.ca.gov/system/files/media/bof-4012.pdf
+  CACCW-LIC-007, CACCW-LIC-023
+
+- Judicial Council of California, form GV-130, read 2026-12-21. https://courts.ca.gov/sites/default/files/courts/default/2024-11/gv130.pdf
+  CACCW-MEN-008
+
+- California DOJ, Bulletin 2025-DLE-06, attached opinion in Wolford v. Lopez, read 2026-12-21. https://oag.ca.gov/system/files/media/2025-dle-06.pdf
+  CACCW-PLC-011

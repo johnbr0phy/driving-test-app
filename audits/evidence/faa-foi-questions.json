@@ -1,0 +1,776 @@
+{
+  "bank": "data/faa-foi-questions.json",
+  "sources": "tools/next100/faafoi/sources.md",
+  "items": {
+    "FAAFOI-ASM-018": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 6-10",
+          "quote": "A written critique has three advantages. First, the instructor can devote more time and thought to it than to an oral assessment in the classroom. Second, learners can keep written assessments and refer to them whenever they wish. Third, when the instructor asks all learners to write an assessment of a performance, the learner-performer has the permanent record of the suggestions, recommendations, and opinions of all the other learners. The disadvantage of a written assessment is that other members of the class do not benefit.",
+          "claim": "The learner can keep written feedback. Other class members miss the benefit of hearing it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28ea201dff4a6b2e57d24656eb4fb70079cf5c9f1560fde30b846492883a6097",
+        "reviewer": "independent-source-reader",
+        "reason": "The individual written critique deprives classmates of the shared feedback. FAA 6-10 treats additional instructor reflection, retained review time and permanent peer suggestions as benefits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf": "7d141622028300f9a5c8ad2f0dee5754f3aa0271a57f5950c7e299999ab2964a"
+      }
+    },
+    "FAAFOI-ASM-022": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 6-12",
+          "quote": "Occasionally, a learner asks a question that the instructor cannot answer. In such cases, the instructor should freely admit not knowing the answer, but should promise to get the answer or, if practicable, offer to help the learner look it up in available references.",
+          "claim": "The instructor can promise to find the answer or help the learner consult references."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4de4b18c49c7734ca1670352cf7ab179496772e97581bcd0cb7d60d40a48424d",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 6-12 recommends finding the answer or helping the learner consult references. A vote, stage-check deferral and course evaluation do not implement that response.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf": "7d141622028300f9a5c8ad2f0dee5754f3aa0271a57f5950c7e299999ab2964a"
+      }
+    },
+    "FAAFOI-ASM-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/14_aih_appendix_b.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. B-2",
+          "quote": "The chief disadvantage is that true-false questions create the greatest probability of guessing. Also, true-false questions are more likely to utilize rote memory than knowledge of the subject.",
+          "claim": "The handbook puts guessing first. It separately notes a tendency to test rote memory."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "60cc07d0a2104cb241cdd43d8354f74222e989c5c0cea451fb353e694a883965",
+        "reviewer": "independent-source-reader",
+        "reason": "Appendix B names guessing as the chief limitation, with rote reliance secondary. Neither sequence testing nor sensitivity to wording receives that ranking.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/14_aih_appendix_b.pdf": "4c44623b6bd7cae3e22b5e2947c18914b4d4c2b3793091db0e2783558f2969c5"
+      }
+    },
+    "FAAFOI-ASM-024": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/14_aih_appendix_b.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. B-3",
+          "quote": "An effective means of diverting the learner from the correct response is to use common learner errors as distractors. For example, if writing a question on the conversion of degrees Celsius to degrees Fahrenheit, providing alternatives derived by using incorrect formulas would be logical, since using the wrong formula is a common learner error.",
+          "claim": "The FAA recommends using common learner errors, such as applying an incorrect formula."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a94d5516d6c4c75e4da6d2e27cf79e1f2a5c48003f47ea6d3a6cd27111fc2620",
+        "reviewer": "independent-source-reader",
+        "reason": "Appendix B recommends erroneous formulas learners commonly use. Uniform spacing, rounding the correct result and selecting operating limits do not model the stated calculation errors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/14_aih_appendix_b.pdf": "4c44623b6bd7cae3e22b5e2947c18914b4d4c2b3793091db0e2783558f2969c5"
+      }
+    },
+    "FAAFOI-BEH-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 2-6",
+          "quote": "Once the physiological needs are met, the need for security becomes active.",
+          "claim": "Security follows basic physical needs in this hierarchy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21f3fd7d2c00371fcb566cbf50ddfac6bf7fba005ab98a621136a29da7c8ba5b",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 2-6 explicitly places security immediately after physiological needs. Belonging, esteem and self-actualization are later needs in this hierarchy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf": "69086106e311441f6a4299ab5025ae3e4386f4aee628ea58824b48aabc1a6be2"
+      }
+    },
+    "FAAFOI-BEH-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 2-7",
+          "quote": "External self-esteem relates to one’s reputation, such as status, recognition, appreciation, and respect of associates.",
+          "claim": "Recognition and status are aspects of external esteem."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6f2ed846072ca09d8755951a78aed70c12871cfcd41a2b836efdb98cacf1e8c",
+        "reviewer": "independent-source-reader",
+        "reason": "Recognition and public status are external esteem in FAA 2-7. Group membership, personal fulfillment and appreciation of beauty correspond to the three other needs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf": "69086106e311441f6a4299ab5025ae3e4386f4aee628ea58824b48aabc1a6be2"
+      }
+    },
+    "FAAFOI-BEH-018": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 2-14",
+          "quote": "Another form of fatigue is chronic fatigue which occurs when there is not enough time for a full recovery from repeated episodes of acute fatigue.",
+          "claim": "Chronic fatigue can develop when recovery between episodes of acute fatigue is incomplete."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "104aafebd08f4de4e4772e81fbf60b71fdda44a4e56d231d9c1f2d950cc8a0bd",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 2-14 emphasizes repeated episodes without sufficient recovery. Aircraft changes, unfamiliar subject matter or demanding practice alone do not establish that recovery pattern.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf": "69086106e311441f6a4299ab5025ae3e4386f4aee628ea58824b48aabc1a6be2"
+      }
+    },
+    "FAAFOI-BEH-021": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 2-15",
+          "quote": "Many responses are automatic, highlighting the need for proper training in emergency operations prior to an actual emergency. The affected individual thinks rationally, acts rapidly, and is extremely sensitive to all aspects of the surroundings.",
+          "claim": "The FAA flags painstaking self-control for evaluation. It describes quick, trained responses and heightened awareness as normal."
+        },
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 2-15",
+          "quote": "None of them provides an absolute indication, but the presence of any of them under conditions of stress is reason for careful instructor evaluation. ⦁ Inappropriate reactions, such as extreme over-cooperation, painstaking self-control, inappropriate laughter or singing, and very rapid changes in emotions.",
+          "claim": "The FAA flags painstaking self-control for evaluation. It describes quick, trained responses and heightened awareness as normal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fcd628fd560a11e70d49e0d7826cb225c1baa654da77a64f9bdd91d6aca56bad",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 2-15 flags painstaking self-control for closer evaluation and identifies quick trained action, heightened sensitivity and automatic responses as normal under stress.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf": "69086106e311441f6a4299ab5025ae3e4386f4aee628ea58824b48aabc1a6be2"
+      }
+    },
+    "FAAFOI-LTH-010": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 3-12",
+          "quote": "Readiness to learn also involves what is called the “teachable moment” or a moment of educational opportunity when a person is particularly responsive to being taught something.",
+          "claim": "A teachable moment occurs when the learner is particularly receptive to instruction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "967705342f757183f4c8886e9eb4c2f52d1d635e2ddc01a0cba6fb15e3d818c9",
+        "reviewer": "independent-source-reader",
+        "reason": "Chapter 3 defines this opportunity by receptiveness to instruction. Maneuver performance, reciting wording and finishing a checklist show task completion without establishing that openness.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf": "59e4ef51736ea446a6cf7898c9e7185726f0eb9c124cbba60e9211e3ecc5f835"
+      }
+    },
+    "FAAFOI-LTH-013": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 3-8",
+          "quote": "A negative self-concept inhibits the perceptual processes by introducing psychological barriers, which tend to keep the learner from perceiving.",
+          "claim": "A negative self-concept can create barriers that keep a learner from taking in what actually happened."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "679b67b366e4d86c8caf3b14680641e46730ac132af1ccef63944c91d8c0c9f6",
+        "reviewer": "independent-source-reader",
+        "reason": "The handbook links a negative opinion of one's ability to a barrier against accurate perception. The scenario gives no physical limitation, shortage of opportunity or conflict of goals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf": "59e4ef51736ea446a6cf7898c9e7185726f0eb9c124cbba60e9211e3ecc5f835"
+      }
+    },
+    "FAAFOI-LTH-020": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 3-21",
+          "quote": "In 1988, Richard Felder and Linda Silverman designed a learning style model with parallel learning styles that classified individuals as having learning preferences in sensing or intuitive, visual or verbal, active or reflective, sequential or global",
+          "claim": "The model pairs visual with verbal, active with reflective, sequential with global, and sensing with intuitive."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5fc0d9b292c78a2ff0d84379c660526b82824dc1c8ded474389abf9f245bbdc",
+        "reviewer": "independent-source-reader",
+        "reason": "The handbook pairs visual with verbal. Reflective pairs with active, sequential with global, and intuitive with sensing on different dimensions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf": "59e4ef51736ea446a6cf7898c9e7185726f0eb9c124cbba60e9211e3ecc5f835"
+      }
+    },
+    "FAAFOI-LTH-024": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 3-12",
+          "quote": "Instructors can take two steps to keep their learners in a state of readiness to learn. First, instructors should communicate a clear set of objectives to the learner and relate each new topic to those objectives. Second, instructors should introduce topics in a logical order and leave learners with a need to learn the next topic.",
+          "claim": "These steps encourage readiness by helping learners see the need for the next topic."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "115720357896a47ac3cefda2e8919ed5b8e3a701d6fa521f2891d150e7a1dd3e",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 3-12 identifies linking objectives and creating a need for the next topic as readiness practices. First impressions, vividness and recent exposure are distinct principles.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf": "59e4ef51736ea446a6cf7898c9e7185726f0eb9c124cbba60e9211e3ecc5f835"
+      }
+    },
+    "FAAFOI-MTH-001": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-11",
+          "quote": "When using a briefing, the speaker presents a concise array of facts to the listeners who normally do not expect elaboration of supporting material.",
+          "claim": "A briefing presents the essential facts with little elaboration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5b872e96918b943136427a680ce31705af72cc3913b478ddf3fb5624f1879005",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 5-11 defines the briefing through concise facts and little expected elaboration. Illustrated talks rely on visuals, and formal speeches and teaching lectures lack this specific briefing definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf": "9dff0a8f94ef31a1575bff29e2885d414008f0c40dec0419b1a643180f0b42cc"
+      }
+    },
+    "FAAFOI-MTH-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-11",
+          "quote": "However in the teaching lecture, the feedback is not nearly as obvious and is much harder to interpret. An effective instructor develops a keen perception for subtle responses from the class—facial expressions, manner of taking notes, and apparent interest or disinterest in the lesson. The effective instructor is able to interpret the meaning of these reactions and adjust the lesson accordingly.",
+          "claim": "Learner feedback can be subtle in a lecture. These cues help the instructor adapt the lesson."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2eaa1762bb4792c04d77c7747f83d2490d90b3e656c8a22fa8b16514607607c0",
+        "reviewer": "independent-source-reader",
+        "reason": "The handbook treats these subtle responses as feedback for adapting the presentation. They supply neither a stage-check decision nor a participation grade or a precise recall estimate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf": "9dff0a8f94ef31a1575bff29e2885d414008f0c40dec0419b1a643180f0b42cc"
+      }
+    },
+    "FAAFOI-MTH-004": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-13",
+          "quote": "A brief introductory lecture can give direction and purpose to a demonstration or prepare learners for a discussion by telling them something about the subject matter to be covered. In a lecture, the instructor can present many ideas in a relatively short time.",
+          "claim": "A lecture can establish a common foundation and prepare learners for discussion. It provides no precise measure of understanding."
+        },
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-13",
+          "quote": "By using a lecture in this way, the instructor can offer learners with varied backgrounds a common understanding of essential principles and facts. However, lectures do not allow an instructor a precise measure of learner understanding of the material covered.",
+          "claim": "A lecture can establish a common foundation and prepare learners for discussion. It provides no precise measure of understanding."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75f1eea096b1d0ce63545de01013304562f363ae7542ab214391a5c25f4aa829",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 5-13 identifies precise measurement of understanding as a lecture limitation. Rapid presentation, preparation for discussion and a common foundation are all listed lecture uses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf": "9dff0a8f94ef31a1575bff29e2885d414008f0c40dec0419b1a643180f0b42cc"
+      }
+    },
+    "FAAFOI-MTH-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-14",
+          "quote": "Unless the learners have some knowledge to exchange with each other, they cannot reach the desired learning outcomes. If necessary, make assignments that give the learners an adequate background for discussing the lesson topic.",
+          "claim": "Participants need enough knowledge to exchange ideas. The instructor can assign preparation before the discussion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ffaed6e7a3a95c7f04fd7bf7e38d0198596c8569bd63f103e62705e6669651a0",
+        "reviewer": "independent-source-reader",
+        "reason": "Assigning relevant reading supplies the missing background for discussion. A chair appointment, a summary after discussion and seating by experience do not furnish advance subject knowledge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf": "9dff0a8f94ef31a1575bff29e2885d414008f0c40dec0419b1a643180f0b42cc"
+      }
+    },
+    "FAAFOI-MTH-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-17",
+          "quote": "A discussion of three types of problem-based instruction follow: scenario-based, collaborative problem-solving, and case study.",
+          "claim": "The FAA identifies case study as the third type of problem-based instruction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9fae5167c654aca312e51f62428db4d92e4a1062a061c7a0a4fc0b287fffaf2",
+        "reviewer": "independent-source-reader",
+        "reason": "The problem-based trio in FAA 5-17 ends with case study. Guided discussion, demonstration-performance and programmed instruction are absent from that particular list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf": "9dff0a8f94ef31a1575bff29e2885d414008f0c40dec0419b1a643180f0b42cc"
+      }
+    },
+    "FAAFOI-PLN-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-1",
+          "quote": "Four essential skills good teachers have include: 1. People skills 2. Subject matter expertise 3. Assessment skills 4. Management skills",
+          "claim": "Assessment is one of the four essential skills, alongside people skills, subject matter expertise and management skills."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d118cabe663b0bff6a0b77a58a7bfc2a51bb8853dcbb9ef068ae29a0953640d0",
+        "reviewer": "independent-source-reader",
+        "reason": "Assessment is item three in the handbook's four essential skills. Presentation, research and technical writing are not among the named four.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf": "9dff0a8f94ef31a1575bff29e2885d414008f0c40dec0419b1a643180f0b42cc"
+      }
+    },
+    "FAAFOI-PLN-008": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 5-7",
+          "quote": "The design and use of decision-based objectives specifically develops pilot judgment and ADM skills. Improper pilot decisions cause a significant percentage of all accidents, and the majority of fatal accidents in aircraft. Decision-based objectives facilitate a higher level of learning and application. By using dynamic and meaningful scenarios",
+          "claim": "Decision-based objectives use changing scenarios to build judgment and aeronautical decision-making skills."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e28c0f4280c76d91b20ecff33f36c870bdabc2118286c04d4d699be142f5bb0",
+        "reviewer": "independent-source-reader",
+        "reason": "The decision-based objectives section specifically uses dynamic scenarios to develop judgment and aeronautical decision-making. The performance, maneuver and knowledge labels do not identify this objective category.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf": "9dff0a8f94ef31a1575bff29e2885d414008f0c40dec0419b1a643180f0b42cc"
+      }
+    },
+    "FAAFOI-PRO-006": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 8-3",
+          "quote": "consider a first flight lesson in which the preflight inspection is presented to familiarize the learner with the aircraft and its components, and the flight is a perfectly normal one to a nearby airport, with return.",
+          "claim": "The FAA example introduces the aircraft during preflight and follows with a normal flight to a nearby airport and back."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b50c0aea7dbe6ba19c9b9e94278c4ed59adb125929f6c0e617ac5ead34dbf1e8",
+        "reviewer": "independent-source-reader",
+        "reason": "Chapter 8 illustrates a positive first lesson with preflight familiarization and a return trip to a nearby airport. Local patterns, practice turns and landmark orientation are different itineraries.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf": "1812e260555836efea3a24e53687c26110f33dee547fe9caecde044f20d429c1"
+      }
+    },
+    "FAAFOI-PRO-007": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 8-4",
+          "quote": "Praise or credit from the instructor is usually ample reward and provides an incentive to do even better. Praise pays dividends in learner effort and achievement when deserved, but when given too freely, it becomes valueless.",
+          "claim": "Deserved praise encourages effort. Excessive praise loses its value as an incentive."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3caa2cca9e02cc168395d3ff88c9a97c65b11ae4beb2698d76fc3dc79f029dd9",
+        "reviewer": "independent-source-reader",
+        "reason": "The handbook says excessive praise loses its incentive value. It makes no claim here of slower mastery, less feedback seeking or a shift to long-term retention.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf": "1812e260555836efea3a24e53687c26110f33dee547fe9caecde044f20d429c1"
+      }
+    },
+    "FAAFOI-PRO-017": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 8-4",
+          "quote": "Instructors keep learners informed in various ways, including giving them an overview of the course, keeping them posted on their progress, and giving them adequate notice of examinations, assignments, or other requirements.",
+          "claim": "Course overviews, progress updates and adequate notice of examinations help learners know what to expect."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "940675a5c98b75223ca556ac1cf81cec473c0153231bcffdb4919ac845948dfa",
+        "reviewer": "independent-source-reader",
+        "reason": "The keeping-informed section explicitly includes advance examination notice. Praise, personal relevance and tailoring tasks to abilities are separate instructional practices.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf": "1812e260555836efea3a24e53687c26110f33dee547fe9caecde044f20d429c1"
+      }
+    },
+    "FAAFOI-PRO-020": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 8-4",
+          "quote": "When learners can see the benefits and purpose of the lesson or course, their enjoyment and their efforts increase.",
+          "claim": "The handbook connects understanding a lesson’s benefit and purpose with greater enjoyment and effort."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63cac3f49efa4b147f13ec2e690da2ae00602e61ba2396d6ed3bd392027e6789",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 8-4 links recognizing the lesson's purpose to greater enjoyment and effort. Speed and accuracy, recall and retention, and confidence and independence are outside that stated pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf": "1812e260555836efea3a24e53687c26110f33dee547fe9caecde044f20d429c1"
+      }
+    },
+    "FAAFOI-RSK-009": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/03_aih_chapter_1.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 1-16",
+          "quote": "So, the first decision point is preflight in the flight planning room, where all the information is readily available to make a sound decision, and where communication and Fixed Base Operator (FBO) services are readily available to make alternate travel plans.",
+          "claim": "The FAA places this check in the planning room, where flight information and alternate travel arrangements are available."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7ea5095a5b96e36fc5872dc20b950be3b60c8e4796a872e10c077dda81e43c7",
+        "reviewer": "independent-source-reader",
+        "reason": "The first 5P decision is in the planning room with information and alternate travel services available. Loading, fuel pump and cockpit locations are outside that specified initial check.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/03_aih_chapter_1.pdf": "b8205191fd128b30b84546f86c3f4806579fc335ff73991700d12bc7a27a4c2d"
+      }
+    },
+    "FAAFOI-RSK-015": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/11_aih_chapter_9.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 9-9",
+          "quote": "When necessary, the instructor should take the controls and calmly announce, “I have the flight controls.” If an instructor allows a learner to remain on the controls, the instructor may not have full and effective control of the aircraft.",
+          "claim": "The instructor announces possession of the controls clearly and calmly to avoid sharing them unintentionally."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0457e98d91a8d06c78cae1ecfd72dd4bc59e3984c7b6b5b35216b41762e95cb4",
+        "reviewer": "independent-source-reader",
+        "reason": "FAA 9-9 requires a first-person declaration of control. A request for control, assignment to the learner and a statement of assistance each fail to announce sole instructor control.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/11_aih_chapter_9.pdf": "2152081e90537403f7b644688b5852ec98f02d6bc4bbaa6315ca2b8965540ec4"
+      }
+    },
+    "FAAFOI-SKL-025": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 3-39",
+          "quote": "Acronyms form a word from the first letters of other words. For example, “AIM” is the acronym for Aeronautical Information Manual. An acrostic is a poem, word puzzle, or other composition in which the first letter of each line or word is a cue to the idea the learner wishes to remember.",
+          "claim": "An acrostic uses initial letters as cues within a composition. An acronym forms a word from initial letters."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a3001d4c5549f1d72872f9bb44f3647f40c2a0bcb6817e5e3e2997cfa150aa4",
+        "reviewer": "independent-source-reader",
+        "reason": "The FAA acrostic uses each word's initial in a composition. An acronym forms one word, while rhyme and chaining use sound or linked ideas instead of the specified initial-letter sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf": "59e4ef51736ea446a6cf7898c9e7185726f0eb9c124cbba60e9211e3ecc5f835"
+      }
+    },
+    "FAAFOI-SKL-026": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
+          "edition": "FAA Aviation Instructor’s Handbook, FAA-H-8083-9B",
+          "locator": "p. 3-39",
+          "quote": "A positive transfer of learning occurs when the individual practices under a variety of conditions, underscoring again the value of SBT.",
+          "claim": "Practice in varied conditions helps learners apply a skill beyond its initial setting."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8dfe6f19e5d9e89d6b8ea6da6c80e62d0769c71641526bf190e73a3996331e77",
+        "reviewer": "independent-source-reader",
+        "reason": "The handbook ties transfer to practice under varied conditions. A constant setting, massing repetitions or scheduling feedback does not supply that experience across contexts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf": "59e4ef51736ea446a6cf7898c9e7185726f0eb9c124cbba60e9211e3ecc5f835"
+      }
+    }
+  }
+}

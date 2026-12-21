@@ -1,0 +1,314 @@
+{
+  "bank": "data/asbestos-awareness-questions.json",
+  "sources": "tools/next100/auasbestos/sources.md",
+  "items": {
+    "AUASB-DUT-002": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0011/705944/How-to-safely-remove-asbestos.pdf",
+          "edition": "NT WorkSafe, How to safely remove asbestos Code of Practice, approved 2020 as amended",
+          "locator": "p. 25",
+          "quote": "Clearance inspections must be carried out and clearance certificates issued by: • an independent licensed asbestos assessor, for work that must be carried out by a Class A licensed asbestos removalist (for example if the removal work involved friable asbestos), or • an independent competent person, for asbestos work that is not required to be carried out by a Class A licensed asbestos removalist (for example if removal work involved more than 10 m2 of non-friable asbestos).",
+          "claim": "An independent competent person may inspect this work. Class A work requires an independent licensed asbestos assessor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f044304d7a0d56e7006cd402b3085bd498fcc5a1e7ee6aca9b85d940a7d272b",
+        "reviewer": "independent-source-reader",
+        "reason": "NT WorkSafe page 25 requires an independent competent person for this Class B work. The removal supervisor lacks independence and removalist or building credentials alone do not confer clearance competence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0011/705944/How-to-safely-remove-asbestos.pdf": "36ff42e3c3c5e404827711c5a0cf8f211b2c26a5330bb58a81246544cb04faa6"
+      }
+    },
+    "AUASB-DUT-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 28",
+          "quote": "Training on the hazards and risks associated with NOA must be provided to workers who carry out work where NOA is found.",
+          "claim": "The code covers workers carrying out work where the deposit is found. Training extends beyond the crew handling rock."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8caca7caaee87e6e253d2c6f60020398290eb2982378ab62aa874a9fd43e1fe7",
+        "reviewer": "independent-source-reader",
+        "reason": "Page 28 includes all workers carrying out work where naturally occurring asbestos is found. Rock handlers, samplers and machine operators each describe only a subset.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-FND-003": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 16",
+          "quote": "If cement sheet is present and was installed up until 1990, it is likely to contain asbestos bonded to the cement particles.",
+          "claim": "The code describes cement sheet installed up to 1990 as likely to contain asbestos. The date alone cannot confirm the material."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a3b2fa731e6bdc5468707cc5122698ea3d48dbccd70194f8128b51e85c942ce",
+        "reviewer": "independent-source-reader",
+        "reason": "The materials guidance estimates likely asbestos content in sheet installed up to 1990. Choosing 1985 excludes covered years and 1995 or 2003 extends the estimate too far.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-FND-019": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 27",
+          "quote": "NOA is defined in the WHS Regulations as the natural geological occurrence of asbestos minerals found in association with geological deposits including rock, sediment or soil.",
+          "claim": "The definition lists rock, sediment and soil as examples of geological deposits associated with asbestos minerals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c5e9d59148a3dd31eed126540b0930eeabbca4a8e798e596e9a5ce4eade40d49",
+        "reviewer": "independent-source-reader",
+        "reason": "Page 27 reproduces rock, sediment and soil as the geological examples. Peat, basalt and limestone are not expressly named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-FND-020": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 18",
+          "quote": "Flooring (vinyl tiles), switchboards and under-eaves lining should also be considered where a register indicates that all the identified and assumed asbestos has been removed.",
+          "claim": "The code names the under-eaves lining along with vinyl tiles and switchboards when checking a record of removal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f042c3c4b0aa58823e09cb84a4b25f2756c619ab986a30ae0f39c9840834657b",
+        "reviewer": "independent-source-reader",
+        "reason": "The register follow-up list names under-eaves lining along with tiles and switchboards. Sill flashing, door trim and gutter lining do not appear in this specific check.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-FND-021": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 16",
+          "quote": "Likewise, pipes throughout the building that carry water and sewage may also contain asbestos.",
+          "claim": "Water and sewage pipes are the two examples in the building materials guidance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e423cfca60645babcb61f8cdfc067dfd974700e88d0f7278be5bb87bd4da044",
+        "reviewer": "independent-source-reader",
+        "reason": "NT WorkSafe specifically illustrates possible asbestos in pipes carrying water and sewage. Fuel and gas, steam and refrigerant, and oil and compressed air are absent from that example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-FND-028": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 16",
+          "quote": "Areas of buildings that are prone to wet conditions may contain asbestos in the walls and floors due to its hardiness and waterproofing qualities compared to other materials. For example, bathrooms, toilets and laundries may have asbestos sheeting or vinyl tiles.",
+          "claim": "The code cites hardiness and waterproofing as reasons for the historical use of asbestos in wet areas."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1aa0361e85363fc6a400f8f81d1241142ca8823d60625fce9de05e1a37dd7bec",
+        "reviewer": "independent-source-reader",
+        "reason": "The passage pairs waterproofing with hardiness, equivalent to durability. Weight, flexibility and thermal insulation are outside the given reasons for historical wet-area use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-PPE-024": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0011/705944/How-to-safely-remove-asbestos.pdf",
+          "edition": "NT WorkSafe, How to safely remove asbestos Code of Practice, approved 2020 as amended",
+          "locator": "p. 41",
+          "quote": "Disposable coveralls should be wrapped in a double layer of heavy duty polyethylene sheeting (minimum 200 µm thickness) or double bagged before disposal as asbestos-contaminated waste after the removal task is completed.",
+          "claim": "The code specifies a minimum thickness of 200 micrometres for the polyethylene used to double-wrap coveralls as asbestos waste."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc8eac683616548524455ca74a1b4e90b3e7f17c7387041ea22a8ec1c2942f06",
+        "reviewer": "independent-source-reader",
+        "reason": "The removal code specifies 200 micrometres as the minimum thickness for polyethylene wrapping. The 100 and 150 options are thinner, and 250 exceeds the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0011/705944/How-to-safely-remove-asbestos.pdf": "36ff42e3c3c5e404827711c5a0cf8f211b2c26a5330bb58a81246544cb04faa6"
+      }
+    },
+    "AUASB-REG-011": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 18",
+          "quote": "Once the presence and location of asbestos has been assumed: • • all requirements for managing asbestos must be followed until the material is removed or testing has confirmed that it is not or does not contain asbestos",
+          "claim": "The presumption remains in force until removal or testing confirms that the sheets do not contain asbestos."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6869ee8953e14b2abf55f6970372c22e3ebfb68b1b68def0d136dd93173a36a6",
+        "reviewer": "independent-source-reader",
+        "reason": "Once presumed, the code requires testing to disprove asbestos content if the material remains. A visual check, air sample or neighboring-room survey does not establish the composition of the sheets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-REG-021": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 20",
+          "quote": "Where it is not reasonably practicable to use labels or warning signs to indicate the presence and location of asbestos or ACM, ensuring workers such as plumbers, electricians and carpenters are informed about the presence and location of asbestos before they commence work may be achieved by implementing a permit-to-work system.",
+          "claim": "The code gives a permit-to-work system as a way to tell tradespeople where asbestos is present before work begins."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e311dc0f34fd02fa53364a0e563e9b73b1428b76507e793270f796b0e2be5086",
+        "reviewer": "independent-source-reader",
+        "reason": "Page 20 gives a permit-to-work system for pre-work notice where warning signs and labels are impracticable. Induction registers, meeting programs and training logs are outside this example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    },
+    "AUASB-REG-023": {
+      "author": "writer-4",
+      "citations": [
+        {
+          "url": "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf",
+          "edition": "NT WorkSafe, How to manage and control asbestos in the workplace Code of Practice, approved 2020 as amended",
+          "locator": "p. 21",
+          "quote": "When deciding if there is a risk to health from asbestos, consider whether the asbestos or ACM is: • • • • in poor condition likely to be further damaged or to deteriorate likely to be disturbed due to work practices carried out in the workplace (for example routine and maintenance activities and their frequency), or in an area where workers are exposed to the material.",
+          "claim": "Frequency of maintenance helps determine how likely it is that work will disturb the material."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36cb339d05bcb20b2415f306f4482efd0aa7c990d64f7ea4d8e068f0c8193b6a",
+        "reviewer": "independent-source-reader",
+        "reason": "The exposure assessment explicitly includes how often maintenance might disturb the material. Tool count, work-order shift and floor area are absent from that maintenance example.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://worksafe.nt.gov.au/__data/assets/pdf_file/0010/705943/How-to-manage-and-control-asbestos-in-the-workplace.pdf": "5fc99e62cb660c2110eb75d024b428382004c5898213a4bfbfe12aeaee6a2613"
+      }
+    }
+  }
+}

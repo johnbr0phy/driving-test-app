@@ -1,0 +1,174 @@
+{
+  "bank": "data/california-ccw-questions.json",
+  "sources": "tools/next100/caccw/sources.md",
+  "items": {
+    "CACCW-FRC-035": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 40, Penal Code 246.3",
+          "quote": "willfully discharge a firearm in a grossly negligent manner which could result in injury or death to a person.",
+          "claim": "The statute covers a grossly negligent discharge that could injure or kill someone. An actual injury is unnecessary."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8deba7168637677cdd62386428c78c8e10e94ebddbc1db8422bebcda21d6f13",
+        "reviewer": "independent-4-evidence",
+        "reason": "The DOJ statement of section 246.3 identifies the potential for injury or death. An actual injury, serious injury or expression of fear is unnecessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "CACCW-LIC-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/bof-4012.pdf",
+          "edition": "California DOJ, BOF 4012, revision 09/2026",
+          "locator": "p. 12, Penal Code 26200(a)(5)",
+          "quote": "Falsely represent to a person that the licensee is a peace officer.",
+          "claim": "Section 26200(a)(5) bars a licensee from falsely claiming to be a peace officer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ef1ffe7beeb42130513785e80ab7ae1acf2c3c0b5b5baf51c34c92cf09e67c5",
+        "reviewer": "independent-4-evidence",
+        "reason": "The licensee rule specifies false representation as a peace officer, distinct from each of the listed private security or bail occupations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/bof-4012.pdf": "b0ed474f6c4c70f1a2df25bdceb923fe08afe55b87a9af2ce48403875b1714ff"
+      }
+    },
+    "CACCW-LIC-023": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/bof-4012.pdf",
+          "edition": "California DOJ, BOF 4012, revision 09/2026",
+          "locator": "p. 2, Penal Code 26202(a)(11)",
+          "quote": "Failed to report a loss of a firearm as required by Penal Code section 25250 or any other state, federal, or local law requiring the reporting of the loss of a firearm.",
+          "claim": "The provision covers failure to report a firearm loss as required by section 25250 or another applicable reporting law."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "45200ee4747969d22a5d60a9daa1844e81d907440ea47bb8e508ff9a41623ae6",
+        "reviewer": "independent-4-evidence",
+        "reason": "Ground 11 addresses an omitted report of firearm loss. A training, address or license-renewal notice is a different obligation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/bof-4012.pdf": "b0ed474f6c4c70f1a2df25bdceb923fe08afe55b87a9af2ce48403875b1714ff"
+      }
+    },
+    "CACCW-MEN-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/gv130.pdf",
+          "edition": "Judicial Council of California, form GV-130",
+          "locator": "p. 3, paragraph 7(a)-(b)",
+          "quote": "You cannot have in your custody or control, own, purchase, possess, or receive, or attempt to purchase or receive, any prohibited items listed below in b. b. Prohibited items are: (1) Firearms (guns); (2) Firearm parts, meaning receivers, frames, and any item that may be used as or easily turned into a receiver or frame (see Penal Code section 16531); (3) Ammunition; and (4) Magazines (ammunition feeding devices).",
+          "claim": "A gun violence restraining order covers possession of firearms and ammunition. The court form also lists magazines and specified firearm parts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5237a1747f1f512cfc74f055e1b09c1e84932e94f759efc46ef3fad3ad4d41b3",
+        "reviewer": "independent-4-evidence",
+        "reason": "Paragraph 7 prohibits both firearms and ammunition. Its list covers magazines and certain components as well, with none of the suggested other weapons.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://courts.ca.gov/sites/default/files/courts/default/2024-11/gv130.pdf": "298faed66d0e1430000531bb555c397af0907a19b0f62d16648b4e0dc6101c4d"
+      }
+    },
+    "CACCW-PLC-011": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/2025-dle-06.pdf",
+          "edition": "California DOJ, Bulletin 2025-DLE-06, attached opinion in Wolford v. Lopez",
+          "locator": "PDF p. 23, Penal Code 26230(a)(5)",
+          "quote": "A building, parking area, or portion of a building under the control of a unit of local government, unless the firearm is being carried for purposes of training pursuant to Section 26165.",
+          "claim": "The restriction turns on control of the space. A local government can control a portion of a building, including a leased suite."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7a8448d674dedee5d58df14c92a02d92a167268a549040a36cb7a183ff2c08c",
+        "reviewer": "independent-4-evidence",
+        "reason": "Subsection (a)(5) reaches city-controlled parts of buildings without requiring city ownership, exclusive employment or walk-in access. A bill payment is outside the training exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/2025-dle-06.pdf": "403ad39c821aa82b76982be23acb6cc0e123af9304ab5b631b53f39b064eb2d4"
+      }
+    },
+    "CACCW-SAF-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "Chapter 1, rule 3",
+          "quote": "Sudden loud noises or movements can result in an accidental discharge because there is a natural tendency to tighten the muscles when startled.",
+          "claim": "Startling can cause involuntary muscle tightening and an accidental discharge. Keep your finger off the trigger."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d3537772e4a737ca1f1b9337ca52dae7531539ce6c184ef1077aa128dde544d",
+        "reviewer": "independent-4-evidence",
+        "reason": "Rule 3 links the startle response to involuntary muscular contraction, explaining the discharge hazard. The attention, balance and eye responses do not give that mechanism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    }
+  }
+}

@@ -23,7 +23,7 @@ FACTS = [
     ("F024", "LAW", "number", "Salary must be paid within 7 days after the end of the salary period.", "PLRD refresher package, Employment Rights 1"),
     ("F025", "LAW", "number", "Paid sick leave starts after at least 3 months' service with the same employer.", "PLRD refresher package, Employment Rights 2; MOM sick leave page"),
     ("F026", "LAW", "number", "To get paid sick leave, an employee must inform or try to inform the employer within 48 hours of the absence.", "PLRD refresher package, Employment Rights 2; MOM sick leave page"),
-    ("F027", "LAW", "number", "MOM: an employee covered by the overtime rules may work at most 72 overtime hours a month unless the employer has an exemption.", "MOM hours of work page"),
+    ("F027", "LAW", "number", "Security agencies must limit each officer to 72 extra hours in a calendar month. Hours beyond 44 in a week count as extra hours.", "MOM, STC recommendations FAQ pp. 1 and 4"),
     ("F028", "LAW", "number", "MOM: overtime pay is due within 14 days after the last day of the salary period.", "MOM hours of work page"),
     ("F029", "LAW", "number", "MOM: a shift worker's weekly rest day may be a continuous rest period of 30 hours.", "MOM hours of work page"),
     ("F030", "LAW", "number", "MOM: an employee should generally not work more than 6 consecutive hours without a break.", "MOM hours of work page"),

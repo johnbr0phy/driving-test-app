@@ -1,0 +1,328 @@
+{
+  "bank": "data/ncle-questions.json",
+  "sources": "tools/next100/ncle/sources.md",
+  "items": {
+    "NCLE-PRE-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9673940.1/PMC9673940.1.pdf",
+          "edition": "Gustafson et al., Short-Term Fit Assessment of a Novel Daily Disposable, Toric, Silicone Hydrogel Contact Lens",
+          "locator": "PDF p. 2, toric lens stabilization",
+          "quote": "These designs include prism ballasts, periballasts, back-surface toricity, thin zones (double slab-off), truncations and combinations of multiple designs into one lens.",
+          "claim": "Double slab-off is another name for thin-zone stabilization in a toric contact lens."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2134fc397f0240b2bbf64e3e3083f566c259612de9766a4f21001206ce60b773",
+        "reviewer": "independent-source-reader",
+        "reason": "Gustafson's design list pairs thin zones with the name double slab-off. It separately lists back-surface toricity, truncation and periballast as other stabilization methods.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC9673940.1/PMC9673940.1.pdf": "9ee1a3de47092671aaa87d2d1986450df99184c07eb9a47d49672edad2c03b13"
+      }
+    },
+    "NCLE-DSP-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.fda.gov/medical-devices/contact-lenses/hydrogen-peroxide-solution",
+          "edition": "FDA Hydrogen Peroxide Solution",
+          "locator": "Advantages of hydrogen peroxide solutions",
+          "quote": "Hydrogen peroxide solutions are generally preservative-free. This may be a better choice for people who are allergic or sensitive to the preservatives found in multipurpose solutions.",
+          "claim": "Hydrogen peroxide solutions are generally free of preservatives, so they may suit wearers who are sensitive to those ingredients."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "191e519472df87dcb01b209af8a5c093b75871463ac162f5b78fbe9f2455366c",
+        "reviewer": "independent-source-reader",
+        "reason": "The FDA identifies preservative sensitivity as a reason to consider generally preservative-free peroxide systems. Its rationale does not name buffering, wetting or tonicity agents.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.fda.gov/medical-devices/contact-lenses/hydrogen-peroxide-solution": "4a9bd4564c0800818fb4d5139c3c221834b91b85a37293ef22c3fe557b768a5d"
+      }
+    },
+    "NCLE-DSP-030": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240045C.pdf",
+          "edition": "FDA Optimum Infinite Orthokeratology Lenses II labeling, P240045",
+          "locator": "Lens case precautions, PDF p. 2",
+          "quote": "To prevent contamination and to help avoid serious eye injury, always empty, clean, and rinse the lens case with fresh, sterile rinsing solution and allow to air dry.",
+          "claim": "Use fresh sterile rinsing solution for the case and let it air dry."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d71691d4c10dc21d7b9d9c6f405cd100496e105a3e73b0422d7eaab8e8a7325",
+        "reviewer": "independent-source-reader",
+        "reason": "Lens Case Precautions specify rinsing the cleaned case in fresh sterile solution and allowing it to air dry. The maintenance section excludes water and mentions clean tissue, while towel drying is for hands.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240045C.pdf": "4a891b4be15153dabffea78fb54ea38b9e6529903c08f59660342f7262e31296"
+      }
+    },
+    "NCLE-FOL-025": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://publications.aston.ac.uk/id/eprint/42515/1/CLEAR_Complications_Report_PURE.pdf",
+          "edition": "BCLA CLEAR Complications Report",
+          "locator": "5.9, PDF p. 43",
+          "quote": "Management includes modifying the contact lens diameter or peripheral curve system and decreasing contact lens wear time.",
+          "claim": "The CLEAR report names lens diameter and peripheral curve design as adjustments for vascularized limbal keratitis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "418f179bf991bf0825c566f508816b984876db688a592065c07f25af3b8f74e6",
+        "reviewer": "independent-source-reader",
+        "reason": "CLEAR 5.9 lists changes to diameter or the peripheral curve system for rigid-lens vascularized limbal keratitis. Center thickness and surface treatment do not appear in that subsection's lens parameter options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://publications.aston.ac.uk/id/eprint/42515/1/CLEAR_Complications_Report_PURE.pdf": "3a0ce5752c6a340fe70c0f35390b8dbacb459ee36442f63ba4cde0f54b748a5b"
+      }
+    },
+    "NCLE-DIA-002": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://bcla.org.uk/common/Uploaded%20files/CLEAR/BCLA%20CLEAR%20summary.pdf",
+          "edition": "BCLA CLEAR Summary",
+          "locator": "Figure 2, PDF p. 4",
+          "quote": "Push up lens to cross lower limbus and watch recovery speed",
+          "claim": "The fitter displaces the lens across the lower limbus and observes how quickly it returns."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "319a6d59b9149c46c712716e7fad4776bcc2ffed8086791f6c88e87f9a5a7aeb",
+        "reviewer": "independent-source-reader",
+        "reason": "CLEAR Figure 2 directs observation of return speed after the lower limbus is crossed. Limbal overlap is assessed separately, and rotation or edge lift would not measure this recovery.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://bcla.org.uk/common/Uploaded%20files/CLEAR/BCLA%20CLEAR%20summary.pdf": "ce06dbaca8f9761972777ea97270bda67faacc4d1bdb02fce1a3cff0c3ba5f9e"
+      }
+    },
+    "NCLE-DSP-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220007D.pdf",
+          "edition": "FDA Precision7 serafilcon A soft lens package insert, P220007",
+          "locator": "Lens care directions, PDF p. 9",
+          "quote": "Lenses must be cleaned, rinsed, and disinfected after removal and prior to reinsertion on the eye according to the instructions in the package inserts provided with the lens care products recommended by the eye care professional.",
+          "claim": "Lenses intended for reuse must be cleaned, rinsed and disinfected after removal and before reinsertion using the recommended care system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "897a97ba1058838dae19049b9df025f9951c9b7d4a2512a9e0202edc006568d1",
+        "reviewer": "independent-source-reader",
+        "reason": "The package insert specifies the full sequence of cleaning, rinsing and disinfection before reuse. Saline, drops and a surfactant cleaner alone each leave the required disinfection incomplete.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220007D.pdf": "161a6274eb707dcca7e4c574f7fa111d07c34d81ab05730d9ab793b8aefcf680"
+      }
+    },
+    "NCLE-DSP-026": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220007D.pdf",
+          "edition": "FDA Precision7 serafilcon A soft lens package insert, P220007",
+          "locator": "Basic instructions, PDF p. 11",
+          "quote": "Never use a hard (rigid) lens solution unless it is also indicated for use with soft contact lenses. Corneal injury may result if hard (rigid) lens solutions not indicated for use with soft lenses are used in the soft lens care regimen.",
+          "claim": "A product labeled solely for rigid lenses can injure the cornea if used with soft lenses. Check for an explicit soft-lens indication."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe953fd86d92b3cbfdf53b9c6835c0e4b2093b6ede242193fbef256d22efc024",
+        "reviewer": "independent-source-reader",
+        "reason": "The Precision7 insert warns of injury from a rigid solution lacking an explicit soft-lens indication. An overnight, hybrid or plasma-treatment claim alone does not meet that requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220007D.pdf": "161a6274eb707dcca7e4c574f7fa111d07c34d81ab05730d9ab793b8aefcf680"
+      }
+    },
+    "NCLE-DSP-040": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://gpli.info/lab-consultant-materials-treatments/",
+          "edition": "Gas Permeable Lens Institute, Lab Consultant",
+          "locator": "Plasma treatment",
+          "quote": "Plasma treatment ensures that the lens surface will be pristine and exhibit excellent initial wettability.",
+          "claim": "The treatment improves wettability at the surface. Abrasion can remove that thin treated layer."
+        },
+        {
+          "url": "https://gpli.info/lab-consultant-materials-treatments/",
+          "edition": "Gas Permeable Lens Institute, Lab Consultant",
+          "locator": "Plasma treatment",
+          "quote": "Plasma treatment affects only a very thin layer of the lens, measurable on a nanometer scale. Many common lens cleaning practices involve abrasive components that can wear away this thin layer of affected plastic. Lens care products that contain an abrasive component should not be used with plasma treatment. In-office ‘clean and polish’ services that involve cleaning a lens with abrasive contact lens polish should never be performed on a plasma-treated lens.",
+          "claim": "The treatment improves wettability at the surface. Abrasion can remove that thin treated layer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0456bfac6bd2aaf5e4695bf014febec6f2fac5a71f604eb5ba87597300f5cc2b",
+        "reviewer": "independent-source-reader",
+        "reason": "GPLI links plasma treatment to improved wetting of a thin layer that polishing can remove. Oxygen transmission, resistance to flexure and edge dimensions are different properties.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://gpli.info/lab-consultant-materials-treatments/": "3466b4866ac319bb14be8038270856e271b4d2ad31ea4b877a6b80e55f7a5c46"
+      }
+    },
+    "NCLE-FOL-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://publications.aston.ac.uk/id/eprint/42515/1/CLEAR_Complications_Report_PURE.pdf",
+          "edition": "BCLA CLEAR Complications Report",
+          "locator": "Mucin balls, PDF p. 10",
+          "quote": "Mucin balls Asymptomatic mostly, irritation, photophobia None Likely associated with lack of tear exchange; Common with high Dk overnight wear, steep corneas [39] Spherical translucent balls of mucin 20-200um, between lens and cornea; leave depression when removed",
+          "claim": "Mucin balls can collect under the lens and leave small depressions in the corneal surface."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "199af80af2dd3e3cc10e0314d9fe832347e96fc591801091efc38b8f9605dda2",
+        "reviewer": "independent-source-reader",
+        "reason": "CLEAR links overnight wear, translucent deposits at the corneal interface and subsequent indentations to mucin balls. Microcysts, endothelial blebs and lipid deposits do not share this combination.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://publications.aston.ac.uk/id/eprint/42515/1/CLEAR_Complications_Report_PURE.pdf": "3a0ce5752c6a340fe70c0f35390b8dbacb459ee36442f63ba4cde0f54b748a5b"
+      }
+    },
+    "NCLE-INS-007": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://eyewiki.org/Slit_Lamp_Examination",
+          "edition": "AAO EyeWiki Slit Lamp Examination",
+          "locator": "Cornea",
+          "quote": "For examination of the cornea, shift the illumination arm to a more oblique angle and narrow the beam. This will produce an optical cross-section of the cornea, with partial reflection as the light passes through the tear film, epithelium, stroma,",
+          "claim": "An optic section uses a narrow, oblique beam to reveal the different corneal layers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73f6fbea1553533d0e3f4e7b3ac54a59bc5104a07eae3f199b1f5b7855715759",
+        "reviewer": "independent-source-reader",
+        "reason": "The narrow oblique beam produces the optical section needed to see individual layers. Diffuse illumination, retroillumination and sclerotic scatter do not give the same depth cross-section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://eyewiki.org/Slit_Lamp_Examination": "e84ec7d95fcd4c1a7591533a45f77abc4918372965bfb466ba1c8b7a31d0651f"
+      }
+    },
+    "NCLE-PRE-031": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://americanboardofoptometry.org/wp-content/uploads/2023/09/CLEAR-Medical-Use-of-Contact-Lenses.pdf",
+          "edition": "Jacobs et al., BCLA CLEAR Medical use of contact lenses, 2021",
+          "locator": "Photophobia, PDF p. 21",
+          "quote": "Centrally tinted soft contact lenses are available in a range of colours, tint densities and pupil options (Ultravision, Cantor and Nissel) and can be used to reduce photophobia in patients with various retinal condi­ tions such as in retinitis pigmentosa, cone dystrophies, and albinism.",
+          "claim": "Tinted lenses may reduce light sensitivity in albinism. Relief has also been reported in traumatic aniridia."
+        },
+        {
+          "url": "https://americanboardofoptometry.org/wp-content/uploads/2023/09/CLEAR-Medical-Use-of-Contact-Lenses.pdf",
+          "edition": "Jacobs et al., BCLA CLEAR Medical use of contact lenses, 2021",
+          "locator": "Traumatic aphakia, PDF p. 20",
+          "quote": "cases of traumatic aphakia with additional complaints of photophobia from traumatic aniridia, rigid corneal lenses made of fluorosilicone acrylate with a dark brown tint have been fitted with success and decreased photophobia [632].",
+          "claim": "Tinted lenses may reduce light sensitivity in albinism. Relief has also been reported in traumatic aniridia."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d5a04645356676d86415a15455a3d6e8ec436beecd166821b8be9fec9223c790",
+        "reviewer": "independent-source-reader",
+        "reason": "CLEAR identifies albinism and reports relief in traumatic aniridia, including a case with concomitant aphakia. The explanation correctly limits the claim and none of the other pairs comprises two named photophobia indications.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://americanboardofoptometry.org/wp-content/uploads/2023/09/CLEAR-Medical-Use-of-Contact-Lenses.pdf": "2330272bcf688feb268c5b75d14859bbfd5c204b1a6aeba8af0db97d81e899d1"
+      }
+    }
+  }
+}

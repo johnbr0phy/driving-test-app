@@ -18,14 +18,14 @@
     "state": "ALL",
     "questionId": "CAIFIC-REG-002",
     "category": "caificRegulation",
-    "question": "A mutual fund dealer is a member of CIRO. Where do its KYC and suitability duties come from?",
-    "optionA": "NI 81-102 Investment Funds",
-    "optionB": "Mutual Fund Dealer Rules",
-    "optionC": "NI 81-105 Sales Practices",
-    "optionD": "OBSI's terms of reference",
+    "question": "Which CIRO Mutual Fund Dealer Rule covers suitability alongside the firm's KYC obligations?",
+    "optionA": "Rule 2.2.1",
+    "optionB": "Rule 2.2.6",
+    "optionC": "Rule 2.2.5",
+    "optionD": "Rule 2.1.4",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "NI 31-103 exempts CIRO mutual fund dealers from its own KYC, suitability, complaint and statement sections because CIRO's Mutual Fund Dealer Rules cover those duties."
+    "explanation": "Rule 2.2.6 covers suitability. Rule 2.2.1 covers knowing the client, while 2.2.5 concerns knowing the product and 2.1.4 concerns conflicts."
   },
   {
     "type": "CAIFIC",
@@ -508,14 +508,14 @@
     "state": "ALL",
     "questionId": "CAIFIC-KYC-009",
     "category": "caificSuitability",
-    "question": "A representative finds one fund that fits a client's risk profile and recommends it without looking at anything else the dealer offers. Under CIRO guidance, what did they skip?",
-    "optionA": "Weighing a range of alternatives",
-    "optionB": "Weighing a range of past returns",
-    "optionC": "Weighing a range of market forecasts",
-    "optionD": "Weighing a range of client goals",
+    "question": "A representative finds a suitable fund. What alternatives must the representative consider under NI 31-103?",
+    "optionA": "A reasonable range available through the dealer",
+    "optionB": "All funds from the same fund manager",
+    "optionC": "Only funds in the same risk category",
+    "optionD": "The three cheapest funds in the market",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A suitability determination must consider a reasonable range of alternative actions available through the dealer. A single fund that only fits the risk profile is not enough."
+    "explanation": "The comparison is with a reasonable range of actions available through the dealer. It is not limited to a specific issuer or number of funds."
   },
   {
     "type": "CAIFIC",
@@ -788,14 +788,14 @@
     "state": "ALL",
     "questionId": "CAIFIC-KYC-029",
     "category": "caificSuitability",
-    "question": "A client wants to see how much a fund has dropped over a short period. Which Fund Facts figure helps most?",
-    "optionA": "Worst 3-month return",
-    "optionB": "Management expense ratio",
-    "optionC": "Top 10 investments",
-    "optionD": "Average annual return",
+    "question": "How does Fund Facts select the period for the worst short-term return of an established mutual fund?",
+    "optionA": "Lowest rolling three-month return",
+    "optionB": "Lowest calendar-quarter return",
+    "optionC": "Lowest rolling six-month return",
+    "optionD": "Lowest calendar-month return",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The worst 3-month return shows the biggest short-period loss the fund has had."
+    "explanation": "The measure uses rolling three-month periods. It can span parts of two calendar quarters."
   },
   {
     "type": "CAIFIC",
@@ -830,14 +830,14 @@
     "state": "ALL",
     "questionId": "CAIFIC-KYC-032",
     "category": "caificSuitability",
-    "question": "A client wants to know what a fund mainly owns. Where on the Fund Facts should they look?",
-    "optionA": "Fund expenses",
-    "optionB": "Year-by-year returns",
-    "optionC": "Who the fund is for",
-    "optionD": "Top 10 investments",
+    "question": "In Fund Facts, what is the denominator for the percentage shown beside each of the top ten investments?",
+    "optionA": "Combined value of the ten holdings",
+    "optionB": "Fund assets before liabilities",
+    "optionC": "Net purchases during the year",
+    "optionD": "Net asset value of the fund",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The top 10 investments section shows the fund's largest holdings."
+    "explanation": "Each position is shown as a percentage of the whole fund's net asset value. The ten positions also have a combined percentage."
   },
   {
     "type": "CAIFIC",

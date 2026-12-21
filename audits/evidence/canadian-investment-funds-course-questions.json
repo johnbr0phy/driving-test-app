@@ -1,0 +1,118 @@
+{
+  "bank": "data/canadian-investment-funds-course-questions.json",
+  "sources": "tools/next100/caific/sources.md",
+  "items": {
+    "CAIFIC-KYC-009": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://fcnb.ca/sites/default/files/2026-05/31-103-CONS-NI-2026-01-01-E_0.pdf",
+          "edition": "National Instrument 31-103, January 2026 consolidation",
+          "locator": "Section 13.3(1)(a)(v)",
+          "quote": "a reasonable range of alternative actions available to the registrant through the registered firm, at the time the determination is made;",
+          "claim": "The comparison is with a reasonable range of actions available through the dealer. It is not limited to a specific issuer or number of funds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e264d0b0909f150cecaadb33b3b10cb46523f58a6d1a64914fe7d32a94af6c1",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "At the time of the decision, paragraph 13.3(1)(a)(v) requires a reasonable range through the registered firm. It sets no issuer, risk-class or three-cheapest screen.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://fcnb.ca/sites/default/files/2026-05/31-103-CONS-NI-2026-01-01-E_0.pdf": "4b923673910cf2beadba886dac7dce3e4494ed8d68bcf1d12747a5219ed5b9c8"
+      }
+    },
+    "CAIFIC-KYC-029": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.osc.ca/sites/default/files/2025-03/ni_20250303_81-101F3_unofficial-consolidation.pdf",
+          "edition": "OSC Form 81-101F3, March 2025 consolidation",
+          "locator": "Item 5, instruction 9, p. 11",
+          "quote": "Show the worst rolling 3-month return as at the end of the period that ends within 60 days before the date of the fund facts document.",
+          "claim": "The measure uses rolling three-month periods. It can span parts of two calendar quarters."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d1fc02225f4e2f45d167c09da5735a7c62a733f801ee83807e9653e1dd30737b",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "Form 81-101F3 requires rolling three-month returns. A calendar quarter has different boundaries and neither one nor six months is the specified interval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-03/ni_20250303_81-101F3_unofficial-consolidation.pdf": "5dcf7f99947b715ae286d592ca6dc2f5c16becd8361fe66d7be616fa291606cd"
+      }
+    },
+    "CAIFIC-KYC-032": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://www.osc.ca/sites/default/files/2025-03/ni_20250303_81-101F3_unofficial-consolidation.pdf",
+          "edition": "OSC Form 81-101F3, March 2025 consolidation",
+          "locator": "Top 10 investments, p. 5",
+          "quote": "the top 10 positions held by the mutual fund, each expressed as a percentage of the net asset value of the mutual fund; (b) the percentage of net asset value of the mutual fund represented by the top 10 positions",
+          "claim": "Each position is shown as a percentage of the whole fund's net asset value. The ten positions also have a combined percentage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a70a9a72697eb6af25a9bef84397367553459ce064b518c2166739c7f31a12d3",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The form divides each position by the fund’s own NAV. The ten-position total is a separate disclosure and gross assets or purchases are different bases.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-03/ni_20250303_81-101F3_unofficial-consolidation.pdf": "5dcf7f99947b715ae286d592ca6dc2f5c16becd8361fe66d7be616fa291606cd"
+      }
+    },
+    "CAIFIC-REG-002": {
+      "author": "writer-1",
+      "citations": [
+        {
+          "url": "https://fcaa.gov.sk.ca/public/CKeditorUpload/CSA_Staff_Notice/25304/Schedule_2iii_-_Mutual_Fund_Dealer_Rules.pdf",
+          "edition": "CIRO Mutual Fund Dealer Rules, Schedule 2iii",
+          "locator": "Rules cross-reference, p. 17",
+          "quote": "Rules 2.2.1 (Know-Your-Client), 2.2.5 (Know-YourProduct), 2.2.6 (Suitability), and 2.1.4 (Identifying, Addressing, and Disclosing Material Conflicts of Interest)",
+          "claim": "Rule 2.2.6 covers suitability. Rule 2.2.1 covers knowing the client, while 2.2.5 concerns knowing the product and 2.1.4 concerns conflicts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5810e6f3f35683f9bd649112c159e8b3652a2ca13916a58a46588dce21fad01a",
+        "reviewer": "fresh-0-finance-reader",
+        "reason": "The CIRO cross-reference names 2.2.6 as suitability. It explicitly assigns 2.2.1, 2.2.5 and 2.1.4 to KYC, product knowledge and conflicts, respectively.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://fcaa.gov.sk.ca/public/CKeditorUpload/CSA_Staff_Notice/25304/Schedule_2iii_-_Mutual_Fund_Dealer_Rules.pdf": "cde7775eb835c1feba050736e417cc0906e778473eaf5a8564c5d74c95f03450"
+      }
+    }
+  }
+}

@@ -1,10 +1,10 @@
 # Deferred on 2026-12-21
 
 ## Why
-`check_bank.py --require-facts` cannot print ALL PASS with the approved fact sheet. The topic "training and competency
-records" has only 2 facts (F150 and F152). Each fact may carry at most 2 questions, so the topic tops out at 4
-questions, while topics.json requires 6 to 10. The bank has 4 there. Every other gate passed.
+The options-only gate still failed after 3 rounds: "surface-cue hits 8 > 3% of items". In too many questions the
+right answer can be picked from how the options look, without knowing the subject.
 
 ## Next run, first
-Research more facts for that topic from official sources and pass them through the fact sheet gate, then write at
-least 2 more questions from them. Do not lower the topic minimum in topics.json to get a pass.
+List the surface-cue hits and rewrite the options of those questions so the right one does not stand out (length,
+wording, detail, tone), then run the options-only gate again. Do not loosen the 3% limit.
+The draft bank was not committed; rebuild it from the q_*.py files here.

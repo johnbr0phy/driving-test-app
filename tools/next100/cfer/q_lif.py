@@ -30,7 +30,7 @@ Q = [
   "SGNA's position statement notes that facility water supplies can be reservoirs for waterborne pathogens such as Legionella and Pseudomonas aeruginosa.",
   'F036 SGNA accessories position statement, Background'),
  ("Per SGNA's high-level disinfectant guideline, why is a small number of spores surviving high-level disinfection accepted?",
-  'Intact lung and gut membranes resist spores', ['Spores cannot cause human disease', 'Alcohol flushing kills what remains', 'Spores die once channels are dry'],
+  'Intact lung and gut membranes resist spores', ['Forced-air drying leaves spores unable to grow', 'A final alcohol flush kills the spores left', 'Immune cells clear spores from the bloodstream'],
   'Spores resist high-level disinfection more than bacteria, mycobacteria and viruses do. A small number surviving is accepted because intact lung and gut membranes resist spores.',
   'F037 SGNA 2013 HLD guideline I.C'),
  ('Starting from the stomach, which order do the regions of the small intestine follow?',

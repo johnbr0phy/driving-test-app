@@ -55,6 +55,8 @@ commercial review book or prep site.
   least 10 minutes, storage position, no set maximum storage time, accessories (water bottles,
   tubing, backflow valves, sterile water, simethicone, single-use items), repairs and loaners,
   reporting of endoscopy-related infections.
+  Read again 2026-12-21 for the same topic, the staff training discussion under Table 2: more
+  training and a new documented competency evaluation whenever reprocessing guidance changes.
 - SGNA, Guideline for Use of High Level Disinfectants and Sterilants for Reprocessing Flexible
   Gastrointestinal Endoscopes (2013), fetched 2026-12-21:
   https://www.sgna.org/Portals/0/Issues/PDF/Infection-Prevention/6_HLDGuideline_2013.pdf
@@ -67,7 +69,11 @@ commercial review book or prep site.
   2026-12-21:
   https://www.sgna.org/Portals/0/Education/PDF/Standards-Guidelines/Standard%20of%20Infection%20Prevention_FINAL.pdf
   Older than five years: used for settled infection prevention practice in the GI unit (soap and
-  water after Clostridium difficile, nails, cleaning of personal phones and tablets).
+  water after Clostridium difficile, nails, cleaning of personal phones and tablets; and, read again
+  2026-12-21 for the deferred topic "training and competency records", the Staff Competency and
+  Competency Programs sections: who keeps training and competency records and who may see them,
+  vendor training by the company's clinical educators and not a sales representative, each maker
+  training on its own product).
 - SGNA position statement, Management of Endoscopic Accessories, Valves, and Water and Irrigation
   Bottles in the Gastroenterology Setting, fetched 2026-12-21:
   https://www.sgna.org/Portals/0/Management%20Endoscopic%20Accessories%20Valves%20Water%20Irrigation%20bottles.pdf
@@ -138,6 +144,18 @@ grow. The fact sheet has spare Reprocessing and Rules facts for that.
 Of 50 by largest remainder from 14/8/13/21/22/12/10: 7/4/6.5/10.5/11/6/5. The two halves were
 settled by Tigertest in favour of the larger domain: Scopes 6, Handling and Cleaning 11.
 Pools of 200: 28/16/24/44/44/24/20.
+
+## Second run (2026-12-21): training and competency records
+
+The first run was deferred because this topic had 2 approved facts (F150, F152) for a minimum of
+6 questions. No new search was needed: five facts were added from sources already listed above
+and read again the same day (F191, F194 and F195 from the SGNA 2015 infection prevention
+standard; F192 from the multisociety guideline; F193 from 29 CFR 1910.1030(h)(2)(ii), the
+3-year life of training records). The topic now has 7 facts. topics.json is unchanged.
+
+The fact gate later the same day (2026-12-21) cut F191, F192 and F195, then F194, as common
+sense or off level. They were dropped without replacement: the topic keeps 3 facts (F150, F152,
+F193) and check_facts still passes.
 
 ## Could not be confirmed, so not used
 

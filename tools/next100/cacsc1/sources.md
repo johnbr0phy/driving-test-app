@@ -211,3 +211,66 @@ calculated key is recomputed by the CHECKS list in its q file.
   withdrawal period, which BC now sets by regulation); questions say "the set period".
 - Exam 2 topics (analysis, portfolio management, mutual funds, ETFs, alternatives, tax, fee-based
   accounts, institutional clients) except where an Exam 1 chapter needs the basics.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.qtrade.ca/content/dam/investor/pdfs/en/2200575E_Guide%20to%20Margin%20Trading_AODA.pdf
+
+https://standards.aasb.gov.au/aasb-101-dec-2022
+
+https://www.m-x.ca/f_publications_en/en.guide.options.pdf
+
+https://www.bis.org/speeches/20150220-inflation-expectations-and-monetary-policy.pdf
+
+https://www.tsx.com/en/listings/tsx-and-tsxv-issuer-resources/tsx-issuer-resources/sp-tsx-index-eligibility
+
+https://www.oecd.org/content/dam/iops/en/working-papers/WP-30-Macro-Micro-Dimensions-Supervision-LPFs.pdf
+
+https://www.m-x.ca/f_circulaires_en/058-22_en.pdf
+
+https://www.cdic.ca/wp-content/uploads/cdic-abbreviated-brochure-en.pdf
+
+https://www.td.com/ca/en/investing/direct-investing/learn-to-invest/drip-investing
+
+https://www.tsx.com/ebooks/en/technical-guide-to-listing/files/assets/common/downloads/Technical%20Guide%20to%20Listing.pdf
+
+- Qtrade Direct Investing, Guide to margin trading, read 2026-12-21. https://www.qtrade.ca/content/dam/investor/pdfs/en/2200575E_Guide%20to%20Margin%20Trading_AODA.pdf
+  CACSC1-EQT-003, CACSC1-EQT-007
+
+- NI 41-101, BC consolidation, read 2026-12-21. https://free.bcpublications.ca/civix/document/id/complete/statreg/59_2008
+  CACSC1-FIN-005, CACSC1-FIN-015
+
+- NI 45-106, BC consolidation, read 2026-12-21. https://free.bcpublications.ca/civix/document/id/complete/statreg/227_2009
+  CACSC1-FIN-010, CACSC1-FIN-011, CACSC1-FIN-013, CACSC1-FIN-014
+
+- AASB 101, December 2022, incorporating IAS 1, read 2026-12-21. https://standards.aasb.gov.au/aasb-101-dec-2022
+  CACSC1-COR-006
+
+- Montreal Exchange Equity Options Reference Manual, read 2026-12-21. https://www.m-x.ca/f_publications_en/en.guide.options.pdf
+  CACSC1-DER-010, CACSC1-DER-011, CACSC1-DER-014
+
+- Bank of Canada, Inflation Expectations and Monetary Policy, February 2015, read 2026-12-21. https://www.bis.org/speeches/20150220-inflation-expectations-and-monetary-policy.pdf
+  CACSC1-ECO-021
+
+- TSX, S&P/TSX Index Eligibility, read 2026-12-21. https://www.tsx.com/en/listings/tsx-and-tsxv-issuer-resources/tsx-issuer-resources/sp-tsx-index-eligibility
+  CACSC1-EQS-021
+
+- International Organisation of Pension Supervisors, Working Paper 30, December 2017, read 2026-12-21. https://www.oecd.org/content/dam/iops/en/working-papers/WP-30-Macro-Micro-Dimensions-Supervision-LPFs.pdf
+  CACSC1-MKT-003
+
+- Montréal Exchange, Circular 058-22, read 2026-12-21. https://www.m-x.ca/f_circulaires_en/058-22_en.pdf
+  CACSC1-MKT-012
+
+- CDIC, Protecting your deposits, April 2023, read 2026-12-21. https://www.cdic.ca/wp-content/uploads/cdic-abbreviated-brochure-en.pdf
+  CACSC1-MKT-030
+
+- TD Direct Investing, DRIP investing, read 2026-12-21. https://www.td.com/ca/en/investing/direct-investing/learn-to-invest/drip-investing
+  CACSC1-EQS-020
+
+- British Columbia Securities Act, RSBC 1996 c 418, read 2026-12-21. https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96418_01
+  CACSC1-FIN-006
+
+- TSX and TSX Venture Exchange, Technical Guide to Listing, read 2026-12-21. https://www.tsx.com/ebooks/en/technical-guide-to-listing/files/assets/common/downloads/Technical%20Guide%20to%20Listing.pdf
+  CACSC1-FIN-016

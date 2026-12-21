@@ -118,3 +118,52 @@ Fetched 2026-12-01.
   re-read ("The brightness of each color corresponds to the magnitude of the Doppler frequency
   shift, and thus to higher flow velocities"). Color maps show velocity, not volume flow rate, so
   the key is now "Higher velocities" and the source tag adds S5.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.bmus.org/static/uploads/resources/BMUS-Safety-Guidelines-2009-revision-FINAL-Nov-2009.pdf
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8607315.1/PMC8607315.1.pdf
+
+https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf
+
+https://www.aapm.org/meetings/amos2/pdf/49-14380-12349-550.pdf
+
+https://www.aium.org/docs/default-source/accreditation/Final_Accrediation_manual.pdf
+
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12150002.1/PMC12150002.1.pdf
+
+- British Medical Ultrasound Society, Guidelines for the safe use of diagnostic ultrasound equipment, 2009, read 2026-12-21. https://www.bmus.org/static/uploads/resources/BMUS-Safety-Guidelines-2009-revision-FINAL-Nov-2009.pdf
+  SPI-EXA-032, SPI-EXA-028
+
+- SMFM Special Statement on infection during ultrasound examination, 2026, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC13501106.1/PMC13501106.1.pdf
+  SPI-QAS-004, SPI-EXA-048, SPI-QAS-009
+
+- Paeng et al., Principles of Doppler ultrasound and emerging blood flow imaging, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC12645071.1/PMC12645071.1.pdf
+  SPI-DPB-013, SPI-DPA-029, SPI-TRN-010
+
+- Lee, General principles of carotid Doppler ultrasonography, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC4058969.1/PMC4058969.1.pdf
+  SPI-DPA-029, SPI-DPB-026, SPI-DPB-032
+
+- Meola et al., Basics for performing a high-quality color Doppler sonography of the vascular access, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC8607315.1/PMC8607315.1.pdf
+  SPI-DPB-019
+
+- Baad et al., Clinical Significance of US Artifacts, RadioGraphics 2017, read 2026-12-21. https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/US_artifacts.pdf
+  SPI-EXA-027, SPI-IMG-011, SPI-IMG-047
+
+- S18 AAPM QA/QC in Diagnostic Ultrasound Imaging, read 2026-12-21. https://www.aapm.org/meetings/amos2/pdf/49-14380-12349-550.pdf
+  SPI-QAS-011
+
+- S19 AIUM Accreditation Application Manual, read 2026-12-21. https://www.aium.org/docs/default-source/accreditation/Final_Accrediation_manual.pdf
+  SPI-QAS-013, SPI-QAS-019
+
+- Lieu, Ultrasound fundamentals and their clinical implications for interventional cytopathologists, read 2026-12-21. https://pmc-oa-opendata.s3.amazonaws.com/PMC12150002.1/PMC12150002.1.pdf
+  SPI-TRN-012

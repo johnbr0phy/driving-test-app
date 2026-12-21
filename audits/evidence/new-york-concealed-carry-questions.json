@@ -1,0 +1,903 @@
+{
+  "bank": "data/new-york-concealed-carry-questions.json",
+  "sources": "tools/next100/nyccw/sources.md",
+  "items": {
+    "NYCCW-AWR-001": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 5, Recognize, Behavioral indicators",
+          "quote": "People have bad days. They can become sad, argumentative, or angry; this does not mean there is intent to cause harm. ● Confirmation of a threat requires a solid understanding of context and a holistic assessment of the person’s circumstances and stressors.",
+          "claim": "Anger by itself does not establish an intent to harm anyone. Consider the situation and the pressures on the person when assessing what you observe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8478d100a1edf1d79e370e56583c9a74b286a61c9e3e49b0f75123b0ffbaecd8",
+        "reviewer": "independent-4-evidence",
+        "reason": "CISA explicitly requires context and assessment of circumstances and stressors. Anger, volume, observers and duration alone cannot confirm intent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 1, Assess, signs of imminent danger and early warnings",
+          "quote": "Signs of Imminent Danger ● Changes in a co-worker’s baseline ● Intensity in appearance with heightened senses ● Flushed, tightened jaw, clenched fists, shaking, flaring nostrils ● Rapid breathing, raised voice, nervous laughter ● Poised to strike or lunge ● Standing in a position to attack or defend ● Personal space violation ● An unauthorized person trying to enter a restricted area ● Someone impersonating an authorized person ● Someone trying to avoid security systems or personnel ● Someone abandoning an object or package and then behavior ● Pacing, ruminating, agitated gestures, or uncontrolled and disorganized behaviors ● Staring through you ● Blocking other’s movement ● Finger pointing",
+          "claim": "CISA lists clenched fists among signs of imminent danger. It groups pacing, finger pointing and staring through someone with earlier warning signs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d8ab87eeaba2bdc660c1b40467a89ef9584280c5dd29110da9ea98a0bd9cbc1",
+        "reviewer": "independent-4-evidence",
+        "reason": "The imminent danger column lists clenched fists. Pacing, pointing and staring belong to the early warning column.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 4, De-escalate, Verbal communication",
+          "quote": "Inflection: Be aware of emphasizing words or syllables as that can negatively affect the situation.",
+          "claim": "CISA warns that inflection can place emphasis on particular words and may make a tense situation worse."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "940accdd5b360334e491003a0331f3882e701b28e842d2b6649eab53f3428e0f",
+        "reviewer": "independent-4-evidence",
+        "reason": "The CISA label for stressing a word or syllable is inflection. Rate, volume and tone are separate vocal features.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-013": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf",
+          "edition": "CISA, De-Escalation Series for Critical Infrastructure Owners and Operators",
+          "locator": "PDF p. 1, Assess, Barriers to assessment and to de-escalation",
+          "quote": "Ordering or engaging in a power struggle",
+          "claim": "Even in a calm voice, giving orders can draw someone into a power struggle and make it harder to ease the conflict."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "373e6a522bc315feaa93f8d9b91910be64e6c59e160e34c2f956921114df1f76",
+        "reviewer": "independent-4-evidence",
+        "reason": "CISA identifies giving orders as a barrier. Demanding compliance introduces a contest for authority, unlike invitations to discuss needs, events or privacy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf": "33277cff9432984b97604ed451e68b17c7e91b7d6d38ce70892024bcff090e9d"
+      }
+    },
+    "NYCCW-AWR-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29",
+          "edition": "Ohio Attorney General, Concealed-Carry Laws, June 2022",
+          "locator": "PDF p. 28, Dispute Resolution",
+          "quote": "This method of ADR is appropriate when the various sides wish to preserve a relationship or terminate it with the least amount of ill will. Mediation involves negotiation in which a neutral mediator guides the process. Mediation does not force compromise",
+          "claim": "Mediation can help neighbors preserve their relationship while they negotiate a solution they both accept."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee871f7088f636085cc220fa8f65aa8f0313f5dee20193f7c9ce2ac24654596e",
+        "reviewer": "independent-4-evidence",
+        "reason": "Ohio’s mediation discussion names preserving relationships and voluntary negotiation. A ruling, precedent or imposed amount would require a different process.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29": "f1bb5415d86c861f9eb175c8afd4cad358043ecbba752f14966912a6f76621ab"
+      }
+    },
+    "NYCCW-FRC-001": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 7, New York Penal Law 10.00(11)",
+          "quote": "under the circumstances in which it is used, is readily capable of causing death or other serious physical injury.",
+          "claim": "The test concerns what the force could readily cause in the circumstances in which it was used. Actual injury is unnecessary."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "163ded686473744912482f29f3d75542549cf270463b3addb62cbaa1c5442b3b",
+        "reviewer": "independent-4-evidence",
+        "reason": "Brown’s quotation of the statutory definition turns on ready capability under the circumstances. Actual results, intent alone and fear are different tests.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3"
+      }
+    },
+    "NYCCW-LAW-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.supremecourt.gov/DocketPDF/20/20-843/164031/20201217110236046_2020-12-17%20NRA%20Corlett%20Appendix%20FINAL.pdf",
+          "edition": "New York Penal Law 400.00(2), statutory appendix to petition in U.S. Supreme Court docket 20-843",
+          "locator": "Appendix C, p. 14, paragraphs (a) and (b)",
+          "quote": "(a) have and possess in his dwelling by a householder; (b) have and possess in his place of business by a merchant or storekeeper",
+          "claim": "Paragraph (a) covers possession in the householder’s dwelling. Paragraph (b) separately covers a merchant’s place of business."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "529628529efb82bd77945f1e209aba6f4c7f673202e61d1325c7c11416113232",
+        "reviewer": "independent-4-evidence",
+        "reason": "The reproduced paragraph (a), consistent with the current statute, concerns a householder’s dwelling. The separate merchant provision precludes treating the licensed home and shop as interchangeable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.supremecourt.gov/DocketPDF/20/20-843/164031/20201217110236046_2020-12-17%20NRA%20Corlett%20Appendix%20FINAL.pdf": "b5bd561a029a9c6c42e7a60e72021b00f78833a2e5d3fa5136decd9a22a18546"
+      }
+    },
+    "NYCCW-LAW-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/link/uscode/18/922?type=usc&year=mostrecent&link-type=html",
+          "edition": "United States Code, Title 18",
+          "locator": "922(g)(9)",
+          "quote": "(9) who has been convicted in any court of a misdemeanor crime of domestic violence, to ship or transport in interstate or foreign commerce, or possess in or affecting commerce, any firearm or ammunition",
+          "claim": "Section 922(g)(9) applies to a conviction that meets the federal definition of a misdemeanor crime of domestic violence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e31be3845a72410bf5dee2988b440553a596f6876f630a5bbd73a56df08bb23a",
+        "reviewer": "independent-4-evidence",
+        "reason": "The federal provision identifies a qualifying domestic violence misdemeanor. Shoplifting, simple property trespass and intoxication lack that stated characteristic.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/link/uscode/18/922?type=usc&year=mostrecent&link-type=html": "8b3200f605d78a3adaf0034a23353ba298492c7d37b84ce7e20544c47f84d401"
+      }
+    },
+    "NYCCW-LAW-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 1",
+          "quote": "Ali Hemani uses marijuana a few times a week. That fact alone, the government says, means he is automatically banned from possessing a firearm under federal law.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 18",
+          "quote": "We do not address efforts to ban addicts, see n. 2, supra, or those presently intoxicated, from possessing a firearm.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 18",
+          "quote": "We do not even address whether the government could bring a prosecution under §922(g)(3) accompanied by individualized proof that the defendant’s use of marijuana (or any other drug) renders him a danger to himself or others.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 19",
+          "quote": "we cannot say it has carried its conceded burden of showing its prosecution of Mr. Hemani complies with the Second Amendment.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
+          "edition": "Supreme Court of the United States, United States v. Hemani, No. 24-1234, June 18, 2026",
+          "locator": "Opinion of the Court, p. 1",
+          "quote": "This case concerns another of the statute’s provisions— §922(g)(3). Under its terms, anyone who is an “unlawful user of ” or “addicted to” a “controlled substance” is automatically banned from possessing a gun.",
+          "claim": "The Court rejected the prosecution based solely on Hemani’s regular marijuana use. It left open cases involving addiction, current intoxication or individual proof of danger."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cbb172dc2046a26480faf4bcc83a97f4466654ef02f88fe6ff9dd47417474d11",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Court’s express limitations confine Hemani to the prosecution resting on regular marijuana use alone. It reserved addiction, present intoxication and individual dangerousness.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf": "69c3e9d4a93c6612a5c5ac56fc21177abc02727d4496dfeeb2111a676a1df633"
+      }
+    },
+    "NYCCW-PLC-006": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 10, Penal Law 265.01-e(2)(b)",
+          "quote": "(b) any location providing health, behavioral health, or chemical dependance care or services",
+          "claim": "A dental practice provides health care. Subparagraph (b) covers places that provide health, behavioral health or chemical dependence services."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c120cd0355d90d08a9bf07bcd0fa3d92abfe19955d7ec74c3f3b2ed516b3db5",
+        "reviewer": "independent-4-evidence",
+        "reason": "The dental office supplies actual health care under paragraph (b). Retail goods, insurance and billing offices do not do so by the stated services.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-PLC-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "while lawfully engaged in",
+          "claim": "The exception applies while lawfully taking or attempting to take wildlife under the Department of Environmental Conservation permit or license. Possessing the license alone is insufficient."
+        },
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "taking of wildlife or attempts",
+          "claim": "The exception applies while lawfully taking or attempting to take wildlife under the Department of Environmental Conservation permit or license. Possessing the license alone is insufficient."
+        },
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "to take wildlife pursuant to a hunting",
+          "claim": "The exception applies while lawfully taking or attempting to take wildlife under the Department of Environmental Conservation permit or license. Possessing the license alone is insufficient."
+        },
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "permit or license issued by the department of envi",
+          "claim": "The exception applies while lawfully taking or attempting to take wildlife under the Department of Environmental Conservation permit or license. Possessing the license alone is insufficient."
+        },
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "ronmental conservation, or as otherwise authorized",
+          "claim": "The exception applies while lawfully taking or attempting to take wildlife under the Department of Environmental Conservation permit or license. Possessing the license alone is insufficient."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef97c163983533ab245d0063f46f708b2b84f78fbd53ff7421abb3528f02129f",
+        "reviewer": "independent-4-evidence",
+        "reason": "The enacted text on lines 31–35 requires lawful taking or attempted taking under a permit or license. Season, license dates and visiting the area by themselves do not meet it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-POL-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29",
+          "edition": "Ohio Attorney General, Concealed-Carry Laws, June 2022",
+          "locator": "PDF p. 18, Law enforcement encounter",
+          "quote": "If you are stopped for a law enforcement purpose and carrying a concealed handgun, you are no longer required to inform the officer that you are carrying. However, if the officer asks whether you are carrying, you must answer truthfully. Even if the officer doesn’t ask if you are carrying a firearm, being forthright about it enhances safety for you and the officer.",
+          "claim": "The Ohio guide recommends voluntary disclosure for safety and requires a truthful answer if asked. This distinction describes Ohio guidance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b25c1b3777fa8fdd78e5472095c8740a4e3b05e93947fe49198892ce4378736",
+        "reviewer": "independent-4-evidence",
+        "reason": "The named Ohio guide distinguishes voluntary disclosure for safety from mandatory truthfulness if asked. Treating both as required or the answer as discretionary would invert that distinction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29": "f1bb5415d86c861f9eb175c8afd4cad358043ecbba752f14966912a6f76621ab"
+      }
+    },
+    "NYCCW-SAF-013": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "Chapter 3, Malfunctions",
+          "quote": "keep your firearm pointed down range, keep your finger off the trigger and raise your non-shooting hand until a range official arrives.",
+          "claim": "Keep your finger off the trigger and the firearm pointed downrange. Keep your free hand raised until a range official reaches you."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d8b3fab354ee04133069d54104d4ec1cb8eeda3b2410722541838b77a447daa",
+        "reviewer": "independent-4-evidence",
+        "reason": "The California guide specifies arrival of a range official. Acknowledgment, quiet or a response from a bystander does not end its signal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "NYCCW-SUI-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://988lifeline.org/",
+          "edition": "988 Suicide & Crisis Lifeline",
+          "locator": "Find Support for a Friend or Loved One",
+          "quote": "Call, text, or chat with a 988 Lifeline counselor for help during difficult moments anytime, day or night.",
+          "claim": "You can call or text 988 or use the Lifeline’s online chat to reach a counselor at any time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "13ee108773beefffeb014d44ea900ef924f5b8e8d9142b034107ea1be3aa83b3",
+        "reviewer": "independent-4-evidence",
+        "reason": "The Lifeline identifies text and chat alongside phone calls. It does not list email or a forum as counselor channels.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://988lifeline.org/": "8552e531fa9f920fadd078628a6d3c957dde37567bfe7f7f1cea2191017e8674"
+      }
+    },
+    "NYCCW-FRC-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 5, New York Penal Law 35.15(1)",
+          "quote": "A person may, subject to the provisions of subdivision two, use physical force upon another person when and to the extent he or she reasonably believes such to be necessary to defend himself, herself or a third person from what he or she reasonably believes to be the use or imminent use of unlawful physical force by such other person",
+          "claim": "The defendant must reasonably believe that force is needed to defend against actual or imminent unlawful physical force. The perceived threat alone does not satisfy the necessity test."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2846acfdac11de6dffec5ab5fda1a1247e9b6f7189d642caa02ca943e46f5d36",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 35.15(1) adds reasonable belief in necessity. Anger, anticipated future attack and a sincere view of intent omit that element.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3"
+      }
+    },
+    "NYCCW-FRC-008": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 5, New York Penal Law 35.15(1)(a)",
+          "quote": "The latter’s conduct was provoked by the actor with intent to cause physical injury to another person",
+          "claim": "The provocation exclusion applies where the defendant provoked the conduct with intent to cause physical injury to another person."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95c4a7e29eaacfbb73c1b9e3eaea8746ac99e8530a8f36c0adc19920b2745643",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 35.15(1)(a) explicitly specifies intent to cause physical injury. The admission, removal and embarrassment motives do not establish it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3"
+      }
+    },
+    "NYCCW-FRC-011": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 6, New York Penal Law 35.15(2)(a)",
+          "quote": "The actor reasonably believes that such other person is using or about to use deadly physical force.",
+          "claim": "The person must know that retreat would avoid the need for deadly force with complete safety to the person and others."
+        },
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 6, New York Penal Law 35.15(2)(a)",
+          "quote": "Even in such case, however, the actor may not use deadly physical force if he or she knows that with complete personal safety, to oneself and others he or she may avoid the necessity of so doing by retreating",
+          "claim": "The person must know that retreat would avoid the need for deadly force with complete safety to the person and others."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5bc58fffe542bc4d598ebf572fe7fc0f46ee7c25d8b0e60b086d0b4200519f63",
+        "reviewer": "independent-4-evidence",
+        "reason": "The retreat condition quoted in Brown requires known complete safety for both the actor and others. Probability or individual safety alone falls short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3"
+      }
+    },
+    "NYCCW-FRC-027": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 6, New York Penal Law 35.15(2)(a)",
+          "quote": "The actor reasonably believes that such other person is using or about to use deadly physical force.",
+          "claim": "That provision requires a reasonable belief that the other person is using or is about to use deadly physical force. A past threat alone falls short."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a03440a59c95d5767109e201a958b7f98f6e73f88ddd84ef8340e26712ac6a97",
+        "reviewer": "independent-4-evidence",
+        "reason": "The text covers use and impending use. Current use alone excludes the second case, while recently ended or later anticipated use exceeds the timing condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3"
+      }
+    },
+    "NYCCW-FRC-029": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 5, New York Penal Law 35.15(1)",
+          "quote": "A person may, subject to the provisions of subdivision two, use physical force upon another person when and to the extent he or she reasonably believes such to be necessary to defend himself, herself or a third person from what he or she reasonably believes to be the use or imminent use of unlawful physical force by such other person",
+          "claim": "The statute uses reasonable belief about the extent necessary for defense. It sets no rule of exact matching to force used or injury suffered."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48ee65571826806e558b1dcc77a82559f18c40f20504b3e24a6f69423337bb75",
+        "reviewer": "independent-4-evidence",
+        "reason": "The extent is what the actor reasonably believes necessary. Mechanical matching of injury or force and mere personal preference do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3"
+      }
+    },
+    "NYCCW-FRC-030": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 6, New York Penal Law 35.15(2)(a)",
+          "quote": "The actor reasonably believes that such other person is using or about to use deadly physical force.",
+          "claim": "The question is whether the defendant reasonably believed that deadly physical force was being used or was imminent. Later identification of a replica does not by itself settle that question."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aebb3f1a8c81c899cf801265a5817b302422a9fb6260324d5fddee126f7691a7",
+        "reviewer": "independent-4-evidence",
+        "reason": "Reasonable belief in the encounter controls. Private motive, bare sincerity and an investigator’s later discovery do not establish that perspective.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3"
+      }
+    },
+    "NYCCW-FRC-035": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf",
+          "edition": "U.S. Court of Appeals for the Second Circuit, Brown v. James, 23-7864, May 7, 2026",
+          "locator": "p. 6, New York Penal Law 35.15(2)(a)",
+          "quote": "The actor reasonably believes that such other person is using or about to use deadly physical force.",
+          "claim": "The exception applies in the person’s dwelling if that person was not the initial aggressor. It addresses retreat only. The other justification requirements still apply."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nynd-1_23-cv-00220/pdf/USCOURTS-nynd-1_23-cv-00220-0.pdf",
+          "edition": "U.S. District Court, Northern District of New York, Skeen v. City of Troy, 1:23-cv-00220, June 29, 2026",
+          "locator": "p. 8, Penal Law 35.15(2), dwelling exception",
+          "quote": "except that the actor is under no duty to retreat if he . . . is in his dwelling and not the initial aggressor.",
+          "claim": "The exception applies in the person’s dwelling if that person was not the initial aggressor. It addresses retreat only. The other justification requirements still apply."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7757ad2856a869907ca40d0e280799e57f353da32c3de6685e9040acb122ace1",
+        "reviewer": "independent-4-evidence",
+        "reason": "The dwelling exception quoted in Skeen excludes the initial aggressor. Sole occupancy, title ownership and second exits are not specified.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://ww3.ca2.uscourts.gov/decisions/OPN/23-7864_opn.pdf": "c7077a4b6a51c6cd4b91ee161aabb984b481f0e028a6a567ed23deb452f981e3",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-nynd-1_23-cv-00220/pdf/USCOURTS-nynd-1_23-cv-00220-0.pdf": "6450b53deb79c6727f5002bd7623ec6ef1665a38c66bdcad8406299965b3dc29"
+      }
+    },
+    "NYCCW-LAW-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.supremecourt.gov/DocketPDF/18/18-280/108869/20190722151524926_18-280%20Suggestion%20of%20Mootness.pdf",
+          "edition": "New York Laws of 2019, Chapter 104, reproduced in U.S. Supreme Court docket 18-280, Suggestion of Mootness",
+          "locator": "Appendix B, p. 12a, Penal Law 400.00(6)",
+          "quote": "No license shall be transferable to any other person or premises.",
+          "claim": "The statute bars transfer of a license to another person or to other premises."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2fa17e78c4816b9733994479805d259c0a33b0da3c7ec16afd8046fdfccb82eb",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 400.00(6) expressly prevents transfer both to another person and to other premises, so a spouse and a replacement location are both excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.supremecourt.gov/DocketPDF/18/18-280/108869/20190722151524926_18-280%20Suggestion%20of%20Mootness.pdf": "80d68b791eb2fc9bda51561a214d78e3036db4f99098a1ec8ff01b3b23490a1a"
+      }
+    },
+    "NYCCW-PLC-011": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 11, Penal Law 265.01-e(2)(e)",
+          "quote": "(e) the location of any program licensed, regulated, certified, funded, or approved by the office of children and family services that provides services to children, youth, or young adults",
+          "claim": "The provision covers locations of programs for children, youth or young adults that the Office of Children and Family Services licenses, regulates, certifies, funds or approves."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86fa6a6adf45bb362f286df949a276320c9860332f1442b4c5234487b5a7de48",
+        "reviewer": "independent-4-evidence",
+        "reason": "The OCFS clause uses alternatives including funded or approved programs. It does not require both, or require a license in addition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-PLC-015": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 11, Penal Law 265.01-e(2)(n)",
+          "quote": "(n) any place, conveyance, or vehicle used for public transportation or public transit, subway cars, train cars, buses, ferries, railroad, omnibus, marine or aviation transportation; or any facility used for or in connection with service in the transportation of passengers, airports, train stations, subway and rail stations, and bus terminals",
+          "claim": "The public transportation provision specifically lists buses and bus terminals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ce615b1922470d0f3b14df32f65d308fdea8e74c17f16bcdc75d07b9863d524",
+        "reviewer": "independent-4-evidence",
+        "reason": "Paragraph (n) covers transport vehicles and associated terminals, expressly naming buses and bus terminals. Neither may be omitted from the pair.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-PLC-029": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf",
+          "edition": "New York State Legislature, enacted A.3005-C, 2023",
+          "locator": "p. 12, Penal Law 265.01-e(3)(i)",
+          "quote": "persons while lawfully engaged in hunter ________________________________________________________________________ education training, marksmanship practice, marksmanship competition or ________________________________________________________________________ training, or training in the safe handling and use of firearms, in ________________________________________________________________________ accordance with all applicable local, state, and federal laws, rules, _______________ and regulations; [or]",
+          "claim": "The exemption includes lawful marksmanship training conducted in compliance with applicable law. An event related to hunting or sport is insufficient by itself."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5960b4ce957c5f4f7261f8e62c464ffaf539a00b42045a7de2c499783879118",
+        "reviewer": "independent-4-evidence",
+        "reason": "The specified lawful training falls within paragraph (i). A meeting, dinner or exhibition does not alone constitute an exempt activity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://assembly.state.ny.us/2023budget/2023bills/enacted/A3005c.pdf": "5d079a53809697d7b61ac896440e094e80e486fa57ee715a9845966d3bf08a38"
+      }
+    },
+    "NYCCW-POL-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29",
+          "edition": "Ohio Attorney General, Concealed-Carry Laws, June 2022",
+          "locator": "PDF p. 19, Traffic stops",
+          "quote": "Before the officer approaches, roll down your window and place your hands in plain view on the steering wheel.",
+          "claim": "The Ohio traffic stop guide recommends rolling down the window and keeping hands in plain view on the steering wheel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d264c9bc4008167ac65a2b3fb606cd3e30c7247152458e3fecb0eb7f8e75108",
+        "reviewer": "independent-4-evidence",
+        "reason": "The identified Ohio guide recommends the steering wheel before the officer approaches. It mentions rolling down the window, not putting hands on the ledge, dashboard or knees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Publications-for-Law-Enforcement/Concealed-Carry-Publications/Concealed-Carry-Laws-Manual-%28PDF%29": "f1bb5415d86c861f9eb175c8afd4cad358043ecbba752f14966912a6f76621ab"
+      }
+    },
+    "NYCCW-STO-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-02168/pdf/USCOURTS-nyed-1_24-cv-02168-1.pdf",
+          "edition": "U.S. District Court, Eastern District of New York, Khan v. City of New York, 1:24-cv-02168, April 6, 2026",
+          "locator": "p. 6, New York Penal Law 265.45(2)",
+          "quote": "A person violates NYPL § 265.45(2) by “leav[ing] a [firearm] out of [their] immediate possession or control inside a vehicle without . . . securely locking [it] in an appropriate safe storage depository out of sight from outside the vehicle.",
+          "claim": "The unloaded pistol must be locked in a compliant safe storage depository out of sight from outside the vehicle. A glove box does not qualify."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-02168/pdf/USCOURTS-nyed-1_24-cv-02168-1.pdf",
+          "edition": "U.S. District Court, Eastern District of New York, Khan v. City of New York, 1:24-cv-02168, April 6, 2026",
+          "locator": "p. 7, New York Penal Law 265.45(3)",
+          "quote": "a glove compartment or glove box shall not be considered an appropriate safe storage depository.",
+          "claim": "The unloaded pistol must be locked in a compliant safe storage depository out of sight from outside the vehicle. A glove box does not qualify."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e15ed597614d0f94bbf1f26a6ecc96ef751341f700fbb83a3d191a5f00ae13b",
+        "reviewer": "independent-4-evidence",
+        "reason": "Khan quotes the requirements for secure locking and concealment from outside. The visible safe and unlocked safe each fail one of these, and the glove box is expressly excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-02168/pdf/USCOURTS-nyed-1_24-cv-02168-1.pdf": "84e702bbb3d91bacae13a241cc234be92c78e6e5b802807342e27c83dd480159"
+      }
+    },
+    "NYCCW-SUI-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide",
+          "edition": "National Institute of Mental Health, Warning Signs of Suicide",
+          "locator": "Changing behavior and help",
+          "quote": "Withdrawing from friends, saying goodbye, giving away important items, or making a will Taking dangerous risks such as driving extremely fast Displaying extreme mood swings Eating or sleeping more or less Using drugs or alcohol more often If these warning signs apply to you or someone you know, get help as soon as possible, particularly if the behavior is new or has increased recently.",
+          "claim": "NIMH advises getting help as soon as possible, especially for new or increasing warning signs such as withdrawal and saying goodbye."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e8c99e5ba5cf3ada2058e7389282cbff7fa42ccc650e2e365d5c260817f98e5",
+        "reviewer": "independent-4-evidence",
+        "reason": "NIMH explicitly singles out new or increasing signs for urgent attention. It imposes no waiting period, life change or multiple-setting requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide": "8c528beaab2985f3cb926d748de6cbc04fdaca94fddd40af76ca7bac3f45f036"
+      }
+    },
+    "NYCCW-SUI-012": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 5, Preventing Misuse Tragedies",
+          "quote": "many people experiencing depression, intoxication, substance abuse issues, or anger die by suicide using firearms, most commonly handguns. The developmental issues associated with adolescence make teenagers particularly susceptible to suicide. Safe and responsible firearm storage, particularly when a member of the household is experiencing one of the conditions, can help prevent tragedies.",
+          "claim": "The DOJ guide recommends both a firearm safety device and locked storage. It also advises separate ammunition storage. Safe storage helps protect people experiencing depression."
+        },
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "PDF p. 8, rule 6",
+          "quote": "Store your firearm in a different location than the ammunition. • For maximum safety you should use both a locking device and a storage container.",
+          "claim": "The DOJ guide recommends both a firearm safety device and locked storage. It also advises separate ammunition storage. Safe storage helps protect people experiencing depression."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16f2127faeeeb1b543a7349604124477913f01c3b0c1cb3ba0cf66222eddbab3",
+        "reviewer": "independent-4-evidence",
+        "reason": "Rule 6 pairs the locking device with a secure container for maximum safety. Separate ammunition is additional and does not replace either safeguard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    }
+  }
+}

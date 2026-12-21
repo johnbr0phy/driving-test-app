@@ -340,12 +340,14 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf
 
+https://legislature.maine.gov/statutes/22/title22sec2843.pdf
+
 https://www.govinfo.gov/content/pkg/FR-2020-07-15/pdf/2020-12931.pdf
 
 - 16 CFR Part 453, Funeral Industry Practices, 2026 edition, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-part453.pdf
   NBEFS-FAD-001, NBEFS-MKT-003, NBEFS-MKT-004
 
-- NCHS Funeral Director Handbook, 2019 revision, read 2026-12-21. https://stacks.cdc.gov/view/cdc/80634/cdc_80634_DS1.pdf
+- Maine Revised Statutes Title 22, section 2843, 2026, read 2026-12-21. https://legislature.maine.gov/statutes/22/title22sec2843.pdf
   NBEFS-FAD-014
 
 - Maryland Office of Cemetery Oversight, Tips for Consumers, read 2026-12-21. https://labor.maryland.gov/license/cem/cemtips.shtml

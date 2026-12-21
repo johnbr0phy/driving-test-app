@@ -94,7 +94,8 @@ what words mean. Mix the types.
    status, function, widget, column or menu name that says what it does, and "a built-in item
    cannot be edited or deleted, clone it", which goes on the sheet once, not once per feature
    (Dec 21 2026, fortianalyzer: 20 of 31 cuts); the only sensible
-   order (order, goods, invoice); a fact that states its own reason; the compliant or fair
+   order (order, goods, invoice); a fact that states its own reason, and a rule's purpose or what
+   happens when it is ignored (cfer); the compliant or fair
    answer (report to HMRC, disclose the charge, deduct salvage from a claim).
    Keep a named term only when its everyday meaning would mislead. Lay first aid, public safety
    advice, school biology and patient leaflets fail too, as do a duty the title gives away, a list
@@ -244,8 +245,8 @@ then three wrong options of the same shape and length.
 - **No repeats**: each concept at most twice, a key text at most 3 times, no near-duplicate stems. Two questions on one fact ask different things: neither is the
   other reversed or states the other's answer (Dec 7 2026, hazwoper).
 - **Scope**: only what sources.md puts in scope, never a neighbouring syllabus.
-- **Key never echoes the stem**: if a stem word or its synonym (lowest and minimum, cfer) appears
-  in the key, reword, or use it in wrong options too. In a product exam the echo is the feature word (handler, playbook, cache, a field
+- **Key never echoes the stem**: if a stem word, its synonym (lowest and minimum) or a stem number
+  (day 30, a 30-day key) appears in the key, reword, or use it in wrong options too (cfer). In a product exam the echo is the feature word (handler, playbook, cache, a field
   name): put it in all four options or in none, and never make the key the one option that says
   "all" or "any" against three narrow ones (Dec 21 2026, fortianalyzer: deferred with 12 cues
   after 3 rounds).
@@ -288,23 +289,28 @@ then three wrong options of the same shape and length.
 - **Giveaway shapes to avoid** (worst in ethics, conduct and judgement exams):
   - the key is the only professional, ethical or sensible-sounding move ("explain the limit",
     "consult the client") while the others are rude, careless or illegal;
-  - the key is the only hedged or moderate option ("only what is necessary", "yes, if fully
-    informed") against flat extremes ("never", "always", "without any explanation");
+  - the key is the only hedged, moderate or two-part option ("only what is necessary", "yes, if
+    fully informed") against flat extremes ("never", "always", "without any explanation");
   - the key is the only option that defers to an authority (the manufacturer's instructions, a
-    regulator, the standard), or the only thorough one (a stopping rule that waits for a result,
-    the one mechanism among bare claims). Give the authority or the thorough form to two options
-    and ask which instruction or figure. A yes or no verdict with unsafe wrong options is cued
-    by nature: ask for the limit, time or step (Dec 21 2026, cfer: deferred, 8 cues after 3 rounds);
+    regulator, the standard), or the only safe, thorough or most complete one (a stopping rule
+    that waits for a result, the one mechanism among bare claims), or the end of a scale (the most
+    frequent, the most inclusive). Give the authority, the thorough form or the extreme to two
+    options and ask which instruction or figure. A yes or no verdict with unsafe wrong options,
+    and a "why" or "what happens if" stem whose key is the everyday-sense purpose or result, are
+    cued by nature: ask for the limit, time, step or who, from a number, sequence or role fact
+    (Dec 21 2026, cfer: deferred three times, 26 giveaways left after the third);
   - the key is the odd one out by kind (the one person among organizations, the one routine
-    item among big decisions, the one narrow source among broad ones, the one small-muscle
-    activity, the one value in seconds). Fact versus opinion items make the key the odd one out
+    item among big decisions, the one narrow source among broad ones, the one local body
+    among outside ones or general item among specific ones (cfer), the one value in seconds). Fact versus opinion items make the key the odd one out
     by nature: give all four options one frame with checkable describing words, so only the
     judgement word differs (Dec 12 2026, csetms PED-011, parapro RCS-038, RCS-041);
   - the key is the meeting point: each wrong option changes one element of the key, so the key
     shares the most words with the other three (Dec 12 2026, 4 of 6 exams: ftcegk RKI items,
     calrbs LAW-012, LAW-031). When an answer has two elements (who and when, the rule and its
     limit), build the options as a 2 by 2 grid of two independent elements, so each element value
-    appears in exactly two options: A1 B1, A1 B2, A2 B1, A2 B2;
+    appears in exactly two options: A1 B1, A1 B2, A2 B1, A2 B2. Over the bank the key sits in
+    each corner in turn, not always the narrowest or strictest, and in options that list items
+    every item appears in the same number of options (cfer);
   - the key is the only plain option: every wrong option carries "only", "only if", "never", "no others"
     or another limit, or the key is the only lenient (or only strict) option among the four (Dec 12
     2026, calrbs MGT-001, MGT-024, LAW-028 and 8 more found by a bank-wide scan). Split such

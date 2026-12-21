@@ -502,6 +502,19 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   item a spare approved fact of another type (a number, time or step, not a verdict). A script scan
   for the known shapes before the gate (a lone option naming the manufacturer or a regulator, a lone
   yes or no, limit words on three options) would catch part of them earlier.
+  Seen again on Dec 21 2026: cfer was deferred a third time, on its second resume. The first reader
+  had 7 surface-cue hits and the scouts' cues brought the confirmed giveaways to 26, in every
+  category, all shapes `BUILDER.md` section 4 already names. The rules did not stop them: the bank
+  predates the Dec 21 rule, and a resume fixes options round by round on the facts it has.
+  Two steps are missing:
+  - A resume after an options-only deferral starts with a rewrite pass that does not count as a
+    round: every item listed in `DEFERRED.md`, and every item whose key is a yes or no verdict, a
+    purpose, a consequence or "follow the manufacturer", moves to a number, sequence or role fact
+    (after a fact gate top-up when the sheet has too few), and the two scouts read the bank until
+    they find nothing new. Only then does round 1 of the gate run.
+  - `check_facts.py` should warn when over a third of a category's facts are of type rule or
+    condition with a verdict, purpose or duty as the answer, so a sheet that can only give cued
+    questions is topped up before any question is written.
 - Generated files (`lib/examSources.json`, bank sizes, training parts) must be built with no
   untracked exam research in the checkout: `build_exam_sources.py` reads every
   `tools/next100/*/sources.md`, so unbuilt research made the file stale on the PR branch and failed
@@ -548,3 +561,4 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
 | 2026-12-15 | accalw (ACCA Corporate and Business Law, from a search request; TOEFL Listening skipped because it needs audio) | 1 (accalw) | none | Own ID block 4284800 from next-id. Fact gate cut 8 facts. Options-only 76% with 0 cues; the options-only reader ran on a different model from the usual one because it was not available here. Source check found 11 items: one key on a section never brought into force, 8 stems missing a condition, 2 explanations claiming more than the source. Blind 200 of 200 on first read; 2 stems reworded from reader notes and reread clean. Scaffolder mascot anchor fixed for the typed BORROWED_SETS map. |
 | 2026-12-21 | fortianalyzer, cfer | 0 | fortianalyzer (options-only: 12 confirmed surface cues after 3 rounds, over 3% of items), cfer (bank checks: the topic 'training and competency records' has 2 approved facts, so 4 questions at most where topics.json wants 6 to 10; every other gate passed) | fortianalyzer: the fact gate cut 31 facts, about 20 of them names that give the answer away (a status, function, widget or column name) and the built-in-item pattern written once per feature, then administrator duties in an analyst exam and quotes narrower than the fact; in questions the key echoed the stem's feature word or was the one broad option. cfer: nothing compares a topic's facts with its minimum questions before the bank is written. Research for both is kept. |
 | 2026-12-21 | cfer (resume, one training-records fact added) | 0 | cfer (options-only: 8 confirmed surface cues after 3 rounds, over 3% of items) | The fact gate cut 4 of the added training-records facts (common sense, the manager's or vendor's duty, one restating F150); the topic kept 3 facts. In questions the key stood out by shape: the only option naming the manufacturer or deferring to a regulator, the only hedged, moderate, strict or thorough option, a yes or no verdict against unsafe options, a stem word or synonym echoed in the key. Second options-only deferral of the day; see Open changes. |
+| 2026-12-21 | cfer (second resume) | 0 | cfer (options-only: 7 surface-cue hits by the first reader after 3 rounds, over 3% of items; 26 confirmed giveaways left with the scouts' cues) | The same option shapes as the first resume, in all seven categories: the key as the only safe, thorough, most complete, most frequent or most inclusive option, the only one deferring to the manufacturer or an authority, the only hedged or two-part one, the odd one out by kind, the meeting point or narrowest corner of permuted options, a yes or no verdict, a stem word or day number echoed, and an everyday-sense purpose or consequence against contrived wrong options. Rewriting options on the same facts did not clear them; see Open changes for a rewrite pass before round 1 of a resume. |

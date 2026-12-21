@@ -6,18 +6,32 @@
       "author": "repair-auopra",
       "citations": [
         {
-          "claim": "Limit disclosure to what is reasonably necessary for care. Drug names and doses support administration without revealing unrelated history.",
-          "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity",
-          "edition": "www.oaic.gov.au primary text, accessed 2026-12-20",
-          "locator": "S93 Limiting disclosure, medication requirements",
-          "quote": "This means the disclosure would likely need to be limited to information about the prescribed medications, including drug names and dosages."
+          "claim": "The care exception concerns a responsible recipient and a patient unable to give or communicate consent. It is subject to the patient’s prior wishes.",
+          "url": "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/pdf",
+          "edition": "Privacy Act 1988, compilation 105, C2026C00555, 10 December 2026",
+          "locator": "Section 16B(5)(a)-(e), p. 95",
+          "quote": "A permitted health situation exists in relation to the disclosure by an organisation of health information about an individual if: (a) the organisation provides a health service to the individual; and (b) the recipient of the information is a responsible person for the individual; and (c) the individual: (i) is physically or legally incapable of giving consent to the disclosure; or (ii) physically cannot communicate consent to the disclosure; and (d) another individual (the carer) providing the health service for the organisation is satisfied that either: (i) the disclosure is necessary to provide appropriate care or treatment of the individual; or (ii) the disclosure is made for compassionate reasons; and (e) the disclosure is not contrary to any wish:"
+        },
+        {
+          "claim": "Respect known prior wishes. Limit what is shared to what the specified care requires.",
+          "url": "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/pdf",
+          "edition": "Privacy Act 1988, compilation 105, C2026C00555, 10 December 2026",
+          "locator": "Section 16B(5)(e)-(f), p. 96",
+          "quote": "(i) expressed by the individual before the individual became unable to give or communicate consent; and (ii) of which the carer is aware, or of which the carer could reasonably be expected to be aware; and (f) the disclosure is limited to the extent reasonable and necessary for a purpose mentioned in paragraph (d)."
+        },
+        {
+          "claim": "A person administering a prescription can receive advice on what to give and how to give it.",
+          "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD26%2f35934&dbid=AP&chksum=aP4HfQfT%2fm7boT9Zbvw8Aw%3d%3d",
+          "edition": "Pharmacy Board of Australia, Guidelines on the safe provision of pharmacy services including medicines and advice, October 2026",
+          "locator": "Definitions, Dispensing, p. 17",
+          "quote": "It includes providing advice to the patient, their agent, or another person who is responsible for the administration of the medicine to that patient."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2b898908c2404175ce2589adec73c3860e512a228e8ea3d4a7e4023272763940",
-        "reviewer": "independent-legreview3",
-        "reason": "Administration calls for medication names and doses. Procedures, diagnostic histories and referral materials exceed the stated purpose, and names alone omit dose.",
+        "revision": "238616039cdd0a5414657bf4e123f560ecc14216b206165873661b817e513899",
+        "reviewer": "reader-opra-77",
+        "reason": "For the stated authorised recipient, Privacy Act section 16B(5) limits disclosure to care needs and respects known prior wishes. The Pharmacy Board includes advice to whoever administers the medicine. Names and dosages identify what and how much to give. Past procedures, the full diagnostic history and previous diagnoses with referral letters all exceed the stated purpose.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,27 +39,56 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity": "ab4e1c074accab1a8d43ab72e745a5c27dd6c942d445159ea6dfb81382608db2"
+        "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/pdf": "aea11f6361e85d3c9bdc5b99195ebe7421b3756319a9cd7966da581e152ce955",
+        "https://www.ahpra.gov.au/documents/default.aspx?record=WD26%2f35934&dbid=AP&chksum=aP4HfQfT%2fm7boT9Zbvw8Aw%3d%3d": "ab92e2ea28668f3937a53ed996ef5f966a8da95c882c05682a0cf74a415633f9"
       }
     },
     "AUOPRA-THR-044": {
       "author": "repair-auopra",
       "citations": [
         {
-          "claim": "For intermittent loss of capacity, assess whether the patient can give or withhold consent at the time information would be shared.",
-          "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity",
-          "edition": "www.oaic.gov.au primary text, accessed 2026-12-20",
-          "locator": "S93 Incapacity, intermittent loss",
-          "quote": "Some patients may intermittently lose their capacity to give consent, or their capacity may gradually deteriorate because of illness. In such cases, you need to determine if the patient has sufficient capacity to indicate or withhold consent at the time of disclosure."
+          "claim": "Consent to disclosure is sought before releasing patient information.",
+          "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD22/31749&dbid=AP&chksum=p10Wc2v5MWiwLsVtkgFXYw%3d%3d",
+          "edition": "Ahpra, Shared Code of conduct, June 2022",
+          "locator": "Section 3.3(a), p. 11",
+          "quote": "respect the confidentiality and privacy of patients by seeking informed consent before disclosing information, including formally documenting such consent where possible"
+        },
+        {
+          "claim": "Relatives may receive information with appropriate permission.",
+          "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD22/31749&dbid=AP&chksum=p10Wc2v5MWiwLsVtkgFXYw%3d%3d",
+          "edition": "Ahpra, Shared Code of conduct, June 2022",
+          "locator": "Section 4.4, p. 13",
+          "quote": "4.4 Relatives, carers and partners Good practice includes that you: a. be considerate to relatives, carers, partners and others close to the patient, and respectful of their role in the care of the patient, and b. with appropriate consent, or where otherwise permitted, be responsive in providing information"
+        },
+        {
+          "claim": "Capacity to consent can change.",
+          "url": "https://www.health.nsw.gov.au/policies/manuals/Documents/privacy-manual-for-health-information.pdf",
+          "edition": "NSW Health, Privacy Manual for Health Information, 2025 revision",
+          "locator": "Section 5.5.1, p. 24",
+          "quote": "Incapacity can be due to age, injury, or illness, or physical or mental impairment. While it is a permanent condition for some people, it may be a temporary condition for others."
+        },
+        {
+          "claim": "Capacity concerns the specific decision at the relevant time. Earlier encounters cannot establish present capacity.",
+          "url": "https://www.health.nsw.gov.au/policies/manuals/Documents/privacy-manual-for-health-information.pdf",
+          "edition": "NSW Health, Privacy Manual for Health Information, 2025 revision",
+          "locator": "Section 5.5.1, p. 25",
+          "quote": "Rather, it requires a professional assessment (generally from within the health organisation) of the individual’s ability to make a specific decision at a point in time."
+        },
+        {
+          "claim": "Whether the patient can give or communicate consent is assessed for the proposed disclosure itself.",
+          "url": "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/pdf",
+          "edition": "Privacy Act 1988, compilation 105, C2026C00555, 10 December 2026",
+          "locator": "Section 16B(5)(b)-(c), p. 95",
+          "quote": "(b) the recipient of the information is a responsible person for the individual; and (c) the individual: (i) is physically or legally incapable of giving consent to the disclosure; or (ii) physically cannot communicate consent to the disclosure;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "244dd40ff87d4f4f582ee3b8ca6055e6fff3d45ccabb507b136a150c1f88cbb2",
-        "reviewer": "independent-legreview3",
-        "reason": "Intermittent capacity requires a determination when sharing is proposed. Prescription review, initial enquiry and treatment initiation each provide only a past assessment.",
+        "revision": "f5b29fe70340aec36488150cb118456e52debe9a45ac368495efac5b85f8c123",
+        "reviewer": "reader-opra-77",
+        "reason": "Ahpra sections 3.3 and 4.4 address consent for disclosures to relatives. Section 16B(5) concerns capacity for that disclosure, and NSW Health section 5.5.1 explains that capacity can be temporary and decision-specific. Assess at the proposed disclosure. Capacity at a prescription review, a relative's enquiry or treatment initiation cannot establish current capacity when it fluctuates.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,9 +96,11 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/chapter-7-disclosing-information-about-patients-with-impaired-capacity": "ab4e1c074accab1a8d43ab72e745a5c27dd6c942d445159ea6dfb81382608db2"
+        "https://www.ahpra.gov.au/documents/default.aspx?record=WD22/31749&dbid=AP&chksum=p10Wc2v5MWiwLsVtkgFXYw%3d%3d": "5634b08b129775765a4a7617452b4b70faaa8e0d7c1b0a6996d1a73d9cf93138",
+        "https://www.health.nsw.gov.au/policies/manuals/Documents/privacy-manual-for-health-information.pdf": "4ee499764430b08f51c2670ebe1503c325cc953d55fa24f572dc32576c6454d4",
+        "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/pdf": "aea11f6361e85d3c9bdc5b99195ebe7421b3756319a9cd7966da581e152ce955"
       }
     },
     "AUOPRA-THR-048": {
@@ -65,22 +110,22 @@
           "claim": "Non-dipping means the usual fall during sleep is absent. Ambulatory monitoring records pressure across daytime activity and sleep.",
           "url": "https://australianprescriber.tg.org.au/articles/measuring-blood-pressure-accurately.html",
           "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
-          "locator": "S63 Ambulatory and home blood pressure measurement",
+          "locator": "S63 Table 1, Ambulatory blood pressure monitoring, advantages",
           "quote": "Ambulatory blood pressure monitoring Provides a 24-hour blood pressure profile during daily activities and sleep"
         },
         {
           "claim": "Non-dipping means the usual fall during sleep is absent. Ambulatory monitoring records pressure across daytime activity and sleep.",
           "url": "https://australianprescriber.tg.org.au/articles/measuring-blood-pressure-accurately.html",
           "edition": "australianprescriber.tg.org.au primary text, accessed 2026-12-20",
-          "locator": "S63 Ambulatory and home blood pressure measurement",
+          "locator": "S63 Table 1, note NB1, hypertension phenotypes",
           "quote": "nocturnal or 'non-dipping' hypertension (absence of a nocturnal 'dip' in blood pressure"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a66ea5d77961e113e853f1f5228900e28405ca4a3b1463c8b9a23c7d3e32f855",
-        "reviewer": "independent-legreview3",
-        "reason": "A full ambulatory profile includes daytime and sleep. Morning measurements, bedtime readings and postural pairs cannot show the overnight pattern.",
+        "revision": "5c9af9f99701e23ed9b8454a8e19de8da3db3f9f3c89eb949308f6cb8394127d",
+        "reviewer": "reader-opra-77",
+        "reason": "Table 1, note NB1 defines non-dipping by the absence of a nocturnal fall. The ambulatory monitoring row confirms that a 24-hour profile includes waking activity and sleep. Morning clinic readings and pre-bedtime home readings each miss the sleeping period. Seated and standing measurements compare posture without assessing the overnight pattern.",
         "math": "none",
         "official": true,
         "question": true,
@@ -88,7 +133,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://australianprescriber.tg.org.au/articles/measuring-blood-pressure-accurately.html": "a7879734b553215ff2dcd7cb27dfd4fab32de3d29e5d7adaee55e5d1b2c6e232"
       }
@@ -113,9 +158,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c308cb7f75dd8a797ba63717f49d5bbd95a83b975d79c1b306f830a02d35345f",
-        "reviewer": "independent-round1",
-        "reason": "The cited alert requires glucose above or below the range. Crossing the upper limit qualifies, touching either boundary stays within the limits, and a rapid rise within range misses this specific criterion.",
+        "revision": "3c885c4f6b018cdbca5adea140b09b9838d6870db8cd35c15f337a04e0134807",
+        "reviewer": "reader-opra-77",
+        "reason": "Table 4 describes the target-range criterion as glucose above or below the custom limits. A reading above the upper limit satisfies it. Reaching either boundary from inside has not taken the reading outside that range. A rapid rise within range relates to the separately listed rate-of-change alert.",
         "math": "none",
         "official": true,
         "question": true,
@@ -123,7 +168,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://australianprescriber.tg.org.au/articles/blood-glucose-monitoring-devices-current-considerations.html": "127d536da3ca24483b58716659ef92e3f0359cf02cf9f8fae6a6ae3a6e8ea4d7"
       }
@@ -141,9 +186,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4a139cdcdd93ef9c0271e5b23f61d2de83f8eee6d7103c3020239392d7d10d5a",
-        "reviewer": "independent-legreview3",
-        "reason": "The source identifies cessation and dose adjustments as instructions potentially missing despite ongoing supply. Each alternative instead pairs dispensing transaction details such as date, product, strength or quantity.",
+        "revision": "0c87a398fd722ed72964d29e13d5c8dd776a6a659e0752710183f7127158a781",
+        "reviewer": "reader-opra-77",
+        "reason": "The personal electronic health records section identifies stopped medicines and changed doses as treatment changes that can escape prescription or dispensing records. Strengths and dates, quantities and pack sizes, and dates and product names all describe supply transactions. None of those pairs identifies a later clinical instruction modifying ongoing use.",
         "math": "none",
         "official": true,
         "question": true,
@@ -151,7 +196,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://australianprescriber.tg.org.au/articles/reducing-medication-errors-at-transitions-of-care-is-everyones-business.html": "8eeb6319a792f59dd03ec722210845de1cab43a198b882f9b3bcea56ed30fc51"
       }
@@ -169,9 +214,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7661f30d94a4978baf21be62b0f56452243db58f6ee7c4b6fc47a02bc6b6e5de",
-        "reviewer": "independent-legreview3",
-        "reason": "The definition covers the first postpartum year without previous clinical disease. Three and six months truncate that window while 24 months extends it.",
+        "revision": "f1f25c88c8bda64dd6f9c59927aa1fc342f59c581ed9a78ec96c539713d3bf2f",
+        "reviewer": "reader-opra-77",
+        "reason": "The definition includes new thyrotoxicosis, hypothyroidism or both in the first year after delivery without prior clinical thyroid disease. That covers 12 months. Three and six months are earlier testing points mentioned for particular risk groups, and 24 months extends beyond the defined year.",
         "math": "none",
         "official": true,
         "question": true,
@@ -179,7 +224,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://australianprescriber.tg.org.au/articles/thyroid-disorders-in-pregnancy-and-postpartum.html": "0db9ed5125b220ef503412d80d8e90f334766c2aa421b3e52448d683e4f4c196"
       }
@@ -197,9 +242,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "46100355cb304bd78d3f9ffbea454ff5933b8b597ee72e63e684b7381f43ed4f",
-        "reviewer": "independent-legreview3",
-        "reason": "Repackaging can compromise stability. Bioavailability, clinical duration and elimination describe post-administration processes rather than storage suitability.",
+        "revision": "c1b4907f400e9cde11cc02a21811dc677fdf4106acc84c9de5d4d4bc0af2f0ed",
+        "reviewer": "reader-opra-77",
+        "reason": "The patient reminders section warns that repackaging can impair stability for some drugs, requiring a medicine-specific check before transfer. Bioavailability after ingestion, duration of therapeutic action and elimination half-life describe effects or disposition after dosing. None assesses storage in a new compartment.",
         "math": "none",
         "official": true,
         "question": true,
@@ -207,7 +252,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://australianprescriber.tg.org.au/articles/encouraging-adherence-to-long-term-medication.html": "06c38265c0ff36d4fd90cf0334a6f01bd72c91cf703365b0d71befbc9eea02db"
       }
@@ -225,9 +270,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a082c183be1e709dd33eaa3e919e9d7f12d7ebdf19f3d8c814691af92b3cf9bf",
-        "reviewer": "independent-legreview3",
-        "reason": "Falls accompany dizziness among cited treatment harms. Rebound and withdrawal concern stopping therapy and fluid retention is not the cited postural safety concern.",
+        "revision": "2b5c997eb774d991626bace477afc83765f06ef6bee8d10630576c1169717b3a",
+        "reviewer": "reader-opra-77",
+        "reason": "The antihypertensive discussion explicitly weighs cardiovascular prevention against dizziness and falls in older people. Postural dizziness makes falls the relevant harm during ongoing use. Rebound hypertension and withdrawal symptoms concern stopping therapy. Fluid retention does not express the fall risk signalled by the patient's dizziness.",
         "math": "none",
         "official": true,
         "question": true,
@@ -235,7 +280,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://australianprescriber.tg.org.au/articles/deprescribing-in-older-people.html": "07d474091e367719411f169cf0ca91117ee2c0e360ff80086ba58bed8493f2a8"
       }
@@ -244,18 +289,32 @@
       "author": "repair-auopra",
       "citations": [
         {
-          "claim": "Treatment and information handling involve distinct consent decisions. They may occur together, but agreement to treatment alone does not establish the scope of information consent.",
-          "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/introduction-and-key-concepts",
-          "edition": "www.oaic.gov.au primary text, accessed 2026-12-20",
-          "locator": "S92 Consent, information handling versus treatment",
-          "quote": "consent to the handling of health information and consent to treatment often occur at the same time, though they are distinct authorities by a patient to different things."
+          "claim": "Consent to disclosure is sought before releasing patient information.",
+          "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD22/31749&dbid=AP&chksum=p10Wc2v5MWiwLsVtkgFXYw%3d%3d",
+          "edition": "Ahpra, Shared Code of conduct, June 2022",
+          "locator": "Section 3.3(a), p. 11",
+          "quote": "respect the confidentiality and privacy of patients by seeking informed consent before disclosing information, including formally documenting such consent where possible"
+        },
+        {
+          "claim": "Clinical treatment has its own consent requirement.",
+          "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD22/31749&dbid=AP&chksum=p10Wc2v5MWiwLsVtkgFXYw%3d%3d",
+          "edition": "Ahpra, Shared Code of conduct, June 2022",
+          "locator": "Section 4.2(d), p. 12",
+          "quote": "get informed consent from the patient or where the patient does not have the capacity, from their parent, carer, guardian or other substitute decision-maker before carrying out any examination or investigation, providing treatment (this may not be possible in an emergency)"
+        },
+        {
+          "claim": "A single encounter can cover treatment and related information sharing. The scope of the latter remains limited.",
+          "url": "https://www.health.nsw.gov.au/policies/manuals/Documents/privacy-manual-for-health-information.pdf",
+          "edition": "NSW Health, Privacy Manual for Health Information, 2025 revision",
+          "locator": "Section 5.4.2, p. 23",
+          "quote": "Sometimes, by consenting to one action, a person will have impliedly consented to a range of other related activities which may include the sharing of some of their personal health information. The application of implied consent is limited. It will generally only arise in situations where a person’s consent to treatment can be implied to include consent to other uses and disclosures of information necessary to provide the care."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "036cefd0ffda907f42f47db6e70adf7df94e6d058791feae707a25297f506598",
-        "reviewer": "independent-legreview3",
-        "reason": "The authorities remain distinct even when concurrent. Separate visits are unnecessary and neither the same visit nor the same clinician combines the authorizations.",
+        "revision": "7971435ed2059ac5166a1ef887265e248b034047c92abcb1fbb700a91709a19b",
+        "reviewer": "reader-opra-77",
+        "reason": "Ahpra 3.3(a) covers consent to disclosure and 4.2(d) covers consent to treatment. NSW Health 5.4.2 illustrates how one encounter can also convey limited consent for related information sharing. Separate visits are unnecessary. Neither a shared clinician nor a shared appointment merges the two purposes into one unrestricted permission.",
         "math": "none",
         "official": true,
         "question": true,
@@ -263,9 +322,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/introduction-and-key-concepts": "d3ff42e3d8dbe4a5da9f1834987aa7a73ac51ba4242fe438369f428969301fa8"
+        "https://www.ahpra.gov.au/documents/default.aspx?record=WD22/31749&dbid=AP&chksum=p10Wc2v5MWiwLsVtkgFXYw%3d%3d": "5634b08b129775765a4a7617452b4b70faaa8e0d7c1b0a6996d1a73d9cf93138",
+        "https://www.health.nsw.gov.au/policies/manuals/Documents/privacy-manual-for-health-information.pdf": "4ee499764430b08f51c2670ebe1503c325cc953d55fa24f572dc32576c6454d4"
       }
     }
   }

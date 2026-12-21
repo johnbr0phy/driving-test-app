@@ -136,3 +136,4 @@ The citations below identify the sources for each fact. PDF page counts start wi
 - **MEDVIT**. NIH NLM MedlinePlus, [Vitiligo: MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/vitiligo/), updated 2022-02-24, checked 2026-12-16. Melanocyte loss and patchy depigmentation (F199).
 
 Primary passages for the revised questions were checked on 2026-12-20.
+- [38 CFR 17.32(c)(4), VA informed consent for novel or unorthodox treatment](https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec17-32.pdf). GovInfo, July 1, 2025 edition. Checked 2026-12-20 against the eCFR through 2026-12-17.

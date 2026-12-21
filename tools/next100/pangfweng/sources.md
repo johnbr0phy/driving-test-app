@@ -312,3 +312,12 @@ proxy. XMLAPI, XMLAPI-EXPLORE, RESTAPI, BOOTSTRAP, CN-SERIES, CNGFW-AWS: automat
 - Format facts (pass point, retakes, validity) go in the landing and FAQ, never in questions.
 
 Primary passages for the revised questions were checked on 2026-12-20.
+
+## Published manuals checked 2026-12-20
+
+- Palo Alto Networks, PAN-OS Web Interface Help 10.2 (revised May 8, 2026), pages 921, 943 and 966.
+  GlobalProtect gateway selection for dynamic passwords, Windows DNS fallback and the authentication server IP pool.
+  https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/ngfw/ngfw-help-10-2.pdf
+- Palo Alto Networks, Panorama Administration (revised April 10, 2026), page 239.
+  Step 4 distinguishes the WildFire Analysis profile from traffic session logging.
+  https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/panorama/panorama-administration.pdf

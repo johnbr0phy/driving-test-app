@@ -8,16 +8,23 @@
         {
           "claim": "RBI treats loan sanction as a decision the bank must retain. Processing an application and approving credit are separate tasks.",
           "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
-          "edition": "www.rbi.org.in primary text, accessed 2026-12-20",
-          "locator": "st para 15",
+          "edition": "Reserve Bank of India, Commercial Banks (Managing Risks in Outsourcing) Directions, November 28, 2025",
+          "locator": "Chapter III, section B, paragraph 15",
           "quote": "A bank which chooses to outsource financial services shall however not outsource core management functions including Internal Audit, compliance function, and decision-making functions like determining compliance with KYC norms for opening deposit accounts, giving sanction for loans (including retail loans), and management of investment portfolio."
+        },
+        {
+          "claim": "Application and document processing can be assigned to the provider.",
+          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
+          "edition": "Reserve Bank of India, Commercial Banks (Managing Risks in Outsourcing) Directions, November 28, 2025",
+          "locator": "Chapter I, paragraph 4(1), scope of outsourcing arrangements",
+          "quote": "for outsourcing of financial services like applications processing (loan origination, credit card), document processing, marketing and research, supervision of loans, data processing and back office related activities."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f3df7347d0b70f5103b2e3b3981882632c64476e7754bb59e91500891df0f196",
-        "reviewer": "independent-legreview1",
-        "reason": "RBI reserves the sanction decision. Summarizing credit, compiling repayment history and calculating documented income are preparatory tasks without loan approval authority.",
+        "revision": "5f2306c80e15e7128664484fcb17affa0fc95af6bfd17a68e8a926676de13d8a",
+        "reviewer": "independent-india-banking-reader",
+        "reason": "RBI's 2025 commercial bank outsourcing directions, paragraph 15, reserve loan sanction, expressly including retail loans, to the bank. Paragraph 4(1) covers application, document and data processing by a provider. Summarizing credit, compiling repayment history and calculating documented income each organize information without deciding whether to grant credit. The bank retains responsibility for oversight even when these processing tasks are delegated.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,9 +32,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139": "5a29cb097883877a1a7b1f49a1abd2bfac0cf6c630d62651c1aafd59fe80cde9"
+        "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139": "9ee16455f6a98c6e5b1d20ea2280b8ca21a7010ed985f56e654ec448d9c2a783"
       }
     },
     "INJAIIB-IEF-001": {
@@ -43,9 +50,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "38db921d4d2f791a8c037f6de3b50cf398c2760be0d29fa782b40a94ee829c35",
-        "reviewer": "independent-legreview1",
-        "reason": "RBI's 2025 Q1 gives inclusive 2.5 and 10 crore ceilings. The other pairs inflate turnover to 25, investment to 5 or reduce both to 1 and 5.",
+        "revision": "3b80a915d8a7074aaaf911f561ddcf48affaefc511f53f42b9301ee46ca228fe",
+        "reviewer": "independent-india-banking-reader",
+        "reason": "The RBI MSME FAQ of July 29, 2025, question 1, gives the classification introduced by the March 2025 notification. Both limits are inclusive, with investment in plant and machinery or equipment up to 2.5 crore rupees and turnover up to 10 crore. The pair with 25 overstates turnover, the pair with 5 as investment doubles that limit, and 1 and 5 fall short of both 2025 ceilings.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,7 +60,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=966": "ff93536bf85fa067fe39908b6a02b1945dc6d80c4a35bef4e2caa950ec39f5cd"
       }
@@ -63,17 +70,17 @@
       "citations": [
         {
           "claim": "The controlling ownership test requires more than 10% of profits. Raj is exactly at the threshold, so only Meena qualifies on this basis.",
-          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141",
-          "edition": "www.rbi.org.in primary text, accessed 2026-12-20",
-          "locator": "kyc para 5(1)(iv)(a)",
-          "quote": "‘Controlling ownership interest’ means ownership of / entitlement to more than 10 percent of the shares or capital or profits of the company."
+          "url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7db21df2&fileName=Master_Guidelines_as_on_03_Aug_2026_20260804_0158.pdf",
+          "edition": "International Financial Services Centres Authority, AML, CFT and KYC Guidelines, 2022, updated August 3, 2026",
+          "locator": "Page 5, section 1.3.3(a), explanation (i). Footnote 4 marks the substitution of ten for twenty-five.",
+          "quote": "“Controlling ownership interest” means ownership of or entitlement to more than 4[ten] per cent. of the shares or capital or profits of the company;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "c1d9639f3c2f1bb09fa003f13406f1d79aeb9a240ca032b5426d863348e548eb",
-        "reviewer": "independent-legreview1",
-        "reason": "Controlling profit entitlement must exceed 10 percent. Meena qualifies at 11, Raj at equality and Ali below it do not, eliminating the pair, all and none.",
+        "revision": "229ee4133bd3e7a629609e050cb1efbf63e080478f158555207aa560b0f554dd",
+        "reviewer": "independent-india-banking-reader",
+        "reason": "IFSCA section 1.3.3(a), explanation (i) and footnote 4 define the company threshold as more than ten percent, also confirmed by RBI commercial bank KYC paragraph 5(1)(iv)(a). The question limits the comparison to separate profit entitlements. Meena at 11% qualifies. Including Raj at exactly 10% would treat the boundary as inclusive, including all three also admits Ali below it at 9%, and selecting none overlooks Meena.",
         "math": "none",
         "official": true,
         "question": true,
@@ -81,9 +88,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141": "b3d7ed2f3562ec2d7feb3ca39ea27f1eb4240cb48838369b5c42b91211d8907b"
+        "https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7db21df2&fileName=Master_Guidelines_as_on_03_Aug_2026_20260804_0158.pdf": "932d53d34afd38bb911a5785cec90b0599bf11414f34561f12863985e98285db"
       }
     }
   }

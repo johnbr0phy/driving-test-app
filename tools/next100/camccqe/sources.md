@@ -91,6 +91,7 @@ The first word in each fact's source tag identifies a publication below. The res
 ### Canadian specialty societies through Choosing Wisely Canada
 
 - `family` [Family Medicine](https://choosingwiselycanada.org/recommendation/family-medicine/) (February 2026), fetched 2026-12-16. Preventive visits, indications for screening and fracture risk assessment (F001, F002, F005, F007, F008, F028, F029).
+- [Family Medicine, May 2024 PDF](https://choosingwiselycanada.org/wp-content/uploads/2024/05/Family-Medicine-2024-1.pdf), checked 2026-12-20. The College of Family Physicians of Canada kept the same guidance on annual screening blood tests in recommendation 12 of the February 2026 update (F008).
 - `cw_allergy` [Allergy & Clinical Immunology](https://choosingwiselycanada.org/recommendation/allergy-clinical-immunology/) (May 2025), fetched 2026-12-16. Interpretation of food-specific results (F004).
 - `cw_hospital` [Hospital Medicine](https://choosingwiselycanada.org/recommendation/hospital-medicine/) (September 2024), fetched 2026-12-16. Simple syncope and imaging (F065).
 - `cw_orthopaedics` [Orthopaedics](https://choosingwiselycanada.org/recommendation/orthopaedics/) (August 2026), fetched 2026-12-16. Treatment of uncomplicated knee osteoarthritis (F138).

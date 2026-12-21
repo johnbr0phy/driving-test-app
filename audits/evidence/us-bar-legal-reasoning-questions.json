@@ -213,21 +213,28 @@
       }
     },
     "NEXTGENUBE-TOR-017": {
-      "author": "repair-nextgenube",
+      "author": "gather-california-opinions",
       "citations": [
         {
-          "claim": "The burden falls on the manufacturer to establish that the design's benefits outweigh its dangers. The inquiry concerns the design itself.",
-          "url": "https://law.justia.com/cases/california/supreme-court/3d/20/413.html",
-          "edition": "law.justia.com primary text, accessed 2026-12-20",
-          "locator": "Barker, 20 Cal 3d 413, 429-32",
-          "quote": "the plaintiff proves that the product's design proximately caused injury and the defendant fails to prove, in light of the relevant factors, that on balance the benefits of the challenged design outweigh the risk of danger inherent in such design."
+          "claim": "The buyer first proves causation. The defendant then bears the burden of proving the design benefits outweigh the risks.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1204, Sources and Authority, p. 750, Kim v. Toyota Motor Corp., 6 Cal.5th 21, 30",
+          "quote": "The risk-benefit test requires the plaintiff to first ‘demonstrate[] that the product’s design proximately caused his injury.’ If the plaintiff makes this initial showing, the defendant must then ‘establish, in light of the relevant factors, that, on balance, the benefits of the challenged design outweigh the risk of danger inherent in such design.’"
+        },
+        {
+          "claim": "The manufacturer must justify the design itself under the risk-benefit test. Proof of reasonable care does not answer the design question.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1204, p. 749, strict liability for design defect, elements 1-3 and shifting burden of proof",
+          "quote": "1. That [name of defendant] [manufactured/distributed/sold] the [product]; 2. That [name of plaintiff] was harmed; and 3. That the [product]’s design was a substantial factor in causing harm to [name of plaintiff]. If [name of plaintiff] has proved these three facts, then your decision on this claim must be for [name of plaintiff] unless [name of defendant] proves that the benefits of the [product]’s design outweigh the risks of the design."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7df45874ef04041e48da47995a863fbd1591e0736c8b774a551620936ebc61eb",
-        "reviewer": "independent-legreview3",
-        "reason": "Barker shifts the design balance to the manufacturer after causation. Requiring the buyer to prove the balance reverses that burden and both care-based options substitute negligence.",
+        "revision": "5beae7169e6099eddb6b5187b04d90aea2f561efc7286605d02bc0425619f052",
+        "reviewer": "independent-california-civil-law-reader",
+        "reason": "Under CACI 1204 and Kim, the buyer's showing that the design proximately caused injury shifts the risk-benefit showing to the defendant manufacturer. It must prove the design's benefits outweigh its risks. Requiring the buyer to prove the reverse misallocates that burden. The inquiry concerns the design itself. The manufacturer's reasonable care is no substitute for that showing, and the buyer need not prove the manufacturer acted negligently.",
         "math": "none",
         "official": true,
         "question": true,
@@ -235,9 +242,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://law.justia.com/cases/california/supreme-court/3d/20/413.html": "83f4b0eacf39030bf308dbe2ee70d16f65dacc12fbe95c6f8f40ebc74d233dcb"
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
       }
     },
     "NEXTGENUBE-BUS-004": {
@@ -409,21 +416,28 @@
       }
     },
     "NEXTGENUBE-CTR-011": {
-      "author": "repair-nextgenube",
+      "author": "gather-california-opinions",
       "citations": [
         {
-          "claim": "The employer must show that replacement work was substantially similar. Equal pay does not make bookkeeping comparable to cooking.",
-          "url": "https://law.justia.com/cases/california/supreme-court/3d/3/176.html",
-          "edition": "law.justia.com primary text, accessed 2026-12-20",
-          "locator": "Parker, 3 Cal 3d 176, 181-83",
-          "quote": "the employer must show that the other employment was comparable, or substantially similar, to that of which the employee has been deprived; the employee's rejection of or failure to seek other available employment of a different or inferior kind may not be resorted to in order to mitigate damages."
+          "claim": "The employer must show substantial similarity before refusing a job can reduce lost wages.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 3963, Sources and Authority, p. 1005, Parker v. Twentieth Century-Fox Film Corp., 3 Cal.3d 176, 181-182",
+          "quote": "the employer must show that the other employment was comparable, or substantially similar, to that of which the employee has been deprived; the employee’s rejection of or failure to seek other available employment of a different or inferior kind may not be resorted to in order to mitigate damages."
+        },
+        {
+          "claim": "Pay is one factor. Cooking and bookkeeping differ in duties and skills.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 3963, p. 1004, factors (a) through (e)",
+          "quote": "In deciding whether the employment was substantially similar, you should consider, among other factors, whether: (a) The nature of the work was different from [name of plaintiff]’s employment with [name of defendant]; (b) The new position was substantially inferior to [name of plaintiff]’s former position; (c) The salary, benefits, and hours of the job were similar to [name of plaintiff]’s former job; (d) The new position required similar skills, background, and experience; (e) The job responsibilities were similar;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bf10be736b2c4fe12780563c29d596b691e909a15a6adad163360f317108f85c",
-        "reviewer": "independent-legreview3",
-        "reason": "Bookkeeping is substantially different work. Neither full nor partial mitigation follows from refusing it, and reduced pay is unnecessary when duties are dissimilar.",
+        "revision": "4722ed444eb02b47b27b9b7542841790920b068494cce80bb7b3803676075f3b",
+        "reviewer": "independent-california-civil-law-reader",
+        "reason": "CACI 3963 and Parker require the employer to show comparable work before earnings from a rejected opportunity can reduce lost wages. Bookkeeping differs from cooking in duties and skills despite the matching salary. Neither a full nor a partial reduction follows from refusing this different work, and a lower salary is unnecessary for that result. The cases discussing wages actually earned concern a different situation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -431,9 +445,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://law.justia.com/cases/california/supreme-court/3d/3/176.html": "47562c90b027dbe79e0efcf1505e8271bf2d7e9ceec646becec810abede3603f"
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
       }
     },
     "NEXTGENUBE-RPT-023": {
@@ -465,21 +479,28 @@
       }
     },
     "NEXTGENUBE-TOR-021": {
-      "author": "repair-nextgenube",
+      "author": "gather-california-opinions",
       "citations": [
         {
-          "claim": "Permission can limit the purpose of entry as well as the place. Seizing tools goes beyond permission to inspect the pump.",
-          "url": "https://law.justia.com/cases/california/court-of-appeal/3d/66/1.html",
-          "edition": "law.justia.com primary text, accessed 2026-12-20",
-          "locator": "Civic Western, 66 Cal App 3d 1, 16-17 and California civil jury instruction 2000",
-          "quote": "a trespass may occur if the party, entering pursuant to a limited consent, i.e., limited as to purpose or place, proceeds to exceed those limits by divergent conduct on the land of another."
+          "claim": "A visitor can exceed permission even after a lawful entry.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 2000, p. 1250, trespass, element 3",
+          "quote": "3. That [name of plaintiff] did not give permission for the entry [or that [name of defendant] exceeded [name of plaintiff]’s permission];"
+        },
+        {
+          "claim": "The owner can limit permission to a particular purpose. Seizing tools exceeds permission to inspect a pump, even in the same room.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 2000, Sources and Authority, p. 1253, Cassinos v. Union Oil Co., 14 Cal.App.4th 1770, 1780",
+          "quote": "Where one has permission to use land for a particular purpose and proceeds to abuse the privilege, or commits any act hostile to the interests of the lessor, he becomes a trespasser."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7f3ffe101c2eac24c3c93399f62448d36992facd15b73eb0ad0f4b1c3ace9810",
-        "reviewer": "independent-legreview3",
-        "reason": "Consent limited to inspection can be exceeded by seizing tools. Lawful initial entry and staying in the same room do not excuse a different purpose, and express revocation is unnecessary.",
+        "revision": "f333f589196b2d68cdd62b8f08761c4405dffb8f58d8eb4999d3217a337b0902",
+        "reviewer": "independent-california-civil-law-reader",
+        "reason": "CACI 2000 element 3 recognizes acts beyond permission, and Cassinos and Civic Western limit a visitor's privilege to the authorized purpose. Staying to seize tools exceeds permission to inspect a pump. Initial lawful entry and staying in the same room do not authorize the new purpose. The restriction already limits consent without a separate revocation, so trespass can occur.",
         "math": "none",
         "official": true,
         "question": true,
@@ -487,9 +508,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://law.justia.com/cases/california/court-of-appeal/3d/66/1.html": "8c5ca91d6ccbbd3fc582100929954c2f07e78c8250d3e94d11f37f256c4b63ac"
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
       }
     },
     "NEXTGENUBE-CIV-014": {
@@ -815,28 +836,28 @@
       }
     },
     "NEXTGENUBE-TOR-008": {
-      "author": "repair-nextgenube",
+      "author": "gather-california-opinions",
       "citations": [
         {
-          "claim": "California treats res ipsa as a presumption affecting production of evidence. The warehouse can respond with evidence contrary to the presumed fact.",
-          "url": "https://law.justia.com/cases/california/supreme-court/4th/4/820.html",
-          "edition": "law.justia.com primary text, accessed 2026-12-20",
-          "locator": "Brown, 4 Cal 4th 820, 825-26 and Cal Evid Code 646(b)",
-          "quote": "a presumption affecting the burden of producing evidence."
+          "claim": "Res ipsa loquitur shifts the burden of producing evidence.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 417, Sources and Authority, p. 261, Brown v. Poway Unified School Dist., 4 Cal.4th 820, 825-826",
+          "quote": "In California, the doctrine of res ipsa loquitur is defined by statute as ‘a presumption affecting the burden of producing evidence.’"
         },
         {
-          "claim": "California treats res ipsa as a presumption affecting production of evidence. The warehouse can respond with evidence contrary to the presumed fact.",
-          "url": "https://law.justia.com/cases/california/supreme-court/4th/4/820.html",
-          "edition": "law.justia.com primary text, accessed 2026-12-20",
-          "locator": "Brown, 4 Cal 4th 820, 825-26 and Cal Evid Code 646(b)",
-          "quote": "unless the defendant introduces evidence to the contrary."
+          "claim": "The defendant can rebut the presumption by producing contrary evidence.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 417, Sources and Authority, p. 261, Brown v. Poway Unified School Dist., 4 Cal.4th 820, 825-826",
+          "quote": "A presumption affecting the burden of producing evidence ‘require[s] the trier of fact to assume the existence of the presumed fact’ unless the defendant introduces evidence to the contrary."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b2f85cd51fa17ddd2aee9093d14d251dbb773f20cb73c7f572be432a869d5091",
-        "reviewer": "independent-legreview3",
-        "reason": "Brown assigns production of contrary evidence. It does not demand persuasion by preponderance, conclusive damages rebuttal or identification of a culprit.",
+        "revision": "2f0bbd9d8ad09852e68214bb4b2cb9e9677e22da5320c45c2be2d0d525597955",
+        "reviewer": "independent-california-civil-law-reader",
+        "reason": "CACI 417 quotes Brown on the effect of California's statutory presumption once the stated conditions are met. The warehouse must produce evidence supporting a contrary finding on negligence or causation to rebut it. The ultimate burden of persuasion does not shift to the warehouse. It need not prove due care by a preponderance, conclusively disprove damages or identify another wrongdoer.",
         "math": "none",
         "official": true,
         "question": true,
@@ -844,9 +865,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://law.justia.com/cases/california/supreme-court/4th/4/820.html": "77ff03479b0020741c661a385eedc2f6e4b24eb7b37da7bbc618bc76ba56fb7d"
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
       }
     },
     "NEXTGENUBE-TOR-013": {
@@ -906,21 +927,35 @@
       }
     },
     "NEXTGENUBE-TOR-019": {
-      "author": "repair-nextgenube",
+      "author": "gather-california-opinions",
       "citations": [
         {
-          "claim": "The parent must recognize as the event occurs that it is harming the child. Presence alone does not satisfy that requirement.",
-          "url": "https://law.justia.com/cases/california/supreme-court/3d/48/644.html",
-          "edition": "law.justia.com primary text, accessed 2026-12-20",
-          "locator": "Thing, 48 Cal 3d 644, 667-68",
+          "claim": "A bystander must be present and recognize the harm to the victim as the event occurs.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1621, Sources and Authority, p. 996, Thing v. La Chusa, 48 Cal.3d 644, 647",
           "quote": "is present at the scene of the injury-producing event at the time it occurs and is then aware that it is causing injury to the victim"
+        },
+        {
+          "claim": "A parent qualifies as a close relative.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1621, Sources and Authority, p. 997, Thing v. La Chusa, 48 Cal.3d 644, 668, footnote 10",
+          "quote": "Absent exceptional circumstances, recovery should be limited to relatives residing in the same household, or parents, siblings, children, and grandparents of the victim."
+        },
+        {
+          "claim": "A bystander need not suffer a separate physical injury.",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026 edition",
+          "locator": "CACI No. 1621, Directions for Use, p. 994, emotional distress without physical injury",
+          "quote": "It simply allows certain persons to recover damages for emotional distress only on a negligence cause of action even though they were not otherwise injured or harmed."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4c4f537bd5bbceea6efcc5b3c6aa9df9972d2af628014b053733c1e9c7c5f4a3",
-        "reviewer": "independent-legreview3",
-        "reason": "Delayed discovery defeats contemporaneous awareness despite presence and parentage. Personal physical injury to the observer is not the bystander requirement at issue.",
+        "revision": "3ddd292baedcc17aec102c89376431e4eee6dc7cd818ef91f3053df763b86583",
+        "reviewer": "independent-california-civil-law-reader",
+        "reason": "CACI 1621 and Thing require awareness, as the event happens, that the event is injuring the close relative. The parent witnessed the crash and the parent-child relationship qualifies, but learning of the child's injury hours later is too late. A separate physical injury to the parent is unnecessary. The required awareness concerns harm to the child, independent of any knowledge of the defendant's role.",
         "math": "none",
         "official": true,
         "question": true,
@@ -928,9 +963,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://law.justia.com/cases/california/supreme-court/3d/48/644.html": "6477cf134a29ea9ad10c81e26f9b70dec46ab2da8ac8583af6e6a7adbf20d9b8"
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
       }
     },
     "NEXTGENUBE-CTR-004": {

@@ -6,18 +6,25 @@
       "author": "repair-series99",
       "citations": [
         {
-          "claim": "The rule allows combined financial information. Personal details must be recorded for each individual owner.",
-          "url": "https://www.ecfr.gov/current/title-17/section-240.17a-3",
-          "edition": "www.ecfr.gov primary text, accessed 2026-12-20",
-          "locator": "SEC 17a-3(a)(17)(i)(A), (C)-(D)",
-          "quote": "annual income, net worth (excluding value of primary residence), and the account's investment objectives. In the case of a joint account, the account record must include personal information for each joint owner who is a natural person; however, financial information for the individual joint owners may be combined."
+          "claim": "For natural persons, the specified records include individual identification and employment data, annual income and net worth.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-17a-3.pdf",
+          "edition": "Code of Federal Regulations, Title 17, vol. 4, April 1, 2025 edition",
+          "locator": "17 CFR 240.17a-3(a)(17)(i)(A), p. 596",
+          "quote": "tax identification number, address, telephone number, date of birth, employment status (including occupation and whether the customer is an associated person of a member, broker or dealer), annual income, net worth (excluding value of primary residence)"
+        },
+        {
+          "claim": "An account subject to the rule may combine only the financial information of its individual joint owners.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-17a-3.pdf",
+          "edition": "Code of Federal Regulations, Title 17, vol. 4, April 1, 2025 edition",
+          "locator": "17 CFR 240.17a-3(a)(17)(i)(A), p. 596",
+          "quote": "In the case of a joint account, the account record must include personal information for each joint owner who is a natural person; however, financial information for the individual joint owners may be combined."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "58fa8c55ddd14c34d902dc0b116d93f09620d3a302c15fd12d625ebddc0d7cb0",
-        "reviewer": "independent-legreview3",
-        "reason": "Income and net worth are financial information that can be combined. Occupation and employment status are individual details, as are tax IDs and birth dates.",
+        "revision": "1fd9cf9badf9c8f8c38165af06810760882b5d0f16938b3b1802262727d3d701",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "SEC Rule 17a-3(a)(17)(i)(A) permits combined financial data for a covered joint account. Annual income and net worth both qualify. Occupation is part of personal employment status, so neither the occupation and net worth pair nor the employment and income pair qualifies. Tax IDs and birth dates identify each owner individually. No owner is said to have withheld information.",
         "math": "none",
         "official": true,
         "question": true,
@@ -27,7 +34,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://www.ecfr.gov/current/title-17/section-240.17a-3": "5abeb61057af3991fcb20412b3da3f4e0a9a314e9f757050327a44dfe4a047b0"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-17a-3.pdf": "2dc559f4a55379a7cfad4e33b9340e9e8ca8c0f48f06d528377195d9a2a5a562"
       }
     }
   }

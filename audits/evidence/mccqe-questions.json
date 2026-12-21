@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3317f5c2f1c97cf93cbc4791245be81ead0562c3c2292225582bc65ac93b4f97",
-        "reviewer": "independent-legreview2",
-        "reason": "MCC permits third-party disclosure by consent or proper legal authority independently. Both employer-approval combinations include a ground not recognised, and requiring both recognised grounds overstates the rule.",
+        "revision": "7e86194ca50af04d3a0aed4c7f68eb029e8111fd9669cae0c92f4ad2cc3afab7",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "The MCC communicator objective treats the employer as a third party. Consent by the patient for this release and appropriate legal authority are alternative bases for disclosure. Employer approval cannot independently authorize release, which eliminates both choices including it. Requiring consent and legal authority jointly would disregard their independent operation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,7 +25,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://mcc.ca/objectives/communicator/": "515beab59265745e6aa83277302fd8d994ca6892ee1a4916074f47da30f91d44"
       }
@@ -43,9 +43,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "33d8bbf3ca9c5c24f2dfdd0124537b87c902b0670e04b9e46c4784e8085aaf25",
-        "reviewer": "independent-legreview2",
-        "reason": "Explaining the home plan demonstrates understanding of what was taught. Identifying gaps, rating confidence and recounting previous experience do not require the partner to explain the new actions.",
+        "revision": "d29a6b9d5e74654fdda6b7ff52f3fbb9f3055806213c35846ec715a680c59d07",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Ontario Health's hospital-to-home statement 4 tests understanding by having the care partner explain what was taught. Describing the steps to carry out at home does that. Asking what remains unclear, eliciting confidence and discussing previous methods each allow an answer without explaining any of the new plan.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,7 +53,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-transitions-between-hospital-and-home-quality-standard-2026-en.pdf": "605b183448f9a3f03ddf6592569648644e339da514bc18bca2a157f53c2e31ef"
       }
@@ -71,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c6a00e672bc59da71a8fcf2ec29d614de02a80d181b9bba47755afdb612d154b",
-        "reviewer": "independent-legreview2",
-        "reason": "CPS expressly pairs when to seek help with where to go. Diary logistics, refill arrangements and follow-up booking do not address those decisions, though follow-up permits review.",
+        "revision": "a6e96d0e57df6beef42630f33e79dd03253cbad6fdc42f687d9be1262e745513",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "The Canadian Paediatric Society's discharge guidance directs clinicians to develop a written plan with the family and discuss the timing and destination for seeking help. Diary storage and prescription collection are different practical issues. Follow-up provides an opportunity for reviewing the plan, distinct from deciding when and where to get help during a flare.",
         "math": "none",
         "official": true,
         "question": true,
@@ -81,7 +81,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://cps.ca/en/documents/position/managing-an-acute-asthma-exacerbation": "930baa7aeab0aed8efa1cfb8ded74f05d6c671831cad832feb5d8ff74b605de8"
       }
@@ -90,18 +90,25 @@
       "author": "repair-camccqe",
       "citations": [
         {
-          "claim": "The Consensus Sleep Diary tracks sleep history and patterns. The Insomnia Severity Index assesses severity and response to treatment.",
+          "claim": "The patient can record sleep history and patterns using the Consensus Sleep Diary.",
           "url": "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-insomnia-disorder-en.pdf",
           "edition": "ontariohealth.ca primary text, accessed 2026-12-20",
-          "locator": "qs_insomnia Quality statement 1, assessment tools",
+          "locator": "Quality statement 1, page 7, insomnia assessment tools",
           "quote": "Consensus Sleep Diary (paper- or web-based)21: a sleep diary to track sleep history and learn sleep patterns"
+        },
+        {
+          "claim": "The Insomnia Severity Index measures severity and treatment response.",
+          "url": "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-insomnia-disorder-en.pdf",
+          "edition": "ontariohealth.ca primary text, accessed 2026-12-20",
+          "locator": "Quality statement 1, page 7, insomnia assessment tools",
+          "quote": "Insomnia Severity Index12,20: a validated tool used to determine the severity of insomnia disorder and monitor treatment efficacy"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e7478a76da61061933887f112b010a18ac1703b6b9bcdaecd26afba17acf8041",
-        "reviewer": "independent-legreview2",
-        "reason": "Ontario assessment tools identify the diary for sleep patterns and the adjacent Severity Index entry confirms severity and treatment response. A wrist monitor is device-based and a single overnight study cannot supply weeks of patient entries.",
+        "revision": "8b10b0f1b5faa28b3086b9cf0bc64672131b9d444bc259bc5bd7786f643932c8",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Ontario Health statement 1 on page 7 names the paper or web Consensus Sleep Diary for recording sleep history and patterns. A patient can fill it out night by night. The Insomnia Severity Index assesses severity and treatment efficacy. A wrist monitor measures activity and an overnight study records one session, so neither is a nightly description filled out by the patient.",
         "math": "none",
         "official": true,
         "question": true,
@@ -109,7 +116,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-insomnia-disorder-en.pdf": "e7548f8f5b2acd38fc4f8ec1a48e4e463225cd7771d7ffe2cec2abdc047de854"
       }
@@ -127,9 +134,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fe4e4066e42d2aa42e2aa3dff81cb1581a589d6da2c191360253c0bd94765b89",
-        "reviewer": "independent-legreview2",
-        "reason": "Ontario includes both fertility impact and expected personal costs. Local prescribing rates and clinic availability are absent, so each pairing with one or both of those fails.",
+        "revision": "344d4af83b7255108334ba5c06f7928fbc4f610ff5bba4309ad28b3d0752c90c",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Statement 2 of Ontario Health's heavy menstrual bleeding standard ties treatment choices to the person's goals and specifies fertility impact and anticipated personal expenses in addition to objectives, risks and side effects. Neither local prescribing rates nor clinic availability is in the list. Pairing either with a required topic omits the other, and pairing the two together supplies neither.",
         "math": "none",
         "official": true,
         "question": true,
@@ -137,7 +144,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-heavy-menstrual-bleeding-2024-en.pdf": "acc2fb6e422a8615c882a571eead53078fcc20ad660cafc2d70f7b37656703ba"
       }
@@ -155,9 +162,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a3cf3bd25bb476130be48413dbb08bb822fddef5c52e2f9390bb23ecd60ab68b",
-        "reviewer": "independent-legreview2",
-        "reason": "Below 60 for at least three months is diagnostic on this basis. Six weeks and two months are too short, and six months imposes an unnecessary longer minimum.",
+        "revision": "89aef41716dba9bc31a3509bc07dea5dc70d53d5de60857429b33651b53424f0",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "British Columbia's eGFR interpretation section requires values below 60 mL/min per 1.73 square metres for at least three months to establish CKD by this criterion. An initial 55 is below the threshold but cannot establish duration. Six weeks and two months fall short, while a six-month requirement would double the stated minimum.",
         "math": "none",
         "official": true,
         "question": true,
@@ -165,7 +172,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/chronic-kidney-disease-diagnosis-maintain": "ab31b72ee6b851885a283be88b1fdf9c90b2bf3bcabc2999d387aee307ef71ce"
       }
@@ -183,9 +190,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7e5b515300fe8f8de24ec47b761516004ca483063344942ec8bbf8dab8896cb1",
-        "reviewer": "independent-round0",
-        "reason": "Ontario covers nonprescription and prescribed products that may increase fall risk. Dispensing records, regular use and prescription changes are not prerequisites.",
+        "revision": "f8c04e8f78f56e6236ee10d5026bec1a2e33f0c00ae8c96162810f36322fb432",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "The 2026 falls standard, statement 5, covers regular and as-needed use, specifically including nonprescription medicines that may raise fall risk. A possible contribution to falls warrants consideration of the sleep aid. No dispensing record, fixed daily schedule or recent prescription change is required for that review.",
         "math": "none",
         "official": true,
         "question": true,
@@ -193,7 +200,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-falls-in-adults-quality-standard-2026-en.pdf": "b11d7b58f3a3aca1556c8e3d29e1a07f89bbafe3f6ed38779c53c9d5b96cebd8"
       }
@@ -211,9 +218,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f5b741bfdd8179d21057f05a67ca6506d1ac9e0fee5d3725a871a8910bfe0427",
-        "reviewer": "independent-door",
-        "reason": "MCC calls for outcome measurement after a change. Missed visits per scheduled appointment measures nonattendance across the target group. Delivery tracks implementation, and confirmations and cancellations per reminder capture responses without establishing attendance.",
+        "revision": "09eaa6a16cd8298a6b6f40f83f35f07fc6b3e53277cdf0e0b5b9cfde08c83a0d",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "The MCC quality objective calls for measuring the outcome of a tested change. Missed visits among scheduled visits track failure to attend across the target population. Delivery measures implementation, confirmation conveys intent without proving attendance, and cancellations among recipients miss nonattenders who never cancelled and appointments without successful reminder delivery.",
         "math": "none",
         "official": true,
         "question": true,
@@ -221,7 +228,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://mcc.ca/objectives/medical-expert/population-health-and-its-determinants/quality-improvement-and-patient-safety/": "f380110cbe838a0435003ec61e25e1b475ba933a248eecb83da0cf2c020a1147"
       }
@@ -239,9 +246,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a733d133cd8bf49b0d2686102cc2ff8d82197c878fb47f176f5ab4a33770c040",
-        "reviewer": "independent-legreview2",
-        "reason": "The paediatric guidance covers both served and sold school food and names cafeterias and vending machines. Selecting either alone omits a covered setting, while neither ignores both.",
+        "revision": "2f86c64afa0c5474f21293b3dceeb13f014b741c333666629db536ae05ab0f86",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Canadian Paediatric Society public policy guidance covers food available for sale or served at school. The cafeteria serves the free meals and the vending machines sell snacks. Excluding either one contradicts a named setting, and excluding both ignores both ways school food comes within the guidance.",
         "math": "none",
         "official": true,
         "question": true,
@@ -249,7 +256,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://cps.ca/en/documents/position/dietary-intake-of-sodium-by-children": "57ad886d7598e1b234fc595b7d5fdd07a2a16433a182cc3558f0802a6325f990"
       }
@@ -259,17 +266,17 @@
       "citations": [
         {
           "claim": "Annual screening blood tests should follow individual risk indications. This history gives no reason for a routine panel.",
-          "url": "https://choosingwiselycanada.org/recommendation/family-medicine/",
-          "edition": "choosingwiselycanada.org primary text, accessed 2026-12-20",
-          "locator": "family Topics 4 and 12, preventive visits and blood tests",
+          "url": "https://choosingwiselycanada.org/wp-content/uploads/2024/05/Family-Medicine-2024-1.pdf",
+          "edition": "College of Family Physicians of Canada, Family Medicine, May 2024",
+          "locator": "Page 2, recommendation 12, annual screening blood tests",
           "quote": "Don’t do annual screening blood tests unless directly indicated by the risk profile of the patient."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "3e0aa97db60b251ccdee8fe568b05b6036aa4659e403c8a3f1db84bf0d628274",
-        "reviewer": "independent-shift",
-        "reason": "Choosing Wisely Canada limits annual screening bloodwork to individual risk indications. This asymptomatic adult has none, so routine blood count, thyroid testing and liver enzyme testing each lack an indication.",
+        "revision": "b242cbca164a4524a74f6bbf85521ec8b92e9b46b1e6ee29de5a34db77badc70",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "The College's recommendation 12, also retained in current online guidance, requires a risk-based indication for annual blood screening. No such indication appears for this healthy adult. Ordering a complete blood count, thyroid tests or liver enzymes annually would each amount to the routine screening the recommendation discourages.",
         "math": "none",
         "official": true,
         "question": true,
@@ -277,9 +284,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://choosingwiselycanada.org/recommendation/family-medicine/": "a0fb05d0442f6a0a38a155bab84e9db2873e38c4f84a7f95f2391515f3d3e795"
+        "https://choosingwiselycanada.org/wp-content/uploads/2024/05/Family-Medicine-2024-1.pdf": "6360cbd7be5d72e12c900393b4de234206ea796eff8f0e72045841368850f6f8"
       }
     },
     "CAMCCQE-PSY-004": {
@@ -295,9 +302,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "da9d10cbf395b82710f0c6fb30e8dd612a06c12070183668c91a752030b6f48b",
-        "reviewer": "independent-round1",
-        "reason": "CPS recommends synthesizing opinions and communicating an overall impression and plan. Dated conclusions, results with exclusions, and pending referrals each omit an integrated assessment and next steps.",
+        "revision": "352d14704cda27cd5817f570d2776a4a3b34fe9e949b97b8676fa3f3a8db42a2",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "The Canadian Paediatric Society recommends integrating findings and opinions to help families interpret them and communicating the overall impression and care plan. Combined assessment and agreed next steps provide both. A dated list of opinions lacks synthesis, negative tests leave the working assessment unexplained, and referrals and pending investigations omit an integrated account of the findings.",
         "math": "none",
         "official": true,
         "question": true,
@@ -305,7 +312,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://cps.ca/en/documents/position/somatic-symptom-and-related-disorders": "d7769d7c8a1ff6d042317952f19fc9987b2fab7cd8279d2b22e3e3975dd4232a"
       }
@@ -314,18 +321,25 @@
       "author": "repair-camccqe",
       "citations": [
         {
-          "claim": "Poor nutrition can contribute to delirium. When eating is permitted, the team should ensure food is available throughout the day.",
+          "claim": "The guidance calls for adequate fluid intake.",
           "url": "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-delirium-quality-standard-en.pdf",
           "edition": "ontariohealth.ca primary text, accessed 2026-12-20",
-          "locator": "qs_delirium Quality statement 5, multicomponent management",
-          "quote": "poor nutrition, sensory impairment, and sleep disturbance.7,30 Interventions may include6: • • • • • • Reorienting the person as to the current day, month, and year Ensuring that hearing and visual aids are working and being used Encouraging regular visits from family and friends as possible Ensuring that the person has adequate fluid intake Ensuring that the person has food provided (if permitted) throughout the day"
+          "locator": "Quality statement 2, Interventions to Prevent Delirium, page 17, tailored interventions",
+          "quote": "Ensuring that the person has adequate fluid intake"
+        },
+        {
+          "claim": "Provide food throughout the day if eating is permitted.",
+          "url": "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-delirium-quality-standard-en.pdf",
+          "edition": "ontariohealth.ca primary text, accessed 2026-12-20",
+          "locator": "Quality statement 2, Interventions to Prevent Delirium, page 17, tailored interventions",
+          "quote": "Ensuring that the person has food provided (if permitted) throughout the day"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2ebdfd83770a188bc8792f7fd4144f222c968b99a16427646de951f9c6c3d665",
-        "reviewer": "independent-legreview2",
-        "reason": "The listed interventions pair adequate fluids with food throughout the day when permitted. Extra breakfast portions do not meet that timing and charting meal duration replaces hydration, so neither substitution nor both fit.",
+        "revision": "f763614b62da0ec384804cb2820f6f5f0ea50d9a2d9fd478bd9a576b8a5427ce",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Ontario Health statement 2 on page 17 lists adequate fluid intake and food throughout the day if permitted. Statement 5 incorporates these prevention measures in management. The patient can eat, so both apply. Charting meal duration and adding breakfast portions are absent from this list, eliminating the two partial substitutions and the pair with both substitutions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -333,7 +347,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-delirium-quality-standard-en.pdf": "9d59963564af728e40fd64533af9e5206fa2840eecca87f09fc17c7a5b5e08af"
       }
@@ -351,9 +365,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "af13725f84040575a736ba69cca64ad4a0b72aac9116fb6a3a3df37e21b37b50",
-        "reviewer": "independent-finalcheck",
-        "reason": "Both patients have heavy menstrual bleeding. Ontario lists examination findings and insufficient medication response as independent indications, so either patient alone or neither would omit an eligible patient.",
+        "revision": "cf100c9330a4ae3495014301c965efa6222675b71ceeab0388cf7d1250b95a2c",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Ontario Health statement 5 offers imaging either for suspected structural disease on examination or for a lack of substantial improvement after pharmacological treatment. The first patient meets the examination condition and the second meets the response condition. Either single-patient choice excludes someone eligible, while neither ignores both independent indications.",
         "math": "none",
         "official": true,
         "question": true,
@@ -361,7 +375,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-heavy-menstrual-bleeding-2024-en.pdf": "acc2fb6e422a8615c882a571eead53078fcc20ad660cafc2d70f7b37656703ba"
       }
@@ -379,9 +393,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5e7f6727683d053752bf927f28e481ecf7715c679a9f78cbcb4455f44174a90e",
-        "reviewer": "independent-legreview2",
-        "reason": "The listed remaining topics are costs and expected waits. Location and appointment duration are absent, invalidating the pairs replacing either or both required topics.",
+        "revision": "1864b3b47c259293386c2fefe558777ba5841765e97bd91f72ab191510d1db5c",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Ontario's depression statement 3 includes cost and anticipated waiting time for each option alongside expected effects, side effects and risks. Cost with visit location omits the wait, appointment length with the wait omits cost, and length with location omits both. The guideline names neither length nor location in this checklist.",
         "math": "none",
         "official": true,
         "question": true,
@@ -389,7 +403,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-major-depression-quality-standard-2025-en.pdf": "37e2cdb6491757ad8d3f81794aa83833e8a44480d6712ce05067c942c8b03bb5"
       }
@@ -407,9 +421,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e9c5ded790885677ae0eeb48e38114807121d0ab0af04e09ef8e7fca5cc8f668",
-        "reviewer": "independent-legreview2",
-        "reason": "The lateral tip is a qualifying bony site despite walking. The anterior edge is wrong, soft tissue is not bone and 9 cm exceeds the posterior 6 cm limit.",
+        "revision": "e973b3b6cd3152d6ea369b88d6dcf8cea200c0e6dc587561e64f10bd1f72b9f9",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "CAR trauma guideline T14 supports radiographs for malleolar pain with bony tenderness at either tip or within the distal 6 cm along either posterior edge. Walking does not cancel that criterion. The lateral tip qualifies. Anterior tenderness is on the wrong edge, the soft tissue is outside the bony criterion, and the 9 cm site is beyond the distal segment.",
         "math": "none",
         "official": true,
         "question": true,
@@ -417,7 +431,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://car.ca/wp-content/uploads/2025/03/CAR_Trauma_Referral_Guideline.pdf": "37b5734bbf6fdd06e3469ede2ff0469ccc3ed224ae28ae5d74d64da28b1ee2d9"
       }
@@ -435,9 +449,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "17a3788cdcd4d1b4c3e467d1e016c29b120371cc27d587116fcdaff36eab0edd",
-        "reviewer": "independent-legreview2",
-        "reason": "Systemic steroids and emergency care independently establish the cited prior severe flare risk. Each single-patient choice misses one criterion and neither ignores both histories.",
+        "revision": "5cf55c73d190e69bff398458ab8cbee5f220cbec2ecf3175482844638e313e3b",
+        "reviewer": "independent-clinical-and-product-reader",
+        "reason": "Ontario Health's asthma statement 2 identifies a previous severe flare requiring systemic steroids, emergency care or hospitalization as a future risk factor. Home steroid treatment qualifies the first adult and an emergency visit qualifies the second even without steroids. Few symptoms now do not negate past severe events, so neither single-adult choice nor the choice excluding both is justified.",
         "math": "none",
         "official": true,
         "question": true,
@@ -445,7 +459,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://ontariohealth.ca/content/dam/ontariohealth/documents/filter-list/qs/qs-asthma-in-adults-quality-standard-2025-en.pdf": "c07eed7c4a8cbecdc6b53876b89335f84641bf51b681432f8066d2c1c10e74e9"
       }

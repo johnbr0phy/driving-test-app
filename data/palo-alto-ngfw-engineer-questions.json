@@ -816,14 +816,14 @@
     "state": "ALL",
     "questionId": "NGFW-GPT-011",
     "category": "pangfwGlobalProtect",
-    "question": "What enables Authentication Server IP Pool configuration on a GlobalProtect gateway?",
-    "optionA": "Retrieving Framed-IP-Netmask",
-    "optionB": "Enabling authentication cookies",
-    "optionC": "Retrieving Framed-IP-Address",
-    "optionD": "Configuring a local tunnel pool",
+    "question": "Which setting must you enable to configure the Authentication Server IP Pool on a GlobalProtect gateway?",
+    "optionA": "Retrieve Framed-IP-Netmask",
+    "optionB": "Accept authentication cookies",
+    "optionC": "Retrieve Framed-IP-Address",
+    "optionD": "Use a local tunnel pool",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The gateway must retrieve the Framed-IP-Address attribute from the authentication server before the pool can be configured."
+    "explanation": "In the IP Pools tab, enable \"Retrieve Framed-IP-Address attribute from authentication server\" before configuring the pool."
   },
   {
     "type": "PANGFW",

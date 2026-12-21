@@ -124,3 +124,8 @@ APC excludes jurisdiction-specific laws and practice standards. This selection u
 APC specifies Australian approved names, metric units and national medicines terminology. The national terminology document and individual TGA database entries could not be independently retrieved. The references above support the names used. No question tests national abbreviation rules.
 
 Primary passages for the revised questions were checked on 2026-12-20.
+
+- [Privacy Act 1988, compilation 105, C2026C00555, 10 December 2026](https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/pdf) (checked 2026-12-21). Section 16B(5), limited disclosures to responsible persons.
+- [Pharmacy Board of Australia, Guidelines on the safe provision of pharmacy services including medicines and advice, October 2026](https://www.ahpra.gov.au/documents/default.aspx?record=WD26%2f35934&dbid=AP&chksum=aP4HfQfT%2fm7boT9Zbvw8Aw%3d%3d) (checked 2026-12-21). Page 17, dispensing advice for the person administering medicine.
+- [Ahpra, Shared Code of conduct, June 2022](https://www.ahpra.gov.au/documents/default.aspx?record=WD22/31749&dbid=AP&chksum=p10Wc2v5MWiwLsVtkgFXYw%3d%3d) (checked 2026-12-21). Sections 3.3, 4.2 and 4.4, consent for disclosure, treatment and communication with relatives.
+- [NSW Health, Privacy Manual for Health Information, 2025 revision](https://www.health.nsw.gov.au/policies/manuals/Documents/privacy-manual-for-health-information.pdf) (checked 2026-12-21). Sections 5.4.2 and 5.5.1, concurrent permissions and assessment of capacity. These examples illustrate the clinical principles.

@@ -9,15 +9,22 @@
           "claim": "A sudden change in flow velocity produces a pressure wave. The spike can occur as moving water comes to a stop.",
           "url": "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf",
           "edition": "files.dep.state.pa.us primary text, accessed 2026-12-20",
-          "locator": "DEP 8 2-26, 2-27",
+          "locator": "Pennsylvania DEP Module 8, p. 2-13, water hammer",
           "quote": "Water hammer is the momentary increase in pressure inside a pipe caused by a sudden change of direction or velocity of the liquid in the pipe. Basically, water rushing through a pipe comes to an abrupt stop. The sudden stop creates a shock wave."
+        },
+        {
+          "claim": "A sudden pump stop can change flow velocity rapidly and produce a pressure surge.",
+          "url": "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf",
+          "edition": "files.dep.state.pa.us primary text, accessed 2026-12-20",
+          "locator": "Pennsylvania DEP Module 8, p. 2-26, Surge in Pipelines",
+          "quote": "Surges are short-burst increases in pressure (“pressure spikes”) in the distribution system that occur due to opening or closing valves or fire hydrants too quickly, pumps suddenly deactivating, or similar upsets that rapidly change flow velocities in the water distribution system. Surges are also referred to as “water hammer” or pressure “transients”."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a8081ca855cd10898c17f89f14c87635ec0515682f57811c7d137a1c3893535f",
-        "reviewer": "independent-legreview1",
-        "reason": "DEP describes a shock wave from sudden velocity change. Gradual head rise and steady friction changes lack the abrupt event, and wall thinning does not describe the pump trip.",
+        "revision": "b1a9b09be644229c7e1362c7aab5249bc1929a6f9a6534a7f9d4cfa147a533b1",
+        "reviewer": "independent-utilities-and-trades-reader",
+        "reason": "Pennsylvania DEP Module 8 page 2-26 links sudden pump deactivation to rapid changes in flow velocity and brief pressure surges. Page 2-13 explains the shock wave when water stops abruptly. Changing static head gradually and increasing friction steadily lack that abrupt change. A thinner pipe wall does not account for this flow transient.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,7 +32,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf": "5cc081279837ef30d7ad38b416086ad98d76fef5887cce6f0b5697239f6c5c4a"
       }
@@ -43,9 +50,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3ccaecf071458762e15e94d9ec6044fd28e6440e0e5532bde4d24a33bf59828a",
-        "reviewer": "independent-legreview1",
-        "reason": "Washington identifies hours and cycle counts as alternator checks. Electrical measurements, tank settings and flow or head readings do not directly record each pump's starts and accumulated duty.",
+        "revision": "7d808dc1e81db9eaa0a41996257725e9d85e8a6f1eeb5560b403ff81dfd468fd",
+        "reviewer": "independent-utilities-and-trades-reader",
+        "reason": "Washington DOH 331-351 page 5 directs operators to compare daily run times and cycle starts to verify pump alternation. Motor current and voltage do not tally operating time or starts. Tank levels and set points describe the conditions controlling the pumps, and discharge and suction readings describe their hydraulics. Neither pair records how pump duty was shared.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,7 +60,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/331-351.pdf": "cdaf32375e5e0c0ef3f408d10a6ab808bba6cb1a7d1861e6fe5336dc1493ae12"
       }
@@ -71,9 +78,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5985cf5c39216b70fe3d3cf2af11bbb15d181d129554cd88cbbcba52527a6b84",
-        "reviewer": "independent-legreview1",
-        "reason": "DEP identifies acoustic correlators for pinpointing and district inflows for area detection. Pressure histories and pump cycle totals likewise lack the acoustic location measurement.",
+        "revision": "26425c96bc5d6163941740605e86710608bfa76af9bda89d2864588e4d6d0c48",
+        "reviewer": "independent-utilities-and-trades-reader",
+        "reason": "Pennsylvania DEP Module 8 page 2-31 identifies acoustic correlators as tools for pinpointing leaks using sound. District flow measurements indicate which area warrants investigation, a step already completed. A pressure recorder follows pressure over time and a pump counter tracks cycles. Neither locates the break along the selected main.",
         "math": "none",
         "official": true,
         "question": true,
@@ -81,7 +88,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://files.dep.state.pa.us/Water/BSDW/OperatorCertification/TrainingModules/dw-08_distribution_sys_wb.pdf": "5cc081279837ef30d7ad38b416086ad98d76fef5887cce6f0b5697239f6c5c4a"
       }
@@ -91,17 +98,17 @@
       "citations": [
         {
           "claim": "OSHA defines oxygen deficiency as less than 19.5% by volume. The threshold itself is excluded.",
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146",
-          "edition": "www.osha.gov primary text, accessed 2026-12-20",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf",
+          "edition": "Code of Federal Regulations, Title 29, July 1, 2025 edition",
           "locator": "OSHA 1910.146(b)",
           "quote": "Oxygen deficient atmosphere means an atmosphere containing less than 19.5 percent oxygen by volume."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "9de3403cb0edf671342200c6114237debf7728853a34d567014c640ae865ee93",
-        "reviewer": "independent-legreview1",
-        "reason": "OSHA uses strictly less than 19.5 percent by volume. 18.5 misses deficient readings, while 20.5 and 21 wrongly include higher concentrations.",
+        "revision": "8eddab9570d392a5c3b69e37314c6a795e3dabfd2f1bbb1ad9c14d430b73a676",
+        "reviewer": "independent-utilities-and-trades-reader",
+        "reason": "In 29 CFR 1910.146(b) the general industry definition requires oxygen strictly below 19.5 percent by volume. Equality is excluded. Using 18.5 would leave some deficient readings unclassified, while 20.5 and 21.0 would each include concentrations at or above the actual cutoff.",
         "math": "none",
         "official": true,
         "question": true,
@@ -109,9 +116,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146": "50b65bc55e57851fb6899c58b731b82e9f2bb8660ce513fcdb4d1fa2b695feea"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf": "a29b3c18e1f12c2601f4e336c0f110e4207a18b6065458c22a02a2c2f225a396"
       }
     },
     "WDIST-SAF-019": {
@@ -119,17 +126,17 @@
       "citations": [
         {
           "claim": "Verification continues while hazardous energy can reaccumulate during servicing. A zero reading proves only the pressure at that instant.",
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
-          "edition": "www.osha.gov primary text, accessed 2026-12-20",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf",
+          "edition": "Code of Federal Regulations, Title 29, July 1, 2025 edition",
           "locator": "OSHA 1910.147(d)(5)(ii)",
           "quote": "If there is a possibility of reaccumulation of stored energy to a hazardous level, verification of isolation shall be continued until the servicing or maintenance is completed, or until the possibility of such accumulation no longer exists."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f14e91b1fe39094bf2059a1d7f96e05da67309b205dbb834d9751ceed0cd74c7",
-        "reviewer": "independent-legreview1",
-        "reason": "OSHA continues verification until work finishes or dangerous buildup becomes impossible. A second zero reading and checking the lock cannot replace either endpoint, invalidating every alternative.",
+        "revision": "b16e0d5e8fb73ab0a0b8533a2de82e20341f4f7dcc75e8913775cb0bf98863ab",
+        "reviewer": "independent-utilities-and-trades-reader",
+        "reason": "Under 1910.147(d)(5)(ii), when stored energy can rebuild dangerously, verification continues until servicing ends or that possibility ceases. Checking the lock does not resolve future buildup and two zero readings cannot exclude later pressure. Job completion paired with a second zero or risk elimination paired with lock verification each introduces an invalid endpoint. The remaining distractor combines both invalid endpoints.",
         "math": "none",
         "official": true,
         "question": true,
@@ -137,9 +144,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147": "254791a38682a3bd31ca9c56cb6d258e5170b39cd07b399e6121c1f5176c0d18"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf": "c381ef1e60e2207f55a366a6d2912ff182e2f4e72a1a5e4cc80d48d15d37b01d"
       }
     },
     "WDIST-SAF-034": {
@@ -162,9 +169,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "67e8df59ed58e67e76f7d90fcaba5780c7c2e783bfa273e8a2ed3f1605b3343b",
-        "reviewer": "independent-round0",
-        "reason": "Washington identifies transfer failure and manual operation in its troubleshooting guide. Successful starting and manual load service point away from starting relay, voltage control and speed regulation and toward the switchover controls.",
+        "revision": "28809189aa6bdfd6578415424f2449f373bc3d73bd5709293bcc6d86ff2f8642",
+        "reviewer": "independent-utilities-and-trades-reader",
+        "reason": "Washington DOH's testing guidance on page 9 covers standby generation and switchover controls. Page 22 identifies a faulty automatic transfer switch as a cause of failure on utility loss. The running engine points away from the starting relay. Successful manual operation under load makes the voltage regulator and speed governor less direct suspects than the switch responsible for transferring that load.",
         "math": "none",
         "official": true,
         "question": true,
@@ -172,7 +179,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
         "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/331-351.pdf": "cdaf32375e5e0c0ef3f408d10a6ab808bba6cb1a7d1861e6fe5336dc1493ae12"
       }
@@ -182,17 +189,17 @@
       "citations": [
         {
           "claim": "The enriched-atmosphere definition applies above 23.5% oxygen by volume. A reading of exactly 23.5% is at the threshold.",
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146",
-          "edition": "www.osha.gov primary text, accessed 2026-12-20",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf",
+          "edition": "Code of Federal Regulations, Title 29, July 1, 2025 edition",
           "locator": "OSHA 1910.146(b)",
           "quote": "Oxygen enriched atmosphere means an atmosphere containing more than 23.5 percent oxygen by volume."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "c7558c73875d2041c5851d837317713b5308143caccaf98d03296232e8fcd3e1",
-        "reviewer": "independent-legreview1",
-        "reason": "OSHA uses above 23.5 percent oxygen. 21.5 and 22.5 trigger too early, while 24.5 misses part of the enriched range.",
+        "revision": "b63e5a3913cdb5fde8fd24508fb48359e4c51075be89b2bf23a699c77b1818d3",
+        "reviewer": "independent-utilities-and-trades-reader",
+        "reason": "OSHA 1910.146(b) classifies more than 23.5 percent oxygen by volume as enriched. Exactly 23.5 lies at the boundary. Thresholds of 21.5 and 22.5 both start too low, whereas 24.5 would miss enriched concentrations immediately above 23.5.",
         "math": "none",
         "official": true,
         "question": true,
@@ -200,9 +207,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "documents": {
-        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146": "50b65bc55e57851fb6899c58b731b82e9f2bb8660ce513fcdb4d1fa2b695feea"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf": "a29b3c18e1f12c2601f4e336c0f110e4207a18b6065458c22a02a2c2f225a396"
       }
     }
   }

@@ -72,3 +72,5 @@ The following are the German federal consolidated texts from Gesetze im Internet
 
 Primary passages for the revised questions were checked on 2026-12-20.
 Bundesministerium der Justiz und für Verbraucherschutz, Versicherungsvertragsgesetz, § 154 Abs. 2 Modellrechnung, fetched 2026-12-20. https://www.gesetze-im-internet.de/vvg_2008/VVG.pdf
+
+- VVG § 154 Abs. 2, Modellrechnung. Statutory text reproduced at https://dejure.org/gesetze/VVG/154.html, checked on 2026-12-21 against https://www.gesetze-im-internet.de/vvg_2008/__154.html (Federal Ministry of Justice).

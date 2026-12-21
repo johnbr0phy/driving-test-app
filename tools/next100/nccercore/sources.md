@@ -154,3 +154,7 @@ Power Tools 10, Drawings 11, Communication 9, Employability 8, Materials Handlin
 - Web search budget (10) was used up; a later pass with more searches can fill the gaps above.
 
 Primary passages for the revised questions were checked on 2026-12-20.
+
+- U.S. Government Publishing Office, 29 CFR 1926.304, 2025 edition. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-304.pdf (fetched 2026-12-20).
+
+- U.S. Government Publishing Office, 29 CFR 1926.303, 2025 edition. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-303.pdf (fetched 2026-12-20).

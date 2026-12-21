@@ -203,17 +203,17 @@
       "citations": [
         {
           "claim": "The prohibition applies at 1,100 F and above.",
-          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-E/section-745.85",
-          "edition": "www.ecfr.gov primary text, accessed 2026-12-20",
-          "locator": "ecfr 40 CFR 745.85(a)(3)(iii)",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-85.pdf",
+          "edition": "Code of Federal Regulations, Title 40, vol. 34, July 1, 2025 edition",
+          "locator": "40 CFR 745.85(a)(3)(iii), p. 82",
           "quote": "Operating a heat gun on painted surfaces is permitted only at temperatures below 1,100 degrees Fahrenheit."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "522847c364d2857ff4b5de2e0d8ea859d945b21cfb5c326aee857a35254443f7",
-        "reviewer": "independent-legreview2",
-        "reason": "The EPA permits only temperatures below 1,100 F under this rule. At 1,000 the prohibition has not begun, and 1,150 and 1,200 are above its starting point.",
+        "revision": "9c12039220065a3a73e69ff3b65bb851615c1af03f49bf3cd41aaac71ba8b893",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "EPA's renovation rule in 40 CFR 745.85(a)(3)(iii) permits a heat gun on paint only below 1,100 degrees Fahrenheit. The limit itself is excluded, so the prohibition begins at 1,100 F. At 1,000 F the temperature is still below the limit. Both 1,150 F and 1,200 F are already within the prohibited range.",
         "math": "none",
         "official": true,
         "question": true,
@@ -223,7 +223,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-E/section-745.85": "a1c6d17db93a5c70f7eca8e1e9bb12a8584c6d4e0ddc7c3a550b0d28ec354d06"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-85.pdf": "a4054ca7b1a0d4170570f4ab3e1f25e7557269985748e8ad1b5839c1eb9ea2c1"
       }
     }
   }

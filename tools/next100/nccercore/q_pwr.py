@@ -18,7 +18,7 @@ Q = [
  "Shuts off the power", ["Locks the tool on", "Slows the tool to idle", "Reverses the motor"],
  "A constant-pressure switch shuts the power off as soon as the operator releases it.",
  "F122" + O + "Operating controls and switches"),
-("Which observation marks the stopping point when tightening an abrasive wheel's spindle nut?", 'The flanges first hold the wheel firmly', ['The nut first contacts the outer flange', 'The spindle first resists rotation', 'The flange edge first begins to deflect'], 'Tighten just enough for the flanges to secure the wheel without distortion. Further tightening can crack the wheel.', 'F129 OSHA 3080 Portable abrasive wheel tools'),
+("Which observation marks the stopping point when tightening an abrasive wheel's spindle nut?", 'The flanges first hold the wheel firmly', ['The nut first contacts the outer flange', 'The spindle first resists rotation', 'The flange edge first begins to deflect'], 'Tighten just enough for the flanges to secure the wheel. Further tightening can crack the wheel.', 'F129 OSHA 3080 Portable abrasive wheel tools'),
 ("Per OSHA, an air hose over what diameter needs an excess flow valve at the air source?",
  "1/2 inch", ["1/4 inch", "3/4 inch", "1 inch"],
  "An air hose more than 1/2 inch in diameter needs a safety excess flow valve at the source of the air supply.",

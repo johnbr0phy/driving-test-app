@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "fe446304c99c8374bb1d13c6559f0a86180e41931a20bfa23612a695a727a768",
-        "reviewer": "independent-legreview2",
-        "reason": "VA/DoD specifies periodic screening across pregnancy and postpartum. Postpartum alone omits pregnancy, stopping at delivery omits postpartum and waiting for symptoms abandons periodic screening.",
+        "revision": "bdb2fe0751c8c4183aa5a8291c938f4c9adac3306e981fa78ca8615ed2d072d9",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "Recommendation 21 in the 2023 VA/DoD pregnancy summary calls for periodic standardized depression screening during pregnancy and postpartum without a condition on the initial result. A negative first screen leaves that schedule in place. A single postpartum repeat omits antenatal reassessment, screening only to delivery omits postpartum care, and waiting for symptoms abandons periodic screening.",
         "math": "none",
         "official": true,
         "question": true,
@@ -35,17 +35,17 @@
       "citations": [
         {
           "claim": "The VA consent rule specifically requires advising patients when a proposed treatment is novel or unorthodox.",
-          "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-17/subject-group-ECFR8cadb005766bd82/section-17.32",
-          "edition": "www.ecfr.gov primary text, accessed 2026-12-20",
-          "locator": "VAPAT 38 CFR 17.32(c)(4)",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec17-32.pdf",
+          "edition": "Code of Federal Regulations, Title 38, vol. 1, July 1, 2025 edition",
+          "locator": "38 CFR 17.32(c)(4), p. 739",
           "quote": "The practitioner must advise the patient if the proposed treatment is novel or unorthodox."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e0709badf5bdaf0ac0b4ac9a8628b0d077e08e3cfadbe4f768577bc4490f84ea",
-        "reviewer": "independent-legreview2",
-        "reason": "The rule concerns novelty or unconventionality of the treatment itself. A new practitioner, local introduction and a patient's first exposure do not establish clinical novelty.",
+        "revision": "1a48e6c5653c33159f427432aa90ba9a57c87704bbcd91468b61e581f3640783",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "Under the VA informed consent rule at 38 CFR 17.32(c)(4), the practitioner must advise the patient when the proposed treatment itself is novel or unorthodox. A new practitioner, recent local availability and a patient's first exposure can each occur with established treatment and therefore do not by themselves trigger this particular notice.",
         "math": "none",
         "official": true,
         "question": true,
@@ -55,7 +55,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://www.ecfr.gov/current/title-38/chapter-I/part-17/subject-group-ECFR8cadb005766bd82/section-17.32": "7cdd6acbfc4064743b52a049e6912cad740e40028ebb217e5094ce4755ab47f1"
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec17-32.pdf": "fdf89e6df5309568b060f636d678f2d6134e9987ea7e076a83863567f64778da"
       }
     },
     "COMLEX2CE-MSK-027": {
@@ -71,9 +71,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7a34eaff6a499f2b6409dcb92dbda7d6edce071349fdbb3fa3ea66a65d526e47",
-        "reviewer": "independent-legreview2",
-        "reason": "For KQ3 function joins pain severity among critical outcomes. Analgesic use, costs and pain interference are all assigned to the important tier.",
+        "revision": "0b71f7e547d14a199208c02c2745de4748414a61236f1234702c6527df614dce",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "Appendix A of the 2022 VA/DoD low back pain guideline lists functional status, pain severity and quality of life as critical for key question 3. The same entry puts pain medication use, health care costs or utilization, and pain interference in the important category. Only functional status among these options shares the critical rating.",
         "math": "none",
         "official": true,
         "question": true,
@@ -99,9 +99,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bebf3c312937c995fe3da45fc2e9888577cdfb317a5be758b2c236bb65597ca7",
-        "reviewer": "independent-legreview2",
-        "reason": "For stable bipolar II without acute mania VA/DoD suggests adjunctive psychotherapy. Replacement removes medication, reserving therapy for mania reverses the condition and prior medication failure is not required.",
+        "revision": "aa7adee2637284bc373fde6c7339952e80f747189781b61309384e25d2a91ed5",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "VA/DoD bipolar guideline recommendation 34 suggests adjunctive psychotherapy for bipolar I or II when the patient is not acutely manic. A stable patient with bipolar II on medication fits that group. Adjunctive therapy continues medication, requires no prior drug failure and applies outside acute mania, excluding replacement, deferral and a mania-only restriction.",
         "math": "none",
         "official": true,
         "question": true,
@@ -127,9 +127,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7db191d0a0da3de1b4c67e06aad25afe615dab55417b4c6eb94d708ab0d17a0a",
-        "reviewer": "independent-legreview2",
-        "reason": "NHLBI identifies the damaged air sacs as the collection site. Blood vessels supply the fluid, while neither the pleural space nor bronchioles are the specified gas-exchange compartment.",
+        "revision": "d0b88d9b1412255a18d9c35b03772676a0a11eca1ac8a7948adb1fb538c02de4",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "NHLBI identifies the damaged air sacs as alveoli and explains that fluid leaking through their walls impairs oxygen and carbon dioxide exchange. Venules are vascular structures on the source side of the leak. Neither the pleural space nor the bronchioles are the air sacs where the fluid collects in this mechanism.",
         "math": "none",
         "official": true,
         "question": true,
@@ -139,7 +139,7 @@
       },
       "verified_on": "2026-12-20",
       "documents": {
-        "https://www.nhlbi.nih.gov/health/ards/causes": "ad519e499d9cb75620a54714774126bbd473435e8819e5c00a7e45cb1f2943ab"
+        "https://www.nhlbi.nih.gov/health/ards/causes": "dc912bcdc60a4dab3b1aac38c91e09652c70c390eb39caba1b9be3cfcf007091"
       }
     },
     "COMLEX2CE-CVR-006": {
@@ -155,9 +155,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "812560db2321888681c440d3883e3f71e2679f525362e6e56740ae9231e51d80",
-        "reviewer": "independent-legreview2",
-        "reason": "VA/DoD identifies nurse or pharmacist educational support for adherence. Calibration, periodic office comparisons and prescription audits are not the interventions cited in the recommendation.",
+        "revision": "7dfef41ee39df3c155fb0f7f8114f1b6318222aa8d99f63ca1fb18da8d3d61b4",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "The 2026 VA/DoD hypertension summary's recommendation 3 names nurse- or pharmacist-led education with home monitoring to improve adherence. Sidebar 5 on page 12 includes medication adherence in that education. Technician calibration is a device check, and neither monthly office comparisons nor quarterly prescription audits are the adherence intervention cited in the recommendation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -183,9 +183,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bcaf6889c44c1ab1d34609a118089813b9aecd79915a713b336d5e9fa513fa25",
-        "reviewer": "independent-legreview2",
-        "reason": "The review rates absenteeism prediction excellent versus acceptable disability prediction. Both three- and twelve-month pain endpoints fall in the poorly predicted interval.",
+        "revision": "87e1b8d6e9fdeb898f33c362ccd68c2638d9d52ec2414014091734bebfe258f0",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "In the discussion of recommendation 4, VA/DoD identifies the screening instruments on page 30 and summarizes the Karran review on page 31. Prediction was excellent for work absenteeism and only acceptable for disability. Pain prediction was poor across the three- to twelve-month follow-up interval, excluding both pain endpoints.",
         "math": "none",
         "official": true,
         "question": true,
@@ -211,9 +211,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5b32de9937c750267584ed376034e368fbb4527e2120cde9846716bcbd2d269a",
-        "reviewer": "independent-legreview2",
-        "reason": "NCI distinguishes LCIS by more abnormal cells in lobules. Fewer favors ALH, ducts are the wrong location and more normal cells miss the required abnormality.",
+        "revision": "4fdc5bbd6fd312509e2bc8016b0e4a8efb7dbf295bb155fc55ea87d1acf99283",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "NCI describes ALH and LCIS as abnormal lobular cells and distinguishes LCIS by a greater number within the lobule. Fewer would favor ALH in this comparison. Cells confined to ducts have the wrong location, and increased normal cells lack the abnormality common to both lesions. NCI discusses pleomorphic LCIS separately.",
         "math": "none",
         "official": true,
         "question": true,
@@ -239,9 +239,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "570b8b02577bc3d50922ff30ff9b31b01d3e4ec2e2ac8310891727e8a04c8a05",
-        "reviewer": "independent-legreview2",
-        "reason": "NIDDK notes that slight enlargement can accompany major symptoms. Size alone cannot justify mild grading, excluding BPH or waiting for further enlargement to assess symptoms.",
+        "revision": "42c1c35093780e599f2df6b3ef12ac66e1b98fa100aed2826a13d7ca50e42645",
+        "reviewer": "independent-us-rules-and-guidelines-reader",
+        "reason": "NIDDK lists trouble starting a stream among BPH symptoms and explains that even slight enlargement can interfere with urination while a larger gland can cause few symptoms. Current symptom severity therefore needs its own assessment. Mild enlargement neither establishes mild symptoms nor rules out BPH as a possible cause, and there is no need to await further growth to assess symptoms.",
         "math": "none",
         "official": true,
         "question": true,

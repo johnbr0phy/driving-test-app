@@ -41,9 +41,9 @@
         }
       ],
       "review": {
-        "revision": "d7cf3f60ad5b081e27c1856b916d7220d27005bbfa388ff518884c428c58aacf",
+        "revision": "e93cf63605d183dfb994cb511e5d7089e571c3b30c25dc8ca16f338f243ff6ab",
         "reviewer": "independent-source-reader",
-        "reason": "The original sum is 320, giving a mean of 80 and middle pair 80 and 80. The new sum is 330, so five scores average 66. The ordered third score stays 80. Only the mean drops, excluding both unchanged-mean and both falling-median choices.",
+        "reason": "Applying OpenStax 2.5 gives 320/4 = 80 and (80+80)/2 = 80 initially. Adding 10 gives 330/5 = 66 with ordered middle value 80. Only the mean drops, excluding every pairing with a steady mean or falling median.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -69,9 +69,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "36991c5e72b165559f6c41a4b71241358e442167d7b622b889d26c6bf702cda1",
+        "revision": "095dedf2996896c6de64ef8707fe853751d91564b79c99dcedceaea6d236f276",
         "reviewer": "independent-source-reader",
-        "reason": "The cited structure groups characteristics of one subject, as size, coat, diet and habitat do here. The summary contains no event order, comparison between subjects or causal relationship.",
+        "reason": "Northern Iowa classifies a group of attributes of a single subject as description. This list of koala traits has no event chronology, comparison or causal chain.",
         "math": "none",
         "official": true,
         "question": true,
@@ -97,9 +97,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "69d3e2f7ff2cd87105cf57d23911317f25b95cb7324809d215a97cee2f494348",
+        "revision": "5ea3f61e11718c2b0c388ec771a1f4a48b0bce9bc38e2afe4a30855edaa255b9",
         "reviewer": "independent-source-reader",
-        "reason": "OpenStax plots date on one axis and measurement on the other, connecting points chronologically to show a trend. Frequencies and a histogram group temperatures, and a monthly box plot loses the daily sequence.",
+        "reason": "OpenStax 2.2 plots paired dates and temperatures with points connected in sequence. Frequency tables, histograms and a monthly box plot summarize the distribution without preserving that daily progression.",
         "math": "none",
         "official": true,
         "question": true,
@@ -132,9 +132,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cf83c2d4121d92ffd5e487024879a02b909d66e0bace22cc91fef59d09ef2505",
+        "revision": "cfc8d03c9eedbe149cd20c993b5dd85aad23fa33ecac6aced257df5f2df06698",
         "reviewer": "independent-source-reader",
-        "reason": "Two girls require plural reference and the clause needs a subject. Purdue gives they in that position. She is singular, them is objective and their is possessive.",
+        "reason": "Purdue's agreement rule and case table select plural subject they before would. She is singular, them is objective and their is possessive.",
         "math": "none",
         "official": true,
         "question": true,
@@ -152,25 +152,25 @@
       "author": "earlier100-parapro",
       "citations": [
         {
-          "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
-          "edition": "Cambridge English Grammar Today",
-          "locator": "Present perfect simple, form",
-          "quote": "We use have/has + the -ed form of the verb.",
-          "claim": "The present perfect uses has with the past participle. The participle of see is seen, while saw is the simple past."
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html",
+          "edition": "Purdue OWL, Irregular Verbs",
+          "locator": "Three forms and the row for see",
+          "quote": "say said said see saw seen seek sought sought",
+          "claim": "The three principal forms are see, saw and seen. Saw is the simple past and seen is the past participle."
         },
         {
-          "url": "https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html",
-          "edition": "Del Mar College, Stone Writing Center",
-          "locator": "Commonly Used Irregular Verbs, see",
-          "quote": "say said said see saw seen show showed shown",
-          "claim": "The present perfect uses has with the past participle. The participle of see is seen, while saw is the simple past."
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html",
+          "edition": "Purdue OWL, Irregular Verbs",
+          "locator": "Table headings",
+          "quote": "List of irregular verbs in present tense, past tense, and past-participle tense Present Past Past Participle",
+          "claim": "The three principal forms are see, saw and seen. Saw is the simple past and seen is the past participle."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "365296d5a3631d08d401fdbf3219085e90278f222b161468e0c14b9cbb407431",
+        "revision": "66b601e6db177e140e16e0963fb6f3902b04da97dd910b1f3fb6bc7ccfc7b1a9",
         "reviewer": "independent-source-reader",
-        "reason": "The perfect construction calls for a past participle after has. Del Mar's irregular verb row gives seen for that slot, distinguishing the base see and past saw. Seeing is the present participle.",
+        "reason": "The Purdue irregular verb headings align see with present, saw with past and seen with past participle. Seeing is the ing form, outside the requested column.",
         "math": "none",
         "official": true,
         "question": true,
@@ -180,8 +180,7 @@
       },
       "verified_on": "2026-12-21",
       "documents": {
-        "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked": "d45b10882b4c7d20281ec35fd965e8c27ebb03394df075a057f3753024a20790",
-        "https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html": "cf2e83e0f93ee691c7ada3e091a83f27ae3d647370dece1f7718940935c1ed1a"
+        "https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html": "207ef0f29a0a5eac807acbdedecaa636d67ab1e8652d9a8e395b9f196540693e"
       }
     }
   }

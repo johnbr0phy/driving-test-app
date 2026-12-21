@@ -217,15 +217,13 @@ https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-
 
 https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf
 
-https://www.cdc.gov/cove/data-visualization-types/line-chart.html
+https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs
 
 https://owl.purdue.edu/owl/general_writing/grammar/pronouns/
 
 https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html
 
-https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked
-
-https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html
+https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html
 
 - OpenStax Introductory Statistics 2e, read 2026-12-21. https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data
   PARAPRO-DAT-005
@@ -233,7 +231,7 @@ https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html
 - University of Northern Iowa, Description Nonfiction Text Structure, read 2026-12-21. https://ctlm.uni.edu/sites/default/files/inline-files/roachzilla_signal_words.pdf
   PARAPRO-RCS-011
 
-- CDC COVE, Line Chart, read 2026-12-21. https://www.cdc.gov/cove/data-visualization-types/line-chart.html
+- OpenStax Introductory Statistics 2e, read 2026-12-21. https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs
   PARAPRO-RCS-044
 
 - Purdue OWL, Using Pronouns Clearly, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/grammar/pronouns/
@@ -242,13 +240,5 @@ https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html
 - Purdue OWL, Pronoun Case, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/grammar/pronouns/pronoun_case.html
   PARAPRO-WRS-015
 
-- Cambridge English Grammar Today, read 2026-12-21. https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked
+- Purdue OWL, Irregular Verbs, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/grammar/irregular_verbs/index.html
   PARAPRO-WRS-026
-
-- Del Mar College, Stone Writing Center, read 2026-12-21. https://www.delmar.edu/offices/swc/grammar-and-punctuation/irregular-verbs.html
-  PARAPRO-WRS-026
-
-Rechecked the following sources on 2026-12-21.
-
-- https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs
-  PARAPRO-RCS-044

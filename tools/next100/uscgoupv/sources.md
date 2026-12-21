@@ -90,3 +90,50 @@ reworded.
 - State boating rules and state charter rules (vary by state).
 - Celestial navigation and other subjects not marked for OUPV in Table 2.
 - Points where the canceled M16114.5C and the current BCH could differ.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-49.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-41.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-24.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-21.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-30-20.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-25-5.pdf
+
+https://tidesandcurrents.noaa.gov/tidetables/2016/wctt2016book.pdf
+
+https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-17.pdf
+
+- 33 CFR 62.49, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-49.pdf
+  OUPV-NAV-034, OUPV-NAV-035
+
+- USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C, read 2026-12-21. https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf
+  OUPV-NAV-034, OUPV-NAV-035, OUPV-NAV-048, OUPV-SAF-003, OUPV-SAF-004, OUPV-SAF-018, OUPV-SAF-032, OUPV-WXT-007, OUPV-SAF-033
+
+- 33 CFR 62.41, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-41.pdf
+  OUPV-NAV-040
+
+- 33 CFR 83.24, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-24.pdf
+  OUPV-ROR-054
+
+- 33 CFR 83.21, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-21.pdf
+  OUPV-ROR-054
+
+- 46 CFR 25.30-20, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-30-20.pdf
+  OUPV-SAF-010
+
+- 46 CFR 25.25-5, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-25-5.pdf
+  OUPV-SAF-029
+
+- NOAA, Tide Tables, West Coast, 2016, read 2026-12-21. https://tidesandcurrents.noaa.gov/tidetables/2016/wctt2016book.pdf
+  OUPV-WXT-010
+
+- 33 CFR 83.17, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-17.pdf
+  OUPV-ROR-014

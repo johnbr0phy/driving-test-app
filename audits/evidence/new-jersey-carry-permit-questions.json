@@ -1,0 +1,286 @@
+{
+  "bank": "data/new-jersey-carry-permit-questions.json",
+  "sources": "tools/next100/njcarry/sources.md",
+  "items": {
+    "NJCARRY-CRY-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF",
+          "edition": "New Jersey P.L.2022, Chapter 131",
+          "locator": "PDF p. 14, 2C:58-4(g)(1)",
+          "quote": "training, developed or approved in conjunction with the Police Training Commission, on justification in the use of deadly force under State law.",
+          "claim": "New Jersey requires development or approval of that instruction in conjunction with the Police Training Commission."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21cfdb38cd27a0962a48b4ab4ec676b2c48add31568615fd3ebc3fdec995ced9",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 2C:58-4(g)(1) names the Police Training Commission as the superintendent’s partner on justification instruction. None of the other state bodies is named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF": "b5f74cccccf2cf594a31909587b57f40ebe55c9e1aa2657a95d975f1c9973728"
+      }
+    },
+    "NJCARRY-CRY-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF",
+          "edition": "New Jersey P.L.2022, Chapter 131",
+          "locator": "PDF p. 15, 2C:58-4.4(a)",
+          "quote": "(3) carry a handgun in public outside of a holster or carry a handgun in public in a holster that does not meet the requirements of subsection h. of N.J.S.2C:58-4; (4) carry more than two firearms under the permittee’s control at one time; or (5) engage in an unjustified display of a handgun. A violation of this subsection shall be a crime of the fourth degree",
+          "claim": "Using a noncompliant holster in public violates subsection (a)(3). A violation of subsection (a) is a fourth-degree crime."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22913f1cc91a84eb210fe8d21a13e5b1d1bc92d58a195aba77c27f0c2f31aeb7",
+        "reviewer": "independent-4-evidence",
+        "reason": "The holster violation is listed in subsection (a)(3), covered by the subsection’s fourth-degree penalty. The proposed higher degrees and disorderly persons category do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL22/131_.PDF": "b5f74cccccf2cf594a31909587b57f40ebe55c9e1aa2657a95d975f1c9973728"
+      }
+    },
+    "NJCARRY-DEF-016": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 5, Resident’s protection against intruders",
+          "quote": "an intruder who is unlawfully in a dwelling",
+          "claim": "The rule is specific to unlawful presence in a dwelling. Crossing the property line alone does not satisfy that requirement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "455f9a901ad09a89446f70772fc793404bcb3403603c7f9706c659940352bfb6",
+        "reviewer": "independent-4-evidence",
+        "reason": "NJSP’s resident provision specifies unlawful presence in the dwelling. A property line, fence or driveway does not itself establish entry into the dwelling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-DEF-021": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 6, V.A, Defense of Others",
+          "quote": "Defense of Others A. Core elements:  Reasonable belief;  Force necessary to aid victim;  Intervention is immediately necessary to aid victim;  The use of such force would be justified as lawful self-defense if the private citizen was the intended victim.",
+          "claim": "Fear for another person’s life alone is insufficient. The witness must reasonably believe intervention is immediately necessary. The force must also meet the requirements for lawful self-defense if the witness were the intended victim."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1d4843192b110c8d6ac02948b719aef8ff1415be3bdb8a442acc67c82e4e2a0",
+        "reviewer": "independent-4-evidence",
+        "reason": "NJSP V.A makes belief in an immediate need for intervention a necessary element alongside the self-defense test. Consent, a later risk reduction or possible recurrence cannot substitute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-DEF-033": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 7-8, VII.B, Use of Force to Prevent the Commission of a Criminal Offense",
+          "quote": "B. Deadly force is only justified if the person using force  reasonably believes;  it is likely that the person he or she seeks to prevent from committing a crime;  will endanger human life or inflict serious bodily harm upon another unless;  the commission or the consummation of the crime is prevented; and  the use of deadly force presents no substantial risk of injury to innocent persons.",
+          "claim": "The test requires a reasonable belief that the offender will likely endanger life or cause serious bodily harm to another. It also requires no substantial risk of injury to innocent people."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "939429b7486d023accb7cdc7e4db5c04700a780d2088372e21dd6adf159c0c39",
+        "reviewer": "independent-4-evidence",
+        "reason": "VII.B identifies serious bodily harm as the alternative to life endangerment and separately addresses risks to innocent people. Lesser harm and property loss do not meet the stated test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-FRC-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 2, Introduction",
+          "quote": "Unlike an active duty law enforcement officer, private citizens have no responsibilities to protect the public. When you obtain a concealed weapons permit, you are authorized to carry a firearm for personal protection. New Jersey law authorizes a private citizen to carry a firearm if the private citizen meets certain criteria. See N.J.S.A. 2C:58-4. However, it is important for you to understand your status. A private citizen is not required by law to act to protect others unless there is a legal duty to protect that third party.",
+          "claim": "The training distinguishes active-duty officers from private citizens. A private citizen may owe a specific duty but has no general responsibility to protect the public."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea6c80a00964e868a961705d42a1d3b0b50bc402203c5fade6810013334ce2af",
+        "reviewer": "independent-4-evidence",
+        "reason": "NJSP expressly contrasts active-duty law enforcement with private permit holders. The civilian instructor, private investigator and retired officer options are outside this comparison.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-FRC-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 3, I, Reasonable Belief",
+          "quote": "Reasonable belief is defined as an objective assessment based upon an evaluation of how a reasonable person with comparable training and experience would react to, or draw inferences from, the facts and circumstances confronting and known by the person at the scene.",
+          "claim": "The objective comparison is to a reasonable person with similar training and experience facing the facts known at the scene."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4d507d545e97e0a6190c8a2c24912335f0575f0a00eb5960d350eeb78db9d3a",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section I expressly identifies comparable training and experience in the objective test. It specifies no corresponding requirement for age, income or local familiarity.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-FRC-032": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf",
+          "edition": "NJ State Police, Use of Force Interim Training for Private Citizen Concealed Carry",
+          "locator": "PDF p. 2, Introduction",
+          "quote": "When you obtain a concealed weapons permit, you are authorized to carry a firearm for personal protection. New Jersey law authorizes a private citizen to carry a firearm if the private citizen meets certain criteria. See N.J.S.A. 2C:58-4. However, it is important for you to understand your status. A private citizen is not required by law to act to protect others unless there is a legal duty to protect that third party. Often times, being a good witness is the best course of action. A private citizen is not vested with any of the special privileges or immunities of an active law enforcement officer. A private citizen is justified to use force in very limited circumstances, which will be explained below.",
+          "claim": "The permit authorizes carrying for personal protection. It adds no duty to intervene and does not restrict the holder to acting as a witness."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "995465f6456f9def12bb338659bafc3b3cfe575f0d69206f645958190968c356",
+        "reviewer": "independent-4-evidence",
+        "reason": "The introduction gives the permit a personal-protection purpose. It adds neither a rescue duty based on seeing a crime nor a restriction to witness status.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://njsp.njoag.gov/wp/wp-content/uploads/Firearms/Use_of_Force_Training_Doc.pdf": "e42d173c360fed3f9e3c77b9c70302a5f0962bb663bd7bfbdc7fb7935a8083c6"
+      }
+    },
+    "NJCARRY-SAF-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf",
+          "edition": "California DOJ Firearm Safety Certificate Study Guide, 2025",
+          "locator": "Chapter 1, rule 2",
+          "quote": "Always be aware of where the firearm is pointing. A “safe direction” is one where an accidental discharge of the firearm will not cause injury or damage.",
+          "claim": "A safe direction is one where an accidental discharge would cause neither injury nor property damage. Always check where the firearm is pointed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "adb263e9e8715845a4406f63dfacb80a1a2f734538b10ab0bfcb027263e49c5a",
+        "reviewer": "independent-4-evidence",
+        "reason": "The DOJ definition covers all injury and damage. Each competing threshold allows some injury or property damage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf": "fe4d51ac19417364eb2722e1f925931dcc4254d86b94b184944bd541a9e86594"
+      }
+    },
+    "NJCARRY-STO-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf",
+          "edition": "NJ Office of the Attorney General, Safe Firearm Storage",
+          "locator": "Practical Steps for Families",
+          "quote": "In addition to keeping the firearm locked and inaccessible, it is also a good idea to: ■ Store ammunition in a separate locked location.",
+          "claim": "The guidance recommends a separate locked place for ammunition and keeping the firearm locked and inaccessible to children."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af68e13eb6b428408785999b14cbe2290328f34ba77f0288f01daba6d4efdef7",
+        "reviewer": "independent-4-evidence",
+        "reason": "The family guidance recommends separate locked storage, so a shared container and the two elevated but unsecured storage choices omit a safeguard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf": "e53063cece4082a2ef1e1f83b004dcb841063a19951ab5459369f7315b4ca0d2"
+      }
+    }
+  }
+}

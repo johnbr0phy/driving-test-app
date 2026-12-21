@@ -1,0 +1,471 @@
+{
+  "bank": "data/uscg-oupv-questions.json",
+  "sources": "tools/next100/uscgoupv/sources.md",
+  "items": {
+    "OUPV-NAV-034": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-49.pdf",
+          "edition": "33 CFR 62.49, 2025 edition, GPO",
+          "locator": "§ 62.49(a)(1)",
+          "quote": "Yellow triangles indicate that aids to navigation so marked should be passed keeping them on the starboard (right) hand of a vessel, regardless of the aid’s number, color, or light color.",
+          "claim": "Southbound on the Atlantic ICW, keep a yellow triangle to starboard, regardless of the number or light color."
+        },
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 13, B.1, p. 13-18",
+          "quote": "The yellow square shows that the aid should be kept on the left side when traveling north to south/east to west. The yellow triangle shows that the aid should be kept on the right side when traveling north to south/east to west.",
+          "claim": "Southbound on the Atlantic ICW, keep a yellow triangle to starboard, regardless of the number or light color."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2085f99b3a52e162c5d2266a0474fbc90342be542ba50e41210ca8b2d145c7b9",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 62.49 and the USCG southbound convention put a yellow triangle on the starboard hand regardless of light color or numbering.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-49.pdf": "248beec7e448107eb4fb250fc5939d80dd42afab22f3ab48759d7722c40c270c",
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-NAV-035": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-49.pdf",
+          "edition": "33 CFR 62.49, 2025 edition, GPO",
+          "locator": "§ 62.49(a)(2)",
+          "quote": "Yellow squares indicate that aids to navigation so marked should be passed keeping them on the port (left) hand of a vessel, regardless of the aid’s number, color, or light color.",
+          "claim": "Westbound on the Gulf ICW, keep an aid with a yellow square to port. Its color does not override the square."
+        },
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 13, B.1, p. 13-18",
+          "quote": "The yellow square shows that the aid should be kept on the left side when traveling north to south/east to west. The yellow triangle shows that the aid should be kept on the right side when traveling north to south/east to west.",
+          "claim": "Westbound on the Gulf ICW, keep an aid with a yellow square to port. Its color does not override the square."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d51738c2526fd372b97e208cc5725ed741a044bfefee272bd59809658e4af57",
+        "reviewer": "independent-4-evidence",
+        "reason": "The square belongs to port on the westbound ICW. Section 62.49(a)(2) makes the marker’s color irrelevant and identifies a definite side.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-49.pdf": "248beec7e448107eb4fb250fc5939d80dd42afab22f3ab48759d7722c40c270c",
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-NAV-040": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-41.pdf",
+          "edition": "33 CFR 62.41, 2025 edition, GPO",
+          "locator": "§ 62.41",
+          "quote": "Ranges are aids to navigation systems employing dual beacons which, when the structures appear to be in line, assist the mariner in maintaining a safe course. The appropriate nautical chart must be consulted when using ranges to determine whether the range marks the centerline of the navigable channel and also to ascertain what section of the range may be safety traversed.",
+          "claim": "The marks help hold a course. Consult the chart to see where that course is safe and whether it follows the channel centerline."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "70a2662cbcd9f1c17d236c91f042ce4bde86b1bc0949783be64b46dab95ae090",
+        "reviewer": "independent-4-evidence",
+        "reason": "Section 62.41 requires identifying the safe stretch of the range and checking alignment with the centerline. Depth comparison, buoy numbering and visibility are different matters.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec62-41.pdf": "ff3c019dd8f37b415b2f5b062ca649b10744efebc5bf3ff20ec148840ecbb9e9"
+      }
+    },
+    "OUPV-NAV-048": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 14, D.44.e",
+          "quote": "Danger bearings are used to keep a boat clear of a hazardous area in the vicinity of the track. Danger bearings are the maximum or minimum bearing of a point used for safe passage. They indicate a charted object whose bearing will place the boat outside that hazardous area.",
+          "claim": "The bearing of a charted object sets a maximum or minimum for passing clear of the hazard."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "731dcd67dbec95b742ba4b738a9a625e9636cde9955d08c351b1215882d12e00",
+        "reviewer": "independent-4-evidence",
+        "reason": "The manual defines a danger bearing as a maximum or minimum angular bearing for clearance. It sets no distance, compass error or turn limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-ROR-054": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-24.pdf",
+          "edition": "33 CFR 83.24, 2025 edition, GPO",
+          "locator": "§ 83.24(a)",
+          "quote": "A power-driven vessel when towing astern shall exhibit:",
+          "claim": "The towing light is yellow and covers the same 135-degree arc as a sternlight."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-24.pdf",
+          "edition": "33 CFR 83.24, 2025 edition, GPO",
+          "locator": "§ 83.24(a)(iv)",
+          "quote": "A towing light in a vertical line above the sternlight;",
+          "claim": "The towing light is yellow and covers the same 135-degree arc as a sternlight."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-21.pdf",
+          "edition": "33 CFR 83.21, 2025 edition, GPO",
+          "locator": "§ 83.21(c)",
+          "quote": "Sternlight means a white light placed as nearly as practicable at the stern showing an unbroken light over an arc of the horizon of 135 degrees",
+          "claim": "The towing light is yellow and covers the same 135-degree arc as a sternlight."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-21.pdf",
+          "edition": "33 CFR 83.21, 2025 edition, GPO",
+          "locator": "§ 83.21(d)",
+          "quote": "Towing light means a yellow light having the same characteristics as the ‘‘sternlight’’ defined in paragraph (c) of this Rule.",
+          "claim": "The towing light is yellow and covers the same 135-degree arc as a sternlight."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4929188e79c150d07c5c13bc5f33707ccfe515b68dd498c20c02ec95d5f15bb",
+        "reviewer": "independent-4-evidence",
+        "reason": "Rule 24 puts the towing light above the sternlight. Rule 21 supplies yellow and the sternlight’s 135-degree arc, excluding white and the other sectors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-24.pdf": "e9b1f95906af6a72a8a401b3ff0fcbeffa2df44f41e0119c3a226dccead489d0",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-21.pdf": "d33dc0262ff7275e6a80f1414c74f270025cca181ad47d61e7a684d3a64a752f"
+      }
+    },
+    "OUPV-SAF-003": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 18, C.2.a",
+          "quote": "A Class A fire involves common combustible materials. Fuel sources within this class include wood and wood-based materials, cloth, paper, rubber, and certain plastics.",
+          "claim": "Wood and paper are common combustible materials, so the fire is Class A."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d66a46589d5aad706ed61b999e08b741b964108a7e8ff215684fc0b4fc9c01ef",
+        "reviewer": "independent-4-evidence",
+        "reason": "Chapter 18 puts wood and paper expressly in Class A, unlike liquid, electrical or metal hazards.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-SAF-004": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 18, C.2.b",
+          "quote": "A Class B fire involves flammable or combustible liquids, flammable gases, greases, and similar products. Fuel sources within this class include petroleum products.",
+          "claim": "Burning gasoline is a flammable liquid fire, classified as Class B."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d7435189a9c2654ccbf228818c26b1de805dc1c3c0c4cb242393ba09807170e6",
+        "reviewer": "independent-4-evidence",
+        "reason": "Chapter 18 assigns flammable petroleum liquids to B. The fuel described is outside the ordinary solid, electrical and metal classes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-SAF-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-30-20.pdf",
+          "edition": "46 CFR 25.30-20, 2025 edition, GPO",
+          "locator": "§ 25.30-20(a)(1), printed p. 345, row 16 and over but under 26",
+          "quote": "All motorboats must carry at least the minimum number of portable fire extinguishers set forth in table 25.30–20(a)(1), except that motorboats less than 26 feet in length, propelled by outboard motors and not carrying passengers for hire, need not carry portable fire extinguishers if the construction of the boats will not permit the entrapment of explosive or flammable gases or vapors. TABLE 25.30–20(a)(1) Minimum number of 5–B portable fire extinguishers required 1 Length, feet No fixed fire extinguishing system in machinery space Fixed fire extinguishing system in machinery space 1 1 2 0 0 1 3 2 Under 16 ............................ 16 and over, but under 26",
+          "claim": "Table 25.30-20(a)(1) calls for one 5-B unit for a boat from 16 to under 26 feet with no fixed machinery-space system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db57a9c995b94f73912237cdedacbdd795ae784c94b5490b6b7f2b36399dbb52",
+        "reviewer": "independent-4-evidence",
+        "reason": "I checked the original table on p. 345. The 16 to under 26 row requires one 5-B extinguisher without fixed protection. The outboard recreation exception is inapplicable and the larger ratings exceed this minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-30-20.pdf": "99b5f21ad3efaea1e7ced6c6c77b937916204c40af8815fbb925792eb58c3f5c"
+      }
+    },
+    "OUPV-SAF-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 16, A.8",
+          "quote": "If at anytime the crew loses sight of the PIW, the coxswain should ensure a ring buoy with strobe light (or anything that floats) is thrown over the side (see Figure 16-1). This flotation device will serve two purposes. First, the PIW may see the flotation device and be able to get to it increasing their chances of being located and providing additional flotation. Second, the ring buoy or any floating object thrown over the side (if a ring buoy is not available) serves as a reference point (datum) marking the general location of the incident",
+          "claim": "The manual specifies a ring buoy with a strobe. If unavailable, another floating object can mark the area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2cf405ecc65db3423e6ea87e5531ed3b56e7fc263853bda40d63b8526a53e9e5",
+        "reviewer": "independent-4-evidence",
+        "reason": "A.8 prefers the strobe-equipped ring buoy. Other floating objects can substitute only if it is unavailable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-SAF-029": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-25-5.pdf",
+          "edition": "46 CFR 25.25-5, 2025 edition, GPO",
+          "locator": "§ 25.25-5(b)(3), p. 340",
+          "quote": "each vessel 26 feet in length or longer, except for a barge to which this subpart applies, must have at least one approved lifebuoy, and each uninspected passenger vessel of at",
+          "claim": "The requirement begins at 26 feet. Uninspected passenger vessels of at least 100 gross tons must carry at least three."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-25-5.pdf",
+          "edition": "46 CFR 25.25-5, 2025 edition, GPO",
+          "locator": "§ 25.25-5(b)(3), p. 341",
+          "quote": "least 100 gross tons must have at least three approved lifebuoys.",
+          "claim": "The requirement begins at 26 feet. Uninspected passenger vessels of at least 100 gross tons must carry at least three."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e63a568ab78fea1d78d824977adfee3f0754aed27f083ef8c41ce71c0d637f1",
+        "reviewer": "independent-4-evidence",
+        "reason": "The printed rule starts at 26 feet. The larger gross tonnage clause changes the quantity for other vessels, leaving the 16-, 40- and 65-foot alternatives unsupported.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec25-25-5.pdf": "e906b61854222a057c060eecd7409a85b2f1e280d2efc21f748dc61782903fe3"
+      }
+    },
+    "OUPV-SAF-032": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "H.2.c, PDF p. 435",
+          "quote": "Low cost DSC radios are capable of instantly transmitting exact location, name of vessel, nature of distress and other vital information when used in conjunction with an integrated GPS receiver and properly registered Maritime Mobile Service Identity (MMSI) number.",
+          "claim": "The radio uses the registered MMSI together with GPS to transmit location and identification details."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9dbec3ec1ebbf95045a73bce18a0f684ab96c1069d5ca2f8628759906fec5e4",
+        "reviewer": "independent-4-evidence",
+        "reason": "H.2.c specifically couples registered MMSI with an integrated GPS receiver for DSC. Hull, vessel documentation and call-sign identifiers serve different functions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-WXT-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 14, B.6.d",
+          "quote": "“Mean lower low water” is a tidal datum that is the average of the lowest low water height of each tidal day observed over the National Tidal Datum Epoch (19 year average).",
+          "claim": "Mean lower low water uses the lowest low of each tidal day over the datum epoch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f593c2e93ca8fa55b961ce775b90e8a7ae5b292ba07eb729d0f7cec181cad2d",
+        "reviewer": "independent-4-evidence",
+        "reason": "MLLW uses each day’s lowest low water, not a daily mean or an observation of high water. Averaging occurs over the datum epoch.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    },
+    "OUPV-WXT-010": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://tidesandcurrents.noaa.gov/tidetables/2016/wctt2016book.pdf",
+          "edition": "NOAA, Tide Tables, West Coast, 2016",
+          "locator": "Table 2, explanation, PDF p. 295",
+          "quote": "The following pages list the places called “subordinate stations” for which such predictions can be made, and the differences or ratios to be used. These differences or ratios are to be applied to the predictions for the proper reference station which is listed in Table 2 in boldface type above the differences for the subordinate station.",
+          "claim": "Use the differences or ratios listed for that subordinate station with the specified reference station predictions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c3822b870405780203667a319e250b9f07cb557d50f023762218a1aab321e79",
+        "reviewer": "independent-4-evidence",
+        "reason": "NOAA’s Table 2 directs use of listed differences or ratios for the named reference pair. Nearby ports, current stations and time zones supply no substitute.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://tidesandcurrents.noaa.gov/tidetables/2016/wctt2016book.pdf": "d49fcb8b0e3d35d6cd08f95fe219d55bd41bb92434a16662bbacc3ab9fc863a7"
+      }
+    },
+    "OUPV-ROR-014": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-17.pdf",
+          "edition": "33 CFR 83.17, 2025 edition, GPO",
+          "locator": "§ 83.17(a)(i)-(ii)",
+          "quote": "Action by stand-on vessel (Rule 17). (a)(i) Where one of two vessels is to keep out of the way, the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid collision by her maneuver alone, as soon as it becomes apparent to her that the vessel required to keep out of the way is not taking appropriate action in compliance with these Rules.",
+          "claim": "Initially keep course and speed. The stand-on vessel may act as soon as it becomes apparent the give-way vessel is failing to take appropriate action."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d81bda8091ac277535f49dcb019780bca9b72f0420a935d0058df989332e4a1c",
+        "reviewer": "independent-4-evidence",
+        "reason": "Inland Rule 17(a)(i) preserves both course and speed in the initial situation. The later discretion to maneuver does not make an initial turn or slowing mandatory.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-17.pdf": "5acd8cd22bf0a9124d3762a6d16c24b97bde31406b704aa21db89cfbe40e1c98"
+      }
+    },
+    "OUPV-SAF-033": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf",
+          "edition": "USCG Boat Crew Seamanship Manual, COMDTINST M16114.5C",
+          "locator": "Chapter 16, B.1, PDF p. 657",
+          "quote": "Float as still as possible with legs together, elbows close to your side and arms folded across the front of the PFD. This is called the HELP (Heat Escape Lessening Position) and minimizes exposure of the body surface to the cold water. Try to keep head and neck out of the water (see Figure 16-15). However, if wearing a Type III PFD, or if the HELP position turns the body face down, bring legs together tight and arms tight to sides and head back.",
+          "claim": "The Heat Escape Lessening Position reduces exposure to cold water. Keep the head clear of the water. A Type III jacket or a tendency to roll face down calls for a modified posture."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d66861fd48eb1bedfe8a5bd571fb9a65c30b2fe1c1c8ccc972b1d0a1b2415bd",
+        "reviewer": "independent-4-evidence",
+        "reason": "The manual specifies legs together with elbows close for the supported HELP posture. Spreading either exposes additional surface, and the explanation distinguishes the modified posture.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://webarchive.library.unt.edu/web/20121030100950id_/http://www.uscg.mil/directives/cim/16000-16999/CIM_16114_5C.pdf": "10613e2f25a2631e0b3dfd7a6f0efc126af50bec6d995ced1a2c261f3145eed2"
+      }
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "bank": "data/de-sportbootfuehrerschein-questions.json",
+  "sources": "tools/next100/desbf/sources.md",
+  "items": {
+    "DESBF-BVR-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1",
+          "edition": "ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen",
+          "locator": "§ 6.28 Nr. 2, PDF S. 250",
+          "quote": "Bei Annäherung an den Schleusenbereich muss ein Fahrzeug seine Fahrt verlangsamen. Kann oder will es nicht sogleich in die Schleuse einfahren, hat es, wenn am Ufer das Tafelzeichen B.5 (Anlage 7) aufgestellt ist, vor diesem anzuhalten.",
+          "claim": "Bei Annäherung verlangsamen Sie die Fahrt. Ist B.5 am Ufer aufgestellt, halten Sie vor diesem Zeichen an."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "93c0b6be209e9cf4392899b24959836e043f143ccf76740720dcfaf3e4e39726",
+        "reviewer": "independent-jb-review",
+        "reason": "BinSchStrO 6.28(2) pairs slowing down with stopping before B.5 when immediate entry is impossible. None of the neighbouring sign numbers is the prescribed marker.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1": "3d972616579b8eaa8cc0f8f2a8ca81556cb366e8ff200536f386a73d7e817e8e"
+      }
+    },
+    "DESBF-BVR-031": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1",
+          "edition": "ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen",
+          "locator": "§ 6.28 Nr. 6, PDF S. 250",
+          "quote": "Sind mehrere Schleusen vorhanden, muss ein Fahrzeug die ihm zugewiesene Schleuse ansteuern. Die Weisung hierzu kann bei Tag und bei Nacht durch die in § 6.28a beschriebenen Richtungsweiser gegeben werden. Ein Fahrzeug, dessen Abmessungen kleiner als diejenigen einer vorhandenen Bootsschleuse sind, hat diese zu benutzen, sofern die Schleusenaufsicht keine andere Weisung erteilt.",
+          "claim": "Das kleinere Fahrzeug benutzt grundsätzlich die Bootsschleuse. Weist die Schleusenaufsicht ihm eine andere Kammer zu, ist diese Weisung maßgeblich."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63d3ed3758e2a8255ad6181d68a622c2d7af158c0d76b2486a23c7aaef7ae805",
+        "reviewer": "independent-jb-review",
+        "reason": "Paragraph 6 requires the smaller lock by size unless the lock supervisor assigns another. Waiting time, a barge entering or an approaching skipper cannot give that order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1": "3d972616579b8eaa8cc0f8f2a8ca81556cb366e8ff200536f386a73d7e817e8e"
+      }
+    },
+    "DESBF-BVR-041": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1",
+          "edition": "ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen",
+          "locator": "§ 1.17 Nr. 1, PDF S. 101",
+          "quote": "Der Schiffsführer eines festgefahrenen oder gesunkenen Fahrzeugs oder eines festgefahrenen oder gesunkenen Schwimmkörpers muss unverzüglich für die Benachrichtigung der nächsten Dienststelle der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder der nächsten Dienststelle der Wasserschutzpolizei sorgen.",
+          "claim": "Benachrichtigen Sie unverzüglich die nächste Dienststelle der Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV) oder der Wasserschutzpolizei."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee846b73f5200cf0b5c069b9248e38e5323e68fbe099cffb9a99d4fd04140bee",
+        "reviewer": "independent-jb-review",
+        "reason": "Paragraph 1.17(1) names the nearest WSV or water police office for grounding. Each alternative substitutes the harbour authority or fire brigade for a named recipient.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1": "3d972616579b8eaa8cc0f8f2a8ca81556cb366e8ff200536f386a73d7e817e8e"
+      }
+    },
+    "DESBF-BZE-042": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1",
+          "edition": "ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen",
+          "locator": "Anlage 8 III A Nr. 1 und 2, PDF S. 370",
+          "quote": "A. Feste Zeichen 1. Rechte Seite Bild 5 Farbe: rot Form: Stange mit Toppzeichen Toppzeichen: roter Kegel - Spitze unten - (in der Regel als Radarreflektor) Feuer (wenn vorhanden): rotes Taktfeuer 2. Linke Seite Bild 6 Farbe: grün Form: Stange mit Toppzeichen Toppzeichen: grüner Kegel - Spitze oben - (in der Regel als Radarreflektor) Feuer (wenn vorhanden): grünes Taktfeuer",
+          "claim": "Feste Zeichen der rechten Seite sind rote Stangen mit rotem Kegel, Spitze unten. Die linke Seite trägt einen grünen Kegel mit der Spitze oben."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9395821da72829e258fa383fa64c7615411143db3a8d38f7596b9405fc1a1d18",
+        "reviewer": "independent-jb-review",
+        "reason": "Annex 8 specifies red point down for the fixed right-side marker. The left uses green point up and the described marker denotes a side rather than a split or crossing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1": "3d972616579b8eaa8cc0f8f2a8ca81556cb366e8ff200536f386a73d7e817e8e"
+      }
+    },
+    "DESBF-SVR-014": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-17/Regel-17-node",
+          "edition": "ELWIS, Kollisionsverhütungsregeln",
+          "locator": "Regel 17",
+          "quote": "Muss von zwei Fahrzeugen eines ausweichen, so muss das andere Kurs und Geschwindigkeit beibehalten (Kurshalter). Der Kurshalter darf jedoch zur Abwendung eines Zusammenstoßes selbst manövrieren, sobald klar wird, dass der Ausweichpflichtige nicht angemessen nach diesen Regeln handelt.",
+          "claim": "Nach Regel 17 behalten Sie zunächst Kurs und Geschwindigkeit bei. Handelt der Ausweichpflichtige erkennbar nicht angemessen, dürfen Sie selbst manövrieren."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b9c30b46deb445fbe340baab544a7fa8cccefd3cccbe5597f05218cc2512334",
+        "reviewer": "independent-jb-review",
+        "reason": "Rule 17 initially preserves both course and speed. Every other response changes one before the circumstances justifying intervention have arisen.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-17/Regel-17-node": "73d5106120c665f6555d57bce115ac3cbcd9c349dae7ca320a0690d334b3ca10"
+      }
+    },
+    "DESBF-SVR-018": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-18/Regel-18-node",
+          "edition": "ELWIS, Kollisionsverhütungsregeln",
+          "locator": "Regel 18",
+          "quote": "Sofern in den Regeln 9, 10 und 13 nicht etwas anderes bestimmt ist, gilt folgendes: Ein Maschinenfahrzeug in Fahrt muss ausweichen einem manövrierunfähigen Fahrzeug; einem manövrierbehinderten Fahrzeug; einem fischenden Fahrzeug; einem Segelfahrzeug. Ein Segelfahrzeug in Fahrt muss ausweichen einem manövrierunfähigen Fahrzeug; einem manövrierbehinderten Fahrzeug; einem fischenden Fahrzeug. Ein fischendes Fahrzeug in Fahrt muss, soweit möglich, ausweichen einem manövrierunfähigen Fahrzeug; einem manövrierbehinderten Fahrzeug.",
+          "claim": "Regel 18 c nennt manövrierunfähige und manövrierbehinderte Fahrzeuge. Die Regeln 9, 10 und 13 gehen vor, soweit sie etwas anderes bestimmen."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ed08b681003233c08b0570b014d53d695ac8783453e1cff7ac18b6d3d2f69e5",
+        "reviewer": "independent-jb-review",
+        "reason": "Rule 18(c) only names vessels unable to manoeuvre or restricted in manoeuvrability. Only the latter appears among the options. The explanation respects the overriding rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-II/Regel-18/Regel-18-node": "0c417d699b2222f6535468310b73e6a67a2243daf2adbf4cfdfe8645d12ce882"
+      }
+    },
+    "DESBF-BAS-023": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1",
+          "edition": "ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen",
+          "locator": "§ 1.16 Nr. 2, PDF S. 100",
+          "quote": "Sind bei dem Unfall eines Fahrzeugs oder Schwimmkörpers Menschen in Gefahr oder droht infolge des Unfalls eine Sperrung des Fahrwassers oder einer Schleuse nach § 6.28 Nummer 1, ist der Schiffsführer jedes in der Nähe befindlichen Fahrzeugs verpflichtet, unverzüglich Hilfe zu leisten, soweit dies mit der Sicherheit seines eigenen Fahrzeugs vereinbar ist.",
+          "claim": "Die Pflicht gilt für jeden Schiffsführer in der Nähe, soweit die Hilfe mit der Sicherheit seines eigenen Fahrzeugs vereinbar ist."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "847f0cd68272c8263ffe61df0c6d081e4167b45ff99c8bbea98275dd70ecfe7b",
+        "reviewer": "independent-jb-review",
+        "reason": "The duty under 1.16(2) applies to each nearby vessel’s master if safe. Neither distance priority, observing the accident nor a rescue boat determines the duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1": "3d972616579b8eaa8cc0f8f2a8ca81556cb366e8ff200536f386a73d7e817e8e"
+      }
+    },
+    "DESBF-BVR-032": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1",
+          "edition": "ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen",
+          "locator": "§ 6.28 Nr. 4, PDF S. 250",
+          "quote": "Im Schleusenbereich muss ein Fahrzeug, das mit einer Sprechfunkanlage für den Verkehrskreis Nautische Information ausgerüstet ist, den Kanal der Schleuse auf Empfang geschaltet haben.",
+          "claim": "Die Vorschrift gilt für Fahrzeuge mit einer Sprechfunkanlage für Nautische Information. Sie müssen im Schleusenbereich den Kanal der Schleuse auf Empfang schalten."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da709373c2d7ef009eaf9394cb1e46bd44122bebcce92e737c88d3bd2cc020ff",
+        "reviewer": "independent-jb-review",
+        "reason": "Section 6.28(4) specifies the Nautische Information radio category. Ship-to-ship, on-board and port authority traffic are distinct categories.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1": "3d972616579b8eaa8cc0f8f2a8ca81556cb366e8ff200536f386a73d7e817e8e"
+      }
+    },
+    "DESBF-BZE-002": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1",
+          "edition": "ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen",
+          "locator": "§ 3.01 Nr. 2, PDF S. 126",
+          "quote": "Wenn es die Sichtverhältnisse erfordern, müssen die für die Nacht vorgeschriebenen Lichter zusätzlich bei Tag gesetzt werden.",
+          "claim": "Nach § 3.01 Nr. 2 BinSchStrO sind die Sichtverhältnisse entscheidend."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "55d4104d9ef4fa5039b068cf2a781e0a6b6298252a6c9b0927c857ade8eece71",
+        "reviewer": "independent-jb-review",
+        "reason": "Section 3.01(2) requires lights when visibility warrants them. The three surrounding light conditions do not establish this trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1": "3d972616579b8eaa8cc0f8f2a8ca81556cb366e8ff200536f386a73d7e817e8e"
+      }
+    },
+    "DESBF-SVR-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Anlage-I-node",
+          "edition": "ELWIS, Seeschifffahrtsstraßen-Ordnung",
+          "locator": "Anlage I, A.5, Geschwindigkeitsbeschränkung vor Stellen mit Badebetrieb",
+          "quote": "vor Stellen mit erkennbarem Badebetrieb außerhalb des Fahrwassers in einem Abstand von weniger als 500 m von der jeweiligen Wasserlinie des Ufers mit einer Geschwindigkeit von mehr als 8 km (4,3 sm) in der Stunde (Fahrt durch das Wasser) zu fahren",
+          "claim": "Bei erkennbarem Badebetrieb gilt außerhalb des Fahrwassers in weniger als 500 m Abstand von der jeweiligen Wasserlinie eine Höchstfahrt durchs Wasser von 8 km/h."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2befd49c4f825217a68a403b5a7d80cb47e072d8453d1927411a034b2b0d24eb",
+        "reviewer": "independent-jb-review",
+        "reason": "400 m falls inside the 500 m limit. A.5 specifies 8 km/h through water where bathing is apparent and the craft is outside the fairway. The other speeds are different.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Anlage-I-node": "49adbe6d46434581a8161016f85788ad8f9d90b13e0a688040326d1dca5fac37"
+      }
+    }
+  }
+}

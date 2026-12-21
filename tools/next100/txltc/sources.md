@@ -147,3 +147,37 @@ pools four times that).
   instructor certification, and knives, clubs and prohibited weapons beyond a handgun.
 - Marksmanship fundamentals and the course of fire (tested on the range, not in the written
   section, and found only in the locked outline).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+
+https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf
+
+https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+
+- Texas Penal Code, read 2026-12-21. https://tcss.legis.texas.gov/resources/PE/htm/PE.46.htm
+  TXLTC-CAR-020
+
+- Texas Penal Code, read 2026-12-21. https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm
+  TXLTC-CAR-037
+
+- CISA, De-Escalation Series, read 2026-12-21. https://cdn.ymaws.com/www.mncounty.org/resource/resmgr/macatfo/2023/De-Escalation-Series-Final.pdf
+  TXLTC-DIS-007
+
+- Texas Penal Code, read 2026-12-21. https://tcss.legis.texas.gov/resources/PE/htm/PE.42.htm
+  TXLTC-DIS-011
+
+- Texas Penal Code, read 2026-12-21. https://tcss.legis.texas.gov/resources/PE/htm/PE.9.htm
+  TXLTC-FRC-001, TXLTC-FRC-047
+
+- Texas DPS, Safe Gun Storage Devices, 2024, read 2026-12-21. https://safegunstoragetexas.com/wp-content/uploads/2026/08/Safe-Gun-Storage-TX_Devices_EN-073024Acc.pdf
+  TXLTC-STO-017, TXLTC-STO-020
+
+- Texas Penal Code, read 2026-12-21. https://tcss.legis.texas.gov/resources/PE/htm/PE.49.htm
+  TXLTC-CAR-005
+
+- California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
+  TXLTC-SAF-018

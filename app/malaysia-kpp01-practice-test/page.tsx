@@ -130,7 +130,7 @@ export default function MalaysiaKpp01LandingPage() {
           <ExamLandingHero
             dashboardHref="/malaysia-kpp/dashboard"
             shortName="KPP01"
-            subtitle="Four 50-question car mock tests. Aim for 42 correct. Taking the 70-question KPP Gabungan? Use these for shared road rules and study motorcycle topics separately."
+            subtitle="Free to start. Four 50-question car mocks, 42 to pass. For the 70-question KPP Gabungan, use these to revise shared road rules."
             shots={{ mobile: "/landing/mykpp-mobile.png", desktop: "/landing/mykpp-desktop.png" }}
           />
         </div>

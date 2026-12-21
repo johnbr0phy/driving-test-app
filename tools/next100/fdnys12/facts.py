@@ -64,14 +64,14 @@ FACTS = [
     ("F057", "SYS", "number", "S-12 guide: the accelerator or exhauster on a dry pipe system acts when it senses a 2 psi drop in air pressure.", "S-12 guide ch 7.2 Quick Opening Devices"),
     ("F058", "SYS", "definition", "An accelerator and an exhauster are the two quick opening devices used on dry pipe systems.", "S-12 guide ch 7.2 Quick Opening Devices"),
     # SYS: preaction and deluge systems
-    ("F059", "SYS", "sequence", "In a preaction system the fire detection system opens the valve before any sprinkler head opens.", "S-12 guide ch 7.3"),
+    ("F059", "SYS", "sequence", "In the basic preaction sequence described in section 7.3, the detection system opens the valve before any sprinkler opens.", "S-12 guide ch 7.3"),
     ("F060", "SYS", "condition", "A preaction system has closed automatic sprinklers, so when its valve opens water fills the pipes but discharges only from heads opened by heat.", "S-12 guide ch 6 Preaction, ch 7.3"),
     ("F061", "SYS", "rule", "A preaction system is the type chosen where damaged heads or broken pipes would cause serious water damage.", "S-12 guide ch 7.3"),
     ("F063", "SYS", "definition", "Every sprinkler head on a deluge system is open at all times.", "S-12 guide ch 6, ch 7.4"),
     ("F064", "SYS", "rule", "A deluge system is the type used where fire could spread very fast, such as areas handling flammable liquids.", "S-12 guide ch 7.4"),
     ("F065", "SYS", "condition", "In a combined dry pipe and preaction system, if the heat detection fails the system still works as a standard dry pipe system.", "S-12 guide ch 7.3"),
     # SYS: non-automatic and compactor systems
-    ("F067", "SYS", "condition", "The pipes of a non-automatic sprinkler system are normally dry and get water when the Fire Department pumps into its connection.", "S-12 guide ch 7.5"),
+    ("F067", "SYS", "condition", "Non-automatic dry systems may be supplied through the Fire Department connection or, in some installations, by manually opening a water control valve.", "S-12 guide ch 7.5"),
     ("F068", "SYS", "definition", "Exterior exposure (window) sprinklers use open heads to form a water curtain on a building's outside walls.", "S-12 guide ch 7.5"),
     ("F069", "SYS", "role", "S-12 guide: the Certificate of Fitness holder draws the sketch of the compactor sprinkler system that is posted in the compactor room.", "S-12 guide ch 7.6"),
     ("F071", "SYS", "rule", "S-12 guide: a major defect in a compactor sprinkler system is reported to the FDNY dispatcher, the building owner and the Bureau of Fire Prevention.", "S-12 guide ch 7.6"),

@@ -81,3 +81,24 @@ used or reworded.
 ## Left out or not confirmed
 - Percent figures and single-study numbers (for example HCC risk in hemochromatosis cirrhosis, first-pass decline per year, GFR fall per decade) were read but not used as facts.
 - Not confirmed from a read source, so not used: cyproheptadine receptor subtype, abacavir HLA-B*5701, antiretroviral class list, Pneumocystis prophylaxis threshold (page gives 100, not 200), surrogate substituted-judgment term, therapeutic privilege, just culture, near-miss definition, nifedipine and ACE inhibitor use in pregnancy.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.cancer.gov/types/skin/research/dabrafenib-trametinib
+
+- MSD Manual Professional, Human Immunodeficiency Virus Infection, read 2026-12-21. https://www.msdmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv-infection/human-immunodeficiency-virus-hiv-infection
+  USMLE1-MUL-006
+
+- National Cancer Institute, Dabrafenib Plus Trametinib for Advanced Melanoma, read 2026-12-21. https://www.cancer.gov/types/skin/research/dabrafenib-trametinib
+  USMLE1-MSK-018
+
+- MSD Manual Professional, Vitamin B12 Deficiency, read 2026-12-21. https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency
+  USMLE1-MUL-015
+
+- MSD Manual Professional, Informed Consent, read 2026-12-21. https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/informed-consent
+  USMLE1-SOC-003
+
+- MSD Manual Professional, Consent and Surrogate Decision Making, read 2026-12-21. https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/consent-and-surrogate-decision-making
+  USMLE1-SOC-007

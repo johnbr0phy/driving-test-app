@@ -203,3 +203,10 @@ Rational Zero Theorem with its integer-coefficient condition (Ch. 5 Key Concepts
 Cut by the gate on 2026-12-12 and not brought back: counting and permutations (outside the
 outline), Pascal's Triangle row numbering, conic intersections, and below-level or repeated
 facts. The topic 'factorials and counting' is now 'factorials and binomial coefficients'.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+- OpenStax College Algebra 2e, read 2026-12-21. https://openstax.org/books/college-algebra-2e/pages/3-key-concepts
+  CLEPALG-FUN-033

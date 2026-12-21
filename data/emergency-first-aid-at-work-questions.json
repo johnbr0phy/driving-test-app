@@ -74,14 +74,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-ROL-006",
     "category": "ukefawRole",
-    "question": "An untrained appointed person is at an incident. Which task should they NOT do?",
-    "optionA": "Give the 999 call details",
-    "optionB": "Give CPR to the casualty",
-    "optionC": "Give out the first-aid box",
-    "optionD": "Give directions to the ambulance",
+    "question": "What first-aid training does HSE require for the role of appointed person alone?",
+    "optionA": "Emergency first aid at work",
+    "optionB": "No first-aid training",
+    "optionC": "Basic life support training",
+    "optionD": "First aid at work",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "HSE says appointed persons are not first aiders and should not attempt treatment they have not been trained in. Taking charge, calling 999 and looking after equipment are their duties."
+    "explanation": "HSE requires no first-aid training for this role. In a cardiac arrest, the UK guidelines call for ambulance handlers to give CPR instructions to all callers."
   },
   {
     "type": "UKEFAW",
@@ -396,14 +396,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-ASS-001",
     "category": "ukefawAssess",
-    "question": "In DR CABCDE, which check comes straight after the airway is opened?",
+    "question": "Which primary survey check comes between airway and circulation?",
     "optionA": "Breathing",
-    "optionB": "Circulation",
+    "optionB": "Exposure",
     "optionC": "Response",
     "optionD": "Disability",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The order is Danger, Response, Catastrophic bleeding, Airway, Breathing, Circulation, Disability, Exposure. Breathing is checked once the airway is open."
+    "explanation": "The EFAW primary survey puts breathing immediately after airway and before circulation."
   },
   {
     "type": "UKEFAW",
@@ -634,14 +634,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-ASS-018",
     "category": "ukefawAssess",
-    "question": "How many checks in DR CABCDE come before the airway is opened?",
-    "optionA": "Two",
-    "optionB": "Three",
-    "optionC": "Four",
-    "optionD": "Five",
+    "question": "In the EFAW primary survey, which checks come before airway, in order?",
+    "optionA": "Danger, catastrophic bleeding, response",
+    "optionB": "Danger, response, catastrophic bleeding",
+    "optionC": "Danger, response, circulation",
+    "optionD": "Danger, response, disability",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Danger, response and catastrophic bleeding all come before airway in DR CABCDE."
+    "explanation": "The survey starts with danger and response, then catastrophic bleeding. Circulation and disability come after airway and breathing."
   },
   {
     "type": "UKEFAW",
@@ -1222,14 +1222,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-CPR-032",
     "category": "ukefawCpr",
-    "question": "Which of these breathing patterns is normal and does NOT need CPR?",
-    "optionA": "Occasional deep gasps",
-    "optionB": "Slow, laboured breaths",
-    "optionC": "Rapid, noisy panting",
-    "optionD": "Regular, quiet breaths",
+    "question": "Which breathing patterns did the 2025 UK update highlight in athletes early in cardiac arrest?",
+    "optionA": "Slow or laboured breathing",
+    "optionB": "Near-normal or slow breathing",
+    "optionC": "Laboured breathing or panting",
+    "optionD": "Near-normal breathing or panting",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Gasping, slow laboured breathing and panting are signs of cardiac arrest. Regular, quiet breathing is normal."
+    "explanation": "Athletes can appear to breathe almost normally or pant early in cardiac arrest. UK guidance calls for a 999 call for anyone unresponsive, with breathing assessed while the call connects."
   },
   {
     "type": "UKEFAW",
@@ -1320,14 +1320,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-CPR-039",
     "category": "ukefawCpr",
-    "question": "Which service shows the public where registered AEDs are on a map?",
-    "optionA": "NHS App",
-    "optionB": "What3words",
+    "question": "Which public map of local AEDs does the 2025 UK adult life support guidance name?",
+    "optionA": "AED Locator UK",
+    "optionB": "Defib Tracker",
     "optionC": "Defib Finder",
-    "optionD": "Find My Device",
+    "optionD": "HeartSafe Map",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The 2025 UK guidelines name Defib Finder as a way to see registered AEDs."
+    "explanation": "The guidance names Defib Finder as the public tool for locating AEDs registered on The Circuit."
   },
   {
     "type": "UKEFAW",
@@ -1558,14 +1558,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-REC-016",
     "category": "ukefawRecovery",
-    "question": "A colleague with no known seizure pattern is fitting. When should you call 999?",
+    "question": "A colleague with epilepsy has had seizures before. Their usual duration is unknown. What time threshold does the NHS give for calling 999?",
     "optionA": "If it lasts over 2 minutes",
     "optionB": "If it lasts over 10 minutes",
     "optionC": "If it lasts over 30 minutes",
     "optionD": "If it lasts over 5 minutes",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The NHS says to call 999 if a seizure lasts more than 5 minutes when you do not know how long their seizures usually last."
+    "explanation": "The NHS threshold is over 5 minutes when usual duration is unknown. A first seizure or a seizure lasting longer than usual is a separate reason to call 999."
   },
   {
     "type": "UKEFAW",
@@ -2384,14 +2384,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-SHK-007",
     "category": "ukefawShock",
-    "question": "Why cover a casualty in shock with a coat or blanket?",
-    "optionA": "To raise their blood pressure",
-    "optionB": "To slow their breathing",
-    "optionC": "To keep them warm",
-    "optionD": "To stop them moving",
+    "question": "Two blankets are available for a casualty in shock on cold ground. Where does St John Ambulance suggest using them?",
+    "optionA": "Both underneath for insulation",
+    "optionB": "Both over the body in layers",
+    "optionC": "One underneath and one over them",
+    "optionD": "One under the legs and one over them",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Keeping the casualty warm is part of the EFAW treatment for shock."
+    "explanation": "St John Ambulance suggests a blanket underneath for protection from cold ground and another covering the casualty for warmth."
   },
   {
     "type": "UKEFAW",
@@ -2566,14 +2566,14 @@
     "state": "ALL",
     "questionId": "UKEFAW-MIN-008",
     "category": "ukefawMinor",
-    "question": "How should someone breathe while pinching their nose for a nosebleed?",
-    "optionA": "Through the nose",
-    "optionB": "By holding their breath",
-    "optionC": "In short sniffs",
-    "optionD": "Through the mouth",
+    "question": "What mouth position and breathing route does the NHS advise during a nosebleed?",
+    "optionA": "Mouth closed, breathe through the nose",
+    "optionB": "Mouth open, breathe through the nose",
+    "optionC": "Mouth closed except to breathe out",
+    "optionD": "Mouth open, breathe through it",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The casualty breathes through the mouth while the nose is pinched."
+    "explanation": "NHS guidance pairs an open mouth with mouth breathing while the nose is pinched."
   },
   {
     "type": "UKEFAW",

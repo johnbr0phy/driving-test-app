@@ -746,14 +746,14 @@
     "state": "ALL",
     "questionId": "S12-SYS-014",
     "category": "fdnys12Systems",
-    "question": "A fire starts below a preaction sprinkler system. Which of these happens first?",
+    "question": "In the basic preaction sequence shown in FDNY section 7.3, what happens first during a fire?",
     "optionA": "Heat opens a sprinkler head",
     "optionB": "Detection system opens the valve",
     "optionC": "Water discharges onto the fire",
     "optionD": "Air escapes from an open head",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The fire detection system opens the preaction valve before any head opens. In a dry pipe system the head opens first."
+    "explanation": "In this sequence the fire detection system trips the preaction valve before any sprinkler head opens."
   },
   {
     "type": "FDNYS12",
@@ -844,14 +844,14 @@
     "state": "ALL",
     "questionId": "S12-SYS-021",
     "category": "fdnys12Systems",
-    "question": "The pipes of a non-automatic sprinkler system are normally dry. How does water get into them?",
-    "optionA": "Pumped in by the Fire Department",
-    "optionB": "Released when a head opens",
-    "optionC": "Released by a smoke detector",
-    "optionD": "Let in when air pressure drops",
+    "question": "Which supply methods does FDNY list for non-automatic dry sprinkler systems?",
+    "optionA": "Fire Department connection or manual valve",
+    "optionB": "Fire Department connection or dry pipe valve",
+    "optionC": "Manual valve or preaction valve",
+    "optionD": "Dry pipe valve or preaction valve",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The Fire Department pumps water into the system's connection. The other options describe automatic systems."
+    "explanation": "They pump through the Fire Department connection. Some installations instead admit water through a manually operated control valve."
   },
   {
     "type": "FDNYS12",
@@ -2048,14 +2048,14 @@
     "state": "ALL",
     "questionId": "S12-ITM-003",
     "category": "fdnys12Testing",
-    "question": "Sprinklers over a process line are unsafe to reach while it runs. When are they inspected?",
-    "optionA": "At the five-year pipe check",
-    "optionB": "Once a year, while it runs",
-    "optionC": "At each scheduled shutdown",
-    "optionD": "After each process alarm",
+    "question": "A process makes its sprinklers unsafe to inspect while running. Which shutdowns require inspection?",
+    "optionA": "First shutdown each year",
+    "optionB": "Last shutdown each year",
+    "optionC": "Every scheduled shutdown",
+    "optionD": "First shutdown after repairs",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Sprinklers and pipe that process operations make unsafe to reach are inspected at each scheduled shutdown."
+    "explanation": "Inspect the inaccessible sprinklers during each scheduled shutdown, even when several shutdowns occur in one year."
   },
   {
     "type": "FDNYS12",
@@ -2076,14 +2076,14 @@
     "state": "ALL",
     "questionId": "S12-ITM-005",
     "category": "fdnys12Testing",
-    "question": "Sprinkler heads sit too far below a hung ceiling. What does this point to?",
-    "optionA": "Hanger fault above the ceiling",
-    "optionB": "Pressure too high in the branch line",
-    "optionC": "Wrong temperature rating for the ceiling",
-    "optionD": "Obstruction inside the pipe",
+    "question": "Several sprinklers project too far below a suspended ceiling. What does the FDNY guide specifically tell inspectors to investigate?",
+    "optionA": "Missing or defective pipe supports",
+    "optionB": "Excessively long sprinkler drops",
+    "optionC": "Changes in ceiling elevation",
+    "optionD": "Incorrect sprinkler frame lengths",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Heads too far above or below a hung ceiling point to a possible hanger fault above it."
+    "explanation": "Investigate the hangers and supports above the ceiling. Head position alone does not establish the cause."
   },
   {
     "type": "FDNYS12",

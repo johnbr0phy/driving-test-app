@@ -140,10 +140,10 @@ Q = [
         'F021 F-02 p. 20',
     ),
     (
-        'Diaz patrols until noon. Lee takes over after lunch. Who signs for the morning inspections?',
-        'Diaz',
-        ['Lee', 'Shift supervisor', 'Building owner'],
-        "The fire guard who conducted the patrol signs the record. A supervisor's assignment of the route does not replace the guard's signature.",
+        'Who must sign a shelter fire watch record for a completed round?',
+        'Guard who made the round',
+        ['Guard who takes the next shift', 'Coordinator who assigned the patrol', 'Manager who reviewed the log'],
+        "The record needs the patrolling guard's name, certificate number, date and signature.",
         'F022 F-02 p. 20',
     ),
     (

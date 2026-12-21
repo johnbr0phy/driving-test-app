@@ -1054,14 +1054,14 @@
     "state": "ALL",
     "questionId": "UKCPC2-TAC-016",
     "category": "ukcpc2Tacho",
-    "question": "A woman moves midday to a lorry whose analogue tachograph cannot take her first chart. What must she do?",
-    "optionA": "Keep using her first chart",
-    "optionB": "Note the change on her first chart",
-    "optionC": "Use her driver card in it",
-    "optionD": "Use a new chart in it",
+    "question": "A driver runs out of space for vehicle changes on an analogue chart after switching lorries. What must she do?",
+    "optionA": "Attach a handwritten list to the chart",
+    "optionB": "Record the changes on a printout",
+    "optionC": "Enter the rest in a daily logbook",
+    "optionD": "Start a second chart",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Changing to a vehicle with an incompatible tachograph is one of the cases where the driver starts a second chart."
+    "explanation": "If the details of all the vehicle changes will not fit on one chart, the driver must use a second chart within the same 24 hours."
   },
   {
     "type": "UKCPC2",
@@ -1222,14 +1222,14 @@
     "state": "ALL",
     "questionId": "UKCPC2-TAC-028",
     "category": "ukcpc2Tacho",
-    "question": "A man's daily rest is broken to board a ferry, under the assimilated rules. What does he select on the tachograph?",
-    "optionA": "Ferry mode with availability",
-    "optionB": "Rest mode on its own",
-    "optionC": "Availability on its own",
+    "question": "A driver interrupts daily rest to board a train under the assimilated rules. How is the resumed rest recorded?",
+    "optionA": "Rest mode alone",
+    "optionB": "Ferry mode with availability",
+    "optionC": "Ferry mode alone",
     "optionD": "Ferry mode with rest",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "When a ferry or train interrupts a rest under the assimilated rules, the driver selects ferry mode as well as rest mode."
+    "explanation": "The ferry setting also applies to train journeys under this exception. Select it in addition to rest mode."
   },
   {
     "type": "UKCPC2",
@@ -2272,14 +2272,14 @@
     "state": "ALL",
     "questionId": "UKCPC2-LDS-007",
     "category": "ukcpc2Loads",
-    "question": "A DVSA examiner finds that a woman's load is insecure. What can her lorry get straight away?",
-    "optionA": "Delayed prohibition",
-    "optionB": "Written advice only",
-    "optionC": "Immediate prohibition",
-    "optionD": "Referral to the operator only",
+    "question": "A loose load threatens passing traffic. DVSA issues an immediate prohibition. How long does DVSA usually allow for repairs before immobilisation?",
+    "optionA": "Half an hour",
+    "optionB": "Two hours",
+    "optionC": "One hour",
+    "optionD": "Four hours",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An insecure load can get an immediate prohibition, and the vehicle can be immobilised if it is not fixed."
+    "explanation": "The journey cannot continue until the load is safe. If the defect is still unresolved after a reasonable time, usually one hour from the prohibition, DVSA may immobilise the lorry."
   },
   {
     "type": "UKCPC2",
@@ -2636,14 +2636,14 @@
     "state": "ALL",
     "questionId": "UKCPC2-FIT-005",
     "category": "ukcpc2Fitness",
-    "question": "A man learns he has a condition likely to affect his driving for a year. Per DVLA, what must he do?",
-    "optionA": "Tell DVLA",
-    "optionB": "Tell DVSA",
-    "optionC": "Tell only his employer",
-    "optionD": "Wait until his renewal",
+    "question": "A GB driver develops an illness likely to affect safe driving for a year. Which authority must they notify?",
+    "optionA": "DVLA",
+    "optionB": "DVSA",
+    "optionC": "Traffic Commissioner",
+    "optionD": "Health and Safety Executive",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A driver must tell DVLA about an illness or injury likely to affect safe driving. Only some short-term conditions not expected to last beyond 3 months are exempt, and a year-long condition is not one of them."
+    "explanation": "The driver must notify DVLA. The exception for some short-term conditions does not cover an illness expected to last a year."
   },
   {
     "type": "UKCPC2",
@@ -2776,14 +2776,14 @@
     "state": "ALL",
     "questionId": "UKCPC2-FIT-015",
     "category": "ukcpc2Fitness",
-    "question": "A woman plans to drive lorries professionally in France. Which kind of course should she leave out of her periodic training?",
-    "optionA": "Drivers' hours courses",
-    "optionB": "First aid courses",
-    "optionC": "National courses",
-    "optionD": "Fuel-saving courses",
+    "question": "A GB driver wants an International Driver CPC. How can she keep National courses off her training total?",
+    "optionA": "Ask the operator to delete the hours",
+    "optionB": "Exclude them at the next licence renewal",
+    "optionC": "Opt out in the training hours service",
+    "optionD": "Decline the National card when issued",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A National course among the 35 hours gives a National Driver CPC, which is not valid for professional driving in Europe."
+    "explanation": "Use the periodic training hours service to opt out of counting National courses. All 35 hours must be International training."
   },
   {
     "type": "UKCPC2",

@@ -1,0 +1,69 @@
+{
+  "bank": "data/fnp-questions.json",
+  "sources": "tools/next100/fnp/sources.md",
+  "items": {
+    "FNP-HIS-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.aafp.org/pubs/afp/issues/2021/0900/p253.html",
+          "edition": "AAFP Alcohol Withdrawal Syndrome: Outpatient Management, 2021",
+          "locator": "Mild symptoms, risk factors",
+          "quote": "Patients at minimal risk have none of the following factors: history of alcohol withdrawal–related delirium or seizures, multiple prior withdrawal episodes",
+          "claim": "A past withdrawal seizure or delirium raises the risk of complicated withdrawal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "149065c52e07c8f7f1f13ac92da79941a7c330fa7465b3322731d0b0aa803e65",
+        "reviewer": "independent-source-reader",
+        "reason": "AAFP specifically lists seizures or delirium related to previous withdrawal. Hallucinations alone are not listed as that historical factor, blackouts while drinking are distinct from withdrawal, and fever-related delirium lacks the required link.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aafp.org/pubs/afp/issues/2021/0900/p253.html": "caa57a2481c2f299e3fb88d601bdd00a04ffd031b9b762f1fcf08ddd59f17e18"
+      }
+    },
+    "FNP-PEX-002": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.aafp.org/pubs/afp/issues/2023/0200/acute-otitis-externa.html",
+          "edition": "AAFP Acute Otitis Externa: Rapid Evidence Review, 2023",
+          "locator": "Diagnostic criteria",
+          "quote": "Signs of canal inflammation Pinna or tragus tenderness on movement or Diffuse canal edema or redness",
+          "claim": "Tragal tenderness and swelling of the ear canal support otitis externa. Middle ear fluid without tragal or pinna tenderness points to otitis media."
+        },
+        {
+          "url": "https://www.aafp.org/pubs/afp/issues/2023/0200/acute-otitis-externa.html",
+          "edition": "AAFP Acute Otitis Externa: Rapid Evidence Review, 2023",
+          "locator": "Table 4",
+          "quote": "Acute otitis media Presence of middle ear effusion, no tragal or pinnal tenderness",
+          "claim": "Tragal tenderness and swelling of the ear canal support otitis externa. Middle ear fluid without tragal or pinna tenderness points to otitis media."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1724f12978fe4a6055c944bbdf7309bdbe2755d8ce25431892e47cb31b3b55d5",
+        "reviewer": "independent-source-reader",
+        "reason": "Tragal tenderness and canal oedema are both signs of external canal inflammation. Effusion with tenderness mixes signs, effusion without pinna tenderness favours middle ear disease and a normal canal with no tenderness supplies neither external sign.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.aafp.org/pubs/afp/issues/2023/0200/acute-otitis-externa.html": "5bb3b16ca1dbbecaac49811721fd745f76f3be1e48d16ebbc898715871739b35"
+      }
+    }
+  }
+}

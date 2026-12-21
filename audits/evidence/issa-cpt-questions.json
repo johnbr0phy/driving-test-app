@@ -1,0 +1,174 @@
+{
+  "bank": "data/issa-cpt-questions.json",
+  "sources": "tools/next100/issacpt/sources.md",
+  "items": {
+    "ISSA-ASM-021": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf",
+          "edition": "NHLBI Are You at a Healthy Weight?",
+          "locator": "PDF p. 2, What can BMI tell me about my health?",
+          "quote": "It’s based on height and weight but doesn’t take into account your muscle mass, bone density, or body composition.",
+          "claim": "BMI uses total weight relative to height, so a kilogram of muscle counts as much as a kilogram of fat. It cannot distinguish lean mass from fat mass."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f273d0b53110e9bdaf6e595c9b90b51ca52b60f812bfda3dbe6d4f5e353e765",
+        "reviewer": "independent-source-reader",
+        "reason": "NHLBI states that BMI uses height and weight without adjusting for composition. Equal mass therefore contributes equally, excluding either tissue discount and complete exclusion of muscle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf": "090cf47a109d8d31a1609fd1c48ba0dd827b460071be081ce44dd1e1dca9e3ba"
+      }
+    },
+    "ISSA-NUT-027": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give",
+          "edition": "ISSA What Nutrition Advice Can a Personal Trainer Give?",
+          "locator": "State rules",
+          "quote": "No state laws, so anyone can legally give nutritional advice No state laws, but there are restrictions as to when you can use titles such as dietitian or nutritionist Certification is required to provide nutrition advice Licensure by a state agency is required to act as a personal trainer and nutritionist",
+          "claim": "The restriction covers the job title. In the other regulated categories ISSA describes, giving the advice itself requires a credential."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4adb3f8205370940eeabc73383b61145ed060f446384a7b015ef88e29b80e33",
+        "reviewer": "independent-source-reader",
+        "reason": "The ISSA categories distinguish restrictions on a professional title from credentials required for practice. Neither certification nor licensure is required in this case, and the title restriction precludes the unrestricted category.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give": "c61849c6b5f9464e057442cda26e5af034afe3269996fbe88f4dd95a8fadde3d"
+      }
+    },
+    "ISSA-PRG-037": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+          "edition": "Physical Activity Guidelines for Americans, second edition",
+          "locator": "Key guidelines for adults, p. 56",
+          "quote": "Additional health benefits are gained by engaging in physical activity beyond the equivalent of 300 minutes (5 hours) of moderate-intensity physical activity a week.",
+          "claim": "The guidelines describe additional health gains beyond the equivalent of 300 minutes of moderate activity per week."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9e9b4d3023134004d54f65e1904669ca2b931aac7f958533f1b72e3a93773b5c",
+        "reviewer": "independent-source-reader",
+        "reason": "The adult guidelines explicitly place additional gains beyond 300 moderate minutes per week. Neither 150 nor 200 is that upper benchmark, and 75 minutes corresponds to the lower vigorous guideline.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf": "0147d4dfc5ae76613a8b8d9d1c95244477527989f1d841845866ae5b5340cda5"
+      }
+    },
+    "ISSA-PRO-011": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach",
+          "edition": "ISSA What Is the Scope of Practice for a Health Coach?",
+          "locator": "Health coach best practices",
+          "quote": "They use health coach best practices such as motivational interviewing to help clients find their intrinsic motivation.",
+          "claim": "The coach helps clients identify what drives them to change from within."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80d52eb41cd1de293e4d58d4b72d342112b21aef894a67656bf8fe2382aa47c9",
+        "reviewer": "independent-source-reader",
+        "reason": "ISSA identifies intrinsic motivation as the aim, making the client's reasons the target. External rewards, coach-directed goals and a compliance promise each omit that internal motivation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach": "e99eadaef32cfa3d8f7266231146fd0c3b2582697942e0ce747d142e8bf11156"
+      }
+    },
+    "ISSA-SPC-014": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf",
+          "edition": "American Diabetes Association, Hypoglycemia in Diabetes, 2023",
+          "locator": "PDF p. 1, 15-15 rule",
+          "quote": "Have 15 grams of fast-acting carbohydrates, recheck in 15 minutes",
+          "claim": "The recommended interval between taking fast-acting carbohydrate and rechecking blood sugar is 15 minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91da238baac017b398817894a56b0ea850c89f6b65ece9bb888c828d374ede4d",
+        "reviewer": "independent-source-reader",
+        "reason": "The ADA infographic specifies checking again 15 minutes after carbohydrate intake in a conscious person. Five minutes is earlier, while 30 and 60 delay the first check.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf": "84e2b99d818ccca0490ce1416eeb7cf1fa274805b8530f53a7a357e41e3488cf"
+      }
+    },
+    "ISSA-SPC-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf",
+          "edition": "American Diabetes Association, Hypoglycemia in Diabetes, 2023",
+          "locator": "PDF p. 1, 15-15 rule",
+          "quote": "Have 15 grams of fast-acting carbohydrates, recheck in 15 minutes",
+          "claim": "The standard initial amount for an alert adult is 15 grams of fast-acting carbohydrate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8df1b9f7a9d267b5b38df1a2c1e3c22abc1213f0e99ea0f0c224248e89272c4",
+        "reviewer": "independent-source-reader",
+        "reason": "The ADA conscious-person rule starts with 15 grams of fast-acting carbohydrate. Five grams falls short and neither 30 nor 50 grams is its initial amount.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf": "84e2b99d818ccca0490ce1416eeb7cf1fa274805b8530f53a7a357e41e3488cf"
+      }
+    }
+  }
+}

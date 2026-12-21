@@ -46,7 +46,7 @@ FACTS = [
     ('F045', 'EXT', 'sequence', 'For a major chemical spill, call 911 immediately, notify the supervisor and follow first responder instructions.', 'F-02 p. 25'),
     ('F046', 'EXT', 'rule', 'Direct occupants to the nearest exit and identify stairways rather than using elevators in a fire.', 'F-02 p. 26'),
     ('F047', 'EXT', 'definition', 'Evacuation empties the building of all occupants, unlike relocation within the building.', 'F-02 p. 10'),
-    ('F048', 'EXT', 'rule', 'The preparedness plan covers relocation and sheltering in place as well as evacuation.', 'F-02 p. 10'),
+    ('F048', 'EXT', 'rule', 'FDNY also calls the emergency preparedness plan the fire safety and evacuation plan or the emergency action plan.', 'F-02 p. 10'),
     ('F049', 'SYS', 'condition', 'Elevator lobby smoke detectors recall cars to a designated landing.', 'F-02 p. 27'),
     ('F050', 'SYS', 'condition', 'Duct smoke detectors sample HVAC air and shut the fan down on activation.', 'F-02 p. 27'),
     ('F051', 'SYS', 'rule', 'Only S-97 or S-98 holders perform the six-month smoke detector cleaning and maintenance described in F-02.', 'F-02 p. 27'),

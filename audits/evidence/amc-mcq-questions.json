@@ -1,0 +1,62 @@
+{
+  "bank": "data/amc-mcq-questions.json",
+  "sources": "tools/next100/amccat/sources.md",
+  "items": {
+    "AMCCAT-CHD-005": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vaccinations.pdf?thn=0",
+          "edition": "King Edward Memorial Hospital, Western Australia, Vaccinations",
+          "locator": "p. 10, hepatitis B key points 1 to 3",
+          "quote": "All neonates should be offered hepatitis B vaccination. 2. The birth dose should be given when the neonate is physiologically stable, preferably within 24 hours of birth.1 3. The first birth dose of hepatitis B vaccine should not be delayed beyond 7 days of birth.",
+          "claim": "The preferred window is the first 24 hours for a stable newborn. Seven days is the outer limit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "abc5fc8d1516e753f55c05c5395d0cac0e756775b369d4795adc50994efa4cf3",
+        "reviewer": "independent-source-reader",
+        "reason": "The Western Australian neonatal guideline agrees with the national handbook on vaccination once stable, preferably in the first 24 hours. Forty-eight and 72 hours miss that target. Seven days is the outer limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vaccinations.pdf?thn=0": "5328ba48775e4bf8d7e32b383e737276a9e69f4c066b8b1f4d050b79d36312f4"
+      }
+    },
+    "AMCCAT-POP-010": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.healthdirect.gov.au/cervical-screening-test",
+          "edition": "Healthdirect Australia, Cervical screening test",
+          "locator": "Who should have a cervical screening test?",
+          "quote": "If you are aged 70 to 74 years, you will have an exit HPV test to determine if you can safely exit the screening program.",
+          "claim": "The program uses an HPV test at ages 70 to 74 to assess whether screening can safely end."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4116ae65861e2241e26f4bcbed5f377896a8b6e554453dca08fd6b5c6075cfd8",
+        "reviewer": "independent-source-reader",
+        "reason": "Healthdirect identifies the exit test as HPV testing at ages 70 to 74. A test at 65 to 69 is too early for routine exit, and a Pap smear is the wrong modality in either age band.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.healthdirect.gov.au/cervical-screening-test": "f4b6133feb05188f83efcfba5f72654b414bfc258d6e223ff72ffa266b3978b6"
+      }
+    }
+  }
+}

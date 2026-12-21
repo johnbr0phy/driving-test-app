@@ -1,0 +1,146 @@
+{
+  "bank": "data/uk-cpc-case-studies-questions.json",
+  "sources": "tools/next100/ukcpc2/sources.md",
+  "items": {
+    "UKCPC2-FIT-005": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/guidance/general-information-assessing-fitness-to-drive",
+          "edition": "DVLA, Assessing fitness to drive",
+          "locator": "DVLA notification by drivers or healthcare professionals",
+          "quote": "Applicants and licence holders have a legal duty to: notify DVLA of any injury or illness that would have a likely impact on safe driving ability (except some short-term conditions that are unlikely to continue beyond 3 months, as set out in this guide)",
+          "claim": "The driver must notify DVLA. The exception for some short-term conditions does not cover an illness expected to last a year."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "89e23f9c589ebd7462f1ab298bac6b8c2fecc6e1d58c32e4b35d1100b7a3f245",
+        "reviewer": "independent-source-reader",
+        "reason": "GB licensing guidance names DVLA as recipient of a driver's health notification. A year exceeds the short-term exception. Neither DVSA, the Traffic Commissioner nor HSE is the named licensing authority for this duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/guidance/general-information-assessing-fitness-to-drive": "db087486764c6474365ef60a0cbc5a49eeba5ef5046fd2389d25b63735d842d8"
+      }
+    },
+    "UKCPC2-FIT-015": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/driver-cpc-training/how-much-training-you-need-to-do",
+          "edition": "GOV.UK, Driver CPC training",
+          "locator": "Driving in the UK and Europe",
+          "quote": "You must complete 35 hours of only International Driver CPC training courses. If you include any National training courses, you will get a National Driver CPC and will not be able to drive professionally in Europe. Use the check your Driver CPC periodic training hours service to ‘opt out’ and stop any National courses counting towards your training hours.",
+          "claim": "Use the periodic training hours service to opt out of counting National courses. All 35 hours must be International training."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2e4750a737da8808f4636a95075497939bcd27e9db96235ec02ca7219697c893",
+        "reviewer": "independent-source-reader",
+        "reason": "GOV.UK requires all 35 hours to be International and provides an opt-out in the hours service. Operator deletion and licence renewal are not the prescribed process, and by card issue the counted International hours cannot be reused.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/driver-cpc-training/how-much-training-you-need-to-do": "6b89c5da948fe07f2d04c50e740234f7983f92535d0162ead08714efe01ccd31"
+      }
+    },
+    "UKCPC2-LDS-007": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://Www.Gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/1-responsibility-for-load-security",
+          "edition": "DVSA, Securing loads on HGVs and goods vehicles",
+          "locator": "Defects that put people at immediate risk",
+          "quote": "If the police officer or DVSA examiner finds defects that put you or others in immediate danger, they can issue an immediate prohibition. This means: you will not be able to continue the journey until the vehicle is made safe you may be given a fixed penalty notice or traffic offence report – this could be a fine or points on your driving licence If the defects cannot be fixed within a reasonable time period (usually one hour after the prohibition was issued), the officer or examiner may immobilise your vehicle.",
+          "claim": "The journey cannot continue until the load is safe. If the defect is still unresolved after a reasonable time, usually one hour from the prohibition, DVSA may immobilise the lorry."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92dbba8fa9300f10ebc3f63deaf90d29b9a762f2b75413bde88f39f80d450879",
+        "reviewer": "independent-source-reader",
+        "reason": "DVSA stops travel until the defect is safe and gives one hour after prohibition as the usual repair window before possible immobilisation. Half an hour is shorter and neither two nor four hours is its stated norm.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://Www.Gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/1-responsibility-for-load-security": "b8f9a1b62274bfccaa103c9f9f983dfb573860cb7f8488d889478682f39c2a41"
+      }
+    },
+    "UKCPC2-TAC-016": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules",
+          "edition": "DVSA, Drivers’ hours and tachographs: goods vehicles, section 4",
+          "locator": "Analogue tachographs",
+          "quote": "use a second chart if a chart is damaged while in use and attach this one to the first chart on completion - there are other occasions when use of a second chart in a 24-hour period is unavoidable, namely when a driver changes to a vehicle with an incompatible tachograph to the chart in use or they change vehicle so many times that all the details cannot be accommodated on one chart",
+          "claim": "If the details of all the vehicle changes will not fit on one chart, the driver must use a second chart within the same 24 hours."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "232c8617f8894d5e5d82b5d0cbbaec71b43311bf7a2f36fbd37f4d685762470f",
+        "reviewer": "independent-source-reader",
+        "reason": "DVSA expressly calls for a second analogue chart when the day's vehicle changes exceed the available space. A handwritten attachment, printout or logbook entry cannot replace that chart.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules": "e3ea636d5d74af0a3115ec4810556118a4989c53132c1c0a78d9d2e3199536e6"
+      }
+    },
+    "UKCPC2-TAC-028": {
+      "author": "writer-5",
+      "citations": [
+        {
+          "url": "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules",
+          "edition": "DVSA, Drivers’ hours and tachographs: goods vehicles, section 4",
+          "locator": "Digital and smart tachographs",
+          "quote": "when using the derogation to interrupt rest on journeys involving a ferry or train, the ferry mode must be selected in addition to the rest mode (assimilated rules only)",
+          "claim": "The ferry setting also applies to train journeys under this exception. Select it in addition to rest mode."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24440ace787b524a4aad034255c75991212a8785687d5c089a805eaf1dc43b54",
+        "reviewer": "independent-source-reader",
+        "reason": "The assimilated rules explicitly cover train as well as ferry interruptions and require ferry mode in addition to rest. Each setting alone omits one required indication and availability would misclassify the resumed rest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules": "e3ea636d5d74af0a3115ec4810556118a4989c53132c1c0a78d9d2e3199536e6"
+      }
+    }
+  }
+}

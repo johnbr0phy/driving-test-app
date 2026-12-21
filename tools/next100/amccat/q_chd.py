@@ -26,9 +26,9 @@ Q = [
      "HBIG and vaccine at birth", ["HBIG and vaccine at 6 weeks", "Vaccine alone at birth", "Vaccine alone at 6 weeks"],
      "The Australian Immunisation Handbook gives hepatitis B immunoglobulin 100 IU IM, ideally within 12 hours of birth, as well as the vaccine birth dose, ideally within 24 hours. Both are given in separate thighs.",
      S("F404")),
-    ("A healthy term newborn's mother is hepatitis B negative. Per the Australian Immunisation Handbook, when is the hepatitis B birth dose given?",
-     "Ideally within 24 hours", ["Ideally at 6 weeks", "Ideally at 2 months", "Ideally at 12 months"],
-     "The Australian Immunisation Handbook gives the hepatitis B birth dose ideally within 24 hours of birth and no later than 7 days.",
+    ('For a stable term newborn of an HBsAg-negative mother, what is the preferred Australian hepatitis B vaccination window?',
+     'Within 24 hours of birth', ['Within 48 hours of birth', 'Within 72 hours of birth', 'Within 7 days of birth'],
+     'The preferred window is the first 24 hours for a stable newborn. Seven days is the outer limit.',
      S("F405")),
     # child respiratory illness
     ("A 4-month-old with bronchiolitis has SpO2 92% on air and feeds well. Per RCH guidelines, is oxygen started?",

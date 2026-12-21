@@ -1,0 +1,153 @@
+{
+  "bank": "data/usmle-step-1-questions.json",
+  "sources": "tools/next100/usmle1/sources.md",
+  "items": {
+    "USMLE1-MUL-006": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.msdmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv-infection/human-immunodeficiency-virus-hiv-infection",
+          "edition": "MSD Manual Professional, Human Immunodeficiency Virus Infection",
+          "locator": "CD4 counts and infection risk",
+          "quote": "CD4 count < 200 cells/mcL: Increased risk of Pneumocystis jirovecii pneumonia, toxoplasmic encephalitis, and cryptococcal meningitis CD4 count < 50 cells/mcL: Increased risk of cytomegalovirus (CMV) and Mycobacterium avium complex (MAC) infections",
+          "claim": "The MSD Manual associates a count below 50 cells/mcL with increased risk of Mycobacterium avium complex. It groups the other three infections at the higher threshold of 200 cells/mcL."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92a3c1ec6702f00a3b62b6220a44aecd0eace9d8e8f42953ae587a10a89fb897",
+        "reviewer": "independent-source-reader",
+        "reason": "The MSD risk table puts Mycobacterium avium complex below about 50 cells/mcL. It groups Pneumocystis pneumonia, toxoplasmic encephalitis and cryptococcal meningitis under 200. The distinction concerns risk, not a diagnostic cutoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.msdmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv-infection/human-immunodeficiency-virus-hiv-infection": "729889ce0faa1c8497e85287920d856c95dbfa344739e88d68256c0b95a6f278"
+      }
+    },
+    "USMLE1-MSK-018": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.cancer.gov/types/skin/research/dabrafenib-trametinib",
+          "edition": "National Cancer Institute, Dabrafenib Plus Trametinib for Advanced Melanoma",
+          "locator": "Summary and phase III trials",
+          "quote": "dabrafenib (Tafinlar®), a BRAF inhibitor, plus trametinib (Mekinist®), a MEK inhibitor",
+          "claim": "Dabrafenib inhibits BRAF and trametinib inhibits MEK. This combination was studied in metastatic melanoma with BRAF V600 mutations."
+        },
+        {
+          "url": "https://www.cancer.gov/types/skin/research/dabrafenib-trametinib",
+          "edition": "National Cancer Institute, Dabrafenib Plus Trametinib for Advanced Melanoma",
+          "locator": "Trial led by Caroline Robert",
+          "quote": "704 patients with metastatic melanoma bearing a BRAF V600 mutation were randomly assigned to receive either a combination of dabrafenib plus trametinib or vemurafenib alone.",
+          "claim": "Dabrafenib inhibits BRAF and trametinib inhibits MEK. This combination was studied in metastatic melanoma with BRAF V600 mutations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1f2f658fbea39e45416962e57c5e1a782b9b1c4f0b53a1c55b54ba5cd96ac4b4",
+        "reviewer": "independent-source-reader",
+        "reason": "NCI identifies dabrafenib as the BRAF inhibitor and trametinib as the MEK inhibitor and confirms the metastatic BRAF V600 trial. Reversing the drugs or substituting EGFR or ERK as the second target conflicts with those identifications.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.cancer.gov/types/skin/research/dabrafenib-trametinib": "3dd66be726b32e2daaa939c55fc364f45e439d94597070640aecfe47d3841aab"
+      }
+    },
+    "USMLE1-MUL-015": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency",
+          "edition": "MSD Manual Professional, Vitamin B12 Deficiency",
+          "locator": "Vitamin B12 storage",
+          "quote": "Liver vitamin B12 stores can normally sustain physiologic needs for 3 to 5 years if B12 intake stops",
+          "claim": "In an adult with normal absorption and stores, the liver can supply enough vitamin B12 for 3 to 5 years after intake stops."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a45e9317a45c75b029fd5f1629d3d9824b381a7f7619fe89df5fda4176d82b6",
+        "reviewer": "independent-source-reader",
+        "reason": "The professional manual gives three to five years with normal liver reserves. Months fit absent enterohepatic reabsorption, which the scenario excludes. Weeks are too short and eight to ten years exceeds the stated range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-b12-deficiency": "415f2d658d0395d52ba662d4954444cbdb78a56aba23e2fde7896a92e447645b"
+      }
+    },
+    "USMLE1-SOC-003": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/informed-consent",
+          "edition": "MSD Manual Professional, Informed Consent",
+          "locator": "Refusal of treatment",
+          "quote": "A patient’s refusal of treatment is not considered to be attempted suicide or evidence by itself of diminished capacity, nor is the health care professional's compliance with the patient’s refusal legally considered physician-assisted suicide. Rather, the subsequent death is considered legally to be a natural consequence of the disease process itself. A refusal of care, if puzzling, should prompt the health care professional to initiate further discussion. If the patient's capacity seems questionable, such capacity should be assessed, but assessment should not be done or sought solely because the patient is refusing treatment.",
+          "claim": "An unexpected refusal calls for discussion. Refusal by itself does not establish diminished capacity or attempted suicide."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b899e9382afef1aaab73aea87bbd9b7938a90ebafb0608ec4012db4f9b6dac5f",
+        "reviewer": "independent-source-reader",
+        "reason": "The consent guidance calls for discussion of a puzzling refusal. Refusal alone establishes neither attempted suicide nor impaired capacity, so it supplies no indication for those evaluations or for replacing the capable adult with a surrogate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/informed-consent": "312b3eb6ec79cebae0de28f98cd47b55d71d30637b3461a9ce2add1d60e9735e"
+      }
+    },
+    "USMLE1-SOC-007": {
+      "author": "writer-2",
+      "citations": [
+        {
+          "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/consent-and-surrogate-decision-making",
+          "edition": "MSD Manual Professional, Consent and Surrogate Decision Making",
+          "locator": "Children",
+          "quote": "First, emancipated minors can consent to all medical treatments on their own behalf. Second, in most states, minors can consent to certain medical treatments (eg, treatment of sexually transmitted infections, prescriptions for birth control, treatment of drug and substance use, mental health treatment) without parental permission. Individual state law must be consulted.",
+          "claim": "An emancipated minor can generally consent to medical treatment independently. The rules for other minors seeking contraception depend on state law."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "730ba322a1290fa0d65938b5bce575e9e396333febe4ccb8e816fdafa5c61703",
+        "reviewer": "independent-source-reader",
+        "reason": "Emancipation permits independent treatment consent under the manual's general US rule. Neither parental consent alone nor an additional parent or judge is required. The separate treatment exceptions for other minors vary by state.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-21",
+      "documents": {
+        "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/consent-and-surrogate-decision-making": "bfafcdfc9d0429d40c3c1d21760c86c8c77d76a6080ad9e13e009a21de2c8f55"
+      }
+    }
+  }
+}

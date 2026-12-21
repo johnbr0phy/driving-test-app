@@ -140,7 +140,7 @@ GROUPS = [
     ("SPC", "diabetes and low blood sugar", [
         ("number", "CDC: a blood sugar below 70 mg/dL is low.", "CDC low blood sugar treatment 2024"),
         ("number", "CDC: a blood sugar below 55 mg/dL is severely low.", "CDC low blood sugar treatment 2024"),
-        ("sequence", "CDC 15-15 rule: take 15 grams of fast carbohydrate, wait 15 minutes, then recheck blood sugar.", "CDC low blood sugar treatment 2024"),
+        ("sequence", "Take 15 grams of fast carbohydrate, wait 15 minutes, then recheck blood sugar.", "CDC low blood sugar treatment 2024; ADA Hypoglycemia in Diabetes 2023"),
         ("rule", "CDC: if blood sugar is still below 70 mg/dL on the recheck, take another 15 grams of carbohydrate.", "CDC low blood sugar treatment 2024"),
         None,  # F099 cut by the fact gate (r1)
         ("number", "CDC: 4 ounces (half a cup) of juice or regular, non-diet soda gives about 15 grams of carbohydrate.", "CDC low blood sugar treatment 2024"),

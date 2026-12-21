@@ -914,14 +914,14 @@
     "state": "ALL",
     "questionId": "USMLE1-MSK-018",
     "category": "usmle1Musculoskeletal",
-    "question": "A 58-year-old man has metastatic melanoma with a BRAF V600 mutation. Which drug combination targets his mutated pathway?",
-    "optionA": "PD-1 and CTLA-4 antibodies",
-    "optionB": "BRAF and MEK inhibitors",
-    "optionC": "Hedgehog pathway inhibitors",
-    "optionD": "EGFR and HER2 inhibitors",
+    "question": "A patient with metastatic melanoma receives dabrafenib and trametinib. Which targets do they inhibit, respectively?",
+    "optionA": "MEK and BRAF",
+    "optionB": "BRAF and MEK",
+    "optionC": "BRAF and EGFR",
+    "optionD": "MEK and ERK",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Melanomas with BRAF V600 mutations are treated with combined BRAF and MEK inhibitors; PD-1 and CTLA-4 antibodies are checkpoint inhibitors, not pathway blockers."
+    "explanation": "Dabrafenib inhibits BRAF and trametinib inhibits MEK. This combination was studied in metastatic melanoma with BRAF V600 mutations."
   },
   {
     "type": "USMLE1",
@@ -2202,14 +2202,14 @@
     "state": "ALL",
     "questionId": "USMLE1-MUL-006",
     "category": "usmle1Multisystem",
-    "question": "A 38-year-old man with HIV has a CD4 count of 40/mcL. Which infection becomes a risk only when the count falls below 50/mcL?",
+    "question": "In HIV, which infection has a classic CD4 risk threshold of 50 cells/mcL rather than 200?",
     "optionA": "Pneumocystis jirovecii pneumonia",
     "optionB": "Mycobacterium avium complex",
     "optionC": "Toxoplasmic encephalitis",
     "optionD": "Cryptococcal meningitis",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Below 200/mcL the risk of Pneumocystis, toxoplasmic encephalitis and cryptococcal meningitis rises, and below 50/mcL the risk of CMV and Mycobacterium avium complex."
+    "explanation": "The MSD Manual associates a count below 50 cells/mcL with increased risk of Mycobacterium avium complex. It groups the other three infections at the higher threshold of 200 cells/mcL."
   },
   {
     "type": "USMLE1",
@@ -2328,14 +2328,14 @@
     "state": "ALL",
     "questionId": "USMLE1-MUL-015",
     "category": "usmle1Multisystem",
-    "question": "A 40-year-old man starts a strict vegan diet. Why may B12 deficiency take years to appear?",
-    "optionA": "Liver stores last several months",
-    "optionB": "Gut bacteria supply enough B12",
-    "optionC": "Liver stores last 3 to 5 years",
-    "optionD": "Plant foods hold enough B12",
+    "question": "A healthy adult stops consuming vitamin B12. How long can normal liver stores usually meet the body's needs?",
+    "optionA": "3 to 5 weeks",
+    "optionB": "6 to 12 months",
+    "optionC": "3 to 5 years",
+    "optionD": "8 to 10 years",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Liver stores of vitamin B12 last 3 to 5 years, while liver folate stores last only several months."
+    "explanation": "In an adult with normal absorption and stores, the liver can supply enough vitamin B12 for 3 to 5 years after intake stops."
   },
   {
     "type": "USMLE1",
@@ -2608,14 +2608,14 @@
     "state": "ALL",
     "questionId": "USMLE1-SOC-003",
     "category": "usmle1Social",
-    "question": "A 60-year-old man with decision-making capacity refuses dialysis that would keep him alive. What does the refusal itself show?",
-    "optionA": "That he lacks capacity",
-    "optionB": "That he is depressed",
-    "optionC": "Nothing about his capacity",
-    "optionD": "That his wife must decide",
+    "question": "An adult unexpectedly refuses dialysis. What does this refusal alone warrant if capacity is otherwise in no doubt?",
+    "optionA": "Formal capacity testing",
+    "optionB": "Evaluation for attempted suicide",
+    "optionC": "Further discussion with the patient",
+    "optionD": "Consent from a surrogate",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A patient with capacity may refuse any treatment, even life-sustaining treatment, and a refusal alone is not evidence of diminished capacity."
+    "explanation": "An unexpected refusal calls for discussion. Refusal by itself does not establish diminished capacity or attempted suicide."
   },
   {
     "type": "USMLE1",
@@ -2664,14 +2664,14 @@
     "state": "ALL",
     "questionId": "USMLE1-SOC-007",
     "category": "usmle1Social",
-    "question": "In a US state whose law lets all minors consent to contraception, a 15-year-old girl asks her physician for it. Whose consent does the physician need?",
+    "question": "An emancipated 17-year-old in the US requests contraception. Whose consent generally suffices?",
     "optionA": "Hers and a parent's",
     "optionB": "A parent's alone",
     "optionC": "Hers alone",
     "optionD": "Hers and a judge's",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Minors usually need a parent's consent for nonemergency care, but many states let minors consent to contraception, sexually transmitted infection care and substance use treatment. State laws differ: some allow it only in certain cases, and Texas and Idaho require a parent's consent for contraception."
+    "explanation": "An emancipated minor can generally consent to medical treatment independently. The rules for other minors seeking contraception depend on state law."
   },
   {
     "type": "USMLE1",

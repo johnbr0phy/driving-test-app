@@ -102,3 +102,28 @@ The gate left SCI one fact short and PRO one short. Each got its missing fact pl
 - ISSA-PRO-010: "Action and maintenance" and "Only after preparation" removed (classic TTM texts frame relapse as falling back from action or maintenance); wrong options are now single early stages. ISSA blog says relapse can happen at any stage.
 - ISSA-NUT-024: options rewritten to one "scope, condition" shape with no safety cue; "refer to a health coach" is wrong per the ISSA health coach scope post (meal plans need a dietitian credential).
 - ACSM 2009 (sfu.ca copy) fetched again: 3 to 5 min rest for intermediate to advanced strength (summary); local muscular endurance rests of 90 s or less (summary); 2 to 10% increase, lower percent for small muscle mass exercises. ISSA-PRG-015, -017, -025 kept.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf
+
+https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach
+
+https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf
+
+- NHLBI Are You at a Healthy Weight?, read 2026-12-21. https://www.nhlbi.nih.gov/sites/default/files/publications/are_you_at_a_healthy_weight.pdf
+  ISSA-ASM-021
+
+- ISSA What Nutrition Advice Can a Personal Trainer Give?, read 2026-12-21. https://www.issaonline.com/blogs/business/what-nutrition-advice-can-a-personal-trainer-give
+  ISSA-NUT-027
+
+- Physical Activity Guidelines for Americans, second edition, read 2026-12-21. https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
+  ISSA-PRG-037
+
+- ISSA What Is the Scope of Practice for a Health Coach?, read 2026-12-21. https://www.issaonline.com/blogs/behavior-change/what-is-the-scope-of-practice-for-a-health-coach
+  ISSA-PRO-011
+
+- American Diabetes Association, Hypoglycemia in Diabetes, 2023, read 2026-12-21. https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf
+  ISSA-SPC-014, ISSA-SPC-015

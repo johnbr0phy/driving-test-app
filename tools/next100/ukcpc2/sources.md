@@ -263,3 +263,21 @@ for Life are paid and were not used).
 - Operator-only duties (download intervals, record retention periods, return-home scheduling
   beyond the driver's own rule), maker-specific vehicle figures, and the paid DVSA guides.
 - Passenger rights regulations aimed at operators (assistance booking notice, compensation).
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://www.gov.uk/driver-cpc-training/how-much-training-you-need-to-do
+
+- DVLA, Assessing fitness to drive, read 2026-12-21. https://www.gov.uk/guidance/general-information-assessing-fitness-to-drive
+  UKCPC2-FIT-005
+
+- GOV.UK, Driver CPC training, read 2026-12-21. https://www.gov.uk/driver-cpc-training/how-much-training-you-need-to-do
+  UKCPC2-FIT-015
+
+- DVSA, Securing loads on HGVs and goods vehicles, read 2026-12-21. https://Www.Gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/1-responsibility-for-load-security
+  UKCPC2-LDS-007
+
+- DVSA, Drivers’ hours and tachographs: goods vehicles, section 4, read 2026-12-21. https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules
+  UKCPC2-TAC-016, UKCPC2-TAC-028

@@ -24,9 +24,9 @@ Q = [
      "As one held sound", ["As two short, separate notes", "Louder on the second note", "With a fresh attack on each"],
      "A curved line joining two notes of the same pitch is a tie, which makes them one held sound. A slur joins different notes played smoothly.",
      "F604 Schmidt-Jones, Understanding Basic Music Theory 3.2"),
-    ("How can a composer mark the tempo of a piece?",
-     "With beats per minute or a tempo term", ["With the time signature's top number", "With dynamic marks such as forte", "With the sharps in the key signature"],
-     "Tempo can be marked as beats per minute for a metronome or with a verbal tempo term.",
+    ('Which pair gives two ways for a composer to indicate tempo?',
+     'Allegro and a metronome marking', ['Forte and a metronome marking', 'Allegro and a crescendo sign', 'Forte and a crescendo sign'],
+     'A metronome marking specifies beats per minute. Allegro is a word indicating a relatively fast tempo.',
      "F616 Schmidt-Jones, Understanding Basic Music Theory 2.6"),
     # pitch and notation
     ("What does a sharp do to a note?",

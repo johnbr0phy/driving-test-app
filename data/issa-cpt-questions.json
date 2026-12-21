@@ -1124,14 +1124,14 @@
     "state": "ALL",
     "questionId": "ISSA-ASM-021",
     "category": "issacptAssess",
-    "question": "Why can a very muscular athlete screen as overweight on BMI?",
-    "optionA": "BMI cannot tell fat from muscle",
-    "optionB": "BMI leaves out the person's height",
-    "optionC": "BMI uses a youth growth chart",
-    "optionD": "BMI counts water as body fat",
+    "question": "A strength athlete has a high BMI. How does the calculation treat muscle and fat?",
+    "optionA": "Both contribute equally per kilogram",
+    "optionB": "Muscle counts less per kilogram",
+    "optionC": "Fat counts less per kilogram",
+    "optionD": "Muscle is excluded from weight",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "BMI cannot tell fat from muscle and bone, so a very muscular person can screen as overweight."
+    "explanation": "BMI uses total weight relative to height, so a kilogram of muscle counts as much as a kilogram of fat. It cannot distinguish lean mass from fat mass."
   },
   {
     "type": "ISSACPT",
@@ -1852,14 +1852,14 @@
     "state": "ALL",
     "questionId": "ISSA-PRG-037",
     "category": "issacptProgram",
-    "question": "Physical Activity Guidelines: what do adults gain by going beyond 300 minutes of moderate activity a week?",
-    "optionA": "Added health benefits",
-    "optionB": "No further health benefit",
-    "optionC": "Higher heart disease risk",
-    "optionD": "Lower bone density",
+    "question": "The US guidelines describe additional health benefits beyond what weekly volume of moderate activity for adults?",
+    "optionA": "300 minutes",
+    "optionB": "150 minutes",
+    "optionC": "75 minutes",
+    "optionD": "200 minutes",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The Physical Activity Guidelines say activity beyond 300 minutes a week of moderate intensity gives additional health benefits."
+    "explanation": "The guidelines describe additional health gains beyond the equivalent of 300 minutes of moderate activity per week."
   },
   {
     "type": "ISSACPT",
@@ -2090,28 +2090,28 @@
     "state": "ALL",
     "questionId": "ISSA-SPC-014",
     "category": "issacptSpecial",
-    "question": "CDC 15-15 rule: after the fast carbohydrate, how long should the person wait before rechecking?",
+    "question": "Under American Diabetes Association guidance for mild low blood sugar in adults, when is the first recheck after carbohydrate intake?",
     "optionA": "5 minutes",
     "optionB": "15 minutes",
     "optionC": "30 minutes",
     "optionD": "60 minutes",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The CDC 15-15 rule is 15 grams of fast carbohydrate, a 15-minute wait, then a recheck."
+    "explanation": "The recommended interval between taking fast-acting carbohydrate and rechecking blood sugar is 15 minutes."
   },
   {
     "type": "ISSACPT",
     "state": "ALL",
     "questionId": "ISSA-SPC-015",
     "category": "issacptSpecial",
-    "question": "CDC 15-15 rule: how much fast carbohydrate is taken first?",
+    "question": "What initial amount of fast-acting carbohydrate does the American Diabetes Association specify for an alert adult treating mild low blood sugar?",
     "optionA": "5 grams",
     "optionB": "30 grams",
     "optionC": "15 grams",
     "optionD": "50 grams",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The CDC 15-15 rule starts with 15 grams of fast carbohydrate."
+    "explanation": "The standard initial amount for an alert adult is 15 grams of fast-acting carbohydrate."
   },
   {
     "type": "ISSACPT",
@@ -2552,14 +2552,14 @@
     "state": "ALL",
     "questionId": "ISSA-NUT-027",
     "category": "issacptNutrition",
-    "question": "ISSA: which is NOT one of the levels of state rules on nutrition advice?",
-    "optionA": "Title protection",
-    "optionB": "Certification",
-    "optionC": "Federal permit",
-    "optionD": "Licensure",
+    "question": "A state lets trainers give nutrition advice but limits who may call themselves nutritionists. Which rule is this?",
+    "optionA": "Practice licensure",
+    "optionB": "Mandatory certification",
+    "optionC": "Title protection",
+    "optionD": "Unrestricted practice",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "ISSA lists state rules on nutrition advice as no law, title protection, certification or licensure."
+    "explanation": "The restriction covers the job title. In the other regulated categories ISSA describes, giving the advice itself requires a credential."
   },
   {
     "type": "ISSACPT",
@@ -2720,14 +2720,14 @@
     "state": "ALL",
     "questionId": "ISSA-PRO-011",
     "category": "issacptPractice",
-    "question": "ISSA: what is motivational interviewing used for with clients?",
-    "optionA": "Setting rewards to drive effort",
-    "optionB": "Screening for health risks",
-    "optionC": "Helping them find their own motivation",
-    "optionD": "Scoring their readiness to train",
+    "question": "According to ISSA, what does a coach try to elicit through motivational interviewing?",
+    "optionA": "Rewards the client would value",
+    "optionB": "Permission to set goals for the client",
+    "optionC": "The client's own reasons for change",
+    "optionD": "A promise to follow the training plan",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "ISSA describes motivational interviewing as a way to help clients find their own intrinsic motivation."
+    "explanation": "The coach helps clients identify what drives them to change from within."
   },
   {
     "type": "ISSACPT",

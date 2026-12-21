@@ -396,14 +396,14 @@
     "state": "ALL",
     "questionId": "CRBS-INT-008",
     "category": "rbsIntox",
-    "question": "A manager tells a bartender to pour for an obviously intoxicated patron, and the bartender does. Under B&P 25602(a), who commits the offense?",
-    "optionA": "Licensee and patron",
-    "optionB": "Manager and licensee",
-    "optionC": "Bartender and patron",
-    "optionD": "Manager and bartender",
+    "question": "A manager orders a bartender to serve an obviously intoxicated adult. The bartender complies. Who violates section 25602(a)?",
+    "optionA": "Only the manager",
+    "optionB": "Only the bartender",
+    "optionC": "Neither if the licensee is absent",
+    "optionD": "Both the manager and the bartender",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "B&P 25602(a) covers both selling or furnishing alcohol to an obviously intoxicated person and causing it to be done, so the manager and the bartender both commit the offense."
+    "explanation": "California covers both furnishing alcohol and causing it to be furnished. The manager orders the service and the bartender carries it out."
   },
   {
     "type": "CALRBS",
@@ -438,14 +438,14 @@
     "state": "ALL",
     "questionId": "CRBS-INT-011",
     "category": "rbsIntox",
-    "question": "A server refuses a patron who came in with three friends. Under the RBS regulation's guidance on refusing, who else should the server tell?",
-    "optionA": "The local police station",
-    "optionB": "The ABC district office",
-    "optionC": "The patron's companions",
-    "optionD": "The patron's emergency contact",
+    "question": "After refusing one guest and alerting coworkers and management, whom else does the RBS rule specifically say to inform?",
+    "optionA": "Person paying for the meal only",
+    "optionB": "Guests at nearby tables",
+    "optionC": "Others in the guest's party",
+    "optionD": "Person who reserved the table only",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "4 CCR 165 teaches that when refusing a patron who is with a group, the server also tells the other members of the group."
+    "explanation": "Tell the other members of the group. This applies beyond the person paying or booking the table."
   },
   {
     "type": "CALRBS",
@@ -1600,14 +1600,14 @@
     "state": "ALL",
     "questionId": "CRBS-LAW-031",
     "category": "rbsLaw",
-    "question": "Under B&P 24200.5(a), which of these, if it keeps happening, can serve as evidence that a licensee permitted drug sales?",
-    "optionA": "Drug use by patrons in its restrooms",
-    "optionB": "Drug deals made on the next block",
-    "optionC": "Drug deals made at its tables",
-    "optionD": "Drug use by patrons before they arrive",
+    "question": "Which pattern at a licensed bar counts as evidence of permission under section 24200.5(a) even without completed drug sales?",
+    "optionA": "Successive purchases for personal use off site",
+    "optionB": "Repeated sales on a neighboring property",
+    "optionC": "Successive negotiations for sales",
+    "optionD": "One negotiation on the premises",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Under B&P 24200.5(a), repeated drug sales or negotiations on a premises count as evidence that the licensee permitted them."
+    "explanation": "California names successive sales or negotiations for sales on the premises as evidence of permission. Completed transactions are unnecessary for the negotiations provision."
   },
   {
     "type": "CALRBS",
@@ -1782,14 +1782,14 @@
     "state": "ALL",
     "questionId": "CRBS-MGT-005",
     "category": "rbsMgmt",
-    "question": "Under the minor-employee law, B&P 25663, which act counts as serving alcohol?",
-    "optionA": "Opening a wine bottle at a table",
-    "optionB": "Clearing an empty wine glass",
-    "optionC": "Setting wine glasses on a table",
-    "optionD": "Reading the wine list to a guest",
+    "question": "Which task does section 25663 specifically include in serving an alcoholic beverage?",
+    "optionA": "Opening a wine bottle",
+    "optionB": "Taking a wine order",
+    "optionC": "Collecting a wine payment",
+    "optionD": "Removing a wine glass",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Under B&P 25663, serving alcohol includes delivering, presenting, opening or pouring it."
+    "explanation": "The statute includes delivering, presenting, opening and pouring an alcoholic beverage. Taking an order, handling payment and clearing glassware are not among those named actions."
   },
   {
     "type": "CALRBS",

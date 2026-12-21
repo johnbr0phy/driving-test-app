@@ -269,3 +269,24 @@ mean and median, probability). Numeric examples in the facts were worked and che
 - FTCE General Knowledge competencies, https://fl.nesinc.com/StudyGuide/FL_SG_obj_GK_redev.htm, fetched 2026-12-14. The language skills section calls for modifier placement and subject-verb agreement. LST-006, CNV-001 and CNV-003 now identify the words being explained regardless of option order.
 - Purdue OWL, https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html, fetched 2026-12-14. With or and nor the verb agrees with the nearer subject. Each takes a singular verb.
 - Towson University, https://webapps.towson.edu/ows/implyinfer.htm, fetched 2026-12-14. VOC-015 tests the distinction between suggesting and drawing a conclusion. The revised alternatives avoid an ambiguous use of inferring.
+
+## Question review, 2026-12-21
+
+Rechecked the following items against the primary sources listed below.
+
+https://owl.purdue.edu/owl/general_writing/mechanics/help_with_capitals.html
+
+- Purdue OWL writing resources, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/mechanics/help_with_capitals.html
+  FTCEGK-CNV-023
+
+- Purdue OWL writing resources, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html
+  FTCEGK-LST-001
+
+- Purdue OWL writing resources, read 2026-12-21. https://owl.purdue.edu/owl/general_writing/academic_writing/logic_in_argumentative_writing/fallacies.html
+  FTCEGK-RII-007
+
+- Purdue OWL writing resources, read 2026-12-21. https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/literary_terms/index.html
+  FTCEGK-RKI-014, FTCEGK-RKI-015
+
+- Towson University, Commonly Confused Words, read 2026-12-21. https://webapps.towson.edu/ows/disinterested.htm
+  FTCEGK-VOC-019
